@@ -8,6 +8,10 @@ This register records observable repository metadata and this project’s stage.
 
 Public and private records are separated to preserve repository visibility.
 
+## Repository links
+
+All **106 public repository links are PUBLISHED** on their existing default branches. Exact documentation content hashes match the approved payload. No public link is blocked or awaiting merge. [Publication receipt](LINK_PUBLICATION.md). This is documentation verification, not a technical audit result.
+
 ## In progress
 
 1. [Symbolic-sensor-suite](https://github.com/JinnZ2/Symbolic-sensor-suite) — **ANCHOR_REGISTRATION**. Pre-publication commit and file tree captured; requirements, fixtures, conditions, independent retention and anchor-return tests remain open.
