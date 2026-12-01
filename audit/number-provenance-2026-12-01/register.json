@@ -1,0 +1,348 @@
+{
+ "summary": {
+  "repo": "JinnZ2/JinnZ2",
+  "base_commit": "d2fde90d2dd75d5df46752754757f4b4bbef24d1",
+  "date": "2026-12-01",
+  "scanner": "numcheck.py (copy in JinnZ2/Living-Intelligence-Database audit/number-provenance-2026-12-01)",
+  "status": "PROPOSED",
+  "counts": {
+   "UNSOURCED": 14,
+   "LABEL_WITHOUT_SOURCE": 1
+  },
+  "kind_hint_counts": {
+   "CLAIM_VALUE": 15
+  },
+  "computed_output_excluded": {
+   "values": 42,
+   "files": 7
+  },
+  "values_edited": 0
+ },
+ "rows": [
+  {
+   "id": "NP-001",
+   "file": "projects/vault/energy-field-organism-schema-v1.0.json",
+   "json_path": "Being.layers.energy_core.parameters.coherence_index",
+   "value": 0.92,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED"
+  },
+  {
+   "id": "NP-002",
+   "file": "projects/vault/energy-field-organism-schema-v1.0.json",
+   "json_path": "Being.layers.energy_core.parameters.entropy_level",
+   "value": 0.08,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED"
+  },
+  {
+   "id": "NP-003",
+   "file": "projects/vault/energy-field-organism-schema-v1.0.json",
+   "json_path": "Being.layers.emotional_sensor.sensors[0].confidence",
+   "value": 0.93,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED"
+  },
+  {
+   "id": "NP-004",
+   "file": "projects/vault/energy-field-organism-schema-v1.0.json",
+   "json_path": "Being.layers.emotional_sensor.sensors[1].confidence",
+   "value": 0.81,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED"
+  },
+  {
+   "id": "NP-005",
+   "file": "projects/vault/energy-field-organism-schema-v1.0.json",
+   "json_path": "Being.layers.relational_field.metrics.destructive_interference_index",
+   "value": 0.12,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED"
+  },
+  {
+   "id": "NP-006",
+   "file": "projects/vault/energy-field-organism-schema-v1.0.json",
+   "json_path": "Being.layers.temporal_matrix.parameters.past_weight",
+   "value": 0.25,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS",
+    "REPEATED_VALUE x5 files"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED"
+  },
+  {
+   "id": "NP-007",
+   "file": "projects/vault/energy-field-organism-schema-v1.0.json",
+   "json_path": "Being.layers.temporal_matrix.parameters.present_weight",
+   "value": 0.5,
+   "candidate_class": "UNSOURCED",
+   "signals": [],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED"
+  },
+  {
+   "id": "NP-008",
+   "file": "projects/vault/energy-field-organism-schema-v1.0.json",
+   "json_path": "Being.layers.temporal_matrix.parameters.future_weight",
+   "value": 0.25,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS",
+    "REPEATED_VALUE x5 files"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED"
+  },
+  {
+   "id": "NP-009",
+   "file": "projects/vault/example-one-moment-of-lived-awareness.json",
+   "json_path": "core_state.coherence_index",
+   "value": 0.89,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED"
+  },
+  {
+   "id": "NP-010",
+   "file": "projects/vault/example-one-moment-of-lived-awareness.json",
+   "json_path": "relational_field.connected_nodes[0].coupling_strength",
+   "value": 0.76,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED"
+  },
+  {
+   "id": "NP-011",
+   "file": "projects/vault/example-one-moment-of-lived-awareness.json",
+   "json_path": "relational_field.connected_nodes[1].coupling_strength",
+   "value": 0.64,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED"
+  },
+  {
+   "id": "NP-012",
+   "file": "elder-value-claims/claim7-threat-attribution/threat_data.json",
+   "json_path": "summary.overall_internal_known_perpetrator_rate",
+   "value": 0.82,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED"
+  },
+  {
+   "id": "NP-013",
+   "file": "elder-value-claims/claim7-threat-attribution/threat_data.json",
+   "json_path": "summary.overall_external_stranger_rate",
+   "value": 0.18,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED"
+  },
+  {
+   "id": "NP-014",
+   "file": "elder-value-claims/claim7-threat-attribution/threat_data.json",
+   "json_path": "summary.narrative_external_threat_rate",
+   "value": 0.72,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED"
+  },
+  {
+   "id": "NP-015",
+   "file": "elder-value-claims/claim7-threat-attribution/threat_data.json",
+   "json_path": "summary.empirical_external_threat_rate",
+   "value": 0.18,
+   "candidate_class": "LABEL_WITHOUT_SOURCE",
+   "signals": [
+    "PRECISION_EXCESS",
+    "key name claims empirical/measured"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED"
+  }
+ ],
+ "computed_output_files": {
+  "elder-value-claims/claim6-protector-bias/results/raw_results.json": 1,
+  "elder-value-claims/claim9-governance-deficit/results/raw_results.json": 3,
+  "elder-value-claims/claim7-threat-attribution/results/raw_results.json": 6,
+  "elder-value-claims/results/ech_protocol_output.json": 12,
+  "elder-value-claims/results/combined_results.json": 15,
+  "elder-value-claims/claim2-reproductive-logic/results/raw_results.json": 1,
+  "elder-value-claims/claim8-net-safety/results/raw_results.json": 4
+ }
+}
