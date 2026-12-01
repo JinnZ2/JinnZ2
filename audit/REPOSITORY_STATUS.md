@@ -18,6 +18,10 @@ All **106 public repository links are PUBLISHED** on their existing default bran
 
 2. [method-layer](https://github.com/JinnZ2/method-layer/blob/a0fa48c4c391dd6e64f108a39b4fd9e375b5d671/experimental/instrument-dispatch/review/reviewer-manus/resilience-02/REPORT.md) — **SCOPED INSTRUMENT REVIEW COMPLETE; HOLD MERGE**. Subsequent explicit user work order selected PR50 instruments ahead of the general queue. All twelve areas and reconciliation have preserved evidence; unresolved contracts, failures and untested regions remain open. This is not repository-wide closure.
 
+## Scoped passes
+
+- **Number provenance (2026-12-01, PROPOSED):** sidecar registers merged in 27 repositories, 78 with no candidates, 1 held. Does not change any state below. [Index](NUMBER_PROVENANCE.md).
+
 ## Queue and current state
 
 ### 1. [Symbolic-sensor-suite](https://github.com/JinnZ2/Symbolic-sensor-suite)

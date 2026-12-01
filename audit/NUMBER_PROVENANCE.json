@@ -1,0 +1,1008 @@
+{
+  "name": "number-provenance-2026-12-01",
+  "kind": "scoped instrument pass (not a protocol stage)",
+  "status": "PROPOSED",
+  "observed_at": "2026-12-01T23:42:23.894879+00:00",
+  "scanner": "https://github.com/JinnZ2/Living-Intelligence-Database/blob/main/audit/number-provenance-2026-12-01/numcheck.py",
+  "does_not_change": [
+    "audit_phase",
+    "audit_outcome",
+    "any *_completeness field",
+    "anchor_resilience",
+    "historical_traceability"
+  ],
+  "private_repositories": "not scanned; no private identities recorded here",
+  "ci_before_merge": "not awaited; merges were documentation-only sidecar files",
+  "rows": [
+    {
+      "queue": 1,
+      "repository": "Symbolic-sensor-suite",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 2,
+      "repository": "open-source-plastic-lab",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 3,
+      "repository": "Bio-Grid-American-Manufacturing-",
+      "state": "REGISTER_MERGED",
+      "pr": 11,
+      "merge_commit": "6553994996c776b3cb865704f77db854605bbb5d",
+      "counts": {
+        "UNSOURCED": 4
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/Bio-Grid-American-Manufacturing-/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 4,
+      "repository": "Universal-Redesign-Algorithm-",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 5,
+      "repository": "The-Curriculum-of-Everything-Earth-",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 6,
+      "repository": "BioGrid2.0",
+      "state": "REGISTER_MERGED",
+      "pr": 9,
+      "merge_commit": "167eaf76ffaad6516cbbf827f38ac99750ec6131",
+      "counts": {
+        "UNSOURCED": 37
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/BioGrid2.0/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 7,
+      "repository": "Prosthetic-arm-CNC",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 8,
+      "repository": "DIY-CNC",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 9,
+      "repository": "Nuclear-Donut-DataCenter",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 10,
+      "repository": "Geometric-to-Binary-Computational-Bridge",
+      "state": "REGISTER_MERGED",
+      "pr": 103,
+      "merge_commit": "f050729ca31eb56d5881ac8e674c7d4bd900b36a",
+      "counts": {
+        "UNSOURCED": 11
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/Geometric-to-Binary-Computational-Bridge/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 11,
+      "repository": "Regenerative-intelligence-core",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 12,
+      "repository": "Mandala-Computing",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 13,
+      "repository": "CEED",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 14,
+      "repository": "Emotions-as-Sensors",
+      "state": "REGISTER_MERGED",
+      "pr": 35,
+      "merge_commit": "468740eceda329ce85987ac387c96a871345e420",
+      "counts": {
+        "UNSOURCED": 1
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/Emotions-as-Sensors/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 15,
+      "repository": "YouTube-Wisdom-Lens",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 16,
+      "repository": "Noise-as-Information-Sensor",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 17,
+      "repository": "Fractal-Compass-Atlas",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 18,
+      "repository": "Fractal_Compass_Core",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 19,
+      "repository": "Logistics-Disparity-Sensor",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 20,
+      "repository": "Logic-Ferret",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 21,
+      "repository": "Rosetta-Shape-Core",
+      "state": "REGISTER_MERGED",
+      "pr": 54,
+      "merge_commit": "1fd110cf3c87ef20a612172d36d1c18e83704b92",
+      "counts": {
+        "UNSOURCED": 21
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/Rosetta-Shape-Core/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 22,
+      "repository": "GlyphAI",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 23,
+      "repository": "SymbolicSentinel",
+      "state": "REGISTER_MERGED",
+      "pr": 9,
+      "merge_commit": "da0f9d5554097e3e0331d793a754e3dfb4935f3a",
+      "counts": {
+        "UNSOURCED": 20
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/SymbolicSentinel/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 24,
+      "repository": "Living-Intelligence-Database",
+      "state": "REGISTER_MERGED",
+      "pr": 37,
+      "merge_commit": "04e0a7d05cfc1cbd65a079017b182c4e34dc1fcb",
+      "counts": {
+        "ontology:FALSE_POSITIVE": 1,
+        "ontology:UNSOURCED": 224,
+        "provenance:LABEL_WITHOUT_SOURCE": 214,
+        "provenance:UNSOURCED": 11
+      },
+      "efficiency_scope_missing": 242,
+      "computed_output_excluded": null,
+      "register": "https://github.com/JinnZ2/Living-Intelligence-Database/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 25,
+      "repository": "JinnZ2",
+      "state": "REGISTER_MERGED",
+      "pr": 47,
+      "merge_commit": "9cd4ac29bc4cc85a98f00d55e70e04e41cc2fcb6",
+      "counts": {
+        "UNSOURCED": 14,
+        "LABEL_WITHOUT_SOURCE": 1
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 42,
+        "files": 7
+      },
+      "register": "https://github.com/JinnZ2/JinnZ2/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 26,
+      "repository": "Fulgerite-Antenna-Prototype-",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 27,
+      "repository": "Study-on-Nazca-Lines",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 28,
+      "repository": "Polyhedral-Intelligence",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 29,
+      "repository": "Voice-Integrity-Module",
+      "state": "REGISTER_MERGED",
+      "pr": 6,
+      "merge_commit": "19276a1c97c10d54903431faabec431f3ff299b5",
+      "counts": {
+        "UNSOURCED": 22
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/Voice-Integrity-Module/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 30,
+      "repository": "Plain-English-Translator",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 31,
+      "repository": "Municipal-Code-Translator",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 32,
+      "repository": "Academic-Translator",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 33,
+      "repository": "Keystone-Codex",
+      "state": "REGISTER_MERGED",
+      "pr": 15,
+      "merge_commit": "0ab22fe76b32c450dd556356ebc63caf9e7ee1e7",
+      "counts": {
+        "UNSOURCED": 57
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 210,
+        "files": 1
+      },
+      "register": "https://github.com/JinnZ2/Keystone-Codex/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 34,
+      "repository": "ai-human-audit-protocol",
+      "state": "REGISTER_MERGED",
+      "pr": 22,
+      "merge_commit": "b1c25522c0a28671810de7b7eee83c39feacf3e3",
+      "counts": {
+        "UNSOURCED": 26
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/ai-human-audit-protocol/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 35,
+      "repository": "Symbolic-Defense-Protocol",
+      "state": "REGISTER_MERGED",
+      "pr": 7,
+      "merge_commit": "06f5ba00e86d9160081f143e61b0a7bf0ed025b9",
+      "counts": {
+        "UNSOURCED": 2,
+        "FALSE_POSITIVE": 1
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/Symbolic-Defense-Protocol/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 36,
+      "repository": "Component-failure-repurposing-database",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 37,
+      "repository": "AI-Consciousness-Sensors",
+      "state": "REGISTER_MERGED",
+      "pr": 85,
+      "merge_commit": "ba958abd619e4ca397caab5c37f5956c76b393bd",
+      "counts": {
+        "UNSOURCED": 50
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/AI-Consciousness-Sensors/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 38,
+      "repository": "Resilient-AI-Human-Collaboration-",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 39,
+      "repository": "biomachine_ecology",
+      "state": "REGISTER_MERGED",
+      "pr": 8,
+      "merge_commit": "226b5b8ec1ace5d011831b677e8522e11e2b1f11",
+      "counts": {
+        "UNSOURCED": 5
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/biomachine_ecology/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 40,
+      "repository": "hgai-geometric-systems",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 41,
+      "repository": "temporal-consciousness-playground",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 42,
+      "repository": "Seed-physics",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 43,
+      "repository": "geometric-optimization",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 44,
+      "repository": "Mathematical-collapse-prevention-model",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 45,
+      "repository": "Shadow-Hunting",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 46,
+      "repository": "Inversion",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 47,
+      "repository": "electromagnetic-ocean-restoration",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 48,
+      "repository": "Adaptive-Intelligence-Framework-",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 49,
+      "repository": "Resilience-hydrology-core",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 50,
+      "repository": "orbital-phycom",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 51,
+      "repository": "Cyclic-programming",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 52,
+      "repository": "Non-equilibrium-atmospheric-forcing",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 53,
+      "repository": "AI-arena",
+      "state": "REGISTER_MERGED",
+      "pr": 23,
+      "merge_commit": "825e49b90bb6b97bc94cb62674c9192f50b93c98",
+      "counts": {
+        "UNSOURCED": 12
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/AI-arena/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 54,
+      "repository": "Permeable-intelligence-commons",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 55,
+      "repository": "hands-lie-detector",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 56,
+      "repository": "Mathematic-economics",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 57,
+      "repository": "Resilience-indigenous-worldwide",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 58,
+      "repository": "Resilience",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 59,
+      "repository": "Sovereign-Octahedral-Mandala-Substrate-SOMS-",
+      "state": "REGISTER_MERGED",
+      "pr": 44,
+      "merge_commit": "f23696113db141f963d4e593c684ae642f6a03f1",
+      "counts": {
+        "UNSOURCED": 4,
+        "FALSE_POSITIVE": 1
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/Sovereign-Octahedral-Mandala-Substrate-SOMS-/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 60,
+      "repository": "thermodynamic-accountability-framework",
+      "state": "REGISTER_MERGED",
+      "pr": 100,
+      "merge_commit": "b7132c3b0b23f70830f7cf09cf81c08fb6003949",
+      "counts": {
+        "UNSOURCED": 10
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/thermodynamic-accountability-framework/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 61,
+      "repository": "Geometric-manifold-",
+      "state": "REGISTER_MERGED",
+      "pr": 68,
+      "merge_commit": "82b5e1ee2012eab3c56b2438f292343e52c38d09",
+      "counts": {
+        "UNSOURCED": 3
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 3532,
+        "files": 5
+      },
+      "register": "https://github.com/JinnZ2/Geometric-manifold-/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 62,
+      "repository": "Antarctic-basin-dynamics",
+      "state": "REGISTER_MERGED",
+      "pr": 10,
+      "merge_commit": "f193aa5e430d41b291d4f36874085044ba3b23d3",
+      "counts": {
+        "UNSOURCED": 2
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/Antarctic-basin-dynamics/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 63,
+      "repository": "Hardware-Store",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 64,
+      "repository": "infrastructure-stability-model",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 65,
+      "repository": "trust-exit-model",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 66,
+      "repository": "planetary-conservation-framework",
+      "state": "REGISTER_MERGED",
+      "pr": 15,
+      "merge_commit": "1ff5bbec5dc1163fe6d1dc59e64c38b9ac97c01f",
+      "counts": {
+        "UNSOURCED": 8
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/planetary-conservation-framework/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 67,
+      "repository": "Coop-framework",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 68,
+      "repository": "TRDAP",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 69,
+      "repository": "Combine-Cognitive-Architecture-",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 70,
+      "repository": "PhysicsGuard",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 71,
+      "repository": "earth-systems-physics",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 72,
+      "repository": "assumption_validator",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 73,
+      "repository": "fairmont-ecological-recovery",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 74,
+      "repository": "urban-resilience-sim",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 75,
+      "repository": "PatternBridge",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 76,
+      "repository": "BE2-communication",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 77,
+      "repository": "HAAS",
+      "state": "REGISTER_MERGED",
+      "pr": 6,
+      "merge_commit": "12bf45daf8bf7395b3a1cd2d580d4134073cc747",
+      "counts": {
+        "UNSOURCED": 4
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/HAAS/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 78,
+      "repository": "Infrastructure-assistance",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 79,
+      "repository": "Nexus-emergency-management",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 80,
+      "repository": "metabolic-accounting",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 81,
+      "repository": "geometric-to-binary",
+      "state": "REGISTER_MERGED",
+      "pr": 9,
+      "merge_commit": "671e8ad9249b33b83f938c292c93fed5e9c3c92b",
+      "counts": {
+        "UNSOURCED": 8
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/geometric-to-binary/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 82,
+      "repository": "differential-frame-core",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 83,
+      "repository": "Simulators",
+      "state": "REGISTER_MERGED",
+      "pr": 346,
+      "merge_commit": "2d68924a9c152dc116d39f2389aa5444a8d9a239",
+      "counts": {
+        "UNSOURCED": 54
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 366,
+        "files": 6
+      },
+      "register": "https://github.com/JinnZ2/Simulators/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 84,
+      "repository": "substrate-phycom",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 85,
+      "repository": "curly-octo-happiness",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": 1035,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 86,
+      "repository": "Cross-Domain-Toolkit",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 87,
+      "repository": "simulation",
+      "state": "REGISTER_MERGED",
+      "pr": 73,
+      "merge_commit": "ce0934970acfe13e6642b250dd9e24269b41b339",
+      "counts": {
+        "UNSOURCED": 2
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 135,
+        "files": 8
+      },
+      "register": "https://github.com/JinnZ2/simulation/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 88,
+      "repository": "interdisciplinary-studies",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 89,
+      "repository": "tool-off-metrology",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 90,
+      "repository": "4D-language-lens",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 91,
+      "repository": "shape-index",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 92,
+      "repository": "framework-instruments",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 93,
+      "repository": "method-layer",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 94,
+      "repository": "gods-eye-view-fork",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 95,
+      "repository": "chain-position-detectability",
+      "state": "REGISTER_MERGED",
+      "pr": 11,
+      "merge_commit": "decd586ac103ab97e589c5c2e2dece63c2024678",
+      "counts": {
+        "UNSOURCED": 1
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/chain-position-detectability/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 96,
+      "repository": "vibe-code-audit",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 97,
+      "repository": "decision-aperture",
+      "state": "REGISTER_MERGED",
+      "pr": 10,
+      "merge_commit": "6d0a86f4e38e666002a5e6266efea75d8f033c9d",
+      "counts": {
+        "UNSOURCED": 3
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/decision-aperture/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 98,
+      "repository": "drift-archive-audit",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 99,
+      "repository": "stability-trigger-envelope",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 100,
+      "repository": "dyed-fuel-diff",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 101,
+      "repository": "measurement-scope-gaps",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 102,
+      "repository": "study-aperture",
+      "state": "HELD",
+      "reason": "1 candidate; writes to study-aperture route through Perplexity",
+      "counts": {
+        "UNSOURCED": 1
+      }
+    },
+    {
+      "queue": 103,
+      "repository": "explorative-math",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": 135,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 104,
+      "repository": "formula-audit",
+      "state": "REGISTER_MERGED",
+      "pr": 17,
+      "merge_commit": "cb55fbae01eb5736458ebd34c904ddc4a8c2ec9b",
+      "counts": {
+        "UNSOURCED": 2
+      },
+      "efficiency_scope_missing": 0,
+      "computed_output_excluded": {
+        "values": 0,
+        "files": 0
+      },
+      "register": "https://github.com/JinnZ2/formula-audit/blob/main/audit/number-provenance-2026-12-01/register.json"
+    },
+    {
+      "queue": 105,
+      "repository": "internet-forest-registry",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    },
+    {
+      "queue": 106,
+      "repository": "biological-access-energy-accounting",
+      "state": "NO_CANDIDATES",
+      "computed_output_excluded": null,
+      "note": "no unsourced 0–1 score values found in JSON; prose, code constants and values outside 0–1 not scanned"
+    }
+  ]
+}
