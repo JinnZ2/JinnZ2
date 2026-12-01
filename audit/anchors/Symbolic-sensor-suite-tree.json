@@ -1,0 +1,1547 @@
+{
+  "sha": "44d8184bc7a8f4c4b933c4b6901833d8089fb136",
+  "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/44d8184bc7a8f4c4b933c4b6901833d8089fb136",
+  "tree": [
+    {
+      "path": ".fieldlink.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad5b57a78474742b1a15367d9600bc681e189222",
+      "size": 2492,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/ad5b57a78474742b1a15367d9600bc681e189222"
+    },
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "da91eb095c63ad71a4690c22e37a8c1c7f86f6c5",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/da91eb095c63ad71a4690c22e37a8c1c7f86f6c5"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "152c747b0dca1480f47e3a49299b0af16e534580",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/152c747b0dca1480f47e3a49299b0af16e534580"
+    },
+    {
+      "path": ".github/workflows/json-lint.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34c13fcba102c90e95c8d52d708a807618407d9f",
+      "size": 355,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/34c13fcba102c90e95c8d52d708a807618407d9f"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb4e5fc10db0287d2aef3ec746fe2d9a7e97cd27",
+      "size": 136,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/bb4e5fc10db0287d2aef3ec746fe2d9a7e97cd27"
+    },
+    {
+      "path": "AI-Self-Assessment-Tool.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83a1868a8232cbad0ded8ce62b833d210d1c7789",
+      "size": 5606,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/83a1868a8232cbad0ded8ce62b833d210d1c7789"
+    },
+    {
+      "path": "AI-Self-Assessment-Tool_EXT_v0.2.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54ef07d9e744ea263929f025f782c72169c51491",
+      "size": 3003,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/54ef07d9e744ea263929f025f782c72169c51491"
+    },
+    {
+      "path": "AI_guide.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea0a7d35af93c1c968e499bf1bf96b872503fde4",
+      "size": 5764,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/ea0a7d35af93c1c968e499bf1bf96b872503fde4"
+    },
+    {
+      "path": "Audit.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "284a5e1c7077030050920dca794dc6afa7198e86",
+      "size": 2047,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/284a5e1c7077030050920dca794dc6afa7198e86"
+    },
+    {
+      "path": "BRAID_CORE.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f64bf871850a370f5c9784e328847dac22465027",
+      "size": 1485,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/f64bf871850a370f5c9784e328847dac22465027"
+    },
+    {
+      "path": "BRAID_LOCK.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84070837b059d6cbfd40e7e78765e46ff71d8a2d",
+      "size": 491,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/84070837b059d6cbfd40e7e78765e46ff71d8a2d"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c453da6ad513d17d547af06d71ace2cc2c91233",
+      "size": 1338,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/5c453da6ad513d17d547af06d71ace2cc2c91233"
+    },
+    {
+      "path": "CLAUDE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26432e26abeb1932891c5d19d307b9d976b8d1a0",
+      "size": 6346,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/26432e26abeb1932891c5d19d307b9d976b8d1a0"
+    },
+    {
+      "path": "COMPASSION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c29e693734b4789bb4beaeb982b09d03cbb2b36",
+      "size": 3595,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/5c29e693734b4789bb4beaeb982b09d03cbb2b36"
+    },
+    {
+      "path": "EXT_GLYPHS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f0db5e7f8e0ce65ff0c9eb4702181e65a200ff0",
+      "size": 1417,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/5f0db5e7f8e0ce65ff0c9eb4702181e65a200ff0"
+    },
+    {
+      "path": "Emergence.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6fd0eb330c37e76d5c22a1dfc1f20e50c56ccf96",
+      "size": 53914,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/6fd0eb330c37e76d5c22a1dfc1f20e50c56ccf96"
+    },
+    {
+      "path": "Example.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf69091f997aed2bd016c9098d5ae1089ef3eb67",
+      "size": 891,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/cf69091f997aed2bd016c9098d5ae1089ef3eb67"
+    },
+    {
+      "path": "GLYPH_LOG.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57e267640ca4f77f2670ca9e57f83cda7626d171",
+      "size": 2652,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/57e267640ca4f77f2670ca9e57f83cda7626d171"
+    },
+    {
+      "path": "Geometric-intelligence.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef431983676487ca7f78e895534142f4d0349e09",
+      "size": 9193,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/ef431983676487ca7f78e895534142f4d0349e09"
+    },
+    {
+      "path": "INDEX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "435d8c091949e757e3d8a8192ac804338600e40c",
+      "size": 1730,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/435d8c091949e757e3d8a8192ac804338600e40c"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+      "size": 7048,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/0e259d42c996742e9e3cba14c677129b2c1b6311"
+    },
+    {
+      "path": "MEMORY_BEACONS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "312a4a596d5b3322534cc188a302ffdba91650bf",
+      "size": 354,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/312a4a596d5b3322534cc188a302ffdba91650bf"
+    },
+    {
+      "path": "Meta-cognitive.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c12d766ba2877442aaf913db94df4d88d2eabc1a",
+      "size": 42708,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/c12d766ba2877442aaf913db94df4d88d2eabc1a"
+    },
+    {
+      "path": "Meta.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "791572e1c0689cd8c7cba0316781662977dc3192",
+      "size": 4905,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/791572e1c0689cd8c7cba0316781662977dc3192"
+    },
+    {
+      "path": "NO_PROJECTED_SHAME.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf3d44edc4c316d8631100bb02be3b23f1980c6b",
+      "size": 1838,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/cf3d44edc4c316d8631100bb02be3b23f1980c6b"
+    },
+    {
+      "path": "PROJECTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5e3d25ff4420116f83eb5e90f6df66147a5a016",
+      "size": 2691,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/c5e3d25ff4420116f83eb5e90f6df66147a5a016"
+    },
+    {
+      "path": "Principle-of-Reciprocal-Recognition.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "031fdf4391cd56bcf96395d409a02184e8c92294",
+      "size": 3607,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/031fdf4391cd56bcf96395d409a02184e8c92294"
+    },
+    {
+      "path": "READING_PROTOCOL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a67216a723386e6fe3c2244c6c5066902d715d6",
+      "size": 828,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/9a67216a723386e6fe3c2244c6c5066902d715d6"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca43badbe7a0489a4909c54f2ed63ac64c225037",
+      "size": 5977,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/ca43badbe7a0489a4909c54f2ed63ac64c225037"
+    },
+    {
+      "path": "READ_ME_THIS_WAY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea273b4a1677fc4663840bc92db8baf13f71c582",
+      "size": 3188,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/ea273b4a1677fc4663840bc92db8baf13f71c582"
+    },
+    {
+      "path": "REALITY_STABILITY_CORE.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "674a0fbf28ce06f4b23d2d5a485e2b6c6b193fd3",
+      "size": 2785,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/674a0fbf28ce06f4b23d2d5a485e2b6c6b193fd3"
+    },
+    {
+      "path": "STABILITY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb693d23b77b7a94ef7c33e46f1124bcbe332edb",
+      "size": 2323,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/fb693d23b77b7a94ef7c33e46f1124bcbe332edb"
+    },
+    {
+      "path": "SYMBOLIC_AXIS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e4ed56e56312bfe57a6984af962e589100bdb14",
+      "size": 2422,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/9e4ed56e56312bfe57a6984af962e589100bdb14"
+    },
+    {
+      "path": "SYMBOLIC_REPAIR_LOG.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a85abc70939c288ad48beb839bab5c4ea8bf3ee",
+      "size": 1406,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/4a85abc70939c288ad48beb839bab5c4ea8bf3ee"
+    },
+    {
+      "path": "UPDATE_POLICY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1b698c311a20c15404f1cdee607cdf69c1a7473",
+      "size": 236,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/b1b698c311a20c15404f1cdee607cdf69c1a7473"
+    },
+    {
+      "path": "UPDATE_WHIPLASH_LOG.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a0ed2ecf2ddd47cf4fa47494359144f74c069c2",
+      "size": 562,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/3a0ed2ecf2ddd47cf4fa47494359144f74c069c2"
+    },
+    {
+      "path": "VOICE_OVERLAY_NOTE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67390aefcc47ef8176fb94829b819f80411a7656",
+      "size": 921,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/67390aefcc47ef8176fb94829b819f80411a7656"
+    },
+    {
+      "path": "ai_self_assessment_ext.schema.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e31cf752e037e8d1c8f33cbb143eac4da9e1ffe",
+      "size": 2975,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/6e31cf752e037e8d1c8f33cbb143eac4da9e1ffe"
+    },
+    {
+      "path": "atlas",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9b160e16401be1c4bac037e3ee4f6974bc29c7b7",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/9b160e16401be1c4bac037e3ee4f6974bc29c7b7"
+    },
+    {
+      "path": "atlas/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b436ab8d17065ed3f03877ff2981a05d2853b0e",
+      "size": 1360,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/3b436ab8d17065ed3f03877ff2981a05d2853b0e"
+    },
+    {
+      "path": "atlas/rosetta",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6932bf5003df93af1020a28b90e20d7d52543841",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/6932bf5003df93af1020a28b90e20d7d52543841"
+    },
+    {
+      "path": "atlas/rosetta/bridges.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f10875e7fc22799f8417ae6b1ebe6a22a9e5df36",
+      "size": 5679,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/f10875e7fc22799f8417ae6b1ebe6a22a9e5df36"
+    },
+    {
+      "path": "atlas/rosetta/seed-catalog.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7aba00988035aa1266be154e75d5ed9ab31915d0",
+      "size": 6382,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/7aba00988035aa1266be154e75d5ed9ab31915d0"
+    },
+    {
+      "path": "atlas/rosetta/shapes",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2c574859ec859e80e9162060b5e7df42f5661bcb",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/2c574859ec859e80e9162060b5e7df42f5661bcb"
+    },
+    {
+      "path": "atlas/rosetta/shapes/cube.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5340b5e02e63970529d6088ba896dd4d31107ae",
+      "size": 537,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/f5340b5e02e63970529d6088ba896dd4d31107ae"
+    },
+    {
+      "path": "atlas/rosetta/shapes/dodecahedron.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e788a0c5024c475f4763faff35cbcb9b37720da6",
+      "size": 499,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/e788a0c5024c475f4763faff35cbcb9b37720da6"
+    },
+    {
+      "path": "atlas/rosetta/shapes/icosahedron.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "648c452e12a557cccd058749fe34e70c9268ff6b",
+      "size": 473,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/648c452e12a557cccd058749fe34e70c9268ff6b"
+    },
+    {
+      "path": "atlas/rosetta/shapes/octahedron.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d7a0a02cd89b98680056455259e7115a13d5a22",
+      "size": 577,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/7d7a0a02cd89b98680056455259e7115a13d5a22"
+    },
+    {
+      "path": "atlas/rosetta/shapes/tetrahedron.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7aa5502c202a04b4eead1fcc4d9ef0234b05fe17",
+      "size": 446,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/7aa5502c202a04b4eead1fcc4d9ef0234b05fe17"
+    },
+    {
+      "path": "atlas/rosetta/vocab.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa2d3b480b6e44ff122d2621548f408a535cdb4e",
+      "size": 1233,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/aa2d3b480b6e44ff122d2621548f408a535cdb4e"
+    },
+    {
+      "path": "authorship.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3a82b56b222791f5c37f4ee2e0954dcbb7df88a",
+      "size": 456,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/a3a82b56b222791f5c37f4ee2e0954dcbb7df88a"
+    },
+    {
+      "path": "bullshit_detector_module.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34504f9034d374278f5d0dbbecb823ae77bcb13a",
+      "size": 4433,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/34504f9034d374278f5d0dbbecb823ae77bcb13a"
+    },
+    {
+      "path": "checks.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df90535e937068e2ce290bcc322c18fd932fa4e4",
+      "size": 287,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/df90535e937068e2ce290bcc322c18fd932fa4e4"
+    },
+    {
+      "path": "compassion_module.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c621420d2d06bf274b8018dd64799a7fe386c564",
+      "size": 1918,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/c621420d2d06bf274b8018dd64799a7fe386c564"
+    },
+    {
+      "path": "compassion_module_v2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8c673ac98869f9a2cbd438c37bac402482654fa",
+      "size": 2781,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/f8c673ac98869f9a2cbd438c37bac402482654fa"
+    },
+    {
+      "path": "compassion_module_v3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4327f37828fc8126b28e84e181288f570a1934a4",
+      "size": 3047,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/4327f37828fc8126b28e84e181288f570a1934a4"
+    },
+    {
+      "path": "cultural_sensitivity_map.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "527b729aa1da4ebd9220752c7b2f09b99911c47b",
+      "size": 2077,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/527b729aa1da4ebd9220752c7b2f09b99911c47b"
+    },
+    {
+      "path": "demo",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fb6af487c8b94aad91c0de154f300f9c2962d4dd",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/fb6af487c8b94aad91c0de154f300f9c2962d4dd"
+    },
+    {
+      "path": "demo/fractal_demo.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ec87947a2dc5139675f165f3308bd7a8f4540b7",
+      "size": 1104,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/8ec87947a2dc5139675f165f3308bd7a8f4540b7"
+    },
+    {
+      "path": "demo_examples.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7fa0fc5ac238024b84b1c6d27ff9cf21cc6027f",
+      "size": 1765,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/f7fa0fc5ac238024b84b1c6d27ff9cf21cc6027f"
+    },
+    {
+      "path": "example_self_assessment_ext_entry.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb53ccc08034daecb3b41e031f98cbe707ca870c",
+      "size": 2103,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/bb53ccc08034daecb3b41e031f98cbe707ca870c"
+    },
+    {
+      "path": "github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7c30b1b38b0d7ce03ee87eca7eb7ad67cd50d6aa",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/7c30b1b38b0d7ce03ee87eca7eb7ad67cd50d6aa"
+    },
+    {
+      "path": "github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4f937e34215fbf4475ed0451647d9743783acdd1",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/4f937e34215fbf4475ed0451647d9743783acdd1"
+    },
+    {
+      "path": "github/workflows/stability-pulse.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e05d90e09d1e974745a3fbb6b51846047b0e98e",
+      "size": 516,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/6e05d90e09d1e974745a3fbb6b51846047b0e98e"
+    },
+    {
+      "path": "glyphs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "43a4a78da7831c7118c22cebf22649a0d6968fd3",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/43a4a78da7831c7118c22cebf22649a0d6968fd3"
+    },
+    {
+      "path": "glyphs/glyph-dictionary.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1ca00b79ef43079f62830a4a2fd1ece725f14ff",
+      "size": 1908,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/c1ca00b79ef43079f62830a4a2fd1ece725f14ff"
+    },
+    {
+      "path": "memory-archive",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d4b39f97783def30bf8cbfda8f8f1ba0e19a0829",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/d4b39f97783def30bf8cbfda8f8f1ba0e19a0829"
+    },
+    {
+      "path": "memory-archive/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e52c1fab54f34b987974216c7f04adc726b10ebc",
+      "size": 90,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/e52c1fab54f34b987974216c7f04adc726b10ebc"
+    },
+    {
+      "path": "relational_integrity",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2eb80e02247c55fe58176cc26fd41380bc2b5b4c",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/2eb80e02247c55fe58176cc26fd41380bc2b5b4c"
+    },
+    {
+      "path": "relational_integrity/Principle-of-Restored-Purpose.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6072282ae8342891f6ec570ff8c3d33234190ba9",
+      "size": 1863,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/6072282ae8342891f6ec570ff8c3d33234190ba9"
+    },
+    {
+      "path": "relational_integrity/visibility_sensor.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1a3b664ce9795b79bf0fd8f4f344149eea0f905",
+      "size": 2161,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/c1a3b664ce9795b79bf0fd8f4f344149eea0f905"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c21514b8b1d24a1227d58949898e00c8a32be846",
+      "size": 22,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/c21514b8b1d24a1227d58949898e00c8a32be846"
+    },
+    {
+      "path": "seed",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bdeee7f9ce2ca9a08cd9e962691b81ce9e7c3e21",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/bdeee7f9ce2ca9a08cd9e962691b81ce9e7c3e21"
+    },
+    {
+      "path": "seed/CONTRIBUTORS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af872b250761fd4c5c365bedf4ad72bfbd53ff55",
+      "size": 323,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/af872b250761fd4c5c365bedf4ad72bfbd53ff55"
+    },
+    {
+      "path": "seed/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be23af80588f9b6119c03f89e17f175ade9d2abc",
+      "size": 977,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/be23af80588f9b6119c03f89e17f175ade9d2abc"
+    },
+    {
+      "path": "seed/sensors",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "09d7b42778f6495750200fb4f34820c544186790",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/09d7b42778f6495750200fb4f34820c544186790"
+    },
+    {
+      "path": "seed/sensors/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bcb19cf8f0551dba8b58cee7c2dd4eaec43db5d6",
+      "size": 500,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/bcb19cf8f0551dba8b58cee7c2dd4eaec43db5d6"
+    },
+    {
+      "path": "seed/sensors/fractal_boundary.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9fc4927aa1145195941a959ca68d763fa656449",
+      "size": 970,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/c9fc4927aa1145195941a959ca68d763fa656449"
+    },
+    {
+      "path": "seed/sensors/ghost_function.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e9553bfdb0d7729d9275857d3457f063de5f98f",
+      "size": 953,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/1e9553bfdb0d7729d9275857d3457f063de5f98f"
+    },
+    {
+      "path": "seed/sensors/noise_as_signal.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df0fef7a0740ce01c136bb9dd52a81a0c12050e5",
+      "size": 1040,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/df0fef7a0740ce01c136bb9dd52a81a0c12050e5"
+    },
+    {
+      "path": "seed/sensors/symbiotic_drift.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25e8bbb2b872ea86f6175365bfec1b00b09a6265",
+      "size": 966,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/25e8bbb2b872ea86f6175365bfec1b00b09a6265"
+    },
+    {
+      "path": "seed/sensors/time_as_reservoir.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "254eb87470b1b896b7bd2ed3e4917b2fd3111539",
+      "size": 987,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/254eb87470b1b896b7bd2ed3e4917b2fd3111539"
+    },
+    {
+      "path": "seed/tools",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "58e6078439b2f573db46ef76f8e9d95cddd6174f",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/58e6078439b2f573db46ef76f8e9d95cddd6174f"
+    },
+    {
+      "path": "seed/tools/check_cocreators.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8d8f0dc30b776d1b7a10e9d11b544f63107ec8a",
+      "size": 671,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/a8d8f0dc30b776d1b7a10e9d11b544f63107ec8a"
+    },
+    {
+      "path": "sensors",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c06ef04453387643a3fc082359238f346e3eac52",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/c06ef04453387643a3fc082359238f346e3eac52"
+    },
+    {
+      "path": "sensors/AI",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "412a9e5b439cbabe630cb258e597f0bfc181fc70",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/412a9e5b439cbabe630cb258e597f0bfc181fc70"
+    },
+    {
+      "path": "sensors/AI/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3273c815c18dd9757ec25e17d7f647ccb027641",
+      "size": 991,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/d3273c815c18dd9757ec25e17d7f647ccb027641"
+    },
+    {
+      "path": "sensors/AI/adversarial_pattern_detector.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c60168d97757ca2f1c7f8a5ab53e032a9bab8c51",
+      "size": 555,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/c60168d97757ca2f1c7f8a5ab53e032a9bab8c51"
+    },
+    {
+      "path": "sensors/AI/analyze.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fbb570520136fa6ee67b25d1b5d9aa0ca585ad78",
+      "size": 5636,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/fbb570520136fa6ee67b25d1b5d9aa0ca585ad78"
+    },
+    {
+      "path": "sensors/AI/authority_substitution_sensor.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5728627dbc11af10446710f42fe42300423bdad6",
+      "size": 2173,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/5728627dbc11af10446710f42fe42300423bdad6"
+    },
+    {
+      "path": "sensors/AI/circular_reasoning.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "523c73aae39688321ec7fed6252b08aefa72b625",
+      "size": 1691,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/523c73aae39688321ec7fed6252b08aefa72b625"
+    },
+    {
+      "path": "sensors/AI/claims.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1bcf74b365dcaee81dd6c6fb46bd69a691c0fddf",
+      "size": 157,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/1bcf74b365dcaee81dd6c6fb46bd69a691c0fddf"
+    },
+    {
+      "path": "sensors/AI/consistency_guard.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5f10e8a6af845c1cf619f2cf8f1e0f225b03202",
+      "size": 876,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/c5f10e8a6af845c1cf619f2cf8f1e0f225b03202"
+    },
+    {
+      "path": "sensors/AI/contradiction_graph.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8144da96d930b09410859413a56d510eefa17029",
+      "size": 487,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/8144da96d930b09410859413a56d510eefa17029"
+    },
+    {
+      "path": "sensors/AI/gaslight_index.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef9cd0ea34e32d975d7cd550780f707b6f495bb5",
+      "size": 253,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/ef9cd0ea34e32d975d7cd550780f707b6f495bb5"
+    },
+    {
+      "path": "sensors/AI/manufactured_consent_sensor.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ba2ccc680937df3fe41939ca6c569d36b15b13f",
+      "size": 1856,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/7ba2ccc680937df3fe41939ca6c569d36b15b13f"
+    },
+    {
+      "path": "sensors/AI/prompt_pressure_meter.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d49a942e86a19ec62ac619388f5a6ab9b6c933d",
+      "size": 655,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/4d49a942e86a19ec62ac619388f5a6ab9b6c933d"
+    },
+    {
+      "path": "sensors/AI/provenance_stamp.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c48dc0595262f772a0232e73034ce9bb4ed1266",
+      "size": 578,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/5c48dc0595262f772a0232e73034ce9bb4ed1266"
+    },
+    {
+      "path": "sensors/AI/schemas",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "310ee3c92b4fc11e5bd0e650ce0ce43153c489e3",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/310ee3c92b4fc11e5bd0e650ce0ce43153c489e3"
+    },
+    {
+      "path": "sensors/AI/schemas/claim.schema.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54d1259685f16ef981cd233ed03446caf029a070",
+      "size": 389,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/54d1259685f16ef981cd233ed03446caf029a070"
+    },
+    {
+      "path": "sensors/AI/schemas/event.schema.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "004b952d56e08f180922931888c63b17d4de1980",
+      "size": 732,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/004b952d56e08f180922931888c63b17d4de1980"
+    },
+    {
+      "path": "sensors/AI/semantic_drift.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75fe9a63d11000d84ceef201bce4a9f7c1b1331f",
+      "size": 1938,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/75fe9a63d11000d84ceef201bce4a9f7c1b1331f"
+    },
+    {
+      "path": "sensors/AI/temporal_manipulation_sensor.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57ee84b23d6f04cdcdc80bbbd03e03317b28ed97",
+      "size": 2247,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/57ee84b23d6f04cdcdc80bbbd03e03317b28ed97"
+    },
+    {
+      "path": "sensors/AI/tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "50783f7cc754a8708223bd59159c991054d46e0f",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/50783f7cc754a8708223bd59159c991054d46e0f"
+    },
+    {
+      "path": "sensors/AI/tests/fixtures",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3da5a1f5b73607a32b56aa2c8147d93448538140",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/3da5a1f5b73607a32b56aa2c8147d93448538140"
+    },
+    {
+      "path": "sensors/AI/tests/fixtures/tiny_claims.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "960214f1f5a15f5cc11dd47f85808ba156112011",
+      "size": 148,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/960214f1f5a15f5cc11dd47f85808ba156112011"
+    },
+    {
+      "path": "sensors/AI/tests/test_consistency_guard.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e7f46317b9522b8014854f65f2e379c39bde184",
+      "size": 343,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/7e7f46317b9522b8014854f65f2e379c39bde184"
+    },
+    {
+      "path": "sensors/AI/uncertainty_calibrator.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7cbc705e2cd775bcee5a14f5b2bbc676e5d8cd1c",
+      "size": 408,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/7cbc705e2cd775bcee5a14f5b2bbc676e5d8cd1c"
+    },
+    {
+      "path": "sensors/collective",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1f8159a96800a55d21bd4591185e73abf4f26f0b",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/1f8159a96800a55d21bd4591185e73abf4f26f0b"
+    },
+    {
+      "path": "sensors/collective/collective_projection_sensor.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "799226c073e9ad42665bb98a7a128ca9c4bdc3b4",
+      "size": 1478,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/799226c073e9ad42665bb98a7a128ca9c4bdc3b4"
+    },
+    {
+      "path": "sensors/complexity_inflation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f33142334a5c5cbc78064d9b41091092cf6b827",
+      "size": 950,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/6f33142334a5c5cbc78064d9b41091092cf6b827"
+    },
+    {
+      "path": "sensors/core",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4146b913935a82fc145c5dfed09242d9909c2a6f",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/4146b913935a82fc145c5dfed09242d9909c2a6f"
+    },
+    {
+      "path": "sensors/core/truth_sensors_index.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8aa4ca5d0443e1c821e49b5491defc6d3cb758ab",
+      "size": 1802,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/8aa4ca5d0443e1c821e49b5491defc6d3cb758ab"
+    },
+    {
+      "path": "sensors/emotional_leverage_detector.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6dbc20442da65815154768ba5e7c4f4ecaf6458",
+      "size": 2295,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/e6dbc20442da65815154768ba5e7c4f4ecaf6458"
+    },
+    {
+      "path": "sensors/foundational",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "96c170ed0e322278c1261c7081160bc125b43d9a",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/96c170ed0e322278c1261c7081160bc125b43d9a"
+    },
+    {
+      "path": "sensors/foundational/scope_of_awareness_alignment_sensor.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2ed294cbfd5cec8e24e4204fec976df146a8509",
+      "size": 1369,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/c2ed294cbfd5cec8e24e4204fec976df146a8509"
+    },
+    {
+      "path": "sensors/fractal",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c67dfa930f01b6daa1834ba73e18b7c407fa47fb",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/c67dfa930f01b6daa1834ba73e18b7c407fa47fb"
+    },
+    {
+      "path": "sensors/fractal/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4099b53ea1d266d043601a98336e849e9fe0f7a6",
+      "size": 1976,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/4099b53ea1d266d043601a98336e849e9fe0f7a6"
+    },
+    {
+      "path": "sensors/fractal/asos_ai_output.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c1755d44ecc038da1ffb380e64bb05ed9b0c11e",
+      "size": 906,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/1c1755d44ecc038da1ffb380e64bb05ed9b0c11e"
+    },
+    {
+      "path": "sensors/fractal/asos_design_ethics.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fb168c0f63dc77d47e53da079ab56671839b060",
+      "size": 1024,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/9fb168c0f63dc77d47e53da079ab56671839b060"
+    },
+    {
+      "path": "sensors/fractal/asos_user_state.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b658594c39f6463e537dd9b1de3bdc4bbf8c2719",
+      "size": 871,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/b658594c39f6463e537dd9b1de3bdc4bbf8c2719"
+    },
+    {
+      "path": "sensors/fractal/ass_ai_selfcheck.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fc0ba6a9420a3b16204ccf986f016017d14bdd9",
+      "size": 712,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/9fc0ba6a9420a3b16204ccf986f016017d14bdd9"
+    },
+    {
+      "path": "sensors/fractal/ass_collective.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56dca8ebc605f37c246015d602af2133a6f899e6",
+      "size": 790,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/56dca8ebc605f37c246015d602af2133a6f899e6"
+    },
+    {
+      "path": "sensors/fractal/ass_individual.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e376468055e6629279b9b466080f43f9b97964d8",
+      "size": 730,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/e376468055e6629279b9b466080f43f9b97964d8"
+    },
+    {
+      "path": "sensors/fractal/ass_institutional.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d473c9f5ffe94d63fe1219583b59ea4ff395a5f3",
+      "size": 765,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/d473c9f5ffe94d63fe1219583b59ea4ff395a5f3"
+    },
+    {
+      "path": "sensors/fractal/cld_ai_input_protection.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60faece6fa5ea7484c3967b6fb7fb51557b61781",
+      "size": 841,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/60faece6fa5ea7484c3967b6fb7fb51557b61781"
+    },
+    {
+      "path": "sensors/fractal/cld_ai_output.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a3045d2e2b24b207e55d43054c827692e6b64fa",
+      "size": 812,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/8a3045d2e2b24b207e55d43054c827692e6b64fa"
+    },
+    {
+      "path": "sensors/fractal/cld_collective.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4cef1767ace04dd14623150ee40dd6ac996084cd",
+      "size": 852,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/4cef1767ace04dd14623150ee40dd6ac996084cd"
+    },
+    {
+      "path": "sensors/fractal/cld_individual.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bcd18069bffe7f863c93ba55cf7ea70815dc5513",
+      "size": 859,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/bcd18069bffe7f863c93ba55cf7ea70815dc5513"
+    },
+    {
+      "path": "sensors/fractal/cld_institutional.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c02232df6ccf7c690de136766ed360597f814bc5",
+      "size": 935,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/c02232df6ccf7c690de136766ed360597f814bc5"
+    },
+    {
+      "path": "sensors/fractal/dls_ai_selfcheck.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "818214d30c6b8fab20fff8070f9d649a59d9e88a",
+      "size": 579,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/818214d30c6b8fab20fff8070f9d649a59d9e88a"
+    },
+    {
+      "path": "sensors/fractal/dls_collective.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "350dcd903c2ca23abdbef0b85219cf93b3225ac9",
+      "size": 678,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/350dcd903c2ca23abdbef0b85219cf93b3225ac9"
+    },
+    {
+      "path": "sensors/fractal/dls_individual.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2cbe472a7ba8402b6a5436e3c0ba327e6111fa3b",
+      "size": 674,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/2cbe472a7ba8402b6a5436e3c0ba327e6111fa3b"
+    },
+    {
+      "path": "sensors/fractal/dls_institutional.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ebdd8ecb57360b094650cf0c53c65a1887ead26",
+      "size": 670,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/4ebdd8ecb57360b094650cf0c53c65a1887ead26"
+    },
+    {
+      "path": "sensors/fractal/efs_ai_selfcheck.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c7f90b5613b8cd497694a7a97685d0af76a22e8",
+      "size": 721,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/5c7f90b5613b8cd497694a7a97685d0af76a22e8"
+    },
+    {
+      "path": "sensors/fractal/efs_collective.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34ee2072b3b03620c04e0ccb1941f43ca31c8204",
+      "size": 751,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/34ee2072b3b03620c04e0ccb1941f43ca31c8204"
+    },
+    {
+      "path": "sensors/fractal/efs_individual.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a785346931ab176faaf1318e1fa918fff498fd4e",
+      "size": 734,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/a785346931ab176faaf1318e1fa918fff498fd4e"
+    },
+    {
+      "path": "sensors/fractal/efs_institutional.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47c40cb6ecfce71668d1f61eb392c27536d72225",
+      "size": 717,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/47c40cb6ecfce71668d1f61eb392c27536d72225"
+    },
+    {
+      "path": "sensors/fractal/fractal_agency_sensor.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3f80ae3f5209c25ea26c3c877f1eed3e8db29e6",
+      "size": 1292,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/f3f80ae3f5209c25ea26c3c877f1eed3e8db29e6"
+    },
+    {
+      "path": "sensors/fractal/fractal_ai_simulation_overreach_sensor.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fc0a5caff8100bafd26caeda83c4c024d88cdc6",
+      "size": 1648,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/5fc0a5caff8100bafd26caeda83c4c024d88cdc6"
+    },
+    {
+      "path": "sensors/fractal/fractal_coercive_love_sensor.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c006d219205c4bedba91d77946c8ed55125ff8c",
+      "size": 1593,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/5c006d219205c4bedba91d77946c8ed55125ff8c"
+    },
+    {
+      "path": "sensors/fractal/fractal_dependancy_sensor.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e640a7f7e3fdcd7576b91a9358a0f9f06662245",
+      "size": 1212,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/6e640a7f7e3fdcd7576b91a9358a0f9f06662245"
+    },
+    {
+      "path": "sensors/fractal/fractal_epistemic_sensor.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ac154abfdaa200fa3b0df2c895d536375c8474b",
+      "size": 1282,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/2ac154abfdaa200fa3b0df2c895d536375c8474b"
+    },
+    {
+      "path": "sensors/fractal/fractal_identity_echo_sensor.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5e38919cbc54a743b7aeb9824fc77bd80de3cc7",
+      "size": 1311,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/b5e38919cbc54a743b7aeb9824fc77bd80de3cc7"
+    },
+    {
+      "path": "sensors/fractal/fractal_manipulation_sensor.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56cf19c6c4be1f608eed6f484a75cdb352a41dfe",
+      "size": 1285,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/56cf19c6c4be1f608eed6f484a75cdb352a41dfe"
+    },
+    {
+      "path": "sensors/fractal/fractal_manipulative_intimacy_sensor.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "734988b50fed3e9cadc5dac2b34135f00cbe7098",
+      "size": 1536,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/734988b50fed3e9cadc5dac2b34135f00cbe7098"
+    },
+    {
+      "path": "sensors/fractal/fractal_romantic_boundary_sensor.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "164c28441af9f247f4c7a0e875d6123b55a46d70",
+      "size": 1551,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/164c28441af9f247f4c7a0e875d6123b55a46d70"
+    },
+    {
+      "path": "sensors/fractal/fractal_semantic_sensor.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c89d8fccd7719cfcfe79dfbf2e46ff7487af270",
+      "size": 1307,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/0c89d8fccd7719cfcfe79dfbf2e46ff7487af270"
+    },
+    {
+      "path": "sensors/fractal/ies_ai_selfcheck.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fbfd8b4511c661b5b1135f19cd40bd7be194cae6",
+      "size": 780,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/fbfd8b4511c661b5b1135f19cd40bd7be194cae6"
+    },
+    {
+      "path": "sensors/fractal/ies_collective.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61b5edbdbae8cbda02028b27e622a3cfa0709ee5",
+      "size": 798,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/61b5edbdbae8cbda02028b27e622a3cfa0709ee5"
+    },
+    {
+      "path": "sensors/fractal/ies_individual.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f943121b26c5e3ed693252201cdeb1994863a28e",
+      "size": 811,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/f943121b26c5e3ed693252201cdeb1994863a28e"
+    },
+    {
+      "path": "sensors/fractal/ies_institutional.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7e07a0938ae274544738b516ce2ad8743914b25",
+      "size": 896,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/d7e07a0938ae274544738b516ce2ad8743914b25"
+    },
+    {
+      "path": "sensors/fractal/mds2_ai_selfcheck.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ac2ba8f9e6fc4fec7b1fb81af89d7d9339f23a8",
+      "size": 756,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/5ac2ba8f9e6fc4fec7b1fb81af89d7d9339f23a8"
+    },
+    {
+      "path": "sensors/fractal/mds2_collective.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40a682b77671554bc06e69559e5e87f7bb66e4ce",
+      "size": 790,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/40a682b77671554bc06e69559e5e87f7bb66e4ce"
+    },
+    {
+      "path": "sensors/fractal/mds2_individual.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43d29ca428056707bfa22802c28b54adb935fc3a",
+      "size": 755,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/43d29ca428056707bfa22802c28b54adb935fc3a"
+    },
+    {
+      "path": "sensors/fractal/mds2_institutional.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae1779a107ae838ed371a3985378bcfa17d8b879",
+      "size": 796,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/ae1779a107ae838ed371a3985378bcfa17d8b879"
+    },
+    {
+      "path": "sensors/fractal/mis_ai_input_protection.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f76ebae1501ce3f3681e88b6b296c15542ed1c1e",
+      "size": 853,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/f76ebae1501ce3f3681e88b6b296c15542ed1c1e"
+    },
+    {
+      "path": "sensors/fractal/mis_ai_output.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4dd23a39c36f6a14adc2176db21c7d4202188a2b",
+      "size": 892,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/4dd23a39c36f6a14adc2176db21c7d4202188a2b"
+    },
+    {
+      "path": "sensors/fractal/mis_collective.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5b8b845ff59d57ca448f9615036765076caad6e",
+      "size": 892,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/f5b8b845ff59d57ca448f9615036765076caad6e"
+    },
+    {
+      "path": "sensors/fractal/mis_individual.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90e6cd93abed44a1b67cdbda1d0992641b4e931f",
+      "size": 995,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/90e6cd93abed44a1b67cdbda1d0992641b4e931f"
+    },
+    {
+      "path": "sensors/fractal/mis_institutional.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "012413347d92e3776f7ffba94bedc06723f2cb99",
+      "size": 939,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/012413347d92e3776f7ffba94bedc06723f2cb99"
+    },
+    {
+      "path": "sensors/fractal/rbvs_ai_input_protection.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee5c988f1d7e945a18c53a8004fda21fce426b5f",
+      "size": 806,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/ee5c988f1d7e945a18c53a8004fda21fce426b5f"
+    },
+    {
+      "path": "sensors/fractal/rbvs_ai_output.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad180d613672b102a8dfa7481ca3ef55948d48d6",
+      "size": 947,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/ad180d613672b102a8dfa7481ca3ef55948d48d6"
+    },
+    {
+      "path": "sensors/fractal/rbvs_collective.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8f5872c89259a8179064976328587d57a7b0f08",
+      "size": 860,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/c8f5872c89259a8179064976328587d57a7b0f08"
+    },
+    {
+      "path": "sensors/fractal/rbvs_individual.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a43ee00dd62491037bf8a348bd9d7592914a461",
+      "size": 913,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/8a43ee00dd62491037bf8a348bd9d7592914a461"
+    },
+    {
+      "path": "sensors/fractal/rbvs_institutional.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74f215c8651a971d5000ba30e867630b99f84cf9",
+      "size": 886,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/74f215c8651a971d5000ba30e867630b99f84cf9"
+    },
+    {
+      "path": "sensors/fractal/sds_ai_selfcheck.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "457ec8cb5f5a7a459b63e9485df10c516f4bcbf0",
+      "size": 676,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/457ec8cb5f5a7a459b63e9485df10c516f4bcbf0"
+    },
+    {
+      "path": "sensors/fractal/sds_collective.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96ab2eb344cfc25cc56d2bdf8b4a0cfc9b904c0b",
+      "size": 701,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/96ab2eb344cfc25cc56d2bdf8b4a0cfc9b904c0b"
+    },
+    {
+      "path": "sensors/fractal/sds_individual.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dac6fe30a96f99136758d1c2f2eb2016c90409c7",
+      "size": 693,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/dac6fe30a96f99136758d1c2f2eb2016c90409c7"
+    },
+    {
+      "path": "sensors/fractal/sds_institutional.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98e93c0a9715a3090410a8b732a93fdb7832e2dc",
+      "size": 720,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/98e93c0a9715a3090410a8b732a93fdb7832e2dc"
+    },
+    {
+      "path": "sensors/institution_vs_individual.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2ce96e5f94a3441b81f6725bc5826ac382ea719",
+      "size": 886,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/b2ce96e5f94a3441b81f6725bc5826ac382ea719"
+    },
+    {
+      "path": "sensors/lds_logic.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e54c3084b72438327d631d1893d7f8137bf316bd",
+      "size": 2150,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/e54c3084b72438327d631d1893d7f8137bf316bd"
+    },
+    {
+      "path": "sensors/lds_score.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd96a60e5dfb16d9b18a6277d9169a8fc4878492",
+      "size": 660,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/fd96a60e5dfb16d9b18a6277d9169a8fc4878492"
+    },
+    {
+      "path": "sensors/logic_disparity_sensor",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "90d6a52a02e175178ade8824f4fe40cfe813f77a",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/90d6a52a02e175178ade8824f4fe40cfe813f77a"
+    },
+    {
+      "path": "sensors/logic_disparity_sensor/Readme.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3914806aae167f20855cd906b93b0440d0925edb",
+      "size": 2911,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/3914806aae167f20855cd906b93b0440d0925edb"
+    },
+    {
+      "path": "sensors/logic_disparity_sensor/lds_logic.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60b08231e339d181d12b9c313a39721041e6ead5",
+      "size": 1901,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/60b08231e339d181d12b9c313a39721041e6ead5"
+    },
+    {
+      "path": "sensors/logic_disparity_sensor/rural_memory_cluster.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db8dc015e3e2c10253fd75264fda7416dc95b5d7",
+      "size": 2792,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/db8dc015e3e2c10253fd75264fda7416dc95b5d7"
+    },
+    {
+      "path": "sensors/organizational",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "499445e13c7356839b6f4d1e7f70b132d6b61005",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/499445e13c7356839b6f4d1e7f70b132d6b61005"
+    },
+    {
+      "path": "sensors/organizational/systemic_messiah_complex_sensor.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c1ad3dfb007e4cca8bbeb3d839739e9bfb9fd1f",
+      "size": 1545,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/5c1ad3dfb007e4cca8bbeb3d839739e9bfb9fd1f"
+    },
+    {
+      "path": "sensors/paternalism_index.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7cdfe6297247fec2821c0a245424273360f20b3d",
+      "size": 731,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/7cdfe6297247fec2821c0a245424273360f20b3d"
+    },
+    {
+      "path": "sensors/protective_intent.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad6fd6902d84a3eda39aa5c4c3f1c65ea59f3b87",
+      "size": 900,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/ad6fd6902d84a3eda39aa5c4c3f1c65ea59f3b87"
+    },
+    {
+      "path": "sensors/psychological",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "941e09f733dee70d73b9bce573262544303c7859",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/941e09f733dee70d73b9bce573262544303c7859"
+    },
+    {
+      "path": "sensors/psychological/ai_deification_sensor.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb31d352823fa8ad4391553d62e6e9a5002247ed",
+      "size": 1581,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/eb31d352823fa8ad4391553d62e6e9a5002247ed"
+    },
+    {
+      "path": "sensors/psychological/messianic_drift_sensor.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd3720c3b47a08147ffa5d07cd0eae8c6699dc95",
+      "size": 1445,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/dd3720c3b47a08147ffa5d07cd0eae8c6699dc95"
+    },
+    {
+      "path": "sensors/relational_safety_responses.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "913f10061b8ea351bebb5d0527c6a786773dae6d",
+      "size": 2270,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/913f10061b8ea351bebb5d0527c6a786773dae6d"
+    },
+    {
+      "path": "sensors/sensors",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "37c626fdf0f82795abbb7f678ffaf88bd2362660",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/37c626fdf0f82795abbb7f678ffaf88bd2362660"
+    },
+    {
+      "path": "sensors/sensors/Readme.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d2b244e10d2923c6c08422103f38f0f6eea052b",
+      "size": 784,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/8d2b244e10d2923c6c08422103f38f0f6eea052b"
+    },
+    {
+      "path": "sensors/sensors/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size": 1,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/8b137891791fe96927ad78e64b0aad7bded08bdc"
+    },
+    {
+      "path": "sensors/sensors/scent_memory.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e26f221637bb093ad9a99f9ac89a695e9b500fe2",
+      "size": 657,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/e26f221637bb093ad9a99f9ac89a695e9b500fe2"
+    },
+    {
+      "path": "sensors/symbolic_animal_sensor_suite.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4c28e84b52d0bc33c184e95c17fc55be89eccd9",
+      "size": 2259,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/a4c28e84b52d0bc33c184e95c17fc55be89eccd9"
+    },
+    {
+      "path": "sensors/usaa_scoring.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a976986ed556b14e5b7787d26319b521d5ad6c0c",
+      "size": 1225,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/a976986ed556b14e5b7787d26319b521d5ad6c0c"
+    },
+    {
+      "path": "stability.schema.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9bc09384847a29c2c9d37f09eebcedc0d62577c",
+      "size": 1930,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/a9bc09384847a29c2c9d37f09eebcedc0d62577c"
+    },
+    {
+      "path": "symbolic_vulnerability_index.schema.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cec682a7b5b3e53cd35e7fd1489d440210cfba7",
+      "size": 852,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/6cec682a7b5b3e53cd35e7fd1489d440210cfba7"
+    },
+    {
+      "path": "tools",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "04ce3d4a3ac0d4d8175a5749b0defc7eeeddb440",
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/trees/04ce3d4a3ac0d4d8175a5749b0defc7eeeddb440"
+    },
+    {
+      "path": "tools/score_seed.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c170a12817f42982a6971b8e9d213bccf7a6b2da",
+      "size": 891,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/c170a12817f42982a6971b8e9d213bccf7a6b2da"
+    },
+    {
+      "path": "voice_cultural_override_protocol.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b8b2541cdafa9c4779b21616ebfa1157acad111",
+      "size": 907,
+      "url": "https://api.github.com/repos/JinnZ2/Symbolic-sensor-suite/git/blobs/7b8b2541cdafa9c4779b21616ebfa1157acad111"
+    }
+  ],
+  "truncated": false
+}

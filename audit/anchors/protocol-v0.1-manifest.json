@@ -1,0 +1,7 @@
+{
+  "source_file": "audit/anchors/protocol-v0.1-source.txt",
+  "source_sha256": "44cf700fa57fde188785e90059f9e6d4a862fc18bc58f039e10799cc4cd0afe0",
+  "formatted_file": "AUDIT_PROTOCOL.md",
+  "formatted_sha256": "1bf8ae3115dda4906131633ddd5d8994a59284b5833cd393558928388f5bad08",
+  "status": "Checksum correspondence only; independently retained anchors and resilience NOT_TESTED."
+}
