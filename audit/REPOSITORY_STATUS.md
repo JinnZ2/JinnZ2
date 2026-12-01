@@ -2,7 +2,7 @@
 
 Snapshot: 2026-12-01 UTC. Ordered by GitHub repository creation time, not inferred intellectual precedence.
 
-Audit protocol: **v0.1 — PROPOSED**. Current audit outcome for every listed repository: **NOT_TESTED**.
+Audit protocol: **v0.1 — PROPOSED**. Most repositories remain **NOT_TESTED**; method-layer has an **UNRESOLVED** scoped instrument review.
 
 This register records observable repository metadata and this project’s stage. Existing audit files, test filenames and CI outcomes are not independent verification. No code was executed during setup.
 
@@ -15,6 +15,8 @@ All **106 public repository links are PUBLISHED** on their existing default bran
 ## In progress
 
 1. [Symbolic-sensor-suite](https://github.com/JinnZ2/Symbolic-sensor-suite) — **ANCHOR_REGISTRATION**. Pre-publication commit and file tree captured; requirements, fixtures, conditions, independent retention and anchor-return tests remain open.
+
+2. [method-layer](https://github.com/JinnZ2/method-layer/blob/a0fa48c4c391dd6e64f108a39b4fd9e375b5d671/experimental/instrument-dispatch/review/reviewer-manus/resilience-02/REPORT.md) — **SCOPED INSTRUMENT REVIEW COMPLETE; HOLD MERGE**. Subsequent explicit user work order selected PR50 instruments ahead of the general queue. All twelve areas and reconciliation have preserved evidence; unresolved contracts, failures and untested regions remain open. This is not repository-wide closure.
 
 ## Queue and current state
 
@@ -1676,7 +1678,7 @@ Uncertainty: Repository behavior and correctness have not been assessed by this 
 
 ### 93. [method-layer](https://github.com/JinnZ2/method-layer)
 
-State: **QUEUED**. Audit outcome: **NOT_TESTED**.
+State: **IN_PROGRESS — SCOPED_INSTRUMENT_REVIEW_COMPLETE; HOLD_MERGE**. Audit outcome: **UNRESOLVED**.
 
 Created: `2026-09-07T14:59:00Z`. Repository: public, active, not a fork.
 
@@ -1686,11 +1688,14 @@ Existing audit/anchor-related paths observed: 80; test-candidate paths observed:
 
 Latest existing workflow: [weekly-gap-search](https://github.com/JinnZ2/method-layer/actions/runs/46544373166) — `completed` / `success` at `6dfb1063c6d66349564739369eacef8db702ca79`. Scope of that workflow has not been assessed by this audit.
 
-Next: Await oldest-first turn; then register baseline, work order, acceptance contract and required source artifacts.
+Next: Keep PR50 on HOLD MERGE. Review RESILIENCE-02 findings, record explicit contract decisions and remaining tests; corrections require a separate authorized branch/record.
 
-Uncertainty: Repository behavior and correctness have not been assessed by this project.
+Uncertainty: C-02–C-16 remain open; C-01 not independently reclosed. Python 3.8, canonical Simulators/production correspondence, live acquisition claims and some branches/runtime failures remain untested. No aggregate pass or technical closure.
 
 [Detailed stage and evidence record](repositories/method-layer.json)
+
+Scoped audit: [RESILIENCE-02 report](https://github.com/JinnZ2/method-layer/blob/a0fa48c4c391dd6e64f108a39b4fd9e375b5d671/experimental/instrument-dispatch/review/reviewer-manus/resilience-02/REPORT.md). Frozen PR50 target `dbb7fbf4e576b0556e215f27c0a57ca7a714f050`; separate review commit `a0fa48c4c391dd6e64f108a39b4fd9e375b5d671`. No original source/default branch was changed and no merge occurred.
+
 
 ### 94. [gods-eye-view-fork](https://github.com/JinnZ2/gods-eye-view-fork)
 
@@ -1931,3 +1936,5 @@ Uncertainty: Repository behavior and correctness have not been assessed by this 
 Inventory, review, reproduction, correction, verification, anchor resilience and historical traceability remain **NOT_TESTED** under this project. The file-tree snapshot is a partial input to inventory, not audit completeness.
 
 No findings have been independently reproduced, corrected or closed. Outstanding governance decisions in protocol section 20 remain open.
+
+Note 2026-12-01: The method-layer update is a later, user-directed scoped instrument audit. Its partial review/reproduction/historical comparison and unresolved resilience are separate from the initial corpus-wide NOT_TESTED dimensions. The initial chronological snapshot and other repository states remain unchanged.

@@ -7,3 +7,7 @@ Protocol v0.1 retained as PROPOSED. Public repositories queued by GitHub creatio
 ## 2026-12-01 — documentation rollout completed
 
 All 106 public repositories in the snapshot received default-branch README links and repository-local audit status records. Exact documentation content hashes matched the approved payload. No public link is blocked or awaiting merge. Private records remain access-controlled. This does not advance independent review, reproduction, correction, verification or anchor-resilience status.
+
+## 2026-12-01 — method-layer RESILIENCE-02 scoped review
+
+A subsequent explicit user work order selected PR50 instruments ahead of the general oldest-first queue. Twelve bounded investigations and Phase2 reconciliation are complete at frozen `dbb7fbf4e576b0556e215f27c0a57ca7a714f050`. Evidence posted separately at review commit `a0fa48c4c391dd6e64f108a39b4fd9e375b5d671`; [report](https://github.com/JinnZ2/method-layer/blob/a0fa48c4c391dd6e64f108a39b4fd9e375b5d671/experimental/instrument-dispatch/review/reviewer-manus/resilience-02/REPORT.md). Status: scoped review complete, UNRESOLVED, HOLD MERGE. No implementation changes, original-record edits, PR creation or merge. Open contracts and untested coverage remain visible; no aggregate pass or repository closure.
