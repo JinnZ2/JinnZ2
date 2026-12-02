@@ -28,7 +28,10 @@
   },
   "work_order": {
     "original": null,
-    "status": "VOID — to be supplied by originator",
+    "status": "NONE_EXISTED",
+    "basis": "originator statement 2026-12-01, verbatim: \"There was no workorder for early repos\"",
+    "scope": "applies to early repositories; the date or repository where work orders began is not recorded",
+    "consequence": "protocol §3 item registered as a missing link, not a pending supply. Declared requirements are reconstructable only from in-repo declarations (CLAUDE.md, README.md, UPDATE_POLICY.md, SYMBOLIC_AXIS.md, BRAID_CORE.json, AI_guide.md), which postdate or accompany the work and are not an order",
     "repository_declarations": [
       "CLAUDE.md",
       "README.md",

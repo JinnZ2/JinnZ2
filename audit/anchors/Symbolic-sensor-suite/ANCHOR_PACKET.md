@@ -16,9 +16,12 @@ Protocol v0.1 §3. Prepared 2026-12-01, co-authored. Awaiting the originator's c
 | Declared limitations | All sensors provisional until cross-node review and temporal recheck; default `confidence 0.50`, `recheck_days 30`; `seed/` early-stage, low confidence (CLAUDE.md) |
 | Lineage | 215 commits to the baseline from `9502eca` (2025-07-09). Pushers: JinnZ2 162, Jinn2Z 45, Claude 8. Co-Authored-By trailers: Claude Opus 5.5 ×4, Claude Opus 5 ×2. Declared authorship: JinnZ2 × ChatGPT/GPT-5 × Claude threads. Git author = pusher; content was translated through models |
 
+## Registered missing link
+
+- **Original work order: NONE_EXISTED.** Originator, 2026-12-01: "There was no workorder for early repos." Recorded as a missing link under §2/§3, not as a pending item. Declared requirements can be reconstructed only from in-repo declarations (CLAUDE.md, README, UPDATE_POLICY, SYMBOLIC_AXIS, BRAID_CORE, AI_guide); those are declarations, not an order. Where work orders began (date or repository) is not recorded.
+
 ## Open — VOID until supplied
 
-- **Original work order:** originator. The repo carries declarations (CLAUDE.md, README, UPDATE_POLICY, SYMBOLIC_AXIS, BRAID_CORE, AI_guide), not the order itself.
 - **Mathematical specification:** not located as a separate artifact.
 - **Original reviewer instructions:** originator.
 - **Independent retention:** originator. Hold the baseline SHA and the manifest sha256 above outside GitHub (local server), with the date.
