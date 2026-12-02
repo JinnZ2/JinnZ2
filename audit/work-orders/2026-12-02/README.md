@@ -248,3 +248,26 @@ available energy. They are different quantities, and I compared them without a m
 Corrected claim: the error branch can carry the residual alone only if combined random error in available
 energy exceeds about 20% (Wilson); whether Table 1's component errors combine to that depends on a
 combination model (independence, covariance) not yet declared. Status: OPEN, not DERIVED.
+
+## WO-M4r + WO-M4b on #360 (Perplexity), 2026-12-02 15:46 CST
+
+Checked by Claude (OBSERVED): #360 head a465cd9, draft, clean, CI green. Freeze 46db5e3 adds only
+fixtures/mg001_empirical.json and EXPECTED_RESULTS_MG001_EMPIRICAL.json. None of the original frozen files
+(EXPECTED_RESULTS.json, FIXTURE_MANIFEST.json, fixtures/mg00{1,2,3}.json, cross.json, metamorphic.json)
+changed between d0ba7b6 and the head.
+M4r: 132/132 files identical to formal_run_01 after canonical JSON; 124 REPEATABILITY hashes reproduced.
+Second operator NOT counted (Manus model unknown; Perplexity and Claude both self-report Opus 5.5).
+M4b: 16 cases, 404 checks, 0 failed, two interpreters identical.
+
+### Error-branch claim, second update (supersedes the "Correction" note's status, which stays as written)
+Perplexity E02 (Wilson aggregate, under Wilson's own regression treatment and the reading slope deficit =
+residual): error-only branch INCOMPATIBLE, error bound 3-4 points vs residual 21-22. Sensitivity, run after the
+freeze (not frozen): exclusion still holds at an error bound of 20 (OLS) or 21 (MM); margin 1-2 points.
+Status now: DERIVED under a declared model (slope-as-residual, Wilson's MM error treatment), thin margin.
+Not established beyond that model. E01 (Foken Table 2) cannot test the error branch: no per-campaign errors.
+
+### E03 note
+Footprint class changes the residual in all 6 station pairs ("no change" excluded); footprint vs other station
+differences NOT_DISCRIMINATED; candidates 3 -> 2 with 0 independent sources added (one table, one transcription).
+The instrument applied MG-002's independence count to its own evidence. Caveat kept: within class 2 the spread
+(11-29) exceeds the FR2 class gap.
