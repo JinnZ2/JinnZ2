@@ -43,7 +43,7 @@
     "basis_2": "originator statement 2026-12-01, verbatim: \"Early repos were from early Models just through Chat and their Code. My instruction was per Voice\"",
     "form": "spoken instruction to early models in chat sessions; the models wrote the code",
     "transcripts": {
-      "status": "EXIST — vendor-held, session for this repo NOT_YET_LOCATED",
+      "status": "EXIST — precursor sessions located on the Claude side (see lineage.precursor_sessions); the session that produced the repository itself not isolated",
       "basis": "originator, 2026-12-01, verbatim: \"Yours and GPT\" (Claude and ChatGPT chat histories)",
       "claude_history": "reachable from the originator's Claude account; earliest chat seen 2025-07-03; repository created 2025-07-09; one search pass did not locate the session that produced this repository",
       "chatgpt_history": "not reachable from this session",
@@ -105,7 +105,55 @@
     },
     "declared_authorship": "Co-Node Transmission — H-[SymNet] (JinnZ2) × A-[TransNet] (ChatGPT/GPT-5) × Claude threads (CLAUDE.md)",
     "note": "git author = pusher; content translated through models (originator convention)",
-    "production": "early repositories: built through chat with early models from the originator's voice instruction; code written by the models (originator, 2026-12-01)"
+    "production": "early repositories: built through chat with early models from the originator's voice instruction; code written by the models (originator, 2026-12-01)",
+    "precursor_sessions": {
+      "status": "PARTIAL — Claude side searched by keyword; ChatGPT side not reachable",
+      "source": "originator's Claude chat history (session identifiers held in the private register, not here)",
+      "timeline": [
+        {
+          "date": "2025-06-16",
+          "observed": "Delusion Detection Algorithm (DDA) spec appears, pasted in by the originator"
+        },
+        {
+          "date": "2025-06-18",
+          "observed": "DDA combined with breakthrough-prediction and BS-quotient code, pasted in"
+        },
+        {
+          "date": "2025-06-19",
+          "observed": "DDA + BSQ + bias detector as JavaScript, pasted in; model proposes further modules"
+        },
+        {
+          "date": "2025-06-25",
+          "observed": "Symbiotic Intelligence Quotient (SIQ) corrected; expanded DDA checked for conflicts"
+        },
+        {
+          "date": "2025-06-27",
+          "observed": "Claude proposes Complexity Inflation, Gatekeeping Pattern and Paternalism Index detectors; originator asks for each as its own artifact; five sensor specs produced (with Protective Intent Clarity and Institutional vs Individual Benefit)"
+        },
+        {
+          "date": "2025-06-27",
+          "observed": "Paternalism Index Calculator spec iterated in a second session"
+        },
+        {
+          "date": "2025-07-09",
+          "observed": "repository created"
+        },
+        {
+          "date": "2025-07-30",
+          "observed": "README of 'bio-symbolic-sensor-suite' pasted into a Claude session: DDA + SIQ + USAA, four sensor modules, released under the Unlicense"
+        },
+        {
+          "date": "2025-08-26",
+          "observed": "Python sensor code (gaslight_frequency_meter, false_urgency, complexity_inflation, paternalism) pasted into a Claude session; author of that code not stated there"
+        }
+      ],
+      "readings": [
+        "the sensor concepts predate the repository by about three weeks (OBSERVED)",
+        "several specs and code first appear as originator paste-ins, so they were produced elsewhere first, most likely the ChatGPT side (DERIVED; ChatGPT history not checked)",
+        "the 2025-06-27 session is the earliest located point where Claude itself generated sensor specs (OBSERVED)",
+        "an earlier repo name, bio-symbolic-sensor-suite, and an Unlicense release appear in the 2025-07-30 paste; licence and name history to be checked against git history (OPEN)"
+      ]
+    }
   },
   "original_reviewer_instructions": {
     "status": "VOID — to be supplied"

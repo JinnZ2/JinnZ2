@@ -20,6 +20,27 @@ Protocol v0.1 §3. Prepared 2026-12-01, co-authored. Awaiting the originator's c
 
 - **Original work order: given by voice, no written order.** Originator, 2026-12-01: "There was no workorder for early repos." Then: "Early repos were from early Models just through Chat and their Code. My instruction was per Voice." The order existed as spoken instruction to early models in chat sessions, and the models wrote the code. Written order: none. Spoken order: the sessions exist in Claude and ChatGPT chat histories (originator: "Yours and GPT"). Claude history is reachable back to at least 2025-07-03; the repo was created 2025-07-09; one search pass did not yet find the session that produced it. ChatGPT history is not reachable from here. Vendor-held records are reference points, not independent retention (§4); an export to the originator's own storage would make them independent. The in-repo declarations (CLAUDE.md, README, UPDATE_POLICY, SYMBOLIC_AXIS, BRAID_CORE, AI_guide) are model-written declarations, not the order.
 
+## Precursor sessions (Claude side, keyword search; ChatGPT not reachable)
+
+Session identifiers are kept in the private register, not here.
+
+| Date | Observed |
+|---|---|
+| 2025-06-16 | Delusion Detection Algorithm (DDA) spec appears, pasted in by the originator |
+| 2025-06-18 | DDA combined with breakthrough-prediction and BS-quotient code, pasted in |
+| 2025-06-19 | DDA + BSQ + bias detector as JavaScript, pasted in; model proposes further modules |
+| 2025-06-25 | Symbiotic Intelligence Quotient (SIQ) corrected; expanded DDA checked for conflicts |
+| 2025-06-27 | Claude proposes Complexity Inflation, Gatekeeping Pattern and Paternalism Index detectors; originator asks for each as its own artifact; five sensor specs produced (with Protective Intent Clarity and Institutional vs Individual Benefit) |
+| 2025-06-27 | Paternalism Index Calculator spec iterated in a second session |
+| 2025-07-09 | repository created |
+| 2025-07-30 | README of 'bio-symbolic-sensor-suite' pasted into a Claude session: DDA + SIQ + USAA, four sensor modules, released under the Unlicense |
+| 2025-08-26 | Python sensor code (gaslight_frequency_meter, false_urgency, complexity_inflation, paternalism) pasted into a Claude session; author of that code not stated there |
+
+- The sensor concepts predate the repository by about three weeks (OBSERVED).
+- Several specs and code first appear as paste-ins, so they were produced elsewhere first, most likely on the ChatGPT side (DERIVED; not checked).
+- 2025-06-27 is the earliest located point where Claude itself generated sensor specs (OBSERVED).
+- An earlier name, `bio-symbolic-sensor-suite`, and an Unlicense release appear in the 2025-07-30 paste; name and licence history still to be checked against git (OPEN).
+
 ## Open — VOID until supplied
 
 - **Mathematical specification:** not located as a separate artifact.
