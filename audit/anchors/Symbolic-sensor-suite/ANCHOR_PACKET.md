@@ -18,7 +18,7 @@ Protocol v0.1 §3. Prepared 2026-12-01, co-authored. Awaiting the originator's c
 
 ## Registered missing link
 
-- **Original work order: given by voice, no written order.** Originator, 2026-12-01: "There was no workorder for early repos." Then: "Early repos were from early Models just through Chat and their Code. My instruction was per Voice." The order existed as spoken instruction to early models in chat sessions, and the models wrote the code. Written order: none. Spoken order: UNRESOLVED, recoverable only if those chat sessions or transcripts survive; whether they do, and where, is not recorded. The in-repo declarations (CLAUDE.md, README, UPDATE_POLICY, SYMBOLIC_AXIS, BRAID_CORE, AI_guide) are model-written declarations, not the order.
+- **Original work order: given by voice, no written order.** Originator, 2026-12-01: "There was no workorder for early repos." Then: "Early repos were from early Models just through Chat and their Code. My instruction was per Voice." The order existed as spoken instruction to early models in chat sessions, and the models wrote the code. Written order: none. Spoken order: the sessions exist in Claude and ChatGPT chat histories (originator: "Yours and GPT"). Claude history is reachable back to at least 2025-07-03; the repo was created 2025-07-09; one search pass did not yet find the session that produced it. ChatGPT history is not reachable from here. Vendor-held records are reference points, not independent retention (§4); an export to the originator's own storage would make them independent. The in-repo declarations (CLAUDE.md, README, UPDATE_POLICY, SYMBOLIC_AXIS, BRAID_CORE, AI_guide) are model-written declarations, not the order.
 
 ## Open — VOID until supplied
 

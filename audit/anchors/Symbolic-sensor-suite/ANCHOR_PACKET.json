@@ -42,7 +42,13 @@
     ],
     "basis_2": "originator statement 2026-12-01, verbatim: \"Early repos were from early Models just through Chat and their Code. My instruction was per Voice\"",
     "form": "spoken instruction to early models in chat sessions; the models wrote the code",
-    "transcripts": "whether the chat sessions or voice transcripts still exist, and where, is UNRESOLVED"
+    "transcripts": {
+      "status": "EXIST — vendor-held, session for this repo NOT_YET_LOCATED",
+      "basis": "originator, 2026-12-01, verbatim: \"Yours and GPT\" (Claude and ChatGPT chat histories)",
+      "claude_history": "reachable from the originator's Claude account; earliest chat seen 2025-07-03; repository created 2025-07-09; one search pass did not locate the session that produced this repository",
+      "chatgpt_history": "not reachable from this session",
+      "resilience_note": "vendor-held records are reference points, not independent retention (§4): they can be changed or removed outside the originator's control. Export to the originator's own storage would make them independent"
+    }
   },
   "specifications": {
     "status": "PARTIAL",

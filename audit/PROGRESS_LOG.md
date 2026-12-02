@@ -23,3 +23,5 @@ Draft §3 packet prepared against baseline `44d8184bc7a8f4c4b933c4b6901833d8089f
 Dated note, 2026-12-01: originator statement, verbatim: "There was no workorder for early repos." Symbolic-sensor-suite's work order is registered NONE_EXISTED, a missing link rather than a pending item. The boundary (first repository or date with a work order) is not recorded; until it is, each early repository's packet records the same missing link on this statement.
 
 Dated note, 2026-12-01 (refines the note above): originator, verbatim: "Early repos were from early Models just through Chat and their Code. My instruction was per Voice." Early work orders existed as spoken instruction to early models in chat; the models wrote the code. Written order: none. Spoken order: UNRESOLVED unless session transcripts survive.
+
+Dated note, 2026-12-01: originator, verbatim: "Yours and GPT". The spoken work-order sessions for early repositories are held in Claude and ChatGPT chat histories. Vendor-held; not independent retention until exported. Symbolic-sensor-suite's producing session not yet located.
