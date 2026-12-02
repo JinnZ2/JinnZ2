@@ -68,3 +68,28 @@ Status: PROPOSED, design only. Next: WO-M4 (Manus).
   Draft PR, no merge.
 - Blind review after: a different model reads fixtures + frozen expectations + raw runs before the
   implementer's summary (WO-G2 section 12).
+
+## K1b returned (Kimi K3), 2026-12-02 ~14:39 CST: gap leads
+
+Filed verbatim as `K1b_GAP_LEADS_Kimi-K3.txt` (sha256 below in the commit). Kimi run date 2026-12-03 (UTC+8).
+Read status per entry kept as Kimi stated it; Claude fetched none of the leads.
+
+What it changes (DERIVED, Claude):
+- MG-001 gains a measured empirical arm: eddy-covariance energy balance closure
+  (Wilson et al. 2002, 22 sites / 50 site-years, ~20% mean imbalance; Foken 2008, ~10-37% across nine campaigns).
+  A real residual whose candidate terms (storage, instrument bias, advection, landscape-scale eddies) were
+  examined over 20 years without full attribution. Foken's partial attribution to landscape-scale transport,
+  closing only in homogeneous footprints, is a published case of MG001-C09 (a discriminating observation that
+  changes the compatible set). Status: NOT_ACQUIRED until data or tables are pinned from the primary text.
+- MG-002: Treadway & McCloskey 1987 is an observed case of citation-chain transmission loss (secondary
+  citations of Allport & Postman drifting from the original). Candidate real fixture for MG002-F07/F08.
+- Felsenstein original still a gap; Turelli's appendix (Huey, Garland & Turelli 2019) and Harmon's CC-BY text
+  reconstruct the calculation. A reconstruction is a derived witness (MG002-F06): usable for the fixture,
+  not a substitute for the original.
+
+WO-M4 amendment: synthetic fixtures stay first and frozen. Empirical arms (energy balance closure for MG-001,
+citation-chain case for MG-002) are added as separate PROPOSED fixtures, NOT_ACQUIRED, and do not block the
+synthetic build.
+
+Next: K1c (Kimi) = the pass Kimi offered: pull the now-retrievable full texts and re-issue with read status
+upgraded only where the primary text was actually read.
