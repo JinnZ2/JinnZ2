@@ -166,6 +166,7 @@ Root-level files (`README.md`, `SCOPE.md`, `PROJECTS.md`, etc.) are the front do
 `PROJECTS.md` links to 14+ connected repositories across the ecosystem.
 
 ### Adding New Work
+- Any agent writing to any JinnZ2 repository follows [`AGENT_ROUTINE.md`](AGENT_ROUTINE.md): sync, branch, resync, preflight (`tools/agent_preflight.py`), provenance and reasoning blocks, merge gates.
 - Place it in the most resonant folder. If nothing fits, start in `field-notes/`.
 - Cross-reference in `projects/field-notes/wander.md` or `projects/core/to-do-cache.md`.
 - Nothing is forgotten — items in the cache are waiting, not lost.
