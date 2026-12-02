@@ -36,7 +36,7 @@ Existing audit/anchor-related paths observed: 1; test-candidate paths observed: 
 
 Latest existing workflow: [JSON validate](https://github.com/JinnZ2/Symbolic-sensor-suite/actions/runs/45465428870) — `completed` / `success` at `44d8184bc7a8f4c4b933c4b6901833d8089fb136`. Scope of that workflow has not been assessed by this audit.
 
-Next: Complete anchor packet, work order, acceptance contract and independent retention before initial review.
+Next: Draft anchor packet prepared 2026-12-01 ([packet](anchors/Symbolic-sensor-suite/ANCHOR_PACKET.md), PROPOSED). Originator to check it, supply the work order and reviewer instructions, and retain the baseline SHA and manifest hash outside GitHub.
 
 Uncertainty: Initial commit reference and file-tree snapshot captured; anchor independence, requirements, fixtures, execution conditions and audit behavior remain untested.
 
