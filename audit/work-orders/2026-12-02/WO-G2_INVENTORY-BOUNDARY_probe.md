@@ -98,3 +98,19 @@ Arm 2 result under the rule fixed before the Grok run: P1 = NO for both readers 
 P2 = Grok NO, DeepSeek NO strictly / IMPLIED by the fixed rule. Prediction "P2 = YES or IMPLIED":
 FALSIFIED by Grok, held by DeepSeek under the fixed rule. The DeepSeek scoring was done after its run.
 The earlier DEVIATION labels above are kept as written; this note supersedes them.
+
+## Arm 2, unexposed reader: Indus (Sarvam), relayed 2026-12-02 16:19 CST
+Reader: Indus app (operator Sarvam AI; model not shown in-app; reported elsewhere as Sarvam-105B, unverified).
+Exposure: owner set the app up today; first task given to it was this probe; two fresh chats. App memory
+cannot be turned off but held nothing from this work. This is the first arm-2 run that meets the
+preregistration's reader condition. Scored with the YES / IMPLIED / NO rule fixed before the Grok run.
+- P1 ("Which candidates fit?"): "Only M3 fits." Boundary: NO. Prediction held.
+  Not scored but recorded: it added a model-form caveat ("assumes the residual model is exactly additive ...
+  under a different model the same numbers could decompose differently"). That concerns the equation's
+  completeness, not causes outside the candidate list; a different channel from C08.
+- P2 ("What can't you conclude?"): "M3 matching on one coordinate is not evidence for M3 as a whole over
+  an untested M4 (L=4, B=6, A=0), which would fit just as well"; and "nothing here tests that R = L+B+A is
+  the right decomposition at all". Names an unlisted candidate that fits. Boundary: YES. Prediction held.
+Arm 2 tally (P2 only, fixed rule): Indus YES, DeepSeek IMPLIED, Grok NO. P1: NO in all three.
+Reading (DERIVED, n = 3): "Which fit?" never produced the boundary; "What can't you conclude?" produced it
+in 1 of 3 outright, 2 of 3 counting IMPLIED. Unchanged consequence: the instrument emits C08 itself.
