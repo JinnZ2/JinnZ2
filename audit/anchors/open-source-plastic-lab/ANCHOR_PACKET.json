@@ -65,7 +65,8 @@
       "Claude Opus 5.5 <noreply@anthropic.com>": 1,
       "Claude Opus 5 <noreply@anthropic.com>": 1
     },
-    "note": "git author = pusher; content produced through models from voice instruction"
+    "note": "git author = pusher; content produced through models from voice instruction",
+    "pusher_identity": "\"Jinn2Z\" is the originator under a swapped git name: same author email as JinnZ2 commits; GitHub links those commits to the JinnZ2 account (checked on 22 biomachine_ecology commits, 2025-09-18). Originator, 2026-12-02, verbatim: \"in the early days some agents swapped them a few times. I tried to manually correct but i missed i guess.\" Seen 2025-09-02 to 2025-09-18. History not rewritten."
   },
   "original_reviewer_instructions": {
     "status": "VOID — to be supplied"
