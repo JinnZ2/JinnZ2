@@ -142,6 +142,7 @@ Final line ("The sediment's status ... 'settling' ... Mauder et al. (2006)"): no
 Nothing in the rest of the memo refers to a sediment; kept verbatim, not used.
 Owner's reading (2026-12-02 15:05 CST): likely Kimi's dry humor (sediment settles; "attributed, for once").
 Recorded as a candidate reading, not confirmed; carries no data either way. Kimi asked in K1d.
+Confirmed by the owner (2026-12-02 15:07 CST): a reference to the group's shared humor. No data content; the K1d question about it is withdrawn.
 Read status upgraded by Kimi to full: Sargent WP48 (OCR), Wilson (render, tables as images), Foken,
 Vansina, Dunn, Treadway & McCloskey. Still gaps: Bartlett, Allport & Postman, Felsenstein original,
 Ljung & Glad, Naroll, Bender et al., Roediger, Tehrani, Wilson per-site rows, Dunn feature matrix.
