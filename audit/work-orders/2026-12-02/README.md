@@ -40,3 +40,31 @@ Owner rule: evidence, science and physics decide; where evidence is in doubt, th
 ## WO-G2 (GPT): SIM-MG-001..003 instrument specs from K1
 
 Design only. For each of SIM-MG-001..003: the instrument's inputs, outputs (separate channels, no composite), known-answer fixtures built on the K1 sources that carry measurements (MG-001: Global Carbon Budget 2023 budget imbalance as a real unattributed residual; MG-002: Felsenstein n-1 contrasts and Maas eliminatio codicum descriptorum as independence-counting rules, Roediger 2014 serial vs repeated reproduction; MG-003: Paine 1966 removal with control, Bertalanffy equifinality, Beven 2006), null and metamorphic checks, and what each K1 source does NOT establish (read-status as Kimi recorded it). Sources marked abstract-only or not-read may shape a fixture only as PROPOSED.
+
+## WO-G2 returned (GPT-6.2), 2026-12-02 ~14:34 CST
+
+Filed verbatim as `WO-G2_DESIGN_GPT-6.2.txt`
+(sha256 `885a3818cc4f8ed1f9e89b9aa84b4a5140a0e1432b73d5691c3406b21ec84a51`, 60,368 bytes).
+GPT independently re-hashed K1: match with `dd0807c8...a5fd`.
+
+Checked by Claude (DERIVED, static): System B closed form `x0/sqrt(1+2 k3 x0^2 t)`,
+dimensions of k1/k3/gamma/omega, Felsenstein 4 tips -> 3 contrasts, the rank-1 / nullity-2
+reading of R = L + B + A. Not checked: any literature claim (GPT did not reread sources; neither did Claude).
+
+Status: PROPOSED, design only. Next: WO-M4 (Manus).
+
+## WO-M4 (Manus): implement SIM-MG-001..003 from WO-G2
+
+- Home: JinnZ2/Simulators, new top-level folder `methodological-calibration/`
+  (SIM-AUD-02 lives in Simulators; GPT section 10 left placement open; this fixes it).
+- Order: commit 1 = fixtures + EXPECTED_RESULTS.json only (frozen, sha256 listed in the PR body);
+  implementation in later commits. No edit to a frozen expectation without a versioned amendment file.
+- Three separately invocable instruments; `common/` holds validation and serialization only, no score.
+- Every fixture in WO-G2 sections 3.5, 4.6, 5.7, 7 appears in FIXTURE_MANIFEST.json, including the ones
+  that end BLOCKED or NOT_EXECUTED.
+- Stdlib only, no network. Source ledger copies Kimi's read status per entry; nothing marked
+  abstract-only or not-read may back an OBSERVED fixture.
+- Trailers per AGENT_ROUTINE v0.3 (Agent, Operator, Model, Session, Based-on, Scope, Not-checked).
+  Draft PR, no merge.
+- Blind review after: a different model reads fixtures + frozen expectations + raw runs before the
+  implementer's summary (WO-G2 section 12).
