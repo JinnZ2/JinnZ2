@@ -6,7 +6,7 @@ Counts (updated 17:40Z): BLOCKED 1, CI_FAILING 2, CONFLICT 6, DECIDED_HOLD 1, DR
 
 | state | repo | PR | draft | updated | title | why | work order |
 |---|---|---|---|---|---|---|---|
-| BLOCKED | study-aperture | [#27](https://github.com/JinnZ2/study-aperture/pull/27) |  | 2026-11-11 | Add isolated assessor-reliability pilot: capture, perturbation, blinded review | schema drift: main moved study-aperture/1 -> /2 (255c040, f21115d, ab21d36, bab47ef); after resync 40/114 pilot tests fail, each side alone passes; 'merge as-is' (2026-11-11) cannot be green. Owner to choose: fix fixtures in this PR, or hold and fix first in a separate PR. Reported by Perplexity 2026-12-02; nothing pushed | WO-P1 |
+| HELD_AS_BRANCH | study-aperture | [#27](https://github.com/JinnZ2/study-aperture/pull/27) |  | 2026-11-11 | Add isolated assessor-reliability pilot: capture, perturbation, blinded review | owner 2026-12-02: hold as a separate independent branch and investigate the schema drift (study-aperture/1 -> /2) with the tools; not merged to main. Earlier: after resync 40/114 pilot tests fail, each side alone passes (Perplexity). | WO-P2 |
 | CI_FAILING | Keystone-Codex | [#12](https://github.com/JinnZ2/Keystone-Codex/pull/12) |  | 2026-11-14 | READING_PROTOCOL.md: add "How to read this repo"; README pointer | 2-file docs PR; CI fails on Python 3.8 (3.10/3.12 cancelled); floor decision 2026-11-10 is 3.10 | WO-C2 |
 | CI_FAILING | vibe-code-audit | [#3](https://github.com/JinnZ2/vibe-code-audit/pull/3) |  | 2026-11-11 | CLAUDE.md: clone-refspec note | 1-file docs PR; CI fails (1 failure, 2 cancelled); check main | WO-C2 |
 | CONFLICT | Living-Intelligence-Database | [#25](https://github.com/JinnZ2/Living-Intelligence-Database/pull/25) |  | 2026-11-24 | Process form (dX/dt), adopted Kimi schemas, reference trace v0.4-v0.6, bee corre | 38 files, 20 commits | WO-C1 |
@@ -82,6 +82,8 @@ Counts (updated 17:40Z): BLOCKED 1, CI_FAILING 2, CONFLICT 6, DECIDED_HOLD 1, DR
 ## Work orders
 
 **WO-P1 (Perplexity, study-aperture #27).** Owner decision 2026-11-11: merge `experimental/assessor-reliability-pilot` as-is; additions in a later, separate PR. Resync on main, run CI, confirm the diff is the pilot only, then merge. Record the merge SHA here.
+
+**WO-P2 (Perplexity, study-aperture #27, owner decision 2026-12-02).** Hold the pilot as an independent branch; do not merge to main. Investigate the schema drift as an experiment: arm A pilot as-is against the validator it was written for (study-aperture/1), arm B fixtures moved to study-aperture/2 against the current validator, arm C pilot as-is against the current validator (the 40 failures). Write the null before running: requiring sources and read depths does not change the pilot's reliability readings between A and B. Record per-claim which arm passes and why; status PROPOSED; results stay on the branch.
 
 **WO-C1 (any agent with access, one PR at a time, one branch each).** Conflicted PRs: Living-Intelligence-Database#25, TAF#88, Rosetta-Shape-Core#50, Simulators#249. For each: list the conflicting paths and what changed on each side since the merge base. Where main already carries the same change (likely TAF#88, the clone-refspec note), report it as SUPERSEDED with the commit that carries it; do not close. Otherwise resolve on a new branch, keeping both sides where they differ (standing rule: branch, don't overwrite), and open it as a draft naming the original PR. No force-push; the original branch stays as it is.
 
