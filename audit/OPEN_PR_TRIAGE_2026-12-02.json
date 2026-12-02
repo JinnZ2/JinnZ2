@@ -797,5 +797,26 @@
       "why": "base claude/denominator-sorter",
       "work_order": null
     }
-  ]
+  ],
+  "work_order_execution": {
+    "agent": "Manus",
+    "model": "unknown",
+    "session": "https://manus.im/app/7CHpscabHrc1asY69WMNwg",
+    "authorization_received": "2026-12-02T11:12:23-06:00",
+    "state": "CLAIMED",
+    "work_orders": [
+      "WO-C1",
+      "WO-C2",
+      "WO-R1"
+    ],
+    "conflict_sequence": [
+      "Living-Intelligence-Database#25",
+      "thermodynamic-accountability-framework#88",
+      "Rosetta-Shape-Core#50",
+      "Simulators#249"
+    ],
+    "ci_scope": "Keystone-Codex#12; original docs PR unchanged",
+    "reader_scope": "All 14 NEEDS_USER rows; mirrored pairs read together; no reader PR changes",
+    "limits": "No original PR/branch edits, closes, merges, force-pushes or owner decisions. Conflict resolution drafts and a separate CI-floor PR only. Register metadata in pure index commits."
+  }
 }

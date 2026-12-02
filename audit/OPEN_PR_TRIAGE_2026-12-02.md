@@ -90,3 +90,9 @@ Counts: CI_FAILING 1, CONFLICT 4, DECIDED_HOLD 1, DECIDED_ROUTE 1, DRAFT 18, MER
 **WO-R1 (reader, any model; report, change nothing).** For each NEEDS_USER and UNTRIAGED row: five lines — what it changes, what it depends on, its paired PR if any, what the owner must decide, and whether anything newer supersedes it. Mirrored pairs are read together. Output a table the owner can answer one row at a time.
 
 **WO-A1 (owner, not an agent).** The NO_ACCESS rows sit in repos not attached to this session. Attaching them (add_repo with push access) or running these rows from a session that has them is the owner's call.
+
+## Work-order execution — 2026-12-02
+
+Manus claims WO-C1, WO-C2 and WO-R1 under the user's work order received at `2026-12-02T11:12:23-06:00`. The four conflict PRs are processed one at a time, in the requested sequence, on distinct new branches. Keystone's docs PR is not modified. The 14 NEEDS_USER rows are reader-only; mirrored pairs are read together. Original snapshot states remain until outcomes are recorded. No owner decision or merge is inferred. Model: unknown.
+
+Execution state: **CLAIMED**. This is a pure index/claim update, not a technical finding or permission to merge the original PRs.
