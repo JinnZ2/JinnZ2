@@ -6,6 +6,17 @@
   "note": "a snapshot; states change as PRs move. MERGED_TODAY rows were open at snapshot time.",
   "rows": [
     {
+      "repo": "study-aperture",
+      "pr": 27,
+      "draft": false,
+      "created": "2026-11-11",
+      "updated": "2026-11-11",
+      "title": "Add isolated assessor-reliability pilot: capture, perturbation, blinded review",
+      "state": "BLOCKED",
+      "why": "schema drift: main moved study-aperture/1 -> /2 (255c040, f21115d, ab21d36, bab47ef); after resync 40/114 pilot tests fail, each side alone passes; 'merge as-is' (2026-11-11) cannot be green. Owner to choose: fix fixtures in this PR, or hold and fix first in a separate PR. Reported by Perplexity 2026-12-02; nothing pushed",
+      "work_order": "WO-P1"
+    },
+    {
       "repo": "Keystone-Codex",
       "pr": 12,
       "draft": false,
@@ -17,6 +28,17 @@
       "work_order": "WO-C2"
     },
     {
+      "repo": "vibe-code-audit",
+      "pr": 3,
+      "draft": false,
+      "created": "2026-11-11",
+      "updated": "2026-11-11",
+      "title": "CLAUDE.md: clone-refspec note",
+      "state": "CI_FAILING",
+      "why": "1-file docs PR; CI fails (1 failure, 2 cancelled); check main",
+      "work_order": "WO-C2"
+    },
+    {
       "repo": "Living-Intelligence-Database",
       "pr": 25,
       "draft": false,
@@ -25,6 +47,17 @@
       "title": "Process form (dX/dt), adopted Kimi schemas, reference trace v0.4-v0.6, bee correction",
       "state": "CONFLICT",
       "why": "38 files, 20 commits",
+      "work_order": "WO-C1"
+    },
+    {
+      "repo": "Mathematic-economics",
+      "pr": 46,
+      "draft": false,
+      "created": "2026-11-11",
+      "updated": "2026-11-11",
+      "title": "Remove author characterization; the handle replaces the person",
+      "state": "CONFLICT",
+      "why": "remove author characterization; handle replaces the person",
       "work_order": "WO-C1"
     },
     {
@@ -50,6 +83,17 @@
       "work_order": "WO-C1"
     },
     {
+      "repo": "orbital-phycom",
+      "pr": 6,
+      "draft": false,
+      "created": "2026-11-11",
+      "updated": "2026-11-11",
+      "title": "CLAUDE.md: clone-refspec note",
+      "state": "CONFLICT",
+      "why": "1-file clone-refspec note; main may already carry it; main CI failing since 2026-04 (recorded 2026-11-10)",
+      "work_order": "WO-C1"
+    },
+    {
       "repo": "thermodynamic-accountability-framework",
       "pr": 88,
       "draft": false,
@@ -72,17 +116,6 @@
       "work_order": null
     },
     {
-      "repo": "study-aperture",
-      "pr": 27,
-      "draft": false,
-      "created": "2026-11-11",
-      "updated": "2026-11-11",
-      "title": "Add isolated assessor-reliability pilot: capture, perturbation, blinded review",
-      "state": "DECIDED_ROUTE",
-      "why": "decided 2026-11-11 'merge as-is'; study-aperture writes route through Perplexity",
-      "work_order": "WO-P1"
-    },
-    {
       "repo": "JinnZ2",
       "pr": 49,
       "draft": true,
@@ -102,6 +135,61 @@
       "title": "Queue #2 and #3: draft anchor packets (PROPOSED)",
       "state": "DRAFT",
       "why": "draft; author has not marked it ready",
+      "work_order": null
+    },
+    {
+      "repo": "Logic-Ferret",
+      "pr": 14,
+      "draft": true,
+      "created": "2026-11-20",
+      "updated": "2026-11-20",
+      "title": "C3: invert positive sensors, guard empty scores; fallacy_overlay.assess (needs REVIEW-2)",
+      "state": "DRAFT",
+      "why": "repo attached 2026-12-02 (owner: WO-A1 yes)",
+      "work_order": null
+    },
+    {
+      "repo": "Logic-Ferret",
+      "pr": 15,
+      "draft": true,
+      "created": "2026-11-20",
+      "updated": "2026-11-20",
+      "title": "C3: weight-key table; unknown sensor name raises instead of weight 1.0",
+      "state": "DRAFT",
+      "why": "repo attached 2026-12-02 (owner: WO-A1 yes)",
+      "work_order": null
+    },
+    {
+      "repo": "Mathematical-collapse-prevention-model",
+      "pr": 16,
+      "draft": true,
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "title": "Docs: stated Python floor 3.9 -> 3.10",
+      "state": "DRAFT",
+      "why": "repo attached 2026-12-02 (owner: WO-A1 yes)",
+      "work_order": null
+    },
+    {
+      "repo": "PhysicsGuard",
+      "pr": 13,
+      "draft": true,
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "title": "Docs: stated Python floor 3.9 -> 3.10",
+      "state": "DRAFT",
+      "why": "repo attached 2026-12-02 (owner: WO-A1 yes)",
+      "work_order": null
+    },
+    {
+      "repo": "Resilience-indigenous-worldwide",
+      "pr": 24,
+      "draft": true,
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "title": "Mark GAP RSA-INTENT-01: undeclared intent read as True (label only)",
+      "state": "DRAFT",
+      "why": "repo attached 2026-12-02 (owner: WO-A1 yes)",
       "work_order": null
     },
     {
@@ -179,6 +267,17 @@
       "title": "Symbolic-sensor-suite precursor session ids (private)",
       "state": "DRAFT",
       "why": "draft; author has not marked it ready",
+      "work_order": null
+    },
+    {
+      "repo": "infrastructure-stability-model",
+      "pr": 11,
+      "draft": true,
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "title": "Mark GAP RSA-INTENT-01: undeclared intent read as True (label only)",
+      "state": "DRAFT",
+      "why": "repo attached 2026-12-02 (owner: WO-A1 yes)",
       "work_order": null
     },
     {
@@ -281,6 +380,28 @@
       "work_order": null
     },
     {
+      "repo": "vibe-code-audit",
+      "pr": 6,
+      "draft": true,
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "title": "Docs: stated Python floor 3.9 -> 3.10",
+      "state": "DRAFT",
+      "why": "repo attached 2026-12-02 (owner: WO-A1 yes)",
+      "work_order": null
+    },
+    {
+      "repo": "Hardware-Store",
+      "pr": 4,
+      "draft": false,
+      "created": "2026-10-15",
+      "updated": "2026-10-15",
+      "title": "docs: add clone refspec guidance",
+      "state": "MERGED_TODAY",
+      "why": "clone-refspec note; merged ba6bcc9",
+      "work_order": null
+    },
+    {
       "repo": "JinnZ2",
       "pr": 54,
       "draft": false,
@@ -289,6 +410,39 @@
       "title": "Number provenance index: study-aperture HELD -> REGISTER_MERGED",
       "state": "MERGED_TODAY",
       "why": "tier A, merged 2026-12-02",
+      "work_order": null
+    },
+    {
+      "repo": "Mathematic-economics",
+      "pr": 47,
+      "draft": false,
+      "created": "2026-11-11",
+      "updated": "2026-11-11",
+      "title": "CLAUDE.md: clone-refspec note",
+      "state": "MERGED_TODAY",
+      "why": "clone-refspec note; merged 6a10214",
+      "work_order": null
+    },
+    {
+      "repo": "Mathematical-collapse-prevention-model",
+      "pr": 13,
+      "draft": false,
+      "created": "2026-11-11",
+      "updated": "2026-11-11",
+      "title": "CLAUDE.md: clone-refspec note",
+      "state": "MERGED_TODAY",
+      "why": "clone-refspec note; merged 5c255a0",
+      "work_order": null
+    },
+    {
+      "repo": "PhysicsGuard",
+      "pr": 10,
+      "draft": false,
+      "created": "2026-11-11",
+      "updated": "2026-11-11",
+      "title": "CLAUDE.md: clone-refspec note",
+      "state": "MERGED_TODAY",
+      "why": "clone-refspec note; merged 6956186",
       "work_order": null
     },
     {
@@ -314,6 +468,28 @@
       "work_order": null
     },
     {
+      "repo": "infrastructure-stability-model",
+      "pr": 7,
+      "draft": false,
+      "created": "2026-10-15",
+      "updated": "2026-10-15",
+      "title": "docs: add clone refspec guidance",
+      "state": "MERGED_TODAY",
+      "why": "clone-refspec note; merged 6f1fa94",
+      "work_order": null
+    },
+    {
+      "repo": "interdisciplinary-studies",
+      "pr": 6,
+      "draft": false,
+      "created": "2026-10-15",
+      "updated": "2026-10-15",
+      "title": "Add approved clone refspec note",
+      "state": "MERGED_TODAY",
+      "why": "clone-refspec note; merged 74ec309",
+      "work_order": null
+    },
+    {
       "repo": "simulation",
       "pr": 37,
       "draft": false,
@@ -322,6 +498,17 @@
       "title": "CLAUDE.md: clone-refspec note",
       "state": "MERGED_TODAY",
       "why": "tier A, merged 2026-12-02",
+      "work_order": null
+    },
+    {
+      "repo": "substrate-phycom",
+      "pr": 6,
+      "draft": false,
+      "created": "2026-11-11",
+      "updated": "2026-11-11",
+      "title": "CLAUDE.md: clone-refspec note",
+      "state": "MERGED_TODAY",
+      "why": "clone-refspec note; merged 4ec90a9",
       "work_order": null
     },
     {
@@ -366,6 +553,17 @@
       "title": "File chat Kimi's 2026-11-21 delivery, the canonical PC response, and chat Claude's check record (no merge ordered)",
       "state": "NEEDS_USER",
       "why": "files Kimi 11-21 delivery",
+      "work_order": "WO-R1"
+    },
+    {
+      "repo": "Mandala-Computing",
+      "pr": 34,
+      "draft": false,
+      "created": "2026-10-27",
+      "updated": "2026-10-27",
+      "title": "Edge-4 3-SAT scaling run + dated scope notes on P=NP claims",
+      "state": "NEEDS_USER",
+      "why": "3-SAT scaling run + dated scope notes on P=NP claims",
       "work_order": "WO-R1"
     },
     {
@@ -432,6 +630,28 @@
       "title": "forest-model-ledger: toolkit gate for the finder and the sorter (numbers only; not for merge)",
       "state": "NEEDS_USER",
       "why": "forest-ledger toolkit gate",
+      "work_order": "WO-R1"
+    },
+    {
+      "repo": "biological-access-energy-accounting",
+      "pr": 1,
+      "draft": false,
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "title": "Preserve ChatGPT voice-mode design notes (2026-11-30)",
+      "state": "NEEDS_USER",
+      "why": "ChatGPT voice-mode notes + 8 screenshots; #2 and #3 are stacked on it",
+      "work_order": "WO-R1"
+    },
+    {
+      "repo": "drift-archive-audit",
+      "pr": 11,
+      "draft": false,
+      "created": "2026-11-16",
+      "updated": "2026-11-16",
+      "title": "oral-record case 01 (PROPOSED): reconstruction, holder corrections, rebuild, delta, bench test",
+      "state": "NEEDS_USER",
+      "why": "oral-record case 01; publication is under the owner's consent terms, so the owner reads it before merge",
       "work_order": "WO-R1"
     },
     {
@@ -512,248 +732,6 @@
       "work_order": null
     },
     {
-      "repo": "Hardware-Store",
-      "pr": 4,
-      "draft": false,
-      "created": "2026-10-15",
-      "updated": "2026-10-15",
-      "title": "docs: add clone refspec guidance",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "Logic-Ferret",
-      "pr": 14,
-      "draft": true,
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "title": "C3: invert positive sensors, guard empty scores; fallacy_overlay.assess (needs REVIEW-2)",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "Logic-Ferret",
-      "pr": 15,
-      "draft": true,
-      "created": "2026-11-20",
-      "updated": "2026-11-20",
-      "title": "C3: weight-key table; unknown sensor name raises instead of weight 1.0",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "Mandala-Computing",
-      "pr": 34,
-      "draft": false,
-      "created": "2026-10-27",
-      "updated": "2026-10-27",
-      "title": "Edge-4 3-SAT scaling run + dated scope notes on P=NP claims",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "Mathematic-economics",
-      "pr": 46,
-      "draft": false,
-      "created": "2026-11-11",
-      "updated": "2026-11-11",
-      "title": "Remove author characterization; the handle replaces the person",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "Mathematic-economics",
-      "pr": 47,
-      "draft": false,
-      "created": "2026-11-11",
-      "updated": "2026-11-11",
-      "title": "CLAUDE.md: clone-refspec note",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "Mathematical-collapse-prevention-model",
-      "pr": 13,
-      "draft": false,
-      "created": "2026-11-11",
-      "updated": "2026-11-11",
-      "title": "CLAUDE.md: clone-refspec note",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "Mathematical-collapse-prevention-model",
-      "pr": 16,
-      "draft": true,
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "title": "Docs: stated Python floor 3.9 -> 3.10",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "PhysicsGuard",
-      "pr": 10,
-      "draft": false,
-      "created": "2026-11-11",
-      "updated": "2026-11-11",
-      "title": "CLAUDE.md: clone-refspec note",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "PhysicsGuard",
-      "pr": 13,
-      "draft": true,
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "title": "Docs: stated Python floor 3.9 -> 3.10",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "Resilience-indigenous-worldwide",
-      "pr": 24,
-      "draft": true,
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "title": "Mark GAP RSA-INTENT-01: undeclared intent read as True (label only)",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "biological-access-energy-accounting",
-      "pr": 1,
-      "draft": false,
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "title": "Preserve ChatGPT voice-mode design notes (2026-11-30)",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "biological-access-energy-accounting",
-      "pr": 2,
-      "draft": false,
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "title": "BAEA-001 discovery pass 1 and BAEA-002 measurement invariance",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "biological-access-energy-accounting",
-      "pr": 3,
-      "draft": false,
-      "created": "2026-11-30",
-      "updated": "2026-12-01",
-      "title": "BAEA-003 case study: petroleum forecast 2027 (phase 1, A–E; F pending)",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "drift-archive-audit",
-      "pr": 11,
-      "draft": false,
-      "created": "2026-11-16",
-      "updated": "2026-11-16",
-      "title": "oral-record case 01 (PROPOSED): reconstruction, holder corrections, rebuild, delta, bench test",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "infrastructure-stability-model",
-      "pr": 7,
-      "draft": false,
-      "created": "2026-10-15",
-      "updated": "2026-10-15",
-      "title": "docs: add clone refspec guidance",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "infrastructure-stability-model",
-      "pr": 11,
-      "draft": true,
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "title": "Mark GAP RSA-INTENT-01: undeclared intent read as True (label only)",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "interdisciplinary-studies",
-      "pr": 6,
-      "draft": false,
-      "created": "2026-10-15",
-      "updated": "2026-10-15",
-      "title": "Add approved clone refspec note",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "orbital-phycom",
-      "pr": 6,
-      "draft": false,
-      "created": "2026-11-11",
-      "updated": "2026-11-11",
-      "title": "CLAUDE.md: clone-refspec note",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "substrate-phycom",
-      "pr": 6,
-      "draft": false,
-      "created": "2026-11-11",
-      "updated": "2026-11-11",
-      "title": "CLAUDE.md: clone-refspec note",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "vibe-code-audit",
-      "pr": 3,
-      "draft": false,
-      "created": "2026-11-11",
-      "updated": "2026-11-11",
-      "title": "CLAUDE.md: clone-refspec note",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
-      "repo": "vibe-code-audit",
-      "pr": 6,
-      "draft": true,
-      "created": "2026-11-30",
-      "updated": "2026-11-30",
-      "title": "Docs: stated Python floor 3.9 -> 3.10",
-      "state": "NO_ACCESS_THIS_SESSION",
-      "why": "repo not attached to this session",
-      "work_order": "WO-A1"
-    },
-    {
       "repo": "Simulators",
       "pr": 332,
       "draft": false,
@@ -796,6 +774,29 @@
       "state": "STACKED",
       "why": "base claude/denominator-sorter",
       "work_order": null
+    },
+    {
+      "repo": "biological-access-energy-accounting",
+      "pr": 2,
+      "draft": false,
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "title": "BAEA-001 discovery pass 1 and BAEA-002 measurement invariance",
+      "state": "STACKED",
+      "why": "base intake/chatgpt-voice-2026-11-30 (#1)",
+      "work_order": null
+    },
+    {
+      "repo": "biological-access-energy-accounting",
+      "pr": 3,
+      "draft": false,
+      "created": "2026-11-30",
+      "updated": "2026-12-01",
+      "title": "BAEA-003 case study: petroleum forecast 2027 (phase 1, A–E; F pending)",
+      "state": "STACKED",
+      "why": "base discovery/BAEA-001 (#2)",
+      "work_order": null
     }
-  ]
+  ],
+  "updated_at": "2026-12-02T17:40Z"
 }
