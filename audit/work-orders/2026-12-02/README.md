@@ -162,3 +162,15 @@ The MG-001 empirical arm now has data (still Kimi's transcription; Claude has no
   Natural perturbation with a measured response, usable for MG-003.
 Still missing: Wilson per-site rows, Wilson r2 upper bound. Humor line: Kimi's own explanation in the
 screenshots anchors it on the real LITFASS-2003 row (Mauder et al. 2006); consistent with the owner's confirmation.
+
+### K1d units note (Claude, 2026-12-02 15:14 CST; owner asked to file it)
+
+The Wilson block was re-sent at 15:13 CST; identical line for line to the filed copy (diff clean).
+Units ambiguity in `K1d_TABLES_Kimi-K3.txt`, row "Nocturnal data with u* < 0.25" (Wilson p. 230):
+the units column reads `m s-1`, but that unit belongs to the threshold u* < 0.25 m s-1 (friction velocity).
+The value "OLS slope < 0.50" is a regression slope and is dimensionless. Kimi's text is left as delivered.
+For whoever pins the MG-001/MG-003 empirical fixtures: store threshold and value as separate fields,
+each with its own units (threshold: 0.25 m s-1; value: slope < 0.50, dimensionless).
+
+WO-M4 builder: Manus may be out of credits. WO-M4 is open to whichever agent with repo write access has
+capacity (Manus or Perplexity); same spec, same frozen-first order. Record the builder in the trailers.
