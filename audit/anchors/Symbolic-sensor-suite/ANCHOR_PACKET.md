@@ -42,6 +42,8 @@ Session identifiers are kept in the private register, not here.
 - The 2025-07-30 paste names `bio-symbolic-sensor-suite` and the Unlicense. Neither is in this repo's git: LICENSE is MIT from 2025-07-09 and CC0 from 2026-09-23 (`472a0a9`), and the README never mentions the Unlicense. The paste describes a draft or a different repo (CHECKED). Originator, 2026-12-01: "I didn't know that anything other than MIT existed because GitHub set up on a phone was challenging back then." So MIT was the option phone setup offered, not a choice among licences; the Unlicense line was model-written. CC0 (2026-09-23) is the first licence chosen knowing the alternatives.
 - Day one in git (2025-07-09): `paternalism_index.py` and `complexity_inflation.py` are among the first files, the two detectors Claude proposed on 2025-06-27.
 
+**Creation window (searched 2026-12-02):** no Claude chat exists between 2025-07-06 and 2025-07-10, and the repo was created 2025-07-09 in that gap. The session that created it is not on the Claude side; most likely ChatGPT (DERIVED, not checked).
+
 ## Open — VOID until supplied
 
 - **Mathematical specification:** not located as a separate artifact.
