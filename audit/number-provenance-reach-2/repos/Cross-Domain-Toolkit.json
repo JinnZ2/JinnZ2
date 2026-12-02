@@ -1,0 +1,23 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "multi_substrate_calibration/README.md",
+  "line": 44,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "cascade_regime_audit/README.md",
+  "line": 99,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "cascade_regime_audit/README.md",
+  "line": 99,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

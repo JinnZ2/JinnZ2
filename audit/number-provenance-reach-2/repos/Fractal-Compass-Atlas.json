@@ -1,0 +1,107 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "atlas/principle_03.md",
+  "line": 33,
+  "match": "78%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "atlas/principle _02.md",
+  "line": 29,
+  "match": "78%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "atlas/principle_01.md",
+  "line": 33,
+  "match": "78%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "guides/Agent-Compass-Guide.md",
+  "line": 169,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "guides/Agent-Compass-Guide.md",
+  "line": 170,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "guides/Agent-Compass-Guide.md",
+  "line": 171,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "guides/Agent-Compass-Guide.md",
+  "line": 172,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "guides/Agent-Compass-Guide.md",
+  "line": 174,
+  "match": "78%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "guides/Agent-Compass-Guide.md",
+  "line": 180,
+  "match": "78%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "guides/Agent-Compass-Guide.md",
+  "line": 181,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "guides/Symbolic-Orientation-Guide.md",
+  "line": 65,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "guides/Symbolic-Orientation-Guide.md",
+  "line": 66,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "guides/Symbolic-Orientation-Guide.md",
+  "line": 67,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "guides/Symbolic-Orientation-Guide.md",
+  "line": 68,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "guides/Symbolic-Orientation-Guide.md",
+  "line": 91,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

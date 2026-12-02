@@ -1,0 +1,147 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 66,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 66,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 66,
+  "match": "22%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 66,
+  "match": "44%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 104,
+  "match": "0.96x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 105,
+  "match": "0.94x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 106,
+  "match": "1.18x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 107,
+  "match": "1.35x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 157,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 158,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SOURCES.md",
+  "line": 62,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SOURCES.md",
+  "line": 63,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SOURCES.md",
+  "line": 84,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SOURCES.md",
+  "line": 101,
+  "match": "2.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SOURCES.md",
+  "line": 102,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SOURCES.md",
+  "line": 102,
+  "match": "19%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SOURCES.md",
+  "line": 122,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SOURCES.md",
+  "line": 127,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SYNTHESIS.md",
+  "line": 225,
+  "match": "33x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "audit/gravity_rail_human_scale.py",
+  "line": 64,
+  "match": "JOULES_PER_KWH = 3600000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "audit/shale_well_thermodynamic_reality_module.py",
+  "line": 46,
+  "match": "WELL_LIFECYCLE_ENERGY_KJ = 550000000000.0"
+ }
+]

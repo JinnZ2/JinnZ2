@@ -1,0 +1,57 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 129,
+  "match": "0.14%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/equations.md",
+  "line": 76,
+  "match": "6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/method.md",
+  "line": 166,
+  "match": "16\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/method.md",
+  "line": 167,
+  "match": "0.082%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/method.md",
+  "line": 167,
+  "match": "0.546%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/method.md",
+  "line": 168,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/method.md",
+  "line": 204,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/recovery_window.py",
+  "line": 42,
+  "match": "T_FULL = 0.8"
+ }
+]

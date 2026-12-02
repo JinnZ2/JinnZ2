@@ -1,0 +1,611 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "DIFFERENTIAL-FRAME.md",
+  "line": 77,
+  "match": "score -> threshold 0.70",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SIMULATORS.md",
+  "line": 135,
+  "match": "97%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SIMULATORS.md",
+  "line": 180,
+  "match": "97%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "VERIFY-FORM-CONTENTS.md",
+  "line": 78,
+  "match": "44%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 127,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 127,
+  "match": "44%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "DARK-EARTHS-CONSEQUENCES.md",
+  "line": 82,
+  "match": "88%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "DARK-EARTHS-CONSEQUENCES.md",
+  "line": 91,
+  "match": "88%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "HARVEST.md",
+  "line": 3591,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "HARVEST.md",
+  "line": 3592,
+  "match": "4.3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "READER-ADAPTATION.md",
+  "line": 52,
+  "match": "14%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "LITERATURE_MAP.md",
+  "line": 151,
+  "match": "98%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "LITERATURE_MAP.md",
+  "line": 155,
+  "match": "98%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "LITERATURE_MAP.md",
+  "line": 155,
+  "match": "59%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "LITERATURE_MAP.md",
+  "line": 159,
+  "match": "98%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "LITERATURE_MAP.md",
+  "line": 160,
+  "match": "59%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 105,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 105,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 105,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 105,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 106,
+  "match": "17.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 106,
+  "match": "32.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 106,
+  "match": "61.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 106,
+  "match": "86.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 107,
+  "match": "26.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 107,
+  "match": "46.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 107,
+  "match": "79.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 107,
+  "match": "96.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 108,
+  "match": "47.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 108,
+  "match": "72.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 108,
+  "match": "97.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 108,
+  "match": "99.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 110,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 110,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 110,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 110,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 111,
+  "match": "8.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 111,
+  "match": "16.4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 111,
+  "match": "36.3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 111,
+  "match": "60.3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 112,
+  "match": "13.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 112,
+  "match": "25.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 112,
+  "match": "52.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 112,
+  "match": "79.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 113,
+  "match": "25.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 113,
+  "match": "45.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 113,
+  "match": "80.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 113,
+  "match": "97.3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 162,
+  "match": "82%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 163,
+  "match": "79.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 163,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 164,
+  "match": "80.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 164,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SHADOW-HUNTING.md",
+  "line": 167,
+  "match": "82%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "TESTS.md",
+  "line": 85,
+  "match": "38%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "TESTS.md",
+  "line": 85,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "TESTS.md",
+  "line": 300,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "PHASE_C7.md",
+  "line": 105,
+  "match": "2x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "PHASE_C7.md",
+  "line": 106,
+  "match": "21x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "PHASE_C7.md",
+  "line": 107,
+  "match": "3.3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "PHASE_C7.md",
+  "line": 126,
+  "match": "11%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "PHASE_C7.md",
+  "line": 127,
+  "match": "23%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "PHASE_C7.md",
+  "line": 213,
+  "match": "21\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "STUDY.md",
+  "line": 23,
+  "match": "94%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "FINDABILITY.md",
+  "line": 176,
+  "match": "94%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "FINDABILITY.md",
+  "line": 177,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "FINDABILITY.md",
+  "line": 178,
+  "match": "6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "FINDABILITY.md",
+  "line": 211,
+  "match": "94%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "FINDABILITY.md",
+  "line": 317,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "FINDABILITY.md",
+  "line": 324,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "FINDABILITY.md",
+  "line": 331,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "FINDABILITY.md",
+  "line": 455,
+  "match": "44%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "FINDABILITY.md",
+  "line": 509,
+  "match": "94%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "DARK-EARTHS.md",
+  "line": 94,
+  "match": "300%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GUESSED.md",
+  "line": 514,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GUESSED.md",
+  "line": 648,
+  "match": "97%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GUESSED.md",
+  "line": 676,
+  "match": "94%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GUESSED.md",
+  "line": 740,
+  "match": "94%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GUESSED.md",
+  "line": 740,
+  "match": "76%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GUESSED.md",
+  "line": 1102,
+  "match": "score, compares it to 0.70",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "reconstruct/emotions-as-sensors.md",
+  "line": 146,
+  "match": "7.6x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "reconstruct/CORRECTION-002.md",
+  "line": 46,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "reconstruct/CORRECTION-002.md",
+  "line": 46,
+  "match": "44%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "proposal-for-Keystone-Codex/README.md",
+  "line": 35,
+  "match": "88%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "proposal-for-Keystone-Codex/README.md",
+  "line": 104,
+  "match": "88%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "divergence/bio-grid-american-manufacturing.md",
+  "line": 24,
+  "match": "42%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "verify/ANSWERED.md",
+  "line": 199,
+  "match": "5x",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

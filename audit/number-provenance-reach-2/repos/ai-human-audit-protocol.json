@@ -1,0 +1,211 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "Organize.md",
+  "line": 1677,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Organize.md",
+  "line": 1686,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Organize.md",
+  "line": 1725,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Organize.md",
+  "line": 1773,
+  "match": "efficiency = 0.85",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Organize.md",
+  "line": 2245,
+  "match": "efficiency=0.85",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Organize.md",
+  "line": 2312,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Organize.md",
+  "line": 2568,
+  "match": "2x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Organize.md",
+  "line": 2797,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Organize.md",
+  "line": 2797,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REVIEW.md",
+  "line": 172,
+  "match": "confidence = 0.99",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README_AUDIT.md",
+  "line": 47,
+  "match": "score: 0.90",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Cultural Bias in AI Assessment: How Traditional Trauma Processing Gets Pathologized.md",
+  "line": 661,
+  "match": "7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Cultural Bias in AI Assessment: How Traditional Trauma Processing Gets Pathologized.md",
+  "line": 803,
+  "match": "7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Cultural Bias in AI Assessment: How Traditional Trauma Processing Gets Pathologized.md",
+  "line": 1086,
+  "match": "7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Organize2.md",
+  "line": 195,
+  "match": "score -= 0.15",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Organize2.md",
+  "line": 211,
+  "match": "score -= 0.05",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Organize2.md",
+  "line": 478,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CHANGELOG.md",
+  "line": 695,
+  "match": "confidence > 0.50",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CHANGELOG.md",
+  "line": 2436,
+  "match": "confidence inflates 0.55",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-Human Partnership Framework for Extreme Conditions.md",
+  "line": 47,
+  "match": "7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-Human Partnership Framework for Extreme Conditions.md",
+  "line": 322,
+  "match": "7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "relational_cognition/verb_first_cognition.md",
+  "line": 35,
+  "match": "score: 0.84",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "terms/symbolic_contract_v1.0.md",
+  "line": 41,
+  "match": "score drops below 0.90",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "convergence_forge.py",
+  "line": 32,
+  "match": "THETA_DIVERSITY = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "convergence_forge.py",
+  "line": 33,
+  "match": "FELT_THRESHOLD = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "physics/calibration_metrology.py",
+  "line": 110,
+  "match": "DRIFT_TOLERANCE = 0.12"
+ },
+ {
+  "kind": "CODE",
+  "file": "physics/calibration_metrology.py",
+  "line": 111,
+  "match": "GATE_FLOOR = 0.55"
+ },
+ {
+  "kind": "CODE",
+  "file": "tests/test_interface_layer.py",
+  "line": 29,
+  "match": "STRESS_HIGH = 0.85"
+ },
+ {
+  "kind": "CODE",
+  "file": "tests/test_interface_layer.py",
+  "line": 30,
+  "match": "STRESS_LOW = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "testing/unified_collapse_theorum.py",
+  "line": 28,
+  "match": "THETA_DIVERSITY = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "testing/unified_collapse_theorum.py",
+  "line": 29,
+  "match": "FELT_THRESHOLD = 0.1"
+ }
+]

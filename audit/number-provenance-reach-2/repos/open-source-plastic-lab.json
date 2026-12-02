@@ -1,0 +1,102 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "forest_plastic_lab.md",
+  "line": 42,
+  "match": "4\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "forest_plastic_lab.md",
+  "line": 92,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "forest_plastic_lab.md",
+  "line": 146,
+  "match": "4\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 86,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/quick-start.md",
+  "line": 61,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "water_treatment/README.md",
+  "line": 114,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "water_treatment/README.md",
+  "line": 151,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "water_treatment/README.md",
+  "line": 161,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "water_treatment/README.md",
+  "line": 162,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "water_treatment/README.md",
+  "line": 215,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "models/design/ec_simulator.py",
+  "line": 17,
+  "match": "AL_MOLAR_MASS = 26.98"
+ },
+ {
+  "kind": "CODE",
+  "file": "models/design/ec_simulator.py",
+  "line": 19,
+  "match": "WATER_DENSITY = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "models/build/power_calculator.py",
+  "line": 41,
+  "match": "PANEL_DERATE = 0.75"
+ },
+ {
+  "kind": "CODE",
+  "file": "models/build/power_calculator.py",
+  "line": 42,
+  "match": "INVERTER_EFF = 0.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "models/build/power_calculator.py",
+  "line": 44,
+  "match": "LIFEPO4_DOD = 0.8"
+ }
+]

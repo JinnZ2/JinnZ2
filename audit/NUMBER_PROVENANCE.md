@@ -116,3 +116,7 @@ Register fields per row: class, kind_hint (CLAIM_VALUE / DESIGN_OR_EXAMPLE), sig
 | 106 | [biological-access-energy-accounting](https://github.com/JinnZ2/biological-access-energy-accounting) | NO_CANDIDATES |  |  |  |
 
 Machine-readable: [NUMBER_PROVENANCE.json](NUMBER_PROVENANCE.json).
+
+## Second reach (2026-12-01)
+
+Prose numbers and code constants: [number-provenance-reach-2/README.md](number-provenance-reach-2/README.md). Candidates only; no repository edited.

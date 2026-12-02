@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "NOTEBOOK.md",
+  "line": 590,
+  "match": "2000 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "NOTEBOOK.md",
+  "line": 590,
+  "match": "2000 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "expanders/orbital.py",
+  "line": 50,
+  "match": "DEFAULT_SAMPLE_RATE = 256.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "tools/measure_field_entropy.py",
+  "line": 34,
+  "match": "B_EQ_NT = 30000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "tools/measure_field_entropy.py",
+  "line": 35,
+  "match": "R_EARTH_KM = 6371.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "tools/measure_field_entropy.py",
+  "line": 36,
+  "match": "LAND_KM2 = 148900000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "tools/measure_field_entropy.py",
+  "line": 40,
+  "match": "RATE = 5000000.0"
+ }
+]

@@ -1,0 +1,450 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 111,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 211,
+  "match": "2x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 248,
+  "match": "3.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 272,
+  "match": "3.85x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 272,
+  "match": "2x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 273,
+  "match": "1.28x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 305,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "To-be-added.md",
+  "line": 20,
+  "match": "71%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "red-team-report.md",
+  "line": 48,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "red-team-report.md",
+  "line": 66,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "red-team-report.md",
+  "line": 67,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "red-team-report.md",
+  "line": 68,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "red-team-report.md",
+  "line": 68,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "red-team-report.md",
+  "line": 69,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "red-team-report.md",
+  "line": 70,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/numerical-audit.md",
+  "line": 47,
+  "match": "3.00 \u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/numerical-audit.md",
+  "line": 107,
+  "match": "efficiency_shift` rescaled 0.0003",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/numerical-audit.md",
+  "line": 107,
+  "match": "0.0003 \u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/numerical-audit.md",
+  "line": 151,
+  "match": "10x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/numerical-audit.md",
+  "line": 194,
+  "match": "3\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/numerical-audit.md",
+  "line": 218,
+  "match": "3.2%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/numerical-audit.md",
+  "line": 248,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/numerical-audit.md",
+  "line": 249,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/numerical-audit.md",
+  "line": 278,
+  "match": "27%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/numerical-audit.md",
+  "line": 288,
+  "match": "2\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/numerical-audit.md",
+  "line": 289,
+  "match": "3.85\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/numerical-audit.md",
+  "line": 289,
+  "match": "1.28\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/numerical-audit.md",
+  "line": 407,
+  "match": "score a mean test R\u00b2 of \u22120.513",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/calibration-guide.md",
+  "line": 99,
+  "match": "22%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/calibration-guide.md",
+  "line": 99,
+  "match": "78%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/calibration-guide.md",
+  "line": 100,
+  "match": "93%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/CEED-model-specs.md",
+  "line": 104,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/CEED-model-specs.md",
+  "line": 105,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/CEED-model-specs.md",
+  "line": 105,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/CEED-model-specs.md",
+  "line": 105,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/CEED-model-specs.md",
+  "line": 106,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/CEED-model-specs.md",
+  "line": 106,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/CEED-model-specs.md",
+  "line": 106,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/CEED-model-specs.md",
+  "line": 107,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/CEED-model-specs.md",
+  "line": 107,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/CEED-model-specs.md",
+  "line": 115,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/CEED-model-specs.md",
+  "line": 116,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/CEED-model-specs.md",
+  "line": 117,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/CEED-model-specs.md",
+  "line": 118,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/CEED-model-specs.md",
+  "line": 119,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/CEED-model-specs.md",
+  "line": 125,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/CEED-model-specs.md",
+  "line": 126,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/CEED-model-specs.md",
+  "line": 127,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/CEED-model-specs.md",
+  "line": 128,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/CEED-model-specs.md",
+  "line": 287,
+  "match": "54%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/forecast-2026.md",
+  "line": 49,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/thwaites-2026/thwaites_simulators_risk_audit.md",
+  "line": 96,
+  "match": "99.9%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/thwaites-2026/thwaites_simulators_risk_audit.md",
+  "line": 358,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/thwaites-2026/thwaites_simulators_risk_audit.md",
+  "line": 358,
+  "match": "90%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/thwaites-2026/thwaites_simulators_risk_audit.md",
+  "line": 359,
+  "match": "75%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/thwaites-2026/thwaites_simulators_risk_audit.md",
+  "line": 366,
+  "match": "5\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/thwaites-2026/README.md",
+  "line": 45,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/thwaites-2026/README.md",
+  "line": 45,
+  "match": "2x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/run_mc.py",
+  "line": 58,
+  "match": "EMISSIONS_RATE = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "simulation/mhd_spatial_model.py",
+  "line": 41,
+  "match": "EARTH_RADIUS = 6371000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "simulation/minimum_esm_code.py",
+  "line": 52,
+  "match": "ECS = 3.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "simulation/radiation_belt.py",
+  "line": 48,
+  "match": "KP_MAX = 9.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "simulation/radiation_belt.py",
+  "line": 51,
+  "match": "INNER_EFOLD_DAYS = 41.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "simulation/convergence_model.py",
+  "line": 98,
+  "match": "A_0 = 2.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "simulation/forecast.py",
+  "line": 70,
+  "match": "INTERVAL_SIGMA = 2.0"
+ }
+]

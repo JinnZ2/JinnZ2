@@ -1,0 +1,30 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "ONTOLOGICAL_COLLISIONS.md",
+  "line": 780,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "THERMODYNAMICS.md",
+  "line": 78,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "EPISTEMOLOGICAL_CRITIQUE.md",
+  "line": 11,
+  "match": "12%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "EPISTEMOLOGICAL_CRITIQUE.md",
+  "line": 11,
+  "match": "96%",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

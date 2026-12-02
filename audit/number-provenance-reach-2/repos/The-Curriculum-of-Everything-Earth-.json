@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 88,
+  "match": "99.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 90,
+  "match": "99.9999999%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Teacher-dataset.md",
+  "line": 84,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Teacher-dataset.md",
+  "line": 152,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-Wisdom-Training/CorePrinciples.md",
+  "line": 55,
+  "match": "99.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-Wisdom-Training/HumilityAsTechnology.md",
+  "line": 138,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-Wisdom-Training/HumilityAsTechnology.md",
+  "line": 143,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-Wisdom-Training/HumilityAsTechnology.md",
+  "line": 144,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-Wisdom-Training/HumilityAsTechnology.md",
+  "line": 145,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-Wisdom-Training/HumilityAsTechnology.md",
+  "line": 146,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-Wisdom-Training/HumilityAsTechnology.md",
+  "line": 172,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-Wisdom-Training/HumilityAsTechnology.md",
+  "line": 172,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Framework/NaturesWisdom.md",
+  "line": 69,
+  "match": "1000x",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

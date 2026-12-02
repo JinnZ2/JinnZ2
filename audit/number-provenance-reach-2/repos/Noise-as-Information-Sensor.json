@@ -1,0 +1,15 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "docs/FALSIFICATION_LOG.md",
+  "line": 118,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "tools/two_body_source.py",
+  "line": 483,
+  "match": "PERIOD_SAMPLES = 40.0"
+ }
+]

@@ -1,0 +1,64 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "tools/fitness_bin_self_test.md",
+  "line": 223,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/fitness_bin_self_test.md",
+  "line": 267,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/fitness_bin_self_test.md",
+  "line": 362,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/fitness_bin_self_test.md",
+  "line": 363,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/fitness_bin_self_test.md",
+  "line": 363,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/fitness_bin_self_test.md",
+  "line": 379,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/fitness_bin_self_test.md",
+  "line": 419,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/fitness_bin_self_test.md",
+  "line": 420,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "tools/fitness_bin_self_test.py",
+  "line": 59,
+  "match": "EARLY_FRACTION = 0.25"
+ }
+]

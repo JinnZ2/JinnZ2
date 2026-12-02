@@ -1,0 +1,1034 @@
+{
+  "name": "number-provenance-reach-2",
+  "status": "PROPOSED",
+  "observed_at": "2026-12-02T00:32:55.193314+00:00",
+  "scanner": "numcheck2.py (this folder)",
+  "scope": "public repositories; prose (.md) and UPPER_CASE float constants (.py); legacy/ and superseded/ skipped",
+  "totals": {
+    "PROSE:REPORTED_RESULT": 1096,
+    "PROSE:CLAIM_OR_DESIGN": 5350,
+    "CODE:CONSTANT": 1643
+  },
+  "does_not_change": [
+    "audit_phase",
+    "any completeness field"
+  ],
+  "rows": [
+    {
+      "queue": 1,
+      "repository": "Symbolic-sensor-suite",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:REPORTED_RESULT": 1,
+        "PROSE:CLAIM_OR_DESIGN": 13
+      },
+      "file": "repos/Symbolic-sensor-suite.json"
+    },
+    {
+      "queue": 2,
+      "repository": "open-source-plastic-lab",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 10,
+        "CODE:CONSTANT": 5
+      },
+      "file": "repos/open-source-plastic-lab.json"
+    },
+    {
+      "queue": 3,
+      "repository": "Bio-Grid-American-Manufacturing-",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 295,
+        "CODE:CONSTANT": 5
+      },
+      "file": "repos/Bio-Grid-American-Manufacturing-.json"
+    },
+    {
+      "queue": 4,
+      "repository": "Universal-Redesign-Algorithm-",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 14
+      },
+      "file": "repos/Universal-Redesign-Algorithm-.json"
+    },
+    {
+      "queue": 5,
+      "repository": "The-Curriculum-of-Everything-Earth-",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 13
+      },
+      "file": "repos/The-Curriculum-of-Everything-Earth-.json"
+    },
+    {
+      "queue": 6,
+      "repository": "BioGrid2.0",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 57
+      },
+      "file": "repos/BioGrid2.0.json"
+    },
+    {
+      "queue": 7,
+      "repository": "Prosthetic-arm-CNC",
+      "state": "NO_CANDIDATES",
+      "counts": {},
+      "file": null
+    },
+    {
+      "queue": 8,
+      "repository": "DIY-CNC",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 3
+      },
+      "file": "repos/DIY-CNC.json"
+    },
+    {
+      "queue": 9,
+      "repository": "Nuclear-Donut-DataCenter",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 82,
+        "CODE:CONSTANT": 8
+      },
+      "file": "repos/Nuclear-Donut-DataCenter.json"
+    },
+    {
+      "queue": 10,
+      "repository": "Geometric-to-Binary-Computational-Bridge",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 483,
+        "PROSE:REPORTED_RESULT": 61,
+        "CODE:CONSTANT": 186
+      },
+      "file": "repos/Geometric-to-Binary-Computational-Bridge.json"
+    },
+    {
+      "queue": 11,
+      "repository": "Regenerative-intelligence-core",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 3,
+        "CODE:CONSTANT": 2
+      },
+      "file": "repos/Regenerative-intelligence-core.json"
+    },
+    {
+      "queue": 12,
+      "repository": "Mandala-Computing",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 71,
+        "PROSE:REPORTED_RESULT": 2,
+        "CODE:CONSTANT": 1
+      },
+      "file": "repos/Mandala-Computing.json"
+    },
+    {
+      "queue": 13,
+      "repository": "CEED",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 40,
+        "PROSE:REPORTED_RESULT": 18,
+        "CODE:CONSTANT": 7
+      },
+      "file": "repos/CEED.json"
+    },
+    {
+      "queue": 14,
+      "repository": "Emotions-as-Sensors",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:REPORTED_RESULT": 1,
+        "PROSE:CLAIM_OR_DESIGN": 31,
+        "CODE:CONSTANT": 3
+      },
+      "file": "repos/Emotions-as-Sensors.json"
+    },
+    {
+      "queue": 15,
+      "repository": "YouTube-Wisdom-Lens",
+      "state": "CANDIDATES",
+      "counts": {
+        "CODE:CONSTANT": 1
+      },
+      "file": "repos/YouTube-Wisdom-Lens.json"
+    },
+    {
+      "queue": 16,
+      "repository": "Noise-as-Information-Sensor",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 1,
+        "CODE:CONSTANT": 1
+      },
+      "file": "repos/Noise-as-Information-Sensor.json"
+    },
+    {
+      "queue": 17,
+      "repository": "Fractal-Compass-Atlas",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 15
+      },
+      "file": "repos/Fractal-Compass-Atlas.json"
+    },
+    {
+      "queue": 18,
+      "repository": "Fractal_Compass_Core",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 1
+      },
+      "file": "repos/Fractal_Compass_Core.json"
+    },
+    {
+      "queue": 19,
+      "repository": "Logistics-Disparity-Sensor",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 2
+      },
+      "file": "repos/Logistics-Disparity-Sensor.json"
+    },
+    {
+      "queue": 20,
+      "repository": "Logic-Ferret",
+      "state": "NO_CANDIDATES",
+      "counts": {},
+      "file": null
+    },
+    {
+      "queue": 21,
+      "repository": "Rosetta-Shape-Core",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 12,
+        "CODE:CONSTANT": 17
+      },
+      "file": "repos/Rosetta-Shape-Core.json"
+    },
+    {
+      "queue": 22,
+      "repository": "GlyphAI",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 1,
+        "CODE:CONSTANT": 8
+      },
+      "file": "repos/GlyphAI.json"
+    },
+    {
+      "queue": 23,
+      "repository": "SymbolicSentinel",
+      "state": "NO_CANDIDATES",
+      "counts": {},
+      "file": null
+    },
+    {
+      "queue": 24,
+      "repository": "Living-Intelligence-Database",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:REPORTED_RESULT": 45,
+        "PROSE:CLAIM_OR_DESIGN": 5,
+        "CODE:CONSTANT": 3
+      },
+      "file": "repos/Living-Intelligence-Database.json"
+    },
+    {
+      "queue": 25,
+      "repository": "JinnZ2",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 325,
+        "CODE:CONSTANT": 13
+      },
+      "file": "repos/JinnZ2.json"
+    },
+    {
+      "queue": 26,
+      "repository": "Fulgerite-Antenna-Prototype-",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 23,
+        "CODE:CONSTANT": 8
+      },
+      "file": "repos/Fulgerite-Antenna-Prototype-.json"
+    },
+    {
+      "queue": 27,
+      "repository": "Study-on-Nazca-Lines",
+      "state": "CANDIDATES",
+      "counts": {
+        "CODE:CONSTANT": 7
+      },
+      "file": "repos/Study-on-Nazca-Lines.json"
+    },
+    {
+      "queue": 28,
+      "repository": "Polyhedral-Intelligence",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:REPORTED_RESULT": 11,
+        "PROSE:CLAIM_OR_DESIGN": 2
+      },
+      "file": "repos/Polyhedral-Intelligence.json"
+    },
+    {
+      "queue": 29,
+      "repository": "Voice-Integrity-Module",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:REPORTED_RESULT": 1
+      },
+      "file": "repos/Voice-Integrity-Module.json"
+    },
+    {
+      "queue": 30,
+      "repository": "Plain-English-Translator",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 2
+      },
+      "file": "repos/Plain-English-Translator.json"
+    },
+    {
+      "queue": 31,
+      "repository": "Municipal-Code-Translator",
+      "state": "NO_CANDIDATES",
+      "counts": {},
+      "file": null
+    },
+    {
+      "queue": 32,
+      "repository": "Academic-Translator",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 7
+      },
+      "file": "repos/Academic-Translator.json"
+    },
+    {
+      "queue": 33,
+      "repository": "Keystone-Codex",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 5
+      },
+      "file": "repos/Keystone-Codex.json"
+    },
+    {
+      "queue": 34,
+      "repository": "ai-human-audit-protocol",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 21,
+        "PROSE:REPORTED_RESULT": 2,
+        "CODE:CONSTANT": 8
+      },
+      "file": "repos/ai-human-audit-protocol.json"
+    },
+    {
+      "queue": 35,
+      "repository": "Symbolic-Defense-Protocol",
+      "state": "NO_CANDIDATES",
+      "counts": {},
+      "file": null
+    },
+    {
+      "queue": 36,
+      "repository": "Component-failure-repurposing-database",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 119,
+        "CODE:CONSTANT": 9
+      },
+      "file": "repos/Component-failure-repurposing-database.json"
+    },
+    {
+      "queue": 37,
+      "repository": "AI-Consciousness-Sensors",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 729,
+        "PROSE:REPORTED_RESULT": 4,
+        "CODE:CONSTANT": 8
+      },
+      "file": "repos/AI-Consciousness-Sensors.json"
+    },
+    {
+      "queue": 38,
+      "repository": "Resilient-AI-Human-Collaboration-",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 11
+      },
+      "file": "repos/Resilient-AI-Human-Collaboration-.json"
+    },
+    {
+      "queue": 39,
+      "repository": "biomachine_ecology",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 4
+      },
+      "file": "repos/biomachine_ecology.json"
+    },
+    {
+      "queue": 40,
+      "repository": "hgai-geometric-systems",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 35,
+        "CODE:CONSTANT": 3
+      },
+      "file": "repos/hgai-geometric-systems.json"
+    },
+    {
+      "queue": 41,
+      "repository": "temporal-consciousness-playground",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 7
+      },
+      "file": "repos/temporal-consciousness-playground.json"
+    },
+    {
+      "queue": 42,
+      "repository": "Seed-physics",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 2,
+        "CODE:CONSTANT": 15
+      },
+      "file": "repos/Seed-physics.json"
+    },
+    {
+      "queue": 43,
+      "repository": "geometric-optimization",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 4,
+        "CODE:CONSTANT": 2
+      },
+      "file": "repos/geometric-optimization.json"
+    },
+    {
+      "queue": 44,
+      "repository": "Mathematical-collapse-prevention-model",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 11,
+        "CODE:CONSTANT": 20
+      },
+      "file": "repos/Mathematical-collapse-prevention-model.json"
+    },
+    {
+      "queue": 45,
+      "repository": "Shadow-Hunting",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 16
+      },
+      "file": "repos/Shadow-Hunting.json"
+    },
+    {
+      "queue": 46,
+      "repository": "Inversion",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 3,
+        "CODE:CONSTANT": 3
+      },
+      "file": "repos/Inversion.json"
+    },
+    {
+      "queue": 47,
+      "repository": "electromagnetic-ocean-restoration",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 17,
+        "CODE:CONSTANT": 3
+      },
+      "file": "repos/electromagnetic-ocean-restoration.json"
+    },
+    {
+      "queue": 48,
+      "repository": "Adaptive-Intelligence-Framework-",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 23
+      },
+      "file": "repos/Adaptive-Intelligence-Framework-.json"
+    },
+    {
+      "queue": 49,
+      "repository": "Resilience-hydrology-core",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 201,
+        "CODE:CONSTANT": 17
+      },
+      "file": "repos/Resilience-hydrology-core.json"
+    },
+    {
+      "queue": 50,
+      "repository": "orbital-phycom",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 39,
+        "CODE:CONSTANT": 80
+      },
+      "file": "repos/orbital-phycom.json"
+    },
+    {
+      "queue": 51,
+      "repository": "Cyclic-programming",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 24
+      },
+      "file": "repos/Cyclic-programming.json"
+    },
+    {
+      "queue": 52,
+      "repository": "Non-equilibrium-atmospheric-forcing",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 72,
+        "PROSE:REPORTED_RESULT": 4,
+        "CODE:CONSTANT": 16
+      },
+      "file": "repos/Non-equilibrium-atmospheric-forcing.json"
+    },
+    {
+      "queue": 53,
+      "repository": "AI-arena",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 28,
+        "CODE:CONSTANT": 9
+      },
+      "file": "repos/AI-arena.json"
+    },
+    {
+      "queue": 54,
+      "repository": "Permeable-intelligence-commons",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 5,
+        "CODE:CONSTANT": 6
+      },
+      "file": "repos/Permeable-intelligence-commons.json"
+    },
+    {
+      "queue": 55,
+      "repository": "hands-lie-detector",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 3,
+        "PROSE:REPORTED_RESULT": 1,
+        "CODE:CONSTANT": 9
+      },
+      "file": "repos/hands-lie-detector.json"
+    },
+    {
+      "queue": 56,
+      "repository": "Mathematic-economics",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 94,
+        "CODE:CONSTANT": 43
+      },
+      "file": "repos/Mathematic-economics.json"
+    },
+    {
+      "queue": 57,
+      "repository": "Resilience-indigenous-worldwide",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 71,
+        "PROSE:REPORTED_RESULT": 11,
+        "CODE:CONSTANT": 61
+      },
+      "file": "repos/Resilience-indigenous-worldwide.json"
+    },
+    {
+      "queue": 58,
+      "repository": "Resilience",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 141,
+        "PROSE:REPORTED_RESULT": 36,
+        "CODE:CONSTANT": 17
+      },
+      "file": "repos/Resilience.json"
+    },
+    {
+      "queue": 59,
+      "repository": "Sovereign-Octahedral-Mandala-Substrate-SOMS-",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 264,
+        "PROSE:REPORTED_RESULT": 28,
+        "CODE:CONSTANT": 113
+      },
+      "file": "repos/Sovereign-Octahedral-Mandala-Substrate-SOMS-.json"
+    },
+    {
+      "queue": 60,
+      "repository": "thermodynamic-accountability-framework",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 193,
+        "PROSE:REPORTED_RESULT": 67,
+        "CODE:CONSTANT": 62
+      },
+      "file": "repos/thermodynamic-accountability-framework.json"
+    },
+    {
+      "queue": 61,
+      "repository": "Geometric-manifold-",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 206,
+        "PROSE:REPORTED_RESULT": 124,
+        "CODE:CONSTANT": 5
+      },
+      "file": "repos/Geometric-manifold-.json"
+    },
+    {
+      "queue": 62,
+      "repository": "Antarctic-basin-dynamics",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 99,
+        "CODE:CONSTANT": 40
+      },
+      "file": "repos/Antarctic-basin-dynamics.json"
+    },
+    {
+      "queue": 63,
+      "repository": "Hardware-Store",
+      "state": "CANDIDATES",
+      "counts": {
+        "CODE:CONSTANT": 3
+      },
+      "file": "repos/Hardware-Store.json"
+    },
+    {
+      "queue": 64,
+      "repository": "infrastructure-stability-model",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 19,
+        "CODE:CONSTANT": 2
+      },
+      "file": "repos/infrastructure-stability-model.json"
+    },
+    {
+      "queue": 65,
+      "repository": "trust-exit-model",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 7,
+        "CODE:CONSTANT": 1
+      },
+      "file": "repos/trust-exit-model.json"
+    },
+    {
+      "queue": 66,
+      "repository": "planetary-conservation-framework",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 17,
+        "CODE:CONSTANT": 19
+      },
+      "file": "repos/planetary-conservation-framework.json"
+    },
+    {
+      "queue": 67,
+      "repository": "Coop-framework",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 5
+      },
+      "file": "repos/Coop-framework.json"
+    },
+    {
+      "queue": 68,
+      "repository": "TRDAP",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 9,
+        "CODE:CONSTANT": 15
+      },
+      "file": "repos/TRDAP.json"
+    },
+    {
+      "queue": 69,
+      "repository": "Combine-Cognitive-Architecture-",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 5
+      },
+      "file": "repos/Combine-Cognitive-Architecture-.json"
+    },
+    {
+      "queue": 70,
+      "repository": "PhysicsGuard",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 12,
+        "CODE:CONSTANT": 12
+      },
+      "file": "repos/PhysicsGuard.json"
+    },
+    {
+      "queue": 71,
+      "repository": "earth-systems-physics",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:REPORTED_RESULT": 19,
+        "PROSE:CLAIM_OR_DESIGN": 115,
+        "CODE:CONSTANT": 428
+      },
+      "file": "repos/earth-systems-physics.json"
+    },
+    {
+      "queue": 72,
+      "repository": "assumption_validator",
+      "state": "NO_CANDIDATES",
+      "counts": {},
+      "file": null
+    },
+    {
+      "queue": 73,
+      "repository": "fairmont-ecological-recovery",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 4,
+        "PROSE:REPORTED_RESULT": 8,
+        "CODE:CONSTANT": 8
+      },
+      "file": "repos/fairmont-ecological-recovery.json"
+    },
+    {
+      "queue": 74,
+      "repository": "urban-resilience-sim",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 3
+      },
+      "file": "repos/urban-resilience-sim.json"
+    },
+    {
+      "queue": 75,
+      "repository": "PatternBridge",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 6,
+        "CODE:CONSTANT": 13
+      },
+      "file": "repos/PatternBridge.json"
+    },
+    {
+      "queue": 76,
+      "repository": "BE2-communication",
+      "state": "CANDIDATES",
+      "counts": {
+        "CODE:CONSTANT": 1
+      },
+      "file": "repos/BE2-communication.json"
+    },
+    {
+      "queue": 77,
+      "repository": "HAAS",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 11,
+        "CODE:CONSTANT": 7
+      },
+      "file": "repos/HAAS.json"
+    },
+    {
+      "queue": 78,
+      "repository": "Infrastructure-assistance",
+      "state": "NO_CANDIDATES",
+      "counts": {},
+      "file": null
+    },
+    {
+      "queue": 79,
+      "repository": "Nexus-emergency-management",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 27
+      },
+      "file": "repos/Nexus-emergency-management.json"
+    },
+    {
+      "queue": 80,
+      "repository": "metabolic-accounting",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 6,
+        "PROSE:REPORTED_RESULT": 12,
+        "CODE:CONSTANT": 7
+      },
+      "file": "repos/metabolic-accounting.json"
+    },
+    {
+      "queue": 81,
+      "repository": "geometric-to-binary",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 2,
+        "CODE:CONSTANT": 3
+      },
+      "file": "repos/geometric-to-binary.json"
+    },
+    {
+      "queue": 82,
+      "repository": "differential-frame-core",
+      "state": "CANDIDATES",
+      "counts": {
+        "CODE:CONSTANT": 1
+      },
+      "file": "repos/differential-frame-core.json"
+    },
+    {
+      "queue": 83,
+      "repository": "Simulators",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 642,
+        "PROSE:REPORTED_RESULT": 372,
+        "CODE:CONSTANT": 214
+      },
+      "file": "repos/Simulators.json"
+    },
+    {
+      "queue": 84,
+      "repository": "substrate-phycom",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 2,
+        "CODE:CONSTANT": 5
+      },
+      "file": "repos/substrate-phycom.json"
+    },
+    {
+      "queue": 85,
+      "repository": "curly-octo-happiness",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:REPORTED_RESULT": 32,
+        "PROSE:CLAIM_OR_DESIGN": 123,
+        "CODE:CONSTANT": 31
+      },
+      "file": "repos/curly-octo-happiness.json"
+    },
+    {
+      "queue": 86,
+      "repository": "Cross-Domain-Toolkit",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 3
+      },
+      "file": "repos/Cross-Domain-Toolkit.json"
+    },
+    {
+      "queue": 87,
+      "repository": "simulation",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 136,
+        "PROSE:REPORTED_RESULT": 219,
+        "CODE:CONSTANT": 10
+      },
+      "file": "repos/simulation.json"
+    },
+    {
+      "queue": 88,
+      "repository": "interdisciplinary-studies",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 4
+      },
+      "file": "repos/interdisciplinary-studies.json"
+    },
+    {
+      "queue": 89,
+      "repository": "tool-off-metrology",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 6
+      },
+      "file": "repos/tool-off-metrology.json"
+    },
+    {
+      "queue": 90,
+      "repository": "4D-language-lens",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 1
+      },
+      "file": "repos/4D-language-lens.json"
+    },
+    {
+      "queue": 91,
+      "repository": "shape-index",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 2
+      },
+      "file": "repos/shape-index.json"
+    },
+    {
+      "queue": 92,
+      "repository": "framework-instruments",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 4,
+        "CODE:CONSTANT": 2
+      },
+      "file": "repos/framework-instruments.json"
+    },
+    {
+      "queue": 93,
+      "repository": "method-layer",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 8,
+        "CODE:CONSTANT": 1
+      },
+      "file": "repos/method-layer.json"
+    },
+    {
+      "queue": 94,
+      "repository": "gods-eye-view-fork",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 31
+      },
+      "file": "repos/gods-eye-view-fork.json"
+    },
+    {
+      "queue": 95,
+      "repository": "chain-position-detectability",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:REPORTED_RESULT": 1,
+        "PROSE:CLAIM_OR_DESIGN": 70
+      },
+      "file": "repos/chain-position-detectability.json"
+    },
+    {
+      "queue": 96,
+      "repository": "vibe-code-audit",
+      "state": "NO_CANDIDATES",
+      "counts": {},
+      "file": null
+    },
+    {
+      "queue": 97,
+      "repository": "decision-aperture",
+      "state": "CANDIDATES",
+      "counts": {
+        "CODE:CONSTANT": 1
+      },
+      "file": "repos/decision-aperture.json"
+    },
+    {
+      "queue": 98,
+      "repository": "drift-archive-audit",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 87
+      },
+      "file": "repos/drift-archive-audit.json"
+    },
+    {
+      "queue": 99,
+      "repository": "stability-trigger-envelope",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 1,
+        "CODE:CONSTANT": 3
+      },
+      "file": "repos/stability-trigger-envelope.json"
+    },
+    {
+      "queue": 100,
+      "repository": "dyed-fuel-diff",
+      "state": "NO_CANDIDATES",
+      "counts": {},
+      "file": null
+    },
+    {
+      "queue": 101,
+      "repository": "measurement-scope-gaps",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 1,
+        "CODE:CONSTANT": 1
+      },
+      "file": "repos/measurement-scope-gaps.json"
+    },
+    {
+      "queue": 102,
+      "repository": "study-aperture",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:REPORTED_RESULT": 9,
+        "CODE:CONSTANT": 4
+      },
+      "file": "repos/study-aperture.json"
+    },
+    {
+      "queue": 103,
+      "repository": "explorative-math",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 1,
+        "CODE:CONSTANT": 22
+      },
+      "file": "repos/explorative-math.json"
+    },
+    {
+      "queue": 104,
+      "repository": "formula-audit",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:CLAIM_OR_DESIGN": 13
+      },
+      "file": "repos/formula-audit.json"
+    },
+    {
+      "queue": 105,
+      "repository": "internet-forest-registry",
+      "state": "CANDIDATES",
+      "counts": {
+        "PROSE:REPORTED_RESULT": 7,
+        "PROSE:CLAIM_OR_DESIGN": 9,
+        "CODE:CONSTANT": 5
+      },
+      "file": "repos/internet-forest-registry.json"
+    },
+    {
+      "queue": 106,
+      "repository": "biological-access-energy-accounting",
+      "state": "NO_CANDIDATES",
+      "counts": {},
+      "file": null
+    }
+  ]
+}

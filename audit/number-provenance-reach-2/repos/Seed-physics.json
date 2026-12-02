@@ -1,0 +1,106 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "Inversions/Harm-reduction.md",
+  "line": 181,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Inversions/Analysis.md",
+  "line": 756,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed_mesh_udp.py",
+  "line": 31,
+  "match": "COMM_RANGE = 200.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed_mesh_udp.py",
+  "line": 32,
+  "match": "SEED_DRIFT = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed_mesh_udp.py",
+  "line": 33,
+  "match": "POS_DRIFT = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed_mesh_udp.py",
+  "line": 36,
+  "match": "PACKET_LOSS = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed_mesh_udp.py",
+  "line": 37,
+  "match": "JITTER = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "homeostasis_kernel.py",
+  "line": 16,
+  "match": "PLANCK_CONSTANT = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "homeostasis_kernel.py",
+  "line": 17,
+  "match": "BOLTZMANN = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed_mesh_lan.py",
+  "line": 34,
+  "match": "SEED_DRIFT = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed_mesh_lan.py",
+  "line": 35,
+  "match": "POS_DRIFT = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed_mesh_lan.py",
+  "line": 36,
+  "match": "SIM_STEP = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed_mesh_lan.py",
+  "line": 37,
+  "match": "PACKET_LOSS = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed_mesh_lan.py",
+  "line": 38,
+  "match": "JITTER = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed_mesh_sim.py",
+  "line": 32,
+  "match": "COMM_RANGE = 200.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed_mesh_sim.py",
+  "line": 35,
+  "match": "SEED_DRIFT = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed_mesh_sim.py",
+  "line": 36,
+  "match": "POS_DRIFT = 5.0"
+ }
+]

@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "protocols/seed-growth-protocol.md",
+  "line": 160,
+  "match": "5 x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/unified-cultural-computation.md",
+  "line": 140,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/unified-cultural-computation.md",
+  "line": 141,
+  "match": "Confidence ranges: (0.15",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/potential-blind-spots.md",
+  "line": 205,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/potential-blind-spots.md",
+  "line": 212,
+  "match": "probability matrices show only 0.85",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/unified-grounding-system.md",
+  "line": 57,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/adaptive-simulation.md",
+  "line": 51,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/adaptive-simulation.md",
+  "line": 51,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/adaptive-simulation.md",
+  "line": 235,
+  "match": "18%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/adaptive-simulation.md",
+  "line": 245,
+  "match": "21%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/adaptive-simulation.md",
+  "line": 245,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/adaptive-simulation.md",
+  "line": 257,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "physics_grounded_protection.py",
+  "line": 44,
+  "match": "FINE_STRUCTURE = 137.035999084"
+ },
+ {
+  "kind": "CODE",
+  "file": "physics_grounded_protection.py",
+  "line": 47,
+  "match": "GOLDEN_ANGLE = 2.39996322972"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/rsc_mandala_bridge/physics_check.py",
+  "line": 29,
+  "match": "_TOLERANCE = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/rosetta_shape_core/curiosity.py",
+  "line": 75,
+  "match": "DEFAULT_OFFSET = 0.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/rosetta_shape_core/_shadows.py",
+  "line": 10,
+  "match": "PHI_TOLERANCE = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/rosetta_shape_core/seeds.py",
+  "line": 56,
+  "match": "_DUALITY_BONUS = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/rosetta_shape_core/seeds.py",
+  "line": 57,
+  "match": "_BRIDGE_BONUS = 0.08"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/rosetta_shape_core/discrepancy.py",
+  "line": 107,
+  "match": "CLAIM_MARGIN = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/rosetta_shape_core/discrepancy.py",
+  "line": 108,
+  "match": "METRIC_MARGIN = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/rosetta_shape_core/discrepancy.py",
+  "line": 111,
+  "match": "MIN_DECISIVE_TESTS = 1.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/rosetta_shape_core/_seed.py",
+  "line": 37,
+  "match": "BRANCHING_K = 1.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/rosetta_shape_core/_seed.py",
+  "line": 39,
+  "match": "SATURATION_FRACTION = 0.45"
+ },
+ {
+  "kind": "CODE",
+  "file": "examples/kappa_sync_threshold.py",
+  "line": 54,
+  "match": "R0 = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "examples/felt_binding_rate.py",
+  "line": 53,
+  "match": "T_CAPTURE = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "examples/phi_lattice_explorer.py",
+  "line": 60,
+  "match": "R0 = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "examples/phi_lattice_explorer.py",
+  "line": 62,
+  "match": "XI0 = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "examples/phi_lattice_explorer.py",
+  "line": 63,
+  "match": "KAPPA = 1.0"
+ }
+]

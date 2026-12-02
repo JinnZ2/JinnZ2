@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "FALSIFICATION_LOG.md",
+  "line": 72,
+  "match": "score `0.00",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "FALSIFICATION_LOG.md",
+  "line": 106,
+  "match": "score exactly `0.50",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "FALSIFICATION_LOG.md",
+  "line": 433,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "FALSIFICATION_LOG.md",
+  "line": 434,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "FALSIFICATION_LOG.md",
+  "line": 463,
+  "match": "120%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "FALSIFICATION_LOG.md",
+  "line": 486,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "FALSIFICATION_LOG.md",
+  "line": 486,
+  "match": "efficiency` | `SUSPECT 0.29",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 109,
+  "match": "120%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 241,
+  "match": "120%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 285,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 286,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 287,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "domains/thermodynamic_accountability.py",
+  "line": 48,
+  "match": "MAX_FRICTION_RATIO = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "domains/thermodynamic_accountability.py",
+  "line": 49,
+  "match": "LOAD_DEGRADATION_FACTOR = 1.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "domains/thermodynamic_accountability.py",
+  "line": 50,
+  "match": "LOAD_SAFETY_FACTOR = 1.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "domains/thermodynamic_accountability.py",
+  "line": 51,
+  "match": "LOAD_COLLAPSE_FACTOR = 1.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "domains/thermodynamic_accountability.py",
+  "line": 52,
+  "match": "METABOLIC_RATE_DEFAULT = 300.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "domains/information.py",
+  "line": 23,
+  "match": "MAXIMUM_PREDICTION_ACCURACY = 0.99"
+ },
+ {
+  "kind": "CODE",
+  "file": "domains/organizational.py",
+  "line": 26,
+  "match": "PHI_RESILIENCE_THRESHOLD = 0.62"
+ },
+ {
+  "kind": "CODE",
+  "file": "domains/organizational.py",
+  "line": 27,
+  "match": "MAX_ENFORCEMENT_RATIO = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "domains/organizational.py",
+  "line": 28,
+  "match": "MIN_ADAPTIVE_SLACK = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "domains/organizational.py",
+  "line": 29,
+  "match": "MAX_INTERDEPENDENCY_LOAD = 0.75"
+ },
+ {
+  "kind": "CODE",
+  "file": "tests/test_vector_gate.py",
+  "line": 28,
+  "match": "VECTOR_FALLBACK_THRESHOLD = 0.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "core/quantity_checker.py",
+  "line": 49,
+  "match": "C_TO_K = 273.15"
+ }
+]
