@@ -140,6 +140,8 @@ Wilson 22 sites / 50 of 90 site-years / ~20% mean imbalance / u* slope 0.35 nigh
 Re-request sent as K1d: tables as plain text.
 Final line ("The sediment's status ... 'settling' ... Mauder et al. (2006)"): not interpretable atm.
 Nothing in the rest of the memo refers to a sediment; kept verbatim, not used.
+Owner's reading (2026-12-02 15:05 CST): likely Kimi's dry humor (sediment settles; "attributed, for once").
+Recorded as a candidate reading, not confirmed; carries no data either way. Kimi asked in K1d.
 Read status upgraded by Kimi to full: Sargent WP48 (OCR), Wilson (render, tables as images), Foken,
 Vansina, Dunn, Treadway & McCloskey. Still gaps: Bartlett, Allport & Postman, Felsenstein original,
 Ljung & Glad, Naroll, Bender et al., Roediger, Tehrani, Wilson per-site rows, Dunn feature matrix.
