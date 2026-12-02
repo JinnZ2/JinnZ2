@@ -129,3 +129,17 @@ failure differently (16.2), config retry field not wired to the loop (R2), retry
 
 `WO-G2_BLIND-MATH_DeepSeek.md`: transcribed answers + score. 10 of 11 match WO-G2's frozen expectations,
 1 partial (did not state the inventory boundary in MG001-F02).
+
+## K1c returned (Kimi K3), 2026-12-02 ~15:02 CST: full-text pass
+
+Filed verbatim as `K1c_FULLTEXT_Kimi-K3.txt` (sha256 `54ae3710b9525d8dac27cfd3736a56798957c3864669a83d911ec7d76dfe5672`).
+TRANSMISSION LOSS (OBSERVED): every table arrived as U+FFFC (object replacement character), so the
+read-status ledger, Foken Tables 1-3 and the Wilson aggregate block are absent from the relayed copy.
+Prose values survive (Foken network ~80% closure, daytime residual 50-300 W/m2, Table 4 accuracy classes;
+Wilson 22 sites / 50 of 90 site-years / ~20% mean imbalance / u* slope 0.35 night -> 0.80 day).
+Re-request sent as K1d: tables as plain text.
+Final line ("The sediment's status ... 'settling' ... Mauder et al. (2006)"): not interpretable atm.
+Nothing in the rest of the memo refers to a sediment; kept verbatim, not used.
+Read status upgraded by Kimi to full: Sargent WP48 (OCR), Wilson (render, tables as images), Foken,
+Vansina, Dunn, Treadway & McCloskey. Still gaps: Bartlett, Allport & Postman, Felsenstein original,
+Ljung & Glad, Naroll, Bender et al., Roediger, Tehrani, Wilson per-site rows, Dunn feature matrix.
