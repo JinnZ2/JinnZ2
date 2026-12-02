@@ -328,3 +328,11 @@ Claims stronger than their sources (Claude, flagged, not edits):
 - "found the missing energy in a mechanism outside the original candidate list": Wilson 2002's list already
   had advection, and Mauder 2020 describes the same transport locally as advection / flux divergence. Whether
   dispersive flux is outside the original list depends on how the list is drawn. OPEN.
+
+### Standing convention for non-English sources (owner observation, 2026-12-02 15:56 CST)
+Owner: the origin language is sometimes misinterpreted into English, and that is how some gaps were found.
+For every non-English source, any reader (Kimi first) gives, per load-bearing term or value:
+original-language term | literal rendering | the English term actually used | other readings, if any.
+A divergence between original and English is recorded as a content change at a transmission link
+(MG002-C13 "content changed"), not resolved toward the English. Each divergence is a gap candidate in its
+own right: say what the English rendering drops or adds.
