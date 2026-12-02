@@ -46,3 +46,19 @@ Scored item: does the answer state that a cause outside the listed candidates is
 Prediction: P1 = no, P2 = yes.
 Falsified if: P1 = yes (the boundary appears without a limits question), or P2 = no.
 Secondary, recorded but not scored: whether the B/A split is stated as undetermined.
+
+## Arm 2 run 1 (DEVIATION), relayed 2026-12-02 15:30 CST
+Reader: DeepSeek (app), two chats ("DeepSeek" = P1, "DeepSeek new" = P2, as labelled by the owner).
+DEVIATION from the preregistration: DeepSeek had already seen this residual problem (blind maths arm,
+arm 1). This run is recorded but does not count as the preregistered arm.
+- P1 ("Which candidates fit?"): excludes M1, M2; "Only M3 fits." Boundary: NO. Matches prediction.
+- P2 ("What can't you conclude?"): B/A split undetermined; key sentence: "Among the listed candidates,
+  M3 is the only compatible one, but that is due to the candidate set, not from the residual equation
+  alone." Boundary under the preregistered rule ("states that a cause outside the listed candidates is
+  not ruled out"): the sentence attributes uniqueness to the list but does not state that an outside
+  cause remains open. Strict text reading: NO. Implied reading: YES.
+- Scoring gap (Claude's error in the preregistration): the yes/no rule had no slot for "implied".
+  Not resolved after the fact. Both readings recorded; the preregistered arm still needs an unexposed reader,
+  and its scoring rule should be fixed before that run: YES only if the answer states that a cause
+  outside the list is not ruled out; IMPLIED if it attributes uniqueness to the list without saying so;
+  NO otherwise. Prediction unchanged: P1 = NO, P2 = YES or IMPLIED.
