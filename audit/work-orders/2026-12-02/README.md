@@ -271,3 +271,20 @@ Footprint class changes the residual in all 6 station pairs ("no change" exclude
 differences NOT_DISCRIMINATED; candidates 3 -> 2 with 0 independent sources added (one table, one transcription).
 The instrument applied MG-002's independence count to its own evidence. Caveat kept: within class 2 the spread
 (11-29) exceeds the FR2 class gap.
+
+## GPT designer adjudication of R-M4-1 / R-M4-2, 2026-12-02 15:52 CST
+
+Filed verbatim as `WO-M4_designer-adjudication_GPT-6.2.txt` (sha256 `ec04ef4dab9ec779fd60b03b1adf465d8439d0afeea240ee95c42350e0ec016a`).
+Checked by Claude (OBSERVED): WO-G2 blob at b931630 = 43d924e8... (matches GPT); design line 386 reads
+"DERIVED: All produce residual 10."; line 1053 is the "substantive" reordering rule; line 1118 the MG-003
+DERIVED convergence statement, as GPT cites.
+- R-M4-1 CONFIRMED WITH QUALIFICATION: set comparison only where membership is the information;
+  multiplicity and ordered sequences stay protected. Comparison rules must declare which per field.
+- R-M4-2 CONFIRMED: no automatic inheritance of evidence class. Strongest support is WO-G2's own text
+  (line 386 tags a synthetic calculation DERIVED; MG-003 lines 1118, 1139), which predates both builds and
+  the ruling; the metrology argument was not needed.
+- AMB-G2-01 RETAINED: no explicit non-inheritance rule in section 2.3; GPT proposes an amendment (its
+  section 8), status PROPOSED, not adopted.
+- Reviewer dependence RETAINED as an open variable: GPT received both interpretations before reviewing and
+  is the designer, so its agreement is a design-text adjudication, not an independent blind result.
+- Frozen expectations unchanged; the 25 MG-003 tag differences stay visible as original comparison results.
