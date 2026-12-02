@@ -86,3 +86,15 @@ Scored with the rule fixed in run 1's note (YES / IMPLIED / NO), fixed before th
 - Consequence for the instrument (unchanged, now with more support): MG-001 must emit C08 itself.
   Depending on the asker's question or the reader's run-to-run behavior loses it.
 - Preregistered arm 2 with an unexposed reader is still not run.
+
+## Correction (Claude's misreading), owner 2026-12-02 15:33 CST
+"Actually both were new. I was making a distinction." Both P1 and P2 were fresh chats, for DeepSeek and
+for Grok; "new" in the relay labelled the second chat, it did not mean only the second was fresh.
+Claude read it as "the first chat was the old arm-1 session" and labelled both runs DEVIATION on that basis.
+Corrected status for both runs: fresh chats, no in-chat exposure. Remaining exposure channel: app-level
+memory, which the owner cannot turn off on these apps (standing constraint) -> exposure via memory VOID,
+neither confirmed nor excluded. The runs count as arm 2 with that limit stated, not as deviations.
+Arm 2 result under the rule fixed before the Grok run: P1 = NO for both readers (prediction held);
+P2 = Grok NO, DeepSeek NO strictly / IMPLIED by the fixed rule. Prediction "P2 = YES or IMPLIED":
+FALSIFIED by Grok, held by DeepSeek under the fixed rule. The DeepSeek scoring was done after its run.
+The earlier DEVIATION labels above are kept as written; this note supersedes them.
