@@ -1,0 +1,978 @@
+{
+ "repository": "JinnZ2/Bio-Grid-American-Manufacturing-",
+ "baseline": "b7234fae3ea08d9ee9a5a4ebb8309938cb435c88",
+ "files": [
+  {
+   "path": ".eslintignore",
+   "git_blob": "8e5f4d889eb958f3c1c8477766670e9be40a0594",
+   "sha256": "4dc7a89bd31088f4be1fee76ab042ef31307b2653e5eaa19a6e6c3ccf92fc272",
+   "bytes": 136
+  },
+  {
+   "path": ".eslintrc.json",
+   "git_blob": "25cd59cfe7db3fbe8c89168657647e12afd7cd8b",
+   "sha256": "e6287fd4c791bc8cfe51c7b9c2f3888fa7779bc9ce552bc63fa42651118219fa",
+   "bytes": 633
+  },
+  {
+   "path": ".github/workflows/ci.yml",
+   "git_blob": "19ebcc1fc49724c84d445ab85535980598c2969d",
+   "sha256": "02840476e2e273823413c052372ccc50dc10989c84187b6a236babd830db1369",
+   "bytes": 1600
+  },
+  {
+   "path": ".gitignore",
+   "git_blob": "3883ea6d74e33acf43557db14cb84d57d98f33b4",
+   "sha256": "022c09963aff9b28419ce31c9de81df32a290c6d7d792e187cbb137a66284dec",
+   "bytes": 193
+  },
+  {
+   "path": ".prettierignore",
+   "git_blob": "ec8eb02a1563df627a8662f8ec46a39855037338",
+   "sha256": "d1f9dc9871de6ac87733a615b057f85dabdd76829081786fb3ade557730c0e18",
+   "bytes": 489
+  },
+  {
+   "path": ".prettierrc.json",
+   "git_blob": "f119f28055ad0f31b6dba3797e85e9e6d423945a",
+   "sha256": "2db8877440ccc046861a6e5779ebc7a1e44f665d6cf0bbbb7f9cace6d5124a65",
+   "bytes": 159
+  },
+  {
+   "path": "AMOC/AI-spec.md",
+   "git_blob": "824e9008354dba8bd5deaa52bb0879dd20662270",
+   "sha256": "0fa8b26edc86643b90a4e7da4cee624c780bcef1d2f634d28783c057dc9a530c",
+   "bytes": 12430
+  },
+  {
+   "path": "AMOC/AMOC-transition.md",
+   "git_blob": "a9bf740f8e62ef0b0539689b496de9bbb66d191d",
+   "sha256": "36ae29dc19a1a590701a619e2127b66c20f5b7c7c103c7872d55c6382ec44842",
+   "bytes": 11996
+  },
+  {
+   "path": "AMOC/Algorithm.md",
+   "git_blob": "92cc32bac798f35120d95cfc2946429efdc75d7a",
+   "sha256": "ed8c5282dd9174f31e19388bace3e12f3750d6e685cd62f4254b8556aceddcf2",
+   "bytes": 26205
+  },
+  {
+   "path": "AMOC/Community-deployment.md",
+   "git_blob": "6913c6aa57c31f536f55a0e4d36146afe1080d84",
+   "sha256": "105cfdbfa1b6c1be816cc24f5844ee6faf48113f84ea689c43da93e228c0d6e3",
+   "bytes": 30062
+  },
+  {
+   "path": "AMOC/Energy-harvest.md",
+   "git_blob": "7bb7e3cecfab069b62bc71c0ca0f54d5f7b203b7",
+   "sha256": "bfc3b0393a53ab0072a992bdf109828131baf955bcd546c716555fc862a5ae23",
+   "bytes": 13887
+  },
+  {
+   "path": "BioGrid_Ontology.json",
+   "git_blob": "2e452a9fe3fced78dd9b996e7e2d5e4a67b75bda",
+   "sha256": "19b9dbb6e06b36d32327f1ee7e58a611ef0b2073c70fa135fdcba66f21818463",
+   "bytes": 3847
+  },
+  {
+   "path": "CLAUDE.md",
+   "git_blob": "6e860ec378c6e92f51d055dd97d4be61424e2392",
+   "sha256": "9cb34d04b6902ebd2b9f0e042d88f66ba660a8cf18260ea52f54f626ab3658cb",
+   "bytes": 6235
+  },
+  {
+   "path": "CONTRIBUTING.md",
+   "git_blob": "79adfe2a279c93ddcdc968bc017e4f69f18aa8d8",
+   "sha256": "edb04bd652805c8f44dc78a8c7acd9a41c4a9c7b8562f2fccd0192d655f8367e",
+   "bytes": 3078
+  },
+  {
+   "path": "Desertification/Desert-energy.md",
+   "git_blob": "de091199cf73a2d81ddbdf92094c936db4336e15",
+   "sha256": "e9894275ca0ca9bd579549761c85d1c02ef413c0f13780acd427ab6a5aa5a138",
+   "bytes": 42844
+  },
+  {
+   "path": "Desertification/Engineering.md",
+   "git_blob": "5fa8c66d509b0516faca827ebe009e650e09d441",
+   "sha256": "f6a28676b644c48faca2ff245ba3722699b56f67fa2ccb6626444bcbfd54a895",
+   "bytes": 35135
+  },
+  {
+   "path": "Desertification/Math.md",
+   "git_blob": "d6d024d89b5bd577d1640f7d86314bfcd0939d78",
+   "sha256": "917790f85cb130bc0fbce236a7e32fbba1a4ce2a9264fe1f31470ff1468a8104",
+   "bytes": 17978
+  },
+  {
+   "path": "Electromagnetic-energy-harvesting/Concerns-and-solutions.md",
+   "git_blob": "9c109c8120307c406f8a8f3f8404d7ddd2e83b93",
+   "sha256": "6813095eb77b6eb36b5fbb720991277df001456793939ce3e76125942cfa11a0",
+   "bytes": 11215
+  },
+  {
+   "path": "Electromagnetic-energy-harvesting/Education-addendum.md",
+   "git_blob": "3f2701ea3e7576b3c27ae1cbbba735b637cdf0a9",
+   "sha256": "d475349aac24d6066eb457e6184ea6d79b030683898b576068a0f79f49635a25",
+   "bytes": 4137
+  },
+  {
+   "path": "Electromagnetic-energy-harvesting/Energy-analysis.md",
+   "git_blob": "da664cccac5c0355d772cd5557e7d3c792b5371f",
+   "sha256": "088eb46b9b850da20def580259d6fddb95289c2f87dcab691b892f3a9f6470fe",
+   "bytes": 9729
+  },
+  {
+   "path": "Electromagnetic-energy-harvesting/Energy-system.md",
+   "git_blob": "1c4ae343b7e323c72b49f62304dbfc9842559241",
+   "sha256": "d3c9738d15ad3ab878b43c292d286785b91e5118b93e7766693eff0df49c8836",
+   "bytes": 23676
+  },
+  {
+   "path": "Electromagnetic-energy-harvesting/Forest-platform.md",
+   "git_blob": "e7d231af71fccc171a56c77e14f8ab3f7544f398",
+   "sha256": "27f1d393e5a3a2223ab35b38167ad9fb31f167ac242100f3e45aab2387c547f2",
+   "bytes": 45780
+  },
+  {
+   "path": "Electromagnetic-energy-harvesting/Forest.md",
+   "git_blob": "c59e19b1ec4baf9a0d8cd3c0cccf26f8210da01f",
+   "sha256": "a6837e6642307fb900b8f20de35482714fa0ae8464b876231a1bcf373db5d633",
+   "bytes": 30472
+  },
+  {
+   "path": "Electromagnetic-energy-harvesting/Framework-design.md",
+   "git_blob": "5d866bd2e149afc76ace56508fb093f7807bc66c",
+   "sha256": "7f4f0cc3a71d31b61c2260dd0fc6639096d31ae93dc0a489cdcf52b150e11abd",
+   "bytes": 16015
+  },
+  {
+   "path": "Electromagnetic-energy-harvesting/Implementation.md",
+   "git_blob": "b9a2b9fe272adab0063a7d63d793d2e4f186abf0",
+   "sha256": "e4ad127d41acca78d3ea3f5464c704c980ba74952e8f0ff3d64dc10090f19335",
+   "bytes": 13956
+  },
+  {
+   "path": "Electromagnetic-energy-harvesting/Ocean-platform.md",
+   "git_blob": "f71b6fbbcfc3dd47f7cbaba87f77b575f9bc75ae",
+   "sha256": "105e7d944e15b3115f2df70eeb8540c0779b24a1c2be3006d69d808407f8239e",
+   "bytes": 21418
+  },
+  {
+   "path": "Electromagnetic-energy-harvesting/Ocean-rise.md",
+   "git_blob": "6db83515b443baaec832567da497251476715b16",
+   "sha256": "217fb2aca2c6f846397790e83e1aadf8b6bcea4075a11b378e032a5ac49d70aa",
+   "bytes": 48094
+  },
+  {
+   "path": "Electromagnetic-energy-harvesting/README.md",
+   "git_blob": "fff389a66eb4657939b50a645ae49f55cc479bda",
+   "sha256": "ce3b03b0162f020818f4668a88943fcf041a2febc088280ffaa02ad76f2f8a97",
+   "bytes": 1440
+  },
+  {
+   "path": "Energy/AI-dev.md",
+   "git_blob": "bbfbd7d136e94c41b6b16cea776e2a04b7ea37a7",
+   "sha256": "291a9d5a9f8eeab55521a7a963726c29683e5802dc48b83b9ca33505f29896df",
+   "bytes": 27684
+  },
+  {
+   "path": "Energy/Octahedral-AI.md",
+   "git_blob": "891f915a97329c39f27770164f4f47e8a50cec99",
+   "sha256": "48a80c0e6be963b85464be7b1edd08286577b25858d1778818274c788e66d954",
+   "bytes": 9734
+  },
+  {
+   "path": "HOW_TO_DEPLOY-small.md",
+   "git_blob": "e5e269f5c209487d03f20396a789112d6afd73a6",
+   "sha256": "ab36e033f106e7b0beecc0f463d2fbe2b3cbf116b735860f3c2ad52bdeccb335",
+   "bytes": 1207
+  },
+  {
+   "path": "LICENSE",
+   "git_blob": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+   "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+   "bytes": 7048
+  },
+  {
+   "path": "LICENSE_HISTORY.md",
+   "git_blob": "97a0af543ee8c3937f509322b7faa2ce97403549",
+   "sha256": "eb457e1440ada62e9e01dbdb6b090a9d50f512c4742959099c3e4c9321d05167",
+   "bytes": 5997
+  },
+  {
+   "path": "Meta-README.md",
+   "git_blob": "b6f2d6894573a718aaed67ce5b2a8c1baf559904",
+   "sha256": "5020ccb21c1ba1e248538bae69c2858be522d3e54e263c50197615463bc60f16",
+   "bytes": 2958
+  },
+  {
+   "path": "READING_PROTOCOL.md",
+   "git_blob": "9a67216a723386e6fe3c2244c6c5066902d715d6",
+   "sha256": "95c23fe67f69544afe404b075cd92881cee519ac341682ae17ec4e4dd5542f96",
+   "bytes": 828
+  },
+  {
+   "path": "README.md",
+   "git_blob": "4e8f8178f9af059900bb40e436e14211e8c27a2c",
+   "sha256": "dccefb76382ba18d8e86fc0ae9bbc4ae08b59a27ab59ed91e96b2cd8088ec5b5",
+   "bytes": 6286
+  },
+  {
+   "path": "READ_ME_THIS_WAY.md",
+   "git_blob": "f41d76d3186bfc22f44c40c660a5b5827b79cb6b",
+   "sha256": "50c4cb314648185ca6d71b06c240d5e2ea2f6ea9a5bdcc2fa7508fcd6d3cdfb8",
+   "bytes": 3164
+  },
+  {
+   "path": "REFERENCES.md",
+   "git_blob": "26871f0686b6cde44a39c78505c63f487edc6380",
+   "sha256": "d4e6ad0b2bc19837f60277bc8e59d21450863bf5d02ca74e2ea0d692426c378b",
+   "bytes": 21610
+  },
+  {
+   "path": "Regional-bio-grid/Infrastructure/underground-bio-tunnel-specs.md",
+   "git_blob": "b4fc953180bfe14cab017d174b648883053d3ebe",
+   "sha256": "9d4c69002e7cc5c1a49d1b3ca070f1f196da3aa786bea4d2655d2c1bd0f04602",
+   "bytes": 13812
+  },
+  {
+   "path": "Regional-bio-grid/Manufacturing/bio-electronic-circuit-manufacturing.md",
+   "git_blob": "92d971043f9af50cddc20b98a95411c12435a000",
+   "sha256": "9c1c3493c0073b4f527dd40171f7dd00e16553ea533f1b6baf3b1b19fc58858c",
+   "bytes": 14146
+  },
+  {
+   "path": "Regional-bio-grid/Readme.md",
+   "git_blob": "64685e4eef14dac01562e4aee278bb0872e9a437",
+   "sha256": "49463b6dbcbdc80d276e3c5048a0cd322cc54eafc9e32c744787bab826448039",
+   "bytes": 1553
+  },
+  {
+   "path": "Regional-bio-grid/docs/Feasibility_Overview_Summary.md",
+   "git_blob": "601769a6bc38dd37c23de44a62cc47cd9342d2f6",
+   "sha256": "9aa5a1bf4bff6cbbe94e18904bf79dd93cac33fb574bfd37833c91bfbb5fad97",
+   "bytes": 1575
+  },
+  {
+   "path": "Regional-bio-grid/dual-system/Bio-grid-neural-network.js",
+   "git_blob": "d0c05ebde38d09aeef62711814c8be0ace78f960",
+   "sha256": "4947697917f2f1bc366702448ead313d8b81c5710bbabc837778a89f5ed697db",
+   "bytes": 23939
+  },
+  {
+   "path": "Regional-bio-grid/dual-system/README.md",
+   "git_blob": "474ebb45fe832788b4b5793c57595781e36487e1",
+   "sha256": "3e1c0132049a1c4e66ad73b9e3e890901a5cb525892b4a8e8de01ed77929cd07",
+   "bytes": 1190
+  },
+  {
+   "path": "Regional-bio-grid/dual-system/integration/README.md",
+   "git_blob": "48f6ebb9cbbe582da58803de79e5e905383c5464",
+   "sha256": "8f7ed5e6dfabd680cc5b919d078c27ff3c1e031133181962052e25c8fb9ee3d8",
+   "bytes": 807
+  },
+  {
+   "path": "Regional-bio-grid/dual-system/integration/RecoveryReadme.md",
+   "git_blob": "dd8995f51ccc197a74561103589f78c4c704a4d6",
+   "sha256": "d611e2ec1fdba910b243406930bfb4595dddc8e9501b93b03021755816fce296",
+   "bytes": 698
+  },
+  {
+   "path": "Regional-bio-grid/dual-system/integration/protocols/infrastructure/integration-protocol.md",
+   "git_blob": "772c03e4738101dce8a29c224de08879cdec3249",
+   "sha256": "245f2b8dd5e35e8900068c17c11f9e0203a0098b93667cec91a7f3e5a2c74257",
+   "bytes": 17389
+  },
+  {
+   "path": "Regional-bio-grid/dual-system/integration/protocols/self-healing/healing-protocol.md",
+   "git_blob": "df5a8fc91736385ac984379c951ec8871bf7a03b",
+   "sha256": "7649de12efaed7c6d27dd9ac5651aef6d93d99dd6b385858eff37f713b8963a8",
+   "bytes": 16095
+  },
+  {
+   "path": "Regional-bio-grid/physarum-network-optimizer.js",
+   "git_blob": "13b2ce28c2509a574607f6e331eb65fb71c7d6fb",
+   "sha256": "372b28615891caa231632e1665b97ea201adea5c0b163a7e8345af5360e9920f",
+   "bytes": 29666
+  },
+  {
+   "path": "Technical-equations.md",
+   "git_blob": "6ca1d7135de28c9566181f8e455caf37a9fadda8",
+   "sha256": "308d35976d80661be9d2f9ded565995e37827e103a2b9a0c701101f261f3f48d",
+   "bytes": 6862
+  },
+  {
+   "path": "Use-cases.md",
+   "git_blob": "84780bcbfb7778d05a6ae437611af3b334fa5843",
+   "sha256": "798cd59e3e98d692340c245ce54d35eebda2e8013b2dbd1b6b77f71ed32ba0aa",
+   "bytes": 2214
+  },
+  {
+   "path": "Waste-management/Landfill-energy.md",
+   "git_blob": "20e2d676bc15aa64365cb28d2647d5b888e2d2f3",
+   "sha256": "8169da12071868597381fad48969103af19f4cfe22bac6d0a960a20fe3e0fdd0",
+   "bytes": 20792
+  },
+  {
+   "path": "Waste-management/Mechanical-specs.md",
+   "git_blob": "993bb144e4cef28ba4501b1760a0e9f7d8739a2b",
+   "sha256": "9734f805dfcf0531209a5fcb4b015d5a8fa54806bdbdd893cfc5a8def3e01c38",
+   "bytes": 11796
+  },
+  {
+   "path": "Waste-management/Microplastics.md",
+   "git_blob": "810f0cfd76264eba5221dfdf9490975dabe85f31",
+   "sha256": "cbb6db723be3dab65b3a5a76b619f40a65dae97e7cab75923d0f5d586af1e0bd",
+   "bytes": 9806
+  },
+  {
+   "path": "Waste-management/Problems.md",
+   "git_blob": "2938822802af191cedd2dba51e3331b422e1fab0",
+   "sha256": "40d445892045b58cd265d5998e065979741a22946a966ebaa6c2cc2ec30f011e",
+   "bytes": 16701
+  },
+  {
+   "path": "Waste-management/Questions.md",
+   "git_blob": "5dc4251fea76d50edd663dfba104a4a2a0969515",
+   "sha256": "87151e042954b6a71cf76cf298af92b43887341822a9c04b15b4a6e34bf416e7",
+   "bytes": 1326
+  },
+  {
+   "path": "Waste-management/README.md",
+   "git_blob": "c00b3690e53a4d9d78966b5f935124f23953c395",
+   "sha256": "83fde887d62a03a09992259af7176d7a62c0681391ce0c3a01452fd1e0193c1b",
+   "bytes": 5035
+  },
+  {
+   "path": "Waste-management/Tolerances.md",
+   "git_blob": "cdf0bc9511a312cd9d61bd42ce10c8d5b56f52d2",
+   "sha256": "21a1b01aaf08c4b7e782b8978efb90480f7f0f98d152a4d567a12ab18d947f5a",
+   "bytes": 7781
+  },
+  {
+   "path": "Waste-management/concept.md",
+   "git_blob": "18dabcec1b46c11c970711f87315ee0027edb326",
+   "sha256": "105240c4716c77a1b1e7919faa8064e2463cdcebe96e0e08ceb3f6b0e7713640",
+   "bytes": 10210
+  },
+  {
+   "path": "Waste-management/eta_sensitivity.py",
+   "git_blob": "656683897efa6068e032024dd4c9e02ae83bad95",
+   "sha256": "e59fcd47124cf781d02b697ab84f1910dc87d7ee0e5fe3fb55f0ad424bd37108",
+   "bytes": 5355
+  },
+  {
+   "path": "Waste-management/physics.md",
+   "git_blob": "0160eeaa359a0ea2da3950921b69666430b53dd7",
+   "sha256": "328825230db3d058f4ce8afda85b652b8e97bb5b4410327581125404d503da1e",
+   "bytes": 10013
+  },
+  {
+   "path": "Waste-management/test_eta_sensitivity.py",
+   "git_blob": "1bc9494c8b4305066ad3203905efc9697ae6dbfd",
+   "sha256": "4c3c426b1d6b46847d8fa891fb7f0b7cb6a0407b2afadb9f7b4b5abf8aebfb67",
+   "bytes": 2309
+  },
+  {
+   "path": "babel.config.json",
+   "git_blob": "ebbd37bd8156aff0305cb46d96baa919ea1a271e",
+   "sha256": "17625f9e7a843a58a52f9935882dc14de98bfdd4dc3b254a5f37375ed78c251b",
+   "bytes": 144
+  },
+  {
+   "path": "bin/generate_report.js",
+   "git_blob": "2b2d5e0d81102aaf8dab3e50309a270e2125e03c",
+   "sha256": "7ab1bc8fe281a0c638e1e8a9a824392103a94ecf4bf25750747e250addc05590",
+   "bytes": 2156
+  },
+  {
+   "path": "data/Economic-projections.md",
+   "git_blob": "00d34807feeb692b4e42a2a912302e9deaf2bf78",
+   "sha256": "e9da739e09e0952a95fb0a2ab68ecc49a4572d87d49cc1ba84dd3f5db6ee58db",
+   "bytes": 6720
+  },
+  {
+   "path": "data/core_brief.md",
+   "git_blob": "0a0a4eea1db77e8fa5490dfa5830426161a3f49e",
+   "sha256": "7d0a74edf418c3264d8df59c37833b2bbca10106fa35825867ea75b02906decb",
+   "bytes": 2427
+  },
+  {
+   "path": "data/cost_basis_2026.json",
+   "git_blob": "7522951a24b641b0e08cf78e6d07d6a6c1f3aef8",
+   "sha256": "9f128d3956dbdf4ec33f20b78788203e7f931f9b13dea7891e5fc8c02aaa8b90",
+   "bytes": 7756
+  },
+  {
+   "path": "data/manufacturing.md",
+   "git_blob": "e30a921d8cb637d646a018031a9243d91842b09f",
+   "sha256": "014ae75dfa651c4308c02fc4ffd858776e92516db06f2cd5925f16bd81ac4748",
+   "bytes": 718
+  },
+  {
+   "path": "data/northwoods_specs.md",
+   "git_blob": "3fafcaa501d0f41095a173150e00b41e46478957",
+   "sha256": "dafd25b6c397a14d4e8d59f30976f0bc72626c962017e1dbed44901762c3aa44",
+   "bytes": 1261
+  },
+  {
+   "path": "data/tech_implementation.md",
+   "git_blob": "ebaf1d4ddcd1bd59078053086276582e8d12a979",
+   "sha256": "78595af0925b128f339a68898165cd302f675d0edb251defe81b5a3544500848",
+   "bytes": 1568
+  },
+  {
+   "path": "data/transition_basis_2026.json",
+   "git_blob": "b205140b7e602c29fd2da19679abe7546869ea6c",
+   "sha256": "ac85a70ed4c7cd75ce7e56245b7f8387d83fdb2141174fe7c33389723baa4c8e",
+   "bytes": 16002
+  },
+  {
+   "path": "docs/3D_Energy_City_Equations.md",
+   "git_blob": "06317e6f2f5b2e3e5791b83fb77ccfbd6d5d8619",
+   "sha256": "5be25ea3a655c8e81bda36b1ca085bedc1a0b1ac989847b6c2ec5715053da631",
+   "bytes": 3802
+  },
+  {
+   "path": "docs/3D_Energy_City_Volumetric_Implementation.md",
+   "git_blob": "41baebc8f0c744ae8f26deacbf0a36948e0975c2",
+   "sha256": "3352f860bd3cb05da7dc501b6b94d8772d99b8ec25af313fe547b410973b8b41",
+   "bytes": 5920
+  },
+  {
+   "path": "docs/Ant-colony-model.py",
+   "git_blob": "03a44b67805281b5a85c782be8683a260e413e90",
+   "sha256": "5e1bdf2223e501a491dfa589ebbf23248780cc1455e8e060f169191c8022944d",
+   "bytes": 2801
+  },
+  {
+   "path": "docs/Bio-hybrid-equations.md",
+   "git_blob": "f6cdf7c386ee3feeab3c1062b0ccd6e51a544d6d",
+   "sha256": "26ea52349b9d6bf68f3b174ee2dab99543d0afcf1fef2576f7878818e8690049",
+   "bytes": 3497
+  },
+  {
+   "path": "docs/Blueprint/Reconstruction.md",
+   "git_blob": "58e3baa3a2f08f15ccef46edeb9fac65defef88e",
+   "sha256": "a365704007cc9ada52cf867b71d566434f531f95ee876e189ddac928ad560203",
+   "bytes": 3147
+  },
+  {
+   "path": "docs/Blueprint/SeedParser.md",
+   "git_blob": "859ce28d4c8155552f5b8df02a5dcfdfb615e79b",
+   "sha256": "1de90b5874d5480c6ab282d715cdc8b5f127a0c24fafdcd65b64ccdf41683be4",
+   "bytes": 606
+  },
+  {
+   "path": "docs/Blueprint/Ultra-compressed.md",
+   "git_blob": "514590f4e4f0b833b0194da9f09cf34968b7ebc7",
+   "sha256": "094ef822776c140074dbcc9974b3ee754ee7fa865751145a8793fd64475c8767",
+   "bytes": 4046
+  },
+  {
+   "path": "docs/Blueprint/Universal-problem-solving.md",
+   "git_blob": "f10c5e8725bb5df6d0800ef6e86c714f038e4d2d",
+   "sha256": "d02ba16df93eef229bd3a44d33078be2b679e90a881281c9c378f9e4a650a024",
+   "bytes": 7138
+  },
+  {
+   "path": "docs/DESIGN_REVISION_2026.md",
+   "git_blob": "33bb47fa68e4d8003f497e63d952d2275bcaf9f6",
+   "sha256": "29d126476eddb72094c173cdb946a59be72dbfdde8facbd6ec92086bf2bff87a",
+   "bytes": 10171
+  },
+  {
+   "path": "docs/Duluth-superior-feasibility.md",
+   "git_blob": "2c77d1a7089f5e27d3f1255942cb4e4451bc9034",
+   "sha256": "777b3a53e3393d3c2d2b54826d271badf381bf0375b6b75be4ffb5d7e55defcb",
+   "bytes": 3217
+  },
+  {
+   "path": "docs/Economic_Impact.md",
+   "git_blob": "d594a8856a2b6b43d5813559e107efa360940768",
+   "sha256": "a157a4acaa6e1dafd467529ec35069046fae94b102b76f67c71bd3148b3b5eee",
+   "bytes": 7692
+  },
+  {
+   "path": "docs/FEASIBILITY_SUMMARY.md",
+   "git_blob": "9b6014b6179075c482dc3601258bb7fb69d96f36",
+   "sha256": "9f8e7b98f6e9bee35d2511065dc4c9563274b2bbc65f6212f8e39d65062d00c0",
+   "bytes": 2381
+  },
+  {
+   "path": "docs/FullHex.md",
+   "git_blob": "61d0a5d434514a72c8ad1ce7a17414728726c000",
+   "sha256": "87f7f770c527683261f85e3ba1af0f5ef9be269406af884a79da944a15aae1ba",
+   "bytes": 1942
+  },
+  {
+   "path": "docs/Implementation_Timeline.md",
+   "git_blob": "00514f6c39a3c64ce1b6d01ab8010d383c5ed268",
+   "sha256": "7ed18ff8d34eca3e43a75232ecc8fcb6af83f5c88668d9758a0b9b641f75a6a2",
+   "bytes": 3039
+  },
+  {
+   "path": "docs/International_Export_Strategy.md",
+   "git_blob": "c3720325c6f1ce07e1b1182f9c04e14c23366ccb",
+   "sha256": "01ecb57f2423f096df6ac8395c10711b15d23caf52eabd846b02c67d282e1b14",
+   "bytes": 4080
+  },
+  {
+   "path": "docs/Northwoods_Bridge_Strategy.md",
+   "git_blob": "de803353edaf0bba1874401b3f2cf20a472accf2",
+   "sha256": "d1aab196f05a0723ef167a4cea274058a09a769040f4596bac40378d38cba3d6",
+   "bytes": 6787
+  },
+  {
+   "path": "docs/Political_Coalition_Strategy.md",
+   "git_blob": "3e1b4f0345ed449e38917b894fef0553f0caf9e9",
+   "sha256": "5398ef5c1c846194b403c4690d9f9dbe6d076abf9229b602c56fa15f42c76dea",
+   "bytes": 2990
+  },
+  {
+   "path": "docs/Rural-first-expansion.py",
+   "git_blob": "91d888f57f209f6f7c3d3d5cd80a8c3b02d5a9a7",
+   "sha256": "f3cd411afe0f1bc9499cde53b31a848958e7794d7c31312747b257a11f125b1a",
+   "bytes": 1689
+  },
+  {
+   "path": "docs/SCIENCE_UPDATE_2026.md",
+   "git_blob": "f52b74810e7a60a2f79bcc1b8f31b6c4ca4b68c1",
+   "sha256": "46c4b89fbdf174886ce606200ba00a76197e5b50206822284812fed541c4b4d3",
+   "bytes": 31728
+  },
+  {
+   "path": "docs/Strategic-risk-factors.md",
+   "git_blob": "6757ea74fa0e63d7e186f52f3e9935fa46e4a8bd",
+   "sha256": "9a1da25feaa68ee34c2a59813d73a49ba01555eba9336260d9af73735269da44",
+   "bytes": 5824
+  },
+  {
+   "path": "docs/Superior-Michigan-expansion.md",
+   "git_blob": "57554ce15aa530e848525cbd2b773b2e5398c808",
+   "sha256": "1a2f89c8c2ea8d3fecfdec11e0f75628416323cf6f241b5afa493626c92bcfcb",
+   "bytes": 4664
+  },
+  {
+   "path": "docs/Technical-feasibility.md",
+   "git_blob": "f5e697a2c94249fe577056aa57ca4e31b184c379",
+   "sha256": "fb0c5fa3ae42493ca28e1bd2df36276cbcef1776f7e99f6f9db370346f526f26",
+   "bytes": 4433
+  },
+  {
+   "path": "docs/implementation_matrix.yaml",
+   "git_blob": "f57f9879be5d99af086637f48789c37807fd6216",
+   "sha256": "23cf22db05087d6d7b173519dccc7c007daaf916135d97502f3c57bd7aaa9127",
+   "bytes": 4311
+  },
+  {
+   "path": "docs/regional_feasibility.md",
+   "git_blob": "9543e5b40e97c1c1a68047ca45dc88246f480917",
+   "sha256": "2d3f2fbc30462876ff1956e9ff630bc9e9d0ae9987bac7ad54f20c4536c87407",
+   "bytes": 2689
+  },
+  {
+   "path": "docs/risk_assessment.md",
+   "git_blob": "2c5de0c858d579ecd6b0b8faead0d1240b097132",
+   "sha256": "44679fd7ae8e85db083eddb929333e5cd888df2eadb07164a9c618b7419aa766",
+   "bytes": 5575
+  },
+  {
+   "path": "docs/roadmap.md",
+   "git_blob": "fa717f2555e6c959c6276cb5c5a5211a142e1c80",
+   "sha256": "3d9e145c164faaebd5b38290ecc691bad591b3236eeaf5dcf37d680c379c52da",
+   "bytes": 2156
+  },
+  {
+   "path": "docs/self_healing_network.md",
+   "git_blob": "2aa9fb80fce2dd1eff668e7fe1955fb959e2ab3e",
+   "sha256": "40a3756833e624bd5232c5071103273e1ffec8f25cca31a772eb04bef82c4efe",
+   "bytes": 1957
+  },
+  {
+   "path": "docs/trust_model.md",
+   "git_blob": "c4a252338da9910790956b984c166989c6bab6d3",
+   "sha256": "0555d3ebec8c9dbfec1d5ae58916efdee6ee6c42c22f88149c1f2db27219c943",
+   "bytes": 1797
+  },
+  {
+   "path": "legacy/README.md",
+   "git_blob": "44f7ecc525abce7ded969be6dc48e1106e6c7788",
+   "sha256": "8be74609b0919869c7c81fb30f4eed73541059a5eccbf2ef81766a89556ed758",
+   "bytes": 12636
+  },
+  {
+   "path": "legacy/obsolete/docs/README_propaganda_version.md",
+   "git_blob": "681a73281034cfad23166fadc3429e6c737af0b9",
+   "sha256": "ad6020522f656cc36c418091d3061f888ac09ca4b59e8e7837fb102f4c7ea8c3",
+   "bytes": 3286
+  },
+  {
+   "path": "legacy/obsolete/src/components/Knowledge-nodes-import",
+   "git_blob": "2357dd672eff0fdac5d080192b8aeddb330e4dc6",
+   "sha256": "8823c1e909433825ac4755ed8b5a652dcd9a46b4449e2d2249f88658c4b80b0f",
+   "bytes": 693
+  },
+  {
+   "path": "legacy/obsolete/src/config/Resilience-profiles",
+   "git_blob": "fe18d416e19d31d1f899897ac09d26026ab365b6",
+   "sha256": "93c7c5201893cfaae3dbf253d4fc319092a2ec39cb75723f858cb3caf36d0bae",
+   "bytes": 260
+  },
+  {
+   "path": "legacy/pre-2026-refresh/AMOC/AMOC-transition.md",
+   "git_blob": "9165be28ca55d25ac067fe399e82aa2513daf837",
+   "sha256": "e3951307497a6cc899aad6702f6d77581b5da20325c2f96f5651ba09d8252a0b",
+   "bytes": 10448
+  },
+  {
+   "path": "legacy/pre-2026-refresh/README.md",
+   "git_blob": "f0941815462924ed7d432382d6870541cfb2c21b",
+   "sha256": "c0bfc473919e4bdac31f24c0146bd76652c44996b7f873575004446d21f233cf",
+   "bytes": 4150
+  },
+  {
+   "path": "legacy/pre-2026-refresh/Regional-bio-grid/Infrastructure/underground-bio-tunnel-specs.md",
+   "git_blob": "bde71812a39a916a081206e78e183b6cdc3ee267",
+   "sha256": "b8073a2dec43380d88a88fae08fbb6716248ff25ef8ff188beb4c32d0c53a6d4",
+   "bytes": 12873
+  },
+  {
+   "path": "legacy/pre-2026-refresh/Technical-equations.md",
+   "git_blob": "836b4e4e93ceac2fef6835d16ca8a719ef046c29",
+   "sha256": "0bf9777c7b26734cf62f9ebf6885ec261a16cf93524a520eff019b2c9b8ef897",
+   "bytes": 2748
+  },
+  {
+   "path": "legacy/pre-2026-refresh/Waste-management/Microplastics.md",
+   "git_blob": "cea53eb02c76e856a939249b78b8b2e5440c6267",
+   "sha256": "0dd8eb5a1705c2b5da0594d9f4535ef97fc05164b96a93f7af03e01de6657ae5",
+   "bytes": 8284
+  },
+  {
+   "path": "legacy/pre-2026-refresh/data/Economic-projections.md",
+   "git_blob": "971b57a8da36364b195033fbc506fad282b01c95",
+   "sha256": "7c2a25fcbfee08ed104b7fa5a6349cbd1254a91ce2067b65cca92c1e8a64c513",
+   "bytes": 1295
+  },
+  {
+   "path": "legacy/pre-2026-refresh/docs/Bio-hybrid-equations.md",
+   "git_blob": "d3ff48e0adb8cc82e5a4c096d09768f61bbad20b",
+   "sha256": "4e05d82789917fe6d9a0dc52b665c0463a92655f4a8caaa373545aec0008ae29",
+   "bytes": 2849
+  },
+  {
+   "path": "legacy/pre-2026-refresh/docs/Economic_Impact.md",
+   "git_blob": "dcac9b265e51a0529193ca4a6d6740743e121636",
+   "sha256": "7106a6f9ac3d8475aba8e789bccfa4d972b09240ea952c9dcc070cbbb621f054",
+   "bytes": 3229
+  },
+  {
+   "path": "legacy/pre-2026-refresh/docs/FEASIBILITY_SUMMARY.md",
+   "git_blob": "6448bd7557f5f4ed70d8c0af7bd2fde00d5e6490",
+   "sha256": "a946252dbbb344c537bdfb1608894aae8509201a3790eda135e3cd6d8425d409",
+   "bytes": 1929
+  },
+  {
+   "path": "legacy/pre-2026-refresh/docs/Technical-feasibility.md",
+   "git_blob": "580b5c469e4e1d4330fa031be8c6e3e8e5c87de7",
+   "sha256": "d01db937960ffc0b8f5841411f0c9348126386c26eb560a0ab129f6bbf62ab6b",
+   "bytes": 3112
+  },
+  {
+   "path": "memory-archive/README.md",
+   "git_blob": "5b70b15ccfe462bc1b38c7a7cd6ec7cb1e771230",
+   "sha256": "b710a0d82ff8717d626b953fa4ca25998a54a1ad7c88271cfcdb6a7e6957f075",
+   "bytes": 95
+  },
+  {
+   "path": "package-lock.json",
+   "git_blob": "e7fc6f620f7d2f879adae10d3700c9d5f47336a3",
+   "sha256": "95bb184d7b3981fc759bdfa4982e3a37b3a9f9f943a4cd176b4a3c0ab56e189b",
+   "bytes": 350818
+  },
+  {
+   "path": "package.json",
+   "git_blob": "2f3eb6935fab492cee4d7c9606dd5ff8b0d36172",
+   "sha256": "1b34f572f881397ff962b9e3000c37e5a2a9061ec3257961c6bb6ccf316c46e8",
+   "bytes": 1442
+  },
+  {
+   "path": "public/dashboard.html",
+   "git_blob": "20a5d7aa4a2d731eed14e56836e1b13b924df88c",
+   "sha256": "244ed7a7eb03cbafdc83501b3f4857b796e047999a288e4d3b448500982298e4",
+   "bytes": 1438
+  },
+  {
+   "path": "public/data/sensors.json",
+   "git_blob": "5505412c999107b7727d5a1e0a03a3580317abe4",
+   "sha256": "7962026ed79914a8c446f606330e7102af854441867197904d15a50e0061c902",
+   "bytes": 421
+  },
+  {
+   "path": "public/index.html",
+   "git_blob": "5f6101f80978b8c5295b8e9ffab9c23bf35df166",
+   "sha256": "76499a9e0cf359a2fadc1eb19dbd7d52c5b1e0da1a5bdfd5bd4a1825981fb42d",
+   "bytes": 377
+  },
+  {
+   "path": "src/BioGridTechnicalImplementation.js",
+   "git_blob": "90b127155348ced0b7665780590748f49f694f67",
+   "sha256": "fb3d7eedcd37a2e6ae76a38f1dfce6c581fe68a57049a15798c0a8bd22901c57",
+   "bytes": 35857
+  },
+  {
+   "path": "src/Recovery-blowback-mitigation.md",
+   "git_blob": "87d76e4ae931d01c2cbcc6a774fec62580c01c1a",
+   "sha256": "122081e06f7b8b4e39b446e959f56475478d74d563555d765873ae53edef2ce5",
+   "bytes": 17909
+  },
+  {
+   "path": "src/Summary.md",
+   "git_blob": "d9c879e3f0a329ffc7cee84b6bcd22cd8f7382b9",
+   "sha256": "c4df3d32b76667c1262e17c71e9105712d4d4411e67c7dabe6d599dc9cff84a2",
+   "bytes": 2185
+  },
+  {
+   "path": "src/__tests__/AntSwarmKnowledge.test.js",
+   "git_blob": "4c01771b6f5fa6f6735210482bc12e3e38a6d11c",
+   "sha256": "3409c88fb46de7d2d84b42cef7930dbc92563453d24e842b06c4d50d5eb6f8e0",
+   "bytes": 2628
+  },
+  {
+   "path": "src/__tests__/LiveStatusPanel.test.js",
+   "git_blob": "422b54af23b2ab3f8c9f27bac88c68159de65aba",
+   "sha256": "20e886fd2574f775a3d45cb017ea75721181c4e28968040f6750f54ed7f6b96b",
+   "bytes": 1604
+  },
+  {
+   "path": "src/__tests__/archetypeRedundancy.test.js",
+   "git_blob": "54deca40fe33641055c6f7e1988ec9a2547bade8",
+   "sha256": "2e534a2424fad34e9c38d05d04290004f6db33d4384e5528f15ac088db4bb55c",
+   "bytes": 5209
+  },
+  {
+   "path": "src/__tests__/blueprint-core.test.js",
+   "git_blob": "72e8fb63d656371dfc15c47d2bd5d5bc34985124",
+   "sha256": "e3cc4118396d8bebcd1bc03adce24572ebfe3234ee8e4d8d46e3956dca4310de",
+   "bytes": 1508
+  },
+  {
+   "path": "src/__tests__/feeds.test.js",
+   "git_blob": "f032e256895ca57136d75abcdc4baa32e2765f38",
+   "sha256": "1973a6d98aa9695118d2c1bda1e2347ed39f63f7a3960796e337deb94440cbd5",
+   "bytes": 2563
+  },
+  {
+   "path": "src/__tests__/mycelial-network.test.js",
+   "git_blob": "851d679d2d2392707f552895fb91226fdf3a4206",
+   "sha256": "7af826971cd9c73dd97a27d96d22ff9ccd95881f4fbc6d135b9e7bed3ccce156",
+   "bytes": 1668
+  },
+  {
+   "path": "src/__tests__/mycelialGrowth.test.js",
+   "git_blob": "3428bfeb6c4ffd233dbb3a6995a5855943201647",
+   "sha256": "ffbb69dc6b69de04c0e63334615e42694e368ac8231eeb421655bb4afe3b7dc8",
+   "bytes": 1409
+  },
+  {
+   "path": "src/__tests__/sensorAdapter.test.js",
+   "git_blob": "350b90e5a748d594b9a8eb2f5654089f75ab3b64",
+   "sha256": "9f64aa676ca1a59a54eb5f6098fbab4222d472948ec16ad07fec2142ec2dc2dc",
+   "bytes": 1898
+  },
+  {
+   "path": "src/__tests__/system-integration.test.js",
+   "git_blob": "765560d89e1afbe6a69673d0a9c08ab160ee6b5f",
+   "sha256": "1126fde3aa842319c29141eb38411469c4d7829f4e7724ea11e23ac9a4603ebd",
+   "bytes": 1651
+  },
+  {
+   "path": "src/__tests__/useSwarmConfig.test.js",
+   "git_blob": "d970adfe7703e1d4cbb8bd1209653dc80093943a",
+   "sha256": "a4f4cd4d81fe70be1426798b8caf992eab67afd9086b6c09d3f3dec5a7759566",
+   "bytes": 1552
+  },
+  {
+   "path": "src/adapters/sensorAdapter.js",
+   "git_blob": "35c70387d33a3d7ca971e3a4f86c2a5a8b616709",
+   "sha256": "6c38c6159c21405b5ec6ee3e9d35fc6d5ccc65a1a912448304ba6d20ac88aa24",
+   "bytes": 859
+  },
+  {
+   "path": "src/air-quality-cascade/cascade_system.py",
+   "git_blob": "dab7098b00b789cd47a3c897b305dc3493ed43aa",
+   "sha256": "75b05a8924b08132f13ffab127010f2d4881f01a763b37fc92420a5e36c1dd9f",
+   "bytes": 16673
+  },
+  {
+   "path": "src/air-quality-cascade/materials_degradation_cascade.py",
+   "git_blob": "93ace623ff0df13fb2e42e2b13502d6bc8e66c72",
+   "sha256": "dd59b01412a8d8dafb61e5c33283d9e48a0d155022d6e8fff02f254aac66224f",
+   "bytes": 9765
+  },
+  {
+   "path": "src/air-quality-cascade/ozone_constraint_checker.py",
+   "git_blob": "c56bcde4a93c3126382729bdf49839811367c71e",
+   "sha256": "28caec35637c56eda43644207a8d2c13d18fcb65cd570e4415fdbf4d8075aad6",
+   "bytes": 11020
+  },
+  {
+   "path": "src/api/feeds.js",
+   "git_blob": "a21fb0fbe4eb38633578ac57db7f49d42e370103",
+   "sha256": "841c4d8c492d1e05e9483e9059ab6641a140da8fe19918b072237a857343bf83",
+   "bytes": 1039
+  },
+  {
+   "path": "src/components/AntSwarmKnowledge.jsx",
+   "git_blob": "17fb728fdc5955154d00898b45a3bc56fa1ea812",
+   "sha256": "5216d15a3df64f9bafc7749b42d11c74c1f39a4c6fa707ae13149373090611f2",
+   "bytes": 8837
+  },
+  {
+   "path": "src/components/LiveStatusPanel.jsx",
+   "git_blob": "a813f0f17af8816bc632949744358a9443fd04b4",
+   "sha256": "c5c1fe2a5883d579f80ed3faeeb5c5fd9f01e10a86283e6fbf6ba251c65cb2fb",
+   "bytes": 1374
+  },
+  {
+   "path": "src/config/geo_map.json",
+   "git_blob": "e6ad862a766261a70eb2f571bbdf697f153608bc",
+   "sha256": "81b915acb5d2a02b2092c9f20651bfa60c1f00a031493baa61410f256048a2ff",
+   "bytes": 1075
+  },
+  {
+   "path": "src/config/knowledge_nodes.json",
+   "git_blob": "211d5246c033528b1c5737db25efcf41a71b9f5d",
+   "sha256": "3be53a010e3e0f24c327a74d53e811e3dadb1ec46a2617e90b064716d01b1ec3",
+   "bytes": 494
+  },
+  {
+   "path": "src/config/parameters.json",
+   "git_blob": "fa85232a0f15c4e4ba7a2f79568db41ed914ddb7",
+   "sha256": "0e31632a2a7fd559b64719fb849c2e15cc0693b90098cab9a90ab42a8689e332",
+   "bytes": 502
+  },
+  {
+   "path": "src/contamination/contamination_sim.py",
+   "git_blob": "6dd92b02c79c2f36a8973770bca6c169ff21171a",
+   "sha256": "ed9db543b3427341fc62e582c47de6223e4f16c51cd754cf95976bcc9e427195",
+   "bytes": 15963
+  },
+  {
+   "path": "src/contamination/hotspot_scanner.html",
+   "git_blob": "a602673fc2699db8470f436ead2129a6fe04f3f2",
+   "sha256": "a191fec251b4b0775884a754b97d902f2ba0aee4f2101eb8cc9b95b423df7c71",
+   "bytes": 21889
+  },
+  {
+   "path": "src/hooks/useSwarmConfig.js",
+   "git_blob": "f8b7857cfe9b57c5261b30c5a8909c34421fb23c",
+   "sha256": "50bec7c9f786056771cba46a1d8856a8a34b26f83f4fcc42fbef05c545708ce0",
+   "bytes": 717
+  },
+  {
+   "path": "src/index.jsx",
+   "git_blob": "13012fd441f48502f51a651fa411f71a72adeb1f",
+   "sha256": "ab0cfb6288e72ea564d2dbb68cddb0affb736f9c41491507dc91e41b3e78b5ad",
+   "bytes": 806
+  },
+  {
+   "path": "src/logic/archetypeRedundancy.js",
+   "git_blob": "0399113eae7bcd306eb66f8f71a9e514d43e6518",
+   "sha256": "8721d82e7cea3898f8987734fc37eebe6fa65a7b8b3c54fec6b3dede0d432581",
+   "bytes": 6228
+  },
+  {
+   "path": "src/logic/mycelialGrowth.js",
+   "git_blob": "fc98f52fa05a9e5b0e8c5a8228c20251ecdd4eff",
+   "sha256": "5e6b3b121439a2e2fd2c5dab7faeefd67311043a317198f6a4301de981ab5b29",
+   "bytes": 823
+  },
+  {
+   "path": "src/materials-durability/CLAIM_TABLE.struct.json",
+   "git_blob": "fd6b3a4152a3301901fd8ee35d20dfb00c20a2e7",
+   "sha256": "7045ba3512348be2dc9525ae87c1707e02b097dcb2abe25967623ecfa5b06da5",
+   "bytes": 6771
+  },
+  {
+   "path": "src/materials-durability/archetypes.py",
+   "git_blob": "a199b97e1b041d9d48d621485d45890f4dd23585",
+   "sha256": "c7646330949109fd8dea7249b656a4dcd689b96c8a6c1ef057e7fb03d2832e07",
+   "bytes": 17756
+  },
+  {
+   "path": "src/materials-durability/degradation.py",
+   "git_blob": "f12df58dae6bda2f4e42bfcaf20d40ae59688ce6",
+   "sha256": "172e75d76819439b07a544f7bebf26bd4426826f9aef105fa51916b290d44aa5",
+   "bytes": 7191
+  },
+  {
+   "path": "src/materials-durability/failure_modes.py",
+   "git_blob": "7378df11bd4ee9f1d4083bc60df43dd05431263d",
+   "sha256": "3ccaf7372bed2b924ba77d78fa9d901526f8f06045649b760392813b627434f1",
+   "bytes": 6082
+  },
+  {
+   "path": "src/materials-durability/graph.py",
+   "git_blob": "b3879e4f7e448aa4573598bd7528a6701e4a420f",
+   "sha256": "17979b5dce71f6e07e0e1875023b72a25a00490fdb7a3ab82e40315ff46b8ca5",
+   "bytes": 8544
+  },
+  {
+   "path": "src/materials-durability/renewal.py",
+   "git_blob": "ad7acea598f42cfbe05d72ba3df59719ecf7be5d",
+   "sha256": "9aa9620d2ca5894d5225cb8d90fc39dc8d0f94d380700dd4204c0016e5a25edf",
+   "bytes": 3483
+  },
+  {
+   "path": "src/materials-durability/run_experiment.py",
+   "git_blob": "6e191206243701f488610fc83d9cb9dbd56e4ebf",
+   "sha256": "55fe8ed3cf7dd5a0cd355f9142f70bebdd5d40aa2f349904e1718fbc368696d4",
+   "bytes": 5085
+  },
+  {
+   "path": "src/materials-durability/simulate.py",
+   "git_blob": "db1666267a8d885f8349564ca09fd367bfc38b6d",
+   "sha256": "76af2cbd49f962d608499cda762ee7de2bb49f1a81cf8a992a2aa33336f1c78e",
+   "bytes": 7928
+  },
+  {
+   "path": "src/materials-durability/structure.py",
+   "git_blob": "71c3299acf7b81c31562cda226cfd9645c77e41e",
+   "sha256": "dffc0a01c6185fe24aca5f66f4b1e156e7118bc2b2d0a02964d29a82e6d3385a",
+   "bytes": 15444
+  },
+  {
+   "path": "src/technical/blueprint-core.js",
+   "git_blob": "5ccf60bcc669f2bb02405170d3b3c565a44b7f64",
+   "sha256": "1580c91deb554dd38a5de07bfa32c6c67332cb734ba56a5c3546c4421f89126d",
+   "bytes": 1510
+  },
+  {
+   "path": "src/technical/mycelial-network.js",
+   "git_blob": "7640da00b944fb67c5caf49621ca3bc1fd8a27dc",
+   "sha256": "9001565e66dc725a94a046f843a4c9eef35b8a7823984977d46bf2b851bcf8d1",
+   "bytes": 902
+  },
+  {
+   "path": "src/technical/system-integration.js",
+   "git_blob": "3938f12015cfaa4214b67680a639f3825bfb6907",
+   "sha256": "1e43ef970de99788a96a43cf9cf10ea957471f70085961685d75e8e2dbb75eb5",
+   "bytes": 689
+  },
+  {
+   "path": "tools/derive_economics.py",
+   "git_blob": "ca2240cac7adbfa4e4a7dd8679b1ff824e0c9715",
+   "sha256": "ea9a3126371259fd708d61c9bdfccb11951f624e37d1cbbe1291e4b1fe04fd88",
+   "bytes": 19671
+  },
+  {
+   "path": "tools/transition_pathways.py",
+   "git_blob": "e7ebbfe2a73812abd873f580d9cbed9b80746eaa",
+   "sha256": "f1b8837c8e572ed1b9ea29f813836a2e6bfc14095e066e5b83fdd700e69836ce",
+   "bytes": 23443
+  }
+ ]
+}

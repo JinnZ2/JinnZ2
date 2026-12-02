@@ -66,5 +66,17 @@
       "observed_at": "2026-12-01T23:42:23.894879+00:00",
       "note": "Marks unsourced numbers and evidence labels without sources. Does not change audit_phase or any completeness field."
     }
-  ]
+  ],
+  "anchor_packet": {
+    "status": "DRAFT — PROPOSED, awaiting originator check",
+    "path": "audit/anchors/Bio-Grid-American-Manufacturing-/ANCHOR_PACKET.md",
+    "manifest_sha256": "bdcbb4b0704194403dfdb439963aab0f2480cbc3c7a26b0ecace132651ef7b6e",
+    "work_order": "GIVEN_BY_VOICE, no written order; transcripts not yet located (originator, 2026-12-01)",
+    "open": [
+      "original reviewer instructions",
+      "independent retention",
+      "execution conditions"
+    ],
+    "observed_at": "2026-12-02T13:25:16.316151+00:00"
+  }
 }

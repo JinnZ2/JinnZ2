@@ -1,0 +1,98 @@
+{
+  "repository": "JinnZ2/open-source-plastic-lab",
+  "status": "DRAFT — PROPOSED, awaiting originator check",
+  "prepared_at": "2026-12-02T13:25:04.392657+00:00",
+  "protocol": "v0.1 PROPOSED §3",
+  "baseline": {
+    "commit": "d64a6c67a7a17634eecfa302e7a6d8b980e554bc",
+    "tracked_files": 41,
+    "manifest": "MANIFEST.json",
+    "manifest_sha256": "5d557e2482adb05dca023afcb7b8ace21a6a7e46704af80a6da409ee29beecd0"
+  },
+  "drift_since_baseline": {
+    "head": "6ec92f8a2f1df0f1c6c595e88ba0563f9fd57f8f",
+    "commits": 1,
+    "files": [
+      "A\tAUDIT_LINK.md",
+      "M\tREADME.md",
+      "A\taudit/PROJECT_STATUS.json"
+    ]
+  },
+  "work_order": {
+    "original": null,
+    "status": "GIVEN_BY_VOICE — no written order (early repository)",
+    "basis": "originator, 2026-12-01: \"There was no workorder for early repos.\" / \"Early repos were from early Models just through Chat and their Code. My instruction was per Voice\" / transcripts: \"Yours and GPT\"",
+    "created": "2025-07-09T17:53:53Z",
+    "transcripts": "EXIST in Claude and ChatGPT histories; session for this repository NOT_YET_LOCATED"
+  },
+  "dependencies": "none declared",
+  "ci": {
+    "active": [],
+    "not_run_by_github": []
+  },
+  "tests_and_fixtures": {
+    "tests": [],
+    "fixtures": [],
+    "execution": "NOT_TESTED"
+  },
+  "limitations_declared": [
+    "CLAUDE.md:147: to assumption).",
+    "Docs/method.md:137: Then the loop starts over, one assumption stronger than last time.",
+    "Docs/method.md:167: - **`unverified`** — never tested, demoted from assertion to assumption. L-006,",
+    "README.md:102: | 3D filament       | 2–5 kg       | $40–250    | ✗ price untested ([L-007](./legacy/README.md#l-007--recycled-filament-at-2050kg)) |",
+    "forest_plastic_lab.md:458: That last one is not filler. Every figure in this document is an untested",
+    "legacy/README.md:132: it, and labels the price as an untested assumption rather than a rate.",
+    "legacy/README.md:214: - **Edited claim:** Output tables are now labeled as untested projections",
+    "legacy/water-value-projections.md:121: on an assumption, which is a different thing from a result.",
+    "water_treatment/README.md:234: **`[!]` — the price is an assumption, not a rate.** No source anywhere in this"
+  ],
+  "licence": {
+    "LICENSE": {
+      "first_commit": "afad93a 2025-07-09",
+      "first_line": "MIT License",
+      "at_baseline": "MIT License"
+    }
+  },
+  "lineage": {
+    "commits_to_baseline": 26,
+    "first_commit": "afad93a628c808339ff3dc1fa6f62b22da83598e 2025-07-09",
+    "pushers": {
+      "JinnZ2": 20,
+      "Claude": 5,
+      "Jinn2Z": 1
+    },
+    "co_authored_by": {
+      "Claude Opus 5.5 <noreply@anthropic.com>": 1,
+      "Claude Opus 5 <noreply@anthropic.com>": 1
+    },
+    "note": "git author = pusher; content produced through models from voice instruction"
+  },
+  "original_reviewer_instructions": {
+    "status": "VOID — to be supplied"
+  },
+  "independent_retention": {
+    "status": "OPEN — requires originator",
+    "values": {
+      "baseline": "d64a6c67a7a17634eecfa302e7a6d8b980e554bc",
+      "manifest_sha256": "5d557e2482adb05dca023afcb7b8ace21a6a7e46704af80a6da409ee29beecd0"
+    }
+  },
+  "anchor_resilience": {
+    "accidental_modification": "NOT_TESTED",
+    "coordinated_artifact_manifest_modification": "NOT_TESTED",
+    "missing_or_corrupted_files": "NOT_TESTED",
+    "branch_divergence": "NOT_TESTED",
+    "dependency_loss": "NOT_TESTED",
+    "historical_record_loss": "NOT_TESTED",
+    "incorrect_reference_substitution": "NOT_TESTED",
+    "false_integrity_confirmation": "NOT_TESTED",
+    "verifier_failure": "NOT_TESTED"
+  },
+  "preservation": {
+    "function": "NOT_TESTED",
+    "artifact": "NOT_TESTED",
+    "relationships": "NOT_TESTED",
+    "enabling_conditions": "NOT_TESTED"
+  },
+  "code_executed": false
+}

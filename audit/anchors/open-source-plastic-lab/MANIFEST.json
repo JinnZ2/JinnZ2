@@ -1,0 +1,252 @@
+{
+ "repository": "JinnZ2/open-source-plastic-lab",
+ "baseline": "d64a6c67a7a17634eecfa302e7a6d8b980e554bc",
+ "files": [
+  {
+   "path": ".gitignore",
+   "git_blob": "769042cff3132a926f129d3e9d2e35fcb70c750e",
+   "sha256": "d6b258acf38790a27a9a6373acf4287b21533607c15993822d2574a00a8d7e96",
+   "bytes": 322
+  },
+  {
+   "path": "CLAUDE.md",
+   "git_blob": "f3ed2ca31a2d333dc5130989a1674f621dc69631",
+   "sha256": "053f758309828401af0168880bb00b8e8e3235c49a77a7a8570efc68f810c4d8",
+   "bytes": 10918
+  },
+  {
+   "path": "Docs/build-out-materials.md",
+   "git_blob": "8293a008426f2cbccafb958914ddd701ae990878",
+   "sha256": "2e55dc68f5cca6e7210f5b912c1c65744d99b21f6d66b7a55517b85dd0f8017e",
+   "bytes": 2050
+  },
+  {
+   "path": "Docs/ec-wiring.md",
+   "git_blob": "0d04fe0d413b035946edd3fa86b4ac5a844125ad",
+   "sha256": "5864904e728903ecd7f45a45392b3fa105ec62f3c731c7580d44e3737c3d0c74",
+   "bytes": 3085
+  },
+  {
+   "path": "Docs/full-systems-flow.md",
+   "git_blob": "3f804152a980ac386487ac3287f9c2a117cf9dbd",
+   "sha256": "bc8f22bc184df503fb07c68bb895debc411282a6f1a86a5ef7ba1bb40a94e1e4",
+   "bytes": 1637
+  },
+  {
+   "path": "Docs/magnetic-separator-wiring.md",
+   "git_blob": "570e9898caefac7ca2d203b1dcc59310074704be",
+   "sha256": "3314de3edd64a5d46167887f2cf520962dd1df331b7b2981c133e96ac5d86f01",
+   "bytes": 1863
+  },
+  {
+   "path": "Docs/method.md",
+   "git_blob": "2a435fa8a4102f75c7326f8666e020adaa2596ea",
+   "sha256": "94b46675fc169b38411338064f8cba21180814e461637e6f6fc42b583572c733",
+   "bytes": 10021
+  },
+  {
+   "path": "Docs/oxidation-reactor-wiring.md",
+   "git_blob": "0335cfc329fcbdb794a45bcc8ff2f57c9471600e",
+   "sha256": "661ca4cb4f5b267b7f2360966acc17cb323d331f7baddc9adc34224e5c0fc9d2",
+   "bytes": 1363
+  },
+  {
+   "path": "Docs/process-flow-diagram.md",
+   "git_blob": "809498bab2d0114b8eabb50310464e9baaf43e12",
+   "sha256": "38c350b8e0ec36a01cb60df0c47a0d30e5c21967b2513cdfae68dc9f749aa8d0",
+   "bytes": 413
+  },
+  {
+   "path": "Docs/quick-start.md",
+   "git_blob": "379ddd024e78a8d8e38a2992f83a96d89e3d0fb1",
+   "sha256": "18d30c048dd3e0d4794adb73fcc24e06aefb01b289372a0ce63e7ffa4abcb870",
+   "bytes": 1702
+  },
+  {
+   "path": "Docs/safety.md",
+   "git_blob": "701ced2211c5bd507e991d5d6603ccdb0f2125c5",
+   "sha256": "17e051c8469caa89282049ed4811d8e39ce3f898d95db2f7b18cff516d0f6439",
+   "bytes": 1715
+  },
+  {
+   "path": "LICENSE",
+   "git_blob": "818a0e28248575e1c31009f98a1e14a1deae959e",
+   "sha256": "2e405a74ff9e0c912a2b1310b3d4efdea66e42d6a57fc35a576cc4983b5dbc0f",
+   "bytes": 1063
+  },
+  {
+   "path": "READING_PROTOCOL.md",
+   "git_blob": "601fdd196ceb7e43ea3dba2a63d634758511d081",
+   "sha256": "169a2faa8017a397b1beb2f6c9d8352a0d3bd23f5a9014b7861b5c901003bb4e",
+   "bytes": 728
+  },
+  {
+   "path": "README.md",
+   "git_blob": "cd6150c6eb0370fc2ad7b096b3ddbea9f9ac8cb5",
+   "sha256": "0f4189dec3b8f49140827eeadd31f87caeb9e3a15981734fe46919fe30858526",
+   "bytes": 6685
+  },
+  {
+   "path": "forest_plastic_lab.md",
+   "git_blob": "86187114cd69b0a8b3871f6e57e21b29a331cc06",
+   "sha256": "788c283f53fd43d72751eb16bab35e3c3ffc6f4c0fb62828391f667ea9033afa",
+   "bytes": 13278
+  },
+  {
+   "path": "legacy/README.md",
+   "git_blob": "1a26361de3aa47fecdf05a70fea2fdf43ae02229",
+   "sha256": "5482426f872f64c4409c6a432337d024ca6cfdfef0769a55f147f808c4632d24",
+   "bytes": 13021
+  },
+  {
+   "path": "legacy/business-scaling-plan.md",
+   "git_blob": "0145d8bcfa0ff2c2e3ce54e65f0a61dbbaa7c4c9",
+   "sha256": "a87bd1cc497ff44a1821d726730e57d2ff2861c871f4096566aa803f6847cae3",
+   "bytes": 3833
+  },
+  {
+   "path": "legacy/overview-water-recovery.md",
+   "git_blob": "f22f4e207ed0b44cf0905b0fdd0b2c96ec51f63d",
+   "sha256": "22de30226b6a7c11d44412438bc789c09705beb0cc7f982d395ead189fbb25dc",
+   "bytes": 1737
+  },
+  {
+   "path": "legacy/water-value-projections.md",
+   "git_blob": "ab3ee509baa7787a9ac50d12d933e8d5278c94b7",
+   "sha256": "433b5694455bbc32fb7c0949366b60ebe1aea985a64f041cb6a5e24bcb3ddc2b",
+   "bytes": 5020
+  },
+  {
+   "path": "models/__init__.py",
+   "git_blob": "fbdb4d897625104a5cc1a376c042c2c5cbdce090",
+   "sha256": "7c4ed4961e94ee9c66a0f2afff2d640b6a10610f65dc4e7811116d9caf0f2ab1",
+   "bytes": 118
+  },
+  {
+   "path": "models/build/__init__.py",
+   "git_blob": "a80e2a72e278f31b0cd39e65faa2d9ce98c4709c",
+   "sha256": "32ddc8c543fca473e8e2a7c125782abc3bfd0bcdca6dc41a38eaba1a3104d984",
+   "bytes": 72
+  },
+  {
+   "path": "models/build/build_planner.py",
+   "git_blob": "4dcfbfe054765fd5abc21c086293cde0d95f3cae",
+   "sha256": "0221ba1b4b5d9d42257ebffc2848671a02dcb6d5038d73305003bb08ca7be48e",
+   "bytes": 7031
+  },
+  {
+   "path": "models/build/power_calculator.py",
+   "git_blob": "5a2aebb588dac04bf4bb20ce132d34ea0bc06bfc",
+   "sha256": "60880dcb187947c92e283251b99f92bd609194b895858251e066a227c8160ee5",
+   "bytes": 7693
+  },
+  {
+   "path": "models/design/__init__.py",
+   "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  },
+  {
+   "path": "models/design/ec_simulator.py",
+   "git_blob": "1f86d76217c313d64a3ef016027e38e041cf2339",
+   "sha256": "c40e0b44536741cdb4b70009077651eee21d1b56dd21a286209a93b0d034b025",
+   "bytes": 5572
+  },
+  {
+   "path": "models/design/flow_simulator.py",
+   "git_blob": "da58bf45bb40f32a02ff05f031ed5e9b9a0a3e6a",
+   "sha256": "258f371c07fa09587fb65502b37f2d97719332539aff0860f39d88e13a171728",
+   "bytes": 5503
+  },
+  {
+   "path": "models/design/pyrolysis_model.py",
+   "git_blob": "8bd26e2cfd78a70c29b6cc14ca94914d3cd8e76b",
+   "sha256": "51a1a26db685a276742348558c11e55cff92f63e7da9e7b5fd21e5b91355dec2",
+   "bytes": 7139
+  },
+  {
+   "path": "models/materials/__init__.py",
+   "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  },
+  {
+   "path": "models/materials/bom_generator.py",
+   "git_blob": "2688c51f629eca2214d407a1fa157bb9ef1496de",
+   "sha256": "55b7400ef37fae9a8887daa99016fdb5b9c3fa86cc7e261b71ecf2c30c593a31",
+   "bytes": 9176
+  },
+  {
+   "path": "models/materials/cost_estimator.py",
+   "git_blob": "d3e3cd10760048fc763a716946ee6e3252b50564",
+   "sha256": "68886ea740f3da80054b12b241eb63bc796aa1df39da8574268a0ea715cc2713",
+   "bytes": 7395
+  },
+  {
+   "path": "models/measure/__init__.py",
+   "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  },
+  {
+   "path": "models/measure/sensor_logger.py",
+   "git_blob": "27b0ea2a4a64313fe5ca010a10ec286bdfa7adc8",
+   "sha256": "d185eab1381f8b5f866f4b1a718c3e2c9e0ef72eb5c5150c712a0df47edf2b25",
+   "bytes": 3740
+  },
+  {
+   "path": "models/measure/turbidity_monitor.py",
+   "git_blob": "63c6157c2d2c3ce4f339c3851a0380ba44ddbc99",
+   "sha256": "e7f78c9b85af64b27ad53343a3a4dc65327533f23855b0880c779d1c1df95087",
+   "bytes": 4327
+  },
+  {
+   "path": "models/measure/yield_tracker.py",
+   "git_blob": "42c8ccbfbb3b6ad7341e1bae7668d5506102a047",
+   "sha256": "ca903aeff878dabd1a7d819bd957a0f5991b29b7ebef727bc28defe07ba82493",
+   "bytes": 5162
+  },
+  {
+   "path": "models/scrap/__init__.py",
+   "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  },
+  {
+   "path": "models/scrap/plastic_classifier.py",
+   "git_blob": "7c95c0091d282a5b65b861b52fcbd0f6fc9d751a",
+   "sha256": "f0792633b5ce31264e002235c56be12a7f7e1964e07e33d18ab1fcfbb60ec404",
+   "bytes": 8134
+  },
+  {
+   "path": "models/scrap/scrap_valuator.py",
+   "git_blob": "d4ec18b85184194e322e57402101b256f97b6841",
+   "sha256": "2446ba6dca93e33b1771912f1675cbe928835e18d773f2d61b03ccda40a025d8",
+   "bytes": 6732
+  },
+  {
+   "path": "models/scrap/waste_stream.py",
+   "git_blob": "be6e181d2afced4cc17dd7180fc03398385cdbc9",
+   "sha256": "4250fc7f68b5277c84d1e83c74a154622decb39f210a4d49e57a7c9ab9cd551b",
+   "bytes": 6153
+  },
+  {
+   "path": "water_treatment/README.md",
+   "git_blob": "55a1c011a40ad70e1552d0ad2bce083d55c7f5f0",
+   "sha256": "c294c86a31cbe6347e4bd62c523ad62e34b235e0c1f08ef4144c660de6c5fba2",
+   "bytes": 10366
+  },
+  {
+   "path": "water_treatment/controller_code/arduino_ec_controller.ino",
+   "git_blob": "8855fc844a3febf6e4e40731106367f3ef2bad6e",
+   "sha256": "0e81297abb42fb08e4b4c4892d045f0aa36ffd832a0b5a32bee48dc434450384",
+   "bytes": 1402
+  },
+  {
+   "path": "water_treatment/controller_code/master_water_controller.ino",
+   "git_blob": "612375c87f8a91eeb58bdb1f8ba01362d2417f22",
+   "sha256": "ecc1b720c0785149c91dd43f60cca352129c4a0c3919ecb939173b4f2157110f",
+   "bytes": 3811
+  }
+ ]
+}
