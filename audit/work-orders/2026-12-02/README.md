@@ -298,3 +298,33 @@ report the same measurement, say whether one derives from the other.
 Likely relevant non-English bodies: Soviet/Russian KUREX-88/91 field campaigns (Tsvang, Panin; Foken
 Table 2 rows), German-language LINEX/LITFASS reports (Foken, Beyrich, Mauder), the ICZN (French and
 English texts are equally official).
+
+## K2 returned (Kimi K3), 2026-12-02 ~15:54 CST: deep research, three parts
+
+Filed verbatim as `K2_RETURN_Kimi-K3.md` (sha256 `522627423d74eb9ecd30efc7a3d016958aeec4c74a0c341b5fad473b57df2eaa`, 440 lines). Kimi read the repo at eb7939d,
+before the language addendum (20752e5), so translation provenance is not recorded per source; the one
+non-English source used (ChinaFLUX 8-site study, Chinese) has an incomplete citation (Kimi's own gap G-3.6).
+
+Uptake (DERIVED, Claude):
+- Part 1 gives a cited precedent for each of AMB-01..09. Strongest: AMB-02 three-way origin split
+  (ICZN Art. 21 date / type fixation / Art. 60.3 nomen novum); AMB-07 status quo during adjudication with
+  dated-usage thresholds (ICZN Art. 23.9.1: 25 works, 10 authors, 50 years, 10-year span; default to priority);
+  AMB-08 behavioral spec + separate binding appendix (ISO 26324 / PROV-DM vs PROV-O). Status: PROPOSED
+  inputs to a WO-G1 amendment; none adopted. Mostly excerpt-level reads; Kimi lists the gaps (G-1.1..1.5).
+- Part 2 supports emitting C08 structurally (undeveloped-event diamond, "Other than" guideword, NFPA 921
+  "Undetermined", catch-all model in Bayesian averaging). The M-open renormalization argument (2.4) is the
+  cleanest statement of why C08 cannot be left to the reader.
+- Part 3 changes the MG-001 empirical fixture's meaning: the measured residual has not moved (~20% -> ~15%,
+  Wilson 2002 -> Stoy 2013 -> Mauder 2024), but attribution has: instrumental error ruled out as a major
+  contributor (Mauder, Foken & Cuxart 2020, abstract), secondary circulations / dispersive transport named,
+  mostly from models; the largest field campaign measures dispersive fluxes smaller than the models need
+  (Butterworth 2024). Independent of Perplexity's E02 result, it points the same way on the error branch.
+
+Claims stronger than their sources (Claude, flagged, not edits):
+- Closing note "experts omit it by default at rates of 33-75%": 33-60% is HAZOP/HAZID method overlap and
+  ~75% is the share of diagnostic errors with a cognitive component. Neither is a measured rate of omitting
+  a catch-all. Premature closure (39 of 106 factor assignments, Graber 2005, abstract-level) is the nearest
+  measure, and it is not the same quantity.
+- "found the missing energy in a mechanism outside the original candidate list": Wilson 2002's list already
+  had advection, and Mauder 2020 describes the same transport locally as advection / flux divergence. Whether
+  dispersive flux is outside the original list depends on how the list is drawn. OPEN.
