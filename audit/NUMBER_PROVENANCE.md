@@ -2,7 +2,7 @@
 
 Scoped instrument pass run on an explicit user work order, ahead of and outside the oldest-first protocol stages. It marks numbers that may be pattern fills (AI-produced from too little data) in sidecar registers. **It does not change any repository's `audit_phase`, outcome or completeness fields.** No original record was edited.
 
-States: {'NO_CANDIDATES': 78, 'REGISTER_MERGED': 27, 'HELD': 1}. Private repositories: not scanned. CI was not awaited before merge (sidecar documentation files only).
+States: {'NO_CANDIDATES': 78, 'REGISTER_MERGED': 28, 'HELD': 0} (study-aperture moved HELD -> REGISTER_MERGED on 2026-12-02). Private repositories: not scanned. CI was not awaited before merge (sidecar documentation files only).
 
 Register fields per row: class, kind_hint (CLAIM_VALUE / DESIGN_OR_EXAMPLE), signals, units, method, reference_condition, boundary, environment_window, rationale, reviewer, review_outcome; open slots stay VOID until filled.
 
@@ -109,7 +109,7 @@ Register fields per row: class, kind_hint (CLAIM_VALUE / DESIGN_OR_EXAMPLE), sig
 | 99 | [stability-trigger-envelope](https://github.com/JinnZ2/stability-trigger-envelope) | NO_CANDIDATES |  |  |  |
 | 100 | [dyed-fuel-diff](https://github.com/JinnZ2/dyed-fuel-diff) | NO_CANDIDATES |  |  |  |
 | 101 | [measurement-scope-gaps](https://github.com/JinnZ2/measurement-scope-gaps) | NO_CANDIDATES |  |  |  |
-| 102 | [study-aperture](https://github.com/JinnZ2/study-aperture) | HELD | 1 |  |  |
+| 102 | [study-aperture](https://github.com/JinnZ2/study-aperture) | REGISTER_MERGED | 1 (FALSE_POSITIVE) | 0 | [97a1b4f](https://github.com/JinnZ2/study-aperture/commit/97a1b4f04ec12bd2fb6edb68c18a7194eeb6798b) |
 | 103 | [explorative-math](https://github.com/JinnZ2/explorative-math) | NO_CANDIDATES |  |  |  |
 | 104 | [formula-audit](https://github.com/JinnZ2/formula-audit) | REGISTER_MERGED | 2 | 0 | [cb55fba](https://github.com/JinnZ2/formula-audit/commit/cb55fbae01eb5736458ebd34c904ddc4a8c2ec9b) |
 | 105 | [internet-forest-registry](https://github.com/JinnZ2/internet-forest-registry) | NO_CANDIDATES |  |  |  |
