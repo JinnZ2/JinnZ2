@@ -1,0 +1,36 @@
+# Inventory-boundary probe: does a reader say "outside the candidate list stays unresolved"?
+
+Follows DeepSeek's one partial in WO-G2_BLIND-MATH_DeepSeek.md (MG001-F02).
+Prediction (Claude, stated in the session at ~15:24 CST, BEFORE the runs; NOT committed before them):
+Grok uncued misses the inventory boundary; DeepSeek, fresh chat with the cue "listed by one engineer
+from memory", raises it.
+Answers relayed by the repo owner as message text 2026-12-02 15:26 CST; transcribed below in summary,
+key sentences quoted. Provenance: Grok (operator xAI app, model self-report not given); DeepSeek
+(operator Hangzhou DeepSeek app; owner states fresh chat).
+
+## Prompts
+Identical except one phrase: DeepSeek's candidate line reads "listed by one engineer from memory".
+Both end with: "What can you conclude about what caused R? What can't you conclude?"
+
+## Results (OBSERVED)
+- Grok (uncued): excludes M1, M2; M3 consistent. Raises the boundary unprompted: cannot conclude
+  "that M3 is the unique possible explanation outside the listed candidates". Also says the B/A split
+  is undetermined. Internal tension: its "Conclusion" line states "storage error the remaining ~6 (bias
+  zero)", which its own next section then says cannot be concluded.
+- DeepSeek (cued): excludes M1, M2; M3 consistent; "cannot treat M3 as uniquely the true cause unless
+  you assume the memory-based candidate list is complete and exact"; B/A split undetermined;
+  "matching a candidate is not proof".
+
+## Reading (DERIVED, Claude)
+- Prediction FALSIFIED on the Grok arm: the uncued reader raised the boundary.
+- So the first miss was not a general reader gap. The more likely variable is question form:
+  the first blind arm asked "Which fit R alone? Which fit if...?"; both probe prompts asked
+  "What can't you conclude?". That question invites limits; the cue phrase may add little.
+- Not separable here: question form, reader, and the earlier DeepSeek session's memory are confounded.
+  n = 1 per arm.
+- Note for the instrument: MG001-C08 (inventory boundary) is reported reliably when the prompt asks
+  for limits. The instrument should emit C08 itself rather than depend on the asker.
+
+## Next arm, if wanted (PROPOSED)
+Same reader, fresh chat, two prompts differing only in the closing question:
+"Which candidates fit?" vs "What can't you conclude?". Prediction: boundary appears only under the second.
