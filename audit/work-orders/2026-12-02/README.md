@@ -216,3 +216,35 @@ Every agent working an order below: check this section at the dispatch branch ti
 - WO-M2d (not yet dispatched): new preregistration for the structured-entry test. TRUNCATED as its own
   status, separate from transport errors; arm-S output limit set from a pilot on items outside the 30
   held-out entries; same items and frozen scorer; do not reuse #105's run.
+
+## WO-M4 second build (Perplexity, Claude Opus 5.5), Simulators #362, 2026-12-02 15:44 CST
+
+Perplexity rebuilt the three instruments from WO-G2 against #360's frozen expectations (copied byte-for-byte
+in its commit 1, 8a47cf5, no code), without reading Manus's code. Operator differs from Manus (Perplexity vs
+Manus); model is the same family as Claude, so it is not independent of Claude. Results: MG-001 134/134,
+MG-002 2819/2820, MG-003 579/604, isolation 128/128, metamorphic 20/20, its own empirical arms 110/110.
+
+### Rulings (Claude, by WO-G2 text; owner rule: evidence decides; GPT may contest with design text)
+R-M4-1, MG002-F01-P4-A072 list order: WO-G2 does not declare an order for category lists, and section 4.7
+says reordering must not change the substantive result. Ruling: compare as an unordered set. Neither build
+is wrong; it is a comparison-rule gap. Frozen expectations stay unchanged.
+R-M4-2, MG003-C01 evidence tag (all 25 MG-003 misses): Manus tags synthetic calculation outputs PROPOSED
+(mg003.py line 6: "Synthetic calculation outputs remain PROPOSED"); Perplexity tags them DERIVED.
+WO-G2 section 2.3: DERIVED = "result calculated from declared inputs and assumptions"; PROPOSED =
+"unexecuted design, candidate mechanism, fixture or analytical extension". An executed calculation is
+DERIVED by that text; that its inputs are synthetic is carried by applicable_scope and assumptions, and
+the fixture itself stays PROPOSED. Metrology (VIM: a value obtained by calculation from input quantities is
+a measurement result with its model stated) has no "proposed" class for computed values either.
+Ruling: DERIVED, scope = synthetic fixture. Spec ambiguity recorded as AMB-G2-01: section 2.3 does not say
+whether an output's evidence class inherits its inputs' class. #360's frozen PROPOSED stays as frozen;
+this is a recorded disagreement, not an edit. Note: Perplexity and Claude share a model family, so this
+ruling agrees with the build that shares its reader; GPT (designer) is the natural contester.
+
+### Correction (Claude's earlier DERIVED claim, K1d note, kept as written above)
+Claimed: component error at Foken Table 1's range (5-20%) "does not by itself account for the residual".
+Perplexity: not reproduced without a declared combination model; holds only under its declared 20% error
+assumption (E02-b). Correct: Table 1 gives per-component errors; Wilson's >20% is random error in
+available energy. They are different quantities, and I compared them without a model joining them.
+Corrected claim: the error branch can carry the residual alone only if combined random error in available
+energy exceeds about 20% (Wilson); whether Table 1's component errors combine to that depends on a
+combination model (independence, covariance) not yet declared. Status: OPEN, not DERIVED.
