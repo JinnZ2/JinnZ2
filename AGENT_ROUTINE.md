@@ -1,6 +1,6 @@
 # Agent routine: submit and merge across JinnZ2 repositories (PROPOSED, v0.1)
 
-Status: drafted 2026-12-02 at the user's request, co-authored. Applies to every agent (Claude, Perplexity, Manus, Kimi, GPT, local models, scripts) that writes to any JinnZ2 repository. A repository's own `CLAUDE.md`, `AGENTS.md` or contributing file wins where it is stricter or names its own ID scheme.
+Status: drafted 2026-12-02 at the user's request, co-authored; ratified by merge (#52). v0.2 adds claiming, naming, ID allocation, ordering and CI (2026-12-02). Applies to every agent (Claude, Perplexity, Manus, Kimi, GPT, local models, scripts) that writes to any JinnZ2 repository. A repository's own `CLAUDE.md`, `AGENTS.md` or contributing file wins where it is stricter or names its own ID scheme.
 
 The user's request, verbatim: "I also dont need that rule to commit and merge as long as we can organize a structure that is stable. A routine for AIs to pull any new information in any repo before submit or merge, with clear provenance, IDs or whatever organisation that repo needs, knowing there may be other agents, providing their scope and clear marking with chain of reasoning??"
 
@@ -9,7 +9,10 @@ The user's request, verbatim: "I also dont need that rule to commit and merge as
 ```
 0 READ      repo rules (CLAUDE.md / AGENTS.md / CONTRIBUTING*) + the files you will touch
 1 SYNC      fetch; note base = current default-branch head
-2 WORK      on a branch; never on the default branch
+2 CLAIM     branch named <agent>/<area>/<topic> (e.g. claude/audit/sss-anchor),
+            push it and open a DRAFT PR right after the first commit, so other agents
+            see who holds which paths before the work is done
+  WORK      on that branch; never on the default branch
 3 RESYNC    fetch again before submit; if the default branch moved:
               rebase onto it, re-read every changed file inside your scope,
               re-run your checks; overlap you can't reconcile -> BRANCH, don't overwrite
@@ -65,6 +68,21 @@ FALSIFIER  what result would show this change wrong
 
 Thin inference is marked (`*thin` or `volume: thin`). Disagreement with an earlier record is a branch with both kept, not an overwrite.
 
+## IDs
+
+- Use the repository's own ID scheme where it has one (its CLAUDE.md or index names it).
+- Where it has none, and two agents could allocate at once, use a content-derived ID: `<PREFIX>-<first 8 hex of sha256(source path + statement)>`. Sequential numbers race; hashes do not.
+- An ID is permanent. A superseded entry keeps its ID and gains a status.
+
+## Order when PRs overlap
+
+- Overlapping PRs merge in PR-number order. After each merge, the next one resyncs, re-reads and re-runs preflight before it may merge.
+- A draft PR untouched for 7 days is reported as a stale claim in the repo's log; it is not closed by an agent (closing someone's claim is the user's call).
+
+## CI
+
+`.github/workflows/agent-preflight.yml` runs the preflight on every pull request, so a HOLD shows as a red check on the phone without anyone reading logs. A repository adopts it by copying the workflow, the tool and `.github/pull_request_template.md`; repositories with their own CI add the job beside it.
+
 ## Other agents
 
 - Assume another agent may be working in the same repository now. Resync is not optional.
@@ -76,4 +94,4 @@ Thin inference is marked (`*thin` or `volume: thin`). Disagreement with an earli
 
 - The user's request above (2026-12-02).
 - Standing rules it carries over: branch rather than overwrite; VOID over guess; OBSERVED / DERIVED / PROPOSED tags; IDs permanent; model provenance in trailers; hash-pinned and verbatim files untouched.
-- `tools/agent_preflight.py` checks G1, G3 (local branches only), G4 and G5; G2, G6, G7 and G8 stay with the agent.
+- `tools/agent_preflight.py` checks G1, G3 (all fetched branches, and open PRs when `gh` is available), G4 and G5, and warns on branch names outside the convention; G2, G6, G7 and G8 stay with the agent.
