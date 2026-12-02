@@ -151,9 +151,11 @@
         "the sensor concepts predate the repository by about three weeks (OBSERVED)",
         "several specs and code first appear as originator paste-ins, so they were produced elsewhere first, most likely the ChatGPT side (DERIVED; ChatGPT history not checked)",
         "the 2025-06-27 session is the earliest located point where Claude itself generated sensor specs (OBSERVED)",
-        "an earlier repo name, bio-symbolic-sensor-suite, and an Unlicense release appear in the 2025-07-30 paste; licence and name history to be checked against git history (OPEN)"
+        "the 2025-07-30 paste names bio-symbolic-sensor-suite and the Unlicense; neither appears in this repository's git history (README never mentions the Unlicense; LICENSE is MIT from 2025-07-09 and CC0 from 2026-09-23, commit 472a0a9). The paste describes a draft or a different repository (CHECKED against git)"
       ]
-    }
+    },
+    "git_day_one": "2025-07-09: initial commit, README, paternalism_index.py, complexity_inflation.py, demo_examples.py, requirements.txt — the two detectors Claude proposed on 2025-06-27 are among the first files",
+    "licence_history": "LICENSE: MIT (2025-07-09) → CC0 1.0 (2026-09-23, 472a0a9). README mentions MIT 2025-07-31..2025-09-06"
   },
   "original_reviewer_instructions": {
     "status": "VOID — to be supplied"

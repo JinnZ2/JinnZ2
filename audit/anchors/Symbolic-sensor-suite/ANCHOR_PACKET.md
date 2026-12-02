@@ -39,7 +39,8 @@ Session identifiers are kept in the private register, not here.
 - The sensor concepts predate the repository by about three weeks (OBSERVED).
 - Several specs and code first appear as paste-ins, so they were produced elsewhere first, most likely on the ChatGPT side (DERIVED; not checked).
 - 2025-06-27 is the earliest located point where Claude itself generated sensor specs (OBSERVED).
-- An earlier name, `bio-symbolic-sensor-suite`, and an Unlicense release appear in the 2025-07-30 paste; name and licence history still to be checked against git (OPEN).
+- The 2025-07-30 paste names `bio-symbolic-sensor-suite` and the Unlicense. Neither is in this repo's git: LICENSE is MIT from 2025-07-09 and CC0 from 2026-09-23 (`472a0a9`), and the README never mentions the Unlicense. The paste describes a draft or a different repo (CHECKED).
+- Day one in git (2025-07-09): `paternalism_index.py` and `complexity_inflation.py` are among the first files, the two detectors Claude proposed on 2025-06-27.
 
 ## Open — VOID until supplied
 
