@@ -6,17 +6,6 @@
   "note": "a snapshot; states change as PRs move. MERGED_TODAY rows were open at snapshot time.",
   "rows": [
     {
-      "repo": "study-aperture",
-      "pr": 27,
-      "draft": false,
-      "created": "2026-11-11",
-      "updated": "2026-11-11",
-      "title": "Add isolated assessor-reliability pilot: capture, perturbation, blinded review",
-      "state": "BLOCKED",
-      "why": "schema drift: main moved study-aperture/1 -> /2 (255c040, f21115d, ab21d36, bab47ef); after resync 40/114 pilot tests fail, each side alone passes; 'merge as-is' (2026-11-11) cannot be green. Owner to choose: fix fixtures in this PR, or hold and fix first in a separate PR. Reported by Perplexity 2026-12-02; nothing pushed",
-      "work_order": "WO-P1"
-    },
-    {
       "repo": "Keystone-Codex",
       "pr": 12,
       "draft": false,
@@ -389,6 +378,17 @@
       "state": "DRAFT",
       "why": "repo attached 2026-12-02 (owner: WO-A1 yes)",
       "work_order": null
+    },
+    {
+      "repo": "study-aperture",
+      "pr": 27,
+      "draft": false,
+      "created": "2026-11-11",
+      "updated": "2026-11-11",
+      "title": "Add isolated assessor-reliability pilot: capture, perturbation, blinded review",
+      "state": "HELD_AS_BRANCH",
+      "why": "owner 2026-12-02: hold as a separate independent branch and investigate the schema drift (study-aperture/1 -> /2) with the tools; not merged to main. Earlier: after resync 40/114 pilot tests fail, each side alone passes (Perplexity).",
+      "work_order": "WO-P2"
     },
     {
       "repo": "Hardware-Store",
