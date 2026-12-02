@@ -1,0 +1,335 @@
+WO-X1 return: PDF check of K1d, cross-model reproduction of WO-M4 (both builds)
+Date: 2026-12-02 (filed ~21:7 CST)
+Agent: Perplexity (Perplexity Computer). Model run as for this whole report:
+GLM 5.3 (Perplexity Computer, orchestrator model). Self-report; the runtime does
+not show it to the owner independently. This is NOT a Claude model, so under the
+order's rule the item-2 runs count as a second model.
+
+CC0.
+
+ITEM 1: PDF CHECK OF KIMI'S TRANSCRIPTION (K1d_TABLES_Kimi-K3.txt)
+
+Sources opened (primary PDFs, not Kimi's text):
+
+- Foken, T. 2008. The energy balance closure problem: an overview.
+  Ecological Applications 18(6):1351-1367. doi 10.1890/06-0922.1.
+  Bayreuth BayCEER mirror:
+  https://www.bayceer.uni-bayreuth.de/toek2/en/pub/pub/63238/Foken_2008.pdf
+  sha256 6cd9d5b9e64082148ddd5a0b6d58e01c72e0ef7e62aa9615cc4dc327e0518ee1,
+  17 PDF pages = journal pp. 1351-1367.
+- Wilson, K. et al. 2002. Energy balance closure at FLUXNET sites.
+  Agricultural and Forest Meteorology 113:223-243.
+  UNL DigitalCommons, https://digitalcommons.unl.edu/natrespapers/153
+  (PDF via viewcontent). sha256 of the retrieved PDF:
+  b13d156791256ea83cd826baba45495189715f4af2dfa39ea59c42c7bc342f4f,
+  23 PDF pages = journal pp. 223-243.
+  Retrieval note: a plain HTTP GET is served a bot-check page; the PDF was
+  fetched in a real browser session and saved byte-identical for hashing.
+  The PDF is text-based (not scanned); tables extract as text.
+
+Method: pdftotext -layout and PyMuPDF text extraction, cross-checked against
+rendered page images for every table cell reported below. Verdicts per cell:
+MATCH / DIFFERENT / NOT_IN_PDF / COULD_NOT_READ.
+
+SUMMARY COUNTS
+Foken Table 1: 5 rows x 4 numeric columns = 20 cells, all MATCH.
+Foken Table 2: 9 rows x 1 numeric column (residual) + row labels, all MATCH.
+Foken Table 3: 5 rows x 2 numeric columns (closure, class) + labels, all MATCH,
+including the p. 1353 text note.
+Wilson aggregate block: 13 value rows complete, all MATCH; 2 rows Kimi marked
+MISSING are resolved below (one value now supplied from the PDF, one confirmed
+absent from the printed table).
+DIFFERENT cells: 0. COULD_NOT_READ cells: 0.
+
+FOKEN 2008 TABLE 1 (journal p. 1351). Title as printed: "Typical errors of the
+components of the energy balance equation and horizontal scales and heights for
+the measurements of these components (Foken 1998a)." All cells MATCH:
+
+Component                          Error(%)  Energy(W/m2)  Scale(m)  Height(m)
+Latent heat flux                   5-20      20-50         100       2-10
+Sensible heat flux                 5-20      10-30         100       2-10
+Net radiation                      5-20      20-100        10        1-2
+Ground heat flux without storage   20-50     20-50         0.1       -0.02 to -0.1
+Storage term                       20-50     20-50         0.1-1     -0.02 to -0.1
+
+Note: the PDF prints the two sub-surface heights with a minus sign (depth below
+surface), as Kimi transcribed. Checked on the rendered page image, not only the
+text layer. Kimi's title text and the "(Foken 1998a)" attribution: MATCH.
+
+FOKEN 2008 TABLE 2 (journal p. 1352). Title as printed: "Results of the residual
+of the energy balance closure (percentage of the available energy) over low
+vegetation from different experiments (Foken 2008)." All 9 rows MATCH:
+
+Experiment                Reference                Residual(%)  Surface
+Muencheberg 1983 and 1984 Koitzsch et al. (1988)   14           winter wheat
+KUREX-88                  Tsvang et al. (1991)     23           different agricultural fields
+FIFE-89                   Kanemasu et al. (1992)    10           steppe
+TARTEX-90                 Foken et al. (1993)      33           barley and bare soil
+KUREX-91                  Panin et al. (1998)      33           different agricultural fields
+LINEX-96/2                Foken et al. (1997)      20           high grass
+LINEX-97/1                Foken (1998b)            32           short grass
+LITFASS-98                Beyrich et al. (2002b)   37           bare soil
+LITFASS-2003              Mauder et al. (2006)     20-30        different agricultural sites
+
+(Including umlauts: Muencheberg = Muencheberg with umlaut u in the PDF; surface
+wording identical to Kimi's transcription. All values, references and the range
+row 20-30: MATCH.)
+
+FOKEN 2008 TABLE 3 (journal p. 1354). Title as printed: "Comparison of the energy
+balance closure and the footprint class (see The findings: Experimental results:
+Tall vegetation) for five European Fluxnet sites (closure according to Aubinet et
+al. [2000]; for station GE3 (Solling) no footprint analysis is available)."
+All 5 rows MATCH:
+
+Station  Name                       Surface                                      Closure(%)  Footprint
+BE1      Vielsalm                  mixed Fagus sylvatica and Pseudotsuga menziesii  93        class 1
+GE2      Tharandt                  Picea abies                                     92        class 1
+FR2      Les Landes                Pinus pinaster                                  89        class 2
+GE1      Waldstein-Weidenbrunnen   Picea abies                                     77        class 2
+FR1      Hesse                     Fagus sylvatica                                 71        class 2
+
+Text note, journal p. 1353: "for the footprint class 1, the energy balance
+closure is better than 90% ... this comparison can only be presented for
+orientation." MATCH with Kimi's note row.
+
+WILSON 2002 AGGREGATE BLOCK. Each row: Kimi's quantity, PDF value, page, verdict.
+
+- OLS slope, all 50 site-years: range 0.53 to 0.99, mean 0.79 +- 0.01 (p. 227)
+  MATCH
+- OLS intercept: range -32.9 to 36.9 W m-2, mean 3.7 +- 2.0 W m-2 (p. 227)
+  MATCH
+- RMA slope / intercept: 0.83 +- 0.01 / -1.4 +- 1.8 W m-2 (p. 227) MATCH
+- MM slope at assumed random error in (Rn - G - S) of 10 / 20 / 40 / 50 %:
+  0.78 / 0.82 / 0.99 / 1.17 (p. 227) MATCH
+- Required random error in available energy for substantial closure
+  improvement: "Random errors of greater than 20% in available energy would be
+  required for substantial improvements in energy balance closure" (p. 227)
+  MATCH (Kimi: > 20 %)
+- Mean annual EBR: 0.84, ranging from 0.34 to 1.69 (text spans pp. 227-228)
+  MATCH
+- Daytime OLS slope (Rn > 0): mean 0.80 +- 0.02, ranging from 0.56 to 0.97
+  (p. 228) MATCH
+- Nighttime OLS slope (Rn < 0): 0.35 +- 0.03, ranging from -0.04 to 0.69,
+  mean r2 = 0.11 (p. 228) MATCH
+- Night summed EBR (all sites combined): 0.54 during the night (p. 228) MATCH
+- OLS slope below vs above annual median friction velocity: 0.73 below (r2
+  0.86, intercept 7.1) vs 0.81 above (r2 0.87, intercept 1.0); slope
+  significantly (P < 0.05) greater above the median in 41 of the 50 site-years
+  (p. 229) MATCH
+- Nocturnal data with u* < 0.25 m s-1: "When the mean friction velocity was
+  below 0.25 m s-1, the slope of the OLS regression was less than 0.50 for all
+  site-years" (p. 230) MATCH. The threshold is 0.25 m s-1; the slope value
+  (< 0.50) is dimensionless; the units column in K1d ("m s-1") belongs to the
+  threshold only. Same reading as the K1d units note already filed.
+- Seasonal mean OLS slope (19 site-years): mean slope increased from winter to
+  summer, averaging 0.66 in January and February to 0.80 in July and August
+  (p. 231) MATCH
+- Storage (S) effect, tall vegetation (26 site-years, height > 8 m): including
+  S increased the OLS slope by an average of 7%; mean intercept decreased from
+  2.1 to -0.8 W m-2 (p. 228) MATCH
+- Soil heat flux (G) effect: increased the average OLS slope for grasslands,
+  agricultural and chaparral sites by about 20%; only 3% at forested sites
+  (p. 228) MATCH
+
+WILSON ROWS KIMI MARKED MISSING
+
+1) r2 range, OLS all site-years. Kimi: "0.64 to [MISSING - render truncation]".
+   PDF p. 227: "The mean coefficient of determination (r2) was 0.86, ranging
+   from 0.64 to 0.96."
+   ANSWER: r2 upper bound = 0.96 (mean 0.86, range 0.64-0.96, p. 227).
+   Kimi's lower bound 0.64 MATCH; the missing upper bound is now supplied.
+
+2) Per-site rows (Wilson Tables 1-2, pp. 226-227). Kimi: "MISSING - image-only
+   in render". In the primary PDF:
+   - Table 1 (p. 226) lists the 22 sites with Location, Country, Vegetation,
+     Height (m), Max LAI, Terrain, IRGA type, Yrs. It carries no closure
+     statistics.
+   - Table 2 (p. 227, "Ordinary linear regression (OLR) coefficients for energy
+     balance closure for all site-years") has exactly five columns: n
+     (half-hours), Intercept (W m-2), Slope, r2, EBR. It has NO site-name,
+     site-ID or year column; rows are sorted ascending by slope. Checked both
+     in the text layer and on the rendered page image.
+   VERDICT: site-year-keyed per-site rows are NOT_IN_PDF. The 50 numeric rows
+   are readable and are transcribed verbatim below, but the printed table gives
+   no way to attribute a row to a site-year. The block reason in the empirical
+   fixtures (SOURCE_ROWS_IMAGE_ONLY) describes Kimi's UNL text render; in the
+   primary PDF the rows exist but are unlabeled. Either way the fixtures stay
+   BLOCKED; no value becomes available. Refinement, not a contradiction.
+
+   Wilson 2002 Table 2, all 50 rows as printed (n, Intercept W m-2, Slope, r2,
+   EBR; "b" = spurious EBR, summed available energy close to zero):
+
+   n      Intercept  Slope  r2   EBR
+   5129   3.5        0.55   0.80 0.56
+   3771   7.1        0.58   0.87 0.70
+   3324   16.8       0.60   0.64 0.77
+   3495   20.9       0.62   0.74 b
+   6197   29.7       0.64   0.74 0.82
+   6144   -10.1      0.65   0.83 1.00
+   8738   -0.8       0.68   0.85 0.68
+   14418  -0.7       0.69   0.85 1.20
+   11459  2.5        0.70   0.84 0.72
+   10227  6.0        0.70   0.83 0.74
+   9267   -12.3      0.71   0.87 1.03
+   7952   -18.3      0.72   0.86 0.59
+   9621   -6.9       0.72   0.86 0.66
+   3918   12.7       0.73   0.92 0.84
+   10712  -32.9      0.73   0.80 0.39
+   11267  7.7        0.74   0.88 0.82
+   12727  36.9       0.74   0.76 1.00
+   13834  11.3       0.75   0.84 0.86
+   14468  9.6        0.75   0.85 0.88
+   11561  8.4        0.75   0.86 0.83
+   9649   31.1       0.75   0.89 1.16
+   12016  3.1        0.75   0.88 0.78
+   9005   16.6       0.76   0.92 0.88
+   11789  -6.0       0.77   0.83 0.76
+   11058  -16.2      0.78   0.81 0.53
+   4032   2.6        0.78   0.87 0.81
+   4039   -5.4       0.79   0.85 0.62
+   4181   4.5        0.80   0.88 0.87
+   6848   -8.7       0.82   0.83 0.69
+   3846   16.3       0.83   0.92 0.93
+   4370   5.0        0.83   0.89 0.79
+   4896   7.4        0.84   0.96 0.93
+   14760  6.4        0.85   0.92 0.97
+   4150   4.1        0.85   0.85 0.92
+   12751  -1.2       0.85   0.90 0.84
+   5193   -12.5      0.85   0.95 0.73
+   15638  -5.3       0.85   0.87 0.69
+   2594   -2.1       0.85   0.94 0.83
+   13891  2.6        0.86   0.90 0.89
+   14198  -7.7       0.86   0.91 1.00
+   6357   28.6       0.87   0.86 1.09
+   3850   3.6        0.89   0.90 0.93
+   3864   6.6        0.89   0.87 0.34
+   14324  8.9        0.90   0.91 1.69
+   7993   -18.7      0.90   0.89 0.79
+   12064  31.5       0.91   0.91 1.17
+   14545  -15.2      0.92   0.92 0.77
+   13655  7.1        0.95   0.91 0.89
+   4670   -23.8      0.97   0.90 0.71
+   1883   32.6       0.99   0.79 b
+
+   Consistency of the 50 rows with the aggregate text: min slope 0.55 (not
+   0.53) and max r2 0.96 within the printed range; the aggregate text's 0.53
+   lower bound is not among the printed rows (the text says "ranging from 0.53
+   to 0.99"); recorded as printed, both readings kept side by side, not
+   reconciled. Kimi's transcription of the aggregate row is what the fixtures
+   use; the aggregate text itself is MATCH.
+
+ITEM 2: CROSS-MODEL REPRODUCTION OF WO-M4, BOTH BUILDS
+
+Model statement: run by GLM 5.3 (Perplexity Computer). Earlier WO-M4r, WO-M4b
+and the #362 build were run by this same operator's app self-reporting
+Claude Opus 5.5. GLM 5.3 is not a Claude model, so under the order's rule these
+runs count as a second model for both builds. Model identity is a self-report
+in all cases including this one.
+
+BUILD A: Simulators PR #360, head a465cd9b
+(branch manus/calibration/wo-m4-instruments-20261202, draft).
+
+- methodological-calibration unit tests:
+  PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p 'test_*.py'
+  Python 3.14.8 (Clang 23.1.3), Linux x86_64: Ran 101 tests, OK, exit 0.
+- Formal run A: clean clone at a465cd9b, run_calibration.py --isolation
+  --metamorphic --fixture-revision d0ba7b6... --implementation-revision a465cd9b.
+  VERDICT: PASS checks=3686 failed=0, exit 0; 124 records (119 EXECUTED,
+  3 BLOCKED, 2 NOT_EXECUTED) + 8 metamorphic files.
+- Formal run B: fresh git archive of the same tree. VERDICT: PASS checks=3686
+  failed=0, exit 0.
+- Comparison to results/formal_run_01, using the repo's own compare_runs.py
+  (canonical JSON, per-record, per-channel): 132/132 files IDENTICAL, 0
+  different, 0 missing. Differences by fixture: none. Differences by channel:
+  none. Only run metadata differs (duration, environment_manifest,
+  execution_command, implementation_revision, interpreter_version).
+- run_empirical.py, two runs (clean clone; git archive): VERDICT: PASS,
+  16 cases, 404 checks, 0 failed, both. All 16 records identical to the stored
+  results/empirical_mg001_wo_m4b/emp_a after canonical JSON, and identical
+  between the two runs. No difference by fixture or channel.
+- Environment axes varied vs formal_run_01: the reference run used Python
+  3.12.3 (GCC 13.3.0) on aarch64; this run used Python 3.14.8 (Clang 23.1.3)
+  on x86_64. Interpreter version, compiler and architecture all differ; all
+  outputs still identical.
+- Repeatability: run A was executed twice (an unlogged pass, then a logged
+  pass); 0 different records between them.
+
+BUILD B: Simulators PR #362, head 4618f2b0
+(branch perplexity/calibration/mg-independent-repro, draft).
+
+- Guard test tests/test_no_fixture_literals.py: PASS.
+- run_reproduction.py (its own runner): SIM-MG-001 134/134 PASS; SIM-MG-002
+  2819/2820 PASS, 1 FAIL; SIM-MG-003 579/604 PASS, 25 FAIL; ISOLATION 128/128;
+  METAMORPHIC 20/20; EMPIRICAL 110/110. Exit 0.
+- Comparison to its committed RESULTS.json: totals identical; 110/110 case
+  records identical; 0 differences in execution_status, fixture_identifier,
+  instrument_identifier, input_sha256; 0 assertion-level differences (every
+  assertion object byte-identical after canonical JSON). Differences by
+  fixture: none. Differences by channel: none. Only the command string and
+  output path differ (run metadata).
+- The 26 FAILs reproduce identically and are the two already-ruled points,
+  not new differences: 1x MG002-F01-P4-A072 (category list order; R-M4-1,
+  set comparison, GPT-6.2 adjudication qualified-confirmed) and 25x
+  MG003-C01 evidence tag PROPOSED-vs-DERIVED (R-M4-2, GPT-6.2 confirmed).
+  Under GLM 5.3 the same 26 comparisons fail in the same way.
+- Environment axes: reference RESULTS.json records interpreter 3.14.8
+  (Clang 23.1.3) and platform Linux-6.1.155-x86_64 — the same strings as this
+  run. So for build B the environment axis is NOT varied; only the model axis
+  differs (GLM 5.3 vs the builder's self-reported Claude Opus 5.5).
+
+Raw evidence (console logs, run outputs as deterministic tarballs, per-file
+sha256, comparison JSONs) filed on Simulators branch
+perplexity/calibration/wo-x1-cross-model-20261202 in wo-x1-cross-model-20261202/.
+
+ITEM 3: FIXTURES RESTING ON CHECKED CELLS
+
+No cell in item 1 came back DIFFERENT, so the conditional in the order does not
+trigger. Nothing was edited, no new freeze is proposed. For the record, the
+empirical fixtures rest on these cells, all verified MATCH against the primary
+PDFs:
+
+#360 fixtures/mg001_empirical.json (frozen at 46db5e3):
+- MG001-E01 (8 cases) <- Foken Table 2 point rows: FIFE-89 10, Muencheberg 14,
+  KUREX-88 23, TARTEX-90 33, KUREX-91 33, LINEX-96/2 20, LINEX-97/1 32,
+  LITFASS-98 37. All MATCH. LITFASS-2003 (range row) is not used.
+- MG001-E02 (2 cases) <- Foken Table 1 (all five component rows) + Wilson
+  aggregate (mean OLS slope 0.79 +- 0.01; MM slope at 20% assumed error 0.82;
+  required random error > 20%). All MATCH.
+- MG001-E03 (6 cases) <- Foken Table 3 (BE1 93, GE2 92, FR2 89, GE1 77, FR1 71,
+  class assignments) + the p. 1353 note. All MATCH.
+
+#362 empirical/fixtures.json (frozen at 8a47cf5):
+- EMP-MG001-E01 <- Foken Table 2 point rows. All MATCH.
+- EMP-MG001-E02-a/b <- Foken Table 1 + Wilson aggregate p. 227. All MATCH.
+- EMP-MG001-E03 <- Foken Table 3 + p. 1353 note. All MATCH.
+- EMP-MG001-E04 <- Wilson aggregate p. 227-228 (OLS slope/intercept, RMA, MM
+  slopes, > 20% bound, mean annual EBR). All MATCH.
+- EMP-MG001-E05 <- Wilson Tables 1-2 per-site rows: BLOCKED, rows null, no cell
+  used. Note refined above: site-keyed rows are NOT_IN_PDF; the 50 printed rows
+  are unlabeled. Stays BLOCKED either way.
+- EMP-MG002-E01 <- Treadway & McCloskey 1987, pp. 19-25. NOT CHECKED in this
+  order: the order names only the Foken and Wilson PDFs. Its verification
+  status is unchanged.
+- EMP-MG003-E01 <- Wilson aggregate p. 228-231 (day 0.80 +- 0.02, 0.56-0.97;
+  night 0.35 +- 0.03, -0.04 to 0.69, mean r2 0.11; night EBR 0.54; u* median
+  split 0.73 vs 0.81, 41 of 50; u* < 0.25 m s-1 threshold with slope < 0.50;
+  seasonal 0.66 to 0.80). All MATCH.
+
+REASONING BLOCK
+
+OBSERVED: every table cell and aggregate value in K1d's Foken Tables 1-3 and
+Wilson aggregate block, read from the primary PDFs listed above; the full run
+and comparison outputs for both builds (paths above); the fixture source maps.
+DERIVED: Kimi's transcription is cell-accurate for everything it asserts; the
+two gaps are now resolved (r2 upper bound 0.96; per-site rows not printed as
+site-keyed data in Wilson's Table 2); both WO-M4 builds reproduce byte-identical
+outputs under GLM 5.3, with the known 26 FAILs unchanged.
+PROPOSED: nothing. No edit, no new freeze, no policy change.
+OPEN: Treadway & McCloskey 1987 (EMP-MG002-E01) remains unchecked. The 0.53
+aggregate-text lower bound vs 0.55 lowest printed row in Wilson Table 2 is
+recorded side by side, not reconciled. Kimi's read-status ledger entries were
+not re-verified beyond the two named PDFs.
+FALSIFIER: any cell above re-read from the same PDFs with a different value;
+any future run of either build producing a different output for the same frozen
+inputs; a site-attribution for Wilson Table 2's rows appearing in the printed
+article.
