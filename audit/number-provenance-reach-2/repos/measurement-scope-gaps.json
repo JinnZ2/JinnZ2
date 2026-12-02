@@ -1,0 +1,15 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "gap-registers/WORKFORCE_EXTRACTION_CHAIN.md",
+  "line": 30,
+  "match": "31%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "cut-recoverability/cut_hops.py",
+  "line": 15,
+  "match": "PER_LINK = 0.1"
+ }
+]

@@ -1,0 +1,35 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "Signal-distortion.md",
+  "line": 42,
+  "match": "84.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Signal-distortion.md",
+  "line": 42,
+  "match": "50.7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Signal-distortion.md",
+  "line": 74,
+  "match": "15.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "protocols/rosetta_bridge.py",
+  "line": 120,
+  "match": "_DUALITY_BONUS = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "protocols/rosetta_bridge.py",
+  "line": 122,
+  "match": "_BRIDGE_BONUS = 0.08"
+ }
+]

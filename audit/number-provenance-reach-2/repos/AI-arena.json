@@ -1,0 +1,252 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "LLM-translation.md",
+  "line": 26,
+  "match": "confidence: 0.42",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "LOGOS.md",
+  "line": 49,
+  "match": "confidence: 0.61",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-argument-arena.md",
+  "line": 51,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-argument-arena.md",
+  "line": 53,
+  "match": "confidence: 0.62",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-argument-arena.md",
+  "line": 71,
+  "match": "confidence: 0.74",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-argument-arena.md",
+  "line": 315,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-argument-arena.md",
+  "line": 374,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-argument-arena.md",
+  "line": 374,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-argument-arena.md",
+  "line": 431,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-argument-arena.md",
+  "line": 434,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-argument-arena.md",
+  "line": 440,
+  "match": "4.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-argument-arena.md",
+  "line": 442,
+  "match": "confidence: 0.88",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-argument-arena.md",
+  "line": 455,
+  "match": "confidence: 0.92",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-argument-arena.md",
+  "line": 473,
+  "match": "1.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI-argument-arena.md",
+  "line": 473,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Scenario.md",
+  "line": 11,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Scenario.md",
+  "line": 17,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Physics-as-Truth.md",
+  "line": 85,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Physics-as-Truth.md",
+  "line": 85,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Physics-as-Truth.md",
+  "line": 130,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Physics-as-Truth.md",
+  "line": 232,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Genesis-block.md",
+  "line": 79,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Genesis-block.md",
+  "line": 79,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Genesis-block.md",
+  "line": 107,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Genesis-block.md",
+  "line": 109,
+  "match": "confidence=0.90",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Oracle-Oracle.md",
+  "line": 50,
+  "match": "confidence: 0.76",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Oracle.md",
+  "line": 279,
+  "match": "confidence: 0.58",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Contributors.md",
+  "line": 18,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/knowledge_archaeology.py",
+  "line": 166,
+  "match": "APPLICABLE_THRESHOLD = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/knowledge_archaeology.py",
+  "line": 167,
+  "match": "REVIEW_THRESHOLD = 0.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "arena/thermodynamics.py",
+  "line": 576,
+  "match": "DEFAULT_MAX_EFFICIENCY = 0.95"
+ },
+ {
+  "kind": "CODE",
+  "file": "arena/thermodynamics.py",
+  "line": 579,
+  "match": "FRICTION_PER_VARIABLE = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "arena/thermodynamics.py",
+  "line": 655,
+  "match": "MINOR_THRESHOLD = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "arena/thermodynamics.py",
+  "line": 656,
+  "match": "MODERATE_THRESHOLD = 0.25"
+ },
+ {
+  "kind": "CODE",
+  "file": "experimental/differential_interferometry.py",
+  "line": 194,
+  "match": "LOW_DIVERGENCE_THRESHOLD = 0.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "experimental/substrate_aware_audit_v2.py",
+  "line": 66,
+  "match": "CASCADE_THRESHOLD = 0.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "experimental/substrate_aware_audit_v2.py",
+  "line": 492,
+  "match": "EDGE_PASS_THRESHOLD = 0.6"
+ }
+]

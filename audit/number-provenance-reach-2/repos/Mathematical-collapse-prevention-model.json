@@ -1,0 +1,199 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 157,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 353,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 191,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/FALSIFICATION_LOG.md",
+  "line": 198,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/FALSIFICATION_LOG.md",
+  "line": 379,
+  "match": "6\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/FALSIFICATION_LOG.md",
+  "line": 526,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/FALSIFICATION_LOG.md",
+  "line": 526,
+  "match": "8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/FALSIFICATION_LOG.md",
+  "line": 527,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/FALSIFICATION_LOG.md",
+  "line": 527,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/FALSIFICATION_LOG.md",
+  "line": 564,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/FALSIFICATION_LOG.md",
+  "line": 657,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/measurement/dormancy.py",
+  "line": 118,
+  "match": "DEFAULT_K_E = 8.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/measurement/dormancy.py",
+  "line": 119,
+  "match": "DEFAULT_C_W = 5.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/measurement/dormancy.py",
+  "line": 120,
+  "match": "DEFAULT_C_H = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/measurement/dormancy.py",
+  "line": 125,
+  "match": "MIN_VIABLE_RESIDUAL = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/measurement/dormancy.py",
+  "line": 126,
+  "match": "MAX_USEFUL_RESIDUAL = 0.06"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/measurement/dormancy.py",
+  "line": 130,
+  "match": "DEFAULT_FOLD_COST = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/measurement/multi_model_peer_review.py",
+  "line": 67,
+  "match": "CV_STRONG = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/measurement/multi_model_peer_review.py",
+  "line": 68,
+  "match": "CV_MODERATE = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/measurement/multi_model_peer_review.py",
+  "line": 69,
+  "match": "CV_WEAK = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/measurement/multi_model_peer_review.py",
+  "line": 72,
+  "match": "IQR_FENCE_FACTOR = 1.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/measurement/validation_timeline_audit.py",
+  "line": 51,
+  "match": "UNKNOWN_DOMAIN_FLOOR_YEARS = 3.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/measurement/calibration.py",
+  "line": 40,
+  "match": "HORMESIS_MAX_GAIN = 1.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/measurement/calibration.py",
+  "line": 46,
+  "match": "ATP_DEATH_FLOOR = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/measurement/calibration.py",
+  "line": 47,
+  "match": "ATP_RECOVERY_CEILING = 0.25"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/measurement/calibration.py",
+  "line": 52,
+  "match": "BULDYREV_COEFFICIENT = 2.4554"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/measurement/early_warning.py",
+  "line": 89,
+  "match": "SIGNIFICANCE_P = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/measurement/early_warning.py",
+  "line": 98,
+  "match": "GENERIC_EWS_DETECTION_RATE = 0.678"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/measurement/ai_forecast_audit.py",
+  "line": 131,
+  "match": "SYSTEMATIC_BIAS_THRESHOLD = 0.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/measurement/ai_forecast_audit.py",
+  "line": 185,
+  "match": "HUMAN_LABOR_HOURS_PER_YEAR = 2000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "tests/test_coupling_optimum_claims.py",
+  "line": 202,
+  "match": "DELTA = 0.1"
+ }
+]

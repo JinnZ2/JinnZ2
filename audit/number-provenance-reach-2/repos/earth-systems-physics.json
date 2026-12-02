@@ -1,0 +1,3508 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "REVIEW.md",
+  "line": 552,
+  "match": "Confidence cap of 0.94",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "kicked_relaxor_synthesis.md",
+  "line": 95,
+  "match": "99.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 361,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 405,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 406,
+  "match": "1.5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 409,
+  "match": "3\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 506,
+  "match": "1.1\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 508,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 533,
+  "match": "38%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 536,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 537,
+  "match": "96.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 537,
+  "match": "87%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 540,
+  "match": "31.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 540,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 541,
+  "match": "71%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 542,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 542,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 543,
+  "match": "67%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 545,
+  "match": "76.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 546,
+  "match": "93.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 547,
+  "match": "0.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 549,
+  "match": "32%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 550,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 550,
+  "match": "34%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 550,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 550,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 550,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 551,
+  "match": "31%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 552,
+  "match": "1.89x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 560,
+  "match": "81.8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 560,
+  "match": "18.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 560,
+  "match": "0.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 561,
+  "match": "0.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 562,
+  "match": "99.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 859,
+  "match": "700\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 859,
+  "match": "200\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research.md",
+  "line": 112,
+  "match": "99.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research.md",
+  "line": 158,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research.md",
+  "line": 159,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research.md",
+  "line": 379,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research.md",
+  "line": 379,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research.md",
+  "line": 380,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research.md",
+  "line": 387,
+  "match": "5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ARCHIVE_SITING_BIAS.md",
+  "line": 67,
+  "match": "7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ARCHIVE_SITING_BIAS.md",
+  "line": 68,
+  "match": "54%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ARCHIVE_SITING_BIAS.md",
+  "line": 70,
+  "match": "24%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ARCHIVE_SITING_BIAS.md",
+  "line": 106,
+  "match": "91%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ARCHIVE_SITING_BIAS.md",
+  "line": 111,
+  "match": "54%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ARCHIVE_SITING_BIAS.md",
+  "line": 208,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "FINANCIAL_ENERGY_FOOTPRINT.md",
+  "line": 105,
+  "match": "2 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "intersecting_projects/komatsu_ahs_input_scaffold.md",
+  "line": 48,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "intersecting_projects/komatsu_ahs_input_scaffold.md",
+  "line": 136,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "intersecting_projects/komatsu_ahs_input_scaffold.md",
+  "line": 136,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "intersecting_projects/komatsu_ahs_input_scaffold.md",
+  "line": 136,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "intersecting_projects/komatsu_ahs_input_scaffold.md",
+  "line": 138,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "intersecting_projects/komatsu_ahs_input_scaffold.md",
+  "line": 138,
+  "match": "13%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "intersecting_projects/komatsu_ahs_input_scaffold.md",
+  "line": 206,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "intersecting_projects/komatsu_ahs_input_scaffold.md",
+  "line": 207,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "intersecting_projects/komatsu_ahs_input_scaffold.md",
+  "line": 208,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "intersecting_projects/komatsu_ahs_input_scaffold.md",
+  "line": 223,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "intersecting_projects/komatsu_ahs_input_scaffold.md",
+  "line": 223,
+  "match": "13%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "intersecting_projects/demo_corpus_audit.md",
+  "line": 36,
+  "match": "1X",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "intersecting_projects/demo_corpus_audit.md",
+  "line": 106,
+  "match": "12%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "intersecting_projects/automation_gap_audit.md",
+  "line": 115,
+  "match": "60%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/impacts.md",
+  "line": 12,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/impacts.md",
+  "line": 22,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/impacts.md",
+  "line": 45,
+  "match": "62%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/impacts.md",
+  "line": 59,
+  "match": "13%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/impacts.md",
+  "line": 59,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/impacts.md",
+  "line": 61,
+  "match": "78%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/impacts.md",
+  "line": 63,
+  "match": "4.8\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/impacts.md",
+  "line": 72,
+  "match": "28%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/impacts.md",
+  "line": 72,
+  "match": "72%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/impacts.md",
+  "line": 79,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/impacts.md",
+  "line": 79,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/impacts.md",
+  "line": 88,
+  "match": "62%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/impacts.md",
+  "line": 88,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/impacts.md",
+  "line": 98,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/README.md",
+  "line": 19,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/README.md",
+  "line": 48,
+  "match": "31%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/README.md",
+  "line": 50,
+  "match": "7.9\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/README.md",
+  "line": 195,
+  "match": "134\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/README.md",
+  "line": 195,
+  "match": "134\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/README.md",
+  "line": 222,
+  "match": "27%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/README.md",
+  "line": 222,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/README.md",
+  "line": 240,
+  "match": "98%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/README.md",
+  "line": 382,
+  "match": "84%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/README.md",
+  "line": 421,
+  "match": "2.4\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/README.md",
+  "line": 426,
+  "match": "7.9\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/README.md",
+  "line": 465,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/README.md",
+  "line": 475,
+  "match": "1.43\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/README.md",
+  "line": 481,
+  "match": "3.6\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/README.md",
+  "line": 515,
+  "match": "0.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/README.md",
+  "line": 515,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/README.md",
+  "line": 569,
+  "match": "62%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/README.md",
+  "line": 569,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "boundary_waters/README.md",
+  "line": 662,
+  "match": "93%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ai_reference/composition_recipes.md",
+  "line": 517,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ai_reference/glossary.md",
+  "line": 460,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ai_reference/glossary.md",
+  "line": 461,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "biocarbon_stack/README.md",
+  "line": 48,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "biocarbon_stack/Next.md",
+  "line": 148,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "biocarbon_stack/docs/AUDIT_FINDINGS.md",
+  "line": 29,
+  "match": "43%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "biocarbon_stack/docs/AUDIT_FINDINGS.md",
+  "line": 35,
+  "match": "9%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "biocarbon_stack/docs/AUDIT_FINDINGS.md",
+  "line": 36,
+  "match": "43%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "biocarbon_stack/docs/AUDIT_FINDINGS.md",
+  "line": 37,
+  "match": "7%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "biocarbon_stack/docs/AUDIT_FINDINGS.md",
+  "line": 38,
+  "match": "21%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "biocarbon_stack/docs/AUDIT_FINDINGS.md",
+  "line": 39,
+  "match": "10%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "biocarbon_stack/docs/AUDIT_FINDINGS.md",
+  "line": 40,
+  "match": "9%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "biocarbon_stack/docs/AUDIT_FINDINGS.md",
+  "line": 41,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "biocarbon_stack/docs/AUDIT_FINDINGS.md",
+  "line": 125,
+  "match": "0.6%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "biocarbon_stack/docs/AUDIT_FINDINGS.md",
+  "line": 151,
+  "match": "1.4%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "biocarbon_stack/docs/AUDIT_FINDINGS.md",
+  "line": 153,
+  "match": "1%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "biocarbon_stack/docs/AUDIT_FINDINGS.md",
+  "line": 166,
+  "match": "45%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "biocarbon_stack/docs/AUDIT_FINDINGS.md",
+  "line": 173,
+  "match": "90%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "biocarbon_stack/docs/AUDIT_FINDINGS.md",
+  "line": 184,
+  "match": "64%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "biocarbon_stack/docs/AUDIT_FINDINGS.md",
+  "line": 185,
+  "match": "10%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "oil_phase_shift/README.md",
+  "line": 46,
+  "match": "34%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "oil_phase_shift/README.md",
+  "line": 46,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "oil_phase_shift/README.md",
+  "line": 47,
+  "match": "37%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "oil_phase_shift/README.md",
+  "line": 47,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "oil_phase_shift/README.md",
+  "line": 68,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "oil_phase_shift/README.md",
+  "line": 69,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "oil_phase_shift/README.md",
+  "line": 189,
+  "match": "99.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "oil_phase_shift/README.md",
+  "line": 201,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/cpr_composition/PREREGISTRATION.md",
+  "line": 42,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/cpr_composition/PREREGISTRATION.md",
+  "line": 43,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/cpr_composition/PREREGISTRATION.md",
+  "line": 102,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/cpr_composition/PREREGISTRATION.md",
+  "line": 133,
+  "match": "43%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/cpr_composition/README.md",
+  "line": 25,
+  "match": "43%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/cpr_composition/README.md",
+  "line": 92,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "extraction_dynamics/README.md",
+  "line": 205,
+  "match": "2.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "extraction_dynamics/README.md",
+  "line": 206,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "extraction_dynamics/README.md",
+  "line": 208,
+  "match": "2.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_2_ionosphere.py",
+  "line": 286,
+  "match": "FIELD_COUPLING_REGIME_BREAK_THRESHOLD = 0.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "archive_siting_bias.py",
+  "line": 220,
+  "match": "CH4_LIFETIME_YR = 9.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "archive_siting_bias.py",
+  "line": 566,
+  "match": "DEFAULT_DRIFT_ENVELOPE = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "geothermal_refugia.py",
+  "line": 29,
+  "match": "K_ICE = 2.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "geothermal_refugia.py",
+  "line": 30,
+  "match": "RHO_ICE = 917.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "geothermal_refugia.py",
+  "line": 31,
+  "match": "L_F = 334000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "geothermal_refugia.py",
+  "line": 34,
+  "match": "T_FREEZE_SEAWATER = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "geothermal_refugia.py",
+  "line": 35,
+  "match": "EARTH_AREA_KM2 = 510000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "geothermal_refugia.py",
+  "line": 36,
+  "match": "SEC_PER_YR = 31560000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "earth_physics_constraints.py",
+  "line": 44,
+  "match": "S0 = 1361.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "earth_physics_constraints.py",
+  "line": 48,
+  "match": "CP = 1004.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "earth_physics_constraints.py",
+  "line": 50,
+  "match": "R_E = 6371000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_1_magnetosphere.py",
+  "line": 24,
+  "match": "M_EARTH = 8e+22"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_1_magnetosphere.py",
+  "line": 26,
+  "match": "FIELD_WEAKENING_CRITICAL_FRACTION = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "thermodynamic_price_guard.py",
+  "line": 49,
+  "match": "HUMAN_BASAL_KWH_PER_DAY = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "thermodynamic_price_guard.py",
+  "line": 50,
+  "match": "HUMAN_WORK_OUTPUT_KWH_PER_HR = 0.075"
+ },
+ {
+  "kind": "CODE",
+  "file": "thermodynamic_price_guard.py",
+  "line": 51,
+  "match": "HUMAN_SUPPORT_MULTIPLIER = 8.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquifer_pressure_head.py",
+  "line": 30,
+  "match": "THRESHOLD_LIQUEFACTION = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "banded_crystal_computer.py",
+  "line": 62,
+  "match": "GAMMA = 176085970000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "magnonic_sublayer.py",
+  "line": 22,
+  "match": "GAMMA = 176085970000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "skyrmion_phonon_coupling.py",
+  "line": 83,
+  "match": "GAMMA_E = 176085970000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "skyrmion_phonon_coupling.py",
+  "line": 88,
+  "match": "V_SOUND_TYPICAL = 5000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "earth_systems_electromagnetic_constraint_2026.py",
+  "line": 35,
+  "match": "WMM2025_VALID_START = 2025.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "earth_systems_electromagnetic_constraint_2026.py",
+  "line": 36,
+  "match": "WMM2025_VALID_END = 2030.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "cavity_optomagnonics.py",
+  "line": 23,
+  "match": "GAMMA = 176085970000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "confined_magnon_polaron.py",
+  "line": 27,
+  "match": "GAMMA = 176085970000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 76,
+  "match": "AUG_2026_SAT_C = 16.96"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 77,
+  "match": "AUG_2026_ANOM_1991_2020_C = 0.85"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 78,
+  "match": "AUG_2026_ANOM_PREINDUSTRIAL_C = 1.65"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 82,
+  "match": "JUL_2023_SAT_C = 16.95"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 83,
+  "match": "JUL_2023_ANOM_1991_2020_C = 0.72"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 84,
+  "match": "TIE_TOLERANCE_C = 0.01"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 88,
+  "match": "AUG_2023_2024_SAT_C = 16.82"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 89,
+  "match": "AUG_2023_2024_ANOM_1991_2020_C = 0.71"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 92,
+  "match": "RUNNING_12MO_SEP2025_AUG2026_C = 1.48"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 93,
+  "match": "RUNNING_12MO_SEP2023_AUG2024_C = 1.64"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 97,
+  "match": "JJA_2026_ANOM_C = 0.69"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 98,
+  "match": "JJA_2024_ANOM_C = 0.69"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 99,
+  "match": "JJA_2023_ANOM_C = 0.66"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 105,
+  "match": "PARIS_THRESHOLD_C = 1.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 112,
+  "match": "TREND_C_PER_YR_APPROX = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 119,
+  "match": "SST_EXTRAPOLAR_AUG_2026_C = 21.07"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 120,
+  "match": "SST_EXTRAPOLAR_PREV_AUG_RECORD_C = 20.98"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 121,
+  "match": "SST_EXTRAPOLAR_DAILY_RECORD_C = 21.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 123,
+  "match": "SST_EXTRAPOLAR_PREV_DAILY_RECORD_C = 21.09"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 135,
+  "match": "NOAA_AUG_2026_ANOM_20TH_CENTURY_C = 1.32"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 136,
+  "match": "NOAA_AUG_2026_ANOM_20TH_CENTURY_F = 2.38"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 138,
+  "match": "NOAA_MARGIN_OVER_2023_2024_C = 0.08"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 139,
+  "match": "NOAA_RECORD_WARM_SURFACE_FRACTION = 0.132"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 152,
+  "match": "ARCTIC_ICE_AUG_2026_MKM2 = 5.56"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 154,
+  "match": "ARCTIC_ICE_AUG_2026_ABOVE_2012_MKM2 = 0.84"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 155,
+  "match": "ANTARCTIC_ICE_AUG_2026_MKM2 = 16.46"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 165,
+  "match": "NINO34_WEEKLY_AUG_2026_C = 2.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 166,
+  "match": "NINO34_RELATIVE_WEEK_ENDING_30_AUG_C = 2.45"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 167,
+  "match": "CPC_P_VERY_STRONG_WINTER_2026_27 = 0.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 169,
+  "match": "NINO34_PREVIOUS_RECORD_C = 2.75"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 172,
+  "match": "BERKELEY_JUL_2026_ANOM_C = 1.56"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 173,
+  "match": "BERKELEY_JUL_2026_UNCERTAINTY_C = 0.09"
+ },
+ {
+  "kind": "CODE",
+  "file": "global_temperature_august_2026.py",
+  "line": 175,
+  "match": "BERKELEY_P_2026_WARMEST_YEAR = 0.69"
+ },
+ {
+  "kind": "CODE",
+  "file": "aluminum_atmospheric_injection_cascade_2026.py",
+  "line": 37,
+  "match": "MAGNETITE_COHERENCE_BASELINE = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "aluminum_atmospheric_injection_cascade_2026.py",
+  "line": 42,
+  "match": "IONOSPHERIC_PLASMA_DENSITY = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "aluminum_atmospheric_injection_cascade_2026.py",
+  "line": 43,
+  "match": "IONOSPHERIC_CONDUCTIVITY = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "aluminum_atmospheric_injection_cascade_2026.py",
+  "line": 44,
+  "match": "SCHUMANN_RESONANCE_BASELINE_HZ = 7.83"
+ },
+ {
+  "kind": "CODE",
+  "file": "aluminum_atmospheric_injection_cascade_2026.py",
+  "line": 47,
+  "match": "ATMOSPHERIC_CHARGE_GRADIENT = 130.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "aluminum_atmospheric_injection_cascade_2026.py",
+  "line": 48,
+  "match": "ATMOSPHERIC_CHEMISTRY_INTEGRITY = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "aluminum_atmospheric_injection_cascade_2026.py",
+  "line": 49,
+  "match": "OZONE_LAYER_INTEGRITY = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "aluminum_atmospheric_injection_cascade_2026.py",
+  "line": 54,
+  "match": "ALUMINUM_REACTIVITY_FACTOR = 0.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "constraint_accountability_chain.py",
+  "line": 66,
+  "match": "DELTA_THRESHOLD = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_0_electromagnetics.py",
+  "line": 182,
+  "match": "M_EARTH = 8e+22"
+ },
+ {
+  "kind": "CODE",
+  "file": "multi_channel_coupling.py",
+  "line": 20,
+  "match": "GAMMA = 176085970000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "drone_pollination_eroi.py",
+  "line": 50,
+  "match": "DRONE_MANUFACTURE_MJ = 500.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "drone_pollination_eroi.py",
+  "line": 56,
+  "match": "DRONE_MAINTENANCE_MJ_PER_YEAR = 20.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "drone_pollination_eroi.py",
+  "line": 57,
+  "match": "AI_CONTROL_COMPUTE_MJ_PER_DRONE_PER_YEAR = 50.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "magnon_polaron_hybridization.py",
+  "line": 23,
+  "match": "GAMMA = 176085970000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 57,
+  "match": "CO2_PPM_2025 = 425.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 58,
+  "match": "CO2_PPM_UNCERTAINTY = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 59,
+  "match": "CO2_PCT_ABOVE_PREINDUSTRIAL = 53.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 61,
+  "match": "CH4_PPB_2025 = 1935.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 62,
+  "match": "CH4_PCT_ABOVE_PREINDUSTRIAL = 166.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 64,
+  "match": "N2O_PPB_2025 = 338.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 65,
+  "match": "N2O_PCT_ABOVE_PREINDUSTRIAL = 26.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 76,
+  "match": "CO2_PPM_PREINDUSTRIAL = 278.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 107,
+  "match": "OCEAN_SHARE_OF_EXCESS_HEAT = 0.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 109,
+  "match": "GMSL_MM_ABOVE_1993 = 111.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 112,
+  "match": "SLR_THERMAL_MM_YR = 1.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 113,
+  "match": "SLR_MASS_MM_YR = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 117,
+  "match": "MARINE_HEATWAVE_OCEAN_FRACTION = 0.87"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 126,
+  "match": "ARCTIC_AMPLIFICATION_FACTOR = 3.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 138,
+  "match": "MULTIYEAR_ICE_KM2_2025 = 95000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 139,
+  "match": "MULTIYEAR_ICE_KM2_MEAN_2005_2024 = 326000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 140,
+  "match": "MULTIYEAR_ICE_KM2_MEAN_1985_2004 = 1720000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 161,
+  "match": "GLACIER_LOSS_M_WE_2025 = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 163,
+  "match": "GLACIER_LOSS_SHARE_LAST_DECADE = 0.41"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 176,
+  "match": "MELISSA_MAX_WIND_MPH = 190.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 177,
+  "match": "MELISSA_MIN_PRESSURE_HPA = 892.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "state_of_the_climate_2025.py",
+  "line": 180,
+  "match": "MELISSA_DAMAGE_USD_BILLION = 12.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "earth_magnomechanical.py",
+  "line": 24,
+  "match": "GAMMA = 176085970000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "cold_climate_crystal.py",
+  "line": 48,
+  "match": "GAMMA = 176085970000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "antarctic_slr_2026.py",
+  "line": 63,
+  "match": "MM_PER_INCH = 25.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "antarctic_slr_2026.py",
+  "line": 180,
+  "match": "GT_PER_MM_GMSL = 361.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_4_hydrosphere.py",
+  "line": 50,
+  "match": "R_E = 6371000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_4_hydrosphere.py",
+  "line": 151,
+  "match": "AMOC_DENSITY_GRADIENT_CRITICAL = 0.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "crystal_device_gradient.py",
+  "line": 50,
+  "match": "GAMMA = 176085970000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "soil_interface.py",
+  "line": 21,
+  "match": "EH_SUBOXIC_THRESHOLD_MV = 300.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "soil_interface.py",
+  "line": 22,
+  "match": "SOM_COLLAPSE_THRESHOLD_KGM2 = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "soil_interface.py",
+  "line": 25,
+  "match": "DECOMP_BASE_RATE_YR = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "soil_interface.py",
+  "line": 26,
+  "match": "DECOMP_Q10 = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "soil_interface.py",
+  "line": 28,
+  "match": "TOTAL_SOIL_POROSITY = 0.45"
+ },
+ {
+  "kind": "CODE",
+  "file": "soil_interface.py",
+  "line": 29,
+  "match": "N_FIXATION_BASELINE_GM2_YR = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "hormuz_cascade_audit.py",
+  "line": 37,
+  "match": "J_PER_KCAL = 4184.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "hormuz_cascade_audit.py",
+  "line": 38,
+  "match": "KCAL_PER_PERSON_DAY = 2100.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "hormuz_cascade_audit.py",
+  "line": 42,
+  "match": "HB_ENERGY_PER_KG_N = 36000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "hormuz_cascade_audit.py",
+  "line": 43,
+  "match": "NG_LHV = 50000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "hormuz_cascade_audit.py",
+  "line": 48,
+  "match": "KCAL_PER_KG_GRAIN = 3300.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "hormuz_cascade_audit.py",
+  "line": 49,
+  "match": "N_PER_KG_GRAIN = 0.018"
+ },
+ {
+  "kind": "CODE",
+  "file": "hormuz_cascade_audit.py",
+  "line": 52,
+  "match": "GLOBAL_N_TRADE_FRAC_HORMUZ = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "hormuz_cascade_audit.py",
+  "line": 53,
+  "match": "GLOBAL_UREA_FRAC_HORMUZ = 0.34"
+ },
+ {
+  "kind": "CODE",
+  "file": "hormuz_cascade_audit.py",
+  "line": 54,
+  "match": "GLOBAL_LNG_FRAC_HORMUZ = 0.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "hormuz_cascade_audit.py",
+  "line": 57,
+  "match": "GLOBAL_POP = 8100000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "hormuz_cascade_audit.py",
+  "line": 58,
+  "match": "POP_DEPENDENT_ON_IMPORT_N = 1070000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "hormuz_cascade_audit.py",
+  "line": 59,
+  "match": "WFP_ACUTE_HUNGER_INCREMENT = 45000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "hormuz_cascade_audit.py",
+  "line": 62,
+  "match": "SOLAR_MIN_YIELD_PENALTY_LOW = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "hormuz_cascade_audit.py",
+  "line": 63,
+  "match": "SOLAR_MIN_YIELD_PENALTY_HIGH = 0.08"
+ },
+ {
+  "kind": "CODE",
+  "file": "cascade_transfer_demo.py",
+  "line": 153,
+  "match": "E_OFF = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "stommel_amoc.py",
+  "line": 19,
+  "match": "B_S = 0.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "stommel_amoc.py",
+  "line": 20,
+  "match": "K_FLOW = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "stommel_amoc.py",
+  "line": 21,
+  "match": "T_R = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "stommel_amoc.py",
+  "line": 22,
+  "match": "DT_ATM = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "skyrmion_rkky.py",
+  "line": 67,
+  "match": "GAMMA_E = 176085970000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "earth_systems_constraints_2026.py",
+  "line": 50,
+  "match": "GLACIER_LOSS_SHARE_LAST_DECADE = 0.41"
+ },
+ {
+  "kind": "CODE",
+  "file": "earth_systems_constraints_2026.py",
+  "line": 52,
+  "match": "SLR_FROM_GLACIER_2025_MM = 1.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "earth_systems_constraints_2026.py",
+  "line": 53,
+  "match": "SLR_PROJECTION_2100_M_HIGH_EMISSION = 2.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "earth_systems_constraints_2026.py",
+  "line": 54,
+  "match": "SLR_PROJECTION_2150_M_HIGH_EMISSION = 3.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 23,
+  "match": "SOLAR_CONSTANT_WM2 = 1361.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 24,
+  "match": "EARTH_SURFACE_AREA_M2 = 510100000000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 25,
+  "match": "LAND_AREA_M2 = 148900000000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 26,
+  "match": "OCEAN_AREA_M2 = 361200000000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 27,
+  "match": "SECONDS_PER_YEAR = 31560000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 28,
+  "match": "L_V_J_KG = 2501000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 31,
+  "match": "ALBEDO_NATURAL = 0.306"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 35,
+  "match": "OLR_BASELINE_WM2 = 239.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 37,
+  "match": "CURRENT_IMBALANCE_WM2 = 0.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 43,
+  "match": "MAX_ADDITIONAL_FORCING_WM2 = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 45,
+  "match": "CLIMATE_SENSITIVITY_K_PER_WM2 = 0.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 55,
+  "match": "WASTE_HEAT_W_PER_PERSON = 2250.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 59,
+  "match": "UHI_ALBEDO_DELTA = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 60,
+  "match": "UHI_LOCAL_HEAT_FLUX_WM2 = 30.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 65,
+  "match": "GLOBAL_DC_ENERGY_EJ_YR = 0.72"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 66,
+  "match": "DC_PUE = 1.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 88,
+  "match": "WATER_PUMP_ENERGY_KWH_M3 = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 89,
+  "match": "GLOBAL_FRESHWATER_USE_KM3_YR = 4000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 95,
+  "match": "WATER_EVP_DISRUPTION_FRACTION = 0.01"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 107,
+  "match": "AMAZON_DEFORESTATION_THRESHOLD = 0.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 108,
+  "match": "AMAZON_WARMING_THRESHOLD_C = 4.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 111,
+  "match": "PERMAFROST_THRESHOLD_C = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "stabilizing_capacity.py",
+  "line": 114,
+  "match": "SOIL_COLLAPSE_SOM_KGM2 = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "resonance_amplification_test.py",
+  "line": 153,
+  "match": "P_CENTER = 17.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "resonance_amplification_test.py",
+  "line": 154,
+  "match": "P_LOW = 12.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_3_atmosphere.py",
+  "line": 25,
+  "match": "O2_BASELINE_FRAC = 0.2095"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_3_atmosphere.py",
+  "line": 37,
+  "match": "R_E = 6371000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_minus1_orbital.py",
+  "line": 73,
+  "match": "S0_TSI = 1361.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_minus1_orbital.py",
+  "line": 74,
+  "match": "SIDEREAL_YEAR_S = 31558150.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_minus1_orbital.py",
+  "line": 75,
+  "match": "TROPICAL_YEAR_S = 31556930.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_minus1_orbital.py",
+  "line": 78,
+  "match": "I_EARTH = 8.034e+37"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_minus1_orbital.py",
+  "line": 79,
+  "match": "M_MOON_OVER_EARTH = 0.0123"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_minus1_orbital.py",
+  "line": 80,
+  "match": "A_MOON = 384400000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_minus1_orbital.py",
+  "line": 82,
+  "match": "M_SUN = 1.98892e+30"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_minus1_orbital.py",
+  "line": 127,
+  "match": "_E_MEAN = 0.0167"
+ },
+ {
+  "kind": "CODE",
+  "file": "device_scaling.py",
+  "line": 22,
+  "match": "GAMMA = 176085970000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_5_lithosphere.py",
+  "line": 26,
+  "match": "R_E = 6371000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "electrostatic_transducer.py",
+  "line": 27,
+  "match": "GAMMA = 176085970000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 63,
+  "match": "M_O2 = 31.9988"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 64,
+  "match": "RHO_SEAWATER = 1.025"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 65,
+  "match": "RHO_FRESHWATER = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 66,
+  "match": "O2_MOLE_FRACTION_AIR = 0.2095"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 67,
+  "match": "P_ATM_KPA = 101.325"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 78,
+  "match": "HYPOXIA_MG_L = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 80,
+  "match": "ANOXIA_MG_L = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 81,
+  "match": "SUBOXIC_UMOL_KG = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 82,
+  "match": "OMZ_UMOL_KG = 70.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 85,
+  "match": "N2O_GWP100 = 273.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 86,
+  "match": "CH4_GWP100 = 27.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 93,
+  "match": "OCEAN_O2_LOSS_PCT_1960_2010 = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 94,
+  "match": "OCEAN_O2_LOSS_PMOL_1960_2010 = 4.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 95,
+  "match": "OCEAN_O2_LOSS_PMOL_UNCERTAINTY = 2.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 96,
+  "match": "ANOXIC_VOLUME_MULTIPLIER_SINCE_1960 = 4.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 97,
+  "match": "OMZ_AREA_EXPANSION_KM2_SINCE_1960 = 4500000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 98,
+  "match": "OCEAN_O2_INVENTORY_PMOL = 227.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 105,
+  "match": "LAKE_SURFACE_O2_DECLINE_PCT = 5.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 106,
+  "match": "LAKE_DEEP_O2_DECLINE_PCT = 18.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 107,
+  "match": "LAKE_DEOX_RATE_VS_OCEAN = 9.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 114,
+  "match": "HYPOXIC_VOLUME_FRACTION_PRESENT = 0.015"
+ },
+ {
+  "kind": "CODE",
+  "file": "aquatic_deoxygenation.py",
+  "line": 115,
+  "match": "HYPOXIC_VOLUME_FRACTION_REFERENCE = 0.005"
+ },
+ {
+  "kind": "CODE",
+  "file": "ringwoodite_phase.py",
+  "line": 20,
+  "match": "P_410_GPA = 13.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "ringwoodite_phase.py",
+  "line": 21,
+  "match": "P_525_GPA = 17.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "ringwoodite_phase.py",
+  "line": 22,
+  "match": "P_660_GPA = 23.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "ringwoodite_phase.py",
+  "line": 23,
+  "match": "RHO_TZ = 3700.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "ringwoodite_phase.py",
+  "line": 27,
+  "match": "CLAPEYRON_660_MPA_PER_K = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_7_infrastructure.py",
+  "line": 38,
+  "match": "OMEGA_EFF_DEFAULT = 0.01"
+ },
+ {
+  "kind": "CODE",
+  "file": "co2_cascade.py",
+  "line": 30,
+  "match": "KH_CO2_25C = 0.034"
+ },
+ {
+  "kind": "CODE",
+  "file": "co2_cascade.py",
+  "line": 32,
+  "match": "DH_CO2 = 19400.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "fuel_load_ratchet.py",
+  "line": 24,
+  "match": "TAU_F = 25.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "fuel_load_ratchet.py",
+  "line": 25,
+  "match": "F_SAFE = 0.35"
+ },
+ {
+  "kind": "CODE",
+  "file": "fuel_load_ratchet.py",
+  "line": 26,
+  "match": "F_CRIT = 0.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "stressor_nonadditivity.py",
+  "line": 22,
+  "match": "DROUGHT = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "stressor_nonadditivity.py",
+  "line": 23,
+  "match": "E_WARM = 0.03"
+ },
+ {
+  "kind": "CODE",
+  "file": "stressor_nonadditivity.py",
+  "line": 24,
+  "match": "E_CO2 = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "energy_audit.py",
+  "line": 28,
+  "match": "EARTH_SURFACE_AREA = 510000000000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "amoc_hysteresis_gate.py",
+  "line": 21,
+  "match": "EWS_BAND = 40.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "cascade_engine.py",
+  "line": 228,
+  "match": "_AMOC_PW_COUPLING_BOUND_MM = 38.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_0_emag.py",
+  "line": 90,
+  "match": "M_DIPOLE_PRESENT = 8e+22"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_0_emag.py",
+  "line": 93,
+  "match": "R_EARTH = 6371000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "layer_0_emag.py",
+  "line": 95,
+  "match": "YEAR_S = 31556930.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "amoc_ohc_interaction_test.py",
+  "line": 174,
+  "match": "P_LOW = 12.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "climate_modeling/forcing.py",
+  "line": 100,
+  "match": "TEMP_CAP_C = 55.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "climate_modeling/audits/clustered_extremes.py",
+  "line": 21,
+  "match": "_AMP = 4.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "climate_modeling/audits/clustered_extremes.py",
+  "line": 22,
+  "match": "_AR = 0.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "climate_modeling/audits/clustered_extremes.py",
+  "line": 24,
+  "match": "_SCALE = 1.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "climate_modeling/audits/clustered_extremes.py",
+  "line": 25,
+  "match": "_VULN_DECAY = 0.12"
+ },
+ {
+  "kind": "CODE",
+  "file": "atmospheric_instability/dynamics.py",
+  "line": 23,
+  "match": "EADY_COEFF = 0.31"
+ },
+ {
+  "kind": "CODE",
+  "file": "atmospheric_instability/thermo.py",
+  "line": 27,
+  "match": "CP = 1004.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "atmospheric_instability/thermo.py",
+  "line": 28,
+  "match": "RD = 287.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 16,
+  "match": "STANDING_TIMBER_VOLUME_M3 = 14200000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 17,
+  "match": "PULP_VOLUME_FRAC = 0.58"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 23,
+  "match": "ACID_DEPOSITION_GROWTH_LOSS = 0.08"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 24,
+  "match": "NEEDLE_RETENTION_LOSS = 0.22"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 26,
+  "match": "MYCORRHIZAL_COLLAPSE_PH = 4.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 30,
+  "match": "SPRUCE_FIR_FRAC = 0.42"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 31,
+  "match": "ASPEN_BIRCH_FRAC = 0.31"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 32,
+  "match": "PINE_FRAC = 0.19"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 33,
+  "match": "CEDAR_TAMARACK_FRAC = 0.08"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 34,
+  "match": "SPRUCE_ACID_VULNERABILITY = 0.85"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 35,
+  "match": "ASPEN_ACID_VULNERABILITY = 0.45"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 36,
+  "match": "PINE_ACID_VULNERABILITY = 0.68"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 37,
+  "match": "CEDAR_ACID_VULNERABILITY = 0.92"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 67,
+  "match": "AMPLIFICATION_FACTOR_MEAN = 7.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 68,
+  "match": "AMPLIFICATION_FACTOR_HIGH = 15.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 72,
+  "match": "WALLEYE_CONSUMPTION_FRAC = 0.38"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 73,
+  "match": "PIKE_CONSUMPTION_FRAC = 0.22"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 74,
+  "match": "LAKE_TROUT_CONSUMPTION_FRAC = 0.14"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 75,
+  "match": "WHITEFISH_CONSUMPTION_FRAC = 0.11"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 76,
+  "match": "OTHER_FISH_CONSUMPTION_FRAC = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 82,
+  "match": "WALLEYE_BAF = 750000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 83,
+  "match": "PIKE_BAF = 620000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 84,
+  "match": "LAKE_TROUT_BAF = 340000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 85,
+  "match": "WHITEFISH_BAF = 140000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 89,
+  "match": "EPA_MEHG_RFD_UG_KG_DAY = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 96,
+  "match": "MEHG_IQ_LOSS_POINTS_PER_UG_G_HAIR = 0.18"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 98,
+  "match": "OJIBWE_PREGNANCY_RATE_ANNUAL = 0.052"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 99,
+  "match": "OJIBWE_CHILD_FRAC = 0.28"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 100,
+  "match": "OJIBWE_HIGH_CONSUMER_FRAC = 0.35"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 118,
+  "match": "PROJECTED_TEMP_RISE_2100_C = 4.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 119,
+  "match": "PROJECTED_TEMP_RISE_2050_C = 2.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 124,
+  "match": "PRECIP_INCREASE_FRAC_2100 = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 129,
+  "match": "PERMAFROST_THAW_RATE_CM_YR = 4.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 137,
+  "match": "FIRE_WEATHER_EXTREME_FREQ = 2.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 141,
+  "match": "DROUGHT_FREQ_MULT_2100 = 1.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 142,
+  "match": "FLOOD_FREQ_MULT_2100 = 2.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 174,
+  "match": "VISIBILITY_LOSS_KM_PER_TONNE_SO2 = 0.012"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 181,
+  "match": "NOX_TO_OZONE_CONVERSION = 0.34"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 196,
+  "match": "TAILINGS_OVERRUN_FRAC_PER_FIRE = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 200,
+  "match": "HG_RELEASE_FRAC_FROM_FIRE = 0.92"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 201,
+  "match": "PB_RELEASE_FRAC_FROM_FIRE = 0.31"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 202,
+  "match": "AS_RELEASE_FRAC_FROM_FIRE = 0.48"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 207,
+  "match": "FIREFIGHTER_CANCER_RR = 1.14"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 226,
+  "match": "DULUTH_TOTAL_CARGO_TONNES_YR = 35000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 227,
+  "match": "DULUTH_IRON_ORE_TONNES = 21700000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 228,
+  "match": "DULUTH_COAL_TONNES = 4200000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 229,
+  "match": "DULUTH_GRAIN_TONNES = 4900000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 230,
+  "match": "DULUTH_OTHER_TONNES = 4200000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 234,
+  "match": "DULUTH_ECON_IMPACT_USD_YR = 1560000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 238,
+  "match": "ST_LOUIS_R_CURRENT_HG_NG_L = 1.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 239,
+  "match": "ST_LOUIS_R_TMDL_LIMIT = 1.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 240,
+  "match": "SLRAOC_REMEDIATION_USD_SPENT = 470000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 246,
+  "match": "HARBOR_SEDIMENT_CONTAM_MULT = 2.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 252,
+  "match": "SHIPPING_BALLAST_DISCHARGE_M3_YR = 4800000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 253,
+  "match": "IMO_BALLAST_TREATMENT_COST = 0.42"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 254,
+  "match": "IMO_CONTAMINATED_ADDITIONAL = 2.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 258,
+  "match": "CANADIAN_PORT_REFUSAL_PROBABILITY = 0.18"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 259,
+  "match": "LOST_BACKHAUL_REVENUE_USD_YR = 140000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 264,
+  "match": "COMMERCIAL_FISHING_REVENUE_YR = 38000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/extended_constants.py",
+  "line": 269,
+  "match": "INTAKE_TREATMENT_UPGRADE_USD = 240000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 17,
+  "match": "DEPRECIATION_ACTIVE_MINE = 0.22"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 18,
+  "match": "DEPRECIATION_WELL_CONTAMINATED = 0.52"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 19,
+  "match": "DEPRECIATION_SUPERFUND_LISTED = 0.68"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 25,
+  "match": "COMMERCIAL_DEPRECIATION = 0.58"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 28,
+  "match": "PROPERTY_TAX_RATE = 0.0112"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 39,
+  "match": "SILICOSIS_INCIDENCE = 0.08"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 40,
+  "match": "PULMONARY_FIBROSIS_INCIDENCE = 0.11"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 41,
+  "match": "HEARING_LOSS_INCIDENCE = 0.34"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 42,
+  "match": "MUSCULOSKELETAL_INCIDENCE = 0.52"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 47,
+  "match": "HG_NEURO_IMPAIRMENT_THRESHOLD = 5.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 48,
+  "match": "PB_COGNITIVE_LOSS_THRESHOLD = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 68,
+  "match": "LTC_FACILITY_UTILIZATION = 0.87"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 69,
+  "match": "LTC_MEDICAID_FRAC = 0.62"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 78,
+  "match": "EMERGENCY_RESPONSE_MINE_MULT = 2.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 84,
+  "match": "ELY_ANNUAL_BUDGET_USD = 6800000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 85,
+  "match": "BABBITT_ANNUAL_BUDGET_USD = 3100000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 86,
+  "match": "TOWER_ANNUAL_BUDGET_USD = 1900000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 87,
+  "match": "ST_LOUIS_COUNTY_BUDGET_USD = 420000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 88,
+  "match": "LAKE_COUNTY_BUDGET_USD = 38000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 96,
+  "match": "PERPETUAL_WATER_TREATMENT_YR = 45000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 97,
+  "match": "MINE_CLOSURE_BOND_SHORTFALL = 0.72"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 102,
+  "match": "MEDICAID_ELIGIBILITY_SHIFT = 0.18"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 105,
+  "match": "MN_TOURISM_TAX_REVENUE = 1400000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 106,
+  "match": "BWCA_CORRIDOR_SHARE_OF_TOURISM = 0.09"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 118,
+  "match": "MINE_CAPACITY_FACTOR = 0.94"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 122,
+  "match": "NE_MN_RESERVE_MARGIN = 0.13"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 124,
+  "match": "NEW_SUBSTATION_COST_USD = 180000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 125,
+  "match": "TRANSMISSION_UPGRADE_COST_USD = 340000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 126,
+  "match": "RATEPAYER_SHARE_OF_UPGRADES = 0.78"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 127,
+  "match": "INDUSTRY_SHARE_OF_UPGRADES = 0.22"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 133,
+  "match": "WATER_STRESS_THRESHOLD = 0.75"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 138,
+  "match": "HWY_169_135_ANNUAL_MAINT_USD = 3200000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 139,
+  "match": "HWY_DEGRADATION_ACCELERATION = 4.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 143,
+  "match": "TOWER_POWER_SHARE_OF_GRID = 0.008"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/econ_constants.py",
+  "line": 145,
+  "match": "EMS_DEGRADATION_MULT = 1.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 23,
+  "match": "HG_PER_TONNE_MG = 2.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 24,
+  "match": "PB_PER_TONNE_MG = 180.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 25,
+  "match": "AS_PER_TONNE_MG = 95.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 26,
+  "match": "CU_LEACH_FRAC = 0.015"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 27,
+  "match": "NI_LEACH_FRAC = 0.022"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 39,
+  "match": "BWCA_INTERCONNECT_FRAC = 0.78"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 40,
+  "match": "MEAN_LAKE_RESIDENCE_YR = 3.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 42,
+  "match": "INTL_BOUNDARY_FLUX_FRAC = 0.62"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 46,
+  "match": "SULFATE_STRESS_MG_L = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 47,
+  "match": "SULFATE_TOXIC_MG_L = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 48,
+  "match": "SULFATE_LETHAL_MG_L = 50.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 58,
+  "match": "WELL_CONTAMINATION_THRESHOLD_MG_L = 40.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 60,
+  "match": "MIGRATION_WEIGHT_WELLS = 0.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 61,
+  "match": "MIGRATION_WEIGHT_MANOOMIN = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 62,
+  "match": "MIGRATION_CAP_FRAC = 0.65"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 63,
+  "match": "FOREST_LOSS_CAP_FRAC = 0.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 64,
+  "match": "FOREST_SENSITIVITY_MG_L = 200.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 65,
+  "match": "PORT_IMPACT_CAP_FRAC = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 66,
+  "match": "AMPHIBIAN_COLLAPSE_MG_L = 30.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 67,
+  "match": "TOURISM_COLLAPSE_MG_L = 15.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 71,
+  "match": "CARBONATE_BUFFER_EQ_KG_M2 = 0.04"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 72,
+  "match": "PEAT_HG_METHYLATION_RATE = 0.31"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 73,
+  "match": "GLACIAL_TILL_DEPTH_M = 0.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 74,
+  "match": "WATER_TABLE_DEPTH_M = 2.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 82,
+  "match": "LAKE_TROUT_HG_BAF = 2700000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 83,
+  "match": "LOON_HG_LETHAL_PPM = 4.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 86,
+  "match": "AMPHIBIAN_PH_LETHAL = 5.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 99,
+  "match": "TOURISM_REVENUE_ANNUAL_USD = 540000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 101,
+  "match": "LUMBER_REVENUE_ANNUAL_USD = 185000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 106,
+  "match": "WELL_DEPENDENT_FRAC = 0.84"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 119,
+  "match": "DULUTH_SUPERIOR_TONNAGE_ANNUAL = 35000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 121,
+  "match": "IRON_ORE_FRAC_OF_PORT_TRAFFIC = 0.62"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 126,
+  "match": "BWCA_RESERVOIR_CAPACITY_KM3 = 12.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 145,
+  "match": "TREATY_SULFATE_BREACH_MG_L = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 158,
+  "match": "WASTE_ROCK_RATIO = 2.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/constants.py",
+  "line": 159,
+  "match": "TAILINGS_FAILURE_P = 0.012"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 31,
+  "match": "SE_PER_TONNE_MG = 1.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 32,
+  "match": "SE_MOBILIZATION_FRAC = 0.06"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 33,
+  "match": "SE_REPRODUCTIVE_THRESHOLD_UG_L = 3.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 34,
+  "match": "SE_EGG_BAF = 5000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 37,
+  "match": "MN_PER_TONNE_MG = 850.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 38,
+  "match": "MN_MOBILIZATION_FRAC = 0.03"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 39,
+  "match": "MN_NEURO_THRESHOLD_UG_L = 300.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 45,
+  "match": "SCHOOL_AGE_FRAC = 0.18"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 53,
+  "match": "CONTAMINATION_INSURANCE_WITHDRAWAL_THRESHOLD = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 54,
+  "match": "UNINSURABLE_DEPARTURE_RATE = 0.08"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 57,
+  "match": "VOLUNTEER_POOL_FRAC = 0.03"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 59,
+  "match": "RESPONSE_DEGRADATION_EXPONENT = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 62,
+  "match": "BEAVER_DENSITY_PER_KM2 = 0.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 63,
+  "match": "BEAVER_WETLAND_TREATMENT_FRAC = 0.12"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 64,
+  "match": "BEAVER_HABITAT_SENSITIVITY_MG_L = 20.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 67,
+  "match": "MYCORRHIZAL_HEAVY_METAL_THRESHOLD_MG_KG = 50.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 69,
+  "match": "REVEGETATION_SUCCESS_WITH_NETWORK = 0.85"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 70,
+  "match": "REVEGETATION_SUCCESS_WITHOUT_NETWORK = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 73,
+  "match": "ROAD_KM_PER_MINE = 45.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 79,
+  "match": "PB_IQ_LOSS_PER_UG_DL = 2.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 84,
+  "match": "MANOOMIN_KNOWLEDGE_HOLDERS_FRAC = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 85,
+  "match": "KNOWLEDGE_LOSS_IF_DISPLACED = 0.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 88,
+  "match": "PEAT_DEPTH_M_BWCA = 2.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 89,
+  "match": "PEAT_AREA_KM2 = 850.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 90,
+  "match": "BASELINE_CH4_KG_M2_YR = 0.015"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 91,
+  "match": "SULFATE_SUPPRESSION_FRAC = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 92,
+  "match": "POST_SULFATE_REBOUND_MULTIPLIER = 1.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 93,
+  "match": "SULFATE_THRESHOLD_FOR_SRB_MG_L = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 104,
+  "match": "TOURISM_REVENUE_REPUTATION_SENSITIVITY = 0.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 105,
+  "match": "SMALL_BIZ_CLOSURE_THRESHOLD_REVENUE_DROP = 0.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 106,
+  "match": "SMALL_BIZ_FAILURE_RATE_BASELINE = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 109,
+  "match": "COMMUNITY_BANK_CRE_CONCENTRATION = 0.65"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 110,
+  "match": "COLLATERAL_IMPAIRMENT_THRESHOLD = 0.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "boundary_waters/secondary_effects.py",
+  "line": 117,
+  "match": "WORKERS_COMP_MINING_MULTIPLIER = 3.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop5_signal_trust_collapse.py",
+  "line": 44,
+  "match": "TRUST_INITIAL = 0.45"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop5_signal_trust_collapse.py",
+  "line": 50,
+  "match": "TRUST_EROSION_PER_GAP_UNIT = 0.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop5_signal_trust_collapse.py",
+  "line": 51,
+  "match": "TRUST_RECOVERY_FROM_HONEST_REPORTING = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop5_signal_trust_collapse.py",
+  "line": 52,
+  "match": "TRUST_FLOOR_AFTER_BREACH = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop5_signal_trust_collapse.py",
+  "line": 55,
+  "match": "CONSENT_THRESHOLD = 0.35"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop5_signal_trust_collapse.py",
+  "line": 56,
+  "match": "REMEDIATION_BLOCKED_PROB = 0.85"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop5_signal_trust_collapse.py",
+  "line": 59,
+  "match": "DAMAGE_VISIBILITY_RATE = 0.06"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop5_signal_trust_collapse.py",
+  "line": 60,
+  "match": "NARRATIVE_RIGIDITY = 0.85"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop5_signal_trust_collapse.py",
+  "line": 61,
+  "match": "HONEST_PIVOT_PROB = 0.04"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop5_signal_trust_collapse.py",
+  "line": 64,
+  "match": "VISIBILITY_AMPLIFIER_DURING_CRISIS = 2.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop4_aquifer_community_automation.py",
+  "line": 45,
+  "match": "PRODUCED_WATER_BBL_PER_YR = 18000000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop4_aquifer_community_automation.py",
+  "line": 48,
+  "match": "FLOOD_PROB_PER_YR = 0.25"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop4_aquifer_community_automation.py",
+  "line": 53,
+  "match": "COMMUNITY_HEALTH_THRESHOLD = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop4_aquifer_community_automation.py",
+  "line": 54,
+  "match": "OUTMIGRATION_RATE_BASE = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop4_aquifer_community_automation.py",
+  "line": 58,
+  "match": "AUTOMATION_FAIL_RATE_BASE = 0.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop7_geopolitical_supply_chain.py",
+  "line": 90,
+  "match": "DEFENSE_CAPTURE_THRESHOLD = 0.55"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop7_geopolitical_supply_chain.py",
+  "line": 92,
+  "match": "DEFENSE_CAPTURE_RATE = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop7_geopolitical_supply_chain.py",
+  "line": 94,
+  "match": "SANCTIONS_CASCADE_AMPLIFIER = 1.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop7_geopolitical_supply_chain.py",
+  "line": 96,
+  "match": "SUBSTITUTION_DELAY_YEARS = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop7_geopolitical_supply_chain.py",
+  "line": 97,
+  "match": "SUBSTITUTION_SUCCESS_RATE = 0.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop6_ai_default_prior_distortion.py",
+  "line": 60,
+  "match": "PRIOR_CALIBRATION_INITIAL = 0.65"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop6_ai_default_prior_distortion.py",
+  "line": 63,
+  "match": "SUBSTRATE_PROBING_USERS_INITIAL = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop6_ai_default_prior_distortion.py",
+  "line": 69,
+  "match": "CORRECTION_PROPAGATION_RATE = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop6_ai_default_prior_distortion.py",
+  "line": 75,
+  "match": "DECISION_LAG_FACTOR = 1.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop6_ai_default_prior_distortion.py",
+  "line": 78,
+  "match": "OBSERVER_BURNOUT_RATE = 0.08"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop6_ai_default_prior_distortion.py",
+  "line": 79,
+  "match": "OBSERVER_RECRUITMENT_RATE = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop3_refinery_mismatch.py",
+  "line": 46,
+  "match": "US_REFINERY_CAPACITY_MMBBL = 18.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop3_refinery_mismatch.py",
+  "line": 47,
+  "match": "LIGHT_SWEET_CONFIGURED_FRAC = 0.45"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop3_refinery_mismatch.py",
+  "line": 48,
+  "match": "HEAVY_CONFIGURED_FRAC = 0.55"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop3_refinery_mismatch.py",
+  "line": 50,
+  "match": "LIGHT_SWEET_DOMESTIC_SUPPLY = 13.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop3_refinery_mismatch.py",
+  "line": 51,
+  "match": "HEAVY_IMPORT_BASELINE_PRE_CRISIS = 5.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop3_refinery_mismatch.py",
+  "line": 54,
+  "match": "HORMUZ_NORMAL_FLOW = 20.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop3_refinery_mismatch.py",
+  "line": 55,
+  "match": "HORMUZ_CURRENT_FLOW = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop3_refinery_mismatch.py",
+  "line": 56,
+  "match": "BYPASS_NAMEPLATE = 7.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop3_refinery_mismatch.py",
+  "line": 57,
+  "match": "BYPASS_EFFECTIVE = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "oil_phase_shift/loop3_refinery_mismatch.py",
+  "line": 65,
+  "match": "ESCALATION_PROB_PER_YR = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/magnetometer_build.py",
+  "line": 31,
+  "match": "GAMMA = 176085970000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/cpr_composition/cpr_game.py",
+  "line": 52,
+  "match": "S0 = 50.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/cpr_composition/otree_app/__init__.py",
+  "line": 56,
+  "match": "S0 = 50.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "extraction_dynamics/energy_return.py",
+  "line": 48,
+  "match": "HANPP_TERRESTRIAL_FRACTION_2000 = 0.238"
+ },
+ {
+  "kind": "CODE",
+  "file": "extraction_dynamics/energy_return.py",
+  "line": 52,
+  "match": "ENERGY_MJ_PER_L_DIESEL = 38.6"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 214,
+  "match": "67%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 228,
+  "match": "328.8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 232,
+  "match": "176\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

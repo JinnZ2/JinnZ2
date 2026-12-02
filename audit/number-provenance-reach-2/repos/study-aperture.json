@@ -1,0 +1,89 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "examples/reproducibility-model/FINDINGS.md",
+  "line": 46,
+  "match": "84.6%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audits/arxiv-2611.05459-llm-review-benchmark-2026-11-14/EXTRACT.md",
+  "line": 73,
+  "match": "24%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audits/arxiv-2611.05459-llm-review-benchmark-2026-11-14/EXTRACT.md",
+  "line": 73,
+  "match": "67%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audits/simulators-run-count/README.md",
+  "line": 53,
+  "match": "4\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audits/simulators-run-count/README.md",
+  "line": 53,
+  "match": "3.91\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audits/simulators-run-count/README.md",
+  "line": 54,
+  "match": "accuracy 0.493",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audits/simulators-run-count/README.md",
+  "line": 58,
+  "match": "13%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audits/simulators-run-count/README.md",
+  "line": 59,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audits/simulators-run-count/README.md",
+  "line": 60,
+  "match": "2.7%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "CODE",
+  "file": "experimental/in_situ_learning/physics_side.py",
+  "line": 15,
+  "match": "GAMMA_E = 28024950000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experimental/in_situ_learning/physics_side.py",
+  "line": 16,
+  "match": "GAMMA_H = 42577478.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experimental/in_situ_learning/physics_side.py",
+  "line": 18,
+  "match": "NU_H = 14800000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experimental/in_situ_learning/loop.py",
+  "line": 39,
+  "match": "H_WIDTH = 0.08"
+ }
+]

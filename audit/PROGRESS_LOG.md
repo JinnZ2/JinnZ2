@@ -15,3 +15,7 @@ A subsequent explicit user work order selected PR50 instruments ahead of the gen
 ## 2026-12-01 — number provenance scoped pass
 
 An explicit user work order ran a scoped instrument pass outside the oldest-first stages: a stdlib scanner over JSON in 106 public repositories, marking dimensionless scores with no source and evidence labels (lab/field/observation/proof) with no source. Sidecar registers `audit/number-provenance-2026-12-01/` were merged in 27 repositories; 78 had no candidates; study-aperture (1 candidate) is held for its Perplexity route. Run/result outputs (5,455 values) excluded, their provenance being the generating code. Two slots added for efficiency claims: `boundary`, `environment_window`. Origin is marked suspected, never established. No original record edited, no `audit_phase` or completeness field changed, CI not awaited before merge, private repositories not scanned. Index: [NUMBER_PROVENANCE.md](NUMBER_PROVENANCE.md).
+
+## 2026-12-01 — number provenance, second reach
+
+Prose percentages, multipliers and 0–1 scores without a citation marker, and UPPER_CASE float constants without a provenance comment, scanned in all public repositories. Totals {'PROSE:REPORTED_RESULT': 1096, 'PROSE:CLAIM_OR_DESIGN': 5350, 'CODE:CONSTANT': 1643}. Posted as one index (`audit/number-provenance-reach-2/`), not per-repository pull requests. Spot check: mixed precision; counts are an upper bound. No repository edited, no stage changed.

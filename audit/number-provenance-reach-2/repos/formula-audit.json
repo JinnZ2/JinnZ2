@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "REFERENCES/kernel_snapshots_setmm.md",
+  "line": 18,
+  "match": "25 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REFERENCES/kernel_snapshots_setmm.md",
+  "line": 18,
+  "match": "4.5 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REFERENCES/kernel_snapshots_setmm.md",
+  "line": 19,
+  "match": "50 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REFERENCES/kernel_snapshots_setmm.md",
+  "line": 19,
+  "match": "26.6 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REFERENCES/kernel_snapshots_setmm.md",
+  "line": 20,
+  "match": "75 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REFERENCES/kernel_snapshots_setmm.md",
+  "line": 20,
+  "match": "52.1 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REFERENCES/kernel_snapshots_round2.md",
+  "line": 43,
+  "match": "75 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REFERENCES/kernel_parse_cache.md",
+  "line": 13,
+  "match": "75 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REFERENCES/kernel_parse_cache.md",
+  "line": 24,
+  "match": "16 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REFERENCES/kernel_parse_cache.md",
+  "line": 33,
+  "match": "25 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REFERENCES/kernel_parse_cache.md",
+  "line": 34,
+  "match": "50 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REFERENCES/kernel_parse_cache.md",
+  "line": 35,
+  "match": "75 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REFERENCES/kernel_parse_cache.md",
+  "line": 37,
+  "match": "75 %",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

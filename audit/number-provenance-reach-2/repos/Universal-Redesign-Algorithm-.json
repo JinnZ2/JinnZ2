@@ -1,0 +1,100 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 111,
+  "match": "92%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/natures-operating-system-executive-summary.md",
+  "line": 40,
+  "match": "55%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-microgrids.md",
+  "line": 16,
+  "match": "89%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-microgrids.md",
+  "line": 17,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-supplychain.md",
+  "line": 16,
+  "match": "38%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-supplychain.md",
+  "line": 17,
+  "match": "22%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-supplychain.md",
+  "line": 18,
+  "match": "71%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/use-cases.md",
+  "line": 52,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-wastewater.md",
+  "line": 16,
+  "match": "43%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-wastewater.md",
+  "line": 17,
+  "match": "61%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-wastewater.md",
+  "line": 18,
+  "match": "12x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-agri-logistics.md",
+  "line": 16,
+  "match": "37%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-agri-logistics.md",
+  "line": 17,
+  "match": "42%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-agri-logistics.md",
+  "line": 18,
+  "match": "19%",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

@@ -1,0 +1,935 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 81,
+  "match": "169%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 85,
+  "match": "28\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 109,
+  "match": "21%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 123,
+  "match": "86%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 129,
+  "match": "1.3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "additions.md",
+  "line": 38,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "additions.md",
+  "line": 174,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "additions.md",
+  "line": 187,
+  "match": "73%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/variables.md",
+  "line": 57,
+  "match": "56%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/variables.md",
+  "line": 61,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/variables.md",
+  "line": 112,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/variables.md",
+  "line": 157,
+  "match": "56%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/variables.md",
+  "line": 176,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/variables.md",
+  "line": 177,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/variables.md",
+  "line": 275,
+  "match": "0.05%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/variables.md",
+  "line": 282,
+  "match": "8 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/variables.md",
+  "line": 477,
+  "match": "13%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/variables.md",
+  "line": 478,
+  "match": "72%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/interpretation_notes.md",
+  "line": 58,
+  "match": "169%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/interpretation_notes.md",
+  "line": 59,
+  "match": "93%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/interpretation_notes.md",
+  "line": 66,
+  "match": "28\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 83,
+  "match": "13%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 84,
+  "match": "72%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 133,
+  "match": "0.05%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 162,
+  "match": "66%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 324,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 325,
+  "match": "91%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 326,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 327,
+  "match": "65%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 328,
+  "match": "98.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 329,
+  "match": "98.4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 428,
+  "match": "1156\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 428,
+  "match": "669\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 430,
+  "match": "73%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 432,
+  "match": "73%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 448,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 448,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 449,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 449,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 450,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 450,
+  "match": "88%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 451,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 451,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 505,
+  "match": "78%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 508,
+  "match": "93%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 508,
+  "match": "169%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 560,
+  "match": "93%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 569,
+  "match": "28\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 572,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 573,
+  "match": "93%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 596,
+  "match": "46%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 600,
+  "match": "1.29%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 601,
+  "match": "1.71%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 602,
+  "match": "2.20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 674,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 675,
+  "match": "19%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 676,
+  "match": "7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 680,
+  "match": "21%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 694,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 695,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 695,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 695,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 749,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 781,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 792,
+  "match": "2.0\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/structure.md",
+  "line": 808,
+  "match": "58%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 215,
+  "match": "56%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 216,
+  "match": "56%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 225,
+  "match": "56%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 319,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 462,
+  "match": "13%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 463,
+  "match": "72%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 567,
+  "match": "66%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 673,
+  "match": "73%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 677,
+  "match": "73%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 776,
+  "match": "78%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 783,
+  "match": "169%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 784,
+  "match": "93%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 807,
+  "match": "46%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 808,
+  "match": "1.3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 811,
+  "match": "2.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 875,
+  "match": "93%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 887,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 888,
+  "match": "93%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 977,
+  "match": "19%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 978,
+  "match": "7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 982,
+  "match": "21%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 987,
+  "match": "99.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 990,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 1031,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 1032,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 1033,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 1035,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 1086,
+  "match": "87%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 1137,
+  "match": "94%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 1231,
+  "match": "probability 0.72",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 1234,
+  "match": "86%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/literature.md",
+  "line": 1275,
+  "match": "69%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Docs/geometry.md",
+  "line": 33,
+  "match": "73%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/V3.py",
+  "line": 111,
+  "match": "Q10 = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/V3.py",
+  "line": 28,
+  "match": "WARM_A = 0.01"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/V3.py",
+  "line": 30,
+  "match": "Q10 = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/V3.1.py",
+  "line": 26,
+  "match": "WARM_A = 0.01"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/V3.1.py",
+  "line": 28,
+  "match": "Q10 = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/regime_shift.py",
+  "line": 54,
+  "match": "FORCING_PER_DEGREE = 0.19"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/regime_shift.py",
+  "line": 55,
+  "match": "FAST_RELAXATION = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/regime_shift.py",
+  "line": 56,
+  "match": "SLOW_RELAXATION = 40.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/leverage_strategies.py",
+  "line": 11,
+  "match": "WARM_A = 0.01"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/leverage_strategies.py",
+  "line": 13,
+  "match": "Q10 = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/enso_coupling.py",
+  "line": 43,
+  "match": "BASELINE_DEPTH_M = 490.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/enso_coupling.py",
+  "line": 52,
+  "match": "BASIN_TIME_PER_YEAR = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/responsive_curvature.py",
+  "line": 14,
+  "match": "Q10 = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/responsive_curvature.py",
+  "line": 25,
+  "match": "WARM_A = 0.01"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/commitment.py",
+  "line": 62,
+  "match": "CROSSING_YEAR = 500.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/integrative_sim_v2.py",
+  "line": 16,
+  "match": "WARM_A = 0.01"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/integrative_sim_v2.py",
+  "line": 18,
+  "match": "Q10 = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/shadow_geometry_v2.py",
+  "line": 52,
+  "match": "WARM_A = 0.01"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/shadow_geometry_v2.py",
+  "line": 54,
+  "match": "Q10 = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/extreme_enso.py",
+  "line": 52,
+  "match": "RECRUITMENT_LOSS_PER_SIGMA = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/emergence.py",
+  "line": 48,
+  "match": "SURFACE_TREND = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/emergence.py",
+  "line": 49,
+  "match": "SURFACE_SIGMA = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/emergence.py",
+  "line": 151,
+  "match": "REALISED_TOTAL_MM = 111.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/emergence.py",
+  "line": 152,
+  "match": "THERMAL_MM_PER_YR = 1.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/emergence.py",
+  "line": 153,
+  "match": "ICE_MM_PER_YR = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/emergence.py",
+  "line": 154,
+  "match": "COMMITTED_M = 4.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Sims/august_2026.py",
+  "line": 50,
+  "match": "SURFACE_TREND = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "Model/population.py",
+  "line": 65,
+  "match": "BREEDING_INTERVAL_YEARS = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Model/basins.py",
+  "line": 42,
+  "match": "COLD_STATE = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Model/basins.py",
+  "line": 43,
+  "match": "TIPPED_STATE = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Model/climate_modes.py",
+  "line": 51,
+  "match": "ENSO_PERIOD_YEARS = 4.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Model/climate_modes.py",
+  "line": 52,
+  "match": "ENSO_DAMPING = 0.72"
+ },
+ {
+  "kind": "CODE",
+  "file": "Model/climate_modes.py",
+  "line": 56,
+  "match": "NINO34_SD_C = 0.775"
+ },
+ {
+  "kind": "CODE",
+  "file": "Model/climate_modes.py",
+  "line": 79,
+  "match": "NINO34_AUG_2026_OBSERVED_C = 2.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "Model/climate_modes.py",
+  "line": 96,
+  "match": "COMPOSITE_EVENT_SIGMA = 1.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "Model/climate_modes.py",
+  "line": 104,
+  "match": "SUBSURFACE_DEPTH_M = 150.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Model/climate_modes.py",
+  "line": 142,
+  "match": "TELECONNECTION_EARLY = 0.72"
+ },
+ {
+  "kind": "CODE",
+  "file": "Model/climate_modes.py",
+  "line": 143,
+  "match": "TELECONNECTION_LATE = 0.21"
+ },
+ {
+  "kind": "CODE",
+  "file": "Model/climate_modes.py",
+  "line": 150,
+  "match": "SAM_PERIOD_YEARS = 1.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "Model/climate_modes.py",
+  "line": 151,
+  "match": "SAM_DAMPING = 0.45"
+ }
+]

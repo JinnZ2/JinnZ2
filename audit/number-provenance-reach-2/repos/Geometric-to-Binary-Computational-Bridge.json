@@ -1,0 +1,4926 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "GUIDE.md",
+  "line": 143,
+  "match": "30x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GUIDE.md",
+  "line": 143,
+  "match": "0.48x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GUIDE.md",
+  "line": 143,
+  "match": "0.032x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Six-sigma.md",
+  "line": 86,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Six-sigma.md",
+  "line": 86,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Six-sigma.md",
+  "line": 171,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Six-sigma.md",
+  "line": 178,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Six-sigma.md",
+  "line": 186,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Six-sigma.md",
+  "line": 194,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Six-sigma.md",
+  "line": 202,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Six-sigma.md",
+  "line": 381,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Six-sigma.md",
+  "line": 382,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Six-sigma.md",
+  "line": 383,
+  "match": "91%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Six-sigma.md",
+  "line": 384,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Six-sigma.md",
+  "line": 394,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Six-sigma.md",
+  "line": 395,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Six-sigma.md",
+  "line": 396,
+  "match": "0.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Six-sigma.md",
+  "line": 397,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Six-sigma.md",
+  "line": 465,
+  "match": "65x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Six-sigma.md",
+  "line": 561,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Six-sigma.md",
+  "line": 698,
+  "match": "65x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Six-sigma.md",
+  "line": 777,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REVIEW.md",
+  "line": 139,
+  "match": "4\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REVIEW.md",
+  "line": 140,
+  "match": "1\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REVIEW.md",
+  "line": 141,
+  "match": "1\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAIM_TABLE_VERSIONING.md",
+  "line": 127,
+  "match": "4%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 240,
+  "match": "0.024x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 240,
+  "match": "0.043x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 241,
+  "match": "0.013x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 241,
+  "match": "0.018x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 242,
+  "match": "0.010x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 242,
+  "match": "0.026x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 259,
+  "match": "0.04x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 259,
+  "match": "0.02x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 259,
+  "match": "0.03x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 260,
+  "match": "0.46x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 260,
+  "match": "0.25x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 260,
+  "match": "0.30x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 261,
+  "match": "2.34x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 261,
+  "match": "1.35x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 261,
+  "match": "1.71x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 262,
+  "match": "6.80x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 262,
+  "match": "4.13x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 262,
+  "match": "5.35x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 263,
+  "match": "30.4x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 263,
+  "match": "15.0x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 263,
+  "match": "18.4x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 264,
+  "match": "78.0x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 264,
+  "match": "36.9x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 264,
+  "match": "44.2x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 266,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 626,
+  "match": "21.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 627,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 660,
+  "match": "77%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 1052,
+  "match": "23.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 1052,
+  "match": "11.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 1052,
+  "match": "9.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 1054,
+  "match": "2.5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 1060,
+  "match": "15.7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 1060,
+  "match": "30.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 1060,
+  "match": "1.315x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 1060,
+  "match": "1.76\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 343,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 344,
+  "match": "300\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 345,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1061,
+  "match": "100\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1157,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1157,
+  "match": "1.89x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1158,
+  "match": "4\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1158,
+  "match": "1.89x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1161,
+  "match": "8\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1161,
+  "match": "4\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1161,
+  "match": "32\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1161,
+  "match": "1.89x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1161,
+  "match": "8\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1214,
+  "match": "1\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1215,
+  "match": "7.4\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1216,
+  "match": "4.0\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1217,
+  "match": "9.4\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1218,
+  "match": "30\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1219,
+  "match": "87\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1223,
+  "match": "700\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1229,
+  "match": "2.3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1230,
+  "match": "1.8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1231,
+  "match": "3.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1232,
+  "match": "2.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1234,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1396,
+  "match": "8\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1397,
+  "match": "100\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P2.md",
+  "line": 1400,
+  "match": "1000\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "PREDICTION_PROTOCOL.md",
+  "line": 78,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "PREDICTION_PROTOCOL.md",
+  "line": 79,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "PREDICTION_PROTOCOL.md",
+  "line": 87,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "PREDICTION_PROTOCOL.md",
+  "line": 87,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "PREDICTION_PROTOCOL.md",
+  "line": 88,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "PREDICTION_PROTOCOL.md",
+  "line": 89,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Todo.md",
+  "line": 35,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Todo.md",
+  "line": 624,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Todo.md",
+  "line": 752,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "TRANSLATION_GUIDE.md",
+  "line": 97,
+  "match": "6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "TRANSLATION_GUIDE.md",
+  "line": 173,
+  "match": "11.7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P1.md",
+  "line": 61,
+  "match": "1000\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P1.md",
+  "line": 409,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P1.md",
+  "line": 1348,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P1.md",
+  "line": 1601,
+  "match": "15\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P1.md",
+  "line": 1601,
+  "match": "100\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P1.md",
+  "line": 1609,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P1.md",
+  "line": 1609,
+  "match": "92%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P1.md",
+  "line": 1609,
+  "match": "94%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P1.md",
+  "line": 1610,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P1.md",
+  "line": 1610,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P1.md",
+  "line": 1610,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Universal-geometric-intelligence-P1.md",
+  "line": 2015,
+  "match": "100\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 120,
+  "match": "8x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 120,
+  "match": "12.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 121,
+  "match": "5x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 122,
+  "match": "10x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 122,
+  "match": "1.89x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 123,
+  "match": "200x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 377,
+  "match": "16x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 377,
+  "match": "12.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 395,
+  "match": "6x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 395,
+  "match": "1.89x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 412,
+  "match": "100x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 414,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 452,
+  "match": "8x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 452,
+  "match": "12.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 453,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 454,
+  "match": "24x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 458,
+  "match": "2x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 458,
+  "match": "1.89x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 459,
+  "match": "4x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 459,
+  "match": "1.89x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 460,
+  "match": "6x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 460,
+  "match": "1.89x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 461,
+  "match": "100x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 461,
+  "match": "1.89x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 465,
+  "match": "50x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 466,
+  "match": "500x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 467,
+  "match": "1000x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 471,
+  "match": "2x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 472,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 483,
+  "match": "100x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 553,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 642,
+  "match": "0.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Navigation.md",
+  "line": 800,
+  "match": "100x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "PROSE_AUDIT.md",
+  "line": 50,
+  "match": "30x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "PROSE_AUDIT.md",
+  "line": 51,
+  "match": "10x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/audit.md",
+  "line": 8,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/audit.md",
+  "line": 13,
+  "match": "0.078%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/audit.md",
+  "line": 13,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/audit.md",
+  "line": 14,
+  "match": "0.468%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/audit.md",
+  "line": 14,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/audit.md",
+  "line": 15,
+  "match": "0.582%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/audit.md",
+  "line": 15,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/audit.md",
+  "line": 17,
+  "match": "60\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/audit.md",
+  "line": 73,
+  "match": "2.16%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/audit.md",
+  "line": 74,
+  "match": "1.70%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/audit.md",
+  "line": 75,
+  "match": "3.12%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/audit.md",
+  "line": 77,
+  "match": "3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/audit.md",
+  "line": 102,
+  "match": "0.1%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/audit.md",
+  "line": 116,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/audit.md",
+  "line": 117,
+  "match": "0.1%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/README.md",
+  "line": 42,
+  "match": "0.078%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/README.md",
+  "line": 42,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/README.md",
+  "line": 43,
+  "match": "0.468%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/README.md",
+  "line": 43,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/README.md",
+  "line": 44,
+  "match": "0.582%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/README.md",
+  "line": 44,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/README.md",
+  "line": 48,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/README.md",
+  "line": 60,
+  "match": "0.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/README.md",
+  "line": 60,
+  "match": "5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/README.md",
+  "line": 192,
+  "match": "2.16%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/README.md",
+  "line": 193,
+  "match": "1.70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/README.md",
+  "line": 194,
+  "match": "3.12%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "ASIS/README.md",
+  "line": 196,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 117,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 121,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 128,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 132,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 133,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 134,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 236,
+  "match": "1.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 290,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 307,
+  "match": "100 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 318,
+  "match": "10 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 318,
+  "match": "5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 323,
+  "match": "100 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 336,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 355,
+  "match": "4 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 363,
+  "match": "0.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 379,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 565,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 632,
+  "match": "1.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 632,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 632,
+  "match": "1.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 642,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 668,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 668,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 743,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 770,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 780,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Proposal.md",
+  "line": 800,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Octahedral-computation.md",
+  "line": 253,
+  "match": "2 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Octahedral-computation.md",
+  "line": 268,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Octahedral-computation.md",
+  "line": 290,
+  "match": "2 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Octahedral-computation.md",
+  "line": 311,
+  "match": "0.1 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Octahedral-computation.md",
+  "line": 313,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/SYSTEM_ENERGY_DYNAMICS.md",
+  "line": 83,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/SYSTEM_ENERGY_DYNAMICS.md",
+  "line": 133,
+  "match": "3 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/SYSTEM_ENERGY_DYNAMICS.md",
+  "line": 134,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/SYSTEM_ENERGY_DYNAMICS.md",
+  "line": 138,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/seed_physics.md",
+  "line": 103,
+  "match": "5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/seed_physics.md",
+  "line": 104,
+  "match": "15 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/seed_physics.md",
+  "line": 243,
+  "match": "0.5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Fabrication.md",
+  "line": 1057,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Fabrication.md",
+  "line": 1058,
+  "match": "75\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Fabrication.md",
+  "line": 1315,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Fabrication.md",
+  "line": 1322,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Fabrication.md",
+  "line": 1342,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Fabrication.md",
+  "line": 1343,
+  "match": "1.5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Fabrication.md",
+  "line": 1346,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Fabrication.md",
+  "line": 1347,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Fabrication.md",
+  "line": 1527,
+  "match": "10 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Fabrication.md",
+  "line": 1527,
+  "match": "2 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Fabrication.md",
+  "line": 1531,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Fabrication.md",
+  "line": 1548,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Fabrication.md",
+  "line": 1555,
+  "match": "100\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Fabrication.md",
+  "line": 1630,
+  "match": "5000 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Fabrication.md",
+  "line": 1669,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Fabrication.md",
+  "line": 1670,
+  "match": "200%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Fabrication.md",
+  "line": 1684,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Fabrication.md",
+  "line": 1726,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Fabrication.md",
+  "line": 2522,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Energy-pattern.md",
+  "line": 188,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Energy-pattern.md",
+  "line": 198,
+  "match": "92.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Energy-pattern.md",
+  "line": 198,
+  "match": "3.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Energy-pattern.md",
+  "line": 198,
+  "match": "95.3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Energy-pattern.md",
+  "line": 199,
+  "match": "4.7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/EXECUTIVE_SUMMARY.md",
+  "line": 81,
+  "match": "2.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/EXECUTIVE_SUMMARY.md",
+  "line": 333,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/README-Architecture.md",
+  "line": 120,
+  "match": "2.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/README-Architecture.md",
+  "line": 313,
+  "match": "0.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/README-Architecture.md",
+  "line": 314,
+  "match": "99.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/SYSTEM_ARCHITECTURE.md",
+  "line": 63,
+  "match": "0.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/SYSTEM_ARCHITECTURE.md",
+  "line": 64,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/SYSTEM_ARCHITECTURE.md",
+  "line": 94,
+  "match": "99.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/SYSTEM_ARCHITECTURE.md",
+  "line": 204,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/SYSTEM_ARCHITECTURE.md",
+  "line": 238,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/SYSTEM_ARCHITECTURE.md",
+  "line": 350,
+  "match": "0.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/SYSTEM_ARCHITECTURE.md",
+  "line": 351,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/SYSTEM_ARCHITECTURE.md",
+  "line": 357,
+  "match": "0.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/SYSTEM_ARCHITECTURE.md",
+  "line": 459,
+  "match": "1800\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/SYSTEM_ARCHITECTURE.md",
+  "line": 469,
+  "match": "166\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/SYSTEM_ARCHITECTURE.md",
+  "line": 479,
+  "match": "1660\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/ttm_audit.md",
+  "line": 104,
+  "match": "10%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/ttm_audit.md",
+  "line": 158,
+  "match": "1080\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/ttm_audit.md",
+  "line": 159,
+  "match": "1%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/CLAIMS.md",
+  "line": 17,
+  "match": "9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/CLAIMS.md",
+  "line": 17,
+  "match": "0.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/CLAIMS.md",
+  "line": 51,
+  "match": "40x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/CLAIMS.md",
+  "line": 94,
+  "match": "0.14%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/COMPLETE_INDEX.v2.md",
+  "line": 71,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/COMPLETE_INDEX.v2.md",
+  "line": 139,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/COMPLETE_INDEX.v2.md",
+  "line": 301,
+  "match": "166\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/COMPLETE_INDEX.v2.md",
+  "line": 303,
+  "match": "1800\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/COMPLETE_INDEX.v2.md",
+  "line": 314,
+  "match": "1800\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 29,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 30,
+  "match": "35\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 39,
+  "match": "34.6\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 40,
+  "match": "99.999%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 42,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 44,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 50,
+  "match": "0.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 50,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 65,
+  "match": "29\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 120,
+  "match": "99.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 126,
+  "match": "83%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 127,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 128,
+  "match": "7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 129,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 147,
+  "match": "166\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 149,
+  "match": "1660\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 162,
+  "match": "99.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 164,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 227,
+  "match": "1.66 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 242,
+  "match": "1800\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 299,
+  "match": "0.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 299,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 333,
+  "match": "166\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 365,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FINAL_VALIDATION_REPORT.md",
+  "line": 399,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Validation.md",
+  "line": 181,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/INDEX.md",
+  "line": 120,
+  "match": "2.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/INDEX.md",
+  "line": 255,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/INDEX.md",
+  "line": 261,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/INDEX.md",
+  "line": 267,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/INDEX.md",
+  "line": 342,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/MAGNETIC_BRIDGE_ADDENDUM.md",
+  "line": 44,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/MAGNETIC_BRIDGE_ADDENDUM.md",
+  "line": 68,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/MAGNETIC_BRIDGE_ADDENDUM.md",
+  "line": 73,
+  "match": "0.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/MAGNETIC_BRIDGE_ADDENDUM.md",
+  "line": 90,
+  "match": "20\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/MAGNETIC_BRIDGE_ADDENDUM.md",
+  "line": 91,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/MAGNETIC_BRIDGE_ADDENDUM.md",
+  "line": 92,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/MAGNETIC_BRIDGE_ADDENDUM.md",
+  "line": 97,
+  "match": "3 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/MAGNETIC_BRIDGE_ADDENDUM.md",
+  "line": 102,
+  "match": "3\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/MAGNETIC_BRIDGE_ADDENDUM.md",
+  "line": 109,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/MAGNETIC_BRIDGE_ADDENDUM.md",
+  "line": 114,
+  "match": "20\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/MAGNETIC_BRIDGE_ADDENDUM.md",
+  "line": 123,
+  "match": "0.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/MAGNETIC_BRIDGE_ADDENDUM.md",
+  "line": 137,
+  "match": "0.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/MAGNETIC_BRIDGE_ADDENDUM.md",
+  "line": 172,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/MAGNETIC_BRIDGE_ADDENDUM.md",
+  "line": 173,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/MAGNETIC_BRIDGE_ADDENDUM.md",
+  "line": 181,
+  "match": "5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/MAGNETIC_BRIDGE_ADDENDUM.md",
+  "line": 181,
+  "match": "2 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/MAGNETIC_BRIDGE_ADDENDUM.md",
+  "line": 184,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Magnetic-bridge.md",
+  "line": 299,
+  "match": "100\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Magnetic-bridge.md",
+  "line": 312,
+  "match": "3 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Magnetic-bridge.md",
+  "line": 490,
+  "match": "99.9999%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Magnetic-bridge.md",
+  "line": 503,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Magnetic-bridge.md",
+  "line": 506,
+  "match": "0.2x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Magnetic-bridge.md",
+  "line": 516,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Magnetic-bridge.md",
+  "line": 584,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET.md",
+  "line": 7,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET.md",
+  "line": 11,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET.md",
+  "line": 13,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET.md",
+  "line": 14,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET.md",
+  "line": 27,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET.md",
+  "line": 27,
+  "match": "52%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET.md",
+  "line": 32,
+  "match": "24%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET.md",
+  "line": 45,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET.md",
+  "line": 107,
+  "match": "24%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET.md",
+  "line": 128,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET.md",
+  "line": 453,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET.md",
+  "line": 588,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET.md",
+  "line": 588,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET.md",
+  "line": 640,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET.md",
+  "line": 650,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET.md",
+  "line": 662,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET.md",
+  "line": 753,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET.md",
+  "line": 758,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Tensor-encode.md",
+  "line": 36,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Tensor-encode.md",
+  "line": 48,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Tensor-encode.md",
+  "line": 108,
+  "match": "43%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Tensor-encode.md",
+  "line": 132,
+  "match": "3 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Tensor-encode.md",
+  "line": 162,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Tensor-encode.md",
+  "line": 171,
+  "match": "200%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Tensor-encode.md",
+  "line": 363,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/VFF.md",
+  "line": 223,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/optical_interface.md",
+  "line": 213,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Real-questions.md",
+  "line": 110,
+  "match": "92.2 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Real-questions.md",
+  "line": 136,
+  "match": "300\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Real-questions.md",
+  "line": 141,
+  "match": "99 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/Projects/In-progress.md",
+  "line": 19,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Notes.md",
+  "line": 335,
+  "match": "1.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Notes.md",
+  "line": 387,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Notes.md",
+  "line": 402,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/FINDINGS.md",
+  "line": 26,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/FINDINGS.md",
+  "line": 64,
+  "match": "15%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/FINDINGS.md",
+  "line": 71,
+  "match": "1.5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/FINDINGS.md",
+  "line": 91,
+  "match": "10%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/THEORETICAL.md",
+  "line": 11,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/THEORETICAL.md",
+  "line": 27,
+  "match": "100\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/FRET-soliton.md",
+  "line": 127,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/FRET-soliton.md",
+  "line": 653,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/FRET-soliton.md",
+  "line": 673,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/FRET-engineering.md",
+  "line": 148,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/FRET-engineering.md",
+  "line": 296,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/FRET-engineering.md",
+  "line": 302,
+  "match": "1.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 309,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 316,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 317,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 324,
+  "match": "6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 340,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 496,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 497,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 577,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 591,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 606,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 607,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 908,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 996,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 1120,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 1121,
+  "match": "7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 1133,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 1361,
+  "match": "10x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 1607,
+  "match": "16.4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 1706,
+  "match": "1.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 1810,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Silicon/FRET/Fractalization.md",
+  "line": 1810,
+  "match": "33\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GI/README.md",
+  "line": 48,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GI/02-empirical-audit.md",
+  "line": 35,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GI/02-empirical-audit.md",
+  "line": 37,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GI/02-empirical-audit.md",
+  "line": 45,
+  "match": "65%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GI/02-empirical-audit.md",
+  "line": 46,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GI/02-empirical-audit.md",
+  "line": 69,
+  "match": "40%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GI/02-empirical-audit.md",
+  "line": 70,
+  "match": "20%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GI/02-empirical-audit.md",
+  "line": 72,
+  "match": "10%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GI/02-empirical-audit.md",
+  "line": 75,
+  "match": "6\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GI/02-empirical-audit.md",
+  "line": 77,
+  "match": "3.6\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GI/02-empirical-audit.md",
+  "line": 78,
+  "match": "70\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GI/02-empirical-audit.md",
+  "line": 123,
+  "match": "0.00131%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GI/02-empirical-audit.md",
+  "line": 123,
+  "match": "1.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GI/02-empirical-audit.md",
+  "line": 130,
+  "match": "50%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GI/02-empirical-audit.md",
+  "line": 132,
+  "match": "50%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GI/02-empirical-audit.md",
+  "line": 143,
+  "match": "1%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GI/02-empirical-audit.md",
+  "line": 151,
+  "match": "50%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GI/02-empirical-audit.md",
+  "line": 183,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GI/04-connections.md",
+  "line": 170,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Mandala/ToDo.md",
+  "line": 408,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Mandala/ToDo.md",
+  "line": 413,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Mandala/ToDo.md",
+  "line": 2158,
+  "match": "23.81%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Mandala/ToDo.md",
+  "line": 2159,
+  "match": "5.71%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Mandala/ToDo.md",
+  "line": 2160,
+  "match": "13.33%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Mandala/ToDo.md",
+  "line": 2161,
+  "match": "0.00%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Mandala/04-roadmap.md",
+  "line": 64,
+  "match": "1.12 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Mandala/04-roadmap.md",
+  "line": 82,
+  "match": "3\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Mandala/01-octahedral-mapping.md",
+  "line": 78,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/03-consciousness-architecture-audit.md",
+  "line": 75,
+  "match": "2.6\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/03-consciousness-architecture-audit.md",
+  "line": 76,
+  "match": "4.2\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/03-consciousness-architecture-audit.md",
+  "line": 77,
+  "match": "6.9\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/02-trojan-detection-audit.md",
+  "line": 76,
+  "match": "55%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/02-trojan-detection-audit.md",
+  "line": 76,
+  "match": "55%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/02-trojan-detection-audit.md",
+  "line": 150,
+  "match": "50%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/Resonance-sensors.md",
+  "line": 879,
+  "match": "confidence=0.85",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/README.md",
+  "line": 64,
+  "match": "23.6 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/README.md",
+  "line": 64,
+  "match": "11.9 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/README.md",
+  "line": 65,
+  "match": "9.5 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/README.md",
+  "line": 76,
+  "match": "15.7 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/README.md",
+  "line": 144,
+  "match": "1.3 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 40,
+  "match": "0.1 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 40,
+  "match": "0.3 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 41,
+  "match": "0.5 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 64,
+  "match": "2 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 65,
+  "match": "1 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 66,
+  "match": "0.5 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 67,
+  "match": "10 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 68,
+  "match": "0.1 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 175,
+  "match": "12 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 175,
+  "match": "0.066 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 176,
+  "match": "23 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 176,
+  "match": "0.127 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 177,
+  "match": "10 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 177,
+  "match": "0.055 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 178,
+  "match": "5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 178,
+  "match": "0.017 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 178,
+  "match": "0.028 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 179,
+  "match": "60 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 179,
+  "match": "0.14 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 179,
+  "match": "0.33 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 182,
+  "match": "8 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 183,
+  "match": "0.3 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 191,
+  "match": "0.5 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 195,
+  "match": "50 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 196,
+  "match": "10 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 219,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "geometric_intelligence/network/FIELD_GUIDE.md",
+  "line": 224,
+  "match": "15.7 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sensing/docs/INTERPRETATION.md",
+  "line": 34,
+  "match": "30 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sensing/docs/INSTALLATION.md",
+  "line": 91,
+  "match": "30 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sensing/docs/CALIBRATION.md",
+  "line": 16,
+  "match": "0.0034 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "integrations/gods-eye-view/02-atmosphere-storm/README.md",
+  "line": 53,
+  "match": "0.52%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/prototaxites.md",
+  "line": 663,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/prototaxites.md",
+  "line": 667,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/prototaxites.md",
+  "line": 671,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/prototaxites.md",
+  "line": 675,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/prototaxites.md",
+  "line": 679,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/Storage.md",
+  "line": 967,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/testing_notes.md",
+  "line": 170,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/testing_notes.md",
+  "line": 182,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/testing_notes.md",
+  "line": 182,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/experiment_bridge/adversarial/wire_findings.md",
+  "line": 82,
+  "match": "4 \u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/experiment_bridge/sim/README.md",
+  "line": 104,
+  "match": "accuracy is 0.890",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/experiment_bridge/sim/README.md",
+  "line": 118,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/experiment_bridge/eqsearch/README.md",
+  "line": 123,
+  "match": "9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/experiment_bridge/eqsearch/README.md",
+  "line": 123,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/experiment_bridge/evidence/kimi_round2_as_received/contextual_substrate_entry.md",
+  "line": 31,
+  "match": "150%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/experiment_bridge/evidence/kimi_round2_as_received/contextual_substrate_entry.md",
+  "line": 87,
+  "match": "24.8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/experiment_bridge/evidence/kimi_round2_as_received/contextual_substrate_entry.md",
+  "line": 87,
+  "match": "77.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/experiment_bridge/evidence/kimi_round2_as_received/contextual_substrate_entry.md",
+  "line": 89,
+  "match": "23.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/experiment_bridge/evidence/kimi_as_received/contextual_substrate_entry.md",
+  "line": 31,
+  "match": "150%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/experiment_bridge/evidence/kimi_as_received/contextual_substrate_entry.md",
+  "line": 87,
+  "match": "24.8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/experiment_bridge/evidence/kimi_as_received/contextual_substrate_entry.md",
+  "line": 87,
+  "match": "37.8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/silicon_speculative/FRET/phi_fret_equations.md",
+  "line": 24,
+  "match": "0.1 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AISS/test-cases.md",
+  "line": 83,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AISS/test-cases.md",
+  "line": 528,
+  "match": "3 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "mappings/Md.md",
+  "line": 30,
+  "match": "270%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "mappings/Md.md",
+  "line": 96,
+  "match": "2.55x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "mappings/Md.md",
+  "line": 96,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "mappings/Md.md",
+  "line": 97,
+  "match": "270%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "mappings/Md.md",
+  "line": 97,
+  "match": "57%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "adaptive_sim/AUDIT.md",
+  "line": 49,
+  "match": "97.5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "adaptive_sim/AUDIT.md",
+  "line": 165,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "adaptive_sim/AUDIT.md",
+  "line": 166,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "adaptive_sim/AUDIT.md",
+  "line": 167,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "adaptive_sim/AUDIT.md",
+  "line": 168,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "adaptive_sim/AUDIT.md",
+  "line": 169,
+  "match": "0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "adaptive_sim/AUDIT.md",
+  "line": 170,
+  "match": "0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "adaptive_sim/AUDIT.md",
+  "line": 171,
+  "match": "0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GEIS/GIES_AUDIT.md",
+  "line": 158,
+  "match": "92.2%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GEIS/quick_start.md",
+  "line": 84,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GEIS/build_summary.md",
+  "line": 179,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GEIS/build_summary.md",
+  "line": 183,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GEIS/build_summary.md",
+  "line": 267,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "playground/README.md",
+  "line": 35,
+  "match": "22%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "playground/README.md",
+  "line": 71,
+  "match": "0.66%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "playground/SCREENED_ramanomics_jepa.md",
+  "line": 99,
+  "match": "1.5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "playground/SCREENED_ramanomics_jepa.md",
+  "line": 99,
+  "match": "41 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/GeneralOverview.md",
+  "line": 12,
+  "match": "8x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/GeneralOverview.md",
+  "line": 12,
+  "match": "12.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/GeneralOverview.md",
+  "line": 14,
+  "match": "2x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/GeneralOverview.md",
+  "line": 14,
+  "match": "8x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/GeneralOverview.md",
+  "line": 14,
+  "match": "1.89x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Transition_Strategy.md",
+  "line": 12,
+  "match": "10x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Transition_Strategy.md",
+  "line": 12,
+  "match": "100x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Transition_Strategy.md",
+  "line": 13,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Transition_Strategy.md",
+  "line": 24,
+  "match": "100x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Transition_Strategy.md",
+  "line": 24,
+  "match": "1000x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Transition_Strategy.md",
+  "line": 25,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Transition_Strategy.md",
+  "line": 36,
+  "match": "1000x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Transition_Strategy.md",
+  "line": 37,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Transition_Strategy.md",
+  "line": 58,
+  "match": "10x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Transition_Strategy.md",
+  "line": 58,
+  "match": "100x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Transition_Strategy.md",
+  "line": 58,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Transition_Strategy.md",
+  "line": 59,
+  "match": "100x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Transition_Strategy.md",
+  "line": 59,
+  "match": "1000x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Transition_Strategy.md",
+  "line": 59,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Transition_Strategy.md",
+  "line": 60,
+  "match": "1000x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Transition_Strategy.md",
+  "line": 60,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Implementation_Roadmap.md",
+  "line": 41,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Implementation_Roadmap.md",
+  "line": 41,
+  "match": "50\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Implementation_Roadmap.md",
+  "line": 41,
+  "match": "33\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Implementation_Roadmap.md",
+  "line": 56,
+  "match": "26\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Implementation_Roadmap.md",
+  "line": 56,
+  "match": "15\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Implementation_Roadmap.md",
+  "line": 58,
+  "match": "1.07\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Implementation_Roadmap.md",
+  "line": 63,
+  "match": "1.50\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Implementation_Roadmap.md",
+  "line": 63,
+  "match": "1.89\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Implementation_Roadmap.md",
+  "line": 113,
+  "match": "0.1 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Implementation_Roadmap.md",
+  "line": 152,
+  "match": "100\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Implementation_Roadmap.md",
+  "line": 152,
+  "match": "1000\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Implementation_Roadmap.md",
+  "line": 159,
+  "match": "1000\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Implementation_Roadmap.md",
+  "line": 184,
+  "match": "0.1 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Implementation_Roadmap.md",
+  "line": 184,
+  "match": "40\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Implementation_Roadmap.md",
+  "line": 185,
+  "match": "12 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/gaussian_splats/03_8field_zeeman_manifold.md",
+  "line": 28,
+  "match": "3 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/gaussian_splats/04_rhombic_triaconta_32state.md",
+  "line": 7,
+  "match": "30 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "field/field_claim_loop.py",
+  "line": 294,
+  "match": "COVAR_ALPHA = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "field/field_claim_loop.py",
+  "line": 300,
+  "match": "AUTOCORR_Z = 2.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/er_bounds.py",
+  "line": 113,
+  "match": "SI_PHONON_MAX_CM = 520.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/er_bounds.py",
+  "line": 114,
+  "match": "M_SI_U = 28.0855"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/er_bounds.py",
+  "line": 115,
+  "match": "M_ER_U = 167.26"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/er_bounds.py",
+  "line": 116,
+  "match": "N_SI_PER_CM3 = 5e+22"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/er_bounds.py",
+  "line": 117,
+  "match": "A_SI = 5.431"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/er_bounds.py",
+  "line": 118,
+  "match": "A_GE = 5.658"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/topological_switch_bounds.py",
+  "line": 48,
+  "match": "GAP_C0_6SL_MEV = 91.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/topological_switch_bounds.py",
+  "line": 50,
+  "match": "SI_TARGET_K = 300.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/topological_switch_bounds.py",
+  "line": 54,
+  "match": "PROTECT_MARGIN = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/transient_suppression.py",
+  "line": 135,
+  "match": "N_SI = 3.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/transient_suppression.py",
+  "line": 137,
+  "match": "COIL_FIELD_T = 0.00503"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/keating_cluster.py",
+  "line": 121,
+  "match": "D0 = 2.35"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/keating_cluster.py",
+  "line": 122,
+  "match": "ALPHA_EV_A2 = 3.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/keating_cluster.py",
+  "line": 123,
+  "match": "BETA_EV_A2 = 0.75"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/keating_cluster.py",
+  "line": 126,
+  "match": "A_SI = 5.431"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/magnetic_authority.py",
+  "line": 44,
+  "match": "XI_U_EV = 9.16"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/magnetic_authority.py",
+  "line": 45,
+  "match": "E_SI_PA = 130000000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/fp4_autopilot.py",
+  "line": 95,
+  "match": "C_AIR = 343.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/fp4_autopilot.py",
+  "line": 104,
+  "match": "MAX_VIF = 20.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/epg_bounds.py",
+  "line": 24,
+  "match": "SI_LATTICE_A = 5.431"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/propulsion_bounds.py",
+  "line": 98,
+  "match": "C_AIR = 343.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/propulsion_bounds.py",
+  "line": 99,
+  "match": "C_WATER = 1481.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/silicon_check.py",
+  "line": 49,
+  "match": "CAPTURE_RADIUS_NM = 1.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/modules/regime.py",
+  "line": 56,
+  "match": "OMEGA2_TRANSITION_TOL = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/modules/state.py",
+  "line": 34,
+  "match": "MU_REF = 1400.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/modules/state.py",
+  "line": 35,
+  "match": "T_REF = 300.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/modules/state.py",
+  "line": 36,
+  "match": "L_REF = 3.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/modules/metric.py",
+  "line": 43,
+  "match": "W_MU = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/modules/metric.py",
+  "line": 44,
+  "match": "W_T = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/modules/metric.py",
+  "line": 45,
+  "match": "W_D = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/modules/metric.py",
+  "line": 46,
+  "match": "W_L = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/modules/metric.py",
+  "line": 50,
+  "match": "G_DK_COUPLING = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/modules/potential.py",
+  "line": 37,
+  "match": "W_POT_D = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/modules/potential.py",
+  "line": 38,
+  "match": "W_POT_L = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/modules/potential.py",
+  "line": 39,
+  "match": "W_POT_K = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/prototaxites_sim.py",
+  "line": 67,
+  "match": "R1_BASE = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/prototaxites_sim.py",
+  "line": 79,
+  "match": "BETA_EFF = 8.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/prototaxites_sim.py",
+  "line": 83,
+  "match": "P_MET_MIN = 0.04"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/prototaxites_sim.py",
+  "line": 84,
+  "match": "P_MET_MAX = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/prototaxites_sim.py",
+  "line": 85,
+  "match": "E_MET_SCALE = 0.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/prototaxites_sim.py",
+  "line": 88,
+  "match": "SIGMA0 = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/prototaxites_sim.py",
+  "line": 89,
+  "match": "EA_KB = 1200.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/prototaxites_sim.py",
+  "line": 90,
+  "match": "A_TUBE = 0.01"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/crystalline_nn_sim.py",
+  "line": 57,
+  "match": "R0 = 0.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/crystalline_nn_sim.py",
+  "line": 58,
+  "match": "XI = 1.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/crystalline_nn_sim.py",
+  "line": 59,
+  "match": "C_INTRA = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/crystalline_nn_sim.py",
+  "line": 60,
+  "match": "KAPPA0 = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/kt_annealing.py",
+  "line": 84,
+  "match": "Z_DYNAMIC = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/8d_dimensional.py",
+  "line": 11,
+  "match": "BASE_RADIUS = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/codoping_framework.py",
+  "line": 26,
+  "match": "SI_LATTICE_CONST = 5.431"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/er_dft_framework.py",
+  "line": 26,
+  "match": "SI_LATTICE_CONST = 5.431"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/er_dft_framework.py",
+  "line": 27,
+  "match": "M_ER = 167.259"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/octahedral_simulation_stub.py",
+  "line": 7,
+  "match": "ANGLE_OPT = 109.47"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/octahedral_simulation_stub.py",
+  "line": 8,
+  "match": "TRACE_TARGET = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/octahedral_simulation_stub.py",
+  "line": 9,
+  "match": "TOL_ANGLE = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/lattice/octahedral_simulation_stub.py",
+  "line": 10,
+  "match": "TOL_TRACE = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/regime_mediated_qec.py",
+  "line": 33,
+  "match": "G_FACTOR = 2.0023193"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/regime_mediated_qec.py",
+  "line": 36,
+  "match": "TETRAHEDRAL_ANGLE = 109.47"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/fret_coupled_regime_dynamics.py",
+  "line": 36,
+  "match": "R_0_FRET = 15.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/fret_coupled_regime_dynamics.py",
+  "line": 37,
+  "match": "DELTA_E_TRANS = 0.0041"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/computational_thermodynamics.py",
+  "line": 30,
+  "match": "ROOM_TEMP = 300.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/fret_coulomb_analysis.py",
+  "line": 46,
+  "match": "K_E = 8988000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/fret_coulomb_analysis.py",
+  "line": 52,
+  "match": "EPSILON_R_SI = 11.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/fret_coulomb_analysis.py",
+  "line": 62,
+  "match": "NU_TRANSITION = 1000000000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/fret_coulomb_analysis.py",
+  "line": 77,
+  "match": "J_MANDALA = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/fret_coulomb_analysis.py",
+  "line": 170,
+  "match": "R_ENGINE_TYP = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/fret_coulomb_analysis.py",
+  "line": 171,
+  "match": "R_ENGINE_MAX = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 26,
+  "match": "G_FACTOR = 2.0023193"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 55,
+  "match": "STATIC_FIELD_MAX_T = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 57,
+  "match": "MEASUREMENT_FIELD_T = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 58,
+  "match": "RF_FREQ_MIN_GHZ = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 62,
+  "match": "RF_POWER_MAX_W = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 64,
+  "match": "SPATIAL_RESOLUTION_NM = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 70,
+  "match": "READ_INIT_NS = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 71,
+  "match": "READ_PER_MEASUREMENT_NS = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 72,
+  "match": "READ_STABILIZATION_NS = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 74,
+  "match": "READ_ACQUISITION_NS = 4.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 75,
+  "match": "READ_DECODE_NS = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 76,
+  "match": "TOTAL_READ_NS = 50.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 78,
+  "match": "WRITE_TRANSITION_PS = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 79,
+  "match": "ADIABATIC_DURATION_PS = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 80,
+  "match": "RABI_PULSE_PS = 0.54"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 81,
+  "match": "COMPOSITE_PULSE_PS = 1.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 82,
+  "match": "WRITE_RAMP_NS = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 83,
+  "match": "TOTAL_WRITE_NS = 70.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 87,
+  "match": "PARALLEL_BLOCK_NS = 116.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 88,
+  "match": "FREQ_MUX_BASE_GHZ = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 89,
+  "match": "FREQ_MUX_SPACING_GHZ = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/magnetic_bridge_protocol.py",
+  "line": 97,
+  "match": "CONFIDENCE_THRESHOLD = 0.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/hardware_bridge.py",
+  "line": 40,
+  "match": "G_FACTOR = 2.0023193"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/hardware_bridge.py",
+  "line": 46,
+  "match": "NU_TRANSITION = 1000000000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/pipeline.py",
+  "line": 73,
+  "match": "B_GLOBAL = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/bridges/pipeline.py",
+  "line": 77,
+  "match": "KAPPA_SCALE = 0.06"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/systems/energy_framework.py",
+  "line": 24,
+  "match": "ENERGY_PER_ATP_KJ_MOL = 30.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/systems/topological_memory.py",
+  "line": 126,
+  "match": "_WINDING_THRESHOLD = 0.35"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/systems/thermal_coupling.py",
+  "line": 22,
+  "match": "V_SOUND_SI = 8400.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/geometry/octahedral_tensor.py",
+  "line": 30,
+  "match": "TETRAHEDRAL_ANGLE_DEG = 109.47"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/geometry/octahedral_tensor.py",
+  "line": 33,
+  "match": "LATTICE_CONSTANT_A = 5.43"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/geometry/octahedral_tensor.py",
+  "line": 51,
+  "match": "G_ELECTRON = 2.0023"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/geometry/octahedral_tensor.py",
+  "line": 54,
+  "match": "BETA_SI = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/geometry/octahedral_tensor.py",
+  "line": 57,
+  "match": "NU_0 = 10000000000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/geometry/octahedral_sim.py",
+  "line": 38,
+  "match": "DIST_OPT = 4.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/geometry/octahedral_sim.py",
+  "line": 39,
+  "match": "K_WELL_MAX = 8.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/geometry/octahedral_sim.py",
+  "line": 40,
+  "match": "K_WELL_MIN = 0.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/geometry/octahedral_sim.py",
+  "line": 41,
+  "match": "T2_TARGET = 166.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/geometry/octahedral_sim.py",
+  "line": 42,
+  "match": "TEMP = 300.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/analysis/core_equations.py",
+  "line": 34,
+  "match": "FARADAY = 96485.33212"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/analysis/lcea_analysis.py",
+  "line": 46,
+  "match": "E_METABOLIC_BASAL_MJ = 9.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/analysis/lcea_analysis.py",
+  "line": 47,
+  "match": "E_METABOLIC_ACTIVE_MJ = 3.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/analysis/lcea_analysis.py",
+  "line": 48,
+  "match": "E_METABOLIC_TOTAL_MJ = 12.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/analysis/lcea_analysis.py",
+  "line": 51,
+  "match": "E_MFG_TOTAL_MJ = 42700.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Silicon/core/analysis/lcea_analysis.py",
+  "line": 56,
+  "match": "LAMBDA_FOOD = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "harness/contract.py",
+  "line": 68,
+  "match": "K_E = 8987551787.368176"
+ },
+ {
+  "kind": "CODE",
+  "file": "GI/gi_framework.py",
+  "line": 347,
+  "match": "CURIOSITY_CAP = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "GI/gi_framework.py",
+  "line": 348,
+  "match": "RESONANCE_DECAY = 0.95"
+ },
+ {
+  "kind": "CODE",
+  "file": "fabrication/emit/gcode.py",
+  "line": 32,
+  "match": "RHO_AIR = 1.225"
+ },
+ {
+  "kind": "CODE",
+  "file": "fabrication/emit/gcode.py",
+  "line": 33,
+  "match": "C_AIR = 343.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "fabrication/backends/acoustic.py",
+  "line": 22,
+  "match": "RHO_AIR = 1.225"
+ },
+ {
+  "kind": "CODE",
+  "file": "fabrication/backends/acoustic.py",
+  "line": 23,
+  "match": "C_AIR = 343.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "bridges/hidden_channel_detector.py",
+  "line": 267,
+  "match": "HIGH_LEVERAGE_THRESHOLD = 0.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "bridges/sound_encoder.py",
+  "line": 42,
+  "match": "V_SOUND = 343.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "bridges/light_encoder.py",
+  "line": 37,
+  "match": "HC_EV_NM = 1240.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "bridges/biomachine_encoder.py",
+  "line": 109,
+  "match": "_W_COMP = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "bridges/biomachine_encoder.py",
+  "line": 110,
+  "match": "_W_ELONG = 0.25"
+ },
+ {
+  "kind": "CODE",
+  "file": "bridges/biomachine_encoder.py",
+  "line": 111,
+  "match": "_W_VIB = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "bridges/biomachine_encoder.py",
+  "line": 112,
+  "match": "_W_TEMP = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "bridges/biomachine_encoder.py",
+  "line": 113,
+  "match": "_W_SALT = 0.08"
+ },
+ {
+  "kind": "CODE",
+  "file": "bridges/biomachine_encoder.py",
+  "line": 114,
+  "match": "_W_UV = 0.07"
+ },
+ {
+  "kind": "CODE",
+  "file": "bridges/electric_encoder.py",
+  "line": 46,
+  "match": "K_COULOMB = 8987500000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "bridges/pad_resonance.py",
+  "line": 358,
+  "match": "_STRONG_AXIS_THRESHOLD = 0.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "bridges/thermal_encoder.py",
+  "line": 42,
+  "match": "WIEN_B = 0.002898"
+ },
+ {
+  "kind": "CODE",
+  "file": "bridges/chemical_encoder.py",
+  "line": 41,
+  "match": "F_FAR = 96485.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "bridges/magnetic_encoder.py",
+  "line": 108,
+  "match": "_GAMMA = 176085970000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "bridges/pressure_encoder.py",
+  "line": 41,
+  "match": "ATM = 101325.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "bridges/pressure_encoder.py",
+  "line": 43,
+  "match": "C_SOUND = 343.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Mandala/octahedral_lookup.py",
+  "line": 30,
+  "match": "TETRAHEDRAL_ANGLE = 109.4712"
+ },
+ {
+  "kind": "CODE",
+  "file": "Mandala/theoretical_validator.py",
+  "line": 27,
+  "match": "TETRAHEDRAL_ANGLE = 109.4712"
+ },
+ {
+  "kind": "CODE",
+  "file": "Mandala/geometry_core.py",
+  "line": 41,
+  "match": "TETRAHEDRAL_ANGLE = 109.4712206344907"
+ },
+ {
+  "kind": "CODE",
+  "file": "integrations/gods-eye-view/04-mobility-transport/coast_divergence.py",
+  "line": 60,
+  "match": "EARTH_R_M = 6371000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "integrations/gods-eye-view/04-mobility-transport/coast_divergence.py",
+  "line": 61,
+  "match": "METRES_PER_DEG = 111320.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "integrations/gods-eye-view/04-mobility-transport/coast_divergence.py",
+  "line": 63,
+  "match": "TURN_MIN_SPEED_MPS = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "integrations/gods-eye-view/04-mobility-transport/coast_divergence.py",
+  "line": 64,
+  "match": "TURN_NOISE_FLOOR_DPS = 0.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "integrations/gods-eye-view/04-mobility-transport/coast_divergence.py",
+  "line": 65,
+  "match": "TURN_MAX_DPS = 4.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "integrations/gods-eye-view/06-feed-integrity/feed_state_epistemology.py",
+  "line": 46,
+  "match": "MOCK_PENALTY = 0.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "integrations/gods-eye-view/06-feed-integrity/feed_state_epistemology.py",
+  "line": 49,
+  "match": "FALLBACK_CONF = 0.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "tests/test_gies_core.py",
+  "line": 42,
+  "match": "LATTICE_A = 5.431"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/experiment_bridge/snapshot/snapshot_class.py",
+  "line": 52,
+  "match": "GROWTH_LIMIT = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/experiment_bridge/sim/planted.py",
+  "line": 116,
+  "match": "REJECT_FRACTION = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/experiment_bridge/sim/planted.py",
+  "line": 118,
+  "match": "CONFUSED_SHARE = 0.25"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/experiment_bridge/eqsearch/round3.py",
+  "line": 52,
+  "match": "SMALL = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/experiment_bridge/eqsearch/round2.py",
+  "line": 71,
+  "match": "F2_BAND = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/experiment_bridge/evidence/equation_search_as_received/equation_search.py",
+  "line": 55,
+  "match": "LOGISTIC_R = 3.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/experiment_bridge/evidence/equation_search_as_received/equation_search.py",
+  "line": 56,
+  "match": "LOGISTIC_X0 = 0.31"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/experiment_bridge/evidence/kimi_round2_as_received/snapshot_delta.py",
+  "line": 60,
+  "match": "SINK_LAMBDA = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/experiment_bridge/evidence/kimi_round2_as_received/snapshot_delta.py",
+  "line": 62,
+  "match": "SINK_DT = 0.01"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/experiment_bridge/evidence/kimi_round2_as_received/snapshot_delta.py",
+  "line": 63,
+  "match": "SINK_T = 50.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/experiment_bridge/evidence/kimi_round2_as_received/snapshot_delta.py",
+  "line": 65,
+  "match": "LOR_SIGMA = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/experiment_bridge/evidence/kimi_round2_as_received/snapshot_delta.py",
+  "line": 66,
+  "match": "LOR_RHO = 28.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/experiment_bridge/evidence/kimi_round2_as_received/snapshot_delta.py",
+  "line": 68,
+  "match": "LOR_DT = 0.005"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/experiment_bridge/evidence/kimi_round2_as_received/snapshot_delta.py",
+  "line": 69,
+  "match": "LOR_T0_DISCARD = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/experiment_bridge/evidence/kimi_round2_as_received/snapshot_delta.py",
+  "line": 70,
+  "match": "LOR_T = 55.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/experiment_bridge/evidence/kimi_round2_as_received/toy_rvq_orthogonal.py",
+  "line": 48,
+  "match": "VOID_RATE_TARGET = 0.01"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/experiment_bridge/evidence/kimi_round2_as_received/toy_rvq_void_v2.py",
+  "line": 43,
+  "match": "VOID_RATE_TARGET = 0.01"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/experiment_bridge/evidence/kimi_as_received/toy_rvq_void.py",
+  "line": 38,
+  "match": "VOID_RATE_TARGET = 0.01"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/silicon_speculative/vortex_attention_heads.py",
+  "line": 170,
+  "match": "SIGMA = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/silicon_speculative/qutip_coherence_framework.py",
+  "line": 37,
+  "match": "G_FACTOR_ER = 6.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/silicon_speculative/qutip_coherence_framework.py",
+  "line": 39,
+  "match": "M_ER_AMU = 167.259"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/silicon_speculative/vacuum_geff_sim.py",
+  "line": 108,
+  "match": "R0_DEFAULT = 0.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/silicon_speculative/vacuum_geff_sim.py",
+  "line": 110,
+  "match": "EPSILON_DEFAULT = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/silicon_speculative/vacuum_bounds.py",
+  "line": 71,
+  "match": "EPSILON_DEFAULT = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "AISS/assessment_framework.py",
+  "line": 239,
+  "match": "TARGET_EQUATION_QUALITY = 6.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Engine/magnonic_sublayer.py",
+  "line": 24,
+  "match": "GAMMA = 176085970000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Engine/simd_optimizer.py",
+  "line": 10,
+  "match": "K_E = 8987551787.368176"
+ },
+ {
+  "kind": "CODE",
+  "file": "Engine/spatial_grid.py",
+  "line": 49,
+  "match": "K_E = 8987551787.368176"
+ },
+ {
+  "kind": "CODE",
+  "file": "Hurricane/hurricane_coupling.py",
+  "line": 108,
+  "match": "F_FAR = 96485.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Hurricane/hurricane_coupling.py",
+  "line": 118,
+  "match": "SEAWATER_SALINITY = 35.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Hurricane/hurricane_coupling.py",
+  "line": 119,
+  "match": "SALINITY_DEEP = 36.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "Hurricane/hurricane_coupling.py",
+  "line": 124,
+  "match": "A_SPRAY = 100000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "GEIS/gies_core.py",
+  "line": 118,
+  "match": "FRENKEL_EV = 4.75"
+ },
+ {
+  "kind": "CODE",
+  "file": "GEIS/gies_core.py",
+  "line": 119,
+  "match": "SI_BOND_A = 2.3517"
+ },
+ {
+  "kind": "CODE",
+  "file": "Negentropic/precession.py",
+  "line": 75,
+  "match": "OBLIQUITY = 23.4393"
+ },
+ {
+  "kind": "CODE",
+  "file": "Negentropic/precession.py",
+  "line": 76,
+  "match": "PRECESSION_PERIOD = 25772.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "playground/candidates/lomb_scargle_gls.py",
+  "line": 37,
+  "match": "TOL_FRAC = 0.01"
+ },
+ {
+  "kind": "CODE",
+  "file": "playground/candidates/lomb_scargle_gls.py",
+  "line": 38,
+  "match": "NOISE_95 = 0.25"
+ }
+]

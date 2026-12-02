@@ -1,0 +1,211 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 50,
+  "match": "2.5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 68,
+  "match": "19\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 69,
+  "match": "16%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 93,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 111,
+  "match": "0.07 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 112,
+  "match": "7.07 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 113,
+  "match": "35.4 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "degradation_harvesting/notes/04_build.md",
+  "line": 167,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "degradation_harvesting/notes/03_refinements.md",
+  "line": 82,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "degradation_harvesting/notes/03_refinements.md",
+  "line": 150,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "degradation_harvesting/notes/03_refinements.md",
+  "line": 152,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/physics_model.md",
+  "line": 88,
+  "match": "19\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/physics_model.md",
+  "line": 88,
+  "match": "16%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/physics_model.md",
+  "line": 109,
+  "match": "14\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/physics_model.md",
+  "line": 156,
+  "match": "1.5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/physics_model.md",
+  "line": 193,
+  "match": "0.07 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/physics_model.md",
+  "line": 194,
+  "match": "1.75 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/physics_model.md",
+  "line": 195,
+  "match": "7.07 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/physics_model.md",
+  "line": 196,
+  "match": "35.4 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/physics_model.md",
+  "line": 203,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/physics_model.md",
+  "line": 230,
+  "match": "0.68\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/physics_model.md",
+  "line": 282,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/physics_model.md",
+  "line": 304,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/resonance_calc.py",
+  "line": 71,
+  "match": "C_MM_S = 299792458000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/resonance_calc.py",
+  "line": 83,
+  "match": "DEFAULT_RHO_INF = 1.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/resonance_calc.py",
+  "line": 84,
+  "match": "DEFAULT_N_SAT = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/antenna_physics.py",
+  "line": 92,
+  "match": "_SICI_CROSSOVER = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/antenna_physics.py",
+  "line": 492,
+  "match": "GALACTIC_MODEL_MIN_MHZ = 20.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/antenna_physics.py",
+  "line": 493,
+  "match": "GALACTIC_MODEL_MAX_MHZ = 182.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/antenna_physics.py",
+  "line": 494,
+  "match": "T_SKY_FLOOR_K = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/link_budget.py",
+  "line": 40,
+  "match": "EARTH_RADIUS_KM = 6371.0"
+ }
+]

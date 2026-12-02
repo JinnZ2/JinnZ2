@@ -1,0 +1,499 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "AUDIT_NOTES.md",
+  "line": 134,
+  "match": "67.8%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-5/validation/ecological-interpretation.md",
+  "line": 80,
+  "match": "74.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-5/validation/statistical-analysis.md",
+  "line": 123,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-5/validation/statistical-analysis.md",
+  "line": 123,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-5/validation/statistical-analysis.md",
+  "line": 123,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-5/validation/hop-coding.md",
+  "line": 74,
+  "match": "100.0000%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/pilot-analysis.md",
+  "line": 34,
+  "match": "67.8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-pilot-analysis.md",
+  "line": 28,
+  "match": "100.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-pilot-analysis.md",
+  "line": 29,
+  "match": "100.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-pilot-analysis.md",
+  "line": 30,
+  "match": "62.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-pilot-analysis.md",
+  "line": 31,
+  "match": "71.4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-pilot-analysis.md",
+  "line": 32,
+  "match": "62.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-pilot-analysis.md",
+  "line": 33,
+  "match": "50.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-pilot-analysis.md",
+  "line": 34,
+  "match": "50.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-pilot-analysis.md",
+  "line": 35,
+  "match": "75.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-pilot-analysis.md",
+  "line": 36,
+  "match": "62.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-pilot-analysis.md",
+  "line": 37,
+  "match": "50.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-pilot-analysis.md",
+  "line": 38,
+  "match": "62.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-pilot-analysis.md",
+  "line": 39,
+  "match": "67.8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-reconciliation-log.md",
+  "line": 19,
+  "match": "100.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-reconciliation-log.md",
+  "line": 20,
+  "match": "100.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-reconciliation-log.md",
+  "line": 21,
+  "match": "62.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-reconciliation-log.md",
+  "line": 22,
+  "match": "71.4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-reconciliation-log.md",
+  "line": 23,
+  "match": "62.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-reconciliation-log.md",
+  "line": 24,
+  "match": "50.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-reconciliation-log.md",
+  "line": 25,
+  "match": "50.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-reconciliation-log.md",
+  "line": 26,
+  "match": "75.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-reconciliation-log.md",
+  "line": 27,
+  "match": "62.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-reconciliation-log.md",
+  "line": 28,
+  "match": "50.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-reconciliation-log.md",
+  "line": 29,
+  "match": "62.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/initial-reconciliation-log.md",
+  "line": 30,
+  "match": "67.8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-2/reconciliation-log.md",
+  "line": 68,
+  "match": "67.8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-3/validation/voyager.md",
+  "line": 37,
+  "match": "1.34 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/wo-3/evidence/candidate-voyager.md",
+  "line": 52,
+  "match": "3 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/change_log_v2.md",
+  "line": 28,
+  "match": "33.3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/change_log_v2.md",
+  "line": 28,
+  "match": "66.7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/change_log_v2.md",
+  "line": 28,
+  "match": "33.3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/change_log_v2.md",
+  "line": 28,
+  "match": "33.3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/change_log_v2.md",
+  "line": 28,
+  "match": "3.4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/change_log_v2.md",
+  "line": 28,
+  "match": "9.8\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/change_log_v2.md",
+  "line": 46,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/change_log_v2.md",
+  "line": 46,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/change_log_v2.md",
+  "line": 46,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/change_log_v2.md",
+  "line": 46,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/direction_of_uncertainty_report_v2.md",
+  "line": 82,
+  "match": "96.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/direction_of_uncertainty_report_v2.md",
+  "line": 83,
+  "match": "33.3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/direction_of_uncertainty_report_v2.md",
+  "line": 99,
+  "match": "23%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/direction_of_uncertainty_report_v2.md",
+  "line": 100,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/direction_of_uncertainty_report_v2.md",
+  "line": 157,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/direction_of_uncertainty_report_v2.md",
+  "line": 158,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/direction_of_uncertainty_report_v2.md",
+  "line": 159,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/direction_of_uncertainty_report_v2.md",
+  "line": 160,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/sensitivity_upgrades_v3.md",
+  "line": 48,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/sensitivity_upgrades_v3.md",
+  "line": 48,
+  "match": "76%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/sensitivity_upgrades_v3.md",
+  "line": 52,
+  "match": "33.3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/regulatory_uncertainty_standard_v02.md",
+  "line": 102,
+  "match": "18%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/regulatory_uncertainty_standard_v02.md",
+  "line": 103,
+  "match": "6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/regulatory_uncertainty_standard_v02.md",
+  "line": 104,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/regulatory_uncertainty_standard_v02.md",
+  "line": 105,
+  "match": "6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/regulatory_uncertainty_standard_v02.md",
+  "line": 106,
+  "match": "67%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/regulatory_uncertainty_standard_v02.md",
+  "line": 107,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/regulatory_uncertainty_standard_draft.md",
+  "line": 153,
+  "match": "22%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/regulatory_uncertainty_standard_draft.md",
+  "line": 154,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/regulatory_uncertainty_standard_draft.md",
+  "line": 155,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/regulatory_uncertainty_standard_draft.md",
+  "line": 156,
+  "match": "6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/regulatory_uncertainty_standard_draft.md",
+  "line": 157,
+  "match": "66%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/direction_of_uncertainty_report.md",
+  "line": 138,
+  "match": "96.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/direction_of_uncertainty_report.md",
+  "line": 139,
+  "match": "33.3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/direction_of_uncertainty_report.md",
+  "line": 155,
+  "match": "33%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "okcomputer-regulatory-cost-bearer/direction_of_uncertainty_report.md",
+  "line": 156,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "work-orders/WO-2-quiet-failure-missing-aggregation.md",
+  "line": 58,
+  "match": "42%",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

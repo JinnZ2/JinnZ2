@@ -1,0 +1,42 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "instruments/unfold/examples/food-distribution.md",
+  "line": 7,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "instruments/unfold/examples/food-distribution.md",
+  "line": 11,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "instruments/unfold/examples/food-distribution.md",
+  "line": 92,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/specifications/model-deprecation-backcast.md",
+  "line": 145,
+  "match": "0.8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "instruments/b1-runner-up-trace/b1_report.py",
+  "line": 26,
+  "match": "N1_RESYNC_FLOOR = 0.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "instruments/b1-runner-up-trace/b1_report.py",
+  "line": 27,
+  "match": "N2_SEP_FLOOR = 1.0"
+ }
+]
