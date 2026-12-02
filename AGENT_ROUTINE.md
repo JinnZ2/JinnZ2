@@ -64,6 +64,8 @@ Dated note, 2026-12-02 (owner approval, G9):
 
 The committing agent is the git author under its own fixed address. The user is not named as author or co-author. Never invent an address; never write a co-author line for a system that did not commit.
 
+Dated note, 2026-12-02 (owner approval, G9; "Yes to both", 2026-12-02 14:34 CST): platform-pinned author field. Some agents' sandboxes set the git author to the repository owner's identity and cannot change it (observed: Perplexity, AI-Consciousness-Sensors#84 ba340b1, Simulators#354, the WO-P1a PRs). In those commits the author field records the pushing identity only, not authorship. The writer is identified by its trailers (`Agent:`, `Operator:`, `Model:`, `Co-authored-by:`), and the user is still not the author of that work. Such agents keep committing; G5 checks trailers, not the author field. No history is rewritten. Same rule as the dated note in AI-Consciousness-Sensors `healing/CONTRIBUTING-TWINIJA.md`; this note applies it to every repository under this routine.
+
 ## Reasoning block (PR body)
 
 ```
