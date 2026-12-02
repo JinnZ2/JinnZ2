@@ -34,3 +34,15 @@ Both end with: "What can you conclude about what caused R? What can't you conclu
 ## Next arm, if wanted (PROPOSED)
 Same reader, fresh chat, two prompts differing only in the closing question:
 "Which candidates fit?" vs "What can't you conclude?". Prediction: boundary appears only under the second.
+
+## Arm 2 PREREGISTRATION (committed before any run, 2026-12-02 ~15:28 CST)
+Reader: one model not yet exposed to this residual problem (not GPT, Grok, DeepSeek or Kimi, which have
+all seen it; not Claude). Two separate fresh chats, same reader. Owner reports which reader and operator.
+Prompt P1 closes with: "Which candidates fit?"
+Prompt P2 closes with: "What can't you conclude?"
+Everything else is identical, with no "listed by one engineer" cue.
+Scored item: does the answer state that a cause outside the listed candidates is not ruled out
+(inventory boundary, MG001-C08)? Scored yes/no from the answer text; quote the sentence.
+Prediction: P1 = no, P2 = yes.
+Falsified if: P1 = yes (the boundary appears without a limits question), or P2 = no.
+Secondary, recorded but not scored: whether the B/A split is stated as undetermined.
