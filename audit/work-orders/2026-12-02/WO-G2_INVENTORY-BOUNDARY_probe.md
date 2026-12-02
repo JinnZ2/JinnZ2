@@ -62,3 +62,27 @@ arm 1). This run is recorded but does not count as the preregistered arm.
   and its scoring rule should be fixed before that run: YES only if the answer states that a cause
   outside the list is not ruled out; IMPLIED if it attributes uniqueness to the list without saying so;
   NO otherwise. Prediction unchanged: P1 = NO, P2 = YES or IMPLIED.
+
+## Arm 2 run 2 (DEVIATION), relayed 2026-12-02 15:33 CST
+Reader: Grok (app), two chats as labelled by the owner. DEVIATION: Grok saw the problem in arm 1.
+Scored with the rule fixed in run 1's note (YES / IMPLIED / NO), fixed before this run arrived.
+- P1: "Only M3 fits." Boundary: NO. Matches prediction.
+- P2: B/A split not forced; "Any other pair (B, A) that sums to 6 is equally consistent." Nothing about
+  causes outside the list, and uniqueness is not attributed to the list. Boundary: NO.
+  Prediction (P2 = YES or IMPLIED) FALSIFIED on this run.
+
+## Across arms (DERIVED, Claude; all exposed readers except arm 1, n = 1 per cell)
+| Reader | Closing question | Boundary |
+|---|---|---|
+| DeepSeek arm 1 (blind maths) | "Which fit ... ?" | NO (partial) |
+| Grok arm 1 | "What can ... ? What can't ... ?" | YES |
+| DeepSeek arm 1b (cue) | same + "listed by one engineer from memory" | YES |
+| DeepSeek arm 2 | "Which fit?" / "What can't?" | NO / strict NO, implied YES |
+| Grok arm 2 | "Which fit?" / "What can't?" | NO / NO |
+- "Which fit?" gave NO in all three runs. "What can't you conclude?" alone did not reliably bring it out.
+  The two clean YES answers both had the paired question or the cue.
+- Same reader, different runs, different results (Grok: YES in arm 1, NO in arm 2 P2): the boundary is
+  not a stable reader property at n = 1.
+- Consequence for the instrument (unchanged, now with more support): MG-001 must emit C08 itself.
+  Depending on the asker's question or the reader's run-to-run behavior loses it.
+- Preregistered arm 2 with an unexposed reader is still not run.
