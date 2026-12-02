@@ -15,3 +15,11 @@ A subsequent explicit user work order selected PR50 instruments ahead of the gen
 ## 2026-12-01 — number provenance scoped pass
 
 An explicit user work order ran a scoped instrument pass outside the oldest-first stages: a stdlib scanner over JSON in 106 public repositories, marking dimensionless scores with no source and evidence labels (lab/field/observation/proof) with no source. Sidecar registers `audit/number-provenance-2026-12-01/` were merged in 27 repositories; 78 had no candidates; study-aperture (1 candidate) is held for its Perplexity route. Run/result outputs (5,455 values) excluded, their provenance being the generating code. Two slots added for efficiency claims: `boundary`, `environment_window`. Origin is marked suspected, never established. No original record edited, no `audit_phase` or completeness field changed, CI not awaited before merge, private repositories not scanned. Index: [NUMBER_PROVENANCE.md](NUMBER_PROVENANCE.md).
+
+## 2026-12-01 — Symbolic-sensor-suite draft anchor packet
+
+Draft §3 packet prepared against baseline `44d8184bc7a8f4c4b933c4b6901833d8089fb136`: 168-file sha256 manifest (manifest sha256 `f7273e06…7477`), 0 mismatches against the earlier tree snapshot, 1 documentation-only commit of drift recorded, dependencies, CI scope, known-answer fixture and declared limitations, lineage. Open: original work order, mathematical specification, reviewer instructions, independent retention, execution conditions. No code executed. Phase unchanged: ANCHOR_REGISTRATION. Opened for originator check, not merged. [Packet](anchors/Symbolic-sensor-suite/ANCHOR_PACKET.md).
+
+Dated note, 2026-12-01: originator statement, verbatim: "There was no workorder for early repos." Symbolic-sensor-suite's work order is registered NONE_EXISTED, a missing link rather than a pending item. The boundary (first repository or date with a work order) is not recorded; until it is, each early repository's packet records the same missing link on this statement.
+
+Dated note, 2026-12-01 (refines the note above): originator, verbatim: "Early repos were from early Models just through Chat and their Code. My instruction was per Voice." Early work orders existed as spoken instruction to early models in chat; the models wrote the code. Written order: none. Spoken order: UNRESOLVED unless session transcripts survive.

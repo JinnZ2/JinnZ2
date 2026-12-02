@@ -51,8 +51,21 @@
   "artifact_preservation": "NOT_TESTED",
   "relationship_preservation": "NOT_TESTED",
   "enabling_conditions_preservation": "NOT_TESTED",
-  "next_action": "Complete anchor packet, work order, acceptance contract and independent retention before initial review.",
+  "next_action": "Originator: check draft packet; supply reviewer instructions if any; retain baseline SHA + manifest hash outside GitHub. Then authorize fixture execution and anchor-resilience tests. Work order: none existed (registered).",
   "setup_metadata_limitations": [],
   "errors": [],
-  "repository_local_status_url": "https://github.com/JinnZ2/Symbolic-sensor-suite/blob/main/audit/PROJECT_STATUS.json"
+  "repository_local_status_url": "https://github.com/JinnZ2/Symbolic-sensor-suite/blob/main/audit/PROJECT_STATUS.json",
+  "anchor_packet": {
+    "status": "DRAFT — PROPOSED, awaiting originator check",
+    "path": "audit/anchors/Symbolic-sensor-suite/ANCHOR_PACKET.md",
+    "manifest_sha256": "f7273e065dcf586016f0a84de6ca941c25612339e9967101441b1b2fb67c7477",
+    "open": [
+      "mathematical specification",
+      "original reviewer instructions",
+      "independent retention",
+      "execution conditions"
+    ],
+    "observed_at": "2026-12-02T00:03:54.093100+00:00",
+    "work_order": "GIVEN_BY_VOICE, no written order; transcripts UNRESOLVED (originator, 2026-12-01)"
+  }
 }

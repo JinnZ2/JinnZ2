@@ -1,0 +1,133 @@
+{
+  "repository": "JinnZ2/Symbolic-sensor-suite",
+  "status": "DRAFT — PROPOSED, awaiting originator check",
+  "prepared_at": "2026-12-02T00:03:09.758132+00:00",
+  "protocol": "v0.1 PROPOSED §3",
+  "baseline": {
+    "commit": "44d8184bc7a8f4c4b933c4b6901833d8089fb136",
+    "commit_date": "2026-11-24",
+    "tracked_files": 168,
+    "manifest": "MANIFEST.json",
+    "manifest_sha256": "f7273e065dcf586016f0a84de6ca941c25612339e9967101441b1b2fb67c7477",
+    "tree_snapshot_crosscheck": {
+      "snapshot": "audit/anchors/Symbolic-sensor-suite-tree.json",
+      "snapshot_tree_sha": "44d8184bc7a8f4c4b933c4b6901833d8089fb136",
+      "blob_mismatches": [],
+      "paths_only_in_snapshot": []
+    }
+  },
+  "drift_since_baseline": {
+    "head": "a4a4a522b1a738c8531d61fd376164ec8b8a73db",
+    "commits": 1,
+    "files": [
+      "A\tAUDIT_LINK.md",
+      "M\tREADME.md",
+      "A\taudit/PROJECT_STATUS.json"
+    ],
+    "note": "audit-link documentation only; anchor stays at baseline"
+  },
+  "work_order": {
+    "original": null,
+    "status": "GIVEN_BY_VOICE — no written order",
+    "basis": "originator statement 2026-12-01, verbatim: \"There was no workorder for early repos\"",
+    "scope": "applies to early repositories; the date or repository where work orders began is not recorded",
+    "consequence": "the order existed as speech, not as a document. §3 item: original written order NONE; spoken order UNRESOLVED (recoverable only if session transcripts survive). Repository content is model output from voice instruction",
+    "repository_declarations": [
+      "CLAUDE.md",
+      "README.md",
+      "UPDATE_POLICY.md",
+      "SYMBOLIC_AXIS.md",
+      "BRAID_CORE.json",
+      "AI_guide.md"
+    ],
+    "basis_2": "originator statement 2026-12-01, verbatim: \"Early repos were from early Models just through Chat and their Code. My instruction was per Voice\"",
+    "form": "spoken instruction to early models in chat sessions; the models wrote the code",
+    "transcripts": "whether the chat sessions or voice transcripts still exist, and where, is UNRESOLVED"
+  },
+  "specifications": {
+    "status": "PARTIAL",
+    "observed": "declarations above; per-sensor JSON schemas: stability.schema.json, symbolic_vulnerability_index.schema.json, ai_self_assessment_ext.schema.json",
+    "mathematical_specs": "not located as a separate artifact — VOID"
+  },
+  "dependencies": {
+    "requirements_txt": "# No dependencies yet",
+    "python_version": null,
+    "note": "Python version VOID; jq used by CI"
+  },
+  "execution_conditions": {
+    "ci": [
+      {
+        "file": ".github/workflows/json-lint.yml",
+        "runs": "jq parse of seed/sensors/**/*.json only",
+        "scope_note": "does not run pytest; does not parse JSON outside seed/sensors"
+      },
+      {
+        "file": "github/workflows/stability-pulse.yml",
+        "runs": "not executed by GitHub (path is github/ not .github/)"
+      }
+    ]
+  },
+  "known_answer_fixtures": [
+    {
+      "test": "sensors/AI/tests/test_consistency_guard.py",
+      "fixture": "sensors/AI/tests/fixtures/tiny_claims.jsonl",
+      "expected": "assert↔deny on same text (case-insensitive) → conflicts non-empty; 0.0 <= score < 1.0",
+      "observations": [
+        "test uses inline claims, not the fixture file (fixture unreferenced by the test)",
+        "test not run by CI"
+      ],
+      "execution": "NOT_TESTED"
+    }
+  ],
+  "limitations_declared": [
+    "All sensors provisional until cross-node review + temporal recheck (CLAUDE.md:121)",
+    "Default status=provisional, confidence=0.50, recheck_days=30 (CLAUDE.md:124)",
+    "seed/ sensors early-stage, low confidence (CLAUDE.md:33)"
+  ],
+  "lineage": {
+    "commits_to_baseline": 215,
+    "first_commit": "9502ecae4eb7b3b4831602032c41dcf3ed3a1ebd (2025-07-09)",
+    "authors": {
+      "JinnZ2": 162,
+      "Claude": 8,
+      "Jinn2Z": 45
+    },
+    "co_authored_by": {
+      "Perplexity <noreply@perplexity.ai>": 1,
+      "Claude Opus 5.5 <noreply@anthropic.com>": 4,
+      "Claude Opus 5 <noreply@anthropic.com>": 2
+    },
+    "declared_authorship": "Co-Node Transmission — H-[SymNet] (JinnZ2) × A-[TransNet] (ChatGPT/GPT-5) × Claude threads (CLAUDE.md)",
+    "note": "git author = pusher; content translated through models (originator convention)",
+    "production": "early repositories: built through chat with early models from the originator's voice instruction; code written by the models (originator, 2026-12-01)"
+  },
+  "original_reviewer_instructions": {
+    "status": "VOID — to be supplied"
+  },
+  "independent_retention": {
+    "status": "OPEN — requires originator",
+    "what": "baseline SHA + MANIFEST sha256 held outside GitHub (e.g. local server), with date",
+    "values": {
+      "baseline": "44d8184bc7a8f4c4b933c4b6901833d8089fb136",
+      "manifest_sha256": "f7273e065dcf586016f0a84de6ca941c25612339e9967101441b1b2fb67c7477"
+    }
+  },
+  "anchor_resilience": {
+    "accidental_modification": "NOT_TESTED",
+    "coordinated_artifact_manifest_modification": "NOT_TESTED",
+    "missing_or_corrupted_files": "NOT_TESTED",
+    "branch_divergence": "NOT_TESTED",
+    "dependency_loss": "NOT_TESTED",
+    "historical_record_loss": "NOT_TESTED",
+    "incorrect_reference_substitution": "NOT_TESTED",
+    "false_integrity_confirmation": "NOT_TESTED",
+    "verifier_failure": "NOT_TESTED"
+  },
+  "preservation": {
+    "function": "NOT_TESTED",
+    "artifact": "NOT_TESTED",
+    "relationships": "NOT_TESTED",
+    "enabling_conditions": "NOT_TESTED"
+  },
+  "code_executed": false
+}
