@@ -1,0 +1,21 @@
+{
+  "baseRefOid": "043012e0c2596d0319ad16177af30d8d4bbb7764",
+  "headRefOid": "e128ae713e13e5af2c3bcad524f4597d6085b20a",
+  "isDraft": true,
+  "mergeStateStatus": "CLEAN",
+  "state": "OPEN",
+  "statusCheckRollup": [
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-02T20:58:50Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/JinnZ2/JinnZ2/actions/runs/46969264575/job/143778976603",
+      "name": "preflight",
+      "startedAt": "2026-12-02T20:58:41Z",
+      "status": "COMPLETED",
+      "workflowName": "agent-preflight"
+    }
+  ],
+  "url": "https://github.com/JinnZ2/JinnZ2/pull/66",
+  "watch_exit_code": 0
+}

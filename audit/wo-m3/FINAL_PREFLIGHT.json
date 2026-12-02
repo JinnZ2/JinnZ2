@@ -1,0 +1,15 @@
+{
+  "repository": "JinnZ2/JinnZ2",
+  "tested_head": "e128ae713e13e5af2c3bcad524f4597d6085b20a",
+  "main": "043012e0c2596d0319ad16177af30d8d4bbb7764",
+  "command": [
+    "/usr/bin/python3",
+    "tools/agent_preflight.py",
+    ".",
+    "--base",
+    "main",
+    "--assignment-report",
+    "/home/ubuntu/wo_m3_2026_12_02/final-preflight/JinnZ2-assignment-report.json"
+  ],
+  "exit_code": 0
+}
