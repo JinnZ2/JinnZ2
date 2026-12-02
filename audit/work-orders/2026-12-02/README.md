@@ -93,3 +93,20 @@ synthetic build.
 
 Next: K1c (Kimi) = the pass Kimi offered: pull the now-retrievable full texts and re-issue with read status
 upgraded only where the primary text was actually read.
+
+## SA-FA-GPT-01 returned (GPT-6.2), 2026-12-02 ~14:56 CST: blind read of study-aperture #45 (WO-P1b)
+
+Filed verbatim as `SA-FA-GPT-01_blind-read-PR45_GPT-6.2.txt` (sha256 `70c9446090f67eaaf052bc15a26da2cacdb5091bf1c6598463b51d369dbeb08d`).
+GPT aggregated all 1,978 ledger rows in JavaScript before opening RESULTS.md.
+Claude recomputed arms A0, B0, A+F3, A+F5, B-F3, B-F5, B+F7 from the same ledger (9eee85e) in Python:
+row counts, ineligible counts, FAIL field paths and DERIVED_OK counts all match GPT's table (OBSERVED).
+Two implementations, two vendors, one ledger: the counts are reproduced; the runner itself was run by neither.
+
+Open findings to apply on #45 (via Perplexity; study-aperture writes route through Perplexity):
+- R1: the "both directions" sentence holds for F5 only. B-F3 makes all 10 perturbations ineligible, so the
+  reverse source attribution is NOT_DISCRIMINATED.
+- R2: reconstruct.py rebuilds coverage, eligibility and change events only, not all of RESULTS.
+  Split its "unplanned" heading into UNPLANNED_FAIL / DERIVED_WITH_PARENT / OTHER_NONPLANNED_CHANGE.
+- R3: A+F3 and A+F5 also reject the unit-test null (0 -> 50, one test id); add this to each arm's text.
+- R4 (PROPOSED): separate fields for event disappearance, reclassification and loss of observability.
+- R5: earlier trial runs not retained; keep failed-run manifests from now on.
