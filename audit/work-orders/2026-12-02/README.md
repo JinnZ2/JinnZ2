@@ -174,3 +174,22 @@ each with its own units (threshold: 0.25 m s-1; value: slope < 0.50, dimensionle
 
 WO-M4 builder: Manus may be out of credits. WO-M4 is open to whichever agent with repo write access has
 capacity (Manus or Perplexity); same spec, same frozen-first order. Record the builder in the trailers.
+
+## WO-M3-GPT-01 returned (GPT-6.2), 2026-12-02 ~15:36 CST: static comparison of the two WO-M3 expectation sets
+
+Filed verbatim as `WO-M3-GPT-01_expectation-comparison_GPT-6.2.txt` (sha256 `8b429ffe09027d8a10d3b49039a06513b403ec0a64e7fa9229c948954be08aa3`).
+GPT's unverified items, checked by Claude (OBSERVED): set A expectations at e0ccff9 sha256 765944418c11b257...,
+set B at 265ee51 sha256 8218147dda2aaa10...; design blob f05843a3... matches GPT's.
+GPT's result: 17 of 35 shared IDs diverge; most are INPUT DIFFERENCE (same ID, different constructed case),
+some OPEN in the design (AMB-01..09), some POLICY EXTENSION in set B. No interface was fixed by WO-G1 (AMB-08).
+
+Cause of the POLICY EXTENSION column, found by Claude (OBSERVED from git):
+- Set A was dispatched from 38afe1a (14:12:54 CST). That README has NO policy decisions section.
+- Set B was built from dbcfc04 (14:20:21 CST). That README has both decision sections
+  ("WO-M3 policy decisions" and "remaining policies, decided by evidence + strictest standard").
+So set A left section-15 policies VOID because its spec revision had none; set B applied the decisions
+recorded eight minutes later. Most "B extends policy" rows are a dispatch-revision difference, not two
+readings of one text. GPT's AMB-05 provenance question is answered by dbcfc04 (decisions + who made each).
+
+Consequence for WO-M3x (cross-run): fixture ID alone does not identify a case (GPT R1). The cross-run must
+key on (requirement ID, instance input digest, policy revision), not on ID, before comparing outcomes.
