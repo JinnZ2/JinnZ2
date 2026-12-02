@@ -288,3 +288,13 @@ DERIVED convergence statement, as GPT cites.
 - Reviewer dependence RETAINED as an open variable: GPT received both interpretations before reviewing and
   is the designer, so its agreement is a design-text adjudication, not an independent blind result.
 - Frozen expectations unchanged; the 25 MG-003 tag differences stay visible as original comparison results.
+
+### Late addendum for K2 (Kimi), 2026-12-02 15:53 CST
+Owner observation: Kimi is searching in other languages as well. For every non-English source, record:
+original language; whether the value or quote was read in the original or through a translation; who
+translated (Kimi, a published translation, a machine tool). A translation is a transmission link (MG-002
+F07/F13): it is kept, and it does not add an independent origin. Where an English and a non-English source
+report the same measurement, say whether one derives from the other.
+Likely relevant non-English bodies: Soviet/Russian KUREX-88/91 field campaigns (Tsvang, Panin; Foken
+Table 2 rows), German-language LINEX/LITFASS reports (Foken, Beyrich, Mauder), the ICZN (French and
+English texts are equally official).
