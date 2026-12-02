@@ -193,3 +193,26 @@ readings of one text. GPT's AMB-05 provenance question is answered by dbcfc04 (d
 
 Consequence for WO-M3x (cross-run): fixture ID alone does not identify a case (GPT R1). The cross-run must
 key on (requirement ID, instance input digest, policy revision), not on ID, before comparing outcomes.
+
+## LATE ADDENDA: not in the pastes already sent; agents must read these before finishing (2026-12-02 15:39 CST)
+
+Owner, 15:39 CST: the work orders were already sent, so anything new lives here in the repo notes.
+Every agent working an order below: check this section at the dispatch branch tip before you report.
+
+- WO-M3x (Perplexity, cross-run of the two WO-M3 builds): fixture IDs do NOT identify cases
+  (GPT WO-M3-GPT-01, file WO-M3-GPT-01_expectation-comparison_GPT-6.2.txt). Set A was dispatched from
+  38afe1a (no policy decisions), set B from dbcfc04 (with them). Key every comparison on
+  (requirement ID, instance input digest, policy revision). Report same-ID-different-input as
+  INPUT_DIFFERENCE, not disagreement. Keep GPT's AMB-01..09 labels. Both expectation sets stay frozen.
+- WO-M4r / WO-M4b (Perplexity, Simulators #360): empirical fixtures from K1d_TABLES_Kimi-K3.txt store
+  the Wilson p. 230 threshold (u* < 0.25 m s-1) and value (OLS slope < 0.50, dimensionless) as separate
+  fields with their own units (see "K1d units note"). All K1d values are Kimi's transcription, unchecked
+  against the PDFs. MG-001 must emit the inventory boundary (C08) on every result; the reader probe
+  (WO-G2_INVENTORY-BOUNDARY_probe.md) shows readers do not supply it reliably.
+- WO-P1e (not yet dispatched; any agent with write access): self-test check c13 passes even when the fake
+  gh is off PATH (a real "not found" also counts as the expected failure). Add the same "fake was called"
+  assertion c10/c11 have. Identical file in JinnZ2, Simulators, AI-Consciousness-Sensors, method-layer.
+  Changes the preflight tool, so G9 applies to the merge.
+- WO-M2d (not yet dispatched): new preregistration for the structured-entry test. TRUNCATED as its own
+  status, separate from transport errors; arm-S output limit set from a pilot on items outside the 30
+  held-out entries; same items and frozen scorer; do not reuse #105's run.
