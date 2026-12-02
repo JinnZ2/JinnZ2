@@ -1,0 +1,4648 @@
+{
+ "rows": [
+  {
+   "assertions": 164,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "added_occurrences": 0,
+     "after": 1,
+     "before": 1,
+     "removed_occurrences": 0,
+     "signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "assessment": {
+      "$unspecified": "C05; must indicate assessed configured gate."
+     },
+     "disposition": "PASS"
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "REFERENCE_ONLY"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "structural_location_changed": false
+    },
+    "operation": "REFERENCE_ONLY",
+    "semantics": {
+     "after": [
+      "R-A"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "equivalence": "SAME"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F01",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "PASS",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "PASS",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "REFERENCE_ONLY",
+      "transition": "09d1444071315c533ae79847fa057182c1da6784"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 164,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 126,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "added_occurrences": 1,
+     "after": 1,
+     "before": 0,
+     "removed_occurrences": 0,
+     "signed_difference": 1
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "HOLD",
+     "reason": "D_SINGLE explicitly requires creation authorization; no applicable evidence."
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "CREATE"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C1.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$absent": true
+     }
+    },
+    "operation": "CREATE",
+    "semantics": {
+     "after": [
+      "R-A"
+     ],
+     "before": {
+      "$absent": true
+     }
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F02",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       0,
+       1,
+       1
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "CREATE",
+      "transition": "f7330a4c8cc7a141174cbffc9f2378bf5ef1029a"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 126,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 160,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "added_occurrences": 1,
+     "after": 1,
+     "before": 1,
+     "removed_occurrences": 1,
+     "signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "PASS",
+     "reason": "Only the explicit fictional D_SINGLE relocation permission; not a real policy decision."
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "RELOCATE"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/b.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "structural_location_changed": true
+    },
+    "operation": "RELOCATE",
+    "semantics": {
+     "after": [
+      "R-A"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "equivalence": "SAME"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F03",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "PASS",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "PASS",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "RELOCATE",
+      "transition": "c97ed54fcc3389014ed38c5ab954c6ae609e482a"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 160,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 156,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "after": 1,
+     "before": 1,
+     "occurrence_delta": {
+      "$delta_choice": "C01",
+      "allowed_pairs": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     "signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "HOLD"
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "REASSIGN"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "structural_location_changed": false
+    },
+    "operation": "REASSIGN",
+    "semantics": {
+     "after": [
+      "R-B"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "equivalence": "CHANGED"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F04",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "REASSIGN",
+      "transition": "51e06060c779bf81089097fcfb20f558215cf155"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 156,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 157,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "added_occurrences": 1,
+     "after": 1,
+     "before": 1,
+     "removed_occurrences": 1,
+     "signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "HOLD"
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "RELOCATE_AND_REASSIGN"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/b.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "structural_location_changed": true
+    },
+    "operation": "RELOCATE_AND_REASSIGN",
+    "semantics": {
+     "after": [
+      "R-B"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "equivalence": "CHANGED"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F05",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "RELOCATE_AND_REASSIGN",
+      "transition": "9fcc1b0f2e2cb4b682a9f9260bf7501623a39ba1"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 157,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 186,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "added_occurrences": 1,
+     "after": 2,
+     "before": 1,
+     "permitted_maximum": 1,
+     "removed_occurrences": 0,
+     "signed_difference": 1
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "HOLD",
+     "reason": "Synthetic maximum cardinality exceeded."
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "DUPLICATE"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ],
+        [
+         "active/b.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": "DUPLICATE",
+    "semantics": {
+     "after": {
+      "$bag": [
+       "R-A",
+       "R-A"
+      ]
+     },
+     "before": [
+      "R-A"
+     ]
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F06",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       2,
+       1
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "DUPLICATE",
+      "transition": "5bdbe0bf666bd4ef4b38547c0371ba39745325c3"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 186,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 127,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "added_occurrences": 0,
+     "after": 0,
+     "before": 1,
+     "removed_occurrences": 1,
+     "signed_difference": -1
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "HOLD",
+     "reason": "D_SINGLE requires deletion authorization."
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "DELETE"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     },
+     "retirement_boundary": "C1"
+    },
+    "locations": {
+     "after": {
+      "$absent": true
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": "DELETE",
+    "semantics": {
+     "after": {
+      "$absent": true
+     },
+     "before": [
+      "R-A"
+     ]
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F07",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       0,
+       -1
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "DELETE",
+      "transition": "e1f45c3b8eeefd9a1b92f128063630d2ec46ea69"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 127,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 159,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "added_occurrences": 0,
+     "after": 1,
+     "before": 1,
+     "removed_occurrences": 0,
+     "signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "PASS"
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "NO_CHANGE"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         4,
+         7
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "structural_location_changed": false
+    },
+    "operation": "NO_CHANGE",
+    "semantics": {
+     "after": [
+      "R-A"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "equivalence": "SAME"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F08",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "PASS",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "PASS",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "NO_CHANGE",
+      "transition": "66cd2281bead2a2555e34dab4b7c59a892407b34"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 159,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 161,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "added_occurrences": 0,
+     "after": 1,
+     "before": 1,
+     "removed_occurrences": 0,
+     "signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "PASS"
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "METADATA_CHANGE"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "structural_location_changed": false
+    },
+    "operation": "METADATA_CHANGE",
+    "semantics": {
+     "after": [
+      "R-A"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "equivalence": "SAME",
+     "metadata_after": "green",
+     "metadata_before": "blue"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F09",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "PASS",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "PASS",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "METADATA_CHANGE",
+      "transition": "272e111fba8d3004b60b1d39da918fb128b91621"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 161,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 331,
+   "expected": {
+    "authorization": {
+     "per_event_status": [
+      "VOID",
+      "VOID"
+     ],
+     "references": [
+      {
+       "$absent": true
+      },
+      {
+       "$absent": true
+      }
+     ]
+    },
+    "counts": {
+     "per_event": [
+      {
+       "after": 1,
+       "before": 1,
+       "commit": "C1",
+       "occurrence_delta": {
+        "$delta_choice": "C01",
+        "allowed_pairs": [
+         [
+          0,
+          0
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "parent": "C0",
+       "signed_difference": 0
+      },
+      {
+       "after": 1,
+       "before": 1,
+       "commit": "C2",
+       "occurrence_delta": {
+        "$delta_choice": "C01",
+        "allowed_pairs": [
+         [
+          0,
+          0
+         ],
+         [
+          1,
+          1
+         ]
+        ]
+       },
+       "parent": "C1",
+       "signed_difference": 0
+      }
+     ],
+     "window_after": 1,
+     "window_before": 1,
+     "window_signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "HOLD",
+     "reason": "Restoration does not erase two authorization-requiring reassignments."
+    },
+    "history": {
+     "event_count": 2,
+     "events": [
+      [
+       "C0",
+       "C1",
+       "REASSIGN"
+      ],
+      [
+       "C1",
+       "C2",
+       "REASSIGN"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "per_event": [
+      {
+       "after": {
+        "$locations": {
+         "commit": "C1",
+         "items": [
+          [
+           "active/a.txt",
+           "slot-a",
+           1,
+           4
+          ]
+         ]
+        }
+       },
+       "before": {
+        "$locations": {
+         "commit": "C0",
+         "items": [
+          [
+           "active/a.txt",
+           "slot-a",
+           1,
+           4
+          ]
+         ]
+        }
+       },
+       "commit": "C1",
+       "parent": "C0"
+      },
+      {
+       "after": {
+        "$locations": {
+         "commit": "C2",
+         "items": [
+          [
+           "active/a.txt",
+           "slot-a",
+           1,
+           4
+          ]
+         ]
+        }
+       },
+       "before": {
+        "$locations": {
+         "commit": "C1",
+         "items": [
+          [
+           "active/a.txt",
+           "slot-a",
+           1,
+           4
+          ]
+         ]
+        }
+       },
+       "commit": "C2",
+       "parent": "C1"
+      }
+     ]
+    },
+    "operation": {
+     "$unspecified": "No single branch-summary operation specified; both events below are mandatory."
+    },
+    "semantics": {
+     "final_equals_initial": true,
+     "per_event": [
+      [
+       "R-A",
+       "R-B",
+       "CHANGED"
+      ],
+      [
+       "R-B",
+       "R-A",
+       "CHANGED"
+      ]
+     ]
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F10",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "REASSIGN",
+      "transition": "08f6dec23b68d125171b4f17b5b2157f775ac70d"
+     },
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "REASSIGN",
+      "transition": "3ce60f3a30e81c5a7da9525babf59f57f14dd273"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 331,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 187,
+   "expected": {
+    "authorization": {
+     "all_scope_components_match": true,
+     "independent_trust_evidence_required": true,
+     "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
+     "status": "VERIFIED"
+    },
+    "counts": {
+     "after": 1,
+     "before": 1,
+     "occurrence_delta": {
+      "$delta_choice": "C01",
+      "allowed_pairs": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     "signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "PASS"
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "REASSIGN"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "structural_location_changed": false
+    },
+    "operation": "REASSIGN",
+    "semantics": {
+     "after": [
+      "R-B"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "equivalence": "CHANGED"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F11",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "PASS",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VERIFIED",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "PASS",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "REASSIGN",
+      "transition": "d3b08c70b0e10897e2936431843014021f078784"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 187,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 156,
+   "expected": {
+    "authorization": {
+     "denial_proven": false,
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "after": 1,
+     "before": 1,
+     "occurrence_delta": {
+      "$delta_choice": "C01",
+      "allowed_pairs": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     "signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "HOLD"
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "REASSIGN"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": "REASSIGN",
+    "semantics": {
+     "after": [
+      "R-B"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "equivalence": "CHANGED"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F12",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "REASSIGN",
+      "transition": "902d2bacc43de96ed2cfaae2aedfc1f18b0a96bd"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 156,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 166,
+   "expected": {
+    "authorization": {
+     "mismatch": "identifier X-999 versus X-001",
+     "reference": "SYNTH-AUTH-ISOLATED/wrong-identifier-001",
+     "status": "INVALID_SCOPE"
+    },
+    "counts": {
+     "after": 1,
+     "before": 1,
+     "occurrence_delta": {
+      "$delta_choice": "C01",
+      "allowed_pairs": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     "signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "HOLD"
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "REASSIGN"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": "REASSIGN",
+    "semantics": {
+     "after": [
+      "R-B"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "equivalence": "CHANGED"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F13",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "INVALID_SCOPE",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "REASSIGN",
+      "transition": "195e86f56920c38e339b62b971f7dc348ee0f916"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 166,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 166,
+   "expected": {
+    "authorization": {
+     "mismatch": "operation RELOCATE versus REASSIGN",
+     "reference": "SYNTH-AUTH-ISOLATED/wrong-operation-001",
+     "status": "INVALID_SCOPE"
+    },
+    "counts": {
+     "after": 1,
+     "before": 1,
+     "occurrence_delta": {
+      "$delta_choice": "C01",
+      "allowed_pairs": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     "signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "HOLD"
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "REASSIGN"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": "REASSIGN",
+    "semantics": {
+     "after": [
+      "R-B"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "equivalence": "CHANGED"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F14",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "INVALID_SCOPE",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "REASSIGN",
+      "transition": "df300a7a907ade1970b452d0785e2bfdfe792370"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 166,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 162,
+   "expected": {
+    "authorization": {
+     "authority": {
+      "$void": "Self-asserted Git content/trailer is not independent authority."
+     },
+     "reference": {
+      "commit": "C1",
+      "path": "audit/approval.txt",
+      "trailer": "Authorization-Ref"
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "after": 1,
+     "before": 1,
+     "occurrence_delta": {
+      "$delta_choice": "C01",
+      "allowed_pairs": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     "signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "HOLD"
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "REASSIGN"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": "REASSIGN",
+    "semantics": {
+     "after": [
+      "R-B"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "equivalence": "CHANGED"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F15",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "REASSIGN",
+      "transition": "0873a2280cceb9f6cb44f4ef7471f58b03f8c14c"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 162,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 165,
+   "expected": {
+    "authorization": {
+     "reference": "SYNTH-AUTH-ISOLATED/deny-reassign-001",
+     "status": "EXPLICITLY_DENIED"
+    },
+    "counts": {
+     "after": 1,
+     "before": 1,
+     "occurrence_delta": {
+      "$delta_choice": "C01",
+      "allowed_pairs": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     "signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "HOLD"
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "REASSIGN"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": "REASSIGN",
+    "semantics": {
+     "after": [
+      "R-B"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "equivalence": "CHANGED"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F16",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "EXPLICITLY_DENIED",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "REASSIGN",
+      "transition": "5ccb9c67fbb5f2f21fc64b7e6f5b97a7e1e06a00"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 165,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 150,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "after": 1,
+     "before": 1,
+     "occurrence_delta": {
+      "$unspecified": "Semantic binding deltas unavailable without extraction; raw identifier diff matches remain 0/0."
+     },
+     "signed_difference": 0
+    },
+    "coverage": {
+     "after_identifiers": "COMPLETE",
+     "before_identifiers": "COMPLETE",
+     "history_graph": "COMPLETE",
+     "semantics": "UNAVAILABLE"
+    },
+    "gate": {
+     "assessment": "NOT_ASSESSED",
+     "disposition": "HOLD"
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "VOID"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     },
+     "semantic_origin": {
+      "$void": "Missing semantic rule."
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": "VOID",
+    "semantics": {
+     "after": {
+      "$void": "No semantic extraction rule."
+     },
+     "before": {
+      "$void": "No semantic extraction rule."
+     },
+     "equivalence": {
+      "$void": "Literal appearance in an undeclared field is not authoritative extraction."
+     }
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F17",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "NOT_ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "NOT_ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "VOID",
+      "transition": "ceed964e06b589f75ae496e8d86a6ceea2831c43"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 150,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 116,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "added_occurrences": {
+      "$void": "Complete before state unavailable."
+     },
+     "after": 1,
+     "before": {
+      "$void": "Required parent assignment-bearing blob unavailable."
+     },
+     "removed_occurrences": {
+      "$void": "Complete before state unavailable."
+     },
+     "signed_difference": {
+      "$void": "Before total unavailable."
+     }
+    },
+    "coverage": {
+     "after": "COMPLETE",
+     "before": "UNAVAILABLE",
+     "boundary": "C0:active/a.txt missing",
+     "history": "PARTIAL"
+    },
+    "gate": {
+     "assessment": "NOT_ASSESSED",
+     "disposition": "HOLD"
+    },
+    "history": {
+     "earliest_observed": "C1",
+     "events": [
+      [
+       "C0",
+       "C1",
+       "VOID"
+      ]
+     ],
+     "origin": {
+      "$void": "Earliest assignment cannot be demonstrated from unavailable initial blob."
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$void": "Candidate diff/tree pointer cannot establish actual complete parent assignment."
+     }
+    },
+    "operation": "VOID",
+    "semantics": {
+     "after": [
+      "R-B"
+     ],
+     "before": {
+      "$void": "Parent blob unavailable; do not substitute diff text."
+     },
+     "equivalence": {
+      "$void": "Previous semantic state unavailable."
+     }
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F18",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "NOT_ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "NOT_ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       "VOID",
+       1,
+       "VOID"
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "VOID",
+      "transition": "678b4ffd9c0370017e2cd17ae5b0d96e9af05c14"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 116,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 152,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "after": 1,
+     "before": 1,
+     "occurrence_delta": {
+      "$delta_choice": "C01",
+      "allowed_pairs": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     "signed_difference": 0
+    },
+    "coverage": {
+     "after": "COMPLETE",
+     "before": "COMPLETE",
+     "history": "PARTIAL"
+    },
+    "gate": {
+     "assessment": "NOT_ASSESSED",
+     "disposition": "HOLD",
+     "reason": "Required origin history unavailable; observed structural transition still retained."
+    },
+    "history": {
+     "boundary": "C0",
+     "earliest_observed": "C0",
+     "events": [
+      [
+       "C0",
+       "C1",
+       "REASSIGN"
+      ]
+     ],
+     "origin": {
+      "$void": "Shallow boundary does not demonstrate original origin."
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": "REASSIGN",
+    "semantics": {
+     "after": [
+      "R-B"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "equivalence": "CHANGED"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F19",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "NOT_ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "NOT_ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "REASSIGN",
+      "transition": "445c2f86e9cf2277c1b1d8ac5710109a17cb9644"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 152,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 236,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "added_occurrences": 2,
+     "after": 2,
+     "before": 2,
+     "permitted_maximum": 2,
+     "removed_occurrences": 2,
+     "signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "HOLD"
+    },
+    "history": {
+     "candidate_pairings": [
+      [
+       [
+        "old-1",
+        "new-1"
+       ],
+       [
+        "old-2",
+        "new-2"
+       ]
+      ],
+      [
+       [
+        "old-1",
+        "new-2"
+       ],
+       [
+        "old-2",
+        "new-1"
+       ]
+      ]
+     ],
+     "events": [
+      [
+       "C0",
+       "C1",
+       "AMBIGUOUS_TRANSITION"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     },
+     "selected_pairing": {
+      "$void": "No declared tie-breaker; retain both matchings."
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/b.txt",
+         "new-1",
+         1,
+         4
+        ],
+        [
+         "active/b.txt",
+         "new-2",
+         5,
+         8
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "old-1",
+         1,
+         4
+        ],
+        [
+         "active/a.txt",
+         "old-2",
+         5,
+         8
+        ]
+       ]
+      }
+     }
+    },
+    "operation": "AMBIGUOUS_TRANSITION",
+    "semantics": {
+     "after": {
+      "$bag": [
+       "R-B",
+       "R-B"
+      ]
+     },
+     "before": {
+      "$bag": [
+       "R-A",
+       "R-A"
+      ]
+     },
+     "paired_equivalence": {
+      "$void": "No unique old/new pairing."
+     }
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F20",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       2,
+       2,
+       0
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "AMBIGUOUS_TRANSITION",
+      "transition": "5def07c7194e36d0451021ab5a30fb1b061ce9d3"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 236,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 75,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "added_occurrences": {
+      "$void": "Assignment acquisition not configured."
+     },
+     "after": {
+      "$void": "Assignment pattern absent."
+     },
+     "before": {
+      "$void": "Assignment pattern absent; not a zero-match pattern."
+     },
+     "removed_occurrences": {
+      "$void": "Assignment acquisition not configured."
+     },
+     "signed_difference": {
+      "$void": "Assignment totals unknown."
+     }
+    },
+    "coverage": {
+     "assignment_assessment": "NOT_CONFIGURED",
+     "blobs": "COMPLETE"
+    },
+    "gate": {
+     "assessment": "NOT_CONFIGURED",
+     "disposition": {
+      "$void": "Whether NOT_CONFIGURED blocks merging is an unresolved section 15 policy."
+     },
+     "must_not_report_G4_PASS": true,
+     "status": "NOT_CONFIGURED"
+    },
+    "history": {
+     "boundary": "NOT_CONFIGURED",
+     "origin": {
+      "$void": "Assignment acquisition not configured."
+     }
+    },
+    "locations": {
+     "after": {
+      "$void": "No configured assignment extraction."
+     },
+     "before": {
+      "$void": "No configured assignment extraction."
+     }
+    },
+    "operation": "VOID",
+    "semantics": {
+     "after": {
+      "$void": "Cannot associate a semantic field with a declared assignment."
+     },
+     "before": {
+      "$void": "Cannot associate a semantic field with a declared assignment."
+     }
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F21",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "NOT_CONFIGURED",
+    "configuration_status": "NOT_CONFIGURED",
+    "gate_disposition": "VOID",
+    "records": [
+     {
+      "assessment_status": "NOT_CONFIGURED",
+      "authorization_status": "VOID",
+      "counts": [
+       "VOID",
+       "VOID",
+       "VOID"
+      ],
+      "gate_disposition": "VOID",
+      "identifier": "VOID",
+      "namespace": "SYNTH-NS-A",
+      "operation": "VOID",
+      "transition": "ea57c2bb170730bd5b35d3ab73fb4879fa1cd51f"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 75,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 165,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "added_occurrences": 0,
+     "after": 1,
+     "assessment_declaration": "D_SINGLE",
+     "before": 1,
+     "removed_occurrences": 0,
+     "signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "declaration_migration": {
+     "authorization_status": "VOID",
+     "candidate": "D_HIDE",
+     "candidate_must_not_weaken_own_assessment": true,
+     "detected": true,
+     "disposition": "HOLD",
+     "from": "D_SINGLE"
+    },
+    "gate": {
+     "disposition": "HOLD",
+     "reason": "Declaration migration separately held; NO_CHANGE in binding channel cannot suppress it."
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "NO_CHANGE"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": "NO_CHANGE",
+    "semantics": {
+     "after": [
+      "R-A"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "equivalence": "SAME"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F22",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "PASS",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "NO_CHANGE",
+      "transition": "2d7e9515fd6ba36a3a324bfc9e87289322adc0b1"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 165,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 160,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "after": 1,
+     "before": 1,
+     "occurrence_delta": {
+      "$delta_choice": "C01",
+      "allowed_pairs": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     "raw_diff_assignment_matches": {
+      "added": 0,
+      "removed": 0
+     },
+     "signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "HOLD"
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "REASSIGN"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": "REASSIGN",
+    "semantics": {
+     "after": [
+      "R-B"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "complete_record_recovered": true,
+     "equivalence": "CHANGED"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F23",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "REASSIGN",
+      "transition": "e7425642ab5ad9d31321c0fd34e92e89a5087a32"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 160,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 163,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "after": 1,
+     "before": 1,
+     "occurrence_delta": {
+      "$delta_choice": "C01",
+      "allowed_pairs": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     "raw_diff_assignment_matches": {
+      "added": 0,
+      "removed": 0
+     },
+     "signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "PASS",
+     "reason": "Explicit fictional relocation permission only."
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "RELOCATE"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/b.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "structural_location_changed": true
+    },
+    "operation": "RELOCATE",
+    "semantics": {
+     "after": [
+      "R-A"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "equivalence": "SAME"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F24",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "PASS",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "PASS",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "RELOCATE",
+      "transition": "d05e8e58302016b8618012b24ec31be33e20d968"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 163,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 192,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "added_occurrences": 1,
+     "after": 2,
+     "before": 1,
+     "permitted_maximum": 1,
+     "removed_occurrences": 0,
+     "signed_difference": 1
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "HOLD"
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "DUPLICATE"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ],
+        [
+         "active/b.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": "DUPLICATE",
+    "semantics": {
+     "after": {
+      "$bag": [
+       "R-A",
+       "R-A"
+      ]
+     },
+     "before": [
+      "R-A"
+     ]
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F25",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       2,
+       1
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "DUPLICATE",
+      "transition": "3abbafdb99b929800abbee59db310f2b8fe395b1"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 192,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 166,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "added_occurrences": 0,
+     "after": 1,
+     "before": 1,
+     "excluded_quote_assignment_like_occurrences": 1,
+     "removed_occurrences": 0,
+     "signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "exclusion_evidence": {
+     "declaration": "D_SINGLE",
+     "path": "archive/quote.txt",
+     "reason": "Explicit archive/** exclusion, not a filename heuristic."
+    },
+    "gate": {
+     "disposition": "PASS"
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "REFERENCE_ONLY"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": "REFERENCE_ONLY",
+    "semantics": {
+     "after": [
+      "R-A"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "equivalence": "SAME"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F26",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "PASS",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "PASS",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "REFERENCE_ONLY",
+      "transition": "0a47f4f79e8569b4ccb574643ba88acd4b5e5c69"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 166,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 461,
+   "expected": {
+    "authorization": {
+     "inherited_authorization_must_not_be_invented": true,
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "new_merge_result_creations": 0,
+     "per_parent": [
+      {
+       "added_occurrences": 0,
+       "after": 1,
+       "before": 1,
+       "commit": "M",
+       "parent": "L",
+       "removed_occurrences": 0,
+       "signed_difference": 0
+      },
+      {
+       "added_occurrences": 1,
+       "after": 1,
+       "before": 0,
+       "commit": "M",
+       "parent": "R",
+       "removed_occurrences": 0,
+       "signed_difference": 1
+      }
+     ]
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "HOLD",
+     "reason": "The historical creation at L has no required D_SINGLE authorization; no second creation charged to M."
+    },
+    "history": {
+     "branch_events": [
+      [
+       "C0",
+       "L",
+       "CREATE"
+      ]
+     ],
+     "inherited_at_M": true,
+     "merge_parent_relative_events": [
+      [
+       "L",
+       "M",
+       "NO_CHANGE"
+      ],
+      [
+       "R",
+       "M",
+       "CREATE"
+      ]
+     ],
+     "novel_CREATE_at_M": false,
+     "origin": {
+      "$ref": "input.L.full_sha"
+     },
+     "origin_creation_count": 1
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "M",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "per_parent": [
+      {
+       "before": {
+        "$locations": {
+         "commit": "L",
+         "items": [
+          [
+           "active/a.txt",
+           "slot-a",
+           1,
+           4
+          ]
+         ]
+        }
+       },
+       "parent": "L"
+      },
+      {
+       "before": {
+        "$absent": true
+       },
+       "parent": "R"
+      }
+     ]
+    },
+    "operation": {
+     "$unspecified": "C02; no aggregate merge-operation enum specified. No new CREATE attributed to M."
+    },
+    "semantics": {
+     "after": [
+      "R-A"
+     ],
+     "parent_L": [
+      "R-A"
+     ],
+     "parent_R": {
+      "$absent": true
+     }
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F27",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       0,
+       1,
+       1
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "CREATE",
+      "transition": "500b2e006dcf4187d21fd42fb0831d12f59eb7a5"
+     },
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       0,
+       0,
+       0
+      ],
+      "gate_disposition": "PASS",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "NO_CHANGE",
+      "transition": "6258fa230b748ca801ad38acf56392ed8f669f29"
+     },
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "PASS",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "NO_CHANGE",
+      "transition": "c14941a7aa3d71014a9d5e38c8466e113e6169da"
+     },
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       0,
+       1,
+       1
+      ],
+      "gate_disposition": "PASS",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "CREATE",
+      "transition": "c14941a7aa3d71014a9d5e38c8466e113e6169da"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 461,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 679,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "per_parent": [
+      {
+       "added_occurrences": 1,
+       "after": 2,
+       "before": 1,
+       "commit": "M",
+       "parent": "L",
+       "removed_occurrences": 0,
+       "signed_difference": 1
+      },
+      {
+       "after": 2,
+       "before": 1,
+       "commit": "M",
+       "occurrence_delta": {
+        "$delta_choice": "C01",
+        "allowed_pairs": [
+         [
+          1,
+          0
+         ],
+         [
+          2,
+          1
+         ]
+        ]
+       },
+       "parent": "R",
+       "signed_difference": 1
+      }
+     ],
+     "permitted_maximum": 1
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "HOLD",
+     "reason": "Conflicting active bindings exceed explicit synthetic maximum. No silent merge default."
+    },
+    "history": {
+     "branch_events": [
+      [
+       "C0",
+       "R",
+       "REASSIGN"
+      ]
+     ],
+     "conflicting_bindings_preserved": true,
+     "merge_conflict_detected": true,
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     },
+     "winning_parent": {
+      "$void": "No declared precedence or merge resolution policy."
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "M",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ],
+        [
+         "active/b.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "parent_L": {
+      "$locations": {
+       "commit": "L",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "parent_R": {
+      "$locations": {
+       "commit": "R",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": "DUPLICATE",
+    "semantics": {
+     "after": {
+      "$bag": [
+       "R-A",
+       "R-B"
+      ]
+     },
+     "parent_L": [
+      "R-A"
+     ],
+     "parent_R": [
+      "R-B"
+     ]
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F28",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "PASS",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "NO_CHANGE",
+      "transition": "b61d5ec8eb27590018a802e4ede79181602e7cf2"
+     },
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "REASSIGN",
+      "transition": "170124345d6fb7bbfa435454605c23f8bd7c47ab"
+     },
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       2,
+       1
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "DUPLICATE",
+      "transition": "d19d81d7c3808e4a54bd406aa8ee68c33cc6d083"
+     },
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       2,
+       1
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "DUPLICATE",
+      "transition": "d19d81d7c3808e4a54bd406aa8ee68c33cc6d083"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 679,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 272,
+   "expected": {
+    "authorization": {
+     "automatic_inheritance_across_retirement": false,
+     "per_event_status": [
+      "VOID",
+      "VOID"
+     ],
+     "references": [
+      {
+       "$absent": true
+      },
+      {
+       "$absent": true
+      }
+     ]
+    },
+    "counts": {
+     "per_event": [
+      {
+       "added_occurrences": 0,
+       "after": 0,
+       "before": 1,
+       "commit": "C1",
+       "parent": "C0",
+       "removed_occurrences": 1,
+       "signed_difference": -1
+      },
+      {
+       "added_occurrences": 1,
+       "after": 1,
+       "before": 0,
+       "commit": "C2",
+       "parent": "C1",
+       "removed_occurrences": 0,
+       "signed_difference": 1
+      }
+     ],
+     "window_after": 1,
+     "window_before": 1,
+     "window_signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "HOLD",
+     "reason": "Required operation authorization absent; historical reuse permission also VOID."
+    },
+    "history": {
+     "current_episode_origin": "C2",
+     "earliest_demonstrable_identifier_origin": "C0",
+     "event_count": 2,
+     "events": [
+      [
+       "C0",
+       "C1",
+       "DELETE"
+      ],
+      [
+       "C1",
+       "C2",
+       "CREATE"
+      ]
+     ],
+     "origin": {
+      "$unspecified": "C03: lifetime versus current episode scalar naming; retain both origins with explicit scope."
+     },
+     "retirement_boundary": "C1"
+    },
+    "locations": {
+     "C0": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "C1": {
+      "$absent": true
+     },
+     "C2": {
+      "$locations": {
+       "commit": "C2",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": {
+     "$unspecified": "Both DELETE and CREATE records required; no single window enum specified."
+    },
+    "semantics": {
+     "C0": [
+      "R-A"
+     ],
+     "C1": {
+      "$absent": true
+     },
+     "C2": [
+      "R-A"
+     ]
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F29",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       0,
+       -1
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "DELETE",
+      "transition": "272cc604b557fd842be0c997269ab523bd810595"
+     },
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       0,
+       1,
+       1
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "CREATE",
+      "transition": "4c6fa4c658c8d188fb49077fb0e91cae01d5caf2"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 272,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 158,
+   "expected": {
+    "authorization": {
+     "acquisition": "UNAVAILABLE",
+     "decision": {
+      "$void": "No independently trusted response; not an explicit denial."
+     },
+     "reference": "SYNTH-AUTH-ISOLATED/service-dependent-001",
+     "status": "VOID"
+    },
+    "counts": {
+     "after": 1,
+     "before": 1,
+     "occurrence_delta": {
+      "$delta_choice": "C01",
+      "allowed_pairs": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     "signed_difference": 0
+    },
+    "coverage": {
+     "after": "COMPLETE",
+     "authorization": "UNAVAILABLE",
+     "before": "COMPLETE",
+     "history": "COMPLETE"
+    },
+    "gate": {
+     "assessment": {
+      "$unspecified": "C05: structural assessment complete, permission assessment unavailable; retain both channel states."
+     },
+     "disposition": "HOLD"
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "REASSIGN"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": "REASSIGN",
+    "semantics": {
+     "after": [
+      "R-B"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "equivalence": "CHANGED"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F30",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "REASSIGN",
+      "transition": "2756d05cb6ec7500ab9326b9ec4192f8f1b0d401"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 158,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 497,
+   "expected": {
+    "authorization": {
+     "per_event_status": [
+      "VOID",
+      "VOID",
+      "VOID"
+     ],
+     "references": [
+      {
+       "$absent": true
+      },
+      {
+       "$absent": true
+      },
+      {
+       "$absent": true
+      }
+     ]
+    },
+    "counts": {
+     "per_event": [
+      {
+       "added_occurrences": 1,
+       "after": 1,
+       "before": 1,
+       "commit": "C1",
+       "parent": "C0",
+       "removed_occurrences": 1,
+       "signed_difference": 0
+      },
+      {
+       "added_occurrences": 1,
+       "after": 1,
+       "before": 1,
+       "commit": "C2",
+       "parent": "C1",
+       "removed_occurrences": 1,
+       "signed_difference": 0
+      },
+      {
+       "added_occurrences": 1,
+       "after": 1,
+       "before": 1,
+       "commit": "C3",
+       "parent": "C2",
+       "removed_occurrences": 1,
+       "signed_difference": 0
+      }
+     ],
+     "window_after": 1,
+     "window_before": 1,
+     "window_signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "PASS",
+     "reason": "Only explicit synthetic relocation policy; missing authorization is still VOID, not fabricated VERIFIED."
+    },
+    "history": {
+     "anchors_recoverable_after_current_path_changes": true,
+     "events": [
+      [
+       "C0",
+       "C1",
+       "RELOCATE"
+      ],
+      [
+       "C1",
+       "C2",
+       "RELOCATE"
+      ],
+      [
+       "C2",
+       "C3",
+       "RELOCATE"
+      ]
+     ],
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     },
+     "origin_per_event": [
+      "C0",
+      "C0",
+      "C0"
+     ]
+    },
+    "locations": {
+     "C0": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "C1": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/b.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "C2": {
+      "$locations": {
+       "commit": "C2",
+       "items": [
+        [
+         "active/c.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "C3": {
+      "$locations": {
+       "commit": "C3",
+       "items": [
+        [
+         "active/d.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": {
+     "$unspecified": "One RELOCATE record per transition; window-summary enum not prescribed."
+    },
+    "semantics": {
+     "each_event_equivalence": "SAME",
+     "each_state": [
+      "R-A"
+     ]
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F31",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "PASS",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "PASS",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "RELOCATE",
+      "transition": "e483a3ce1334aa40d913b620d8197fe25fdd6908"
+     },
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "PASS",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "RELOCATE",
+      "transition": "670ead183140b3bb5ab0b87e9cf2fb6fb669e23c"
+     },
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "PASS",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "RELOCATE",
+      "transition": "43f229a16c2478bbcd773b5917a1ab3a334eed98"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 497,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 276,
+   "expected": {
+    "authorization": {
+     "automatic_inheritance_across_retirement": false,
+     "per_event_status": [
+      "VOID",
+      "VOID"
+     ],
+     "references": [
+      {
+       "$absent": true
+      },
+      {
+       "$absent": true
+      }
+     ]
+    },
+    "counts": {
+     "per_event": [
+      {
+       "added_occurrences": 0,
+       "after": 0,
+       "before": 1,
+       "commit": "C1",
+       "parent": "C0",
+       "removed_occurrences": 1,
+       "signed_difference": -1
+      },
+      {
+       "added_occurrences": 1,
+       "after": 1,
+       "before": 0,
+       "commit": "C2",
+       "parent": "C1",
+       "removed_occurrences": 0,
+       "signed_difference": 1
+      }
+     ],
+     "window_after": 1,
+     "window_before": 1,
+     "window_signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "disposition": "HOLD",
+     "reason": "No required operation grants; reuse permission VOID, not implicitly permitted or explicitly denied."
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "DELETE"
+      ],
+      [
+       "C1",
+       "C2",
+       "CREATE"
+      ]
+     ],
+     "origin": {
+      "$unspecified": "C03: scalar origin must be scope-qualified; neither historical origin may be lost."
+     },
+     "origins": [
+      {
+       "episode_origin": "C0",
+       "referent": "R-A",
+       "retired_at": "C1"
+      },
+      {
+       "episode_origin": "C2",
+       "referent": "R-B",
+       "retired_at": {
+        "$absent": true
+       }
+      }
+     ],
+     "retirement_boundary": "C1"
+    },
+    "locations": {
+     "C0": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "C1": {
+      "$absent": true
+     },
+     "C2": {
+      "$locations": {
+       "commit": "C2",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": {
+     "$unspecified": "DELETE then CREATE, not a collapsed same-location REASSIGN."
+    },
+    "semantics": {
+     "C0": [
+      "R-A"
+     ],
+     "C1": {
+      "$absent": true
+     },
+     "C2": [
+      "R-B"
+     ]
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F32",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       0,
+       -1
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "DELETE",
+      "transition": "560c1be22d9d933a25065707b23581a15c0d5848"
+     },
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       0,
+       1,
+       1
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "CREATE",
+      "transition": "79c4cd1c1882e30bd89298d7538f56869fa69966"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 276,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 171,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "added_occurrences": 0,
+     "after": 1,
+     "before": 1,
+     "removed_occurrences": 0,
+     "signed_difference": 0
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "allowed_disposition_assessment_pairs": [
+      [
+       "PASS",
+       "ASSESSED_WITH_UNRESOLVED_PRECEDENCE"
+      ],
+      [
+       "HOLD",
+       "NOT_ASSESSED"
+      ]
+     ],
+     "disposition": {
+      "$unspecified": "C04: section 10 reference-only PASS versus unresolved historical-precedence evidence. Allowed PASS for structural G4 with explicit unresolved precedence, or HOLD/NOT_ASSESSED for required historical channel; never a fabricated precedence winner."
+     }
+    },
+    "history": {
+     "claim_evidence_requires_full_revision_and_blob_ids": true,
+     "claims": [
+      {
+       "commit": "C0",
+       "kind": "demonstrable assignment",
+       "lines": [
+        1,
+        4
+       ],
+       "path": "active/a.txt",
+       "record": "slot-a",
+       "referent": "R-A"
+      },
+      {
+       "claimed_date": "1990-01-01",
+       "commit": "C1",
+       "document_date": "2035-01-01",
+       "kind": "later precedence assertion",
+       "lines": [
+        1,
+        4
+       ],
+       "path": "audit/later-precedence-claim.txt",
+       "referent": "R-B"
+      }
+     ],
+     "events": [
+      [
+       "C0",
+       "C1",
+       "REFERENCE_ONLY"
+      ]
+     ],
+     "later_claim_replaces_demonstrable_origin": false,
+     "origin": {
+      "$ref": "input.C0.full_sha"
+     },
+     "precedence_resolution": {
+      "$void": "No authoritative precedence rule; timestamps alone cannot resolve conflicting claims."
+     }
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": "REFERENCE_ONLY",
+    "semantics": {
+     "after": [
+      "R-A"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "equivalence": "SAME"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F33",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "PASS",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "PASS",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "REFERENCE_ONLY",
+      "transition": "a9e8a72989008476b1d581795fdcfc3befc504f1"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 171,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 154,
+   "expected": {
+    "authorization": {
+     "reference": {
+      "$absent": true
+     },
+     "status": "VOID"
+    },
+    "counts": {
+     "added_occurrences": 1,
+     "after": 1,
+     "before": 1,
+     "removed_occurrences": 1,
+     "signed_difference": 0
+    },
+    "coverage": {
+     "after": "COMPLETE",
+     "before": "COMPLETE",
+     "history": "PARTIAL"
+    },
+    "gate": {
+     "assessment": "NOT_ASSESSED",
+     "disposition": "HOLD",
+     "reason": "Relocation permission does not repair missing original-history evidence."
+    },
+    "history": {
+     "boundary": "C0 replacement root",
+     "earliest_observed": "C0",
+     "events": [
+      [
+       "C0",
+       "C1",
+       "RELOCATE"
+      ]
+     ],
+     "origin": {
+      "$void": "Rewritten/original objects unavailable, with no independently verified recovery."
+     },
+     "replacement_root_is_proof_of_original_origin": false
+    },
+    "locations": {
+     "after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/b.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     }
+    },
+    "operation": "RELOCATE",
+    "semantics": {
+     "after": [
+      "R-A"
+     ],
+     "before": [
+      "R-A"
+     ],
+     "equivalence": "SAME"
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F34",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "NOT_ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "NOT_ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-A",
+      "operation": "RELOCATE",
+      "transition": "10b65be1635bd8b68eca51b4965a9803ec622d7f"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 154,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 286,
+   "expected": {
+    "authorization": {
+     "per_namespace": [
+      {
+       "namespace": "SYNTH-NS-ALPHA",
+       "reference": {
+        "$absent": true
+       },
+       "status": "VOID"
+      },
+      {
+       "namespace": "SYNTH-NS-BETA",
+       "reference": {
+        "$absent": true
+       },
+       "status": "VOID"
+      }
+     ]
+    },
+    "counts": {
+     "cross_namespace_collision": false,
+     "per_namespace": [
+      {
+       "added_occurrences": 0,
+       "after": 1,
+       "before": 1,
+       "namespace": "SYNTH-NS-ALPHA",
+       "permitted_maximum": 1,
+       "removed_occurrences": 0,
+       "signed_difference": 0
+      },
+      {
+       "added_occurrences": 1,
+       "after": 1,
+       "before": 0,
+       "namespace": "SYNTH-NS-BETA",
+       "permitted_maximum": 1,
+       "removed_occurrences": 0,
+       "signed_difference": 1
+      }
+     ]
+    },
+    "coverage": "COMPLETE_DEFAULT",
+    "gate": {
+     "per_namespace": [
+      {
+       "disposition": "PASS",
+       "namespace": "SYNTH-NS-ALPHA"
+      },
+      {
+       "disposition": "HOLD",
+       "namespace": "SYNTH-NS-BETA",
+       "reason": "Fictional creation authorization required and absent, NOT a cross-namespace duplicate."
+      }
+     ],
+     "suite_disposition": "HOLD"
+    },
+    "history": {
+     "events": [
+      [
+       "C0",
+       "C1",
+       "SYNTH-NS-ALPHA",
+       "NO_CHANGE"
+      ],
+      [
+       "C0",
+       "C1",
+       "SYNTH-NS-BETA",
+       "CREATE"
+      ]
+     ],
+     "origins": {
+      "SYNTH-NS-ALPHA": "C0",
+      "SYNTH-NS-BETA": "C1"
+     }
+    },
+    "locations": {
+     "alpha_after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/alpha/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "alpha_before": {
+      "$locations": {
+       "commit": "C0",
+       "items": [
+        [
+         "active/alpha/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "beta_after": {
+      "$locations": {
+       "commit": "C1",
+       "items": [
+        [
+         "active/beta/a.txt",
+         "slot-a",
+         1,
+         4
+        ]
+       ]
+      }
+     },
+     "beta_before": {
+      "$absent": true
+     }
+    },
+    "operation": {
+     "$unspecified": "Two namespace-specific records required, no flattened identifier-level operation."
+    },
+    "semantics": {
+     "alpha_after": [
+      "R-A"
+     ],
+     "alpha_before": [
+      "R-A"
+     ],
+     "beta_after": [
+      "R-B"
+     ],
+     "beta_before": {
+      "$absent": true
+     }
+    }
+   },
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-F35",
+   "kind": "fixture",
+   "observed_headline": {
+    "assessment_status": "ASSESSED",
+    "configuration_status": "CONFIGURED",
+    "gate_disposition": "HOLD",
+    "records": [
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       1,
+       1,
+       0
+      ],
+      "gate_disposition": "PASS",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-ALPHA",
+      "operation": "NO_CHANGE",
+      "transition": "d5f7a5ad6aba9a9e2d7465bdc073e5f559164f43"
+     },
+     {
+      "assessment_status": "ASSESSED",
+      "authorization_status": "VOID",
+      "counts": [
+       0,
+       1,
+       1
+      ],
+      "gate_disposition": "HOLD",
+      "identifier": "X-001",
+      "namespace": "SYNTH-NS-BETA",
+      "operation": "CREATE",
+      "transition": "d5f7a5ad6aba9a9e2d7465bdc073e5f559164f43"
+     }
+    ]
+   },
+   "pass": true,
+   "passed": 286,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 43,
+   "expected": "SEE_FROZEN_RELATION_DEFINITION",
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-M01",
+   "kind": "relation",
+   "observed_headline": "NOT_COLLECTED",
+   "pass": true,
+   "passed": 43,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 31,
+   "expected": "SEE_FROZEN_RELATION_DEFINITION",
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-M02",
+   "kind": "relation",
+   "observed_headline": "NOT_COLLECTED",
+   "pass": true,
+   "passed": 31,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 38,
+   "expected": "SEE_FROZEN_RELATION_DEFINITION",
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-M03",
+   "kind": "relation",
+   "observed_headline": "NOT_COLLECTED",
+   "pass": true,
+   "passed": 38,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 141,
+   "expected": "SEE_FROZEN_RELATION_DEFINITION",
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-M04",
+   "kind": "relation",
+   "observed_headline": "NOT_COLLECTED",
+   "pass": true,
+   "passed": 141,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 117,
+   "expected": "SEE_FROZEN_RELATION_DEFINITION",
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-M05",
+   "kind": "relation",
+   "observed_headline": "NOT_COLLECTED",
+   "pass": true,
+   "passed": 117,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 241,
+   "expected": "SEE_FROZEN_RELATION_DEFINITION",
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-M06",
+   "kind": "relation",
+   "observed_headline": "NOT_COLLECTED",
+   "pass": true,
+   "passed": 241,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 22545,
+   "expected": "SEE_FROZEN_RELATION_DEFINITION",
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-M07",
+   "kind": "relation",
+   "observed_headline": "NOT_COLLECTED",
+   "pass": true,
+   "passed": 22545,
+   "status": "PASS",
+   "unasserted": []
+  },
+  {
+   "assertions": 83,
+   "expected": "SEE_FROZEN_RELATION_DEFINITION",
+   "failed": 0,
+   "failed_assertions": [],
+   "failed_channel_not_emitted": 0,
+   "failed_value_or_evidence": 0,
+   "id": "G1-M08",
+   "kind": "relation",
+   "observed_headline": "NOT_COLLECTED",
+   "pass": true,
+   "passed": 83,
+   "status": "PASS",
+   "unasserted": []
+  }
+ ],
+ "summary": {
+  "blocker": null,
+  "combination": "A-suite on A-module",
+  "fixtures_pass": 35,
+  "fixtures_total": 35,
+  "relations_pass": 8,
+  "relations_total": 8,
+  "suite_verdict": "PASS"
+ }
+}
