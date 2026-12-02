@@ -1,6 +1,6 @@
 # Agent routine: submit and merge across JinnZ2 repositories (PROPOSED, v0.1)
 
-Status: drafted 2026-12-02 at the user's request, co-authored; ratified by merge (#52). v0.2 adds claiming, naming, ID allocation, ordering and CI (2026-12-02). Applies to every agent (Claude, Perplexity, Manus, Kimi, GPT, local models, scripts) that writes to any JinnZ2 repository. A repository's own `CLAUDE.md`, `AGENTS.md` or contributing file wins where it is stricter or names its own ID scheme.
+Status: drafted 2026-12-02 at the user's request, co-authored; ratified by merge (#52). v0.2 adds claiming, naming, ID allocation, ordering and CI (2026-12-02). v0.3 adds the Operator trailer and PRE_ROUTINE handling in G5 (2026-12-02, owner approval). Applies to every agent (Claude, Perplexity, Manus, Kimi, GPT, local models, scripts) that writes to any JinnZ2 repository. A repository's own `CLAUDE.md`, `AGENTS.md` or contributing file wins where it is stricter or names its own ID scheme.
 
 The user's request, verbatim: "I also dont need that rule to commit and merge as long as we can organize a structure that is stable. A routine for AIs to pull any new information in any repo before submit or merge, with clear provenance, IDs or whatever organisation that repo needs, knowing there may be other agents, providing their scope and clear marking with chain of reasoning??"
 
@@ -49,13 +49,18 @@ A gate that cannot be checked counts as not held. Merging with a gate unheld is 
 
 ```
 Agent: <system name>                     e.g. Claude, Perplexity, Manus
-Model: <model and version, or unknown>
+Operator: <app/route the agent ran in, as the owner observes it>   e.g. Perplexity app, Manus, ChatGPT app, DeepSeek app
+Model: <model and version as the agent states it: a self-report, or unknown>
 Session: <session link or id, or none>
 Based-on: <default-branch sha at SYNC/RESYNC>
 Scope: <paths written> ; read: <paths read for this change>
 Not-checked: <what this change did not verify>
 Relayed-from: <system>, pasted by the user      (only for text another system wrote)
 ```
+
+Dated note, 2026-12-02 (owner approval, G9):
+- `Operator:` is required on commits from 2026-12-02T21:00Z. The operator is the observable; `Model:` is a self-report and does not establish lineage on its own (a DeepSeek-app reader self-reported "Claude (Anthropic)" the same day). Independence between agents is judged by operator first.
+- Commits committed before the routine existed (before JinnZ2#52 merged, 2026-12-02T13:37:05Z) cannot carry these trailers. G5 reports them as PRE_ROUTINE, not HOLD; trailers are required on every commit after that time, including resync merges.
 
 The committing agent is the git author under its own fixed address. The user is not named as author or co-author. Never invent an address; never write a co-author line for a system that did not commit.
 
