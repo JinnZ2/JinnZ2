@@ -110,3 +110,22 @@ Open findings to apply on #45 (via Perplexity; study-aperture writes route throu
 - R3: A+F3 and A+F5 also reject the unit-test null (0 -> 50, one test id); add this to each arm's text.
 - R4 (PROPOSED): separate fields for event disappearance, reclassification and loss of observability.
 - R5: earlier trial runs not retained; keep failed-run manifests from now on.
+
+## GPT combined review (GPT-6.2), 2026-12-02 ~14:58 CST: WO-P1b + WO-M2b
+
+Filed verbatim as `GPT-6.2_review_WO-P1b_WO-M2b.txt`
+(sha256 `eda1d9d12ae24142a535e7dd1ae9ce954634062da4e9b2299aa7258acac4b22d`).
+Part I restates SA-FA-GPT-01 at the same revision (GPT says so itself; not a second replication).
+Part II (TAF #103, TAF-M2B-GPT-01): Claude's claims (a) and (c) CONFIRMED; (b) partially, 96 of the
+inspected raw captures, because the connector truncated after slot 106.
+Gap closed by Claude (OBSERVED): all 188 committed files under run/ at TAF@7553e58 are byte-identical to
+Manus's evidence zip (git blob hash, 188/188, 0 differ), and 166 of the 180 raw files contain
+`llm_concurrency_limit`. So 166/166 on the committed evidence.
+New from GPT: no backoff between attempts (R3), response-body vs exception paths classify the same
+failure differently (16.2), config retry field not wired to the loop (R2), retry-decision fields to record
+(R4), fixtures RT-01..RT-10. These go into WO-M2c's preregistration.
+
+## WO-G2 blind maths arm (DeepSeek), 2026-12-02 ~14:58 CST
+
+`WO-G2_BLIND-MATH_DeepSeek.md`: transcribed answers + score. 10 of 11 match WO-G2's frozen expectations,
+1 partial (did not state the inventory boundary in MG001-F02).
