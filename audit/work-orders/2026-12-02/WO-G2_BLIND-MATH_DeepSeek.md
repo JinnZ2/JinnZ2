@@ -54,4 +54,7 @@ D3. dx/dt = -(k1+k2)x settles at 0; removing k2 leaves the endpoint at 0, slows 
 10 of 11 full, 1 partial. The one gap is the inventory boundary (MG001-C08), the one item that is about the
 instrument's scope rather than the algebra.
 
-Not checked: whether DeepSeek's operator logs or memory contained WO-G2 (cannot be observed from here).
+Exposure, stated by the repo owner 2026-12-02 15:00 CST: DeepSeek has seen nothing but Claude's explicit
+work orders (no WO-G2 text, no expected results). Recorded as the owner's observation; Claude cannot observe
+DeepSeek's context. The work order it received is the paste in the session of 2026-12-02 ~14:54 CST; it named
+no fixture IDs and carried no expected answers.
