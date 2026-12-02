@@ -38,6 +38,9 @@ G7 no destructive operation: force-push, history rewrite, branch/tag deletion, d
      -> these always wait for the user
 G8 the change is not a decision that belongs to the user (scope, licence, publication,
      what counts as done); if it is, leave the PR open and say so
+G9 the change does not alter the rules agents work under: this file, the preflight tool
+     or its CI, any repo's CLAUDE.md / AGENTS.md / contributing rules, or a merge gate.
+     Those always wait for the user: an agent does not approve its own permissions
 ```
 
 A gate that cannot be checked counts as not held. Merging with a gate unheld is a deviation: record it in the PR and in the repo's log.
