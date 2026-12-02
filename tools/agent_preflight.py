@@ -2,7 +2,7 @@
 """agent_preflight.py - stdlib + git. Checks AGENT_ROUTINE.md gates G1, G3 (local refs), G4, G5.
 
   python3 tools/agent_preflight.py REPO [--base main] [--remote origin]
-                                   [--id-regex 'GAP-\\d+|NP-\\d+'] [--no-fetch]
+                                   [--id-regex 'GAP-\\d+|NP-\\d+'] [--no-fetch] [--branch NAME]
   python3 tools/agent_preflight.py --selftest
 
 Prints PASS or HOLD with one line per reason. Exit 0 PASS, 1 HOLD, 2 usage/git error.
@@ -20,14 +20,15 @@ def git(repo, *a, ok=False):
     return r.stdout.strip()
 
 
-def check(repo, base="main", remote="origin", id_regex=None, fetch=True):
+def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=None):
     holds, notes = [], []
     if fetch:
-        git(repo, "fetch", "-q", remote, base, ok=True)
+        # all branch heads, not just base: shallow single-branch clones otherwise see no one else
+        git(repo, "fetch", "-q", "--depth", "200", remote, f"+refs/heads/*:refs/remotes/{remote}/*", ok=True)
     head_ref = f"{remote}/{base}" if git(repo, "rev-parse", "-q", "--verify", f"{remote}/{base}", ok=True) else base
     mb = git(repo, "merge-base", "HEAD", head_ref, ok=True)
     tip = git(repo, "rev-parse", head_ref)
-    branch = git(repo, "rev-parse", "--abbrev-ref", "HEAD")
+    branch = branch or git(repo, "rev-parse", "--abbrev-ref", "HEAD")
     if branch in (base, "HEAD"):
         holds.append(f"on {branch}: work belongs on a branch")
     # G1
@@ -40,7 +41,29 @@ def check(repo, base="main", remote="origin", id_regex=None, fetch=True):
         both = sorted(mine & theirs)
         if both:
             holds.append("G1 paths changed on both sides: " + ", ".join(both[:10]))
-    # G3 (local and fetched remote branches only)
+    if branch not in (base, "HEAD") and not re.match(r"^[a-z0-9-]+/[a-z0-9._-]+/[a-z0-9._-]+$", branch):
+        notes.append(f"naming: branch '{branch}' is not <agent>/<area>/<topic>; others can't see who holds it")
+    # G3a open PRs on GitHub (needs gh + a token; skipped otherwise)
+    slug = re.sub(r"\.git$", "", re.sub(r"^.*github\.com[:/]", "", git(repo, "remote", "get-url", remote, ok=True)))
+    if slug and subprocess.run(["gh", "--version"], capture_output=True).returncode == 0:
+        r = subprocess.run(["gh", "api", f"repos/{slug}/pulls?state=open&per_page=100", "--jq",
+                            '.[] | "\\(.number) \\(.head.ref) \\(.draft)"'], capture_output=True, text=True)
+        if r.returncode == 0:
+            for line in r.stdout.splitlines():
+                num, ref, draft = line.split(" ", 2)
+                if ref == branch:
+                    continue
+                f = subprocess.run(["gh", "api", f"repos/{slug}/pulls/{num}/files?per_page=100", "--jq", ".[].filename"],
+                                   capture_output=True, text=True)
+                ov = sorted(mine & set(f.stdout.split()))
+                if ov:
+                    notes.append(f"G3 open PR #{num} ({ref}{', draft' if draft == 'true' else ''}) touches: {', '.join(ov[:6])}"
+                                 " -> name it; overlapping PRs merge in PR-number order, the later one resyncs")
+        else:
+            notes.append("G3 open PRs not read (gh api failed); check the PR list by hand")
+    else:
+        notes.append("G3 open PRs not read (no gh); fetched branches checked only")
+    # G3 (local and fetched remote branches)
     for ref in git(repo, "for-each-ref", "--format=%(refname:short)", f"refs/remotes/{remote}", "refs/heads").splitlines():
         if ref in (branch, head_ref, f"{remote}/HEAD", base, remote) or ref.endswith("/" + branch):
             continue
@@ -103,9 +126,10 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("repo"); p.add_argument("--base", default="main"); p.add_argument("--remote", default="origin")
     p.add_argument("--id-regex"); p.add_argument("--no-fetch", action="store_true")
+    p.add_argument("--branch", help="branch name when HEAD is detached (CI)")
     a = p.parse_args()
     try:
-        holds, notes = check(a.repo, a.base, a.remote, a.id_regex, not a.no_fetch)
+        holds, notes = check(a.repo, a.base, a.remote, a.id_regex, not a.no_fetch, a.branch)
     except RuntimeError as e:
         print("ERROR", e); sys.exit(2)
     print("HOLD" if holds else "PASS")
