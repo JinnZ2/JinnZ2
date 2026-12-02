@@ -13,7 +13,7 @@
       "updated": "2026-11-14",
       "title": "READING_PROTOCOL.md: add \"How to read this repo\"; README pointer",
       "state": "CI_FAILING",
-      "why": "2-file docs PR; CI fails on Python 3.8 (3.10/3.12 cancelled); floor decision 2026-11-10 is 3.10",
+      "why": "2-file docs PR; CI fails on Python 3.8 (3.10/3.12 cancelled); floor decision 2026-11-10 is 3.10 | WO-C2 (Manus, 2026-12-02): NOT_ESTABLISHED; failure was setup-python missing 3.8 on Ubuntu 26.04 runner; main already pins the runner (Keystone-Codex#13) and passes 3.8; no floor PR",
       "work_order": "WO-C2"
     },
     {
@@ -35,7 +35,7 @@
       "updated": "2026-11-24",
       "title": "Process form (dX/dt), adopted Kimi schemas, reference trace v0.4-v0.6, bee correction",
       "state": "CONFLICT",
-      "why": "38 files, 20 commits",
+      "why": "38 files, 20 commits | WO-C1 (Manus, 2026-12-02): RESOLUTION_DRAFT_WITH_OPEN_CHOICES; resolution draft https://github.com/JinnZ2/Living-Intelligence-Database/pull/38; original untouched; conflicting paths ['registry/DECLARED.json']",
       "work_order": "WO-C1"
     },
     {
@@ -57,7 +57,7 @@
       "updated": "2026-11-02",
       "title": "bin-landing: round-1 PILOT, round 2, scope-stamp test; glyph example 2; weekly traffic workflow",
       "state": "CONFLICT",
-      "why": "40 files, 12 commits",
+      "why": "40 files, 12 commits | WO-C1 (Manus, 2026-12-02): RESOLUTION_DRAFT_WITH_OPEN_CHOICES; resolution draft https://github.com/JinnZ2/Rosetta-Shape-Core/pull/55; original untouched; conflicting paths ['README.md']",
       "work_order": "WO-C1"
     },
     {
@@ -68,7 +68,7 @@
       "updated": "2026-10-28",
       "title": "scope-audit-lab + optical-switching: nine work orders (SAL-WO1..5, OSC-WO1..4)",
       "state": "CONFLICT",
-      "why": "86 files, 20 commits",
+      "why": "86 files, 20 commits | WO-C1 (Manus, 2026-12-02): RESOLUTION_DRAFT_WITH_OPEN_CHOICES; resolution draft https://github.com/JinnZ2/Simulators/pull/353; original untouched; conflicting paths ['CLAUDE.md']",
       "work_order": "WO-C1"
     },
     {
@@ -90,7 +90,7 @@
       "updated": "2026-11-11",
       "title": "CLAUDE.md: clone-refspec note",
       "state": "CONFLICT",
-      "why": "1-file clone-refspec note; main may already carry it",
+      "why": "1-file clone-refspec note; main may already carry it | WO-C1 (Manus, 2026-12-02): RESOLUTION_DRAFT; resolution draft https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/101; original untouched; conflicting paths ['CLAUDE.md']",
       "work_order": "WO-C1"
     },
     {
@@ -519,7 +519,7 @@
       "updated": "2026-11-20",
       "title": "residual-audit: residual_audit_v2.py (ra.manifest hash chain + channel_scope); no merge ordered",
       "state": "NEEDS_USER",
-      "why": "residual_audit_v2; #39/#40 file sources that #23 links to; order matters",
+      "why": "residual_audit_v2; #39/#40 file sources that #23 links to; order matters | WO-R1 (Manus, 2026-12-02) owner decision: Authorize landing the separate v2 while EXP1 remains UNCHAINED/backfill and calibration deferred, or retain HOLD pending the Phase-0 archive gate and scoped semantic-invariant issue? No owner decision made; NEEDS_USER remains.",
       "work_order": "WO-R1"
     },
     {
@@ -530,7 +530,7 @@
       "updated": "2026-11-24",
       "title": "docs/research/deviations: catch matrix + planted-defect spec as received; §12 appended (docs-only, no merge ordered)",
       "state": "NEEDS_USER",
-      "why": "deviations catch matrix",
+      "why": "deviations catch matrix | WO-R1 (Manus, 2026-12-02) owner decision: File the current five-commit docs packet or keep it held, and should the #39/#40 sources be filed in a coordinated order? No build/run authorization is inferred.",
       "work_order": "WO-R1"
     },
     {
@@ -541,7 +541,7 @@
       "updated": "2026-11-21",
       "title": "File the cited sources: Kimi lineage (tool-selection), review2-harness-run, chat Claude run record (no merge ordered)",
       "state": "NEEDS_USER",
-      "why": "files cited sources",
+      "why": "files cited sources | WO-R1 (Manus, 2026-12-02) owner decision: Should #39 remain held under its explicit no-merge order, or should its separate source filing now be authorized? If authorized later, should the citation sequence with #38/#40 be addressed by an explicit owner order?",
       "work_order": "WO-R1"
     },
     {
@@ -552,7 +552,7 @@
       "updated": "2026-11-21",
       "title": "File chat Kimi's 2026-11-21 delivery, the canonical PC response, and chat Claude's check record (no merge ordered)",
       "state": "NEEDS_USER",
-      "why": "files Kimi 11-21 delivery",
+      "why": "files Kimi 11-21 delivery | WO-R1 (Manus, 2026-12-02) owner decision: Authorize filing the seven records as-is while preserving canonical/regenerated differences, or continue the no-merge hold? Identify the exact #23 citation intended by the register.",
       "work_order": "WO-R1"
     },
     {
@@ -574,7 +574,7 @@
       "updated": "2026-10-27",
       "title": "reasoning-gate §12: claim() does not read claim text (limit, pinned)",
       "state": "NEEDS_USER",
-      "why": "reasoning-gate limit pinned",
+      "why": "reasoning-gate limit pinned | WO-R1 (Manus, 2026-12-02) owner decision: Should this limitation-and-test record land under the existing structural-only support contract, or remain held pending separately scoped structured direction-checking work? No recorded owner answer; NEEDS_USER remains.",
       "work_order": "WO-R1"
     },
     {
@@ -585,7 +585,7 @@
       "updated": "2026-10-27",
       "title": "gap_instruments: add limit_basis, CalibrationRecord, ConfoundRecord (co-authored)",
       "state": "NEEDS_USER",
-      "why": "mirror of method-layer#28",
+      "why": "mirror of method-layer#28 | WO-R1 (Manus, 2026-12-02) owner decision: Require companion alignment to the fuel-needed mismatch before treating this as mirrored delivery, or intentionally retain distinct instruments? Decide remaining normalized-name matching, precision-tolerance and range-HIT choices; risk direction and pair-first order are already recorded in a relay.",
       "work_order": "WO-R1"
     },
     {
@@ -596,7 +596,7 @@
       "updated": "2026-11-24",
       "title": "tools: density_vs_closure_sampling.md (PROPOSED method doc)",
       "state": "NEEDS_USER",
-      "why": "mirror of method-layer#36",
+      "why": "mirror of method-layer#36 | WO-R1 (Manus, 2026-12-02) owner decision: Authorize landing both mirrored docs together as PROPOSED only, or keep both held pending tests of the atom-admission, crowding and holdout proposals? No approval found; instrument implementation remains a separate order.",
       "work_order": "WO-R1"
     },
     {
@@ -607,7 +607,7 @@
       "updated": "2026-11-22",
       "title": "forest-model-ledger/holdout: Phase A (fetch, split, seal)",
       "state": "NEEDS_USER",
-      "why": "forest holdout phase A; base of a stacked chain 331-335",
+      "why": "forest holdout phase A; base of a stacked chain 331-335 | WO-R1 (Manus, 2026-12-02) owner decision: Merge #330's four-file Phase A data/provenance record separately, or keep held? Any downstream landing route must remain owner-chosen, preserving #331 NOT_FOR_MERGE and the later Phase C correction.",
       "work_order": "WO-R1"
     },
     {
@@ -618,7 +618,7 @@
       "updated": "2026-11-24",
       "title": "audit/gpt_register_2026-11-23: reproduction of R01-R04 (read-only; no merge ordered)",
       "state": "NEEDS_USER",
-      "why": "GPT register R01-R04 reproduction (read-only)",
+      "why": "GPT register R01-R04 reproduction (read-only) | WO-R1 (Manus, 2026-12-02) owner decision: Should the three-file historical audit record be authorized for eventual filing/merge, or remain held under its explicit no-merge-ordered restriction? Unresolved definitions and verification limits remain open; this reader chooses neither outcome.",
       "work_order": "WO-R1"
     },
     {
@@ -629,7 +629,7 @@
       "updated": "2026-11-24",
       "title": "forest-model-ledger: toolkit gate for the finder and the sorter (numbers only; not for merge)",
       "state": "NEEDS_USER",
-      "why": "forest-ledger toolkit gate",
+      "why": "forest-ledger toolkit gate | WO-R1 (Manus, 2026-12-02) owner decision: Keep the explicit numbers-only NOT_FOR_MERGE hold, or authorize filing/use after #334 at the declared synthetic-only scopes? If broader or real-data gating is required, which measurement releases the hold? Preserve #332's correction and separately resolve the inherited #331 prohibition; no owner decision inferred.",
       "work_order": "WO-R1"
     },
     {
@@ -662,7 +662,7 @@
       "updated": "2026-10-27",
       "title": "gap_instruments: add limit_basis, CalibrationRecord, ConfoundRecord to the tools copy (co-authored)",
       "state": "NEEDS_USER",
-      "why": "gap_instruments additions, mirrored with Simulators#248",
+      "why": "gap_instruments additions, mirrored with Simulators#248 | WO-R1 (Manus, 2026-12-02) owner decision: Authorize alignment with #248's fuel-needed TARGET_MISMATCH seed, or intentionally preserve tank level as a separate instrument? Decide acceptability of the remaining matching/tolerance/range-HIT rules for the tools-copy delivery; root-form port is separate.",
       "work_order": "WO-R1"
     },
     {
@@ -673,7 +673,7 @@
       "updated": "2026-11-24",
       "title": "tools: density_vs_closure_sampling.md (PROPOSED method doc)",
       "state": "NEEDS_USER",
-      "why": "method doc, mirrored with Simulators#329; merge as a pair or not at all",
+      "why": "method doc, mirrored with Simulators#329; merge as a pair or not at all | WO-R1 (Manus, 2026-12-02) owner decision: Authorize landing both mirrored docs together as PROPOSED only, or keep both held pending tests of the atom-admission, crowding and holdout proposals? No approval found; instrument implementation remains a separate order.",
       "work_order": "WO-R1"
     },
     {
@@ -684,7 +684,7 @@
       "updated": "2026-11-16",
       "title": "protocols/: explain-then-do protocol (PROPOSED) and 2026-11-16 design note",
       "state": "NEEDS_USER",
-      "why": "explain-then-do protocol; repo home was 'not chosen yet' (2026-11-16)",
+      "why": "explain-then-do protocol; repo home was 'not chosen yet' (2026-11-16) | WO-R1 (Manus, 2026-12-02) owner decision: Should study-aperture be the home for these docs-only PROPOSED records, or should they remain held pending another home? No adoption, execution or merge authorization is recorded; the register's not-chosen-yet home remains unresolved in reviewed GitHub evidence.",
       "work_order": "WO-R1"
     },
     {
@@ -695,7 +695,7 @@
       "updated": "2026-11-30",
       "title": "Structured-entry v2: registration, run, results (RECOMMEND)",
       "state": "NEEDS_USER",
-      "why": "structured-entry v2, labelled RECOMMEND",
+      "why": "structured-entry v2, labelled RECOMMEND | WO-R1 (Manus, 2026-12-02) owner decision: Accept the documented post-registration scorer correction and corrected RECOMMEND result, authorizing optional structured-entry documentation/flag-only with no cap, or retain as experimental pending further evidence? Claimed thread approval of the run is not independently visible on GitHub and is not adoption/merge approval.",
       "work_order": "WO-R1"
     },
     {
@@ -798,5 +798,18 @@
       "work_order": null
     }
   ],
-  "updated_at": "2026-12-02T17:40Z"
+  "updated_at": "2026-12-02T19:50Z",
+  "reports": [
+    {
+      "work_orders": [
+        "WO-C1",
+        "WO-C2",
+        "WO-R1"
+      ],
+      "agent": "Manus",
+      "model": "unknown (stated in the reports)",
+      "path": "audit/work-order-reports/2026-12-02_manus/",
+      "zip_sha256": "1f4b3bf811fab5b081b2130554f48a6a59b12607f2fa4938e8591ca686831cc1"
+    }
+  ]
 }

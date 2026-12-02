@@ -1,0 +1,57 @@
+{
+  "unit_id": "r1-06-pair",
+  "rows": [
+    {
+      "repo": "JinnZ2/Simulators",
+      "pr": 248,
+      "state_reviewed": "NEEDS_USER; GitHub OPEN, non-draft, mergeable/clean; reader complete, not approved",
+      "head_sha": "75b5f7f879ec9136496a44eb3a67e1317efa2971",
+      "base_sha": "0655e8be2d090030f8e568a8b68b36afdc98fbec",
+      "changes": "Adds limit_basis, target-gated CalibrationRecord, directional safe_side/error bands and deferred ConfoundRecord to working/tools copies, plus samples, known-answer cases and docs/index updates. Later fuel-needed seed is TARGET_MISMATCH/NOT_SCORED.",
+      "depends_on": "Merged Simulators #243 (merge 4c9983fe45e545d1556b1101a65eeb45c2412a51); base main, not stacked. Companion parity unresolved. Relayed D6 records pair first, then a separate method-layer root-form port.",
+      "paired_pr": "JinnZ2/method-layer#28; shared core but current copies are NOT byte-identical (later fuel correction absent there)",
+      "owner_decision": "Require companion alignment to the fuel-needed mismatch before treating this as mirrored delivery, or intentionally retain distinct instruments? Decide remaining normalized-name matching, precision-tolerance and range-HIT choices; risk direction and pair-first order are already recorded in a relay.",
+      "newer_supersedes": "Scoped no confirmed superseder: current main 36337153b4795eaf9600a94a30b9ab005609ab1f still lacks A1-A3. #338 changes only a known-answer docstring; #342/#249 change other registry entries, not this extension.",
+      "evidence_urls": [
+        "https://github.com/JinnZ2/Simulators/pull/248",
+        "https://github.com/JinnZ2/Simulators/blob/75b5f7f879ec9136496a44eb3a67e1317efa2971/gap-instruments/gap_instruments.py",
+        "https://github.com/JinnZ2/Simulators/blob/75b5f7f879ec9136496a44eb3a67e1317efa2971/gap-instruments/README.md",
+        "https://github.com/JinnZ2/Simulators/commit/75b5f7f879ec9136496a44eb3a67e1317efa2971",
+        "https://github.com/JinnZ2/Simulators/pull/248#issuecomment-6456172244",
+        "https://github.com/JinnZ2/Simulators/pull/243",
+        "https://github.com/JinnZ2/method-layer/pull/28",
+        "https://github.com/JinnZ2/method-layer/blob/335dedb66f9cb9ce53bb3ef6da1799093e486984/tools/gap_instruments.py",
+        "https://github.com/JinnZ2/Simulators/blob/36337153b4795eaf9600a94a30b9ab005609ab1f/gap-instruments/gap_instruments.py",
+        "https://github.com/JinnZ2/Simulators/pull/338",
+        "https://github.com/JinnZ2/Simulators/pull/342",
+        "https://github.com/JinnZ2/Simulators/pull/249"
+      ]
+    },
+    {
+      "repo": "JinnZ2/method-layer",
+      "pr": 28,
+      "state_reviewed": "NEEDS_USER; GitHub OPEN, non-draft, mergeable/clean; reader complete, not approved",
+      "head_sha": "335dedb66f9cb9ce53bb3ef6da1799093e486984",
+      "base_sha": "365669b566b34f21ffc7ce85eee4c3b89315bbbe",
+      "changes": "Adds A1-A3 and safe_side core to tools/gap_instruments.py plus one README sentence; distinct root gap_instruments.py is unchanged. Fuel remains tank level, MATCH/HIT, safe_side UNSTATED, unlike #248's later requirement mismatch.",
+      "depends_on": "Merged method-layer #24 (merge a3cee02bb2b22ba9f9cc33bc99ead1f991d0d16c); base main, not stacked on #248. Companion mismatch unresolved. Relayed D6 places the separate root-form port after the pair.",
+      "paired_pr": "JinnZ2/Simulators#248; current companion misses its later fuel-needed TARGET_MISMATCH correction",
+      "owner_decision": "Authorize alignment with #248's fuel-needed TARGET_MISMATCH seed, or intentionally preserve tank level as a separate instrument? Decide acceptability of the remaining matching/tolerance/range-HIT rules for the tools-copy delivery; root-form port is separate.",
+      "newer_supersedes": "Scoped no confirmed superseder: current main c69e1758927fd0f3b70db21661c3e8e3f3708cd2 tools copy lacks A1-A3. d364a2041bcf237469ddb207cceafde69dd0a891 adds only DESIGN BASIS comments to the distinct root form.",
+      "evidence_urls": [
+        "https://github.com/JinnZ2/method-layer/pull/28",
+        "https://github.com/JinnZ2/method-layer/blob/335dedb66f9cb9ce53bb3ef6da1799093e486984/tools/gap_instruments.py",
+        "https://github.com/JinnZ2/method-layer/blob/335dedb66f9cb9ce53bb3ef6da1799093e486984/README.md",
+        "https://github.com/JinnZ2/method-layer/pull/24",
+        "https://github.com/JinnZ2/Simulators/pull/248",
+        "https://github.com/JinnZ2/Simulators/commit/75b5f7f879ec9136496a44eb3a67e1317efa2971",
+        "https://github.com/JinnZ2/Simulators/pull/248#issuecomment-6456172244",
+        "https://github.com/JinnZ2/method-layer/blob/c69e1758927fd0f3b70db21661c3e8e3f3708cd2/tools/gap_instruments.py",
+        "https://github.com/JinnZ2/method-layer/commit/d364a2041bcf237469ddb207cceafde69dd0a891"
+      ]
+    }
+  ],
+  "report_path": "/home/ubuntu/wo_2026_12_02/items/r1-06-pair/REPORT.md",
+  "results_path": "/home/ubuntu/wo_2026_12_02/items/r1-06-pair/RESULT.json",
+  "notes": "Read-only unit complete; both remain NEEDS_USER. Critical difference: Simulators current copies hash 9c20e7fbea1ac1cda6c8dc890870c37d050912ad9034271659685122bf26268f; method-layer copy hashes c872b81e6835a9df54b9caff0fb530f36c24854ff7b054b3fdfd697960c10bef and exactly matches Simulators' pre-fuel-correction parent ce31c207deff00b56a917dc5d6a62e95bd223a5b. RESULT base_sha preserves current PR API base.sha, independently corroborated by gh pr view; actual current base-branch main tips are Simulators 36337153b4795eaf9600a94a30b9ab005609ab1f and method-layer c69e1758927fd0f3b70db21661c3e8e3f3708cd2. All heads/base objects/main tips unchanged at final resync. Three copy selftests passed; method-layer scoped 26 tests passed; cross-repo parity does not. Fallback preflight HOLDs: Simulators behind 367 commits, method-layer 43, both missing original routine trailers; exact output retained. Manifest static enumeration reports 5 contract violations, preserved without expanding scope or repairs. No full suites, whole-tree execution, independent source checks, owner approval or GitHub/tracked-file changes. Separate clones clean; central register untouched. Agent Manus; Model unknown; Session https://manus.im/app/7CHpscabHrc1asY69WMNwg. Raw gh evidence and complete original diffs retained in assigned evidence directory."
+}

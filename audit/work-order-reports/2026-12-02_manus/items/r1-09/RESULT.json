@@ -1,0 +1,40 @@
+{
+  "unit_id": "r1-09",
+  "rows": [
+    {
+      "repo": "JinnZ2/Simulators",
+      "pr": 336,
+      "state_reviewed": "NEEDS_USER retained; current GitHub state OPEN, non-draft, MERGEABLE/CLEAN; no comments/reviews or new merge authorization found; final read 2026-12-02T17:24:02Z. Reader completion is not readiness or approval.",
+      "head_sha": "2951b9a9149b9a818e422df4f8ceb981c421b247",
+      "base_sha": "9a118dfb46564275155da0711d19b3e057af4715",
+      "changes": "Adds three files under audit/gpt_register_2026-11-23/: the GPT register as received, append-only R01-R04 reproduction plus four correction sections, and a read-only reproduction script. 1,003 added lines; no existing file changes. The body still describes the earlier two-file filing.",
+      "depends_on": "Existing M01 input at 3d3ac5fc22bfb29d0e5b89686abf1f751487ec8d, criteria/schema at 67b8e9d2162faeb494fd9ec77474ada1fd78bd6f and 66d4f284662f2969b18fb1fde61497b35264dd7c, later validator/arms at 961146efc1c8fc81e59a9d02218c1e229cb33057 and 158aa1269fb7f4cf16ee7fc0bafb6e5892d787f5, and frame-location apparatus at a70eb4004c4db8ffb3285ee0072a24df3fafebfb/43e10688c0901bd562de577a6b00c69f292658e0; all already in main. No stacked merge prerequisite. Geometric-manifold- #38 is a downstream catch-matrix citation, not a prerequisite; its corrected partition is reproduced 2, statement-present 1, inherited 1, differs 1, not-checkable 1. #338 is a separate repair, now merged.",
+      "paired_pr": "None. Simulators #338 and Geometric-manifold- #38 are companions, not mirrored patches or paired merge requirements.",
+      "owner_decision": "Should the three-file historical audit record be authorized for eventual filing/merge, or remain held under its explicit no-merge-ordered restriction? Unresolved definitions and verification limits remain open; this reader chooses neither outcome.",
+      "newer_supersedes": "No confirmed superseder of #336 within current main and newer Simulators PRs #337-#349. #338, head 918bbcca11aaab98a23b161958d247126181b66c, merged as 36337153b4795eaf9600a94a30b9ab005609ab1f, fixes only the separately identified known_answer.py docstring miscount, not the audit record. #342 is a broader test-repair draft with no replacement of these three audit files.",
+      "evidence_urls": [
+        "https://github.com/JinnZ2/Simulators/pull/336",
+        "https://github.com/JinnZ2/Simulators/commit/2951b9a9149b9a818e422df4f8ceb981c421b247",
+        "https://github.com/JinnZ2/Simulators/commit/9a118dfb46564275155da0711d19b3e057af4715",
+        "https://github.com/JinnZ2/Simulators/commit/36337153b4795eaf9600a94a30b9ab005609ab1f",
+        "https://github.com/JinnZ2/Simulators/blob/2951b9a9149b9a818e422df4f8ceb981c421b247/audit/gpt_register_2026-11-23/REGISTER_AS_RECEIVED.md",
+        "https://github.com/JinnZ2/Simulators/blob/2951b9a9149b9a818e422df4f8ceb981c421b247/audit/gpt_register_2026-11-23/REPRODUCTION.md",
+        "https://github.com/JinnZ2/Simulators/blob/2951b9a9149b9a818e422df4f8ceb981c421b247/audit/gpt_register_2026-11-23/reproduce.py",
+        "https://github.com/JinnZ2/Simulators/pull/338",
+        "https://github.com/JinnZ2/Simulators/pull/342",
+        "https://github.com/JinnZ2/Geometric-manifold-/pull/38",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/3caa44903d602e264d945e6647a1f97e42185d46/docs/research/deviations/DEVIATIONS_2026-11-21.md",
+        "https://github.com/JinnZ2/Simulators/commit/67b8e9d2162faeb494fd9ec77474ada1fd78bd6f",
+        "https://github.com/JinnZ2/Simulators/commit/66d4f284662f2969b18fb1fde61497b35264dd7c",
+        "https://github.com/JinnZ2/Simulators/commit/3d3ac5fc22bfb29d0e5b89686abf1f751487ec8d",
+        "https://github.com/JinnZ2/Simulators/commit/961146efc1c8fc81e59a9d02218c1e229cb33057",
+        "https://github.com/JinnZ2/Simulators/commit/158aa1269fb7f4cf16ee7fc0bafb6e5892d787f5",
+        "https://github.com/JinnZ2/Simulators/commit/a70eb4004c4db8ffb3285ee0072a24df3fafebfb",
+        "https://github.com/JinnZ2/Simulators/commit/43e10688c0901bd562de577a6b00c69f292658e0"
+      ]
+    }
+  ],
+  "report_path": "/home/ubuntu/wo_2026_12_02/items/r1-09/REPORT.md",
+  "results_path": "/home/ubuntu/wo_2026_12_02/items/r1-09/RESULT.json",
+  "notes": "Read-only work completed; no GitHub or tracked-repository changes. Model: unknown. Final current-main SHA is 36337153b4795eaf9600a94a30b9ab005609ab1f, distinct from the PR-reported base_sha. Original-head local R01-R04 rerun on Python 3.12.3 reproduced totals 0/33/47/52 and R04 PASS with 41 checks; T02 remains UNRESOLVED and within-commit freeze order NOT CHECKABLE. The core script does not rerun later appended F10/kernel/provenance/v1-v2 checks. Current preflight HOLD: original head behind main by 16 commits and all six historical commits lack the six routine trailers; no repair attempted. Current-main manifest-only enumeration returned VERDICT FAIL checks=1514 failed=5, retained as evidence without widening to a whole-repository audit. Listed historical GitHub CI successes are from 2026-11-24, not fresh current-main CI. External catch matrix preserves and corrects its earlier reproduced-3 count to reproduced 2 plus statement-present 1. NEEDS_USER remains undecided. All raw snapshots, diffs, outputs and the distinct clean clone are under the assigned directory."
+}

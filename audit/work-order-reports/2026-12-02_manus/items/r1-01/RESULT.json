@@ -1,0 +1,37 @@
+{
+  "unit_id": "r1-01",
+  "rows": [
+    {
+      "repo": "JinnZ2/Geometric-manifold-",
+      "pr": 37,
+      "state_reviewed": "NEEDS_USER unchanged; current OPEN, non-draft, unmerged; body explicitly says no merge ordered; reader complete, not ready or approved",
+      "head_sha": "a2ab25292adde675bb65ba7f0d3c40db425caee6",
+      "base_sha": "a440c1205a9b59a9ddc1cb7fa8fff06da1eb777b",
+      "changes": "Adds separate residual_audit_v2.py with SHA-256 archive chain/run headers/verify and channel_scope/explicit regime/VOID/unknown flag/cross-regime UNCHECKED; adds tests and dated sprint append; preserves pinned original and 12 EXP1 records.",
+      "depends_on": "Merged #23 original/fixtures, #27 channel/tooling spec, and #36 dated regime rules already in main. No open executable prerequisite confirmed; ra.laddercal/fa.conformal are later work. #39/#40 are distinct source companions, not confirmed prerequisites for #37; register's claimed #23 link relationship remains unconfirmed in inspected sources.",
+      "paired_pr": "None; #36 changes a different instrument, and #39/#40 are distinct companion filings, not mirrors of #37.",
+      "owner_decision": "Authorize landing the separate v2 while EXP1 remains UNCHAINED/backfill and calibration deferred, or retain HOLD pending the Phase-0 archive gate and scoped semantic-invariant issue? No owner decision made; NEEDS_USER remains.",
+      "newer_supersedes": "Scoped no confirmed superseder. Current main 82b5e1ee2012eab3c56b2438f292343e52c38d09 lacks v2 and has no later changes in #37 paths; actual newer #38-#42/#66-#68 path comparisons show no overlap.",
+      "evidence_urls": [
+        "https://github.com/JinnZ2/Geometric-manifold-/pull/37",
+        "https://github.com/JinnZ2/Geometric-manifold-/pull/37.diff",
+        "https://api.github.com/repos/JinnZ2/Geometric-manifold-/pulls/37",
+        "https://api.github.com/repos/JinnZ2/Geometric-manifold-/branches/main",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/a2ab25292adde675bb65ba7f0d3c40db425caee6/docs/research/residual-audit/residual_audit_v2.py",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/a440c1205a9b59a9ddc1cb7fa8fff06da1eb777b/docs/research/residual-audit/CHANNEL_SCOPE.md",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/a440c1205a9b59a9ddc1cb7fa8fff06da1eb777b/docs/research/residual-audit/tooling-report/Tooling_the_Residual_Check_Survey_and_Build_Plan.md#L184",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/82b5e1ee2012eab3c56b2438f292343e52c38d09/docs/research/RESEARCH_IN_PROGRESS_subliminal_learning.md",
+        "https://github.com/JinnZ2/Geometric-manifold-/commit/82b5e1ee2012eab3c56b2438f292343e52c38d09",
+        "https://github.com/JinnZ2/Geometric-manifold-/pull/23",
+        "https://github.com/JinnZ2/Geometric-manifold-/commit/601a48c2cc2407af6f5dad3a0189b49c87e4a9b4",
+        "https://github.com/JinnZ2/Geometric-manifold-/pull/39",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/def7d48973d61cc5002651f2be62b055ea78aee5/docs/research/review2-harness-run/REVIEW_2026-11-21_kimi.md",
+        "https://github.com/JinnZ2/Geometric-manifold-/pull/40",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/9362db87ea70b4fd61c73588d787a1396326ccb8/docs/research/deviations/REVIEW_2026-11-21_kimi_on_spec12.md"
+      ]
+    }
+  ],
+  "report_path": "/home/ubuntu/wo_2026_12_02/items/r1-01/REPORT.md",
+  "results_path": "/home/ubuntu/wo_2026_12_02/items/r1-01/RESULT.json",
+  "notes": "Read-only completion, no GitHub or tracked-repository changes and no central-register edits. Agent Manus; Model unknown; Session https://manus.im/app/7CHpscabHrc1asY69WMNwg. Final gh state refresh 2026-12-02T17:22:15Z. base_sha is the refreshed PR API .base.sha a440c1205a9b59a9ddc1cb7fa8fff06da1eb777b, not current main; current base-branch tip is independently confirmed 82b5e1ee2012eab3c56b2438f292343e52c38d09. #39/#40 inspected together only as companions; no extra answer rows. V2/original selftests pass; actual EXP1 verify exits 3 UNCHAINED (12/12). Narrow pytest unavailable: No module named pytest. Fallback preflight HOLD: 12 commits behind current main and both original commits missing all six routine trailers; original naming warning. Scoped direct probe confirms body-only blind_channels override can omit required semantic blindness without active semantic instrument. No repairs performed. Distinct clone and raw/final API records, diffs, hashes and failed attempt retained under assigned directory. NEEDS_USER is not readiness or approval."
+}

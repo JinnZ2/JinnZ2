@@ -1,0 +1,19 @@
+{
+  "repo": "JinnZ2/Simulators",
+  "pr": 249,
+  "work_order": "WO-C1",
+  "outcome": "RESOLUTION_DRAFT_WITH_OPEN_CHOICES",
+  "base_sha": "aba60efa6931e9e4d44c759562e780ae2a97270c",
+  "head_sha": "0d5aa58a8423db254b3e6858d9e265d296d4cd55",
+  "merge_base_sha": "dd8beb28b248277183611a4144f6a9ed1fcb5818",
+  "carrying_commit_sha": "VOID",
+  "new_branch": "manus/conflict/simulators-249-20261202",
+  "new_pr_url": "https://github.com/JinnZ2/Simulators/pull/353",
+  "new_head_sha": "5a09fca9d1f9cf4a0411d2d7dfda1e67a7ddc50a",
+  "conflicting_paths": ["CLAUDE.md"],
+  "report_path": "/home/ubuntu/wo_2026_12_02/items/c1-04/REPORT.md",
+  "results_path": "/home/ubuntu/wo_2026_12_02/items/c1-04/RESULT.json",
+  "check_status": "Final local preflight PASS (G1/G3/G4/G5); preservation/compile gate 137/137; documented targeted entry points PASS; lab suites 11/31/56 PASS; baseline and integrated calibration gate 23 tests PASS each. All 89 existing metrics/371 case records unchanged; 18 new cases PASS; both pinned FAIL anchors retained. CI NOT_REPORTED: final check rollup and workflow-run list empty despite workflows existing. Full whitespace diff-check exit 2 on exact preserved evidence/sample bytes; authored/code-only diff-check PASS. Failed incorrect unittest discovery attempts retained and followed by direct documented entry-point PASS.",
+  "notes": "Original https://github.com/JinnZ2/Simulators/pull/249 remains OPEN at frozen head and unchanged branch. Not SUPERSEDED: all 83 original additions absent on main. One actual merge-tree content conflict in CLAUDE.md; two calibration files auto-merge and preserve both contributions. New draft #353 OPEN/isDraft=true at verified final head. Canonical CLAUDE.md unchanged; nine exact base/main/original snapshots, source hashes/URLs and both diffs under conflict-review/simulators-pr-249-20261202/. Original catalogue +3 patch retained as named alternative; adoption OPEN/HOLD. Original API base SHA 0655e8be2d090030f8e568a8b68b36afdc98fbec differs from current default main and is recorded separately. Clone-refspec note common to all three sides, not a #249 change. Overlaps #248 and #342 plus corresponding branches named; their changes not imported. SAL-WO5 D2 KEEP SEPARATE retained; no adapter built. Final main/original resync unchanged; worktree clean; no merges, deletions, license edits, global config changes, or central-register edits. First claim commit 2eef3102eeb9033d4280c051fd990ffdd5d7ed0f; integration e9ca3fe3143ed8f000f62687c32c59a78d328677. Model unknown; Manus author/committer; source provenance retained.",
+  "not_checked": "Canonical catalogue adoption; independent semantic review (self-review L0 only, model family/memory/project features VOID); CI success; physical optical barrier measurements; new external citation verification; full CLAIM_TABLE falsifiers as stated; whole-repository semantic audit, unrelated exhaustive suites, full census and tree-wide retrievability. Historical external/source statements are carried, not reverified. Git-level preservation is not scientific resolution. Large full diff archives are evidence only. Initial manifest's five contract violations and 12 UNPARSEABLE records are preserved as existing recorded states, not inferred as new failures. TAF #88 not processed in this unit."
+}

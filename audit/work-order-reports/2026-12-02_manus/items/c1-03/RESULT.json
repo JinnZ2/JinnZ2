@@ -1,0 +1,19 @@
+{
+  "repo": "JinnZ2/Rosetta-Shape-Core",
+  "pr": 50,
+  "work_order": "WO-C1",
+  "outcome": "RESOLUTION_DRAFT_WITH_OPEN_CHOICES",
+  "base_sha": "e9fb755251253524dc9715753339baadd60aeb87",
+  "head_sha": "dd27f3c7d5fae73c317aa212b67b8fcf3f52bd72",
+  "merge_base_sha": "7d60cce8a452a82a7a4ebb9d1f749b124c84001b",
+  "carrying_commit_sha": "VOID",
+  "new_branch": "manus/conflict/rosetta-shape-core-50-20261202",
+  "new_pr_url": "https://github.com/JinnZ2/Rosetta-Shape-Core/pull/55",
+  "new_head_sha": "d6d477aea81283d761ed508d3f796b4143c7f679",
+  "conflicting_paths": ["README.md"],
+  "report_path": "/home/ubuntu/wo_2026_12_02/items/c1-03/REPORT.md",
+  "results_path": "/home/ubuntu/wo_2026_12_02/items/c1-03/RESULT.json",
+  "check_status": "PASS: round-1 75/75, round-2 67/67, scope 32/32, traffic offline 12/12; targeted pytest 11 passed; targeted ruff PASS; preservation 232/232; pilot results reproduce read-only (216 answers, 0 missing); packet-code collisions 0/8; fallback preflight PASS exit 0; final replacement merge-tree exit 0. Remote CI UNVERIFIED: zero check runs/status contexts and no Actions runs observed on final head.",
+  "notes": "Original PR #50 remains OPEN and original branch unchanged. Not superseded: all 37 original additions absent on main and three modifications differ; current main changes 16 paths, original changes 40, only README intersects/conflicts. Main README adds reading guidance and independent-audit-project section; original extends glyph/test navigation. Entire main README retained as byte-identical prefix, complete original navigation appended verbatim with dated note. Forty-six exact source versions with frozen URLs/Git blobs/SHA-256 archived in conflict-review/pr-50-20261202; 38 original paths copied exactly; all 15 other main-side changed paths and existing pinned/verbatim records unchanged. Traffic workflow only preserved inactive as original-head/.github/workflows/traffic.yml.source; owner activation/omission/routing choice OPEN, no workflow created. Draft #55 opened immediately after first claim commit; content and final index commits separated. Final resync unchanged; no merge, close, force-push, deletion, license/rule change, browser/login/global-config or central-register edit. Writer Manus <dev-agent@manus.ai>; Model unknown; Session https://manus.im/app/7CHpscabHrc1asY69WMNwg.",
+  "not_checked": "Whole-repository audit/full unrelated suite; Python 3.9/3.11 locally; external citation accuracy; scientific validity; second-scorer agreement; live traffic/API/token permissions; workflow activation; owner choices; README visual rendering; new-head remote CI remains unverified. TAF #88 is outside this exact unit and was not processed."
+}
