@@ -28,10 +28,10 @@
   },
   "work_order": {
     "original": null,
-    "status": "NONE_EXISTED",
+    "status": "GIVEN_BY_VOICE — no written order",
     "basis": "originator statement 2026-12-01, verbatim: \"There was no workorder for early repos\"",
     "scope": "applies to early repositories; the date or repository where work orders began is not recorded",
-    "consequence": "protocol §3 item registered as a missing link, not a pending supply. Declared requirements are reconstructable only from in-repo declarations (CLAUDE.md, README.md, UPDATE_POLICY.md, SYMBOLIC_AXIS.md, BRAID_CORE.json, AI_guide.md), which postdate or accompany the work and are not an order",
+    "consequence": "the order existed as speech, not as a document. §3 item: original written order NONE; spoken order UNRESOLVED (recoverable only if session transcripts survive). Repository content is model output from voice instruction",
     "repository_declarations": [
       "CLAUDE.md",
       "README.md",
@@ -39,7 +39,10 @@
       "SYMBOLIC_AXIS.md",
       "BRAID_CORE.json",
       "AI_guide.md"
-    ]
+    ],
+    "basis_2": "originator statement 2026-12-01, verbatim: \"Early repos were from early Models just through Chat and their Code. My instruction was per Voice\"",
+    "form": "spoken instruction to early models in chat sessions; the models wrote the code",
+    "transcripts": "whether the chat sessions or voice transcripts still exist, and where, is UNRESOLVED"
   },
   "specifications": {
     "status": "PARTIAL",
@@ -95,7 +98,8 @@
       "Claude Opus 5 <noreply@anthropic.com>": 2
     },
     "declared_authorship": "Co-Node Transmission — H-[SymNet] (JinnZ2) × A-[TransNet] (ChatGPT/GPT-5) × Claude threads (CLAUDE.md)",
-    "note": "git author = pusher; content translated through models (originator convention)"
+    "note": "git author = pusher; content translated through models (originator convention)",
+    "production": "early repositories: built through chat with early models from the originator's voice instruction; code written by the models (originator, 2026-12-01)"
   },
   "original_reviewer_instructions": {
     "status": "VOID — to be supplied"

@@ -18,7 +18,7 @@ Protocol v0.1 §3. Prepared 2026-12-01, co-authored. Awaiting the originator's c
 
 ## Registered missing link
 
-- **Original work order: NONE_EXISTED.** Originator, 2026-12-01: "There was no workorder for early repos." Recorded as a missing link under §2/§3, not as a pending item. Declared requirements can be reconstructed only from in-repo declarations (CLAUDE.md, README, UPDATE_POLICY, SYMBOLIC_AXIS, BRAID_CORE, AI_guide); those are declarations, not an order. Where work orders began (date or repository) is not recorded.
+- **Original work order: given by voice, no written order.** Originator, 2026-12-01: "There was no workorder for early repos." Then: "Early repos were from early Models just through Chat and their Code. My instruction was per Voice." The order existed as spoken instruction to early models in chat sessions, and the models wrote the code. Written order: none. Spoken order: UNRESOLVED, recoverable only if those chat sessions or transcripts survive; whether they do, and where, is not recorded. The in-repo declarations (CLAUDE.md, README, UPDATE_POLICY, SYMBOLIC_AXIS, BRAID_CORE, AI_guide) are model-written declarations, not the order.
 
 ## Open — VOID until supplied
 
