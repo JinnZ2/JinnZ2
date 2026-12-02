@@ -1,0 +1,21 @@
+{
+  "repo": "JinnZ2/Living-Intelligence-Database",
+  "pr": 25,
+  "work_order": "WO-C1",
+  "outcome": "RESOLUTION_DRAFT_WITH_OPEN_CHOICES",
+  "base_sha": "04e0a7d05cfc1cbd65a079017b182c4e34dc1fcb",
+  "head_sha": "72e6831fcc5699e2e29e6659cdcf7d61c44e1863",
+  "merge_base_sha": "ad2ae9b6c8e7bb685c07c989f11c9e528c9f323d",
+  "carrying_commit_sha": "VOID",
+  "new_branch": "manus/conflict/living-intelligence-database-25-20261202",
+  "new_pr_url": "https://github.com/JinnZ2/Living-Intelligence-Database/pull/38",
+  "new_head_sha": "9b6efd8b7dcbb0cdaf5b6ea6f3f9b69a718e76b8",
+  "conflicting_paths": [
+    "registry/DECLARED.json"
+  ],
+  "report_path": "/home/ubuntu/wo_2026_12_02/items/c1-01/REPORT.md",
+  "results_path": "/home/ubuntu/wo_2026_12_02/items/c1-01/RESULT.json",
+  "check_status": "Final fallback preflight PASS; preservation 10/10 PASS; new Git merge-tree exit 0 and GitHub MERGEABLE/CLEAN; semantic HOLD: canonical v0.6 FAIL with NO_CORRECTION, named original-head bee alternative and frozen-original reference runner PASS (13 lines, 0 failing); inherited full confidence-envelope/schema FAIL; other targeted checks PASS; no PR CI checks reported and sole workflow is schedule/manual only.",
+  "notes": "Actual merge-tree conflict is only registry/DECLARED.json: main and original each appended six distinct amendments after ten shared ones. All main amendment positions/bytes retained, then six original amendments appended verbatim; both source registries preserved. Main did not carry 31 added original files or bee correction, so not SUPERSEDED. Integrated 31 exact new files and two exact original executables, with main executable sources archived. Preserved all 52 frozen source snapshots with hashes/URLs. Canonical bee.json, provenance/BE.json and historical provenance/INDEX.json remain byte-identical to main; complete original alternatives are named under conflict-review/pr-25-2026-12-02/snapshots/original-head/. Owner choice on canonical correction/provenance and inherited confidence-envelope incompatibility remains OPEN. Original PR #25 is OPEN and unchanged at its frozen head; its reported baseRefOid is ad2ae9b6c8e7bb685c07c989f11c9e528c9f323d, distinct from current default main recorded in base_sha. Final resync found no main or original-head movement. Draft #38 remains OPEN; nothing merged, closed, force-pushed, globally configured or edited in the central register.",
+  "not_checked": "Scientific/citation truth; missing reviewer-reading source; external repositories; original Kimi hard-coded /tmp/audit/lid_audit suite; trace-builder regeneration; full ontology-index/provenance rebuilding; exhaustive repository behavior; future CI or later branch changes. Full-diff whitespace warnings are restricted to two exact preserved patch evidence files and were not normalized; canonical/non-archive whitespace check passes. Initial dependency and exploratory harness failures are preserved as evidence."
+}

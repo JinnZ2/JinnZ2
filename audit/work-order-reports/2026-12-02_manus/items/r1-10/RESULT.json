@@ -1,0 +1,40 @@
+{
+  "unit_id": "r1-10",
+  "rows": [
+    {
+      "repo": "JinnZ2/Simulators",
+      "pr": 339,
+      "state_reviewed": "NEEDS_USER — currently OPEN, non-draft; body explicitly NOT_FOR_MERGE. MERGEABLE/CLEAN is not readiness or approval. Rechecked 2026-12-02T17:23:57Z.",
+      "head_sha": "5e55a057a9c2a9137b6141904003c0eead83144d",
+      "base_sha": "36337153b4795eaf9600a94a30b9ab005609ab1f",
+      "changes": "TK-G1: stdlib finder port, synthetic finder/sorter gates, predeclared null/power rules and corrected-share reports; reciprocal tool cards plus DERIVED/pair/scope checker handling. Seven added commits over #334; the main diff also includes the inherited holdout/tool stack. Synthetic-only scope, not validation.",
+      "depends_on": "Explicitly after #334 at c0a7d77c04eff06a00658a79eec4e8e19febddf5, which actually includes #333 and Phases A–C (#330–332). #331 remains NOT_FOR_MERGE. #339 lacks current #332's append-only correction at 7bec3751b3cd39177b730400e8fa4461c80514a7. Runtime uses existing numpy_stream; compare additionally needs NumPy and inherited Phase B/original finder. #335 is a sibling, not a prerequisite.",
+      "paired_pr": "None. missing_column_finder and denominator_sorter are reciprocal cards inside #339, not a mirrored PR pair.",
+      "owner_decision": "Keep the explicit numbers-only NOT_FOR_MERGE hold, or authorize filing/use after #334 at the declared synthetic-only scopes? If broader or real-data gating is required, which measurement releases the hold? Preserve #332's correction and separately resolve the inherited #331 prohibition; no owner decision inferred.",
+      "newer_supersedes": "Scoped no confirmed superseder on current main 36337153b4795eaf9600a94a30b9ab005609ab1f or newer PRs checked through #349. #332 at 7bec3751b3cd39177b730400e8fa4461c80514a7 corrects inherited HOLDOUT_C provenance only, not TK-G1. #344 adds finder gaps, not a replacement implementation.",
+      "evidence_urls": [
+        "https://github.com/JinnZ2/Simulators/pull/339",
+        "https://github.com/JinnZ2/Simulators/pull/339/files",
+        "https://github.com/JinnZ2/Simulators/tree/5e55a057a9c2a9137b6141904003c0eead83144d",
+        "https://github.com/JinnZ2/Simulators/commit/36337153b4795eaf9600a94a30b9ab005609ab1f",
+        "https://api.github.com/repos/JinnZ2/Simulators/git/ref/heads/main",
+        "https://github.com/JinnZ2/Simulators/commit/9a118dfb46564275155da0711d19b3e057af4715",
+        "https://github.com/JinnZ2/Simulators/pull/330",
+        "https://github.com/JinnZ2/Simulators/pull/331",
+        "https://github.com/JinnZ2/Simulators/pull/332",
+        "https://github.com/JinnZ2/Simulators/pull/333",
+        "https://github.com/JinnZ2/Simulators/pull/334",
+        "https://github.com/JinnZ2/Simulators/pull/335",
+        "https://github.com/JinnZ2/Simulators/commit/3c56ffc16bf56c7afcd619d40ecf17d3377dccf8",
+        "https://github.com/JinnZ2/Simulators/blob/7bec3751b3cd39177b730400e8fa4461c80514a7/forest-model-ledger/holdout/HOLDOUT_C.md",
+        "https://github.com/JinnZ2/Simulators/blob/5e55a057a9c2a9137b6141904003c0eead83144d/forest-model-ledger/ledger/toolkit/gate/DECLARED.json",
+        "https://github.com/JinnZ2/Simulators/blob/5e55a057a9c2a9137b6141904003c0eead83144d/tools/TOOL_CARDS.json",
+        "https://github.com/JinnZ2/Simulators/blob/36337153b4795eaf9600a94a30b9ab005609ab1f/tools/agent_preflight.py",
+        "https://github.com/JinnZ2/Simulators/pull/344/files"
+      ]
+    }
+  ],
+  "report_path": "/home/ubuntu/wo_2026_12_02/items/r1-10/REPORT.md",
+  "results_path": "/home/ubuntu/wo_2026_12_02/items/r1-10/RESULT.json",
+  "notes": "Reader-only completed; no GitHub action, commit, branch, tracked-file edit or central-register edit. Distinct clone and frozen gh evidence are under the assigned directory. Model: unknown; Session: https://manus.im/app/7CHpscabHrc1asY69WMNwg. base_sha is independently verified current main tip 36337153b4795eaf9600a94a30b9ab005609ab1f; both PR APIs report base 9a118dfb46564275155da0711d19b3e057af4715, which equals the merge base, and both values are preserved. Main-scoped rules did not change during resync. Adopted current-main read-only preflight: HOLD, G1 behind by 16 commits and G5 missing required trailers; overlaps preserved. Nonwriting manifest ran; card selftest 45 checks/0 failed; both added cards PENDING, not merged pins. Original synthetic gates, ledger-failure reproduction, whole-repo tests/falsifiers and external data retrieval were not run. Missing Phase C provenance correction and held #331 inheritance remain open; NEEDS_USER remains NEEDS_USER."
+}

@@ -1,0 +1,39 @@
+{
+  "unit_id": "r1-08",
+  "rows": [
+    {
+      "repo": "JinnZ2/Simulators",
+      "pr": 330,
+      "state_reviewed": "NEEDS_USER retained; currently OPEN, non-draft, unmerged; reader complete, not readiness or approval; current preflight HOLD",
+      "head_sha": "c214387351987aaf3992a9bb0482e4e49a33d87b",
+      "base_sha": "36337153b4795eaf9600a94a30b9ab005609ab1f",
+      "changes": "Phase A fetch/split/seal: adds the record, 3707 anchor rows/155 studies and salted commitment for 2262 holdout rows/47 studies; also updates DS_JIANG_PSF retrieval provenance in data_sources.yaml. Four changed files, not the body's three; no model/scoring code.",
+      "depends_on": "No demonstrated prior-PR merge prerequisite for data-only Phase A. Cites historical #329 method at 9de4402596fdcf7a46693040fee3b62b6fd32ecc, not its latest version. Upstream of #331→#332 and #333/#334→#335; #331 is NOT_FOR_MERGE. #334 contains #333; #333/#334 lack current #332's append-only correction.",
+      "paired_pr": "None; #331–335 are stacked companions, not mirrored PRs.",
+      "owner_decision": "Merge #330's four-file Phase A data/provenance record separately, or keep held? Any downstream landing route must remain owner-chosen, preserving #331 NOT_FOR_MERGE and the later Phase C correction.",
+      "newer_supersedes": "Scoped no confirmed superseder. Current main lacks Phase A files. #339 at 5e55a057a9c2a9137b6141904003c0eead83144d contains all four changes byte-identically, but explicitly follows #334 and is not for merge: continuation, not confirmed replacement.",
+      "evidence_urls": [
+        "https://github.com/JinnZ2/Simulators/pull/330",
+        "https://github.com/JinnZ2/Simulators/pull/330/files",
+        "https://api.github.com/repos/JinnZ2/Simulators/git/ref/heads/main",
+        "https://github.com/JinnZ2/Simulators/commit/36337153b4795eaf9600a94a30b9ab005609ab1f",
+        "https://github.com/JinnZ2/Simulators/blob/c214387351987aaf3992a9bb0482e4e49a33d87b/forest-model-ledger/holdout/HOLDOUT_A.md",
+        "https://github.com/JinnZ2/Simulators/blob/c214387351987aaf3992a9bb0482e4e49a33d87b/forest-model-ledger/ledger/data_sources.yaml",
+        "https://github.com/JinnZ2/Simulators/pull/331",
+        "https://github.com/JinnZ2/Simulators/pull/332",
+        "https://github.com/JinnZ2/Simulators/pull/333",
+        "https://github.com/JinnZ2/Simulators/pull/334",
+        "https://github.com/JinnZ2/Simulators/pull/335",
+        "https://github.com/JinnZ2/Simulators/blob/7bec3751b3cd39177b730400e8fa4461c80514a7/forest-model-ledger/holdout/HOLDOUT_C.md",
+        "https://github.com/JinnZ2/Simulators/commit/3c56ffc16bf56c7afcd619d40ecf17d3377dccf8",
+        "https://github.com/JinnZ2/Simulators/blob/9de4402596fdcf7a46693040fee3b62b6fd32ecc/tools/density_vs_closure_sampling.md",
+        "https://github.com/JinnZ2/Simulators/pull/339",
+        "https://github.com/JinnZ2/Simulators/commit/5e55a057a9c2a9137b6141904003c0eead83144d",
+        "https://github.com/JinnZ2/Simulators/blob/36337153b4795eaf9600a94a30b9ab005609ab1f/tools/agent_preflight.py"
+      ]
+    }
+  ],
+  "report_path": "/home/ubuntu/wo_2026_12_02/items/r1-08/REPORT.md",
+  "results_path": "/home/ubuntu/wo_2026_12_02/items/r1-08/RESULT.json",
+  "notes": "Read-only completed; no GitHub or tracked-file changes. Model unknown; Manus session https://manus.im/app/7CHpscabHrc1asY69WMNwg. Final resync 2026-12-02T17:25:38Z found no main or chain-head movement. Important: base_sha is live main from GitHub refs API; PR REST/GraphQL base remains 9a118dfb46564275155da0711d19b3e057af4715, also the merge base. Preflight HOLD: 16 commits behind live main and six missing routine trailers on all five original commits; no repairs authorized. Ledger check main/original head: identical 24-failure outputs. CSV full-diff reconstruction matches frozen blob. #334 contains #333 despite stale body; both omit current #332 correction 7bec3751b3cd39177b730400e8fa4461c80514a7. #335 is also explicitly not for merge and now records a successful FungalRoot retry beyond its preserved STOPPED attempt. #339 is descendant continuation, not confirmed superseder. Preflight-noted #260 shared data_sources path is byte-identical to current main. Evidence retained under assigned evidence directory; source/holdout not externally refetched and downstream analyses not rerun. NEEDS_USER remains undecided."
+}

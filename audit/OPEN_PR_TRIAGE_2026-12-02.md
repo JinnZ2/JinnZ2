@@ -92,3 +92,7 @@ Counts (updated 17:40Z): BLOCKED 1, CI_FAILING 2, CONFLICT 6, DECIDED_HOLD 1, DR
 **WO-R1 (reader, any model; report, change nothing).** For each NEEDS_USER and UNTRIAGED row: five lines — what it changes, what it depends on, its paired PR if any, what the owner must decide, and whether anything newer supersedes it. Mirrored pairs are read together. Output a table the owner can answer one row at a time.
 
 **WO-A1 (done 2026-12-02).** Owner said yes; the 14 repos were attached and their PRs triaged into the states above.
+
+## Reports received
+
+- 2026-12-02, Manus (model unknown, as stated): WO-C1, WO-C2, WO-R1 results under `audit/work-order-reports/2026-12-02_manus/` (zip sha256 `1f4b3bf811fab5b081b2130554f48a6a59b12607f2fa4938e8591ca686831cc1`). Per-row outcomes appended to the JSON rows; owner decisions listed there verbatim.
