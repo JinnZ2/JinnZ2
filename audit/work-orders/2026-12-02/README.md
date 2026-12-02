@@ -11,3 +11,8 @@
 | [WO-G1_assignment-record-spec.md](WO-G1_assignment-record-spec.md) | GPT |
 
 Also dispatched by paste only (no repo access): Kimi (literature for SIM-MG-001..003), Grok and DeepSeek (SIM-AUD-005 arm E01, README-only readers; answer key committed beforehand in the private register, sha256 d3cf58a2...4c5c4d). Already running: Manus 1 on WO-A2; Perplexity 2 on #43 DERIVED_OK.
+
+## WO-M3 (Manus): implement WO-G1 design
+
+Design record, verbatim from GPT-6.2 (relayed by the owner): `WO-G1_DESIGN_GPT-6.2.txt`, sha256 `a5467b88c4f690cde08a2d8f1da4cd60f7d6483754957f1676a2c00cc7b398d6`.
+Implement in `tools/agent_preflight.py` (identical in JinnZ2, Simulators, AI-Consciousness-Sensors, method-layer) per its sections 8-14; freeze the fixture expectations (G1-F01..F35 plus section 13) in a commit BEFORE the implementation commit. Every policy in its section 15 stays VOID until the owner decides it; do not supply defaults. Existing selftest (11 checks after routine v0.3) must stay green. Draft PRs only; GPT reads the fixture results blind afterward.
