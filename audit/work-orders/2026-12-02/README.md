@@ -146,3 +146,19 @@ Confirmed by the owner (2026-12-02 15:07 CST): a reference to the group's shared
 Read status upgraded by Kimi to full: Sargent WP48 (OCR), Wilson (render, tables as images), Foken,
 Vansina, Dunn, Treadway & McCloskey. Still gaps: Bartlett, Allport & Postman, Felsenstein original,
 Ljung & Glad, Naroll, Bender et al., Roediger, Tehrani, Wilson per-site rows, Dunn feature matrix.
+
+## K1d returned (Kimi K3 Max), 2026-12-02 ~15:11 CST: tables as plain text
+
+`K1d_TABLES_Kimi-K3.txt` (sha256 `feb4ad9fba6ebc5c8bf1b635e4316ee085f1f72300bb226ab45f360683327df1`), the owner's text paste with a relay header; screenshots of the same
+reply in `screenshots/` (operator observed in the app: Moonshot Kimi, "K3 Max").
+The MG-001 empirical arm now has data (still Kimi's transcription; Claude has not opened Foken or Wilson):
+- Foken Table 2: 9 low-vegetation campaigns, residual 10-37% of available energy.
+- Foken Table 1: turbulent flux errors 5-20%; Wilson: random error in available energy would need to be
+  >20% for substantial closure improvement. DERIVED (Claude): component error at Table 1's range does not by
+  itself account for the residual; the error branch stays a candidate but cannot carry it alone.
+- Foken Table 3: footprint class 1 sites close at 92-93%, class 2 at 71-89%. A constraint-class contrast that
+  changes the residual: a published MG001-C09 case.
+- Wilson: daytime slope 0.80, nighttime 0.35; u* below/above median 0.73 vs 0.81 (41 of 50 site-years).
+  Natural perturbation with a measured response, usable for MG-003.
+Still missing: Wilson per-site rows, Wilson r2 upper bound. Humor line: Kimi's own explanation in the
+screenshots anchors it on the real LITFASS-2003 row (Mauder et al. 2006); consistent with the owner's confirmation.
