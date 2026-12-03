@@ -67,3 +67,17 @@ instrument chose the channel).
 Lead (PROPOSED) for a next round: questions keyed to touch and vibration ("what does a part feel like before
 it fails", "what do you feel through the wrench that tells you to stop"), asked in voice, with his answers
 left in his words.
+
+## Round 2, touch-keyed questions (voice, same evening; transcript as saved by the app)
+- "When a part is about to fail, before you can see anything wrong with it, what does it feel like in your
+  hands?" -> "Kind of loose." / "in my fingertips if it wiggles. It feels sloppy."
+- "When you're tightening something, what do you feel through the wrench that tells you to stop?" ->
+  "How much tension is in my in the wrench?" / "Sometimes you do, sometimes you don't. Sometimes you gotta
+  have a torque wrench." / "but you pretty much can feel it."
+- "When something's wrong, how does metal feel different in your hands from plastic?" -> "Yes."
+  Unanswered as asked: "Yes" to a which/how question, the same reply form as S2 in round 1, likely a turn cut
+  at a pause. The voice record ends there; no restatement was made, so no new error, and no answer.
+Catches by him in round 2: none recorded (the round had no general claim for him to test).
+Observed: touch-keyed questions drew sensory content (fingertip wiggle, "sloppy", tension in the wrench,
+feel vs torque wrench) where round 1's sight/sequence questions drew "everything" (not writable).
+The torque-wrench answer is a scope boundary he set himself: feel covers most jobs; an instrument covers some.
