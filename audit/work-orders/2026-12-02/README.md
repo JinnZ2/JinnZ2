@@ -336,3 +336,9 @@ original-language term | literal rendering | the English term actually used | ot
 A divergence between original and English is recorded as a content change at a transmission link
 (MG002-C13 "content changed"), not resolved toward the English. Each divergence is a gap candidate in its
 own right: say what the English rendering drops or adds.
+
+## Frame-correction specimens + Kimi K3/K2a bundle, relayed 2026-12-02 18:54 CST
+Filed under frame-correction/ (see its README) and K2a_TERMLEVEL_ChinaFLUX_Kimi-K3.md. Kimi's K3 tool
+evaluation found three silent defects in rendering_audit.py (W-1 prose compared as values, W-2 renderer
+names counted as identities, G-T7 ADDED without a source check); fixed in method-layer PR #68 at 140feae.
+The Indus case study is held UNPINNED by its own header rule until the owner confirms its operator.
