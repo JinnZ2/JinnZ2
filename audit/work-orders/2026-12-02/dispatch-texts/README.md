@@ -8,6 +8,8 @@ Relayed-from: owner's chat with Claude; the paste is a copy, not the agent's own
 |---|---|---|
 | WO-X1_ORDER_as-sent-to-Perplexity-GLM.txt | order text given to Perplexity (GLM 5.3) | "That was what was given to GLM" |
 | WO-M4_ORDER_as-sent-to-Manus.txt | WO-M4 order text | "This was manus 2" |
+| WO-M3_ORDER_as-sent-to-Manus-setA.txt | WO-M3 order text, set A (JinnZ2#66, Sim#358, ACS#96, ML#65) | pasted with the set A report |
+| WO-M3_REPORT_Manus_setA.md | Manus set A's WO-M3 report (Session 7CHpscabHrc1asY69WMNwg) | |
 | WO-M4_REPORT_Manus_PR360.md | Manus's WO-M4 submission report (#360); uploaded twice, byte-identical | "This was given to Manus1" (see OPEN) |
 
 Checks against the repository (Claude, 2026-12-03, OBSERVED):
@@ -25,3 +27,20 @@ Owner's answer (2026-12-03 01:02 CST): the order text for Manus1 is the WO-M4 te
 byte-identical to WO-M4_ORDER_as-sent-to-Manus.txt (cmp, no difference). So both Manus sessions received the
 same WO-M4 order, and the report is Manus1's return (#360).
 OPEN: what Manus 2 produced from it is not identified here (#362 is Perplexity's build, not Manus's).
+
+## WO-M3 set A: the order pinned the text from before the policy decisions (Claude, 2026-12-03, OBSERVED)
+- The set A order pins 38afe1a (14:12:54 CST) and says "Policies in the design's section 15 stay VOID".
+- dbcfc04 (14:20:21 CST, 7.5 minutes later, a descendant of 38afe1a) added the decided policies: one active
+  assignment per identifier per namespace; LABEL namespaces for repeating group strings; referent = sha256 of the
+  declared statement field (METADATA_CHANGE vs REASSIGN); normalization NFC + trim only, NEAR_DUPLICATE -> HOLD.
+- Set A followed its order: design sha256 a5467b88...98d6 at 38afe1a matches; freeze f4e4fb1 (expectations only,
+  sha256 765944...003d) precedes implementation 9a275c6; branched from dd85ced = merge of JinnZ2#65 (routine v0.3);
+  every section 15 policy written VOID. Term counts in A's frozen files: NEAR_DUPLICATE 0, NFC 0.
+- Set B's WO_M3_RESULTS.md names dbcfc04 as its design source; its expectations use LABEL (10), NEAR_DUPLICATE (4),
+  NFC (5).
+- So the cross-run's "dispatch revision" class (JinnZ2#72 EXPECTATION_DIFF.md) is explained at the source: the two
+  sets were given different orders, A before and B after the policy decisions. Perplexity wrote that the repository
+  did not show which text either session had; with the set A order pasted back, it now shows it for A. The B/A
+  NOT_CONFIGURED on LABEL follows from the same split: LABEL entered the record at dbcfc04.
+- The "design text" class of S1-S11 is not explained by this; those are readings of one text.
+OPEN: the set B order text (Manus, JinnZ2#67 etc.) is not filed.
