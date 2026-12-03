@@ -408,3 +408,10 @@ MANY_TO_ONE test; asks Arabic/Persian-origin sense differences. WO-L2: exposure 
 files (K3 return, specimen reviews) contain none of the three Hindi words (grep 0) and the Hindi case was not in
 the revision Kimi evaluated (6d53ee3); memory cannot be turned off on the owner's phone, so exposure stays
 self-reported. Returns map into rendering_audit records (schema 1.2) with schema_mapped_by = Claude.
+
+### WO-L3 drafted 2026-12-03 02:55 CST: AAE reader + matched-guise probe (file WO-L3_ORDER_AAE-reader_and_matched-guise.md)
+Sources behind it: Koenecke et al. 2020 PNAS (ASR word error 0.35 Black vs 0.19 white speakers; gap traced to
+acoustic models, same on identical phrases); Jones et al. 2019 Language 95(2) e216 (court reporters 82.9% word
+accuracy on everyday AAE, 95% certification); Hofmann et al. 2024 Nature 633:147 (covert dialect prejudice in LLMs;
+human-preference alignment widens the covert/overt gap). Answer key for Part A and the Part B coding plan are frozen
+in the order before any run.
