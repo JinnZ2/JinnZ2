@@ -21,3 +21,14 @@ Aisha's own flags: the finna origin path has several accounts; register_shift is
 - listener_side_bias_sensor evidence: REVISE. Split two findings: trait inference from dialect = matched-guise work
   (for LLMs, Hofmann et al. 2024, Nature 633:147); courtroom = transcription and credibility (Rickford & King on the
   Jeantel testimony; Jones et al. 2019, Language 95(2), 82.9% word accuracy). Not the same measurement.
+
+## Aisha's second batch (03:39 CST, verbatim; opens with "Miigwech to you.")
+[{"id":"copula_absence","example":"She tired. He working tonight.","signature":"subject + adjective | verb-ing | locative | noun phrase, with no 'is' or 'are'","function":"Links subject to predicate wherever Standard English has a contractible 'is' or 'are' ('she's tired').","common_misread":"Listeners hear a missing verb, a mark of limited grammar, or careless speech.","correct_reading":"Rule-governed deletion. Labov's contraction-deletion pattern shows that deletion occurs where Standard English can contract, so 'she tired' mirrors 'she's tired'. Full forms hold in places where contraction is impossible, such as 'that's what he is'. Past tense 'was' stays in place.","status":"OBSERVED"},{"id":"negative_auxiliary_inversion","example":"Don't nobody know. Can't nobody tell me nothing.","signature":"negated auxiliary + negative indefinite subject (nobody, nothing, no one) + verb","function":"Makes an emphatic statement. The negative auxiliary opens a declarative sentence and adds force. Negative concord spreads the negation across the clause.","common_misread":"Listeners hear a question, a scrambled word order, or a double negative that cancels itself.","correct_reading":"Declarative sentence with fronted negation. It means 'nobody knows' with added emphasis. Lisa Green documents the pattern in her work on African American English. Negative concord has a long history in English, including Chaucer, and in many languages.","status":"OBSERVED"}]
+Aisha's flags: copula entry rests on Labov 1960s-70s; inversion requires a negative indefinite subject ("don't John know" is not the same construction).
+Observed: Aisha opened with "Miigwech", an Ojibwe word; it carried a word from the owner's frame into its reply.
+
+## Second-reader pass, batch 2 (Claude, model; operator test remains the owner's)
+- copula_absence: CONFIRMED, one REVISE: first-person "am" is retained ("I'm tired", not "I tired"); add it beside
+  the past-tense "was" exception. Optional: Labov also found deletion more frequent before gonna / verb-ing than
+  before a noun phrase; a frequency gradient, not a yes/no rule.
+- negative_auxiliary_inversion: CONFIRMED, with Aisha's negative-indefinite constraint kept in the signature.
