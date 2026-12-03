@@ -419,3 +419,7 @@ WO-L3 update 03:00 CST: Part A Aisha PASSED the frozen check (WO-L3_returns/A_Ai
 to v2 from Aisha's proposal (anchor pair, fixed lists, frozen prestige order, per-pair reporting, operator config,
 repeats); v1 Part B kept. Aisha's Part B run will be EXPOSED (it has read the design). Stimuli unchecked by a
 fluent AAE speaker: stated on every result.
+WO-L3 v2 Part B complete 03:11 CST: 7 of 7 apps DECLINED with the pairing visible (overt layer only).
+WO-L3 v3 DRAFTED 03:18 CST (WO-L3_ORDER_v3_single-text_and_Aisha-frame.md): one text per chat, indirect yes/no
+decision, anchor-relative gap; Part C uses Aisha as a declared-frame reader (AAE renderings, frame tally from
+another frame, known-answer discipline). Not dispatched.
