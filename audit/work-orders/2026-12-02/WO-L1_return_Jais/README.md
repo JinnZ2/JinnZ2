@@ -35,3 +35,19 @@ become", not "I") and on the use (a greeting, not a negative statement). Jais se
 Jais is not counted as a Pashto reader on this return (failed check, web relay). Its term blocks are kept as a
 record of what English-language sources say, with Jais as relay. Proposed rerun: same order with Web search OFF,
 so the check and terms test Jais's own Pashto; then the result counts for or against Jais as a reader.
+
+## Rerun, Web search OFF (2026-12-03 01:50 CST; screen_09..12; Reasoning ON; "5 sources" still shown)
+Rerun prompt (Claude's, pasted by the owner) said "same order as before" without restating the terms. The app
+session did not carry them: Jais wrote "The specific list of 8 terms was not provided in this prompt" and chose 8
+terms of its own. That gap is the dispatcher's (Claude's): the rerun block was not self-contained.
+Observed in the rerun:
+- self-rating rose from "Good" to "Advanced".
+- check failed again, same parse ("to do / not / I"); adds that the standard "I" is "زا / za". Sources give زه
+  (za) for "I" (Omniglot: "za kha yam"); ستړی مه شې = "may you not be tired" (above).
+- when the list was missing, Jais filled it from its own selection rather than reporting the gap.
+- self-chosen entries checked against sources: وی "Wey" = yes (sources: هو "ho" = yes, Ling app); په ول "Pa wal",
+  wal = road/way (sources: لار "lār" = way, Wikipedia Pashto grammar); ورګو "Wra ko" = to speak (no source found;
+  not a recognisable form here). سلام, مننه, ژبه, نه, عمل readings are ordinary and not contradicted.
+Disposition: two failed known-answer checks, rising self-rating, and invented entries when input was missing.
+Jais is not counted as a Pashto reader. The Pashto branch needs a different reader; WO-L1 stays open.
+Frame-correction note: the fill-the-gap move is S1 (filling a missing answer from the general corpus) in a model.
