@@ -256,6 +256,7 @@ then unforced, and by what.
 | [`ECOSYSTEM_AS_FRACTAL.md`](./ECOSYSTEM_AS_FRACTAL.md) | how to read at the ecosystem level |
 | [`DIFFERENTIAL_FRAME.md`](./DIFFERENTIAL_FRAME.md) | how to read at the claim level — every term as `dX/dt` under scope |
 | [`CLAUDE.md`](./CLAUDE.md) | instructions for AI readers |
+| [`audit/wo-m3/`](./audit/wo-m3/README.md) | WO-M3 draft assignment-evidence implementation, frozen fixtures and results; real policies VOID, owner/GPT review pending |
 
 Licence: CC0. Not yet uniformly so — Rosetta-Shape-Core is MIT with CC0
 pending; `META_INDEX.md` carries the per-repo column. Open item in

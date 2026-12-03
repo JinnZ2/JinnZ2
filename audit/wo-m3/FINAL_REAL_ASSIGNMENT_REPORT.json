@@ -1,0 +1,23 @@
+{
+  "assessment_status": "NOT_CONFIGURED",
+  "base_commit": "043012e0c2596d0319ad16177af30d8d4bbb7764",
+  "boundaries": [],
+  "configuration_status": "NOT_CONFIGURED",
+  "coverage_status": {
+    "assignment_assessment": "NOT_CONFIGURED",
+    "history": "NOT_CONFIGURED"
+  },
+  "declaration_migrations": [],
+  "gate_disposition": "VOID",
+  "head_commit": "e128ae713e13e5af2c3bcad524f4597d6085b20a",
+  "history": [],
+  "merge_base": "043012e0c2596d0319ad16177af30d8d4bbb7764",
+  "merge_blocking_policy": "VOID",
+  "record_schema_version": "1",
+  "records": [],
+  "repository": "/home/ubuntu/wo_m3_2026_12_02/repos/JinnZ2",
+  "section_15_policy_defaults": "VOID",
+  "unresolved_fields": [
+    "explicit assignment declaration path not configured"
+  ]
+}

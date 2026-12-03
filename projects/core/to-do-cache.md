@@ -31,3 +31,6 @@ A holding place for unfinished or pending explorations. Items stay here until we
 	•	Show how geometry (fractal, torus, lattice) determines emergent properties.
 
 - corpus_prior_audit/ (2026-11-08, co-authored): registry of welded / scope-dropped corpus claims (W01-W14) + audit.py readout. A hit is a prompt to check, not a finding. `python3 corpus_prior_audit/audit.py --selftest`
+
+
+- [WO-M3 assignment-evidence draft](../../audit/wo-m3/README.md) (2026-12-02): frozen fixture expectations, preserved initial failures and final synthetic results. All real section 15 policies remain VOID; owner/G9 and GPT blind review pending. No merge.
