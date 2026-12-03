@@ -106,3 +106,19 @@ CLAUDE RESUME, date/time CST
   dispatch/returns/2026-12-03_gpt_WO-GB2_toolkit-run.md into the same folder, STATUS line:
   "C1 status: OPEN, PARTIAL. AI_ENTRY_PROMPT.md run; assess.py check/report and T08 pending
   (WO-I3, WO-GB3). Decided by evidence 2026-12-03."
+- 2026-12-03 17:46 Indus WO-I0 LID pre-baseline (9b6efd8b, py 3.12.16): exit 1, ERROR 1, INFO 7 = REVIEW.md MATCH.
+  NEW: stored trace_check_results_v0.6.json does NOT reproduce. It records "correction found" (source d7edcf68...);
+  the committed checker on the committed trace gives NO_CORRECTION. DERIVED: the stored file was made from the
+  original-head bee (the alternative), not canonical. After WO-R1b, v0.6 must reproduce. A regenerated results
+  file goes in as a NEW file; the old one is kept.
+  NOTE: run_all.py's pin leg needs jsonschema (not stdlib). Without it the leg reads NOT_RUN. Record, don't hide.
+- 2026-12-03 17:46 Indus WO-I2 (explorative-math 5d5ceb8): eq 5.1 on the 4 survivors.
+  N=24 (1,7,12): MATCH. Exact: 1+sec d = 3+2*sqrt2; c = (1+2*sqrt2)/7; w = 4.6126 (non-integer -> still
+  not Coxeter). N=18, N=28 x2: UNDECIDED (premise: n=5 but the points span 6); arithmetic NO_MATCH,
+  smallest miss 5.6e-4. Gap between classes 5.6e-4 vs tol 1e-9.
+  GATE DEFECT: helix_setting.py tags by (dimension, simplex_m), not by span. N=24 was tagged SETTING_OUTSIDE
+  and never evaluated; the repo's own tag_agrees_with_span=false shows it.
+  CLAUDE REPRODUCTION (different family): (a) same script, fresh clone: identical verdicts;
+  (b) own code, no numpy: c - (1+2*sqrt2)/7 = 0.0, tan(5θ)/tan θ = 5.82842712474619 at p=1 and p=7, span 5 by
+  elimination. CONFIRMED by 2 families.
+  Staged: dispatch/returns/2026-12-03_indus_WO-I0-LID_WO-I2.md + 2026-12-03_indus_eq51_probe.py
