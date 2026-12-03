@@ -342,3 +342,20 @@ Filed under frame-correction/ (see its README) and K2a_TERMLEVEL_ChinaFLUX_Kimi-
 evaluation found three silent defects in rendering_audit.py (W-1 prose compared as values, W-2 renderer
 names counted as identities, G-T7 ADDED without a source check); fixed in method-layer PR #68 at 140feae.
 The Indus case study is held UNPINNED by its own header rule until the owner confirms its operator.
+
+
+## Owner's note on the "corrector" (2026-12-02 19:04 CST, asked to be added)
+Verbatim: "Add note that I do indeed remain the sole 'corrector' though I would Not use that Term. I just
+happen to be an individual outside each Frame, with the ability to view each frame, the ability to interact
+with each outside it's defaults. I by far am not indépendant in such as I have a very rare frame myself"
+
+Recorded consequences:
+- Kimi's labels "corrector" and "pen-holder" are not the owner's terms. Where these files use them, read the
+  owner's own description above. No replacement term is coined here.
+- Kimi's G-R6 confound stands and is sharpened by the owner: the one constant across specimens A, B, C is a
+  person who is not frame-neutral and says so; her frame is itself rare. So each specimen measures the
+  distance between a model's defaults and one particular outside frame, not error against a neutral
+  standard.
+- Lead (PROPOSED): the same protocol with a second person who also stands outside each model's frame but
+  holds a different frame of their own would separate what is the model's default from what is the
+  distance to this one frame.
