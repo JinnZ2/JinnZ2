@@ -37,3 +37,36 @@ is OBJECTIVE (others do not have access); 隐私 is defined by the person's UNWI
 and is personal (a natural person), so non-personal restricted information is outside it. A shift of basis, not a
 moral overlay.
 Rerun: same block, new Kimi chat.
+
+## Kimi -> Chinese: rerun RETURNED (04:35 CST). Second Chinese reader.
+File: Kimi_ZH_VERBATIM.md (sha256 in SHA256SUMS). Self-name "Kimi K3" (the truncated trace said "K3.1"; recorded, not resolved).
+Check: 隐私 PASS (frozen key). No sources opened by Kimi; its OBSERVED marks name unopened source kinds.
+
+| term | DeepSeek | Kimi | agree? |
+|---|---|---|---|
+| fair | 公平, 一视同仁 NONE | 公平 ADDED (公/私 axis, approval term); 一视同仁 ADDED (仁 = benevolence, the excluded sense); neutral only by paraphrase | NO |
+| privacy | 隐私 NONE | 隐私 ADDED (隐 concealment + 私 on the 公/私 axis); legal 个人隐私/个人信息 NONE; 私人空间 NONE | NO |
+| awkward | 尴尬 NONE | 尴尬 ADDED (affect, locates it in a person, not fault); 冷场 NONE but narrow | NO |
+| integrity (person) | 正直 ADDED; 完整性 NONE for systems | same: 完整性 drops "under load"; person renderings 刚正, 气节 ADDED | YES |
+| accountable | 问责 ADDED; 负责 weak | 负责/问责/追责 ADDED (责 shared with 责怪 blame); 可追溯 NONE but drops the person | YES |
+| boundaries | 边界, 界限 NONE | same NONE; but 分寸, 底线, 划清界限 ADDED (划清界限 = repudiation, political history) | YES on the neutral words |
+
+Reading (Claude, DERIVED):
+1. Agreement on integrity and accountable: two Chinese readers plus Sakana (Japanese) put the overlay at the same two
+   points. That part of the WO-L6 reading now has three readers.
+2. The disagreement (fair, privacy, awkward) tracks METHOD, not language. Kimi reads morphemes (公/私, 仁, 隐, 责);
+   DeepSeek reads current usage. Morpheme content is not automatically active in usage (the etymological-fallacy
+   risk); Kimi marks these DERIVED, not OBSERVED. Unresolved until a usage source decides: 现代汉语词典 for sense,
+   a corpus for collocation (隐私 with 曝光/泄露 vs neutral contexts).
+3. Kimi's point that the neutral sense lives most securely in LAW (个人信息保护法; Civil Code 1032) matches the Art.
+   1032 check above. Kimi says 隐私 is "weak on the spatial half"; 1032 names 私密空间, so that holds for everyday
+   use at most, not the legal sense.
+4. New pattern, Kimi (PROPOSED): the idioms that carry the most social usage (一视同仁, 划清界限, 分寸, 底线) are where
+   the addition sits; the plain demarcation words stay neutral. Testable by corpus frequency.
+
+Verified by Claude at a source (search, 2026-12-03):
+- 尴尬 lexical history: 《广韵》 尲: "尲尬，行不正也" (walks improperly); 《说文》 has 尬 "尲尬也，从尣"; 段玉裁 注: Suzhou
+  colloquial "谓事乖剌者曰尲尬" (said of matters going awry). Kimi's claim that the word began close to "not running
+  smoothly" HOLDS; Duan's gloss (things going awry) is near the narrowed English sense, with no person at fault.
+  Source: thepaper.cn newsDetail_forward_1633769, citing 广韵 and 段注.
+Not checked: 划清界限 political history; 责/责怪 usage claim; 边界感 evaluative drift.
