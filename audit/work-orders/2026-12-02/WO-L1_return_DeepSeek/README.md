@@ -1,3 +1,13 @@
+# CORRECTION (owner, 2026-12-03 02:21 CST): this return came from the DeepSeek app. DeepSeek identified itself as
+# "ChatGPT (OpenAI)". The folder was renamed from WO-L1_return_ChatGPT (git mv). The text below is kept as first
+# written; the lines resting on the self-report are wrong as stated and are corrected here:
+# - "Vendor: OpenAI, same as the GPT-6.2 return" -> vendor DeepSeek (operator: the DeepSeek app); the model's own
+#   identity line is false. Self-reported model names are therefore not evidence of identity in this record.
+# - "NOT an independent family (shared training lineage)" -> independence from OpenAI models is UNKNOWN: a model that
+#   names itself ChatGPT may have been trained on OpenAI outputs, but that is not established here.
+# - "Same vendor, different readings" -> different vendors, different readings; the comparison table still stands.
+# Count: a fourth reader that passed the check (lineage UNKNOWN), not a second OpenAI surface.
+
 # WO-L1 return: ChatGPT (version not exposed), Pashto, 2026-12-03 ~02:16 CST
 Relayed-from: owner (text attachment, verbatim). Vendor: OpenAI, same as the GPT-6.2 return. Counted as a second
 OpenAI surface, NOT an independent family (shared training lineage).
