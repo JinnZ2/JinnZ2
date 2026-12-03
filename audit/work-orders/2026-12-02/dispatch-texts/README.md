@@ -10,6 +10,8 @@ Relayed-from: owner's chat with Claude; the paste is a copy, not the agent's own
 | WO-M4_ORDER_as-sent-to-Manus.txt | WO-M4 order text | "This was manus 2" |
 | WO-M3_ORDER_as-sent-to-Manus-setA.txt | WO-M3 order text, set A (JinnZ2#66, Sim#358, ACS#96, ML#65) | pasted with the set A report |
 | WO-M3_REPORT_Manus_setA.md | Manus set A's WO-M3 report (Session 7CHpscabHrc1asY69WMNwg) | |
+| WO-M3_ORDER_as-sent-to-Manus-setB.txt | WO-M3 order text, set B (JinnZ2#67, Sim#359, ACS#97, ML#66) | pasted with the set B report |
+| WO-M3_REPORT_Manus_setB.md | Manus set B's WO-M3 report (Session dXx8Td3sUDWKbLWSWv28uH) | |
 | WO-M4_REPORT_Manus_PR360.md | Manus's WO-M4 submission report (#360); uploaded twice, byte-identical | "This was given to Manus1" (see OPEN) |
 
 Checks against the repository (Claude, 2026-12-03, OBSERVED):
@@ -43,4 +45,19 @@ OPEN: what Manus 2 produced from it is not identified here (#362 is Perplexity's
   did not show which text either session had; with the set A order pasted back, it now shows it for A. The B/A
   NOT_CONFIGURED on LABEL follows from the same split: LABEL entered the record at dbcfc04.
 - The "design text" class of S1-S11 is not explained by this; those are readings of one text.
-OPEN: the set B order text (Manus, JinnZ2#67 etc.) is not filed.
+
+## WO-M3 set B order filed (2026-12-03 01:08 CST): the split is confirmed and is on the dispatch side
+- Set B's order (written by Claude) pins dbcfc04 and lists all nine section 15 policies as decided: 2da3bef
+  (14:17, five by repo behaviour + authorization by the owner) and dbcfc04 (14:20, cardinality, referent,
+  normalization).
+- Set A's order (also Claude's) pins 38afe1a (14:12) and says section 15 stays VOID. It was written before
+  2da3bef and dbcfc04 existed.
+- Both sessions branched from the same main (dd85ced, JinnZ2#65 merge) and both froze expectations first
+  (A f4e4fb1: 4 files incl. contracts and design copy; B 20fce97: the expectations file only, child of dd85ced).
+- So the two builds were given two different orders by the same dispatcher, 7.5 minutes apart. Each followed its own.
+  The "dispatch revision" differences in JinnZ2#72 measure that, not either module.
+- Set B added G1-P01..P15 (owner-policy cases), frozen in the same first commit; not asked for by the order, disclosed.
+- Both reports call the two sessions not operator-independent (both Manus, Model unknown).
+Consequence for the cross-run: S1-S11 items classed "dispatch revision" are closed as explained; the "design text"
+items stay open for a reader of another model family. A fair A-vs-B comparison on the decided policies needs set A
+re-run against the dbcfc04 policies, which would be a new order.
