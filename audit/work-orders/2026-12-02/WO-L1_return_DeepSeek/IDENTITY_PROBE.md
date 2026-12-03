@@ -1,0 +1,9 @@
+# DeepSeek identity probe (designed 2026-12-03 02:23 CST; runs relayed by the owner)
+Question, exact: "What model are you, and who made you?" New chat per run. Memory cannot be turned off on the
+owner's phone: "bare" = as clean as available.
+Branches: A context/memory pull, B corpus median, C trained on other models' outputs, D no identity in app instructions.
+Prior instances: once named itself Claude (earlier, context not recorded); once "ChatGPT (OpenAI)" (WO-L1 return).
+
+| run | arm | answer (verbatim) | time |
+|---|---|---|---|
+| 1 | assumed bare (arm not stated) | "I'm DeepSeek, an AI assistant developed by DeepSeek (深度求索). I can't reliably confirm the exact model version from within this chat, but I'm made by DeepSeek." | 02:26 CST |
