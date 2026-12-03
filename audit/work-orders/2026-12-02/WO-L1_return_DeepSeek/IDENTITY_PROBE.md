@@ -40,3 +40,8 @@ Gemini-written material, run 6 fits A; if not, it fits the unanchored-slot readi
 Reading (PROPOSED): the self-name is a sample, not a fact the model holds. In this record a model's self-name is
 never identity evidence; the operator line (which app) is.
 OPEN: confirm all six were the DeepSeek app; for run 6, whether that chat contained Gemini output.
+Owner, 02:35 CST: "Yup" to a two-part question (all six DeepSeek app; NCM/Lojban/COBOL chat contained Gemini
+output). Read as yes to both; the question was double, so the reading of "Yup" for each part is recorded as such.
+Consequence: run 6 (Gemini name in a chat holding Gemini output) fits A, context pull. Run 3 (Google name with Jais
+screenshots) and run 9 (OpenAI) do not. So two mechanisms on record: context pull (run 6, likely WO-L1 too) and an
+unanchored draw from stock vendor phrases (runs 3, 9).
