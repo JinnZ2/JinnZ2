@@ -99,3 +99,10 @@ CLAUDE RESUME, date/time CST
   Close condition: (1) GPT completes T08 from the full card text (WO-GB3); (2) Indus transcribes GPT's
   blocks into assess.py commands, `check` prints VALID, `report` generated (WO-I3). Judgments stay GPT's;
   the transcription is mechanical and its executor is recorded separately.
+- 2026-12-03 17:43 Perplexity WO-P-FILE-1: DONE. study-aperture draft PR #52 (perplexity/c1/gpt-wo-gb1 @ 2b94a573).
+  Claude rechecked: body sha256 from line 10 = bdd37326... MATCH; 3 files only. Not merged.
+  Open: CI on #52 (pending at return). The body calls itself "WO-G1"; kept verbatim, and the header records WO-GB1.
+- NEXT for Perplexity (same pattern, when convenient): file WO-GB2 from
+  dispatch/returns/2026-12-03_gpt_WO-GB2_toolkit-run.md into the same folder, STATUS line:
+  "C1 status: OPEN, PARTIAL. AI_ENTRY_PROMPT.md run; assess.py check/report and T08 pending
+  (WO-I3, WO-GB3). Decided by evidence 2026-12-03."
