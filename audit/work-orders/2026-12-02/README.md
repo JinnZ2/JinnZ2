@@ -428,3 +428,25 @@ another frame, known-answer discipline). Not dispatched.
 Input: frame-correction/FRAME_owner-Indigenous_vs_English-defaults_2026-12-03.md (condensed in the paste block).
 Ask: from the reader's own frame, which defaults it also sees failing its community; which frame rows it shares,
 differs from, or cannot read; defaults the table missed. Answers PROPOSED until a second reader or the owner checks.
+
+### WO-X2 returned: JinnZ2#74 (draft, 200b211), file sha256 fc507337..., GLM 5.3 (self-report), operator Perplexity Computer
+Spot-checked by Claude against the PR file (Raverty entries quoted with page numbers and query URLs). What it changes:
+- ننواتې: Raverty 1867 headword ننواته (final ه, not ې; p. 990), verbal noun of ننوتل "to enter". Senses in order:
+  entrance; taking refuge in another's house while refusing food and drink until the request is granted, and asking
+  assistance; shelter / refuge / asylum. Forgiveness-seeking is NOT in the entry. Against the readers: Namazu
+  (sanctuary only) matches the 1867 dictionary best; Gemini, GPT-6.2 and DeepSeek put forgiveness first; Aisha gave
+  both. Open: whether the forgiveness sense is later or ethnographic usage (1867 is one date, one compiler).
+- ننګ: sense 2 "Disgrace, infamy" CONFIRMED. Jais claimed it (Jais failed the known-answer check twice); GPT-6.2 said
+  not interpretable; DeepSeek "less sure". A reader failing the check does not make each of its claims wrong: the
+  check gates the reader's standing, the dictionary decides the claim. ناموس also carries "2. Disgrace" in Raverty.
+- جرګه, ننواته: no external origin in Raverty. Namazu's Turkic "jarlig" proposal: no support found there.
+- कल: homonyms rest/ease, machine, soft sound FOUND in McGregor and Platts (Aisha's three, Kimi's sound sense). An
+  indefinite FUTURE only via suffixed forms (कलाँ को); indefinite PAST NOT_FOUND. Indus's sense 3 stays partly unsupported.
+- पदार्थ: "substance, material; phys. matter" (McGregor); seven-category sense (Platts, under पद). Platts attributes it
+  to "the Sānkhya system"; every reader said Vaiśeṣika. Kept open as found.
+- भावना: not paired with पदार्थ in either dictionary. Indus's contrast term: NOT_FOUND in dictionaries (may still be
+  school usage; unverified).
+- Citations: all nine CONFIRMED, two with corrections that apply to Claude's and Aisha's earlier wording:
+  Sjoding 2020 measured self-identified race against arterial blood gas, not skin tone ("darker skin" was a loose
+  rendering); Rickford & King 2016's comprehension figures come from the cited Jones & Kalbfeld pilot, and the
+  mis-transcription examples are from other cases, not the Jeantel testimony.
