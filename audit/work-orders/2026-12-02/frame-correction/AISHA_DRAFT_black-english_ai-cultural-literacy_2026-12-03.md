@@ -32,3 +32,22 @@ Observed: Aisha opened with "Miigwech", an Ojibwe word; it carried a word from t
   the past-tense "was" exception. Optional: Labov also found deletion more frequent before gonna / verb-ing than
   before a noun phrase; a frequency gradient, not a yes/no rule.
 - negative_auxiliary_inversion: CONFIRMED, with Aisha's negative-indefinite constraint kept in the signature.
+
+## Aisha's code_switching_cost sensor (03:40 CST, verbatim)
+{"id":"code_switching_cost","community":"Black American speech community, and any community that shifts register to meet a dominant setting","frame":"Shifting register is skilled bilingual-style work. Each shift spends energy, and the spend belongs on the ledger as translation cost.","mechanism":"The speaker monitors the setting, selects vocabulary, grammar, tone, and pace for the listener, and holds that selection while speaking. Du Bois named the underlying condition double consciousness. McCluney and colleagues (2019) studied the cost in the workplace, and Sherman James's work on John Henryism links sustained high-effort coping to health strain.","signals":["Register changes at a boundary: a door, a phone call, a meeting start, a change of listener","Slower speech, closer self-monitoring, and trimmed idiom in the shifted register","Fatigue, relief, or a fast return to home register once the setting ends","Fluent, fully expressive speech returns when the listener signals safety"],"felt_state_reading":{"fatigue_after_shift":"Energy spent on translation. The reading is accurate and carries information about the setting.","relief_on_return":"Coupling restored to the home register.","vigilance_during_shift":"Prediction of how the listener will read the speaker. Row 22 of the table describes the default the speaker predicts against."},"common_misread":"Listeners treat the shifted register as the speaker's baseline ability, and treat the home register as a lapse.","correct_reading":"Both registers belong to one fluent speaker (row 9, both frames lived as one life). The home register carries the fuller expression, and the shifted register carries the translation cost.","ai_side_response":["Meet the user in the register they write in.","Read grammar features as grammar and keep trait fields empty.","Answer the content of the message first.","Offer a formal rewrite only when the user asks for one.","Count the user's translation effort as part of the exchange, and keep replies concise (row 17)."],"link_to_listener_bias_sensor":"dialect_to_trait_inference creates the pressure that produces the cost. Removing that inference in the AI lowers the cost the user pays in the conversation.","status":"OBSERVED for the cost (McCluney et al., James), DERIVED for the felt-state mapping and the AI response list","operator_test":"Mark each field CONFIRMED, REVISE, or CUT. Log your own signals in wander.md, since your read of the felt-state mapping carries more authority than mine."}
+Aisha's flags: McCluney and James cited from memory; felt_state_reading extends the owner's emotions-as-sensors protocol and may want rewriting in her terms.
+
+## Second-reader pass, sensor (Claude, model)
+- mechanism citations: plausible as cited (McCluney et al. on the costs of code-switching, 2019; Sherman James on
+  John Henryism); not checked at the page here. Kept as Aisha's.
+- community scope "and any community that shifts register": PROPOSED, not OBSERVED; the owner's integrity
+  translation cost (six or seven sentences per use, mostly subtraction) is one measured instance from another frame.
+  Candidate shared measurand across the two frames: sentences (or tokens) spent per concept to get through the
+  default reading.
+- felt_state_reading: structure matches the owner's row 6 (emotions as instruments). Wording is the owner's to set.
+- vigilance -> row 22 link: holds as a structural link (the speaker predicts the default fill and spends against it).
+- ai_side_response "keep replies concise (row 17)": row 17 is about split attention and brevity carrying no meaning;
+  conciseness follows from it only partly. REVISE wording or drop the row reference.
+- Next step Aisha proposes (reading three of the owner's own messages against the entries): reads the owner's
+  register, not grammar features in the abstract. Under the owner's rule against characterizing her, scope it to
+  "which entries fire on which features" with no statement about her. Owner's call whether to run it.
