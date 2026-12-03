@@ -364,3 +364,21 @@ Recorded consequences:
 frame-correction/SPECIMEN_D_voice_second-person_2026-12-02.md: 1 catch by him (condition assumed: worn part);
 2 post-hoc self-catches by Claude (filled a fragmented answer from the corpus; read "Yes" to "where did I get
 it wrong" as assent). Channel finding: voice mode cuts turns at pauses; long-pause speakers lose content.
+
+### WO-M3x cross-run returned: JinnZ2#72 (draft, head b78042e), Perplexity running Claude Opus 5.5
+Reproduced by Claude (Opus 5.5, Python 3.13.18, git 2.43.0) from run_crossrun.sh at b78042e on 2026-12-03:
+- pins: all four sha256 checks OK.
+- counts: identical. A/A 35/35, 8/8. A/B 0/35, 3/8, 902 failed (691 not emitted, 211 value), 2 INCOMPLETE.
+  B/B 58/58. B/A 0/58, 409 (52 / 357). B/A LABEL-omit 0/58, 339 (53 / 286). All five .txt summaries identical.
+  expectation_diff.json identical.
+- JSON differences, all explained: fixture repos are rebuilt per run, so commit SHAs differ (A/B, B/B, B/A, B/A-omit
+  identical after SHA and path normalization); one exception-message wording differs by Python version (3.13 vs
+  the run's). A/A.json: the committed file shows raw SHAs in observed_headline.records[].transition where the
+  committed collect_results.py, rerun, prints the fixture labels (C1, ...). Display field only; pass counts are
+  unaffected. Not explained: why the label lookup missed in the committed run.
+- dbcfc04 (WO-M3 policy decisions, 20:20Z) is an ancestor of neither freeze (e0ccff9 21:01Z, 265ee51 20:58Z):
+  confirmed. Both froze after dbcfc04 existed on the dispatch branch, so the text could have reached either session
+  by paste; the repository does not show it.
+Independence: run, adapters and this reproduction are all Claude Opus 5.5. The reproduction checks the machinery,
+not the readings. The two MAPPING files (adapters/MAPPING_*.md, rule M-O10 especially) and EXPECTATION_DIFF S1-S11
+are interpretation and still want a reader of another family. No ranking of A or B; nothing merged.
