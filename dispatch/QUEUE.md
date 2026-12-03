@@ -91,3 +91,11 @@ CLAUDE RESUME, date/time CST
   dispatch/returns/2026-12-03_indus_WO-I0_WO-I1.md
   dispatch/returns/2026-12-03_gpt_12-excerpts-review.md
   Perplexity files WO-GB1 into study-aperture from the staged copy (the body below the --- header is byte-identical to the source).
+- 2026-12-03 17:42 GPT WO-GB2 (GPT-6.2): AI_ENTRY_PROMPT.md run on Bastani. Staged verbatim:
+  dispatch/returns/2026-12-03_gpt_WO-GB2_toolkit-run.md
+  C1 decided by evidence: OPEN, PARTIAL. The route holds (GPT chose the paper and ran it; independence route recorded).
+  The run as written is NOT complete: AI_ENTRY_PROMPT.md line 76 requires `check` (VALID) and `report`
+  via assess.py. Not executed (GPT cannot run code here). Card 08 was truncated on retrieval, T08 BLOCKED.
+  Close condition: (1) GPT completes T08 from the full card text (WO-GB3); (2) Indus transcribes GPT's
+  blocks into assess.py commands, `check` prints VALID, `report` generated (WO-I3). Judgments stay GPT's;
+  the transcription is mechanical and its executor is recorded separately.
