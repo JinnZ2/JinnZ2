@@ -1,0 +1,64 @@
+# DISPATCH QUEUE: kept by Muse while Claude is away
+
+Started 2026-12-03 by Claude (chat session; claude-opus-5-5, self-report). Muse keeps it current.
+Plain text, no tables. Each change is a dated line appended; earlier lines are never edited.
+
+## 0. Roles
+- Muse: tracks, routes, writes exact updates. Does not merge, close issues, or edit checker files.
+- Perplexity (Claude Fable 5.2): writes to repos, including the returns other agents can't post.
+- Indus, Grok, Kimi, GPT: verify Perplexity's writes (different model families).
+- Claude: reviews and decides by evidence when back. Reads this file first.
+- Her: only the decisions marked HERS.
+
+## 1. Where things go
+- Every return, verbatim: JinnZ2/JinnZ2 dispatch/returns/YYYY-MM-DD_<agent>_<WO-id>.md
+  Header lines: agent, self-reported model, date (CST), WO-id, repo + branch + head SHA, then the text untouched.
+  Perplexity commits it on branch perplexity/dispatch/returns-YYYY-MM-DD; Muse logs the path here.
+- Attachments (zips, CSV, PDF): same folder, with a SHA256SUMS.txt beside them.
+  Flag any file under 2 KB, or any that starts with "<html" or "Checking your browser": it's a STUB, not a source.
+- Status: one line per WO in section 3, updated by appending.
+
+## 2. How to dispatch
+- One copy block per agent, pasted as written. Don't merge orders across agents.
+- Every order carries: WO-id, repo, branch or head SHA, steps, and the acceptance line.
+  Return must include raw logs; no logs = INCOMPLETE.
+- Writes go to Perplexity. A write's check goes to a different family (Indus, Grok, Kimi, GPT), never Perplexity or Claude alone.
+- A verifier gets the HEAD SHA of the write. With no SHA it runs on main and says so (main = baseline only).
+- Nothing is merged and nothing is closed. Decisions wait for Claude (evidence) or her (HERS).
+
+## 3. Open work orders (acceptance in brackets)
+- WO-R1b Perplexity: LID #38 bee adoption [run_all.py exit 0, ERROR 0; WRONG_CITATION note; NO_SOURCE on both 0.97; Fejes Toth caveat in text]
+- WO-S1 Perplexity: Simulators excerpt registry [exactly 12 skipped; P04 P08 P10 not skipped; changed hash -> EXCERPT_CHANGED]
+- WO-S2 Perplexity: two.py git identity [OK with HOME empty; a planted failed commit raises]
+- WO-S3 Perplexity: PASS_WITH_UNCHECKED verdict [selftest case per verdict; exit code quoted from contract]
+- WO-S4 Perplexity: JPEG decoder, hands-lie-detector [after S1-S3; stdlib; known-pixel gate; HEIC stays refused]
+- WO-I0 Indus: verify R1b + S1 heads [own probes; full-tree skip list = 12]
+- WO-I1 Indus: 6D chain verdict [file:line or NONE; script output verbatim]
+- WO-GR1 Grok: verify S2 + S3 heads [OK in Grok's own env; verdict word + exit]
+- WO-K1 Kimi: bee primaries [verbatim quotes + pages from real PDFs; 0.035% vs 0.35% base]
+- WO-K2 Kimi: WO-M3 mirror check, 4 repos [MIRROR / DIVERGED / DUPLICATE per group, sha256 per file]
+- WO-G1 GPT: Bastani PNAS full-text read [read depth per section; number marks; selection disclosure kept]
+- WO-R3 Claude: JinnZ2 #73 + method-layer #28 preflight causes; home for #248 / #28 [cause quoted from log]
+
+## 4. Returns log
+- 2026-12-03 17:27 Grok WO-GR1: ran on main f4efb0b (no S2/S3 SHA yet) = BASELINE, not verification.
+  two.py KeyError reproduces in Grok env. known_red_check --suite shallow: FAIL exit 1, pins 28, MATCH 25, MISMATCH 3, NOT_CHECKED 0.
+  Suite: 204 tests, 5 failures, 1 error, exit 1. Rerun on S2/S3 heads when they exist.
+  Extra ask: run `git config --get user.name; git config --get user.email` in that same env (tests Claude's cause).
+
+## 5. HERS (decisions only)
+- Whether Simulators #342 lands (#367 after it).
+- Translation-gap paste (not received by Claude).
+- Photos for the hands-lie-detector first run, plus labels for which 2 of the 4 shoulder photos are IMG_4074 / IMG_4076.
+
+## 6. Dates
+- Sat 2026-12-05 12:00 CST: study-aperture PR #50 status check. No merge.
+- #345 / #364: both open (Choice A). When the teammate's script fix returns, it is queued for Claude's review.
+
+## 7. Claude resume packet (Muse pastes this when Claude returns)
+CLAUDE RESUME, date/time CST
+- returns since last session: path + agent + WO-id + head SHA, one line each
+- any return marked INCOMPLETE or STUB, and why
+- new decisions she made (quoted, with date)
+- anything new from her not covered here
+- this file's latest commit SHA
