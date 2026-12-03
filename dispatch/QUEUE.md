@@ -71,3 +71,14 @@ CLAUDE RESUME, date/time CST
   Filing: Perplexity posts the verbatim record to study-aperture (route: study-aperture writes go via Perplexity).
 - WO-G2 GPT (new): run study-aperture AI_ENTRY_PROMPT.md on the same self-chosen paper [run as written;
   independence route recorded; supplement status carried over; no posting]
+- 2026-12-03 17:34 Indus WO-I0: BLOCKED, correctly (Perplexity heads don't exist yet; Indus didn't substitute main).
+  Also searched for run_all.py in the wrong repo (Simulators). It lives in Living-Intelligence-Database,
+  PR #38 branch manus/conflict/living-intelligence-database-25-20261202 (head 9b6efd8b),
+  audit/2026-11-24/reference/run_all.py. Routing gap in WO-I0's wording: Claude.
+  BASELINE (Simulators main f4efb0b, py 3.12.16): 204 tests, 5 failures, 1 error (two.py), exit 1. Same as Grok.
+  Two families agree on baseline.
+- 2026-12-03 17:34 Indus WO-I1: COMPLETE. No per-chain verdict vs the spherical simplicial helix exists (NONE).
+  Survivors' eq 5.1 (spherical form) = None in runs/helix_setting_seed0.json.gz: never evaluated.
+  simplicial_helix.py reruns byte-identical (exit 0); flat equation holds on 0 planes for all 4 survivors.
+  Premise checks hold: 4 chains (N=18; 24; 28 x2), Coxeter "no match", not flat.
+  NEXT: evaluate eq 5.1 on the 4 survivors -> WO-I2.
