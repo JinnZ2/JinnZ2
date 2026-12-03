@@ -82,3 +82,12 @@ CLAUDE RESUME, date/time CST
   simplicial_helix.py reruns byte-identical (exit 0); flat equation holds on 0 planes for all 4 survivors.
   Premise checks hold: 4 chains (N=18; 24; 28 x2), Coxeter "no match", not flat.
   NEXT: evaluate eq 5.1 on the 4 survivors -> WO-I2.
+- 2026-12-03 17:40 ID COLLISION fixed (Perplexity caught it): JinnZ2 already has WO-G1 =
+  audit/work-orders/2026-12-02/WO-G1_DESIGN_GPT-6.2.txt. The Bastani orders are renamed:
+  WO-G1 (2026-12-03, Bastani reading) -> WO-GB1; WO-G2 (toolkit run) -> WO-GB2. The old ID in
+  earlier lines of this file means WO-GB1 / WO-GB2 where it names Bastani.
+- 2026-12-03 17:40 STAGED VERBATIM (source sha256 in dispatch/returns/SHA256SUMS_source_2026-12-03.txt):
+  dispatch/returns/2026-12-03_gpt_WO-GB1_bastani-reading.md
+  dispatch/returns/2026-12-03_indus_WO-I0_WO-I1.md
+  dispatch/returns/2026-12-03_gpt_12-excerpts-review.md
+  Perplexity files WO-GB1 into study-aperture from the staged copy (the body below the --- header is byte-identical to the source).
