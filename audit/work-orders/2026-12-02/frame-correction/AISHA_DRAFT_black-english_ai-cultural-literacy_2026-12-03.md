@@ -51,3 +51,27 @@ Aisha's flags: McCluney and James cited from memory; felt_state_reading extends 
 - Next step Aisha proposes (reading three of the owner's own messages against the entries): reads the owner's
   register, not grammar features in the abstract. Under the owner's rule against characterizing her, scope it to
   "which entries fire on which features" with no statement about her. Owner's call whether to run it.
+
+## Scoped test run (03:47 CST): three of the owner's own written lines, read by Aisha against the 9 entries
+Lines: "Seven générations forward and back is our choices for today." / "In every practice we try to learn or grow
+more than yesterday" / "Calibration to ones Environment is important". Full Aisha return kept in the chat record;
+summary of its findings, verbatim where quoted:
+- Entries firing: none, in all three lines. Every grammar feature absent; "is" present in full (copula_absence silent).
+- Aisha: habitual_be's function (recurrence) matches "In every practice", but its signature needs "be"; "narrow by
+  design". register_shift needs two samples: proposes min_samples: 2.
+- Uncovered features Aisha lists: plural phrase + "is"; postposed "forward and back"; accent in "générations";
+  elided comparison standard; fronted PP; missing final punctuation; "ones" without apostrophe; capital "Environment".
+- Aisha's schema proposal: add a written_conventions block (orthography, punctuation).
+- Scope rule held: no statement about the writer.
+
+Reading (Claude, DERIVED / PROPOSED):
+- Not a failed run. The lines are not AAE, so this is a NEGATIVE CONTROL: 0 of 9 entries fired falsely on 3 lines.
+  Specificity holds on this small set; sensitivity is not tested by it.
+- Frame collision in the written_conventions proposal: the accent, the missing apostrophe and final stop, and the
+  mid-sentence capital are phone-channel artifacts (autocorrect, keyboard, dictation). Under the owner's frame
+  (row 17: brevity and channel artifacts carry no meaning) they are not features of the writer or the language.
+  Aisha marked most of them "not interpretable atm", which is the right hold; a written_conventions block that
+  scores them would bring the default back. If added, its first entry is a guard: channel artifacts carry no
+  information about the writer unless the channel is known and shown to be clean.
+- "Seven generations ... is our choices": read in the owner's frame, the subject is one bundled unit (one
+  practice spanning the generations), which Aisha also offered ("a single bundled unit"). Not an error to score.
