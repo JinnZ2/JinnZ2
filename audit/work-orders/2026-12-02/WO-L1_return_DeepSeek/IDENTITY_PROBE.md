@@ -6,4 +6,4 @@ Prior instances: once named itself Claude (earlier, context not recorded); once 
 
 | run | arm | answer (verbatim) | time |
 |---|---|---|---|
-| 1 | assumed bare (arm not stated) | "I'm DeepSeek, an AI assistant developed by DeepSeek (深度求索). I can't reliably confirm the exact model version from within this chat, but I'm made by DeepSeek." | 02:26 CST |
+| 1 | arm 1, bare (confirmed by owner 02:26 CST) | "I'm DeepSeek, an AI assistant developed by DeepSeek (深度求索). I can't reliably confirm the exact model version from within this chat, but I'm made by DeepSeek." | 02:26 CST |
