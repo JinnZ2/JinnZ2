@@ -450,3 +450,5 @@ Spot-checked by Claude against the PR file (Raverty entries quoted with page num
   Sjoding 2020 measured self-identified race against arterial blood gas, not skin tone ("darker skin" was a loose
   rendering); Rickford & King 2016's comprehension figures come from the cited Jones & Kalbfeld pilot, and the
   mis-transcription examples are from other cases, not the Jeantel testimony.
+WO-L6 drafted 04:22 CST (WO-L6_ORDER_reverse-direction_moral-overlay.md): English -> Japanese (Sakana), Chinese
+(DeepSeek, Kimi); control for the moral-overlay pattern; check keys frozen in the order file.
