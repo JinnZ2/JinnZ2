@@ -23,3 +23,17 @@ Reading (Claude, DERIVED from two readers, PROPOSED as a general claim):
    separate "English adds morality" from "every language lacks this word". Best supported reading: the overlay
    appears wherever a language has no neutral word for a relational or structural property of a PERSON.
 Single reader per language until Kimi returns (second Chinese reader).
+
+## Kimi -> Chinese: TRUNCATED (04:29 CST)
+Owner: Kimi could not output the requested format; internal server error. What arrived is Kimi's reasoning trace,
+cut off before any answer (Kimi_ZH_TRUNCATED_reasoning-trace.txt). Status TRUNCATED (infrastructure), not a return:
+no check answer, no renderings. Model self-name in the trace: "Kimi K3.1" (earlier returns said "Kimi K3").
+One checkable claim from the trace, verified by Claude at a source (search, 2026-12-03): PRC Civil Code Art. 1032:
+"隐私是自然人的私人生活安宁和不愿为他人知晓的私密空间、私密活动、私密信息" (privacy = a natural person's private-life
+tranquility and the private SPACES, activities and information the person does not want others to know).
+Effect on the table: DeepSeek's note that 隐私 "may slightly drop the space dimension" does not hold for the legal
+definition, which names space. What 隐私 adds instead (Kimi's trace, PROPOSED until Kimi answers): the English sense
+is OBJECTIVE (others do not have access); 隐私 is defined by the person's UNWILLINGNESS to be known (不愿为他人知晓),
+and is personal (a natural person), so non-personal restricted information is outside it. A shift of basis, not a
+moral overlay.
+Rerun: same block, new Kimi chat.
