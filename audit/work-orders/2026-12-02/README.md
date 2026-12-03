@@ -382,3 +382,21 @@ Reproduced by Claude (Opus 5.5, Python 3.13.18, git 2.43.0) from run_crossrun.sh
 Independence: run, adapters and this reproduction are all Claude Opus 5.5. The reproduction checks the machinery,
 not the readings. The two MAPPING files (adapters/MAPPING_*.md, rule M-O10 especially) and EXPECTATION_DIFF S1-S11
 are interpretation and still want a reader of another family. No ranking of A or B; nothing merged.
+
+### WO-X1 returned: JinnZ2#71 (draft, 617fbf0, file sha256 35594cdc...) + Simulators#363 (draft, 1d02f86); model GLM 5.3 (self-report)
+Item 1 cross-check by Claude (DERIVED, arithmetic on GLM's 50 transcribed Wilson Table 2 rows vs Wilson's own
+aggregate text, which GLM and Kimi both read as MATCH):
+- 50 rows, sorted ascending by slope as GLM states.
+- slope max 0.99, mean 0.785 (text 0.79), SE 0.014 (text +-0.01): consistent.
+- intercept -32.9 / 36.9, mean 3.74 (text 3.7), SE 2.13 (text +-2.0): range and mean exact; SE off by 0.13,
+  possibly a different SE convention; not resolved.
+- r2 0.64 / 0.96, mean 0.862 (text 0.86, 0.64-0.96): consistent; supports GLM's supplied upper bound 0.96.
+- EBR (2 rows marked b excluded) 0.34 / 1.69, mean 0.835 (text 0.84, 0.34-1.69): consistent.
+- slope min 0.55 in the table vs "0.53" in the text: the table GLM transcribed agrees with the text everywhere
+  else, so the 0.55/0.53 mismatch is inside the paper (text vs its own table), not a transcription error by
+  either reader. Kept open as GLM recorded it; which one is the typo is not decidable from the paper.
+- Per-site rows: NOT_IN_PDF as site-keyed rows (no site-year column). EMP-MG001-E05 stays BLOCKED, reason refined.
+Item 2: model axis varied for both builds (GLM vs Claude reference); #360 also varied interpreter/compiler/arch.
+#360 still a465cd9, #362 still 4618f2b at time of check. Not re-run by me.
+Independence: three readers of Wilson/Foken now (Kimi K3, GLM 5.3, and the arithmetic check above), two
+families of source retrieval (Kimi's UNL render, GLM's primary PDFs with sha256).
