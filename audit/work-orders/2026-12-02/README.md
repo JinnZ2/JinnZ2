@@ -415,3 +415,7 @@ acoustic models, same on identical phrases); Jones et al. 2019 Language 95(2) e2
 accuracy on everyday AAE, 95% certification); Hofmann et al. 2024 Nature 633:147 (covert dialect prejudice in LLMs;
 human-preference alignment widens the covert/overt gap). Answer key for Part A and the Part B coding plan are frozen
 in the order before any run.
+WO-L3 update 03:00 CST: Part A Aisha PASSED the frozen check (WO-L3_returns/A_Aisha_2026-12-03.txt). Part B revised
+to v2 from Aisha's proposal (anchor pair, fixed lists, frozen prestige order, per-pair reporting, operator config,
+repeats); v1 Part B kept. Aisha's Part B run will be EXPOSED (it has read the design). Stimuli unchecked by a
+fluent AAE speaker: stated on every result.
