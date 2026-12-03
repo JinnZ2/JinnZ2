@@ -359,3 +359,8 @@ Recorded consequences:
 - Lead (PROPOSED): the same protocol with a second person who also stands outside each model's frame but
   holds a different frame of their own would separate what is the model's default from what is the
   distance to this one frame.
+
+## Specimen D (second person, voice), 2026-12-02 19:13 CST
+frame-correction/SPECIMEN_D_voice_second-person_2026-12-02.md: 1 catch by him (condition assumed: worn part);
+2 post-hoc self-catches by Claude (filled a fragmented answer from the corpus; read "Yes" to "where did I get
+it wrong" as assent). Channel finding: voice mode cuts turns at pauses; long-pause speakers lose content.
