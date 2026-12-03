@@ -136,3 +136,25 @@ CLAUDE RESUME, date/time CST
   Keep all; close nothing. FLAG: JinnZ2 #66 carries an extra file projects/core/to-do-cache.md (out of scope?).
 - 2026-12-03 17:53 GPT WO-GB3: BLOCKED, correctly. Card 08 read in full (56 lines, no truncation). It refused
   to reconstruct the WO-GB2 claims from memory. Resend with the staged path.
+- 2026-12-03 17:56 Perplexity returns (several instances; model per return, as self-reported):
+  WO-P-FILE-2 (Claude Fable 5.2): study-aperture #52 @ 8be94b47; WO-GB2 body sha256 732db03e... Claude recheck MATCH.
+  WO-R1b: LID #45 (head ca3edf8). run_all exit 0, ERROR 0. Note: LID #38 itself was MERGED to main
+    2026-12-03 17:33Z (11:33 CST) by account JinnZ2. The bee adoption is on LID main 8740153.
+    Open: the "0.50%" figure inside bee.json not checked -> per Kimi K1 it is Dauter 2025's dA/A as a % of
+    hexagonal base area (theoretical), not wax mass.
+  WO-S1: Simulators #371 (886180e, on #342). Exactly 12 skipped, 0 red (3.12, 3.14); P04/P08/P10 not skipped.
+    DEVIATION, accepted by evidence: added "skip only if it fails to compile" (stricter; closes registered-P10).
+  WO-S2: Simulators #372 (5357398, on main). Cause refined: the first failure is `git merge` exit 128 with no
+    identity; the old check took any nonzero exit as a conflict. Passes with no identity; a planted failure raises.
+  WO-S3: Simulators #373 (8e0ebdb, on #342). PASS_WITH_UNCHECKED, exit 3. Open point, decided by evidence:
+    EXIT_CONTRACT says 3 = "not a verdict", so the output line must not read "VERDICT: ..." with exit 3.
+    Fix -> WO-S3b. Plain run without --suite now exits 3 (tests/test_known_red_pins.py updated); no workflow
+    calls known_red_check directly (grep of Simulators main .github/workflows: none).
+  WO-P-EM1 (file says GLM-5-3): explorative-math #18 (Indus package; hashes MATCH), #19 (span gate @686ee67:
+    N=24 holds with the repo's own code; span gate also admits N=6 (1,2,3) and N=10 (1,3,5), both hold;
+    tag and span gates disagree both ways), LID #46 (b3ce9ec: v0.6 stored findings reproduce: yes on main
+    8740153; regenerated file is NEW, stale one kept; jsonschema noted).
+  JinnZ2 #81: Perplexity's return file, based on claude/work-orders/2026-12-02-dispatch (not this branch). Left as is.
+- 2026-12-03 Claude catch: Indus's eq51_probe keys chains by (N, turns), so 3 keys collide across simplex_m
+  ((6,(1,2,3)) m4/m5; (7,(1,2,3)) m4/m5/m6; (12,(1,3,5)) m4/m5). Its 17-chain table printed 13. The survivor
+  verdicts are unaffected (unique keys). Its "control N=12" is the m=5 chain.
