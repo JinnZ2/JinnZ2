@@ -1,0 +1,247 @@
+WO-P-EM1 return: explorative-math Indus package + span gate; WO-R1b addition
+Date: 2026-12-03 (filed ~19:30 CST)
+Agent: Perplexity (Perplexity Computer). Model run as for this whole report:
+GLM 5.3 (Perplexity Computer, orchestrator model). Self-report; the runtime
+does not show it to the owner independently. Not a Claude model. Operator:
+Perplexity Computer (Perplexity app).
+
+CC0. One new file on a new branch off the dispatch branch tip bf8f488; no
+existing file edited. Draft PR, no merge (not ordered).
+
+Session: https://www.perplexity.ai/computer/tasks/2eeab17f-aaec-46a4-a31f-47c2eb0b2d15
+
+All three WO items done as separate branches and DRAFT PRs (none merged;
+merge not ordered):
+  item 1  JinnZ2/explorative-math  PR #18 (draft, open)
+  item 2  JinnZ2/explorative-math  PR #19 (draft, open)
+  item 3  JinnZ2/Living-Intelligence-Database  PR #46 (draft, open)
+
+Note on "(after your S-queue)": WO-S1..S4 have NOT arrived in this session.
+Nothing of the S-queue was skipped; no S work order was seen.
+
+======================================================================
+ITEM 1 — file Indus's return + probe as received
+======================================================================
+
+Repo JinnZ2/explorative-math, branch
+perplexity/indus-eq51-as-received-20261203 (off main 5d5ceb8).
+
+COMMITS
+1) fbaec41 — docs/outside/2026-12-03_indus-eq51/ (new files only):
+   as_received/2026-12-03_indus_WO-I0-LID_WO-I2.md and
+   as_received/2026-12-03_indus_eq51_probe.py (from the staged copies in
+   JinnZ2 claude/dispatch/queue-2026-12-03 @ db925d4, dispatch/returns/),
+   README.md, SHA256SUMS.
+2) e15576f — README follow-up paragraph updated with the gate-branch
+   numbers (see item 2; filed after the gate run so the package's pointer
+   states the full result, not only N=24).
+
+GATES (raw)
+sha256 of the two staged files (run inside as_received/):
+
+--- sha256sum as_received/ ---
+0d277f606f1280f0171ae906a8f36ed3c09a3bfd53560845144b252a83ce0237  2026-12-03_indus_WO-I0-LID_WO-I2.md
+549fa9037d02e0ccedb1a74367fe9c3e10fcc7b93846c32f1907bef5404831bc  2026-12-03_indus_eq51_probe.py
+--- end ---
+
+- Probe: 549fa903... MATCH with the source sum (entry 6ce5b4ae-eq51_probe.py
+  in dispatch/returns/SHA256SUMS_source_2026-12-03.txt). Filed byte for byte.
+- Return .md: the staged copy is Claude's front-matter header + text; the
+  whole staged file therefore does NOT hash to the source sum. The body
+  boundary was resolved exactly (raw check below): the text under the
+  header minus the single leading newline the header block adds IS
+  7f64c0f3... = the source sum (entry 0a64d4a9-attachment.txt, the owner's
+  paste). Filed as staged, header included; the README records this.
+
+--- body boundary check (python3, on the branch copy) ---
+whole staged file sha256: 0d277f606f1280f0171ae906a8f36ed3c09a3bfd53560845144b252a83ce0237
+body as staged (one leading newline from the header block): 98b873715728be21fbf4544cfb2c4cb358a231f9363d2ad9808ea7cf16536fc8
+body minus the single leading newline: 7f64c0f3a366c876dfcac219cb9e5711d0beb2d328e868276ff79a3533208064
+expected source sum (0a64d4a9-attachment.txt): 7f64c0f3a366c876dfcac219cb9e5711d0beb2d328e868276ff79a3533208064
+MATCH
+--- end ---
+
+- Cross-check, WO-I0 half: Indus's LID pre-baseline block agrees line for
+  line with my own pre-adoption baseline log (LID
+  audit/2026-12-03/logs/run_all-baseline-pre-adoption.log, same head
+  9b6efd8): exit 1, ERROR 1 (v0.6 FAIL pre-adoption), INFO 7, 13 lines,
+  pin leg NOT_RUN without jsonschema.
+- README states scope: reproduced by Claude, own code, no numpy (queue
+  record, quoted); Perplexity verified the bytes only; the repo-side
+  evaluation is the gate branch (item 2). Indus's probe was NOT re-run
+  from the package.
+
+PR STATE: explorative-math #18, DRAFT, open, not merged. explorative-math
+has no CI (no .github/workflows); the byte checks above are the gate.
+
+======================================================================
+ITEM 2 — gate: NEW branch, keep both, run both gates
+======================================================================
+
+Repo JinnZ2/explorative-math, branch
+perplexity/helix-span-gate-20261203 (off main 5d5ceb8; separate from the
+file branch).
+
+COMMIT
+1) 686ee67 — experiments/helix_setting.py: each logged chain now records
+   tag_gate (the existing dimension/simplex_m rule, unchanged), span_gate
+   (SPAN_IN iff points span exactly n dimensions, eq 5.1's premise),
+   eq_5_1_admitted_by, eq_5_1. eq 5.1 is evaluated when EITHER gate
+   admits; nothing the tag gate already evaluated is dropped. Summary
+   gains span counts, per-gate-only admission lists and a
+   gates-disagreeing list. The run is written as a NEW file
+   runs/helix_setting_span_gate_seed0.json.gz;
+   runs/helix_setting_seed0.json.gz NOT overwritten (verified: git status
+   clean for it; the new file sits beside it). Tests updated to the new
+   contract. Docstring item 7 (dated) records the change and its reason.
+
+EXPECTATION VS RESULT (stated plainly)
+- WO expectation met: N=24 (1, 7, 12) is evaluated and holds, with the
+  repo's own code. Dihedral 78.047144 deg, w = 4.612597 (non-integer, so
+  still not Coxeter), largest residual 3.6e-16, and
+  1 + sec d = 3 + 2 sqrt(2) = 5.82842712474619 — Indus's WO-I2 numbers.
+- The span rule's full effect is THREE span-only admissions, not one:
+  the span gate alone also admits N=6 (1, 2, 3) and N=10 (1, 3, 5) (the
+  m=4 chains logged in R^6 whose points span 5 = n). These are the same
+  three chains the R^5 slack search already finds, with the same w, all
+  holding. The tag gate alone admits N=4 (1, 2) and N=6 m=5 (1, 2, 3).
+  The gates disagree in both directions (5 chains). 11 chains evaluated
+  (was 8), all 11 hold.
+
+GATES (raw)
+--- python3 experiments/helix_setting.py (branch head 686ee67, seed 0) ---
+/home/user/workspace/explorative-math/runs/helix_setting_span_gate_seed0.json.gz
+4D m=3 N= 4 [1, 2]       span 3 tag SETTING_IN span_gate SPAN_OUTSIDE admitted_by ['tag_gate'] agrees False | dihedral 179.999998 w 2.000000 resid 6.7e-16 holds True
+4D m=3 N= 5 [1, 2]       span 4 tag SETTING_IN span_gate SPAN_IN admitted_by ['tag_gate', 'span_gate'] agrees True | dihedral 120.000000 w 3.000000 resid 8.9e-16 holds True
+4D m=3 N= 8 [1, 3]       span 4 tag SETTING_IN span_gate SPAN_IN admitted_by ['tag_gate', 'span_gate'] agrees True | dihedral 90.000000 w 4.000000 resid 2.5e-16 holds True
+4D m=3 N=30 [1, 11]      span 4 tag SETTING_IN span_gate SPAN_IN admitted_by ['tag_gate', 'span_gate'] agrees True | dihedral 72.000000 w 5.000000 resid 1.1e-16 holds True
+4D m=3 N=30 [7, 13]      span 4 tag SETTING_IN span_gate SPAN_IN admitted_by ['tag_gate', 'span_gate'] agrees True | dihedral 144.000000 w 2.500000 resid 3.1e-16 holds True
+6D m=4 N= 6 [1, 2, 3]    span 5 tag SETTING_OUTSIDE span_gate SPAN_IN admitted_by ['span_gate'] agrees False | dihedral 120.000000 w 3.000000 resid 1.4e-15 holds True
+6D m=4 N= 7 [1, 2, 3]    span 6 tag SETTING_OUTSIDE span_gate SPAN_OUTSIDE admitted_by None agrees True
+6D m=4 N=10 [1, 3, 5]    span 5 tag SETTING_OUTSIDE span_gate SPAN_IN admitted_by ['span_gate'] agrees False | dihedral 90.000000 w 4.000000 resid 3.1e-16 holds True
+6D m=4 N=12 [1, 3, 5]    span 6 tag SETTING_OUTSIDE span_gate SPAN_OUTSIDE admitted_by None agrees True
+6D m=4 N=18 [1, 5, 8]    span 6 tag SETTING_OUTSIDE span_gate SPAN_OUTSIDE admitted_by None agrees True
+6D m=4 N=24 [1, 7, 12]   span 5 tag SETTING_OUTSIDE span_gate SPAN_IN admitted_by ['span_gate'] agrees False | dihedral 78.047144 w 4.612597 resid 3.6e-16 holds True
+6D m=4 N=28 [1, 8, 13]   span 6 tag SETTING_OUTSIDE span_gate SPAN_OUTSIDE admitted_by None agrees True
+6D m=4 N=28 [5, 9, 12]   span 6 tag SETTING_OUTSIDE span_gate SPAN_OUTSIDE admitted_by None agrees True
+6D m=5 N= 6 [1, 2, 3]    span 5 tag SETTING_IN span_gate SPAN_OUTSIDE admitted_by ['tag_gate'] agrees False | dihedral 180.000000 w 2.000000 resid 1.2e-16 holds True
+6D m=5 N= 7 [1, 2, 3]    span 6 tag SETTING_IN span_gate SPAN_IN admitted_by ['tag_gate', 'span_gate'] agrees True | dihedral 120.000000 w 3.000000 resid 1.2e-15 holds True
+6D m=5 N=12 [1, 3, 5]    span 6 tag SETTING_IN span_gate SPAN_IN admitted_by ['tag_gate', 'span_gate'] agrees True | dihedral 90.000000 w 4.000000 resid 4.1e-16 holds True
+6D m=6 N= 7 [1, 2, 3]    span 6 tag None span_gate SPAN_OUTSIDE admitted_by None agrees None
+[... slack search lines and per-chain detail unchanged from the previous
+ run: 5D found 3 N [6, 10, 24]; 6D found 5; 7D found 765; PERSIST, PROJ,
+ GRAM lines identical to the tag-gate run ...]
+SUMMARY {'setting_in': 8, 'setting_in_holding_on_every_plane': 8, 'setting_outside': 8, 'tag_void': 1, 'span_in': 9, 'span_outside': 8, 'eq_5_1_evaluated': 11, 'eq_5_1_holding_on_every_plane': 11, 'evaluated_by_span_gate_alone': [[6, 4, 6, [1, 2, 3], True], [6, 4, 10, [1, 3, 5], True], [6, 4, 24, [1, 7, 12], True]], 'evaluated_by_tag_gate_alone': [[4, 3, 4, [1, 2], True], [6, 5, 6, [1, 2, 3], True]], 'gates_disagreeing': [[4, 3, 4, [1, 2], 'SETTING_IN', 'SPAN_OUTSIDE', ['tag_gate']], [6, 4, 6, [1, 2, 3], 'SETTING_OUTSIDE', 'SPAN_IN', ['span_gate']], [6, 4, 10, [1, 3, 5], 'SETTING_OUTSIDE', 'SPAN_IN', ['span_gate']], [6, 4, 24, [1, 7, 12], 'SETTING_OUTSIDE', 'SPAN_IN', ['span_gate']], [6, 5, 6, [1, 2, 3], 'SETTING_IN', 'SPAN_OUTSIDE', ['tag_gate']]], 'tags_not_agreeing_with_span': [[4, 3, 4, [1, 2]], [6, 4, 6, [1, 2, 3]], [6, 4, 10, [1, 3, 5]], [6, 4, 24, [1, 7, 12]], [6, 5, 6, [1, 2, 3]]], 'five_d_chains': 3, 'five_d_chains_holding_on_every_plane': 3, 'six_d_chains': 5, 'seven_d_chains': 765, 'survivors': 4, 'survivors_with_a_group': 1}
+exit=0
+--- end ---
+
+Old run file runs/helix_setting_seed0.json.gz: not modified (git shows it
+clean; only the new span-gate run file was added).
+
+--- python3 -m unittest tests.test_helix_setting -v (branch head 686ee67) ---
+test_dihedral_formula_against_normals ... ok
+test_eq_5_1_in_setting ... ok
+test_flat_limit ... ok
+test_gates ... ok
+test_gates_disagree_both_ways ... ok
+test_projection_and_gram ... ok
+test_slack ... ok
+test_solve ... ok
+test_span_gate_admits_n24 ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.011s
+
+OK
+exit=0
+--- end ---
+
+test_tags became test_gates / test_span_gate_admits_n24 /
+test_gates_disagree_both_ways; the old contract line
+(SETTING_OUTSIDE -> eq_5_1 None) is replaced by: eq_5_1 present iff a
+gate admits. One test iteration note: my first cross-check compared w
+with == and failed on floating point (4.000000000000001 vs
+3.9999999999999996); changed to assertAlmostEqual places=9, then OK.
+
+PR STATE: explorative-math #19, DRAFT, open, not merged. No CI in this
+repo; the two logs above are the gate, run locally.
+
+======================================================================
+ITEM 3 — add to WO-R1b (LID): reproduce check, regenerated results file,
+jsonschema note
+======================================================================
+
+Repo JinnZ2/Living-Intelligence-Database, branch
+perplexity/lid-v06-regen-20261203 (off main 8740153).
+
+COMMIT
+1) b3ce9ec — new files only:
+   - audit/2026-11-24/reference/trace_check_results_v0.6_regen-2026-12-03.json
+     (REGENERATED from the current canonical bytes; the stored
+     trace_check_results_v0.6.json, made from original-head bytes, is kept
+     as is).
+   - audit/2026-11-24/reference/README.md (new): how to rerun; the pin leg
+     needs jsonschema (not stdlib; without it the pin lines read NOT_RUN —
+     recorded, not hidden); which repository files the v0.6 check reads at
+     run time; the regeneration record.
+   - audit/2026-12-03/logs/run_all-v06-reproduce-2026-12-03.log,
+     trace_check-v06-regen-2026-12-03.log (raw logs, committed).
+
+GATES (raw)
+--- run_all.py on LID main 8740153 (venv python, jsonschema 4.26.0) ---
+pin   PASS    v0.1 vs 0.1.0 as received (Kimi): 0 problem(s)
+pin   PASS    v0.2 vs 0.1.0 as received (Kimi): 0 problem(s)
+pin   PASS    v0.3 vs 0.1.0+status_history as received + status_history: 0 problem(s)
+pin   PASS    v0.4 vs 0.3.0 adopted, frozen copy: 0 problem(s)
+pin   PASS    v0.5 vs 0.4.0 adopted, frozen copy: 0 problem(s)
+pin   PASS    v0.6 vs 0.5.0 adopted: 0 problem(s)
+trace PASS    v0.1 historical (superseded by 0.2): stored findings reproduce: yes; ERROR 2   INFO 3; exit 1
+trace PASS    v0.2 historical (superseded by 0.3): stored findings reproduce: yes; ERROR 2   INFO 6; exit 1
+trace PASS    v0.3 historical (superseded by 0.4): stored findings reproduce: yes; ERROR 2   INFO 6; exit 1
+trace PASS    v0.4 historical (superseded by 0.5): stored findings reproduce: yes; ERROR 0   INFO 7; exit 0
+trace PASS    v0.5 historical (superseded by 0.6): stored findings reproduce: yes; ERROR 0   INFO 7; exit 0
+trace PASS    v0.6 current: ERROR 0   INFO 7; exit 0; stored findings reproduce: yes
+shape PASS    exactly one current trace: 1
+lines: 13   failing: 0
+exit=0
+--- end ---
+
+The WO-R1b requirement holds: v0.6 current shows
+"stored findings reproduce: yes" on the post-adoption head.
+
+--- trace_check.py, v0.6 trace, current canonical bytes (regeneration) ---
+ERROR 0   INFO 7
+  INFO   GAP  E_SUN
+  INFO   GAP  D4_MANUKA
+  INFO   CYCLE_NO_PERIOD  CY_LIFE
+  INFO   CYCLE_TOP_LEVEL  CY_SOLAR
+  INFO   CYCLE_NO_PERIOD  CY_FLOWER_AGE
+  INFO   CYCLE_NO_PERIOD  CY_WILDFLOWER
+  INFO   CYCLE_NO_SOURCE  CY_WILDFLOWER
+exit=0
+--- end ---
+
+Regenerated vs stored results file: findings lists byte-EQUAL; the only
+difference is summary.repo_bindings.checked_against (the absolute path
+of the clone the run happened in: the stored one names the original-head
+machine path, the regenerated one names this clone). entity_trace_
+divergence and repo_bindings bound/unbound identical. Recorded in the
+reference README, not hidden.
+
+PR STATE: LID #46, DRAFT, open, not merged. LID has no PR CI; the logs
+above are the gate, run locally with the venv that has jsonschema.
+
+======================================================================
+PR STATES (all draft, none merged; merge not ordered)
+======================================================================
+- explorative-math #18 (file branch, item 1): draft, open.
+- explorative-math #19 (gate branch, item 2): draft, open.
+- LID #46 (WO-R1b addition, item 3): draft, open.
+- This return: draft PR into claude/work-orders/2026-12-02-dispatch.
+
+Not checked / not established (stated, not buried):
+- Indus's probe not re-run; the Claude reproduction is quoted from the
+  queue record, not re-derived. The math was verified only through the
+  repo's own eq51 on the gate branch.
+- The eq 5.1 carried text itself (OCR-garbled source) was not fetched.
+- WO-S1..S4 have not arrived in this session.
