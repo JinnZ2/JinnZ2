@@ -81,3 +81,12 @@ Catches by him in round 2: none recorded (the round had no general claim for him
 Observed: touch-keyed questions drew sensory content (fingertip wiggle, "sloppy", tension in the wrench,
 feel vs torque wrench) where round 1's sight/sequence questions drew "everything" (not writable).
 The torque-wrench answer is a scope boundary he set himself: feel covers most jobs; an instrument covers some.
+
+## Correction to the independence reading (owner, 2026-12-03 01:12 CST)
+Owner: frames were the selection criterion ("the reason I married him WAS because our frames were so similar");
+her children, brother and elders would show the same issues.
+Consequence: specimen D is a second instance of a near frame, not a different frame. It does not resolve Kimi's
+G-R6 (one outside corrector) on frame diversity; it adds a second human, correlated by selection.
+What it does measure: (1) catches both make = frame-level, catches only one makes = personal; (2) channel loss that
+hits this frame (turns cut at pauses) is a property of the channel for a population (kin, community, elders),
+not of one speaker. Different-frame readers would come from outside that network.
