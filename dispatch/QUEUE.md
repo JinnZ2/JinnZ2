@@ -62,3 +62,12 @@ CLAUDE RESUME, date/time CST
 - new decisions she made (quoted, with date)
 - anything new from her not covered here
 - this file's latest commit SHA
+- 2026-12-03 17:32 GPT WO-G1 (GPT-6.2, self-report): Bastani PNAS 2025 reading record. COMPLETE for what was asked:
+  read depth per section given; numbers marked [C]/[R]/[NC]; selection disclosure kept.
+  Supplement BLOCKED, so claims E, F, G stay [NC]. Claude rechecked the 4 headline ratios: 48.2%, 127.1%, -16.8%, -1.25%. MATCH.
+  The "percentage points" lines assume a 0-1 score scale: DERIVED.
+  C1 decided by evidence: STAYS OPEN. ADDENDUM.md line 45 requires an outsider to run AI_ENTRY_PROMPT.md
+  on a paper they chose; WO-G1 was a reading record, not a toolkit run. (Routing error: Claude, 2026-12-03.)
+  Filing: Perplexity posts the verbatim record to study-aperture (route: study-aperture writes go via Perplexity).
+- WO-G2 GPT (new): run study-aperture AI_ENTRY_PROMPT.md on the same self-chosen paper [run as written;
+  independence route recorded; supplement status carried over; no posting]
