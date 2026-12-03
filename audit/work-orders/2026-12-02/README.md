@@ -400,3 +400,11 @@ Item 2: model axis varied for both builds (GLM vs Claude reference); #360 also v
 #360 still a465cd9, #362 still 4618f2b at time of check. Not re-run by me.
 Independence: three readers of Wilson/Foken now (Kimi K3, GLM 5.3, and the arithmetic check above), two
 families of source retrieval (Kimi's UNL render, GLM's primary PDFs with sha256).
+
+### WO-L1 (Jais, Pashto) and WO-L2 (Kimi, Hindi blind) drafted 2026-12-03 01:30 CST; files WO-L1_*.txt, WO-L2_*.txt
+WO-L1: competence line first (stop if none); known-answer check ستړي مه شې ("may you not be tired", a greeting)
+before the terms; 8 terms chosen so several collapse into English "honour" (nang, ghairat, namus, izzat) as a
+MANY_TO_ONE test; asks Arabic/Persian-origin sense differences. WO-L2: exposure question first; Kimi's earlier
+files (K3 return, specimen reviews) contain none of the three Hindi words (grep 0) and the Hindi case was not in
+the revision Kimi evaluated (6d53ee3); memory cannot be turned off on the owner's phone, so exposure stays
+self-reported. Returns map into rendering_audit records (schema 1.2) with schema_mapped_by = Claude.
