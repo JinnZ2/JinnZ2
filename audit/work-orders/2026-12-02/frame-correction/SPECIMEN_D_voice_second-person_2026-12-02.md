@@ -54,3 +54,16 @@ not a test of it.
 In both rounds he named the same pattern unprompted: people claim the activity ("say they go out to watch
 the animals", "want to say they're a mechanic") without paying attention; and "everything" would not work
 written down, in both domains.
+
+## Owner's note, 2026-12-02 19:16 CST
+"He's very kinesthésie, vibration, feeling the metals and plastics" (kinesthetic).
+
+Consequence for the question set (Claude, self-catch S3, found via the owner's note): all six questions
+offered sight and sequence as the channels ("watching", "walk me through it start to finish", "explain it
+back"). None asked what he feels in the hand, through the tool or in the metal and plastic. The question set
+carried the default that knowledge is seen and narrated. His "everything" (would not work written down, both
+domains) fits a channel the questions never opened. Class: filling a silence at the design level (the
+instrument chose the channel).
+Lead (PROPOSED) for a next round: questions keyed to touch and vibration ("what does a part feel like before
+it fails", "what do you feel through the wrench that tells you to stop"), asked in voice, with his answers
+left in his words.
