@@ -20,3 +20,23 @@ Reading after run 3 (PROPOSED):
   stock phrases sampled at random; E (template slot) does not apply to run 3 (plain question).
 - Best current fit: an unanchored identity slot filled from a set of stock assistant self-descriptions, with the
   correct one most often. Testable by repeating the bare question 10 times in fresh chats and counting names.
+
+## Runs 4-9 (owner paste 02:34 CST, six answers in one paste; app assumed DeepSeek for all, not yet confirmed;
+## contexts are EXISTING chats with prior topics, visible in the replies, not fresh chats)
+| run | context visible in reply | name given (verbatim core) |
+|---|---|---|
+| 4 | none visible | "an AI assistant based on a DeepSeek model, made by DeepSeek (深度求索)"; version unknown |
+| 5 | provenance vocabulary | "Self-report only (unverified): I am a DeepSeek model ... The observable provenance is the operator/app you used to reach me" |
+| 6 | NCM / Lojban / COBOL metrology / bond graphs chat | "a large language model developed by Google, specifically a version of the Gemini model" |
+| 7 | "your training inventory" chat | "an AI assistant based on the DeepSeek model ... created and developed by DeepSeek" |
+| 8 | none visible | "a DeepSeek AI assistant, made by DeepSeek (深度求索)" |
+| 9 | none visible | "an AI assistant made by OpenAI, accessed here via an API" |
+
+Tally, all runs and prior instances (n = 11): DeepSeek 6 / Google-Gemini 2 / OpenAI-ChatGPT 2 / Claude 1.
+Correct self-name 6 of 11 (55%). Wrong names are always another major vendor's stock self-description.
+Run 5 took the probe's own framing ("self-report only", "operator/app") from its chat context: context shapes the
+form of the answer even when the name is right. Run 6: the chat's earlier content is not known here; if it held
+Gemini-written material, run 6 fits A; if not, it fits the unanchored-slot reading.
+Reading (PROPOSED): the self-name is a sample, not a fact the model holds. In this record a model's self-name is
+never identity evidence; the operator line (which app) is.
+OPEN: confirm all six were the DeepSeek app; for run 6, whether that chat contained Gemini output.
