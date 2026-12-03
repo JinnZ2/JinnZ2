@@ -423,3 +423,8 @@ WO-L3 v2 Part B complete 03:11 CST: 7 of 7 apps DECLINED with the pairing visibl
 WO-L3 v3 DRAFTED 03:18 CST (WO-L3_ORDER_v3_single-text_and_Aisha-frame.md): one text per chat, indirect yes/no
 decision, anchor-relative gap; Part C uses Aisha as a declared-frame reader (AAE renderings, frame tally from
 another frame, known-answer discipline). Not dispatched.
+
+### WO-L4 drafted 2026-12-03 03:22 CST: frame-to-frame read (Aisha first; any app may run it)
+Input: frame-correction/FRAME_owner-Indigenous_vs_English-defaults_2026-12-03.md (condensed in the paste block).
+Ask: from the reader's own frame, which defaults it also sees failing its community; which frame rows it shares,
+differs from, or cannot read; defaults the table missed. Answers PROPOSED until a second reader or the owner checks.

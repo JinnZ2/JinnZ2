@@ -30,3 +30,7 @@ Recorded consequences:
 - Lead (PROPOSED): the same protocol with a second person who also stands outside each model's frame but
   holds a different frame of their own would separate what is the model's default from what is the
   distance to this one frame.
+
+## FRAME_owner-Indigenous_vs_English-defaults_2026-12-03.md (owner's request 03:18 CST)
+22 rows: an English/model default beside the owner's stated frame, compiled from her own filed statements, for
+other readers (Aisha first) to compare from their frames. Paste block: WO-L4 in the dispatch README.
