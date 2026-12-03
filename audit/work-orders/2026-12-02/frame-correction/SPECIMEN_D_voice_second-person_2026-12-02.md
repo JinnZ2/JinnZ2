@@ -90,3 +90,7 @@ G-R6 (one outside corrector) on frame diversity; it adds a second human, correla
 What it does measure: (1) catches both make = frame-level, catches only one makes = personal; (2) channel loss that
 hits this frame (turns cut at pauses) is a property of the channel for a population (kin, community, elders),
 not of one speaker. Different-frame readers would come from outside that network.
+Owner, 01:15 CST: readers from outside her frame are plentiful (online, and each model's own corpus); what the record
+lacks is this frame. Consequence: the scarce input is the tail frame, not outside readers. A second, correlated
+instance of the tail frame is a replication of the scarce signal, not a defect. G-R6 as a coverage concern is
+inverted; it remains only as the question "frame-level or personal", which specimen D can answer.
