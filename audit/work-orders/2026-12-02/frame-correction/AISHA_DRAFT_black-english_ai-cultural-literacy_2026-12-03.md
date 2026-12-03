@@ -75,3 +75,12 @@ Reading (Claude, DERIVED / PROPOSED):
   information about the writer unless the channel is known and shown to be clean.
 - "Seven generations ... is our choices": read in the owner's frame, the subject is one bundled unit (one
   practice spanning the generations), which Aisha also offered ("a single bundled unit"). Not an error to score.
+
+## Operator test reassigned (owner, 04:03 CST)
+Owner: she does not know how to mark AAE fields; she has not met a speaker she could not understand or had questions
+about. So the marks need a source, not her: the fields ask for analytic labels (aspect, concord), not comprehension.
+Status from sources so far (WO-X2, JinnZ2#74, primary sources at the page): habitual_be and stressed BIN = CONFIRMED
+(Green 2002); copula_absence contraction rule with "am" and "was" retained = CONFIRMED (Labov). finna, ain't/negation,
+negative_auxiliary_inversion, code_switching_cost signals: still need a primary source or a fluent speaker.
+Listener-side data point (owner's statement, not a claim about AAE): full comprehension without the descriptive
+labels -- the same split as specimen D (fault diagnosis by touch without the words for it).
