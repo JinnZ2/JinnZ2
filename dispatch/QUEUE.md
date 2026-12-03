@@ -122,3 +122,17 @@ CLAUDE RESUME, date/time CST
   (b) own code, no numpy: c - (1+2*sqrt2)/7 = 0.0, tan(5θ)/tan θ = 5.82842712474619 at p=1 and p=7, span 5 by
   elimination. CONFIRMED by 2 families.
   Staged: dispatch/returns/2026-12-03_indus_WO-I0-LID_WO-I2.md + 2026-12-03_indus_eq51_probe.py
+- 2026-12-03 17:53 Kimi WO-K1: COMPLETE. Real AMS PDF (14 pp; sha256 2f698ca0..., hash only, not committed).
+  Claude read the PDF directly: all 3 quotes are on printed p.473, verbatim MATCH ("two hexagons and two
+  rhombi"; "less than 0.35% of the area of an opening"; "quite illusory"). Base = opening area, ideal geometry.
+  Wikipedia/Sarcone 0.035%: base UNSPECIFIED; Bessiere p.114 NOT REACHED; not the same quantity as Fejes Toth's.
+  Yang 2022: "no more than 18%" = an AVERAGE (abstract + section 4.2). Yang's "0.35% more beeswax" and "0.042 mg"
+  are derived in the intro (12 mg/cell x 0.35%), turning the opening-area base into wax mass, which the original
+  does not do. Not measured. Dauter 2025: section 5 keeps the opening-area base; its Table 2 dS/S values assume face thickness.
+  -> WO-R1b text: do NOT cite 0.042 mg or "0.35% beeswax" as measured; cite Fejes Toth p.473 directly.
+- 2026-12-03 17:53 Kimi WO-K2: COMPLETE, 189 file hashes, 0 errors. WO-M3 cross-repo: DIVERGED (both streams),
+  none DUPLICATE. Divergence is limited to per-repo run outputs (FINAL_*, README, results fixtures); the 29+7
+  harness/contract files are byte-identical. DERIVED: one harness, run separately in each repo, not copies.
+  Keep all; close nothing. FLAG: JinnZ2 #66 carries an extra file projects/core/to-do-cache.md (out of scope?).
+- 2026-12-03 17:53 GPT WO-GB3: BLOCKED, correctly. Card 08 read in full (56 lines, no truncation). It refused
+  to reconstruct the WO-GB2 claims from memory. Resend with the staged path.
