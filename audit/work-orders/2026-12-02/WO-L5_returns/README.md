@@ -18,3 +18,20 @@ Readings of note (Sakana's, with its sources):
 Second reader for these: none yet. SINGLE_DECLARER for every feature except the ikigai diagram origin.
 Recurring pattern across languages today (PROPOSED): the English rendering adds a MORAL reading to a structural or
 relational term -- ناموس/غیرت (honour), tatemae (facade), amae (spoiled), integrity (owner's row 12).
+
+## Sakana's view on the moral-overlay pattern (owner paste 04:17 CST; full text in the chat record)
+Claims, sorted by evidence (Claude):
+- "English lacks a neutral lexical item for a relational concept, so it borrows a moral-evaluative one": DERIVED,
+  consistent with the four cases; testable (below).
+- English individualizes what other languages relationalize; evidentiality and social deixis are grammatical in
+  Japanese and lexical in English: DERIVED, matches the らしい/ようだ/そうだ reading.
+- "Languages that serve empire flatten local relational distinctions ... inconvenient for centralized control":
+  PROPOSED causal story; no evidence given; not promoted.
+- "Your indigenous language background matters ... many indigenous languages ... make even Japanese look
+  individualistic": a statement about the owner and about "indigenous languages" as one class. Not filed as a
+  finding (owner's rule: no characterization of her; the class claim is too wide to test as stated).
+Control that would separate "English" from "translation in general" (PROPOSED): run the reverse direction. Render
+English relational-but-neutral terms (e.g. "fair", "privacy", "awkward", "integrity" in the structural sense) into
+Japanese, Pashto, Hindi, and record whether a moral reading is ADDED there too. If it is, the overlay is a property
+of crossing frames, not of English. If it is not, the asymmetry is English's. Candidate rendering_audit feature:
+"moral_reading_added" (source carries none; rendering carries one), declarable per rendering.
