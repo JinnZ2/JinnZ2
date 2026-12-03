@@ -21,6 +21,7 @@ Checks against the repository (Claude, 2026-12-03, OBSERVED):
   version on the branch (a075b28, sha256 feb4ad9f...), so any revision GLM could have read is the same bytes.
 - The report's "Supplied bundles" paths are /home/ubuntu/... (the Manus machine); those zips are not in the repo.
 
-OPEN: the owner labelled the report "given to Manus1" and the order text "manus 2". The report is a return
-(it cites #360's commits), not an order. Which order text Manus1 received, and what Manus 2 produced, are not
-recorded here.
+Owner's answer (2026-12-03 01:02 CST): the order text for Manus1 is the WO-M4 text, re-pasted; it is
+byte-identical to WO-M4_ORDER_as-sent-to-Manus.txt (cmp, no difference). So both Manus sessions received the
+same WO-M4 order, and the report is Manus1's return (#360).
+OPEN: what Manus 2 produced from it is not identified here (#362 is Perplexity's build, not Manus's).
