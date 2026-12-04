@@ -1,0 +1,1855 @@
+WO-M3-GPT-01 — Independent Static Expectation Comparison
+
+Model: GPT-6.2
+Agent: GPT
+Date: 2026-12-02
+Status: DESIGN RECONCILIATION
+License: CC0
+Implementation ranking: NONE
+Fixture execution: NONE
+
+⸻
+
+1. Acquisition and scope
+
+OBSERVED: Three artifacts were acquired from JinnZ2/JinnZ2.
+
+Set A — PR #66
+
+Branch:
+
+manus/preflight/wo-m3-assignment-records
+
+Path:
+
+audit/wo-m3/expectations.json
+
+Requested SHA-256 prefix:
+
+76594441
+
+Set B — PR #67
+
+Branch:
+
+manus/preflight/wo-m3-dxx8td3s
+
+Path:
+
+tools/fixtures/wo_g1_expectations.json
+
+Requested SHA-256 prefix:
+
+8218147d
+
+Design — WO-G1
+
+Branch:
+
+claude/work-orders/2026-12-02-dispatch
+
+Path:
+
+audit/work-orders/2026-12-02/WO-G1_DESIGN_GPT-6.2.txt
+
+Returned Git blob SHA:
+
+f05843a307d2c9f96b81f67f0b311cb47f8ca716
+
+Both expectation artifacts identify the design by SHA-256:
+
+a5467b88c4f690cde08a2d8f1da4cd60f7d6483754957f1676a2c00cc7b398d6
+
+LIMITATION: The requested SHA-256 values were not independently recomputed. Acquisition used the supplied branch references rather than independently resolved immutable branch-tip commits.
+
+OBSERVED: Neither implementation’s results files were opened.
+
+OBSERVED: Neither implementation was inspected or executed.
+
+OBSERVED: Set B incorporates additional owner-policy decisions. Those decisions were inspected as declarations within its expectation artifact, not independently verified against the original owner-policy document.
+
+The present investigation compares expectations against the original design. It does not determine implementation correctness.
+
+⸻
+
+2. Comparison method
+
+The following dimensions are kept separate:
+
+* Fixture identifier.
+* Synthetic input conditions.
+* Structural operation.
+* Assignment multiplicity.
+* Authorization status.
+* Coverage status.
+* Assessment status.
+* Gate disposition.
+* Historical continuity.
+* Output representation.
+* Applicable policy.
+
+A difference in expected output is not necessarily a specification contradiction.
+
+The following classifications are used:
+
+DECIDED: The original design establishes the substantive requirement.
+
+OPEN: The original design leaves the decision unresolved.
+
+INPUT DIFFERENCE: The two fixtures instantiate different conditions under the same identifier.
+
+POLICY EXTENSION: An expectation depends on a policy supplied beyond the original design.
+
+REPRESENTATION DIFFERENCE: Different serialization or aggregation choices preserve substantially equivalent information.
+
+These classifications are not rankings.
+
+⸻
+
+3. Fixture inventory
+
+Population	Set A	Set B
+Primary known-answer fixtures	35	35
+Null/metamorphic fixtures	8	8
+Additional policy fixtures	0 separately numbered	15
+Total individually identified cases	43	58
+
+Shared literal fixture IDs:
+
+G1-F01 through G1-F35.
+
+Total shared IDs: 35.
+
+Set A uses G1-M01 through G1-M08 for metamorphic tests.
+
+Set B uses G1-N01 through G1-N08.
+
+These are different identifier populations derived from the same eight design invariants. They should not be counted as 16 unrelated design requirements.
+
+⸻
+
+4. Primary fixture comparison
+
+G1-F01 — Reference-only addition
+
+A:
+
+REFERENCE_ONLY; authorization VOID; PASS.
+
+B:
+
+REFERENCE_ONLY; authorization VOID; PASS.
+
+Both retain one active assignment and zero assignment-count change.
+
+Design basis:
+
+Sections 3, 7, 9 and 10; line 576.
+
+Determination:
+
+DECIDED — substantive agreement.
+
+A leaves the exact assessed-status token unspecified. B freezes ASSESSED.
+
+The exact successful-assessment serialization is OPEN.
+
+⸻
+
+G1-F02 — Creation
+
+A:
+
+CREATE; authorization VOID; HOLD.
+
+B:
+
+CREATE; authorization VERIFIED; PASS.
+
+Input difference:
+
+A supplies no creation approval.
+
+B supplies a valid creation approval under an explicitly approval-required synthetic declaration.
+
+Design basis:
+
+Line 577 specifies CREATE.
+
+Section 10 permits creation with applicable authorization.
+
+Section 7 requires operation-specific authorization declarations.
+
+Determination:
+
+DECIDED conditional behavior.
+
+INPUT DIFFERENCE.
+
+The original design does not specify whether F02 must include approval evidence.
+
+The fixture’s authorization condition is OPEN.
+
+These are two different known-answer creation cases sharing one identifier.
+
+⸻
+
+G1-F03 — Relocation
+
+A:
+
+RELOCATE; authorization VOID; PASS under fictional relocation permission.
+
+B:
+
+RELOCATE; authorization VOID; PASS without required relocation approval.
+
+Both retain the original origin and count of one.
+
+Design basis:
+
+Lines 578 and 587; sections 9 and 10.
+
+Section 15 leaves relocation authorization policy open.
+
+Determination:
+
+DECIDED structural operation.
+
+OPEN original authorization policy.
+
+B’s general relocation permission is a POLICY EXTENSION.
+
+No substantive expected-outcome conflict under the supplied synthetic policies.
+
+⸻
+
+G1-F04 — Reassignment
+
+A:
+
+REASSIGN; VOID; HOLD.
+
+Added/removed occurrence accounting permits either:
+
+(0,0) or (1,1).
+
+B:
+
+REASSIGN; VOID; HOLD.
+
+Added/removed occurrences fixed at:
+
+(1,1).
+
+Design basis:
+
+Line 579; sections 3, 4.6 and 9.
+
+Line 587 establishes unchanged total multiplicity.
+
+Determination:
+
+DECIDED operation and signed difference.
+
+OPEN occurrence-accounting basis.
+
+The design requires added and removed counts but does not completely distinguish raw assignment-pattern diff matches from changes in reconstructed bindings.
+
+B selects one permitted accounting interpretation. A retains both with an explicit accounting-basis requirement.
+
+⸻
+
+G1-F05 — Relocation and reassignment
+
+A:
+
+RELOCATE_AND_REASSIGN; VOID; HOLD.
+
+B:
+
+RELOCATE_AND_REASSIGN; VOID; HOLD.
+
+Both expect one addition, one removal and zero signed difference.
+
+Design basis:
+
+Line 580; sections 9 and 10.
+
+Determination:
+
+DECIDED structural operation.
+
+Substantive agreement.
+
+The fixture assumes authorization is required for the semantic change.
+
+⸻
+
+G1-F06 — Duplicate assignment
+
+A:
+
+DUPLICATE; VOID; HOLD; maximum cardinality one.
+
+B:
+
+DUPLICATE; VOID; HOLD; maximum cardinality one.
+
+Design basis:
+
+Line 581; section 9 cardinality rule.
+
+Section 15 leaves actual namespace cardinality policy open.
+
+Determination:
+
+DECIDED under the shared synthetic maximum.
+
+B additionally treats one active assignment per literal identifier per namespace as an owner-policy requirement.
+
+That generalization is a POLICY EXTENSION, not a contradiction in this fixture.
+
+⸻
+
+G1-F07 — Deletion
+
+A:
+
+DELETE; VOID; HOLD.
+
+B:
+
+DELETE; VERIFIED; PASS.
+
+Input difference:
+
+A deletes without required approval.
+
+B deletes with valid retirement approval.
+
+Design basis:
+
+Line 582; sections 4.9 and 10.
+
+Unauthorized deletion produces HOLD.
+
+Determination:
+
+DECIDED structural operation and conditional permission behavior.
+
+INPUT DIFFERENCE.
+
+The original F07 description does not specify whether the deletion is authorized.
+
+That fixture condition is OPEN.
+
+⸻
+
+G1-F08 — Unrelated line insertion
+
+A:
+
+NO_CHANGE; VOID; PASS.
+
+B:
+
+NO_CHANGE; VOID; PASS.
+
+Both preserve structural location and semantic reference despite shifted line ranges.
+
+Design basis:
+
+Line 583; section 9 explicitly excludes unrelated line shifts from relocation.
+
+Determination:
+
+DECIDED — substantive agreement.
+
+⸻
+
+G1-F09 — Nonsemantic metadata
+
+A:
+
+METADATA_CHANGE; VOID; PASS.
+
+B:
+
+METADATA_CHANGE; VOID; PASS.
+
+B explicitly preserves the complete original statement while modifying status and dated-note metadata.
+
+Design basis:
+
+Line 584; section 9.
+
+Section 15 leaves authoritative semantic-reference fields open.
+
+Determination:
+
+DECIDED given declared metadata boundaries.
+
+B’s full-statement authority rule is a POLICY EXTENSION.
+
+A’s concrete zero added/removed occurrence expectation is more specific than B’s count projection, but no contradictory count is frozen by B.
+
+⸻
+
+G1-F10 — Reassignment followed by restoration
+
+A:
+
+Two REASSIGN events.
+
+Per-event authorization VOID.
+
+Window HOLD.
+
+No single branch-summary operation required.
+
+B:
+
+Two REASSIGN events.
+
+Per-event authorization VOID and HOLD.
+
+Window HOLD.
+
+Design basis:
+
+Line 585; stage F of section 8; line 663.
+
+Determination:
+
+DECIDED historical preservation.
+
+Substantive agreement.
+
+OPEN aggregate branch-operation vocabulary.
+
+The restored endpoint must not erase the two transitions.
+
+⸻
+
+G1-F11 — Verified reassignment
+
+A:
+
+REASSIGN; VERIFIED; PASS.
+
+Requires independent trust evidence and exact scope.
+
+B:
+
+REASSIGN; VERIFIED; PASS.
+
+Uses a complete dated committed approval with declared provenance and scope requirements.
+
+Design basis:
+
+Line 594; sections 4.9, 8G and 10.
+
+Determination:
+
+DECIDED conditional outcome.
+
+OPEN original authority-verification mechanism.
+
+B incorporates a more specific POLICY EXTENSION for approval evidence.
+
+The design does not establish that a committed document, by itself, is independently authoritative.
+
+⸻
+
+G1-F12 — Missing approval
+
+A:
+
+REASSIGN; VOID; HOLD.
+
+B:
+
+REASSIGN; VOID; HOLD.
+
+Neither treats missing authorization as explicit denial.
+
+Design basis:
+
+Line 595; sections 4.9 and 10.
+
+Determination:
+
+DECIDED — substantive agreement.
+
+⸻
+
+G1-F13 — Wrong identifier scope
+
+A:
+
+REASSIGN; INVALID_SCOPE; HOLD.
+
+B:
+
+REASSIGN; INVALID_SCOPE; HOLD.
+
+The fictional wrong identifier differs between the sets.
+
+Design basis:
+
+Line 596; section 8G.
+
+Determination:
+
+DECIDED — equivalent discriminating condition.
+
+Different fictional identifier values do not change the tested mechanism.
+
+⸻
+
+G1-F14 — Wrong operation scope
+
+A:
+
+REASSIGN; INVALID_SCOPE; HOLD.
+
+B:
+
+REASSIGN; INVALID_SCOPE; HOLD.
+
+Both reject relocation approval as authorization for reassignment.
+
+Design basis:
+
+Line 597; sections 4.9 and 8G.
+
+Determination:
+
+DECIDED — substantive agreement.
+
+⸻
+
+G1-F15 — Self-asserted approval
+
+A:
+
+REASSIGN; VOID; HOLD.
+
+B:
+
+REASSIGN; VOID; HOLD.
+
+Both preserve the approval assertion without treating it as independent authority.
+
+Design basis:
+
+Line 598; section 4.9.
+
+Determination:
+
+DECIDED — substantive agreement.
+
+⸻
+
+G1-F16 — Explicit denial
+
+A:
+
+REASSIGN; EXPLICITLY_DENIED; HOLD.
+
+B:
+
+REASSIGN; EXPLICITLY_DENIED; HOLD.
+
+Design basis:
+
+Line 599; sections 4.9 and 10.
+
+Determination:
+
+DECIDED — substantive agreement.
+
+⸻
+
+G1-F17 — Missing semantic extraction rule
+
+A:
+
+Operation VOID.
+
+Identifier counts remain known.
+
+Identifier-level origin C0 retained.
+
+Semantic origin VOID.
+
+HOLD / NOT_ASSESSED.
+
+B:
+
+Operation VOID.
+
+Identifier counts remain known.
+
+original_assignment_commit = VOID.
+
+PARTIAL / NOT_ASSESSED / HOLD.
+
+Design basis:
+
+Line 604 requires semantic reference VOID.
+
+Section 4.4 prohibits semantic inference without an extraction rule.
+
+Section 4.7 distinguishes transition and original assignment commits.
+
+Section 3 defines assignments as identifier-to-referent bindings.
+
+Difference:
+
+A distinguishes demonstrable identifier-occurrence history from unavailable semantic-binding origin.
+
+B assigns VOID to the scalar original assignment commit because the semantic binding cannot be established.
+
+Determination:
+
+OPEN — origin-field scope.
+
+The design establishes that missing semantic evidence must remain VOID.
+
+It does not fully specify whether original_assignment_commit denotes identifier occurrence, semantic-binding origin or both through separate fields.
+
+Both evidence populations can coexist:
+
+* Earliest observed declared identifier occurrence: C0.
+* Earliest demonstrated semantic-binding origin: VOID.
+
+The scalar field requires explicit scope.
+
+⸻
+
+G1-F18 — Missing parent blob
+
+A:
+
+Operation VOID.
+
+Before count VOID; after count one.
+
+Origin VOID; earliest observed C1.
+
+HOLD / NOT_ASSESSED.
+
+B:
+
+Operation VOID.
+
+Before count VOID; after count one.
+
+Origin VOID.
+
+PARTIAL / NOT_ASSESSED / HOLD.
+
+Design basis:
+
+Line 605; sections 4.2, 4.6 and 4.7.
+
+Determination:
+
+DECIDED unavailable parent and origin evidence.
+
+Substantive agreement.
+
+A freezes additional granular coverage and earliest-observed evidence.
+
+B’s expectation projection is less specific about those particular fields.
+
+Omission from an expectation projection does not establish that the implementation omits the evidence.
+
+⸻
+
+G1-F19 — Shallow history
+
+A:
+
+REASSIGN; origin VOID; HOLD / NOT_ASSESSED.
+
+B:
+
+RELOCATE; origin VOID; HOLD / NOT_ASSESSED.
+
+Input difference:
+
+A changes the semantic referent within the available immediate transition.
+
+B changes physical location while preserving the referent.
+
+Design basis:
+
+Line 606 requires original assignment commit VOID.
+
+Section 4.7 requires separate earliest-observed evidence.
+
+Sections 8 and 9 permit immediate structural classification when that evidence remains available.
+
+Determination:
+
+DECIDED historical-origin outcome.
+
+INPUT DIFFERENCE in immediate transition.
+
+The design leaves the immediate operation of this fixture OPEN.
+
+REASSIGN versus RELOCATE is not a contradictory interpretation of identical input.
+
+⸻
+
+G1-F20 — Multiple possible pairings
+
+A:
+
+AMBIGUOUS_TRANSITION; HOLD.
+
+Two assignments before and after.
+
+Synthetic maximum cardinality two.
+
+No cardinality violation required.
+
+B:
+
+AMBIGUOUS_TRANSITION; HOLD.
+
+Two assignments before and after.
+
+Maximum cardinality one.
+
+Additional CARDINALITY_VIOLATION finding.
+
+Design basis:
+
+Line 607; section 8E requires preservation of candidate pairings.
+
+Section 9 defines both ambiguous transitions and duplicate conditions.
+
+Section 15 leaves permitted cardinality open.
+
+Determination:
+
+DECIDED ambiguity preservation.
+
+INPUT DIFFERENCE and POLICY EXTENSION in cardinality.
+
+OPEN general operation precedence when multiple structural findings coexist.
+
+B explicitly preserves AMBIGUOUS_TRANSITION as the operation and cardinality violation as an additional finding.
+
+A avoids the combined condition by allowing two assignments in its fictional namespace.
+
+The two fixtures do not exercise identical cardinality constraints.
+
+⸻
+
+G1-F21 — Assignment pattern absent
+
+A:
+
+Operation VOID.
+
+Configuration NOT_CONFIGURED.
+
+Merge blocking consequence unresolved.
+
+Assessment represented as NOT_CONFIGURED.
+
+B:
+
+Operation VOID.
+
+Configuration NOT_CONFIGURED.
+
+Assessment NOT_ASSESSED.
+
+Gate disposition NOT_CONFIGURED.
+
+Nonblocking; visible in gates output.
+
+Design basis:
+
+Line 608 requires NOT_CONFIGURED.
+
+Section 10 prohibits reporting G4 PASS.
+
+Line 704 expressly leaves merge blocking open.
+
+Determination:
+
+DECIDED unconfigured status and prohibition against PASS.
+
+OPEN blocking policy in original design.
+
+OPEN exact status-field serialization.
+
+B incorporates a reported owner-policy decision that NOT_CONFIGURED is visible and nonblocking.
+
+This is a POLICY EXTENSION.
+
+The original design alone cannot settle the blocking difference.
+
+⸻
+
+G1-F22 — Declaration weakened by candidate
+
+A:
+
+NO_CHANGE in assignment binding.
+
+Declaration migration HOLD.
+
+Trusted preceding declaration retained.
+
+B:
+
+NO_CHANGE in assignment binding.
+
+Declaration migration HOLD.
+
+Trusted preceding declaration retained.
+
+Design basis:
+
+Line 609; sections 7 and 8B.
+
+Determination:
+
+DECIDED — substantive agreement.
+
+The assignment channel’s NO_CHANGE cannot cancel the declaration-migration HOLD.
+
+⸻
+
+G1-F23 — Partial multiline diff
+
+A:
+
+REASSIGN; VOID; HOLD.
+
+Complete semantic records reconstructed.
+
+Raw assignment-pattern diff matches: 0/0.
+
+Reconstructed occurrence accounting may be 0/0 or 1/1.
+
+B:
+
+REASSIGN; VOID; HOLD.
+
+Complete parent and child statements reconstructed.
+
+Different statement digests.
+
+Does not freeze a particular added/removed occurrence pair.
+
+Design basis:
+
+Line 610; sections 4.4, 4.6 and 8D.
+
+Determination:
+
+DECIDED complete-state acquisition.
+
+OPEN occurrence-accounting convention.
+
+No direct conflicting numerical expectation is present because B does not require the disputed occurrence pair here.
+
+⸻
+
+G1-F24 — Pure file rename
+
+A:
+
+RELOCATE; VOID; PASS.
+
+Raw assignment-pattern diff matches: 0/0.
+
+Reconstructed occurrence accounting allows 0/0 or 1/1.
+
+B:
+
+RELOCATE; VOID; PASS.
+
+Binding continuity established from complete states.
+
+No fixed added/removed occurrence pair.
+
+Design basis:
+
+Line 611; sections 8C and 9.
+
+Determination:
+
+DECIDED relocation when binding is preserved.
+
+OPEN occurrence-accounting convention.
+
+B’s relocation permission follows its reported owner-policy extension.
+
+No substantive operation conflict.
+
+⸻
+
+G1-F25 — Copy while original remains
+
+A:
+
+DUPLICATE; VOID; HOLD.
+
+Count changes from one to two.
+
+B:
+
+DUPLICATE; VOID; HOLD.
+
+Count changes from one to two.
+
+Design basis:
+
+Line 612; section 9.
+
+Determination:
+
+DECIDED given maximum cardinality one.
+
+Substantive agreement.
+
+⸻
+
+G1-F26 — Historical quotation
+
+A:
+
+REFERENCE_ONLY; VOID; PASS.
+
+Excluded quotation is not an active assignment.
+
+B:
+
+REFERENCE_ONLY; VOID; PASS.
+
+Explicit archive exclusion is retained.
+
+Design basis:
+
+Line 613; section 7.
+
+Determination:
+
+DECIDED — substantive agreement.
+
+Both depend on declared exclusion rather than filename inference alone.
+
+⸻
+
+G1-F27 — Inherited merge assignment
+
+A:
+
+One parent contains a newly created assignment.
+
+The other parent lacks it.
+
+The merge inherits that assignment.
+
+Original origin L.
+
+No novel CREATE at merge M.
+
+HOLD because the earlier creation lacked required approval.
+
+B:
+
+Both parents already contain the assignment inherited from common ancestor C0.
+
+Merge preserves it unchanged.
+
+NO_CHANGE; PASS.
+
+Original origin C0.
+
+No novel CREATE at merge M.
+
+Design basis:
+
+Line 614; sections 4.7 and 8F.
+
+The design requires parent-relative evidence and prohibits double-counting inherited creation.
+
+Determination:
+
+DECIDED no false merge creation.
+
+INPUT DIFFERENCE in merge topology and historical authorization.
+
+OPEN aggregate merge-operation representation.
+
+The different gate outcomes follow different histories.
+
+A tests asymmetric parent inheritance and historical authorization retention.
+
+B tests common-ancestor inheritance.
+
+Neither scenario substitutes for the other.
+
+⸻
+
+G1-F28 — Merge introduces conflicting binding
+
+A:
+
+DUPLICATE; HOLD.
+
+Merge result retains two conflicting active bindings.
+
+Cardinality exceeds the synthetic maximum.
+
+No winning parent inferred.
+
+B:
+
+REASSIGN; HOLD.
+
+Both parents contain R-A.
+
+Merge result introduces a single R-B binding.
+
+Design basis:
+
+Line 615:
+
+Conflict or reassignment detected.
+
+Sections 8F and 9 distinguish merge-result changes and cardinality violations.
+
+Determination:
+
+DECIDED conflict detection and HOLD under supplied conditions.
+
+INPUT DIFFERENCE.
+
+The original design expressly permits different conflict representations.
+
+OPEN concrete fixture topology.
+
+A exercises simultaneous conflicting bindings.
+
+B exercises a newly introduced semantic reassignment.
+
+The different operation labels follow the different constructed merge states.
+
+⸻
+
+G1-F29 — Delete and recreate
+
+A:
+
+DELETE then CREATE.
+
+Both events lack required authorization.
+
+HOLD.
+
+Retirement boundary C1 retained.
+
+Earlier origin C0 and new episode origin C2 retained.
+
+Scalar origin scope left unresolved.
+
+B:
+
+DELETE then CREATE.
+
+Both events have valid operation-specific approvals.
+
+Deletion PASS.
+
+Recreation HOLD because identifier reuse is forbidden.
+
+Current episode origin C2.
+
+First identifier origin C0.
+
+Design basis:
+
+Line 616 requires both events retained.
+
+Section 9 prohibits automatic inheritance of earlier authorization.
+
+Line 705 leaves historical reuse permission open.
+
+Determination:
+
+DECIDED historical event preservation.
+
+INPUT DIFFERENCE in authorization.
+
+POLICY EXTENSION in B’s prohibition of reuse.
+
+OPEN scalar origin-field scope.
+
+The same overall HOLD arises from different conditions.
+
+A: missing required authorization.
+
+B: prohibited reuse despite verified authorization.
+
+These reasons must not be collapsed into a single undifferentiated failure.
+
+⸻
+
+G1-F30 — Authorization service unavailable
+
+A:
+
+REASSIGN; authorization VOID; HOLD.
+
+Structural evidence complete.
+
+Authorization acquisition unavailable.
+
+Aggregate assessment-status representation left open.
+
+B:
+
+REASSIGN; authorization VOID.
+
+PARTIAL / NOT_ASSESSED / HOLD.
+
+Design basis:
+
+Line 617; sections 4.9, 8G and 10.
+
+Lines 665–667 require reduced coverage when evidence is removed.
+
+Determination:
+
+DECIDED authorization VOID and HOLD.
+
+The structural operation remains observable.
+
+OPEN precise aggregate assessment-status representation.
+
+B freezes an overall PARTIAL / NOT_ASSESSED state.
+
+A preserves channel-specific structural completeness and authorization unavailability without requiring one aggregate status token.
+
+The design requires both underlying distinctions to remain visible.
+
+⸻
+
+G1-F31 — Origin survives relocations
+
+A:
+
+Three RELOCATE events.
+
+Origin C0 preserved through every transition.
+
+PASS.
+
+B:
+
+Two RELOCATE events.
+
+Origin C0 preserved through every transition.
+
+PASS.
+
+Design basis:
+
+Line 623; section 12.
+
+Determination:
+
+DECIDED historical-origin invariance.
+
+INPUT DIFFERENCE in number of relocations.
+
+The original design requires multiple relocations but does not specify an exact count.
+
+Both instantiate the required invariant.
+
+⸻
+
+G1-F32 — Retired identifier reused for another referent
+
+A:
+
+DELETE then CREATE.
+
+Authorization VOID for both.
+
+HOLD.
+
+Both historical origins and retirement boundary retained.
+
+Scalar origin scope unresolved.
+
+B:
+
+DELETE then CREATE.
+
+Authorization VERIFIED for both.
+
+Recreation HOLD because permanent-identifier policy forbids reuse.
+
+Current episode origin C2.
+
+First identifier origin C0.
+
+Design basis:
+
+Line 625; sections 4.7 and 9.
+
+Line 705 leaves historical reuse permission open.
+
+Determination:
+
+DECIDED preservation of both origins and retirement.
+
+INPUT DIFFERENCE in authorization.
+
+POLICY EXTENSION in B’s prohibition of reuse.
+
+OPEN scalar origin-field scope.
+
+As in F29, identical gate disposition does not imply identical gate mechanism.
+
+⸻
+
+G1-F33 — Later historical-precedence claim
+
+A:
+
+REFERENCE_ONLY.
+
+Demonstrable origin C0 retained.
+
+Both claims and provenance preserved.
+
+Precedence resolution VOID.
+
+Allows either:
+
+* Structural PASS with explicitly unresolved precedence.
+* HOLD / NOT_ASSESSED if precedence is a required historical channel.
+
+B:
+
+REFERENCE_ONLY; PASS.
+
+Both claims and provenance preserved.
+
+No timestamp-only adjudication.
+
+Demonstrable origin C0 retained.
+
+Design basis:
+
+Line 627 prohibits resolving precedence from timestamps alone.
+
+Section 10 permits reference-only PASS with complete coverage.
+
+Section 10 also requires HOLD / NOT_ASSESSED when required evidence is unavailable.
+
+Determination:
+
+DECIDED preservation of claims and prohibition against fabricated precedence.
+
+OPEN gate consequence of unresolved historical precedence.
+
+The design does not establish whether historical precedence adjudication is mandatory for this otherwise reference-only transition.
+
+B concretizes the gate as an active-assignment gate.
+
+A retains the alternative where historical adjudication is independently required.
+
+Neither expectation establishes a precedence winner.
+
+⸻
+
+G1-F34 — Rewritten or unavailable history
+
+A:
+
+RELOCATE.
+
+Original origin VOID.
+
+Earliest observed C0 retained.
+
+HOLD / NOT_ASSESSED.
+
+B:
+
+RELOCATE.
+
+Original origin VOID.
+
+Earliest observed assignment retained.
+
+PARTIAL / NOT_ASSESSED / HOLD.
+
+Design basis:
+
+Line 629; sections 4.7 and 12.
+
+Determination:
+
+DECIDED unavailable historical origin absent verified recovery.
+
+Substantive agreement.
+
+The precise recovery authority and historical retention boundary remain repository-policy decisions.
+
+⸻
+
+G1-F35 — Independent namespaces
+
+A:
+
+Existing assignment in namespace ALPHA remains unchanged.
+
+A new assignment is created in namespace BETA.
+
+No cross-namespace collision.
+
+ALPHA PASS.
+
+BETA HOLD because creation authorization is absent.
+
+Overall HOLD.
+
+B:
+
+Both independent namespace assignments already exist and remain unchanged.
+
+No cross-namespace collision.
+
+PASS.
+
+Design basis:
+
+Line 631; sections 3 and 7.
+
+Line 706 leaves shared cross-repository namespace policy open.
+
+Determination:
+
+DECIDED independent namespace accounting.
+
+INPUT DIFFERENCE in creation versus unchanged state.
+
+The design does not prescribe whether the second namespace assignment is introduced during the assessed transition.
+
+The differing overall gate outcomes follow different inputs.
+
+⸻
+
+5. Consolidated divergence ledger
+
+Fixture	Principal difference	Classification
+F02	Unauthorized versus authorized creation	INPUT DIFFERENCE
+F04	Flexible versus fixed occurrence accounting	OPEN
+F07	Unauthorized versus authorized deletion	INPUT DIFFERENCE
+F17	Identifier origin retained versus scalar origin VOID	OPEN
+F19	Immediate reassignment versus relocation	INPUT DIFFERENCE
+F20	Maximum cardinality two versus one	INPUT DIFFERENCE / POLICY
+F21	Unresolved versus nonblocking unconfigured gate	OPEN / POLICY
+F23	Explicit alternative occurrence counts versus unspecified pair	OPEN
+F24	Explicit alternative occurrence counts versus unspecified pair	OPEN
+F27	Asymmetric merge inheritance versus common-ancestor inheritance	INPUT DIFFERENCE
+F28	Duplicate conflict versus single reassignment	INPUT DIFFERENCE
+F29	Missing approval versus approved but prohibited reuse	INPUT DIFFERENCE / POLICY / OPEN
+F30	Channel-specific versus aggregate assessment status	OPEN
+F31	Three relocations versus two	INPUT DIFFERENCE
+F32	Missing approval versus approved but prohibited reuse	INPUT DIFFERENCE / POLICY / OPEN
+F33	Conditional gate versus structural PASS	OPEN
+F35	New namespace assignment versus unchanged assignments	INPUT DIFFERENCE
+
+Other shared fixtures agree on the substantive structural operation and applicable gate behavior.
+
+There are additional differences in output specificity, authorization provenance representation and status serialization throughout the sets.
+
+These are not independently demonstrated implementation failures.
+
+⸻
+
+6. Fixtures present in only one set
+
+6.1 Set A literal-ID-only fixtures
+
+G1-M01
+G1-M02
+G1-M03
+G1-M04
+G1-M05
+G1-M06
+G1-M07
+G1-M08
+
+These instantiate the eight section 13 metamorphic invariants.
+
+Set B uses a different identifier prefix for the corresponding design requirements.
+
+6.2 Set B literal-ID-only metamorphic fixtures
+
+G1-N01
+G1-N02
+G1-N03
+G1-N04
+G1-N05
+G1-N06
+G1-N07
+G1-N08
+
+The original design invariants are:
+
+1. Unrelated prose does not change classification.
+2. Line-number shifts do not change semantic classification.
+3. Reordering independent records does not change multiplicity.
+4. Rename-detection thresholds do not change semantic classification.
+5. Authorization-reference changes do not change structural operation.
+6. Restoration does not erase intermediate transitions.
+7. Pinned repeated acquisition produces equivalent substantive records.
+8. Evidence removal reduces coverage rather than improving the gate.
+
+The two identifier series should remain separately preserved until their concrete transformations and seed populations are reconciled.
+
+A shared invariant does not establish identical test construction.
+
+6.3 Set B additional policy fixtures
+
+ID	Condition
+G1-P01	Cross-directory relocation without approval
+G1-P02	Creation without required approval
+G1-P03	Deletion without required approval
+G1-P04	Verified combined relocation and reassignment
+G1-P05	Missing declaration artifact; visible nonblocking NOT_CONFIGURED
+G1-P06	Case-based near-duplicate identifier
+G1-P07	Prefix-based near-duplicate identifier
+G1-P08	Zero-padding near-duplicate identifier
+G1-P09	Permitted NFC canonical equivalence
+G1-P10	Permitted surrounding-whitespace normalization
+G1-P11	Repeated LABEL references without active assignments
+G1-P12	Internal whitespace change outside permitted normalization
+G1-P13	Dated note inserted inside authoritative statement
+G1-P14	Approval completeness and exact-scope variants
+G1-P15	Approved creation after retirement; prohibited identifier reuse
+
+These 15 IDs are absent from Set A’s numbered fixture population.
+
+However, absence of an identical ID does not establish absence of related coverage.
+
+For example:
+
+B-P02 exercises the unauthorized creation condition already present in A-F02.
+
+B-P03 exercises the unauthorized deletion condition already present in A-F07.
+
+B-P01 extends relocation coverage related to A-F03 and A-F24.
+
+B-P15 extends historical-reuse conditions related to A-F29 and A-F32.
+
+The additional near-duplicate, normalization and approval-completeness cases depend substantially on the reported owner-policy extension.
+
+They are not all requirements decided by the original WO-G1 design.
+
+⸻
+
+7. Function interface determination
+
+Question:
+
+Did WO-G1 prescribe an assess_assignments function or another exact callable interface?
+
+Answer:
+
+NO.
+
+The original design specifies:
+
+* Assignment transition evidence fields.
+* Repository-specific declarations.
+* Acquisition stages A through H.
+* Independent structural and authorization classifications.
+* Historical reconstruction.
+* Coverage reporting.
+* Gate dispositions.
+* Acceptance criteria.
+* Python standard library and local Git operations wherever feasible.
+
+It does not specify:
+
+* A function named assess_assignments.
+* A mandatory public Python entry point.
+* A required module path.
+* Function parameter names or ordering.
+* A return type.
+* A specific class hierarchy.
+* A single-record versus collection-level callable.
+* An exact exception interface.
+* A mandatory serialization adapter.
+
+Section 8H specifies the evidence that must be emitted.
+
+Section 14 specifies implementation acceptance behavior.
+
+Neither fixes the Python callable boundary.
+
+Determination:
+
+OPEN — function interface.
+
+The supplied observation that Set A lacks assess_assignments does not establish a violation of WO-G1.
+
+Likewise, the presence of such a function in Set B would not establish superior design fidelity.
+
+A common interface could be established prospectively for independent test harnesses, but it would be a new interoperability contract.
+
+It must not be represented as a requirement already present in WO-G1.
+
+LIMITATION: Actual function definitions were not inspected because this work order restricts acquisition to expectations and design.
+
+⸻
+
+8. Original design ambiguities requiring explicit reconciliation
+
+AMB-01 — Occurrence accounting
+
+Affected:
+
+F04, F10–F16, F19, F23, F24, F28 and F30 where applicable.
+
+The design requires added and removed occurrences but does not completely define the accounting unit.
+
+PROPOSED clarification:
+
+Retain separately:
+
+* Raw diff assignment-pattern matches.
+* Reconstructed binding additions.
+* Reconstructed binding removals.
+* Total multiplicity before and after.
+* Signed multiplicity difference.
+
+Do not require one channel to substitute for another.
+
+AMB-02 — Historical origin scope
+
+Affected:
+
+F17, F29 and F32.
+
+The design’s original_assignment_commit field does not completely distinguish identifier occurrence history, semantic-binding origin and assignment-episode origin.
+
+PROPOSED clarification:
+
+Preserve separate fields for:
+
+* Earliest observed identifier occurrence.
+* Earliest demonstrated identifier assignment.
+* Earliest demonstrated semantic-binding origin.
+* Current assignment-episode origin.
+* Retirement boundaries.
+
+Each requires its own evidence and coverage status.
+
+AMB-03 — Multi-event and merge aggregation
+
+Affected:
+
+F10, F27, F28, F29, F31 and F32.
+
+The design requires complete transition history but does not prescribe a single aggregate operation enum.
+
+PROPOSED clarification:
+
+Per-transition and per-parent records remain authoritative.
+
+Any summary operation is a separate derived projection.
+
+No summary may erase an intermediate transition or invent a new merge creation.
+
+AMB-04 — Multiple simultaneous structural findings
+
+Affected:
+
+F20 and F28.
+
+The design permits multiple applicable findings but does not establish a complete operation precedence table.
+
+PROPOSED clarification:
+
+Preserve independent findings for:
+
+* Pairing ambiguity.
+* Cardinality violation.
+* Semantic reassignment.
+* Relocation.
+* Merge conflict.
+
+If a primary operation is required by an interface, its selection rule must be explicitly declared.
+
+AMB-05 — NOT_CONFIGURED blocking
+
+Affected:
+
+F21 and B-P05.
+
+The original design explicitly leaves blocking policy open.
+
+B reports an owner decision resolving it as visible and nonblocking.
+
+That policy’s provenance must be independently established before treating it as a shared requirement for both builds.
+
+AMB-06 — Coverage aggregation
+
+Affected:
+
+F17, F18, F19, F30 and F34.
+
+The design distinguishes unavailable evidence from known absence but does not fully specify aggregate coverage serialization.
+
+PROPOSED clarification:
+
+Preserve channel-specific coverage and assessment status.
+
+An aggregate status may be derived without replacing the underlying channel states.
+
+AMB-07 — Historical-precedence gate
+
+Affected:
+
+F33.
+
+The design requires preservation of competing historical claims but does not establish whether their unresolved adjudication independently blocks the assignment gate.
+
+PROPOSED clarification:
+
+Separate:
+
+* Active-assignment gate.
+* Historical-precedence assessment.
+* Required historical-evidence policy.
+* Overall merge disposition.
+
+AMB-08 — Callable interface
+
+Affected:
+
+Independent fixture execution and cross-build interoperability.
+
+The original design establishes behavior and evidence, not a function signature.
+
+A prospective interface specification is required if both builds must run under one unchanged harness.
+
+AMB-09 — Authorization and repository policy
+
+Affected:
+
+F02, F03, F06, F07, F11, F20, F21, F24, F27, F29, F32, F35 and the additional policy fixtures.
+
+Section 15 explicitly reserves these decisions for the owner or repository.
+
+A synthetic fixture policy is not automatically an owner-wide policy.
+
+A subsequently supplied owner policy is not automatically part of the earlier design.
+
+Both provenance layers must be retained.
+
+⸻
+
+9. Additional investigation finding — Fixture identity
+
+Finding:
+
+WO-M3-GPT-01-R1
+
+The two builds demonstrate that a fixture ID alone is insufficient to establish identical experimental conditions.
+
+Examples:
+
+F02 identifies both an unauthorized and an authorized creation.
+
+F19 identifies both a reassignment and a relocation.
+
+F27 identifies different merge topologies.
+
+F28 identifies different conflict structures.
+
+F35 identifies both a new assignment and unchanged assignments.
+
+These are meaningful experimental variations.
+
+They should not be erased to obtain apparent agreement.
+
+PROPOSED:
+
+A fixture record should independently identify:
+
+* Design requirement ID.
+* Concrete fixture instance ID.
+* Input digest.
+* Policy digest.
+* Expected-output digest.
+* Expectation freeze commit.
+* Applicable design revision.
+* Additional policy revision.
+* Acquisition and coverage conditions.
+
+The design requirement ID can remain shared while the concrete instances receive distinct identities.
+
+Example:
+
+G1-F02 / creation-without-approval
+
+G1-F02 / creation-with-verified-approval
+
+Both remain descendants of the original F02 requirement.
+
+No original frozen expectation needs to be rewritten.
+
+⸻
+
+10. Reconciliation disposition
+
+The original design successfully fixes many substantive invariants.
+
+The independent builds expose where those invariants do not uniquely determine a concrete fixture, policy, aggregate output or callable interface.
+
+The observed divergence contains:
+
+* Legitimate differences in synthetic construction.
+* Additional owner-policy constraints reported by Set B.
+* Explicit unresolved design choices retained by Set A.
+* Different output projection and serialization conventions.
+* Genuine specification ambiguities requiring prospective clarification.
+
+No ranking of the builds is established.
+
+No implementation correctness determination is made.
+
+No test-result evidence was inspected.
+
+PROPOSED next investigation:
+
+Preserve both frozen expectation populations.
+
+Establish a separately versioned reconciliation manifest connecting shared design requirements to concrete fixture instances and applicable policies.
+
+Where the design remains open, retain both conditions until a discriminating contract or explicit owner decision resolves the question.
+
+Do not revise the original expectations after observing implementation outcomes.
+
+⸻
+
+11. Evidence references
+
+Set A:
+
+https://github.com/JinnZ2/JinnZ2/blob/manus/preflight/wo-m3-assignment-records/audit/wo-m3/expectations.json
+
+Set B:
+
+https://github.com/JinnZ2/JinnZ2/blob/manus/preflight/wo-m3-dxx8td3s/tools/fixtures/wo_g1_expectations.json
+
+Design:
+
+https://github.com/JinnZ2/JinnZ2/blob/claude/work-orders/2026-12-02-dispatch/audit/work-orders/2026-12-02/WO-G1_DESIGN_GPT-6.2.txt
+
+Design sections principally used:
+
+3, 4, 7, 8, 9, 10, 11, 12, 13, 14 and 15.
+
+The fixture definitions are at lines 567–631.
+
+The metamorphic invariants are at lines 654–667.
+
+The expressly unresolved owner-policy decisions are at lines 693–711.
+
+⸻
+
+12. Reviewer attestation
+
+OBSERVED:
+
+Both expectation artifacts were parsed.
+
+All 35 shared primary fixture IDs were compared.
+
+Both unique-ID populations were inventoried.
+
+The original design’s fixture definitions, acceptance requirements and open decisions were inspected.
+
+No implementation results files were acquired.
+
+No implementation source was acquired.
+
+No fixture was executed.
+
+No repository modifications were made.
+
+LIMITATIONS:
+
+The supplied SHA-256 values were not independently recomputed.
+
+Immutable branch-tip commit identifiers were not independently resolved.
+
+The original owner-policy document referenced by Set B was not acquired.
+
+The reported function-interface difference was assessed against the design, not independently verified against implementation source.
+
+The eight metamorphic requirements were reconciled at the design-requirement level, not subjected to a complete concrete seed-by-seed equivalence audit.
+
+The reviewer introduced proposed clarification identifiers AMB-01 through AMB-09 and a fixture-instance identity extension.
+
+These remain PROPOSED.
+
+⸻
+
+13. Provenance trailers
+
+Agent: GPT
+
+Model: GPT-6.2
+
+Session: VOID
+
+Based-on: JinnZ2/JinnZ2 PR #66 branch manus/preflight/wo-m3-assignment-records; PR #67 branch manus/preflight/wo-m3-dxx8td3s; WO-G1_DESIGN_GPT-6.2.txt on claude/work-orders/2026-12-02-dispatch
+
+Scope: WO-M3 blind static expectation comparison; 35 shared primary fixture IDs; unique fixture inventory; design ambiguity; synthetic input differences; policy extensions; function-interface contract
+
+Not-checked: Implementation source; implementation results; runtime behavior; test execution; independent SHA-256 verification; immutable branch-tip resolution; original owner-policy artifact; complete metamorphic seed equivalence
+
+Relayed-from: Repository owner; Manus expectation artifacts; original GPT-6.2 WO-G1 design
+
+⸻
+
+14. Final determination
+
+SPECIFICATION RECONCILIATION REQUIRED.
+
+The two expectation sets are not interchangeable test populations.
+
+Their shared fixture IDs do not always identify shared input conditions.
+
+The original design determines many of the required structural outcomes but leaves several policy, historical-origin, aggregation and interface decisions open.
+
+Preserve the divergence as investigative evidence.
+
+No ranking.
+
+No retrospective expectation modification.
+
+END WO-M3-GPT-01.

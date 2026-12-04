@@ -1,0 +1,5 @@
+WO-M3: implement GPT-6.2's WO-G1 design. github.com/JinnZ2/JinnZ2, branch
+claude/work-orders/2026-12-02-dispatch (38afe1a), audit/work-orders/2026-12-02/:
+design = WO-G1_DESIGN_GPT-6.2.txt (sha256 a5467b88...98d6), instructions = README.md section WO-M3.
+Fixture expectations committed BEFORE the implementation. Policies in the design's section 15 stay VOID.
+Base your branches on main after routine v0.3 merges (JinnZ2#65 etc.); add the Operator trailer.

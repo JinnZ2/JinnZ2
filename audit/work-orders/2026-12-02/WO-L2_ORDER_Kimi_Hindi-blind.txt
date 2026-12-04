@@ -1,0 +1,19 @@
+WO-L2 (Kimi): Hindi terms, blind second reader.
+
+First line: your model and version as you know it. Second line: have you seen, in this project or any file or chat
+from this owner, a reading of the Hindi words कल, चाची or पदार्थ? Answer yes / no / unsure. Do not open any
+repository or file to answer the rest; read from the Hindi.
+
+Terms:  1. कल      2. चाची      3. पदार्थ
+
+For each term, one block:
+  term (Devanagari + romanization)
+  senses: each separately; what decides which sense applies (tense, context, register, region)
+  kinship / time / category information the word carries, stated as features (one per line: feature = value)
+  English renderings in common use; for each: what it keeps, drops, adds
+  change over time: has the sense shifted (classical vs modern, formal vs school usage)? say so if you know
+  regional or community variation (e.g. Indian English usage of the English rendering), if any
+  basis: where your reading comes from; status per feature: OBSERVED / DERIVED / PROPOSED
+  if unsure: "not interpretable atm" rather than a guess
+
+Rules: no single "best" translation; keep competing readings side by side; no ranking. Plain text. CC0.

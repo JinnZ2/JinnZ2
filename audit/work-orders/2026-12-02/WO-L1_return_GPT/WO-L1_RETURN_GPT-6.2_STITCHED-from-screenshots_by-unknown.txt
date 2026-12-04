@@ -1,0 +1,158 @@
+Here is the combined text from the images, organized logically into a single document. I have stitched the overlapping sections together and noted where there are slight gaps between the screenshots.
+
+---
+
+Status: DERIVED for the recognizable guest-related component; PROPOSED for remaining morphology, senses and translation comparisons.
+
+.6 badal — بدل
+Parts:
+Recognized as a lexical unit.
+Comparable Arabic b-d-l root carries substitution, exchange and replacement meanings.
+Exact historical transmission into Pashto: not interpretable atm.
+Senses:
+A. Exchange or substitution. High confidence.
+B. Return or recompense for something received or done. Moderate to high confidence.
+C. Revenge or retaliation for an injury. High confidence.
+D. Restoration of a disturbed relationship or balance through a responsive act. Moderate confidence as a contextual interpretation; uncertain as an independent lexical sense.
+English renderings:
+"Exchange"
+Keeps: transfer or substitution.
+Drops: possible obligation arising from a preceding act.
+Adds: possible commercial or transactional framing.
+"Reciprocity"
+Keeps: responsive relationship between acts.
+Drops: substitution and particular retaliatory meanings.
+Adds: possible assumptions of mutuality, cooperation or symmetry.
+"Revenge"
+Keeps: responsive action following injury.
+Drops: non-injurious exchange and recompense.
+Adds: possible assumptions of personal resentment or punitive motivation.
+"Retaliation"
+Keeps: response to a preceding adverse act.
+Drops: non-adverse uses.
+Adds: an exclusively adversarial frame.
+"Recompense"
+Keeps: return or compensation.
+Drops: substitution and some retaliatory dimensions.
+Adds: possible monetary or compensatory framing.
+Collapse:
+No confident direct lexical collapse with another supplied term.
+Possible functional relationship with ننواتي in responding to an injury or dispute; this is not synonymy.
+Basis: remembered Pashto lexical usage and comparative Arabic-derived vocabulary.
+Status: PROPOSED.
+
+.7 nanawāte / nanawātey — ننواتي
+Parts:
+Recognizable relationship to ننوتل (nanawatal), meaning to enter.
+Possible nominalization associated with entering or approaching.
+Exact morphological segmentation and the function of the final ې: not interpretable atm.
+Senses:
+A. Seeking forgiveness or pardon through an approach to another party. High confidence.
+[Note: Sense B is cut off in the provided images]
+...to high confidence.
+C. A customary procedure involving conciliation, acknowledgment or reconciliation. Moderate confidence.
+D. Entering another's domain in a condition of dependence upon their response. Moderate confidence as a relational interpretation.
+E. Obligation upon the receiving party: uncertain whether encoded in the word itself or in the associated customary practice.
+English renderings:
+"Apology"
+Keeps: acknowledgment or request for forgiveness.
+Drops: physical approach, procedural elements and possible obligations upon the recipient.
+Adds: assumption of a verbal expression of regret.
+"Seeking forgiveness"
+Keeps: orientation toward pardon.
+Drops: refuge and protective dimensions.
+Adds: possible emphasis on moral culpability.
+"Asylum"
+Keeps: seeking protection or refuge.
+Drops: reconciliation and pardon.
+Adds: modern state, territorial and legal
+[Note: Text jump/gap between images]
+...relationship, lexical senses and translation comparisons.
+
+.8 jirga / jirgah — جرګه
+Parts:
+Recognized as a lexical unit.
+No reliable productive internal segmentation established.
+Historical etymology: not interpretable atm.
+Senses:
+A. Assembly or gathering for deliberation. High confidence.
+B. Council convened to address a collective matter or dispute. High confidence.
+C. A customary deliberative or dispute-resolution institution. High confidence.
+D. The deliberative process itself, rather than solely the assembled participants. Moderate confidence.
+E. Specific requirements concerning membership, authority, consensus or enforceability: not interpretable atm without contextual specification.
+English renderings:
+"Council"
+Keeps: collective deliberative function.
+Drops: possible temporary or situation-specific formation.
+Adds: possible permanent institutional membership.
+"Assembly"
+Keeps: gathering of participants.
+Drops: customary procedures and authority.
+Adds: possible legislative or representative associations.
+"Tribal council"
+Keeps: a possible community-based institutional context.
+Drops: applications outside that particular organizational structure.
+Adds: tribal classification and potentially a fixed political hierarchy.
+"Court"
+Keeps: dispute-resolution function in some contexts.
+Drops: deliberation concerning nondispute collective matters.
+Adds: formal judicial authority, jurisdiction and adjudicative procedures.
+"Mediation"
+Keeps: facilitation of dispute resolution in some contexts.
+Drops: the assembled participants and wider collective functions.
+Adds: an assumption of neutral intermediaries and negotiated settlement.
+Collapse:
+No confident direct lexical collapse with another supplied term.
+Mediation -> جرګه and ننواتي may both be compressed into this English description, although their respective functions differ.
+Basis: remembered Pashto lexical usage and descriptions of customary deliberative institutions.
+Status: PROPOSED.
+
+CROSS-TERM COLLAPSE REGISTER
+Honor:
+ننګ
+غیرت
+ناموس
+عزت
+Courage:
+ننګ
+غیرت
+Pride:
+غیرت
+عزت
+Context-dependent; lower confidence.
+Mediation:
+ننواتي
+جرګه
+
+Functional compression, not established lexical equivalence.
+The following distinctions are visible in this reading but remain provisional:
+.conduct, commitment, defense — ننګ
+protective motivation, — غیرت
+.responsiveness
+.protected relational domain — ناموس
+dignity, esteem, — عزت
+.respectful treatment
+guest-related provision — میلمستیا
+.and reception
+exchange, substitution, — بدل
+.responsive action
+approach, petition, refuge — ننواتي
+.or pardon
+collective deliberation — جرګه
+.and procedure
+These descriptions identify distinguishable dimensions, not mutually exclusive definitions. They do not establish a ranking, exhaustive classification or universal cultural interpretation.
+
+UNRESOLVED LIMITATIONS
+No web search or external source consultation performed.
+No native-speaker verification.
+No specific Pashto dialect selected.
+No original usage sentences supplied for the eight terms.
+Historical morphology remains substantially unresolved.
+Some readings may reflect meanings transmitted through English-language cultural descriptions rather than independently acquired Pashto usage.
+English renderings identified as common are recalled candidates, not frequency-verified findings.
+The keeps/drops/adds assessments are analytical comparisons and have not been independently tested.
+No lexical or cultural claim is assigned OBSERVED status because I cannot point to an independently inspectable source under the conditions of this task.
+No single preferred translation selected.
+License: CC0 1.0 Universal, to the extent applicable to this original response.
+
+END WO-L1

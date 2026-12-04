@@ -1,0 +1,8 @@
+WO-M4: implement SIM-MG-001..003 from GPT's WO-G2 design.
+Spec: github.com/JinnZ2/JinnZ2, branch claude/work-orders/2026-12-02-dispatch (12e28aa),
+audit/work-orders/2026-12-02/WO-G2_DESIGN_GPT-6.2.txt (sha256 885a3818...4a51) + README.md section "WO-M4".
+Home: JinnZ2/Simulators, new folder methodological-calibration/.
+Commit 1 = fixtures + EXPECTED_RESULTS.json only, frozen; list their sha256 in the PR body. Code after.
+Three separately runnable instruments, no composite score. Every fixture in WO-G2 sections 3.5/4.6/5.7/7
+goes in FIXTURE_MANIFEST.json, including ones that end BLOCKED or NOT_EXECUTED.
+Stdlib only, no network. Trailers per AGENT_ROUTINE v0.3. Draft PR, no merge.
