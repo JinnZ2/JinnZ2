@@ -1,0 +1,654 @@
+WO-X2 return: Raverty 1867 Pashto lookups, DSAL Hindi lookups, nine citation checks
+Date: 2026-12-03 (filed ~07:30 CST)
+Agent: Perplexity (Perplexity Computer). Model run as for this whole report:
+GLM 5.3 (Perplexity Computer, orchestrator model). Self-report; the runtime does
+not show it to the owner independently. Not a Claude model. Operator: Perplexity
+Computer (Perplexity app).
+
+CC0. Read-only on all existing files; this is one new file. No merge.
+
+RETRIEVAL METHOD (applies to Parts 1 and 2)
+
+Every dictionary entry below was retrieved directly from the Digital
+Dictionaries of South Asia (dsal.uchicago.edu) by plain HTTP GET to the site's
+query CGI (curl / Python urllib), then the entry text was extracted from the
+returned HTML by a local script (tag stripping + entity unescaping). No AI
+reader's text was used as a source; no third-party transcription was used.
+Entry text below is verbatim as served by DSAL, including DSAL's romanization
+diacritics and combining characters (e.g. ʿh, s̱ẖ, g̠ẖ, œ, ṟ), which may render
+differently in different fonts. Where DSAL's page shows "P <word>" or
+"A <word>" before a definition, that letter is Raverty's own source marker
+(P = Persian, A = Arabic), reproduced as printed; see the note at entry 8.
+Two URL forms are given per word:
+- page URL (ASCII only): https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?page=NNN
+  which serves the printed page NNN as text.
+- query URL: https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?qs=<word>&searchhws=yes
+  (the qs value is the Arabic-script word as shown; percent-encoded on the wire).
+Hindi dictionaries: same CGI, mcgregor_query.py and platts_query.py.
+
+Dictionaries used (named per the order):
+- Raverty, H. G. 1867. A Dictionary of the Puk'hto, Pus'hto, or Language of
+  the Afghans. London: Williams and Northgate. Via DSAL:
+  https://dsal.uchicago.edu/dictionaries/raverty/
+- McGregor, R. S. (ed.). The Oxford Hindi-English Dictionary. Oxford
+  University Press. Via DSAL: https://dsal.uchicago.edu/dictionaries/mcgregor/
+- Platts, John T. A Dictionary of Urdu, Classical Hindi, and English.
+  London: W. H. Allen, 1884. Via DSAL:
+  https://dsal.uchicago.edu/dictionaries/platts/
+
+======================================================================
+PART 1 — PASHTO, RAVERTY 1867
+======================================================================
+
+Verdicts: ننګ FOUND, غیرت FOUND, ناموس FOUND, عزت FOUND, میلمستیا FOUND,
+بدل FOUND, ننواتې NOT_FOUND under that exact spelling but FOUND under
+Raverty's headword ننواته (same word, different final letter; see entry 7),
+جرګه FOUND, ننوتل FOUND. COULD_NOT_READ: none.
+
+----------------------------------------------------------------------
+1. ننګ (nang) — FOUND — printed p. 989
+Query: https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?qs=ننګ&searchhws=yes
+Page:   https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?page=989
+
+Verbatim (1 search result):
+P ننګ nang, s.m. (2nd) Honor, reputation, good name, esteem. 2. Disgrace,
+infamy. Pl. ننګونه nangūnah. ننګ و ناموس nang-o-nāmūs, Honor, reputation.
+2. Disgrace, ignominy. ننګ یاليَ nang-yālaey, adj. Honorable, reputable,
+esteemed. 2. s.m. (1st) An esteemed or respected person. Pl. ننګ یاليِ
+nang-yālī. ننګ یالئِي nang-yālaʿī, s.f. (6th) A female as above. Sing. and Pl.
+ننګ کول nang kawul, verb trans. To act honorably.
+
+Order question "does ننګ carry a 'disgrace/shame' sense?": YES. Sense 2 of the
+headword is "Disgrace, infamy", and the compound ننګ و ناموس also carries
+"2. Disgrace, ignominy". So Raverty's ننګ has both an honor sense (1) and a
+disgrace sense (2).
+
+----------------------------------------------------------------------
+2. غیرت (ghairat) — FOUND — printed p. 745
+Query: https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?qs=غیرت&searchhws=yes
+Page:   https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?page=745
+
+Verbatim (1 search result):
+A غیرت g̠ẖairat, s.m. (2nd) Modesty, bashfulness, courage, honour. 2. Jealousy,
+enmity, emulation, a nice sense of honour. Pl. غیرتونه g̠ẖairatūnah. غیرت مند
+g̠ẖairat-mand, adj. Jealous, emulous, high-minded; (Fem.) غیرت منده
+g̠ẖairat-mandaʿh or غیرت ناك g̠ẖairat-nāk; (Fem.) غیرت ناکه g̠ẖairat-nākaʿh,
+and غیرتي g̠ẖairatī. (Masc. and Fem.)
+
+----------------------------------------------------------------------
+3. ناموس (nāmūs) — FOUND — printed p. 967
+Query: https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?qs=ناموس&searchhws=yes
+Page:   https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?page=967
+
+Verbatim (1 search result):
+A ناموس nāmūs, s.m. (2nd) (from نمس) Reputation, fame, renown. 2. Disgrace.
+3. The female part of a family. Pl. ناموسونه nāmūsūnah.
+
+Note: like ننګ, this entry also carries a "2. Disgrace" sense.
+
+----------------------------------------------------------------------
+4. عزت (izzat) — FOUND — printed p. 704
+Query: https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?qs=عزت&searchhws=yes
+Page:   https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?page=704
+
+Verbatim (1 search result):
+A عزت œizzat, s.m. (2nd) Grandeur, power, honor, glory, respect. Pl. عزتونه
+œizzatūnah. عزت دار œizzat-dār, adj. Honorable, powerful, grand; (Fem.)
+عزت داره œizzat-dāraʿh. عزت ورکول œizzat war-kawul, verb trans. To honor, to
+dignify.
+
+----------------------------------------------------------------------
+5. میلمستیا (melmastia) — FOUND — printed p. 954
+Query: https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?qs=میلمستیا&searchhws=yes
+Page:   https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?page=954
+
+Verbatim (1 search result):
+میلمستیا melmastīʿā, s.f. (6th) Hospitality, entertainment, heartiness,
+conviviality. (E.) Sing. and Pl. (W.) Pl. میلمستیاوي mel-mastīʿāwī.
+میلمستیا ورکول mel-mastīʿā war-kawul, verb trans. To show or practice
+hospitality, to entertain.
+
+Note: the parenthetical markers "(E.)" and "(W.)" appear in the entry as
+served; their meaning (possibly Raverty's dialect or source markers) is not
+explained inside the entry. Recorded verbatim, unresolved.
+
+----------------------------------------------------------------------
+6. بدل (badal) — FOUND — printed p. 93 (three headwords)
+Query: https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?qs=بدل&searchhws=yes
+Page:   https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?page=93
+
+Verbatim (3 search results):
+
+1) A بدل badal, s.m. (2nd) Exchange, substitution, retaliation. Pl. بدلونه
+badalūnah. 2. In exchange for, on account of. ادل بدل adal-badal, s.m. (2nd)
+Exchange, barter, chopping and changing, confusion. Pl. ادل بدلونه
+adal badal-ūnah. بدلیدل badaledal, verb intrans. To be changed, to change, to
+alter, to vary, to invert, to reverse. Pres. بدلیږي badalej̱ẕī (W.), or
+بدلیګي badalegī; past بدل ؤ شه badalwu-s̱ẖah, or بدل شه badal s̱ẖah; fut. بدل
+به شي badal bah s̱ẖī, or بدل به ؤ شي badal bah wu-s̱ẖī; imp. بدل شه badal
+s̱ẖah, or بدل ؤ شه badal wu s̱ẖah; act. part. بدلیدونکيَ badaledūnkaey, or
+بدولیدونيَ badaledūnaey; past part. بدل شويَ badal s̱ẖawaey; verb. n. بدلیدنه
+badaledanaʿh. بدلول badalawul, verb trans. To change, to barter, to alter, to
+vary, to shift, to diversify. Pres. بدلوي badalawī; past بدل که badal kah, or
+بدل ؤ که badal wu-kah; fut. بدل به کړي badal bah kṟṟī, or بدل به ؤ کړي badal
+bah wu-kṟṟī imp. بدل کړه badal kṟṟah, or بدل ؤ کړه badal wu-kṟṟah; act. part.
+بدلوونکيَ badalawūnkaey, or بدلوونيَ badalawūnaey; past part. بدل کړيَ badal
+kaṟṟaey; verb. n. بدلونه badalawunaʿh.
+
+2) بدلمن bad-laman, adj. Incontinent, unchaste, wanton, licentious, rakish;
+(Fem.) بدلمنه bad-lamanaʿh.
+
+3) بدله badalaʿh, s.f. (3rd) Tunes or words which they sing to musical notes,
+song, melody. Pl. يْ ey. بدله ویل badalaʿh wa-yal, verb trans. To sing.
+
+Note: sense list of بدل 1 includes "retaliation" alongside "exchange,
+substitution" — relevant if the word is being read in a blood-feud context.
+
+----------------------------------------------------------------------
+7. ننواتې (nanawatē) — NOT_FOUND under this exact spelling; FOUND under
+Raverty's headword ننواته nanawātah — printed p. 990
+Query as spelled in the order: https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?qs=ننواتې&searchhws=yes
+  DSAL returns: "No results for search term ننواتې".
+Query as spelled by Raverty: https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?qs=ننواته&searchhws=yes
+Page: https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?page=990
+
+Raverty's headword ends in ه (he), not ې (ye): ننواته. Modern standard Pashto
+orthography writes the word with final ې; Raverty 1867 does not. The entry:
+
+Verbatim (1 search result):
+ننواته nanawātah, s.m. (6th) (verb. n.) Entrance, ingress, admission,
+introduction. 2. Taking refuge or sanctuary in the house of another and
+refusing to eat or drink until one's request be complied with, and which it
+is considered a point of honor to accede to; asking assistance. 3. Shelter,
+refuge, asylum. Sing. and Pl. ننواتيَ nanawātaey, (past part.) as s.m. (1st) A
+person who has taken refuge in the house of another. ننواتِ nanawāti, s.f.
+(8th) A female who has taken refuge, a refugee. Pl. (Masc. and Fem.) يِ ī.
+
+Order question "does ننواتې show forgiveness-seeking, sanctuary, or both, and
+in what order?": The entry shows SANCTUARY, not forgiveness. Sense 2 is
+taking refuge/sanctuary in another's house combined with urgent supplication
+("refusing to eat or drink until one's request be complied with"; "asking
+assistance"); sense 3 gives shelter/refuge/asylum as nouns. No sense in this
+entry uses "forgive", "pardon" or "apology". So: sanctuary yes (senses 2 and
+3), supplication/asking-assistance yes (inside sense 2), forgiveness-seeking
+not in this entry. Order printed: 1 entrance; 2 sanctuary-taking with
+supplication; 3 shelter/refuge/asylum. If a downstream text claims Raverty
+1867 supports "nanawate = seeking forgiveness", that specific gloss is not in
+this entry; the closest Raverty gives is supplication joined to sanctuary.
+
+Order question "origin of ننواتې": Raverty gives no external-language origin.
+The entry has no A or P source marker (contrast عزت, ناموس, غیرت, بدل marked
+A, and ننګ marked P), and is explicitly labeled "(verb. n.)" — a verbal noun.
+The related verb entry ننوتل (entry 9 below) lists ننواته as one of its two
+verbal nouns ("verb. n. ننوتنه nanawatanaʿh or ننواته nanawātaʿh"). So within
+Raverty's own apparatus the word is derived from the verb ننوتل; no Arabic,
+Persian or other origin is stated for it.
+
+----------------------------------------------------------------------
+8. جرګه (jirga) — FOUND — printed p. 330
+Query: https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?qs=جرګه&searchhws=yes
+Page:   https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?page=330
+
+Verbatim (1 search result):
+جرګه jirgaʿh, or جیرګه jeyrgaʿh, s.f. (3rd) An assembly, a party met for
+consultation, a sort of democratic council amongst the Yūsufzī's. Pl. يْ ey.
+See معرکه (P جرگه?).
+
+The entry's cross-reference target, printed p. 926:
+https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?page=926
+Verbatim:
+A معرکه maœ-rikaʿh, s.f. (3rd) A party of arbitrators or persons sent to make
+peace between two tribes, etc. 2. The business of making peace or any
+arrangement between two parties. Pl. يْ ey. See جرګه
+
+Order question "origin of جرګه": Raverty gives no etymology and no source
+letter for جرګه (no A, no P before the headword). What he gives is
+ethnographic, not etymological: "a sort of democratic council amongst the
+Yūsufzī's", plus the cross-reference to معرکه (which itself is marked A,
+Arabic). The DSAL rendering of the جرګه entry ends with the parenthetical
+"(P جرگه?)" immediately after "See معرکه"; this fragment is not explained
+inside the entry (it may be a digitizer's or Raverty's marginal marker for a
+Persian-script variant جرگه spelled with Persian گ). It is recorded verbatim
+above and left unresolved; I did not guess at its meaning.
+
+----------------------------------------------------------------------
+9. ننوتل (nanawatal, "to enter") — FOUND — printed p. 989
+Query: https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?qs=ننوتل&searchhws=yes
+Page:   https://dsal.uchicago.edu/cgi-bin/app/raverty_query.py?page=989
+
+Verbatim (1 search result):
+ننوتل nana-watal, verb intrans. To enter, to go in, to come into, to introduce
+one's-self, to find one's way into. 2. To take refuge with a person, to throw
+one's-self on the protection of another. Pres. ننوزي nanawuzī; past ننووت
+nanawot; fut. نن َ به وزي nana bah wuzī; imp. ننوزه nanawuzah; act. part.
+ننوتونکيَ nanawatūnkaey or ننوتونيَ nanawatūnaey; past part. ننوتليَ
+nanawatalaey; verb. n. ننوتنه nanawatanaʿh or ننواته nanawātaʿh.
+
+Note: this entry independently confirms the sanctuary sense of the word
+family: sense 2 of the verb is "To take refuge with a person, to throw
+one's-self on the protection of another."
+
+======================================================================
+PART 2 — HINDI (DSAL)
+======================================================================
+
+Dictionaries opened and used: McGregor (Oxford Hindi-English Dictionary) and
+Platts (Urdu, Classical Hindi, and English), both via DSAL. Both were queried
+with exact-match headword search (matchtype=exact) after the default
+prefix search returned 109/126 prefix matches for कल.
+
+----------------------------------------------------------------------
+कल — FOUND in both dictionaries — McGregor printed p. 176; Platts p. 840
+McGregor exact-match query:
+https://dsal.uchicago.edu/cgi-bin/app/mcgregor_query.py?qs=कल&searchhws=yes&matchtype=exact
+Platts exact-match query:
+https://dsal.uchicago.edu/cgi-bin/app/platts_query.py?qs=कल&searchhws=yes&matchtype=exact
+
+McGregor, verbatim (6 headwords on p. 176):
+1 कल kal [S.], adj. soft, low, sweet (of a sound); delightful, charming. —
+कल-कल, m. a continuous indistinct noise; murmur, buzz, hum; gurgle;
+wrangling, quarrelling. कल-कल करना, to make an indistinct noise; to wrangle,
+&c. — कल-कंठ, m. & adj. a sweet voice; sweet-voiced. — कल-धौत, m. gold and
+silver. — कल-रव, m. sweet sound (as of birds). — कल-हंस, m. a kind of duck or
+goose: ? the whistling teal; a title of the supreme being.
+2 कल kal [kalya- 3], m. & adv. 1. yesterday; the recent past. ~ का आदमी, a man
+of yesterday; a recent arrival; an upstart. 2. tomorrow; the near future. ~
+को, in the future, as for the future. — ~ का दिन, yesterday; tomorrow. कलाँ
+को, adv. at some (indefinite) future time. ~ की बात, something which happened
+yesterday; a recent occurrence. ~ रात ( को ), or ~ की रात, last night;
+tomorrow night. – आज-कल, adv. nowadays.
+3 कल kal [ kalā- 2 : ← Drav.], f. 1. a device, an instrument; a machine; a
+water pipe or tap. 2. a part or component (= कल-पुरज़ा ); a part of the body,
+side. मेरी ~ = ~ में दर्द है , or मेरी ~ = ~ टूट रही है , my whole body aches.
+देखिए उँट किस ~ बैठेगा , (fig.) let's see how the matter turns out. 3. a
+skill; a stratagem. कल-बल-छल, m. shrewdness, strength and cunning: all means
+(to an end). — ~ उमेठना , or घुमाना , or फेरना ( की ), to bring under control,
+to check or to discipline. उसकी ~ आपके हाथ में है , he is in your power, at
+your disposal. – कल-कारख़ाने , m. pl. factories. कलदार [P. -dār ], adj. & m.
+reg. (Bihar.) machined; a coin having a milled edge.
+4 कल kal [ kalya- 1 ], f. ease; peace, quiet; relief, repose. — ~ आना ( को
+), or ~ पडना ( को ), or ~ पाना , to be at ease, to obtain ease or relief. ~
+से , adv. at ease, &c. ~ ( से ) बे-कल होना , to become ill at ease or
+disturbed.
+5 कल kal [ kali- 2 ], f. = कली .
+6 कल kal [ kali- 1 ], m. = 2 कलि .
+
+Platts, verbatim (6 headwords on p. 840):
+1) کل kala, kal, adj. & s.m. (f. -ā), Dumb; hoarse; inarticulate; soft, sweet
+(tone), low; weak; — a dumb person, &c.; — a low or soft, or inarticulate
+tone, humming, buzzing, &c.; — the Indian cuckoo ( = kokil ): — kala-kala, or
+kal-kal, s.m. A confused noise, murmuring or buzz (of a crowd), hum;
+wrangling, quarrel; — an epithet of Śiva: — kal-kal karnā, To make a confused
+noise; to wrangle, &c.: — kal-kaṇṭh, s.m. A pleasing tone or note; — adj. &
+s.m. (f. -ā or -ī), Having a sweet voice or note; — a person who has a sweet
+voice; the Indian cuckoo ( = kokil ); a dove, pigeon, &c.: — kal-haṅs, s.m.
+(f. -ī), A kind of duck or goose; the whistling teal.
+2) کل kal [Prk. कल्लं ; S. कल्यं ], s.m. & adv. The morrow, to-morrow;
+yesterday ("in the Dakkhanī dialect kal is used only in the sense of
+'yesterday'; 'to-morrow' is expressed by ṣabāṅ or ṣubāṅ," corr. fr. A. ṣabāḥ,
+or ṣubḥ ): — kal-kā, adj. (f. -kī), Of or relating to yesterday: — kal-kā
+ādmī, A man of yesterday, novus homo, an upstart, a parvenu : — kal-kī bāt, A
+matter of yesterday, a recent occurrence: — kal-kā din, Yesterday: — kal-kī
+rāt, or kal-rāt-ko, Last night; to-morrow night: — kal-kalāṅ-ko, adv. & conj.
+In future; perchance; lest.
+3) کل kal [S. कला ], s.f. A small part (of anything), part, side (e.g. dekhiye
+ūṅṭ kis kal baiṭhtā hai ); — a machine, or a part of one; an instrument; a
+lock; a trap; a trigger, hammer (of a gun): — kal-dār, adj. & s.m. Formed or
+wrought by machinery; having a milled rim (a coin); having a trigger (a gun);
+— coin with a milled edge, a rupee, &c.; a trigger-gun, an English gun (opp.
+to toṛe-dār, 'a matchlock'): — kal-kā, adj. (f. -kī), Made by machinery;
+worked by machinery; mechanical: — kal-kā ādmī, An automaton, a puppet;
+( met. ) a very weak person: — kal-kā banā-huʼā, adj. Machine-made: — kal-kā
+bunā-huʼā, adj. Machine-wove: — kal-kā kār-ḵẖāna, A workshop in which
+machinery is employed: — kal-kā ghoṛā, A mechanical horse; a well-trained and
+obedient horse: — uljheṛe-kī kal, A complex machine: — barf-kī kal,
+Ice-machine: — pānī-kī kal, Water-machine; a pump; a fire-engine, &c.: —
+dhuʼeṅ-kī kal, Steam-engine: — ruʼī-kī kal, Cotton-machine: — sīne-kī kal,
+Sewing-machine.
+4) کل kal [prob. S. कल्या ; cf. kalyāṇ ], s.f. Ease, tranquillity, peace,
+quiet, relief, rest, repose: — kal ānā, or kal paṛnā (-ko), or kal pānā, To
+obtain ease or relief; to be at ease: — kal-be-kal honā, or kal-se be-kal
+honā, To be ill at ease, to be disturbed or disquieted, to lose all rest or
+peace: — kal-ma-kal, s.f. Uneasiness, perturbation, disquietude, distraction,
+trouble.
+5) کل kal, s.f. = kalī or kali, q.v.
+6) کل kal, s.m. = کلی kali, q.v.: — kal-jug = kali-yug.
+
+Answers to the order's questions on कल:
+- Indefinite FUTURE ("some day"): YES, but not under bare कल — it appears in
+  suffixed adverbial variants: McGregor कल² sub-entry "कलाँ को, adv. at some
+  (indefinite) future time"; Platts kal² sub-entry "kal-kalāṅ-ko, adv. &
+  conj. In future; perchance; lest."
+- Indefinite PAST ("the other day"): NOT_FOUND in either dictionary. McGregor
+  कल² gives "yesterday; the recent past" and "कल की बात, something which
+  happened yesterday; a recent occurrence" — definite past, not an indefinite
+  "the other day" sense. Neither dictionary lists one.
+- Homonyms: all three asked about are FOUND in both dictionaries.
+  Rest/ease: McGregor कल⁴ [kalya- 1] f. "ease; peace, quiet; relief, repose";
+  Platts kal⁴ s.f. "Ease, tranquillity, peace, quiet, relief, rest, repose".
+  Machine: McGregor कल³ [kalā- 2 : ← Drav.] f. "a device, an instrument; a
+  machine; a water pipe or tap"; Platts kal³ [S. कला] s.f. machine senses.
+  Soft sound: McGregor कल¹ [S.] adj. "soft, low, sweet (of a sound)";
+  Platts kal¹ "soft, sweet (tone), low ... a low or soft, or inarticulate
+  tone, humming, buzzing".
+
+----------------------------------------------------------------------
+पदार्थ — FOUND in both dictionaries — McGregor printed p. 598; Platts p. 232
+McGregor: https://dsal.uchicago.edu/cgi-bin/app/mcgregor_query.py?qs=पदार्थ&searchhws=yes
+Platts:  https://dsal.uchicago.edu/cgi-bin/app/platts_query.py?qs=पदार्थ&searchhws=yes
+
+McGregor, verbatim (p. 598):
+पदार्थ padārth [S.], m. 1. meaning of a word. *2. an object. 3. a substance,
+material; phys. matter. 4. a product. 5. aim, end. चार ~, m. the four goals of
+life (viz. dharm, arth, kām, mokṣ ). — पदार्थवाद, m. materialism. ˚ ई, adj. &
+m. materialistic; a materialist.
+
+Platts पदार्थ headword, verbatim (p. 232) — a cross-reference:
+پدارتهہ पदार्थ padārth ( pada + artha ), s.m. See s.v. pad .
+The full Platts treatment is under पद (p. 232). Verbatim of the relevant
+portion of that entry:
+पद pad, s.m. Foot; footstep, step; footprint, trace, mark, sign; abode, home;
+station, place, degree, rank, status, dignity, character, office; (in Gram.)
+a word, an inflected word (with or without its termination); foot, verse, or
+line (of a stanza); a thing; (in law) head, title, or topic of legal or
+judicial proceedings: — [...] : — padārth ( pada + artha ), s.m. Meaning of a
+word or sentence; thing, object, substance, substantial or material form of
+being; good, blessing, rarity, delicacy, exquisite food; a category of
+predicament in logic (of which seven are enumerated in the Sānkhya system,
+viz., substance, quality, action, genus, difference, co-inherence,
+non-existence): — padārth vidyā, s.f. The science of natural philosophy: —
+[...]
+(The bracketed [...] marks portions of the long पद entry I omitted here; the
+padārth portion is complete and verbatim.)
+
+Answers:
+- "matter/substance" given: YES. McGregor sense 3 "a substance, material;
+  phys. matter"; Platts "thing, object, substance, substantial or material
+  form of being".
+- Classical/category sense: YES in Platts, which gives "a category of
+  predicament in logic (of which seven are enumerated in the Sānkhya system,
+  viz., substance, quality, action, genus, difference, co-inherence,
+  non-existence)". McGregor does not give the category/predicament sense
+  under पदार्थ; its closest technical sense is 1, "meaning of a word" (the
+  grammar/logic usage). Note recorded verbatim and left unresolved: Platts
+  attributes the seven categories to "the Sānkhya system"; the seven-item
+  list as usually given belongs to Vaiśeṣika philosophy. I flag the
+  discrepancy without adjudicating it here.
+
+----------------------------------------------------------------------
+भावना — FOUND in both dictionaries — McGregor printed p. 766; Platts p. 181
+McGregor: https://dsal.uchicago.edu/cgi-bin/app/mcgregor_query.py?qs=भावना&searchhws=yes
+Platts:  https://dsal.uchicago.edu/cgi-bin/app/platts_query.py?qs=भावना&searchhws=yes&matchtype=exact
+
+McGregor, verbatim (p. 766):
+भावना bhāvanā bhāvănā [S.], f. causing to be: 1. perception, consciousness.
+2. feeling; mood; spirit; morale. 3. mental process; recollection; imagination;
+premonition. 4. thought; meditation. 5. desire. — भावनात्कम [˚ nā + ā ˚], adj.
+emotional; spiritual. भावनाहीन, adj. dispassionate.
+
+Platts, verbatim (p. 181, first of three headwords under this spelling):
+بهاونا भावना bhāwnā, bhāʼonā [S. भावन + कः ], s.m. Mental perception, present
+consciousness of past ideas or perceptions; recollection, imagination, fancy,
+presentiment; contemplation, thought, meditation, consideration; anxiety,
+apprehension, doubt, concern; wish, desire, craving, longing; solicitation,
+request; (in Math.) the principle of combination.
+(Entries 2 and 3 under this spelling in Platts are different lexemes:
+bhāʼonā v.n. "To revolve, to whirl" and bhāʼonā v.n. "= bhānā, q.v." — not
+reproduced in full; the noun above is the one asked about.)
+
+Order question "is भावना given as a contrast or pair with पदार्थ anywhere?":
+NOT_FOUND. Neither the McGregor nor the Platts भावना entry mentions पदार्थ,
+and neither पदार्थ entry (McGregor p. 598; Platts under पद p. 232) mentions
+भावना. Scope of this negative: these two dictionaries only. School-usage
+sources (e.g. modern Hindi grammar textbooks contrasting भाव पदार्थ with
+concrete referents) were not checked and are outside this order's stated
+sources ("DSAL hosts Platts, McGregor and others").
+
+======================================================================
+PART 3 — CITATION CHECKS
+======================================================================
+
+Per claim: CONFIRMED / PARTLY (what differs) / NOT_FOUND. For each, the
+primary source was located and read (article page or full text). All nine
+claims: CONFIRMED, with notes below on scope and wording.
+
+----------------------------------------------------------------------
+a. Bertrand & Mullainathan 2004 — CONFIRMED
+Source: Bertrand, Marianne, and Sendhil Mullainathan. 2004. "Are Emily and
+Greg More Employable than Lakisha and Jamal? A Field Experiment on Labor
+Market Discrimination." American Economic Review 94(4): 991-1013.
+https://www.aeaweb.org/articles?id=10.1257/0002828042002561
+(also JSTOR https://www.jstor.org/stable/3592802; open PDF e.g.
+https://www.nber.org/system/files/working_papers/w9873/w9873.pdf for the
+2003 working-paper version)
+What it reports: fictitious resumes sent to help-wanted ads in Boston and
+Chicago; names randomly assigned to signal race. Abstract: "White names
+receive 50 percent more callbacks for interviews." Table 1 (published
+version): callback rate 9.65% for White names vs 6.45% for African-American
+names; ratio 1.50; difference 3.20 percentage points (p = 0.0000). The "50%"
+is a relative gap (ratio), not 50 percentage points.
+
+----------------------------------------------------------------------
+b. Buolamwini & Gebru 2018 "Gender Shades" — CONFIRMED
+Source: Buolamwini, Joy, and Timnit Gebru. 2018. "Gender Shades:
+Intersectional Accuracy Disparities in Commercial Gender Classification."
+Proceedings of the 1st Conference on Fairness, Accountability and
+Transparency, PMLR 81:77-91.
+http://proceedings.mlr.press/v81/buolamwini18a.html
+(PDF: http://proceedings.mlr.press/v81/buolamwini18a.pdf)
+What it reports: evaluation of three commercial gender-classification
+systems (Microsoft, Face++, IBM) on the Pilot Parliaments Benchmark.
+Abstract verbatim: "darker-skinned females are the most misclassified group
+(with error rates of up to 34.7%). The maximum error rate for lighter-skinned
+males is 0.8%." Per-classifier darker-female error rates: Microsoft 20.8%,
+Face++ 34.5%, IBM 34.7%. Scope note: the study measured gender
+classification, not face recognition.
+
+----------------------------------------------------------------------
+c. Pulse oximetry, Sjoding et al. 2020 — CONFIRMED, with one wording note
+Source: Sjoding, Michael W., Robert P. Dickson, Theodore J. Iwashyna,
+Steven E. Gay, and Thomas S. Valley. 2020. "Racial Bias in Pulse Oximetry
+Measurement." New England Journal of Medicine 383(25):2477-2478.
+https://www.nejm.org/doi/full/10.1056/NEJMc2029240
+(free full text: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7808260/)
+What was measured: pairs of oxygen-saturation readings — peripheral
+oxygen saturation by pulse oximetry (SpO2) versus arterial oxygen
+saturation measured in arterial blood gas (SaO2) — in hospitalized
+patients who identified their race as Black or White. The outcome was
+occult hypoxemia: arterial oxygen saturation < 88% despite pulse-oximetry
+reading of 92-96%. Results: University of Michigan cohort (10,789 paired
+measurements): 11.7% of Black patients' measurements vs 3.6% of White
+patients'; multicenter cohort (37,308 pairs): 17.0% vs 6.2%; "Black patients
+had nearly three times the frequency of occult hypoxemia that was not
+detected by pulse oximetry as White patients."
+Wording note: the study's grouping variable was self-identified race
+(Black vs White), not measured skin tone. The common paraphrase "less
+accurate on darker skin" is a reasonable gloss of this and later studies,
+but this 2020 paper itself did not measure skin pigmentation — race was
+self-identified.
+
+----------------------------------------------------------------------
+d. McCluney et al. 2019, costs of code-switching — CONFIRMED
+Source: McCluney, Courtney L., Kathrina Robotham, Serenity Lee, Richard
+Smith, and Myles Durkee. 2019. "The Costs of Code-Switching." Harvard
+Business Review, digital article, November 15, 2019 ("The Big Idea Series /
+Advancing Black Leaders").
+https://hbr.org/2019/11/the-costs-of-codeswitching
+Which outlet: Harvard Business Review (HBR digital article). Study or essay:
+it is an essay/research summary written by the researchers, not the
+peer-reviewed primary study. It summarizes their working paper, including
+an online experiment with almost 350 Black and white U.S. participants on
+how code-switching behaviors are evaluated. The later peer-reviewed journal
+article from that research program is McCluney et al. 2021, "To be, or not
+to be... Black: The effects of racial code-switching on perceived
+professionalism in the workplace," Journal of Experimental Social
+Psychology 97:104199. So: outlet HBR; genre essay summarizing research.
+
+----------------------------------------------------------------------
+e. Sherman James, John Henryism — CONFIRMED
+Source (original paper): James, Sherman A., Sue A. Hartnett, and William D.
+Kalsbeek. 1983. "John Henryism and blood pressure differences among black
+men." Journal of Behavioral Medicine 6(3):259-278.
+https://doi.org/10.1007/BF01315113
+(https://link.springer.com/article/10.1007/bf01315113;
+PubMed https://pubmed.ncbi.nlm.nih.gov/6663614/)
+Claim as stated in the paper: a community probability sample of southern
+working-class Black men (N = 132, ages 17-60) was administered a scale
+measuring "the degree to which they felt they could control their
+environment through hard work and determination"; the scale items reflect
+the legend of John Henry, "the famous, black steeldriver of American
+folklore". Hypothesis: "men scoring below the median on education but above
+the median on John Henryism would have higher blood pressures than any
+other group." Result: "men who scored low on education and high on John
+Henryism had significantly higher diastolic blood pressures than men who
+scored above the median on both measures." In short: John Henryism = a
+strong behavioral predisposition to cope actively with psychosocial
+stressors through high effort; it interacts with low socioeconomic status
+to predict elevated blood pressure. (James later described the term as
+honoring John Henry Martin, a Black farmer he had interviewed; the 1983
+paper itself frames the construct via the steel-driver legend.)
+
+----------------------------------------------------------------------
+f. Labov, copula deletion — CONFIRMED
+Source: Labov, William. 1969. "Contraction, Deletion, and Inherent
+Variability of the English Copula." Language 45(4):715-762.
+(Cambridge Core record:
+https://www.cambridge.org/core/journals/language/article/abs/contraction-deletion-and-inherent-variability-of-the-english-copula/183AF5713528B11CD0CF5EF1111CEE31;
+full-text copies e.g.
+https://web.stanford.edu/~eckert/Courses/ParisPapers/Labov1969.pdf and
+https://languagelog.ldc.upenn.edu/myl/Labov1969.pdf)
+The three sub-claims:
+1. "Deletion occurs where Standard English can contract": CONFIRMED. The
+paper's principle (Language 45:722), verbatim: "WHEREVER SE CAN CONTRACT,
+NNE CAN DELETE is AND are, AND VICE VERSA; WHEREVER SE CANNOT CONTRACT,
+NNE CANNOT DELETE is AND are, AND VICE VERSA."
+2. "'am' retained": CONFIRMED. The paper: "the form I'm, which occurs in
+well over 99% of the cases, represents the pattern" — first-person am
+surfaces as contracted I'm and is not deleted. A later standard summary
+(Yale Grammatical Diversity Project, https://ygdp.yale.edu/phenomena/null-copula)
+states the non-deletable forms include "first person present tense am
+('m)", past tense was and were, and be itself.
+3. "Past 'was' retained": CONFIRMED. Labov's principle applies to is and
+are only; the paper holds that contraction (hence deletion) requires the
+tense/type marker to be incorporated in the contracted form, and
+contemporary reviews of the paper (ERIC ED045990,
+https://files.eric.ed.gov/fulltext/ED045990.pdf) summarize the constraint
+as deletion occurring everywhere "but in the past tense, in clause-final
+position, and immediately following another verb or auxiliary".
+
+----------------------------------------------------------------------
+g. Lisa Green 2002 — CONFIRMED
+Source: Green, Lisa J. 2002. African American English: A Linguistic
+Introduction. Cambridge: Cambridge University Press. Book text as mirrored
+for teaching (checked this run):
+https://semantics.uchicago.edu/kennedy/classes/sum08/myths/green02.pdf
+Green's own summary chapter of the same material, in Language in the USA
+(Cambridge University Press), open PDF:
+https://www.cambridge.org/core/services/aop-cambridge-core/content/view/12F2798CD781956AD9D5CEF9841B301A/9780511809880c5_p76-91_CBO.pdf/african-american-english.pdf
+Habitual "be" = recurring: CONFIRMED. Green: "the use of the verbal marker
+be to signal the habitual occurrence of an event"; habitual be "always
+occurs in its bare form, never as is, am, or are" (see also her summary
+chapter in Language in the USA: "be Indicates a recurring activity or
+state").
+Stressed BIN = remote past: CONFIRMED. Green: "BIN situates an activity or
+state (or some part thereof) in the remote past"; "The stress (or pitch
+accent) distinguishes BIN phonetically ... and semantically ... from been
+(the unstressed form)". Depending on context, remote past "may mean
+fifteen years ago or a mere fifteen minutes ago".
+
+----------------------------------------------------------------------
+h. Rickford & King 2016 — CONFIRMED
+Source: Rickford, John R., and Sharese King. 2016. "Language and
+Linguistics on Trial: Hearing Rachel Jeantel (and Other Vernacular
+Speakers) in the Courtroom and Beyond." Language 92(4):948-988.
+DOI 10.1353/lan.2016.0078. Full text:
+https://johnrickford.com/portals/45/documents/papers/Rickford_and_King_2016_Language_and_Linguistics_on_Trial-Hearing_Rachel_Jeantel_and_Other_Vernacular_Speakers_in_the_Courtroom_and_Beyond.pdf
+(also https://lep.rutgers.edu/images/archive/Rickford_92_4.pdf)
+What they found about Jeantel's testimony:
+- Transcription/intelligibility: Jeantel's AAVE testimony was repeatedly
+met with comprehension breakdowns in court — the court reporter requested
+clarification of her words (e.g., "Second later?", "The nigga's behind—"),
+a juror asked her to repeat testimony, and the judge instructed the jury to
+raise a hand "if you can't understand". The paper documents systematic
+mis-transcription of AAVE in court records via other cases (e.g., a 2015
+recorded jail call rendered "They done got it" as "They got it", "I'm fitna
+be admitted" as "I'm fit to be admitted"), and cites a pilot experiment by
+Taylor Jones and Jesse Kalbfeld (LSA presentation) in which, on 32 AAVE
+sentences, "The AAVE speakers were 100% accurate, in both their
+transcriptions and paraphrases. The non-AAVE speakers were only 45%
+accurate overall (wrong transcription and/or paraphrase), especially on
+habitual be and stressed BIN (both correctly understood only 10% of the
+time)."
+- Credibility: juror B37 said she found Jeantel hard to understand "a lot
+of the times" and, asked directly whether she found her credible, answered
+"No"; juror Maddy reported that "no one mentioned Jeantel in [the 16+ hours
+of] jury deliberations". The paper attributes the credibility deficit to a
+combination of dialect unfamiliarity, court-reporting practice, and
+dialect/racial prejudice, drawing on Frumkin's (2007) experiment with 174
+undergraduates showing the same testimony delivered with an accent was
+rated less favorably on credibility, accuracy, deceptiveness and prestige
+than accent-free testimony.
+Nuance recorded: the 100%/45% comprehension figures are from the cited
+Jones & Kalbfeld pilot, not an experiment Rickford & King ran themselves;
+the vivid mis-transcription examples ("I drop the gun" etc.) come from
+other cases (e.g. Brown-Blake & Chambers 2007), not from Jeantel's
+Zimmerman-trial testimony.
+
+----------------------------------------------------------------------
+i. Kerner Commission 1968 — CONFIRMED
+Source: Report of the National Advisory Commission on Civil Disorders
+(the Kerner Report), 1968. Excerpt of the Bantam edition pp. 1-29 at
+https://belonging.berkeley.edu/1968-kerner-commission-report;
+background: https://en.wikipedia.org/wiki/Kerner_Commission
+Structural framing of causes: CONFIRMED. The report's core conclusion:
+"Our nation is moving toward two societies, one black, one white—separate
+and unequal." On causes: "White racism is essentially responsible for the
+explosive mixture which has been accumulating in our cities since the end
+of World War II", with ingredients listed as "pervasive discrimination and
+segregation in employment, education and housing", black in-migration and
+white exodus, and the segregated ghettos "where segregation and poverty
+converge on the young to destroy opportunity and enforce failure"; and
+"What white Americans have never fully understood—but what the Negro can
+never forget—is that white society is deeply implicated in the ghetto.
+White institutions created it, white institutions maintain it, and white
+society condones it." The commission thus framed the disorders as
+structural (segregation, discrimination, poverty, policing) rather than as
+the work of outside agitators or "riffraff". Recorded alongside, not
+adjudicated: later scholars (e.g. Meranto 1970; commission staffer Gary
+Marx) criticized the report for under-specifying "white racism" and for
+emphasizing attitude change over institutional change.
+
+======================================================================
+REASONING BLOCK
+======================================================================
+
+OBSERVED: every DSAL entry text quoted above, retrieved directly from
+dsal.uchicago.edu CGI endpoints by plain HTTP and extracted locally
+(saved query HTML retained in the agent workspace during the run); the
+nine Part 3 primary sources (journal pages, proceedings, NEJM/PMC, HBR,
+Springer/PubMed, Language full text, Green 2002 book text, the Rickford &
+King full-text PDF, the Kerner excerpt) as read during this run.
+DERIVED: answers as stated — ننګ carries a disgrace sense; ننواته (Raverty's
+spelling; ننواتې as spelled in the order has no DSAL results) shows
+sanctuary + supplication, not forgiveness, in the order entrance, sanctuary-
+taking-with-supplication, shelter; Raverty gives no external-language origin
+for ننواته (implicit verbal noun of ننوتل) and none for جرګه (ethnographic
+note plus cross-reference only); कल has an indefinite-future sense via
+suffixed variants but no indefinite-past sense, and all three asked homonyms
+exist in both McGregor and Platts; पदार्थ has "substance; matter" in both and
+the category sense in Platts under पद; भावना is not paired with पदार्थ in
+either dictionary; all nine Part 3 claims CONFIRMED at their primary
+sources, with the wording notes recorded under c and h.
+PROPOSED: nothing. No edit to any existing file, no new freeze, no policy
+change. This file is the only addition.
+OPEN: the "(E.)" and "(W.)" markers inside Raverty's میلمستیا entry and the
+trailing "(P جرگه?)" fragment in the جرګه entry are reproduced verbatim but
+unexplained — their meaning was not determined from the dictionary itself;
+the Sānkhya-vs-Vaiśeṣika attribution of the seven padārthas in Platts is
+flagged, not adjudicated; the भावना/पदार्थ pairing was checked only in
+McGregor and Platts, not in school-usage sources; later pulse-oximetry
+studies beyond Sjoding et al. 2020 were not audited.
+FALSIFIER: any of the quoted entries re-read from DSAL with different text;
+a school-usage or dictionary source showing भावना explicitly paired with
+पदार्थ; a Raverty page or note giving an explicit external origin for ننواته
+or جرګه; any Part 3 primary source contradicting the figures quoted above.
