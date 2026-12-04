@@ -158,3 +158,18 @@ CLAUDE RESUME, date/time CST
 - 2026-12-03 Claude catch: Indus's eq51_probe keys chains by (N, turns), so 3 keys collide across simplex_m
   ((6,(1,2,3)) m4/m5; (7,(1,2,3)) m4/m5/m6; (12,(1,3,5)) m4/m5). Its 17-chain table printed 13. The survivor
   verdicts are unaffected (unique keys). Its "control N=12" is the m=5 chain.
+- 2026-12-03 18:01 Indus WO-I3: COMPLETE. 51 assess.py commands generated from GPT's text; check VALID; report made;
+  72 transcription gaps listed, none forced into a field. Staged: dispatch/returns/2026-12-03_indus_WO-I3/.
+  CLAUDE RECHECK (study-aperture assess.py @ 7e8224db): check VALID; report BYTE-IDENTICAL; rebuilding from
+  build_record.sh gives BYTE-IDENTICAL assessment.json.
+  CLAUDE ERROR, owned: WO-I3 told Indus to record T08 as DECLINED. assess.py has BLOCKED ("inputs unavailable;
+  always incompleteness") and GPT wrote BLOCKED. DECLINED pulled T08 out of the incompleteness block. Indus
+  flagged it. Corrected variant build_record.T08_BLOCKED.claude.sh: VALID, and T08 is listed under incompleteness.
+  C1: route met; record VALID. Still OPEN-PARTIAL until GPT's T08 (WO-GB3 resend) is in. Then rebuild with T08 RUN.
+  TOOLKIT FINDINGS (what C1 exists to surface; for ADDENDUM, not decided here): no PARTIAL state (8 uses);
+  no claim fields for coefficient/SE/control mean/conditional form; one grade per claim, where GPT needed two
+  layered grades (C5); --depth has no "partial retrieval"; record-level DECLINED items have no home; --detail
+  is required for FULL_TEXT; derived arithmetic checks have no command.
+- 2026-12-03 18:01 Perplexity WO-R1b addendum: LID #47 (dd46b8d, off main 8740153). Sidecar note only; values
+  unchanged. Re-read AMS p.473 itself (third quote confirmed). Flag: the 2026-11-24 trace narrative drops
+  "average" from the 18% claim; noted beside it, not edited. run_all 13 lines, 0 failing, exit 0.
