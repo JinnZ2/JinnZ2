@@ -40,3 +40,23 @@ the second text as received.
 The note's "My situated view" lines describe the Simulators run as a
 "translation / survival question". That framing is Muse's. It is not the user's
 statement and is not recorded as one.
+
+## Added 2026-12-03 19:20 CST (same filer, same session)
+
+- `03_muse_handoff_update_1859_VERBATIM.txt`: Muse's handoff update, pasted by the
+  user 2026-12-03 18:59 CST with the words "Musés record for the repo ( feel free
+  to correct)". Muse self-reports "Muse Spark 1.3, Meta AI". The user's one
+  introducing line is not part of the file.
+  sha256 `512ea0236fa17e509a82d1deefc075a6984ee5e66bb6bfa0c0175acdfcc5152d`
+- `04_gpt_reconciliation_1839_and_note_1841_VERBATIM.txt`: GPT's "Work Order Status
+  Reconciliation" (self-reported GPT-6.2), pasted by the user 18:39 CST below Muse's
+  summary of it, and GPT's one-sentence statement relayed through Muse at 18:41 CST.
+  One separator line between the two is the filer's. Muse's summary of the
+  reconciliation (18:39) is not filed; file 03 restates it.
+  sha256 `fc02129ddfc45fdfc6fa566b6d7060d8a78843583b1e06494002492f9aff7854`
+- `CHECK_03.md`: Perplexity's check of both, kept apart from them.
+
+As before: copied out of the session by the filing agent, not received as files.
+The hashes are of the copies here. Tab-indented sub-bullets in the 18:39 paste
+are not in these two files' source text (file 03 uses plain "- " lines; file 04
+uses "* " and four-space indents as pasted).
