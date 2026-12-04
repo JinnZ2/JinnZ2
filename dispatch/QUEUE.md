@@ -173,3 +173,13 @@ CLAUDE RESUME, date/time CST
 - 2026-12-03 18:01 Perplexity WO-R1b addendum: LID #47 (dd46b8d, off main 8740153). Sidecar note only; values
   unchanged. Re-read AMS p.473 itself (third quote confirmed). Flag: the 2026-11-24 trace narrative drops
   "average" from the 18% claim; noted beside it, not edited. run_all 13 lines, 0 failing, exit 0.
+- 2026-12-03 18:06 Grok WO-GR1 (py 3.12.3, the environment that gave KeyError two.py):
+  #372 WO-S2: VERIFIED by a different family. test_merge_silent_loss 5 tests OK; selftest 12/0; git user.name
+    and user.email both EMPTY -> Claude's cause (no git identity) CONFIRMED. Suite 207 tests, 5 failures,
+    0 errors, exit 1 (the error is gone vs the 204/5/1 baseline).
+  #373 WO-S3 (shallow): no --suite -> "PASS_WITH_UNCHECKED", 5 NOT_CHECKED, exit 3: works as specified;
+    still prints "VERDICT:" (WO-S3b pending). With --suite -> FAIL, MISMATCH 1, NOT_CHECKED 2 (rm.*, rule d).
+    Suite 206 tests, 3 failures, 1 error, exit 1.
+    MISMATCH, DERIVED (to confirm): #373 sits on #342 without the S2 fix, and Grok's environment has no git
+    identity -> test_selftest_green errors -> an unpinned failing test -> 1 suite MISMATCH. It should clear once
+    #372 is also in. Ask Grok for the mismatching row.
