@@ -202,3 +202,9 @@ CLAUDE RESUME, date/time CST
 - STATUS of the Simulators stack (all verified by a non-Claude family): #372 (S2, Grok), #342 (Claude reruns;
   GPT review, whose objections #371 now answers), #371 (S1, Indus), #373 (S3, Grok; wording fix S3b pending).
   Landing is HERS. Order by dependency: #372 -> #342 -> #371 -> #373(+S3b) -> #367.
+- 2026-12-03 18:10 HER DECISION: "Yes please". Land the Simulators stack in order #372 -> #342 -> #371 -> #373(+S3b) -> #367,
+  merging each only after its CI passes, and stopping at the first failure.
+  STOPPED AT #372: preflight HOLD, G5 "commit 5357398 missing trailer(s): Operator". Nothing merged.
+  Pre-check of the rest: #342 all green; #371 HOLD on the same thing (886180e missing Operator; G3 names #342,
+  fine); #373 green (head now 58b689c = WO-S3b pushed: "exit 3 prints STATE, not VERDICT"); #367 green.
+  -> WO-P-TR1 to Perplexity: add the Operator trailer on #372 and #371 (its own branches). Then Claude resumes.
