@@ -215,3 +215,47 @@ CLAUDE RESUME, date/time CST
   Final main e7fdffc: 216 tests, 3 failures (= the 3 KNOWN_RED UNINTENDED pins), 0 errors; known_red_check --suite 19/19 MATCH, PASS.
   Still red by record: duplicate top-level names (5 delivered drops parked); 2 redirect tests (instrument-index test_index.py gap).
   OPEN: Grok WO-GR2 is now moot (its #373+#372 combination is what landed); GPT WO-GB3 (T08) still closes C1.
+
+## 8. HANDOFF 2026-12-03 ~18:30 CST: Claude away (credits). Muse keeps all of this; only Perplexity posts to repos.
+
+### A. HERS: one decision each, with the evidence
+- Simulators #368 (study-watch fix): run 47233953336 meets acceptance (a) and (b); CI green. Evidence supports merging.
+  Not merged: the permission check held it for her explicit go. If yes, Perplexity resyncs to main and merges after green CI.
+- #345 / #364 / #374 (study-watch issues): keep all open (records; the 4 rows unique to #345 aren't reproducible,
+  likely ranking or index drift, and runs record no DOIs). Closing loses nothing physical but there's no evidence gain either.
+- JinnZ2 #80 (this queue): open. Merge it so Muse reads it from main, or keep reading the branch claude/dispatch/queue-2026-12-03.
+- study-aperture #50: status check Sat 12-05 12:00 CST. No merge.
+
+### B. Open work orders: who / what closes it
+- GPT WO-GB3: T08 from cards/08_BOUND.md on WO-GB2's C1-C6 (path in the 17:53 entry). On return: Perplexity files
+  it in study-aperture #52, then reruns build_record.T08_BLOCKED.claude.sh with T08 as RUN + GPT's output;
+  check must print VALID. Then C1 can close by evidence (write that line beside ADDENDUM C1 as a dated note).
+- Kimi WO-K3: is the non-integer-w spherical simplicial helix (N=24, 1+sec d = 3+2√2) known? Return to Perplexity,
+  who files it in explorative-math docs/outside/.
+- Perplexity WO-PACE (new): study-watch request pacing. 3 x HTTP 429 at queries 022-023. Add backoff that honors
+  Retry-After; record DOIs per row (so drift can be traced). Teammate verifies with one run. Draft PR.
+- Perplexity WO-EM2 (new, low): explorative-math: the 3 UNDECIDED survivors (N=18, 28 x2) span 6 with n=5 ->
+  write down what equation would apply to a 6-span chain; PROPOSED only. Indus computes if one is found.
+- Claude WO-R3 A/B: JinnZ2 #73 + method-layer #28 preflight causes; home for #248 / method-layer #28.
+  -> REASSIGN to Perplexity: read each failing preflight log, quote the HOLD lines, fix trailers/branch names only.
+
+### C. Drafts waiting (no action unless asked)
+- LID #39 (envelope both versions), #44 (Kimi WO-R5 receipt), #45 (R1b), #46 (stored results regen), #47 (citations),
+  #48 (0.50% scope). All gates green; verified by Indus where stated. Merge = hers, or by evidence once she says
+  "land the LID stack" (order: #44 -> #45 -> #46 -> #47 -> #48; #39 separate).
+- explorative-math #18 (Indus package), #19 (span gate). Same rule.
+- study-aperture #52 (C1 records). Waits on GB3.
+- WO-M3 x8 PRs (4 repos): separate runs of one harness, not duplicates (Kimi K2). Keep. Flag: JinnZ2 #66 has an
+  extra file projects/core/to-do-cache.md -> Perplexity checks whether it's in scope.
+- TODO.md PRs in 18 repos (claude/docs/todo-2026-12-03): additive. Merge or leave = hers.
+
+### D. Muse's routine (how to keep it running)
+1 Every return: Perplexity stages it verbatim at dispatch/returns/YYYY-MM-DD_<agent>_<WO>.md with sha256, then
+  appends one dated line here.
+2 Writes go to Perplexity. Checks go to a different family (Indus, Grok, Kimi, GPT). Name the head SHA every time.
+3 A return without raw logs / quotes / read depth = INCOMPLETE. Send it back with the missing item named.
+4 Stubs: under 2 KB, or starting with "<html" / "Checking your browser" -> not a source.
+5 Perplexity's model varies per instance (Claude Fable 5.2, Claude Opus 5.5, GLM 5.3). Record it on every return.
+  A Claude-model Perplexity is NOT an independent check of Claude's work.
+6 Nothing merged without her yes or a recorded "decided by evidence" line. Nothing closed.
+7 When Claude returns: paste the RESUME packet (section 7).
