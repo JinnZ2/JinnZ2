@@ -1,0 +1,153 @@
+Namazu (Sakana AI) / Japanese level: good (non-native, text-corpus trained)
+
+Check first: the usual Japanese word for "privacy" is プライバシー (puraibashii), a loanword from English. It is the standard term in law, technology, and everyday speech. Indigenous Japanese expressions for related concepts include 私事 (shiji, private matter), 私生活 (shiseikatsu, private life), and 内緒 (naisho, secrecy), but none maps cleanly onto the English "privacy" as a general right or condition.
+
+---
+
+1. fair — "treated by the same rule as everyone else" (not: kind, good, moral)
+
+Japanese renderings:
+- 公平 (kouhei) — "without bias, treating all equally"
+- 公正 (kousei) — "just, impartial, correct in judgment"
+- フェア (fea) — loanword, common in sports, games, and casual business contexts
+
+Added moral/evaluative reading:
+- 公平: NONE. It is the most neutral rendering, focused purely on equal treatment without bias. [Cambridge Japanese-English Dictionary](https://dictionary.cambridge.org/ja/dictionary/japanese-english/%E5%85%AC%E5%B9%B3)
+- 公正: ADDS. The character 正 ("correct, right") imports a sense of moral or procedural correctness that the English "fair" (in the narrow "same rule" sense) does not carry. It is closer to "just" than to "equally treated." [WURK](https://eigobu.jp/magazine/kouhei-kousei)
+- フェア: NONE, but it drops the formal/legal register and narrows the context.
+
+Dropped part of the English sense:
+- 公平 drops the sense of "acceptable or reasonable" that English "fair" can carry (e.g., "a fair price"). It is strictly about impartiality.
+- フェア drops non-competitive contexts; it sounds odd in legal or philosophical discourse.
+
+Status:
+- 公平 / 公正 as standard dictionary glosses: OBSERVED. [Cambridge Dictionary](https://dictionary.cambridge.org/ja/dictionary/japanese-english/%E5%85%AC%E6%AD%A3)
+- Distinction between 公平 (equal treatment) and 公正 (correct judgment): OBSERVED in Japanese usage guides. [Kotomora](https://kotomora.com/en/ja/guide/fair)
+
+---
+
+2. privacy — "information or space others do not have access to" (not: hiding something shameful)
+
+Japanese renderings:
+- プライバシー (puraibashii) — the standard loanword; covers legal, informational, and spatial privacy
+- 私的領域 (shiteki ryouiki) — "private sphere/territory"
+- 私事 (shiji) — "private matter"
+- 個人情報 (kojin jouhou) — "personal information" (narrow, administrative/legal)
+
+Added moral/evaluative reading:
+- プライバシー: NONE. As a recent loanword, it carries the modern liberal-rights framing without indigenous shame connotations. [Japanese Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC)
+- 私事: ADDS a mild social-propriety shading. It can imply "something not for public discussion" rather than a neutral information boundary.
+- 個人情報: NONE in itself, but it narrows the sense to data/administrative contexts.
+
+Dropped part of the English sense:
+- プライバシー drops the indigenous Japanese relational concepts that pre-existed the loanword (e.g., the uchi/soto distinction, or the social management of information through context rather than rights). The loanword imports a Western legal-individualist frame. [The Japanese Sense of Information Privacy](http://www.a-cubed.info/Publications/The_Japanese_Sense_of_Information_Privacy.pdf)
+- 私事 drops the spatial/physical dimension of privacy.
+- 個人情報 drops everything except data.
+
+Status:
+- プライバシー as standard term: OBSERVED. [MotiTan Japanese Dictionary](https://motitown.com/en/vocabulary/ja/word/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC/)
+- Indigenous Japanese privacy concepts existing alongside the loanword: OBSERVED. [Springer - Ethics and Information Technology](https://link.springer.com/article/10.1007/s10676-005-0453-1)
+
+---
+
+3. awkward — "a social moment that does not run smoothly" (not: someone's fault)
+
+Japanese renderings:
+- 気まずい (kimazui) — "an uncomfortable atmosphere between people"
+- ぎこちない (gikochinai) — "stiff, clumsy, unnatural"
+- 気詰まり (kizumari) — "constrained, tense, ill-at-ease"
+
+Added moral/evaluative reading:
+- 気まずい: NONE in terms of blame. It describes the atmosphere, not a person's character. It does require a prior incident (argument, misunderstanding, embarrassment) but does not assign fault. [TKG Japanese-English Learner's Dictionary](https://www.tkgje.jp/entries/06500/06536_kimazui.html)
+- ぎこちない: ADDS a sense of incompetence or lack of grace. It can describe a person's movements or social manner as clumsy, which edges toward character judgment.
+- 気詰まり: NONE, but it emphasizes the speaker's felt constraint rather than the objective smoothness of the interaction.
+
+Dropped part of the English sense:
+- 気まずい drops non-social senses (physically clumsy, inconvenient timing, difficult to handle). It is strictly relational. [Anime Sensei](https://www.animesenseijp.com/blog/kimazui-vs-bimyou-japanese/)
+- ぎこちない drops the "no one's fault" neutrality when applied to a person; it sounds like a description of their skill.
+- Neither rendering covers "awkward" as in "an awkward tool to use" (inconvenient design).
+
+Status:
+- 気まずい as primary social rendering: OBSERVED. [Collins English-Japanese Dictionary](https://www.collinsdictionary.com/dictionary/english-japanese/awkward)
+- 気まずい requiring another person's presence: OBSERVED in pedagogical analysis. [Eigorian](https://eigorian.net/%e8%8b%b1%e8%aa%9e%e8%a1%a8%e7%8f%be/kimazui/)
+
+---
+
+4. integrity — structural sense: "holds its shape under load, so what it reports stays true" (as in a beam), applied to a person or system — NOT the honesty trait
+
+Japanese renderings:
+- 完全性 (kanzensei) — "completeness, wholeness, integrity" (data, systems, structures)
+- 整合性 (seigousei) — "consistency, coherence" (data, logic, systems)
+- 保全性 (hozensei) — "preservation integrity" (engineering, systems)
+- 構造的完全性 (kouzouteki kanzen sei) — "structural integrity" (engineering)
+- 健全性 (kenzensei) — "soundness, integrity" (systems, organizations, health)
+
+Added moral/evaluative reading:
+- 完全性 / 整合性 / 保全性 / 構造的完全性: NONE when applied to systems, data, or structures. These are neutral technical terms. [Linguee Japanese-English](https://www.linguee.jp/%E8%8B%B1%E8%AA%9E-%E6%97%A5%E6%9C%AC%E8%AA%9E/%E7%BF%BB%E8%A8%B3/integrity.html)
+- When any of these is applied to a person: ADDS moral reading strongly. Japanese does not use structural vocabulary for human character. A person with 完全性 would be understood as "morally complete" or "perfect," not as "structurally sound in their behavior." The honesty-trait vocabulary (誠実, 正直, 廉潔, 節操) would be expected instead. [Sophia University - integrity analysis](http://lise-sophia.net/kktm/Essay/integrity.htm)
+
+Dropped part of the English sense:
+- The English metaphor of a person "having integrity" in the structural sense (their actions are reliable and consistent under pressure, like a beam) is largely dropped. Japanese forces a choice between technical-systems vocabulary (neutral) and moral-character vocabulary (evaluative). The bridging metaphor is weak or absent.
+- 健全性 applied to a person drifts toward "mental/physical health" rather than behavioral reliability.
+
+Status:
+- Technical renderings (完全性, 整合性, 保全性): OBSERVED. [AWS Japan](https://aws.amazon.com/jp/what-is/data-integrity/)
+- Structural integrity as 構造的完全性: OBSERVED. [ALC - Eijiro](https://eow.alc.co.jp/search?q=structural+integrity)
+- Moral-character vocabulary replacing structural vocabulary for persons: DERIVED from distributional patterns; Japanese simply does not say 彼には完全性がある to mean "he is structurally sound in character."
+
+---
+
+5. accountable — "the one an outcome is traced back to" (not: blame, punishment)
+
+Japanese renderings:
+- 説明責任がある (setsumei sekinin ga aru) — "has accountability / duty to explain"
+- 責任を負う (sekinin o ou) — "bears responsibility"
+- 責任がある (sekinin ga aru) — "has responsibility"
+- アカウンタブル (akauntaburu) — loanword, used in business/governance
+
+Added moral/evaluative reading:
+- 責任を負う / 責任がある: ADDS. 責任 (sekinin) in Japanese carries strong connotations of duty, obligation, and potential blame. It is not a neutral causal "traced-back-to" but a socially loaded term implying moral or role-based obligation. [Kotomora](https://kotomora.com/en/ja/guide/accountability)
+- 説明責任: ADDS, though more weakly. It is closer to "accountability" than 責任 alone, but it still frames the relationship as one of duty to a superior or public, with implicit consequences for failure. It does not capture the purely descriptive "this outcome is attributable to this agent." [Kotobank](https://kotobank.jp/word/%E3%81%82%E3%81%8B%E3%81%86%E3%82%93%E3%81%9F%E3%81%B3%E3%82%8A%E3%81%A6%E3%81%84-3177060)
+- Kurokawa explicitly argues that translating accountability as merely "responsibility to explain" misses the element of accepting consequences, including potential sanction. [Kiyoshi Kurokawa](https://kiyoshikurokawa.com/en/2014/04/getting-the-terms-right-accountability-and-risk-communication-in-the-japanese-language.html)
+
+Dropped part of the English sense:
+- The purely causal/descriptive sense of "accountable" (the outcome is traceable to this source, full stop) is dropped. Japanese 責任 always adds a normative layer. To express neutral causal attribution, Japanese would use circumlocutions like 〜に起因している (originates from) or 〜が原因である (the cause is), not a single word equivalent to "accountable."
+- アカウンタブル as a loanword keeps the English sense better but is limited to business/governance registers and may be misunderstood by general audiences.
+
+Status:
+- 説明責任 as standard translation for accountability: OBSERVED. [Jisho](https://jisho.org/word/%E8%AA%AC%E6%98%8E%E8%B2%AC%E4%BB%BB)
+- 責任 carrying blame/duty connotations: OBSERVED. [Longman English-Japanese](https://www.ldoceonline.com/ko/dictionary/english-japanese/accountable)
+- Lack of neutral causal-attribution term: DERIVED from lexical gap analysis.
+
+---
+
+6. boundaries — "where one person's space or responsibility ends and another's begins" (not: rejection)
+
+Japanese renderings:
+- 境界 (kyoukai) — "boundary, border"
+- 境界線 (kyoukai-sen) — "boundary line"
+- バウンダリー (baundarii) — loanword, common in psychology and self-help
+- 距離感 (kyorikan) — "sense of distance" (interpersonal)
+- パーソナルスペース (personal space) — loanword for physical proximity
+- 責任の範囲 (sekinin no han'i) — "scope of responsibility"
+
+Added moral/evaluative reading:
+- 境界 / 境界線: NONE. These are neutral terms for borders or dividing lines, used geographically, geometrically, and metaphorically. [Saitama City educational materials](https://www.city.saitama.lg.jp/008/016/009/p007250_d/fil/kyoukaisen.pdf)
+- バウンダリー: NONE in itself, but the discourse around it (imported from Western psychology) often frames boundaries as healthy/positive, similar to English self-help usage.
+- 距離感: NONE evaluative, but it is affective — it describes the felt quality of distance rather than an objective boundary.
+- 責任の範囲: ADDS a duty/obligation framing because of 責任.
+
+Dropped part of the English sense:
+- 境界 / 境界線, standing alone, default to physical or geographical boundaries. To convey interpersonal/psychological boundaries, Japanese typically needs a compound (人間関係の境界, 心的境界) or uses the loanword バウンダリー. The relational sense is not the default. [Japanese Journal of Psychology - Boundary Questionnaire](https://doi.org/10.15005/00000240)
+- 距離感 drops the "line" metaphor entirely; it is about gradation of closeness, not a boundary.
+- パーソナルスペース drops the responsibility dimension and focuses only on physical proximity.
+- 責任の範囲 drops the spatial/informational dimension and keeps only responsibility.
+
+Status:
+- 境界 as neutral boundary term: OBSERVED. [Kokotomo](https://kokotomo.com/dictionary/personal-boundaries)
+- バウンダリー in psychological contexts: OBSERVED. [Helpguide Japan](https://www.helpguide.org/ja/relationships/social-connection/%E4%BA%BA%E9%96%93%E9%96%A2%E4%BF%82%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%81%A5%E5%85%A8%E3%81%AA%E3%83%90%E3%82%A6%E3%83%B3%E3%83%80%E3%83%AA%E3%83%BC%E5%A2%83%E7%95%8C%E7%B7%9A)
+- Default physical reading of 境界 requiring compounding for relational sense: DERIVED from usage patterns.
+
+---
+
+CC0 1.0 Universal. No rights reserved.
