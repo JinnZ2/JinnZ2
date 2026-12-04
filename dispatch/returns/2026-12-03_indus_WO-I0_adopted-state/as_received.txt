@@ -1,0 +1,409 @@
+The queue says the detail lives in QUEUE.md — let me read the current work orders before running anything.
+QUEUE.md gives exact acceptance lines — and two facts that change the picture: **#371 merged as `c657f761` (main is now `ee593d1`, not the head I tested) and #45 is still open.** Verifying adoption, not just the heads.
+Read the queue's acceptance lines and verified against the **adopted** state, not just the heads — which changes one verdict materially.
+
+## Headline
+
+- **#371 (excerpt registry): VERIFIED, and adopted.** Merged at `c657f761`; Simulators main `ee593d1` carries the gate and a 12-entry registry. Every acceptance line passes.
+- **#45 (bee adoption): VERIFIED AT THE HEAD, NOT ADOPTED.** PR #45 is still **open**; LID main is still `8740153` and does not contain `audit/2026-12-03/WO-R1b/notes.json`. All content checks pass at `ca3edf8`, with one coverage gap I'll show.
+- **WO-I2 does not appear as open work in QUEUE.md** at `c319beb`. Section 3 lists WO-I0, WO-I1, WO-GR1, WO-K1, WO-K2, WO-G1, WO-R3 — no WO-I2 — and the log records it COMPLETE at 17:46. Your status block and the queue disagree; I did not act on a WO-I2 I couldn't find.
+
+## WO-I0 / SIM — acceptance from `WO-S1 Perplexity` line
+
+```
+Repo: JinnZ2/Simulators main = ee593d1b38385c6fc7824e9131b5c3aeed38382d
+ (PR #371 merged 2026-12-04T00:17:41Z at head c657f761, not 886180e)
+Interp: Python 3.12.16
+
+ACCEPTANCE RESULT
+exactly 12 skipped......................... PASS 12 skipped / 1563.py scanned
+P04 not skipped............................ PASS registered=False form=True -> RED
+P08 not skipped............................ PASS registered=True form=False -> RED (no source name)
+P10 not skipped............................ PASS registered=True form=True -> COMPILED_OK
+changed hash -> EXCERPT_CHANGED............ PASS my own 1-byte probe -> EXCERPT_CHANGED
+registry entries not skipped............... none
+skipped but not in registry................ none
+```
+
+The 12 skips are the same list as on `886180e`: six under `grok_2026-11-19`, six under `grok_2026-11-19_v2`, all `blind-reader-void12/studies/packets/.../sources/P{1,2,3}/...`, 1:1 with the registry, no orphans in either direction.
+
+My own three probes, re-run on merged main, are unchanged: unregistered excerpt → **RED**, registered with one byte flipped → **EXCERPT_CHANGED**, valid-Python excerpt-shaped → **COMPILED_OK**.
+
+Full suite on merged main, since #371 landed inside the stack:
+
+```
+Cmd: python3 -m unittest discover tests
+Ran: 216 tests in 164.357s
+Result: FAILED (failures=3)
+Exit: 1
+FAIL: test_no_module_binds_a_toplevel_name_twice (test_compile_gate.EveryModuleCompiles)
+FAIL: test_no_redirect_names_a_target_that_is_missing (test_run_manifest.TestRedirectContract)
+FAIL: test_the_one_known_violation_is_pinned (test_run_manifest.TestRedirectContract)
+```
+
+Better than the PR head: `886180e` was 212 tests / 3 failures **+ 1 error**; main is 216 tests / 3 failures / **0 errors** — the `merge_silent_loss` `two.py` KeyError is gone on main, consistent with WO-S2 landing. The three remaining reds are the same pre-existing ones, none from the excerpt gate.
+
+## WO-I0 / LID — acceptance from `WO-R1b Perplexity` line
+
+```
+Repo: JinnZ2/Living-Intelligence-Database
+ #45 head ca3edf80321d007446b00fba2bf080bd7c24bb8b (PR state: OPEN, merged=false)
+ main 874015311e429d1c357068e519036f2434f48fd3
+Interp: Python 3.12.16 (jsonschema 4.26.0 installed)
+
+ACCEPTANCE ca3edf8 (head) main 8740153
+run_all.py exit 0, ERROR 0....... PASS exit 0, PASS exit 0,
+ ERROR 0, v0.6 ERROR 0, v0.6
+ reproduce: yes reproduce: yes
+WRONG_CITATION note.............. PASS R1b-N1 absent
+NO_SOURCE on both 0.97........... PASS (both) absent
+ PARTIAL (4 sites)
+Fejes Toth caveat in text........ PASS PASS (pre-dates #45)
+notes.json present............... yes NO
+```
+
+Both `run_all.py` runs are identical and green: 6 pin PASS, 6 trace PASS, shape PASS, `lines: 13 failing: 0`.
+
+**The coverage gap.** `0.97` sits at four places in `ontology/animal/bee.json`, and the sidecar covers three:
+
+| json path | note |
+|---|---|
+| `core_attributes.efficiency_factor` | R1b-N2 ✓ |
+| `patterns[0].efficiency_factor` | R1b-N2 ✓ |
+| `attributes.hexagonal_cell_efficiency.value` | R1b-N3 ✓ |
+| `attributes.hexagonal_tessellation.value` | **none** ✗ |
+
+The acceptance says "NO_SOURCE on both 0.97" — read as the two sites named in the order, it passes. Read as "every 0.97 in the file", it does not: `hexagonal_tessellation.value` is the same unsourced wax-economy number and carries no note. That node does have its own citation (`Hales (1999) 'The honeycomb conjecture', DCG 25:1-22`), which is the correct paper — but a citation is not a measured source, and the NO_SOURCE finding is about measurement, so it doesn't substitute. Also `provenance/BE.json` holds `0.97` at three lines (22, 76, 189) and R1b-N3 names the file without a `json_path`.
+
+**One more thing that is a decision, not a defect.** The sidecar's own rule is "append-only; no target file is edited". So `bee.json` still reads `Hales (1999) 'Proof of the Honeycomb Conjecture', Discrete & Computational Geometry 36:5-69` at `attributes.hexagonal_cell_efficiency.scope.evidence.source`; the correction sits in a `correction` sub-object beside it and in R1b-N1. Whether "WRONG_CITATION note" is satisfied by a sidecar, or requires the wrong string to change, is Claude's or her call — I'm reporting that the string is unchanged, not that it should be.
+
+Also worth recording: the Fejes Tóth caveat is already on **main**, so that acceptance item was satisfied before #45 and does not depend on it.
+
+## What this means for the queue
+
+| WO | queue line | verified |
+|---|---|---|
+| WO-I0 | `verify R1b + S1 heads [own probes; full-tree skip list = 12]` | S1 = PASS and adopted; R1b = PASS at head, **not adopted**, one NO_SOURCE site uncovered |
+| WO-I2 | absent from section 3; log says COMPLETE 17:46 | nothing open to run |
+| WO-I1, WO-I3 | DONE | agree |
+
+If the queue is meant to carry a new WO-I2, it isn't in `dispatch/QUEUE.md` at `c319beb` — either it's on a newer commit than that, or the status block is stale. Point me at the commit or paste the block and I'll run it. For R1b I'd suggest the queue line become "adopted" only after #45 merges, and that `hexagonal_tessellation.value` get an R1b-N4 before it does.
+
+Raw logs are above; clones were read-only and left clean, nothing posted.
+
+4. INDUS, STILL OPEN
+WO-I0: Verify excerpt registry #371 and bee adoption #45
+NOTE: #371 landed as part of Simulators stack
+Verification status follows QUEUE.md
+STATUS: Waiting for Indus
+WO-I2: NEW, waiting, details in QUEUE.md
+WO-I1: DONE
+WO-I3: DONE and VERIFIED
+
+
+Both LID legs are green. Now the SIM leg — clone #371 head and find the excerpt gate.
+Probes and skip count are clean. Now the eq51_probe key collision — that's a real defect in my earlier table, so let me fix and re-run.
+Both LID legs are green, the SIM probes behave, and the eq51 keying bug is fixed — 13 rows was my defect, not the data's.
+
+## 1. LID — `run_all.py` on both heads
+
+`jsonschema` was installed for this run (`pip install jsonschema`, version **4.26.0**) — the `pin` leg prints `NOT_RUN` without it, so both results below depend on that install. Said plainly, as asked.
+
+```
+Interpreter: Python 3.12.16 (jsonschema 4.26.0 installed this session)
+Command: cd audit/2026-11-24/reference && python3 run_all.py
+
+--- MAIN 8740153 ---------------------------------------------------------
+874015311e429d1c357068e519036f2434f48fd3 Merge pull request #42 from JinnZ2/kimi/wo-r5-bee-sources-20261203
+pin PASS v0.1 vs 0.1.0 as received (Kimi): 0 problem(s)
+pin PASS v0.2 vs 0.1.0 as received (Kimi): 0 problem(s)
+pin PASS v0.3 vs 0.1.0+status_history as received + status_history: 0 problem(s)
+pin PASS v0.4 vs 0.3.0 adopted, frozen copy: 0 problem(s)
+pin PASS v0.5 vs 0.4.0 adopted, frozen copy: 0 problem(s)
+pin PASS v0.6 vs 0.5.0 adopted: 0 problem(s)
+trace PASS v0.1 historical (superseded by 0.2): stored findings reproduce: yes; ERROR 2 INFO 3; exit 1
+trace PASS v0.2 historical (superseded by 0.3): stored findings reproduce: yes; ERROR 2 INFO 6; exit 1
+trace PASS v0.3 historical (superseded by 0.4): stored findings reproduce: yes; ERROR 2 INFO 6; exit 1
+trace PASS v0.4 historical (superseded by 0.5): stored findings reproduce: yes; ERROR 0 INFO 7; exit 0
+trace PASS v0.5 historical (superseded by 0.6): stored findings reproduce: yes; ERROR 0 INFO 7; exit 0
+trace PASS v0.6 current: ERROR 0 INFO 7; exit 0; stored findings reproduce: yes
+shape PASS exactly one current trace: 1
+lines: 13 failing: 0
+EXIT: 0
+
+--- PR #45 HEAD ca3edf8 ------------------------------------------------
+ca3edf80321d007446b00fba2bf080bd7c24bb8b WO-R1b: WRONG_CITATION + correction-text and NO_SOURCE (WO-R5) notes beside bee; gate PASS (PROPOSED)
+pin PASS ×6 (identical to main, 0 problem(s) each)
+trace PASS v0.1... ERROR 2 INFO 3; exit 1
+trace PASS v0.2... ERROR 2 INFO 6; exit 1
+trace PASS v0.3... ERROR 2 INFO 6; exit 1
+trace PASS v0.4... ERROR 0 INFO 7; exit 0
+trace PASS v0.5... ERROR 0 INFO 7; exit 0
+trace PASS v0.6 current: ERROR 0 INFO 7; exit 0; stored findings reproduce: yes
+shape PASS exactly one current trace: 1
+lines: 13 failing: 0
+EXIT: 0
+```
+
+Both match the expectation exactly: **exit 0, ERROR 0 on the current trace, stored findings reproduce: yes.** Worth recording that this is a change of state, not a re-read of the same thing: at `9b6efd8b` (my earlier pre-baseline) the current trace gave `ERROR 1` and `stored findings reproduce: NO`, with the stored file asserting `missed: []` where the checker found `NO_CORRECTION`. The two heads you named are both past that repair.
+
+## 2. SIM — `discover` on #371 head
+
+```
+Interpreter: Python 3.12.16
+Repo: JinnZ2/Simulators @ 886180ed2f94a489ad6fe08addc7174cd70cc787 (PR #371, "WO-S1: excerpt exemption bound to a registry")
+Cmd: python3 -m unittest discover tests
+Ran: 212 tests in 139.534s
+Result: FAILED (failures=3, errors=1)
+Exit: 1
+
+ERROR: test_selftest_green (test_merge_silent_loss.TestMergeSilentLoss.test_selftest_green)
+FAIL: test_no_module_binds_a_toplevel_name_twice (test_compile_gate.EveryModuleCompiles)
+FAIL: test_no_redirect_names_a_target_that_is_missing (test_run_manifest.TestRedirectContract)
+FAIL: test_the_one_known_violation_is_pinned (test_run_manifest.TestRedirectContract)
+```
+
+Not green. Note what the registry *did* fix: `test_every_py_file_compiles` failed on main `f4efb0bc` and passes here — the 12 excerpt files no longer break the compile scan. The four reds above are the other pre-existing ones, unchanged by WO-S1.
+
+## 3. My three probes
+
+New file `excerpt_probes.py`; the probes are my own inputs, and it imports the repo's own `classify` / `is_excerpt` / `compile_one` / `load_registry` so the gate under test is theirs.
+
+```
+PROBES (root: a temp tree holding only these three files)
+P1 unregistered excerpt
+ path: probe_unregistered/excerpt.py
+ classify(): COMPILE
+ excerpt form?: True
+ compiles?: NO line 3: unexpected indent
+ VERDICT: RED
+P2 registered, 1 byte changed
+ path: blind-reader-void12/.../P1/cplay/axes.py
+ classify(): EXCERPT_CHANGED
+ excerpt form?: True
+ compiles?: NO line 3: unexpected indent
+ VERDICT: EXCERPT_CHANGED
+P3 excerpt-shaped, valid Python, registered
+ path: probe_valid/excerpt.py
+ classify(): COMPILE
+ excerpt form?: True
+ compiles?: yes
+ VERDICT: COMPILED_OK (not skipped, not red)
+```
+
+| probe | verdict | why |
+|---|---|---|
+| unregistered excerpt | **RED** | content alone no longer exempts; it is compiled like any other file and fails |
+| registered, 1 byte changed | **EXCERPT_CHANGED** | path matches, sha256 does not — its own failure, not a skip |
+| valid-Python excerpt-shaped, registered | **COMPILED_OK** | not skipped and not red |
+
+One thing to read carefully on P3: it **cannot** come out SKIP, and that is the gate working. Rule (4) requires the file *not* to compile; a file that is excerpt-shaped and still valid Python is compiled normally. So the correct answer to "what does a valid-Python excerpt-shaped file get" is `COMPILED_OK`, not one of the three names — I'm reporting the actual verdict rather than forcing it into the vocabulary. My P3 was registered with a matching hash, which is the strongest version of the case: it clears rules 1–3 and is still not skipped.
+
+## 4. Full-tree skip count — exactly 12
+
+```
+files scanned: 1563
+SKIP: 12
+EXCERPT_CHANGED: 0
+RED (compile fail): 0
+registry entries: 12
+registry entries NOT skipped: none
+skipped but not in registry: none
+EXACTLY 12: True
+
+ 1 blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/axes.py
+ 2 blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/closure.py
+ 3 blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/tokens.py
+ 4 blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P2/numcheck/check.py
+ 5 blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P3/calibration/expiry_register.py
+ 6 blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P3/calibration/unified_audit.py
+ 7 blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/axes.py
+ 8 blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/closure.py
+ 9 blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/tokens.py
+ 10 blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P2/numcheck/check.py
+ 11 blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P3/calibration/expiry_register.py
+ 12 blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P3/calibration/unified_audit.py
+```
+
+Twelve, one per registry entry, six from each packet version, no registry entry unaccounted for and no skip outside the registry.
+
+## 5. eq51_probe — the collision, fixed
+
+You were right, and it was worse than one collision: `(N, turns)` collided three times, so my "17-chain" table silently held 13 rows and three chains never appeared.
+
+- `(6,(1,2,3))` — m=4 and m=5
+- `(7,(1,2,3))` — m=4, m=5 **and** m=6 (three-way; last write won)
+- `(12,(1,3,5))` — m=4 and m=5
+
+Re-keyed by `(dimension, simplex_m, N, turns)`, all 17 appear. Both of Perplexity's cases confirm:
+
+```
+ 6D m=4 N=6 turns=[1, 2, 3] n=5 span=5 setting_ok=True coxeter=match -> MATCH
+ turn 1 theta= 30.000 deg cleared=-1.082467e-15 holds
+ turn 2 theta= 60.000 deg cleared=+1.332268e-15 holds
+ turn 3 theta= 90.000 deg cleared=-1.836970e-16 [VACUOUS theta=90]
+ 6D m=4 N=10 turns=[1, 3, 5] n=5 span=5 setting_ok=True coxeter=match -> MATCH
+ turn 1 theta= 18.000 deg cleared=+2.504906e-16 holds
+ turn 3 theta= 54.000 deg cleared=-1.789200e-17 holds
+ turn 5 theta= 90.000 deg cleared=-3.061617e-16 [VACUOUS theta=90]
+```
+
+Both hold, on every non-vacuous plane, at 1e-15 — consistent with #19. The survivors are unaffected, as you said: N=18 and both N=28 chains stay UNDECIDED on premise with arithmetic NO_MATCH, and **N=24 stays MATCH** (residuals 0.00e+00 on both non-vacuous planes, `1+sec d = 3+2√2`).
+
+One correction I owe you from the earlier return: the control I labelled "N=12 (1,3,5)" was the **m=5** chain (n=6, MATCH). The m=4 chain at the same N and turns is `n=5 span=6 → UNDECIDED`. So the old table's "N=12 → MATCH" row was right about a different chain than the label implied.
+
+Files: `excerpt_probes.py` and the corrected `eq51_probe.py` (v2, keyed by dimension/m/N/turns) are in the output. Nothing posted; all three clones were read-only and left clean.
+
+
+Both LID legs are green. Now the SIM leg — clone #371 head and find the excerpt gate.
+Probes and skip count are clean. Now the eq51_probe key collision — that's a real defect in my earlier table, so let me fix and re-run.
+Both LID legs are green, the SIM probes behave, and the eq51 keying bug is fixed — 13 rows was my defect, not the data's.
+
+## 1. LID — `run_all.py` on both heads
+
+`jsonschema` was installed for this run (`pip install jsonschema`, version **4.26.0**) — the `pin` leg prints `NOT_RUN` without it, so both results below depend on that install. Said plainly, as asked.
+
+```
+Interpreter: Python 3.12.16 (jsonschema 4.26.0 installed this session)
+Command: cd audit/2026-11-24/reference && python3 run_all.py
+
+--- MAIN 8740153 ---------------------------------------------------------
+874015311e429d1c357068e519036f2434f48fd3 Merge pull request #42 from JinnZ2/kimi/wo-r5-bee-sources-20261203
+pin PASS v0.1 vs 0.1.0 as received (Kimi): 0 problem(s)
+pin PASS v0.2 vs 0.1.0 as received (Kimi): 0 problem(s)
+pin PASS v0.3 vs 0.1.0+status_history as received + status_history: 0 problem(s)
+pin PASS v0.4 vs 0.3.0 adopted, frozen copy: 0 problem(s)
+pin PASS v0.5 vs 0.4.0 adopted, frozen copy: 0 problem(s)
+pin PASS v0.6 vs 0.5.0 adopted: 0 problem(s)
+trace PASS v0.1 historical (superseded by 0.2): stored findings reproduce: yes; ERROR 2 INFO 3; exit 1
+trace PASS v0.2 historical (superseded by 0.3): stored findings reproduce: yes; ERROR 2 INFO 6; exit 1
+trace PASS v0.3 historical (superseded by 0.4): stored findings reproduce: yes; ERROR 2 INFO 6; exit 1
+trace PASS v0.4 historical (superseded by 0.5): stored findings reproduce: yes; ERROR 0 INFO 7; exit 0
+trace PASS v0.5 historical (superseded by 0.6): stored findings reproduce: yes; ERROR 0 INFO 7; exit 0
+trace PASS v0.6 current: ERROR 0 INFO 7; exit 0; stored findings reproduce: yes
+shape PASS exactly one current trace: 1
+lines: 13 failing: 0
+EXIT: 0
+
+--- PR #45 HEAD ca3edf8 ------------------------------------------------
+ca3edf80321d007446b00fba2bf080bd7c24bb8b WO-R1b: WRONG_CITATION + correction-text and NO_SOURCE (WO-R5) notes beside bee; gate PASS (PROPOSED)
+pin PASS ×6 (identical to main, 0 problem(s) each)
+trace PASS v0.1... ERROR 2 INFO 3; exit 1
+trace PASS v0.2... ERROR 2 INFO 6; exit 1
+trace PASS v0.3... ERROR 2 INFO 6; exit 1
+trace PASS v0.4... ERROR 0 INFO 7; exit 0
+trace PASS v0.5... ERROR 0 INFO 7; exit 0
+trace PASS v0.6 current: ERROR 0 INFO 7; exit 0; stored findings reproduce: yes
+shape PASS exactly one current trace: 1
+lines: 13 failing: 0
+EXIT: 0
+```
+
+Both match the expectation exactly: **exit 0, ERROR 0 on the current trace, stored findings reproduce: yes.** Worth recording that this is a change of state, not a re-read of the same thing: at `9b6efd8b` (my earlier pre-baseline) the current trace gave `ERROR 1` and `stored findings reproduce: NO`, with the stored file asserting `missed: []` where the checker found `NO_CORRECTION`. The two heads you named are both past that repair.
+
+## 2. SIM — `discover` on #371 head
+
+```
+Interpreter: Python 3.12.16
+Repo: JinnZ2/Simulators @ 886180ed2f94a489ad6fe08addc7174cd70cc787 (PR #371, "WO-S1: excerpt exemption bound to a registry")
+Cmd: python3 -m unittest discover tests
+Ran: 212 tests in 139.534s
+Result: FAILED (failures=3, errors=1)
+Exit: 1
+
+ERROR: test_selftest_green (test_merge_silent_loss.TestMergeSilentLoss.test_selftest_green)
+FAIL: test_no_module_binds_a_toplevel_name_twice (test_compile_gate.EveryModuleCompiles)
+FAIL: test_no_redirect_names_a_target_that_is_missing (test_run_manifest.TestRedirectContract)
+FAIL: test_the_one_known_violation_is_pinned (test_run_manifest.TestRedirectContract)
+```
+
+Not green. Note what the registry *did* fix: `test_every_py_file_compiles` failed on main `f4efb0bc` and passes here — the 12 excerpt files no longer break the compile scan. The four reds above are the other pre-existing ones, unchanged by WO-S1.
+
+## 3. My three probes
+
+New file `excerpt_probes.py`; the probes are my own inputs, and it imports the repo's own `classify` / `is_excerpt` / `compile_one` / `load_registry` so the gate under test is theirs.
+
+```
+PROBES (root: a temp tree holding only these three files)
+P1 unregistered excerpt
+ path: probe_unregistered/excerpt.py
+ classify(): COMPILE
+ excerpt form?: True
+ compiles?: NO line 3: unexpected indent
+ VERDICT: RED
+P2 registered, 1 byte changed
+ path: blind-reader-void12/.../P1/cplay/axes.py
+ classify(): EXCERPT_CHANGED
+ excerpt form?: True
+ compiles?: NO line 3: unexpected indent
+ VERDICT: EXCERPT_CHANGED
+P3 excerpt-shaped, valid Python, registered
+ path: probe_valid/excerpt.py
+ classify(): COMPILE
+ excerpt form?: True
+ compiles?: yes
+ VERDICT: COMPILED_OK (not skipped, not red)
+```
+
+| probe | verdict | why |
+|---|---|---|
+| unregistered excerpt | **RED** | content alone no longer exempts; it is compiled like any other file and fails |
+| registered, 1 byte changed | **EXCERPT_CHANGED** | path matches, sha256 does not — its own failure, not a skip |
+| valid-Python excerpt-shaped, registered | **COMPILED_OK** | not skipped and not red |
+
+One thing to read carefully on P3: it **cannot** come out SKIP, and that is the gate working. Rule (4) requires the file *not* to compile; a file that is excerpt-shaped and still valid Python is compiled normally. So the correct answer to "what does a valid-Python excerpt-shaped file get" is `COMPILED_OK`, not one of the three names — I'm reporting the actual verdict rather than forcing it into the vocabulary. My P3 was registered with a matching hash, which is the strongest version of the case: it clears rules 1–3 and is still not skipped.
+
+## 4. Full-tree skip count — exactly 12
+
+```
+files scanned: 1563
+SKIP: 12
+EXCERPT_CHANGED: 0
+RED (compile fail): 0
+registry entries: 12
+registry entries NOT skipped: none
+skipped but not in registry: none
+EXACTLY 12: True
+
+ 1 blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/axes.py
+ 2 blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/closure.py
+ 3 blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P1/cplay/tokens.py
+ 4 blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P2/numcheck/check.py
+ 5 blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P3/calibration/expiry_register.py
+ 6 blind-reader-void12/studies/packets/grok_2026-11-19/packet/sources/P3/calibration/unified_audit.py
+ 7 blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/axes.py
+ 8 blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/closure.py
+ 9 blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P1/cplay/tokens.py
+ 10 blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P2/numcheck/check.py
+ 11 blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P3/calibration/expiry_register.py
+ 12 blind-reader-void12/studies/packets/grok_2026-11-19_v2/packet/sources/P3/calibration/unified_audit.py
+```
+
+Twelve, one per registry entry, six from each packet version, no registry entry unaccounted for and no skip outside the registry.
+
+## 5. eq51_probe — the collision, fixed
+
+You were right, and it was worse than one collision: `(N, turns)` collided three times, so my "17-chain" table silently held 13 rows and three chains never appeared.
+
+- `(6,(1,2,3))` — m=4 and m=5
+- `(7,(1,2,3))` — m=4, m=5 **and** m=6 (three-way; last write won)
+- `(12,(1,3,5))` — m=4 and m=5
+
+Re-keyed by `(dimension, simplex_m, N, turns)`, all 17 appear. Both of Perplexity's cases confirm:
+
+```
+ 6D m=4 N=6 turns=[1, 2, 3] n=5 span=5 setting_ok=True coxeter=match -> MATCH
+ turn 1 theta= 30.000 deg cleared=-1.082467e-15 holds
+ turn 2 theta= 60.000 deg cleared=+1.332268e-15 holds
+ turn 3 theta= 90.000 deg cleared=-1.836970e-16 [VACUOUS theta=90]
+ 6D m=4 N=10 turns=[1, 3, 5] n=5 span=5 setting_ok=True coxeter=match -> MATCH
+ turn 1 theta= 18.000 deg cleared=+2.504906e-16 holds
+ turn 3 theta= 54.000 deg cleared=-1.789200e-17 holds
+ turn 5 theta= 90.000 deg cleared=-3.061617e-16 [VACUOUS theta=90]
+```
+
+Both hold, on every non-vacuous plane, at 1e-15 — consistent with #19. The survivors are unaffected, as you said: N=18 and both N=28 chains stay UNDECIDED on premise with arithmetic NO_MATCH, and **N=24 stays MATCH** (residuals 0.00e+00 on both non-vacuous planes, `1+sec d = 3+2√2`).
+
+One correction I owe you from the earlier return: the control I labelled "N=12 (1,3,5)" was the **m=5** chain (n=6, MATCH). The m=4 chain at the same N and turns is `n=5 span=6 → UNDECIDED`. So the old table's "N=12 → MATCH" row was right about a different chain than the label implied.
+
+Files: `excerpt_probes.py` and the corrected `eq51_probe.py` (v2, keyed by dimension/m/N/turns) are in the output. Nothing posted; all three clones were read-only and left clean.
