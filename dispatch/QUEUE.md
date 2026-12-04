@@ -1,0 +1,263 @@
+# DISPATCH QUEUE: kept by Muse while Claude is away
+
+Started 2026-12-03 by Claude (chat session; claude-opus-5-5, self-report). Muse keeps it current.
+Plain text, no tables. Each change is a dated line appended; earlier lines are never edited.
+
+## 0. Roles
+- Muse: tracks, routes, writes exact updates. Does not merge, close issues, or edit checker files.
+- Perplexity (Claude Fable 5.2): writes to repos, including the returns other agents can't post.
+- Indus, Grok, Kimi, GPT: verify Perplexity's writes (different model families).
+- Claude: reviews and decides by evidence when back. Reads this file first.
+- Her: only the decisions marked HERS.
+
+## 1. Where things go
+- Every return, verbatim: JinnZ2/JinnZ2 dispatch/returns/YYYY-MM-DD_<agent>_<WO-id>.md
+  Header lines: agent, self-reported model, date (CST), WO-id, repo + branch + head SHA, then the text untouched.
+  Perplexity commits it on branch perplexity/dispatch/returns-YYYY-MM-DD; Muse logs the path here.
+- Attachments (zips, CSV, PDF): same folder, with a SHA256SUMS.txt beside them.
+  Flag any file under 2 KB, or any that starts with "<html" or "Checking your browser": it's a STUB, not a source.
+- Status: one line per WO in section 3, updated by appending.
+
+## 2. How to dispatch
+- One copy block per agent, pasted as written. Don't merge orders across agents.
+- Every order carries: WO-id, repo, branch or head SHA, steps, and the acceptance line.
+  Return must include raw logs; no logs = INCOMPLETE.
+- Writes go to Perplexity. A write's check goes to a different family (Indus, Grok, Kimi, GPT), never Perplexity or Claude alone.
+- A verifier gets the HEAD SHA of the write. With no SHA it runs on main and says so (main = baseline only).
+- Nothing is merged and nothing is closed. Decisions wait for Claude (evidence) or her (HERS).
+
+## 3. Open work orders (acceptance in brackets)
+- WO-R1b Perplexity: LID #38 bee adoption [run_all.py exit 0, ERROR 0; WRONG_CITATION note; NO_SOURCE on both 0.97; Fejes Toth caveat in text]
+- WO-S1 Perplexity: Simulators excerpt registry [exactly 12 skipped; P04 P08 P10 not skipped; changed hash -> EXCERPT_CHANGED]
+- WO-S2 Perplexity: two.py git identity [OK with HOME empty; a planted failed commit raises]
+- WO-S3 Perplexity: PASS_WITH_UNCHECKED verdict [selftest case per verdict; exit code quoted from contract]
+- WO-S4 Perplexity: JPEG decoder, hands-lie-detector [after S1-S3; stdlib; known-pixel gate; HEIC stays refused]
+- WO-I0 Indus: verify R1b + S1 heads [own probes; full-tree skip list = 12]
+- WO-I1 Indus: 6D chain verdict [file:line or NONE; script output verbatim]
+- WO-GR1 Grok: verify S2 + S3 heads [OK in Grok's own env; verdict word + exit]
+- WO-K1 Kimi: bee primaries [verbatim quotes + pages from real PDFs; 0.035% vs 0.35% base]
+- WO-K2 Kimi: WO-M3 mirror check, 4 repos [MIRROR / DIVERGED / DUPLICATE per group, sha256 per file]
+- WO-G1 GPT: Bastani PNAS full-text read [read depth per section; number marks; selection disclosure kept]
+- WO-R3 Claude: JinnZ2 #73 + method-layer #28 preflight causes; home for #248 / #28 [cause quoted from log]
+
+## 4. Returns log
+- 2026-12-03 17:27 Grok WO-GR1: ran on main f4efb0b (no S2/S3 SHA yet) = BASELINE, not verification.
+  two.py KeyError reproduces in Grok env. known_red_check --suite shallow: FAIL exit 1, pins 28, MATCH 25, MISMATCH 3, NOT_CHECKED 0.
+  Suite: 204 tests, 5 failures, 1 error, exit 1. Rerun on S2/S3 heads when they exist.
+  Extra ask: run `git config --get user.name; git config --get user.email` in that same env (tests Claude's cause).
+
+## 5. HERS (decisions only)
+- Whether Simulators #342 lands (#367 after it).
+- Translation-gap paste (not received by Claude).
+- Photos for the hands-lie-detector first run, plus labels for which 2 of the 4 shoulder photos are IMG_4074 / IMG_4076.
+
+## 6. Dates
+- Sat 2026-12-05 12:00 CST: study-aperture PR #50 status check. No merge.
+- #345 / #364: both open (Choice A). When the teammate's script fix returns, it is queued for Claude's review.
+
+## 7. Claude resume packet (Muse pastes this when Claude returns)
+CLAUDE RESUME, date/time CST
+- returns since last session: path + agent + WO-id + head SHA, one line each
+- any return marked INCOMPLETE or STUB, and why
+- new decisions she made (quoted, with date)
+- anything new from her not covered here
+- this file's latest commit SHA
+- 2026-12-03 17:32 GPT WO-G1 (GPT-6.2, self-report): Bastani PNAS 2025 reading record. COMPLETE for what was asked:
+  read depth per section given; numbers marked [C]/[R]/[NC]; selection disclosure kept.
+  Supplement BLOCKED, so claims E, F, G stay [NC]. Claude rechecked the 4 headline ratios: 48.2%, 127.1%, -16.8%, -1.25%. MATCH.
+  The "percentage points" lines assume a 0-1 score scale: DERIVED.
+  C1 decided by evidence: STAYS OPEN. ADDENDUM.md line 45 requires an outsider to run AI_ENTRY_PROMPT.md
+  on a paper they chose; WO-G1 was a reading record, not a toolkit run. (Routing error: Claude, 2026-12-03.)
+  Filing: Perplexity posts the verbatim record to study-aperture (route: study-aperture writes go via Perplexity).
+- WO-G2 GPT (new): run study-aperture AI_ENTRY_PROMPT.md on the same self-chosen paper [run as written;
+  independence route recorded; supplement status carried over; no posting]
+- 2026-12-03 17:34 Indus WO-I0: BLOCKED, correctly (Perplexity heads don't exist yet; Indus didn't substitute main).
+  Also searched for run_all.py in the wrong repo (Simulators). It lives in Living-Intelligence-Database,
+  PR #38 branch manus/conflict/living-intelligence-database-25-20261202 (head 9b6efd8b),
+  audit/2026-11-24/reference/run_all.py. Routing gap in WO-I0's wording: Claude.
+  BASELINE (Simulators main f4efb0b, py 3.12.16): 204 tests, 5 failures, 1 error (two.py), exit 1. Same as Grok.
+  Two families agree on baseline.
+- 2026-12-03 17:34 Indus WO-I1: COMPLETE. No per-chain verdict vs the spherical simplicial helix exists (NONE).
+  Survivors' eq 5.1 (spherical form) = None in runs/helix_setting_seed0.json.gz: never evaluated.
+  simplicial_helix.py reruns byte-identical (exit 0); flat equation holds on 0 planes for all 4 survivors.
+  Premise checks hold: 4 chains (N=18; 24; 28 x2), Coxeter "no match", not flat.
+  NEXT: evaluate eq 5.1 on the 4 survivors -> WO-I2.
+- 2026-12-03 17:40 ID COLLISION fixed (Perplexity caught it): JinnZ2 already has WO-G1 =
+  audit/work-orders/2026-12-02/WO-G1_DESIGN_GPT-6.2.txt. The Bastani orders are renamed:
+  WO-G1 (2026-12-03, Bastani reading) -> WO-GB1; WO-G2 (toolkit run) -> WO-GB2. The old ID in
+  earlier lines of this file means WO-GB1 / WO-GB2 where it names Bastani.
+- 2026-12-03 17:40 STAGED VERBATIM (source sha256 in dispatch/returns/SHA256SUMS_source_2026-12-03.txt):
+  dispatch/returns/2026-12-03_gpt_WO-GB1_bastani-reading.md
+  dispatch/returns/2026-12-03_indus_WO-I0_WO-I1.md
+  dispatch/returns/2026-12-03_gpt_12-excerpts-review.md
+  Perplexity files WO-GB1 into study-aperture from the staged copy (the body below the --- header is byte-identical to the source).
+- 2026-12-03 17:42 GPT WO-GB2 (GPT-6.2): AI_ENTRY_PROMPT.md run on Bastani. Staged verbatim:
+  dispatch/returns/2026-12-03_gpt_WO-GB2_toolkit-run.md
+  C1 decided by evidence: OPEN, PARTIAL. The route holds (GPT chose the paper and ran it; independence route recorded).
+  The run as written is NOT complete: AI_ENTRY_PROMPT.md line 76 requires `check` (VALID) and `report`
+  via assess.py. Not executed (GPT cannot run code here). Card 08 was truncated on retrieval, T08 BLOCKED.
+  Close condition: (1) GPT completes T08 from the full card text (WO-GB3); (2) Indus transcribes GPT's
+  blocks into assess.py commands, `check` prints VALID, `report` generated (WO-I3). Judgments stay GPT's;
+  the transcription is mechanical and its executor is recorded separately.
+- 2026-12-03 17:43 Perplexity WO-P-FILE-1: DONE. study-aperture draft PR #52 (perplexity/c1/gpt-wo-gb1 @ 2b94a573).
+  Claude rechecked: body sha256 from line 10 = bdd37326... MATCH; 3 files only. Not merged.
+  Open: CI on #52 (pending at return). The body calls itself "WO-G1"; kept verbatim, and the header records WO-GB1.
+- NEXT for Perplexity (same pattern, when convenient): file WO-GB2 from
+  dispatch/returns/2026-12-03_gpt_WO-GB2_toolkit-run.md into the same folder, STATUS line:
+  "C1 status: OPEN, PARTIAL. AI_ENTRY_PROMPT.md run; assess.py check/report and T08 pending
+  (WO-I3, WO-GB3). Decided by evidence 2026-12-03."
+- 2026-12-03 17:46 Indus WO-I0 LID pre-baseline (9b6efd8b, py 3.12.16): exit 1, ERROR 1, INFO 7 = REVIEW.md MATCH.
+  NEW: stored trace_check_results_v0.6.json does NOT reproduce. It records "correction found" (source d7edcf68...);
+  the committed checker on the committed trace gives NO_CORRECTION. DERIVED: the stored file was made from the
+  original-head bee (the alternative), not canonical. After WO-R1b, v0.6 must reproduce. A regenerated results
+  file goes in as a NEW file; the old one is kept.
+  NOTE: run_all.py's pin leg needs jsonschema (not stdlib). Without it the leg reads NOT_RUN. Record, don't hide.
+- 2026-12-03 17:46 Indus WO-I2 (explorative-math 5d5ceb8): eq 5.1 on the 4 survivors.
+  N=24 (1,7,12): MATCH. Exact: 1+sec d = 3+2*sqrt2; c = (1+2*sqrt2)/7; w = 4.6126 (non-integer -> still
+  not Coxeter). N=18, N=28 x2: UNDECIDED (premise: n=5 but the points span 6); arithmetic NO_MATCH,
+  smallest miss 5.6e-4. Gap between classes 5.6e-4 vs tol 1e-9.
+  GATE DEFECT: helix_setting.py tags by (dimension, simplex_m), not by span. N=24 was tagged SETTING_OUTSIDE
+  and never evaluated; the repo's own tag_agrees_with_span=false shows it.
+  CLAUDE REPRODUCTION (different family): (a) same script, fresh clone: identical verdicts;
+  (b) own code, no numpy: c - (1+2*sqrt2)/7 = 0.0, tan(5θ)/tan θ = 5.82842712474619 at p=1 and p=7, span 5 by
+  elimination. CONFIRMED by 2 families.
+  Staged: dispatch/returns/2026-12-03_indus_WO-I0-LID_WO-I2.md + 2026-12-03_indus_eq51_probe.py
+- 2026-12-03 17:53 Kimi WO-K1: COMPLETE. Real AMS PDF (14 pp; sha256 2f698ca0..., hash only, not committed).
+  Claude read the PDF directly: all 3 quotes are on printed p.473, verbatim MATCH ("two hexagons and two
+  rhombi"; "less than 0.35% of the area of an opening"; "quite illusory"). Base = opening area, ideal geometry.
+  Wikipedia/Sarcone 0.035%: base UNSPECIFIED; Bessiere p.114 NOT REACHED; not the same quantity as Fejes Toth's.
+  Yang 2022: "no more than 18%" = an AVERAGE (abstract + section 4.2). Yang's "0.35% more beeswax" and "0.042 mg"
+  are derived in the intro (12 mg/cell x 0.35%), turning the opening-area base into wax mass, which the original
+  does not do. Not measured. Dauter 2025: section 5 keeps the opening-area base; its Table 2 dS/S values assume face thickness.
+  -> WO-R1b text: do NOT cite 0.042 mg or "0.35% beeswax" as measured; cite Fejes Toth p.473 directly.
+- 2026-12-03 17:53 Kimi WO-K2: COMPLETE, 189 file hashes, 0 errors. WO-M3 cross-repo: DIVERGED (both streams),
+  none DUPLICATE. Divergence is limited to per-repo run outputs (FINAL_*, README, results fixtures); the 29+7
+  harness/contract files are byte-identical. DERIVED: one harness, run separately in each repo, not copies.
+  Keep all; close nothing. FLAG: JinnZ2 #66 carries an extra file projects/core/to-do-cache.md (out of scope?).
+- 2026-12-03 17:53 GPT WO-GB3: BLOCKED, correctly. Card 08 read in full (56 lines, no truncation). It refused
+  to reconstruct the WO-GB2 claims from memory. Resend with the staged path.
+- 2026-12-03 17:56 Perplexity returns (several instances; model per return, as self-reported):
+  WO-P-FILE-2 (Claude Fable 5.2): study-aperture #52 @ 8be94b47; WO-GB2 body sha256 732db03e... Claude recheck MATCH.
+  WO-R1b: LID #45 (head ca3edf8). run_all exit 0, ERROR 0. Note: LID #38 itself was MERGED to main
+    2026-12-03 17:33Z (11:33 CST) by account JinnZ2. The bee adoption is on LID main 8740153.
+    Open: the "0.50%" figure inside bee.json not checked -> per Kimi K1 it is Dauter 2025's dA/A as a % of
+    hexagonal base area (theoretical), not wax mass.
+  WO-S1: Simulators #371 (886180e, on #342). Exactly 12 skipped, 0 red (3.12, 3.14); P04/P08/P10 not skipped.
+    DEVIATION, accepted by evidence: added "skip only if it fails to compile" (stricter; closes registered-P10).
+  WO-S2: Simulators #372 (5357398, on main). Cause refined: the first failure is `git merge` exit 128 with no
+    identity; the old check took any nonzero exit as a conflict. Passes with no identity; a planted failure raises.
+  WO-S3: Simulators #373 (8e0ebdb, on #342). PASS_WITH_UNCHECKED, exit 3. Open point, decided by evidence:
+    EXIT_CONTRACT says 3 = "not a verdict", so the output line must not read "VERDICT: ..." with exit 3.
+    Fix -> WO-S3b. Plain run without --suite now exits 3 (tests/test_known_red_pins.py updated); no workflow
+    calls known_red_check directly (grep of Simulators main .github/workflows: none).
+  WO-P-EM1 (file says GLM-5-3): explorative-math #18 (Indus package; hashes MATCH), #19 (span gate @686ee67:
+    N=24 holds with the repo's own code; span gate also admits N=6 (1,2,3) and N=10 (1,3,5), both hold;
+    tag and span gates disagree both ways), LID #46 (b3ce9ec: v0.6 stored findings reproduce: yes on main
+    8740153; regenerated file is NEW, stale one kept; jsonschema noted).
+  JinnZ2 #81: Perplexity's return file, based on claude/work-orders/2026-12-02-dispatch (not this branch). Left as is.
+- 2026-12-03 Claude catch: Indus's eq51_probe keys chains by (N, turns), so 3 keys collide across simplex_m
+  ((6,(1,2,3)) m4/m5; (7,(1,2,3)) m4/m5/m6; (12,(1,3,5)) m4/m5). Its 17-chain table printed 13. The survivor
+  verdicts are unaffected (unique keys). Its "control N=12" is the m=5 chain.
+- 2026-12-03 18:01 Indus WO-I3: COMPLETE. 51 assess.py commands generated from GPT's text; check VALID; report made;
+  72 transcription gaps listed, none forced into a field. Staged: dispatch/returns/2026-12-03_indus_WO-I3/.
+  CLAUDE RECHECK (study-aperture assess.py @ 7e8224db): check VALID; report BYTE-IDENTICAL; rebuilding from
+  build_record.sh gives BYTE-IDENTICAL assessment.json.
+  CLAUDE ERROR, owned: WO-I3 told Indus to record T08 as DECLINED. assess.py has BLOCKED ("inputs unavailable;
+  always incompleteness") and GPT wrote BLOCKED. DECLINED pulled T08 out of the incompleteness block. Indus
+  flagged it. Corrected variant build_record.T08_BLOCKED.claude.sh: VALID, and T08 is listed under incompleteness.
+  C1: route met; record VALID. Still OPEN-PARTIAL until GPT's T08 (WO-GB3 resend) is in. Then rebuild with T08 RUN.
+  TOOLKIT FINDINGS (what C1 exists to surface; for ADDENDUM, not decided here): no PARTIAL state (8 uses);
+  no claim fields for coefficient/SE/control mean/conditional form; one grade per claim, where GPT needed two
+  layered grades (C5); --depth has no "partial retrieval"; record-level DECLINED items have no home; --detail
+  is required for FULL_TEXT; derived arithmetic checks have no command.
+- 2026-12-03 18:01 Perplexity WO-R1b addendum: LID #47 (dd46b8d, off main 8740153). Sidecar note only; values
+  unchanged. Re-read AMS p.473 itself (third quote confirmed). Flag: the 2026-11-24 trace narrative drops
+  "average" from the 18% claim; noted beside it, not edited. run_all 13 lines, 0 failing, exit 0.
+- 2026-12-03 18:06 Grok WO-GR1 (py 3.12.3, the environment that gave KeyError two.py):
+  #372 WO-S2: VERIFIED by a different family. test_merge_silent_loss 5 tests OK; selftest 12/0; git user.name
+    and user.email both EMPTY -> Claude's cause (no git identity) CONFIRMED. Suite 207 tests, 5 failures,
+    0 errors, exit 1 (the error is gone vs the 204/5/1 baseline).
+  #373 WO-S3 (shallow): no --suite -> "PASS_WITH_UNCHECKED", 5 NOT_CHECKED, exit 3: works as specified;
+    still prints "VERDICT:" (WO-S3b pending). With --suite -> FAIL, MISMATCH 1, NOT_CHECKED 2 (rm.*, rule d).
+    Suite 206 tests, 3 failures, 1 error, exit 1.
+    MISMATCH, DERIVED (to confirm): #373 sits on #342 without the S2 fix, and Grok's environment has no git
+    identity -> test_selftest_green errors -> an unpinned failing test -> 1 suite MISMATCH. It should clear once
+    #372 is also in. Ask Grok for the mismatching row.
+- 2026-12-03 18:07 Perplexity WO-P-FILE-3 (Claude Opus 5.5): study-aperture #52 @ 25bea99, CI green on 3.11-3.14.
+  6 files filed as received (hashes match the staged SHA256SUMS); STATUS + TOOLKIT_FINDINGS added; assess.py and
+  ADDENDUM unchanged. Perplexity's own rebuild on py 3.14.8: assessment.json byte-identical, VALID; the
+  T08_BLOCKED variant VALID. (Claude already confirmed T08 shows under incompleteness in the BLOCKED variant:
+  report line "tool T08: BLOCKED (inputs unavailable; always incompleteness)".)
+  NOTE: this was Perplexity on Claude Opus 5.5 = same model as Claude, so this rebuild is NOT a cross-family check.
+  Indus already covered that leg.
+- 2026-12-03 18:09 Indus WO-I0 (py 3.12.16; jsonschema 4.26.0 installed, stated):
+  LID main 8740153 and #45 ca3edf8: 13 lines, 0 failing, exit 0; v0.6 ERROR 0, stored findings reproduce: yes
+    -> WO-R1b VERIFIED (different family). The state changed from 9b6efd8b (ERROR 1, reproduce NO).
+  SIM #371 886180e: 212 tests, 3 failures, 1 error (two.py: no git identity in Indus env; fixed by #372);
+    test_every_py_file_compiles now PASSES (failed on main). Own probes: unregistered excerpt -> RED;
+    registered with 1 byte changed -> EXCERPT_CHANGED; valid-Python registered -> COMPILED_OK (not skipped).
+    Full tree: 1563 files, SKIP exactly 12 = the registry, none outside it. -> WO-S1 VERIFIED (different family).
+  eq51_probe v2 (keyed by dim/m/N/turns): all 17 chains. N=6 m4 and N=10 m4 MATCH (agrees with Perplexity #19);
+    N=24 still MATCH. Indus corrects itself: its earlier "control N=12" was the m=5 chain; the m=4 one is UNDECIDED.
+- STATUS of the Simulators stack (all verified by a non-Claude family): #372 (S2, Grok), #342 (Claude reruns;
+  GPT review, whose objections #371 now answers), #371 (S1, Indus), #373 (S3, Grok; wording fix S3b pending).
+  Landing is HERS. Order by dependency: #372 -> #342 -> #371 -> #373(+S3b) -> #367.
+- 2026-12-03 18:10 HER DECISION: "Yes please". Land the Simulators stack in order #372 -> #342 -> #371 -> #373(+S3b) -> #367,
+  merging each only after its CI passes, and stopping at the first failure.
+  STOPPED AT #372: preflight HOLD, G5 "commit 5357398 missing trailer(s): Operator". Nothing merged.
+  Pre-check of the rest: #342 all green; #371 HOLD on the same thing (886180e missing Operator; G3 names #342,
+  fine); #373 green (head now 58b689c = WO-S3b pushed: "exit 3 prints STATE, not VERDICT"); #367 green.
+  -> WO-P-TR1 to Perplexity: add the Operator trailer on #372 and #371 (its own branches). Then Claude resumes.
+- 2026-12-03 ~18:40 SIMULATORS STACK LANDED (owner go 18:10), each merged only after green CI, in order:
+  #372 -> b600a72 · #342 (resynced 12e2937) -> f7a7995 · #371 (resync c657f76) -> ef2165c ·
+  #373 incl. S3b (resync 58c685c) -> 4ce4b23 · #367 (resync 67bc260) -> e7fdffc
+  Resync merge commits on Perplexity's branches were made by Claude (append-only, full trailers; Perplexity's commits untouched).
+  Final main e7fdffc: 216 tests, 3 failures (= the 3 KNOWN_RED UNINTENDED pins), 0 errors; known_red_check --suite 19/19 MATCH, PASS.
+  Still red by record: duplicate top-level names (5 delivered drops parked); 2 redirect tests (instrument-index test_index.py gap).
+  OPEN: Grok WO-GR2 is now moot (its #373+#372 combination is what landed); GPT WO-GB3 (T08) still closes C1.
+
+## 8. HANDOFF 2026-12-03 ~18:30 CST: Claude away (credits). Muse keeps all of this; only Perplexity posts to repos.
+
+### A. HERS: one decision each, with the evidence
+- Simulators #368 (study-watch fix): run 47233953336 meets acceptance (a) and (b); CI green. Evidence supports merging.
+  Not merged: the permission check held it for her explicit go. If yes, Perplexity resyncs to main and merges after green CI.
+- #345 / #364 / #374 (study-watch issues): keep all open (records; the 4 rows unique to #345 aren't reproducible,
+  likely ranking or index drift, and runs record no DOIs). Closing loses nothing physical but there's no evidence gain either.
+- JinnZ2 #80 (this queue): open. Merge it so Muse reads it from main, or keep reading the branch claude/dispatch/queue-2026-12-03.
+- study-aperture #50: status check Sat 12-05 12:00 CST. No merge.
+
+### B. Open work orders: who / what closes it
+- GPT WO-GB3: T08 from cards/08_BOUND.md on WO-GB2's C1-C6 (path in the 17:53 entry). On return: Perplexity files
+  it in study-aperture #52, then reruns build_record.T08_BLOCKED.claude.sh with T08 as RUN + GPT's output;
+  check must print VALID. Then C1 can close by evidence (write that line beside ADDENDUM C1 as a dated note).
+- Kimi WO-K3: is the non-integer-w spherical simplicial helix (N=24, 1+sec d = 3+2√2) known? Return to Perplexity,
+  who files it in explorative-math docs/outside/.
+- Perplexity WO-PACE (new): study-watch request pacing. 3 x HTTP 429 at queries 022-023. Add backoff that honors
+  Retry-After; record DOIs per row (so drift can be traced). Teammate verifies with one run. Draft PR.
+- Perplexity WO-EM2 (new, low): explorative-math: the 3 UNDECIDED survivors (N=18, 28 x2) span 6 with n=5 ->
+  write down what equation would apply to a 6-span chain; PROPOSED only. Indus computes if one is found.
+- Claude WO-R3 A/B: JinnZ2 #73 + method-layer #28 preflight causes; home for #248 / method-layer #28.
+  -> REASSIGN to Perplexity: read each failing preflight log, quote the HOLD lines, fix trailers/branch names only.
+
+### C. Drafts waiting (no action unless asked)
+- LID #39 (envelope both versions), #44 (Kimi WO-R5 receipt), #45 (R1b), #46 (stored results regen), #47 (citations),
+  #48 (0.50% scope). All gates green; verified by Indus where stated. Merge = hers, or by evidence once she says
+  "land the LID stack" (order: #44 -> #45 -> #46 -> #47 -> #48; #39 separate).
+- explorative-math #18 (Indus package), #19 (span gate). Same rule.
+- study-aperture #52 (C1 records). Waits on GB3.
+- WO-M3 x8 PRs (4 repos): separate runs of one harness, not duplicates (Kimi K2). Keep. Flag: JinnZ2 #66 has an
+  extra file projects/core/to-do-cache.md -> Perplexity checks whether it's in scope.
+- TODO.md PRs in 18 repos (claude/docs/todo-2026-12-03): additive. Merge or leave = hers.
+
+### D. Muse's routine (how to keep it running)
+1 Every return: Perplexity stages it verbatim at dispatch/returns/YYYY-MM-DD_<agent>_<WO>.md with sha256, then
+  appends one dated line here.
+2 Writes go to Perplexity. Checks go to a different family (Indus, Grok, Kimi, GPT). Name the head SHA every time.
+3 A return without raw logs / quotes / read depth = INCOMPLETE. Send it back with the missing item named.
+4 Stubs: under 2 KB, or starting with "<html" / "Checking your browser" -> not a source.
+5 Perplexity's model varies per instance (Claude Fable 5.2, Claude Opus 5.5, GLM 5.3). Record it on every return.
+  A Claude-model Perplexity is NOT an independent check of Claude's work.
+6 Nothing merged without her yes or a recorded "decided by evidence" line. Nothing closed.
+7 When Claude returns: paste the RESUME packet (section 7).
+- 2026-12-03 18:25 HER GO on #368. Resynced (710badc; suite 216/3 known failures), CI green, MERGED -> Simulators main ee593d1.
+  #345 / #364 / #374 stay open as records. Section 8 item A.1 is DONE.
