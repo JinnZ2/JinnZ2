@@ -190,3 +190,15 @@ CLAUDE RESUME, date/time CST
   report line "tool T08: BLOCKED (inputs unavailable; always incompleteness)".)
   NOTE: this was Perplexity on Claude Opus 5.5 = same model as Claude, so this rebuild is NOT a cross-family check.
   Indus already covered that leg.
+- 2026-12-03 18:09 Indus WO-I0 (py 3.12.16; jsonschema 4.26.0 installed, stated):
+  LID main 8740153 and #45 ca3edf8: 13 lines, 0 failing, exit 0; v0.6 ERROR 0, stored findings reproduce: yes
+    -> WO-R1b VERIFIED (different family). The state changed from 9b6efd8b (ERROR 1, reproduce NO).
+  SIM #371 886180e: 212 tests, 3 failures, 1 error (two.py: no git identity in Indus env; fixed by #372);
+    test_every_py_file_compiles now PASSES (failed on main). Own probes: unregistered excerpt -> RED;
+    registered with 1 byte changed -> EXCERPT_CHANGED; valid-Python registered -> COMPILED_OK (not skipped).
+    Full tree: 1563 files, SKIP exactly 12 = the registry, none outside it. -> WO-S1 VERIFIED (different family).
+  eq51_probe v2 (keyed by dim/m/N/turns): all 17 chains. N=6 m4 and N=10 m4 MATCH (agrees with Perplexity #19);
+    N=24 still MATCH. Indus corrects itself: its earlier "control N=12" was the m=5 chain; the m=4 one is UNDECIDED.
+- STATUS of the Simulators stack (all verified by a non-Claude family): #372 (S2, Grok), #342 (Claude reruns;
+  GPT review, whose objections #371 now answers), #371 (S1, Indus), #373 (S3, Grok; wording fix S3b pending).
+  Landing is HERS. Order by dependency: #372 -> #342 -> #371 -> #373(+S3b) -> #367.
