@@ -259,3 +259,5 @@ CLAUDE RESUME, date/time CST
   A Claude-model Perplexity is NOT an independent check of Claude's work.
 6 Nothing merged without her yes or a recorded "decided by evidence" line. Nothing closed.
 7 When Claude returns: paste the RESUME packet (section 7).
+- 2026-12-03 18:25 HER GO on #368. Resynced (710badc; suite 216/3 known failures), CI green, MERGED -> Simulators main ee593d1.
+  #345 / #364 / #374 stay open as records. Section 8 item A.1 is DONE.
