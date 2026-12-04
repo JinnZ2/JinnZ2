@@ -208,3 +208,10 @@ CLAUDE RESUME, date/time CST
   Pre-check of the rest: #342 all green; #371 HOLD on the same thing (886180e missing Operator; G3 names #342,
   fine); #373 green (head now 58b689c = WO-S3b pushed: "exit 3 prints STATE, not VERDICT"); #367 green.
   -> WO-P-TR1 to Perplexity: add the Operator trailer on #372 and #371 (its own branches). Then Claude resumes.
+- 2026-12-03 ~18:40 SIMULATORS STACK LANDED (owner go 18:10), each merged only after green CI, in order:
+  #372 -> b600a72 · #342 (resynced 12e2937) -> f7a7995 · #371 (resync c657f76) -> ef2165c ·
+  #373 incl. S3b (resync 58c685c) -> 4ce4b23 · #367 (resync 67bc260) -> e7fdffc
+  Resync merge commits on Perplexity's branches were made by Claude (append-only, full trailers; Perplexity's commits untouched).
+  Final main e7fdffc: 216 tests, 3 failures (= the 3 KNOWN_RED UNINTENDED pins), 0 errors; known_red_check --suite 19/19 MATCH, PASS.
+  Still red by record: duplicate top-level names (5 delivered drops parked); 2 redirect tests (instrument-index test_index.py gap).
+  OPEN: Grok WO-GR2 is now moot (its #373+#372 combination is what landed); GPT WO-GB3 (T08) still closes C1.
