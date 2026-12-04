@@ -183,3 +183,10 @@ CLAUDE RESUME, date/time CST
     MISMATCH, DERIVED (to confirm): #373 sits on #342 without the S2 fix, and Grok's environment has no git
     identity -> test_selftest_green errors -> an unpinned failing test -> 1 suite MISMATCH. It should clear once
     #372 is also in. Ask Grok for the mismatching row.
+- 2026-12-03 18:07 Perplexity WO-P-FILE-3 (Claude Opus 5.5): study-aperture #52 @ 25bea99, CI green on 3.11-3.14.
+  6 files filed as received (hashes match the staged SHA256SUMS); STATUS + TOOLKIT_FINDINGS added; assess.py and
+  ADDENDUM unchanged. Perplexity's own rebuild on py 3.14.8: assessment.json byte-identical, VALID; the
+  T08_BLOCKED variant VALID. (Claude already confirmed T08 shows under incompleteness in the BLOCKED variant:
+  report line "tool T08: BLOCKED (inputs unavailable; always incompleteness)".)
+  NOTE: this was Perplexity on Claude Opus 5.5 = same model as Claude, so this rebuild is NOT a cross-family check.
+  Indus already covered that leg.
