@@ -98,6 +98,14 @@ blocked door (queue)          no                         everyone behind it: man
                                                          An automated truck is assigned one door
                                                          and has no choice of another (owner, voice
                                                          14:50); a driver can sometimes ask for one
+door reassignment, if         no                         the machine and the network: the timeout  UNKNOWN
+programmed (physical +                                   is spent waiting in line (idling, fuel,
+coordination)                                            holding temperature); then a link out
+                                                         (satellite or cell) to the scheduling
+                                                         software, handshakes, authorization,
+                                                         re-establishing, and verifying again at
+                                                         the second door: each step is energy and
+                                                         a new place to fail (owner, voice 14:51)
 machine waiting in heat        no                         the machine and the load: at 100 degrees,  UNKNOWN
 (physical)                                               heat radiates up from the asphalt or
                                                          concrete under the dock (owner, voice
@@ -479,3 +487,10 @@ actually does to the truck." And: "many of these places only have one dock door 
 you are a machine, okay, and you are automated, you are assigned a dock door. That door. You do not
 get a choice to go to another door." Rows added: machine waiting in heat; the assigned door under
 blocked door.
+Owner, voice 14:51: "if you have to go in to program uh, the option to get to another door after
+waiting X amount of time, then you're still waiting there in line, idling, wasting gas, or sitting
+there, maintaining that, plus adding the additional cost of having to set up the satellite to get in
+touch with whatever uh, software program to make sure those handshakes come through and then you get
+authorization and then you reestablish and, and uh, verify your authorization and then verify it at
+the second dock so all of that is an additional ... additional cost as well." Row added: door
+reassignment, if programmed.
