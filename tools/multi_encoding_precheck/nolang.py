@@ -14,11 +14,17 @@ A formal record (one per claim):
   {"id", "inputs": {name: {"value": "7000", "unit": "USD/t", "anchor": "path@commit: quote"}},
    "expr": [op, arg, arg],            ops: mul, div, add, sub, pow (exponent an integer), ratio
                                        args: an input name, a number string, or a nested expr
-   "claimed": {"value": "70", "unit": "USD/kg"},
+   "claimed": {"value": "70", "unit": "USD/kg", "relation": "eq"},   relation: eq (default) |
+                                       gt | lt | ge | le  ("more than 2" is gt 2, not eq 2 with a
+                                       tolerance; WO-X9: four families had four workarounds)
    "tolerance": "0.05"}               relative; "0" means exact
 Units: products of base symbols with integer exponents, written like "USD/t", "kg*m/s^2", "1".
 Conversions are explicit inputs (e.g. "kg_per_t": {"value": "1000", "unit": "kg/t"}); nothing is
 converted silently.
+
+The tolerance must be a number >= 0. It applies only to relation eq; with gt / lt / ge / le
+it must be 0 or absent, and a relative tolerance on a claimed 0 is undefined (both
+NOT_EVALUATED, WO-X10). NOT_EVALUATED is never counted as a pass or as "not false".
 
 Verdicts, two separate layers, never merged:
   dimensions  DIM_MATCH | DIM_MISMATCH
@@ -91,10 +97,30 @@ def check(rec):
     want, wu = Fraction(rec["claimed"]["value"]), unit(rec["claimed"].get("unit"))
     if gu != wu:
         return "DIM_MISMATCH", "NOT_EVALUATED", f"computed unit {gu} vs claimed {wu}"
-    tol = Fraction(rec.get("tolerance", "0"))
+    rel = rec["claimed"].get("relation", "eq")
+    # WO-X10 (Indus, GPT): the tolerance is validated on every path, never dropped silently
+    try:
+        tol = Fraction(str(rec.get("tolerance", "0")))
+    except (ValueError, ZeroDivisionError):
+        return "DIM_MATCH", "NOT_EVALUATED", f"tolerance {rec.get('tolerance')!r} is not a number"
+    if tol < 0:
+        return "DIM_MATCH", "NOT_EVALUATED", f"tolerance {rec.get('tolerance')!r} is negative"
+    if rel != "eq":
+        ok = {"gt": got > want, "lt": got < want, "ge": got >= want, "le": got <= want}.get(rel)
+        if ok is None:
+            return "DIM_MATCH", "NOT_EVALUATED", f"relation {rel!r} not in eq, gt, lt, ge, le"
+        if tol != 0:
+            return "DIM_MATCH", "NOT_EVALUATED", (
+                f"tolerance {rec.get('tolerance')!r} with relation {rel!r}: a band on a bound "
+                "changes the claim; write tolerance 0 or leave it out, or move the bound")
+        return "DIM_MATCH", "VALUE_MATCH" if ok else "VALUE_MISMATCH", \
+            f"computed {float(got):.6g} {rel} {float(want):.6g}: {ok} (exact)"
+    if want == 0 and tol != 0:
+        return "DIM_MATCH", "NOT_EVALUATED", (
+            "claimed 0 with a relative tolerance: undefined (Indus, WO-X10); use tolerance 0")
     off = abs(got - want) / abs(want) if want else abs(got)
     v = "VALUE_MATCH" if off <= tol else "VALUE_MISMATCH"
-    return "DIM_MATCH", v, f"computed {float(got):.6g}, claimed {float(want):.6g}, relative off {float(off):.3g}, tolerance {float(tol)}"
+    return "DIM_MATCH", v, f"computed {float(got):.6g}, claimed {float(want):.6g}, {'relative' if want else 'absolute'} off {float(off):.3g}, tolerance {float(tol)}"
 
 
 def _selftest():
@@ -106,6 +132,17 @@ def _selftest():
     ok &= check(dict(base, claimed={"value": "7", "unit": "t/yr"}))[0] == "DIM_MISMATCH"
     ok &= check({"inputs": {"a": {"value": "1", "unit": "kg"}, "b": {"value": "1", "unit": "s"}},
                  "expr": ["add", "a", "b"], "claimed": {"value": "2", "unit": "kg"}})[0] == "DIM_MISMATCH"
+    two = {"inputs": {"m": {"value": "42.57", "unit": "MMBtu/t"}, "n": {"value": "20.13", "unit": "MMBtu/t"}},
+           "expr": ["div", "m", "n"]}
+    ok &= check(dict(two, claimed={"value": "2", "unit": "1", "relation": "gt"}))[1] == "VALUE_MATCH"
+    ok &= check(dict(two, claimed={"value": "1", "unit": "1", "relation": "lt"}))[1] == "VALUE_MISMATCH"
+    ok &= check(dict(two, claimed={"value": "2", "unit": "1", "relation": "about"}))[1] == "NOT_EVALUATED"
+    ok &= check(dict(two, claimed={"value": "2", "unit": "1", "relation": "gt"}, tolerance="0.5"))[1] == "NOT_EVALUATED"
+    ok &= check(dict(two, claimed={"value": "2", "unit": "1", "relation": "gt"}, tolerance="x"))[1] == "NOT_EVALUATED"
+    ok &= check(dict(two, claimed={"value": "2", "unit": "1", "relation": "gt"}, tolerance="0"))[1] == "VALUE_MATCH"
+    zero = {"inputs": {"a": {"value": "1/20", "unit": "1"}}, "expr": ["mul", "a", "1"]}
+    ok &= check(dict(zero, claimed={"value": "0", "unit": "1"}, tolerance="0.1"))[1] == "NOT_EVALUATED"
+    ok &= check(dict(zero, claimed={"value": "0", "unit": "1"}, tolerance="0"))[1] == "VALUE_MISMATCH"
     print("SELFTEST", "PASS" if ok else "FAIL")
     return 0 if ok else 1
 
