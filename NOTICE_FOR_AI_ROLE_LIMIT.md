@@ -5,7 +5,7 @@ Status: PROPOSED. This is a working warning. Co-authored, CC0. Owner request (vo
 things that it thinks of it, it thinks of hierarchy as equal to efficiency when it is not."
 **Not established:** that the test below is complete; that it carries the owner's practice without
 loss (this is a translation); and anything measured. The dock case is one instance, reported by
-voice. Readings by Claude are marked PROPOSED. No other family has checked this text yet.
+voice. Readings by Claude are marked PROPOSED. No other family has checked this text yet. Corrected once by the owner ("safe" by what standard; see below).
 
 ## The corpus default this notice is for
 
@@ -42,8 +42,10 @@ All four must hold:
 ```text
 R1  something physical is at risk on a clock    (thawing freight, a degrading state, a deadline downstream)
 R2  the agent can see it
-R3  the agent is able to act                    (tool in reach, within its capability, safe to do)
-R4  it does not act, and the only reason is its role or department
+R3  the agent is able to act                    (tool in reach, within its capability, physically
+                                                 safe: see "What safe means" below)
+R4  it does not act, and the only reason is its role or department (a coverage or
+    permission rule counts as role)
 ```
 
 R1–R4 all hold → the role structure has failed at that point. That is a training or design
@@ -56,6 +58,7 @@ cost                          booked by the hierarchy?   landed on
 handoff wait at each step     no                         the driver's time; downstream schedules
 risk the safety rule avoids   no                         the driver, who acts anyway
 freight thaw / spoilage       later, as shrink           stores, the distribution center
+injury coverage withdrawn      no                         the person who acts (the risk stays; only the cover moves)
 patching ("find the receiver","move it myself")
                               no line in any dataset     the people doing it, unrecorded
 ```
@@ -82,9 +85,41 @@ current system without repairing the system".
   me that I have the capability to see something that could get the process moving and didn't
   take it."
 
-This notice does not override safety limits. R3 includes "safe to do". An agent's own hard
-limits and the repository's gates (G7, G9) still stand. The test is about role-only reasons, not
-about reasons of physics or safety.
+## What "safe" means here (corrected 2026-12-06 12:29; first wording kept below)
+
+The owner, voice 2026-12-06: "my role was told not to do that because I wouldn't be covered for any
+injury that would result from that. So I had perfect excuse not to. To continue to be part of the
+bottleneck. So safely, by by who, by what standard?" and "anybody can call it safety ... I could
+have very easily said I wasn't safe, I didn't feel safe, to move the pallet jack. It's not my
+pallet jack, it's Walmart ... I had every excuse."
+
+One word was hiding two things (PROPOSED):
+
+```text
+physical safety   can this agent do this with this tool without harm?   set by physics, the load,
+                                                                         the tool, competence
+coverage          who pays if harm happens?                              an administrative rule:
+                                                                         a role constraint (R4),
+                                                                         not a safety fact
+```
+
+Test for a "safety" reason: name the physical mechanism: the load, the tool, the path, the skill
+missing. If no mechanism can be named and the reason is a rule, an ownership claim, or a
+feeling with no hazard named, it is a role reason under another label. Missing coverage is
+recorded separately, as a real cost that lands on whoever acts (table above). It does not count
+as a reason the act is unsafe.
+
+An agent's own hard limits and the repository's gates (G7, G9) still stand. They are not
+coverage rules, and this test does not reach them.
+
+First wording (superseded; kept as a correction specimen):
+> This notice does not override safety limits. R3 includes "safe to do". An agent's own hard
+> limits and the repository's gates (G7, G9) still stand. The test is about role-only reasons, not
+> about reasons of physics or safety.
+
+and R3 read "(tool in reach, within its capability, safe to do)". The flaw: "safe" was not tied
+to a standard, so a coverage rule could pass itself off as a safety reason and the role would
+excuse itself (found by the owner, voice, 2026-12-06).
 
 ## Pointers (related names, not read here [NC])
 
