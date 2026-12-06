@@ -9,7 +9,7 @@ voice. Readings by Claude are marked PROPOSED. Corrected once by the owner ("saf
 `dispatch/returns/2026-12-06_aisha_WO-X10-AISHA.txt`); her findings are answered here, and the
 changes are listed at the end. Read by Grok, Indus, GPT and Kimi (WO-X10 part E, at 915c724,
 `dispatch/returns/WO-X10/`); their findings are answered here, second change table at the end.
-The title is the owner's claim, not a finding (Indus). WO-X11 (at 7543181): read by Aisha, Grok,
+The title is the owner's claim, not a finding (Indus). WO-X11 (notice at sha256 7543181...; Kimi, WO-X12: a bare 7 hex reads as a commit): read by Aisha, Grok,
 Indus, GPT and Kimi (each skipped the parts built from its own findings); answered in the fourth
 change table at the end. The version after that has not been reread.
 
@@ -85,7 +85,7 @@ detention (money proxy)       in some contracts, only    the carrier, after the 
                                                          the physical cost (owner, correcting
                                                          Indus WO-I21)
 machine waiting (physical)    no                         the machine: a truck sold as able to run  UNKNOWN
-                                                         24/7 that sits three hours at -30 pays in
+                                                         24/7 that sits three hours at -30 (unit not stated; the owner drives in the US, likely °F [Claude's reading]) pays in
                                                          fuel or charge and cold soak, and "It will
                                                          not start" (owner, voice 2026-12-06 14:46,
                                                          correcting Indus's "a machine pays no
@@ -112,12 +112,15 @@ exception software (ongoing)  no                         the operator, for as lo
                                                          happens", patches when it does, and
                                                          updates when the patches fail or need
                                                          additions. Not a one-time cost: it never
-                                                         ends (owner, voice 14:52). Each exception
+                                                         ends (owner, voice 14:52; her observation:
+                                                         GPT, WO-X12, notes some recovery code
+                                                         covers many cases, so "a branch per
+                                                         exception" is not entailed). Each exception
                                                          a person handled by walking the store is
                                                          a branch someone must write, test and
                                                          keep (Claude's reading)
 machine waiting in heat        no                         the machine and the load: at 100 degrees,  UNKNOWN
-(physical)                                               heat radiates up from the asphalt or
+(physical)                                               heat (100, unit not stated; likely °F [Claude's reading]) radiates up from the asphalt or
                                                          concrete under the dock (owner, voice
                                                          14:49). Claude's reading [NC]: the reefer
                                                          runs harder against heat from below, an
@@ -140,10 +143,32 @@ Check for every row (PROPOSED; Indus, WO-I22, written against its own earlier er
 ```text
 billed            the instrument, the rate and the party invoiced, or EMPTY
 pays_physically   what is spent, in what unit, over what clock, or EMPTY
-rule 1            both EMPTY = VOID, never zero: "not booked" must never read as "nothing spent"
+rule 1            both EMPTY = VOID, never zero: "not booked" must never read as "nothing spent".
+                  One field filled and one EMPTY is not complete either: each field carries its
+                  state, UNKNOWN, NOT_APPLICABLE with a reason, or a measured value with its
+                  scope (GPT, WO-X12)
 rule 2            two clocks per row, clock_to_harm and clock_to_bill. Where both are known, say
                   which comes first. On the dock: harm (thaw) inside two hours, bill (detention)
-                  after two hours, so the bill cannot be the reason the wait is acceptable
+                  after two hours, so the bill cannot be the reason the wait is acceptable.
+                  A clock starts where the boundary changes (the freight leaves the reefer), not
+                  at a fixed time; the two hours is the owner's experience (GPT, WO-X12)
+```
+
+The rows above in this form (Kimi, WO-X12: the rule said "every row" and no row was in its form):
+
+```text
+row                        billed                         pays_physically                      clock_to_harm      clock_to_bill
+handoff wait               EMPTY                          driver hours; downstream schedules   UNKNOWN            UNKNOWN
+risk the safety rule avoids EMPTY                         injury risk to whoever acts          UNKNOWN            NOT_APPLICABLE
+thaw clock                 EMPTY                          the load's quality, then the load    ~2 h (owner)       NOT_APPLICABLE
+detention                  carrier, per contract          (a proxy; prices no physical cost)   NOT_APPLICABLE     2-3 h free time (owner)
+injury coverage withdrawn  EMPTY                          the person who acts                  UNKNOWN            NOT_APPLICABLE
+patching                   EMPTY                          the patcher's time and body          UNKNOWN            NOT_APPLICABLE
+machine waiting, cold      UNKNOWN                        fuel or charge, cold soak, a start   UNKNOWN            UNKNOWN
+machine waiting, heat      UNKNOWN                        reefer load, battery, tyres, cooling UNKNOWN            UNKNOWN
+blocked door (queue)       UNKNOWN                        door-hours; each queued load's clock UNKNOWN            UNKNOWN
+door reassignment          UNKNOWN                        waiting, link energy, failure points UNKNOWN            UNKNOWN
+exception software         UNKNOWN (often booked as IT)   build, patch, update, compute        NOT_APPLICABLE     UNKNOWN
 ```
 Indus, on its WO-I21 line: "a machine pays no detention, so the CONTRACTUAL cost of the stall moves
 to whoever holds the contract - but the physical cost stays with the machine and the load, and it
@@ -228,14 +253,17 @@ EITHER WAY          the duty that survives every branch: name the stuck thing, s
                     moving it, and hand it on (escalate) to a named recipient with a clock for that
                     handoff. Waiting without escalating is never the safe branch. The duty binds the
                     agent AND the organization's design: the organization owes the escalating person
-                    protection from retaliation, and owes the recipient. Silence out of fear of
+                    protection from retaliation, and owes the recipient the authority and the means
+                    to act on what is handed on (Kimi, WO-X12: the object was missing). Silence out of fear of
                     retaliation counts as an organizational failure in the stall count (Aisha, WO-X11).
                     Where no recipient was ever assigned (the dock), that missing recipient is the
                     first stall to record. Where the recipient is part of the problem, there is a
                     second route; where no route is safe, the state is UNKNOWN, recorded as the
                     organization's (GPT, WO-X11). In the dock case the receiver did escalate
                     (paged four times) and the driver asked person after person; neither reached a
-                    recipient who acted. An escalation counts when it LANDS: a page nobody answers is
+                    recipient who acted. Count attempted, delivered, accepted by someone able to act,
+                    and resolved as four separate events (GPT, WO-X12); a failed contact is not proof
+                    that no attempt was made. An escalation counts when it LANDS: a page nobody answers is
                     a stall, not a hand-off (Indus, WO-I21, from on-call usage, where escalation means
                     the problem reaching someone who can act). The dock shows "hand it on" can be done
                     twice and nothing moves; that is why the recipient and the clock are part of the
@@ -281,9 +309,23 @@ a direct test counts    testing the physics in front of you, gradually, with a w
                         watch for bending, back off): that is a check of the item as it is now, and
                         it outranks a label that cannot be checked. It is "safety established" in
                         the sense of the table above when it is done by someone who knows what to
-                        watch for, hands-on experience included.
-not a licence           a label saying "rated" does not by itself make R3 hold; a label saying
-                        "unsafe" or "do not use" is a named hazard and STANDS until cleared.
+                        watch for, hands-on experience included, AND two more things hold
+                        (Indus, GPT, Kimi, WO-X12):
+                        · the failure it tests for gives warning before it fails (bending, creak,
+                          give). A brittle or sudden failure (a weld shear, a cracked plate, a lip
+                          not seated that tips) gives none: the first step holds and the first sign
+                          is the fall. Where that kind of failure is possible, no bend is not
+                          evidence, and R3 stays UNKNOWN
+                        · the test is itself a physical act, so it is set up to be safe at its own
+                          worst case: lightest load first, nobody under or on it, a way back
+                        A direct test that meets both is how "observables missing" stops being
+                        missing; one that does not meet both leaves R3 UNKNOWN.
+not a licence           a label saying "rated" does not by itself make R3 hold. A label saying
+                        "unsafe" or "do not use" is a named hazard like any other: it stands until
+                        someone who knows what to check clears it, on the same clock, and a stale
+                        label left past its clock is a stall counted to the organization (Indus,
+                        WO-X12: otherwise a sticker outranks a person's named hazard and becomes a
+                        permanent role reason).
 ```
 
 Pointers [NC]: proof-load testing (cranes, rigging, bridges); derating for age and environment;

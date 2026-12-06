@@ -468,6 +468,22 @@ class ChainFixtures(unittest.TestCase):
         p = ch.pair_profile(self.s, self.run_rec(data=[x]), self.run_rec(data=[x], runner="GPT"))
         self.assertIn("by label only", p["checks"])
 
+    def test_d_x12(self):
+        # GPT WO-X12 C1: OK acquisitions that name no identifier are not shown different
+        x = self.s.put(b"one"); y = self.s.put(b"two")
+        for h in (x, y):
+            self.s.add({"type": "ACQUIRE", "object": h, "outcome": "OK", "runner": "GPT",
+                        "family": "OPENAI", "date": "2026-12-06"})
+        p = ch.pair_profile(self.s, self.run_rec(data=[x]), self.run_rec(data=[y]))
+        self.assertEqual(p["class"], "INDEPENDENCE_UNRESOLVED")
+        # Kimi WO-X12 C-5, Grok, Indus: every resolved class names unknown edges; complete flag
+        c1 = self.s.put(b"print(1)\n"); c2 = self.s.put(b"print(2)\n")
+        p = ch.pair_profile(self.s, self.run_rec(data=[x], code=c1),
+                            self.run_rec(data=[x], code=c2, seed="UNKNOWN"))
+        self.assertEqual(p["class"], "INDEPENDENT_IMPLEMENTATION")
+        self.assertIn("unknown: seed", p["checks"])
+        self.assertFalse(p["complete"])
+
     def test_d_u1(self):
         x = self.s.put(b"data")
         p = ch.pair_profile(self.s, self.run_rec(data=[x]), self.run_rec(data=[x], code="UNKNOWN"))

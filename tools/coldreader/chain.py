@@ -147,6 +147,10 @@ def _same(store, dim, a, b):
             # identifier) with different bytes are re-extractions or versions; which is unknown
             if any(_named_sources(store, x) & _named_sources(store, y) for x in va for y in vb):
                 return None
+            # GPT WO-X12 C1: an acquisition that names no identifier cannot show it is a
+            # different source from another
+            if any(not _named_sources(store, x) for x in list(va) + list(vb)):
+                return None
             return False
         return None
     if dim == "code":
@@ -215,19 +219,24 @@ def pair_profile(store, a, b):
                   "BYTES" if _is_sha(a.get("code")) and _is_sha(b.get("code")) else "LABEL")
     return {"class": cls, "code_basis": code_basis, "shared": [d for d, v in same.items() if v],
             "differs": [d for d, v in same.items() if v is False],
-            "unknown": unknown, "checks": checks + _caveats(cls, unknown, a, b)}
+            "unknown": unknown, "checks": checks + _caveats(cls, unknown, a, b),
+            # Grok, Indus WO-X12: a reader of `class` alone got the stronger sentence; `complete`
+            # is False whenever any edge is unknown, whatever the class
+            "complete": not unknown}
 
 
 def _caveats(cls, unknown, a, b):
     """Kimi and Indus WO-X11 D4: an edge disclosed in `unknown` or code_basis was silent in the
     class text. Say it in the checks line too."""
     out = ""
-    if cls in ("SAME_CODE_RERUN", "COMPUTATIONAL_REPRODUCTION"):
-        other = [d for d in ("seed", "environment", "model") if d in unknown]
+    # Kimi WO-X12 C-5: the caveat covered two classes only; it now covers every resolved class
+    if cls != "INDEPENDENCE_UNRESOLVED":
+        other = [d for d in ("seed", "environment", "model", "runner") if d in unknown]
         if other:
-            out += (f"; unknown: {', '.join(other)} (a stochastic run can differ for these reasons, "
-                    "not by accident)")
-        if not (_is_sha(a.get("code")) and _is_sha(b.get("code"))):
+            out += (f"; unknown: {', '.join(other)} (a run can differ for these reasons; this class "
+                    "does not rule them out)")
+        if cls in ("SAME_CODE_RERUN", "COMPUTATIONAL_REPRODUCTION") and \
+                not (_is_sha(a.get("code")) and _is_sha(b.get("code"))):
             out += "; code compared by label only, not by bytes"
     return out
 

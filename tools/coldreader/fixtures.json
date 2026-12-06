@@ -554,6 +554,18 @@
    "severity": "critical",
    "status": "IMPLEMENTED",
    "note": ""
+  },
+  {
+   "id": "D-X12",
+   "from_report": "10 + GPT, Kimi, Grok, Indus WO-X12 C",
+   "target": "chain._same, chain.pair_profile",
+   "construct": "unidentified acquisitions; unknown edges under every class",
+   "mutation": "two OK acquisitions with no requested/observed identifier; an unknown seed under INDEPENDENT_IMPLEMENTATION",
+   "expected": "INDEPENDENCE_UNRESOLVED; the class kept, checks names the unknown seed, complete False",
+   "forbidden_inference": "unidentified sources read as new data; an unknown edge silent under a resolved class",
+   "severity": "critical",
+   "status": "IMPLEMENTED",
+   "note": ""
   }
  ]
 }
