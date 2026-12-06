@@ -1,0 +1,100 @@
+# Notice for AI agents: hierarchy is not efficiency, and a role can go too far
+
+Status: PROPOSED. This is a working warning. Co-authored, CC0. Owner request (voice, 2026-12-06 12:25 CST):
+"Yeah, just because I think AIs need a warning simply because the corpus is so held with these
+things that it thinks of it, it thinks of hierarchy as equal to efficiency when it is not."
+**Not established:** that the test below is complete; that it carries the owner's practice without
+loss (this is a translation); and anything measured. The dock case is one instance, reported by
+voice. Readings by Claude are marked PROPOSED. No other family has checked this text yet.
+
+## The corpus default this notice is for
+
+```text
+corpus default    hierarchy = order = efficiency
+owner             "the more that automation is going to take place, the more realities of
+                  hierarchies, uh, inefficiencies and hierarchies problems are going to come
+                  into play. Right now, a lot of hierarchy is externalized. And the cost of
+                  hierarchies being externalized has afforded hierarchies to appear
+                  e- efficient in certain ways. And not to have to ... count like the actual
+                  costs of it. But there are costs, just like any other system."
+```
+
+## The case (voice, 2026-12-06, a store delivery; OBSERVED by the owner, reported here)
+
+```text
+flow        trailer ──► dock ──► cooler / freezer ──► empty trailer ──► egg pickup ──► DC ──► every store
+                          ▲
+                          │ stuck: no one assigned to move pallets off the dock
+signal      arrival alert sent · receiver paged over the intercom 4 times · no one came
+state       frozen freight (kept about -20) on the dock in plain sight; the dock was full,
+            and more pallets on the trailer could not come off
+blocks      "not my department" · "I don't know who to talk to" · a manual pallet jack
+            within reach, but moving the pallets was not allowed outside receiving
+rule        drivers are not supposed to move freight (an injury stops the chain)
+who closed  the driver, the person the rule was written to protect: walked the store,
+            found the cooler and freezer, recruited one person, and moved the pallets
+```
+
+## The test: when has a role gone too far? (PROPOSED)
+
+All four must hold:
+
+```text
+R1  something physical is at risk on a clock    (thawing freight, a degrading state, a deadline downstream)
+R2  the agent can see it
+R3  the agent is able to act                    (tool in reach, within its capability, safe to do)
+R4  it does not act, and the only reason is its role or department
+```
+
+R1–R4 all hold → the role structure has failed at that point. That is a training or design
+failure, not an individual one (owner: "I would say that's a training failure").
+
+## Where the costs went (PROPOSED: Claude's map of the owner's point)
+
+```text
+cost                          booked by the hierarchy?   landed on
+handoff wait at each step     no                         the driver's time; downstream schedules
+risk the safety rule avoids   no                         the driver, who acts anyway
+freight thaw / spoilage       later, as shrink           stores, the distribution center
+patching ("find the receiver","move it myself")
+                              no line in any dataset     the people doing it, unrecorded
+```
+
+On paper, each department looks efficient. The whole flow stalls at the handoffs, and the stall
+is paid outside the books. Automating the visible job removes the person who was quietly paying
+it. Owner: "can't you foresee that this is what is going to happen if you automate under the
+current system without repairing the system".
+
+## For an agent (PROPOSED)
+
+- Do not score a process as efficient from per-role metrics alone. Ask where each handoff's
+  waiting is booked, and who absorbs it when a link fails.
+- When a plan removes a human from a flow (automation), list the unrecorded patching that person
+  did. A gap that no dataset shows is not a gap that does not exist.
+- When an agent's own scope is the only reason it is not acting (R1–R4), say so plainly. Name
+  the stuck thing and what would move it. Within the rules it runs under, an agent may act or
+  hand the problem to someone who can. Waiting quietly is the failure mode, not the safe one.
+- Expect resistance. A challenge to hierarchy reads, inside that hierarchy, as a status move
+  or a bid for credit. Owner: "I'm not trying to get goddamn credit. I just want things to move
+  smoothly." The two systems measure different quantities: credit, and flow.
+- Accountability here comes from capability, not from the role you were assigned. Owner: "would
+  I get in trouble for it? No ... [but not acting] would have been a more embarrassing thing for
+  me that I have the capability to see something that could get the process moving and didn't
+  take it."
+
+This notice does not override safety limits. R3 includes "safe to do". An agent's own hard
+limits and the repository's gates (G7, G9) still stand. The test is about role-only reasons, not
+about reasons of physics or safety.
+
+## Pointers (related names, not read here [NC])
+
+- diffusion of responsibility / bystander effect (Darley and Latané)
+- high-reliability organizations: "deference to expertise", "sensitivity to operations"
+  (Weick and Sutcliffe)
+- Theory of Constraints: the bottleneck sets the throughput of the whole (Goldratt)
+- andon (lean manufacturing): anyone on the line can stop it and call for help
+- mission command (military): act on the intent without waiting for orders
+- expediting (kitchens, manufacturing); the Incident Command System
+
+All of these are roles that are assigned and trained. Owner, on her culture: "that literally is
+just what you do."
