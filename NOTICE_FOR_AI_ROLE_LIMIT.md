@@ -56,6 +56,11 @@ R4  it does not act, and the only reason is its role or department (a coverage o
     permission rule counts as role)
 ```
 
+"Not my department" is often true, not only an excuse (Indus, WO-I21): where crossing a boundary
+carries a penalty, a junior person who crosses it pays. So record whether the boundary carries a
+penalty for crossing it. If it does, the stall is the organization's design putting a cost on the
+person, not a shrug.
+
 R1–R4 all hold → by this notice's definition (PROPOSED; one case behind it), the role structure
 has failed at that point. It is a candidate cause, not the only one; others can interact (GPT). That is a failure of the organization's training or design, not of an
 individual (owner: "I would say that's a training failure"). Recommended to the
@@ -68,6 +73,10 @@ cover, and whoever waited owes no penalty.
 cost                          booked by the hierarchy?   landed on                         who, by job / class / race /
                                                                                              gender / immigration status
 handoff wait at each step     no                         the driver's time; downstream schedules   UNKNOWN
+detention / demurrage clock   in the carrier's contract, the carrier, who pays for the wait;         UNKNOWN
+                              not the store's            a machine pays no detention, so after
+                                                         automation the stall moves to whoever
+                                                         holds the contract, quietly (Indus, WO-I21)
 risk the safety rule avoids   no                         the driver, who acts anyway               UNKNOWN
 freight thaw / spoilage       later, as shrink           stores, the distribution center           UNKNOWN
                               (at risk in this case; no spoilage or shrink was recorded)
@@ -163,12 +172,18 @@ EITHER WAY          the duty that survives every branch: name the stuck thing, s
                     second route; where no route is safe, the state is UNKNOWN, recorded as the
                     organization's (GPT, WO-X11). In the dock case the receiver did escalate
                     (paged four times) and the driver asked person after person; neither reached a
-                    recipient who acted (correcting Indus, WO-X11, who read no escalation there).
+                    recipient who acted. An escalation counts when it LANDS: a page nobody answers is
+                    a stall, not a hand-off (Indus, WO-I21, from on-call usage, where escalation means
+                    the problem reaching someone who can act). The dock shows "hand it on" can be done
+                    twice and nothing moves; that is why the recipient and the clock are part of the
+                    duty. Indus first read "no escalation" in the case and withdrew that wording; its
+                    reading came from a register (on-call English), not a nation, and is recorded as
+                    such, not as a cultural difference (Indus's request, WO-I21).
 coverage            missing coverage is recorded separately, as a real cost that lands on whoever
                     acts (table above). It does not count as a reason the act is unsafe.
 ```
 
-### A label or rating is not safety established (owner, voice 2026-12-06 14:33-14:35)
+### A label or rating is not safety established (owner, voice 2026-12-06 14:33-14:38)
 
 The owner: "AIs are very trusting uh, that a dock plating has that number and it is rated for that
 number, no matter how that dock plating is operating in its environment, how old that dock plating
@@ -180,6 +195,13 @@ operated outside of its conditions, so any kind of rating is always suspect, in 
 And: "If we had any questions about the dock plate rating, we wouldn't need a number to tell us. We
 wouldn't need a schedule or a sticker to tell us. We would be testing the physics directly. Okay,
 you know, inching, yep, yep, yep, it's starting to bend. Nope, not using it."
+And (14:38): "That label is an intention. That label does not mean that it is rated for whatever the
+conditions where it's put in or whatever else. It does not guarantee it. It says that that is the
+trajectory of it is aiming for. That's not claiming anything that it does."
+And on gaps (14:37): "How many times have companies or people or whatever service repair have done
+something on that dock and it not got tested by that other engineer that certifies it regularly
+... How many gaps in information do you know that are missing from anything that is given like
+that?"
 
 For an agent (PROPOSED; Claude's rendering of the owner's point):
 

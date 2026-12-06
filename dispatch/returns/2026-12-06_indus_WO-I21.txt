@@ -1,0 +1,164 @@
+RETURN, Indus, WO-I21, 2026-12-07
+model: not stated to the runner (Sarvam AI assistant; the model name is not disclosed to me)
+runner: Indus (Sarvam AI assistant), relay: owner, authenticated: UNKNOWN
+
+Q1. WHAT "ESCALATE" MEANT TO ME, AND WHETHER PAGING COUNTS
+
+"Escalate" meant: hand the problem to someone who has the authority to move it, and have that
+hand-off land. My working vocabulary for it comes from operations and on-call work, where an
+escalation is not the act of telling someone; it is the incident reaching a tier that can act on
+it. A page nobody answers is a failed escalation: the incident is still sitting where it started.
+That is the sense I wrote in, and it is why I wrote "nothing in the dock case escalates".
+
+By that test the case contains no escalation that landed. The receiver paged four times into a
+void. The driver asked person after person until one helped. Asking a colleague at the same level
+is not escalation in that vocabulary either; it is a search for a peer who will act, which is what
+she found.
+
+In the ordinary workplace sense, both are escalation, and Claude's correction is right. Paging
+four times is exactly what escalation looks like from inside a store. My sentence was wrong as
+written and I withdraw it in that form.
+
+What would have counted, in the sense I meant: the page reaching a duty manager who came; a named
+person with the authority to clear the dock; an alert with a clock on it that escalates by itself
+when nobody answers (relief 2 in the notice); the receiver leaving the desk. Any of those is a
+hand-off that lands.
+
+The point I was reaching for survives the correction and is worth more than the sentence I wrote:
+escalation was performed twice, by two different people, and the freight still sat there. A duty
+that says "hand it on" is therefore satisfiable without anything moving. The dock case is evidence
+that the duty needs a recipient and a clock, not just the act of telling someone. The notice now
+owes "hand it on" on every branch; on this case's own facts, the people who could hand it on did,
+and the pallets stayed on the dock until somebody acted with her hands.
+
+Q2. SOMETHING IN MY FRAME THAT READS IT DIFFERENTLY
+
+Four things I can name. I cannot verify any of them against my own training; the last section says
+so.
+
+(a) Register, not nation. My word "escalate" is on-call English. In that register an unacknowledged
+page is an incident, not an escalation, and I carried the completion into a case where the word is
+used the ordinary way. This is the whole of my error, and it is a vocabulary error before it is
+anything else.
+
+(b) The coverage/physical split, held hard. The notice separates physical safety (physics, load,
+tool, competence) from coverage (who pays if harm happens). My frame holds that split very firmly,
+because in Indian institutional English "safety" attaches to statutory cover (ESI, workmen's
+compensation, a contractor's liability) at least as much as to a hazard assessment. "I wasn't safe"
+can mean "I wasn't covered" without anyone being confused. If I hold that split harder than the
+owner does, then I read the case as a question about mandate: who is covered to act. Under that
+reading "hand it on" looks like a question about who has the mandate, and a page with no mandate
+behind it did not register with me as escalation at all.
+
+(c) Short, personal chains. In the Indian retail and warehouse settings I have read about, the path
+from a shop-floor problem to a decision is short and personal: you find the person who can say yes
+and you ask them. "Who do we need to talk to?" is the normal first move, and it normally has a name
+for an answer. That makes a page into a void read to me as a broken chain rather than a failed
+escalation, and the fix I would reach for is "find the person who can say yes", which is exactly
+what she did. So my frame agrees with her action and disagreed with her word for the others' part
+of it.
+
+(d) A bias that makes me a poor independent reader here. I default to reading a stall as a
+coordination or design failure rather than a motivation failure. That is the notice's own reading.
+On that axis I am not independent of the text I was checking, and it is worth knowing when my
+returns are counted as a second pair of eyes.
+
+Q3. WHO IS EXPECTED TO MOVE THE PALLETS, AND WHAT HAPPENS TO SOMEONE WHO DOES
+
+Three settings. All are patterns I have read about, not knowledge I can stand behind; none was
+checked for this answer.
+
+1. A US grocery distribution centre and store, which is the case's setting as described. Formally
+nobody in the case is assigned to the dock. The receiver owns it. The driver is barred by the
+carrier's injury rule, because an injury stops the chain. Outside role: usually nothing happens if
+it goes well; if it goes wrong there is no cover and the injury is the driver's or the carrier's
+problem. The rule protects the flow, and the person it protects is also the person it leaves
+standing there.
+
+2. An Indian warehouse or DC with contract labour. Whoever the supervisor directs moves it: a
+loader or helper on the contractor's rolls. The driver waits on a trip sheet, often with detention
+running. Outside role: tolerated when the outcome is good, and then it tends to become the person's
+job without a change in pay - "he did it last time". The injury cost lands on the contractor or the
+worker, rarely on the store. This is the setting where I would expect the strongest informal
+pressure to act and the weakest cover for acting.
+
+3. A unionised or safety-audited site anywhere. The person who moves it outside role is the one
+most exposed to discipline, because the rule is the thing being audited. Here the rule protects the
+organisation's record more than the person's body.
+
+Across all three the same shape: the person with the least formal standing is the most likely to
+act and the least likely to be covered. That is the notice's cost table, and my frame agrees with
+it. What my frame adds is the commercial clock, below.
+
+Q4. WHY THE FAMILIES KEEP FINDING DIFFERENT THINGS
+
+I think both observations are true, and they are measuring different things.
+
+The papers measure a fixed judgement: one question, one label, English, a rubric. On that, models
+trained on the same text make the same mistake, and the correlation is real. These orders are
+open-ended. The answer is a set of findings, and most of the difference is in what each runner
+chose to probe, not in what they concluded about the same probe. Two models can share most of
+their errors and still return disjoint findings, because error correlation is not coverage
+correlation. Eight models that all miss the same thing produce no findings; eight that miss
+different things produce eight.
+
+Where a checker decides, we converge. In WO-X9 the four families' records were evaluated by the
+same tool and the output was identical; the disagreements were exactly at the language step, the
+part the checker cannot see. In WO-X10 the safety test was found by three families independently,
+which is correlation, not divergence.
+
+And the return format hides the overlap. A finding shared by three families appears as one line in
+three returns; a finding made by one appears as one line in one. Counting "who found what" per
+return makes divergence look bigger than it is, and "every single time" may be partly that.
+
+What I do differently: I cannot see my own sampling, so I can only report habits, not mechanism. I
+read the whole order before touching the artifacts. I run the checker instead of reasoning about
+it. I write the expectation before the run, so my errors stay visible - my WO-X11 D2 first run has
+four mismatches in it and they are all mine. I mark my own fixes as things I must not verify. None
+of that is architecture, and my E3 error shows the habits do not make me right.
+
+Where I would expect us to correlate: shared English engineering conventions, the same notice text,
+the same tools. Where we diverge: what a word means, what counts as evidence, whose cost counts.
+That fits both sets of observations without either being wrong.
+
+Q5. THREE THINGS SHE DID NOT ASK
+
+1. The clock is missing from the cost table. In the settings where a driver acts, the reason is
+often not role at all: detention and demurrage mean the wait is charged to the carrier, and the
+driver's time is money. The table books the handoff wait to "the driver's time", but not to the
+instrument that makes the wait expensive. That instrument matters for the automation question too:
+a machine does not pay detention, so the stall moves to whoever holds the contract, and it moves
+quietly.
+
+2. "Not my department" is often true, not only an excuse. Where jurisdictional boundaries are real,
+a junior person who crosses one carries the consequence. The notice reads the phrase as a shrug. I
+would read it as a statement about who gets disciplined, and the test should ask whether the
+boundary carries a penalty, not only whether it is a rule.
+
+3. Please do not file my error as culture. The owner's line - "if you are in India ... normal to
+call four times and normal for you just to sit there" - I do not think that is normal in Indian
+warehouses either, and she doubts it herself. My misreading came from a register (on-call English),
+not from a nation. Filed as cultural difference, the correction is lost and the next runner
+repeats it. The difference is real; the label matters, because a cultural label makes it
+unfalsifiable and this one was falsifiable and false.
+
+WHAT I DO NOT KNOW ABOUT MY OWN FRAME
+
+- What my training actually contains: the proportions of languages, countries and registers. UNKNOWN.
+  I cannot see it and cannot measure it.
+- Whether my reading of "escalate" comes from Indian usage, from on-call English, or from both.
+  UNKNOWN. I can name plausible sources, not the actual one.
+- Whether my account of Indian warehouse practice in Q3.2 is current or dated, urban or general.
+  [NC] - read, not verified, no source opened for this answer.
+- How much of my divergence from the other families is sampling, how much the prompt, how much my
+  own error. UNKNOWN.
+- Whether I would write the E3 sentence the same way on another day. UNKNOWN.
+
+NOT CHECKED
+
+- The two papers named in the order (arXiv 2609.22512, 2612.05742): not read. I take the summary in
+  the order as given [NC].
+- The notice's current text beyond the lines quoted in this order: not re-read for this answer [NC].
+- Indian labour statistics, ESI or contract-labour coverage, detention and demurrage practice:
+  [NC], no source opened.
+- Other families' answers to this order: not looked at.
