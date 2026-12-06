@@ -95,6 +95,17 @@ blocked door (queue)          no                         everyone behind it: man
                                                          at it backs up the drivers and machines
                                                          behind, each with its own thaw clock and
                                                          cold soak (owner, voice 2026-12-06 14:47)
+                                                         An automated truck is assigned one door
+                                                         and has no choice of another (owner, voice
+                                                         14:50); a driver can sometimes ask for one
+machine waiting in heat        no                         the machine and the load: at 100 degrees,  UNKNOWN
+(physical)                                               heat radiates up from the asphalt or
+                                                         concrete under the dock (owner, voice
+                                                         14:49). Claude's reading [NC]: the reefer
+                                                         runs harder against heat from below, an
+                                                         open-dock load thaws faster than in cold,
+                                                         heat wears batteries, tyres lose pressure
+                                                         margin, cooling works harder at idle
 risk the safety rule avoids   no                         the driver, who acts anyway               UNKNOWN
 freight thaw / spoilage       later, as shrink           stores, the distribution center           UNKNOWN
                               (at risk in this case; no spoilage or shrink was recorded)
@@ -462,3 +473,9 @@ degrees, your truck is paying a big cost. It will not start." Row added: machine
 Owner, voice 14:47: "Many of these places only have one dock door. And so a machine that is sitting
 there, not only are other drivers and other machines backing up, that's an additional cost. So this
 idea that there is no cost to a machine, that's just a flat out lie." Row added: blocked door (queue).
+Owner, voice 14:49-14:50: "we can still go up to temperatures at 100 degrees, while that radiative
+heat is coming up underneath ... that asphalt on the dock, or that concrete. We can go into what that
+actually does to the truck." And: "many of these places only have one dock door you can go into. If
+you are a machine, okay, and you are automated, you are assigned a dock door. That door. You do not
+get a choice to go to another door." Rows added: machine waiting in heat; the assigned door under
+blocked door.
