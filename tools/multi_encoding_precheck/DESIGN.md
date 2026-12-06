@@ -123,3 +123,40 @@ question   does the combined pre-check flag known errors that no single encoding
 
 None of these is described as switching between different kinds of compression in one pass,
 with a baseline picture per kind.
+
+## 7. v0.2, after WO-X7 (four families; results in `x7_v0.1/RESULTS.md`)
+
+Status: PROPOSED. Changes come from the runners' findings and from Indus's note
+(`x7_v0.1/2026-12-06_indus_note_naming_and_design.txt`). The method stays unnamed. Indus's phrase
+is kept as a description for other readers, not as a name: "independent-failure-mode consistency
+checking over heterogeneous encodings, with residual localisation". The nearest formal home:
+analytical redundancy and parity-space residuals in fault detection and isolation, where the
+pattern of residuals says which channel is off [NC, not read].
+
+```text
+substrate        every encoding row names the bytes it reads (path@commit or sha256). Run
+                 residual_table.py on the encoding set BEFORE any item; shared substrate =
+                 one check, not several (WO-X7: E1, E3, E4, E6 on one file)
+baseline (E6)    must be a different record from the claim's source: the raw bytes, or another
+                 dataset. Otherwise it is the source again
+independence     counted by distinct substrates and by how costly it is to translate one
+                 encoding into another (Indus); text-to-text is cheap, and cheap means shared
+                 errors. Keep encodings non-translatable
+pass conditions  each encoding states what IN_LINE means before the run: E4 = "a quote of 25 words
+                 or fewer states the claim" (absence of contradiction is not a pass); E6 = "the
+                 claim's value is in the baseline record"
+verdicts         TRUE_AS_STATED / FALSE_AS_STATED / OVERREACH (says more than the source; not
+                 disproven) / CANNOT_TELL
+sealing          each encoding's verdict is written and sealed before any combining, so no
+                 encoding is read in the light of another (satisfaction of search, order
+                 dependence: Indus)
+no vote          one OUT_OF_LINE line is the place to look; a majority of IN_LINE never clears it
+                 (Kimi: X04 would have passed 3-2)
+"picture"        the owner's word, kept. Indus's reading: an invariant per encoding (conserved
+                 quantity, symmetry, truth condition), and the check asks whether the invariants
+                 are compatible
+consistency      is not truth (section 4, unchanged)
+```
+
+Pointers [NC]: Knight and Leveson's N-version programming experiment (independently written
+programs failed together), and satisfaction of search in radiology.
