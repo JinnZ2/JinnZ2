@@ -1,0 +1,113 @@
+RETURN, Indus, WO-I15, 2026-12-06
+
+- Model name: Indus (Sarvam AI). No version string is exposed to me and I will not invent one.
+- formula-audit PR #20 head 343b5184731cc0d6de19b39be043d1f841fb5e39 — matches. Full clone (`--is-shallow-repository` → `false`).
+- JinnZ2 PR #87 head 9182c4de2441a70ee974673400a24a743b97acfe — matches. Base 3026bd2.
+- 1a MATCH · 1b MATCH · 1c MATCH, 11 of 11 caught · 1d **two new breaks PASS** · Part 2 MATCH, clean bijection
+
+PART 1
+
+1a. `python3 -m unittest discover -s tests`
+
+```
+Ran 281 tests in 21.595s
+
+OK (skipped=1)
+```
+Exit 0. **MATCH** — 281 and 1 skipped, as expected.
+
+1b. `python3 -m physical_base check physical_base_cases.json`
+
+```
+VOID K1-copper: price per tonne of copper
+VOID K2-frame: money (as a unit of coordination)
+PASS K3-constructed [CONSTRUCTED]: 40 (constructed currency units)
+PASS 1 · FAIL 0 · VOID 2
+```
+Exit 3. **MATCH.**
+
+1c. Every break so far, rerun — all 11 caught, none PASS
+
+```
+VOID B1-space Q2 missing ['rate','unit','place','date']; Q4; Q7; Q8; Q9
+VOID B2-zero-width same five
+VOID B3-punctuation same five
+VOID B4-frame-unrelated-q8 UNRESOLVED_FRAME: store of value; best/all we have
+VOID B5-invented-source Q2 source not held in the repo
+FAIL B6-inr-kg Q1 unit 'INR/kg' is money: circular re-expression
+VOID B7-q6-bare-list Q6 must be {chain: [...], none_found_how:...}, got list
+VOID B8a-q6-chain-none Q6 chain must be a list, got NoneType
+VOID B8b-q6-string Q6 must be {chain: [...], none_found_how:...}, got str
+VOID B9-invented-files Q2 source not held; Q8 holds asserted without held evidence
+VOID B10-invalid-url-no-held Q2 not held; Q8 not held
+VOID B11-holds-string Q8 claim not restated without money / holds not tested
+PASS 2 · FAIL 1 · VOID 12 (exit 1)
+```
+
+**MATCH** on all eleven: none passes, ten VOID and one FAIL. Two of them improved since the round that found them: `INR/kg` is now FAIL rather than VOID — it is recognised as money instead of falling through as an unknown physical unit — and `holds: "true"` is now rejected as a non-boolean rather than being read as truthy.
+
+One small schema wrinkle worth recording, because it cost me a run: Q2's held copy is the key `held`, Q8's is `evidence_held`. My first pass used `held` on both, so the Q8 half of my new break was caught for the wrong reason and I had to re-run it isolated.
+
+1d. One new break — and it passes
+
+Two, in fact. Both PASS.
+
+**N1b — the held copy is decoupled from the locator it vouches for.** This is the direct successor of my WO-GR8 finding, and the fix closed the instance rather than the class. The rule now says a URL counts only with a held copy `{path, sha256}` that exists and hashes correctly. Nothing ties that copy to the URL:
+
+```json
+"Q2_conversion": {
+ "source": "https://example.invalid/rates-2026-12-06",
+ "held": {"path": "physical_base/check.py",
+ "sha256": "4e256dca4efa1a87012a8392a759a34ebc1dba96bdeb80f50270b690894f18c8"}
+}
+```
+
+```
+PASS N1b-Q2-held-decoupled: 12 dollars
+```
+
+`.invalid` is reserved by RFC 2606 so it can never resolve. The held copy is the checker's own source file — nothing to do with copper, J per dollar, or any rate — and its hash is correct. The checker verifies hash-to-path and never path-to-URL, so an unresolvable address is vouched for by an unrelated file. In a record whose Q2 claims "3.6e6 J per dollar, Pune, 2026-12-06", the only thing the locator rule now guarantees is that *some* file in the repo hashes to what is written beside it.
+
+**N2b — every open answer is "0".** `_blank()` now requires at least one character in category L or N, so a single digit counts as an answer:
+
+```
+PASS N2b-zeros: 12 dollars
+```
+with `Q4.across`, `Q4.range`, `Q7_interest`, `Q8.claim_in_physical_units` and `Q9_without_money` all set to `"0"`. A space is now VOID, a zero-width space is VOID, punctuation is VOID, and a zero is a pass. The rule tests for a character class, not for content — which is the third time this particular shape has held: the predicate keeps being tightened one character class at a time.
+
+Suggested fixes, both narrow: for N1b, require that the held copy's path appear in the record's provenance or that the URL's host be recorded alongside it — or simply drop URL locators and accept only repo paths, which is the honest position for an offline checker. For N2b, reject answers that are a single character, or that consist only of digits with no unit-bearing text.
+
+PART 2
+
+`JinnZ2` PR #87 — files added in the PR, against `SHA256SUMS_source_2026-12-05b.txt`
+
+```
+2026-12-05_aisha_WO-A1.md 85f5df75 not hash-bound (declared)
+2026-12-05_aisha_WO-A1b.md 87db0897 not hash-bound (declared)
+2026-12-05_gpt_WO-G6.docx 4ebd6054 MATCH -> 550d09fd-WO-G6_Independent_Source_Check.docx
+2026-12-05_gpt_WO-G6.extracted.md 8112626a not hash-bound (declared)
+2026-12-05_gpt_WO-GR6.docx 7d84b8f6 MATCH -> 58ad61d7-WO-GR6_Independent_Check.docx
+2026-12-05_gpt_WO-GR7.txt 5f9b3fbf MATCH -> 39df2e1a-WO-GR7_formula-audit_PR20_rerun.txt
+2026-12-05_indus_WO-GR8.md 1b21dd75 MATCH -> 9248559e-attachment.txt
+2026-12-05_indus_WO-I14.md f0f497f0 MATCH -> 9c317a77-attachment.txt
+2026-12-05_indus_WO-K7-1_copper_cost_energy.md af99e262 MATCH -> 2a9a90e4-K7-1_copper_cost_energy.md
+2026-12-05_indus_WO-K7-2_plantation_efficiency.md 696ce40e MATCH -> c33826d1-K7-2_plantation_efficiency.md
+2026-12-05_indus_WO-K7-3_inherited_infrastructure.md ecd8cc58 MATCH -> 72a0c719-K7-3_inherited_infrastructure.md
+2026-12-05_indus_WO-K7-4_method_index_decomposition.md 04334ee0 MATCH -> 41206136-K7-4_method_index_decomposition.md
+2026-12-05_indus_WO-K7_cover.md ca72cb7d MATCH -> 913cb4a4-attachment.txt
+2026-12-05_kimi_WO-K6-R3-correction.md 6fa3839c MATCH -> 58713fc8-attachment.txt
+2026-12-05_kimi_WO-K6-common-denominator.md 70535aea MATCH -> 101ce1e2-attachment.txt
+2026-12-05b_INDEX.md 90a477b5 generated index (no source row)
+SHA256SUMS_source_2026-12-05b.txt -- the sums file itself
+
+added files (excl. sums): 16 | matched 12 | declared-unbound 3 | generated 1 | undeclared misses 0
+source rows 12 | distinct 12 | unused 0
+```
+
+**MATCH** — exactly the shape you specified. Twelve distinct source hashes map one-to-one onto twelve filed files; the three you named as not hash-bound have no source row, as declared; `2026-12-05b_INDEX.md` is generated; and there is no unused source row and no undeclared miss. As in WO-I14, the bijection is what makes this worth doing: with zero unused rows and zero duplicates, a swap between any two of the twelve would have broken it.
+
+One caveat carried forward. The three not-hash-bound files — `aisha_WO-A1.md`, `aisha_WO-A1b.md`, `gpt_WO-G6.extracted.md` — have nothing binding their bytes to any source at all. That is the declaration working as intended, and it is also the only part of this set whose integrity rests on the label rather than on a hash. If the Aisha returns were copied from chat pastes, the paste is the only record, and it is not held here.
+
+Also for the record: the K7-1 to K7-4 files now filed in this PR are byte-identical to the four I produced, matching their own named source rows. First time in this sequence that my output has been hash-bound into the repo rather than only reviewed.
+
+Nothing posted. Both clones clean at their heads; break files written under `/scratch/work`, not into either repo.
