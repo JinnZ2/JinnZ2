@@ -6,6 +6,12 @@ different tribes ... they had the different aspects", owner). "Story weaver" is 
 English rendering ("I guess it would be called like a story weaver"), not a translation of a
 documented term.
 
+Scope, in the owner's words (voice, 2026-12-06 06:55): "there was a lot of diversity between
+tribes. That is kind of the core uh, underpinnings of a, a lot of them ... every tribe had
+different responsibilities for different medicine women in their tribe, depending on their
+geology or geography. And what their needs were. So I imagine that's very different." Read this
+file as one account of the core, not as a description of any particular tribe's roles.
+
 Why it is filed: "there's just things that I take for granted that I don't even think to talk
 about or explain because it's so well known" (owner). Outside records used one category,
 "medicine woman", for both roles: "I don't think they were documented because it was just like,
