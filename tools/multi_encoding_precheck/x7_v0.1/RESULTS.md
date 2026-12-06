@@ -55,3 +55,14 @@ caught all four false items for three runners, but finding 1 says E6 was the sou
 combined pass did show what single encodings miss: E2 misses factor errors, E1 and E2 miss
 quantifier drift, E3 cannot run on negatives. And because a single OUT_OF_LINE line decides,
 shared-assumption majorities cannot pass a false claim (finding 2).
+
+## Kimi errata (relayed 2026-12-06 08:41)
+
+Kimi reports that it rebuilt its answers JSON and that the rebuilt file hashes to the stated
+b3abc087... "exactly". The file was "missing from every durable place", having lived only in
+/tmp. The rebuilt file has not reached this repository: it is still MISSING here, and Kimi's
+hash claim is [NC] until the bytes arrive. Kimi also corrects its own step-2 tally: "26 IN_LINE,
+11 OUT_OF_LINE, 8 NOT_APPLICABLE, 3 NOT_RUN" should read 23 / 15 / 6 / 4 (48 cells), "composed
+by eye instead of counted by rule". The original return line stays as filed; ledger L073. The
+per-encoding row for Kimi above was built from its per-item summary, not from the tally, so it
+is unaffected.
