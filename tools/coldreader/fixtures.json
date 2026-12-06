@@ -362,6 +362,18 @@
    "severity": "major",
    "status": "NOT_IMPLEMENTED",
    "note": "no harness in this repo yet; Indus ran mutations by hand and caught this (20/21 -> 21/21). Rule for any harness: python -B, clear __pycache__"
+  },
+  {
+   "id": "P-Q3",
+   "from_report": "Kimi WO-K11",
+   "target": "order_check.check_quote",
+   "construct": "locator narrows to one place",
+   "mutation": "locator repeats, or leaves two quote occurrences after it",
+   "expected": "LOCATOR_AMBIGUOUS or QUOTE_AMBIGUOUS",
+   "forbidden_inference": "accepting the first match after an ambiguous locator",
+   "severity": "major",
+   "status": "IMPLEMENTED",
+   "note": "test_repeated_locator_is_ambiguous"
   }
  ]
 }

@@ -146,12 +146,19 @@ def check_quote(quote, source_text, locator=None):
     if n > 1:
         if not locator:
             return [f"QUOTE_AMBIGUOUS: occurs {n} times; add a locator"]
-        i = source_text.find(locator)
-        if i < 0:
+        # Kimi WO-K11: a locator that itself repeats, or that leaves the quote occurring more
+        # than once after it, does not narrow the quote to one place
+        nloc = source_text.count(locator)
+        if nloc == 0:
             return ["LOCATOR_NOT_FOUND: the locator text does not occur in the source"]
+        if nloc > 1:
+            return [f"LOCATOR_AMBIGUOUS: the locator occurs {nloc} times"]
+        i = source_text.find(locator)
         after = [m.start() for m in re.finditer(re.escape(quote), source_text) if m.start() >= i]
         if not after:
             return ["LOCATOR_NO_QUOTE: no occurrence of the quote after the locator"]
+        if len(after) > 1:
+            return [f"QUOTE_AMBIGUOUS: occurs {len(after)} times after the locator"]
     return []
 
 

@@ -272,5 +272,21 @@ class FromWOI18(unittest.TestCase):
         self.assertEqual(oc.check_return(txt), [])
 
 
+class FromWOK11(unittest.TestCase):
+    """Kimi K3.1 WO-K11 (2026-12-06) at 0a2929d: locator 'Table' occurs twice and both quote
+    occurrences follow it; the quote was accepted."""
+
+    SRC = "Table 1. ore grade fell. Table 2. ore grade fell."
+
+    def test_repeated_locator_is_ambiguous(self):
+        self.assertIn("LOCATOR_AMBIGUOUS", oc.check_quote("ore grade fell.", self.SRC, locator="Table")[0])
+
+    def test_unique_locator_leaving_two_occurrences_is_ambiguous(self):
+        self.assertIn("QUOTE_AMBIGUOUS", oc.check_quote("ore grade fell.", self.SRC, locator="Table 1.")[0])
+
+    def test_unique_locator_narrowing_to_one_conforms(self):
+        self.assertEqual(oc.check_quote("ore grade fell.", self.SRC, locator="Table 2."), [])
+
+
 if __name__ == "__main__":
     unittest.main()
