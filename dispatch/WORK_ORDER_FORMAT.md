@@ -25,6 +25,17 @@ rules:       every rule the order relies on, stated inline in one line each.
 steps:       numbered; each names its expected result
              a list the runner must work through is in the repo (e.g. formula-audit
              physical_base/breaks.json) or pasted in full, never "all N listed"
+need:        WHAT  the thing needed, quoted
+             WHY   the decision it unblocks
+             WHERE ELSE  a second location, if any
+             DONE WHEN   the exact return format
+             (Muse's NEED block: if WHAT cannot be quoted, the need is not ready to send)
+if missing:  1 the exact file at the exact commit in the repo
+             2 a mirror: dispatch/, a filed artefact, JinnZ2 main
+             3 a quote cache: breaks.json, quotes.json (verbatim text + source commit)
+             4 stop and return NEED-MISSING: <what was needed>; do not reconstruct.
+             A guess, if made, is labelled GUESS with what it was guessed from
+             (Muse's fallback ladder)
 do not:      post, push, commit (unless the order says otherwise)
 return:      the block below, filled in
 ```
@@ -55,11 +66,21 @@ counts       every count states its rule ("one per document returned, pasted inc
 
 ## A filed artefact
 
-Five header lines on every file filed into a repo by Claude (verbatim returns keep their
+Six header fields on every file filed into a repo by Claude (verbatim returns keep their
 bytes; the header goes in the INDEX row instead):
 
 ```text
-runner · commit(s) · date · read depth · not checked
+runner · commit(s) · date · read depth · not checked · supersedes
 ```
 
 Every return batch's INDEX states what each file supersedes, or "supersedes nothing".
+
+## Sources of this format
+
+- Indus, notes after WO-I17 (2026-12-06), filed: `returns/2026-12-05_indus_notes-after-WO-I17.md`.
+- Muse, "COLD-READER PROTOCOL — v1", in the relay `returns/2026-12-05_bus_muse-gpt-kimi_relay.txt`:
+  adds the NEED block and the fallback ladder above, and a `supersedes:` line in the file
+  header. One correction: the draft's example invariant reads "[C] = claim, [R] = return,
+  [NC] = no change". The tags in use mean [C] copied from the named source, [R] recomputed,
+  [NC] not checked. The draft's own example shows the failure it warns about: a rule
+  restated from memory instead of pasted.
