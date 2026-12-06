@@ -59,3 +59,19 @@ At 0.55 percent: DOE 108.9..119.4 MJ/kg as stated, USGS model 62.8..69.2. Differ
 constants, c. 2000 profile), different boundaries (refining in USGS Es, not in the DOE sum), and
 the DOE unit basis is disputed. No reconciliation is attempted. Q4 of the copper record takes both
 as separate regime points, each with its own boundary.
+
+## Correction, 2026-12-06 (found by Indus, WO-X9; checked by Claude against the page image)
+
+The Kimi quote above was copied into this record without checking the bytes, and the "p. 11"
+locator came with it. Indus could not find the sentence in the PDF's text layer. Claude rendered
+the page image: the sentence is on printed p. 10 (PDF p. 14), right column, where the scan's OCR
+layer is broken, so a text search cannot reach it. As printed: "The value of Em, 47.975 kWh per
+ton of ore, includes energy for blasting, transporting the ore, crushing, grinding, flotation, lime
+calcination, and limestone crushing, all of which are dependent on ore grade. The value of Es is
+8715 kWh per ton of metal and is not dependent on ore grade." Kimi's copy drops "ore" from the last
+words. The original lines above are kept as they were written; this correction stands beside them.
+
+The same column, printed p. 10: "energy is expressed as equivalent coal energy in kilowatt-hours
+(kWh)". So the Table 1 constants, and the MJ/kg values derived from them above, are
+primary-energy (coal-equivalent) figures, not delivered electricity. The equation as printed is
+E_T = (E_m/g) + E_s; the "Ea" above is an OCR misread (GPT, WO-X9, from the page image; confirmed).
