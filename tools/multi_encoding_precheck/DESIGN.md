@@ -107,5 +107,19 @@ question   does the combined pre-check flag known errors that no single encoding
 - metamorphic testing (re-expressed inputs whose outputs must agree)
 - N-version programming (independent implementations compared)
 
+- Next-Concept Modeling (Kumbong, Khare et al., Stanford and Together AI, arXiv 2610.14162,
+  October 2026). The owner pointed to it ("it had flavors of that", voice 2026-12-06). Read depth:
+  two secondary summaries only (itecs.ai, betterstack.com), paper not read [NC]. As summarized:
+  a frozen multiscale tokenizer encodes text as discrete codes; a model predicts the coarse level
+  first, then finer levels, each level in parallel. The multiscale coarse-to-fine scheme is of
+  the kind used in image generation; the summaries say no images are processed. Claude's reading
+  (PROPOSED): this is the owner's "picture" at several resolutions. Check the coarse shape first
+  (order of magnitude, sign, units, direction of change), then the finer levels. New evidence
+  mostly refines the fine levels; a change at the coarse level is the signal to audit. The
+  owner's words for the same thing: "much of it doesn't even change the image ... it just makes
+  the image get bigger and broader and more accurate on the outskirts." A test arm could order
+  the encodings coarse to fine (E2 dimensions and E6 baseline before E1 exact numbers) and count
+  how many false items each level catches.
+
 None of these is described as switching between different kinds of compression in one pass,
 with a baseline picture per kind.
