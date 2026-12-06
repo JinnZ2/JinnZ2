@@ -386,6 +386,20 @@ class ChainFixtures(unittest.TestCase):
         self.assertEqual(p["class"], "INDEPENDENCE_UNRESOLVED")
         self.assertIn("code", p["unknown"])
 
+    def test_d_r1(self):
+        # Indus WO-X8 B3: same data and code, runner not recorded -> unresolved, not "different"
+        x = self.s.put(b"data")
+        p = ch.pair_profile(self.s, self.run_rec(data=[x]), self.run_rec(data=[x], runner="UNKNOWN"))
+        self.assertEqual(p["class"], "INDEPENDENCE_UNRESOLVED")
+        self.assertIn("runner", p["unknown"])
+
+    def test_d_u2(self):
+        # GPT WO-X8 B3: an UNKNOWN member inside the data list is an unknown edge, not new data
+        x = self.s.put(b"held data")
+        p = ch.pair_profile(self.s, self.run_rec(data=[x]), self.run_rec(data=["UNKNOWN"]))
+        self.assertEqual(p["class"], "INDEPENDENCE_UNRESOLVED")
+        self.assertIn("data", p["unknown"])
+
     def test_e_c2(self):
         # source and claim layers kept apart: a verified quote never becomes claim support
         h = self.s.put(b"1950 .89")

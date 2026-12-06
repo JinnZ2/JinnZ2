@@ -104,12 +104,17 @@ def transform_verdict(store, derive):
 
 
 # ---- dependency profile (report 10) -----------------------------------------------------
+def _unknown(v):
+    return v in (None, "", U) or (isinstance(v, str) and v.strip().upper() == U)
+
+
 def _same(store, dim, a, b):
     va, vb = a.get(dim, U), b.get(dim, U)
-    if va in (None, "", U) or vb in (None, "", U):
+    if _unknown(va) or _unknown(vb):
         return None
     if dim == "data":
-        if not va or not vb:
+        # GPT WO-X8 B3: ["UNKNOWN"] inside the list was read as a new source
+        if not va or not vb or any(_unknown(x) for x in list(va) + list(vb)):
             return None
         return all(any(store.same_lineage(x, y) for y in vb) for x in va) and \
             all(any(store.same_lineage(y, x) for x in va) for y in vb)
@@ -124,7 +129,11 @@ def pair_profile(store, a, b):
     if unknown and any(d in unknown for d in ("data", "code")):
         cls = "INDEPENDENCE_UNRESOLVED"
     elif same["data"] and same["code"]:
-        cls = "SAME_CODE_RERUN" if same["runner"] else "COMPUTATIONAL_REPRODUCTION"
+        # Indus WO-X8 B3: an unrecorded runner was read as a different runner
+        if same["runner"] is None:
+            cls = "INDEPENDENCE_UNRESOLVED"
+        else:
+            cls = "SAME_CODE_RERUN" if same["runner"] else "COMPUTATIONAL_REPRODUCTION"
     elif same["data"]:
         cls = "INDEPENDENT_IMPLEMENTATION"
     elif same["code"]:

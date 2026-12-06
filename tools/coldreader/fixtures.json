@@ -282,10 +282,10 @@
   {
    "id": "D-E1",
    "from_report": "10",
-   "target": "chain.py",
+   "target": "chain.pair_profile",
    "construct": "execution vs observation",
    "mutation": "same code, same data rerun",
-   "expected": "COMPUTATIONALLY_REPRODUCED, not independent",
+   "expected": "COMPUTATIONAL_REPRODUCTION (pair class in chain.pair_profile), not independent; the earlier string COMPUTATIONALLY_REPRODUCED is the transform verdict, one layer away (Indus WO-X8 B2)",
    "forbidden_inference": "a rerun counted as a new observation",
    "severity": "major",
    "status": "IMPLEMENTED",
@@ -455,6 +455,30 @@
    "mutation": "verified quote",
    "expected": "SOURCE_VALID / CLAIM_SUPPORT_NOT_CHECKED",
    "forbidden_inference": "quote presence read as support",
+   "severity": "critical",
+   "status": "IMPLEMENTED",
+   "note": ""
+  },
+  {
+   "id": "D-R1",
+   "from_report": "10 + Indus WO-X8 B3",
+   "target": "chain.pair_profile",
+   "construct": "unrecorded runner",
+   "mutation": "same data and code; runner not recorded on one run",
+   "expected": "INDEPENDENCE_UNRESOLVED naming runner",
+   "forbidden_inference": "an unrecorded runner read as a different runner (a self-rerun counted as reproduction)",
+   "severity": "critical",
+   "status": "IMPLEMENTED",
+   "note": ""
+  },
+  {
+   "id": "D-U2",
+   "from_report": "10 + GPT WO-X8 B3",
+   "target": "chain._same",
+   "construct": "unknown inside a list",
+   "mutation": "data = [\"UNKNOWN\"] on one run",
+   "expected": "INDEPENDENCE_UNRESOLVED naming data",
+   "forbidden_inference": "an unknown member read as a new source",
    "severity": "critical",
    "status": "IMPLEMENTED",
    "note": ""
