@@ -63,14 +63,36 @@ file from USGS separately and got the same bytes: this is the retrieval-identity
 cannot do (formula-audit physical_base, GPT WO-GR11). GPT also cross-checked all 858 non-empty data
 cells the reader returned: no mismatches (GPT's statement; its cell-check file did not arrive).
 
-Ore grade, reported by GPT and NOT held here:
+Ore grade, now held (added 2026-12-05 20:23 CST): `USGS_PP820_pp165-166.pdf` (sha256 `d8e13a92…f00af5`),
+GPT's two-page extract (printed pp. 165-166) of Cox, Schmidt, Vine, Kirkemo, Tourtelot and
+Fleischer (1973), "Copper", in Brobst and Pratt (eds.), *United States Mineral Resources*, USGS
+Professional Paper 820. Retrieved from the Alaska DGGS mirror (the USGS URL returned 403); full
+PDF sha256 and retrieval record in `USGS_PP820_pp165-166_provenance.txt`. Claude read the text
+and looked at the rendered table on p. 166: the rows below match it. A second copy uploaded
+separately (sha256 `e52a728f…`) differs in container bytes, with identical text and identical
+rendered pixels: changed in transfer, same content.
+
 ```text
-USGS Professional Paper 820 (Brobst and Pratt eds., 1973), p. 166, as quoted by GPT [C by GPT]:
-  domestic copper ore grade  1900: 4.0 %   1950: 0.89 %   (decadal rows "preserved in the document")
-Claude: not read; the page is not in this repo. Status here: [NC] until the page is held.
+p. 166, unnumbered table under Figure 21 [C, read by Claude]
+year   quoted refinery price   equivalent 1970 dollars   average grade of ore mined
+       (cents per pound)       (cents per pound)         (percent copper)
+1900   16.19                   63.5                      4.0
+1910   12.73                   43.5                      1.88
+1920   17.45                   30.0                      1.63
+1930   12.98                   32.5                      1.43
+1940   11.29                   29.5                      1.20
+1950   21.32                   30.0                      .89
+1955   37.49                   41.0                      .83
+1960   32.05                   36.5                      .73
+(1965 and 1970 rows not transcribed here; in the held page)
 ```
 
-DERIVED, conditional on those two grade figures (mass balance, 1/grade):
+Two independent price series agree on direction over 1900-1950: PP 820's 1970-dollar price
+falls 63.5 -> 30.0 (0.47 [R]); DS 140's 1998-dollar unit value falls 7000 -> 3210 (0.46 [R]).
+Both deflate the price level only.
+
+DERIVED from the held grades (mass balance, 1/grade; contained copper, not recovered copper:
+recovery losses are another variable, GPT):
 ```text
 ore per kg of copper     1900: 1/0.040 = 25 kg     1950: 1/0.0089 = 112 kg     ratio 4.5
 unit value (98$/t)       1900: 7000                1950: 3210                  ratio 0.46
