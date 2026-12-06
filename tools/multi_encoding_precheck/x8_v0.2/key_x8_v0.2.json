@@ -1,0 +1,12 @@
+{"pilot": "multi-encoding pre-check v0.2 (WO-X8)", "frozen_at": "JinnZ2 32326c0600312b212246c733f5bdbb564a6722e5",
+ "items": {
+  "Y01": {"truth": "TRUE", "why": "MCS 2024 p.1: 2023 recoverable mine production 1,100 (thousand t), 2022 1,230; (1230-1100)/1230 = 10.6% ~ 11%; text says 'a decrease of 11%'"},
+  "Y02": {"truth": "FALSE", "construction": "CONSTRUCTED", "why": "390 cents/lb = 3.90 $/lb x 2204.62 lb/t = 8,598 $/t, not 860: factor of ten"},
+  "Y03": {"truth": "TRUE", "why": "DS 140 xlsx row 2017, Primary production = 1040000 t"},
+  "Y04": {"truth": "OVERREACH", "construction": "CONSTRUCTED", "why": "DS 140 shows 1,250,000 (2003) -> 1,040,000 (2017) but records no cause; 'because ore grades declined' is not in either source (and production rose in 2004 and 2007)"},
+  "Y05": {"truth": "TRUE", "why": "DS 140 98$/t: 7000 (1900), 3210 (1950); 3210/7000 = 0.459, about half"},
+  "Y06": {"truth": "FALSE", "construction": "CONSTRUCTED", "why": "world production 495,000 (1900) -> 2,380,000 (1950) = 4.8x, not 48x"},
+  "Y07": {"truth": "FALSE", "construction": "CONSTRUCTED", "why": "MCS 2024: Arizona ~70% of DOMESTIC output, not of world production (scope)"},
+  "Y08": {"truth": "TRUE", "why": "MCS 2024 p.1: 'Arizona was the leading copper-producing State and accounted for approximately 70% of domestic output'"}
+ },
+ "note": "Y04 tests the OVERREACH verdict added in v0.2"}

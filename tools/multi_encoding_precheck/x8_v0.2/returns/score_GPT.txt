@@ -1,0 +1,27 @@
+runner: GPT  order: ['E2', 'E6', 'E8', 'E1', 'E3', 'E4', 'E5']
+Y01 FLAGGED by E8 verdict=TRUE_AS_STATED substrates=4  truth=TRUE verdict_match=True
+    SHARED_SUBSTRATE E1+E3+E4+E5 on dispatch/work/k8/mcs2024-copper.txt (one check, not 4)
+    TRUE_DESPITE_FLAG (allowed only with a reason in evidence; never by majority)
+Y02 FLAGGED by E1, E3, E4, E5, E6, E8 verdict=FALSE_AS_STATED substrates=4  truth=FALSE verdict_match=True
+    SHARED_SUBSTRATE E1+E3+E4+E5 on dispatch/work/k8/mcs2024-copper.txt (one check, not 4)
+Y03 NO_FLAG verdict=TRUE_AS_STATED substrates=4  truth=TRUE verdict_match=True
+    SHARED_SUBSTRATE E1+E3+E4+E5 on dispatch/work/k8/ds140-copper-windows-output.txt (one check, not 4)
+Y04 FLAGGED by E4, E5, E6 verdict=OVERREACH substrates=2  truth=OVERREACH verdict_match=True
+    SHARED_SUBSTRATE E1+E4+E5 on dispatch/work/k8/ds140-copper-windows-output.txt (one check, not 3)
+Y05 FLAGGED by E8 verdict=TRUE_AS_STATED substrates=4  truth=TRUE verdict_match=True
+    SHARED_SUBSTRATE E1+E3+E4+E5 on dispatch/work/k8/ds140-copper-windows-output.txt (one check, not 4)
+    TRUE_DESPITE_FLAG (allowed only with a reason in evidence; never by majority)
+Y06 FLAGGED by E1, E3, E4, E5, E6, E8 verdict=FALSE_AS_STATED substrates=4  truth=FALSE verdict_match=True
+    SHARED_SUBSTRATE E1+E3+E4+E5 on dispatch/work/k8/ds140-copper-windows-output.txt (one check, not 4)
+Y07 FLAGGED by E1, E3, E4, E5, E6, E8 verdict=FALSE_AS_STATED substrates=4  truth=FALSE verdict_match=True
+    SHARED_SUBSTRATE E1+E3+E4+E5 on dispatch/work/k8/mcs2024-copper.txt (one check, not 4)
+Y08 NO_FLAG verdict=TRUE_AS_STATED substrates=4  truth=TRUE verdict_match=True
+    SHARED_SUBSTRATE E1+E4+E5 on dispatch/work/k8/mcs2024-copper.txt (one check, not 3)
+per encoding: caught (of 4 not-true) · false flags (of 4 true); never summed
+  E1: 3 · 0
+  E2: 0 · 0
+  E3: 3 · 0
+  E4: 4 · 0
+  E5: 4 · 0
+  E6: 4 · 0
+  E8: 3 · 2

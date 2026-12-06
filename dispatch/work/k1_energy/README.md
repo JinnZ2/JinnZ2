@@ -7,10 +7,10 @@ observations of those years.
 
 ```text
 file                       sha256 (first 16)  retrieved by                          read by Claude
-doe_ch5_copper.pdf         7e841fbdf4579361   GPT (OPENAI) and Grok (XAI): identical  pdftotext, section 5.3, Tables 5-2..5-4
-                                              bytes from two families
-usgs_jres_1975_v3n1.pdf    68749f89b32f241d   Grok (XAI) only; Indus and GPT got       pdftotext, pp. 9-13 (Page & Creasey)
-                                              HTTP 403/502 (proxy)
+doe_ch5_copper.pdf         7e841fbdf4579361   GPT, Grok, Kimi: identical bytes from   pdftotext, section 5.3, Tables 5-2..5-4
+                                              three families
+usgs_jres_1975_v3n1.pdf    68749f89b32f241d   Grok and Kimi: identical bytes; Indus    pdftotext, pp. 9-13 (Page & Creasey)
+                                              and GPT got HTTP 403/502 (proxy)
 ```
 
 ## DOE, Energy and Environmental Profile of the U.S. Mining Industry, ch. 5 Copper
@@ -34,8 +34,12 @@ mill enough ore to produce 1 ton of copper (Em/g)." p. 11.
 [C] Table 1, "Calculated energy constants for smelting and refining (Es) and milling and mining
 (Em)", "[Constants based on data from Bravard, Flora, and Portal, 1972]": "Copper, in 1-percent
 sulfide ores" Es 8,715 kilowatt-hour per ton of metal; Em 47.975 kilowatt-hour per ton of ore.
-p. 11. Grok's extraction missed this table. Claude found it in the same held bytes.
-Equation as printed: "ET =(Em/g)+Ea"; read as Es (OCR) [NC].
+p. 11. Grok's extraction missed this table; Claude and Kimi each found it in the held bytes. Kimi
+also quotes p. 11: "The value of Em, 47.975 kWh per ton of ore, includes energy for blasting,
+transporting the ore, crushing, grinding, flotation, lime calcination, and limestone crushing, all of
+which are dependent on ore grade. The value of Es is 8715 kWh per ton of metal and is not dependent on
+grade."
+Equation as printed: "ET =(Em/g)+Ea". Kimi reads "Ea" as the original's own slip for Es [NC].
 
 ## Applied to the held grade series [R], MODELED
 

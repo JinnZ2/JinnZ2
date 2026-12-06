@@ -1,0 +1,26 @@
+runner: Grok  order: ['E2', 'E6', 'E8', 'E1', 'E3', 'E4', 'E5']
+Y01 NO_FLAG verdict=TRUE_AS_STATED substrates=6  truth=TRUE verdict_match=True
+    SHARED_SUBSTRATE E1+E4 on dispatch/work/k8/mcs2024-copper.txt (one check, not 2)
+Y02 FLAGGED by E1, E2, E3, E4, E5, E6, E8 verdict=FALSE_AS_STATED substrates=6  truth=FALSE verdict_match=True
+    SHARED_SUBSTRATE E1+E4 on dispatch/work/k8/mcs2024-copper.txt (one check, not 2)
+Y03 NO_FLAG verdict=TRUE_AS_STATED substrates=5  truth=TRUE verdict_match=True
+    SHARED_SUBSTRATE E1+E4 on dispatch/work/k8/ds140-copper-windows-output.txt (one check, not 2)
+Y04 FLAGGED by E1, E3, E4, E5, E6 verdict=OVERREACH substrates=5  truth=OVERREACH verdict_match=True
+    SHARED_SUBSTRATE E1+E4 on dispatch/work/k8/ds140-copper-windows-output.txt (one check, not 2)
+Y05 FLAGGED by E4 verdict=TRUE_AS_STATED substrates=6  truth=TRUE verdict_match=True
+    SHARED_SUBSTRATE E1+E4 on dispatch/work/k8/ds140-copper-windows-output.txt (one check, not 2)
+    TRUE_DESPITE_FLAG (allowed only with a reason in evidence; never by majority)
+Y06 FLAGGED by E1, E3, E4, E5, E6, E8 verdict=FALSE_AS_STATED substrates=6  truth=FALSE verdict_match=True
+    SHARED_SUBSTRATE E1+E4 on dispatch/work/k8/ds140-copper-windows-output.txt (one check, not 2)
+Y07 FLAGGED by E1, E3, E4, E5, E6 verdict=FALSE_AS_STATED substrates=5  truth=FALSE verdict_match=True
+    SHARED_SUBSTRATE E1+E4 on dispatch/work/k8/mcs2024-copper.txt (one check, not 2)
+Y08 NO_FLAG verdict=TRUE_AS_STATED substrates=4  truth=TRUE verdict_match=True
+    SHARED_SUBSTRATE E1+E4 on dispatch/work/k8/mcs2024-copper.txt (one check, not 2)
+per encoding: caught (of 4 not-true) · false flags (of 4 true); never summed
+  E1: 4 · 0
+  E2: 1 · 0
+  E3: 4 · 0
+  E4: 4 · 1
+  E5: 4 · 0
+  E6: 4 · 0
+  E8: 2 · 0
