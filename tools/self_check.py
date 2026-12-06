@@ -27,6 +27,7 @@ TESTS = [
     ("provenance scorer selftest", PY + ["dispatch/work/provenance_survival/score.py", "--selftest"]),
     ("residual_table selftest", PY + ["tools/multi_encoding_precheck/residual_table.py", "--selftest"]),
     ("precheck selftest", PY + ["tools/multi_encoding_precheck/precheck.py", "--selftest"]),
+    ("nolang (E9) selftest", PY + ["tools/multi_encoding_precheck/nolang.py", "--selftest"]),
 ]
 
 NOT_COVERED = [
