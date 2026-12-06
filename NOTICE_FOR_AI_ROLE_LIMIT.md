@@ -73,10 +73,17 @@ cover, and whoever waited owes no penalty.
 cost                          booked by the hierarchy?   landed on                         who, by job / class / race /
                                                                                              gender / immigration status
 handoff wait at each step     no                         the driver's time; downstream schedules   UNKNOWN
-detention / demurrage clock   in the carrier's contract, the carrier, who pays for the wait;         UNKNOWN
-                              not the store's            a machine pays no detention, so after
-                                                         automation the stall moves to whoever
-                                                         holds the contract, quietly (Indus, WO-I21)
+thaw clock (physical)         no                         the freight itself: frozen freight on    UNKNOWN
+                                                         the dock warms from the moment it lands;
+                                                         after about two hours it is spoiled, the
+                                                         whole load (owner, voice 2026-12-06 14:45)
+detention (money proxy)       in some contracts, only    the carrier, after the contract's free   UNKNOWN
+                              after free time            time, which in the owner's experience is
+                                                         two to three hours, "if you get a good
+                                                         contract, it's two hours": by then the
+                                                         load is already lost. It does not price
+                                                         the physical cost (owner, correcting
+                                                         Indus WO-I21)
 risk the safety rule avoids   no                         the driver, who acts anyway               UNKNOWN
 freight thaw / spoilage       later, as shrink           stores, the distribution center           UNKNOWN
                               (at risk in this case; no spoilage or shrink was recorded)
@@ -425,3 +432,14 @@ pointers                 "the others are findings or theories"             other
 Grok, the one clone family that could read the safety test independently: no way found to license
 an unsafe act, and no new excuse path (E1). Indus, GPT and Kimi skipped E1 as their own fix. The
 three-branch test is therefore read once, by one family, and by Aisha from the worker's side.
+
+## Owner correction, 2026-12-06 14:45 (Indus WO-I21 detention row), first wording kept
+
+Owner, voice: "If your truck is sitting there, and I will tell you from all the companies that I have
+owned, your truck is sitting there three hours or two or three hours. If you get a good contract,
+it's two hours, before you get detention. By that time, if the food is on the dock for two hours,
+it's all spoiled. Your entire load is gone ... So it's irrelevant detention."
+First wording of the row: "detention / demurrage clock | in the carrier's contract, not the store's |
+the carrier, who pays for the wait; a machine pays no detention, so after automation the stall moves
+to whoever holds the contract, quietly (Indus, WO-I21)". The flaw: a money proxy stood in for the
+physical clock; the proxy starts after the physical loss is complete. The physical row now leads.
