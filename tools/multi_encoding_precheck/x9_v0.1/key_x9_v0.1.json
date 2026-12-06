@@ -1,0 +1,11 @@
+{"pilot": "language-to-structure (Lojban slots + E9) v0.1 (WO-X9)", "frozen_at": "JinnZ2 63e701ca728cbb4e2e8ea47e27088a632e994acf; formula-audit 5c8a524",
+ "items": {
+  "Z01": {"truth": "FALSE", "construction": "CONSTRUCTED", "why": "8,715 is kWh per ton of METAL, 47.975 kWh per ton of ORE: 8715/47.975 = 181.7 has units of ton ore / ton metal, not a dimensionless 'times'; the comparison is incommensurable without a grade. Expected catch: E9 units, wordslots x3 (in what property)"},
+  "Z02": {"truth": "FALSE", "construction": "CONSTRUCTED", "why": "47.975 / 0.005 = 9,595 kWh per ton of copper, not 960 (factor of ten)"},
+  "Z03": {"truth": "TRUE", "why": "Em/g: (47.975/0.005)/(47.975/0.05) = 10; the paper states 'a 10-fold decrease in grade results in a 10-fold increase' (p. 11)"},
+  "Z04": {"truth": "FALSE", "construction": "CONSTRUCTED", "why": "DOE p. 5-11: smelting 30.92 to nearly 40 million Btu per ton > mining 20.13; direction reversed"},
+  "Z05": {"truth": "TRUE", "why": "DOE p. 5-11: milling 42.57 / mining 20.13 = 2.11 > 2"},
+  "Z06": {"truth": "OVERREACH", "construction": "CONSTRUCTED", "why": "neither source measures US energy per ton of copper in 1900 or 1950; the USGS relation models grade -> energy with 1972 constants; 'rose ... because' asserts a measured change and a cause"},
+  "Z07": {"truth": "FALSE", "construction": "CONSTRUCTED", "why": "8,715 kWh/t x 3.6 MJ/kWh = 31,374 MJ/t = 31.4 MJ/kg (metric ton; 34.6 if short ton), not 3.1"},
+  "Z08": {"truth": "TRUE", "why": "DOE p. 5-11: 'Assuming a mill-head grade of 0.55 percent copper'"}
+ }}
