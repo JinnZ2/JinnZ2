@@ -115,6 +115,7 @@ GPT        UNKNOWN   UNKNOWN (no timer       8 REPORTED (top-level tool     1 RE
                      started at receipt)     orchestration)
 Kimi       UNKNOWN   6.3 MODELED (two file-  20 REPORTED (own tool-call     2 REPORTED (re-clone
                      time readings)          trace, failed fetches incl.)   after wipe; tarball)
+Grok       UNKNOWN   UNKNOWN                 UNKNOWN                        UNKNOWN
 ```
 
 Neither could see its own token use. The two "calls" counts measure different things, so
@@ -124,4 +125,7 @@ be split by bearer (`bearers`, Indus); `corrects` links a correction to the line
 Kimi (third return): all five locators held, one event's text miscounted its source
 (L050: 33 failures for 5 failures + 28 errors) -> L066. New slots from Kimi: `physical`
 for costs in their own units (a fuel errand, 4.0 L diesel), [low, high] for a bounded cost
-not clocked, and a ref required on cross-repo locators in schema 2. Grok pending.
+not clocked, and a ref required on cross-repo locators in schema 2. Grok (fourth return): steps MATCH, NONE_FOUND; no cost visible to it in any unit. Across
+four families, no runner could see its own token count; three could count calls or time,
+each a different way. Grok reports 2 skipped tests in formula-audit where 1 was expected:
+not explained, [NC].
