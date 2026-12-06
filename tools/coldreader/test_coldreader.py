@@ -46,7 +46,7 @@ class Registry(unittest.TestCase):
         for f in REG["fixtures"]:
             if f["status"] == "IMPLEMENTED":
                 key = "test_" + f["id"].replace("-", "_").lower()
-                self.assertIn(key, names, f["id"])
+                self.assertTrue(key in names or f["note"] in names, f["id"])
             else:
                 self.assertEqual(f["status"], "NOT_IMPLEMENTED")
                 self.assertTrue(f["note"], f["id"] + " needs a reason")
@@ -86,7 +86,7 @@ class OrderFixtures(unittest.TestCase):
 
     def test_p_s1(self):
         v = oc.check_return(GOOD_RETURN.replace("not checked: other heads\n", ""))
-        self.assertTrue(any("not checked" in x for x in v))
+        self.assertTrue(any("'not checked:'" in x for x in v))
 
     def test_p_m1(self):
         v = oc.check_return(GOOD_RETURN.replace("got BLOCKED · BLOCKED", "got 0 · MATCH"))
@@ -248,6 +248,28 @@ class PilotRun1(unittest.TestCase):
             self.assertEqual(verdict, "DERIVED_FROM_ACQUIRED")
             self.assertEqual(src[0][2], "MIRROR_SOURCE")
             self.assertEqual(s.source_verdict(s.put(b"unrelated"))[0], "SELF_SUPPLIED")
+
+
+class FromWOI18(unittest.TestCase):
+    """Indus WO-I18 (2026-12-06) at c5c6075: numbered step lines escaped every step check;
+    a short head passed when a full SHA appeared elsewhere in the field; 'Model name:' was
+    reported absent."""
+
+    def test_numbered_steps_are_checked(self):
+        for prefix in ("1:", "1.", "1)", "step 1:", "**1**:", "4a:"):
+            txt = GOOD_RETURN.replace("step 1: expected 613 OK · got 613 OK · MATCH",
+                                      f"{prefix} expected 613 OK · got 0 · MATCH")
+            v = oc.check_return(txt)
+            self.assertTrue(any(x.startswith("MISSING_CONVERTED") for x in v), prefix)
+
+    def test_short_head_beside_a_full_sha_is_flagged(self):
+        txt = GOOD_RETURN.replace(f"heads: explorative-math {SHA}, shallow false",
+                                  f"heads: explorative-math 2b85184 (the earlier order cited {SHA})")
+        self.assertTrue(any("'2b85184' is not a full" in x for x in oc.check_return(txt)))
+
+    def test_model_name_synonym_is_read(self):
+        txt = GOOD_RETURN.replace("model: GPT-6.2", "Model name: GPT-6.2")
+        self.assertEqual(oc.check_return(txt), [])
 
 
 if __name__ == "__main__":

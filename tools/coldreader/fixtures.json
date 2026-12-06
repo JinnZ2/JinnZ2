@@ -314,6 +314,54 @@
    "severity": "major",
    "status": "NOT_IMPLEMENTED",
    "note": "needs run records"
+  },
+  {
+   "id": "P-N1",
+   "from_report": "Indus WO-I18",
+   "target": "order_check.check_return",
+   "construct": "every step line checked",
+   "mutation": "write '1:' instead of 'step 1:'",
+   "expected": "MISSING_CONVERTED still fires",
+   "forbidden_inference": "a numbering change hiding a converted missing value",
+   "severity": "critical",
+   "status": "IMPLEMENTED",
+   "note": "test_numbered_steps_are_checked"
+  },
+  {
+   "id": "P-H2",
+   "from_report": "Indus WO-I18",
+   "target": "order_check.check_return",
+   "construct": "each head is a commit",
+   "mutation": "short head with a full SHA elsewhere in the field",
+   "expected": "HEADS names the short token",
+   "forbidden_inference": "one full SHA anywhere vouching for the line",
+   "severity": "major",
+   "status": "IMPLEMENTED",
+   "note": "test_short_head_beside_a_full_sha_is_flagged"
+  },
+  {
+   "id": "P-SY",
+   "from_report": "Indus WO-I18",
+   "target": "order_check.check_return",
+   "construct": "field present under a synonym",
+   "mutation": "'Model name:' for 'model:'",
+   "expected": "read as model",
+   "forbidden_inference": "reporting an answered field as absent",
+   "severity": "minor",
+   "status": "IMPLEMENTED",
+   "note": "test_model_name_synonym_is_read"
+  },
+  {
+   "id": "H-1",
+   "from_report": "Indus WO-I18",
+   "target": "mutation harness",
+   "construct": "harness reports only runs it performed",
+   "mutation": "stale __pycache__ within one mtime second",
+   "expected": "each mutation run with -B and a cleared cache",
+   "forbidden_inference": "a green result from bytecode of an earlier mutation",
+   "severity": "major",
+   "status": "NOT_IMPLEMENTED",
+   "note": "no harness in this repo yet; Indus ran mutations by hand and caught this (20/21 -> 21/21). Rule for any harness: python -B, clear __pycache__"
   }
  ]
 }

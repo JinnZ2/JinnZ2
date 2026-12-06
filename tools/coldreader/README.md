@@ -4,7 +4,7 @@ runner: Claude (claude-opus-5-5, configured) · commit: this PR · date: 2026-12
 read depth: Kimi's cold-reader package reports 00, 01, 02, 03, 10, 12, 13 in full; 04-09,
 11, 14 not read · not checked: by another family (pending) · supersedes: nothing
 
-Status: PROPOSED. Passes its own tests (29) and a pilot on filed material within tested
+Status: PROPOSED. Passes its own tests (32) and a pilot on filed material within tested
 scope. **Not established:** that a text that conforms is readable cold (that needs a reader
 task); that any held object is what its record says (identity is counted, never
 authenticated); that agreement between families makes a claim true.
@@ -16,9 +16,9 @@ A  order_check.py   M0 conformance: orders, returns, verbatim quotes, six-field 
                     supersession cycles (dispatch/WORK_ORDER_FORMAT.md)
 B  evidence.py      M1 kernel: objects/<sha256> written once + events.jsonl appended;
                     verdicts in three layers never merged: bytes, source, routes
-C  fixtures.json    26 fixtures from packages 02, 03, 10 and the breaks already logged
-                    (formula-audit B17, explorative-math GR12/K10/GR13); 21 IMPLEMENTED,
-                    5 NOT_IMPLEMENTED with the reason (claim support needs a reader; no
+C  fixtures.json    30 fixtures (26 at first commit) from packages 02, 03, 10 and the breaks already logged
+                    (formula-audit B17, explorative-math GR12/K10/GR13); 24 IMPLEMENTED,
+                    6 NOT_IMPLEMENTED with the reason (claim support needs a reader; no
                     OCR, run records or quote cache yet)
 ```
 
@@ -53,3 +53,13 @@ python3 -m unittest discover -s tools/coldreader
 python3 tools/coldreader/pilot.py
 python3 tools/coldreader/order_check.py order FILE     # exit 0 conforms, 1 violation
 ```
+
+## Checked by Indus, WO-I18 (2026-12-06, at c5c6075)
+
+29 tests, pilot byte-identical, and 21 of 21 implemented fixtures turned red under a mutation
+of the rule each pins. Found: numbered step lines ("1:") escaped every step check, so a
+`got 0` passed; a short head passed beside a full SHA elsewhere in the field; "Model name:"
+read as a missing field. All three fixed, pinned (P-N1, P-H2, P-SY). Also found: the
+mutation run first showed 20 of 21, because a stale `.pyc` from the previous mutation ran
+instead of the edited source. Recorded as H-1 (NOT_IMPLEMENTED): any mutation harness runs
+with `python -B` and a cleared `__pycache__`. Return: `dispatch/returns/2026-12-06_indus_WO-I18.txt`.

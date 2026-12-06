@@ -29,6 +29,9 @@ MISSING_STATES = {"MISSING", "BLOCKED", "UNKNOWN", "NOT_APPLICABLE", "NEED-MISSI
 VERDICTS = {"MATCH", "MISMATCH"} | MISSING_STATES
 ORDER_FIELDS = ("runner", "needs", "heads", "rules", "steps", "do not", "return")
 RETURN_FIELDS = ("model", "heads", "not checked")
+# near-synonyms that answer the same field (Indus WO-I18: "Model name:" read as missing)
+SYNONYMS = {"model name": "model", "models": "model", "head": "heads", "did not check": "not checked",
+            "not checked yet": "not checked", "unchecked": "not checked"}
 HEADER_FIELDS = ("runner", "commit", "date", "read depth", "not checked", "supersedes")
 
 
@@ -39,6 +42,9 @@ def _fields(text):
         "need", "if missing", "addressee", "relay", "authenticated", "new", "read depth")
     for line in text.splitlines():
         m = re.match(r"\s*(?:\*\*)?([A-Za-z][A-Za-z .\-]{1,20}?)(?:\*\*)?\s*:\s?(.*)$", line)
+        if m and m.group(1).strip().lower() in SYNONYMS:
+            m = re.match(r"\s*(?:\*\*)?([A-Za-z][A-Za-z .\-]{1,20}?)(?:\*\*)?\s*:\s?(.*)$",
+                         SYNONYMS[m.group(1).strip().lower()] + ": " + m.group(2))
         # a bare heading line ("heads", "not checked") counts as the key (pilot run 1: Kimi's
         # WO-K10 return used headings, and the full SHAs sat under them)
         if not m and line.strip().lower() in known:
@@ -51,6 +57,18 @@ def _fields(text):
     return out
 
 
+def _heads(field, what):
+    """Every commit named in heads is a full SHA (Indus WO-I18: a short head passed when a
+    full SHA appeared elsewhere in the line)."""
+    v = []
+    if not SHA40.search(field):
+        v.append(f"HEADS: no full 40-character SHA {what}")
+    for tok in re.findall(r"\b[0-9a-f]{7,64}\b", field):
+        if len(tok) != 40 and re.search(r"[a-f]", tok) and re.search(r"[0-9]", tok):
+            v.append(f"HEADS: '{tok}' is not a full 40-character SHA")
+    return v
+
+
 def check_order(text):
     v = []
     if not re.search(r"\bWO-[A-Za-z0-9.]+", text):
@@ -60,8 +78,7 @@ def check_order(text):
         if not f.get(k):
             v.append(f"FIELD_MISSING: '{k}:' absent or empty")
     if f.get("heads") is not None:
-        if not SHA40.search(f["heads"]):
-            v.append("HEADS: no full 40-character SHA (a short SHA or a PR head is not a commit)")
+        v += _heads(f["heads"], "to test")
     if INHERITED.search(text):
         v.append(f"INHERITED_RULE: '{INHERITED.search(text).group(0)}' points at rules the "
                  f"runner may not have; paste them")
@@ -93,13 +110,16 @@ def check_return(text, addressee=None):
     f = _fields(text)
     for k in RETURN_FIELDS:
         if not f.get(k):
-            v.append(f"FIELD_MISSING: '{k}:' absent or empty")
-    if f.get("heads") and not SHA40.search(f["heads"]):
-        v.append("HEADS: no full 40-character SHA checked out")
+            v.append(f"FIELD_MISSING: no '{k}:' found under the expected key or a listed "
+                     f"synonym (the answer may be in prose; a reader must look)")
+    if f.get("heads"):
+        v += _heads(f["heads"], "checked out")
     if "runner" not in f:
         v.append("RUNNER: no 'runner:' line; the RETURN line's name may be the addressee "
                  "copied (format: runner, addressee, relay, authenticated kept apart)")
-    for line in re.findall(r"^\s*step\s*\S+\s*:.*$", text, re.M | re.I):
+    # "step 1:", "1:", "1.", "4a)" (Indus WO-I18: numbered lines escaped every step check)
+    for line in re.findall(r"^\s*(?:\*\*)?(?:step\s*)?\d+[a-z]?(?:\*\*)?\s*[:.)].*$",
+                           text, re.M | re.I):
         if "expected" in line.lower():
             got = re.search(r"got\s*(.*?)\s*(·|$)", line, re.I)
             if not got or not got.group(1).strip():
