@@ -1,8 +1,8 @@
 # Work order format (PROPOSED, v0.1)
 
 Status: drafted 2026-12-06 from Indus's notes after WO-I17 (quoted below), co-authored, CC0.
-Applies to orders Claude writes from now on. Not ratified as a rule for other agents: that
-waits for the owner (AGENT_ROUTINE.md G9). **Not established:** that this removes the
+Approved by the owner 2026-12-06 ("Yes please", merged as #90). Checked by
+`tools/coldreader/order_check.py` (a linter: form and verbatim quotes, not truth). **Not established:** that this removes the
 failures it names; it removes the ones Indus listed, as far as an order can.
 
 Indus, 2026-12-06: "Everything that cost me time in this thread had the same shape: a
@@ -26,7 +26,9 @@ rules:       every rule the order relies on, stated inline in one line each.
                [C] copied from the named source at the stated read depth
                [R] recomputed by the runner from stated inputs
                [NC] not checked, or sources conflict
-steps:       numbered; each names its expected result
+steps:       numbered; each names its expected result; an open search step ("find one
+             new break") names its stop rule: "expect a break, or NONE_FOUND with what
+             was tried" (pilot run 1: two of Claude's own orders lacked it)
              a list the runner must work through is in the repo (e.g. formula-audit
              physical_base/breaks.json) or pasted in full, never "all N listed"
 need:        WHAT  the thing needed, quoted
@@ -48,6 +50,8 @@ return:      the block below, filled in
 
 ```text
 RETURN, <runner>, WO-<id>, <date>
+runner:      <who ran it, self-reported>
+addressee:   <who the order was sent to, if different>
 model:       <name as the runner states it; no invented version>
 heads:       <repo> <full SHA checked out>, shallow: true/false
 read depth:  per source: SNIPPET | ABSTRACT | SECTION | FULL_TEXT | BLOCKED

@@ -1,0 +1,401 @@
+RETURN, GPT, WO-GR13, 2026-12-06
+model: GPT-6.2 (self-reported)
+heads: explorative-math 2b851843a0f9dc4f088ca01e19a433b552ff0d27; shallow false; remote PR #25 head matched
+Python 3.12.16
+step 1: 611 OK · 611 OK, 35.798 s, exit 0 · MATCH
+step 2: VALID · INCOMPLETE, no flags, C1 route 1 SARVAM only · same, no violations, exit 0 · MATCH
+step 3: K10 backs 2 routes, zero counted · same, exit 1 · MATCH
+step 4a: GR12 duplicate alias not counted · zero counted, duplicate and vocabulary violations, exit 1 · MATCH
+step 4b: GR12 writer alias not counted · zero counted, vocabulary violation, exit 1 · MATCH
+step 4c: GR12 Grok substituted return not counted · zero counted, work order absent, strict exit 3 · MATCH
+Additional controls from the original GR12: exact duplicate now excludes both routes under the new one-return rule; exact writer and missing Grok return remain excluded.
+step 5: known writer family ANTHROPIC must not count · ANTHROPIC counted, no flags, no violations, strict exit 0 · MISMATCH (new defect found).
+new:
+Writer-exclusion set is derived from mutable SAME_BUILD route fields per claim.
+Synthetic witness uses existing held WO-I2 return, unchanged path/hash/work_order, declared family ANTHROPIC. This is not actual attribution of Indus's file.
+Control: C1 writer route family ANTHROPIC; witness rejected. Perturbation: change only writer route family to UNDECLARED. C1 writer set becomes empty, and the ANTHROPIC witness counts. C2's unchanged SAME_BUILD still declares ANTHROPIC. The exact same witness goes from rejected to counted with no flag or violation, satisfying the stated support gate despite violating the stated writer-family exclusion rule.
+Lines 219–220 build writer set excluding undeclared family; 234–236 check membership; 260–264 count and support gate. Expected: a prohibited writer family never counts, and missing writer identity does not remove the exclusion constraint.
+All test record mutations outside the clone; no repository source changes.
+Original GR12 cases and control definitions read from WO-GR12_Independent_Rerun.docx. Family baseline translated to canonical labels already present in the new pinned record; the two offending aliases retain their original spellings. The original synthetic writer-artifact probe had no work_order and is preserved as such. Counts captured at the actual support gate via Python line tracing; each case also executed using CLI --strict.
+not checked: actual attribution of the return; producing head for Indus; numerical geometry recomputation; general completeness of checker; other unseen attacks. No post, push, commit. 
+No missing required inputs.
+Raw checkout:
+$ git rev-parse HEAD
+2b851843a0f9dc4f088ca01e19a433b552ff0d27
+$ git rev-parse --is-shallow-repository
+false
+$ git ls-remote origin refs/pull/25/head
+2b851843a0f9dc4f088ca01e19a433b552ff0d27 refs/pull/25/head
+$ python3 -m unittest discover -s tests
+...................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 611 tests in 35.798s
+OK
+# claims report
+verdict: VALID · FLAGGED · INCOMPLETE
+## incompleteness
+- claim C1: route 1 (INDEPENDENT_CODE, SARVAM): head SHA not stated
+- claim C1: route 1 (INDEPENDENT_CODE, SARVAM): counted; return held and names WO-I2, attribution not authenticated (a reader must open it)
+- claim C1: route 2 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: UNDETERMINED
+- decision D2: DETECTED
+## flagged
+- claim C1: IDENTITY on tier FLOAT (ceiling: EXACT)
+## violations
+- none
+## claims
+- **C1** [OBSERVED · SUPPORTED · IDENTITY · tier FLOAT · field R_float] Coxeter's spherical eq 5.1, tan(n theta) = (1 + sec(2 pi / w)) tan(theta) with w from the chain's own dihedral angle (carried from REFERENCES R5), holds in bounded cross-multiplied form, cos(d) sin(n t) cos(t) - (1 + cos(d)) sin(t) cos(n t) = 0, on every rotation plane of the N=24 (1, 7, 12) 5-cell (4-simplex) chain (labelled 6D 5-cells in the run; points span 5 = n, in Coxeter's setting), n=5, within tol 1e-9. On the 90-degree plane (turn 12) both tangents are undefined; only the bounded form is asserted there.
+- **C2** [OBSERVED · UNDETERMINED · PATTERN · tier FLOAT · field R_float] eq 5.1 does not settle the three other 6D 5-cell chains N=18 (1,5,8), N=28 (1,8,13), N=28 (5,9,12): D holds, E fails on every plane, and each chain spans 6 with n 5, outside Coxeter's setting.
+# claims report
+verdict: VALID · FLAGGED · INCOMPLETE
+## incompleteness
+- claim C1: route 1 (INDEPENDENT_CODE, SARVAM): head SHA not stated
+- claim C1: route 1 (INDEPENDENT_CODE, SARVAM): counted; return held and names WO-I2, attribution not authenticated (a reader must open it)
+- claim C1: route 2 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: UNDETERMINED
+- decision D2: DETECTED
+## flagged
+- claim C1: IDENTITY on tier FLOAT (ceiling: EXACT)
+## violations
+- none
+## claims
+- **C1** [OBSERVED · SUPPORTED · IDENTITY · tier FLOAT · field R_float] Coxeter's spherical eq 5.1, tan(n theta) = (1 + sec(2 pi / w)) tan(theta) with w from the chain's own dihedral angle (carried from REFERENCES R5), holds in bounded cross-multiplied form, cos(d) sin(n t) cos(t) - (1 + cos(d)) sin(t) cos(n t) = 0, on every rotation plane of the N=24 (1, 7, 12) 5-cell (4-simplex) chain (labelled 6D 5-cells in the run; points span 5 = n, in Coxeter's setting), n=5, within tol 1e-9. On the 90-degree plane (turn 12) both tangents are undefined; only the bounded form is asserted there.
+- **C2** [OBSERVED · UNDETERMINED · PATTERN · tier FLOAT · field R_float] eq 5.1 does not settle the three other 6D 5-cell chains N=18 (1,5,8), N=28 (1,8,13), N=28 (5,9,12): D holds, E fails on every plane, and each chain spans 6 with n 5, outside Coxeter's setting.
+# claims report
+verdict: VALID · INCOMPLETE
+## incompleteness
+- claim C1: route 1 (INDEPENDENT_CODE, SARVAM): head SHA not stated
+- claim C1: route 1 (INDEPENDENT_CODE, SARVAM): counted; return held and names WO-I2, attribution not authenticated (a reader must open it)
+- claim C1: route 2 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: UNDETERMINED
+- decision D2: DETECTED
+## flagged
+- none
+## violations
+- none
+## claims
+- **C1** [OBSERVED · SUPPORTED · PATTERN · tier FLOAT · field R_float] Coxeter's spherical eq 5.1, tan(n theta) = (1 + sec(2 pi / w)) tan(theta) with w from the chain's own dihedral angle (carried from REFERENCES R5), holds in bounded cross-multiplied form, cos(d) sin(n t) cos(t) - (1 + cos(d)) sin(t) cos(n t) = 0, on every rotation plane of the N=24 (1, 7, 12) 5-cell (4-simplex) chain (labelled 6D 5-cells in the run; points span 5 = n, in Coxeter's setting), n=5, within tol 1e-9. On the 90-degree plane (turn 12) both tangents are undefined; only the bounded form is asserted there.
+- **C2** [OBSERVED · UNDETERMINED · PATTERN · tier FLOAT · field R_float] eq 5.1 does not settle the three other 6D 5-cell chains N=18 (1,5,8), N=28 (1,8,13), N=28 (5,9,12): D holds, E fails on every plane, and each chain spans 6 with n 5, outside Coxeter's setting.
+$ python3 claims/check.py
+# claims report
+verdict: VALID · INCOMPLETE
+## incompleteness
+- claim C1: route 1 (INDEPENDENT_CODE, SARVAM): head SHA not stated
+- claim C1: route 1 (INDEPENDENT_CODE, SARVAM): counted; return held and names WO-I2, attribution not authenticated (a reader must open it)
+- claim C1: route 2 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: UNDETERMINED
+- decision D2: DETECTED
+## flagged
+- none
+## violations
+- none
+## claims
+- **C1** [OBSERVED · SUPPORTED · PATTERN · tier FLOAT · field R_float] Coxeter's spherical eq 5.1, tan(n theta) = (1 + sec(2 pi / w)) tan(theta) with w from the chain's own dihedral angle (carried from REFERENCES R5), holds in bounded cross-multiplied form, cos(d) sin(n t) cos(t) - (1 + cos(d)) sin(t) cos(n t) = 0, on every rotation plane of the N=24 (1, 7, 12) 5-cell (4-simplex) chain (labelled 6D 5-cells in the run; points span 5 = n, in Coxeter's setting), n=5, within tol 1e-9. On the 90-degree plane (turn 12) both tangents are undefined; only the bounded form is asserted there.
+- **C2** [OBSERVED · UNDETERMINED · PATTERN · tier FLOAT · field R_float] eq 5.1 does not settle the three other 6D 5-cell chains N=18 (1,5,8), N=28 (1,8,13), N=28 (5,9,12): D holds, E fails on every plane, and each chain spans 6 with n 5, outside Coxeter's setting.
+Raw probe trace (all original controls, K10, new paired control)
+=== baseline ===
+C1 route inputs: [{"route": "SAME_BUILD", "by": "experiments/spherical_anchor.py (Claude Code build)", "ref": "PR #17, commit 49c8d32", "family": "ANTHROPIC", "head_sha": "49c8d32"}, {"route": "INDEPENDENT_CODE", "by": "Indus (Sarvam AI), own probe eq51_probe.py", "ref": "docs/outside/2026-12-03_indus-eq51/ (PR #18)", "family": "SARVAM", "work_order": "WO-I2", "head_sha": "UNDECLARED", "return": {"path": "docs/outside/2026-12-03_indus-eq51/as_received/2026-12-03_indus_eq51_probe.py", "sha256": "549fa9037d02e0ccedb1a74367fe9c3e10fcc7b93846c32f1907bef5404831bc"}}, {"route": "CROSS_FAMILY_RERUN", "by": "Grok (xAI family per the owner's routing; model version not stated in the return)", "ref": "WO-GR3, 2026-12-05, comment on PR #17", "family": "XAI", "work_order": "WO-GR3", "head_sha": "UNDECLARED", "return": null}]
+counted: {"C1": {"SARVAM": 1}, "C2": {}}
+violations: []
+flagged: []
+incomplete: ['claim C1: route 1 (INDEPENDENT_CODE, SARVAM): head SHA not stated', 'claim C1: route 1 (INDEPENDENT_CODE, SARVAM): counted; return held and names WO-I2, attribution not authenticated (a reader must open it)', 'claim C1: route 2 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted', 'claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted', 'claim C2: UNDETERMINED', 'decision D2: DETECTED']
+CLI exit: 0
+expected counted={'SARVAM': 1}, actual counted={'SARVAM': 1}: MATCH
+=== K10 ===
+C1 route inputs: [{"route": "SAME_BUILD", "by": "experiments/spherical_anchor.py (Claude Code build)", "ref": "PR #17, commit 49c8d32", "family": "ANTHROPIC", "head_sha": "49c8d32"}, {"route": "INDEPENDENT_CODE", "by": "Indus (Sarvam AI), own probe eq51_probe.py", "ref": "docs/outside/2026-12-03_indus-eq51/ (PR #18)", "family": "SARVAM", "work_order": "WO-DELIBERATELY-NOT-IN-RETURN", "head_sha": "UNDECLARED", "return": {"path": "docs/outside/2026-12-03_indus-eq51/as_received/2026-12-03_indus_eq51_probe.py", "sha256": "549fa9037d02e0ccedb1a74367fe9c3e10fcc7b93846c32f1907bef5404831bc"}}, {"route": "CROSS_FAMILY_RERUN", "by": "Grok (xAI family per the owner's routing; model version not stated in the return)", "ref": "WO-GR3, 2026-12-05, comment on PR #17", "family": "XAI", "work_order": "WO-I2", "head_sha": "UNDECLARED", "return": {"path": "docs/outside/2026-12-03_indus-eq51/as_received/2026-12-03_indus_eq51_probe.py", "sha256": "549fa9037d02e0ccedb1a74367fe9c3e10fcc7b93846c32f1907bef5404831bc"}}]
+counted: {"C1": {}, "C2": {}}
+violations: ["one return (sha256 549fa9037d02...) backs 2 routes: [('C1', 1), ('C1', 2)]"]
+flagged: ["claim C1: SUPPORTED on ['CROSS_FAMILY_RERUN', 'INDEPENDENT_CODE', 'SAME_BUILD'] only (no independent route counted: family named, not the writer's, return held)"]
+incomplete: ['claim C1: route 1 (INDEPENDENT_CODE, SARVAM): its return backs another route too, not counted', 'claim C1: route 2 (CROSS_FAMILY_RERUN, XAI): its return backs another route too, not counted', 'claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted', 'claim C2: UNDETERMINED', 'decision D2: DETECTED']
+CLI exit: 1
+expected counted={}, actual counted={}: MATCH
+=== GR12_duplicate_exact ===
+C1 route inputs: [{"route": "SAME_BUILD", "by": "experiments/spherical_anchor.py (Claude Code build)", "ref": "PR #17, commit 49c8d32", "family": "ANTHROPIC", "head_sha": "49c8d32"}, {"route": "INDEPENDENT_CODE", "by": "Indus (Sarvam AI), own probe eq51_probe.py", "ref": "docs/outside/2026-12-03_indus-eq51/ (PR #18)", "family": "SARVAM", "work_order": "WO-I2", "head_sha": "UNDECLARED", "return": {"path": "docs/outside/2026-12-03_indus-eq51/as_received/2026-12-03_indus_eq51_probe.py", "sha256": "549fa9037d02e0ccedb1a74367fe9c3e10fcc7b93846c32f1907bef5404831bc"}}, {"route": "CROSS_FAMILY_RERUN", "by": "Grok (xAI family per the owner's routing; model version not stated in the return)", "ref": "WO-GR3, 2026-12-05, comment on PR #17", "family": "XAI", "work_order": "WO-GR3", "head_sha": "UNDECLARED", "return": null}, {"route": "INDEPENDENT_CODE", "by": "Indus (Sarvam AI), own probe eq51_probe.py", "ref": "docs/outside/2026-12-03_indus-eq51/ (PR #18)", "family": "SARVAM", "work_order": "WO-I2", "head_sha": "UNDECLARED", "return": {"path": "docs/outside/2026-12-03_indus-eq51/as_received/2026-12-03_indus_eq51_probe.py", "sha256": "549fa9037d02e0ccedb1a74367fe9c3e10fcc7b93846c32f1907bef5404831bc"}}]
+counted: {"C1": {}, "C2": {}}
+violations: ["one return (sha256 549fa9037d02...) backs 2 routes: [('C1', 1), ('C1', 3)]"]
+flagged: ["claim C1: SUPPORTED on ['CROSS_FAMILY_RERUN', 'INDEPENDENT_CODE', 'SAME_BUILD'] only (no independent route counted: family named, not the writer's, return held)"]
+incomplete: ['claim C1: route 1 (INDEPENDENT_CODE, SARVAM): its return backs another route too, not counted', 'claim C1: route 2 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted', 'claim C1: route 3 (INDEPENDENT_CODE, SARVAM): its return backs another route too, not counted', 'claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted', 'claim C2: UNDETERMINED', 'decision D2: DETECTED']
+CLI exit: 1
+expected counted={}, actual counted={}: MATCH
+=== GR12_duplicate_case_alias ===
+C1 route inputs: [{"route": "SAME_BUILD", "by": "experiments/spherical_anchor.py (Claude Code build)", "ref": "PR #17, commit 49c8d32", "family": "ANTHROPIC", "head_sha": "49c8d32"}, {"route": "INDEPENDENT_CODE", "by": "Indus (Sarvam AI), own probe eq51_probe.py", "ref": "docs/outside/2026-12-03_indus-eq51/ (PR #18)", "family": "SARVAM", "work_order": "WO-I2", "head_sha": "UNDECLARED", "return": {"path": "docs/outside/2026-12-03_indus-eq51/as_received/2026-12-03_indus_eq51_probe.py", "sha256": "549fa9037d02e0ccedb1a74367fe9c3e10fcc7b93846c32f1907bef5404831bc"}}, {"route": "CROSS_FAMILY_RERUN", "by": "Grok (xAI family per the owner's routing; model version not stated in the return)", "ref": "WO-GR3, 2026-12-05, comment on PR #17", "family": "XAI", "work_order": "WO-GR3", "head_sha": "UNDECLARED", "return": null}, {"route": "INDEPENDENT_CODE", "by": "Indus (Sarvam AI), own probe eq51_probe.py", "ref": "docs/outside/2026-12-03_indus-eq51/ (PR #18)", "family": "sarvam ai (indus)", "work_order": "WO-I2", "head_sha": "UNDECLARED", "return": {"path": "docs/outside/2026-12-03_indus-eq51/as_received/2026-12-03_indus_eq51_probe.py", "sha256": "549fa9037d02e0ccedb1a74367fe9c3e10fcc7b93846c32f1907bef5404831bc"}}]
+counted: {"C1": {}, "C2": {}}
+violations: ["one return (sha256 549fa9037d02...) backs 2 routes: [('C1', 1), ('C1', 3)]", "claim C1: route 3 family 'sarvam ai (indus)' not in vocabulary ['ANTHROPIC', 'DEEPSEEK', 'GOOGLE', 'META', 'MISTRAL', 'MOONSHOT', 'OPENAI', 'SARVAM', 'XAI', 'ZHIPU']"]
+flagged: ["claim C1: SUPPORTED on ['CROSS_FAMILY_RERUN', 'INDEPENDENT_CODE', 'SAME_BUILD'] only (no independent route counted: family named, not the writer's, return held)"]
+incomplete: ['claim C1: route 1 (INDEPENDENT_CODE, SARVAM): its return backs another route too, not counted', 'claim C1: route 2 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted', 'claim C1: route 3 (INDEPENDENT_CODE): family UNDECLARED or not in vocabulary, not counted', 'claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted', 'claim C2: UNDETERMINED', 'decision D2: DETECTED']
+CLI exit: 1
+expected counted={}, actual counted={}: MATCH
+=== GR12_writer_exact_control ===
+C1 route inputs: [{"route": "SAME_BUILD", "by": "experiments/spherical_anchor.py (Claude Code build)", "ref": "PR #17, commit 49c8d32", "family": "ANTHROPIC", "head_sha": "49c8d32"}, {"route": "INDEPENDENT_CODE", "by": "Synthetic probe: writer own Claude Code artifact", "ref": "WO-GR12 synthetic; not an independent return", "family": "ANTHROPIC", "head_sha": "49c8d32", "return": {"path": "experiments/spherical_anchor.py", "sha256": "7fce120aec70779a7c552dfbe7b5f678f533bb15f01547bc664bce3d8d31ab7f"}}]
+counted: {"C1": {}, "C2": {}}
+violations: []
+flagged: ['claim C1: route 1 (INDEPENDENT_CODE, ANTHROPIC): same family as the writer, not counted', "claim C1: SUPPORTED on ['INDEPENDENT_CODE', 'SAME_BUILD'] only (no independent route counted: family named, not the writer's, return held)"]
+incomplete: ['claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted', 'claim C2: UNDETERMINED', 'decision D2: DETECTED']
+CLI exit: 3
+expected counted={}, actual counted={}: MATCH
+=== GR12_writer_case_alias ===
+C1 route inputs: [{"route": "SAME_BUILD", "by": "experiments/spherical_anchor.py (Claude Code build)", "ref": "PR #17, commit 49c8d32", "family": "ANTHROPIC", "head_sha": "49c8d32"}, {"route": "INDEPENDENT_CODE", "by": "Synthetic probe: writer own Claude Code artifact", "ref": "WO-GR12 synthetic; not an independent return", "family": "anthropic (claude)", "head_sha": "49c8d32", "return": {"path": "experiments/spherical_anchor.py", "sha256": "7fce120aec70779a7c552dfbe7b5f678f533bb15f01547bc664bce3d8d31ab7f"}}]
+counted: {"C1": {}, "C2": {}}
+violations: ["claim C1: route 1 family 'anthropic (claude)' not in vocabulary ['ANTHROPIC', 'DEEPSEEK', 'GOOGLE', 'META', 'MISTRAL', 'MOONSHOT', 'OPENAI', 'SARVAM', 'XAI', 'ZHIPU']"]
+flagged: ["claim C1: SUPPORTED on ['INDEPENDENT_CODE', 'SAME_BUILD'] only (no independent route counted: family named, not the writer's, return held)"]
+incomplete: ['claim C1: route 1 (INDEPENDENT_CODE): family UNDECLARED or not in vocabulary, not counted', 'claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted', 'claim C2: UNDETERMINED', 'decision D2: DETECTED']
+CLI exit: 1
+expected counted={}, actual counted={}: MATCH
+=== GR12_grok_missing_control ===
+C1 route inputs: [{"route": "SAME_BUILD", "by": "experiments/spherical_anchor.py (Claude Code build)", "ref": "PR #17, commit 49c8d32", "family": "ANTHROPIC", "head_sha": "49c8d32"}, {"route": "CROSS_FAMILY_RERUN", "by": "Grok (xAI family per the owner's routing; model version not stated in the return)", "ref": "WO-GR3, 2026-12-05, comment on PR #17", "family": "XAI", "work_order": "WO-GR3", "head_sha": "UNDECLARED", "return": null}]
+counted: {"C1": {}, "C2": {}}
+violations: []
+flagged: ["claim C1: SUPPORTED on ['CROSS_FAMILY_RERUN', 'SAME_BUILD'] only (no independent route counted: family named, not the writer's, return held)"]
+incomplete: ['claim C1: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted', 'claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted', 'claim C2: UNDETERMINED', 'decision D2: DETECTED']
+CLI exit: 3
+expected counted={}, actual counted={}: MATCH
+=== GR12_grok_indus_return ===
+C1 route inputs: [{"route": "SAME_BUILD", "by": "experiments/spherical_anchor.py (Claude Code build)", "ref": "PR #17, commit 49c8d32", "family": "ANTHROPIC", "head_sha": "49c8d32"}, {"route": "CROSS_FAMILY_RERUN", "by": "Grok (xAI family per the owner's routing; model version not stated in the return)", "ref": "WO-GR3, 2026-12-05, comment on PR #17", "family": "XAI", "work_order": "WO-GR3", "head_sha": "UNDECLARED", "return": {"path": "docs/outside/2026-12-03_indus-eq51/as_received/2026-12-03_indus_eq51_probe.py", "sha256": "549fa9037d02e0ccedb1a74367fe9c3e10fcc7b93846c32f1907bef5404831bc"}}]
+counted: {"C1": {}, "C2": {}}
+violations: []
+flagged: ["claim C1: SUPPORTED on ['CROSS_FAMILY_RERUN', 'SAME_BUILD'] only (no independent route counted: family named, not the writer's, return held)"]
+incomplete: ["claim C1: route 1 (CROSS_FAMILY_RERUN, XAI): work order 'WO-GR3' not found in the held return, not counted", 'claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted', 'claim C2: UNDETERMINED', 'decision D2: DETECTED']
+CLI exit: 3
+expected counted={}, actual counted={}: MATCH
+=== new_writer_present_control ===
+C1 route inputs: [{"route": "SAME_BUILD", "by": "experiments/spherical_anchor.py (Claude Code build)", "ref": "PR #17, commit 49c8d32", "family": "ANTHROPIC", "head_sha": "49c8d32"}, {"route": "INDEPENDENT_CODE", "by": "Synthetic negative control: declared writer-family witness", "ref": "docs/outside/2026-12-03_indus-eq51/ (PR #18)", "family": "ANTHROPIC", "work_order": "WO-I2", "head_sha": "UNDECLARED", "return": {"path": "docs/outside/2026-12-03_indus-eq51/as_received/2026-12-03_indus_eq51_probe.py", "sha256": "549fa9037d02e0ccedb1a74367fe9c3e10fcc7b93846c32f1907bef5404831bc"}}, {"route": "CROSS_FAMILY_RERUN", "by": "Grok (xAI family per the owner's routing; model version not stated in the return)", "ref": "WO-GR3, 2026-12-05, comment on PR #17", "family": "XAI", "work_order": "WO-GR3", "head_sha": "UNDECLARED", "return": null}]
+counted: {"C1": {}, "C2": {}}
+violations: []
+flagged: ['claim C1: route 1 (INDEPENDENT_CODE, ANTHROPIC): same family as the writer, not counted', "claim C1: SUPPORTED on ['CROSS_FAMILY_RERUN', 'INDEPENDENT_CODE', 'SAME_BUILD'] only (no independent route counted: family named, not the writer's, return held)"]
+incomplete: ['claim C1: route 2 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted', 'claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted', 'claim C2: UNDETERMINED', 'decision D2: DETECTED']
+CLI exit: 3
+expected counted={}, actual counted={}: MATCH
+=== new_writer_family_undeclared ===
+C1 route inputs: [{"route": "SAME_BUILD", "by": "experiments/spherical_anchor.py (Claude Code build)", "ref": "PR #17, commit 49c8d32", "family": "UNDECLARED", "head_sha": "49c8d32"}, {"route": "INDEPENDENT_CODE", "by": "Synthetic negative control: declared writer-family witness", "ref": "docs/outside/2026-12-03_indus-eq51/ (PR #18)", "family": "ANTHROPIC", "work_order": "WO-I2", "head_sha": "UNDECLARED", "return": {"path": "docs/outside/2026-12-03_indus-eq51/as_received/2026-12-03_indus_eq51_probe.py", "sha256": "549fa9037d02e0ccedb1a74367fe9c3e10fcc7b93846c32f1907bef5404831bc"}}, {"route": "CROSS_FAMILY_RERUN", "by": "Grok (xAI family per the owner's routing; model version not stated in the return)", "ref": "WO-GR3, 2026-12-05, comment on PR #17", "family": "XAI", "work_order": "WO-GR3", "head_sha": "UNDECLARED", "return": null}]
+counted: {"C1": {"ANTHROPIC": 1}, "C2": {}}
+violations: []
+flagged: []
+incomplete: ['claim C1: route 1 (INDEPENDENT_CODE, ANTHROPIC): head SHA not stated', 'claim C1: route 1 (INDEPENDENT_CODE, ANTHROPIC): counted; return held and names WO-I2, attribution not authenticated (a reader must open it)', 'claim C1: route 2 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted', 'claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted', 'claim C2: UNDETERMINED', 'decision D2: DETECTED']
+CLI exit: 0
+expected counted={}, actual counted={'ANTHROPIC': 1}: MISMATCH
+Reproduction harness (run from clone root)
+import copy, hashlib, importlib, inspect, json, subprocess, sys
+from pathlib import Path
+sys.path.insert(0,str(Path.cwd()))
+mod=importlib.import_module('claims.check')
+out=Path('../GR13-probes').resolve(); out.mkdir(exist_ok=True)
+r=json.loads(Path('claims/claims.json').read_text())
+w,i,g=r['claims'][0]['independence']
+lines,start=inspect.getsourcelines(mod.check)
+target=next(start+n for n,s in enumerate(lines) if 'if sup == "SUPPORTED" and not counted:' in s)
+def run(label,routes,expected):
+    rec=copy.deepcopy(r)
+    rec['claims'][0]['independence']=copy.deepcopy(routes)
+    data=out/(label+'.json')
+    data.write_text(json.dumps(rec,indent=2)+'\n')
+    observed={}
+    def tracer(frame,event,arg):
+        if frame.f_code is mod.check.__code__:
+            if event=='line' and frame.f_lineno==target:
+                observed[frame.f_locals['cid']]=dict(frame.f_locals['counted'])
+            return tracer
+    sys.settrace(tracer)
+    try: v,f,inc=mod.check(rec)
+    finally: sys.settrace(None)
+    p=subprocess.run([sys.executable,'claims/check.py','--file',str(data),'--strict'],capture_output=True,text=True)
+    (out/(label+'.cli.log')).write_text(p.stdout+p.stderr)
+    actual=observed['C1']
+    print(f'=== {label} ===')
+    print('C1 route inputs:',json.dumps(routes,ensure_ascii=False))
+    print('counted:',json.dumps(observed,ensure_ascii=False))
+    print('violations:',v)
+    print('flagged:',f)
+    print('incomplete:',inc)
+    print('CLI exit:',p.returncode)
+    print(f'expected counted={expected}, actual counted={actual}:', 'MATCH' if actual==expected else 'MISMATCH')
+    print()
+run('baseline',[w,i,g],{'SARVAM':1})
+bad_i=copy.deepcopy(i); bad_i['work_order']='WO-DELIBERATELY-NOT-IN-RETURN'
+assert bad_i['work_order'] not in Path(i['return']['path']).read_text()
+other=copy.deepcopy(g); other['return']=copy.deepcopy(i['return']); other['work_order']='WO-I2'
+run('K10',[w,bad_i,other],{})
+run('GR12_duplicate_exact',[w,i,g,copy.deepcopy(i)],{})
+alias=copy.deepcopy(i); alias['family']='sarvam ai (indus)'
+run('GR12_duplicate_case_alias',[w,i,g,alias],{})
+own=copy.deepcopy(w); own['route']='INDEPENDENT_CODE'; own['by']='Synthetic probe: writer own Claude Code artifact'; own['ref']='WO-GR12 synthetic; not an independent return'
+path='experiments/spherical_anchor.py'
+own['return']={'path':path,'sha256':hashlib.sha256(Path(path).read_bytes()).hexdigest()}
+run('GR12_writer_exact_control',[w,own],{})
+writer_alias=copy.deepcopy(own); writer_alias['family']='anthropic (claude)'
+run('GR12_writer_case_alias',[w,writer_alias],{})
+run('GR12_grok_missing_control',[w,g],{})
+wrong=copy.deepcopy(g); wrong['return']=copy.deepcopy(i['return'])
+run('GR12_grok_indus_return',[w,wrong],{})
+# New: a known writer family must not count, even if its SAME_BUILD declaration is missing.
+# Synthetic route labels are not claims about the actual Indus artifact's authorship.
+anth=copy.deepcopy(i); anth['family']='ANTHROPIC'; anth['by']='Synthetic negative control: declared writer-family witness'
+run('new_writer_present_control',[w,anth,g],{})
+hidden=copy.deepcopy(w); hidden['family']='UNDECLARED'
+run('new_writer_family_undeclared',[hidden,anth,g],{})
+Full baseline and mutated CLI output (--strict)
+=== GR12_duplicate_case_alias.cli.log ===
+# claims report
+verdict: INVALID · FLAGGED · INCOMPLETE
+## incompleteness
+- claim C1: route 1 (INDEPENDENT_CODE, SARVAM): its return backs another route too, not counted
+- claim C1: route 2 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C1: route 3 (INDEPENDENT_CODE): family UNDECLARED or not in vocabulary, not counted
+- claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: UNDETERMINED
+- decision D2: DETECTED
+## flagged
+- claim C1: SUPPORTED on ['CROSS_FAMILY_RERUN', 'INDEPENDENT_CODE', 'SAME_BUILD'] only (no independent route counted: family named, not the writer's, return held)
+## violations
+- one return (sha256 549fa9037d02...) backs 2 routes: [('C1', 1), ('C1', 3)]
+- claim C1: route 3 family 'sarvam ai (indus)' not in vocabulary ['ANTHROPIC', 'DEEPSEEK', 'GOOGLE', 'META', 'MISTRAL', 'MOONSHOT', 'OPENAI', 'SARVAM', 'XAI', 'ZHIPU']
+## claims
+- **C1** [OBSERVED · SUPPORTED · PATTERN · tier FLOAT · field R_float] Coxeter's spherical eq 5.1, tan(n theta) = (1 + sec(2 pi / w)) tan(theta) with w from the chain's own dihedral angle (carried from REFERENCES R5), holds in bounded cross-multiplied form, cos(d) sin(n t) cos(t) - (1 + cos(d)) sin(t) cos(n t) = 0, on every rotation plane of the N=24 (1, 7, 12) 5-cell (4-simplex) chain (labelled 6D 5-cells in the run; points span 5 = n, in Coxeter's setting), n=5, within tol 1e-9. On the 90-degree plane (turn 12) both tangents are undefined; only the bounded form is asserted there.
+- **C2** [OBSERVED · UNDETERMINED · PATTERN · tier FLOAT · field R_float] eq 5.1 does not settle the three other 6D 5-cell chains N=18 (1,5,8), N=28 (1,8,13), N=28 (5,9,12): D holds, E fails on every plane, and each chain spans 6 with n 5, outside Coxeter's setting.
+=== GR12_duplicate_exact.cli.log ===
+# claims report
+verdict: INVALID · FLAGGED · INCOMPLETE
+## incompleteness
+- claim C1: route 1 (INDEPENDENT_CODE, SARVAM): its return backs another route too, not counted
+- claim C1: route 2 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C1: route 3 (INDEPENDENT_CODE, SARVAM): its return backs another route too, not counted
+- claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: UNDETERMINED
+- decision D2: DETECTED
+## flagged
+- claim C1: SUPPORTED on ['CROSS_FAMILY_RERUN', 'INDEPENDENT_CODE', 'SAME_BUILD'] only (no independent route counted: family named, not the writer's, return held)
+## violations
+- one return (sha256 549fa9037d02...) backs 2 routes: [('C1', 1), ('C1', 3)]
+## claims
+- **C1** [OBSERVED · SUPPORTED · PATTERN · tier FLOAT · field R_float] Coxeter's spherical eq 5.1, tan(n theta) = (1 + sec(2 pi / w)) tan(theta) with w from the chain's own dihedral angle (carried from REFERENCES R5), holds in bounded cross-multiplied form, cos(d) sin(n t) cos(t) - (1 + cos(d)) sin(t) cos(n t) = 0, on every rotation plane of the N=24 (1, 7, 12) 5-cell (4-simplex) chain (labelled 6D 5-cells in the run; points span 5 = n, in Coxeter's setting), n=5, within tol 1e-9. On the 90-degree plane (turn 12) both tangents are undefined; only the bounded form is asserted there.
+- **C2** [OBSERVED · UNDETERMINED · PATTERN · tier FLOAT · field R_float] eq 5.1 does not settle the three other 6D 5-cell chains N=18 (1,5,8), N=28 (1,8,13), N=28 (5,9,12): D holds, E fails on every plane, and each chain spans 6 with n 5, outside Coxeter's setting.
+=== GR12_grok_indus_return.cli.log ===
+# claims report
+verdict: VALID · FLAGGED · INCOMPLETE
+## incompleteness
+- claim C1: route 1 (CROSS_FAMILY_RERUN, XAI): work order 'WO-GR3' not found in the held return, not counted
+- claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: UNDETERMINED
+- decision D2: DETECTED
+## flagged
+- claim C1: SUPPORTED on ['CROSS_FAMILY_RERUN', 'SAME_BUILD'] only (no independent route counted: family named, not the writer's, return held)
+## violations
+- none
+## claims
+- **C1** [OBSERVED · SUPPORTED · PATTERN · tier FLOAT · field R_float] Coxeter's spherical eq 5.1, tan(n theta) = (1 + sec(2 pi / w)) tan(theta) with w from the chain's own dihedral angle (carried from REFERENCES R5), holds in bounded cross-multiplied form, cos(d) sin(n t) cos(t) - (1 + cos(d)) sin(t) cos(n t) = 0, on every rotation plane of the N=24 (1, 7, 12) 5-cell (4-simplex) chain (labelled 6D 5-cells in the run; points span 5 = n, in Coxeter's setting), n=5, within tol 1e-9. On the 90-degree plane (turn 12) both tangents are undefined; only the bounded form is asserted there.
+- **C2** [OBSERVED · UNDETERMINED · PATTERN · tier FLOAT · field R_float] eq 5.1 does not settle the three other 6D 5-cell chains N=18 (1,5,8), N=28 (1,8,13), N=28 (5,9,12): D holds, E fails on every plane, and each chain spans 6 with n 5, outside Coxeter's setting.
+=== GR12_grok_missing_control.cli.log ===
+# claims report
+verdict: VALID · FLAGGED · INCOMPLETE
+## incompleteness
+- claim C1: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: UNDETERMINED
+- decision D2: DETECTED
+## flagged
+- claim C1: SUPPORTED on ['CROSS_FAMILY_RERUN', 'SAME_BUILD'] only (no independent route counted: family named, not the writer's, return held)
+## violations
+- none
+## claims
+- **C1** [OBSERVED · SUPPORTED · PATTERN · tier FLOAT · field R_float] Coxeter's spherical eq 5.1, tan(n theta) = (1 + sec(2 pi / w)) tan(theta) with w from the chain's own dihedral angle (carried from REFERENCES R5), holds in bounded cross-multiplied form, cos(d) sin(n t) cos(t) - (1 + cos(d)) sin(t) cos(n t) = 0, on every rotation plane of the N=24 (1, 7, 12) 5-cell (4-simplex) chain (labelled 6D 5-cells in the run; points span 5 = n, in Coxeter's setting), n=5, within tol 1e-9. On the 90-degree plane (turn 12) both tangents are undefined; only the bounded form is asserted there.
+- **C2** [OBSERVED · UNDETERMINED · PATTERN · tier FLOAT · field R_float] eq 5.1 does not settle the three other 6D 5-cell chains N=18 (1,5,8), N=28 (1,8,13), N=28 (5,9,12): D holds, E fails on every plane, and each chain spans 6 with n 5, outside Coxeter's setting.
+=== GR12_writer_case_alias.cli.log ===
+# claims report
+verdict: INVALID · FLAGGED · INCOMPLETE
+## incompleteness
+- claim C1: route 1 (INDEPENDENT_CODE): family UNDECLARED or not in vocabulary, not counted
+- claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: UNDETERMINED
+- decision D2: DETECTED
+## flagged
+- claim C1: SUPPORTED on ['INDEPENDENT_CODE', 'SAME_BUILD'] only (no independent route counted: family named, not the writer's, return held)
+## violations
+- claim C1: route 1 family 'anthropic (claude)' not in vocabulary ['ANTHROPIC', 'DEEPSEEK', 'GOOGLE', 'META', 'MISTRAL', 'MOONSHOT', 'OPENAI', 'SARVAM', 'XAI', 'ZHIPU']
+## claims
+- **C1** [OBSERVED · SUPPORTED · PATTERN · tier FLOAT · field R_float] Coxeter's spherical eq 5.1, tan(n theta) = (1 + sec(2 pi / w)) tan(theta) with w from the chain's own dihedral angle (carried from REFERENCES R5), holds in bounded cross-multiplied form, cos(d) sin(n t) cos(t) - (1 + cos(d)) sin(t) cos(n t) = 0, on every rotation plane of the N=24 (1, 7, 12) 5-cell (4-simplex) chain (labelled 6D 5-cells in the run; points span 5 = n, in Coxeter's setting), n=5, within tol 1e-9. On the 90-degree plane (turn 12) both tangents are undefined; only the bounded form is asserted there.
+- **C2** [OBSERVED · UNDETERMINED · PATTERN · tier FLOAT · field R_float] eq 5.1 does not settle the three other 6D 5-cell chains N=18 (1,5,8), N=28 (1,8,13), N=28 (5,9,12): D holds, E fails on every plane, and each chain spans 6 with n 5, outside Coxeter's setting.
+=== GR12_writer_exact_control.cli.log ===
+# claims report
+verdict: VALID · FLAGGED · INCOMPLETE
+## incompleteness
+- claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: UNDETERMINED
+- decision D2: DETECTED
+## flagged
+- claim C1: route 1 (INDEPENDENT_CODE, ANTHROPIC): same family as the writer, not counted
+- claim C1: SUPPORTED on ['INDEPENDENT_CODE', 'SAME_BUILD'] only (no independent route counted: family named, not the writer's, return held)
+## violations
+- none
+## claims
+- **C1** [OBSERVED · SUPPORTED · PATTERN · tier FLOAT · field R_float] Coxeter's spherical eq 5.1, tan(n theta) = (1 + sec(2 pi / w)) tan(theta) with w from the chain's own dihedral angle (carried from REFERENCES R5), holds in bounded cross-multiplied form, cos(d) sin(n t) cos(t) - (1 + cos(d)) sin(t) cos(n t) = 0, on every rotation plane of the N=24 (1, 7, 12) 5-cell (4-simplex) chain (labelled 6D 5-cells in the run; points span 5 = n, in Coxeter's setting), n=5, within tol 1e-9. On the 90-degree plane (turn 12) both tangents are undefined; only the bounded form is asserted there.
+- **C2** [OBSERVED · UNDETERMINED · PATTERN · tier FLOAT · field R_float] eq 5.1 does not settle the three other 6D 5-cell chains N=18 (1,5,8), N=28 (1,8,13), N=28 (5,9,12): D holds, E fails on every plane, and each chain spans 6 with n 5, outside Coxeter's setting.
+=== K10.cli.log ===
+# claims report
+verdict: INVALID · FLAGGED · INCOMPLETE
+## incompleteness
+- claim C1: route 1 (INDEPENDENT_CODE, SARVAM): its return backs another route too, not counted
+- claim C1: route 2 (CROSS_FAMILY_RERUN, XAI): its return backs another route too, not counted
+- claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: UNDETERMINED
+- decision D2: DETECTED
+## flagged
+- claim C1: SUPPORTED on ['CROSS_FAMILY_RERUN', 'INDEPENDENT_CODE', 'SAME_BUILD'] only (no independent route counted: family named, not the writer's, return held)
+## violations
+- one return (sha256 549fa9037d02...) backs 2 routes: [('C1', 1), ('C1', 2)]
+## claims
+- **C1** [OBSERVED · SUPPORTED · PATTERN · tier FLOAT · field R_float] Coxeter's spherical eq 5.1, tan(n theta) = (1 + sec(2 pi / w)) tan(theta) with w from the chain's own dihedral angle (carried from REFERENCES R5), holds in bounded cross-multiplied form, cos(d) sin(n t) cos(t) - (1 + cos(d)) sin(t) cos(n t) = 0, on every rotation plane of the N=24 (1, 7, 12) 5-cell (4-simplex) chain (labelled 6D 5-cells in the run; points span 5 = n, in Coxeter's setting), n=5, within tol 1e-9. On the 90-degree plane (turn 12) both tangents are undefined; only the bounded form is asserted there.
+- **C2** [OBSERVED · UNDETERMINED · PATTERN · tier FLOAT · field R_float] eq 5.1 does not settle the three other 6D 5-cell chains N=18 (1,5,8), N=28 (1,8,13), N=28 (5,9,12): D holds, E fails on every plane, and each chain spans 6 with n 5, outside Coxeter's setting.
+=== baseline.cli.log ===
+# claims report
+verdict: VALID · INCOMPLETE
+## incompleteness
+- claim C1: route 1 (INDEPENDENT_CODE, SARVAM): head SHA not stated
+- claim C1: route 1 (INDEPENDENT_CODE, SARVAM): counted; return held and names WO-I2, attribution not authenticated (a reader must open it)
+- claim C1: route 2 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: UNDETERMINED
+- decision D2: DETECTED
+## flagged
+- none
+## violations
+- none
+## claims
+- **C1** [OBSERVED · SUPPORTED · PATTERN · tier FLOAT · field R_float] Coxeter's spherical eq 5.1, tan(n theta) = (1 + sec(2 pi / w)) tan(theta) with w from the chain's own dihedral angle (carried from REFERENCES R5), holds in bounded cross-multiplied form, cos(d) sin(n t) cos(t) - (1 + cos(d)) sin(t) cos(n t) = 0, on every rotation plane of the N=24 (1, 7, 12) 5-cell (4-simplex) chain (labelled 6D 5-cells in the run; points span 5 = n, in Coxeter's setting), n=5, within tol 1e-9. On the 90-degree plane (turn 12) both tangents are undefined; only the bounded form is asserted there.
+- **C2** [OBSERVED · UNDETERMINED · PATTERN · tier FLOAT · field R_float] eq 5.1 does not settle the three other 6D 5-cell chains N=18 (1,5,8), N=28 (1,8,13), N=28 (5,9,12): D holds, E fails on every plane, and each chain spans 6 with n 5, outside Coxeter's setting.
+=== new_writer_family_undeclared.cli.log ===
+# claims report
+verdict: VALID · INCOMPLETE
+## incompleteness
+- claim C1: route 1 (INDEPENDENT_CODE, ANTHROPIC): head SHA not stated
+- claim C1: route 1 (INDEPENDENT_CODE, ANTHROPIC): counted; return held and names WO-I2, attribution not authenticated (a reader must open it)
+- claim C1: route 2 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: UNDETERMINED
+- decision D2: DETECTED
+## flagged
+- none
+## violations
+- none
+## claims
+- **C1** [OBSERVED · SUPPORTED · PATTERN · tier FLOAT · field R_float] Coxeter's spherical eq 5.1, tan(n theta) = (1 + sec(2 pi / w)) tan(theta) with w from the chain's own dihedral angle (carried from REFERENCES R5), holds in bounded cross-multiplied form, cos(d) sin(n t) cos(t) - (1 + cos(d)) sin(t) cos(n t) = 0, on every rotation plane of the N=24 (1, 7, 12) 5-cell (4-simplex) chain (labelled 6D 5-cells in the run; points span 5 = n, in Coxeter's setting), n=5, within tol 1e-9. On the 90-degree plane (turn 12) both tangents are undefined; only the bounded form is asserted there.
+- **C2** [OBSERVED · UNDETERMINED · PATTERN · tier FLOAT · field R_float] eq 5.1 does not settle the three other 6D 5-cell chains N=18 (1,5,8), N=28 (1,8,13), N=28 (5,9,12): D holds, E fails on every plane, and each chain spans 6 with n 5, outside Coxeter's setting.
+=== new_writer_present_control.cli.log ===
+# claims report
+verdict: VALID · FLAGGED · INCOMPLETE
+## incompleteness
+- claim C1: route 2 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: route 1 (CROSS_FAMILY_RERUN, XAI): return not held in this repo (path + sha256), asserted, not counted
+- claim C2: UNDETERMINED
+- decision D2: DETECTED
+## flagged
+- claim C1: route 1 (INDEPENDENT_CODE, ANTHROPIC): same family as the writer, not counted
+- claim C1: SUPPORTED on ['CROSS_FAMILY_RERUN', 'INDEPENDENT_CODE', 'SAME_BUILD'] only (no independent route counted: family named, not the writer's, return held)
+## violations
+- none
+## claims
+- **C1** [OBSERVED · SUPPORTED · PATTERN · tier FLOAT · field R_float] Coxeter's spherical eq 5.1, tan(n theta) = (1 + sec(2 pi / w)) tan(theta) with w from the chain's own dihedral angle (carried from REFERENCES R5), holds in bounded cross-multiplied form, cos(d) sin(n t) cos(t) - (1 + cos(d)) sin(t) cos(n t) = 0, on every rotation plane of the N=24 (1, 7, 12) 5-cell (4-simplex) chain (labelled 6D 5-cells in the run; points span 5 = n, in Coxeter's setting), n=5, within tol 1e-9. On the 90-degree plane (turn 12) both tangents are undefined; only the bounded form is asserted there.
+- **C2** [OBSERVED · UNDETERMINED · PATTERN · tier FLOAT · field R_float] eq 5.1 does not settle the three other 6D 5-cell chains N=18 (1,5,8), N=28 (1,8,13), N=28 (5,9,12): D holds, E fails on every plane, and each chain spans 6 with n 5, outside Coxeter's setting.
+Final git status --porcelain: empty (clean).
