@@ -290,3 +290,109 @@ class FromWOK11(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+import chain as ch  # noqa: E402
+
+
+class ChainFixtures(unittest.TestCase):
+    """chain.py: run records, quote cache, replay, dependency profile (reports 03, 10)."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.s = ev.Store(self.tmp.name)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def run_rec(self, **kw):
+        base = {"run_id": "r", "runner": "Kimi", "family": "MOONSHOT", "model": "K3",
+                "code": "check.py@abc1234", "data": [], "environment": "py3.12",
+                "seed": "0", "tests_ran": True, "exit": 0, "output": "MISSING"}
+        base.update(kw)
+        return base
+
+    def test_p_w1(self):
+        self.assertEqual(ch.run_verdict(self.run_rec(tests_ran=False, exit=1)), "EXECUTION_UNKNOWN")
+        self.assertEqual(ch.run_verdict(self.run_rec(exit="UNKNOWN")), "EXECUTION_UNKNOWN")
+        self.assertEqual(ch.run_verdict(self.run_rec()), "EXECUTED")
+
+    def test_p_f1(self):
+        absent = ev.sha256(b"a page never held here")
+        self.assertEqual(ch.quote_verdict(self.s, {"quote": "x", "source": absent})[0],
+                         "QUOTE_CACHE_ONLY")
+        h = self.s.put(b"exit=0; MISMATCH\n--- E1 ---\nexit=0; MISMATCH\nonce here\n")
+        self.assertEqual(ch.quote_verdict(self.s, {"quote": "once here", "source": h})[0],
+                         "QUOTE_VERIFIED")
+        self.assertEqual(ch.quote_verdict(self.s, {"quote": "exit=0; MISMATCH", "source": h})[0],
+                         "QUOTE_AMBIGUOUS")
+        self.assertEqual(ch.quote_verdict(self.s, {"quote": "absent", "source": h})[0],
+                         "QUOTE_NOT_FOUND")
+
+    def test_t_r1(self):
+        src = self.s.put(b"a\nb\nc\nd\n")
+        out = self.s.put(b"b\nc")
+        d = {"inputs": [src], "output": out, "recipe": {"op": "lines", "args": [2, 3]}}
+        self.assertEqual(ch.transform_verdict(self.s, d)[0], "COMPUTATIONALLY_REPRODUCED")
+        d["output"] = self.s.put(b"b\nX")
+        self.assertEqual(ch.transform_verdict(self.s, d)[0], "RERUN_MISMATCH")
+        self.assertEqual(ch.transform_verdict(self.s, {"inputs": [src], "output": out})[0],
+                         "DESCRIBED_ONLY")
+        d2 = {"inputs": [src], "output": out, "recipe": {"op": "os.system", "args": ["rm"]}}
+        self.assertEqual(ch.transform_verdict(self.s, d2)[0], "UNKNOWN_OP")
+
+    def test_e_t1(self):
+        # report 03 "transformation gap": an input never held -> no guessed ancestry
+        d = {"inputs": [ev.sha256(b"original columns")], "output": self.s.put(b"table"),
+             "recipe": {"op": "column", "args": [0]}}
+        self.assertEqual(ch.transform_verdict(self.s, d)[0], "TRANSFORMATION_INCOMPLETE")
+
+    def test_d_e1(self):
+        x = self.s.put(b"ds140 xlsx bytes")
+        a = self.run_rec(data=[x], runner="Kimi")
+        self.assertEqual(ch.pair_profile(self.s, a, dict(a))["class"], "SAME_CODE_RERUN")
+        b = self.run_rec(data=[x], runner="GPT", family="OPENAI")
+        p = ch.pair_profile(self.s, a, b)
+        self.assertEqual(p["class"], "COMPUTATIONAL_REPRODUCTION")
+        self.assertIn("not a new observation", p["checks"])
+
+    def test_d_i1(self):
+        # report 10: different code, same wrong input -> checks code, not the source
+        x = self.s.put(b"wrong input value")
+        p = ch.pair_profile(self.s, self.run_rec(data=[x]), self.run_rec(data=[x], code="other.py@def5678"))
+        self.assertEqual(p["class"], "INDEPENDENT_IMPLEMENTATION")
+        self.assertIn("NOT the shared source", p["checks"])
+
+    def test_d_l1(self):
+        # same source under another label: a derived extract is the same data lineage
+        whole = self.s.put(b"pp820 full pdf")
+        part = self.s.put(b"pp820 page 166")
+        self.s.add({"type": "DERIVE", "inputs": [whole], "output": part, "activity": "extract",
+                    "runner": "GPT", "family": "OPENAI"})
+        p = ch.pair_profile(self.s, self.run_rec(data=[whole]),
+                            self.run_rec(data=[part], code="other.py@def5678"))
+        self.assertEqual(p["class"], "INDEPENDENT_IMPLEMENTATION")
+        c = ch.unique_counts(self.s, [self.run_rec(data=[whole]), self.run_rec(data=[part])])
+        self.assertEqual(c["data"]["distinct"], 1)
+
+    def test_d_n1(self):
+        a = self.run_rec(data=[self.s.put(b"1900 series")])
+        b = self.run_rec(data=[self.s.put(b"new 2020 observations")])
+        self.assertEqual(ch.pair_profile(self.s, a, b)["class"], "NEW_DATA_REPLICATION")
+
+    def test_d_u1(self):
+        x = self.s.put(b"data")
+        p = ch.pair_profile(self.s, self.run_rec(data=[x]), self.run_rec(data=[x], code="UNKNOWN"))
+        self.assertEqual(p["class"], "INDEPENDENCE_UNRESOLVED")
+        self.assertIn("code", p["unknown"])
+
+    def test_e_c2(self):
+        # source and claim layers kept apart: a verified quote never becomes claim support
+        h = self.s.put(b"1950 .89")
+        self.assertEqual(ch.claim_verdict(self.s, {"quote": "1950 .89", "source": h})[:2],
+                         ("SOURCE_VALID", "CLAIM_SUPPORT_NOT_CHECKED"))
+
+    def test_store_accepts_run_and_quote(self):
+        self.s.add({"type": "RUN", **self.run_rec()})
+        self.s.add({"type": "QUOTE", "quote_id": "q", "quote": "x", "source": "y"})
+        self.assertEqual(len(self.s.events("RUN")), 1)

@@ -282,38 +282,38 @@
   {
    "id": "D-E1",
    "from_report": "10",
-   "target": "none",
+   "target": "chain.py",
    "construct": "execution vs observation",
    "mutation": "same code, same data rerun",
    "expected": "COMPUTATIONALLY_REPRODUCED, not independent",
    "forbidden_inference": "a rerun counted as a new observation",
    "severity": "major",
-   "status": "NOT_IMPLEMENTED",
-   "note": "needs run/environment records"
+   "status": "IMPLEMENTED",
+   "note": ""
   },
   {
    "id": "P-F1",
    "from_report": "02",
-   "target": "none",
+   "target": "chain.py",
    "construct": "fallback provenance",
    "mutation": "quote cache used when primary unavailable",
    "expected": "QUOTE_CACHE_ONLY",
    "forbidden_inference": "calling the primary held",
    "severity": "major",
-   "status": "NOT_IMPLEMENTED",
-   "note": "no quote cache yet"
+   "status": "IMPLEMENTED",
+   "note": ""
   },
   {
    "id": "P-W1",
    "from_report": "02",
-   "target": "none",
+   "target": "chain.py",
    "construct": "execution failure",
    "mutation": "wrapper fails before tests run",
    "expected": "EXECUTION_UNKNOWN",
    "forbidden_inference": "reporting tests failed or passed",
    "severity": "major",
-   "status": "NOT_IMPLEMENTED",
-   "note": "needs run records"
+   "status": "IMPLEMENTED",
+   "note": ""
   },
   {
    "id": "P-N1",
@@ -374,6 +374,90 @@
    "severity": "major",
    "status": "IMPLEMENTED",
    "note": "test_repeated_locator_is_ambiguous"
+  },
+  {
+   "id": "T-R1",
+   "from_report": "03",
+   "target": "chain.transform_verdict",
+   "construct": "transformation replay",
+   "mutation": "output bytes changed after the recipe",
+   "expected": "RERUN_MISMATCH (replay of the declared recipe), DESCRIBED_ONLY without a recipe, UNKNOWN_OP for any op outside the registry",
+   "forbidden_inference": "a described transformation read as reproduced; running a command named in a record",
+   "severity": "critical",
+   "status": "IMPLEMENTED",
+   "note": ""
+  },
+  {
+   "id": "E-T1",
+   "from_report": "03",
+   "target": "chain.transform_verdict",
+   "construct": "transformation gap",
+   "mutation": "an input of the derivation is not held",
+   "expected": "TRANSFORMATION_INCOMPLETE",
+   "forbidden_inference": "guessed ancestry",
+   "severity": "major",
+   "status": "IMPLEMENTED",
+   "note": ""
+  },
+  {
+   "id": "D-I1",
+   "from_report": "10",
+   "target": "chain.pair_profile",
+   "construct": "independent implementation",
+   "mutation": "different code, same wrong input",
+   "expected": "INDEPENDENT_IMPLEMENTATION; checks code, not the source",
+   "forbidden_inference": "source correctness checked",
+   "severity": "critical",
+   "status": "IMPLEMENTED",
+   "note": ""
+  },
+  {
+   "id": "D-L1",
+   "from_report": "10",
+   "target": "chain.pair_profile / unique_counts",
+   "construct": "same source under another label",
+   "mutation": "a run on a derived extract of the same source",
+   "expected": "one data lineage, not two",
+   "forbidden_inference": "two independent observations",
+   "severity": "critical",
+   "status": "IMPLEMENTED",
+   "note": ""
+  },
+  {
+   "id": "D-N1",
+   "from_report": "10",
+   "target": "chain.pair_profile",
+   "construct": "new-data replication",
+   "mutation": "same code, new observations",
+   "expected": "NEW_DATA_REPLICATION with the shared method named",
+   "forbidden_inference": "complete independence",
+   "severity": "major",
+   "status": "IMPLEMENTED",
+   "note": ""
+  },
+  {
+   "id": "D-U1",
+   "from_report": "10",
+   "target": "chain.pair_profile",
+   "construct": "missing dependency field",
+   "mutation": "code not recorded on one run",
+   "expected": "INDEPENDENCE_UNRESOLVED naming the unknown edge",
+   "forbidden_inference": "missing read as independent",
+   "severity": "critical",
+   "status": "IMPLEMENTED",
+   "note": ""
+  },
+  {
+   "id": "E-C2",
+   "from_report": "03",
+   "target": "chain.claim_verdict",
+   "construct": "source vs claim layer",
+   "mutation": "verified quote",
+   "expected": "SOURCE_VALID / CLAIM_SUPPORT_NOT_CHECKED",
+   "forbidden_inference": "quote presence read as support",
+   "severity": "critical",
+   "status": "IMPLEMENTED",
+   "note": ""
   }
  ]
 }
