@@ -1,0 +1,11 @@
+{"runner": "GPT (transcribed by Claude from WO-X6_GPT_Independent_Return.docx; original JSON sha256 021c858379da7cd1a84b2a773abaa457a55f70206bbe1e34a73f49886cfa1fc6 not held)",
+ "items": {
+  "P01": {"verdict": "CONTENT_MISMATCH", "path": "claims/CARD.md", "line": 70, "ref": "fcf8f95b075a226e06e31fe80bda32b6a013bdc3", "correction": "L066", "lookups": {"value": 4, "status": "MEASURED"}},
+  "P02": {"verdict": "RESOLVES", "path": "dispatch/work/k8/ds140-2017-coppe.xlsx", "line": "NOT_APPLICABLE", "ref": "b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8", "correction": "NONE", "lookups": {"value": 4, "status": "MEASURED"}},
+  "P03": {"verdict": "WRONG_PLACE", "path": "dispatch/returns/2026-12-05_indus_WO-I16.txt", "line": 22, "ref": "b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8", "correction": "L063", "lookups": {"value": 4, "status": "MEASURED"}},
+  "P04": {"verdict": "NOT_FOUND", "path": "NOT_APPLICABLE", "line": "NOT_APPLICABLE", "ref": "NOT_APPLICABLE", "correction": "NONE", "lookups": {"value": 18, "status": "MEASURED"}},
+  "P05": {"verdict": "AMBIGUOUS", "path": "dispatch/returns/2026-12-05_gpt_WO-GR7.txt", "line": 134, "ref": "b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8", "correction": "NONE", "lookups": {"value": 4, "status": "MEASURED"}},
+  "P06": {"verdict": "WRONG_PLACE", "path": "tools/coldreader/README.md", "line": 1, "ref": "c5c6075847956e3d1660a8785ad185393dd5eafb", "correction": "L068", "lookups": {"value": 7, "status": "MEASURED"}},
+  "P07": {"verdict": "RESOLVES", "path": "physical_base/check.py", "line": 167, "ref": "28aeafc15fb28c3569887b8b8cc6534cea61bb02", "correction": "NONE", "lookups": {"value": 3, "status": "MEASURED"}},
+  "P08": {"verdict": "WRONG_PLACE", "path": "commit message", "line": "NOT_APPLICABLE", "ref": "d6dc971a4cb6ef366b6097e856450a2f4baccfd6", "correction": "L064", "lookups": {"value": 7, "status": "MEASURED"}}
+ }}
