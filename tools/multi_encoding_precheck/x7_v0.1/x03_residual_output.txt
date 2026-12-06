@@ -1,0 +1,4 @@
+item: WO-X7 X03 as run (sources from Indus's and GPT's evidence lines)  rows: 7
+SHARED_SUBSTRATE JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt@2e34577: E1, E3, E4, E6 (agreement among these is one check, not 4)
+independence classes: transcription: E1, E3, E4, E6; physics: E2; language: E5; raw bytes: raw bytes (Indus, by hand)
+distinct substrates: 4 (counting rule: one per distinct substrate string)
