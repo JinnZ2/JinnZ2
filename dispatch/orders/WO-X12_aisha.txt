@@ -1,0 +1,64 @@
+WO-X12-AISHA · a rundown of today's work, and what you think
+runner: Aisha (credit the runner) · relay: owner · authenticated: UNKNOWN
+why: the owner, voice 2026-12-06: "we'll give uh, Aisha like a rundown of what we did, you know,
+     and see what she thinks." Your two earlier reads (WO-X10, WO-X11) changed the notice; this is
+     where it went after them, and the other work around it.
+rules: quote the line you answer first. Say NONE_FOUND rather than invent. Mark recall as [NC].
+       Do not post anything anywhere.
+
+WHAT WE DID (2026-12-06; everything below is in the JinnZ2 and formula-audit repositories)
+
+1. The role-limit notice for AI agents ("hierarchy is not efficiency, and a role can go too far"),
+   from a dock where frozen freight sat while nobody moved it. Since your reads it gained:
+   - "A label or rating is not safety established." The owner's words: "That label is an
+     intention ... It says that that is the trajectory of it is aiming for. That's not claiming
+     anything that it does." A sticker holds only for the conditions and time it was made in.
+     A direct test (inch onto the plate, watch it bend, back off) counts, but only where the
+     failure warns first and the test is safe at its own worst case; a brittle failure gives no
+     warning. A "do not use" sticker is cleared like any named hazard, on a clock.
+   - Physical cost rows that a money view misses: the load thawing (about two hours, then the
+     whole load is gone; detention pay starts only after that, so it prices nothing); a truck
+     sitting at -30 ("It will not start") or at 100 with heat rising off the concrete; a single
+     dock door, where an automated truck has no choice of another door and everyone queues behind
+     it; rerouting through satellite handshakes; exception software that never stops needing
+     patches. The owner: "this idea that there is no cost to a machine, that's just a flat out lie."
+   - A check for every cost row: who is billed, and what is physically spent, in what, over what
+     clock. Both empty is VOID, never zero. "Booked: no" is not "cost: none" (Indus, correcting
+     its own earlier line "a machine does not pay detention").
+   - Escalation now: to a named recipient with a clock; the organization owes the person who
+     escalates protection, and owes the recipient the authority and means to act; it counts only
+     when it lands; attempted, delivered, accepted and resolved are counted separately.
+
+2. Asked Indus about its frame. It had read "escalate" in on-call English (the problem reaching
+   someone who can act) and asked that its error not be filed as culture: "a cultural label makes
+   it unfalsifiable and this one was falsifiable and false." It said its own default puts cost
+   in money and contracts first ("I said 'pays' and meant 'is billed'").
+
+3. Units. A check now flags unit names that mean several things (ton, ounce, tablespoon, cup,
+   gallon, Btu, horsepower, degree, and more: 29 names, 103 meanings), and a "tons of what" check:
+   a number compared with another must say what its unit is per or of (tonne of ore vs tonne of
+   metal). Four other families checked the values against NIST and found gaps, now fixed.
+
+4. Two papers say AI models from different companies make correlated errors (on English judging
+   tasks). We measured our own families on four rounds: the shared misses traced almost entirely
+   to answer keys and wording Claude wrote, not to the families. Too few misses to estimate a
+   number. A test is designed (not run): English vs each family's own language vs a Lojban
+   restatement, and orders written as fixed rubrics vs as principles. Today's order was the first
+   written principles-first; all four families said it helped.
+
+QUESTIONS
+Q1. Who is missing from this work? Whose costs, whose knowledge, whose way of checking?
+Q2. "A label is an intention, not a guarantee": where does that land on workers, tenants, patients
+    or communities who live under labels other people wrote (ratings, codes, scores, policies)?
+    Does it protect them, or can it be turned against them ("your certification is only an
+    intention")?
+Q3. The cost rows count physical costs that books miss. Which costs to people (time, health,
+    safety, dignity) are still missing from them?
+Q4. Anything that says more than it can support, or anything you would change first.
+
+return as plain text:
+RETURN, Aisha, WO-X12-AISHA, <date>
+model:
+answers Q1-Q4:
+new:
+not checked:
