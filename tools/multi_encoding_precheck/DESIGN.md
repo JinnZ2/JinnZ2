@@ -160,3 +160,42 @@ consistency      is not truth (section 4, unchanged)
 
 Pointers [NC]: Knight and Leveson's N-version programming experiment (independently written
 programs failed together), and satisfaction of search in radiology.
+
+## 8. E9, the no-language encoding (added 2026-12-06)
+
+Owner, voice 2026-12-06 10:25: "I would love that ... that would help all of us to like really
+anchor ourselves". The aim is a check with no training corpus behind it, so no corpus defaults can
+leak in. Code models learn from English comments, and image models from captions. A deterministic
+tool has neither.
+
+`nolang.py` evaluates a formal record: inputs with values, units and source anchors; an expression;
+the claimed value and unit; a tolerance. Exact arithmetic (Fractions), integer-exponent unit
+algebra, and no silent conversion (every conversion is an input). Two layers: dimensions
+(DIM_MATCH / DIM_MISMATCH) and value (VALUE_MATCH / VALUE_MISMATCH / NOT_EVALUATED).
+
+Pilot (`formal_v0.1.json`, output `formal_v0.1_output.txt`): every numeric item from WO-X7 and
+WO-X8 with a published answer.
+
+```text
+9 items      5 false caught (X02, X04, Y02, Y06 by value; X08 by dimensions), 4 true passed,
+             0 false flags. Counting rule: one per formal record
+not covered  scope and cause (X05, X06, X07, Y04, Y07, Y08): E9 is NOT_APPLICABLE; only the
+             language encodings reach them
+```
+
+Two limits, stated before anyone relies on the 9/9:
+1. The formalization is a language step. Claude wrote these records and also wrote both keys,
+   so the setup shares its author with the answers. E9 removes language from the evaluation, not
+   from the setup.
+2. The tolerance decides close cases. Y05 is 8.3 percent off "about half", under the declared
+   10 percent. The rule ("about" = 10 percent) was declared once for all items, by someone who
+   knew the answers.
+
+The cross-model test this suggests (v0.3): each family writes the formal records itself from the
+claim and the source, blind to the key, and nolang.py evaluates them. Where two families'
+formalizations differ (a different unit, a different expression, a different reading of "about"),
+the language layer has become visible as data. The evaluation itself is identical for everyone.
+
+Other no-language checks, PROPOSED, not built: a proof kernel (Lean's accepts or rejects; the
+owner's formula-audit is a stdlib relative), geometry kernels (do the shapes fit), and pixel
+comparison of plots as numbers.

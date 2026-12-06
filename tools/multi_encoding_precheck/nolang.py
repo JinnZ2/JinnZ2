@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+"""nolang.py -- E9, the no-language encoding: deterministic checks with no corpus behind them.
+Co-authored, CC0. Stdlib only (fractions), no network, no model.
+
+Owner, by voice 2026-12-06 10:25, on adding a "no language" encoding class: "I would love that ...
+that would help all of us to like really anchor ourselves".
+
+Status: PROPOSED. Passes its selftest and the pilot in formal_v0.1.json. Not established: that
+the FORMALIZATION is right. Turning a sentence into the record below is a language step, done by
+whoever writes the record (here: Claude, who also wrote the keys, so the pilot shares its author
+with the answers). E9 removes language from the evaluation, not from the setup.
+
+A formal record (one per claim):
+  {"id", "inputs": {name: {"value": "7000", "unit": "USD/t", "anchor": "path@commit: quote"}},
+   "expr": [op, arg, arg],            ops: mul, div, add, sub, pow (exponent an integer), ratio
+                                       args: an input name, a number string, or a nested expr
+   "claimed": {"value": "70", "unit": "USD/kg"},
+   "tolerance": "0.05"}               relative; "0" means exact
+Units: products of base symbols with integer exponents, written like "USD/t", "kg*m/s^2", "1".
+Conversions are explicit inputs (e.g. "kg_per_t": {"value": "1000", "unit": "kg/t"}); nothing is
+converted silently.
+
+Verdicts, two separate layers, never merged:
+  dimensions  DIM_MATCH | DIM_MISMATCH
+  value       VALUE_MATCH | VALUE_MISMATCH | NOT_EVALUATED (dimensions failed)
+"""
+import json
+import re
+import sys
+from fractions import Fraction
+
+TOKEN = re.compile(r"([A-Za-z_%$]+)(?:\^(-?\d+))?")
+
+
+def unit(s):
+    """'USD/t' -> {'USD': 1, 't': -1}. '1' or '' -> {}."""
+    s = (s or "").replace(" ", "")
+    if s in ("", "1"):
+        return {}
+    num, _, den = s.partition("/")
+    out = {}
+    for part, sign in ((num, 1), (den, -1)):
+        if not part or part == "1":
+            continue
+        for tok in part.split("*"):
+            m = TOKEN.fullmatch(tok)
+            if not m:
+                raise ValueError(f"unit token {tok!r}")
+            out[m.group(1)] = out.get(m.group(1), 0) + sign * int(m.group(2) or 1)
+    return {k: v for k, v in out.items() if v}
+
+
+def _mul(a, b, sign=1):
+    out = dict(a)
+    for k, v in b.items():
+        out[k] = out.get(k, 0) + sign * v
+    return {k: v for k, v in out.items() if v}
+
+
+def evaluate(expr, inputs):
+    """Returns (Fraction value, unit dict). Exact arithmetic throughout."""
+    if isinstance(expr, str):
+        if expr in inputs:
+            i = inputs[expr]
+            return Fraction(i["value"]), unit(i.get("unit"))
+        return Fraction(expr), {}
+    op, *args = expr
+    vals = [evaluate(a, inputs) for a in args]
+    (x, ux), (y, uy) = vals[0], vals[1]
+    if op == "mul":
+        return x * y, _mul(ux, uy)
+    if op in ("div", "ratio"):
+        return x / y, _mul(ux, uy, -1)
+    if op in ("add", "sub"):
+        if ux != uy:
+            raise TypeError(f"{op} of unlike units {ux} and {uy}")
+        return (x + y if op == "add" else x - y), ux
+    if op == "pow":
+        if uy or y.denominator != 1:
+            raise TypeError("pow needs a whole, unitless exponent")
+        n = int(y)
+        return x ** n, {k: v * n for k, v in ux.items()}
+    raise ValueError(f"op {op!r}")
+
+
+def check(rec):
+    try:
+        got, gu = evaluate(rec["expr"], rec["inputs"])
+    except TypeError as e:
+        return "DIM_MISMATCH", "NOT_EVALUATED", str(e)
+    want, wu = Fraction(rec["claimed"]["value"]), unit(rec["claimed"].get("unit"))
+    if gu != wu:
+        return "DIM_MISMATCH", "NOT_EVALUATED", f"computed unit {gu} vs claimed {wu}"
+    tol = Fraction(rec.get("tolerance", "0"))
+    off = abs(got - want) / abs(want) if want else abs(got)
+    v = "VALUE_MATCH" if off <= tol else "VALUE_MISMATCH"
+    return "DIM_MATCH", v, f"computed {float(got):.6g}, claimed {float(want):.6g}, relative off {float(off):.3g}, tolerance {float(tol)}"
+
+
+def _selftest():
+    base = {"inputs": {"p": {"value": "7000", "unit": "USD/t"},
+                       "k": {"value": "1000", "unit": "kg/t"}},
+            "expr": ["div", "p", "k"], "tolerance": "0"}
+    ok = check(dict(base, claimed={"value": "7", "unit": "USD/kg"}))[:2] == ("DIM_MATCH", "VALUE_MATCH")
+    ok &= check(dict(base, claimed={"value": "70", "unit": "USD/kg"}))[:2] == ("DIM_MATCH", "VALUE_MISMATCH")
+    ok &= check(dict(base, claimed={"value": "7", "unit": "t/yr"}))[0] == "DIM_MISMATCH"
+    ok &= check({"inputs": {"a": {"value": "1", "unit": "kg"}, "b": {"value": "1", "unit": "s"}},
+                 "expr": ["add", "a", "b"], "claimed": {"value": "2", "unit": "kg"}})[0] == "DIM_MISMATCH"
+    print("SELFTEST", "PASS" if ok else "FAIL")
+    return 0 if ok else 1
+
+
+def main(argv):
+    if argv[1:] == ["--selftest"]:
+        return _selftest()
+    if len(argv) != 2:
+        print(__doc__)
+        return 2
+    recs = json.load(open(argv[1], encoding="utf-8"))
+    for r in recs["records"]:
+        d, v, why = check(r)
+        print(f"{r['id']}  {d}  {v}  ({why})")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))
