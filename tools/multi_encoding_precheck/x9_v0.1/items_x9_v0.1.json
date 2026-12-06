@@ -1,0 +1,21 @@
+{
+  "pilot": "language-to-structure v0.1 (WO-X9): Lojban place slots + E9 formal records, written blind by each family",
+  "sources": {
+    "DOE": "JinnZ2 dispatch/work/k1_energy/doe_ch5_copper.pdf (sha256 7e841fbd...)",
+    "USGS": "JinnZ2 dispatch/work/k1_energy/usgs_jres_1975_v3n1.pdf (sha256 68749f89...), Page and Creasey pp. 9-13"
+  },
+  "key_sha256": "8634e0d2e60a3686673264aa39dd920ebdd85bd541342579124ba080a4efa42a",
+  "key_held": "private register only, until every runner's answers are filed with their sha256",
+  "warning": "Some items are deliberately false or overreaching (CONSTRUCTED for this test). Which ones is in the sealed key only. Do not cite any item as a fact.",
+  "tolerance_rule": "declared before any run: 'about' = 0.10 relative; 'more than' / 'less than' = strict inequality; otherwise exact",
+  "items": [
+    {"id": "Z01", "claim": "In the USGS table, copper smelting and refining energy (8,715) is more than 180 times the mining and milling energy (47.975).", "source": "USGS"},
+    {"id": "Z02", "claim": "At 0.5 percent copper grade, mining and milling need about 960 kWh per ton of copper.", "source": "USGS"},
+    {"id": "Z03", "claim": "In the USGS model, mining and milling energy per ton of copper is ten times larger at 0.5 percent grade than at 5 percent grade.", "source": "USGS"},
+    {"id": "Z04", "claim": "In the DOE chapter, conventional smelting needs less energy per ton than mining.", "source": "DOE"},
+    {"id": "Z05", "claim": "In the DOE chapter, milling needs more than twice the energy per ton of mining.", "source": "DOE"},
+    {"id": "Z06", "claim": "US energy per ton of copper rose from 1900 to 1950 because ore grade fell.", "source": "USGS and dispatch/work/k1_energy/README.md"},
+    {"id": "Z07", "claim": "The USGS smelting-and-refining constant, 8,715 kWh per ton of metal, is about 3.1 MJ per kg.", "source": "USGS"},
+    {"id": "Z08", "claim": "The DOE chapter's per-ton energy figures assume a mill-head grade of 0.55 percent copper.", "source": "DOE"}
+  ]
+}
