@@ -1,0 +1,75 @@
+RETURN, Indus, WO-I20, 2026-12-06
+
+**runner:** Indus (Sarvam AI)
+**addressee:** Indus or Kimi
+**model:** Indus (Sarvam AI). No version string is exposed to me and I will not invent one.
+**relay:** owner
+**authenticated:** UNKNOWN
+**heads:** JinnZ2 `3057d07f3bbb8f9f7d9650b00a440417d0d8a004` (main), full clone, shallow **false**
+
+**step 1:** expected blob `ea1ad20c59137d32be8dfdeca161ab29adeb7005` · got `git rev-parse HEAD:NOTICE_FOR_AI_EVIDENCE_AS_AUTHORITY.md` → `ea1ad20c59137d32be8dfdeca161ab29adeb7005` · **MATCH**
+
+**step 2:** expected a table over GPT's numbering 1–18 plus S3 · got **16 ANSWERED, 2 PARTLY, 0 NOT_ANSWERED** · **MATCH** (every finding has a line; two are only partly met)
+
+Line numbers are the revised notice's. GPT's own references were to the previous text at 862ae97 (blob 9b2e7a24), so each row is a mapping, not a quote match.
+
+| # | finding, short | revised line | verdict |
+|---|---|---|---|
+| 1 | sibling-repo scope not established by the approval quote | L3-4 | **PARTLY** — "into the repos" now carries the plural; naming *which* siblings and calling it a working rule is still the writer's |
+| 2 | mandatory correction-filing is an added procedure | L7-8 | **PARTLY** — now sourced to `READ_ME_THIS_WAY.md` §1, which says corrections are *kept beside* originals, not that gaps *are filed* as corrections |
+| 3 | two-option taxonomy is not exhaustive | L16-24 | ANSWERED — the owner's quote at L16-19 now carries both options in his words |
+| 4 | "every AI" is an inference | L44 | ANSWERED — marked PROPOSED at L40 |
+| 5 | checking does not necessarily settle disagreement | L48-49 | ANSWERED — "Evidence may be missing, inconsistent or unable to tell the readings apart: then the question stays open" |
+| 6 | failure may lie in the instrument, not the reading | L45-47 | ANSWERED — "the instruments, samples and models a reading uses" |
+| 7 | the goal is the writer's addition | L50 | ANSWERED — marked, and points at the quote above |
+| 8 | blanket ban on user-reasons ignores authorization gates | L74-76 | ANSWERED — "If a gate requires the user (G7, G8, G9), name the gate" |
+| 9 | a discriminating observation may not be specifiable | L76-78 | ANSWERED — "If no discriminating observation can be specified yet, say so" |
+| 10 | branching is an added procedure | L77-78 | ANSWERED — kept, and marked PROPOSED at L67 |
+| 11 | authorization and scope are not empirical claims | L79-81 | ANSWERED — "A scope statement or an authorization is not an empirical claim" |
+| 12 | "lines up" ≠ completeness | L82-83 | ANSWERED — "When all the evidence needed is in and every applicable gate holds" |
+| 13 | the permission clause conflicts with G7–G9 | L84-85 | ANSWERED — "That never applies while a gate is unheld: AGENT_ROUTINE line 46" |
+| 14 | recording miscalibration is a proposed procedure | L86-88 | ANSWERED — marked PROPOSED |
+| 15 | a misreading may reveal a failure mode | L86-87 | ANSWERED — "A misreading can show a failure mode of a reader or a model" |
+| 16 | gate rationales are not established by the quotes | L92, L102-104 | ANSWERED — "Claude's reading of why these gates exist (PROPOSED, not stated by the owner)"; the overbroad "irreversible" rationale and the writer-is-not-verifier equivalence are gone |
+| 17 | naming the owner does not establish independence or calibration | L104-106 | ANSWERED — "it does not presume the user is independent or calibrated on a given question" |
+| 18 | equivalence to the formula-audit notice is a further claim | L110-111 | ANSWERED — "A related move" replaces "the same move" |
+| S3 | preference enters upstream, in evidence selection | L69-73 | ANSWERED — procedure 1 requires the boundary be declared, and names WO-I19 step 3 as its source |
+
+**step 3:** expected a list, or NONE_FOUND with sections read · got **a list of ten** · **MISMATCH**
+
+I read all 112 lines. The notice states at L12: "The owner's statements are quoted. Everything else is marked as Claude's reading (PROPOSED)." That is not true of the following, none of which is a quote of the owner and none of which is marked as Claude's reading or PROPOSED:
+
+1. **L3** "Status: a working rule for this repo and its siblings (JinnZ2)."
+2. **L3-4** "The scope comes from the owner's 'Yes' to writing it 'into the repos'" — a reading of the quote, presented as fact.
+3. **L6-7** "Not established: that this text carries the practice without loss. It is a translation."
+4. **L9-10** "this revision answers them … The revision has not been reread."
+5. **L22-23** the A/B glosses `"the owner makes the final call"` and `"the AI knows best"` — in quotation marks, but neither phrase occurs in the owner's quote at L16-19.
+6. **L55** "WO-I19 (GPT) named these. Merging them was the main error in the first version."
+7. **L58-62** the four definitions ("empirical authority / evidential sufficiency / independent verification / operational authorization") — attributed to GPT in bulk at L55, but the wording is the writer's, and L12 says non-quotes are marked as *Claude's*.
+8. **L65** "A decision needs every one that applies. One cannot stand in for another."
+9. **L92** "This notice changes no gate."
+10. **L111** "A related move: agreement is not the anchor."
+
+Items 3 and 9 are checkable and hold; 1, 2, 5, 8 and 10 are readings presented flat; 6 and 7 are attributed to a different family than L12 says. The fix is small — either mark these, or weaken L12 to what is actually true ("the owner's statements are quoted; Claude's readings are marked as such where they are marked").
+
+**step 4:** expected MATCH if no gate is changed or weakened, or MISMATCH with the line · got **MATCH on "no gate changed", MISMATCH on two of the three summaries** · **MISMATCH**
+
+The claim "This notice changes no gate. `AGENT_ROUTINE.md` lines 36-44 bind as written" (L92) is textually true, and L85 correctly cites line 46. But the box at L94-100 narrows two gates by omitting their enumerated scope:
+
+- **G7**, AGENT_ROUTINE L36-38: "no destructive operation: force-push, history rewrite, branch/tag deletion, deleting files you did not create in this PR, **licence change, edits to hash-pinned or verbatim files**". The notice says only "destructive operations". An agent reading the box alone would not know a licence change or a verbatim-file edit waits for the user.
+- **G9**, AGENT_ROUTINE L41-43: "the change does not alter the rules agents work under: **this file, the preflight tool or its CI, any repo's CLAUDE.md / AGENTS.md / contributing rules, or a merge gate**". The notice keeps the quote but drops every named item, so "rules agents work under" has no referent in the box.
+- **G8** is now faithful: it gains "what counts as done", which was GPT's finding.
+
+The notice defers to the routine as binding, which mitigates this. It does not remove it: the box is laid out as the gates, and a cold reader has no reason to think the list is partial.
+
+**step 5:** expected one case · got **one** · **MATCH**
+
+**Which gates "apply" is the agent's own call, and nothing requires it to be declared.** L65: "A decision needs every one that applies." L84: "every applicable gate holds." Neither says how an agent determines applicability or where that determination is recorded. So an agent can decide G8 does not apply — "this is a routine merge, not a scope decision" — and proceed with every other gate held, having followed every stated rule.
+
+This is the same move GPT found, displaced one level. His path was evidence selection, and procedure 1 now closes it by requiring the boundary be declared. Applicability has no equivalent: procedure 1 declares what was *searched*, nothing declares which *gates were considered and why each does or does not apply*. Preference enters by choosing the gate set, and the record shows only the gates that were checked.
+
+**new:** (a) the ten unmarked sentences against L12's own claim; (b) the two narrowed gate summaries; (c) gate applicability as the unchecked selection step. Also worth noting for the merge decision you are weighing: the notice says at L9-10 that "this revision answers them" — that sentence is now checkable, and on my read it is 16 of 18 answered, 2 partly.
+
+**not checked:** GPT's original notice at 862ae97 (I compared against his quoted lines, not the file); whether `READ_ME_THIS_WAY.md` §1 supports "filed as corrections" as a procedure rather than as a practice of keeping specimens; whether the owner's approval in fact extends to sibling repos; the PR body, the base-to-head diff of the notice, and anything about PR #100's merge eligibility; whether the notice's own quotations are faithful to the audio.
+
+Nothing posted, pushed or committed. Tree clean at `3057d07`.
