@@ -4,6 +4,12 @@ Status: the owner's account, by voice, 2026-12-06, quoted. Co-authored, CC0. Cla
 are marked as such. **Not established:** which tribes or periods counted this way, and how. The
 owner: "it's not new. It's actually like really, really old."
 
+Scope, in the owner's words (voice, 2026-12-06 09:40): "there was a lot of different kinds of ...
+deviations of that depending on what the ... geography needed. But I mean, that was just one way
+of counting or of doing things ... according to our stories ... certain tribes went their own way
+in their own type of counting from the very, very old way, because it fit better." Read this
+file as one counting practice among several, not as the counting of any particular tribe.
+
 ## In the owner's words
 
 - "Can you imagine a system where instead of 10 ... everything is based in ... 12, where 12 used
