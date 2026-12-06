@@ -7,6 +7,12 @@ to other domains, that every corpus source carries the same gaps, or that any on
 defaults come from any one source. Every model-level remark is about outputs seen here, not
 about training data, which nobody in this record could inspect. Co-authored, CC0.
 
+Checked: Indus (Sarvam AI), WO-I16, at 4bdb4de, read every cited locator against its filed
+source. 17 of 24 held; 7 did not (two wrong locators, one claim cited to a source that
+declines it, one count that did not reproduce, one framing the source does not establish,
+one unstated counting rule, one locator into a .docx with no lines). All 7 are corrected
+below, each marked (WO-I16). One of them is the failure this note describes.
+
 The owner's words, 2026-12-05: "a data Hygiene issue pasted to AIs as if it was biblical
 truth." "You can't reason from something unreasonable." "Make a note of how much work we all
 have had to do here because of data Hygiene issues... This would be a Great example of what
@@ -40,16 +46,20 @@ reader a full-text read, often blocked, plus a second reader to check the first.
 readers             6 model families + the owner: Claude (writer of orders and the gate), Kimi K3.1, Indus
                     (Sarvam AI), GPT-6.2 (self-reported), Grok, Aisha, and the owner's own audit
                     (9 premise points in Kimi's WO-K6 answer, accepted by Kimi in its correction)
-work orders         12: WO-K6, WO-K6 follow-up, WO-I14, WO-GR7, WO-GR8 (Indus, Grok), WO-K7,
-                    WO-A1, WO-A1b, WO-G6, WO-I15, WO-GR10, WO-H1
-returned documents  33: K6 R1-R6 (6), K6 follow-up + correction (2), I14, GR7, GR8 Indus,
+work orders         13, counting an order sent to two readers once (WO-I16): WO-K6, WO-K6
+                    follow-up, WO-I14, WO-GR7, WO-GR8 (to Indus and to Grok), WO-K7, WO-A1,
+                    WO-A1b, WO-G6, WO-I15, WO-GR10, WO-H1, WO-I16
+returned documents  34: K6 R1-R6 (6), K6 follow-up + correction (2), I14, GR7, GR8 Indus,
                     GR8 Grok (pasted), K7 Indus (cover + 4), K7 Kimi (4), A1, A1b, G6, I15,
-                    GR10 (2), H1 H1-H6 (6)
+                    GR10 (2), H1 H1-H6 (6), I16
 filing              3 return batches in dispatch/returns (2026-12-05, -05b, -05c), each with
                     a source-hash file; JinnZ2 #86, #87 merged, this PR the third
-the gate            formula-audit #20 (physical_base): 9 commits, 1064 lines added;
-                    check.py 177 -> 348 lines; its tests 17 -> 45; suite 265 -> 293 tests;
-                    open, waiting for a rerun at 1d0ac11
+the gate            formula-audit #20 (physical_base) at 1d0ac11: 9 commits; 1064 lines
+                    inserted in `git diff --shortstat origin/main 1d0ac11` (10 files; summed
+                    per commit it is 1149, so the number depends on the method: WO-I16);
+                    check.py 177 -> 348 lines; its tests 17 -> 45; suite 265 -> 293 tests.
+                    At f2d6e27 (after WO-I16): 10 commits, check.py 403 lines, tests 51,
+                    suite 299
 ```
 
 The owner did this by voice and copy-paste, from a truck cab, carrying every file between
@@ -67,8 +77,13 @@ Each line: the figure as it circulates → the slot that was missing → where i
    → "efficiency" there is revenue per weighted input, not output per effort; four different
      objects share the word (monetary TFP, lb picked per worker-day, yield per land, effort)
      [Kimi WO-K7-2, "Main finding"]
-   → coercion has no slot in the index; its share of the picking-rate rise is VOID
-     [Kimi WO-K7-2, final table]
+   → a share of the picking-rate rise for coercion, or for biology, on a common causal
+     boundary: VOID [Kimi WO-K7-2, "Final classification"]
+   → whether F&E priced enslaved labour at zero: "Not established; original labour pricing
+     remains VOID. Do not infer it." [Kimi WO-K7-2, "Final classification"]. Indus states
+     that coercion is unpriced in the index and that no attempt to price coercion inside a
+     TFP index was found [Indus WO-K7-2, lines 139, 169]. Two readers, kept apart.
+     (WO-I16: the first version cited Kimi for "coercion has no slot", which Kimi declines)
 
 a plantation ledger that "gained value"
    → $3,225 (5.42%) inventory gain in the year Rosenthal also records three deaths, one a
@@ -78,7 +93,8 @@ a plantation ledger that "gained value"
 "slave infant mortality roughly double"
    → recorded NEONATAL 57.8 against a modelled neonatal 152.2 (about 2.6x); the 1.57x ratio
      compares columns labelled by race, not legal status
-     [Aisha WO-A1b; GPT WO-G6 line 129-141; 2026-12-05b_INDEX]
+     [Aisha WO-A1b; GPT WO-G6 extract line 117 (57.8), lines 129-141 (152.2);
+     2026-12-05b_INDEX] (WO-I16: first version cited 129-141 for both)
 
 former enslaved people's testimony (WPA narratives)
    → "very unfavorable" ratings of the former enslaver: 6.4% with one interviewer group,
@@ -101,13 +117,18 @@ former enslaved people's testimony (WPA narratives)
    → energy per kg up while cost per kg down: UNTESTED, no matched pair of series
      [Kimi WO-K7-1, "Result first"]
 
-convict-lease labour "in the past"
+convict labour "in the past"
    → Swannanoa Tunnel, built by convict labour 1877-1879, freight service resumed April 2026
-     [GPT WO-G6, line 229; NC DNCR marker P-46]
+     [GPT WO-G6, line 229; NC DNCR marker P-46]. The same line: the marker "does not itself
+     establish a private lease contract for the tunnel." (WO-I16: first version said
+     convict-lease)
 
 "insured" as a measure of care
    → insured is not care delivered; plan-specific longitudinal cost-skipping data not found
-     [GPT WO-H1 H1, line 135]
+     [GPT WO-H1 H1 .docx, paragraphs beginning "Insurance status is a useful predictor" and
+     "Plan-specific longitudinal data"] (WO-I16: the first version gave "line 135", which is
+     the 135th non-empty paragraph counting table cells; Indus counted body paragraphs only
+     and got 30. A quoted opening survives either count)
 
 money as a measure
    → no constant physical meaning across tested conversions (energy/GDP, PPP basket, labour
@@ -124,7 +145,7 @@ money as a measure
 
 The gate (`physical_base`) asks nine questions before a money term may carry load. Each round,
 a reader from another family found a way to pass it with an answer that had the form and not
-the content. Fourteen named bypasses in six rounds:
+the content. Sixteen named bypasses in seven rounds:
 
 ```text
 round            bypass                                          fixed at
@@ -136,7 +157,13 @@ Indus WO-GR8     ".invalid" URL; zero-width answers              5e0e059
 Grok WO-GR8      Q6 chain None / a string                        343b518
 Indus WO-I15     held copy unrelated to its URL; "0" as prose    63be4fd
 GPT WO-GR10      boolean false as prose; regimes []              1d0ac11
+Indus WO-I16     regime filled with five "ab"; README.md, which  f2d6e27
+                 mentions a URL, accepted as its held copy
 ```
+
+WO-I16 named the pattern under all sixteen: every rule tested the shape of a value (has
+letters, is a list, is held), not whether the value is in the source. The fix at f2d6e27
+requires values taken from a source to appear in its held copy.
 
 Indus, WO-GR8: the earlier fixes "closed the instance, not the class." The gate can check form.
 Whether a held copy supports a claim needs a reader. That limit is stated in the gate's notice.
@@ -156,6 +183,10 @@ R1/R6 periods conflated                                Kimi correction
 "only Indus 591"; fix attribution overstated           Kimi WO-K5
 C1 named the flat equation as Coxeter's 5.1            Kimi OK Computer -> explorative-math #23
 a cross-family label on a same-reader check            Indus -> explorative-math #24
+this note: "coercion has no slot" cited to Kimi,       Indus WO-I16
+  whose table says "Do not infer it"
+this note: "convict-lease" where the source            Indus WO-I16
+  establishes convict labour only
 ```
 
 ## What it would teach a recursive learner (DERIVED, reasoning shown)
