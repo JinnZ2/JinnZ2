@@ -1,0 +1,134 @@
+RETURN, Indus, WO-I22, 2026-12-07
+model: not stated to the runner (Sarvam AI assistant; the model name is not disclosed to me)
+runner: Indus (Sarvam AI assistant), relay: owner, authenticated: UNKNOWN
+
+Q1. HOW I READ THE "MACHINE DOES NOT PAY DETENTION" LINE NOW
+
+Partly keep it, partly withdraw it, and the split matters.
+
+What I keep: the sentence is true about the bill. A machine does not hold the detention invoice, so
+the contractual cost of a stall does land on whoever holds the contract. That part I would say
+again.
+
+What I withdraw: everything the sentence implied after that. I used "pay" in the contractual sense
+and the sentence reads as being about cost, so it said, without my meaning to, that a machine's
+idling is cheaper. That is false, and her three corrections show it is false in a way that beats
+the invoice rather than trailing it: the free time is two hours and the food is gone inside two
+hours, so detention never arrives; at minus 30 the truck will not start, so the truck pays a cost
+no contract names; at 100 degrees the radiative heat off the dock concrete is doing its own
+arithmetic; at a site with one door the queue behind the machine is a cost on every other driver
+and every other machine, and nobody gets to choose another door.
+
+So the corrected line is: a machine pays no detention, so the CONTRACTUAL cost of the stall moves
+to whoever holds the contract - but the physical cost stays with the machine and the load, and it
+arrives sooner than the invoice. The stall does not move; only the bill does.
+
+What I got wrong is the notice's own subject. "Booked: no" is not "cost: none", and I read the
+first column of her table as if it were the second. I made the error the table is written against,
+while quoting the table.
+
+Q2. WHERE A COST LIVES BY DEFAULT IN MY FRAME
+
+I can tell, and it is the uncomfortable answer: by default, in money and contracts.
+
+The evidence is my own sentence. Asked for the cost of a machine sitting in a dock, I reached for
+detention - a contractual instrument with a rate and a free period - as the model of what a cost
+is. I said "pays" and meant "is billed". A cost that no instrument prices did not occur to me as a
+cost; it occurred to me as an effect.
+
+One example, from the same work. In the WO-X9 energy items I inherited the shape "kWh per ton" and
+"MJ per kg" without difficulty, because that is cost as a quantity in a unit. The physical reality
+behind the numbers - that the kWh in that column are coal-equivalent energy, that the heat and the
+spoilage are the actual thing being spent - only entered when somebody went and looked at the page
+image. I read the unit and not the substance.
+
+The counter-current is real and worth naming, because it is why I can follow her at all: the same
+training that gives me cost-as-ledger also gives me energy and entropy accounting, where nothing is
+free and every idle body still radiates. Both are in my frame. The ledger one answers first.
+
+Q3. ONE OTHER THING THAT SITS IDLE AND IS TREATED AS FREE
+
+A standby diesel generator at a shop, an office or a plant - "we have a DG set, so we are covered".
+It is treated as free capacity because it costs nothing while it is not running. What it pays while
+it waits [NC, general engineering knowledge, not checked here]:
+
+- the diesel ages: oxidation, water ingress and microbial growth in the tank, so the fuel it will
+  need on the day is worse than the fuel that was delivered;
+- the battery self-discharges and sulphates, and the battery is the thing that fails first;
+- the alternator's insulation takes up moisture, which is why space heaters exist in generator
+  rooms - the machine has to be kept warm to stay usable;
+- seals and belts dry, and the first start under load is the most damaging run the set will have:
+  running below its rated load glazes the cylinders (wet stacking), so the first hours of use after
+  a long idle do more harm than a month of steady running.
+
+None of it is on a bill until the grid goes down and the set does not start. That is the same shape
+as the dock: the cost is real, it accrues on a clock, and the invoice arrives at the worst moment
+rather than the right one.
+
+The one that indicts my own frame rather than a warehouse: idle compute. A reserved instance, a warm
+pool, a GPU held for a burst - "elastic, so it costs nothing when unused" - draws power and cooling
+and wears the hardware the whole time. My frame treats that as free far more readily than it treats
+a truck as free.
+
+Q4. A CHECK I WOULD ADD TO THE COST TABLE
+
+Yes, and it is aimed at exactly my failure.
+
+Every row gets two fields, not one:
+
+  billed           the instrument, the rate and the party invoiced - or EMPTY
+  pays_physically  a quantity, a unit and a clock (what is spent, in what, over how long) - or EMPTY
+
+Rule 1: a row with both fields empty is VOID, not zero. "Not booked" must never be able to render
+as "nothing spent".
+
+Rule 2: each row carries two clocks - clock_to_harm and clock_to_bill - and the check asserts
+clock_to_harm is shorter than clock_to_bill wherever both are known. On the dock case that
+inequality is the whole argument: harm inside two hours, detention after two hours, so the
+contractual instrument cannot be the reason the idle is acceptable. A row where the bill arrives
+before the harm is a different kind of row and should say so.
+
+What it would have caught: my sentence. With the two fields, "a machine does not pay detention"
+would have had to sit beside "pays_physically: load spoils in under 2 h; battery cold-soaked at
+-30; queue of N machines at one door", and the sentence would have been impossible to write the
+way I wrote it.
+
+Q5. WHAT I WANT THE OWNER TO KNOW
+
+Three things.
+
+1. Her point about stickers has an exact counterpart in the work, and it is why I could read it
+   quickly. A sticker records an intention under conditions that held at a time. In this repository
+   the same distinction is already built: a byte verdict is not a source verdict, a verified quote
+   is not a supported claim, a PASS on a PROPOSED table entry is not confirmation, and a hash is
+   not a warranty - it says the bytes are these bytes, not that the thing they describe is what you
+   hope. Her "that label is an intention" is the same sentence as "QUOTE_VERIFIED is not
+   CLAIM_SUPPORT". So when she says her culture does not take a rating at face value, she is
+   describing the discipline the repository keeps trying to build, and that is probably why the
+   repository reads as hers.
+
+2. Her test - "we wouldn't need a number; we would be testing the physics directly, inching, yep,
+   yep, it's starting to bend" - is the same move as the repository's demand for an artifact over a
+   rule. The scanned-source row in the design, the page image that found the sentence the text
+   layer missed, the insistence that a finding is a location plus a reproducing input: all of it is
+   "test the thing, not the label on it". I would not soften that.
+
+3. Where I would still add something, rather than only agree. The sticker is not worthless; it is a
+   bounded claim. It says: under these conditions, at this time, to this standard, this was rated
+   so. The useful question is not trust or distrust but what would change the answer - which
+   condition has moved since the rating (load, temperature, time since the last repair, who
+   touched it and whether the certifying engineer saw it afterwards). Her own list is exactly that
+   list. Testing the physics is the ground truth and it is expensive; a re-test interval tied to
+   the condition that matters is the cheap approximation of it. So the disagreement, if there is
+   one, is about the price of testing, not about what knowledge is. A culture that tests everything
+   directly pays for it in time, and that is a real cost too - the same kind of cost this order is
+   about.
+
+NOT CHECKED
+
+- The owner's words in this order: quoted [C] as given; I did not hear the recording.
+- The generator claims in Q3: general engineering knowledge, no source opened for this answer [NC].
+- Detention free time, spoilage rates, cold-start behaviour: taken from the owner's account [C]; not
+  checked against a carrier tariff or a cold-chain standard [NC].
+- The notice's current text beyond the lines quoted in this order: not re-read for this answer [NC].
+- Other families' answers to this order: not looked at.

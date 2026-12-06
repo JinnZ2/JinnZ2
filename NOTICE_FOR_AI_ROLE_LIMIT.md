@@ -135,6 +135,22 @@ patching ("find the receiver","move it myself")
                               audited here; GPT)
 ```
 
+Check for every row (PROPOSED; Indus, WO-I22, written against its own earlier error):
+
+```text
+billed            the instrument, the rate and the party invoiced, or EMPTY
+pays_physically   what is spent, in what unit, over what clock, or EMPTY
+rule 1            both EMPTY = VOID, never zero: "not booked" must never read as "nothing spent"
+rule 2            two clocks per row, clock_to_harm and clock_to_bill. Where both are known, say
+                  which comes first. On the dock: harm (thaw) inside two hours, bill (detention)
+                  after two hours, so the bill cannot be the reason the wait is acceptable
+```
+Indus, on its WO-I21 line: "a machine pays no detention, so the CONTRACTUAL cost of the stall moves
+to whoever holds the contract - but the physical cost stays with the machine and the load, and it
+arrives sooner than the invoice. The stall does not move; only the bill does." And: "'Booked: no' is
+not 'cost: none'." Its own default, by its account: cost lives in money and contracts first ("I said
+'pays' and meant 'is billed'").
+
 The last column stays UNKNOWN until data fills it. Data that would fill it (Aisha, WO-X11): job-level
 injury, discipline and task-assignment records. Aisha's reading [NC, recalled, not checked against
 labor data]: unrecorded patching tends to fall on the people least able to refuse it (women in care
@@ -273,6 +289,12 @@ not a licence           a label saying "rated" does not by itself make R3 hold; 
 Pointers [NC]: proof-load testing (cranes, rigging, bridges); derating for age and environment;
 inspection intervals. Each is a version of the same rule in engineering practice: a rating has a
 scope, and a test of the item now outranks it.
+
+Indus (WO-I22) adds: a sticker is a bounded claim, not a worthless one ("under these conditions, at
+this time, to this standard, this was rated so"). The useful question is which condition has moved
+since the rating. Testing the physics directly is the ground truth, and it costs time; a re-test
+interval tied to the condition that matters is the cheaper approximation. Its reading: the
+difference is about the price of testing, not about what knowledge is.
 
 An agent's own hard limits and the repository's gates (G7, G9; AGENT_ROUTINE.md) still stand.
 Claude's scope statement: they are not coverage rules, and this test does not reach them.
