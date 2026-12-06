@@ -90,6 +90,11 @@ machine waiting (physical)    no                         the machine: a truck so
                                                          not start" (owner, voice 2026-12-06 14:46,
                                                          correcting Indus's "a machine pays no
                                                          detention")
+blocked door (queue)          no                         everyone behind it: many stores have one  UNKNOWN
+                                                         dock door, so a truck or machine waiting
+                                                         at it backs up the drivers and machines
+                                                         behind, each with its own thaw clock and
+                                                         cold soak (owner, voice 2026-12-06 14:47)
 risk the safety rule avoids   no                         the driver, who acts anyway               UNKNOWN
 freight thaw / spoilage       later, as shrink           stores, the distribution center           UNKNOWN
                               (at risk in this case; no spoilage or shrink was recorded)
@@ -454,3 +459,6 @@ Owner, voice 14:46, on the same row's second half: "the machine doesn't pay a co
 Because these are machines that are being told and advertised that they're able to work 24 7. So
 when you're sitting there, your truck is sitting there for three hours while you're at negative 30
 degrees, your truck is paying a big cost. It will not start." Row added: machine waiting (physical).
+Owner, voice 14:47: "Many of these places only have one dock door. And so a machine that is sitting
+there, not only are other drivers and other machines backing up, that's an additional cost. So this
+idea that there is no cost to a machine, that's just a flat out lie." Row added: blocked door (queue).
