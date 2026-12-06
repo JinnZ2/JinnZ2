@@ -1,0 +1,81 @@
+# Family dependence: how correlated are the families' misses?
+
+Status: measured once, 2026-12-06, on the keyed work orders WO-X6 to WO-X9 (`measure.py`, output in
+`output_2026-12-06.txt`). Co-authored, CC0. **Not established:** any estimate of the families'
+error correlation. There are too few misses to estimate one, and most of the shared misses trace to
+Claude's own keys and order wording. The design for a test that could estimate it is below
+(PROPOSED, not run).
+
+Owner, voice 2026-12-06 15:38: "let's measure the family's error correlation."
+Method: the one in arXiv 2609.22512 (read at CARRIED depth; see study-aperture
+`audits/arxiv-2609.22512-2612.05742-error-dependence-2026-12-06`): per family a 0/1 miss vector,
+pairwise phi, mean rho, n_eff = n / (1 + (n - 1) rho). Added: every unit that all or nearly all
+families missed is re-checked against the KEY first (that audit's CHECKS M1).
+
+## What came out (OBSERVED; counting rule: one per family per unit)
+
+```text
+level                         units  informative  mean rho   n_eff of 4   shared misses
+V  verdicts X6-X9             32     3            +0.38      1.87         Z01 (3 families)
+F  X6 fields                  32     8            +0.61      1.42         P06 line, P08 path (all 4); P08 line (3)
+E  X7 encoding flags          35     2            not computed (3 of 6 pairs undefined)   X04 E2 (3)
+```
+
+Then every shared miss was traced (`key_rechecks.json`):
+
+```text
+P06 line, P08 path, P08 line   forms the order never defined (ledger L071): the key's, not the families'
+X04 E2                         the key expected the dimension check to flag '7000 $/t is 70 $/kg';
+                               the dimensions balance (money per mass on both sides); Claude's reading:
+                               the key's expectation is wrong
+Z01                            the key drew FALSE vs OVERREACH; the unit trap is not contested
+```
+
+With those five units left out (post hoc, reported beside the first run, never instead of it):
+V has 2 informative units, F 5, E 1; one shared miss remains (P04 path, Indus and Kimi); no mean rho
+can be computed at any level.
+
+## Reading (DERIVED)
+
+1. The measured correlation (rho 0.38 and 0.61) is real arithmetic on these vectors and rests on
+   three to eight units. Almost all of it sits on units where the reference itself was undefined or
+   contested, and all those references were written by Claude. That is the shared upstream the
+   papers' design cannot see (CHECKS M1, M6): every family read the same order text and was scored
+   against the same key.
+2. With those units out, the families barely miss at all, and almost never together. That fits the
+   owner's observation ("we've been able every single time") and Indus's point (WO-I21: error
+   correlation is not coverage correlation), but it is not a measurement of independence: the
+   instrument is too coarse. Items this easy cannot show correlation either way.
+3. A real estimate needs items on which each family misses often enough (dozens of misses per family),
+   keys written by someone who has not seen the items' answers, and a key re-check before scoring.
+
+## A test that could measure it, with the owner's decorrelation idea (PROPOSED, not run)
+
+Owner, voice 2026-12-06 15:38-15:39: "I wonder if ... telling the model to translate whatever English
+into its own language and working from its own language would actually decrease uh, the correlations
+of it." And: "however it does think or translate in its own ... kind of like English term mixed with
+its own language or whatever. If translating that to Lojban, would be helpful ... I'm trying to find
+something here that would help to make like decorrelation."
+
+```text
+items      40-60 claims hard enough that each family misses some (e.g. near-miss unit and basis
+           traps, scope traps, cause traps); key sealed in the private register, written and then
+           re-checked by a second family before any return is opened
+arm A      English as given (the baseline the papers measured)
+arm B      the family first restates each claim in the language it works best in (its own
+           choice: Hindi, Chinese, ...), works from that, answers in English
+arm C      the family first restates each claim into Lojban place structure (formula-audit
+           wordslots: x1..xn filled, units and basis in the slots), works from that
+measure    per arm: miss vectors, pairwise phi, mean rho, n_eff, and the shared-miss list, each
+           shared miss re-checked against the key before it is counted
+predict    written before the run, in the private register: whether rho(B) < rho(A) and
+           rho(C) < rho(A); the owner's hypothesis is that it is
+controls   the same family twice on arm A (its own run-to-run agreement); a different order of
+           arms per family (B or C first); translation fidelity checked by a second family
+           (a restatement that drops a word, as X9's "because", is recorded as a language-step miss)
+what X9 already shows   the Lojban step made the formalization differences visible and the evaluation
+           identical; it did not measure correlation
+```
+
+Pointers [NC]: multilingual prompting as an ensemble method; "translate-then-reason" studies.
+Not read here.
