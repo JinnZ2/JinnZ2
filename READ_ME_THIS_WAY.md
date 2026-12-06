@@ -4,6 +4,9 @@ CC0. These instructions travel with a notebook of a live experiment in how
 humans and AIs reason together, not a polished library. A mismatch may be
 the data rather than something to clean up.
 
+Who decides here: the evidence, not a person. See
+`NOTICE_FOR_AI_EVIDENCE_AS_AUTHORITY.md`.
+
 ## 1. What is kept on purpose
 
 Do not fix, merge, rename or delete these records:
