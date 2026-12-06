@@ -38,10 +38,12 @@ can be computed at any level.
 ## Reading (DERIVED)
 
 1. The measured correlation (rho 0.38 and 0.61) is real arithmetic on these vectors and rests on
-   three to eight units. Almost all of it sits on units where the reference itself was undefined or
+   three to eight units. Of the few shared misses there are, most sit on units where the reference itself was undefined or
    contested, and all those references were written by Claude. "Sits on" is what is shown, not
    "is caused by": key ambiguity, item difficulty, shared corpus, shared tools and chance are not
-   separated (GPT, WO-X12). Kimi, Grok and Indus read the README's "mostly" as supported (WO-X12). That is the shared upstream the
+   separated (GPT, WO-X12). Kimi, Grok and Indus read the README's "mostly" as supported (WO-X12). Aisha (WO-X12): Claude
+   wrote the keys and did the first tracing, so that finding shared its writer's family; the four
+   clone families re-traced the five units in WO-X12 (key_rechecks.json, wo_x12 notes). That is the shared upstream the
    papers' design cannot see (CHECKS M1, M6): every family read the same order text and was scored
    against the same key.
 2. With those units out, the families barely miss at all, and almost never together. That fits the
