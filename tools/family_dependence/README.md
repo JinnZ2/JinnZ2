@@ -75,6 +75,17 @@ controls   the same family twice on arm A (its own run-to-run agreement); a diff
            (a restatement that drops a word, as X9's "because", is recorded as a language-step miss)
 what X9 already shows   the Lojban step made the formalization differences visible and the evaluation
            identical; it did not measure correlation
+factor 2   order format, crossed with the arms (owner, voice 2026-12-06 15:43: "if maybe we write
+           the work orders in something more akin to uh, principles, uh, whatever as root cause as
+           we can possibly get, uh, that might, with just a flavor of English in there when we have
+           to, I think that might help"):
+             R  rubric order: fixed English steps and verdict words (as WO-X6 to X11 were written)
+             P  principle order: what decides is stated as invariants and root causes (units must
+                balance; a claim rests on a located source; a number has a basis; a finding is a
+                location plus a reproducing input), with as little English as the task allows
+           prediction (sealed with the others): rho(P) < rho(R). The owner's reading of why the
+           families keep finding different things: the repos' principles let each model work in
+           its own way instead of one English route
 ```
 
 Pointers [NC]: multilingual prompting as an ensemble method; "translate-then-reason" studies.
