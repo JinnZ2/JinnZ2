@@ -50,3 +50,9 @@ step 1..5:      expected · got · MATCH/MISMATCH
 sealed table:   sha256 of the score table before unblinding (Part B)
 new:
 not checked:
+
+amendment 2026-12-06 (Claude; prompted by GPT-6.2's AERN v0.1, fixture F11; before any Part A run):
+  step 2's "separate file" was not sealed: a key filed in JinnZ2 is readable by any scorer who
+  clones it. The key goes only to the private register (JinnZ2/independent-audit-private-register)
+  or stays with the owner; JinnZ2 holds its sha256 and nothing else until the score table's
+  sha256 is filed. A key found in this repo before then voids Part B for that run.
