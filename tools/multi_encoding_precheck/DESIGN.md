@@ -199,3 +199,35 @@ the language layer has become visible as data. The evaluation itself is identica
 Other no-language checks, PROPOSED, not built: a proof kernel (Lean's accepts or rejects; the
 owner's formula-audit is a stdlib relative), geometry kernels (do the shapes fit), and pixel
 comparison of plots as numbers.
+
+## 9. v0.3, after WO-X9 (four families; results in `x9_v0.1/RESULTS.md`)
+
+Status: PROPOSED. Two parts are built and held open for a check by another family: JinnZ2 #127
+(nolang relation) and formula-audit #23 (wordslots INCOMMENSURABLE). The rest is design only,
+not built. **Not established:** that these rules close the gaps found. They are the next thing
+to test (WO-X10).
+
+```text
+lineage          every source and encoding row may carry derived_from (sha256 or path@commit of
+                 what it was made from). A transcription, OCR text or quote is not independent of
+                 its original (Indus, X8). residual_table counts distinct ORIGINS, and a row whose
+                 origin is unknown counts as UNKNOWN, never as a new origin            [design]
+substrate label  the current count is of distinct substrate STRINGS. The report says so, until
+                 lineage exists                                                         [design]
+shared framing   different substrates can still share the claim's own framing: its units, its
+                 terms, its choice of what to compare (Kimi, X8). Each row records whether it
+                 takes the claim's framing as given (FRAMING_SHARED / FRAMING_INDEPENDENT /
+                 UNKNOWN)                                                               [design]
+tolerance        "about" carries a tolerance declared in the items file before the run, with
+                 who declared it and whether they had seen the key                      [design]
+claimed value    copied from the sentence, never computed (Grok's circular Z01, X9)     [rule]
+relation         claimed.relation: eq | gt | lt | ge | le, evaluated exactly            [#127, held]
+comparatives     each comparative slot filling carries its own value and unit; x1 and x2 with
+                 different units FAIL as INCOMMENSURABLE                                 [formula-audit #23, held]
+                 (on the families' own X9 records it caught nothing: the units were not in the
+                 fillings; the rule above is what makes it bite)
+Lojban table     equality / conversion (dunli), cause (rinka), assumption: PROPOSED additions to
+                 places.json, waiting for the owner's confirmation                      [not built]
+scanned sources  before recording NOT_FOUND in a scanned PDF, check the page image; the text
+                 layer can miss a printed sentence (L077)                               [rule]
+```
