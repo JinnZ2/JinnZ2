@@ -34,7 +34,7 @@ from urllib.parse import urlparse
 
 FAMILY = {"ANTHROPIC", "OPENAI", "SARVAM", "MOONSHOT", "XAI", "GOOGLE", "DEEPSEEK",
           "ZHIPU", "MISTRAL", "META"}
-TYPES = {"ACQUIRE", "DERIVE", "RETURN", "ROUTE"}
+TYPES = {"ACQUIRE", "DERIVE", "RETURN", "ROUTE", "RUN", "QUOTE"}  # RUN, QUOTE: chain.py
 
 
 def sha256(data):

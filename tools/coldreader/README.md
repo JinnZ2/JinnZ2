@@ -144,3 +144,24 @@ Two findings bear on these tools. A repeated quote under a valid hash points at 
 line (WO-GR7 lines 130 and 134): the same class as P-Q3, found separately. And an anchor
 saves lookups only when it arrives with the claim; finding the anchor costs what it saves
 (Kimi step 7, two returns, counting rule stated there; tokens UNKNOWN).
+
+## chain.py: run records, quote cache, replay, dependency profile (added 2026-12-06)
+
+The parts of Kimi's instruments 1 and 8 (reports 03 and 10) that `evidence.py` did not cover.
+The owner asked for it, by voice 2026-12-06: build the tools while driving.
+
+```text
+run        EXECUTED | EXECUTION_UNKNOWN (tests never ran, or exit not recorded)       P-W1
+quote      QUOTE_VERIFIED | QUOTE_NOT_FOUND | QUOTE_AMBIGUOUS | QUOTE_CACHE_ONLY        P-F1
+transform  COMPUTATIONALLY_REPRODUCED | RERUN_MISMATCH | DESCRIBED_ONLY |               T-R1, E-T1
+           TRANSFORMATION_INCOMPLETE | UNKNOWN_OP (replay uses a fixed byte-op registry;
+           a command named in a record is never run)
+pair       SAME_CODE_RERUN | COMPUTATIONAL_REPRODUCTION | INDEPENDENT_IMPLEMENTATION |      D-E1, D-I1,
+           NEW_DATA_REPLICATION | DIFFERENT_DATA_AND_CODE | INDEPENDENCE_UNRESOLVED       D-L1, D-N1, D-U1
+claim      SOURCE_VALID / CLAIM_SUPPORT_NOT_CHECKED: support stays a reader's job        E-C2
+```
+
+Fixtures: 38 (counting rule: one per entry); 35 IMPLEMENTED, 3 NOT_IMPLEMENTED with reasons
+(E-C1 entailment needs a reader, E-O1 no OCR, H-1 no harness). Tests: 61 OK. Not established:
+that recorded dependencies that differ fail independently (WO-X7 showed four encodings on one
+file agreeing; Knight and Leveson [NC]).
