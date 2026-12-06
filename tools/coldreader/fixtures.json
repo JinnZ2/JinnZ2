@@ -542,6 +542,18 @@
    "severity": "critical",
    "status": "IMPLEMENTED",
    "note": ""
+  },
+  {
+   "id": "D-X11",
+   "from_report": "10 + Indus, GPT, Kimi WO-X11 D2/D4",
+   "target": "chain._same, chain.pair_profile",
+   "construct": "identity of held objects",
+   "mutation": "a held code sha in upper case; one unheld data sha on both runs; an OK acquisition with no bytes held; an unknown seed under SAME_CODE_RERUN; a label-only code",
+   "expected": "same code; INDEPENDENCE_UNRESOLVED; INDEPENDENCE_UNRESOLVED; checks names the unknown seed; checks names label-only code",
+   "forbidden_inference": "case read as a second object; an unheld sha read as shared data; an unknown edge silent in the class text",
+   "severity": "critical",
+   "status": "IMPLEMENTED",
+   "note": ""
   }
  ]
 }

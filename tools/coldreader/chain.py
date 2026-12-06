@@ -116,6 +116,13 @@ def _is_sha(v):
     return isinstance(v, str) and len(v) == 64 and set(v.lower()) <= HEX
 
 
+def _norm(v):
+    """Indus WO-X11 D4: an object sha in upper case was read as a second object."""
+    if _is_sha(v):
+        return v.lower()
+    return v.strip() if isinstance(v, str) else v
+
+
 def _same(store, dim, a, b):
     va, vb = a.get(dim, U), b.get(dim, U)
     if _unknown(va) or _unknown(vb):
@@ -123,6 +130,11 @@ def _same(store, dim, a, b):
     if dim == "data":
         # GPT WO-X8 B3: ["UNKNOWN"] inside the list was read as a new source
         if not va or not vb or any(_unknown(x) for x in list(va) + list(vb)):
+            return None
+        va, vb = [_norm(x) for x in va], [_norm(x) for x in vb]
+        # GPT WO-X11 D4: one unheld data sha on both runs read as shared held data
+        # (COMPUTATIONAL_REPRODUCTION); data that is not held cannot be shown the same
+        if any(store.byte_verdict(x) != "BYTE_PASS" for x in va + vb):
             return None
         if all(any(store.same_lineage(x, y) for y in vb) for x in va) and \
                 all(any(store.same_lineage(y, x) for x in va) for y in vb):
@@ -144,8 +156,8 @@ def _same(store, dim, a, b):
         for v in (va, vb):
             if _is_sha(v) and store.byte_verdict(v.lower()) != "BYTE_PASS":
                 return None
-    # Kimi WO-X10 C3 probe: a trailing space made one label two
-    return (va.strip() if isinstance(va, str) else va) == (vb.strip() if isinstance(vb, str) else vb)
+    # Kimi WO-X10 C3 probe: a trailing space made one label two; Indus WO-X11: case of a sha
+    return _norm(va) == _norm(vb)
 
 
 def _named_sources(store, h):
@@ -203,7 +215,21 @@ def pair_profile(store, a, b):
                   "BYTES" if _is_sha(a.get("code")) and _is_sha(b.get("code")) else "LABEL")
     return {"class": cls, "code_basis": code_basis, "shared": [d for d, v in same.items() if v],
             "differs": [d for d, v in same.items() if v is False],
-            "unknown": unknown, "checks": checks}
+            "unknown": unknown, "checks": checks + _caveats(cls, unknown, a, b)}
+
+
+def _caveats(cls, unknown, a, b):
+    """Kimi and Indus WO-X11 D4: an edge disclosed in `unknown` or code_basis was silent in the
+    class text. Say it in the checks line too."""
+    out = ""
+    if cls in ("SAME_CODE_RERUN", "COMPUTATIONAL_REPRODUCTION"):
+        other = [d for d in ("seed", "environment", "model") if d in unknown]
+        if other:
+            out += (f"; unknown: {', '.join(other)} (a stochastic run can differ for these reasons, "
+                    "not by accident)")
+        if not (_is_sha(a.get("code")) and _is_sha(b.get("code"))):
+            out += "; code compared by label only, not by bytes"
+    return out
 
 
 def unique_counts(store, runs):
