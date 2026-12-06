@@ -14,7 +14,11 @@ content."
 ```text
 WO-<id>      title in a few words
 runner:      <who runs it>; attribute the return to the runner, not to the addressee
-             (WO-GR4 was addressed to Grok, run by Indus, nearly filed as a Grok witness)
+             (WO-GR4 was addressed to Grok, run by Indus, nearly filed as a Grok witness).
+             Four separate fields, never merged: addressee (who the order went to),
+             runner (who says they ran it, self-reported), relay (who carried the
+             return: usually the owner), authenticated (UNKNOWN unless something other
+             than the runner's own statement shows it) (Kimi, cold-reader package 02)
 needs:       clone | link fetch | copy-paste only
 heads:       <repo> <full 40-char SHA>, one line per repo; "test this SHA, not the PR head"
 rules:       every rule the order relies on, stated inline in one line each.
@@ -52,6 +56,17 @@ new:         anything found outside the steps
 not checked: what this return did not look at
 ```
 
+## Missing values (Kimi, cold-reader package 02, ninth invariant)
+
+```text
+MISSING        not in what was supplied
+BLOCKED        an attempt was made and refused (HTTP 403, paywall); record the attempt
+UNKNOWN        cannot be determined from the records held
+NOT_APPLICABLE the question does not apply
+```
+None of these becomes zero, absence, "none found" or a guessed value, in any summary or
+export, until a new observation replaces it.
+
 ## Citations, in orders, returns and notes
 
 ```text
@@ -84,3 +99,7 @@ Every return batch's INDEX states what each file supersedes, or "supersedes noth
   [NC] = no change". The tags in use mean [C] copied from the named source, [R] recomputed,
   [NC] not checked. The draft's own example shows the failure it warns about: a rule
   restated from memory instead of pasted.
+- Kimi K3.1, cold-reader research package (filed `returns/2026-12-06_kimi_cold-reader-research-package.zip`):
+  the four-field runner split and the missing-value states above. Its report 02 carries
+  Muse's "[C] means claim" reading forward (line 56); the tags in use are as stated in
+  `rules:` above. A definition that travels without its source changes in transit.
