@@ -9,7 +9,9 @@ voice. Readings by Claude are marked PROPOSED. Corrected once by the owner ("saf
 `dispatch/returns/2026-12-06_aisha_WO-X10-AISHA.txt`); her findings are answered here, and the
 changes are listed at the end. Read by Grok, Indus, GPT and Kimi (WO-X10 part E, at 915c724,
 `dispatch/returns/WO-X10/`); their findings are answered here, second change table at the end.
-The title is the owner's claim, not a finding (Indus). This revision has not been reread.
+The title is the owner's claim, not a finding (Indus). WO-X11 (at 7543181): read by Aisha, Grok,
+Indus, GPT and Kimi (each skipped the parts built from its own findings); answered in the fourth
+change table at the end. The version after that has not been reread.
 
 ## The corpus default this notice is for
 
@@ -73,7 +75,8 @@ injury coverage withdrawn     no                         the person who acts (th
                                                          only the cover moves; pointer: Memphis
                                                          1968, below)
 patching ("find the receiver","move it myself")
-                              no line in any dataset     the people doing it, unrecorded           UNKNOWN
+                              no line found (no dataset  the people doing it, unrecorded           UNKNOWN
+                              audited here; GPT)
 ```
 
 The last column stays UNKNOWN until data fills it. Data that would fill it (Aisha, WO-X11): job-level
@@ -101,16 +104,16 @@ current system without repairing the system".
   retaliation risk, "say so plainly and hand it on" is the move (scope: Aisha).
 - Expect resistance. The owner's report: people read stepping in as "you're stepping on my
   toes ... you're trying to get credit" (one report, not a measured rate). Owner: "I'm not trying to get goddamn credit. I just want things to move
-  smoothly." The two systems measure different quantities: credit, and flow.
+  smoothly." PROPOSED (Claude's reading; Kimi, GPT): the two systems measure different quantities, credit and flow.
 - Accountability here comes from capability, not from the role you were assigned. Owner: "would
   I get in trouble for it? No ... [but not acting] would have been a more embarrassing thing for
   me that I have the capability to see something that could get the process moving and didn't
   take it."
-  That is one worker's position, with low risk of retaliation. A worker on probation, on a visa,
+  That is one worker's position, with low risk of retaliation by her own estimate (not measured; GPT). A worker on probation, on a visa,
   or where the same act is disciplined more harshly for some people carries a different risk
   (Aisha). Read it together with the line under the test: an R1–R4 failure is the organization's,
   not the person's. This line must never be used to say "you could have acted, so the failure is
-  yours".
+  yours", nor "you could have escalated, so the failure is yours" (Kimi, WO-X11).
 
 ## What "safe" means here (corrected 2026-12-06 12:29; first wording kept below)
 
@@ -156,7 +159,11 @@ EITHER WAY          the duty that survives every branch: name the stuck thing, s
                     protection from retaliation, and owes the recipient. Silence out of fear of
                     retaliation counts as an organizational failure in the stall count (Aisha, WO-X11).
                     Where no recipient was ever assigned (the dock), that missing recipient is the
-                    first stall to record.
+                    first stall to record. Where the recipient is part of the problem, there is a
+                    second route; where no route is safe, the state is UNKNOWN, recorded as the
+                    organization's (GPT, WO-X11). In the dock case the receiver did escalate
+                    (paged four times) and the driver asked person after person; neither reached a
+                    recipient who acted (correcting Indus, WO-X11, who read no escalation there).
 coverage            missing coverage is recorded separately, as a real cost that lands on whoever
                     acts (table above). It does not count as a reason the act is unsafe.
 ```
@@ -186,7 +193,8 @@ learn what could happen? By using it."
 Claude's synthesis (PROPOSED; a model of behaviour, not an observation):
 
 ```text
-incentive (zero-sum)   same pay for less action → minimizing action is the strategy
+incentive (zero-sum)   same pay for less action → minimizing action is the strategy (a fixed wage
+                       is not by itself a zero-sum game; other returns are not represented; GPT)
 excuses available      "not safe" · "not my department" · "not my equipment" · "never trained"
 what each one avoids   naming a hazard · naming who owns it · naming what training is missing
                        and how long it takes (a manual pallet jack: learned by watching and using)
@@ -226,8 +234,8 @@ going to be something that needs to be understood."
 4  map the patching before automating
                                     list what humans quietly fix; a machine stalls at each one
                                     unless another recovery path covers it (GPT)
-5  audit after acting               (owner) the act is visible and reviewed; that keeps 3 from
-                                    being exploited
+5  audit after acting               (owner) the act is visible and reviewed; that can expose misuse
+                                    of 3 after the fact; it cannot prevent an irreversible act (GPT)
 ```
 
 ## Pointers (related names, not read here [NC])
@@ -252,8 +260,9 @@ withdrawn" row since WO-X11):
   reproduced here)
 
 Of the first list, andon, mission command, expediting and the Incident Command System are roles
-or procedures that are assigned and trained; the others are findings or theories (Indus, GPT,
-Kimi; first wording: "All of these are roles that are assigned and trained"). Owner, on her culture: "that literally is
+or procedures that are assigned and trained; the others are pointers of other kinds (findings, theories, practices), and this sorting is not an
+established taxonomy (GPT, WO-X11; earlier: Indus, GPT, Kimi; first wording: "All of these are roles
+that are assigned and trained"). Owner, on her culture: "that literally is
 just what you do."
 
 ## Changes after Aisha's read (WO-X10-AISHA, 2026-12-06), first wording kept
@@ -332,3 +341,28 @@ counting                 "never per person"                                 plus
 ```
 Aisha's labor-law points (OSHA complaint provisions, NLRA protected group action, reasonable-belief
 standards) are recalled and not checked [NC]; they are not cited as law here.
+
+## Changes after WO-X11 part E (Grok, Indus, GPT, Kimi; read at 7543181), first wording kept
+
+```text
+where                    first wording                                     now                                   found by
+"who patches" row        "no line in any dataset"                          no line found; no dataset audited     GPT
+resistance bullet        "The two systems measure different quantities:    PROPOSED, Claude's reading            Kimi, GPT
+                         credit, and flow."
+accountability bullet    "with low risk of retaliation"                    by her own estimate, not measured     GPT
+                         "must never be used to say 'you could have        also "you could have escalated"       Kimi
+                         acted ...'"
+EITHER WAY               (no route when the recipient is the problem)      a second route; UNKNOWN when no       GPT
+                                                                           route is safe, the organization's
+                                                                           the dock did hold escalation (paged   correcting Indus
+                                                                           4 times; the driver asked)
+zero-sum block           "minimizing action is the strategy"               a fixed wage is not by itself a       GPT
+                                                                           zero-sum game
+relief 5                 "that keeps 3 from being exploited"               can expose misuse after the fact;     GPT
+                                                                           cannot prevent an irreversible act
+pointers                 "the others are findings or theories"             other kinds; not an established       GPT
+                                                                           taxonomy
+```
+Grok, the one clone family that could read the safety test independently: no way found to license
+an unsafe act, and no new excuse path (E1). Indus, GPT and Kimi skipped E1 as their own fix. The
+three-branch test is therefore read once, by one family, and by Aisha from the worker's side.

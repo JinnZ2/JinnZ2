@@ -444,6 +444,30 @@ class ChainFixtures(unittest.TestCase):
         p = ch.pair_profile(self.s, self.run_rec(data=[x]), self.run_rec(data=[x], code="check.py@abc1234 "))
         self.assertIn("code", p["shared"])
 
+    def test_d_x11(self):
+        # Indus WO-X11 D4: the same held code sha in upper case is the same code
+        x = self.s.put(b"data")
+        c = self.s.put(b"print(2)\n")
+        p = ch.pair_profile(self.s, self.run_rec(data=[x], code=c),
+                            self.run_rec(data=[x], code=c.upper(), runner="GPT"))
+        self.assertEqual(p["class"], "COMPUTATIONAL_REPRODUCTION")
+        # GPT WO-X11 D4: one unheld data sha on both runs is unknown, not shared data
+        d = "e" * 64
+        p = ch.pair_profile(self.s, self.run_rec(data=[d], code=c), self.run_rec(data=[d], code=c, runner="GPT"))
+        self.assertEqual(p["class"], "INDEPENDENCE_UNRESOLVED")
+        # Kimi WO-X11 D2 addendum: an OK acquisition whose bytes are not held is no origin
+        w = self.acq(b"held", "https://example.invalid/w")
+        self.s.add({"type": "ACQUIRE", "object": "f" * 64, "requested": "https://example.invalid/v",
+                    "outcome": "OK", "runner": "GPT", "family": "OPENAI", "date": "2026-12-06"})
+        p = ch.pair_profile(self.s, self.run_rec(data=[w]), self.run_rec(data=["f" * 64]))
+        self.assertEqual(p["class"], "INDEPENDENCE_UNRESOLVED")
+        # Kimi and Indus WO-X11 D4: an unknown seed and a label-only code are named in checks
+        p = ch.pair_profile(self.s, self.run_rec(data=[x], code=c), self.run_rec(data=[x], code=c, seed="UNKNOWN"))
+        self.assertEqual(p["class"], "SAME_CODE_RERUN")
+        self.assertIn("unknown: seed", p["checks"])
+        p = ch.pair_profile(self.s, self.run_rec(data=[x]), self.run_rec(data=[x], runner="GPT"))
+        self.assertIn("by label only", p["checks"])
+
     def test_d_u1(self):
         x = self.s.put(b"data")
         p = ch.pair_profile(self.s, self.run_rec(data=[x]), self.run_rec(data=[x], code="UNKNOWN"))
