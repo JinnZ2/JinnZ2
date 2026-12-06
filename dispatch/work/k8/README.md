@@ -53,3 +53,29 @@ in a notes document not returned (VOID). Joining them would add a method break.
   "higher ore grades", by mine), no series.
 
 So K1's money side now has a held source; its physical side (energy, grade, water) still does not.
+
+## Second retrieval: GPT (added 2026-12-05 19:45 CST)
+
+GPT-6.2 (self-reported) ran the same order at the same head, as its own runner. Its xlsx is
+byte-identical to Kimi's (sha256 `a59e9f64…ad48b6`, 45,212 bytes) and its reader output is
+identical except the path line (`ds140-copper-windows-output_gpt.txt`). Two families fetched the
+file from USGS separately and got the same bytes: this is the retrieval-identity check that code
+cannot do (formula-audit physical_base, GPT WO-GR11). GPT also cross-checked all 858 non-empty data
+cells the reader returned: no mismatches (GPT's statement; its cell-check file did not arrive).
+
+Ore grade, reported by GPT and NOT held here:
+```text
+USGS Professional Paper 820 (Brobst and Pratt eds., 1973), p. 166, as quoted by GPT [C by GPT]:
+  domestic copper ore grade  1900: 4.0 %   1950: 0.89 %   (decadal rows "preserved in the document")
+Claude: not read; the page is not in this repo. Status here: [NC] until the page is held.
+```
+
+DERIVED, conditional on those two grade figures (mass balance, 1/grade):
+```text
+ore per kg of copper     1900: 1/0.040 = 25 kg     1950: 1/0.0089 = 112 kg     ratio 4.5
+unit value (98$/t)       1900: 7000                1950: 3210                  ratio 0.46
+```
+Over 1900-1950, the ore moved per kg of US copper rose about 4.5x while the constant-dollar
+unit value fell to 0.46. Energy per tonne of ore over the same years is VOID, so this says
+nothing yet about energy per kg; it says the price and the physical work per kg moved in
+opposite directions on these two figures.
