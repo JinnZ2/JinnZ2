@@ -141,6 +141,36 @@ money as a measure
      [owner, 2026-12-05; physical_base REGIME rule, formula-audit #20 at 424fa23]
 ```
 
+## Which cost came from what (added after Indus's notes, 2026-12-06)
+
+Indus: the note "doesn't separate the part that bad data forced from the part the setup
+forced." Split by cause; the shares are VOID (no clock time was recorded per item).
+
+```text
+cause                     work it forced                                      corpus?
+dropped slots in sources  K6, K7, A1, G6, H1 research; digging to the full     yes
+                          text for boundary, method, regime, coercion,
+                          interviewer, method breaks; Aisha's corrections of
+                          defaults in Claude's summaries
+access                    F&E, David et al., Blackmon, Hurley, the EC PDF      no: paywalls and
+                          BLOCKED or partial; most numbers stay [R] or [NC]     blocked fetches
+                          at abstract/section depth (Indus: "all four K7
+                          files are [R]")
+setup                     carrying every file by voice and copy-paste          no: no shared
+                          between systems that cannot see each other; source   workspace; each
+                          hashes and byte checks on every filing; pasted       family on its own
+                          returns that cannot be hash-bound; a partial clone   surface
+                          (Grok, 411 tests, not counted); a near-miss where
+                          a Grok witness was almost recorded for a run Grok
+                          did not produce (WO-GR4)
+gate design               16 bypasses: every rule tested a value's form, and   no: a property of
+                          content-free values of the right form passed         form checks
+                          (Indus: "a linter, never a validator")
+```
+
+What only the corpus explains: the same slotless figures and the same fallback frame
+arriving from several families. The rest would recur with clean sources.
+
 ## What the same defaults did to the gate
 
 The gate (`physical_base`) asks nine questions before a money term may carry load. Each round,
@@ -207,6 +237,8 @@ PROPOSED   record the slot where the figure is made: boundary, method, regime, r
 ```
 
 ## Not established
+
+- The share of the work each cause above forced: VOID.
 
 - That the corpus of any named model contains these exact figures; only outputs were seen.
 - That more readers would find no further gaps: each round so far found new ones.
