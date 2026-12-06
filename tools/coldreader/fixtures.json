@@ -482,6 +482,18 @@
    "severity": "critical",
    "status": "IMPLEMENTED",
    "note": ""
+  },
+  {
+   "id": "D-L2",
+   "from_report": "10 + Kimi WO-X8 B3",
+   "target": "chain._same",
+   "construct": "missing lineage record",
+   "mutation": "two runs on an object and its extract, no DERIVE event recorded",
+   "expected": "INDEPENDENCE_UNRESOLVED naming data until an origin is recorded for every object",
+   "forbidden_inference": "a missing lineage record read as different sources (new-data replication)",
+   "severity": "critical",
+   "status": "IMPLEMENTED",
+   "note": ""
   }
  ]
 }

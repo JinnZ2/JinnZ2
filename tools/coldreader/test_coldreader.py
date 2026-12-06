@@ -375,10 +375,30 @@ class ChainFixtures(unittest.TestCase):
         c = ch.unique_counts(self.s, [self.run_rec(data=[whole]), self.run_rec(data=[part])])
         self.assertEqual(c["data"]["distinct"], 1)
 
+    def acq(self, data, url):
+        h = self.s.put(data)
+        self.s.add({"type": "ACQUIRE", "object": h, "requested": url, "observed": url,
+                    "runner": "Kimi", "family": "MOONSHOT", "date": "2026-12-06", "outcome": "OK"})
+        return h
+
     def test_d_n1(self):
-        a = self.run_rec(data=[self.s.put(b"1900 series")])
-        b = self.run_rec(data=[self.s.put(b"new 2020 observations")])
+        a = self.run_rec(data=[self.acq(b"1900 series", "https://example.invalid/a")])
+        b = self.run_rec(data=[self.acq(b"new 2020 observations", "https://example.invalid/b")])
         self.assertEqual(ch.pair_profile(self.s, a, b)["class"], "NEW_DATA_REPLICATION")
+
+    def test_d_l2(self):
+        # Kimi WO-X8 B3: an extract with no DERIVE record is not thereby a new source
+        w = self.acq(b"workbook bytes", "https://example.invalid/ds140.xlsx")
+        e = self.s.put(b"extract of workbook")          # no ACQUIRE, no DERIVE
+        p = ch.pair_profile(self.s, self.run_rec(data=[w], runner="Kimi"),
+                            self.run_rec(data=[e], runner="GPT"))
+        self.assertEqual(p["class"], "INDEPENDENCE_UNRESOLVED")
+        self.assertIn("data", p["unknown"])
+        self.s.add({"type": "DERIVE", "inputs": [w], "output": e, "activity": "extract",
+                    "runner": "GPT", "family": "OPENAI"})
+        p = ch.pair_profile(self.s, self.run_rec(data=[w], runner="Kimi"),
+                            self.run_rec(data=[e], runner="GPT"))
+        self.assertEqual(p["class"], "COMPUTATIONAL_REPRODUCTION")
 
     def test_d_u1(self):
         x = self.s.put(b"data")

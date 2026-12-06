@@ -116,9 +116,23 @@ def _same(store, dim, a, b):
         # GPT WO-X8 B3: ["UNKNOWN"] inside the list was read as a new source
         if not va or not vb or any(_unknown(x) for x in list(va) + list(vb)):
             return None
-        return all(any(store.same_lineage(x, y) for y in vb) for x in va) and \
-            all(any(store.same_lineage(y, x) for x in va) for y in vb)
+        if all(any(store.same_lineage(x, y) for y in vb) for x in va) and \
+                all(any(store.same_lineage(y, x) for x in va) for y in vb):
+            return True
+        # Kimi WO-X8 B3: no DERIVE record linking two objects is not evidence they are
+        # different sources. "Different" needs every object to carry an origin (an ACQUIRE, or
+        # a DERIVE from an acquired ancestor); otherwise the lineage edge is unknown.
+        if all(_has_origin(store, x) for x in list(va) + list(vb)):
+            return False
+        return None
     return va == vb
+
+
+def _has_origin(store, h):
+    if any(e.get("object") == h for e in store.events("ACQUIRE")):
+        return True
+    return any(any(e.get("object") == i for e in store.events("ACQUIRE"))
+               for i, _, _ in store.lineage(h))
 
 
 def pair_profile(store, a, b):
