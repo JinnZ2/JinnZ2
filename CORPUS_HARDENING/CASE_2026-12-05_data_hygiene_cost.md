@@ -8,10 +8,17 @@ defaults come from any one source. Every model-level remark is about outputs see
 about training data, which nobody in this record could inspect. Co-authored, CC0.
 
 Checked: Indus (Sarvam AI), WO-I16, at 4bdb4de, read every cited locator against its filed
-source. 17 of 24 held; 7 did not (two wrong locators, one claim cited to a source that
-declines it, one count that did not reproduce, one framing the source does not establish,
-one unstated counting rule, one locator into a .docx with no lines). All 7 are corrected
-below, each marked (WO-I16). One of them is the failure this note describes.
+source. It opened with "17 of 24 lines hold. 7 do not", and in the same return withdrew one
+of the 7 (the 9-commit count was right). So 6 failed: two wrong locators, one claim cited to
+a source that did not establish it, one count tied to no method, one framing the source does
+not establish, one unstated counting rule. One locator into a .docx was also unusable. Each
+is corrected below, marked (WO-I16). One of them is the failure this note describes.
+(Corrected after GPT WO-GR11: the first correction repeated Indus's opening count without its
+withdrawal. The 24-line denominator was not recounted by GPT; no revised score is claimed.)
+
+Checked again: GPT-6.2 (self-reported), WO-GR11, at 0e170ed, reread the corrected lines
+against the filed returns: all MATCH, with two residuals (this count, and the Kimi wording
+on coercion) and three scope refinements, applied here, marked (WO-GR11).
 
 The owner's words, 2026-12-05: "a data Hygiene issue pasted to AIs as if it was biblical
 truth." "You can't reason from something unreasonable." "Make a note of how much work we all
@@ -55,7 +62,7 @@ returned documents  34: K6 R1-R6 (6), K6 follow-up + correction (2), I14, GR7, G
 filing              3 return batches in dispatch/returns (2026-12-05, -05b, -05c), each with
                     a source-hash file; JinnZ2 #86, #87 merged, this PR the third
 the gate            formula-audit #20 (physical_base) at 1d0ac11: 9 commits; 1064 lines
-                    inserted in `git diff --shortstat origin/main 1d0ac11` (10 files; summed
+                    inserted in `git diff --shortstat 13cb849^ 1d0ac11` (10 files; summed
                     per commit it is 1149, so the number depends on the method: WO-I16);
                     check.py 177 -> 348 lines; its tests 17 -> 45; suite 265 -> 293 tests.
                     At f2d6e27 (after WO-I16): 10 commits, check.py 403 lines, tests 51,
@@ -83,7 +90,9 @@ Each line: the figure as it circulates → the slot that was missing → where i
      remains VOID. Do not infer it." [Kimi WO-K7-2, "Final classification"]. Indus states
      that coercion is unpriced in the index and that no attempt to price coercion inside a
      TFP index was found [Indus WO-K7-2, lines 139, 169]. Two readers, kept apart.
-     (WO-I16: the first version cited Kimi for "coercion has no slot", which Kimi declines)
+     (WO-I16: the first version cited Kimi for "coercion has no slot". Kimi's evidence did
+     not establish it: Kimi's refusals concern zero labour pricing and causal shares, and do
+     not rule on whether a coercion term is in the index. WO-GR11: keep the propositions apart)
 
 a plantation ledger that "gained value"
    → $3,225 (5.42%) inventory gain in the year Rosenthal also records three deaths, one a
@@ -93,8 +102,9 @@ a plantation ledger that "gained value"
 "slave infant mortality roughly double"
    → recorded NEONATAL 57.8 against a modelled neonatal 152.2 (about 2.6x); the 1.57x ratio
      compares columns labelled by race, not legal status
-     [Aisha WO-A1b; GPT WO-G6 extract line 117 (57.8), lines 129-141 (152.2);
-     2026-12-05b_INDEX] (WO-I16: first version cited 129-141 for both)
+     [Aisha WO-A1b; GPT WO-G6 extract line 117 (57.8), lines 129-141 (152.2), line 143
+     (Haines 1850, 1.57x); 2026-12-05b_INDEX] (WO-I16: first version cited 129-141 for both;
+     WO-GR11: line 143 added)
 
 former enslaved people's testimony (WPA narratives)
    → "very unfavorable" ratings of the former enslaver: 6.4% with one interviewer group,
@@ -118,13 +128,16 @@ former enslaved people's testimony (WPA narratives)
      [Kimi WO-K7-1, "Result first"]
 
 convict labour "in the past"
-   → Swannanoa Tunnel, built by convict labour 1877-1879, freight service resumed April 2026
-     [GPT WO-G6, line 229; NC DNCR marker P-46]. The same line: the marker "does not itself
+   → Swannanoa Tunnel, built by convict labour 1877-1879; service on the restored Old Fort-
+     Swannanoa corridor resumed April 2026 (route-level evidence, not an observation of the
+     tunnel itself, WO-GR11) [GPT WO-G6, line 229; NC DNCR marker P-46]. The same line: the marker "does not itself
      establish a private lease contract for the tunnel." (WO-I16: first version said
      convict-lease)
 
 "insured" as a measure of care
-   → insured is not care delivered; plan-specific longitudinal cost-skipping data not found
+   → insured is not care delivered; longitudinal data by plan type (employer / individual /
+     Medicaid / Medicare) on one consistent cost-skipping item not found in the searches of
+     Gallup, Commonwealth Fund, KFF and NHIS public tables (WO-GR11: scope kept)
      [GPT WO-H1 H1 .docx, paragraphs beginning "Insurance status is a useful predictor" and
      "Plan-specific longitudinal data"] (WO-I16: the first version gave "line 135", which is
      the 135th non-empty paragraph counting table cells; Indus counted body paragraphs only
@@ -175,7 +188,7 @@ arriving from several families. The rest would recur with clean sources.
 
 The gate (`physical_base`) asks nine questions before a money term may carry load. Each round,
 a reader from another family found a way to pass it with an answer that had the form and not
-the content. Sixteen named bypasses in seven rounds:
+the content. Seventeen named bypasses in eight rounds; the last cannot be closed in code:
 
 ```text
 round            bypass                                          fixed at
@@ -189,7 +202,13 @@ Indus WO-I15     held copy unrelated to its URL; "0" as prose    63be4fd
 GPT WO-GR10      boolean false as prose; regimes []              1d0ac11
 Indus WO-I16     regime filled with five "ab"; README.md, which  f2d6e27
                  mentions a URL, accepted as its held copy
+GPT WO-GR11      a file the author wrote, filed in evidence/     8085910: listed
+                 with the URL and the invented values, passed    UNVERIFIED, not closed
 ```
+
+GPT WO-GR11: retrieval identity, byte integrity, value presence, value context and support
+are five separate checks; a self-supplied hash is not retrieval evidence. The gate checks the
+middle two and now prints every held source as UNVERIFIED rather than calling it provenance.
 
 WO-I16 named the pattern under all sixteen: every rule tested the shape of a value (has
 letters, is a list, is held), not whether the value is in the source. The fix at f2d6e27
@@ -213,10 +232,12 @@ R1/R6 periods conflated                                Kimi correction
 "only Indus 591"; fix attribution overstated           Kimi WO-K5
 C1 named the flat equation as Coxeter's 5.1            Kimi OK Computer -> explorative-math #23
 a cross-family label on a same-reader check            Indus -> explorative-math #24
-this note: "coercion has no slot" cited to Kimi,       Indus WO-I16
-  whose table says "Do not infer it"
+this note: "coercion has no slot" cited to Kimi,       Indus WO-I16; GPT WO-GR11 (the
+  whose evidence did not establish it                    first fix still overstated Kimi)
 this note: "convict-lease" where the source            Indus WO-I16
   establishes convict labour only
+this note: "7 did not" copied from Indus's opening     GPT WO-GR11
+  line without its withdrawal of one
 ```
 
 ## What it would teach a recursive learner (DERIVED, reasoning shown)
