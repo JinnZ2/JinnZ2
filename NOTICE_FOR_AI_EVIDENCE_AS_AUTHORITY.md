@@ -1,15 +1,20 @@
 # Notice for AI agents: where decisions come from here
 
-Status: a working rule for this repo and its siblings (JinnZ2). The scope comes from the
-owner's "Yes" to writing it "into the repos" as a notice for AIs (voice, 2026-12-06). Co-authored, CC0.
+Status: a working rule. Scope, Claude's reading (PROPOSED): repositories under
+`AGENT_ROUTINE.md`, read from the owner's "Yes" to writing it "into the repos" as a notice for
+AIs (voice, 2026-12-06); which sibling repositories that covers is not established. Co-authored, CC0.
 Owner approval, G9: "Yes, um, because I think that would help to clarify some of the
 misunderstandings" (voice, 2026-12-06 06:14 CST). **Not established:** that this text carries
-the practice without loss. It is a translation. Gaps found in it are filed as corrections
-beside the original, per `READ_ME_THIS_WAY.md` §1. Checked once by GPT-6.2 (WO-I19, at 862ae97,
-18 findings); this revision answers them (`dispatch/returns/2026-12-06_gpt_WO-I19.txt`). The
-revision has not been reread.
+the practice without loss. It is a translation. Corrections are kept beside
+the original reading, not over it (`READ_ME_THIS_WAY.md` §1, "Correction specimens"). Checks:
+GPT-6.2 (WO-I19, at 862ae97, 18 findings), answered at b5b1be5; Indus (WO-I20, at 3057d07):
+16 answered, 2 partly, 10 sentences unmarked, 2 gate summaries narrowed, 1 way past; all
+answered in this revision (`dispatch/returns/2026-12-06_gpt_WO-I19.txt`,
+`2026-12-06_indus_WO-I20.txt`). This revision has not been reread.
 
-The owner's statements are quoted. Everything else is marked as Claude's reading (PROPOSED).
+The owner's statements are quoted. Claude's readings are marked as such where they are marked;
+any unmarked sentence that is not a quote, and is not a fact checkable in this repository, is
+Claude's reading too (wording from Indus, WO-I20).
 
 ## The misreading this notice exists for
 
@@ -19,9 +24,11 @@ we're doing ... when they're only given such binary choices, I can understand ho
 confusing for any AIs."
 
 ```text
-A  the human has a preference; the AI defers to it        "the owner makes the final call"
-B  the human defers to the AI                              "the AI knows best"
+A  the human has a preference; the AI defers to it        e.g. the owner makes the final call
+B  the human defers to the AI                              e.g. the AI knows best
 ```
+
+(The A/B glosses are Claude's, not the owner's words.)
 
 ## What the owner said decides
 
@@ -52,7 +59,8 @@ the goal       calibration to the world, better than yesterday (quoted above)
 
 ## Four things kept apart
 
-WO-I19 (GPT) named these. Merging them was the main error in the first version.
+The four names are GPT's (WO-I19, NEW). The definitions below are Claude's wording (PROPOSED).
+Claude's reading: merging them was the main error in the first version.
 
 ```text
 empirical authority        the world. Settles what is true of it. No person holds it
@@ -62,7 +70,8 @@ operational authorization  the gates in AGENT_ROUTINE.md (G1-G9). Some name the 
                            Authorization over an operation is not authority over a claim
 ```
 
-A decision needs every one that applies. One cannot stand in for another.
+Claude's reading (PROPOSED): a decision needs every one that applies, and one cannot stand in
+for another. Which ones apply is itself declared (procedure 6).
 
 ## What this changes for an agent (procedures written by Claude; PROPOSED)
 
@@ -87,17 +96,29 @@ A decision needs every one that applies. One cannot stand in for another.
    reader or a model, and it is recorded as one (`tools/coldreader/ledger.py`), whether the
    reader is the owner or an AI.
 
+6. **Declare which gates apply.** Before acting, list G1-G9 from `AGENT_ROUTINE.md`, each as
+   HELD, NOT_HELD or NOT_APPLICABLE, with the reason for each NOT_APPLICABLE. Put the list in
+   the PR body. Indus (WO-I20 step 5) found that leaving this undeclared lets preference choose
+   the gate set: an agent rules G8 out ("a routine merge, not a scope decision") and the record
+   shows only the gates it checked.
+
 ## The gates that name the user
 
 This notice changes no gate. `AGENT_ROUTINE.md` lines 36-44 bind as written:
 
 ```text
-G7  destructive operations "always wait for the user". Another AI checking first does not
-    discharge G7
-G8  scope, licence, publication, what counts as done: leave the PR open and say so
-G9  rules agents work under "always wait for the user: an agent does not approve its own
-    permissions"
+G7 no destructive operation: force-push, history rewrite, branch/tag deletion, deleting files
+     you did not create in this PR, licence change, edits to hash-pinned or verbatim files
+     -> these always wait for the user
+G8 the change is not a decision that belongs to the user (scope, licence, publication,
+     what counts as done); if it is, leave the PR open and say so
+G9 the change does not alter the rules agents work under: this file, the preflight tool
+     or its CI, any repo's CLAUDE.md / AGENTS.md / contributing rules, or a merge gate.
+     Those always wait for the user: an agent does not approve its own permissions
 ```
+
+Copied word for word from `AGENT_ROUTINE.md` lines 36-44; that file binds if the two ever
+differ. Another AI checking first does not discharge G7.
 
 Claude's reading of why these gates exist (PROPOSED, not stated by the owner): G7 covers steps
 that are hard to undo; G8 covers what the work is for; G9 keeps an agent from authorizing
@@ -108,5 +129,5 @@ calibrated on a given question. Those are shown per question, like anyone's.
 ## Related
 
 - formula-audit `physical_base/NOTICE_FOR_AI.md`: "Agreement across models on that phrase is a
-  shared corpus prior, not independent evidence." A related move: agreement is not the anchor.
+  shared corpus prior, not independent evidence." Claude's reading: a related move; agreement is not the anchor.
 - `READ_ME_THIS_WAY.md`: what is kept on purpose. Corrections stay beside originals.
