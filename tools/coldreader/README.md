@@ -4,7 +4,7 @@ runner: Claude (claude-opus-5-5, configured) · commit: this PR · date: 2026-12
 read depth: Kimi's cold-reader package reports 00, 01, 02, 03, 10, 12, 13 in full; 04-09,
 11, 14 not read · not checked: by another family (pending) · supersedes: nothing
 
-Status: PROPOSED. Passes its own tests (43) and a pilot on filed material within tested
+Status: PROPOSED. Passes its own tests (47) and a pilot on filed material within tested
 scope. **Not established:** that a text that conforms is readable cold (that needs a reader
 task); that any held object is what its record says (identity is counted, never
 authenticated); that agreement between families makes a claim true.
@@ -97,3 +97,26 @@ Read flat: in this record, the largest class came from Claude's own checkers tes
 value's form, not from corpus sources. The corpus class (DROPPED_SLOT + CORPUS_DEFAULT = 10)
 is what the money work dug for; the digging itself is logged as 4 events, so its weight in
 time is not visible here, and its cost is UNKNOWN.
+
+## WO-X3, first two of four runners (Indus, GPT; 2026-12-06, at 9153f67)
+
+Both sealed before reading the other. Both found the same two broken locators in Claude's
+seed (L048: wrong filename, date taken from the RETURN line; L053: the DS 140 403 was in
+Claude's workspace, recorded in commit d6dc971, not in k8/README.md). Corrected by appended
+lines L063, L064 (`corrects`); the originals stay.
+
+What each could measure about its own cost:
+
+```text
+           tokens    minutes                 calls                          reruns
+Indus      UNKNOWN   1.3 MEASURED (lower     13 MEASURED (shell calls)      0 MEASURED
+                     bound, from `date`)
+GPT        UNKNOWN   UNKNOWN (no timer       8 REPORTED (top-level tool     1 REPORTED
+                     started at receipt)     orchestration)
+```
+
+Neither could see its own token use. The two "calls" counts measure different things, so
+the report's sum of 21 adds unlike units; schema 2 now separates `model_turns` from shell
+or tool `calls`. Changes from these returns: negative costs are violations (GPT); a cost can
+be split by bearer (`bearers`, Indus); `corrects` links a correction to the line it fixes.
+Kimi and Grok returns pending.

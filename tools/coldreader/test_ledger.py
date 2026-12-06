@@ -56,5 +56,37 @@ class Ledger(unittest.TestCase):
         self.assertIn("minutes  {'UNKNOWN': 1, 'MEASURED': 1}; sum of known = 7", r)
 
 
+class FromWOX3(unittest.TestCase):
+    """Indus and GPT, WO-X3 (2026-12-06) at 9153f67."""
+
+    def test_negative_cost_is_a_violation(self):  # GPT
+        e = copy.deepcopy(GOOD); e["costs"]["calls"] = {"value": -1, "status": "REPORTED"}
+        self.assertTrue(any("negative" in x for x in v(e)))
+
+    def test_bearers_carry_their_own_costs(self):  # Indus: one value, four bearers
+        e = copy.deepcopy(GOOD)
+        e["bearers"] = [{"who": "owner", "role": "relay", "costs": copy.deepcopy(U)},
+                        {"who": "Indus", "role": "find", "costs": copy.deepcopy(U)}]
+        e["bearers"][1]["costs"]["minutes"] = {"value": 1.3, "status": "MEASURED"}
+        self.assertEqual(v(e), [])
+        e["bearers"][0].pop("role")
+        self.assertTrue(any("needs who and role" in x for x in v(e)))
+        self.assertIn("owner: 1 event(s)", lg.report([(1, dict(GOOD, bearers=[
+            {"who": "owner", "role": "relay", "costs": copy.deepcopy(U)}]))]))
+
+    def test_schema_2_separates_model_turns_from_calls(self):  # Indus
+        e = copy.deepcopy(GOOD); e["schema"] = 2
+        self.assertTrue(any("'model_turns' absent" in x for x in v(e)))
+        e["costs"]["model_turns"] = {"value": 40, "status": "REPORTED"}
+        self.assertEqual(v(e), [])
+
+    def test_correction_must_name_an_earlier_line(self):
+        e = copy.deepcopy(GOOD); f = copy.deepcopy(GOOD)
+        f["id"] = "L2"; f["corrects"] = "L1"
+        self.assertEqual(lg.check([(1, e), (2, f)]), [])
+        f["corrects"] = "L9"
+        self.assertTrue(any("not an earlier id" in x for x in lg.check([(1, e), (2, f)])))
+
+
 if __name__ == "__main__":
     unittest.main()
