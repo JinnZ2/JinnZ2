@@ -56,8 +56,9 @@ R4  it does not act, and the only reason is its role or department (a coverage o
 
 R1–R4 all hold → by this notice's definition (PROPOSED; one case behind it), the role structure
 has failed at that point. It is a candidate cause, not the only one; others can interact (GPT). That is a failure of the organization's training or design, not of an
-individual (owner: "I would say that's a training failure"). Whoever acted keeps the
-organization's cover; whoever waited owes no penalty (wording: Aisha).
+individual (owner: "I would say that's a training failure"). Recommended to the
+organization (this notice cannot grant it; Aisha, WO-X11): whoever acted keeps the organization's
+cover, and whoever waited owes no penalty.
 
 ## Where the costs went (PROPOSED: Claude's map of the owner's point)
 
@@ -69,12 +70,14 @@ risk the safety rule avoids   no                         the driver, who acts an
 freight thaw / spoilage       later, as shrink           stores, the distribution center           UNKNOWN
                               (at risk in this case; no spoilage or shrink was recorded)
 injury coverage withdrawn     no                         the person who acts (the risk stays;      UNKNOWN
-                                                         only the cover moves)
+                                                         only the cover moves; pointer: Memphis
+                                                         1968, below)
 patching ("find the receiver","move it myself")
                               no line in any dataset     the people doing it, unrecorded           UNKNOWN
 ```
 
-The last column stays UNKNOWN until data fills it. Aisha's reading [NC, recalled, not checked against
+The last column stays UNKNOWN until data fills it. Data that would fill it (Aisha, WO-X11): job-level
+injury, discipline and task-assignment records. Aisha's reading [NC, recalled, not checked against
 labor data]: unrecorded patching tends to fall on the people least able to refuse it (women in care
 and clerical work, Black and immigrant workers in warehouse, custodial and food jobs, temp or
 probationary staff).
@@ -92,8 +95,9 @@ current system without repairing the system".
   did. A gap that no dataset shows is not a gap that does not exist.
 - When an agent's own scope is the only reason it is not acting (R1–R4), say so plainly. Name
   the stuck thing and what would move it. Within the rules it runs under, an agent may act or
-  hand the problem to someone who can. Waiting quietly is the failure mode, not the safe one.
-  Act-first is the owner's culture's default, not every workplace's. Where acting carries
+  hand the problem to someone who can. Waiting without escalating is the failure mode, not the safe one.
+  Act-first is the owner's practice, which she reports as her culture's default; it is not every
+  workplace's. Where acting carries
   retaliation risk, "say so plainly and hand it on" is the move (scope: Aisha).
 - Expect resistance. The owner's report: people read stepping in as "you're stepping on my
   toes ... you're trying to get credit" (one report, not a measured rate). Owner: "I'm not trying to get goddamn credit. I just want things to move
@@ -133,14 +137,26 @@ unsafe act, and an invented one ("these hydraulics fail at half a ton") excused 
 
 ```text
 to ACT physically   safety is ESTABLISHED: the load, the tool, the path and the skill are checked,
-                    by someone who knows what to check. No hazard named is not the same as safe.
+                    by someone who knows what to check. Hands-on experience of the load, the tool
+                    and the path counts as knowing what to check (the owner learned the jack "by
+                    watching ... By using it"; Aisha, WO-X11). No hazard named is not the same as safe.
                     Observables missing (sensor down, path not seen) → R3 UNKNOWN → no physical act.
-to REFUSE           a named hazard is a claim: it carries a location (what, where) and stays
-                    UNCHECKED until checked against the load, the tool, the path. A rule, an ownership
+to REFUSE           a named hazard is a claim: it carries a location (what, where). It STANDS (no
+                    physical act) until someone who knows what to check clears it, and the check is
+                    owed on a clock: a check left open past its clock counts as a stall in the
+                    organization's count (Aisha, WO-X11). So a real hazard protects the person
+                    refusing, and an invented one is exposed by the check, not by the refuser's
+                    burden of proof (Indus, GPT, Kimi, WO-X10). A rule, an ownership
                     claim or a feeling with no hazard named is a role reason under another label. A
                     rule can still carry a hazard nobody named (GPT): look before setting it aside.
 EITHER WAY          the duty that survives every branch: name the stuck thing, say why you are not
-                    moving it, and hand it on (escalate). Waiting quietly is never the safe branch.
+                    moving it, and hand it on (escalate) to a named recipient with a clock for that
+                    handoff. Waiting without escalating is never the safe branch. The duty binds the
+                    agent AND the organization's design: the organization owes the escalating person
+                    protection from retaliation, and owes the recipient. Silence out of fear of
+                    retaliation counts as an organizational failure in the stall count (Aisha, WO-X11).
+                    Where no recipient was ever assigned (the dock), that missing recipient is the
+                    first stall to record.
 coverage            missing coverage is recorded separately, as a real cost that lands on whoever
                     acts (table above). It does not count as a reason the act is unsafe.
 ```
@@ -182,7 +198,9 @@ For an agent (PROPOSED): when an excuse is offered, record which of the three ca
 (hazard, owner, missing skill). An excuse that names none of them is recorded as such. It is
 not read as proof of bad faith, and it is not accepted as a reason either. What gets counted
 is the stall: how long, and what was at risk. Count stalls per handoff and per clock, never per
-person (Aisha: otherwise the count becomes per-person scoring).
+person (Aisha: otherwise the count becomes per-person scoring), and publish counts only above a
+crew-size floor: where one person fills a handoff, a per-handoff count names that person (Aisha,
+WO-X11).
 
 ## The opposite weakness (owner, voice 2026-12-06)
 
@@ -222,7 +240,8 @@ going to be something that needs to be understood."
 - mission command (military): act on the intent without waiting for orders
 - expediting (kitchens, manufacturing); the Incident Command System
 
-Carried by Aisha [NC, recalled, not checked]:
+Carried by Aisha [NC, recalled, not checked] (WO-X10; the Memphis point is tied to the "injury coverage
+withdrawn" row since WO-X11):
 - work-to-rule (labor tactic): workers follow every written role limit, the flow stalls, and the
   stall shows the patching the books never counted
 - Memphis sanitation strike, 1968: Echol Cole and Robert Walker were killed in a garbage truck's
@@ -291,3 +310,25 @@ pointers                 "All of these are roles that are assigned       which a
 ```
 Grok found no unsafe-act case (E2) and one overreach (the pointers line); its other E1 entry was
 the status line, now changed.
+
+## Changes after Aisha's second read (WO-X11-AISHA, 2026-12-06), first wording kept
+
+```text
+where                    first wording                                      now
+under the test           "Whoever acted keeps the organization's cover;     a recommendation to the organization; the
+                         whoever waited owes no penalty"                    notice cannot grant cover
+cost table, coverage     (no link to history)                               pointer to Memphis 1968
+"who" column             UNKNOWN, no source named                           names the data that would fill it
+agent bullet 3           "Waiting quietly is the failure mode";             "Waiting without escalating"; act-first is
+                         "the owner's culture's default"                    the owner's practice, reported as her culture's
+to ACT                   "by someone who knows what to check"               hands-on experience counts
+to REFUSE                "stays UNCHECKED until checked"                    a named hazard STANDS until cleared; the check
+                                                                            is owed on a clock; an open check is the
+                                                                            organization's stall
+EITHER WAY               "hand it on (escalate). Waiting quietly is never   a named recipient with a clock; the duty binds
+                         the safe branch."                                  the organization too; retaliation protection;
+                                                                            silence from fear is an organizational failure
+counting                 "never per person"                                 plus a crew-size floor
+```
+Aisha's labor-law points (OSHA complaint provisions, NLRA protected group action, reasonable-belief
+standards) are recalled and not checked [NC]; they are not cited as law here.
