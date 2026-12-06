@@ -106,6 +106,16 @@ coordination)                                            holding temperature); t
                                                          re-establishing, and verifying again at
                                                          the second door: each step is energy and
                                                          a new place to fail (owner, voice 14:51)
+exception software (ongoing)  no                         the operator, for as long as it runs:     UNKNOWN
+                                                         whole gates and configurations of
+                                                         software for "just in case this
+                                                         happens", patches when it does, and
+                                                         updates when the patches fail or need
+                                                         additions. Not a one-time cost: it never
+                                                         ends (owner, voice 14:52). Each exception
+                                                         a person handled by walking the store is
+                                                         a branch someone must write, test and
+                                                         keep (Claude's reading)
 machine waiting in heat        no                         the machine and the load: at 100 degrees,  UNKNOWN
 (physical)                                               heat radiates up from the asphalt or
                                                          concrete under the dock (owner, voice
@@ -494,3 +504,7 @@ touch with whatever uh, software program to make sure those handshakes come thro
 authorization and then you reestablish and, and uh, verify your authorization and then verify it at
 the second dock so all of that is an additional ... additional cost as well." Row added: door
 reassignment, if programmed.
+Owner, voice 14:52: "and then you need entire gates of software just in case this happens. Entire
+configurations of software, plus all the patches to the software in case these things happen, which
+they will. And then updates to that when those software patches don't work or need additions. So
+it's an ongoing process." Row added: exception software (ongoing).
