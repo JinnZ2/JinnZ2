@@ -4,7 +4,7 @@ runner: Claude (claude-opus-5-5, configured) · commit: this PR · date: 2026-12
 read depth: Kimi's cold-reader package reports 00, 01, 02, 03, 10, 12, 13 in full; 04-09,
 11, 14 not read · not checked: by another family (pending) · supersedes: nothing
 
-Status: PROPOSED. Passes its own tests (47) and a pilot on filed material within tested
+Status: PROPOSED. Passes its own tests (50) and a pilot on filed material within tested
 scope. **Not established:** that a text that conforms is readable cold (that needs a reader
 task); that any held object is what its record says (identity is counted, never
 authenticated); that agreement between families makes a claim true.
@@ -113,10 +113,15 @@ Indus      UNKNOWN   1.3 MEASURED (lower     13 MEASURED (shell calls)      0 ME
                      bound, from `date`)
 GPT        UNKNOWN   UNKNOWN (no timer       8 REPORTED (top-level tool     1 REPORTED
                      started at receipt)     orchestration)
+Kimi       UNKNOWN   6.3 MODELED (two file-  20 REPORTED (own tool-call     2 REPORTED (re-clone
+                     time readings)          trace, failed fetches incl.)   after wipe; tarball)
 ```
 
 Neither could see its own token use. The two "calls" counts measure different things, so
 the report's sum of 21 adds unlike units; schema 2 now separates `model_turns` from shell
 or tool `calls`. Changes from these returns: negative costs are violations (GPT); a cost can
 be split by bearer (`bearers`, Indus); `corrects` links a correction to the line it fixes.
-Kimi and Grok returns pending.
+Kimi (third return): all five locators held, one event's text miscounted its source
+(L050: 33 failures for 5 failures + 28 errors) -> L066. New slots from Kimi: `physical`
+for costs in their own units (a fuel errand, 4.0 L diesel), [low, high] for a bounded cost
+not clocked, and a ref required on cross-repo locators in schema 2. Grok pending.

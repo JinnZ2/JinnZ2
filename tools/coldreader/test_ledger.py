@@ -37,7 +37,7 @@ class Ledger(unittest.TestCase):
         e = copy.deepcopy(GOOD); e["costs"]["calls"] = {"value": 4, "status": "UNKNOWN"}
         self.assertTrue(any("has a value but status UNKNOWN" in x for x in v(e)))
         e["costs"]["calls"] = {"value": None, "status": "REPORTED"}
-        self.assertTrue(any("needs a number" in x for x in v(e)))
+        self.assertTrue(any("needs a number or [low, high]" in x for x in v(e)))
 
     def test_no_conversion_units(self):
         e = copy.deepcopy(GOOD); e["costs"]["joules"] = {"value": 5, "status": "MODELED"}
@@ -52,8 +52,8 @@ class Ledger(unittest.TestCase):
         e = copy.deepcopy(GOOD); e["costs"]["tokens"] = {"value": 900, "status": "REPORTED"}
         f = copy.deepcopy(GOOD); f["id"] = "L2"; f["costs"]["minutes"] = {"value": 7, "status": "MEASURED"}
         r = lg.report([(1, e), (2, f)])
-        self.assertIn("tokens   {'REPORTED': 1, 'UNKNOWN': 1}; sum of known = 900 (a sum over 1 of 2", r)
-        self.assertIn("minutes  {'UNKNOWN': 1, 'MEASURED': 1}; sum of known = 7", r)
+        self.assertIn("tokens   {'REPORTED': 1, 'UNKNOWN': 1}; sum of known points = 900 (over 1 of 2", r)
+        self.assertIn("minutes  {'UNKNOWN': 1, 'MEASURED': 1}; sum of known points = 7", r)
 
 
 class FromWOX3(unittest.TestCase):
@@ -86,6 +86,33 @@ class FromWOX3(unittest.TestCase):
         self.assertEqual(lg.check([(1, e), (2, f)]), [])
         f["corrects"] = "L9"
         self.assertTrue(any("not an earlier id" in x for x in lg.check([(1, e), (2, f)])))
+
+
+class FromKimiWOX3(unittest.TestCase):
+    """Kimi K3 WO-X3 (2026-12-06) at 9153f67."""
+
+    def test_fuel_cost_has_a_physical_slot(self):
+        e = copy.deepcopy(GOOD)
+        e["physical"] = [{"quantity": "diesel", "unit": "L", "value": 4.0, "status": "MEASURED"}]
+        self.assertEqual(v(e), [])
+        self.assertIn("diesel [L]", lg.report([(1, e)]))
+        e["physical"][0]["value"] = -4
+        self.assertTrue(any("negative" in x for x in v(e)))
+
+    def test_bounded_but_unclocked_cost_is_an_interval(self):
+        e = copy.deepcopy(GOOD); e["costs"]["minutes"] = {"value": [45, 75], "status": "REPORTED"}
+        self.assertEqual(v(e), [])
+        self.assertIn("1 interval(s) summing to [45, 75]", lg.report([(1, e)]))
+        e["costs"]["minutes"]["value"] = [75, 45]
+        self.assertTrue(any("needs a number or [low, high]" in x for x in v(e)))
+
+    def test_schema_2_cross_repo_where_needs_a_ref(self):
+        e = copy.deepcopy(GOOD); e["schema"] = 2
+        e["costs"]["model_turns"] = {"value": None, "status": "UNKNOWN"}
+        e["where"] = "formula-audit physical_base/breaks.json B01"
+        self.assertTrue(any("without a commit" in x for x in v(e)))
+        e["where"] = "formula-audit physical_base/breaks.json B01 @ 486ec43"
+        self.assertEqual(v(e), [])
 
 
 if __name__ == "__main__":
