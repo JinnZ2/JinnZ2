@@ -9,10 +9,11 @@ about training data, which nobody in this record could inspect. Co-authored, CC0
 
 Checked: Indus (Sarvam AI), WO-I16, at 4bdb4de, read every cited locator against its filed
 source. It opened with "17 of 24 lines hold. 7 do not", and in the same return withdrew one
-of the 7 (the 9-commit count was right). So 6 failed: two wrong locators, one claim cited to
-a source that did not establish it, one count tied to no method, one framing the source does
-not establish, one unstated counting rule. One locator into a .docx was also unusable. Each
-is corrected below, marked (WO-I16). One of them is the failure this note describes.
+of the 7 (the 9-commit count was right). So 6 failed: one wrong locator, one locator into a
+.docx that could not be resolved, one claim cited to a source that did not establish it, one
+count tied to no method, one framing the source does not establish, one unstated counting
+rule. Each is corrected below, marked (WO-I16) (Kimi WO-GR11: an earlier wording counted
+the .docx locator twice). One of them is the failure this note describes.
 (Corrected after GPT WO-GR11: the first correction repeated Indus's opening count without its
 withdrawal. The 24-line denominator was not recounted by GPT; no revised score is claimed.)
 
@@ -188,7 +189,12 @@ arriving from several families. The rest would recur with clean sources.
 
 The gate (`physical_base`) asks nine questions before a money term may carry load. Each round,
 a reader from another family found a way to pass it with an answer that had the form and not
-the content. Seventeen named bypasses in eight rounds; the last cannot be closed in code:
+the content. Counting rule: one per item as listed in the table below; the notice that
+claimed more than the code counts as one; Grok's chain None / string pair counts as one.
+Under that rule, 17 items in 8 rounds; the last class cannot be closed in code. Counted
+another way the number differs (Indus's WO-I16 union list splits Grok's pair and adds
+punctuation-only and holds:"true", which this table folds into its rows; Kimi WO-GR11).
+No count is claimed beyond its rule:
 
 ```text
 round            bypass                                          fixed at
@@ -202,15 +208,17 @@ Indus WO-I15     held copy unrelated to its URL; "0" as prose    63be4fd
 GPT WO-GR10      boolean false as prose; regimes []              1d0ac11
 Indus WO-I16     regime filled with five "ab"; README.md, which  f2d6e27
                  mentions a URL, accepted as its held copy
-GPT WO-GR11      a file the author wrote, filed in evidence/     8085910: listed
-                 with the URL and the invented values, passed    UNVERIFIED, not closed
+GPT WO-GR11,     a file the author wrote, filed in evidence/     8085910: listed
+Kimi WO-GR11     with the URL and the invented values, passed    UNVERIFIED, not closed
+                 (Kimi: values copied out of the record itself;
+                 found independently, same class)
 ```
 
 GPT WO-GR11: retrieval identity, byte integrity, value presence, value context and support
 are five separate checks; a self-supplied hash is not retrieval evidence. The gate checks the
 middle two and now prints every held source as UNVERIFIED rather than calling it provenance.
 
-WO-I16 named the pattern under all sixteen: every rule tested the shape of a value (has
+WO-I16 named the pattern under the first sixteen: every rule tested the shape of a value (has
 letters, is a list, is held), not whether the value is in the source. The fix at f2d6e27
 requires values taken from a source to appear in its held copy.
 
