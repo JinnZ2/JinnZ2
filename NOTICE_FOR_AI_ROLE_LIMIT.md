@@ -84,6 +84,12 @@ detention (money proxy)       in some contracts, only    the carrier, after the 
                                                          load is already lost. It does not price
                                                          the physical cost (owner, correcting
                                                          Indus WO-I21)
+machine waiting (physical)    no                         the machine: a truck sold as able to run  UNKNOWN
+                                                         24/7 that sits three hours at -30 pays in
+                                                         fuel or charge and cold soak, and "It will
+                                                         not start" (owner, voice 2026-12-06 14:46,
+                                                         correcting Indus's "a machine pays no
+                                                         detention")
 risk the safety rule avoids   no                         the driver, who acts anyway               UNKNOWN
 freight thaw / spoilage       later, as shrink           stores, the distribution center           UNKNOWN
                               (at risk in this case; no spoilage or shrink was recorded)
@@ -443,3 +449,8 @@ First wording of the row: "detention / demurrage clock | in the carrier's contra
 the carrier, who pays for the wait; a machine pays no detention, so after automation the stall moves
 to whoever holds the contract, quietly (Indus, WO-I21)". The flaw: a money proxy stood in for the
 physical clock; the proxy starts after the physical loss is complete. The physical row now leads.
+
+Owner, voice 14:46, on the same row's second half: "the machine doesn't pay a cost. Yes, it does.
+Because these are machines that are being told and advertised that they're able to work 24 7. So
+when you're sitting there, your truck is sitting there for three hours while you're at negative 30
+degrees, your truck is paying a big cost. It will not start." Row added: machine waiting (physical).
