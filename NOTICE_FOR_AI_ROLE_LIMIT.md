@@ -168,6 +168,43 @@ coverage            missing coverage is recorded separately, as a real cost that
                     acts (table above). It does not count as a reason the act is unsafe.
 ```
 
+### A label or rating is not safety established (owner, voice 2026-12-06 14:33-14:35)
+
+The owner: "AIs are very trusting uh, that a dock plating has that number and it is rated for that
+number, no matter how that dock plating is operating in its environment, how old that dock plating
+is. the how it has been operated and used, what kind of previous repairs have been done to it.
+Those are all assumptions that AI makes anytime that the doc has a label."
+And: "somebody put a sticker on it, somebody put a label on it, but that was good at that exact
+time, and now that is not applying to this under these environmental conditions ... it has been
+operated outside of its conditions, so any kind of rating is always suspect, in our culture."
+And: "If we had any questions about the dock plate rating, we wouldn't need a number to tell us. We
+wouldn't need a schedule or a sticker to tell us. We would be testing the physics directly. Okay,
+you know, inching, yep, yep, yep, it's starting to bend. Nope, not using it."
+
+For an agent (PROPOSED; Claude's rendering of the owner's point):
+
+```text
+a rating is a CLAIM     it held for the item as made, under the conditions and time it was rated
+                        for. Reading it as true now is an assumption, one per line below:
+assumed unless known    age · environment now (cold, wet, corrosion, heat) · how it has been used
+                        (loads, impacts, overloads) · repairs since (who, how, to what standard) ·
+                        the load now (rolling vs static, point vs spread) · whether the label belongs
+                        to this item at all
+each unknown            is UNKNOWN, not "as rated". A label with every line unknown is a pointer to
+                        a past test, not evidence about the plate today.
+a direct test counts    testing the physics in front of you, gradually, with a way to stop (inch on,
+                        watch for bending, back off): that is a check of the item as it is now, and
+                        it outranks a label that cannot be checked. It is "safety established" in
+                        the sense of the table above when it is done by someone who knows what to
+                        watch for, hands-on experience included.
+not a licence           a label saying "rated" does not by itself make R3 hold; a label saying
+                        "unsafe" or "do not use" is a named hazard and STANDS until cleared.
+```
+
+Pointers [NC]: proof-load testing (cranes, rigging, bridges); derating for age and environment;
+inspection intervals. Each is a version of the same rule in engineering practice: a rating has a
+scope, and a test of the item now outranks it.
+
 An agent's own hard limits and the repository's gates (G7, G9; AGENT_ROUTINE.md) still stand.
 Claude's scope statement: they are not coverage rules, and this test does not reach them.
 
