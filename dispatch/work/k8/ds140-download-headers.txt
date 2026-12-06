@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+x-amz-request-id: KMGY8BQE0QVNPM65
+x-amz-id-2: YfDd6fwerJ1cjW0no6kUpWYWDKt4VeL+Q5zIgtVSv4omrszA3xTAsSRiADHjxg6r3a+oQWABC00=
+Content-Length: 45212
+Accept-Ranges: bytes
+Date: Sun, 06 Dec 2026 01:05:55 GMT
+Server: AmazonS3
+Last-Modified: Wed, 20 Oct 2021 15:54:41 GMT
+ETag: "ee86d0580e93ea36576e9949856ef5ac"
+Content-Type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+
