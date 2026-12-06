@@ -4,7 +4,7 @@ runner: Claude (claude-opus-5-5, configured) · commit: this PR · date: 2026-12
 read depth: Kimi's cold-reader package reports 00, 01, 02, 03, 10, 12, 13 in full; 04-09,
 11, 14 not read · not checked: by another family (pending) · supersedes: nothing
 
-Status: PROPOSED. Passes its own tests (35) and a pilot on filed material within tested
+Status: PROPOSED. Passes its own tests (43) and a pilot on filed material within tested
 scope. **Not established:** that a text that conforms is readable cold (that needs a reader
 task); that any held object is what its record says (identity is counted, never
 authenticated); that agreement between families makes a claim true.
@@ -70,3 +70,30 @@ Grok: 29 OK, pilot identical, 21/21 mutations red, NONE_FOUND. Kimi: 32 OK, pilo
 (sha256 a589e83a...), Indus's three cases MATCH. Kimi found: a locator that itself repeats
 (or leaves the quote twice after it) was accepted. Fixed (LOCATOR_AMBIGUOUS, QUOTE_AMBIGUOUS
 after locator), pinned as P-Q3. 35 tests OK; pilot output unchanged.
+
+## ledger.py: the redo / correction-cost ledger (added 2026-12-06)
+
+Owner, by voice 2026-12-06: tokens wasted on redos, and "it really does come down to data
+hygiene", then: build the general tools AIs need and test them across models.
+
+`ledger.py` logs one line per redo, correction or rerun: cause (closed set), who caught it,
+who bore the cost, where it is recorded, and four costs (tokens, minutes, calls, reruns),
+each MEASURED, REPORTED, MODELED or UNKNOWN. No unit is converted into another; a cost not
+logged stays UNKNOWN; 0 counts only as a measurement.
+
+`ledger_2026-12-05_06.jsonl` seeds it with 60 events taken from filed records of the last
+two days (breaks.json, claims CARD, coldreader README, the case note and its corrections,
+the returns). Counting rule: one per ledger line. All 240 cost cells are UNKNOWN: nobody
+logged tokens, minutes or calls. Coverage gap: corrections the owner made in chat and never
+filed are mostly missing (one is logged), so "caught by owner" is undercounted.
+
+```text
+by cause (60)   FORM_ONLY_CHECK 22 · ATTRIBUTION 7 · POINTER_WITHOUT_TARGET 6 ·
+                CORPUS_DEFAULT 6 · COUNT_WITHOUT_RULE 6 · ACCESS 4 · DROPPED_SLOT 4 ·
+                SETUP 3 · OTHER 2
+```
+
+Read flat: in this record, the largest class came from Claude's own checkers testing a
+value's form, not from corpus sources. The corpus class (DROPPED_SLOT + CORPUS_DEFAULT = 10)
+is what the money work dug for; the digging itself is logged as 4 events, so its weight in
+time is not visible here, and its cost is UNKNOWN.
