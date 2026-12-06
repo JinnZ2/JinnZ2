@@ -20,12 +20,18 @@ Units (counting rule: one per family per unit):
   F  field units: X6 per item per field (path, line, ref, correction), scored by score.py's rules
   E  encoding units: X7 per item per encoding, a flag on a TRUE item or no flag where the key
      expects one (expected_flags)
-  python3 tools/family_dependence/measure.py <dir with WO-X8_*/ and WO-X9_*/ unzipped>
+  python3 tools/family_dependence/measure.py
+Reads the X8 and X9 answers straight from the filed return zips in this repository (WO-X12: Kimi
+found the zips flat, so unzipping into one directory overwrites; Indus could not find them). An
+optional argument still names a directory with one WO-X8_<family>/ and WO-X9_<family>/ per zip.
+Encoding states UNKNOWN, NOT_RUN, NOT_APPLICABLE or absent are not units (GPT WO-X12: UNKNOWN was
+counted as no miss); how many were left out is printed.
 """
 import itertools
 import json
 import math
 import sys
+import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -41,7 +47,20 @@ def load(p):
     return json.loads(Path(p).read_text(encoding="utf-8"))
 
 
-def units(unz):
+SKIPPED = {"E": 0}
+
+
+def answers(unz, tag, fam, name):
+    if unz:
+        return load(Path(unz) / f"WO-{tag}_{fam}" / name)
+    base = {"X8": "x8_v0.2", "X9": "x9_v0.1"}[tag]
+    z = ROOT / "tools/multi_encoding_precheck" / base / "returns" / f"WO-{tag}_{fam}.zip"
+    with zipfile.ZipFile(z) as zf:
+        member = next(n for n in zf.namelist() if n.endswith(name))
+        return json.loads(zf.read(member).decode("utf-8"))
+
+
+def units(unz=None):
     U = {}                                  # (unit id) -> {family: 0/1 miss}
     # X6
     key6 = load(ROOT / "dispatch/work/provenance_survival/key_v0.1.json")["items"]
@@ -66,7 +85,8 @@ def units(unz):
             U.setdefault(f"V:X7:{iid}", {})[f] = 0 if got.get("verdict") == VMAP[k["truth"]] else 1
             for e in ("E1", "E2", "E3", "E4", "E5", "E6"):
                 st = (got.get(e) or {}).get("state") if isinstance(got.get(e), dict) else None
-                if st in (None, "NOT_RUN", "NOT_APPLICABLE"):
+                if st in (None, "NOT_RUN", "NOT_APPLICABLE", "UNKNOWN"):
+                    SKIPPED["E"] += 1
                     continue
                 flagged = st == "OUT_OF_LINE"
                 want = any(x.startswith(e) for x in k.get("expected_flags", []))
@@ -77,7 +97,7 @@ def units(unz):
                            ("X9", "x9_v0.1/key_x9_v0.1.json", "answers_x9.json")):
         key = load(ROOT / "tools/multi_encoding_precheck" / keyp)["items"]
         for f in FAM:
-            a = load(Path(unz) / f"WO-{tag}_{f}" / ans)["items"]
+            a = answers(unz, tag, f, ans)["items"]
             for iid, k in key.items():
                 got = ((a.get(iid) or {}).get("verdict") or "").strip().upper()
                 U.setdefault(f"V:{tag}:{iid}", {})[f] = 0 if got == VMAP[k["truth"]] else 1
@@ -124,7 +144,8 @@ def report(U, level, drop=(), label=""):
 
 
 if __name__ == "__main__":
-    U = units(sys.argv[1])
+    U = units(sys.argv[1] if len(sys.argv) > 1 else None)
+    print(f"encoding states left out as not units (UNKNOWN / NOT_RUN / NOT_APPLICABLE / absent): {SKIPPED['E']}")
     for lvl in ("V", "F", "E"):
         report(U, lvl)
     drop = set(load(Path(__file__).with_name("key_rechecks.json"))["units"])

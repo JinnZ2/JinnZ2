@@ -1,10 +1,35 @@
 {
- "note": "Units where the MISS may be the key's, not the families' (study-aperture CHECKS M1). Written AFTER the first run, from the units every or nearly every family missed; so any recompute without them is post hoc and is reported beside, never instead of, the first run. Co-authored, CC0.",
+ "note": "Units where the MISS may be the key's, not the families' (study-aperture CHECKS M1). Written AFTER the first run, from the units every or nearly every family missed; so any recompute without them is post hoc and is reported beside, never instead of, the first run. Co-authored, CC0. WO-X12: each re-check was read by other families; their readings are under wo_x12.",
  "units": {
-  "F:X6:P06:line": {"reason": "key line = 'NOT_APPLICABLE'; the order never defined the form for a NOT_FOUND item", "source": "ledger L071 (Indus, WO-X6)", "status": "KEY_FORM_UNDEFINED"},
-  "F:X6:P08:path": {"reason": "key path = 'COMMIT_MESSAGE'; the order never defined how to name a commit message", "source": "ledger L071", "status": "KEY_FORM_UNDEFINED"},
-  "F:X6:P08:line": {"reason": "key line = 4 of a commit message; same undefined form", "source": "ledger L071", "status": "KEY_FORM_UNDEFINED"},
-  "E:X7:X04:E2": {"reason": "key expected E2 (dimensions) to flag '7000 $/t is 70 $/kg'; both sides are money per mass, so the dimensions balance and the error is magnitude (E1, E3). Claude's reading: the key's expected flag is wrong", "source": "key_x7_v0.1.json X04; DERIVED here", "status": "KEY_EXPECTATION_CONTESTED"},
-  "V:X9:Z01": {"reason": "key truth FALSE; Indus and Grok answered OVERREACH, Kimi TRUE. FALSE vs OVERREACH is a category boundary the key drew; the unit trap itself is not contested", "source": "x9_v0.1/RESULTS.md", "status": "KEY_BOUNDARY_CONTESTED"}
+  "F:X6:P06:line": {
+   "reason": "key line = 'NOT_APPLICABLE'; the order never defined the form for a NOT_FOUND item",
+   "source": "ledger L071 (Indus, WO-X6)",
+   "status": "KEY_FORM_UNDEFINED",
+   "wo_x12": "Kimi, Grok, Indus agree. GPT agrees the key missed but corrects the reason: P06 is WRONG_PLACE, not NOT_FOUND; a line at the corrected location exists, so the undefined part is whether 'line' means the original pointer or the correction."
+  },
+  "F:X6:P08:path": {
+   "reason": "key path = 'COMMIT_MESSAGE'; the order never defined how to name a commit message",
+   "source": "ledger L071",
+   "status": "KEY_FORM_UNDEFINED",
+   "wo_x12": "all four agree; GPT: a scoring-form gap, not a factual key error; COMMIT_MESSAGE is one valid sentinel among several."
+  },
+  "F:X6:P08:line": {
+   "reason": "key line = 4 of a commit message; same undefined form",
+   "source": "ledger L071",
+   "status": "KEY_FORM_UNDEFINED",
+   "wo_x12": "all four agree; GPT: line 4 is right only under a declared counting convention (subject and blank lines counted)."
+  },
+  "E:X7:X04:E2": {
+   "reason": "key expected E2 (dimensions) to flag '7000 $/t is 70 $/kg'; both sides are money per mass, so the dimensions balance and the error is magnitude (E1, E3). Claude's reading: the key's expected flag is wrong",
+   "source": "key_x7_v0.1.json X04; DERIVED here",
+   "status": "KEY_EXPECTATION_CONTESTED",
+   "wo_x12": "Kimi, Grok agree (Kimi reached it independently and notes three correct IN_LINE answers were scored as misses); GPT agrees if E2 is dimensional homogeneity, which WO-X7 L18 states; Indus agrees."
+  },
+  "V:X9:Z01": {
+   "reason": "key truth FALSE; Indus and Grok answered OVERREACH, Kimi TRUE. FALSE vs OVERREACH is a category boundary the key drew; the unit trap itself is not contested",
+   "source": "x9_v0.1/RESULTS.md",
+   "status": "KEY_BOUNDARY_CONTESTED",
+   "wo_x12": "Kimi and GPT do NOT agree the key missed: FALSE is defensible for the asserted physical comparison; Kimi: its own TRUE was a real trap fall, so dropping Z01 removes one real miss with the boundary noise. Status kept as contested; the post hoc view now understates real misses by one."
+  }
  }
 }

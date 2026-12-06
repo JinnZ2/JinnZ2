@@ -39,7 +39,9 @@ can be computed at any level.
 
 1. The measured correlation (rho 0.38 and 0.61) is real arithmetic on these vectors and rests on
    three to eight units. Almost all of it sits on units where the reference itself was undefined or
-   contested, and all those references were written by Claude. That is the shared upstream the
+   contested, and all those references were written by Claude. "Sits on" is what is shown, not
+   "is caused by": key ambiguity, item difficulty, shared corpus, shared tools and chance are not
+   separated (GPT, WO-X12). Kimi, Grok and Indus read the README's "mostly" as supported (WO-X12). That is the shared upstream the
    papers' design cannot see (CHECKS M1, M6): every family read the same order text and was scored
    against the same key.
 2. With those units out, the families barely miss at all, and almost never together. That fits the
@@ -73,6 +75,22 @@ predict    written before the run, in the private register: whether rho(B) < rho
 controls   the same family twice on arm A (its own run-to-run agreement); a different order of
            arms per family (B or C first); translation fidelity checked by a second family
            (a restatement that drops a word, as X9's "because", is recorded as a language-step miss)
+confounds  WO-X12, before any run:
+           · formalization depth (Kimi): arm C's slot fill and arm B's restatement are a second pass
+             in themselves; add arm A2, the family restates the claim in ENGLISH first, so a drop in
+             rho can be credited to language only if it beats A2
+           · noise lowers phi (Indus): a restatement that makes every family worse in its own way
+             lowers rho; so each arm needs an accuracy floor against A, the count of items all four
+             miss must not rise, and rho is computed over items at least one family misses
+           · no change for some (Indus): a family whose best language is English runs arm B = arm A;
+             the record says per family whether arm B differed at all
+           · same stimulus (GPT): a restatement can change the claim; semantic invariants and the
+             evidence demanded are held fixed, and marginal miss rates are compared per arm
+           · shared key and scorer (Grok): every arm still meets one key author and one scorer, so
+             language variation does not close that upstream; key written and re-checked by two
+             other families, scorer rules published before the run
+trap types four were proposed in WO-X12, one per family. They are held in the private register,
+           not here: the test's takers read this file (ledger L072)
 what X9 already shows   the Lojban step made the formalization differences visible and the evaluation
            identical; it did not measure correlation
 factor 2   order format, crossed with the arms (owner, voice 2026-12-06 15:43: "if maybe we write
