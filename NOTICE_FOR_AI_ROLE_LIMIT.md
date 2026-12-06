@@ -160,7 +160,11 @@ The rows above in this form (Kimi, WO-X12: the rule said "every row" and no row 
 row                        billed                         pays_physically                      clock_to_harm      clock_to_bill
 handoff wait               EMPTY                          driver hours; downstream schedules   UNKNOWN            UNKNOWN
 risk the safety rule avoids EMPTY                         injury risk to whoever acts          UNKNOWN            NOT_APPLICABLE
-thaw clock                 EMPTY                          the load's quality, then the load    ~2 h (owner)       NOT_APPLICABLE
+thaw clock                 EMPTY                          the load's quality, then the load    ~2 h [NC, owner's  NOT_APPLICABLE
+                                                                                                report; product,
+                                                                                                packaging and air
+                                                                                                temperature not
+                                                                                                stated; Aisha]
 detention                  carrier, per contract          (a proxy; prices no physical cost)   NOT_APPLICABLE     2-3 h free time (owner)
 injury coverage withdrawn  EMPTY                          the person who acts                  UNKNOWN            NOT_APPLICABLE
 patching                   EMPTY                          the patcher's time and body          UNKNOWN            NOT_APPLICABLE
@@ -169,7 +173,27 @@ machine waiting, heat      UNKNOWN                        reefer load, battery, 
 blocked door (queue)       UNKNOWN                        door-hours; each queued load's clock UNKNOWN            UNKNOWN
 door reassignment          UNKNOWN                        waiting, link energy, failure points UNKNOWN            UNKNOWN
 exception software         UNKNOWN (often booked as IT)   build, patch, update, compute        NOT_APPLICABLE     UNKNOWN
+--- the person (Aisha, WO-X12: "each row prices freight, time and trucks, and no row prices the
+    person's body"; all PROPOSED, none measured) ---
+the person's time          EMPTY                          unpaid patching hours; waiting to be UNKNOWN            NOT_APPLICABLE
+                                                          paged back
+the person's body          EMPTY                          exposure in the cab at -30 or 100;   UNKNOWN            NOT_APPLICABLE
+                                                          strain from moving freight by hand;
+                                                          fatigue from queues
+the recruited helper       EMPTY                          injury risk with no cover named      UNKNOWN            NOT_APPLICABLE
+the person's standing      EMPTY                          being paged and ignored; being       UNKNOWN            NOT_APPLICABLE
+                                                          blamed for the stall; watched under
+                                                          "audit after acting"; retaliation,
+                                                          hardest on temp, probationary and
+                                                          visa-holding workers
+the decision's weight      EMPTY                          seeing the harm and holding the      UNKNOWN            NOT_APPLICABLE
+                                                          decision alone
+downstream people          EMPTY                          store workers handed thawed freight; UNKNOWN            NOT_APPLICABLE
+                                                          shoppers and food access where one
+                                                          store's supply matters
 ```
+The machine and system rows above (machine waiting, blocked door, door reassignment, exception
+software) are PROPOSED and unmeasured; the owner's voice reports are her experience (Aisha, WO-X12).
 Indus, on its WO-I21 line: "a machine pays no detention, so the CONTRACTUAL cost of the stall moves
 to whoever holds the contract - but the physical cost stays with the machine and the load, and it
 arrives sooner than the invoice. The stall does not move; only the bill does." And: "'Booked: no' is
@@ -252,8 +276,9 @@ to REFUSE           a named hazard is a claim: it carries a location (what, wher
 EITHER WAY          the duty that survives every branch: name the stuck thing, say why you are not
                     moving it, and hand it on (escalate) to a named recipient with a clock for that
                     handoff. Waiting without escalating is never the safe branch. The duty binds the
-                    agent AND the organization's design: the organization owes the escalating person
-                    protection from retaliation, and owes the recipient the authority and the means
+                    agent AND the organization's design. This notice cannot impose a duty on an
+                    organization; it asks the organization to provide (Aisha, WO-X12) the escalating person
+                    protection from retaliation, and to give the recipient the authority and the means
                     to act on what is handed on (Kimi, WO-X12: the object was missing). Silence out of fear of
                     retaliation counts as an organizational failure in the stall count (Aisha, WO-X11).
                     Where no recipient was ever assigned (the dock), that missing recipient is the
@@ -326,6 +351,23 @@ not a licence           a label saying "rated" does not by itself make R3 hold. 
                         label left past its clock is a stall counted to the organization (Indus,
                         WO-X12: otherwise a sticker outranks a person's named hazard and becomes a
                         permanent role reason).
+who clears a tag        only the person who applied a tag, or someone named by a written procedure,
+                        clears it; no worker and no agent removes someone else's tag (Aisha, WO-X12,
+                        from lockout/tagout practice [NC]).
+who covers the tester   the person running a direct test carries its physical risk, and the cost table
+                        already records cover as withdrawn. The notice asks the organization to name
+                        who covers that person; where nobody is named, the test's risk is recorded as
+                        a cost on the tester, not as zero (Aisha, WO-X12).
+labels on people        "a label is an intention" cuts both ways (Aisha, WO-X12). It protects a tenant
+                        whose certificate hides mold, or a community whose air rating comes from a
+                        monitor miles away. It must not be turned against a person: a worker's
+                        credential, training record or documented complaint is not waved off as
+                        "only an intention". Every label is re-checked on a clock; the party that
+                        wrote a label that burdens a person (a risk score, a "hazardous" tag, a
+                        credit or record label) carries the duty to re-check it; a person's
+                        credential or documented complaint stands until someone with authority
+                        checks it by a set date. Pointer [NC]: 1930s redlining maps, labels written
+                        by outsiders that landed as lasting costs.
 ```
 
 Pointers [NC]: proof-load testing (cranes, rigging, bridges); derating for age and environment;

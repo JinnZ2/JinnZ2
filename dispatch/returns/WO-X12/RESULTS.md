@@ -32,5 +32,6 @@ F     direct test needs a failure that warns and a safe      Indus, GPT, Kimi;  
       "owes the recipient" had no object; cost table not     act
       in its own rule's form; escalation events; units
       unstated; clocks start at the boundary
-format principles-first: helped (all four), hindered (none)  all four              —
+format principles-first: helped (all four), hindered (none)  all four              — (self-report, no control
+                                                                                   order; Aisha)
 ```
