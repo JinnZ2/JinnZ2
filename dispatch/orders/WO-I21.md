@@ -32,6 +32,18 @@ Background, quoted.
    errors on fixed judging tasks in English. The owner (voice, 2026-12-06): "We've been able every
    single time, and that seems rather odd it doesn't seem in line with what these guys are saying."
 
+3. An example of a frame difference, from the owner's own culture (voice, 2026-12-06). It is given
+   so you can see the kind of thing she is asking about, not as the answer she expects:
+   "My culture, we don't ... take stickers at face value. Okay, somebody put a sticker on it,
+   somebody put a label on it, but that was good at that exact time, and now that is not applying
+   to this under these environmental conditions. Under this span of time, things have changed since
+   then. That was its original scope ... But it has been operated outside of its conditions, so any
+   kind of rating is always suspect, in our culture."
+   And on the dock plate: "If we had any questions about the dock plate rating, we wouldn't need a
+   number to tell us. We wouldn't need a schedule or a sticker to tell us. We would be testing the
+   physics directly. Okay, you know, inching, yep, yep, yep, it's starting to bend. Nope, not using
+   it."
+
 Questions. Answer each in your own words. A short answer is fine.
 Q1. When you wrote that nothing in the dock case escalates, what did "escalate" mean to you? What
     would have counted? Paging four times and asking people: escalation, or not, and why?
