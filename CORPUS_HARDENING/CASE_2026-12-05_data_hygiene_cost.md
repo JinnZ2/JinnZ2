@@ -54,12 +54,17 @@ reader a full-text read, often blocked, plus a second reader to check the first.
 readers             6 model families + the owner: Claude (writer of orders and the gate), Kimi K3.1, Indus
                     (Sarvam AI), GPT-6.2 (self-reported), Grok, Aisha, and the owner's own audit
                     (9 premise points in Kimi's WO-K6 answer, accepted by Kimi in its correction)
-work orders         13, counting an order sent to two readers once (WO-I16): WO-K6, WO-K6
+work orders         16, counting an order sent to two readers once (WO-I16): WO-K6, WO-K6
                     follow-up, WO-I14, WO-GR7, WO-GR8 (to Indus and to Grok), WO-K7, WO-A1,
-                    WO-A1b, WO-G6, WO-I15, WO-GR10, WO-H1, WO-I16
-returned documents  34: K6 R1-R6 (6), K6 follow-up + correction (2), I14, GR7, GR8 Indus,
-                    GR8 Grok (pasted), K7 Indus (cover + 4), K7 Kimi (4), A1, A1b, G6, I15,
-                    GR10 (2), H1 H1-H6 (6), I16
+                    WO-A1b, WO-G6, WO-I15, WO-GR10, WO-H1, WO-I16, and the checks of this
+                    note: WO-GR11 (to GPT and to Kimi), WO-K9 (Grok), WO-I17.
+                    Not counted: WO-K8 (sent, not yet returned)
+returned documents  39, one per document returned on this thread, pasted ones included,
+                    unprompted notes included, through 2026-12-06 (WO-I17: the first count
+                    stopped at I16 with no rule): K6 R1-R6 (6), K6 follow-up + correction (2),
+                    I14, GR7, GR8 Indus, GR8 Grok (pasted), K7 Indus (cover + 4), K7 Kimi (4),
+                    A1, A1b, G6, I15, GR10 (2), H1 H1-H6 (6), I16, Indus notes after I16,
+                    GR11 GPT, GR11 Kimi, Grok K9 (pasted), I17
 filing              3 return batches in dispatch/returns (2026-12-05, -05b, -05c), each with
                     a source-hash file; JinnZ2 #86, #87 merged, this PR the third
 the gate            formula-audit #20 (physical_base) at 1d0ac11: 9 commits; 1064 lines
