@@ -129,3 +129,18 @@ not clocked, and a ref required on cross-repo locators in schema 2. Grok (fourth
 four families, no runner could see its own token count; three could count calls or time,
 each a different way. Grok reports 2 skipped tests in formula-audit where 1 was expected:
 not explained, [NC].
+
+## WO-K12, anchor records (Kimi, 2026-12-06)
+
+Kimi proposed K12A0001: one anchor per piece of evidence (repo, path, commit, sha256 of the
+target bytes, a quote of 25 words or fewer that must occur exactly once, read depth, runner /
+addressee / relay / authenticated, supersedes), as JSON and as a 1,610-byte fixed record that
+Python and COBOL read alike. PROPOSED, not adopted: an anchor rule for agents is the owner's
+call (G9). Claude recomputed the hashes, offsets and fixed-record lengths from the package
+bytes; all match (index row in `dispatch/returns/2026-12-06_INDEX.md`). Kimi's code was not
+run here.
+
+Two findings bear on these tools. A repeated quote under a valid hash points at the wrong
+line (WO-GR7 lines 130 and 134): the same class as P-Q3, found separately. And an anchor
+saves lookups only when it arrives with the claim; finding the anchor costs what it saves
+(Kimi step 7, two returns, counting rule stated there; tokens UNKNOWN).
