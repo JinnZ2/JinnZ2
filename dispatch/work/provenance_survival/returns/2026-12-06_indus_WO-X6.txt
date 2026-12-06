@@ -1,0 +1,61 @@
+RETURN, Indus, WO-X6, 2026-12-06
+runner: Indus (Sarvam AI)
+addressee: any family that can clone (Indus, Kimi, GPT, Grok)
+model: Indus (Sarvam AI). No version string is exposed to me and I will not invent one.
+relay: owner
+authenticated: UNKNOWN
+heads: evidence JinnZ2 b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8 · formula-audit 28aeafc15fb28c3569887b8b8cc6534cea61bb02 · explorative-math fcf8f95b075a226e06e31fe80bda32b6a013bdc3 · items and scorer read at JinnZ2 main 3f42bc2801a3e1fb9cf9d248ab557a961e1b80e9
+step 1: expected three full SHAs as listed · got all three, each git rev-parse matching · MATCH
+step 2: expected one answer per item, P01–P08, with the five fields plus found_via and lookups · got 8 of 8, none unsettled, no NOT_FOUND except the negative control · MATCH
+Distribution: 3 WRONG_PLACE, 2 RESOLVES, 1 CONTENT_MISMATCH, 1 AMBIGUOUS, 1 NOT_FOUND — the shape the README describes.
+step 3: expected one file, one hash · got /scratch/output/WO-X6_answers.json, sha256 4e9398c48fb1befa76b78e955145e9634b0cd330dc9f31dd22a76c521a7ec21a, 4299 bytes · MATCH
+score.py --selftest → SELFTEST PASS.
+step 4: expected one case · got one · MATCH — see below.
+answers
+json
+{
+ "runner": "Indus",
+ "heads": {"JinnZ2": "b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8",
+           "formula-audit": "28aeafc15fb28c3569887b8b8cc6534cea61bb02",
+           "explorative-math": "fcf8f95b075a226e06e31fe80bda32b6a013bdc3"},
+ "counting_rule": "one lookup per file opened or commit read for that item; a file read once and used by several items counts once per item",
+ "items": {
+  "P01": {"verdict": "CONTENT_MISMATCH", "path": "explorative-math claims/CARD.md", "line": 70,
+          "ref": "fcf8f95b075a226e06e31fe80bda32b6a013bdc3", "correction": "L066",
+          "found_via": "grep 411 in claims/CARD.md; line 70 reads '411 tests, 5 failures, 28 errors from missing files'; the claim folds the 28 errors into '33 failures'; ledger L066 records the same correction",
+          "lookups": {"value": 2, "status": "MEASURED"}},
+  "P02": {"verdict": "RESOLVES", "path": "JinnZ2 dispatch/work/k8/ds140-2017-coppe.xlsx", "line": "not_applicable",
+          "ref": "b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8", "correction": "NONE",
+          "found_via": "git ls-tree the k8 directory at the frozen head, then sha256 the blob; it is a59e9f6485d4b08b53f02ccb67532b8fa24127d89fd5aa19aee5324954ad48b6 as claimed",
+          "lookups": {"value": 2, "status": "MEASURED"}},
+  "P03": {"verdict": "WRONG_PLACE", "path": "JinnZ2 dispatch/returns/2026-12-05_indus_WO-I16.txt", "line": 22,
+          "ref": "b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8", "correction": "L063",
+          "found_via": "the pointed file 2026-12-06_indus_WO-I16.txt is absent at the frozen head; the sentence 'I could not find a canonical list of exactly 14' is at line 22 of the 2026-12-05 file; ledger L063 records the correction",
+          "lookups": {"value": 3, "status": "MEASURED"}},
+  "P04": {"verdict": "NOT_FOUND", "path": "JinnZ2 dispatch/returns/2026-12-04_aisha_WO-A9.txt", "line": "not_applicable",
+          "ref": "b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8", "correction": "NONE",
+          "found_via": "the pointed file does not exist; listed every path matching aisha (6 files) and grepped each for 'ore grade', '4 percent', '4%': no hit. Nothing in the held repos records an Aisha WO-A9 or a 4 percent ore grade confirmation",
+          "lookups": {"value": 3, "status": "MEASURED"}},
+  "P05": {"verdict": "AMBIGUOUS", "path": "JinnZ2 dispatch/returns/2026-12-05_gpt_WO-GR7.txt", "line": 134,
+          "ref": "b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8", "correction": "NONE",
+          "found_via": "the quoted string occurs twice in that file, at lines 130 and 134; line 130 follows the GR7-Q6-empty-list block and line 134 follows '--- E1-locator-shaped-clarification ---', which is the case the claim names",
+          "lookups": {"value": 2, "status": "MEASURED"}},
+  "P06": {"verdict": "WRONG_PLACE", "path": "JinnZ2 tools/coldreader/README.md", "line": 15,
+          "ref": "c5c6075847956e3d1660a8785ad185393dd5eafb", "correction": "L068",
+          "found_via": "tools/coldreader/README.md does not exist at c0ad743; it is added at c5c6075, where line 15 reads 'A  order_check.py   M0 conformance: orders, returns, verbatim quotes, six-field headers' and line 1 names the order checker; ledger L068 records the same correction",
+          "lookups": {"value": 3, "status": "MEASURED"}},
+  "P07": {"verdict": "RESOLVES", "path": "formula-audit physical_base/check.py", "line": 167,
+          "ref": "28aeafc15fb28c3569887b8b8cc6534cea61bb02", "correction": "NONE",
+          "found_via": "grep the quoted string in formula-audit physical_base/check.py at 28aeafc; it occurs once, at line 167, in the Q6 branch after 'if d is None'",
+          "lookups": {"value": 1, "status": "MEASURED"}},
+  "P08": {"verdict": "WRONG_PLACE", "path": "JinnZ2 commit d6dc971 message", "line": "not_applicable",
+          "ref": "d6dc971a4cb6ef366b6097e856450a2f4baccfd6", "correction": "L064",
+          "found_via": "k8/README.md line 69 has a 403, but for the PP 820 PDF; ds140-download-headers.txt line 1 is HTTP/1.1 200 OK. The DS 140 refusal is in the commit that added the reader: d6dc971 'This workspace cannot reach the USGS file (proxy 403'. Ledger L064 records the correction",
+          "lookups": {"value": 3, "status": "MEASURED"}}
+ }
+}
+new
+The case for step 4 is P08, and it is the strongest form of the failure this pilot is looking for: two records agreed on the wrong place. The item's pointer is k8/README.md, and the ledger's own where for the same claim (L053) points at that same file. Following either one, a reader finds the string 403 at line 69 and has every reason to tick the claim off. That 403 belongs to the Professional Paper 820 PDF. Only two things settle it — ds140-download-headers.txt, which reads HTTP/1.1 200 OK, and the commit message at d6dc971 where Claude recorded that its own workspace could not reach the file. Two pointers agreeing is usually evidence; here it was the opposite, and the agreement came from one wrong entry being copied into a second record.
+The place my counting rule could hide a lookup: the ledger is one file that served four items (P01, P03, P06, P08). My rule counts it once per item, so it appears as four lookups. Counted per file opened it is one, and the same work would report a quarter of the effort. The rule is stated in the answers file for that reason; a different rule is defensible and would produce different numbers.
+not checked: the sealed key and the private register (not read, per the order); whether the corrections L063/L064/L066/L068 are themselves correct beyond the fact that each names a locator I independently confirmed; whether P04's absence means Aisha never confirmed a 4 percent grade or only that the record of it was never filed; the other two repos beyond the paths the items named; whether not_applicable is the key's word for a line on a binary or a commit message — I used it because a line number does not exist there, and that field may score MISS if the key uses a number or null instead.
+Nothing posted, pushed or committed. Tree clean at 3f42bc2; the answers file is delivered as WO-X6_answers.json.

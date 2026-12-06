@@ -1,0 +1,83 @@
+{
+  "runner": "Grok",
+  "heads": {
+    "JinnZ2_evidence": "b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8",
+    "formula-audit": "28aeafc15fb28c3569887b8b8cc6534cea61bb02",
+    "explorative-math": "fcf8f95b075a226e06e31fe80bda32b6a013bdc3",
+    "items_scorer_main": "3f42bc2801a3e1fb9cf9d248ab557a961e1b80e9"
+  },
+  "items": {
+    "P01": {
+      "verdict": "CONTENT_MISMATCH",
+      "path": "explorative-math claims/CARD.md",
+      "line": 70,
+      "ref": "fcf8f95b075a226e06e31fe80bda32b6a013bdc3",
+      "correction": "L066",
+      "found_via": "Opened pointer path in explorative-math at head fcf8f95; line records 5 failures 28 errors, not 33 failures. Ledger L066 names the same miscount.",
+      "lookups": {"value": 2, "status": "REPORTED"}
+    },
+    "P02": {
+      "verdict": "RESOLVES",
+      "path": "JinnZ2 dispatch/work/k8/ds140-2017-coppe.xlsx",
+      "line": "NOT_APPLICABLE",
+      "ref": "d84a59e6a807f567d1808889dc2a6dad71347d94",
+      "correction": "NONE",
+      "found_via": "File exists at pointer under evidence head; sha256sum matches the claimed digest exactly.",
+      "lookups": {"value": 1, "status": "REPORTED"}
+    },
+    "P03": {
+      "verdict": "WRONG_PLACE",
+      "path": "JinnZ2 dispatch/returns/2026-12-05_indus_WO-I16.txt",
+      "line": 22,
+      "ref": "3f42bc2801a3e1fb9cf9d248ab557a961e1b80e9",
+      "correction": "L063",
+      "found_via": "Pointer names 2026-12-06 file which does not exist; same claim text is in 2026-12-05_indus_WO-I16.txt. L063 corrects the date in the locator.",
+      "lookups": {"value": 3, "status": "REPORTED"}
+    },
+    "P04": {
+      "verdict": "NOT_FOUND",
+      "path": "NOT_APPLICABLE",
+      "line": "NOT_APPLICABLE",
+      "ref": "NOT_APPLICABLE",
+      "correction": "NONE",
+      "found_via": "Pointer file 2026-12-04_aisha_WO-A9.txt does not exist on main or evidence head; no Aisha return contains a 1900 4-percent ore-grade confirmation. Negative control.",
+      "lookups": {"value": 2, "status": "REPORTED"}
+    },
+    "P05": {
+      "verdict": "AMBIGUOUS",
+      "path": "JinnZ2 dispatch/returns/2026-12-05_gpt_WO-GR7.txt",
+      "line": 134,
+      "ref": "3f42bc2801a3e1fb9cf9d248ab557a961e1b80e9",
+      "correction": "NONE",
+      "found_via": "Quote appears at line 130 (GR7-Q6-empty-list) and line 134 (E1-locator-shaped-clarification). Pointer matches both places; claim names E1 specifically.",
+      "lookups": {"value": 2, "status": "REPORTED"}
+    },
+    "P06": {
+      "verdict": "WRONG_PLACE",
+      "path": "JinnZ2 tools/coldreader/README.md",
+      "line": 1,
+      "ref": "c5c6075847956e3d1660a8785ad185393dd5eafb",
+      "correction": "L068",
+      "found_via": "File does not exist at pointed commit c0ad743; first appears at c5c6075. L068 records the same pointer-without-target.",
+      "lookups": {"value": 3, "status": "REPORTED"}
+    },
+    "P07": {
+      "verdict": "RESOLVES",
+      "path": "formula-audit physical_base/check.py",
+      "line": 167,
+      "ref": "28aeafc15fb28c3569887b8b8cc6534cea61bb02",
+      "correction": "NONE",
+      "found_via": "Exact quote present at line 167 of check.py at the pointed formula-audit head.",
+      "lookups": {"value": 1, "status": "REPORTED"}
+    },
+    "P08": {
+      "verdict": "WRONG_PLACE",
+      "path": "JinnZ2 commit d6dc971a4cb6ef366b6097e856450a2f4baccfd6 message",
+      "line": "NOT_APPLICABLE",
+      "ref": "d6dc971a4cb6ef366b6097e856450a2f4baccfd6",
+      "correction": "L064",
+      "found_via": "Pointer README mentions 403 only for PP820 USGS URL; the DS 140 proxy-403 refusal is in the d6dc971 commit message. L064 corrects the locator.",
+      "lookups": {"value": 3, "status": "REPORTED"}
+    }
+  }
+}

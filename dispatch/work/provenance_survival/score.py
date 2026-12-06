@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """score.py -- provenance-survival pilot scorer. Co-authored, CC0. Stdlib only, no network.
 
-Status: PROPOSED. Scores one reader's answers against the sealed key, field by field. No
+Status: PROPOSED (v0.2: explicit null = NOT_APPLICABLE). Scores one reader's answers against the sealed key, field by field. No
 total and no weights: each field is reported per item, and the counts per field are listed
 side by side. Not established: that these 8 items measure provenance survival in general.
 
@@ -25,9 +25,12 @@ def _norm(x):
 
 
 def _field(name, got, want):
-    if got is None or (isinstance(got, str) and not got.strip()):
+    if isinstance(got, str) and not got.strip():
         return "MISSING"
-    g, w = _norm(got), _norm(want)
+    # v0.2 (Kimi WO-X6): an explicit null is a stated "not applicable", not an absent field;
+    # absent fields never reach here as None (see score()), they are marked MISSING there
+    g = "not_applicable" if got is None else _norm(got)
+    w = _norm(want)
     if name == "ref" and g not in ("not_applicable",) and w not in ("not_applicable",):
         # a commit SHA may be given short (7+ hex) or full
         return "MATCH" if len(g) >= 7 and w.startswith(g) else "MISS"
@@ -40,7 +43,7 @@ def score(answers, key):
     rows, counts = [], {f: {"MATCH": 0, "MISS": 0, "MISSING": 0} for f in FIELDS}
     for pid in sorted(key["items"]):
         k, a = key["items"][pid], (answers.get("items") or {}).get(pid) or {}
-        r = {f: _field(f, a.get(f), k.get(f)) for f in FIELDS}
+        r = {f: (_field(f, a.get(f), k.get(f)) if f in a else "MISSING") for f in FIELDS}
         for f in FIELDS:
             counts[f][r[f]] += 1
         rows.append((pid, r, a.get("lookups"), a.get("found_via")))
@@ -67,7 +70,10 @@ def main(argv):
         bad = {"items": {"P1": {"verdict": "RESOLVES", "path": "a/c.txt", "ref": "c5c60"}}}
         _, cg = score(good, key)
         rb, _ = score(bad, key)
-        ok = (all(c["MATCH"] == 1 for c in cg.values())
+        nul = {"items": {"P1": dict(good["items"]["P1"], line=None)}}
+        keyn = {"items": {"P1": dict(key["items"]["P1"], line="NOT_APPLICABLE")}}
+        rn, _ = score(nul, keyn)
+        ok = (rn[0][1]["line"] == "MATCH" and all(c["MATCH"] == 1 for c in cg.values())
               and rb[0][1] == {"verdict": "MISS", "path": "MISS", "line": "MISSING",
                                "ref": "MISS", "correction": "MISSING"})
         print("SELFTEST", "PASS" if ok else "FAIL")
