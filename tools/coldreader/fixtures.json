@@ -494,6 +494,54 @@
    "severity": "critical",
    "status": "IMPLEMENTED",
    "note": ""
+  },
+  {
+   "id": "D-C1",
+   "from_report": "10 + Indus WO-X10 C3",
+   "target": "chain._same",
+   "construct": "code label",
+   "mutation": "two runs cite one code sha that is not in the store",
+   "expected": "INDEPENDENCE_UNRESOLVED naming code; a held code sha gives code_basis BYTES, a path@commit label LABEL",
+   "forbidden_inference": "a code sha that resolves to nothing read as the same code",
+   "severity": "critical",
+   "status": "IMPLEMENTED",
+   "note": ""
+  },
+  {
+   "id": "D-A1",
+   "from_report": "10 + GPT WO-X10 C3-1",
+   "target": "chain._same",
+   "construct": "failed acquisition",
+   "mutation": "an ACQUIRE with outcome BLOCKED and no bytes held",
+   "expected": "INDEPENDENCE_UNRESOLVED naming data",
+   "forbidden_inference": "a BLOCKED acquisition counted as an origin (new-data replication)",
+   "severity": "critical",
+   "status": "IMPLEMENTED",
+   "note": ""
+  },
+  {
+   "id": "D-W1",
+   "from_report": "10 + GPT WO-X10 C3-2",
+   "target": "chain._same",
+   "construct": "blank field",
+   "mutation": "code is whitespace only",
+   "expected": "INDEPENDENCE_UNRESOLVED naming code",
+   "forbidden_inference": "a blank value read as a different implementation",
+   "severity": "critical",
+   "status": "IMPLEMENTED",
+   "note": ""
+  },
+  {
+   "id": "D-S1",
+   "from_report": "10 + Kimi WO-X10 C3",
+   "target": "chain._same",
+   "construct": "one named source",
+   "mutation": "two OK acquisitions naming the same requested identifier, bytes differ, no DERIVE",
+   "expected": "INDEPENDENCE_UNRESOLVED naming data; a trailing space does not make two code labels",
+   "forbidden_inference": "two extractions of one source read as new data",
+   "severity": "critical",
+   "status": "IMPLEMENTED",
+   "note": ""
   }
  ]
 }

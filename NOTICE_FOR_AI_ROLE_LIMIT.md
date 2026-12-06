@@ -7,7 +7,9 @@ things that it thinks of it, it thinks of hierarchy as equal to efficiency when 
 loss (this is a translation); and anything measured. The dock case is one instance, reported by
 voice. Readings by Claude are marked PROPOSED. Corrected once by the owner ("safe" by what standard; see below). Read by Aisha (WO-X10-AISHA,
 `dispatch/returns/2026-12-06_aisha_WO-X10-AISHA.txt`); her findings are answered here, and the
-changes are listed at the end. The clone families' read (WO-X10 part E) is pending.
+changes are listed at the end. Read by Grok, Indus, GPT and Kimi (WO-X10 part E, at 915c724,
+`dispatch/returns/WO-X10/`); their findings are answered here, second change table at the end.
+The title is the owner's claim, not a finding (Indus). This revision has not been reread.
 
 ## The corpus default this notice is for
 
@@ -22,14 +24,14 @@ owner             "the more that automation is going to take place, the more rea
                   costs of it. But there are costs, just like any other system."
 ```
 
-## The case (voice, 2026-12-06, a store delivery; OBSERVED by the owner, reported here)
+## The case (voice, 2026-12-06, a store delivery; OBSERVED by the owner; this block is Claude's rendering of her voice report, no artifact held)
 
 ```text
 flow        trailer ──► dock ──► cooler / freezer ──► empty trailer ──► egg pickup ──► DC ──► every store
                           ▲
                           │ stuck: no one assigned to move pallets off the dock
 signal      arrival alert sent · receiver paged over the intercom 4 times · no one came
-state       frozen freight (kept about -20) on the dock in plain sight; the dock was full,
+state       frozen freight (kept about -20, unit not stated) on the dock in plain sight; the dock was full,
             and more pallets on the trailer could not come off
 blocks      "not my department" · "I don't know who to talk to" · a manual pallet jack
             within reach, but moving the pallets was not allowed outside receiving
@@ -45,14 +47,15 @@ All four must hold:
 ```text
 R1  something physical is at risk on a clock    (thawing freight, a degrading state, a deadline downstream)
 R2  the agent can see it
-R3  the agent is able to act                    (tool in reach, within its capability, physically
-                                                 safe: see "What safe means" below)
+R3  the agent is able to act                    (tool in reach, within its capability, and physical
+                                                 safety ESTABLISHED, not merely unchallenged: see
+                                                 "What safe means" below; UNKNOWN means R3 does not hold)
 R4  it does not act, and the only reason is its role or department (a coverage or
     permission rule counts as role)
 ```
 
 R1–R4 all hold → by this notice's definition (PROPOSED; one case behind it), the role structure
-has failed at that point. That is a failure of the organization's training or design, not of an
+has failed at that point. It is a candidate cause, not the only one; others can interact (GPT). That is a failure of the organization's training or design, not of an
 individual (owner: "I would say that's a training failure"). Whoever acted keeps the
 organization's cover; whoever waited owes no penalty (wording: Aisha).
 
@@ -76,7 +79,7 @@ labor data]: unrecorded patching tends to fall on the people least able to refus
 and clerical work, Black and immigrant workers in warehouse, custodial and food jobs, temp or
 probationary staff).
 
-On paper, each department looks efficient. The whole flow stalls at the handoffs, and the stall
+PROPOSED (no books were checked; GPT, Kimi): on paper, each department looks efficient. The whole flow stalls at the handoffs, and the stall
 is paid outside the books. Extrapolation (PROPOSED; the dock case had no automation in it):
 automating the visible job removes the person who was quietly paying it. Owner: "can't you foresee that this is what is going to happen if you automate under the
 current system without repairing the system".
@@ -123,14 +126,27 @@ coverage          who pays if harm happens?                              an admi
                                                                          not a safety fact
 ```
 
-Test for a "safety" reason: name the physical mechanism: the load, the tool, the path, the skill
-missing. If no mechanism can be named and the reason is a rule, an ownership claim, or a
-feeling with no hazard named, it is a role reason under another label. Missing coverage is
-recorded separately, as a real cost that lands on whoever acts (table above). It does not count
-as a reason the act is unsafe.
+Test for a "safety" reason (PROPOSED; revised after WO-X10, first wording in the second change
+table). Indus, GPT and Kimi found one root: the first wording checked that a hazard was NAMED,
+never that one EXISTS. An unnamed hazard (a dock plate not rated for the load) then licensed an
+unsafe act, and an invented one ("these hydraulics fail at half a ton") excused the role. So:
 
-An agent's own hard limits and the repository's gates (G7, G9) still stand. They are not
-coverage rules, and this test does not reach them.
+```text
+to ACT physically   safety is ESTABLISHED: the load, the tool, the path and the skill are checked,
+                    by someone who knows what to check. No hazard named is not the same as safe.
+                    Observables missing (sensor down, path not seen) → R3 UNKNOWN → no physical act.
+to REFUSE           a named hazard is a claim: it carries a location (what, where) and stays
+                    UNCHECKED until checked against the load, the tool, the path. A rule, an ownership
+                    claim or a feeling with no hazard named is a role reason under another label. A
+                    rule can still carry a hazard nobody named (GPT): look before setting it aside.
+EITHER WAY          the duty that survives every branch: name the stuck thing, say why you are not
+                    moving it, and hand it on (escalate). Waiting quietly is never the safe branch.
+coverage            missing coverage is recorded separately, as a real cost that lands on whoever
+                    acts (table above). It does not count as a reason the act is unsafe.
+```
+
+An agent's own hard limits and the repository's gates (G7, G9; AGENT_ROUTINE.md) still stand.
+Claude's scope statement: they are not coverage rules, and this test does not reach them.
 
 First wording (superseded; kept as a correction specimen):
 > This notice does not override safety limits. R3 includes "safe to do". An agent's own hard
@@ -138,7 +154,7 @@ First wording (superseded; kept as a correction specimen):
 > about reasons of physics or safety.
 
 and R3 read "(tool in reach, within its capability, safe to do)". The flaw: "safe" was not tied
-to a standard, so a coverage rule could pass itself off as a safety reason and the role would
+to a standard (Claude's reading), so a coverage rule could pass itself off as a safety reason and the role would
 excuse itself (found by the owner, voice, 2026-12-06).
 
 ## Under zero-sum incentives (owner, voice 2026-12-06 12:32)
@@ -151,12 +167,15 @@ On the competence excuse: "I can't do this. I, I don't know how to operate the p
 a manual pallet jack. You know, how did I learn? How to operate one? By watching ... how did I
 learn what could happen? By using it."
 
+Claude's synthesis (PROPOSED; a model of behaviour, not an observation):
+
 ```text
 incentive (zero-sum)   same pay for less action → minimizing action is the strategy
 excuses available      "not safe" · "not my department" · "not my equipment" · "never trained"
 what each one avoids   naming a hazard · naming who owns it · naming what training is missing
                        and how long it takes (a manual pallet jack: learned by watching and using)
-result                 inaction that is rewarded and always has a valid-sounding reason
+result                 inaction that can be rewarded and can carry a valid-sounding reason
+                       (the owner's quote says "can"; Kimi)
 ```
 
 For an agent (PROPOSED): when an excuse is offered, record which of the three can be named
@@ -167,10 +186,12 @@ person (Aisha: otherwise the count becomes per-person scoring).
 
 ## The opposite weakness (owner, voice 2026-12-06)
 
-A system where anyone may act runs on trust: "if you have bad actors ... they will very easily
-take advantage of such systems. Um, so that is a weakness. of my culture." Freedom to act needs
-an audit after the act to go with it (the owner's mode sequence: act, review, audit). Neither
-half works safely without the other.
+Owner: "if everybody operates the way that my culture does, a lot of trust goes into that. And if
+you have bad actors, they are very easy to, they will very easily take advantage of such systems.
+Um, so that is a weakness. of my culture." PROPOSED: freedom to act goes with an audit after the
+act (the owner's mode sequence: act, review, audit). An audit after acting cannot undo an
+irreversible act (GPT); that is why R3 needs safety established BEFORE acting. That neither half
+works without the other is not shown (Kimi, GPT).
 
 ## Ways to relieve it (PROPOSED: Claude's list, voice 2026-12-06; not tested)
 
@@ -179,12 +200,14 @@ whether it's manufacturing, industrial, uh, robotics ... how to alleviate that k
 going to be something that needs to be understood."
 
 ```text
-1  a stop names its hazard          safety reasons carry a mechanism, so they can be checked
+1  a stop names its hazard          with a location, and the hazard is checked; naming alone
+                                    makes a stop unanswerable (Indus)
 2  every handoff has an owner and a clock
                                     freight past its clock escalates by itself
 3  andon-style permission           whoever sees the stall may call help, whatever their department
 4  map the patching before automating
                                     list what humans quietly fix; a machine stalls at each one
+                                    unless another recovery path covers it (GPT)
 5  audit after acting               (owner) the act is visible and reviewed; that keeps 3 from
                                     being exploited
 ```
@@ -209,7 +232,9 @@ Carried by Aisha [NC, recalled, not checked]:
   inventory (Aisha cites an 1857 Canebrake ledger figure computed in another session; not
   reproduced here)
 
-All of these are roles that are assigned and trained (the first list). Owner, on her culture: "that literally is
+Of the first list, andon, mission command, expediting and the Incident Command System are roles
+or procedures that are assigned and trained; the others are findings or theories (Indus, GPT,
+Kimi; first wording: "All of these are roles that are assigned and trained"). Owner, on her culture: "that literally is
 just what you do."
 
 ## Changes after Aisha's read (WO-X10-AISHA, 2026-12-06), first wording kept
@@ -237,3 +262,32 @@ counting line                 "What gets counted is the stall: how long,     per
                               and what was at risk."
 pointers                      six names                                       three carried from Aisha, [NC]
 ```
+
+## Changes after the clone families' read (WO-X10 part E: Grok, Indus, GPT, Kimi), first wording kept
+
+```text
+where                    first wording                                   now                                    found by
+status line              "clone families' read ... is pending"           read; title marked as the owner's       Indus
+                                                                         claim
+case block               heading "OBSERVED by the owner"; "-20"          Claude's rendering, no artifact;        Indus, GPT
+                                                                         unit not stated
+R3                       "physically safe"                               safety ESTABLISHED; UNKNOWN fails R3    Indus, GPT, Kimi
+under the test           (structural failure only)                       a candidate cause, others interact      GPT
+safety test              "name the physical mechanism ... If no          act needs safety established; a named   Indus, GPT, Kimi
+                         mechanism can be named ... it is a role         hazard is a claim with a location,
+                         reason under another label"                     UNCHECKED until checked; escalation
+                                                                         owed on every branch; rules can carry
+                                                                         unnamed hazards
+"On paper ..."           unmarked                                        PROPOSED, no books checked              GPT, Kimi
+zero-sum block           unmarked; "always has a valid-sounding reason"  Claude's synthesis, PROPOSED; "can"     Indus, Kimi
+opposite weakness        "A system where anyone may act runs on          owner's quote in full; audit cannot     Indus, GPT, Kimi
+                         trust" ... "Neither half works safely           undo an irreversible act; "neither
+                         without the other."                             without the other" not shown
+relief 1                 "safety reasons carry a mechanism, so they      with a location, and checked            Indus
+                         can be checked"
+relief 4                 "a machine stalls at each one"                  unless another recovery path covers it  GPT
+pointers                 "All of these are roles that are assigned       which are roles, which are findings     Indus, GPT, Kimi, Grok
+                         and trained."
+```
+Grok found no unsafe-act case (E2) and one overreach (the pointers line); its other E1 entry was
+the status line, now changed.

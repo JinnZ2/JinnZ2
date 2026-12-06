@@ -105,7 +105,15 @@ def transform_verdict(store, derive):
 
 # ---- dependency profile (report 10) -----------------------------------------------------
 def _unknown(v):
-    return v in (None, "", U) or (isinstance(v, str) and v.strip().upper() == U)
+    # GPT WO-X10 C3-2: a whitespace-only value is empty after stripping, so unknown
+    return v in (None, "", U) or (isinstance(v, str) and v.strip().upper() in ("", U))
+
+
+HEX = set("0123456789abcdef")
+
+
+def _is_sha(v):
+    return isinstance(v, str) and len(v) == 64 and set(v.lower()) <= HEX
 
 
 def _same(store, dim, a, b):
@@ -123,21 +131,50 @@ def _same(store, dim, a, b):
         # different sources. "Different" needs every object to carry an origin (an ACQUIRE, or
         # a DERIVE from an acquired ancestor); otherwise the lineage edge is unknown.
         if all(_has_origin(store, x) for x in list(va) + list(vb)):
+            # Kimi WO-X10 C3: two acquisitions that name one source (same requested or observed
+            # identifier) with different bytes are re-extractions or versions; which is unknown
+            if any(_named_sources(store, x) & _named_sources(store, y) for x in va for y in vb):
+                return None
             return False
         return None
-    return va == vb
+    if dim == "code":
+        # Indus WO-X10 C3: a code value that is an object sha must be held to count as known;
+        # a sha that resolves to nothing was read as the same code. Labels such as
+        # path@commit are compared as labels (pair_profile reports code_basis).
+        for v in (va, vb):
+            if _is_sha(v) and store.byte_verdict(v.lower()) != "BYTE_PASS":
+                return None
+    # Kimi WO-X10 C3 probe: a trailing space made one label two
+    return (va.strip() if isinstance(va, str) else va) == (vb.strip() if isinstance(vb, str) else vb)
+
+
+def _named_sources(store, h):
+    """Identifiers the OK acquisitions of h (or of its acquired ancestors) name."""
+    objs = {h} | {i for i, _, _ in store.lineage(h)}
+    return {str(e.get(k)).strip() for e in store.events("ACQUIRE")
+            if e.get("object") in objs and e.get("outcome") == "OK"
+            for k in ("requested", "observed") if e.get(k)}
+
+
+def _acquired_ok(store, h):
+    return any(e.get("object") == h and e.get("outcome") == "OK" for e in store.events("ACQUIRE"))
 
 
 def _has_origin(store, h):
-    if any(e.get("object") == h for e in store.events("ACQUIRE")):
+    # GPT WO-X10 C3-1: a BLOCKED or MISSING acquisition is not an origin, and an object whose
+    # bytes are not held cannot be shown to be a different source
+    if store.byte_verdict(h) != "BYTE_PASS":
+        return False
+    if _acquired_ok(store, h):
         return True
-    return any(any(e.get("object") == i for e in store.events("ACQUIRE"))
-               for i, _, _ in store.lineage(h))
+    return any(_acquired_ok(store, i) for i, _, _ in store.lineage(h))
 
 
 def pair_profile(store, a, b):
     """What two runs share and what differs; the class says which errors the second run can
-    check. A dimension not recorded on either run is an unknown edge, never independent."""
+    check. A dimension not recorded on either run is an unknown edge, never independent.
+    code_basis: BYTES (both code values are held object shas) | LABEL (compared as written, e.g.
+    path@commit; a label is not checked against bytes) | UNKNOWN."""
     same = {d: _same(store, d, a, b) for d in DIMS}
     unknown = [d for d, v in same.items() if v is None]
     if unknown and any(d in unknown for d in ("data", "code")):
@@ -162,7 +199,9 @@ def pair_profile(store, a, b):
         "DIFFERENT_DATA_AND_CODE": "both data and code varied; shared assumptions may remain",
         "INDEPENDENCE_UNRESOLVED": "nothing can be claimed until the unknown edges are recorded",
     }[cls]
-    return {"class": cls, "shared": [d for d, v in same.items() if v],
+    code_basis = ("UNKNOWN" if "code" in unknown else
+                  "BYTES" if _is_sha(a.get("code")) and _is_sha(b.get("code")) else "LABEL")
+    return {"class": cls, "code_basis": code_basis, "shared": [d for d, v in same.items() if v],
             "differs": [d for d, v in same.items() if v is False],
             "unknown": unknown, "checks": checks}
 
