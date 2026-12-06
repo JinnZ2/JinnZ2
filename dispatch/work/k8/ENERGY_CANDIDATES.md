@@ -1,6 +1,6 @@
 # Copper energy per kg: source candidates (K1 physical side)
 
-Status: CANDIDATES, not held. Co-authored, CC0. Found by Claude, 2026-12-06. Read depth for
+Status: SUPERSEDED by dispatch/work/k1_energy/README.md (both sources held, WO-X8 part C). Kept as the candidate record. Original status line: CANDIDATES, not held. Co-authored, CC0. Found by Claude, 2026-12-06. Read depth for
 everything below: SUMMARY (a fetch tool's model summary of the page). Nothing here was read
 verbatim, and no bytes are held. The energy slot in the copper record stays VOID until a runner
 retrieves the bytes and quotes the figures (combined order WO-X8, part C).
