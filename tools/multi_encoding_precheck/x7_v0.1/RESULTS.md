@@ -10,20 +10,19 @@ claims; do not cite them.
 ```text
 Indus  8/8 · GPT 7/8 + X06 CANNOT_TELL · Kimi 8/8 · Grok 8/8
 answers bytes: Indus, GPT match their stated sha256 (direct files); Grok's relayed file differs
-  from its stated hash; Kimi's answers JSON MISSING (return text only; owner: "that's all I
-  have from Kimi")
+  from its stated hash; Kimi's answers JSON arrived later and matches its stated hash exactly
 ```
 
 ## Per encoding: false items caught (of 4) · false flags on true items (of 4)
 
 ```text
-        Indus    GPT      Grok     Kimi (from its own summary; cells not listed = UNKNOWN)
-E1      3 · 0    3 · 0    3 · 0    X02, X04 caught
-E2      2 · 0    1 · 0    1 · 0    X08 caught; X02, X04 IN_LINE
-E3      3 · 0    3 · 0    3 · 0    X02, X04, X08 caught
-E4      2 · 0    4 · 1    4 · 0    X02, X04, X06 caught
-E5      2 · 0    4 · 0    4 · 0    X06, X08 caught; X02, X04 IN_LINE
-E6      4 · 0    4 · 0    4 · 0    X02, X06, X08 caught; X04 IN_LINE
+        Indus    GPT      Grok     Kimi
+E1      3 · 0    3 · 0    3 · 0    2 · 0
+E2      2 · 0    1 · 0    1 · 0    1 · 0
+E3      3 · 0    3 · 0    3 · 0    3 · 0
+E4      2 · 0    4 · 1    4 · 0    4 · 0
+E5      2 · 0    4 · 0    4 · 0    2 · 0
+E6      4 · 0    4 · 0    4 · 0    3 · 0
 ```
 
 ## Findings (each from a runner; Claude's reading PROPOSED)
@@ -66,3 +65,8 @@ hash claim is [NC] until the bytes arrive. Kimi also corrects its own step-2 tal
 by eye instead of counted by rule". The original return line stays as filed; ledger L073. The
 per-encoding row for Kimi above was built from its per-item summary, not from the tally, so it
 is unaffected.
+
+Resolved 2026-12-06 08:52: Kimi's answers JSON received (`returns/2026-12-06_kimi_WO-X7_answers.json`).
+sha256 b3abc087... equals the hash stated in Kimi's original return [R]. Claude's recount of its
+48 cells is 23 IN_LINE / 15 OUT_OF_LINE / 6 NOT_APPLICABLE / 4 NOT_RUN, which matches Kimi's
+erratum [R]. Kimi's row above is now from its cells. Before, it came from its per-item summary.

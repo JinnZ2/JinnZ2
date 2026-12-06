@@ -66,3 +66,10 @@ forms        ref = the evidence head in the order, unless the item is absent the
 ```
 
 The v0.1 scores above stand as scored by v0.1. They are not rescored.
+
+## Kimi original bytes (received 2026-12-06 08:52)
+
+Kimi's WO-X6 answers file as Kimi wrote it: `returns/2026-12-06_kimi_WO-X6_answers_original-bytes.json`.
+sha256 58590585... equals the hash Kimi stated [R]. Its items are identical to the relayed copy
+that was scored. Only the formatting differed, which is why the relayed copy's hash differed.
+The score stands.
