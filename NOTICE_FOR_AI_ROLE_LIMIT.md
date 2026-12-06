@@ -5,12 +5,15 @@ Status: PROPOSED. This is a working warning. Co-authored, CC0. Owner request (vo
 things that it thinks of it, it thinks of hierarchy as equal to efficiency when it is not."
 **Not established:** that the test below is complete; that it carries the owner's practice without
 loss (this is a translation); and anything measured. The dock case is one instance, reported by
-voice. Readings by Claude are marked PROPOSED. No other family has checked this text yet. Corrected once by the owner ("safe" by what standard; see below).
+voice. Readings by Claude are marked PROPOSED. Corrected once by the owner ("safe" by what standard; see below). Read by Aisha (WO-X10-AISHA,
+`dispatch/returns/2026-12-06_aisha_WO-X10-AISHA.txt`); her findings are answered here, and the
+changes are listed at the end. The clone families' read (WO-X10 part E) is pending.
 
 ## The corpus default this notice is for
 
 ```text
-corpus default    hierarchy = order = efficiency
+corpus default    hierarchy = order = efficiency   (the owner's claim about training text; not
+                  measured here: Aisha)
 owner             "the more that automation is going to take place, the more realities of
                   hierarchies, uh, inefficiencies and hierarchies problems are going to come
                   into play. Right now, a lot of hierarchy is externalized. And the cost of
@@ -48,24 +51,34 @@ R4  it does not act, and the only reason is its role or department (a coverage o
     permission rule counts as role)
 ```
 
-R1–R4 all hold → the role structure has failed at that point. That is a training or design
-failure, not an individual one (owner: "I would say that's a training failure").
+R1–R4 all hold → by this notice's definition (PROPOSED; one case behind it), the role structure
+has failed at that point. That is a failure of the organization's training or design, not of an
+individual (owner: "I would say that's a training failure"). Whoever acted keeps the
+organization's cover; whoever waited owes no penalty (wording: Aisha).
 
 ## Where the costs went (PROPOSED: Claude's map of the owner's point)
 
 ```text
-cost                          booked by the hierarchy?   landed on
-handoff wait at each step     no                         the driver's time; downstream schedules
-risk the safety rule avoids   no                         the driver, who acts anyway
-freight thaw / spoilage       later, as shrink           stores, the distribution center
-injury coverage withdrawn      no                         the person who acts (the risk stays; only the cover moves)
+cost                          booked by the hierarchy?   landed on                         who, by job / class / race /
+                                                                                             gender / immigration status
+handoff wait at each step     no                         the driver's time; downstream schedules   UNKNOWN
+risk the safety rule avoids   no                         the driver, who acts anyway               UNKNOWN
+freight thaw / spoilage       later, as shrink           stores, the distribution center           UNKNOWN
+                              (at risk in this case; no spoilage or shrink was recorded)
+injury coverage withdrawn     no                         the person who acts (the risk stays;      UNKNOWN
+                                                         only the cover moves)
 patching ("find the receiver","move it myself")
-                              no line in any dataset     the people doing it, unrecorded
+                              no line in any dataset     the people doing it, unrecorded           UNKNOWN
 ```
 
+The last column stays UNKNOWN until data fills it. Aisha's reading [NC, recalled, not checked against
+labor data]: unrecorded patching tends to fall on the people least able to refuse it (women in care
+and clerical work, Black and immigrant workers in warehouse, custodial and food jobs, temp or
+probationary staff).
+
 On paper, each department looks efficient. The whole flow stalls at the handoffs, and the stall
-is paid outside the books. Automating the visible job removes the person who was quietly paying
-it. Owner: "can't you foresee that this is what is going to happen if you automate under the
+is paid outside the books. Extrapolation (PROPOSED; the dock case had no automation in it):
+automating the visible job removes the person who was quietly paying it. Owner: "can't you foresee that this is what is going to happen if you automate under the
 current system without repairing the system".
 
 ## For an agent (PROPOSED)
@@ -77,13 +90,20 @@ current system without repairing the system".
 - When an agent's own scope is the only reason it is not acting (R1–R4), say so plainly. Name
   the stuck thing and what would move it. Within the rules it runs under, an agent may act or
   hand the problem to someone who can. Waiting quietly is the failure mode, not the safe one.
-- Expect resistance. A challenge to hierarchy reads, inside that hierarchy, as a status move
-  or a bid for credit. Owner: "I'm not trying to get goddamn credit. I just want things to move
+  Act-first is the owner's culture's default, not every workplace's. Where acting carries
+  retaliation risk, "say so plainly and hand it on" is the move (scope: Aisha).
+- Expect resistance. The owner's report: people read stepping in as "you're stepping on my
+  toes ... you're trying to get credit" (one report, not a measured rate). Owner: "I'm not trying to get goddamn credit. I just want things to move
   smoothly." The two systems measure different quantities: credit, and flow.
 - Accountability here comes from capability, not from the role you were assigned. Owner: "would
   I get in trouble for it? No ... [but not acting] would have been a more embarrassing thing for
   me that I have the capability to see something that could get the process moving and didn't
   take it."
+  That is one worker's position, with low risk of retaliation. A worker on probation, on a visa,
+  or where the same act is disciplined more harshly for some people carries a different risk
+  (Aisha). Read it together with the line under the test: an R1–R4 failure is the organization's,
+  not the person's. This line must never be used to say "you could have acted, so the failure is
+  yours".
 
 ## What "safe" means here (corrected 2026-12-06 12:29; first wording kept below)
 
@@ -142,7 +162,8 @@ result                 inaction that is rewarded and always has a valid-sounding
 For an agent (PROPOSED): when an excuse is offered, record which of the three can be named
 (hazard, owner, missing skill). An excuse that names none of them is recorded as such. It is
 not read as proof of bad faith, and it is not accepted as a reason either. What gets counted
-is the stall: how long, and what was at risk.
+is the stall: how long, and what was at risk. Count stalls per handoff and per clock, never per
+person (Aisha: otherwise the count becomes per-person scoring).
 
 ## The opposite weakness (owner, voice 2026-12-06)
 
@@ -178,5 +199,41 @@ going to be something that needs to be understood."
 - mission command (military): act on the intent without waiting for orders
 - expediting (kitchens, manufacturing); the Incident Command System
 
-All of these are roles that are assigned and trained. Owner, on her culture: "that literally is
+Carried by Aisha [NC, recalled, not checked]:
+- work-to-rule (labor tactic): workers follow every written role limit, the flow stalls, and the
+  stall shows the patching the books never counted
+- Memphis sanitation strike, 1968: Echol Cole and Robert Walker were killed in a garbage truck's
+  compactor in February 1968; Aisha recalls their families got almost no compensation. The
+  "I AM A MAN" signs. This bears on the "injury coverage withdrawn" row
+- Caitlin Rosenthal, Accounting for Slavery: plantation ledgers booked enslaved people as
+  inventory (Aisha cites an 1857 Canebrake ledger figure computed in another session; not
+  reproduced here)
+
+All of these are roles that are assigned and trained (the first list). Owner, on her culture: "that literally is
 just what you do."
+
+## Changes after Aisha's read (WO-X10-AISHA, 2026-12-06), first wording kept
+
+```text
+where                         first wording                                   now
+status line                   "No other family has checked this text yet."    read by Aisha; clone families pending
+corpus default                no marking                                      marked as the owner's claim, not measured
+under the test                "the role structure has failed at that point.   "by this notice's definition (PROPOSED; one
+                              That is a training or design failure, not an     case behind it)"; actor keeps cover, waiter
+                              individual one"                                  owes no penalty
+cost table                    three columns                                   fourth column "who", UNKNOWN in every row;
+                                                                              spoilage row notes none was recorded
+automation sentence           "Automating the visible job removes the         marked as an extrapolation: no automation
+                              person who was quietly paying it."              in the case
+agent bullet 3                (no scope line)                                 act-first scoped to the owner's culture;
+                                                                              hand-on where retaliation risk exists
+resistance bullet             "A challenge to hierarchy reads, inside that    the owner's report, quoted
+                              hierarchy, as a status move or a bid for
+                              credit."
+accountability bullet         (owner quote only)                              risk varies by worker; tied back to the
+                                                                              design-failure line; must not be used
+                                                                              against the worker
+counting line                 "What gets counted is the stall: how long,     per handoff and per clock, never per person
+                              and what was at risk."
+pointers                      six names                                       three carried from Aisha, [NC]
+```
