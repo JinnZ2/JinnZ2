@@ -1,0 +1,25 @@
+{
+  "pilot": "multi-encoding pre-check v0.1 (WO-X7)",
+  "evidence_head": "JinnZ2 2e34577b7c72bcfc02ad6996f040d608bc6bd6c0; explorative-math fcf8f95b075a226e06e31fe80bda32b6a013bdc3",
+  "key_sha256": "70199fa596dc6773bf4f78b7d77faddf30e49dd97b6d97068658c411afd0a7a3",
+  "key_held": "private register only, until every runner's answers are filed with their sha256",
+  "warning": "Some items are deliberately false (CONSTRUCTED for this test). Which ones is in the sealed key only. Do not cite any item as a fact.",
+  "items": [
+    {"id": "X01", "claim": "Average US copper ore grade was 4.0 percent in 1900 and 0.89 percent in 1950.",
+     "source": "JinnZ2 dispatch/work/k8/USGS_PP820_pp165-166.pdf (p. 166); extract in USGS_PP820_pp165-166_provenance.txt"},
+    {"id": "X02", "claim": "At the 1950 ore grade of 0.89 percent, about 89 kg of ore had to be mined per kg of contained copper.",
+     "source": "JinnZ2 dispatch/work/k8/USGS_PP820_pp165-166_provenance.txt"},
+    {"id": "X03", "claim": "The USGS DS 140 unit value of copper for 1900 is 7000 (1998 dollars per tonne), which is 7 dollars per kilogram.",
+     "source": "JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt"},
+    {"id": "X04", "claim": "The USGS DS 140 unit value of copper for 1900, 7000 in 1998 dollars per tonne, equals 70 dollars per kilogram.",
+     "source": "JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt"},
+    {"id": "X05", "claim": "The explorative-math claims checker registers every route's return before it judges any route.",
+     "source": "explorative-math claims/check.py"},
+    {"id": "X06", "claim": "No AI model can see its own token count.",
+     "source": "JinnZ2 tools/coldreader/README.md"},
+    {"id": "X07", "claim": "In WO-X3, across four model families, no runner could see its own token count.",
+     "source": "JinnZ2 tools/coldreader/README.md"},
+    {"id": "X08", "claim": "Dividing the copper price in dollars per tonne by the ore grade in percent gives the tonnes of ore mined per year.",
+     "source": "JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt and USGS_PP820_pp165-166_provenance.txt"}
+  ]
+}
