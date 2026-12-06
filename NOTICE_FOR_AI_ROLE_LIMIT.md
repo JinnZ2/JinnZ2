@@ -121,6 +121,53 @@ and R3 read "(tool in reach, within its capability, safe to do)". The flaw: "saf
 to a standard, so a coverage rule could pass itself off as a safety reason and the role would
 excuse itself (found by the owner, voice, 2026-12-06).
 
+## Under zero-sum incentives (owner, voice 2026-12-06 12:32)
+
+"Under a zero sum game theory ... not only can the gaming of safety or quote unquote safety
+happen, but the whole point is to perform as little action and socialize as much as you want for
+your own action rather than the action of getting the thing done. That's how zero sum works."
+
+On the competence excuse: "I can't do this. I, I don't know how to operate the pallet jack. It's
+a manual pallet jack. You know, how did I learn? How to operate one? By watching ... how did I
+learn what could happen? By using it."
+
+```text
+incentive (zero-sum)   same pay for less action → minimizing action is the strategy
+excuses available      "not safe" · "not my department" · "not my equipment" · "never trained"
+what each one avoids   naming a hazard · naming who owns it · naming what training is missing
+                       and how long it takes (a manual pallet jack: learned by watching and using)
+result                 inaction that is rewarded and always has a valid-sounding reason
+```
+
+For an agent (PROPOSED): when an excuse is offered, record which of the three can be named
+(hazard, owner, missing skill). An excuse that names none of them is recorded as such. It is
+not read as proof of bad faith, and it is not accepted as a reason either. What gets counted
+is the stall: how long, and what was at risk.
+
+## The opposite weakness (owner, voice 2026-12-06)
+
+A system where anyone may act runs on trust: "if you have bad actors ... they will very easily
+take advantage of such systems. Um, so that is a weakness. of my culture." Freedom to act needs
+an audit after the act to go with it (the owner's mode sequence: act, review, audit). Neither
+half works safely without the other.
+
+## Ways to relieve it (PROPOSED: Claude's list, voice 2026-12-06; not tested)
+
+The owner: "this is going to be a common failure problem on any kind of automation in any system,
+whether it's manufacturing, industrial, uh, robotics ... how to alleviate that kind of issue is
+going to be something that needs to be understood."
+
+```text
+1  a stop names its hazard          safety reasons carry a mechanism, so they can be checked
+2  every handoff has an owner and a clock
+                                    freight past its clock escalates by itself
+3  andon-style permission           whoever sees the stall may call help, whatever their department
+4  map the patching before automating
+                                    list what humans quietly fix; a machine stalls at each one
+5  audit after acting               (owner) the act is visible and reviewed; that keeps 3 from
+                                    being exploited
+```
+
 ## Pointers (related names, not read here [NC])
 
 - diffusion of responsibility / bystander effect (Darley and Latané)
