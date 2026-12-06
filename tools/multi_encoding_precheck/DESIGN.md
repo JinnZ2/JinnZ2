@@ -231,3 +231,40 @@ Lojban table     equality / conversion (dunli), cause (rinka), assumption: PROPO
 scanned sources  before recording NOT_FOUND in a scanned PDF, check the page image; the text
                  layer can miss a printed sentence (L077)                               [rule]
 ```
+
+### 9.1 After WO-X10 (Grok, Indus, GPT, Kimi read section 9 at 915c724)
+
+Status: PROPOSED. Built from WO-X10: the relation, now with the tolerance validated (#135), and
+units as written (formula-audit 474f5ac). Not built: everything below. Full returns are in
+`dispatch/returns/WO-X10/`.
+
+```text
+basis / referent  [3 of 4 families: Indus D2, GPT D2, Kimi D2] the unit trap fires when the strings
+                  AGREE and the referents differ (Z01: kWh/t of metal vs kWh/t of ore; Kimi's own
+                  X9 record passed). Each comparative records x3 and every conversion used to reach
+                  a common basis, as inputs with value, unit and who chose them; a comparison with
+                  no recorded basis is UNKNOWN, never PASS. The fix built for Z01 does not catch Z01
+                  until this exists
+alternatives      [GPT D2] when a sentence has two honest formalizations, keep both, each with its
+                  own scoped verdict; do not pick one silently
+quote span        [Indus, GPT D1] a claimed value carries the quote id and offsets it was copied
+                  from, and which of several numbers in the sentence it is (Kimi: Z02); the
+                  relation word is mapped from the quote, not chosen
+which words survive [Kimi D2] a rule for which words of a claim must reach the record (X9 step 5:
+                  dropping "because" flipped the verdict)
+lineage           [all four] derived_from is honour-system: walk it transitively, resolve every
+                  pointer against held bytes, and count an unresolved pointer as UNKNOWN
+framing           [all four] FRAMING_* is self-declared: record what the encoding took from the
+                  claim (scope, quantity kind, material basis, unit, operator) as fields, not a tag
+tolerance         [Indus, GPT, Kimi, Grok] declared after seeing the key or the computed value →
+                  the item is UNKNOWN, not merely annotated; a relative band treats all scales
+                  alike; "at least about N" is written as an explicit moved bound (Kimi A3)
+counting          [Indus D1] NOT_EVALUATED and UNKNOWN are never counted as pass or "not false";
+                  a verdict line shows the margin (Kimi: +0.9% and +50% read the same)
+Lojban table      [Indus, Kimi] pin the table version per run; a PASS on a PROPOSED entry is not
+                  confirmation; filled cause slots are not evidence of cause (GPT)
+scanned sources   [all four] an artifact, not a rule: page id, region, resolution, who read it;
+                  illegible = UNKNOWN, never NOT_FOUND
+multi-family step [Grok D2] the sentence-to-formula step itself is done blind by two families
+                  before a formal record is trusted
+```

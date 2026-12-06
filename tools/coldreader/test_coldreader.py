@@ -400,6 +400,50 @@ class ChainFixtures(unittest.TestCase):
                             self.run_rec(data=[e], runner="GPT"))
         self.assertEqual(p["class"], "COMPUTATIONAL_REPRODUCTION")
 
+    def test_d_c1(self):
+        # Indus WO-X10 C3: a code sha that is not held is unknown, not the same code
+        x = self.s.put(b"data")
+        c = "c" * 64
+        p = ch.pair_profile(self.s, self.run_rec(data=[x], code=c),
+                            self.run_rec(data=[x], code=c, runner="GPT"))
+        self.assertEqual(p["class"], "INDEPENDENCE_UNRESOLVED")
+        self.assertIn("code", p["unknown"])
+        held = self.s.put(b"print(1)\n")
+        p = ch.pair_profile(self.s, self.run_rec(data=[x], code=held),
+                            self.run_rec(data=[x], code=held, runner="GPT"))
+        self.assertEqual((p["class"], p["code_basis"]), ("COMPUTATIONAL_REPRODUCTION", "BYTES"))
+        p = ch.pair_profile(self.s, self.run_rec(data=[x]), self.run_rec(data=[x], runner="GPT"))
+        self.assertEqual(p["code_basis"], "LABEL")
+
+    def test_d_a1(self):
+        # GPT WO-X10 C3-1: a BLOCKED acquisition with no bytes held is not an origin
+        w = self.acq(b"held series", "https://example.invalid/a")
+        miss = "d" * 64
+        self.s.add({"type": "ACQUIRE", "object": miss, "requested": "https://example.invalid/b",
+                    "runner": "GPT", "family": "OPENAI", "date": "2026-12-06", "outcome": "BLOCKED"})
+        p = ch.pair_profile(self.s, self.run_rec(data=[w]), self.run_rec(data=[miss]))
+        self.assertEqual(p["class"], "INDEPENDENCE_UNRESOLVED")
+        self.assertIn("data", p["unknown"])
+
+    def test_d_w1(self):
+        # GPT WO-X10 C3-2: a whitespace-only code value is unknown
+        x = self.s.put(b"data")
+        p = ch.pair_profile(self.s, self.run_rec(data=[x]), self.run_rec(data=[x], code="   "))
+        self.assertEqual(p["class"], "INDEPENDENCE_UNRESOLVED")
+        self.assertIn("code", p["unknown"])
+
+    def test_d_s1(self):
+        # Kimi WO-X10 C3: two acquisitions of one named source, different bytes, no DERIVE
+        url = "https://example.invalid/usgs_jres_1975_v3n1.pdf"
+        a = self.acq(b"table 1 extract, pass 1", url)
+        b = self.acq(b"table 1 extract, pass 2", url)
+        p = ch.pair_profile(self.s, self.run_rec(data=[a]), self.run_rec(data=[b]))
+        self.assertEqual(p["class"], "INDEPENDENCE_UNRESOLVED")
+        self.assertIn("data", p["unknown"])
+        x = self.s.put(b"data")
+        p = ch.pair_profile(self.s, self.run_rec(data=[x]), self.run_rec(data=[x], code="check.py@abc1234 "))
+        self.assertIn("code", p["shared"])
+
     def test_d_u1(self):
         x = self.s.put(b"data")
         p = ch.pair_profile(self.s, self.run_rec(data=[x]), self.run_rec(data=[x], code="UNKNOWN"))
