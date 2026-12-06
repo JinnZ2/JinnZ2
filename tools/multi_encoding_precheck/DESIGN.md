@@ -67,6 +67,15 @@ E7 cross-family        another family's reading of the same      baseline: none;
                        claim
 ```
 
+E8 picture (PROPOSED, owner, voice 2026-12-06 08:08: "If it's easier for you guys to process in
+   pictures, overlay those pictures ... that might be a interesting protocol if it works"). Render
+   the claim's quantity and its source's record as one image: the claimed point on the source's
+   own series, or two renderings overlaid. Baseline: the source rendered the same way. Off the
+   curve = OUT_OF_LINE. Pointers: optical context compression, which renders text as images to
+   carry context, e.g. arXiv 2510.18279, and a critique, arXiv 2512.03643 [NC, not read]. Not in
+   WO-X7 v0.1, which stays frozen. Test it as its own arm: the same items, E8 alone versus E1-E6,
+   for models that read images.
+
 Pre-check output, one line per encoding: IN_LINE / OUT_OF_LINE / NOT_APPLICABLE / NOT_RUN.
 There is no score and no vote. A single OUT_OF_LINE is the investigation point.
 
