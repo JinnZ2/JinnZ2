@@ -1,0 +1,254 @@
+"""Tests for order_check.py and evidence.py, one per IMPLEMENTED fixture in fixtures.json,
+plus matched positive controls. Co-authored, CC0. Stdlib unittest.
+
+Run: python3 -m unittest discover -s tools/coldreader
+"""
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import evidence as ev  # noqa: E402
+import order_check as oc  # noqa: E402
+
+REG = json.loads((HERE / "fixtures.json").read_text(encoding="utf-8"))
+SHA = "a" * 40
+
+GOOD_ORDER = f"""WO-T1 check a PR
+runner: GPT; credit the return to whoever runs it
+needs: clone
+heads: explorative-math {SHA}
+rules: [C] copied from the named source; [R] recomputed by the runner; [NC] not checked
+steps:
+1. run the suite; expect 613 OK
+2. run the report; expect VALID
+do not: post, push, commit
+return: the block below
+"""
+
+GOOD_RETURN = f"""RETURN, GPT, WO-T1, 2026-12-06
+runner: GPT
+model: GPT-6.2 (self-reported)
+heads: explorative-math {SHA}, shallow false
+step 1: expected 613 OK · got 613 OK · MATCH
+step 2: expected VALID · got BLOCKED · BLOCKED
+not checked: other heads
+"""
+
+
+class Registry(unittest.TestCase):
+    def test_every_implemented_fixture_has_a_test(self):
+        names = {n for c in globals().values() if isinstance(c, type)
+                 and issubclass(c, unittest.TestCase) for n in dir(c)}
+        for f in REG["fixtures"]:
+            if f["status"] == "IMPLEMENTED":
+                key = "test_" + f["id"].replace("-", "_").lower()
+                self.assertIn(key, names, f["id"])
+            else:
+                self.assertEqual(f["status"], "NOT_IMPLEMENTED")
+                self.assertTrue(f["note"], f["id"] + " needs a reason")
+
+
+class OrderFixtures(unittest.TestCase):
+    def test_positive_controls_conform(self):
+        self.assertEqual(oc.check_order(GOOD_ORDER), [])
+        self.assertEqual(oc.check_return(GOOD_RETURN), [])
+
+    def test_p_q1(self):
+        src = 'Insurance status is a useful predictor of financial barriers, but is not a measure.'
+        self.assertEqual(oc.check_quote("useful predictor of financial barriers, but", src), [])
+        self.assertIn("QUOTE_NOT_VERBATIM",
+                      oc.check_quote("useful predictor of financial barriers but", src)[0])
+
+    def test_p_q2(self):
+        src = "Table 1. ore grade fell. Table 2. ore grade fell."
+        self.assertIn("QUOTE_AMBIGUOUS", oc.check_quote("ore grade fell.", src)[0])
+        self.assertEqual(oc.check_quote("ore grade fell.", src, locator="Table 2."), [])
+
+    def test_p_r1(self):
+        v = oc.check_order(GOOD_ORDER.replace("rules: [C]", "rules: rules as WO-K6; [C]"))
+        self.assertTrue(any(x.startswith("INHERITED_RULE") for x in v))
+
+    def test_p_r2(self):
+        v = oc.check_order(GOOD_ORDER.replace("[C] copied from the named source", "[C] = claim"))
+        self.assertTrue(any(x.startswith("TAG_MEANING") for x in v))
+
+    def test_p_l1(self):
+        v = oc.check_order(GOOD_ORDER.replace("expect VALID", "retry all 14 listed breaks; expect VOID"))
+        self.assertTrue(any(x.startswith("LIST_REFERENT") for x in v))
+
+    def test_p_h1(self):
+        v = oc.check_order(GOOD_ORDER.replace(SHA, "2b85184"))
+        self.assertTrue(any(x.startswith("HEADS") for x in v))
+
+    def test_p_s1(self):
+        v = oc.check_return(GOOD_RETURN.replace("not checked: other heads\n", ""))
+        self.assertTrue(any("not checked" in x for x in v))
+
+    def test_p_m1(self):
+        v = oc.check_return(GOOD_RETURN.replace("got BLOCKED · BLOCKED", "got 0 · MATCH"))
+        self.assertTrue(any(x.startswith("MISSING_CONVERTED") for x in v))
+
+    def test_p_x1(self):
+        self.assertEqual(oc.check_supersession([("I13-reissue", "I13")]), [])
+        v = oc.check_supersession([("A", "B"), ("B", "A")])
+        self.assertTrue(v and v[0].startswith("SUPERSESSION_CYCLE"))
+
+    def test_p_hd(self):
+        full = "\n".join(f"{k}: x" for k in oc.HEADER_FIELDS)
+        self.assertEqual(oc.check_header(full), [])
+        self.assertEqual(oc.check_header(full.replace("supersedes: x", "")),
+                         ["HEADER_FIELD: 'supersedes:' absent"])
+
+
+class EvidenceFixtures(unittest.TestCase):
+    URL = "https://example.invalid/ds140.xlsx"
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.s = ev.Store(self.tmp.name)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def acquire(self, data, family, observed=None, outcome="OK"):
+        h = self.s.put(data)
+        self.s.add({"type": "ACQUIRE", "object": h, "requested": self.URL,
+                    "observed": observed or self.URL, "runner": family.title(),
+                    "family": family, "date": "2026-12-06", "outcome": outcome})
+        return h
+
+    def test_e_b1(self):
+        h = self.s.put(b"held bytes")
+        self.assertEqual(self.s.byte_verdict(h), "BYTE_PASS")
+        (Path(self.tmp.name) / "objects" / h).write_bytes(b"held bytez")
+        self.assertEqual(self.s.byte_verdict(h), "BYTE_FAIL")
+
+    def test_e_b2(self):
+        h = self.s.put(b"a file the record's author wrote, with the URL in it")
+        self.assertEqual(self.s.byte_verdict(h), "BYTE_PASS")
+        self.assertEqual(self.s.source_verdict(h)[0], "SELF_SUPPLIED")
+
+    def test_e_b3(self):
+        h = self.acquire(b"pp820 pages", "OPENAI", observed="https://dggs.alaska.gov/p0820.pdf")
+        self.assertEqual(self.s.source_verdict(h)[0], "MIRROR_SOURCE")
+
+    def test_e_b4(self):
+        h = self.acquire(b"same xlsx", "MOONSHOT")
+        self.assertEqual(self.s.source_verdict(h)[0], "RETRIEVED_BY_1_FAMILIES")
+        self.acquire(b"same xlsx", "OPENAI")
+        self.assertEqual(self.s.source_verdict(h), ("RETRIEVED_BY_2_FAMILIES",
+                                                    ["MOONSHOT", "OPENAI"]))
+
+    def test_e_l1(self):
+        whole = ev.sha256(b"the full 736-page pdf, never held here")
+        part = self.s.put(b"pages 165-166")
+        self.s.add({"type": "DERIVE", "inputs": [whole], "output": part,
+                    "activity": "extract pages", "runner": "GPT", "family": "OPENAI"})
+        self.assertEqual(self.s.lineage(part), [(whole, "extract pages", "ORIGINAL_MISSING")])
+
+    def test_e_l2(self):
+        src = self.s.put(b"one observation")
+        a, b = self.s.put(b"summary A"), self.s.put(b"summary B")
+        for out in (a, b):
+            self.s.add({"type": "DERIVE", "inputs": [src], "output": out, "activity": "summarise"})
+        other = self.s.put(b"an unrelated observation")
+        self.assertTrue(self.s.same_lineage(a, b))
+        self.assertFalse(self.s.same_lineage(a, other))
+
+    # ---- routes ----
+    def ret(self, rid, data, family, wo):
+        h = self.s.put(data)
+        self.s.add({"type": "RETURN", "return_id": rid, "object": h, "work_order": wo,
+                    "runner": family.title(), "family": family, "addressee": family.title(),
+                    "relay": "owner"})
+
+    def route(self, rid, ret_id, family, wo):
+        self.s.add({"type": "ROUTE", "claim": "C1", "route_id": rid, "return_id": ret_id,
+                    "family": family, "work_order": wo})
+
+    def test_route_positive_control(self):
+        self.ret("ret-indus", b"indus probe WO-I2", "SARVAM", "WO-I2")
+        self.route("r1", "ret-indus", "SARVAM", "WO-I2")
+        self.assertEqual(self.s.route_verdicts("ANTHROPIC")["r1"][0], "ELIGIBLE_AND_COUNTED")
+
+    def test_d_r1(self):
+        self.ret("ret-indus", b"indus probe WO-I2", "SARVAM", "WO-I2")
+        self.route("r1", "ret-indus", "SARVAM", "WO-NOT-IN-RETURN")
+        self.route("r2", "ret-indus", "XAI", "WO-I2")
+        v = self.s.route_verdicts("ANTHROPIC")
+        self.assertEqual((v["r1"][0], v["r2"][0]), ("INELIGIBLE_DUPLICATE", "INELIGIBLE_DUPLICATE"))
+
+    def test_d_r2(self):
+        self.ret("ret-x", b"a return", "ANTHROPIC", "WO-X")
+        self.route("r1", "ret-x", "ANTHROPIC", "WO-X")
+        self.assertEqual(self.s.route_verdicts("ANTHROPIC")["r1"][0], "INELIGIBLE_WRITER")
+        self.assertEqual(self.s.route_verdicts(None)["r1"][0], "UNRESOLVED_IDENTITY")
+
+    def test_d_r3(self):
+        self.ret("ret-indus", b"indus probe WO-I2", "SARVAM", "WO-I2")
+        self.route("r1", "ret-indus", "sarvam ai (indus)", "WO-I2")
+        self.assertEqual(self.s.route_verdicts("ANTHROPIC")["r1"][0], "INELIGIBLE_FAMILY")
+
+    def test_d_r4(self):
+        self.ret("ret-indus", b"indus probe WO-GR4", "SARVAM", "WO-GR4")
+        self.route("r1", "ret-indus", "XAI", "WO-GR4")
+        self.assertEqual(self.s.route_verdicts("ANTHROPIC")["r1"][0], "UNRESOLVED_IDENTITY")
+
+    def test_d_r5(self):
+        self.ret("a", b"return one WO-1", "SARVAM", "WO-1")
+        self.ret("b", b"return two WO-2", "SARVAM", "WO-2")
+        self.route("r1", "a", "SARVAM", "WO-1")
+        self.route("r2", "b", "SARVAM", "WO-2")
+        v = self.s.route_verdicts("ANTHROPIC")
+        self.assertEqual((v["r1"][0], v["r2"][0]), ("ELIGIBLE_AND_COUNTED", "INELIGIBLE_DUPLICATE"))
+
+    def test_events_are_append_only(self):
+        self.s.add({"type": "RETURN", "return_id": "x", "object": "0", "family": "XAI"})
+        before = (Path(self.tmp.name) / "events.jsonl").read_text()
+        self.s.add({"type": "ROUTE", "route_id": "y", "return_id": "x", "family": "XAI"})
+        after = (Path(self.tmp.name) / "events.jsonl").read_text()
+        self.assertTrue(after.startswith(before))
+        with self.assertRaises(ValueError):
+            self.s.add({"type": "EDIT"})
+
+
+class PilotRun1(unittest.TestCase):
+    """Pilot run 1 on filed material (pilot_output_run1.txt) showed two false positives and
+    one wrong source verdict; these pin the corrections, with matched controls."""
+
+    def test_heading_style_return_fields_are_read(self):
+        txt = GOOD_RETURN.replace(f"heads: explorative-math {SHA}, shallow false",
+                                  f"heads\nexplorative-math\n{SHA}\nshallow=false")
+        txt = txt.replace("not checked: other heads", "not checked\n • other heads")
+        self.assertEqual(oc.check_return(txt), [])
+
+    def test_should_counts_as_an_expectation_but_an_open_search_does_not(self):
+        self.assertEqual(oc.check_order(GOOD_ORDER.replace("expect VALID", "it should be VALID")), [])
+        v = oc.check_order(GOOD_ORDER.replace("run the report; expect VALID",
+                                              "find one new way to break it"))
+        self.assertTrue(any(x.startswith("STEP_EXPECTATION: step 2") for x in v))
+
+    def test_return_without_runner_line_is_flagged(self):
+        v = oc.check_return(GOOD_RETURN.replace("runner: GPT\n", ""))
+        self.assertTrue(any(x.startswith("RUNNER") for x in v))
+
+    def test_extract_of_acquired_file_reports_its_ancestor(self):
+        with tempfile.TemporaryDirectory() as d:
+            s = ev.Store(d)
+            full = ev.sha256(b"whole pdf")
+            s.add({"type": "ACQUIRE", "object": full, "requested": "https://a.example/x.pdf",
+                   "observed": "https://mirror.example/x.pdf", "family": "OPENAI", "outcome": "OK"})
+            part = s.put(b"two pages")
+            s.add({"type": "DERIVE", "inputs": [full], "output": part, "activity": "extract"})
+            verdict, src = s.source_verdict(part)
+            self.assertEqual(verdict, "DERIVED_FROM_ACQUIRED")
+            self.assertEqual(src[0][2], "MIRROR_SOURCE")
+            self.assertEqual(s.source_verdict(s.put(b"unrelated"))[0], "SELF_SUPPLIED")
+
+
+if __name__ == "__main__":
+    unittest.main()

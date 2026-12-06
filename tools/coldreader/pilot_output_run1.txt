@@ -1,0 +1,28 @@
+# cold-reader pilot on filed material
+
+## order WO-GR13 (as sent by Claude)
+  STEP_EXPECTATION: step 5 names no expected result
+
+## order WO-K10 (as sent by Claude)
+  STEP_EXPECTATION: step 3 names no expected result
+  STEP_EXPECTATION: step 4 names no expected result
+  STEP_EXPECTATION: step 6 names no expected result
+
+## return WO-GR13 (GPT, text extract of the .docx)
+  RUNNER: the return names only the addressee; state the runner separately
+
+## return WO-K10 (Kimi, from the relay file)
+  FIELD_MISSING: 'heads:' absent or empty
+  FIELD_MISSING: 'not checked:' absent or empty
+
+## DS 140 copper xlsx
+  byte: BYTE_PASS | source: ('RETRIEVED_BY_2_FAMILIES', ['MOONSHOT', 'OPENAI'])
+
+## PP 820 pages 165-166
+  byte: BYTE_PASS | source: ('SELF_SUPPLIED', [])
+  full PDF (acquired by GPT, not held here): ORIGINAL_MISSING | source: ('MIRROR_SOURCE', ['pubs.usgs.gov served by dggs.alaska.gov'])
+  lineage of the extract: [('18e701b00efbf5870e96b65e770762ef0c4f02ef02bcf0dba36c580f9562f1e5', 'extract printed pp. 165-166', 'ORIGINAL_MISSING')]
+
+## explorative-math C1 routes
+  C1/1: ELIGIBLE_AND_COUNTED (attribution self-reported, not authenticated)
+  C1/2: INVALID_RETURN (return not held or bytes changed)

@@ -1,0 +1,179 @@
+#!/usr/bin/env python3
+"""order_check.py -- conformance checks for work orders, returns, quotes and supersession
+(dispatch/WORK_ORDER_FORMAT.md; milestone M0 of Kimi's cold-reader package). Co-authored, CC0.
+Stdlib only, no network.
+
+Status: PROPOSED. Passes its own fixtures (fixtures.json, test_coldreader.py) within tested
+scope. Not established: that a text which passes is readable cold; that is a reader task,
+not a schema check. Like formula-audit's physical_base, this is a linter: it checks form and
+the few contents it can see (a quote occurs in a held file; a SHA is 40 hex characters), never
+whether a claim is true.
+
+Usage:
+  python3 tools/coldreader/order_check.py order  FILE
+  python3 tools/coldreader/order_check.py return FILE
+  python3 tools/coldreader/order_check.py quote  "exact text" FILE [--locator TEXT]
+Exit: 0 conforms; 1 contract violation (each printed with its rule); 2 usage error.
+"""
+import re
+import sys
+from pathlib import Path
+
+SHA40 = re.compile(r"\b[0-9a-f]{40}\b")
+SHORT_SHA = re.compile(r"\b[0-9a-f]{7,39}\b")
+INHERITED = re.compile(r"\b(rules?\s+as\s+(WO-\S+|before|above|usual)|as\s+before|per\s+prior|"
+                       r"same\s+rules\s+as|as\s+in\s+WO-\S+)", re.I)
+VAGUE_LIST = re.compile(r"\ball\s+(\d+\s+)?(listed|named|the)\s+(breaks|items|cases)\b", re.I)
+TAGS = {"[C]": "copied", "[R]": "recomputed", "[NC]": "not checked"}
+MISSING_STATES = {"MISSING", "BLOCKED", "UNKNOWN", "NOT_APPLICABLE", "NEED-MISSING", "VOID"}
+VERDICTS = {"MATCH", "MISMATCH"} | MISSING_STATES
+ORDER_FIELDS = ("runner", "needs", "heads", "rules", "steps", "do not", "return")
+RETURN_FIELDS = ("model", "heads", "not checked")
+HEADER_FIELDS = ("runner", "commit", "date", "read depth", "not checked", "supersedes")
+
+
+def _fields(text):
+    """'key: value' blocks; a line that does not start a new key continues the last one."""
+    out, key = {}, None
+    known = ORDER_FIELDS + RETURN_FIELDS + HEADER_FIELDS + (
+        "need", "if missing", "addressee", "relay", "authenticated", "new", "read depth")
+    for line in text.splitlines():
+        m = re.match(r"\s*(?:\*\*)?([A-Za-z][A-Za-z .\-]{1,20}?)(?:\*\*)?\s*:\s?(.*)$", line)
+        # a bare heading line ("heads", "not checked") counts as the key (pilot run 1: Kimi's
+        # WO-K10 return used headings, and the full SHAs sat under them)
+        if not m and line.strip().lower() in known:
+            m = re.match(r"\s*(.+?)\s*()$", line)
+        if m and m.group(1).strip().lower() in known:
+            key = m.group(1).strip().lower()
+            out[key] = (out.get(key, "") + "\n" + m.group(2)).strip()
+        elif key:
+            out[key] = (out[key] + "\n" + line).strip()
+    return out
+
+
+def check_order(text):
+    v = []
+    if not re.search(r"\bWO-[A-Za-z0-9.]+", text):
+        v.append("ORDER_ID: no WO-<id> in the order")
+    f = _fields(text)
+    for k in ORDER_FIELDS:
+        if not f.get(k):
+            v.append(f"FIELD_MISSING: '{k}:' absent or empty")
+    if f.get("heads") is not None:
+        if not SHA40.search(f["heads"]):
+            v.append("HEADS: no full 40-character SHA (a short SHA or a PR head is not a commit)")
+    if INHERITED.search(text):
+        v.append(f"INHERITED_RULE: '{INHERITED.search(text).group(0)}' points at rules the "
+                 f"runner may not have; paste them")
+    if VAGUE_LIST.search(text):
+        v.append(f"LIST_REFERENT: '{VAGUE_LIST.search(text).group(0)}' names a list that is not "
+                 f"pasted; point at a file in the repo or paste it")
+    for tag, meaning in TAGS.items():
+        if tag in text:
+            d = re.search(re.escape(tag) + r"\s*(=|:|means)?\s*([A-Za-z ]+)", f.get("rules", ""))
+            if not d:
+                v.append(f"TAG_UNDEFINED: {tag} used but not defined in 'rules:'")
+            elif meaning not in d.group(2).lower():
+                v.append(f"TAG_MEANING: {tag} defined as '{d.group(2).strip()}', the format "
+                         f"defines it as '{meaning}'")
+    steps = f.get("steps", "")
+    for n, line in re.findall(r"^\s*(\d+)[.)]\s*(.+)$", steps, re.M):
+        if not re.search(r"\b(expect|should|must)\b|\bexpect", line, re.I):
+            v.append(f"STEP_EXPECTATION: step {n} names no expected result (an open search "
+                     f"step needs a stop rule, e.g. 'expect a break, or NONE_FOUND with "
+                     f"what was tried')")
+    return v
+
+
+def check_return(text, addressee=None):
+    v = []
+    m = re.search(r"RETURN,\s*([^,\n]+),\s*(WO-[^,\s]+),\s*(\S+)", text)
+    if not m:
+        v.append("RETURN_LINE: no 'RETURN, <runner>, WO-<id>, <date>' line")
+    f = _fields(text)
+    for k in RETURN_FIELDS:
+        if not f.get(k):
+            v.append(f"FIELD_MISSING: '{k}:' absent or empty")
+    if f.get("heads") and not SHA40.search(f["heads"]):
+        v.append("HEADS: no full 40-character SHA checked out")
+    if "runner" not in f:
+        v.append("RUNNER: no 'runner:' line; the RETURN line's name may be the addressee "
+                 "copied (format: runner, addressee, relay, authenticated kept apart)")
+    for line in re.findall(r"^\s*step\s*\S+\s*:.*$", text, re.M | re.I):
+        if "expected" in line.lower():
+            got = re.search(r"got\s*(.*?)\s*(·|$)", line, re.I)
+            if not got or not got.group(1).strip():
+                v.append(f"STEP_GOT: '{line.strip()[:60]}' has no observed value")
+            if not any(w in line for w in VERDICTS):
+                v.append(f"STEP_VERDICT: '{line.strip()[:60]}' has no MATCH/MISMATCH/missing state")
+            if re.search(r"got\s*(0|none|n/?a|-)\s*(·|$)", line, re.I):
+                v.append(f"MISSING_CONVERTED: '{line.strip()[:60]}' reports 0/none/n/a; use "
+                         f"MISSING, BLOCKED, UNKNOWN or NOT_APPLICABLE")
+    return v
+
+
+def check_header(text):
+    f = _fields(text)
+    return [f"HEADER_FIELD: '{k}:' absent" for k in HEADER_FIELDS if k not in f]
+
+
+def check_quote(quote, source_text, locator=None):
+    """A quote is verbatim (no normalisation of punctuation) and locates itself: it occurs
+    exactly once, or a locator text that also occurs narrows it to one occurrence."""
+    n = source_text.count(quote)
+    if n == 0:
+        return ["QUOTE_NOT_VERBATIM: the quoted text does not occur in the held source"]
+    if n > 1:
+        if not locator:
+            return [f"QUOTE_AMBIGUOUS: occurs {n} times; add a locator"]
+        i = source_text.find(locator)
+        if i < 0:
+            return ["LOCATOR_NOT_FOUND: the locator text does not occur in the source"]
+        after = [m.start() for m in re.finditer(re.escape(quote), source_text) if m.start() >= i]
+        if not after:
+            return ["LOCATOR_NO_QUOTE: no occurrence of the quote after the locator"]
+    return []
+
+
+def check_supersession(edges):
+    """edges: list of (newer, older). A cycle is a violation."""
+    g = {}
+    for a, b in edges:
+        g.setdefault(a, set()).add(b)
+    v, state = [], {}
+
+    def visit(n, path):
+        if state.get(n) == 1:
+            v.append("SUPERSESSION_CYCLE: " + " -> ".join(path + [n]))
+            return
+        if state.get(n) == 2:
+            return
+        state[n] = 1
+        for m in sorted(g.get(n, ())):
+            visit(m, path + [n])
+        state[n] = 2
+    for n in sorted(g):
+        visit(n, [])
+    return v
+
+
+def main(argv):
+    if len(argv) < 3 or argv[1] not in {"order", "return", "quote", "header"}:
+        print(__doc__)
+        return 2
+    if argv[1] == "quote":
+        if len(argv) < 4:
+            return 2
+        loc = argv[argv.index("--locator") + 1] if "--locator" in argv else None
+        v = check_quote(argv[2], Path(argv[3]).read_text(encoding="utf-8", errors="replace"), loc)
+    else:
+        text = Path(argv[2]).read_text(encoding="utf-8")
+        v = {"order": check_order, "return": check_return, "header": check_header}[argv[1]](text)
+    for x in v:
+        print("VIOLATION", x)
+    print("CONFORMS" if not v else f"{len(v)} violation(s)")
+    return 1 if v else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))
