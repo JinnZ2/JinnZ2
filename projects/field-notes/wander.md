@@ -129,3 +129,8 @@ Field Note — ANT:XENO
 Observed ants (Messor ibericus) that can birth another species’ males (Messor structor) even when absent.
 Resonance: survival by carrying another’s genome.
 Symbolic trace: one life cycle embedding “the other” as essential, not optional.
+
+
+---
+
+2026-12-06 · credential vs applied practice (owner, voice; co-authored): a credential is a threshold, applied practice an integral across a life; compare by the artifact and its outcome, through channels that need no writing, plus breadth across domains. PROPOSED, nothing run. -> `credential_vs_applied_practice.md`
