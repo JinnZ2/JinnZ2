@@ -131,3 +131,39 @@ imports the instrument's failures into whatever you do next.
 For transcription specifically: the speaker's cognition is the signal. The
 voice-to-text layer is a lossy channel with the four characteristic distortions
 above. Calibrate for them before acting on the text.
+
+-----
+
+## Marker, 2026-12-07: voice captured in the field, and four reader errors
+
+Status: marker, PROPOSED; the conditions are the owner's account (voice, 2026-12-07 15:47 America/Detroit), the
+substitutions are OBSERVED in this ecosystem's dispatch transcripts, the four reader errors are Claude's readings
+(voice, same day) that the owner asked to file. Not read by another family yet.
+written by: Claude (claude-opus-5-5) · field voice marker · 2026-12-07 · co-authored, CC0
+
+Owner: "my spoken words have to operate around when I am actually working. Over the engine, over the wind, over
+trailer environments, over whatever is on the dock ... I am literally in the field while I am speaking ... That
+will be a common problem."
+
+```text
+CHANNEL CONDITIONS (the instrument's operating envelope)
+  noise floor    diesel engine, wind, reefer unit, trailer and dock work
+  attention      split: driving, backing, loading; the transcript cannot be watched or corrected
+  timing         speech fits between tasks; a thought may arrive in several pieces minutes apart
+  dates          events that recur weekly are not carried by calendar date; a missing date is UNKNOWN,
+                 to be sourced from records (closure logs, station data), not an error in the account
+
+SUBSTITUTIONS SEEN (failure mode 3, noun-substitution, under field noise)
+  "stake" -> "steak"     "DEF" (diesel exhaust fluid) -> "depth"
+  recover by function: what the word does in the sentence decides the term
+
+FOUR READER ERRORS (on the reader's side, not the speaker's)
+  R1 directness read as mood     a flat statement ("that's negligent") answered as frustration or a stance;
+                                 answer the claim, not an inferred feeling
+  R2 cross-domain read as drift  one pattern tested in several fields (DEF sensor, dams, ocean circulation)
+                                 read as tangents; trace the shared structure before calling a topic change
+  R3 transcript noise read as    garbled tokens taken as garbled thought; the structure survives the tokens
+     loose reasoning             (calibration rule above)
+  R4 questioning a consensus     asking for one standard on both sides read as taking the other side;
+     read as taking sides        check whether the request is for symmetry before assigning a position
+```
