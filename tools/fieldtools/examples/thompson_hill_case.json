@@ -30,10 +30,10 @@
    "recorded_at": "2026-12-07"
   },
   "temperature": {
-   "value": "UNKNOWN",
-   "source": "UNKNOWN",
-   "confirmed_by": "UNKNOWN",
-   "settle_by": "UNKNOWN in the record",
+   "value": "not cold, not hot (owner, voice 16:37)",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "station record once the date is known",
    "recorded_at": "2026-12-07"
   },
   "wind": {
@@ -122,7 +122,7 @@
   }
  },
  "date": {
-  "owner_account": "'it must have been 2025 ... August, I think' (voice 2026-12-07 16:36)",
+  "owner_account": "'it must have been 2025 ... August, I think' (voice 2026-12-07 16:36); 'I'm not exactly sure on the date, but it was previous to that' (before the record landed); kept by consequence and physics, not date (voice 16:37)",
   "state": "CANDIDATE",
   "value": "August 2025 (owner) or August 2026 (the record landed 2026-08-18, commit c272cd3; she has written records soon after events, as with the tornado tools)",
   "source": "OWNER_VOICE + RECORD",
