@@ -118,8 +118,10 @@ def check_return(text, addressee=None):
         v.append("RUNNER: no 'runner:' line; the RETURN line's name may be the addressee "
                  "copied (format: runner, addressee, relay, authenticated kept apart)")
     # "step 1:", "1:", "1.", "4a)" (Indus WO-I18: numbered lines escaped every step check)
-    for line in re.findall(r"^\s*(?:\*\*)?(?:step\s*)?\d+[a-z]?(?:\*\*)?\s*[:.)].*$",
-                           text, re.M | re.I):
+    # "A1  expected ..." (Indus WO-X25 C-f1: the part keys every order since WO-X17 asks for escaped it)
+    for line in re.findall(r"^\s*(?:\*\*)?(?:(?i:step)\s*)?(?:\d+[a-z]?(?:\*\*)?\s*[:.)]|"
+                           r"[A-H]\d+[a-z]?(?:\*\*)?(?:\s*[:.)]|\s+(?=expected)))\s*.*$",
+                           text, re.M):
         if "expected" in line.lower():
             got = re.search(r"got\s*(.*?)\s*(·|$)", line, re.I)
             if not got or not got.group(1).strip():
