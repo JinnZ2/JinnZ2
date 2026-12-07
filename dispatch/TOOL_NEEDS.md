@@ -52,6 +52,27 @@ TN6  read-back (Aisha): after every report the tool restates it in her order and
      wrong before it counts. Applies to every tool above
 ```
 
+From the families (WO-X25; dispatch/returns/WO-X25/RESULTS.md for the full list and where each cost them)
+
+```text
+TN7   frame / scope ledger          Kimi, Indus   every count carries what, where, threshold, period, n, as-of;
+                                                  nested counts and frames sorted before a dispute
+TN8   read-depth / fetch ledger     Kimi          each claim: locator, opened this run / carried / not fetched;
+                                                  SOURCED on a not-fetched source fails
+TN9   open-items ledger             Kimi, Indus   each UNKNOWN with its filler, the tries made, and its age in
+                                                  orders; BLOCKED kept apart from NONE_FOUND
+TN10  element and coverage          Indus         per station: elements present, span, valid days, what a
+      inventory                                   completeness filter would drop (with the extreme inside it)
+TN11  heads pin checker; return     Kimi, Indus   mechanical parts of every order: SHA match, zip, SHA256SUMS,
+      packager; order fingerprint                 signature check, identical re-sent order detected
+TN12  reachability probe            Indus         per source: reachable or refused, and the substitute with what
+                                                  it measures differently
+TN13  triage assistant              Grok, Kimi,   T1-T5 and G1-G9 as questions; first question: is each side a
+                                    Indus         claim about a different object
+TN14  dual-statistic cold tail;     Grok          domain tools from the cold-tail and closure orders
+      closure-day aggregator
+```
+
 Rules for every tool here: stdlib Python, phone-buildable, offline after the data pull; an empty slot stays UNKNOWN;
 a tool proposes, the owner confirms; the owner names the tools and holds authority over her entries (Aisha,
 after OCAP / CARE practice [NC]).
