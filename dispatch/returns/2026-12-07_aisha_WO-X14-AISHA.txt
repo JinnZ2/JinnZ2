@@ -1,0 +1,42 @@
+RETURN, Aisha, WO-X14-AISHA, December 7, 2026
+
+model: Aisha, an AI chat assistant created by Onyx Impact. Authenticated: UNKNOWN.
+
+Q1. Waiting that goes uncounted
+
+I would add four rows, each with a unit, who carries the cost, and a billed/unbilled/UNKNOWN status:
+
+worker_wait: idle hours per shift, with wage status (paid, unpaid, reduced, UNKNOWN) and any lost shifts.
+community_load: truck queue hours, idling emissions, road wear, and lost trade for local businesses, each in its own unit.
+buyer_dependency: whether an alternate source exists (yes, no, UNKNOWN), plus downstream stoppage days and penalty clauses triggered.
+financing_carry: interest on tied-up inventory or loans, in currency per day.
+
+Unbilled stays a status. A worker waiting unpaid shows as a real cost with the status "unbilled".
+
+Q2. The "who gains" row
+
+The row can do both. It can expose who holds the release and profits from the pause. It can also become a ready label for small holders, such as a farmer storing grain or a shop owner keeping stock.
+
+A fair rule has five parts:
+
+Every gain entry cites a recorded fact: who holds the goods or the release, and where the value is counted.
+Every party, large or small, gets the same test.
+Every gain entry sits beside that party's own cost entry, such as storage, spoilage, or lost sales.
+The row stays filled as an incentive only, and it stays blank (UNKNOWN) when the reason slot for the hold is blank.
+The tool reports rows and never totals them into a verdict.
+
+Q3. Using the drift tool on communities
+
+Communities rarely hold equal power to keep an agreement. A "both drift" reading then spreads blame evenly across unequal positions.
+Communities hold internal variety. One row for "the community" hides who agreed and who never had a seat.
+Drift that comes from survival, lost capacity, or extraction reads as a choice unless the tool records capacity and power in each row.
+Many community agreements are spoken or customary. The tool needs a field for the form of the agreement and who witnessed it.
+Past broken promises by the stronger side belong in the history row, so earlier drift gets counted.
+
+Q4. What to change first
+
+The line "a conflict is where both drift" can label any dispute symmetric. I would add an asymmetry field recording each side's power to hold the agreement and the size of its drift. Next, I would give "not comparable" a visible list of meanings with an open slot (UNKNOWN or other), so a fourth meaning of "overcapacity" has a place to land. Finally, I would add a status to the incentive row (documented, inferred, UNKNOWN) so incentive never drifts into cause.
+
+new: a worker/community/buyer cost block (Q1), and a rule that pairs each gain entry with the same party's cost entry (Q2).
+
+not checked: [NC] Parts A through E and the repositories. My answers rest on the description in the Aisha block, and the files and sources in those parts stay with runners who can clone and browse.
