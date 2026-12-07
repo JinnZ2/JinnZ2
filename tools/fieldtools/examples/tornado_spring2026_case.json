@@ -16,7 +16,7 @@
    "recorded_at": "2026-12-07"
   },
   "exit_or_mile": {
-   "value": "I-94 mile markers 111 -> 109 northbound in zero visibility (first conversation); Hixton exit 105 not takeable: flooded, 25 mph hairpin, hydroplaning risk; went on to exit 88 (Osseo) and stayed in the cab, parked away from the building",
+   "value": "I-94 mile markers 111 -> 109 northbound in zero visibility (first conversation); Hixton exit 105 not takeable: flooded, 25 mph hairpin, hydroplaning risk; went on to exit 88 (Osseo) and stayed in the cab, parked away from the building; owner (voice 17:0x): Hixton's off-ramp from the northbound lane is a tight curve rated about 10-15 mph, a known hydroplane spot where many have skidded off; under that rain she could not take it; she made it to Osseo (exit 88), still in heavy weather there",
    "source": "RECORD",
    "confirmed_by": "owner",
    "settle_by": "UNKNOWN",
@@ -79,7 +79,7 @@
    "recorded_at": "2026-12-07"
   },
   "what_i_did": {
-   "value": "read the sky with storm-chasing training; kept moving because the shoulder was not an option; looked for the mesocyclone's trajectory and the local topography to decide whether to speed up through it or slow down, while handling the road, the hail and no visibility at once",
+   "value": "read the sky with storm-chasing training; kept moving because the shoulder was not an option; looked for the mesocyclone's trajectory and the local topography to decide whether to speed up through it or slow down, while handling the road, the hail and no visibility at once; passed the Hixton ramp on purpose (hydroplane risk on a tight wet curve) and continued to Osseo",
    "source": "OWNER_VOICE",
    "confirmed_by": "owner",
    "settle_by": "UNKNOWN",
@@ -122,7 +122,7 @@
   }
  },
  "date": {
-  "owner_account": "this last spring; NOT the 2026-04-17 outbreak (owner, voice 16:26): 'that is a separate outbreak and a separate storm ... I knew to look out for that one. That was there in the record. That's why it's unremarkable to me ... This other one was unusual because of the speed and because it was not forecasted'; 'it was right around that same time though ... maybe just prior or just afterwards' (voice 16:29); 'around March 18th, maybe a day before ... or two days' then 'let's look at the few weeks before May'; she committed something as soon as it happened (voice 16:37-16:38)",
+  "owner_account": "this last spring; NOT the 2026-04-17 outbreak (owner, voice 16:26): 'that is a separate outbreak and a separate storm ... I knew to look out for that one. That was there in the record. That's why it's unremarkable to me ... This other one was unusual because of the speed and because it was not forecasted'; 'it was right around that same time though ... maybe just prior or just afterwards' (voice 16:29); 'around March 18th, maybe a day before ... or two days' then 'let's look at the few weeks before May'; she committed something as soon as it happened (voice 16:37-16:38); 'it was not dark yet' (voice 17:0x): before sunset, about 8:30 PM CDT in mid-May there [Claude's estimate, NC]",
   "state": "CANDIDATE",
   "value": "2026-05-17, evening (or the first hours of 2026-05-18)",
   "source": "RECORD (the first conversation) + repo bound",
@@ -133,10 +133,15 @@
     "rejected_by": "owner",
     "why": "forecast outbreak she knew to watch for; hers was not forecast and moved about 75 mph",
     "evidence_that_had_pointed_to_it": "NWS La Crosse 3:07 PM warning covered Winona, Wabasha, Buffalo and Trempealeau counties, moving NE 45 mph (her 'started around Winona'); 4:27-4:42 PM tornado reports near Osseo and 4 NNE Black River Falls, east of I-94 (her 'touched down on the east side'); 26 tornado warnings that day"
+   },
+   {
+    "value": "a NWS La Crosse Jackson County warning 'until 8:15 PM', storm moving southeast (undated news snippet)",
+    "rejected_by": "owner",
+    "why": "'it wasn't this one'"
    }
   ],
   "signature_for_search": "spring 2026; storm motion near 75 mph in a NWS La Crosse warning; no SPC risk or watch over western Wisconsin that day; began around Winona MN; crossed I-94 between Black River Falls and Hixton from west to east",
-  "settle_by": "NWS La Crosse warning texts 2026-04-20..05-18 with storm motion near 75 mph (IEM archive); the first chat or voice record of the event (her conversations 'pretty soon after the event')",
+  "settle_by": "La Crosse warning texts for 2026-05-17 before sunset naming I-94 between Black River Falls and Osseo, with storm motion; not the Jackson County warning 'until 8:15 PM, moving southeast' (owner: 'it wasn't this one')",
   "repo_bound": "the owner wrote the tornado tools after the storm (voice 16:33): JinnZ2 toolkit/tornado_avoidance_resolver.py, commit 00cab44, 2026-05-18T16:21:57Z, and toolkit/tornado_signature_resolver.py ('Trust ground observer over delayed model data'), commit cbe10cf, 2026-05-18T16:26:28Z. So the storm is on or before 2026-05-18. A chat of 2026-05-19 records a run north from Tomah parked at I-94 exit 88 during a tornado watch [Claude's conversation search; summary only]",
   "repo_search": "2026-12-07, every JinnZ2 file GitHub code search returns for tornado / funnel / mesocyclone / rotation (148 files), first commit of each: the earliest tornado-specific file is toolkit/tornado_avoidance_resolver.py, 2026-05-18T16:21:57Z; earlier hits are general (a 2026-05-10 vehicle_audit 'tornado proxy' line; March 2026 essays). If she committed as soon as it happened, the storm sits on or just before 2026-05-18",
   "surveyed_tornadoes_checked": "Wikipedia lists of US tornadoes, April and May 2026 (pages read in part): Wisconsin, May 1-18: one tornado, Lafayette County, May 16, 00:11 CDT (EF0); none in Jackson, Monroe, Trempealeau, Clark or Eau Claire. Jackson County, April: two, both April 17 (EF1 SE of Osseo to W of Price, 4:19 PM CDT; EF1 S of Hatfield, 4:51 PM CDT); Hatfield lies east of I-94. The owner ruled April 17 out (a forecast outbreak). Open readings: a touchdown that was never surveyed (no damage found), or a storm whose tornado was rated outside these counties; kept open, not chosen for her",
