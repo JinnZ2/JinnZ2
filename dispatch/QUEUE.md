@@ -298,3 +298,9 @@ CLAUDE RESUME, date/time CST
   Math-Econ #76, #77; study-aperture #57; notice and triage guards G6-G9 in this commit. Headline: the OSHA 2007
   preamble makes extraordinary clothing for unusually severe weather the employer's cost (GPT, Indus; Grok's
   contrary read sorted T4). Kimi's WO-X18 and Aisha's WO-X18-AISHA-B pending.
+- 2026-12-07 12:59 (Claude): owner, voice: "unusual" for whom (-50 F, fires, washouts: "sometimes"); the office
+  keyboard vs the steering wheel and HOS tablet; one national standard has to define its baseline (region or
+  nation); rule writers in offices; living in variable environments is a skill to be recognized. WO-X19-AISHA
+  written, to Aisha first; the family orders follow her reply. Queued for them: the "unusual" baseline; OSHA vs
+  FMCSA over cab conditions (OSH Act 4(b)(1)); the ergonomics rule's repeal; the 2024 heat rule's status; the
+  rule-writer's loop (stake tool); environmental competence as a counted skill.
