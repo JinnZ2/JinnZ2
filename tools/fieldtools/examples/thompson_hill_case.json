@@ -1,0 +1,136 @@
+{
+ "schema": "jinnz2/field_case/1",
+ "free_line": {
+  "value": "going down an eight to nine percent grade on Thompson Hill, my truck shuts off, and the AI tells me to stop (owner, voice 2026-12-07 16:31)",
+  "source": "OWNER_VOICE",
+  "confirmed_by": "owner",
+  "settle_by": "UNKNOWN",
+  "recorded_at": "2026-12-07"
+ },
+ "slots": {
+  "place": {
+   "value": "Thompson Hill (owner, voice); the record's exits: exit 37, Highway 2 exit, 21st Street exit; locator JinnZ2/Simulators constraint-assembly/cases/grade-stop.json (operating record, recorded after the fact; commit c272cd3, 2026-08-18)",
+   "source": "RECORD",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "exit_or_mile": {
+   "value": "exits rejected in the record: exit 37 (stop sign mid-road, narrow, a further downhill beyond); Highway 2 exit (geometry and speed carried in); 21st Street (vehicles backed up on the ramp)",
+   "source": "RECORD",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "refuge": {
+   "value": "no shoulder; concrete barrier on the right; traffic in the left lane and a following semi with no gap",
+   "source": "RECORD",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "temperature": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN in the record",
+   "recorded_at": "2026-12-07"
+  },
+  "wind": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN in the record",
+   "recorded_at": "2026-12-07"
+  },
+  "precipitation_sequence": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN in the record",
+   "recorded_at": "2026-12-07"
+  },
+  "road_state": {
+   "value": "sustained descending grade, about 8-9% (owner; record says nine percent, 'no quantities ... no number was taken')",
+   "source": "RECORD",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "load_state": {
+   "value": "loaded rig",
+   "source": "RECORD",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "duration": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "not in the record",
+   "recorded_at": "2026-12-07"
+  },
+  "what_failed": {
+   "value": "engine shut off on the descent: no engine braking, no power steering assist, air not recharging; cause unknown and deliberately set aside until stopped. Also: an AI told her to stop",
+   "source": "RECORD",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "what_i_did": {
+   "value": "assembled a stop from terms none of which stops the rig alone: gravel friction, an uphill exit grade, remaining service air spent only once, unassisted steering; rejected full braking on the roadway (not enough air, semi behind)",
+   "source": "RECORD",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "who_helped_whom": {
+   "value": "no one; the AI's 'stop' was the wrong instruction",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "what_would_have_followed_without_it": {
+   "value": "braking on the roadway: air spent before the stop, the grade still acting, no braking left; or into the left-lane cars or the barrier (owner, voice 16:31)",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "consequence_body": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "owner",
+   "recorded_at": "2026-12-07"
+  },
+  "consequence_machine": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "owner",
+   "recorded_at": "2026-12-07"
+  },
+  "consequence_others": {
+   "value": "generic advice ('stop') assumed a shoulder, live brakes and room; on that grade it would have moved the risk to the cars alongside and the semi behind",
+   "source": "DERIVED",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "owner confirms",
+   "recorded_at": "2026-12-07"
+  }
+ },
+ "date": {
+  "owner_account": "UNKNOWN (not stated today)",
+  "state": "UNKNOWN",
+  "value": "UNKNOWN",
+  "source": "UNKNOWN",
+  "confirmed_by": "UNKNOWN",
+  "repo_bound": "on or before 2026-08-18 (commit c272cd3 landing the grade-stop record); earlier copies in other repos not checked (access not enabled here)"
+ },
+ "readback": {
+  "marked_by": "UNKNOWN",
+  "marks": {}
+ }
+}

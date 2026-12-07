@@ -136,7 +136,8 @@
    }
   ],
   "signature_for_search": "spring 2026; storm motion near 75 mph in a NWS La Crosse warning; no SPC risk or watch over western Wisconsin that day; began around Winona MN; crossed I-94 between Black River Falls and Hixton from west to east",
-  "settle_by": "IEM (Iowa Environmental Mesonet) archive of La Crosse warnings, spring 2026, filtered by storm motion >= 60 mph and by days with no SPC risk over western Wisconsin; search the days just before and after 2026-04-17 first"
+  "settle_by": "La Crosse warnings between mid-April and 2026-05-18 with storm motion near 75 mph and no prior watch; check 2026-05-17..18 first (repo bound), then the days around 2026-04-17 (owner's sense of timing)",
+  "repo_bound": "the owner wrote the tornado tools after the storm (voice 16:33): JinnZ2 toolkit/tornado_avoidance_resolver.py, commit 00cab44, 2026-05-18T16:21:57Z, and toolkit/tornado_signature_resolver.py ('Trust ground observer over delayed model data'), commit cbe10cf, 2026-05-18T16:26:28Z. So the storm is on or before 2026-05-18. A chat of 2026-05-19 records a run north from Tomah parked at I-94 exit 88 during a tornado watch [Claude's conversation search; summary only]"
  },
  "readback": {
   "marked_by": "UNKNOWN",
