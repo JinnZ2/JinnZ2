@@ -261,3 +261,11 @@ CLAUDE RESUME, date/time CST
 7 When Claude returns: paste the RESUME packet (section 7).
 - 2026-12-03 18:25 HER GO on #368. Resynced (710badc; suite 216/3 known failures), CI green, MERGED -> Simulators main ee593d1.
   #345 / #364 / #374 stay open as records. Section 8 item A.1 is DONE.
+- 2026-12-07 10:28 (Claude): queued for WO-X17, after Kimi's and Aisha's WO-X16 returns: (1) reread of the WO-X16
+  corrections as applied (Math-Econ #54, #57, #61, #62; study-aperture #54; notice n = 0 lines); (2) KIMI FIRST:
+  Pettis in his own voice in Chinese (interviews, lectures, talks in twenty years at Peking University), as a record
+  of its own beside his English, not a correction of it. Owner, voice: "just because I said something else in a
+  different language doesn't negate that I said it in ... German or in Spanish or in French or in Ojibwe ... the
+  Pettis aspect is valid on both parts, possibly." Weight by how close each read is to the source, row by row (the
+  owner: Kimi's native read leads on the Chinese question; GPT's English read stays on record, marked as such).
+  (3) every delivered file signed inside (WORK_ORDER_FORMAT, Indus's rule).
