@@ -1,4 +1,5 @@
-Status: one return filed, 2026-12-07 (Grok). Indus, GPT, Kimi not in. SHA256SUMS 0 bad.
+Status: three returns filed, 2026-12-07 (Grok; then GPT, Indus). Kimi not in. SHA256SUMS 0 bad. Grok's second upload
+was byte-identical to its first.
 written by: Claude (claude-opus-5-5) · WO-X24 results · 2026-12-07 · co-authored, CC0
 
 # WO-X24 results
@@ -16,5 +17,61 @@ E1     Sjoding et al., N Engl J Med 2020; 383:2477-2478                         
 E2     NKF-ASN 2021 removed the race coefficient; OPTN waiting-time credit         CARRIED, one family
 F1-F3  NONE_FOUND                                                                  open
 ```
-Open: every part for Indus, GPT, Kimi; Grok did not read the repos, so A (the reread of today's lines) has no
-reader yet.
+
+## GPT and Indus (heads MATCH for both); applied to ME biological-load-accounting #102 and JinnZ2 (this PR)
+
+```text
+part  finding                                                                 by          applied
+A1    "order of magnitude" rested on a press-summary 0 (20/9 = 2.2); MN        GPT, Indus  G7: reading corrected; cells
+      column "UNKNOWN by year" carried a 2                                                 relabelled
+A2    wind physics holds on level straight road with comparable load; on       GPT; Indus  scoped; WYDOT weight-based
+      sharp curves a loaded rig can be more vulnerable (Wyoming MPC22-457);    (holds)     closures added; "large
+      "a large share of her miles" asserted beside its own UNKNOWN                        share" removed
+A3    "stationary fit is conservative for cold ... upper bound" false as       GPT         G7: withdrawn; observed
+      universal; "flat" is a point estimate, not an equivalence test                       record + margin as minimum
+A3    Coon Creek: NRCS p20 is absence of evidence about hydrology; the         Indus, GPT  two statements kept apart
+      correction rendered it as "the cause named is geotechnical"
+A3    retention correction holds; churn arrow 8 still carried the old claim    GPT         arrow 8 split, scoped VOICE
+A4    2007 15.10 in is Hokah MN rainfall; "not chance" false; ERCOT 76,819 MW  GPT         each corrected
+      is estimated no-shed demand; 111+ and 246 are earlier and later counts;
+      Sanford overtopped (not liquefaction); Atlas 14 range OPEN
+A5    marker: "reefer unit" not in the quote; substitutions have no locator;   Indus, GPT  marker corrected (this PR)
+      "structure survives" not universal; "dates not carried" stronger than
+      her words; attention split is conditional on the tasks
+B1    dated lower bounds 2024-26 (ND I-94, I-29, MN I-94, WI I-94, M-28);       GPT         field_vs_desk table
+      totals UNKNOWN; holder 511/TMC logs
+B2    Rothsay, Fargo: NONE_FOUND unique date. Green Bay: strongest candidate   GPT         candidates; "not on the
+      2026-03-14..16 (NWS GRB: 26.6 in, gusts 59 mph, tow bans)                            records" may mean closure
+                                                                                           records: owner to say which
+B3    no measured empty vs loaded 53 ft overturn wind; WYDOT weight program;    GPT         field_vs_desk
+      Superior hazard plan names bridge wind closures, no numbers
+C1    same stations, same years: absolute tail warms 1.2-1.5x the mean;        Indus, GPT  field_vs_desk, CASES; T5
+      relative-to-mean (spread) less; 19/31 positive, 12 negative (GPT)                    recorded (below)
+C2    NRCS 2019 partition: 15 auxiliary flow, 9 overtopped, 5 breached (4      GPT, Indus  CASES; the 12 OPEN
+      overtopped + WFK1); Coon only 7 / 3 (county); 2026 deck not located
+C3    per-gauge AEP 2007, 2018: NONE_FOUND                                      GPT, Indus  open
+D1-3  third read; splits H8, H11, H27; H51 no body threshold                    GPT, Indus  hazard README; hazards.json
+                                                                                           edit next
+E1-5  primary text: Sjoding (measurements, not patients), NKF-ASN refit, OPTN   GPT (all);  CASES "Outside engineering"
+      2023 credit, FDA Snapshots 2020 8%, 473 F.Supp. 1371, FHA 1938 para 937   Indus (E1)
+F1-3  NONE_FOUND; WisTRAIN small-business scoring +2; BLS CPS weather absence   GPT         open
+      is not route call-off
+```
+
+Triage (P8)
+
+```text
+id  sides                                         sorted  residue
+W1  cold tail: "amplified warming of cold         T1      REAL DISAGREEMENT (T5): LEVEL of the tail (absolute,
+    extremes" (B&F) vs the same percentile                warms faster than the mean here) vs SPREAD (relative to
+    relative to its own mean                              the mean, does not). Both computed on the same stations;
+                                                          which object a design or a claim names decides. B&F's exact
+                                                          statistic needs TMAX (Indus extract lacked it; GPT ran the
+                                                          pooled quantile on (Tmax+Tmin)/2)
+W2  Coon counts 15/9/4+1 vs 12/5                  T2      NONE for the 2019 partition; the 12: OPEN (deck not found)
+W3  Coon cause: p20 vs "geotechnical cause"       T3/G7   NONE after correction; two statements kept
+W4  hazard states (Indus vs Kimi)                 T1      NONE: vocabulary only
+W5  marker substitutions "OBSERVED" without       T4      corrected: observed in voice transcripts relayed in the
+    locator                                               2026-12-07 session; transcripts not filed
+W6  A2 wind ordering                              T2      scoped: level straight road vs sharp curves
+```

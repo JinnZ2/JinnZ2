@@ -137,7 +137,8 @@ above. Calibrate for them before acting on the text.
 ## Marker, 2026-12-07: voice captured in the field, and four reader errors
 
 Status: marker, PROPOSED; the conditions are the owner's account (voice, 2026-12-07 15:47 America/Detroit), the
-substitutions are OBSERVED in this ecosystem's dispatch transcripts, the four reader errors are Claude's readings
+substitutions are OBSERVED in voice transcripts relayed to Claude in the 2026-12-07 session (not filed; no
+locator a later reader can open: Indus WO-X24 A5), the four reader errors are Claude's readings
 (voice, same day) that the owner asked to file. Not read by another family yet.
 written by: Claude (claude-opus-5-5) · field voice marker · 2026-12-07 · co-authored, CC0
 
@@ -147,23 +148,25 @@ will be a common problem."
 
 ```text
 CHANNEL CONDITIONS (the instrument's operating envelope)
-  noise floor    diesel engine, wind, reefer unit, trailer and dock work
-  attention      split: driving, backing, loading; the transcript cannot be watched or corrected
+  noise floor    engine, wind, trailer environments, dock work (her list); reefer unit: Claude's addition
+  attention      while driving, backing or loading, the transcript cannot be watched or corrected (conditional on
+                 those tasks)
   timing         speech fits between tasks; a thought may arrive in several pieces minutes apart
-  dates          events that recur weekly are not carried by calendar date; a missing date is UNKNOWN,
-                 to be sourced from records (closure logs, station data), not an error in the account
+  dates          owner: the dates "all run together"; a missing date is UNKNOWN, to be sourced from records
+                 (closure logs, station data), not an error in the account
 
 SUBSTITUTIONS SEEN (failure mode 3, noun-substitution, under field noise)
   "stake" -> "steak"     "DEF" (diesel exhaust fluid) -> "depth"
-  recover by function: what the word does in the sentence decides the term
+  recover by function: what the word does in the sentence suggests the term; keep the original token beside
+  the proposed one and confirm where it matters (GPT WO-X24 A5)
 
 FOUR READER ERRORS (on the reader's side, not the speaker's)
   R1 directness read as mood     a flat statement ("that's negligent") answered as frustration or a stance;
                                  answer the claim, not an inferred feeling
   R2 cross-domain read as drift  one pattern tested in several fields (DEF sensor, dams, ocean circulation)
                                  read as tangents; trace the shared structure before calling a topic change
-  R3 transcript noise read as    garbled tokens taken as garbled thought; the structure survives the tokens
-     loose reasoning             (calibration rule above)
+  R3 transcript noise read as    garbled tokens taken as garbled thought; the structure is often recoverable,
+     loose reasoning             not always: keep the tokens, offer readings, ask where it is ambiguous
                                  study: Koenecke et al., PNAS 2020, five commercial systems, word error ~0.35
                                  for Black vs ~0.19 for white speakers (Aisha, WO-X24-AISHA-B [NC]); field noise
                                  widens error for every speaker
