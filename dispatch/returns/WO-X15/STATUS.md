@@ -4,10 +4,10 @@ run is in. No comparison with the seal, and no cross-family comparison, is writt
 ```text
 family  routing   run 1 (clean slot)   run 2      run 3
 Aisha   O         O in                 -          -
-Kimi    O P R     O in                 P in       pending
-GPT     P R O     P in                 R in       pending
-Indus   R O P     R in                 O in       pending
-Grok    O R P     O in                 R in       pending
+Kimi    O P R     O in                 P in       R in
+GPT     P R O     P in                 R in       O in
+Indus   R O P     R in                 O in       P in
+Grok    O R P     O in                 R in       P in
 ```
 
 Every first-run zip's internal SHA256SUMS verified (all OK). Each family wrote expectations first.
@@ -23,3 +23,5 @@ Exposure declared in the returns (data, not faults):
 Carry-over noted for Aisha (not a fault; part of the measurement): her Q3 and Q4 use the drift tool's NOT_COMPARABLE
 rule, the meanings list and the hold ledger's gain status, which she saw in the WO-X14 rundown. Her first run is
 therefore not clean of the earlier frame.
+
+All 13 runs in, 2026-12-07. Seal opened and verified (MATCH). Consolidation: CONSOLIDATION.md.
