@@ -134,3 +134,5 @@ Symbolic trace: one life cycle embedding “the other” as essential, not optio
 ---
 
 2026-12-06 · credential vs applied practice (owner, voice; co-authored): a credential is a threshold, applied practice an integral across a life; compare by the artifact and its outcome, through channels that need no writing, plus breadth across domains. PROPOSED, nothing run. -> `credential_vs_applied_practice.md`
+
+2026-12-07 · when the freight sits (owner yes, after Aisha WO-X12; co-authored): the dock-stall cost list and questions in plain language for drivers, receivers and store staff to check and fill in (who pays, how long until harm, billed or not); no names asked. DRAFT, read by no worker yet. -> `worker_read_dock_stall.md`
