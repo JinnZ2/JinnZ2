@@ -94,10 +94,10 @@ Pettis "overcapacity", English vs Chinese     T4, open  WO-X17 part B (Kimi firs
 WO-X17 returns: X1 section vs sentence    T2        dispatch/returns/WO-X17/RESULTS.md (X1-X5): first
   tag (T2), code vs README (T4), different                  order sorted with this protocol; X4 = an M-row
   Chinese texts (T4), M3 label (T1)                         label used with two meanings
-cold tail: level vs spread (WO-X24 C1)       T5        dispatch/returns/WO-X24/RESULTS.md W1: the first real
-                                                        disagreement left after T1-T4; open
-real disagreements left (T5)                  -         cold tail level vs spread (above); AMOC trend by resolution
-                                                        (WO-X23 Z3)
+cold tail: level vs spread (WO-X24 C1)       T1        dispatch/returns/WO-X24/RESULTS.md W1: first sorted T5
+                                                        (Indus), re-sorted T1 after Kimi (G8): two objects, both
+                                                        true; the open part is a design choice
+real disagreements left (T5)                  -         AMOC trend by resolution (WO-X23 Z3)
 ```
 
 For orders: from the next order on, a principle line reads "a difference between readings goes through
