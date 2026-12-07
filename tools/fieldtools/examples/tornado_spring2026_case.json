@@ -37,10 +37,10 @@
    "recorded_at": "2026-12-07"
   },
   "wind": {
-   "value": "storm moving about 75 mph (her estimate)",
-   "source": "OWNER_VOICE",
-   "confirmed_by": "owner",
-   "settle_by": "NWS warning text gives storm motion (candidate 2026-04-17 warnings: 35 and 45 mph)",
+   "value": "storm moving 75 mph: Gemini, once it could pull it up, read it from the NWS La Crosse alert covering her position (owner, voice 16:20); the cell 'popped up when it wasn't even supposed to be on the radar at that time'",
+   "source": "RECORD",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "the La Crosse warning text for her position and time that day (26 tornado warnings were issued 2026-04-17; the two read so far give 35 and 45 mph); relayed through Gemini, not read here [NC]",
    "recorded_at": "2026-12-07"
   },
   "precipitation_sequence": {
