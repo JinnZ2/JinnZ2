@@ -318,3 +318,7 @@ CLAUDE RESUME, date/time CST
   Z2 (owner's -50 F vs station records: air temperature or wind chill, where read); Z7 (714 vs 214 witnesses);
   matched community hours to clinic/repair/fuel; a pay differential keyed to measured conditions (NONE_FOUND
   anywhere). Kimi's WO-X18 still not in. WO-X20 queue: Aisha-B sourcing and the churn-loop arrows.
+- 2026-12-07 13:34 (Claude): owner, voice: the station table used airports; she delivers to small places in cold
+  pockets (Tower, Embarrass, Minong; Nome named). Selection bias named in field_vs_desk (ME #80). WO-X20 written:
+  cold-pocket co-op stations, road-weather sensors, what a dash reading is, Z7, the churn-loop arrows, Aisha-B
+  sourcing.
