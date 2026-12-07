@@ -2,8 +2,7 @@ WO-X14 · reread the WO-X13 corrections, and the two new tools
 runner: whoever runs it (credit the runner) · addressee: any family that can clone (Indus, Kimi, GPT, Grok) · relay: owner · authenticated: UNKNOWN
 needs: clone of JinnZ2/Mathematic-economics (three refs below) and JinnZ2/JinnZ2; Python 3 stdlib; web for part E
 heads: Mathematic-economics governance-physics                    ad9e1f7a58a7a52c199a2089109dd59dfbae4496
-       Mathematic-economics claude/governance-physics-agreement-drift  origin/claude/governance-physics-agreement-drift
-fbf086cda62f26e0f2f041e032be9549c98f8a4f  (PR #54)
+       Mathematic-economics claude/governance-physics-agreement-drift  fbf086cda62f26e0f2f041e032be9549c98f8a4f  (PR #54)
        Mathematic-economics claude/governance-physics-hold-ledger      a46f4bb86e8d8bd65cca803729bd4a4d37f3e855  (PR #55)
        JinnZ2 main 0d59740c954d1e74cd50f3d0826ebe8508ce3654
        (this order file lands in a commit after that JinnZ2 head; WO-X13 pinned a head without its own order:
