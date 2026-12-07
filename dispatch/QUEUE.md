@@ -346,3 +346,6 @@ CLAUDE RESUME, date/time CST
 - 2026-12-07 14:40 (Claude): owner, voice: public hiring and training subsidies reward training, not retention, and
   flow to large carriers more than regional and small fleets. Added to WO-X22 as part F (programs, recipients by
   size, retention of subsidised hires, a new churn-loop arrow), and to the churn loop as a VOICE arrow.
+- 2026-12-07 14:49 (Claude): WO-X22 Indus and Grok filed and applied (ME #93): pocket 50-year night -56 to -62 F vs
+  airports -39 to -54; no standard sizes a cab. Open: F (training subsidies) and G (casebook sourcing) unanswered so
+  far; GPT and Kimi returns; a second read of Indus's reconciled hazard file.
