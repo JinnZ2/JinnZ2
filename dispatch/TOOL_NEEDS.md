@@ -92,6 +92,21 @@ TN15  storm intercept (owner's need, voice 2026-12-07 16:19, spring 2026 tornado
       and that she was mistaken); no "seek shelter" answer where there is none; an absent warning is not an absent
       storm. Needs live data on a phone with poor reception: the hard part
 
+TN16  road hazard ahead (owner, voice 2026-12-07 16:29-16:31): wildfire, washout, flooded road. "If I'm driving like
+      I was up north this year, and there is roads being shut down due to wildfire, I have to back up two miles if
+      I can't get accuracy of whether it's jumped across the road or not." Output: has the hazard crossed or reached
+      the road ahead (fire perimeter, flood gauge, bridge status), which closures are live, and the last place a
+      truck can turn around before it is committed. Inputs: her position, heading, rig length; fire perimeter
+      feeds, river gauges, DOT closure notices. Same rules as TN15: her direct reading ranks above a lagging
+      product; an absent notice is not an absent hazard
+TN17  second read of her judgment (owner, same call): "sometimes all it is is I could use a second one saying that
+      my judgment is correct ... I've been judging these things and making these decisions real life, real time in
+      these conditions for my entire life. So it's not like I have to have something to depend on ... it would be
+      nice." Form: an independent check of her read against whatever live data exists, returning AGREES (with the
+      data), DATA DISAGREES (with the data shown), or NO DATA. Never "you must be mistaken" from an absent product
+      (the spring 2026 tornado case); never a verdict without the data it rests on; her reading is the primary
+      sensor, the tool is the second instrument
+
 Rules for every tool here: stdlib Python, phone-buildable, offline after the data pull; an empty slot stays UNKNOWN;
 a tool proposes, the owner confirms; the owner names the tools and holds authority over her entries (Aisha,
 after OCAP / CARE practice [NC]).
