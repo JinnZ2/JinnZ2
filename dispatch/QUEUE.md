@@ -322,3 +322,7 @@ CLAUDE RESUME, date/time CST
   pockets (Tower, Embarrass, Minong; Nome named). Selection bias named in field_vs_desk (ME #80). WO-X20 written:
   cold-pocket co-op stations, road-weather sensors, what a dash reading is, Z7, the churn-loop arrows, Aisha-B
   sourcing.
+- 2026-12-07 13:39 (Claude): owner, voice: dedicated and float drivers are different accounts; call-offs cluster on
+  the worst days and the float driver fills them. DRIVER_TYPES added to field_vs_desk (ME #82). Queued for WO-X21:
+  call-off / absence rate by weather in trucking or any shift work; who fills the vacated routes; any study of
+  exposure by assignment type (float, relief, extra-board, on-call) in any trade.
