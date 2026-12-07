@@ -1,0 +1,9 @@
+Grok, WO-X22, as pasted by the owner 2026-12-07 (text, no zip; answered an order without parts F and G):
+Core result: engineering design standards size to the tail (return period, high percentile, or discrete test
+temperature), never to a regional mean or smoothed average. Every averaged baseline used in WO-X19/WO-X20 fails those
+standards when the object being sized is a route rule, sleeper cab, heater, battery reserve, sensor, or driver kit.
+A: ASHRAE 99.6%/99% heating design dry-bulb; ASCE 7 50-year MRI; MIL-STD-810 Method 502 Severe Cold C3 ~ -51 C;
+SAE J1455 discrete test points (commonly -40 C); OEM ratings and ISO 11079 the same logic. B: airports, complete-winter
+filters and MERRA-2 measured the wrong place or statistic; pockets recorded -50 F days and -60 F. C: pocket records at
+or beyond MIL-STD-810 C3; full 99.6% / GEV not recomputed. D: ASHRAE and ASCE update design values; mean winters warmed;
+deep cold remains a design concern. E: repo not present, NONE_FOUND.
