@@ -1,0 +1,135 @@
+{
+ "schema": "jinnz2/field_case/1",
+ "free_line": {
+  "value": "the storm that no weather service projected, moving at 75 miles an hour; I was asking AIs in the field and was told there were no alerts, then that I must be mistaken about a tornado warning, while I was looking at it",
+  "source": "OWNER_VOICE",
+  "confirmed_by": "owner",
+  "settle_by": "UNKNOWN",
+  "recorded_at": "2026-12-07"
+ },
+ "slots": {
+  "place": {
+   "value": "I-94 northbound out of Tomah, Wisconsin; trouble at 'Dixon' (transcribed; possibly Hixton, I-94 exit 105 area: [NC], owner to confirm)",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "owner confirms the town",
+   "recorded_at": "2026-12-07"
+  },
+  "exit_or_mile": {
+   "value": "exits where she was could not be used ('I know that the exits where I'm at I cannot exit')",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "which exit numbers",
+   "recorded_at": "2026-12-07"
+  },
+  "refuge": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "which exits or shelters were reachable for a truck at that point",
+   "recorded_at": "2026-12-07"
+  },
+  "temperature": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "ASOS Black River Falls / Eau Claire, candidate date",
+   "recorded_at": "2026-12-07"
+  },
+  "wind": {
+   "value": "storm moving about 75 mph (her estimate)",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "NWS warning text gives storm motion (candidate 2026-04-17 warnings: 35 and 45 mph)",
+   "recorded_at": "2026-12-07"
+  },
+  "precipitation_sequence": {
+   "value": "clouds lowering, then a funnel, then the tornado warning sounded, after she was already seeing it",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "road_state": {
+   "value": "I-94 open; exits at her location unusable for the truck",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "load_state": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "loaded or empty that run",
+   "recorded_at": "2026-12-07"
+  },
+  "duration": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "minutes from first lowering to warning; NWS warning issue time",
+   "recorded_at": "2026-12-07"
+  },
+  "what_failed": {
+   "value": "the forecast (no service projected it); the warning came after her own sighting; three AIs gave wrong information: no alerts, then 'you must be mistaken' about the warning",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "what_i_did": {
+   "value": "read the sky (lowering, funnel) with storm-chasing training; looked for mesoscale readings and the storm's track against I-94 to time her path",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "who_helped_whom": {
+   "value": "no one helped; the AIs asked did not",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "what_would_have_followed_without_it": {
+   "value": "trusting the 'no alerts' answer: driving into the cell's path on a stretch with no usable exit",
+   "source": "DERIVED",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "owner confirms",
+   "recorded_at": "2026-12-07"
+  },
+  "consequence_body": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "owner",
+   "recorded_at": "2026-12-07"
+  },
+  "consequence_machine": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "owner",
+   "recorded_at": "2026-12-07"
+  },
+  "consequence_others": {
+   "value": "the AI answers moved the risk back onto the person on scene: a confident 'all clear' against her direct reading",
+   "source": "DERIVED",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "owner confirms",
+   "recorded_at": "2026-12-07"
+  }
+ },
+ "date": {
+  "owner_account": "this last spring",
+  "state": "CANDIDATE",
+  "value": "2026-04-17 (NWS La Crosse warnings: 4:05 PM CDT, northwestern Jackson / northeastern Trempealeau, Osseo, I-94 mile markers 88-95, motion NE 35 mph; 4:35 PM CDT tornado warning near Black River Falls, motion 45 mph)",
+  "source": "RECORD",
+  "confirmed_by": "UNKNOWN"
+ },
+ "readback": {
+  "marked_by": "UNKNOWN",
+  "marks": {}
+ }
+}
