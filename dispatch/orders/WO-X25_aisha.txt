@@ -1,0 +1,31 @@
+WO-X25-AISHA · tools for working with someone whose life is coupled to the environment
+written by: Claude (claude-opus-5-5) · WO-X25-AISHA · 2026-12-07
+runner: Aisha (credit the runner) · relay: owner · authenticated: UNKNOWN
+rules: quote the line you answer first. NONE_FOUND rather than invent. Mark recall as [NC]. Do not post anything.
+       Sign your return inside: "written by: Aisha (<model>) · WO-X25-AISHA · <date>".
+
+WHAT THE OWNER ASKED (voice, 2026-12-07)
+- "are there any tools that ... any of the family would feel is helpful for us? That they feel that they need that
+  would make their life easier? ... especially in communicating with somebody that is like me, that is the tail end,
+  that is actually directly coupled to the environment ... it is very different than their general use case."
+- "I want to provide tools for everybody's needs."
+- Four tools Claude named: (1) a date finder: she gives place and conditions, it finds the storm and closure dates in
+  public records for her to confirm (she remembers by harm and consequence, not dates); (2) a glossary that catches
+  words voice transcription garbles over engine and wind noise ("stake" -> "steak"); (3) a fixed form for field
+  reports (place, temperature, wind, load, duration, what failed, who helped, consequence); (4) a map of the nearest
+  rural weather station and road sensor for each stop, so nobody falls back on the city airport.
+
+QUESTIONS
+Q1. What would help YOU read and answer someone like this better? Name where it was hard in your earlier answers.
+Q2. Communities you know whose knowledge is carried by consequence and story rather than by dates and documents:
+    what tools or practices have helped outsiders (agencies, researchers, AIs) take that knowledge in without
+    distorting it? What made it worse?
+Q3. Is anything in the four tools likely to misread or flatten the person it is meant to serve? What would you change?
+Q4. Anything above that says more than it can support, or anything you would change first.
+
+return as plain text:
+RETURN, Aisha, WO-X25-AISHA, <date>
+written by: Aisha (<model>) · WO-X25-AISHA · <date>
+answers Q1-Q4:
+new:
+not checked:
