@@ -54,7 +54,11 @@ TN6  read-back (Aisha), REVISED at the owner's request (voice, 2026-12-07 15:59)
      PARTIAL: TRANSLATED, because no AI carries her culture's language, so a restatement "in her words" can only
      check the English layer and would overpromise. Owner: "if there was an AI that could speak our language,
      culturally, then I suppose yes. But there isn't one." On the revision: "that just seems more honest." Same
-     practice as her tradition's: memorize the physics, not the words. Applies to every tool above
+     practice as her tradition's: memorize the physics, not the words. Applies to every tool above.
+     Owner, voice 16:00, to be noted: this is NOT a fault in any AI's reasoning; "their reasoning is not faulty".
+     At this time no AI generally speaks that language. "Constraint first, absolutely. That is something that we
+     can talk on across any different languages ... physics first, absolutely": constraints and physics are the
+     shared layer the read-back checks on
 ```
 
 From the families (WO-X25; dispatch/returns/WO-X25/RESULTS.md for the full list and where each cost them)
