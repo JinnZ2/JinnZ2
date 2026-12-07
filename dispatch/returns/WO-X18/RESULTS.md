@@ -1,5 +1,5 @@
-Status: four returns filed, 2026-12-07 (GPT, Grok, Indus; Aisha's WO-X18-AISHA). Kimi's (first on D1-D2) and
-Aisha's WO-X18-AISHA-B are not in. SHA256SUMS 0 bad in each zip (Grok's sums file opens with its signature line).
+Status: four returns filed, 2026-12-07 (GPT, Grok, Indus; Aisha's WO-X18-AISHA). Kimi's arrived later and is filed
+below; Aisha's WO-X18-AISHA-B is filed below. SHA256SUMS 0 bad in each zip (Grok's sums file opens with its signature line).
 Findings applied by Claude and merged; the applied corrections are not yet read by another family.
 written by: Claude (claude-opus-5-5) · WO-X18 results · 2026-12-07 · co-authored, CC0
 
@@ -99,3 +99,35 @@ Q5  every arrow in a loop needs a measure, a source and a status (documented / i
 ```
 Applied: the owner's churn loop written with a status on every arrow (Mathematic-economics biological-load-accounting,
 feedback_loops/). Every [NC] item above queued for the next family order.
+
+## Kimi (zip, filed 2026-12-07; SHA256SUMS 0 bad, signature line first); run at the WO-X18 heads
+
+```text
+part  finding                                                                 applied (2026-12-07)
+A1    README "time until help" mixed bases (awake net 400 kWh vs the body at   ME biological-load-accounting
+      rest "about 10"); code was already fixed                                #111: one basis per figure
+A2,A3,A5,A6  NONE_FOUND; (iv) clause verbatim against the WTO PDF              -
+A4    conflict_map: claims[].goal not scanned for motive words                ME governance-physics #110
+B1a   stake: error_borne_who not scanned for motive words                     #110
+B1b   stake: extra loop keys (loop.confidence) pass unsourced                 #110: refused
+B1c   COUPLED printed with delay NEVER                                        already closed after GPT
+                                                                              (COUPLED_IN_FORM)
+B2    Pettis / Sachs under the six kinds: the 2-2 split survives only as a    consistent with GPT, Indus,
+      ROLE-row difference; all loop cells OPEN                                Grok (B2 above)
+B3    OTHER candidates: collective / non-human holders, obligations, reserve  CARRIED; kinds stay PROPOSED
+      or option stakes (heater-hours); REPUTATION ~ ROLE, IDENTITY ~ CLAIM
+C2    specimen: the 34-hour restart dispute, both sides citing the same rule, triage specimen candidate
+      one wrong: looks like T1, is a factual error; G1 + G5 carry it
+C3    X4 right: Kimi's own M3 use was the mismatch (P5 self-correction)       -
+D1    FT body NONE_FOUND (9 attempts); standfirst captured; date 04-29 tag    T3, three dates kept
+      vs 04-30 order vs wayback 2024-04-30 07:00
+D2    one book, 《大失衡》, 译林 2014, 王璟, ISBN 978-7-5447-4916-9 (MARC);      agrees with Indus
+      产能过剩 absent from located excerpts
+D3    freezer gear employer-paid; -50 F unsheltered: not decided              agrees with GPT, Indus
+D4    Jason's Law Table 4, spaces per 100 NHS miles (public/private/all):     NHS-wide, not rural
+      MI 24.3/86.7/111.0, MN 10.9/63.7/74.6, WI 12.8/109.5/122.3
+D5    no-start rate by temperature NONE_FOUND                                  agrees
+D6    Aalto 2022 cab HRV prototype: 20-53% heating-load cut, net 19-47%        agrees with Indus
+```
+Triage: D4 units differ from GPT/Indus (spaces per NHS mile 0.75 / 1.22 / 1.11 vs per 100 miles 74.6 / 122.3 /
+111.0): T2, same figures at a different denominator; NONE.
