@@ -23,7 +23,9 @@ Inputs (JSON):
            "as_of": "2026-12-07"}
   events: [{"id", "date_start", "date_end", "source", "read_depth", "place_tags": [...],
             "features": {"min_temp_f": .., "days": .., "sequence": [...], "wind_gust_mph": ..,
-            "road": [...]}, "text": "..."}]     missing feature = absent key or null = UNKNOWN
+            "road": [...]}, "text": "...", "rejected_by": "owner", "why": "..."}]
+                                        missing feature = absent key or null = UNKNOWN
+          rejected_by: the candidate stays in the output, state REJECTED, sorted after the open ones
 
 usage:
   python3 date_candidate.py rank QUERY.json EVENTS.json
@@ -118,7 +120,14 @@ def rank(query, events):
                      "state": "CANDIDATE",
                      "settle_by": ev.get("settle_by", "owner confirms; or the closure log / station record for "
                                                       "the UNKNOWN conditions listed")})
-    rows.sort(key=lambda r: -r["score"])
+    for r, ev in zip(rows, events):
+        # an owner's rejection is a confirmation in the other direction: kept and shown, never re-ranked above
+        # the open candidates (tornado case, WO-X26 test: 2026-04-17 scored first after the owner had ruled it out)
+        if ev.get("rejected_by"):
+            r["state"] = "REJECTED"
+            r["rejected_by"] = ev["rejected_by"]
+            r["why"] = ev.get("why", UNKNOWN)
+    rows.sort(key=lambda r: (r["state"] == "REJECTED", -r["score"]))
     return rows
 
 

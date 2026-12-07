@@ -1,0 +1,94 @@
+{
+ "query": {
+  "place_tags": [
+   "I-94 MM 108-113",
+   "Hixton",
+   "Jackson County WI",
+   "Black River Falls"
+  ],
+  "conditions": {},
+  "consequence_terms": [
+   "hail",
+   "tornado",
+   "flood"
+  ],
+  "time_hint_days_ago": 230,
+  "time_tolerance_days": 90,
+  "as_of": "2026-12-07",
+  "_not_scorable_by_this_tool": {
+   "storm_motion_mph": "75 or 70 something (owner)",
+   "light": "not dark yet (owner)",
+   "warning_type": "tornado warning + severe thunderstorm warning (owner)",
+   "forecast": "nothing expected for our region (owner)",
+   "origin": "began around Winona MN (owner)"
+  },
+  "written_by": "Claude (claude-opus-5-5) \u00b7 TN1 test on WO-X26 \u00b7 2026-12-07 \u00b7 co-authored, CC0",
+  "_time_hint_basis": "her phrase 'this last spring': mid-spring 2026 (about 2026-04-21), tolerance about one season; set from her phrase, not from any candidate"
+ },
+ "candidates": [
+  {
+   "id": "2026-05-17 23:29 CDT",
+   "date": "2026-05-17..2026-05-18",
+   "score": 6.71,
+   "matched": [
+    "place",
+    "consequence:hail"
+   ],
+   "mismatched": [],
+   "unknown": [],
+   "notes": [
+    "consequence 'tornado' not in this source's text (absence in a text is not a mismatch)",
+    "consequence 'flood' not in this source's text (absence in a text is not a mismatch)",
+    "204 days before as_of vs hint 230 (off 26; scored, not filtered)"
+   ],
+   "source": "NWS ARX SVR #75, IEM 202605180429-KARX-WUUS53-SVRARX (Kimi WO-X26 A)",
+   "read_depth": "FULL_TEXT",
+   "state": "CANDIDATE",
+   "settle_by": "owner confirms; motion 45 mph vs her 75; issued 11:29 PM, 3 h after sunset, vs her 'not dark yet'"
+  },
+  {
+   "id": "2026-05-15 evening",
+   "date": "2026-05-15..2026-05-16",
+   "score": 2.23,
+   "matched": [
+    "consequence:tornado"
+   ],
+   "mismatched": [
+    "place"
+   ],
+   "unknown": [],
+   "notes": [
+    "consequence 'hail' not in this source's text (absence in a text is not a mismatch)",
+    "consequence 'flood' not in this source's text (absence in a text is not a mismatch)",
+    "206 days before as_of vs hint 230 (off 24; scored, not filtered)"
+   ],
+   "source": "ARX SVR 62-69, TOR 37-38 (Kimi WO-X26 A)",
+   "read_depth": "FULL_TEXT",
+   "state": "CANDIDATE",
+   "settle_by": "no corridor county covered"
+  },
+  {
+   "id": "2026-04-17",
+   "date": "2026-04-17..2026-04-17",
+   "score": 6.96,
+   "matched": [
+    "place",
+    "consequence:tornado"
+   ],
+   "mismatched": [],
+   "unknown": [],
+   "notes": [
+    "consequence 'hail' not in this source's text (absence in a text is not a mismatch)",
+    "consequence 'flood' not in this source's text (absence in a text is not a mismatch)",
+    "234 days before as_of vs hint 230 (off 4; scored, not filtered)"
+   ],
+   "source": "NWS ARX 3:07 PM warning; Wikipedia tornado list (case file rejected_candidates)",
+   "read_depth": "CARRIED",
+   "state": "REJECTED",
+   "settle_by": "REJECTED by the owner: forecast outbreak",
+   "rejected_by": "owner (voice 2026-12-07 16:26)",
+   "why": "a forecast outbreak she knew to watch for; hers was not forecast"
+  }
+ ],
+ "rule": "ranked set; the owner confirms; a record date never overwrites her account"
+}
