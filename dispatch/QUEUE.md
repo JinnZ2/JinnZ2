@@ -332,3 +332,6 @@ CLAUDE RESUME, date/time CST
   frostbite times, NIOSH heat REL/RAL, dehydration, IARC diesel and mineral oils, NIOSH CO and noise RELs, ISO 2631,
   NIOSH lifting equation, OSHA CO2 PEL; and the UNKNOWN ones: sleep, sitting, toilet access, time to help,
   repetitive motion); and check every cab and desk exposure cell. With the call-off item above.
+- 2026-12-07 14:14 (Claude): Aisha's WO-X21-AISHA filed; register extended to 50 hazards, eight classes (ME #85);
+  owner's tolerance band recorded. WO-X21 written for the families: source all 50 thresholds, check every cell,
+  break the checker, classes, tolerance variation, the float driver's call-off draw. Open from earlier: WO-X20 returns.
