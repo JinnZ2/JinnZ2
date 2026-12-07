@@ -1,0 +1,29 @@
+WO-X13-AISHA · governance: the trade bottleneck and a way to compare experts
+runner: Aisha (credit the runner) · relay: owner · authenticated: UNKNOWN
+rules: quote the line you answer first. NONE_FOUND rather than invent. Mark recall as [NC]. Do not post anything.
+
+WHAT WE DID (2026-12-07)
+1. A map of where trade policy queues, every country on the same fields (role, capacity, load, clock, wait, owner):
+   US trade office staff 186 -> 230 with one 60-country tariff case in about four months; 324,284 steel and aluminum
+   exclusion requests, 143 days on average when anyone objected; China's rare-earth licences, 45-day window, months
+   observed, "small licensing team"; the WTO appeal body with no judges since 2019 (the US blocked appointments).
+   The loop: measure -> counter-measure, each turn loading the same few offices, with no working place to settle it.
+   Proposed fixes, same for every side: staff each queue to its load; a named owner and a clock on every request;
+   stable terms; a dispute path every party is in; count goods and days stopped, not only money.
+2. A tool being designed: put two experts of similar standing side by side (Pettis and Sachs on China). Where they
+   differ, is it a different definition, different data, a different time or scope, or does it line up with a
+   recorded stake (funders, affiliations, disclosed holdings)? Track record over credentials: did past calls hold?
+
+QUESTIONS
+Q1. Whose costs and whose knowledge are missing from the trade map (workers at ports and docks, communities near
+    factories on both sides, people who buy the goods)?
+Q2. The expert comparison: who is never put side by side because they lack the credential? How would you add them?
+Q3. Is "a recorded stake" fair, or can it be turned against people (e.g. anyone with a pension "has a position")?
+Q4. Anything that says more than it can support, or anything you would change first.
+
+return as plain text:
+RETURN, Aisha, WO-X13-AISHA, <date>
+model:
+answers Q1-Q4:
+new:
+not checked:
