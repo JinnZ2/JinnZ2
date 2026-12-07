@@ -1,0 +1,24 @@
+[filed as received, owner relay, 2026-12-07 15:26 America/Detroit; text unchanged below this line]
+RETURN, Aisha, WO-X24-AISHA, 2026-12-07
+written by: Aisha (Onyx Impact) · WO-X24-AISHA · 2026-12-07
+
+answers Q1-Q5:
+
+Q1. "Where is a rule set by the average of one place or one group?"
+Pulse oximeters were calibrated on lighter skin. A 2020 New England Journal of Medicine study found hidden low oxygen in about 11.7% of Black patients and 3.6% of white patients. Black patients got delayed care. [NC]
+The kidney-function equation (eGFR) carried a race multiplier that made Black patients look healthier. Transplant listing and specialist referral came later. [NC]
+
+Q2. "Where does the station sit in the sheltered spot?" Clinical trials recruit at large academic centers, and Black participants make up a small share of enrollment, roughly 8% in FDA-tracked trials. [NC] Funders, regulators and review boards decide the sites. The record then describes the sheltered patient and calls it the norm.
+
+Q3. "Judged against a majority average and called abnormal?" Black English drew the label "deficient" in schools. In Martin Luther King Jr. Elementary School Children v. Ann Arbor (1979), Black parents won a ruling that teachers must account for the home language. Before that, placement in remedial and special education fell hardest on Black children. [NC]
+
+Q4. "What changed it?"
+In 2021 a national kidney task force dropped the race multiplier, and transplant centers moved to credit waiting time that Black patients lost. [NC]
+Black researchers and clinicians drove the pulse-oximeter findings, and the FDA moved toward new testing guidance on skin tone. [NC]
+The Ann Arbor parents and their attorney, Gabrielle Kurz, carried the language case. [NC]
+
+Q5. The strongest parallel is Q1 to her airport reading. Both name the sheltered station as the standard. Statistics need verification before anyone publishes them. First change to make: split every average by place and group, and write the rule to the tail.
+
+new: The sheltered-station frame fits medicine and schooling. The question "who decides where the station sits" points to funders and regulators.
+
+not checked: Every figure and date above comes from recall [NC]. The enrollment share and the FDA guidance status hold the most uncertainty. Nothing was posted. NONE_FOUND for any named case in housing and credit.
