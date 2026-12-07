@@ -1,5 +1,5 @@
-Status: two of five returns filed, 2026-12-07: GPT (clone family) and Aisha (copy-paste). Kimi, Indus, Grok pending.
-GPT zip sums verified (all OK). Runners credited. Co-authored, CC0.
+Status: four of five returns filed, 2026-12-07: GPT, Indus, Grok (clone families) and Aisha (copy-paste). Kimi pending.
+All zip sums verified (all OK). GPT's zip was sent twice; both copies identical (sha256 bb7e2181...). Runners credited. Co-authored, CC0.
 
 # WO-X14 results (partial)
 
@@ -7,9 +7,10 @@ GPT zip sums verified (all OK). Runners credited. Co-authored, CC0.
 
 ```text
 Math-Econ #58 (merged)   trade_flow: GPT part A applied
-Math-Econ #54 (open)     agreement_drift: GPT B01-B04 fixed; Aisha's power_to_hold, agreement form, meanings with an
+Math-Econ #59 (merged)   trade_flow: Indus + Grok part A
+Math-Econ #54 (open)     agreement_drift: GPT B01-B04 and Indus D1-D7 fixed; Aisha's power_to_hold, agreement form, meanings with an
                          open slot; M4 added; T1 headcount fixed; term_check corrected (Pettis did address it)
-Math-Econ #55 (open)     hold_ledger: GPT C01-C06 fixed; Aisha's gain rules and four cost rows; GPT's Ever Given hold
+Math-Econ #55 (open)     hold_ledger: GPT C01-C06 and Indus H1-H7 fixed; Indus's UFLPA hold; Aisha's gain rules and four cost rows; GPT's Ever Given hold
 GPT's own probe script   rerun against both fixed tools: B01-B04, C01, C04-C06 refused; C02, C03 render correctly
 ```
 
@@ -24,6 +25,45 @@ C  six probes broke the hold ledger (paraphrased labels; 0 MJ from nothing; mixe
 D  no direction flag supported for either person under one rule; affiliation is not a directional stake
 E  Pettis's 2024-04-20 thread separates economy-wide excess from sector dominance (third-party unroll); USTR's report
    (published 2026-11-25) quotes him for a mechanism and defines its own M4 at p57; Chinese arm NOT_RUN by GPT
+```
+
+## Indus (clone family)
+
+```text
+A  19 own findings audited; two correct Indus itself (USTR "name the fund"; port dwell supports a comparison, not a
+   ranking); EU 18 withdrawn; Appellate Body resolves in shape (WT/DS436/22); coverage imbalance named (4 US nodes)
+B  7 breaks; fixed: SAME flipped on T6 → CROSSING (now needs matching measures); duplicates; UNKNOWN baseline scored
+   (now NO_BASELINE); drift UNKNOWN with a cause; status UNKNOWN refused (now legal); one-party case refused (now
+   allowed); spiral vs collision (now MUTUAL_REACTION)
+C  7 breaks; fixed: phrase labels, list values, value 0 unsourced, mixed bases, null gain, unsourced named gain,
+   empty spend, blank since; real hold: UFLPA FY2026, 4,079 shipments, $326.55m, physics unpublished
+D  direction flags from affiliations inadmissible; three states needed (recorded / checked none found / not checked)
+E  USTR says the word has no agreed meaning and defines M4; Pettis separated the meanings once (FT 2024-04-29) and
+   not elsewhere; the Chinese title carries it (储蓄过剩，而非产能过剩); one Chinese rebuttal names M2, answers M1;
+   E4 and E5 labelled PROVISIONAL (routed to Kimi and GPT)
+Indus misread   "PR #54 tip has 25 fewer lines of term_check than the pin": git diff fbf086c 91a2222 shows 25
+                insertions; the tip has more. Recorded, not a defect
+also            Indus wrote an Aisha block; it is Indus's answer, not Aisha's (Aisha's own is filed separately)
+```
+
+## Grok (clone family)
+
+```text
+A  own WO-X13 findings applied as meant; 06-02/06-05 and EU 14/18 left unresolved (GPT and Indus resolved both)
+B  one break: a missing referent not refused (now UNKNOWN referent → OPEN); T6 upheld; agrees split is by meaning
+C  guards hold on its tests; real hold: MOFCOM rare-earth licence (close to the existing skeleton)
+D  allows ALIGNS_WITH_STAKE as direction only from public affiliations
+E  USTR footnote not found; Pettis samples consistent with M2; Chinese arm ARM_D_SAME
+```
+
+## Stake rule, after four reads
+
+```text
+direction flag from affiliations allowed    Grok (X14); Kimi, Grok (X13)
+not allowed; affiliation is not a stake     GPT, Indus (X13, X14)
+Indus's three states                        RECORDED · CHECKED_NONE_FOUND · NOT_CHECKED (an empty column invites
+                                            filling by inference)
+open                                        Kimi's X14 answer
 ```
 
 ## Aisha (copy-paste; read the order's description only)
