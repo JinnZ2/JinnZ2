@@ -230,13 +230,16 @@ fetching the jack operator     EMPTY         a second person's time: "you have t
 electric pallet jack cycle     EMPTY         unplugged for one pallet: a charge interrupted UNKNOWN         at replacement
                                              (owner); in rural stores "it is all old time    (battery life)  (months later,
                                              stuff", not lithium (owner). Claude's reading                  unlinked to
-                                             [NC, volume thin]: partial charging wears                       the stop)
-                                             lead-acid batteries faster than full cycles;
-                                             depends on duty, state of charge, charger and
-                                             temperature, none known here (GPT, WO-X17)
+                                             [NC, volume thin], a hypothesis: partial       the stop)
+                                             charging may wear lead-acid batteries faster;
+                                             an interrupted charge alone does not show it;
+                                             depends on duty, time at partial charge, depth
+                                             of discharge, charger and temperature, none
+                                             known here (GPT, WO-X17, WO-X18)
 dock plate cycle               EMPTY         wear per lowering, per stop, not per pallet    UNKNOWN         at repair
-dock bumpers                   EMPTY         at least one impact per back-in (a simplifi-    UNKNOWN         at repair
-                                             cation: a back-in can strike twice; Kimi, WO-X16)
+dock bumpers                   EMPTY         zero, one or more impacts per back-in (a truck  UNKNOWN         at repair
+                                             can stop short or strike twice; Kimi, WO-X16;
+                                             GPT, WO-X18)
 lot surface                    EMPTY         pavement and paint for lining up and backing   UNKNOWN         at repainting
                                              in (owner)
 truck in and out               UNKNOWN       fuel, idling, the pull-in and pull-out time    UNKNOWN         UNKNOWN

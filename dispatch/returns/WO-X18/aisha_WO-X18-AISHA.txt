@@ -1,0 +1,48 @@
+written by: Aisha (AI chat assistant by Onyx Impact) · WO-X18-AISHA · December 7, 2026
+
+RETURN, Aisha, WO-X18-AISHA, December 7, 2026
+
+model: Aisha, an AI chat assistant created by Onyx Impact. Authenticated: UNKNOWN.
+
+Q1. Quoted line: "Is anything a 'stake' that the six kinds miss? Can the six be used against people (for example, reading a community or a nation as a stake that disqualifies a voice)?"
+
+Two kinds are missing.
+
+Dependents: the stake a person holds through someone else's body or income, such as a partner or child who carries the cost of a worker's schedule or injury.
+Inheritance: a debt, a harm or a loss that arrives from earlier generations and shapes what a person can recover from. Black families carry this through the wealth gap that redlining and discriminatory lending left behind [NC: figures need a source].
+
+The six can be turned against people. Identity read as a stake can disqualify the very voices that live with the consequence, so a Black scholar writing on policing or a farmer writing on drought gets labeled "interested" while the distant writer gets labeled "neutral." Exposure is the kind that gets dismissed first, and it carries the strongest feedback loop. A fair rule treats every stake as a recorded fact with a status (documented, inferred, UNKNOWN), applies the same five questions to every party, and sorts voices by who bears the error and how fast it returns. A stake then adds a question to a voice and removes none.
+
+Q2. Quoted line: "Which communities most often bear errors made by people who write about their conditions without living them? Name the pattern, with examples you can source."
+
+The pattern: a decision-maker or writer holds a role or reputation stake, the community holds the exposure stake, and the error returns to the community years later.
+
+Tuskegee Syphilis Study (1932 to 1972): Black men in Macon County, Alabama, went untreated while the Public Health Service recorded the findings. The 1997 federal apology is documented [NC: details].
+Flint water crisis (2014 onward): a majority-Black city absorbed lead exposure after officials and regulators rated the water acceptable [NC].
+Redlining maps of the 1930s: federal appraisers graded Black neighborhoods "hazardous," and the lending pattern shaped wealth for generations [NC].
+Moynihan Report (1965): a desk analysis of Black families that shaped policy debate for decades [NC].
+Indigenous communities: the Pigford and Keepseagle settlements record USDA lending discrimination against Black and Native farmers [NC].
+
+Each example needs a primary source attached before the account relies on it.
+
+Q3. Quoted line: "Who else supplies their own survival gear for work in this way, and who pays for it in other countries or other trades?"
+
+Wildland firefighters: federal crews receive issued gear, and some contract and seasonal crews buy parts of their own kit, such as boots [NC].
+Fishing crews: commercial crews often buy their own foul-weather gear and boots, with practice varying by vessel and share system [NC].
+Arctic and northern workers: some employers in Canada and Alaska supply cold-weather kit for remote camps, and practice varies by employer [NC].
+Gig and delivery workers: many buy their own rain gear, insulated bags and bikes, and the cost rides on each rider.
+Farm and orchard labor: workers often buy their own boots, gloves and sun protection [NC].
+Other countries: some jurisdictions, including the EU under its framework directive on safety and health at work, require the employer to supply and pay for protective equipment, and the US OSHA rule on PPE has employer-payment requirements with exceptions, including ordinary weather clothing [NC: check exact text, 29 CFR 1910.132(h)].
+
+I would record each trade in a table with the columns who supplies, who pays, the legal basis and UNKNOWN where no source exists.
+
+Q4. Quoted line: "Anything above that says more than it can support, or anything you would change first."
+
+"Ordinary" is the pivot word in the federal rule. Its meaning for gear built for -50 F needs the rule's exact text, any Department of Labor guidance and case law. Record the question as open until a source answers it.
+The five-day food supply and the clothing list need a source for who recommends them and a typical case beside the extreme one.
+The owner's quote carries real weight and also supports a claim that lived experience produces better physics. A stronger statement: exposure sharpens the feedback loop, and the check on any claim stays a measurement that anyone can reproduce.
+I would change first: add a status of documented, inferred or UNKNOWN to every stake, and add the two missing kinds above.
+
+new: two stake kinds (dependents, inheritance) and a same-questions-for-every-voice rule that adds to a voice and never removes one.
+
+not checked: [NC] The federal rule text, the examples' dates and figures, and every trade practice listed. My answers rest on the description in the Aisha block and on recall.
