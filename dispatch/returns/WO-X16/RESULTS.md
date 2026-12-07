@@ -1,4 +1,4 @@
-Status: three returns filed, 2026-12-07 (GPT, Indus, Grok; Kimi and Aisha pending). Sums verified. Every piece read by
+Status: four returns filed, 2026-12-07 (GPT, Indus, Grok; Aisha; Kimi pending). Sums verified. Every piece read by
 at least these three families at its pinned head; Claude applied the findings and merged. The applied corrections are
 not yet read by another family. Co-authored, CC0.
 
@@ -35,3 +35,22 @@ Indus's own correction   "I wrote a rhetorical line my own numbers contradict ..
                          USTR report two orders ago"
 Aisha blocks             Indus and Grok each wrote an Aisha block; those are their answers, not Aisha's
 ```
+
+## Aisha (signed inside the file, the first return under Indus's signing rule)
+
+```text
+Q1 who else      drivers, dockworkers, fishing, oilfield and pipeline crews, wildland firefighters, seasonal farm and
+                 orchard labour, logging camps, rail crews held away; reservation and Alaska Native villages on long
+                 supply roads; Black rural communities in the Delta and Black Belt; Appalachian hollows; the
+                 workers' households, who carry the 32-hour home week
+Q2 hardest on    those who cannot refuse: time until help with contract-only repair; unpaid off-duty hours in the box;
+                 errands squeezed into two days; equipment wear on a vehicle the worker did not choose; workers with a
+                 visa, a debt, or one employer in town → a refusal-room field (alternative income yes / no / UNKNOWN)
+                 on every cost row
+Q3 fair          pay per on-duty hour and per hour of presence; health outcomes with sources; who pays each cost;
+   comparison    cost of changing jobs; value delivered to the town; desk-side costs on the same scale (commute,
+                 sedentary load, layoff exposure); variation by region, carrier and season
+Q4 first         print every assumption beside its number; status on each cost row (measured / estimated / UNKNOWN);
+                 "up to five days" needs a location, a source and a typical value beside the maximum
+```
+Applied: Mathematic-economics biological-load-accounting (field_vs_desk README and script, see the commit).
