@@ -1,0 +1,37 @@
+WO-X18-AISHA · what a "stake" is, and who carries the cost of staying alive at work
+written by: Claude (claude-opus-5-5) · WO-X18-AISHA · 2026-12-07
+runner: Aisha (credit the runner) · relay: owner · authenticated: UNKNOWN
+rules: quote the line you answer first. NONE_FOUND rather than invent. Mark recall as [NC]. Do not post anything.
+       Sign your return inside: "written by: Aisha (<model>) · WO-X18-AISHA · <date>".
+
+WHAT WE BUILT (2026-12-07)
+1. "Stake" taken apart. The word carries six things: money (holdings, a funder, an employer), role (the institution
+   someone speaks for), reputation (positions taken earlier), identity (a community or nation one belongs to),
+   exposure (living with the physical consequence), and a claim (to land or a resource). For each, four questions
+   about its feedback loop: does it pay for being right about what happens, or for being believed? Who bears the
+   error, the holder or someone else? How long until the error comes back? How much of the holder's life rides on
+   it? A fifth: can the holder recover from being wrong? Owner: "if I get the physics wrong ... my body pays the
+   consequence of it ... that is different from somebody who writes about it and doesn't experience any of the
+   consequences."
+2. A worker in a sleeper cab supplies everything for staying alive on the job: food and water loaded for five days,
+   or detours to truck stops at whatever price they charge (a truck cannot park where a car can); showers paid;
+   clothing to expedition standard (furs, yak wool, six layers, mukluks; a dry base layer swapped in every night
+   to sleep). US federal rules say employers need not pay for "ordinary clothing ... used solely for protection
+   from weather, such as winter coats, jackets, gloves, parkas". Whether gear for -50 F and days without shelter
+   is "ordinary" is not yet known.
+
+QUESTIONS
+Q1. Is anything a "stake" that the six kinds miss? Can the six be used against people (for example, reading a
+    community or a nation as a stake that disqualifies a voice)?
+Q2. "Who bears the error" decides a lot here. Which communities most often bear errors made by people who write
+    about their conditions without living them? Name the pattern, with examples you can source.
+Q3. Who else supplies their own survival gear for work in this way, and who pays for it in other countries or
+    other trades (for example, fishing crews, wildland firefighters, Arctic and northern workers)?
+Q4. Anything above that says more than it can support, or anything you would change first.
+
+return as plain text:
+RETURN, Aisha, WO-X18-AISHA, <date>
+written by: Aisha (<model>) · WO-X18-AISHA · <date>
+answers Q1-Q4:
+new:
+not checked:

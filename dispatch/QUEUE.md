@@ -284,3 +284,7 @@ CLAUDE RESUME, date/time CST
   the triage: X1-X5, no T5 residue. Open for the next order: read the X17 corrections; the stake tool (#66) on the
   WO-X13/X14 part D question; the triage protocol (#184) itself; FT中文网 2024-04-30 body; Aisha's own WO-X17 copy
   (Indus wrote an Aisha-form answer; Aisha's is not in).
+- 2026-12-07 12:22 (Claude): WO-X18 written (dispatch/orders/WO-X18.md, WO-X18_aisha.txt): A reread of the WO-X17
+  corrections and today's field record; B stake tool, and the Pettis / Sachs stake question rerun with it; C the
+  triage tested; D named unknowns (FT中文网 2024 body and the Chinese Great Rebalancing, Kimi first; OSHA "ordinary
+  clothing" for extreme cold; truck-stop prices and parking; cold sensor no-start rates; heat-recovery ventilation).
