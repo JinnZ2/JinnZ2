@@ -80,6 +80,18 @@ F  public money for hiring and training vs retention (owner, voice 14:40: "large
    F4  put it on the churn loop (ME biological_load/feedback_loops/): a new arrow "public training money -> hiring
        and training -> turnover", with a status (DOCUMENTED / INFERRED / VOICE / UNKNOWN) and who holds each link.
        No motive (P9): the arrow records what the program pays for and what it does not measure
+G  the casebook of coarse baselines (ME biological_load/coarse_baselines/CASES.md): source cases 2 and 3
+   G1  Driftless Area, Wisconsin: the floods of August 2007, June 2008 and August 2018; the return period each gauge
+       assigned (and from which record); the Coon Creek watershed dam failures of August 2018: which dams, who built
+       and rates them (owner: the Army Corps holds records; Claude's recall: USDA NRCS/SCS PL-566 dams [NC]), their
+       design storm and the year of the rainfall statistics behind it, the investigations into why they failed, and
+       what NOAA Atlas 14 (2013) and any later update changed for that area
+   G2  is "three 500-year floods in about a decade" consistent with chance across a region of many gauges, or not?
+       Compute it, with the number of gauges and the record lengths stated
+   G3  AMOC: coarse vs eddy-resolving model results, RAPID array observations since 2004, and the strongest published
+       statements on both sides of whether it is slowing; no verdict beyond what the sources support
+   G4  any other engineering failure traced to a design value set on a coarse or stationary record (the case, the
+       scale used, the scale of the hazard)
 deliver: ONE downloadable file, WO-X22_<runner>.zip: return.md, expectations.md, scripts and outputs as .txt,
          standard excerpts with locators as .txt, SHA256SUMS. Every file signed inside.
 return:
@@ -87,7 +99,7 @@ RETURN, <runner>, WO-X22, <date>
 written by: <runner> (<model>) · WO-X22 · <date>
 runner / addressee / model / relay / authenticated:
 heads:          SHAs read · MATCH/MISMATCH
-A..F:           expected · got · finding or NONE_FOUND
+A..G:           expected · got · finding or NONE_FOUND
 triage rows:    each difference you met (P8)
 new:
 not checked:
