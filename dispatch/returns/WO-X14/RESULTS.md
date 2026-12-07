@@ -1,6 +1,5 @@
-Status: five returns filed, 2026-12-07: GPT, Indus, Grok (clone families), Aisha (copy-paste), and Kimi's fixcheck of
-the corrected tools. Kimi's own WO-X14 return (its B1-B3, C1-C4 breaks and parts A, D, E) is referenced in the
-fixcheck and was not received here: NOT_FILED.
+Status: all returns filed, 2026-12-07: GPT, Indus, Grok, Kimi (clone families), Aisha (copy-paste), and Kimi's
+fixcheck of the corrected tools (it arrived before Kimi's main return).
 All zip sums verified (all OK). GPT's zip was sent twice; both copies identical (sha256 bb7e2181...). Runners credited. Co-authored, CC0.
 
 # WO-X14 results (partial)
@@ -10,6 +9,7 @@ All zip sums verified (all OK). GPT's zip was sent twice; both copies identical 
 ```text
 Math-Econ #58 (merged)   trade_flow: GPT part A applied
 Math-Econ #59 (merged)   trade_flow: Indus + Grok part A
+Math-Econ #60 (merged)   trade_flow: Kimi part A; EU 18 restored as the WTO ceiling; Kimi's filled hold
 Math-Econ #54 (open)     agreement_drift: GPT B01-B04 and Indus D1-D7 fixed; Aisha's power_to_hold, agreement form, meanings with an
                          open slot; M4 added; T1 headcount fixed; term_check corrected (Pettis did address it)
 Math-Econ #55 (open)     hold_ledger: GPT C01-C06 and Indus H1-H7 fixed; Indus's UFLPA hold; Aisha's gain rules and four cost rows; GPT's Ever Given hold
@@ -72,14 +72,34 @@ schema note                             gain rows now need status and own_cost; 
 Merge: Math-Econ #55 (hold ledger) merged on Kimi's run of its exact tip. #54 (drift) stays open: its last two
 commits (read_depth) are unread by another family.
 
-## Stake rule, after four reads
+## Kimi (main return)
 
 ```text
-direction flag from affiliations allowed    Grok (X14); Kimi, Grok (X13)
+A  8 of 9 own findings applied as meant; its "232 inclusions terminated April 2026" not adopted (kept in conflict);
+   GPT's $127.7bn verified (second family); conflicts: 06-02 / 06-05 / 07-28 = three Federal Register events;
+   EU 14 vs 18 = EU limit vs WTO ADA Art. 5.10 ceiling, both true → Claude had removed 18 after GPT: half wrong,
+   restored with its level (Math-Econ #60); Appellate Body: two members out 2019-12-10, last 2020-11-30
+B  three breaks (missing referent → CROSSING; duplicates; PRIMARY_TEXT refused): all fixed, B3 after the fixcheck
+C  four breaks (garnished labels; empty spend; negative values cancel; named gain reads as blame): all fixed;
+   filled magnets hold added
+D  stake rule: a standing verifiable relationship is a stake; platforming or reception is amplification, not a stake;
+   direction only; MIXED recorded. Self-corrects its WO-X13 Sachs flag (Chinese state media = amplification)
+E  USTR Sec. I.2 states its meaning and sets M1 aside; cites Pettis (fns. 112, 129, 135, 136) without marking that his
+   is M2; his one concept arrives in Chinese as three words (生产过剩, 过剩产能, 生产和消费的失衡); 产能过剩 not his
+   carrier in Kimi's texts (conflicts with Indus's 2009 FT中文网 find; kept); the one Chinese rebuttal located
+   answers at M3; his transfer mechanism unanswered
+```
+
+## Stake rule, after five reads
+
+```text
+direction flag allowed                      Grok (X14, from affiliations); Kimi (X14, from standing relationships
+                                            only; platforming excluded; MIXED where affiliations point both ways)
 not allowed; affiliation is not a stake     GPT, Indus (X13, X14)
 Indus's three states                        RECORDED · CHECKED_NONE_FOUND · NOT_CHECKED (an empty column invites
                                             filling by inference)
-open                                        Kimi's X14 answer (not received; fixcheck does not address it)
+still split                                 two allow a direction flag (Grok, Kimi), two refuse it (GPT, Indus); all
+                                            four agree: no motive, the same test for both people, funders UNKNOWN
 ```
 
 ## Aisha (copy-paste; read the order's description only)
