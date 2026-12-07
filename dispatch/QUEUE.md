@@ -314,3 +314,7 @@ CLAUDE RESUME, date/time CST
   boarding-school reports; Flint task force; highway displacement in Detroit and Miami; crash rate by driver
   experience); the arrows of the churn loop (feedback_loops/churn_loop.json), each to documented or UNKNOWN; a
   Hmong and a Somali case only from a source or from community members. Kimi's WO-X18 still pending.
+- 2026-12-07 13:28 (Claude): WO-X19 family returns filed (GPT, Kimi, Grok, Indus); applied in Math-Econ #79. Open:
+  Z2 (owner's -50 F vs station records: air temperature or wind chill, where read); Z7 (714 vs 214 witnesses);
+  matched community hours to clinic/repair/fuel; a pay differential keyed to measured conditions (NONE_FOUND
+  anywhere). Kimi's WO-X18 still not in. WO-X20 queue: Aisha-B sourcing and the churn-loop arrows.
