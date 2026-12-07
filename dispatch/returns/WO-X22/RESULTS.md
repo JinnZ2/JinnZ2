@@ -18,3 +18,18 @@ E  the two threshold files differ on 40 of 50 rows by vocabulary, not evidence; 
 F, G  not answered in these two returns; open for GPT and Kimi
 ```
 Triage: none between Indus and Grok on A-D (same direction; Grok without computation). T5: none.
+
+## GPT and Grok (zip), filed after; Indus's second upload was byte-identical to its first
+```text
+A  GPT: Tower -60 F (-51 C) is 11 C below SAE J1455's -40 C electronics floor and below a catalogue heater's operating
+   floor; J1455 lets the measured local temperature replace its table. "Design to the tail" right for sizing, too
+   broad as a universal claim (AASHTO classifies on averages; ASHRAE's percentile leaves hours outside)
+B  GPT's rows agree with Indus's; GPT names its own airport and filter rows; no Kimi/Indus/Grok numbers re-read
+C  GPT return levels (cold-year blocks): 50-yr Tower -54.5 ... Babbitt -58.9; airports -37 to -51. Indus 2-6 F colder
+   (T2: block and fit). Minong 0.9 F warmer than Hayward matched (dissent kept). An all-year fit inflates the tail
+   (Babbitt -100 F): the opposite error to the complete-winter filter
+D  GPT: cold extremes warming, faster than the winter mean since 1980 (IPCC AR6, Blackport & Fyfe 2024) vs Indus: the
+   cold tail nearly unchanged. OPEN, T5 candidate; both kept. 1-in-100 in 30 years = 26%
+E  GPT reconcile of 51 rows (candidate); H3 cell read corrected; H39 FMCSA 30-minute break; H51 supplier mixed
+F, G  unanswered by all four returns in; the families appear to have run the order before F and G were added
+```
