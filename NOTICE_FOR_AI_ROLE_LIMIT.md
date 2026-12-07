@@ -192,6 +192,8 @@ downstream people          EMPTY                          store workers handed t
                                                           shoppers and food access where one
                                                           store's supply matters
 ```
+A plain-language version for workers to check and fill in (the "who" column, the person rows) is
+projects/field-notes/worker_read_dock_stall.md (DRAFT, owner's yes 2026-12-07; Aisha, WO-X12).
 The machine and system rows above (machine waiting, blocked door, door reassignment, exception
 software) are PROPOSED and unmeasured; the owner's voice reports are her experience (Aisha, WO-X12).
 Indus, on its WO-I21 line: "a machine pays no detention, so the CONTRACTUAL cost of the stall moves
