@@ -1,4 +1,4 @@
-Status: four returns filed, 2026-12-07 (GPT, Indus, Grok; Aisha; Kimi pending). Sums verified. Every piece read by
+Status: five returns filed, 2026-12-07 (GPT, Indus, Grok; Aisha; Kimi). Sums verified. Every piece read by
 at least these three families at its pinned head; Claude applied the findings and merged. The applied corrections are
 not yet read by another family. Co-authored, CC0.
 
@@ -54,3 +54,26 @@ Q4 first         print every assumption beside its number; status on each cost r
                  "up to five days" needs a location, a source and a typical value beside the maximum
 ```
 Applied: Mathematic-economics biological-load-accounting (field_vs_desk README and script, see the commit).
+
+## Kimi (read at the WO-X16 heads; return.md, 13 run files, SHA256SUMS 0 bad)
+
+```text
+part  Kimi's finding                                              applied, then merged
+A     audit stands; U a body could hold 0.07-0.11 W/m2K vs        crossover line in field_vs_desk (this model: -22 C);
+      aerogel ~0.6; regime crossover -16..-22 C [R]; desk column   Kimi's numbers carried beside      → Math-Econ #65
+      is steady-state, the field is not (time structure)
+B     read_depth field present in code, not exercised in the data  read_depth on every case row       → Math-Econ #64
+C     "or directs" dropped inside the Art. 1.1(a)(1)(iv) quote     restored, word for word            → Math-Econ #64
+D     gates check shape, not content; B2 missing scope term ->     labelled refusal; motive scan over contention and
+      KeyError; B4 motive phrases ("deliberate", "orchestrated")   claims, stems widened; OTHER sort; W6, W7
+      pass; closed sort list (UNKNOWN does double duty)                                               → Math-Econ #64
+E     build.sh "|| true" makes the check gate decorative;          "|| true" removed (check exits 1 only on
+      Brilliant 1990 abstract close; KTH 2026 replication          violations); notes CARRIED         → study-aperture #55
+      arXiv 2606.20158 (429 vs 115.36 coincident, z = 29.20)
+F     strongest piece; "F_stop is largest ..." untagged; "one      sentence tagged PROPOSED; back-in line marked as a
+      impact per back-in" a simplification                         simplification                     → this PR
+P7    its own WO-X15 date "2026-11-13" corrected: the only 11-13   term_check re-dated to the report announced
+      string in the USTR PDF is a p.81 event date (sha256           2026-11-25; Indus's NTE attribution [NC] → #64
+      b87eae38...88ca82, 456 pp.)
+new   arXiv 2606.20158 as candidate evidence for family_dependence (PROPOSED)
+```
