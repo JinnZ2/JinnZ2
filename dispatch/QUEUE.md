@@ -304,3 +304,8 @@ CLAUDE RESUME, date/time CST
   written, to Aisha first; the family orders follow her reply. Queued for them: the "unusual" baseline; OSHA vs
   FMCSA over cab conditions (OSH Act 4(b)(1)); the ergonomics rule's repeal; the 2024 heat rule's status; the
   rule-writer's loop (stake tool); environmental competence as a counted skill.
+- 2026-12-07 13:02 (Claude): Aisha's WO-X19-AISHA filed (dispatch/returns/WO-X19/). WO-X19 written for the families
+  (dispatch/orders/WO-X19.md): A the law (unusually severe; OSHA vs FMCSA; ergonomics repeal; heat rule status; NLRA
+  1935; NIOSH lift limit); B the baseline as data for the owner's region and Aisha's four baselines; C the office
+  side on one scale; D the skill counted; E the rule writers' loop with the stake tool. Kimi's WO-X18 and Aisha's
+  WO-X18-AISHA-B still pending.
