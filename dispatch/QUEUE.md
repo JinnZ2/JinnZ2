@@ -272,3 +272,10 @@ CLAUDE RESUME, date/time CST
 - 2026-12-07 (Claude): WO-X16 Kimi return filed (five of five); its findings applied and merged (Math-Econ #64, #65;
   study-aperture #55; notice tags in this commit). WO-X17 written: dispatch/orders/WO-X17.md and WO-X17_aisha.txt.
   Out to the families via the owner.
+- 2026-12-07 11:52 (Claude): owner, voice: de-weld "stake". Built Mathematic-economics governance_physics/stake/
+  (PR #66): six kinds (MONEY, ROLE, REPUTATION, IDENTITY, EXPOSURE, CLAIM; OTHER + basis), each with loop fields
+  rewards / error_borne_by (+who) / delay / strength / reversible; readings COUPLED / DECOUPLED / OPEN, DERIVED,
+  never motive. Owner: "if I get the physics wrong ... my body pays the consequence of it ... that is different from
+  somebody who writes about it and doesn't experience any of the consequences." Queued for the next order after
+  WO-X17 (or added to WO-X17 if it has not gone out): read the tool; rerun the WO-X13/X14 part D stake question
+  (the 2-2 split) with it, both people on one scale.
