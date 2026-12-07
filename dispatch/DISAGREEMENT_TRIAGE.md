@@ -79,6 +79,9 @@ China exports/GDP above or below              T2        dispatch/returns/WO-X15/
 2026-06-02 vs 2026-06-05                      T3        ME trade_flow/nodes.json: determination, publication,
                                                         Notice of Actions: three events (GPT, Kimi, WO-X14)
 Pettis "overcapacity", English vs Chinese     T4, open  WO-X17 part B (Kimi first)
+WO-X17 returns: X1 section vs sentence    T2        dispatch/returns/WO-X17/RESULTS.md (X1-X5): first
+  tag (T2), code vs README (T4), different                  order sorted with this protocol; X4 = an M-row
+  Chinese texts (T4), M3 label (T1)                         label used with two meanings
 real disagreements left (T5)                  -         none recorded yet beyond the open rows above
 ```
 

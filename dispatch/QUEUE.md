@@ -279,3 +279,8 @@ CLAUDE RESUME, date/time CST
   somebody who writes about it and doesn't experience any of the consequences." Queued for the next order after
   WO-X17 (or added to WO-X17 if it has not gone out): read the tool; rerun the WO-X13/X14 part D stake question
   (the 2-2 split) with it, both people on one scale.
+- 2026-12-07 12:14 (Claude): WO-X17 returns filed (GPT, Kimi, Grok, Indus), dispatch/returns/WO-X17/; findings
+  applied and merged (Math-Econ #73, #74, #75; study-aperture #56; notice in this commit). Differences sorted with
+  the triage: X1-X5, no T5 residue. Open for the next order: read the X17 corrections; the stake tool (#66) on the
+  WO-X13/X14 part D question; the triage protocol (#184) itself; FT中文网 2024-04-30 body; Aisha's own WO-X17 copy
+  (Indus wrote an Aisha-form answer; Aisha's is not in).

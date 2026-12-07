@@ -213,9 +213,11 @@ the equation (DERIVED; no carrier's planning software was read)
   downstream) outweighs F_stop + n·v; both sides in physical units where they can be
   leave F_stop off and every stop looks cheap: the worthwhile and the wasteful cannot be told apart
   n = 0 (a stop with nothing delivered, a refused load, a wasted trip): cost per pallet is undefined; the whole
-  F_stop stands with no pallet to carry it (GPT, WO-X16 F)
-  wear rows depend on the equipment's age and the conditions; a schedule that cuts stops moves cost to the other
-  side's rows, it does not remove it; each row's missing value keeps its kind (not billed / not measured /
+  F_stop stands with no pallet to carry it (GPT, WO-X16 F), plus whatever the failed attempt itself incurred
+  (handling, the refused load's return): count attempted and delivered apart (GPT, WO-X17)
+  wear rows depend on the equipment's age and the conditions; a schedule that cuts stops can avoid some costs,
+  shift others to the other side's rows, and create new ones; which, row by row, is UNKNOWN until measured, and
+  rows in different units are kept as separate entries, not summed (GPT, WO-X17); each row's missing value keeps its kind (not billed / not measured /
   not known) (GPT, WO-X16 F)
 
 row (F_stop, per stop)         billed        pays_physically                                clock_to_harm   clock_to_bill
@@ -229,7 +231,9 @@ electric pallet jack cycle     EMPTY         unplugged for one pallet: a charge 
                                              (owner); in rural stores "it is all old time    (battery life)  (months later,
                                              stuff", not lithium (owner). Claude's reading                  unlinked to
                                              [NC, volume thin]: partial charging wears                       the stop)
-                                             lead-acid batteries faster than full cycles
+                                             lead-acid batteries faster than full cycles;
+                                             depends on duty, state of charge, charger and
+                                             temperature, none known here (GPT, WO-X17)
 dock plate cycle               EMPTY         wear per lowering, per stop, not per pallet    UNKNOWN         at repair
 dock bumpers                   EMPTY         at least one impact per back-in (a simplifi-    UNKNOWN         at repair
                                              cation: a back-in can strike twice; Kimi, WO-X16)
@@ -246,7 +250,8 @@ Rural equipment (owner, voice 2026-12-07): "Most of these old areas, nobody has 
 people don't think that it's worth spending the newer equipment on. Because half the time ... if the roads are
 shut due to winter, you can't get to them ... nonetheless, these are the places that actually feed the families
 that feed you, whether it's the farms or provide you the lumber, whether it's the forestry ... these things just
-need to be managed in an equation somewhere." The equation above is that place. PROPOSED, unmeasured (Kimi, WO-X16: tag it here): F_stop is largest where the
+need to be managed in an equation somewhere." The equation above is that place. Claude's reading, not the owner's words; PROPOSED, unmeasured (Kimi, WO-X16;
+Indus, WO-X17: it sat inside her paragraph untagged): F_stop is largest where the
 equipment is oldest and the stops are furthest apart, and those are the base of the supply chain. Rows stay
 PROPOSED and unmeasured; values UNKNOWN until someone who does the work fills them
 (projects/field-notes/worker_read_dock_stall.md).
