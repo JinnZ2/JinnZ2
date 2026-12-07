@@ -122,12 +122,13 @@
   }
  },
  "date": {
-  "owner_account": "UNKNOWN (not stated today)",
-  "state": "UNKNOWN",
-  "value": "UNKNOWN",
-  "source": "UNKNOWN",
+  "owner_account": "'it must have been 2025 ... August, I think' (voice 2026-12-07 16:36)",
+  "state": "CANDIDATE",
+  "value": "August 2025 (owner) or August 2026 (the record landed 2026-08-18, commit c272cd3; she has written records soon after events, as with the tornado tools)",
+  "source": "OWNER_VOICE + RECORD",
   "confirmed_by": "UNKNOWN",
-  "repo_bound": "on or before 2026-08-18 (commit c272cd3 landing the grade-stop record); earlier copies in other repos not checked (access not enabled here)"
+  "repo_bound": "on or before 2026-08-18 (commit c272cd3 landing the grade-stop record); earlier copies in other repos not checked (access not enabled here)",
+  "settle_by": "the first commit of the grade-stop record anywhere in her repos (earlier copies in interdisciplinary-studies / thermodynamic-accountability-framework not checked); MnDOT incident log for I-35 Thompson Hill, August 2025 and August 2026"
  },
  "readback": {
   "marked_by": "UNKNOWN",
