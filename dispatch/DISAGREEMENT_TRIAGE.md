@@ -47,6 +47,18 @@ G3  one difference can be partly dissolved: what T1-T4 explain is filed; the res
 G4  the same checks on both sides and on Claude's own readings (P7 of the orders: your own earlier finding is not
     independent)
 G5  after the split, the sides may still disagree about one meaning: that is T5, not T1
+G6  a locator is in the shared record (the file under dispute and its line), or the disputed line is quoted inside
+    the row. A locator that only another family's private return can open lets a later runner check the sort but
+    not the guard (Indus, WO-X18 C-f1)
+G7  after a T1 split, ask whether the original sentence was AMBIGUOUS or WRONG. Ambiguous: two rows, both live.
+    Wrong: one row, and the original line is corrected, not split; a T1 split can launder a defect into a second
+    meaning (Indus, WO-X18 C2: the -22 C / -7.5 C crossover was an unstated basis, fixed by naming it, not by
+    keeping two readings). Likewise a T4 dissolution must not file a false statement as a shallower read
+G8  one row per proposition, each with its truth condition, before the residue is set to NONE: two sides can split
+    a term cleanly and still predict incompatible things (GPT, WO-X18 C2)
+G9  read depth orders how close a read is to the source, not which is true: an approved translation can carry
+    what a primary text lacks, and a primary text can be wrong; log what each source actually supports (GPT,
+    WO-X18)
 ```
 
 Record (one row per difference; empty slots stay UNKNOWN, never dropped)

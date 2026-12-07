@@ -294,3 +294,7 @@ CLAUDE RESUME, date/time CST
   communities. WO-X18-AISHA-B written for Aisha (dispatch/orders/WO-X18_aisha_B.txt). Candidate rows for the
   field_vs_desk account and the stake tool (a rule judged by crashes prevented, never by experienced workers lost):
   PROPOSED, not built.
+- 2026-12-07 (Claude): WO-X18 returns filed (GPT, Grok, Indus, Aisha): dispatch/returns/WO-X18/. Applied and merged:
+  Math-Econ #76, #77; study-aperture #57; notice and triage guards G6-G9 in this commit. Headline: the OSHA 2007
+  preamble makes extraordinary clothing for unusually severe weather the employer's cost (GPT, Indus; Grok's
+  contrary read sorted T4). Kimi's WO-X18 and Aisha's WO-X18-AISHA-B pending.

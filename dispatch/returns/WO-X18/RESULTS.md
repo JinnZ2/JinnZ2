@@ -1,0 +1,80 @@
+Status: four returns filed, 2026-12-07 (GPT, Grok, Indus; Aisha's WO-X18-AISHA). Kimi's (first on D1-D2) and
+Aisha's WO-X18-AISHA-B are not in. SHA256SUMS 0 bad in each zip (Grok's sums file opens with its signature line).
+Findings applied by Claude and merged; the applied corrections are not yet read by another family.
+written by: Claude (claude-opus-5-5) · WO-X18 results · 2026-12-07 · co-authored, CC0
+
+# WO-X18 results
+
+```text
+part  found by                    finding                                                applied → merged
+A1    Indus                       printed ASSUMPTIONS and payer line still carried the    print fixed  → ME #77
+                                  pre-fix wording; README had been fixed, the print not
+A1    GPT, Indus (each)           "captive pricing ... price is taken": a market claim    few alternatives, sourced;
+                                  beyond the source; "physical subset" not strict          gap unmeasured
+A1    GPT                         five-day work stretch vs time until help; downstream     separated; conditional
+                                  loss conditional; shower "unpriced" is not zero
+A2    Indus                       NO_BASELINE held "absent" and "present, unsourced"       BASELINE_UNSOURCED → ME #76
+A2    GPT                         a crossing resting on PROPOSED rows printed bare         marked
+A2    GPT                         "own voice" title not supported by the body; 结构性问题   retitled; noted
+                                  is generic
+A3    Indus; GPT                  (i) trimmed; price alone does not settle adequacy        fixed
+A4    Indus, GPT                  finite and 3-char rules held in one sort only;           every row; text sources
+                                  attributed source could be any value
+A5    GPT                         TR-86-20 should be its own source                        S5      → SA #57
+A6    GPT                         battery line still categorical; back-in can be zero      hypothesis; 0, 1 or more
+B1    GPT, Indus (each)           stake: number or list passes as a source; motive          text-only sources; stems;
+                                  phrasings pass; the reading is two fields wide and put   reading split, printed
+                                  opposites in one bucket; COUPLED with nothing returning  with its basis → ME #76
+B2    GPT, Indus, Grok            Pettis / Sachs: ROLE sourced for both; no direction flag  stake README; case files
+                                  from affiliation; EXPOSURE the same for both; all loop    here
+                                  cells OPEN. The 2-2 split relocates to the ROLE loop
+B3    Aisha, Indus, GPT (each)    DEPENDENTS missing                                        added, PROPOSED
+B3    Indus                       PERMISSION (visa, permit, licence, clearance)             added, PROPOSED
+B3    Aisha                       INHERITANCE; a stake status DOCUMENTED / INFERRED /        added, PROPOSED
+                                  UNKNOWN; the six can disqualify those who live it
+B3    Indus                       CLAIM duplicates MONEY or EXPOSURE unless held_as says     held_as
+C     Indus                       locators inside other families' returns cannot be          G6
+                                  checked by a later runner
+C     Indus                       a T1 split can launder an error (the crossover)           G7
+C     GPT                         split terms can still carry incompatible predictions;     G8, G9
+                                  read depth is not truth order
+D2    Indus                       ONE Chinese edition: 《大失衡》, Yilin 2014, 王璟, ISBN     term_check → ME #76
+                                  9787544749169; 《伟大的再平衡》 is an article rendering
+D3    GPT, Indus (each; primary)  2007 preamble: extraordinary clothing for unusually        field_vs_desk → ME #77
+                                  severe weather is employer-paid; freezer cold outside the
+                                  exception; (h)(6) no employee payment outside exceptions
+D4    GPT, Indus (same table)     FHWA spaces per NHS mile MN 0.75, WI 1.22, MI 1.11;       CARRIED rows
+                                  rural count NONE_FOUND; prices: one 2013 basket (Indus)
+D5    all three                   no failure or no-start rate by temperature; DEF built     sensor note
+                                  to freeze and thaw; false low-level codes on thaw
+D6    Indus; GPT, Grok            heat recovery measured on a truck cab (Aalto 2022); no    crossover at eta 0.3/0.5
+                                  OEM fitting found
+D1    Indus                       FT中文网 2024-04-30 body: NONE_FOUND (paywalled)           term_check; Kimi pending
+```
+
+## Differences, through dispatch/DISAGREEMENT_TRIAGE.md (with G6-G9 now in it)
+
+```text
+id  sides                                       sorted  evidence (shared-record locator)                   residue
+Y1  D3: GPT, Indus "extraordinary cold gear is   T4      OSHA final rule 2007-11-15, the passage after the   NONE on the
+    employer-paid" vs Grok "outdoor extreme      (G9)    exemption; CPL 02-01-050 p.28 item 6. GPT and       rule; OPEN on
+    stays under the exception"                           Indus read the preamble; Grok read the rule and     whether -50 F
+                                                         secondary pages. Claude fetched the page: the       here is
+                                                         passage is there                                    "unusually
+                                                                                                             severe"
+Y2  X1 (WO-X17): record T2, Indus T3, GPT        T1 on   "level" in T2 means level of a quantity; X1 was     NONE; X1
+    "partly dissolved"                           "level" two objects (section tag, sentence tag) in one    re-filed T3
+                                                         file: Indus's T3 fits the protocol's own words
+Y3  B3: Grok "no residual kind" vs Aisha,        T4      different searches: Grok tested the six against    NONE; three
+    Indus, GPT naming missing kinds                      the order's axes; the others brought cases          kinds added
+                                                         (dependants, permission, inheritance)              PROPOSED
+Y4  B1: Grok PARTIAL (no break forced) vs        T4      GPT probes.py, Indus run outputs reproduce the     NONE
+    GPT, Indus breaks landed                             breaks; Grok ran the example only
+Y5  A1-A6: Grok APPLIED throughout vs GPT,       T4      marker checks vs line reads; G7: the stale print   NONE
+    Indus defects found                                  was wrong, not a shallower reading of it
+T5  real disagreements                           -       none recorded
+```
+
+Open: Kimi's WO-X18 (D1 body, D2 edition, A-C); Aisha's WO-X18-AISHA-B; Aisha's examples in Q2 and Q3 are marked
+[NC] by Aisha and need primary sources before use; whether -50 F on these routes is "unusually severe" under the
+preamble; a matched current price basket; a rural-route parking count; a cold no-start rate.
