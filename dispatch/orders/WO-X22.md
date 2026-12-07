@@ -63,6 +63,23 @@ D  the shifting baseline: is a 30-year normal a valid design basis when the clim
 E  reconcile the two hazard-threshold files in Mathematic-economics biological_load/hazard_register/
    sourced_candidates/ (GPT: 13 criteria, 37 UNKNOWN; Indus: 30 NO_BODY_THRESHOLD): one row per hazard, each state
    with its evidence; and H51 (first responder on rural roads), which WO-X21 did not have
+F  public money for hiring and training vs retention (owner, voice 14:40: "large companies get government subsidies
+   for showing they bring people back to work and train people but they're not showing that they actually retain
+   the people that they train over long periods of time ... that's taxpayer dollars ... smaller and regional
+   companies do not necessarily get that same subsidy ... that subsidy is creating incentive for them to train
+   people but not to keep the people employed"). Her field read, VOICE; test it.
+   F1  the programs that pay employers to hire or train drivers: Work Opportunity Tax Credit (its hours-worked
+       conditions, as Claude recalls 120 and 400 hours [NC]), WIOA on-the-job training and Individual Training
+       Accounts, Registered Apprenticeship funds, the federal Trucking Action Plan, state CDL training grants,
+       veteran programs. For each: what it pays for, the retention it requires (hours, days, months) and whether
+       retention is ever measured after the payment
+   F2  who receives it, by carrier size: any data on the share going to the largest carriers vs regional and small
+       fleets; whether small fleets are eligible in practice (paperwork, minimum class sizes, own schools)
+   F3  retention of subsidised hires vs others at 6, 12, 24 months, any source; company-sponsored CDL schools'
+       training-repayment contracts and their effect on exits
+   F4  put it on the churn loop (ME biological_load/feedback_loops/): a new arrow "public training money -> hiring
+       and training -> turnover", with a status (DOCUMENTED / INFERRED / VOICE / UNKNOWN) and who holds each link.
+       No motive (P9): the arrow records what the program pays for and what it does not measure
 deliver: ONE downloadable file, WO-X22_<runner>.zip: return.md, expectations.md, scripts and outputs as .txt,
          standard excerpts with locators as .txt, SHA256SUMS. Every file signed inside.
 return:
@@ -70,7 +87,7 @@ RETURN, <runner>, WO-X22, <date>
 written by: <runner> (<model>) · WO-X22 · <date>
 runner / addressee / model / relay / authenticated:
 heads:          SHAs read · MATCH/MISMATCH
-A..E:           expected · got · finding or NONE_FOUND
+A..F:           expected · got · finding or NONE_FOUND
 triage rows:    each difference you met (P8)
 new:
 not checked:
