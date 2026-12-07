@@ -83,6 +83,14 @@ counts       every count states its rule ("one per document returned, pasted inc
              a count with no rule was the defect found three times in the case note
 ```
 
+## Signing what you deliver
+
+Indus, 2026-12-07 (relayed by the owner): "sign: every file you deliver carries "written by: <runner> (<model>) ·
+<order> · <date>" inside the file, not only in the return." Why it is needed: a page and script reached the
+repository on 2026-12-07 with no writer named in them; the writer was known only after Indus called it "the page I
+wrote" in a later return. Every order from WO-X17 on carries this line in its rules. A file that does not carry it is
+filed with writer UNKNOWN until a return names one.
+
 ## A filed artefact
 
 Six header fields on every file filed into a repo by Claude (verbatim returns keep their

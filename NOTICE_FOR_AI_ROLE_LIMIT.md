@@ -212,6 +212,11 @@ the equation (DERIVED; no carrier's planning software was read)
   the stop is worth it when what it delivers (and the stock-out, freshness or shortage it prevents
   downstream) outweighs F_stop + n·v; both sides in physical units where they can be
   leave F_stop off and every stop looks cheap: the worthwhile and the wasteful cannot be told apart
+  n = 0 (a stop with nothing delivered, a refused load, a wasted trip): cost per pallet is undefined; the whole
+  F_stop stands with no pallet to carry it (GPT, WO-X16 F)
+  wear rows depend on the equipment's age and the conditions; a schedule that cuts stops moves cost to the other
+  side's rows, it does not remove it; each row's missing value keeps its kind (not billed / not measured /
+  not known) (GPT, WO-X16 F)
 
 row (F_stop, per stop)         billed        pays_physically                                clock_to_harm   clock_to_bill
 waiting for a receiver         EMPTY         driver hours; the receiver pulled off other    UNKNOWN         NOT_APPLICABLE
