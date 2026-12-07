@@ -343,3 +343,6 @@ CLAUDE RESUME, date/time CST
   account for itself against engineering standards ("If we're engineering bridges and airplanes like that, why
   aren't we engineering routes like that?"). WO-X22 written: design standards, a row per averaged baseline (Claude's
   first), route design values with every observed day kept, non-stationarity, threshold reconcile, H51.
+- 2026-12-07 14:40 (Claude): owner, voice: public hiring and training subsidies reward training, not retention, and
+  flow to large carriers more than regional and small fleets. Added to WO-X22 as part F (programs, recipients by
+  size, retention of subsidised hires, a new churn-loop arrow), and to the churn loop as a VOICE arrow.
