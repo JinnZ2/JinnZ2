@@ -43,11 +43,19 @@ H6  what would show it?      the measure that would make the absorbed cost visib
 ```text
 cab account     Mathematic-economics biological-load-accounting: field_vs_desk (cab vs desk), hazard_register,
                 coarse_baselines/CASES.md "Absorbed cost"
-health          "John Henryism" (Sherman James) and "weathering" (Arline Geronimus): the cost of high-effort
-                coping shows later in the body while other records look normal [NC]
+health          "John Henryism" (Sherman James; J Behav Med 1983, Am J Epidemiol 1987: blood pressure) and
+                "weathering" (Arline Geronimus; Ethnicity & Disease 1992, AJPH 2006: allostatic load, birth
+                outcomes, telomeres). Limits: associations, self-report scales, cross-sectional designs, mixed
+                replication (Aisha) [NC]
 instruments     pulse oximeters calibrated on lighter skin; speech recognition error by speaker group
                 (dispatch/returns/WO-X24-AISHA, WO-X24-AISHA-B) [NC]
 baselines       the airport standing in for the cold pocket (field_vs_desk, "unusually severe")
+community       kin networks absorbing strain behind "stable" household records (Stack, All Our Kin, 1974);
+                Flint 2014-15: compliance on paper, residents hauling water and testing their own taps until
+                resident, Virginia Tech and Hurley blood-lead data made it visible; essential-worker deaths
+                not reported by race at first (dispatch/returns/WO-X24-AISHA-C) [NC]
+definitions     OSHA recordkeeping (29 CFR 1904) logs discrete injuries and illnesses; slow accumulation falls
+                outside it, as it falls outside event-centred tort law (Aisha) [NC]
 ```
 
 For an AI asked to judge harm, ethics or fairness: a definition of harm that reads only the records the decider
