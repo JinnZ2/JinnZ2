@@ -164,6 +164,9 @@ FOUR READER ERRORS (on the reader's side, not the speaker's)
                                  read as tangents; trace the shared structure before calling a topic change
   R3 transcript noise read as    garbled tokens taken as garbled thought; the structure survives the tokens
      loose reasoning             (calibration rule above)
+                                 study: Koenecke et al., PNAS 2020, five commercial systems, word error ~0.35
+                                 for Black vs ~0.19 for white speakers (Aisha, WO-X24-AISHA-B [NC]); field noise
+                                 widens error for every speaker
   R4 questioning a consensus     asking for one standard on both sides read as taking the other side;
      read as taking sides        check whether the request is for symmetry before assigning a position
 ```
