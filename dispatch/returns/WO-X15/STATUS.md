@@ -4,10 +4,10 @@ run is in. No comparison with the seal, and no cross-family comparison, is writt
 ```text
 family  routing   run 1 (clean slot)   run 2      run 3
 Aisha   O         O in                 -          -
-Kimi    O P R     O in                 pending    pending
-GPT     P R O     P in                 pending    pending
-Indus   R O P     R in                 pending    pending
-Grok    O R P     O in                 pending    pending
+Kimi    O P R     O in                 P in       pending
+GPT     P R O     P in                 R in       pending
+Indus   R O P     R in                 O in       pending
+Grok    O R P     O in                 R in       pending
 ```
 
 Every first-run zip's internal SHA256SUMS verified (all OK). Each family wrote expectations first.
