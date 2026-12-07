@@ -16,8 +16,8 @@
    "recorded_at": "2026-12-07"
   },
   "exit_or_mile": {
-   "value": "Hixton exit not takeable; continued a little further north on I-94",
-   "source": "OWNER_VOICE",
+   "value": "I-94 mile markers 111 -> 109 northbound in zero visibility (first conversation); Hixton exit 105 not takeable: flooded, 25 mph hairpin, hydroplaning risk; went on to exit 88 (Osseo) and stayed in the cab, parked away from the building",
+   "source": "RECORD",
    "confirmed_by": "owner",
    "settle_by": "UNKNOWN",
    "recorded_at": "2026-12-07"
@@ -123,9 +123,9 @@
  },
  "date": {
   "owner_account": "this last spring; NOT the 2026-04-17 outbreak (owner, voice 16:26): 'that is a separate outbreak and a separate storm ... I knew to look out for that one. That was there in the record. That's why it's unremarkable to me ... This other one was unusual because of the speed and because it was not forecasted'; 'it was right around that same time though ... maybe just prior or just afterwards' (voice 16:29); 'around March 18th, maybe a day before ... or two days' then 'let's look at the few weeks before May'; she committed something as soon as it happened (voice 16:37-16:38)",
-  "state": "UNKNOWN",
-  "value": "UNKNOWN",
-  "source": "UNKNOWN",
+  "state": "CANDIDATE",
+  "value": "2026-05-17, evening (or the first hours of 2026-05-18)",
+  "source": "RECORD (the first conversation) + repo bound",
   "confirmed_by": "UNKNOWN",
   "rejected_candidates": [
    {
@@ -139,7 +139,19 @@
   "settle_by": "NWS La Crosse warning texts 2026-04-20..05-18 with storm motion near 75 mph (IEM archive); the first chat or voice record of the event (her conversations 'pretty soon after the event')",
   "repo_bound": "the owner wrote the tornado tools after the storm (voice 16:33): JinnZ2 toolkit/tornado_avoidance_resolver.py, commit 00cab44, 2026-05-18T16:21:57Z, and toolkit/tornado_signature_resolver.py ('Trust ground observer over delayed model data'), commit cbe10cf, 2026-05-18T16:26:28Z. So the storm is on or before 2026-05-18. A chat of 2026-05-19 records a run north from Tomah parked at I-94 exit 88 during a tornado watch [Claude's conversation search; summary only]",
   "repo_search": "2026-12-07, every JinnZ2 file GitHub code search returns for tornado / funnel / mesocyclone / rotation (148 files), first commit of each: the earliest tornado-specific file is toolkit/tornado_avoidance_resolver.py, 2026-05-18T16:21:57Z; earlier hits are general (a 2026-05-10 vehicle_audit 'tornado proxy' line; March 2026 essays). If she committed as soon as it happened, the storm sits on or just before 2026-05-18",
-  "surveyed_tornadoes_checked": "Wikipedia lists of US tornadoes, April and May 2026 (pages read in part): Wisconsin, May 1-18: one tornado, Lafayette County, May 16, 00:11 CDT (EF0); none in Jackson, Monroe, Trempealeau, Clark or Eau Claire. Jackson County, April: two, both April 17 (EF1 SE of Osseo to W of Price, 4:19 PM CDT; EF1 S of Hatfield, 4:51 PM CDT); Hatfield lies east of I-94. The owner ruled April 17 out (a forecast outbreak). Open readings: a touchdown that was never surveyed (no damage found), or a storm whose tornado was rated outside these counties; kept open, not chosen for her"
+  "surveyed_tornadoes_checked": "Wikipedia lists of US tornadoes, April and May 2026 (pages read in part): Wisconsin, May 1-18: one tornado, Lafayette County, May 16, 00:11 CDT (EF0); none in Jackson, Monroe, Trempealeau, Clark or Eau Claire. Jackson County, April: two, both April 17 (EF1 SE of Osseo to W of Price, 4:19 PM CDT; EF1 S of Hatfield, 4:51 PM CDT); Hatfield lies east of I-94. The owner ruled April 17 out (a forecast outbreak). Open readings: a touchdown that was never surveyed (no damage found), or a storm whose tornado was rated outside these counties; kept open, not chosen for her",
+  "first_conversation": "A Claude chat (private; last updated 2026-05-19; the owner went to Claude first, then Gemini, voice 16:44). It holds the storm live: northbound on I-94, flashers on, mile markers 111 -> 110 -> 109, lightning striking the tree beside the truck, the Hixton exit not visible; exit 105 then flooded at a 25 mph hairpin with hydroplaning risk, so she went on to exit 88 and stayed in the truck. Claude's in-chat web searches named 'May 18 2026'; a tornado watch 'until ten PM' is cited. The tornado tools were committed 2026-05-18 16:21 UTC (11:21 AM CDT), so the storm was the evening before or just after midnight",
+  "claude_errors_in_that_chat": [
+   "storm motion given as 'northeast at 25 mph' / '25-30 mph'; the NWS alert on her phone said otherwise (owner, voice 16:44: 'that's not even what the National Weather Service alert that came on my phone said'); her reading: about 75 mph",
+   "'Hickston at exit 111' and 'park it there'; Hixton is exit 105 (corrected later in the chat)",
+   "'Get off the highway now' / 'next exit you can see, take it', repeated after she said she could not see an exit",
+   "'push to exit 105, get inside a building' when the exit was flooded and the refuge was the cab",
+   "'you're backtracking south': geography reversed until she corrected it",
+   "'six million miles': a figure about her that she never gave",
+   "encouragement register until she asked for information instead ('informative is super awesome')",
+   "watch number '109' cited from a search result, not checked (an SPC watch numbered 109 in 2026 would fall around mid-April)",
+   "no tornado warning given for her location; the warning and sirens reached her after she was already in the storm (owner)"
+  ]
  },
  "readback": {
   "marked_by": "UNKNOWN",
