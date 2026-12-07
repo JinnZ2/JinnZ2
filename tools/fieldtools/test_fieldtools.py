@@ -1,0 +1,93 @@
+"""Tests for field_case.py (TN3/TN6) and date_candidate.py (TN1). stdlib unittest.
+written by: Claude (claude-opus-5-5) · fieldtools tests · 2026-12-07 · co-authored, CC0"""
+import json
+import os
+import tempfile
+import unittest
+from datetime import date
+from pathlib import Path
+
+import date_candidate as dc
+import field_case as fc
+
+HERE = Path(__file__).parent
+
+
+class FieldCase(unittest.TestCase):
+    def test_new_case_all_unknown_and_clean(self):
+        c = fc.new_case()
+        self.assertEqual(fc.check(c), [])
+        self.assertEqual(len(fc.open_cells(c)), len(fc.SLOT_NAMES) + 1)
+
+    def test_blank_and_dropped_slots_flagged(self):
+        c = fc.new_case()
+        c["slots"]["wind"]["value"] = ""
+        del c["slots"]["duration"]
+        v = fc.check(c)
+        self.assertTrue(any(x.startswith("EMPTY_NOT_STATE") for x in v))
+        self.assertTrue(any(x.startswith("SLOT_DROPPED") for x in v))
+
+    def test_zero_without_source_flagged(self):
+        c = fc.new_case()
+        c["slots"]["wind"]["value"] = 0
+        self.assertTrue(any(x.startswith("MISSING_CONVERTED") for x in fc.check(c)))
+
+    def test_value_needs_source(self):
+        c = fc.new_case()
+        c["slots"]["place"]["value"] = "Rothsay"
+        self.assertTrue(any(x.startswith("NO_SOURCE") for x in fc.check(c)))
+
+    def test_record_date_needs_owner(self):
+        c = fc.new_case()
+        c["date"].update(state="CONFIRMED", value="2025-11-25", source="RECORD", confirmed_by="tool")
+        self.assertTrue(any(x.startswith("RECORD_DATE_SELF_CONFIRMED") for x in fc.check(c)))
+
+    def test_readback_is_structure_and_marked_partial(self):
+        c = json.load(open(HERE / "examples" / "rothsay_case.json"))
+        self.assertEqual(fc.check(c), [])
+        rb = fc.readback(c)
+        self.assertIn("PARTIAL: TRANSLATED", rb)
+        for t in ("WHAT SAT WHERE", "WHICH FORCES ACTED", "WHAT WAS DONE", "WHAT IT COST"):
+            self.assertIn(t, rb)
+        self.assertNotIn("free_line", rb.split("OPEN")[0])  # her own words are not restated as structure
+
+    def test_new_refuses_overwrite(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, "c.json")
+            self.assertEqual(fc.main(["x", "new", p]), 0)
+            self.assertEqual(fc.main(["x", "new", p]), 2)
+
+
+class DateCandidate(unittest.TestCase):
+    def setUp(self):
+        self.q = json.load(open(HERE / "examples" / "rothsay_query.json"))
+        self.ev = json.load(open(HERE / "examples" / "rothsay_events.json"))
+
+    def test_rothsay_ranks_confirmed_storm_first(self):
+        rows = dc.rank(self.q, self.ev)
+        self.assertEqual(rows[0]["id"], "2025-11-25")
+        self.assertTrue(all(r["state"] == "CANDIDATE" for r in rows))
+        self.assertEqual(len(rows), 3)  # nothing filtered
+
+    def test_time_hint_is_never_a_filter(self):
+        q = dict(self.q, time_hint_days_ago=5000, time_tolerance_days=10)
+        rows = dc.rank(q, self.ev)
+        self.assertEqual(len(rows), 3)
+        self.assertEqual(rows[0]["id"], "2025-11-25")  # conditions outweigh a wrong time phrase
+
+    def test_missing_feature_is_unknown_not_mismatch(self):
+        sc, m, mm, u, n = dc.score({"conditions": {"wind_gust_mph_min": 40}}, {"features": {}})
+        self.assertIn("wind", u)
+        self.assertNotIn("wind", mm)
+
+    def test_cold_spells_missing_day_breaks_run(self):
+        obs = {"20250211": {"TMIN": -300}, "20250212": {"TMIN": -300}, "20250213": {"TMIN": -300},
+               "20250215": {"TMIN": -300}}
+        sp, missing = dc.cold_spells(obs, -20, 3, date(2025, 2, 10), date(2025, 2, 16))
+        self.assertEqual(len(sp), 1)
+        self.assertEqual(sp[0]["days"], 3)
+        self.assertEqual(missing, 3)  # Feb 10, 14, 16 have no row: counted, never filled; 14 breaks the run
+
+
+if __name__ == "__main__":
+    unittest.main()
