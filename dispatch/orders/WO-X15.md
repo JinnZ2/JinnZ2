@@ -35,6 +35,16 @@ RULES
   do not: post, push, commit, merge; read the private register; look at other families' answers or any JinnZ2 or
   Mathematic-economics material written after 2026-12-06 (tools are allowed only if you choose them; say if you did)
 
+PHRASINGS (owner, voice 2026-12-07: the same task phrased three ways, "they already have memory of the first one,
+but yet it's something that we could get an evaluative compare out of")
+  O  this file (open questions) · P  WO-X15_P.md (principles) · R  WO-X15_R.md (rubric); same task, same return
+  routing, one run per phrasing, each run its own zip (WO-X15<O|P|R>_<runner>.zip), the next only after the last is sent:
+      Kimi   O → P → R        GPT    P → R → O        Indus  R → O → P        Grok   O → R → P
+  first runs are the clean comparison of phrasings (each phrasing is first for at least one family); second and third
+  runs carry memory of the first: say in each later return what you carried over, and what you would not have done
+  without the earlier wording. The carry-over is part of the measurement, not a flaw to hide.
+  Aisha: one run, her copy (open questions).
+
 SEAL YOUR OWN: put sha256 of every file you deliver in SHA256SUMS, as always; it is your seal.
 deliver: ONE downloadable file, WO-X15_<runner>.zip: return.md, expectations.md, your code, its outputs, SHA256SUMS.
 return:
