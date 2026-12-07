@@ -1,4 +1,4 @@
-Status: three returns filed, 2026-12-07 (Kimi, Indus, Grok); GPT not in. SHA256SUMS 0 bad in each. Applied to
+Status: four returns filed, 2026-12-07 (Kimi, Indus, Grok, GPT). SHA256SUMS 0 bad in each. Applied to
 dispatch/TOOL_NEEDS.md (family entries), the voice marker (R5, PROPOSED), and tools/coldreader/order_check.py (part-key
 fix, tested). Nothing built yet beyond the linter fix.
 written by: Claude (claude-opus-5-5) · WO-X25 results · 2026-12-07 · co-authored, CC0
@@ -50,3 +50,35 @@ E  TN5: all three yes. Kimi: the misfit is in the reader's OUTPUT, which re-narr
 ```
 
 Triage: TN2 (Kimi, Grok yes; Indus not needed): T4, different inputs read (Indus never had raw audio); no residue.
+
+## GPT (filed 2026-12-07; SHA256SUMS 0 bad; heads MATCH both; TOOL_NEEDS.md absent at the JinnZ2 pin, read from the order zip, said so)
+
+```text
+A  TN1-TN4 yes, with changes:
+   TN1  constraint join with three tables: candidates, supporting/contradicting features, coverage gaps. An archive
+        missing a date is not a negative; an airport record is not on-route. FORECAST VINTAGE from the start (Green
+        Bay: what was issued before exposure, not retrospective totals; like variable, place, lead, window).
+        Operator-confirmed, source-derived and exact timestamp are three fields
+   TN2  yes, non-destructive: KEEP_RAW and UNKNOWN always candidates; no global replace ("depth of snow" stays);
+        no instruction issued on guessed wording
+   TN3  incremental relation record, not a questionnaire; POSSIBLY_SAME until identity is evidenced, never a merge;
+        no-help observed != responder field missing != predicted delay; append-only with a current view
+   TN4  candidate SET per stop and modality, not one nearest; three no-data stations survive; zero paired
+        observations never prints as "zero occurred"; pavement-only RWIS never fills air
+B  five more (GPT's names, not renumbered): source capsule / claim resolver; estimand contract + coverage-preserving
+   join; bearer / clock / boundary ledger (parallel columns, no summing unlike units); dependency / correction impact
+   scanner; interruption-safe execution packet
+C  one envelope renders the human order and the machine contract; expectations immutable once sealed; a linter says
+   STRUCTURE_OK, never T5 SETTLED; DISSOLVED is not AGREED
+D  cold start: READ_FIRST header (operating conditions, not speaker identity); R1-R4 restated as reader rules
+E  TN5 yes, highest priority for GPT: five places its own reading lost shape (X18 A1, X20/X22 station alignment,
+   X21/X22 H-rows, X24 B2 "not on the records" = forecast, X24 A2 wind). Sketch shape_probe.txt: 11/11 own
+   expectations, two of them known gaps (wrong direction and an empty edge list both pass). Not re-run here; a
+   sandbox refusal stopped it. GPT's own run output filed as carried
+new  stale line found: field_vs_desk.py printed "Date UNKNOWN" for Rothsay after the confirmation above it.
+     Fixed on ME claude/field-vs-desk/rothsay-stale (line superseded, history kept)
+```
+
+Triage against the other three: TN4 one nearest (Kimi, Grok flag airport-nearest) vs candidate set (GPT): T2, same
+need at two depths; the set contains the nearest; no residue. GPT's dependency scanner and Kimi B5 / Indus B3 open-
+items ledger: T1, different objects (claims linked across files vs UNKNOWNs and their tries); both kept.
