@@ -19,6 +19,7 @@ usage:
 """
 import json
 import sys
+import textwrap
 from datetime import datetime, timezone
 
 UNKNOWN = "UNKNOWN"
@@ -135,7 +136,10 @@ def readback(case):
         for name in groups[g]:
             s = case["slots"][name]
             tag = s["source"] if s["value"] != UNKNOWN else "open"
-            lines.append(f"  {name:<38} {str(s['value'])[:70]}  ({tag})")
+            # full value, wrapped: a read-back that truncates drops structure (found on the first real case)
+            body = textwrap.wrap(f"{s['value']}  ({tag})", 70) or [""]
+            lines.append(f"  {name:<38} {body[0]}")
+            lines += [f"  {'':<38} {x}" for x in body[1:]]
         lines.append("")
     d = case["date"]
     lines.append(f"DATE  her account: {d['owner_account']} · {d['state']}: {d['value']} ({d['source']})")

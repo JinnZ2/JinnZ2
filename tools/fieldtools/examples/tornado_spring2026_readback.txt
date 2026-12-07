@@ -1,0 +1,46 @@
+READ-BACK · PARTIAL: TRANSLATED (structure only; no AI carries the owner's language yet;
+  not a fault in any AI's reasoning. Check the physics, not the words.)
+
+WHAT SAT WHERE  [NOT_MARKED]
+  place                                  I-94 northbound out of Tomah, Wisconsin; trouble at 'Dixon'
+                                         (transcribed; possibly Hixton, I-94 exit 105 area: [NC], owner to
+                                         confirm)  (OWNER_VOICE)
+  exit_or_mile                           exits where she was could not be used ('I know that the exits where
+                                         I'm at I cannot exit')  (OWNER_VOICE)
+  refuge                                 UNKNOWN  (open)
+
+WHICH FORCES ACTED  [NOT_MARKED]
+  temperature                            UNKNOWN  (open)
+  wind                                   storm moving about 75 mph (her estimate)  (OWNER_VOICE)
+  precipitation_sequence                 clouds lowering, then a funnel, then the tornado warning sounded,
+                                         after she was already seeing it  (OWNER_VOICE)
+  road_state                             I-94 open; exits at her location unusable for the truck  (OWNER_VOICE)
+  load_state                             UNKNOWN  (open)
+  duration                               UNKNOWN  (open)
+
+WHAT WAS DONE  [NOT_MARKED]
+  what_failed                            the forecast (no service projected it); the warning came after her own
+                                         sighting; three AIs gave wrong information: no alerts, then 'you must
+                                         be mistaken' about the warning  (OWNER_VOICE)
+  what_i_did                             read the sky (lowering, funnel) with storm-chasing training; looked
+                                         for mesoscale readings and the storm's track against I-94 to time her
+                                         path  (OWNER_VOICE)
+  who_helped_whom                        no one helped; the AIs asked did not  (OWNER_VOICE)
+  what_would_have_followed_without_it    trusting the 'no alerts' answer: driving into the cell's path on a
+                                         stretch with no usable exit  (DERIVED)
+
+WHAT IT COST  [NOT_MARKED]
+  consequence_body                       UNKNOWN  (open)
+  consequence_machine                    UNKNOWN  (open)
+  consequence_others                     the AI answers moved the risk back onto the person on scene: a
+                                         confident 'all clear' against her direct reading  (DERIVED)
+
+DATE  her account: this last spring · CANDIDATE: 2026-04-17 (NWS La Crosse warnings: 4:05 PM CDT, northwestern Jackson / northeastern Trempealeau, Osseo, I-94 mile markers 88-95, motion NE 35 mph; 4:35 PM CDT tornado warning near Black River Falls, motion 45 mph) (RECORD)
+
+OPEN (UNKNOWN), with what would settle each:
+  refuge                                 which exits or shelters were reachable for a truck at that point
+  temperature                            ASOS Black River Falls / Eau Claire, candidate date
+  load_state                             loaded or empty that run
+  duration                               minutes from first lowering to warning; NWS warning issue time
+  consequence_body                       owner
+  consequence_machine                    owner
