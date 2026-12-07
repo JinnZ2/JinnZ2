@@ -41,7 +41,7 @@ WHAT IT COST  [NOT_MARKED]
                                          that grade it would have moved the risk to the cars alongside and the
                                          semi behind  (DERIVED)
 
-DATE  her account: UNKNOWN (not stated today) · UNKNOWN: UNKNOWN (UNKNOWN)
+DATE  her account: 'it must have been 2025 ... August, I think' (voice 2026-12-07 16:36) · CANDIDATE: August 2025 (owner) or August 2026 (the record landed 2026-08-18, commit c272cd3; she has written records soon after events, as with the tornado tools) (OWNER_VOICE + RECORD)
 
 OPEN (UNKNOWN), with what would settle each:
   temperature                            UNKNOWN in the record
