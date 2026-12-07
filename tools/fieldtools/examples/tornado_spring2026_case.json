@@ -141,7 +141,7 @@
    }
   ],
   "signature_for_search": "spring 2026; storm motion near 75 mph in a NWS La Crosse warning; no SPC risk or watch over western Wisconsin that day; began around Winona MN; crossed I-94 between Black River Falls and Hixton from west to east",
-  "settle_by": "the owner confirms or rejects 2026-05-17 late evening; light and motion tensions stay open until then. Further: ASOS BRF/EAU for the temperature slot; Jackson County siren log; NOAA Storm Events (lagged) | phone side: Android Wireless Emergency Alerts 'Emergency alert history' if the Android was along; iPhone keeps no alert log past Notification Center. Area side: FEMA IPAWS Archived Alerts (OpenFEMA API IpawsArchivedAlerts, field 'sent'; a product with BLOCKCHANNEL=CMAS was NOT sent to phones). Radio: a touchdown reported on local radio the day after, heard driving back to Tomah after delivering (owner, voice 2026-12-07 17:56): station news archive",
+  "settle_by": "the owner confirms or rejects 2026-05-17 late evening; light and motion tensions stay open until then. Further: ASOS BRF/EAU for the temperature slot; Jackson County siren log; NOAA Storm Events (lagged) | phone side: Android Wireless Emergency Alerts 'Emergency alert history' if the Android was along; iPhone keeps no alert log past Notification Center. Area side: FEMA IPAWS Archived Alerts (OpenFEMA API IpawsArchivedAlerts, field 'sent'; a product with BLOCKCHANNEL=CMAS was NOT sent to phones). Radio: a touchdown reported on local radio the day after, heard driving back to Tomah after delivering (owner, voice 2026-12-07 17:56): station news archive | the weather app on the phone that night: its alert history, if it keeps one",
   "repo_bound": "the owner wrote the tornado tools after the storm (voice 16:33): JinnZ2 toolkit/tornado_avoidance_resolver.py, commit 00cab44, 2026-05-18T16:21:57Z, and toolkit/tornado_signature_resolver.py ('Trust ground observer over delayed model data'), commit cbe10cf, 2026-05-18T16:26:28Z. So the storm is on or before 2026-05-18. A chat of 2026-05-19 records a run north from Tomah parked at I-94 exit 88 during a tornado watch [Claude's conversation search; summary only]",
   "repo_search": "2026-12-07, every JinnZ2 file GitHub code search returns for tornado / funnel / mesocyclone / rotation (148 files), first commit of each: the earliest tornado-specific file is toolkit/tornado_avoidance_resolver.py, 2026-05-18T16:21:57Z; earlier hits are general (a 2026-05-10 vehicle_audit 'tornado proxy' line; March 2026 essays). If she committed as soon as it happened, the storm sits on or just before 2026-05-18",
   "surveyed_tornadoes_checked": "Wikipedia lists of US tornadoes, April and May 2026 (pages read in part): Wisconsin, May 1-18: one tornado, Lafayette County, May 16, 00:11 CDT (EF0); none in Jackson, Monroe, Trempealeau, Clark or Eau Claire. Jackson County, April: two, both April 17 (EF1 SE of Osseo to W of Price, 4:19 PM CDT; EF1 S of Hatfield, 4:51 PM CDT); Hatfield lies east of I-94. The owner ruled April 17 out (a forecast outbreak). Open readings: a touchdown that was never surveyed (no damage found), or a storm whose tornado was rated outside these counties; kept open, not chosen for her",
@@ -196,11 +196,18 @@
     "does_not_fit": [
      "the tornado tools were committed 2026-05-18 and the May chat was last updated 2026-05-19: both before this date",
      "moving southeast, not northeast; she reports the storm began near Winona",
-     "the owner already rejected a Jackson County warning 'until 8:15 PM', moving southeast ('it wasn't this one'); this one is until 8:30 PM: same storm or not, UNKNOWN"
+     "the owner already rejected a Jackson County warning 'until 8:15 PM', moving southeast ('it wasn't this one'); this one is until 8:30 PM: same storm or not, UNKNOWN",
+     "no tornado watch: SPC MD 0881 that evening, central WI, 'Watch unlikely' (20 percent)"
     ],
     "found_by": "Claude, web search 2026-12-07; outside Kimi's window (05-15..05-19)"
    }
-  ]
+  ],
+  "phone_alert": {
+   "owner": "'The alert to my phone was a severe thunderstorm warning and a tornado watch' (voice 2026-12-07 17:58). Earlier relay read 'a tornado warning and a severe thunderstorm warning' (voice 17:1x); this line is the owner's own correction, the earlier one kept as recorded",
+   "against_2026-05-17": "SVR warning: MATCH (ARX #75, 11:29 PM, her road). Tornado watch: WW 213 and WW 216 were in force that evening (NW IA / SW MN / NE NE / SE SD; northern IA / southern MN, until 1 AM) but no watch covered a WI corridor county (Kimi WO-X26 B). Which watch her phone showed: UNKNOWN",
+   "against_2026-05-27": "SVR warning: MATCH (7:46 PM, I-94 MM 102-119). Tornado watch: SPC MD 0881 (2307Z-0030Z, central WI) 'Watch unlikely', 20 percent; Day 1 1246Z no categorical risk named for western WI; no watch found. Conflict",
+   "channel": "[DERIVED from WEA rules, NC] a watch is not sent by Wireless Emergency Alerts, and a severe thunderstorm warning goes by WEA only with the 'destructive' tag (ARX #75 had quarter hail, no such tag). So this alert most likely came through a phone weather app, which keeps its own history and may alert on a saved location or a wider radius. The IPAWS archive shows what was issued, not what an app pushed"
+  }
  },
  "readback": {
   "marked_by": "UNKNOWN",
