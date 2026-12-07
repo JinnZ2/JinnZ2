@@ -111,8 +111,12 @@ TN17  second read of her judgment (owner, same call): "sometimes all it is is I 
 TN18  truck-fit pulloffs (owner, voice 2026-12-07 17:19-17:23). The advice she got this winter: "look up the web page",
       "pull off at the nearest convenience store". "I can't fit where just any car can fit ... the physics doesn't
       operate that way" (about 80 ft nose to tail). Output: places ahead on the route a rig of her length can enter,
-      turn in, park and leave, ranked: (1) rest areas and weigh stations with full truck parking, given preference;
-      (2) truck stops, whose space "depends on the timing, it depends on the truck stop"; (3) a known fallback where
+      turn in, park and leave, ranked (revised, voice 17:24-17:26): (1) rest areas and weigh stations with full
+      truck parking; (2) SMALL truck stops ("smaller truck stops generally have more parking", off the long-haul
+      flow); (3) large truck stops LAST: she has been struck while parked in the sleeper berth only at large stops
+      (each strike puts her back on duty and costs her reset), and the security incidents she reports were all at
+      large stops, none at small stops, rest areas or weigh stations; she reads the large lots as where newer
+      drivers go; (4) a known fallback where
       a truck can stand without blocking anything even when every marked spot is taken (her example: a truck stop
       near Green Bay / Appleton where she can park by the scale; "not going to be awesome, but I know that that can
       be done"). Inputs: position, heading, rig length and turning needs, hours-of-service time left, time of day
