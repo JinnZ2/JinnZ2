@@ -269,3 +269,6 @@ CLAUDE RESUME, date/time CST
   Pettis aspect is valid on both parts, possibly." Weight by how close each read is to the source, row by row (the
   owner: Kimi's native read leads on the Chinese question; GPT's English read stays on record, marked as such).
   (3) every delivered file signed inside (WORK_ORDER_FORMAT, Indus's rule).
+- 2026-12-07 (Claude): WO-X16 Kimi return filed (five of five); its findings applied and merged (Math-Econ #64, #65;
+  study-aperture #55; notice tags in this commit). WO-X17 written: dispatch/orders/WO-X17.md and WO-X17_aisha.txt.
+  Out to the families via the owner.

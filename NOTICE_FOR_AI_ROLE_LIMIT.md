@@ -231,7 +231,8 @@ electric pallet jack cycle     EMPTY         unplugged for one pallet: a charge 
                                              [NC, volume thin]: partial charging wears                       the stop)
                                              lead-acid batteries faster than full cycles
 dock plate cycle               EMPTY         wear per lowering, per stop, not per pallet    UNKNOWN         at repair
-dock bumpers                   EMPTY         one impact per back-in                         UNKNOWN         at repair
+dock bumpers                   EMPTY         at least one impact per back-in (a simplifi-    UNKNOWN         at repair
+                                             cation: a back-in can strike twice; Kimi, WO-X16)
 lot surface                    EMPTY         pavement and paint for lining up and backing   UNKNOWN         at repainting
                                              in (owner)
 truck in and out               UNKNOWN       fuel, idling, the pull-in and pull-out time    UNKNOWN         UNKNOWN
@@ -245,7 +246,7 @@ Rural equipment (owner, voice 2026-12-07): "Most of these old areas, nobody has 
 people don't think that it's worth spending the newer equipment on. Because half the time ... if the roads are
 shut due to winter, you can't get to them ... nonetheless, these are the places that actually feed the families
 that feed you, whether it's the farms or provide you the lumber, whether it's the forestry ... these things just
-need to be managed in an equation somewhere." The equation above is that place: F_stop is largest where the
+need to be managed in an equation somewhere." The equation above is that place. PROPOSED, unmeasured (Kimi, WO-X16: tag it here): F_stop is largest where the
 equipment is oldest and the stops are furthest apart, and those are the base of the supply chain. Rows stay
 PROPOSED and unmeasured; values UNKNOWN until someone who does the work fills them
 (projects/field-notes/worker_read_dock_stall.md).
