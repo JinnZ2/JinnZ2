@@ -9,7 +9,11 @@ WHAT SAT WHERE  [NOT_MARKED]
   exit_or_mile                           I-94 mile markers 111 -> 109 northbound in zero visibility (first
                                          conversation); Hixton exit 105 not takeable: flooded, 25 mph hairpin,
                                          hydroplaning risk; went on to exit 88 (Osseo) and stayed in the cab,
-                                         parked away from the building  (RECORD)
+                                         parked away from the building; owner (voice 17:0x): Hixton's off-ramp
+                                         from the northbound lane is a tight curve rated about 10-15 mph, a
+                                         known hydroplane spot where many have skidded off; under that rain she
+                                         could not take it; she made it to Osseo (exit 88), still in heavy
+                                         weather there  (RECORD)
   refuge                                 none: 'no choice of any place for me to stop'; pulling to the shoulder
                                          in that visibility 'is not an option'  (OWNER_VOICE)
 
@@ -43,8 +47,9 @@ WHAT WAS DONE  [NOT_MARKED]
   what_i_did                             read the sky with storm-chasing training; kept moving because the
                                          shoulder was not an option; looked for the mesocyclone's trajectory
                                          and the local topography to decide whether to speed up through it or
-                                         slow down, while handling the road, the hail and no visibility at once
-                                         (OWNER_VOICE)
+                                         slow down, while handling the road, the hail and no visibility at
+                                         once; passed the Hixton ramp on purpose (hydroplane risk on a tight
+                                         wet curve) and continued to Osseo  (OWNER_VOICE)
   who_helped_whom                        no one helped; the AIs asked did not  (OWNER_VOICE)
   what_would_have_followed_without_it    trusting the 'no alerts' answer: driving into the cell's path on a
                                          stretch with no usable exit  (DERIVED)
@@ -56,7 +61,7 @@ WHAT IT COST  [NOT_MARKED]
                                          hazard; the decision (speed up / slow down / where the cell would
                                          cross) was left to her with no data  (DERIVED)
 
-DATE  her account: this last spring; NOT the 2026-04-17 outbreak (owner, voice 16:26): 'that is a separate outbreak and a separate storm ... I knew to look out for that one. That was there in the record. That's why it's unremarkable to me ... This other one was unusual because of the speed and because it was not forecasted'; 'it was right around that same time though ... maybe just prior or just afterwards' (voice 16:29); 'around March 18th, maybe a day before ... or two days' then 'let's look at the few weeks before May'; she committed something as soon as it happened (voice 16:37-16:38) · CANDIDATE: 2026-05-17, evening (or the first hours of 2026-05-18) (RECORD (the first conversation) + repo bound)
+DATE  her account: this last spring; NOT the 2026-04-17 outbreak (owner, voice 16:26): 'that is a separate outbreak and a separate storm ... I knew to look out for that one. That was there in the record. That's why it's unremarkable to me ... This other one was unusual because of the speed and because it was not forecasted'; 'it was right around that same time though ... maybe just prior or just afterwards' (voice 16:29); 'around March 18th, maybe a day before ... or two days' then 'let's look at the few weeks before May'; she committed something as soon as it happened (voice 16:37-16:38); 'it was not dark yet' (voice 17:0x): before sunset, about 8:30 PM CDT in mid-May there [Claude's estimate, NC] · CANDIDATE: 2026-05-17, evening (or the first hours of 2026-05-18) (RECORD (the first conversation) + repo bound)
 
 OPEN (UNKNOWN), with what would settle each:
   temperature                            ASOS Black River Falls / Eau Claire, candidate date
