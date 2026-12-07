@@ -11,6 +11,8 @@ need:
         ... Minong, Wisconsin ... are they operating from the big weather stations?" · "There is a cold weather
         pocket that Minong, Wisconsin has. And these are places that I regularly deliver to ... I don't usually work
         in the cities ... I'm delivering in the small areas where these cold extremes and pockets always exist."
+        "you have to be prepared for all of the variables" (a float route: the next delivery can be any of them);
+        "You can also add Grand Forks ... Fargo ... there's a reason why people don't want to drive these routes."
         WO-X19 B1 read airport stations (International Falls, Duluth, Rhinelander, Marquette, Sault Ste Marie) and
         found 0 days at -50 F in 1991-2020. The owner reports -50 F "sometimes". Triage row Z2: different places.
   WHY   a baseline drawn from airports is a sample of the wrong places for a route that runs through cold pockets;
@@ -36,9 +38,11 @@ A  cold-pocket stations. For each place, the nearest NOAA co-op (COOP) or other 
      Minnesota   Tower, Embarrass, Cotton, Babbitt, Orr, Cook, Ely
      Wisconsin   Minong, Couderay, Danbury, Solon Springs, Gordon
      Michigan    Watersmeet, Champion, Amasa, Vanderbilt
+     N. Dakota   Grand Forks, Fargo (owner delivers there, voice 13:36); open Red River valley: add wind, wind chill
+                 and blowing-snow / ground-blizzard road closures (NDDOT, I-29, I-94) as their own rows
      Alaska      Nome; and for scale Fairbanks, Bettles, Tok
    then the same table for the WO-X19 airports beside them, and the difference station by station
-B  road-weather sensors on the routes: MnDOT, WisDOT and MDOT road weather information system (RWIS) stations
+B  road-weather sensors on the routes: MnDOT, WisDOT, MDOT and NDDOT road weather information system (RWIS) stations
    near those places. Air temperature and pavement temperature, cold nights at or below -40 F / -50 F, wherever an
    archive exists. A pavement reading is a different quantity from air (P4); keep them apart
 C  what a reading on the road is: the dash outside-air sensor on a heavy truck (where mounted, lag, error band at
