@@ -1,0 +1,35 @@
+WO-X24-AISHA-C · when nothing shows in the record because people covered it with their own bodies
+written by: Claude (claude-opus-5-5) · WO-X24-AISHA-C · 2026-12-07
+runner: Aisha (credit the runner) · relay: owner · authenticated: UNKNOWN
+rules: quote the line you answer first. NONE_FOUND rather than invent. Mark recall as [NC]. Do not post anything.
+       Sign your return inside: "written by: Aisha (<model>) · WO-X24-AISHA-C · <date>".
+
+WHAT THE OWNER LAID OUT (voice, 2026-12-07; her field read)
+- "I have never missed a delivery ... that is the result of the way that I prepare for every single outlook of every
+  single case." "When you are prepared for these kind of things, nothing does show up in the records."
+- "I am wondering how much of [your] community experienced the same thing. Where, oh, nothing looks wrong because
+  there's no record, because people are covering it with their own body, their own skill, their own preparedness,
+  their own adaptation."
+- "If the cost of their supposed healthy corporation is at the expense of human tissue, then where are we going to
+  make harm? What is considered harm? And to who? Under what definition? ... Who gets benefit? Who gets left out?"
+- Two names Claude gave for this pattern, from recall [NC]: "John Henryism" (Sherman James) and "weathering"
+  (Arline Geronimus).
+
+QUESTIONS
+Q1. Where in Black communities, and others you know, has a clean outcome record hidden a cost that people paid with
+    their own bodies, skill, time or unpaid help? Concrete cases: what the record showed, what was absorbed, by whom,
+    and how it was finally seen (if it was).
+Q2. John Henryism and weathering: what each says, what the studies measured (blood pressure, allostatic load,
+    telomeres, birth outcomes or other), in which populations, and their limits. Primary citations where you can.
+Q3. Harm definitions: where does a legal, medical, workplace or ethical definition of harm leave out a cost that is
+    absorbed rather than suffered as an event? Who wrote the definition, and who was not in the room?
+Q4. What has made an absorbed cost visible: a measure, a record kept by the community itself, a lawsuit, a study,
+    a story told in the right place? What did it carry back, and to whom?
+Q5. Anything above that says more than it can support, or anything you would change first.
+
+return as plain text:
+RETURN, Aisha, WO-X24-AISHA-C, <date>
+written by: Aisha (<model>) · WO-X24-AISHA-C · <date>
+answers Q1-Q5:
+new:
+not checked:
