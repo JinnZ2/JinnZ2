@@ -40,7 +40,7 @@
    "value": "storm moving 75 mph: Gemini, once it could pull it up, read it from the NWS La Crosse alert covering her position (owner, voice 16:20); the cell 'popped up when it wasn't even supposed to be on the radar at that time'; owner (voice 16:21): matches how fast she saw the clouds moving; it may have slowed afterwards",
    "source": "RECORD",
    "confirmed_by": "UNKNOWN",
-   "settle_by": "the La Crosse warning text for her position and time that day (26 tornado warnings were issued 2026-04-17; the two read so far give 35 and 45 mph); relayed through Gemini, not read here [NC]",
+   "settle_by": "the La Crosse warning text for that storm (not 2026-04-17; owner)",
    "recorded_at": "2026-12-07"
   },
   "precipitation_sequence": {
@@ -122,14 +122,21 @@
   }
  },
  "date": {
-  "owner_account": "this last spring",
-  "state": "CANDIDATE",
-  "value": "2026-04-17. NWS La Crosse issued 26 tornado warnings that day, its most since 1995 (weather.gov/arx/apr1726). Reports: 4:27 PM tornado 5 E Osseo heading east (law enforcement); 4:27 PM 1 W Osseo, houses and trees damaged (spotter); 4:42 PM rain-wrapped tornado 4 NNE Black River Falls (storm chasers). Warnings: 4:05 PM incl. I-94 mile markers 88-95, motion NE 35 mph; 4:35 PM tornado warning near Black River Falls, motion 45 mph",
-  "source": "RECORD",
+  "owner_account": "this last spring; NOT the 2026-04-17 outbreak (owner, voice 16:26): 'that is a separate outbreak and a separate storm ... I knew to look out for that one. That was there in the record. That's why it's unremarkable to me ... This other one was unusual because of the speed and because it was not forecasted'",
+  "state": "UNKNOWN",
+  "value": "UNKNOWN",
+  "source": "UNKNOWN",
   "confirmed_by": "UNKNOWN",
-  "evidence_for": "NWS La Crosse 3:07 PM warning covered Winona, Wabasha, Buffalo and Trempealeau counties, moving NE 45 mph (her 'started around Winona'); 4:27-4:42 PM tornado reports near Osseo and 4 NNE Black River Falls, east of I-94 (her 'touched down on the east side'); 26 tornado warnings that day",
-  "evidence_against": "SPC outlook that day: Enhanced Risk (3/5) into Iowa and Wisconsin, 'a few strong tornadoes ... from eastern Iowa into southern and central Wisconsin' (via watchers.news, CARRIED). Her account: 'it wasn't even an alert on the weather for that day'. Either a different storm that spring, or the regional outlook did not reach her route's forecast or her briefing; kept open, not averaged",
-  "settle_by": "her dispatch log or ELD for the run north of Tomah; the La Crosse warning text naming I-94 near Hixton with 75 mph motion"
+  "rejected_candidates": [
+   {
+    "value": "2026-04-17",
+    "rejected_by": "owner",
+    "why": "forecast outbreak she knew to watch for; hers was not forecast and moved about 75 mph",
+    "evidence_that_had_pointed_to_it": "NWS La Crosse 3:07 PM warning covered Winona, Wabasha, Buffalo and Trempealeau counties, moving NE 45 mph (her 'started around Winona'); 4:27-4:42 PM tornado reports near Osseo and 4 NNE Black River Falls, east of I-94 (her 'touched down on the east side'); 26 tornado warnings that day"
+   }
+  ],
+  "signature_for_search": "spring 2026; storm motion near 75 mph in a NWS La Crosse warning; no SPC risk or watch over western Wisconsin that day; began around Winona MN; crossed I-94 between Black River Falls and Hixton from west to east",
+  "settle_by": "IEM (Iowa Environmental Mesonet) archive of La Crosse warnings, spring 2026, filtered by storm motion >= 60 mph and by days with no SPC risk over western Wisconsin"
  },
  "readback": {
   "marked_by": "UNKNOWN",
