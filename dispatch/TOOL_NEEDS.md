@@ -108,6 +108,17 @@ TN17  second read of her judgment (owner, same call): "sometimes all it is is I 
       (the spring 2026 tornado case); never a verdict without the data it rests on; her reading is the primary
       sensor, the tool is the second instrument
 
+TN18  truck-fit pulloffs (owner, voice 2026-12-07 17:19-17:23). The advice she got this winter: "look up the web page",
+      "pull off at the nearest convenience store". "I can't fit where just any car can fit ... the physics doesn't
+      operate that way" (about 80 ft nose to tail). Output: places ahead on the route a rig of her length can enter,
+      turn in, park and leave, ranked: (1) rest areas and weigh stations with full truck parking, given preference;
+      (2) truck stops, whose space "depends on the timing, it depends on the truck stop"; (3) a known fallback where
+      a truck can stand without blocking anything even when every marked spot is taken (her example: a truck stop
+      near Green Bay / Appleton where she can park by the scale; "not going to be awesome, but I know that that can
+      be done"). Inputs: position, heading, rig length and turning needs, hours-of-service time left, time of day
+      (when lots fill). Her route knowledge (the fallback spots) is data the tool stores and ranks, her entries
+      under her authority. Never a car-sized answer
+
 Rules for every tool here: stdlib Python, phone-buildable, offline after the data pull; an empty slot stays UNKNOWN;
 a tool proposes, the owner confirms; the owner names the tools and holds authority over her entries (Aisha,
 after OCAP / CARE practice [NC]).
