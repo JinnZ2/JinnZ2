@@ -1,4 +1,6 @@
-Status: four of five returns filed, 2026-12-07: GPT, Indus, Grok (clone families) and Aisha (copy-paste). Kimi pending.
+Status: five returns filed, 2026-12-07: GPT, Indus, Grok (clone families), Aisha (copy-paste), and Kimi's fixcheck of
+the corrected tools. Kimi's own WO-X14 return (its B1-B3, C1-C4 breaks and parts A, D, E) is referenced in the
+fixcheck and was not received here: NOT_FILED.
 All zip sums verified (all OK). GPT's zip was sent twice; both copies identical (sha256 bb7e2181...). Runners credited. Co-authored, CC0.
 
 # WO-X14 results (partial)
@@ -56,6 +58,20 @@ D  allows ALIGNS_WITH_STAKE as direction only from public affiliations
 E  USTR footnote not found; Pettis samples consistent with M2; Chinese arm ARM_D_SAME
 ```
 
+## Kimi (fixcheck, at drift fb6f1c2 and hold cb08c99)
+
+```text
+changelog claims verified by run        11 of 11 PASS
+Kimi's own WO-X14 breaks retested       6 FIXED; B3 OPEN (PRIMARY_TEXT refused as a status, so rows could not
+                                        move between the drift tool and the map) → fixed after: read_depth is its
+                                        own field (commits after fb6f1c2, not yet read by another family)
+schema note                             gain rows now need status and own_cost; older hold files refuse loudly,
+                                        naming the field. "a gain row must now admit its own cost to exist"
+```
+
+Merge: Math-Econ #55 (hold ledger) merged on Kimi's run of its exact tip. #54 (drift) stays open: its last two
+commits (read_depth) are unread by another family.
+
 ## Stake rule, after four reads
 
 ```text
@@ -63,7 +79,7 @@ direction flag from affiliations allowed    Grok (X14); Kimi, Grok (X13)
 not allowed; affiliation is not a stake     GPT, Indus (X13, X14)
 Indus's three states                        RECORDED · CHECKED_NONE_FOUND · NOT_CHECKED (an empty column invites
                                             filling by inference)
-open                                        Kimi's X14 answer
+open                                        Kimi's X14 answer (not received; fixcheck does not address it)
 ```
 
 ## Aisha (copy-paste; read the order's description only)
