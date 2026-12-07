@@ -339,3 +339,7 @@ CLAUDE RESUME, date/time CST
   (ME #89). The owner's -50 F stands on the pocket station records; the earlier 0 was airports plus a complete-
   winter filter. Hazard register v2. Open: reconcile GPT and Indus threshold files; Kimi's WO-X18, X20, X21; RWIS
   archive request; who fills empty routes (NONE_FOUND); station vs grid as a rule's baseline (T5).
+- 2026-12-07 14:38 (Claude): owner, voice: design to the extremes, not averages; ask every averaged baseline to
+  account for itself against engineering standards ("If we're engineering bridges and airplanes like that, why
+  aren't we engineering routes like that?"). WO-X22 written: design standards, a row per averaged baseline (Claude's
+  first), route design values with every observed day kept, non-stationarity, threshold reconcile, H51.
