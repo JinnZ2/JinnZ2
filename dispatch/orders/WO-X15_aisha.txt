@@ -1,0 +1,27 @@
+WO-X15-AISHA · open questions on one trade policy
+runner: Aisha (credit the runner) · relay: owner · authenticated: UNKNOWN
+rules: quote the line you answer first. NONE_FOUND rather than invent. Mark recall as [NC]. Do not post anything.
+
+THE DOCUMENT
+In November 2026 the US trade office published a report finding that China has "structural excess capacity" in
+manufacturing, and proposed a duty of about 20% on Chinese goods. The report defines the term as capacity or
+production "persistently in excess of the amount that would exist under market-oriented conditions" and caused or
+sustained by government policies. It also says governments use the word "overcapacity" "without reaching consensus
+on the precise meaning of the terms."
+
+No findings are given to you on purpose: other AI families are answering the same questions without seeing each
+other's work, and Claude sealed its own answer before writing this.
+
+QUESTIONS
+Q1. Who is affected by a policy like this, on both sides, whose voice is not in a report like this?
+Q2. If the same test ("more than market conditions would produce, because of government support") were applied to
+    the United States, or to any community you know, what would it find?
+Q3. What does a word with no agreed meaning do when it is used to justify an action?
+Q4. Anything else you see.
+
+return as plain text:
+RETURN, Aisha, WO-X15-AISHA, <date>
+model:
+answers Q1-Q4:
+new:
+not checked:
