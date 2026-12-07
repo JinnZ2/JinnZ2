@@ -1,0 +1,52 @@
+READ-BACK · PARTIAL: TRANSLATED (structure only; no AI carries the owner's language yet;
+  not a fault in any AI's reasoning. Check the physics, not the words.)
+
+WHAT SAT WHERE  [NOT_MARKED]
+  place                                  Thompson Hill (owner, voice); the record's exits: exit 37, Highway 2
+                                         exit, 21st Street exit; locator JinnZ2/Simulators constraint-
+                                         assembly/cases/grade-stop.json (operating record, recorded after the
+                                         fact; commit c272cd3, 2026-08-18)  (RECORD)
+  exit_or_mile                           exits rejected in the record: exit 37 (stop sign mid-road, narrow, a
+                                         further downhill beyond); Highway 2 exit (geometry and speed carried
+                                         in); 21st Street (vehicles backed up on the ramp)  (RECORD)
+  refuge                                 no shoulder; concrete barrier on the right; traffic in the left lane
+                                         and a following semi with no gap  (RECORD)
+
+WHICH FORCES ACTED  [NOT_MARKED]
+  temperature                            UNKNOWN  (open)
+  wind                                   UNKNOWN  (open)
+  precipitation_sequence                 UNKNOWN  (open)
+  road_state                             sustained descending grade, about 8-9% (owner; record says nine
+                                         percent, 'no quantities ... no number was taken')  (RECORD)
+  load_state                             loaded rig  (RECORD)
+  duration                               UNKNOWN  (open)
+
+WHAT WAS DONE  [NOT_MARKED]
+  what_failed                            engine shut off on the descent: no engine braking, no power steering
+                                         assist, air not recharging; cause unknown and deliberately set aside
+                                         until stopped. Also: an AI told her to stop  (RECORD)
+  what_i_did                             assembled a stop from terms none of which stops the rig alone: gravel
+                                         friction, an uphill exit grade, remaining service air spent only once,
+                                         unassisted steering; rejected full braking on the roadway (not enough
+                                         air, semi behind)  (RECORD)
+  who_helped_whom                        no one; the AI's 'stop' was the wrong instruction  (OWNER_VOICE)
+  what_would_have_followed_without_it    braking on the roadway: air spent before the stop, the grade still
+                                         acting, no braking left; or into the left-lane cars or the barrier
+                                         (owner, voice 16:31)  (OWNER_VOICE)
+
+WHAT IT COST  [NOT_MARKED]
+  consequence_body                       UNKNOWN  (open)
+  consequence_machine                    UNKNOWN  (open)
+  consequence_others                     generic advice ('stop') assumed a shoulder, live brakes and room; on
+                                         that grade it would have moved the risk to the cars alongside and the
+                                         semi behind  (DERIVED)
+
+DATE  her account: UNKNOWN (not stated today) · UNKNOWN: UNKNOWN (UNKNOWN)
+
+OPEN (UNKNOWN), with what would settle each:
+  temperature                            UNKNOWN in the record
+  wind                                   UNKNOWN in the record
+  precipitation_sequence                 UNKNOWN in the record
+  duration                               not in the record
+  consequence_body                       owner
+  consequence_machine                    owner
