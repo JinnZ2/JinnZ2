@@ -35,5 +35,23 @@ TN5  shape-first reading     reads a report organised as geometry, fields,      
                                                                                     hands, with their bodies."
                                                                                     Offered "if they need it"
 
+Amendments from Aisha (WO-X25-AISHA, 2026-12-07; dispatch/returns/WO-X25-AISHA/)
+
+```text
+TN1  candidates carry their source and a date range; the owner's confirmation is stored beside the record, and a
+     record date never overwrites her account of the event
+TN2  every swap shown; the original word kept; the owner writes and edits the entries
+TN3  a free line FIRST (what she names first); then the slots; plus "what I did" and "what would have followed
+     without it" (the absorbed work). Aisha: "Change first: add the 'what I did' field"
+TN4  each station: distance and elevation difference to the stop; the owner's own reading (dash sensor, body) logged
+     as data beside it
+TN5  slots: layout (what sat where), forces (wind direction, load, slope, temperature), action taken, consequence
+     chain; a place for a sketch or photo. Basis line "a large majority think in physics ..." is the owner's field
+     read (VOICE); no study cited
+TN6  read-back (Aisha): after every report the tool restates it in her order and her wording; she marks it right or
+     wrong before it counts. Applies to every tool above
+```
+
 Rules for every tool here: stdlib Python, phone-buildable, offline after the data pull; an empty slot stays UNKNOWN;
-a tool proposes, the owner confirms.
+a tool proposes, the owner confirms; the owner names the tools and holds authority over her entries (Aisha,
+after OCAP / CARE practice [NC]).
