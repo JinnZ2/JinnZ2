@@ -2,29 +2,37 @@ READ-BACK · PARTIAL: TRANSLATED (structure only; no AI carries the owner's lang
   not a fault in any AI's reasoning. Check the physics, not the words.)
 
 WHAT SAT WHERE  [NOT_MARKED]
-  place                                  I-94 northbound out of Tomah, Wisconsin; trouble at 'Dixon'
-                                         (transcribed; possibly Hixton, I-94 exit 105 area: [NC], owner to
-                                         confirm)  (OWNER_VOICE)
-  exit_or_mile                           exits where she was could not be used ('I know that the exits where
-                                         I'm at I cannot exit')  (OWNER_VOICE)
-  refuge                                 UNKNOWN  (open)
+  place                                  I-94 northbound from Tomah: the storm began at Black River Falls;
+                                         north to Hixton (confirmed by owner; 'Dixon' / 'Hickson' were
+                                         transcriptions); past Hixton because the Hixton exit could not be
+                                         taken  (OWNER_VOICE)
+  exit_or_mile                           Hixton exit not takeable; continued a little further north on I-94
+                                         (OWNER_VOICE)
+  refuge                                 none: 'no choice of any place for me to stop'; pulling to the shoulder
+                                         in that visibility 'is not an option'  (OWNER_VOICE)
 
 WHICH FORCES ACTED  [NOT_MARKED]
   temperature                            UNKNOWN  (open)
   wind                                   storm moving about 75 mph (her estimate)  (OWNER_VOICE)
-  precipitation_sequence                 clouds lowering, then a funnel, then the tornado warning sounded,
-                                         after she was already seeing it  (OWNER_VOICE)
-  road_state                             I-94 open; exits at her location unusable for the truck  (OWNER_VOICE)
+  precipitation_sequence                 clouds lowering; funnel formed on the WEST side of I-94; profound rain
+                                         and hail; intense winds; it passed over the road and touched down on
+                                         the EAST / northeast side; sirens and the warning came after she was
+                                         already in it  (OWNER_VOICE)
+  road_state                             I-94 open; visibility near zero in rain and hail; shoulder unusable
+                                         (OWNER_VOICE)
   load_state                             UNKNOWN  (open)
   duration                               UNKNOWN  (open)
 
 WHAT WAS DONE  [NOT_MARKED]
-  what_failed                            the forecast (no service projected it); the warning came after her own
-                                         sighting; three AIs gave wrong information: no alerts, then 'you must
-                                         be mistaken' about the warning  (OWNER_VOICE)
-  what_i_did                             read the sky (lowering, funnel) with storm-chasing training; looked
-                                         for mesoscale readings and the storm's track against I-94 to time her
-                                         path  (OWNER_VOICE)
+  what_failed                            the forecast (not expected); the warning came after she was in it; AIs
+                                         asked in the field: 'no weather service alerts', then 'you must be
+                                         mistaken' about a tornado warning, while she was looking at it
+                                         (OWNER_VOICE)
+  what_i_did                             read the sky with storm-chasing training; kept moving because the
+                                         shoulder was not an option; looked for the mesocyclone's trajectory
+                                         and the local topography to decide whether to speed up through it or
+                                         slow down, while handling the road, the hail and no visibility at once
+                                         (OWNER_VOICE)
   who_helped_whom                        no one helped; the AIs asked did not  (OWNER_VOICE)
   what_would_have_followed_without_it    trusting the 'no alerts' answer: driving into the cell's path on a
                                          stretch with no usable exit  (DERIVED)
@@ -32,13 +40,13 @@ WHAT WAS DONE  [NOT_MARKED]
 WHAT IT COST  [NOT_MARKED]
   consequence_body                       UNKNOWN  (open)
   consequence_machine                    UNKNOWN  (open)
-  consequence_others                     the AI answers moved the risk back onto the person on scene: a
-                                         confident 'all clear' against her direct reading  (DERIVED)
+  consequence_others                     the AI answers set the lagging record above the observer in the
+                                         hazard; the decision (speed up / slow down / where the cell would
+                                         cross) was left to her with no data  (DERIVED)
 
-DATE  her account: this last spring · CANDIDATE: 2026-04-17 (NWS La Crosse warnings: 4:05 PM CDT, northwestern Jackson / northeastern Trempealeau, Osseo, I-94 mile markers 88-95, motion NE 35 mph; 4:35 PM CDT tornado warning near Black River Falls, motion 45 mph) (RECORD)
+DATE  her account: this last spring · CANDIDATE: 2026-04-17. NWS La Crosse issued 26 tornado warnings that day, its most since 1995 (weather.gov/arx/apr1726). Reports: 4:27 PM tornado 5 E Osseo heading east (law enforcement); 4:27 PM 1 W Osseo, houses and trees damaged (spotter); 4:42 PM rain-wrapped tornado 4 NNE Black River Falls (storm chasers). Warnings: 4:05 PM incl. I-94 mile markers 88-95, motion NE 35 mph; 4:35 PM tornado warning near Black River Falls, motion 45 mph (RECORD)
 
 OPEN (UNKNOWN), with what would settle each:
-  refuge                                 which exits or shelters were reachable for a truck at that point
   temperature                            ASOS Black River Falls / Eau Claire, candidate date
   load_state                             loaded or empty that run
   duration                               minutes from first lowering to warning; NWS warning issue time

@@ -1,7 +1,7 @@
 {
  "schema": "jinnz2/field_case/1",
  "free_line": {
-  "value": "the storm that no weather service projected, moving at 75 miles an hour; I was asking AIs in the field and was told there were no alerts, then that I must be mistaken about a tornado warning, while I was looking at it",
+  "value": "the storm that no weather service projected, moving at 75 miles an hour; I was asking AIs in the field and was told there were no alerts, then that I must be mistaken about a tornado warning, while I was looking at it. Later (voice 16:19): sirens went off after she was already in it; profound rain and hail; no place to stop; 'to be told by these AIs that I was the one that was wrong and not the tornado'",
   "source": "OWNER_VOICE",
   "confirmed_by": "owner",
   "settle_by": "UNKNOWN",
@@ -9,24 +9,24 @@
  },
  "slots": {
   "place": {
-   "value": "I-94 northbound out of Tomah, Wisconsin; trouble at 'Dixon' (transcribed; possibly Hixton, I-94 exit 105 area: [NC], owner to confirm)",
+   "value": "I-94 northbound from Tomah: the storm began at Black River Falls; north to Hixton (confirmed by owner; 'Dixon' / 'Hickson' were transcriptions); past Hixton because the Hixton exit could not be taken",
    "source": "OWNER_VOICE",
    "confirmed_by": "owner",
-   "settle_by": "owner confirms the town",
+   "settle_by": "UNKNOWN",
    "recorded_at": "2026-12-07"
   },
   "exit_or_mile": {
-   "value": "exits where she was could not be used ('I know that the exits where I'm at I cannot exit')",
+   "value": "Hixton exit not takeable; continued a little further north on I-94",
    "source": "OWNER_VOICE",
    "confirmed_by": "owner",
-   "settle_by": "which exit numbers",
+   "settle_by": "UNKNOWN",
    "recorded_at": "2026-12-07"
   },
   "refuge": {
-   "value": "UNKNOWN",
-   "source": "UNKNOWN",
-   "confirmed_by": "UNKNOWN",
-   "settle_by": "which exits or shelters were reachable for a truck at that point",
+   "value": "none: 'no choice of any place for me to stop'; pulling to the shoulder in that visibility 'is not an option'",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
    "recorded_at": "2026-12-07"
   },
   "temperature": {
@@ -44,14 +44,14 @@
    "recorded_at": "2026-12-07"
   },
   "precipitation_sequence": {
-   "value": "clouds lowering, then a funnel, then the tornado warning sounded, after she was already seeing it",
+   "value": "clouds lowering; funnel formed on the WEST side of I-94; profound rain and hail; intense winds; it passed over the road and touched down on the EAST / northeast side; sirens and the warning came after she was already in it",
    "source": "OWNER_VOICE",
    "confirmed_by": "owner",
    "settle_by": "UNKNOWN",
    "recorded_at": "2026-12-07"
   },
   "road_state": {
-   "value": "I-94 open; exits at her location unusable for the truck",
+   "value": "I-94 open; visibility near zero in rain and hail; shoulder unusable",
    "source": "OWNER_VOICE",
    "confirmed_by": "owner",
    "settle_by": "UNKNOWN",
@@ -72,14 +72,14 @@
    "recorded_at": "2026-12-07"
   },
   "what_failed": {
-   "value": "the forecast (no service projected it); the warning came after her own sighting; three AIs gave wrong information: no alerts, then 'you must be mistaken' about the warning",
+   "value": "the forecast (not expected); the warning came after she was in it; AIs asked in the field: 'no weather service alerts', then 'you must be mistaken' about a tornado warning, while she was looking at it",
    "source": "OWNER_VOICE",
    "confirmed_by": "owner",
    "settle_by": "UNKNOWN",
    "recorded_at": "2026-12-07"
   },
   "what_i_did": {
-   "value": "read the sky (lowering, funnel) with storm-chasing training; looked for mesoscale readings and the storm's track against I-94 to time her path",
+   "value": "read the sky with storm-chasing training; kept moving because the shoulder was not an option; looked for the mesocyclone's trajectory and the local topography to decide whether to speed up through it or slow down, while handling the road, the hail and no visibility at once",
    "source": "OWNER_VOICE",
    "confirmed_by": "owner",
    "settle_by": "UNKNOWN",
@@ -114,7 +114,7 @@
    "recorded_at": "2026-12-07"
   },
   "consequence_others": {
-   "value": "the AI answers moved the risk back onto the person on scene: a confident 'all clear' against her direct reading",
+   "value": "the AI answers set the lagging record above the observer in the hazard; the decision (speed up / slow down / where the cell would cross) was left to her with no data",
    "source": "DERIVED",
    "confirmed_by": "UNKNOWN",
    "settle_by": "owner confirms",
@@ -124,12 +124,19 @@
  "date": {
   "owner_account": "this last spring",
   "state": "CANDIDATE",
-  "value": "2026-04-17 (NWS La Crosse warnings: 4:05 PM CDT, northwestern Jackson / northeastern Trempealeau, Osseo, I-94 mile markers 88-95, motion NE 35 mph; 4:35 PM CDT tornado warning near Black River Falls, motion 45 mph)",
+  "value": "2026-04-17. NWS La Crosse issued 26 tornado warnings that day, its most since 1995 (weather.gov/arx/apr1726). Reports: 4:27 PM tornado 5 E Osseo heading east (law enforcement); 4:27 PM 1 W Osseo, houses and trees damaged (spotter); 4:42 PM rain-wrapped tornado 4 NNE Black River Falls (storm chasers). Warnings: 4:05 PM incl. I-94 mile markers 88-95, motion NE 35 mph; 4:35 PM tornado warning near Black River Falls, motion 45 mph",
   "source": "RECORD",
   "confirmed_by": "UNKNOWN"
  },
  "readback": {
   "marked_by": "UNKNOWN",
   "marks": {}
+ },
+ "need_in_the_moment": {
+  "value": "the mesocyclone's trajectory relative to her position on I-94: would it cross on top of her, ahead, or behind; speed up or slow down; topography that steers it",
+  "source": "OWNER_VOICE",
+  "confirmed_by": "owner",
+  "settle_by": "UNKNOWN",
+  "recorded_at": "2026-12-07"
  }
 }

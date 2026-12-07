@@ -82,6 +82,16 @@ TN14  dual-statistic cold tail;     Grok          domain tools from the cold-tai
       closure-day aggregator
 ```
 
+TN15  storm intercept (owner's need, voice 2026-12-07 16:19, spring 2026 tornado case, tools/fieldtools/examples/
+      tornado_spring2026_case.json): "what I needed to know then was the trajectory of the mesocyclone ... whether it
+      was going to land right on top of me, or whether I needed to speed up to get through ... or slow down. But
+      pulling to the shoulder in that kind of visibility is not an option." Input: her position, heading and speed
+      on the route; the cell's position and motion (warning text, radar). Output: where the path crosses the road,
+      ahead / on / behind her at her speed, and at a faster and slower speed. Rules: her direct reading of the sky
+      ranks above a lagging product (the warning came after she was in it; the AIs she asked said there was no alert
+      and that she was mistaken); no "seek shelter" answer where there is none; an absent warning is not an absent
+      storm. Needs live data on a phone with poor reception: the hard part
+
 Rules for every tool here: stdlib Python, phone-buildable, offline after the data pull; an empty slot stays UNKNOWN;
 a tool proposes, the owner confirms; the owner names the tools and holds authority over her entries (Aisha,
 after OCAP / CARE practice [NC]).
