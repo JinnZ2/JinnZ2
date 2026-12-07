@@ -326,3 +326,9 @@ CLAUDE RESUME, date/time CST
   the worst days and the float driver fills them. DRIVER_TYPES added to field_vs_desk (ME #82). Queued for WO-X21:
   call-off / absence rate by weather in trucking or any shift work; who fills the vacated routes; any study of
   exposure by assignment type (float, relief, extra-board, on-call) in any trade.
+- 2026-12-07 14:08 (Claude): owner, voice: define what is hazardous to any human body, beyond which range exposure
+  is hazardous, and ask the same list of the office. Built Mathematic-economics biological_load/hazard_register/
+  (ME #84): 22 hazards, 0 thresholds sourced. Queued for WO-X21: source each threshold (ACGIH cold-stress TLV, NWS
+  frostbite times, NIOSH heat REL/RAL, dehydration, IARC diesel and mineral oils, NIOSH CO and noise RELs, ISO 2631,
+  NIOSH lifting equation, OSHA CO2 PEL; and the UNKNOWN ones: sleep, sitting, toilet access, time to help,
+  repetitive motion); and check every cab and desk exposure cell. With the call-off item above.
