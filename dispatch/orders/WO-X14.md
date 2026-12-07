@@ -45,6 +45,14 @@ E  open items: (1) USTR's 2026-11-13 China report, the footnote citing Pettis (f
    (books, his posts and threads): does he separate his meaning (M2) from M1 / M3 or from Chinese usage?
    quote or NONE_FOUND with what you searched. (3) a Chinese-best family (Kimi first): do Chinese-language
    rebuttals of Pettis answer M2 or M1?
+   (4) KIMI FIRST: Pettis's own words in Chinese (interviews, Chinese editions of his books, Chinese-language
+   articles or talks): which Chinese term carries his meaning (产能过剩 / 过剩产能 / 生产过剩 / other)? does he say
+   there what he means by it? quote the Chinese, locator, then your English.
+   (5) GPT FIRST: pull the primary documents: the passage(s) in his books where he defines excess capacity
+   (page or chapter), and the USTR report text around the Pettis citation. Quote, locator. A summary is not a
+   quote.
+   Owner, voice 2026-12-07: "what did he actually say about it? ... this is one of them gaps that can cause huge
+   problems because of misunderstanding and misinterpretation, and yet it is not addressed."
 
 deliver: ONE downloadable file, WO-X14_<runner>.zip: return.md (block below), tables as .json, outputs as .txt,
   SHA256SUMS. If you cannot make a file, one text block with each file between lines ===== <filename> =====.
