@@ -91,6 +91,13 @@ repository on 2026-12-07 with no writer named in them; the writer was known only
 wrote" in a later return. Every order from WO-X17 on carries this line in its rules. A file that does not carry it is
 filed with writer UNKNOWN until a return names one.
 
+## Before calling it a disagreement
+
+Owner, voice 2026-12-07. A difference between readings goes through `dispatch/DISAGREEMENT_TRIAGE.md` first:
+T1 welded term · T2 level, unit or comparator · T3 one event or several · T4 read depth · T5 what survives is a real
+disagreement, both sides kept. Every order from the next one on carries this as a principle line, and a return
+reports the triage row for each difference it finds.
+
 ## A filed artefact
 
 Six header fields on every file filed into a repo by Claude (verbatim returns keep their
