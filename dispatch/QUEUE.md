@@ -349,3 +349,6 @@ CLAUDE RESUME, date/time CST
 - 2026-12-07 14:49 (Claude): WO-X22 Indus and Grok filed and applied (ME #93): pocket 50-year night -56 to -62 F vs
   airports -39 to -54; no standard sizes a cab. Open: F (training subsidies) and G (casebook sourcing) unanswered so
   far; GPT and Kimi returns; a second read of Indus's reconciled hazard file.
+- 2026-12-07 14:57 (Claude): WO-X22 GPT and Grok filed, applied (ME #95). Open: F (training subsidies) and G (Driftless
+  dams, AMOC) unanswered - resend as WO-X23; Indus vs GPT on the cold-tail trend (T5 candidate); Kimi WO-X22; Kimi
+  WO-X18; reconcile the hazard threshold candidates (Indus and GPT both reconciled; compare).
