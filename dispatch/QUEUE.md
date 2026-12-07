@@ -362,3 +362,7 @@ CLAUDE RESUME, date/time CST
 - 2026-12-07 17:55 (Claude): WO-X26 Kimi filed. One warning named her road: ARX SVR 11:29 PM CDT 2026-05-17, I-94 MM
   108-113, 45 mph north. Open: owner confirms or rejects; light ("not dark yet") and motion ("75") stay open; Jackson
   County siren log; ASOS BRF/EAU temperature; NOAA Storm Events when posted
+- 2026-12-07 next order (tornado case): FEMA IPAWS Archived Alerts (OpenFEMA IpawsArchivedAlerts) for every alert sent to
+  phones (no BLOCKCHANNEL=CMAS) over Jackson / Trempealeau / Monroe / Clark counties, 2026-05-10..05-31, with sent time
+  and polygon; local radio (Black River Falls, Tomah, Eau Claire stations) reports of a touchdown the day after; ARX
+  warnings 05-20..05-31 (the 2026-05-27 7:46 PM SVR names I-94 MM 102-119, 25 mph SE, before dark)

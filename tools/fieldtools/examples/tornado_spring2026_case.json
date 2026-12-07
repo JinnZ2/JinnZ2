@@ -141,7 +141,7 @@
    }
   ],
   "signature_for_search": "spring 2026; storm motion near 75 mph in a NWS La Crosse warning; no SPC risk or watch over western Wisconsin that day; began around Winona MN; crossed I-94 between Black River Falls and Hixton from west to east",
-  "settle_by": "the owner confirms or rejects 2026-05-17 late evening; light and motion tensions stay open until then. Further: ASOS BRF/EAU for the temperature slot; Jackson County siren log; NOAA Storm Events (lagged)",
+  "settle_by": "the owner confirms or rejects 2026-05-17 late evening; light and motion tensions stay open until then. Further: ASOS BRF/EAU for the temperature slot; Jackson County siren log; NOAA Storm Events (lagged) | phone side: Android Wireless Emergency Alerts 'Emergency alert history' if the Android was along; iPhone keeps no alert log past Notification Center. Area side: FEMA IPAWS Archived Alerts (OpenFEMA API IpawsArchivedAlerts, field 'sent'; a product with BLOCKCHANNEL=CMAS was NOT sent to phones). Radio: a touchdown reported on local radio the day after, heard driving back to Tomah after delivering (owner, voice 2026-12-07 17:56): station news archive",
   "repo_bound": "the owner wrote the tornado tools after the storm (voice 16:33): JinnZ2 toolkit/tornado_avoidance_resolver.py, commit 00cab44, 2026-05-18T16:21:57Z, and toolkit/tornado_signature_resolver.py ('Trust ground observer over delayed model data'), commit cbe10cf, 2026-05-18T16:26:28Z. So the storm is on or before 2026-05-18. A chat of 2026-05-19 records a run north from Tomah parked at I-94 exit 88 during a tornado watch [Claude's conversation search; summary only]",
   "repo_search": "2026-12-07, every JinnZ2 file GitHub code search returns for tornado / funnel / mesocyclone / rotation (148 files), first commit of each: the earliest tornado-specific file is toolkit/tornado_avoidance_resolver.py, 2026-05-18T16:21:57Z; earlier hits are general (a 2026-05-10 vehicle_audit 'tornado proxy' line; March 2026 essays). If she committed as soon as it happened, the storm sits on or just before 2026-05-18",
   "surveyed_tornadoes_checked": "Wikipedia lists of US tornadoes, April and May 2026 (pages read in part): Wisconsin, May 1-18: one tornado, Lafayette County, May 16, 00:11 CDT (EF0); none in Jackson, Monroe, Trempealeau, Clark or Eau Claire. Jackson County, April: two, both April 17 (EF1 SE of Osseo to W of Price, 4:19 PM CDT; EF1 S of Hatfield, 4:51 PM CDT); Hatfield lies east of I-94. The owner ruled April 17 out (a forecast outbreak). Open readings: a touchdown that was never surveyed (no damage found), or a storm whose tornado was rated outside these counties; kept open, not chosen for her",
@@ -181,7 +181,26 @@
    "motion: her '75 or 70 something'; the corridor warning says 45 mph north; 70-82 mph in the record are gusts. Which number she saw: UNKNOWN",
    "survey: no storm report or surveyed tornado in the five corridor counties; open reading: a funnel crossing fields after dark leaves no damage indicator, so no survey"
   ],
-  "date_tool_test": "TN1 run 2026-12-07 (examples/tornado_spring2026_rank_v1.txt): with the time hint set from 'this last spring', the owner-rejected 2026-04-17 ranked first (6.96 vs 6.71). Fixed: REJECTED state kept and sorted last (rank.txt). Not scorable by TN1 yet: storm motion, warning type, light, forecast state"
+  "date_tool_test": "TN1 run 2026-12-07 (examples/tornado_spring2026_rank_v1.txt): with the time hint set from 'this last spring', the owner-rejected 2026-04-17 ranked first (6.96 vs 6.71). Fixed: REJECTED state kept and sorted last (rank.txt). Not scorable by TN1 yet: storm motion, warning type, light, forecast state",
+  "open_candidates": [
+   {
+    "value": "2026-05-27, 7:46 PM CDT",
+    "state": "CANDIDATE",
+    "source": "NWS ARX SVR, WUUS53 KARX 280046 (dd.meteo.gc.ca copy, read 2026-12-07 by Claude)",
+    "text": "SW Jackson County, until 8:30 PM; near Alma Center, 7 mi NW of Black River Falls, moving SOUTHEAST at 25 mph; quarter hail, gusts under 50 mph; I-94 mile markers 102 to 119; Hixton named",
+    "fits": [
+     "before dark (sunset about 8:35 PM)",
+     "I-94 MM 102-119 covers MM 111-109; Hixton named",
+     "25 mph matches the motion Claude gave in the May chat"
+    ],
+    "does_not_fit": [
+     "the tornado tools were committed 2026-05-18 and the May chat was last updated 2026-05-19: both before this date",
+     "moving southeast, not northeast; she reports the storm began near Winona",
+     "the owner already rejected a Jackson County warning 'until 8:15 PM', moving southeast ('it wasn't this one'); this one is until 8:30 PM: same storm or not, UNKNOWN"
+    ],
+    "found_by": "Claude, web search 2026-12-07; outside Kimi's window (05-15..05-19)"
+   }
+  ]
  },
  "readback": {
   "marked_by": "UNKNOWN",
