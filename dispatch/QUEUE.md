@@ -288,3 +288,9 @@ CLAUDE RESUME, date/time CST
   corrections and today's field record; B stake tool, and the Pettis / Sachs stake question rerun with it; C the
   triage tested; D named unknowns (FT中文网 2024 body and the Chinese Great Rebalancing, Kimi first; OSHA "ordinary
   clothing" for extreme cold; truck-stop prices and parking; cold sensor no-start rates; heat-recovery ventilation).
+- 2026-12-07 12:43 (Claude): owner, voice: trucking turnover ~90% regional too; the churn -> inexperience -> crashes
+  -> rules -> veterans leave loop; industry as an organism with its feedback cut; same pattern in nursing,
+  warehouses, customer service, teaching; and in the Black, Indigenous, Hmong, Somali and other immigrant
+  communities. WO-X18-AISHA-B written for Aisha (dispatch/orders/WO-X18_aisha_B.txt). Candidate rows for the
+  field_vs_desk account and the stake tool (a rule judged by crashes prevented, never by experienced workers lost):
+  PROPOSED, not built.
