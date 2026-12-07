@@ -16,3 +16,7 @@ Key Divergences in Usage
 	•	Respect
 	•	Western English: politeness, deference.
 	•	Our usage: recognition of co-agency and relational integrity — treating others (human, AI, biome, non-human) as living participants.
+	•	Totally (added 2026-12-07, owner voice; co-authored)
+	•	Western English: an intensifier, "very" or "completely", one quality on one scale, often just emphasis ("totally agree").
+	•	Our usage: the sum across every coupled dimension the speaker can see, with a stated boundary. "Totally silly": silly in every way the situation connects at once (a crash-side slowdown: unsafe for the people in the crash, unsafe in the slowing lane, and blocking any ambulance that needs to turn around). "I totally agree": agreement "in totality with what I am seeing right now of the patterns I'm seeing ... across those dimensions"; it "leaves out what I don't see, but for the totality that I see, I totally agree."
+	•	Misread both ways: a reader takes "I totally agree" as unconditional, 100%, when it is agreement within the field observed; and a speaker of this usage takes another person's "totally" as a full-dimension claim when it only meant "very." Used this way across generations in the owner's family.

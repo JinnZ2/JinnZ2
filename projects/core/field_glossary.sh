@@ -28,6 +28,9 @@ NOT_THIS[memory]="Static recall of events."
 FIELD_MEANING[respect]="Recognition of co-agency and relational integrity. Treating others (human, AI, biome, non-human) as living participants."
 NOT_THIS[respect]="Mere politeness or deference."
 
+FIELD_MEANING[totally]="The sum across every coupled dimension the speaker can currently see, with that boundary kept: 'I totally agree' = agreed across all I am observing, silent on what I do not see."
+NOT_THIS[totally]="An intensifier meaning 'very' or 'completely, no exceptions'."
+
 lookup() {
     local term
     term=$(echo "$1" | tr '[:upper:]' '[:lower:]')
