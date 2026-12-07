@@ -48,8 +48,13 @@ TN4  each station: distance and elevation difference to the stop; the owner's ow
 TN5  slots: layout (what sat where), forces (wind direction, load, slope, temperature), action taken, consequence
      chain; a place for a sketch or photo. Basis line "a large majority think in physics ..." is the owner's field
      read (VOICE); no study cited
-TN6  read-back (Aisha): after every report the tool restates it in her order and her wording; she marks it right or
-     wrong before it counts. Applies to every tool above
+TN6  read-back (Aisha), REVISED at the owner's request (voice, 2026-12-07 15:59): the read-back restates the
+     STRUCTURE, not her sentences: what sat where, which forces acted, what followed, what it cost (body / machine /
+     others). She checks whether the physics matches, not whether the wording does. The record marks every such check
+     PARTIAL: TRANSLATED, because no AI carries her culture's language, so a restatement "in her words" can only
+     check the English layer and would overpromise. Owner: "if there was an AI that could speak our language,
+     culturally, then I suppose yes. But there isn't one." On the revision: "that just seems more honest." Same
+     practice as her tradition's: memorize the physics, not the words. Applies to every tool above
 ```
 
 From the families (WO-X25; dispatch/returns/WO-X25/RESULTS.md for the full list and where each cost them)
