@@ -122,7 +122,7 @@
   }
  },
  "date": {
-  "owner_account": "this last spring; NOT the 2026-04-17 outbreak (owner, voice 16:26): 'that is a separate outbreak and a separate storm ... I knew to look out for that one. That was there in the record. That's why it's unremarkable to me ... This other one was unusual because of the speed and because it was not forecasted'",
+  "owner_account": "this last spring; NOT the 2026-04-17 outbreak (owner, voice 16:26): 'that is a separate outbreak and a separate storm ... I knew to look out for that one. That was there in the record. That's why it's unremarkable to me ... This other one was unusual because of the speed and because it was not forecasted'; 'it was right around that same time though ... maybe just prior or just afterwards' (voice 16:29)",
   "state": "UNKNOWN",
   "value": "UNKNOWN",
   "source": "UNKNOWN",
@@ -136,7 +136,7 @@
    }
   ],
   "signature_for_search": "spring 2026; storm motion near 75 mph in a NWS La Crosse warning; no SPC risk or watch over western Wisconsin that day; began around Winona MN; crossed I-94 between Black River Falls and Hixton from west to east",
-  "settle_by": "IEM (Iowa Environmental Mesonet) archive of La Crosse warnings, spring 2026, filtered by storm motion >= 60 mph and by days with no SPC risk over western Wisconsin"
+  "settle_by": "IEM (Iowa Environmental Mesonet) archive of La Crosse warnings, spring 2026, filtered by storm motion >= 60 mph and by days with no SPC risk over western Wisconsin; search the days just before and after 2026-04-17 first"
  },
  "readback": {
   "marked_by": "UNKNOWN",
