@@ -192,6 +192,59 @@ downstream people          EMPTY                          store workers handed t
                                                           shoppers and food access where one
                                                           store's supply matters
 ```
+
+### Per-stop costs: what one small delivery carries (owner, voice 2026-12-07 07:4x, after a one-pallet stop; PROPOSED)
+
+Owner: "I wonder if the calculations that are going into route planning actually appropriate the amount that it
+takes for one or two pallets ... It's better if there's like six pallets ... But just one pallet, that that's
+really troublesome." And: "otherwise it comes off as this human labor has free consequence ... or that clean air
+is something that is free ... roads being upkept, they're free. No, they're not." And: "If it's worth that one
+step, absolutely. I have no problem doing it ... The function and the smoothness of the system is what matters
+to me." The question is precision in the choice, not whether the stop is made.
+
+```text
+the equation (DERIVED; no carrier's planning software was read)
+  cost per pallet  = F_stop / n  +  v
+    F_stop  what one stop spends whatever comes off it (rows below)
+    n       pallets delivered at that stop
+    v       what each pallet adds (handling, scan, put-away)
+  one pallet carries all of F_stop; six pallets carry a sixth each
+  the stop is worth it when what it delivers (and the stock-out, freshness or shortage it prevents
+  downstream) outweighs F_stop + n·v; both sides in physical units where they can be
+  leave F_stop off and every stop looks cheap: the worthwhile and the wasteful cannot be told apart
+
+row (F_stop, per stop)         billed        pays_physically                                clock_to_harm   clock_to_bill
+waiting for a receiver         EMPTY         driver hours; the receiver pulled off other    UNKNOWN         NOT_APPLICABLE
+                                             work
+fetching the jack operator     EMPTY         a second person's time: "you have to get the   UNKNOWN         NOT_APPLICABLE
+                                             person that operates the electric pallet jack.
+                                             Okay, and that is one person, not necessarily
+                                             the person that's on the dock at that time"
+electric pallet jack cycle     EMPTY         unplugged for one pallet: a charge interrupted UNKNOWN         at replacement
+                                             (owner); in rural stores "it is all old time    (battery life)  (months later,
+                                             stuff", not lithium (owner). Claude's reading                  unlinked to
+                                             [NC, volume thin]: partial charging wears                       the stop)
+                                             lead-acid batteries faster than full cycles
+dock plate cycle               EMPTY         wear per lowering, per stop, not per pallet    UNKNOWN         at repair
+dock bumpers                   EMPTY         one impact per back-in                         UNKNOWN         at repair
+lot surface                    EMPTY         pavement and paint for lining up and backing   UNKNOWN         at repainting
+                                             in (owner)
+truck in and out               UNKNOWN       fuel, idling, the pull-in and pull-out time    UNKNOWN         UNKNOWN
+the other side's costs         UNKNOWN       if the store waits for six pallets: stock      UNKNOWN         UNKNOWN
+                                             held, stock-outs, freshness lost (Claude, voice
+                                             2026-12-07); weighed on the same scale, not
+                                             assumed smaller or larger
+```
+
+Rural equipment (owner, voice 2026-12-07): "Most of these old areas, nobody has the newer equipment because
+people don't think that it's worth spending the newer equipment on. Because half the time ... if the roads are
+shut due to winter, you can't get to them ... nonetheless, these are the places that actually feed the families
+that feed you, whether it's the farms or provide you the lumber, whether it's the forestry ... these things just
+need to be managed in an equation somewhere." The equation above is that place: F_stop is largest where the
+equipment is oldest and the stops are furthest apart, and those are the base of the supply chain. Rows stay
+PROPOSED and unmeasured; values UNKNOWN until someone who does the work fills them
+(projects/field-notes/worker_read_dock_stall.md).
+
 A plain-language version for workers to check and fill in (the "who" column, the person rows) is
 projects/field-notes/worker_read_dock_stall.md (DRAFT, owner's yes 2026-12-07; Aisha, WO-X12).
 The machine and system rows above (machine waiting, blocked door, door reassignment, exception

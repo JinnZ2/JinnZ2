@@ -43,6 +43,7 @@ hurts? Does anyone get billed for it?
 | The truck idling or sitting in the cold or heat | | | | |
 | The trucks lined up behind one dock door | | | | |
 | The next store, and the people who shop there, short on what didn't come | | | | |
+| A stop for only one or two pallets: someone fetched to run the jack, the jack unplugged, the dock plate and bumpers used, the truck backed in and out, all for little freight | | | | |
 | Something missing from this list: | | | | |
 
 ---
