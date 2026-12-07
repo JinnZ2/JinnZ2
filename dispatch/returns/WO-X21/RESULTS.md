@@ -16,3 +16,18 @@ F  no dataset of who fills an empty route (Indus, GPT); snow-day absence costs ~
 ```
 Triage: GPT 13 vs Indus 30 NO_BODY_THRESHOLD vs 37 UNKNOWN: T1 (absent from every standard vs not yet found) -
 reconcile next, OPEN. Grok's principle-level answer vs file-level: T4.
+
+## Kimi (filed after the others; read the pre-fix register)
+```text
+A  35 SOURCED / 15 UNKNOWN, bands recorded; H24 mold: the WHO finding is that no threshold can be set
+B  10 desk NOs unevidenced; 11 cab YESes Claude-proposed; desk water control is the employer's (1910.141)
+C  13 of 13 expected breaks found on the old checker; all fixed in #89 before this return arrived
+D  radiation had no home class (fixed: OPTICAL_RADIATION); lumped ids H8, H11, H27 (three salts, four fluids, three
+   dusts across a 10,000-fold PEL spread): open
+E  non-shivering thermogenesis varies from a few percent to 30% of resting metabolism; 75% of fatal heat incidents in
+   week 1; UV minimal erythema dose 200-1000 J/m2 by skin type. No workplace dataset counts hours beyond a band
+F  nursing float pools: dedicated pool protective, ad hoc floating harmful; UPS cover drivers and USPS relief metered
+   by contract; trucking: NONE_FOUND
+```
+Triage: thresholds sourced GPT 13 / Indus 20 + 30 NO_BODY_THRESHOLD / Kimi 35: T1 (what counts as a threshold) +
+T4 (rounds spent); three candidate files and Indus's reconcile on file; a merge waits on a second reconcile.

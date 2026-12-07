@@ -40,3 +40,19 @@ Q4  Hmong/Somali: found (Indus) vs NONE_FOUND    T4      Indus cites two peer-re
 T5  station or grid as the baseline for a rule   -       the grid is what is available; the station is     REAL, kept
     (Indus)                                              what is measured in the pocket                     open
 ```
+
+## Kimi (filed after the others)
+```text
+A  pockets 6-19 F colder on the 1-in-10 night; days at -50 F per winter 0.31 Embarrass, 0.22 Cotton, 0.17 Couderay,
+   0.11 Babbitt, 0.07 Tower; airports 0.00 (ACIS). Tower's -60 sat outside its 80-day completeness gate: the same
+   filter effect GPT found. Three families now agree: the owner's -50 F is in the record at the delivery places
+B  RWIS pulled (7 stations): air at or below -40 F roadside on a few nights; pavement 13-16 F warmer than air on the
+   coldest nights; Fargo bridge site colder than air (kept, flagged); Minong archive NONE_FOUND
+C  the dash shows air temperature, updated only above a set speed (by design); warm bias from heat soak documented;
+   error band at -40 F NONE_FOUND (agrees with Indus)
+D  Z7: Kimi corrects its own WO-X19 row: 714 witnesses printed twice (pp. 68264, 68266), 214 never a witness count
+E  ATA 2020: large truckload 90%, small 69%, LTL 13%; ATA's caveat: churn between carriers, not exits; cost of churn
+   $8,234 / $9,748 / $12,799, never in one record with its causes (agrees with Indus)
+F  sourced; I-375 displacement 43,000 official vs ~100,000 historians (kept, T2); Hmong/Somali not searched
+```
+Triage: Kimi's D is a G4/P5 self-correction; Q4 (Hmong/Somali) Indus found, Kimi did not search: T4.
