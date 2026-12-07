@@ -17,7 +17,12 @@ WHICH FORCES ACTED  [NOT_MARKED]
                                          the NWS La Crosse alert covering her position (owner, voice 16:20);
                                          the cell 'popped up when it wasn't even supposed to be on the radar at
                                          that time'; owner (voice 16:21): matches how fast she saw the clouds
-                                         moving; it may have slowed afterwards  (RECORD)
+                                         moving; it may have slowed afterwards; why the number is held (owner,
+                                         voice 16:42): 'my truck can only go 70 ... I'm governed at 65. That if
+                                         it was going 70, 75 miles an hour, there is no way I can outrun it ...
+                                         that was a clear cutoff.' The figure is anchored to the truck's own
+                                         limit: a storm faster than the governor cannot be outrun, so the only
+                                         moves left were timing and position  (RECORD)
   precipitation_sequence                 clouds lowering; funnel formed on the WEST side of I-94; profound rain
                                          and hail; intense winds; it passed over the road and touched down on
                                          the EAST / northeast side; sirens and the warning came after she was
