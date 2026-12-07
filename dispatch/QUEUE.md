@@ -353,3 +353,4 @@ CLAUDE RESUME, date/time CST
   dams, AMOC) unanswered - resend as WO-X23; Indus vs GPT on the cold-tail trend (T5 candidate); Kimi WO-X22; Kimi
   WO-X18; reconcile the hazard threshold candidates (Indus and GPT both reconciled; compare).
 - 2026-12-07 next order: winter closure days per road and winter, 2023-24 onward, for I-94/I-29 ND, I-94 MN, WI (WisDOT 511), U.P. MI; no-travel advisories counted separately; the owner's I-94 Rothsay event date (freezing rain, then snow, then deep cold; ~2 winters ago) via MnDOT closure log (ME biological-load-accounting field_vs_desk FIELD CASES)
+- 2026-12-07 next order: overturning wind speed for an empty vs loaded 53 ft van (published tests); Blatnik and Bong bridge wind rules (MnDOT, WisDOT); count of wind restriction days on the Mackinac Bridge and wind closures on I-94 ND, per winter (ME biological-load-accounting field_vs_desk, WIND CLOSURES)
