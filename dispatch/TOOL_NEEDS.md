@@ -1,4 +1,4 @@
-Status: PROPOSED, first entries 2026-12-07. A register of tools AI readers say they need to work with an operator
+Status: PROPOSED, first entries 2026-12-07. BUILT (tested, not yet field-used): TN1, TN3 with TN6 in tools/fieldtools/. A register of tools AI readers say they need to work with an operator
 who is directly coupled to the environment (field, road, weather) rather than the general use case. Owner request
 (voice, 2026-12-07 16:36): "let's mark those and save those aspects because that is something that I want to
 provide tools for everybody's needs." None built yet. Entries from other families are added as their returns come

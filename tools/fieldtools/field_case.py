@@ -1,0 +1,173 @@
+#!/usr/bin/env python3
+"""field_case.py - TN3 field-case intake + TN6 structure read-back (JinnZ2 dispatch/TOOL_NEEDS.md).
+Python 3 stdlib only; phone-buildable; no network.
+written by: Claude (claude-opus-5-5) · TN3/TN6 build · 2026-12-07 · co-authored, CC0
+
+Slots come from TOOL_NEEDS TN3 as amended by Aisha (WO-X25-AISHA) and Kimi / Indus / Grok (WO-X25):
+  free line FIRST; every slot carries its source and who confirms; an empty slot is UNKNOWN, never 0 or "";
+  "what I did" and "what would have followed without it" carry the absorbed work; consequence is split
+  body / machine / others; a date from a record stays CANDIDATE until the owner confirms it, and never
+  overwrites her own account.
+TN6 read-back restates STRUCTURE (layout, forces, action, consequence), not wording; every read-back is
+marked PARTIAL: TRANSLATED (owner, voice 2026-12-07 15:59-16:00: no AI speaks her culture's language yet;
+not a fault in any AI's reasoning; constraint first, physics first).
+
+usage:
+  python3 field_case.py new  OUT.json          write an empty case (every slot UNKNOWN)
+  python3 field_case.py check CASE.json        list violations; exit 0 clean, 1 violations
+  python3 field_case.py readback CASE.json     print the structure read-back for the owner to mark
+"""
+import json
+import sys
+from datetime import datetime, timezone
+
+UNKNOWN = "UNKNOWN"
+SOURCES = {"OWNER_VOICE", "OWNER_WRITTEN", "RECORD", "RECALL", "DERIVED", UNKNOWN}
+DATE_STATES = {"CANDIDATE", "CONFIRMED", UNKNOWN}
+MARKS = {"MATCH", "MISMATCH", "PARTLY", "NOT_MARKED"}
+
+# (group, slot, what it holds). Order is the read-back order: layout -> forces -> action -> consequence.
+SLOTS = [
+    ("layout", "place", "town, road, site"),
+    ("layout", "exit_or_mile", "exit, mile marker, turnoff"),
+    ("layout", "refuge", "where shelter was or was not"),
+    ("forces", "temperature", "air, pavement, wind chill; with units"),
+    ("forces", "wind", "speed, gusts, direction; sustained or gust"),
+    ("forces", "precipitation_sequence", "e.g. freezing rain, then snow, then cold"),
+    ("forces", "road_state", "closed, advisory, ice under snow"),
+    ("forces", "load_state", "loaded, empty, light (pallets)"),
+    ("forces", "duration", "how long the conditions held"),
+    ("action", "what_failed", "machine, building, road, plan"),
+    ("action", "what_i_did", "the owner's own action (Aisha: change first)"),
+    ("action", "who_helped_whom", "who helped whom"),
+    ("action", "what_would_have_followed_without_it", "the counterfactual: the absorbed work"),
+    ("consequence", "consequence_body", "cost to bodies"),
+    ("consequence", "consequence_machine", "cost to truck, freight, equipment"),
+    ("consequence", "consequence_others", "cost moved to others: rescuers, staff, carrier, community"),
+]
+SLOT_NAMES = [s for _, s, _ in SLOTS]
+
+
+def _slot(value=UNKNOWN, source=UNKNOWN, confirmed_by=UNKNOWN, settle_by=UNKNOWN):
+    return {"value": value, "source": source, "confirmed_by": confirmed_by,
+            "settle_by": settle_by, "recorded_at": UNKNOWN}
+
+
+def new_case():
+    return {
+        "schema": "jinnz2/field_case/1",
+        "free_line": _slot(),           # what she names first, before any slot
+        "slots": {name: _slot() for name in SLOT_NAMES},
+        "date": {"owner_account": UNKNOWN, "state": UNKNOWN, "value": UNKNOWN,
+                 "source": UNKNOWN, "confirmed_by": UNKNOWN},
+        "readback": {"marked_by": UNKNOWN, "marks": {}},
+    }
+
+
+def _empty(v):
+    return v is None or (isinstance(v, str) and not v.strip())
+
+
+def check(case):
+    v = []
+    order = list(case.keys())
+    if "free_line" not in case:
+        v.append("FREE_LINE: missing; the free line comes first (Aisha WO-X25-AISHA)")
+    elif order.index("free_line") > order.index("slots") if "slots" in case else False:
+        v.append("FREE_LINE: must precede the slots")
+    cells = [("free_line", case.get("free_line", {}))]
+    cells += [(k, s) for k, s in case.get("slots", {}).items()]
+    missing = [n for n in SLOT_NAMES if n not in case.get("slots", {})]
+    for n in missing:
+        v.append(f"SLOT_DROPPED: '{n}' absent; an empty slot stays as UNKNOWN, never dropped")
+    for name, s in cells:
+        val, src = s.get("value"), s.get("source")
+        if _empty(val):
+            v.append(f"EMPTY_NOT_STATE: '{name}' is blank; write UNKNOWN")
+        if val in (0, "0", "none", "None", "n/a", "N/A"):
+            if src in (None, UNKNOWN):
+                v.append(f"MISSING_CONVERTED: '{name}' = {val!r} with no source; a missing value is UNKNOWN")
+        if src not in SOURCES:
+            v.append(f"SOURCE_UNKNOWN_KIND: '{name}' source {src!r} not in {sorted(SOURCES)}")
+        if val not in (UNKNOWN, None) and src in (None, UNKNOWN):
+            v.append(f"NO_SOURCE: '{name}' has a value and no source (owner voice, record, recall, derived)")
+        if src == "RECALL" and val != UNKNOWN and s.get("confirmed_by") in (None, UNKNOWN):
+            v.append(f"RECALL_UNCONFIRMED: '{name}' rests on recall; mark it or have the owner confirm")
+        if val == UNKNOWN and s.get("settle_by") in (None, UNKNOWN) and name in (
+                "place", "temperature", "wind", "duration"):
+            pass  # allowed; listed by open_cells()
+    d = case.get("date", {})
+    st = d.get("state")
+    if st not in DATE_STATES:
+        v.append(f"DATE_STATE: {st!r} not in {sorted(DATE_STATES)}")
+    if st == "CONFIRMED" and d.get("confirmed_by") in (None, UNKNOWN):
+        v.append("DATE_CONFIRMED_BY_NOBODY: a date is CONFIRMED only by the owner")
+    if d.get("source") == "RECORD" and st == "CONFIRMED" and d.get("confirmed_by") != "owner":
+        v.append("RECORD_DATE_SELF_CONFIRMED: a record supplies a CANDIDATE; the owner confirms it")
+    if _empty(d.get("owner_account")):
+        v.append("DATE_ACCOUNT_BLANK: keep the owner's own phrasing ('about two years ago') or UNKNOWN")
+    for k, m in case.get("readback", {}).get("marks", {}).items():
+        if m not in MARKS:
+            v.append(f"READBACK_MARK: '{k}' = {m!r} not in {sorted(MARKS)}")
+    return v
+
+
+def open_cells(case):
+    out = []
+    for name, s in [("free_line", case["free_line"])] + list(case["slots"].items()):
+        if s.get("value") == UNKNOWN:
+            out.append((name, s.get("settle_by", UNKNOWN)))
+    return out
+
+
+def readback(case):
+    """Structure, not wording. The owner marks each group MATCH / MISMATCH / PARTLY."""
+    lines = ["READ-BACK · PARTIAL: TRANSLATED (structure only; no AI carries the owner's language yet;",
+             "  not a fault in any AI's reasoning. Check the physics, not the words.)", ""]
+    groups = {}
+    for g, name, _ in SLOTS:
+        groups.setdefault(g, []).append(name)
+    titles = {"layout": "WHAT SAT WHERE", "forces": "WHICH FORCES ACTED",
+              "action": "WHAT WAS DONE", "consequence": "WHAT IT COST"}
+    marks = case.get("readback", {}).get("marks", {})
+    for g in ("layout", "forces", "action", "consequence"):
+        lines.append(f"{titles[g]}  [{marks.get(g, 'NOT_MARKED')}]")
+        for name in groups[g]:
+            s = case["slots"][name]
+            tag = s["source"] if s["value"] != UNKNOWN else "open"
+            lines.append(f"  {name:<38} {str(s['value'])[:70]}  ({tag})")
+        lines.append("")
+    d = case["date"]
+    lines.append(f"DATE  her account: {d['owner_account']} · {d['state']}: {d['value']} ({d['source']})")
+    oc = open_cells(case)
+    if oc:
+        lines.append("")
+        lines.append("OPEN (UNKNOWN), with what would settle each:")
+        for n, how in oc:
+            lines.append(f"  {n:<38} {how}")
+    return "\n".join(lines)
+
+
+def main(argv):
+    if len(argv) < 3 or argv[1] not in ("new", "check", "readback"):
+        print(__doc__)
+        return 2
+    cmd, path = argv[1], argv[2]
+    if cmd == "new":
+        try:
+            open(path, "x").write(json.dumps(new_case(), indent=1) + "\n")
+        except FileExistsError:
+            print(f"refusing to overwrite {path}")
+            return 2
+        return 0
+    case = json.load(open(path))
+    if cmd == "check":
+        v = check(case)
+        print("\n".join(v) if v else "clean")
+        return 1 if v else 0
+    print(readback(case))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))

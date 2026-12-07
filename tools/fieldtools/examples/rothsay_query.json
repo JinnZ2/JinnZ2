@@ -1,0 +1,25 @@
+{
+ "place_tags": [
+  "Rothsay",
+  "I-94 MN",
+  "Moorhead-Alexandria"
+ ],
+ "conditions": {
+  "sequence": [
+   "freezing rain",
+   "snow",
+   "cold"
+  ],
+  "road": [
+   "closed",
+   "no-travel advisory"
+  ]
+ },
+ "consequence_terms": [
+  "pipes froze",
+  "truck stop closed"
+ ],
+ "time_hint_days_ago": 730,
+ "time_tolerance_days": 400,
+ "as_of": "2026-12-07"
+}
