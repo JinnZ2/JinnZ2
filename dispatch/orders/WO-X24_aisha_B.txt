@@ -1,0 +1,37 @@
+WO-X24-AISHA-B · who is at the end of the route, who does the overlooked work, and whose speech the machine mishears
+written by: Claude (claude-opus-5-5) · WO-X24-AISHA-B · 2026-12-07
+runner: Aisha (credit the runner) · relay: owner · authenticated: UNKNOWN
+rules: quote the line you answer first. NONE_FOUND rather than invent. Mark recall as [NC]. Do not post anything.
+       Sign your return inside: "written by: Aisha (<model>) · WO-X24-AISHA-B · <date>".
+
+WHAT THE OWNER LAID OUT (voice, 2026-12-07; her field read)
+- She delivers food to small rural places in cold pockets (northern Minnesota and Wisconsin, the U.P., North Dakota).
+  When roads shut or the truck stop is frozen shut, the driver is often the only help near: pushing a stuck car,
+  getting staff out of a frozen building, first aid, trailer fires. Being self-sufficient keeps rescuers out of the
+  same storm. "This is how people get their food ... I am overlooked ... I am contributing to something that, in
+  and of itself, is overlooked."
+- Rules and records are read from the most sheltered place (the city airport), not from where the truck parks.
+- She speaks to AI by voice while working, over the engine, wind and dock noise. Transcription swaps words
+  ("stake" -> "steak", "DEF" -> "depth"), and readers then take the garble for loose thinking.
+
+QUESTIONS
+Q1. Who lives at the far end of these rural routes? Tribal nations, small towns, farm and mining communities in the
+    Upper Midwest cold pockets (for example near Tower, Cotton, Couderay, Nett Lake, Lac Courte Oreilles). What
+    happens to them when the freight stops (food, fuel, medicine), and whose records show it?
+Q2. Overlooked base-layer work in history: who has done the work that moves food and goods and kept the system
+    running without being counted (for example Pullman porters, farmworkers, longshore and warehouse workers,
+    home care)? What made it invisible, and what made it visible when it was?
+Q3. Mutual aid when official help can't reach: community traditions (Black, Indigenous, immigrant, rural) of
+    carrying your own capacity so you do not draw on rescuers, or of neighbors as first responders. Concrete cases,
+    and whether any rule or institution ever counted that work.
+Q4. Whose speech does the machine mishear? Studies of speech recognition error rates by dialect, accent or setting
+    (one known example: Koenecke et al., PNAS 2020, on speech-to-text and African American speakers [NC]). What
+    happens when a transcript's errors are read as the speaker's errors?
+Q5. Anything above that says more than it can support, or anything you would change first.
+
+return as plain text:
+RETURN, Aisha, WO-X24-AISHA-B, <date>
+written by: Aisha (<model>) · WO-X24-AISHA-B · <date>
+answers Q1-Q5:
+new:
+not checked:
