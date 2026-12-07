@@ -79,6 +79,17 @@ E  the rule writers' loop, with ME governance_physics/stake/ (#66, #76). For OSH
    2024 heat rule: who testified in the rulemaking record (workers, employers, unions, experts), counted from the
    docket; who wrote and who decided. Write a stake case file for "the rule writer" and "the covered worker" on one
    scale; every cell sourced or UNKNOWN; no motive (P9)
+F  Native communities, the cost side (Aisha's addendum, dispatch/returns/WO-X19/aisha_WO-X19-AISHA_addendum.txt):
+   reservation and village communities far from clinics, repair, groceries and fuel. Three rows, on one scale with
+   every other community:
+   F1  distance to help: hours or days to the nearest clinic, repair shop, grocery and fuel, for reservations and
+       tribal communities in Minnesota, Wisconsin, Michigan and Alaska, beside non-Native towns of the same size.
+       Sources: IHS, USDA food access atlas, state DOT, tribal sources where published
+   F2  collective cost: gear, fuel and rescue carried by families and the community together, not one worker;
+       any source that records who pays for search, rescue and transport in remote tribal areas
+   F3  seasonal skill: knowledge of ice, snow, weather and travel held by elders and hunters; any program that
+       recognizes it (tribal, state, federal, other countries' northern programs) and on what terms
+   Fill only with a source; state UNKNOWN until measured; no reading of any community's motive or character
 deliver: ONE downloadable file, WO-X19_<runner>.zip: return.md, expectations.md, run outputs as .txt, the stake case
          as .json, excerpts with locators as .txt, SHA256SUMS. Every file signed inside.
 return:
@@ -86,7 +97,7 @@ RETURN, <runner>, WO-X19, <date>
 written by: <runner> (<model>) · WO-X19 · <date>
 runner / addressee / model / relay / authenticated:
 heads:          SHAs read · MATCH/MISMATCH
-A1..A6, B1..B3, C, D1..D3, E: expected · got · finding or NONE_FOUND
+A1..A6, B1..B3, C, D1..D3, E, F1..F3: expected · got · finding or NONE_FOUND
 triage rows:    each difference you met (P8)
 new:
 not checked:
