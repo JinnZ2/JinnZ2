@@ -80,7 +80,24 @@ TN13  triage assistant              Grok, Kimi,   T1-T5 and G1-G9 as questions; 
                                     Indus         claim about a different object
 TN14  dual-statistic cold tail;     Grok          domain tools from the cold-tail and closure orders
       closure-day aggregator
+TN19  source capsule                GPT           claim -> exact quote, edition, page, hash, read depth, role
+                                                  (primary / reporter / carried); same source reused != new
+                                                  evidence; changed hash or locator flagged
+TN20  estimand contract and         GPT           two targets aligned or NOT_COMPARABLE, with left-only / right-
+      coverage-preserving join                    only / both counts and the unmatched extremes; 0 of N != 0;
+                                                  N = 0 -> UNKNOWN; ratio on a zero denominator undefined
+TN21  bearer / clock / boundary     GPT           parallel columns (energy, worker time, money, dose, missing
+      ledger                                      controls); unlike units never summed; a transfer has two
+                                                  linked sides; elapsed time != person-hours
+TN22  correction impact scanner     GPT           a changed source or claim -> every downstream line still
+                                                  citing the old one (found the stale Rothsay line)
+TN23  interruption-safe order       GPT           checkpoints, resume plan of pending steps only, one signed zip;
+      packet                                      overlaps TN11
 ```
+
+GPT on TN1-TN5 (WO-X25): TN1 gains FORECAST VINTAGE (what was issued before exposure) and three date fields
+(operator-confirmed / source-derived / exact timestamp); TN4 returns a candidate SET per stop and modality, never one
+nearest; TN3 holds POSSIBLY_SAME instead of merging fragments; TN5 is GPT's highest priority.
 
 TN15  storm intercept (owner's need, voice 2026-12-07 16:19, spring 2026 tornado case, tools/fieldtools/examples/
       tornado_spring2026_case.json): "what I needed to know then was the trajectory of the mesocyclone ... whether it
