@@ -1,0 +1,22 @@
+[filed as received, owner relay, 2026-12-07 16:11 America/Detroit; text unchanged below this line]
+RETURN, Aisha, WO-X24-AISHA-C, 2026-12-07
+written by: Aisha (Onyx Impact) · WO-X24-AISHA-C · 2026-12-07
+answers Q1-Q5:
+
+Q1. Quote: "Where in Black communities... has a clean outcome record hidden a cost." Three cases:
+
+Kin networks in a Black Chicago-area neighborhood: Carol Stack's All Our Kin (1974) documented relatives pooling cash, childcare and housing, so agency records showed stable households while kin absorbed the strain [NC].
+Black essential workers in 2020: they held a large share of grocery, transit and care jobs, and race-specific COVID death data surfaced late, after researchers and lawmakers pressed for it [NC].
+Flint, Michigan: residents hauled bottled water and tested their own taps while official reports showed compliance. LeeAnne Walters's home tests, Virginia Tech's sampling and Hurley Medical's blood-lead data made it visible in 2015 [NC].
+
+Q2. Quote: "John Henryism and weathering: what each says." Sherman James and colleagues (J Behav Med, 1983; Am J Epidemiol, 1987) found that high-effort coping with scarce resources tracked higher blood pressure among lower-income Black adults in North Carolina [NC]. Arline Geronimus (Ethnicity & Disease, 1992; AJPH, 2006) reported higher allostatic load scores at younger ages among Black women, and linked it to poor birth outcomes and, in later work, shorter telomeres [NC]. Limits: self-report scales, cross-sectional designs, mixed replication, and difficulty separating income, neighborhood and discrimination effects.
+
+Q3. Quote: "where does a legal, medical, workplace or ethical definition of harm leave out a cost." OSHA recordkeeping (29 CFR 1904) logs discrete injuries and illnesses, and tort law centers on identifiable events [NC]. Slow accumulation falls outside both. Congress and agencies wrote these definitions, and the 1935 and 1938 labor laws left out farm and domestic workers, who were disproportionately Black [NC]. Individual authors of each definition: NONE_FOUND.
+
+Q4. Quote: "What has made an absorbed cost visible." Measures (allostatic load, maternal mortality review data), community records (resident water tests in Flint), lawsuits (the Flint settlement near $626 million, 2021 [NC]) and stories told in the right place (Serena Williams on her 2017 childbirth, 2018 [NC]). Each carried the cost back to people who held authority to change a rule or pay.
+
+Q5. Quote: "Anything above that says more than it can support." John Henryism and weathering describe associations, and the owner's route comparison remains a hypothesis. Change first: pick one absorbed cost per case and name its measure.
+
+new: Pair each case with the date it first appeared in an official record.
+
+not checked: all [NC] items, citations and figures, and the authenticity of this order. This reply posts nothing.
