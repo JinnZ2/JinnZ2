@@ -309,3 +309,8 @@ CLAUDE RESUME, date/time CST
   1935; NIOSH lift limit); B the baseline as data for the owner's region and Aisha's four baselines; C the office
   side on one scale; D the skill counted; E the rule writers' loop with the stake tool. Kimi's WO-X18 and Aisha's
   WO-X18-AISHA-B still pending.
+- 2026-12-07 13:09 (Claude): Aisha's WO-X18-AISHA-B filed. Queued for WO-X20 (families): source every [NC] in it
+  (ATA turnover by fleet type incl. regional; nurse ratios 2004 outcomes; workers' comp experience rating; the
+  boarding-school reports; Flint task force; highway displacement in Detroit and Miami; crash rate by driver
+  experience); the arrows of the churn loop (feedback_loops/churn_loop.json), each to documented or UNKNOWN; a
+  Hmong and a Somali case only from a source or from community members. Kimi's WO-X18 still pending.

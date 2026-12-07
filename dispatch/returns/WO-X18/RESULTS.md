@@ -78,3 +78,24 @@ T5  real disagreements                           -       none recorded
 Open: Kimi's WO-X18 (D1 body, D2 edition, A-C); Aisha's WO-X18-AISHA-B; Aisha's examples in Q2 and Q3 are marked
 [NC] by Aisha and need primary sources before use; whether -50 F on these routes is "unusually severe" under the
 preamble; a matched current price basket; a rural-route parking count; a cold no-start rate.
+
+## Aisha, WO-X18-AISHA-B (filed 2026-12-07)
+
+```text
+Q1  pattern documented by field: trucking (ATA turnover series), nursing (NCSBN; NSI retention report), warehouses
+    (SOC injury reports, BLS), teaching (Learning Policy Institute), call centers (industry surveys), all [NC]; the
+    owner's ~90% regional figure kept as her field read until sourced. A record that tracks churn cost and the
+    conditions that cause it in one place: NONE_FOUND (UNKNOWN)
+Q2  cut-off cases: interstates through Black Bottom / Paradise Valley (Detroit) and Overtown (Miami); Flint 2014;
+    boarding schools (Interior reports 2022, 2024; apology 2024); Tuskegee (whistleblower 1972), all [NC]. Hmong and
+    Somali: NONE_FOUND by Aisha; the owner or community members can supply a case
+Q3  mechanism to test: the worker's job cuts the household's time, so the community loses attendance (school
+    boards, church, voting); measures: hours at home per week, meetings attended per year, household health
+Q4  what restored a loop: the party bearing the cost gets a seat, a record or a price signal the decider reads
+    (unions, workers' compensation experience rating, California nurse ratios 2004, community health workers,
+    the 1975 Indian Self-Determination Act, ELDs and detention pay), all [NC]
+Q5  every arrow in a loop needs a measure, a source and a status (documented / inferred / UNKNOWN); "organism"
+    should name the parties and the cut link for each
+```
+Applied: the owner's churn loop written with a status on every arrow (Mathematic-economics biological-load-accounting,
+feedback_loops/). Every [NC] item above queued for the next family order.
