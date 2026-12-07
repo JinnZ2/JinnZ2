@@ -1,4 +1,4 @@
-Status: three returns filed, 2026-12-07 (Grok; then GPT, Indus). Kimi not in. SHA256SUMS 0 bad. Grok's second upload
+Status: four returns filed, 2026-12-07 (Grok; then GPT, Indus; then Kimi). SHA256SUMS 0 bad. Grok's second upload
 was byte-identical to its first.
 written by: Claude (claude-opus-5-5) · WO-X24 results · 2026-12-07 · co-authored, CC0
 
@@ -75,3 +75,34 @@ W5  marker substitutions "OBSERVED" without       T4      corrected: observed in
     locator                                               2026-12-07 session; transcripts not filed
 W6  A2 wind ordering                              T2      scoped: level straight road vs sharp curves
 ```
+
+## Kimi (heads: ME MATCH; JinnZ2 tip past the pin); applied to ME #106
+
+```text
+part  finding                                                                       applied
+A1-A4 verified; Rothsay Truck Stop = exit 38; ERCOT three frames (111+ Texas        CASES
+      Tribune via Doss-Gollin; 246 DSHS final; 426-978 BuzzFeed excess)
+A5    one overreach in the older failure mode 2 ("never as discourse filler" for    OPEN: that section predates
+      a community): narrow to speaker-level usage                                   the marker; owner's text
+B2    Green Bay 2026-03-14..16; Fargo 2025-02-11..13 (three days <= -20 F, GHCN     field_vs_desk candidates
+      [R]; 2023-24 had none); Rothsay 2025-11-25 fits the sequence, not "about
+      two years ago": UNKNOWN on her distance
+B3    Young 2010 FHWA-WY-10/05F: crash wind 38 empty vs 51 mph loaded; Nevada:      field_vs_desk wind
+      slide 32/43, overturn 62/84; Saiidi & Maragakis 1995: 40 / 29
+C1    no station changes sign once the statistic is fixed; level sig+ at 10;         W1 re-sorted (below)
+      Intl Falls flat; Tower level +2.47 sig
+C2    9 (NRCS 2019) vs 12 (NRCS 2026 deck): agency-internal, OPEN                   CASES
+D     H2: three NWS bands (30/10/5); H31, H32, H39 to UNKNOWN-scoped; H51 UNKNOWN;   hazard README
+      H8 one row (vs GPT, Indus split)
+E4    counsel Gabe Kaimowitz, not "Gabrielle Kurz" (Aisha [NC] wrong); liability   CASES
+      1978-12-29, remedy 1979
+E5    Louis v. SafeRent (D. Mass.), settled 2024-11-20                              CASES
+F1-F3 open; Hoffman & Burks at primary: contracts cut quitting ~15% at one         -
+      carrier; 48% of leavers exit trucking
+```
+
+W1 re-sorted (G8): two propositions, each true on its own statistic: (a) the absolute cold tail warms faster than
+the mean at most stations; (b) the tail relative to the mean (spread) changes less. Indus called the residue T5;
+Kimi finds no sign residue. Sorted: DISSOLVED at T1 (two objects under one phrase, G7: the phrase was ambiguous,
+not wrong). What remains is a choice of which object a design rule names, not a disagreement about the data.
+Open: H51 state (UNKNOWN vs LEGAL_NO_NUMBER); H8 split; the 12 overtopped; per-gauge AEP; F1-F3.
