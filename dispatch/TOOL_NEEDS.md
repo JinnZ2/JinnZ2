@@ -90,7 +90,8 @@ TN15  storm intercept (owner's need, voice 2026-12-07 16:19, spring 2026 tornado
       ahead / on / behind her at her speed, and at a faster and slower speed. Rules: her direct reading of the sky
       ranks above a lagging product (the warning came after she was in it; the AIs she asked said there was no alert
       and that she was mistaken); no "seek shelter" answer where there is none; an absent warning is not an absent
-      storm. Needs live data on a phone with poor reception: the hard part
+      storm. Needs live data on a phone with poor reception: the hard part. The truck's governed speed is an input (owner: governed at 65, the truck tops out at 70; a storm at 75 mph
+      cannot be outrun, so the answer is timing and position, never "outrun it")
 
 TN16  road hazard ahead (owner, voice 2026-12-07 16:29-16:31): wildfire, washout, flooded road. "If I'm driving like
       I was up north this year, and there is roads being shut down due to wildfire, I have to back up two miles if
