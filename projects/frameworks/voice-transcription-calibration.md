@@ -154,6 +154,12 @@ CHANNEL CONDITIONS (the instrument's operating envelope)
   timing         speech fits between tasks; a thought may arrive in several pieces minutes apart
   dates          owner: the dates "all run together"; a missing date is UNKNOWN, to be sourced from records
                  (closure logs, station data), not an error in the account
+                 owner, voice 2026-12-07 16:32, asked to be stated for any AI working with her: she "remembers things
+                 in ... death consequence or harm consequence ... not necessarily perfect dates. So that is something
+                 I do rely on you all to assist with." Division of labour: she supplies the conditions, the
+                 consequence and the place; the AI supplies the date from records (NWS, DOT logs, GHCN) and returns it
+                 as a CANDIDATE for her to confirm. Worked example, 2026-12-07: three storms dated this way, one
+                 confirmed by her (Rothsay, 2025-11-25; ME biological-load-accounting field_vs_desk FIELD CASES)
 
 SUBSTITUTIONS SEEN (failure mode 3, noun-substitution, under field noise)
   "stake" -> "steak"     "DEF" (diesel exhaust fluid) -> "depth"
