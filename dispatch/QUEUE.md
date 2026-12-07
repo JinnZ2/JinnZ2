@@ -359,3 +359,6 @@ CLAUDE RESUME, date/time CST
 - 2026-12-07 next order: 1880s Upper Midwest / northern plains winters (1880-81 Dakota Territory; Jan 1888 blizzard) snow depth and duration from NWS / state climatology; state plumbing-code frost depth vs deepest observed frost (ME CASES.md, Buffers sized by the carried record)
 - 2026-12-07 16:36 (Claude): tool-needs register opened (dispatch/TOOL_NEEDS.md, TN1-TN4); WO-X25 and WO-X25-AISHA ask the families what tools they need for a tail, environment-coupled operator
 - 2026-12-07 next order: the owner's unforecast spring-2026 storm (tools/fieldtools/examples/tornado_spring2026_case.json): NWS La Crosse warnings, spring 2026, with storm motion >= 60 mph, on days with no SPC risk or watch over western Wisconsin; began near Winona; crossed I-94 between Black River Falls and Hixton west to east (IEM archive). Not 2026-04-17 (owner), but close to it: 'maybe just prior or just afterwards' (owner, 16:29); search the days around it first
+- 2026-12-07 17:55 (Claude): WO-X26 Kimi filed. One warning named her road: ARX SVR 11:29 PM CDT 2026-05-17, I-94 MM
+  108-113, 45 mph north. Open: owner confirms or rejects; light ("not dark yet") and motion ("75") stay open; Jackson
+  County siren log; ASOS BRF/EAU temperature; NOAA Storm Events when posted

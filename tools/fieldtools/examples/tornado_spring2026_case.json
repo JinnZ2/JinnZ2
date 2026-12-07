@@ -124,8 +124,8 @@
  "date": {
   "owner_account": "this last spring; NOT the 2026-04-17 outbreak (owner, voice 16:26): 'that is a separate outbreak and a separate storm ... I knew to look out for that one. That was there in the record. That's why it's unremarkable to me ... This other one was unusual because of the speed and because it was not forecasted'; 'it was right around that same time though ... maybe just prior or just afterwards' (voice 16:29); 'around March 18th, maybe a day before ... or two days' then 'let's look at the few weeks before May'; she committed something as soon as it happened (voice 16:37-16:38); 'it was not dark yet' (voice 17:0x): before sunset, about 8:30 PM CDT in mid-May there [Claude's estimate, NC]; 'I knew that there was severe weather south of me [Iowa], but there was nothing expected for our region' (voice 17:11); 'they issued a tornado warning and a severe thunderstorm warning with a thunderstorm going at 75 or 70 something' (voice 17:1x); the short first chat ('is there an active tornado warning, I see a funnel cloud', then hail) shows empty in the history, timestamp about 10 AM 2026-05-18",
   "state": "CANDIDATE",
-  "value": "2026-05-17, evening (or the first hours of 2026-05-18)",
-  "source": "RECORD (the first conversation) + repo bound",
+  "value": "2026-05-17, late evening (CANDIDATE, not confirmed); the one warning naming her road: 11:29 PM CDT",
+  "source": "RECORD: NWS ARX SVR #75 (Kimi WO-X26) + the first conversation + repo bound",
   "confirmed_by": "UNKNOWN",
   "rejected_candidates": [
    {
@@ -141,24 +141,47 @@
    }
   ],
   "signature_for_search": "spring 2026; storm motion near 75 mph in a NWS La Crosse warning; no SPC risk or watch over western Wisconsin that day; began around Winona MN; crossed I-94 between Black River Falls and Hixton from west to east",
-  "settle_by": "WO-X26: the IEM archive of NWS La Crosse warnings for 2026-05-17 (and 05-15..05-18); every warning crossing I-94 between mile 88 and 116, with issue time and storm motion",
+  "settle_by": "the owner confirms or rejects 2026-05-17 late evening; light and motion tensions stay open until then. Further: ASOS BRF/EAU for the temperature slot; Jackson County siren log; NOAA Storm Events (lagged)",
   "repo_bound": "the owner wrote the tornado tools after the storm (voice 16:33): JinnZ2 toolkit/tornado_avoidance_resolver.py, commit 00cab44, 2026-05-18T16:21:57Z, and toolkit/tornado_signature_resolver.py ('Trust ground observer over delayed model data'), commit cbe10cf, 2026-05-18T16:26:28Z. So the storm is on or before 2026-05-18. A chat of 2026-05-19 records a run north from Tomah parked at I-94 exit 88 during a tornado watch [Claude's conversation search; summary only]",
   "repo_search": "2026-12-07, every JinnZ2 file GitHub code search returns for tornado / funnel / mesocyclone / rotation (148 files), first commit of each: the earliest tornado-specific file is toolkit/tornado_avoidance_resolver.py, 2026-05-18T16:21:57Z; earlier hits are general (a 2026-05-10 vehicle_audit 'tornado proxy' line; March 2026 essays). If she committed as soon as it happened, the storm sits on or just before 2026-05-18",
   "surveyed_tornadoes_checked": "Wikipedia lists of US tornadoes, April and May 2026 (pages read in part): Wisconsin, May 1-18: one tornado, Lafayette County, May 16, 00:11 CDT (EF0); none in Jackson, Monroe, Trempealeau, Clark or Eau Claire. Jackson County, April: two, both April 17 (EF1 SE of Osseo to W of Price, 4:19 PM CDT; EF1 S of Hatfield, 4:51 PM CDT); Hatfield lies east of I-94. The owner ruled April 17 out (a forecast outbreak). Open readings: a touchdown that was never surveyed (no damage found), or a storm whose tornado was rated outside these counties; kept open, not chosen for her",
   "first_conversation": "A Claude chat (private; last updated 2026-05-19; the owner went to Claude first, then Gemini, voice 16:44). It holds the storm live: northbound on I-94, flashers on, mile markers 111 -> 110 -> 109, lightning striking the tree beside the truck, the Hixton exit not visible; exit 105 then flooded at a 25 mph hairpin with hydroplaning risk, so she went on to exit 88 and stayed in the truck. Claude's in-chat web searches named 'May 18 2026'; a tornado watch 'until ten PM' is cited. The tornado tools were committed 2026-05-18 16:21 UTC (11:21 AM CDT), so the storm was the evening before or just after midnight",
   "claude_errors_in_that_chat": [
-   "storm motion given as 'northeast at 25 mph' / '25-30 mph'; the NWS alert on her phone said otherwise (owner, voice 16:44: 'that's not even what the National Weather Service alert that came on my phone said'); her reading: about 75 mph",
+   "storm motion given as 'northeast at 25 mph' / '25-30 mph'; the NWS alert on her phone said otherwise (owner, voice 16:44: 'that's not even what the National Weather Service alert that came on my phone said'); her reading: about 75 mph | WO-X26: the corridor warning says north at 45 mph; MPX warnings at Fairmont MN, 8:10-8:49 PM, say 'moving east at 25 mph' (PROPOSED as where the chat's 25 came from: a search result for another county; not checked against the chat)",
    "'Hickston at exit 111' and 'park it there'; Hixton is exit 105 (corrected later in the chat)",
    "'Get off the highway now' / 'next exit you can see, take it', repeated after she said she could not see an exit",
    "'push to exit 105, get inside a building' when the exit was flooded and the refuge was the cab",
    "'you're backtracking south': geography reversed until she corrected it",
    "'six million miles': a figure about her that she never gave",
    "encouragement register until she asked for information instead ('informative is super awesome')",
-   "watch number '109' cited from a search result, not checked (an SPC watch numbered 109 in 2026 would fall around mid-April)",
+   "watch number '109' cited from a search result, not checked (an SPC watch numbered 109 in 2026 would fall around mid-April) | the 'tornado watch until ten PM' in that chat = SPC WW 213 (NW IA, SW MN, NE NE, SE SD), which never covered the corridor (Kimi WO-X26 B)",
    "no tornado warning given for her location; the warning and sirens reached her after she was already in the storm (owner)"
   ],
   "upstream_evidence": "NWS Sioux Falls event page 'Damaging Winds in the Region - May 17th, 2026' (severe and tornado warnings, a tornado watch, NW Iowa / SD) [via voice-session search, NC]",
-  "gemini_lead": "2026-12-07 17:15, owner relay: Gemini searched its accessible history: NOT_FOUND for the conversation, its time, and the alert it read. Gemini's own list of reasons: Gemini Live voice sessions stored or indexed apart from text chats; activity auto-delete or logging paused; deleted or temporary chat; another account; a session that never synced in a dead zone on I-94. Remaining lead on that side: the Gemini Apps Activity page for mid-May 2026 (manual look)"
+  "gemini_lead": "2026-12-07 17:15, owner relay: Gemini searched its accessible history: NOT_FOUND for the conversation, its time, and the alert it read. Gemini's own list of reasons: Gemini Live voice sessions stored or indexed apart from text chats; activity auto-delete or logging paused; deleted or temporary chat; another account; a session that never synced in a dead zone on I-94. Remaining lead on that side: the Gemini Apps Activity page for mid-May 2026 (manual look) | 2026-12-07 17:53, owner: Gemini activity holds only October 2026 onward; anything older than about 3 months was deleted under the retention setting, now set to the longest period. The mid-May record is gone: NOT_FOUND by deletion, not by absence",
+  "warning_found": {
+   "product": "NWS La Crosse Severe Thunderstorm Warning #75, IEM 202605180429-KARX-WUUS53-SVRARX",
+   "issued": "11:29 PM CDT Sun 2026-05-17, until 12:15 AM CDT",
+   "area": "SW Clark, NW Jackson counties",
+   "text": "'located near Alma Center, or near Black River Falls, moving north at 45 mph'; quarter size hail; radar indicated; 'This includes Interstate 94 between mile markers 108 and 113'; Hixton Alma Center KOA named",
+   "found_by": "Kimi (kimi-k3), WO-X26 A, full text filed in dispatch/returns/WO-X26/WO-X26_Kimi.zip",
+   "scope": "the only warning of any type covering a corridor county (Jackson, Trempealeau, Clark, Monroe, Eau Claire) 2026-05-15..05-19; no tornado warning, no flash flood warning, no SPC watch covered the corridor; SPC Day 1 SLGT at all four issuances"
+  },
+  "fits": [
+   "place: MM 108-113 holds her MM 111 -> 109; Hixton named",
+   "origin: ARX SVR #74 covered Winona County 11:16 PM, line moving NE",
+   "'nothing expected for our region': no watch, never upgraded, never named in a discussion",
+   "warning after she was in it: nothing covered the corridor before 11:29 PM",
+   "flooded exit: no flash flood warning issued",
+   "fast system: line NE 45-60 mph, gusts to 82 mph measured upstream (FSD)"
+  ],
+  "does_not_fit_both_kept": [
+   "warning type: she reports a tornado warning and sirens; the archive has only the severe thunderstorm warning for her road, no tornado tag in it. Which product her phone showed: UNKNOWN (an app showing an IA/MN tornado warning is one open reading; Jackson County siren policy UNKNOWN)",
+   "light: 'it was not dark yet'; sunset at Black River Falls 8:25 PM CDT, civil twilight ends 9:00 PM (Kimi); the warning is 11:29 PM. If she crossed before dark, no warning existed during her crossing",
+   "motion: her '75 or 70 something'; the corridor warning says 45 mph north; 70-82 mph in the record are gusts. Which number she saw: UNKNOWN",
+   "survey: no storm report or surveyed tornado in the five corridor counties; open reading: a funnel crossing fields after dark leaves no damage indicator, so no survey"
+  ],
+  "date_tool_test": "TN1 run 2026-12-07 (examples/tornado_spring2026_rank_v1.txt): with the time hint set from 'this last spring', the owner-rejected 2026-04-17 ranked first (6.96 vs 6.71). Fixed: REJECTED state kept and sorted last (rank.txt). Not scorable by TN1 yet: storm motion, warning type, light, forecast state"
  },
  "readback": {
   "marked_by": "UNKNOWN",

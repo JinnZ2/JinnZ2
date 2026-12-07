@@ -1,0 +1,53 @@
+[
+ {
+  "id": "2026-05-17 23:29 CDT",
+  "date_start": "2026-05-17",
+  "date_end": "2026-05-18",
+  "source": "NWS ARX SVR #75, IEM 202605180429-KARX-WUUS53-SVRARX (Kimi WO-X26 A)",
+  "read_depth": "FULL_TEXT",
+  "place_tags": [
+   "I-94 MM 108-113",
+   "Hixton",
+   "Jackson County WI",
+   "Black River Falls",
+   "Clark County WI"
+  ],
+  "features": {
+   "wind_gust_mph": null
+  },
+  "text": "severe thunderstorm near Alma Center, or near Black River Falls, moving north at 45 mph. quarter size hail. radar indicated. includes Interstate 94 between mile markers 108 and 113. Hixton Alma Center KOA",
+  "settle_by": "owner confirms; motion 45 mph vs her 75; issued 11:29 PM, 3 h after sunset, vs her 'not dark yet'"
+ },
+ {
+  "id": "2026-05-15 evening",
+  "date_start": "2026-05-15",
+  "date_end": "2026-05-16",
+  "source": "ARX SVR 62-69, TOR 37-38 (Kimi WO-X26 A)",
+  "read_depth": "FULL_TEXT",
+  "place_tags": [
+   "Floyd County IA",
+   "Chickasaw County IA",
+   "Grant County WI"
+  ],
+  "features": {},
+  "text": "severe thunderstorm and tornado warnings, northeast Iowa and Grant County Wisconsin",
+  "settle_by": "no corridor county covered"
+ },
+ {
+  "id": "2026-04-17",
+  "date_start": "2026-04-17",
+  "date_end": "2026-04-17",
+  "source": "NWS ARX 3:07 PM warning; Wikipedia tornado list (case file rejected_candidates)",
+  "read_depth": "CARRIED",
+  "place_tags": [
+   "Jackson County WI",
+   "Black River Falls",
+   "Winona"
+  ],
+  "features": {},
+  "text": "tornado reports near Osseo and 4 NNE Black River Falls; moving NE 45 mph",
+  "settle_by": "REJECTED by the owner: forecast outbreak",
+  "rejected_by": "owner (voice 2026-12-07 16:26)",
+  "why": "a forecast outbreak she knew to watch for; hers was not forecast"
+ }
+]

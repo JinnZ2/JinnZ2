@@ -69,6 +69,16 @@ class DateCandidate(unittest.TestCase):
         self.assertTrue(all(r["state"] == "CANDIDATE" for r in rows))
         self.assertEqual(len(rows), 3)  # nothing filtered
 
+    def test_owner_rejection_kept_and_sorted_last(self):
+        # WO-X26 test: before the REJECTED state, the owner-rejected 2026-04-17 ranked first in the tornado case
+        q = json.load(open(HERE / "examples" / "tornado_spring2026_query.json"))
+        ev = json.load(open(HERE / "examples" / "tornado_spring2026_events.json"))
+        rows = dc.rank(q, ev)
+        self.assertEqual(len(rows), 3)
+        self.assertEqual(rows[-1]["id"], "2026-04-17")
+        self.assertEqual(rows[-1]["state"], "REJECTED")
+        self.assertTrue(all(r["state"] == "CANDIDATE" for r in rows[:-1]))
+
     def test_time_hint_is_never_a_filter(self):
         q = dict(self.q, time_hint_days_ago=5000, time_tolerance_days=10)
         rows = dc.rank(q, self.ev)

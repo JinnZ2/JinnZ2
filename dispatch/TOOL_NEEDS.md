@@ -143,3 +143,7 @@ TN18  truck-fit pulloffs (owner, voice 2026-12-07 17:19-17:23). The advice she g
 Rules for every tool here: stdlib Python, phone-buildable, offline after the data pull; an empty slot stays UNKNOWN;
 a tool proposes, the owner confirms; the owner names the tools and holds authority over her entries (Aisha,
 after OCAP / CARE practice [NC]).
+
+TN1 field test (WO-X26, tornado case, 2026-12-07): the owner-rejected candidate ranked first before a REJECTED state
+existed (fixed, tested). Still not scorable: storm motion, warning type, light (before / after dark), forecast state.
+dispatch/returns/WO-X26/RESULTS.md
