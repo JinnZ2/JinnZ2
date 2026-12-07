@@ -33,11 +33,14 @@ B  tools TN1-TN4 do not cover: up to five, each with the cost it would have remo
 C  anything in how orders are written (WORK_ORDER_FORMAT, DISAGREEMENT_TRIAGE) that a tool could carry instead
 D  what an AI reading these repos cold, with no order, would need first to read a field operator's reports
    without the reader errors R1-R4 in the voice marker
+E  (added 16:38, owner's suggestion) TN5 in dispatch/TOOL_NEEDS.md: a tool for reading reports organised as
+   geometry, fields and consequence rather than narrative. Would you need it? Where in your earlier returns did a
+   report's shape not fit how you read? What should it do first?
 deliver: ONE downloadable file, WO-X25_<runner>.zip: return.md, expectations.md, any sketch code as .txt,
          SHA256SUMS. Every file signed inside.
 return:
 RETURN, <runner>, WO-X25, <date>
 written by: <runner> (<model>) · WO-X25 · <date>
-A, B, C, D: expected · got · finding
+A, B, C, D, E: expected · got · finding
 new:
 not checked:

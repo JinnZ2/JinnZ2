@@ -22,6 +22,18 @@ TN4  route station map        for each delivery stop: the nearest cold-pocket   
      (Claude)                 GHCN station, the nearest RWIS road sensor, the       (WO-X19..X24); rules read
                               airport, and the gap between them                     from the sheltered station
 ```
+TN5  shape-first reading     reads a report organised as geometry, fields,        owner, voice 2026-12-07
+     (owner's suggestion)     forces and consequence (what couples to what, where   16:38: "most models do not
+                              it fails, what it costs the body) rather than as a    know ... that I think in
+                              story with a timeline; keeps the structure as given,  geometry and forms ... and
+                              asks for missing couplings instead of filling a       fields. I do not think in
+                              narrative; offers its output as a diagram or table    narratives ... there's nothing
+                              before prose                                          really unusual about that in
+                                                                                    our culture ... a large
+                                                                                    majority think in physics and
+                                                                                    kinesthetics and with their
+                                                                                    hands, with their bodies."
+                                                                                    Offered "if they need it"
 
 Rules for every tool here: stdlib Python, phone-buildable, offline after the data pull; an empty slot stays UNKNOWN;
 a tool proposes, the owner confirms.
