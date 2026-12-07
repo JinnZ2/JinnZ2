@@ -288,6 +288,25 @@ class FromWOK11(unittest.TestCase):
         self.assertEqual(oc.check_quote("ore grade fell.", self.SRC, locator="Table 2."), [])
 
 
+
+class PartKeyedSteps(unittest.TestCase):
+    """Indus WO-X25 C-f1: returns keyed A1..H9, as every order since WO-X17 asks, escaped the step checks."""
+    BASE = ("RETURN, X, WO-X1, 2026-12-07\nrunner: x\naddressee: y\nmodel: m\nrelay: z\n"
+            "authenticated: UNKNOWN\nheads: " + "a" * 40 + "\nnew:\nnot checked:\n")
+
+    def test_part_key_without_verdict_flagged(self):
+        v = oc.check_return(self.BASE + "A1  expected a break · got nothing\n")
+        self.assertTrue(any(x.startswith("STEP_VERDICT") for x in v))
+
+    def test_part_key_with_verdict_passes(self):
+        v = oc.check_return(self.BASE + "A1  expected a break · got a break · MATCH\n")
+        self.assertFalse(any(x.startswith("STEP_") for x in v))
+
+    def test_numbered_and_step_still_checked(self):
+        for line in ("1: expected a break got nothing", "Step 2: expected x got nothing"):
+            v = oc.check_return(self.BASE + line + "\n")
+            self.assertTrue(any(x.startswith("STEP_VERDICT") for x in v), line)
+
 if __name__ == "__main__":
     unittest.main()
 

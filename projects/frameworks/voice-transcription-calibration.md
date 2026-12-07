@@ -178,4 +178,7 @@ FOUR READER ERRORS (on the reader's side, not the speaker's)
                                  widens error for every speaker
   R4 questioning a consensus     asking for one standard on both sides read as taking the other side;
      read as taking sides        check whether the request is for symmetry before assigning a position
+  R5 a difference in what each   (PROPOSED, Indus WO-X25 D-f1) two sides measuring different objects (the
+     side measures read as a     level of a cold tail vs its spread) read as disagreeing about the world;
+     difference about facts      name the object each side measures before calling a disagreement real
 ```
