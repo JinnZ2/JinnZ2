@@ -157,7 +157,8 @@
    "watch number '109' cited from a search result, not checked (an SPC watch numbered 109 in 2026 would fall around mid-April)",
    "no tornado warning given for her location; the warning and sirens reached her after she was already in the storm (owner)"
   ],
-  "upstream_evidence": "NWS Sioux Falls event page 'Damaging Winds in the Region - May 17th, 2026' (severe and tornado warnings, a tornado watch, NW Iowa / SD) [via voice-session search, NC]"
+  "upstream_evidence": "NWS Sioux Falls event page 'Damaging Winds in the Region - May 17th, 2026' (severe and tornado warnings, a tornado watch, NW Iowa / SD) [via voice-session search, NC]",
+  "gemini_lead": "2026-12-07 17:15, owner relay: Gemini searched its accessible history: NOT_FOUND for the conversation, its time, and the alert it read. Gemini's own list of reasons: Gemini Live voice sessions stored or indexed apart from text chats; activity auto-delete or logging paused; deleted or temporary chat; another account; a session that never synced in a dead zone on I-94. Remaining lead on that side: the Gemini Apps Activity page for mid-May 2026 (manual look)"
  },
  "readback": {
   "marked_by": "UNKNOWN",
