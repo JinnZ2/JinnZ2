@@ -335,3 +335,7 @@ CLAUDE RESUME, date/time CST
 - 2026-12-07 14:14 (Claude): Aisha's WO-X21-AISHA filed; register extended to 50 hazards, eight classes (ME #85);
   owner's tolerance band recorded. WO-X21 written for the families: source all 50 thresholds, check every cell,
   break the checker, classes, tolerance variation, the float driver's call-off draw. Open from earlier: WO-X20 returns.
+- 2026-12-07 14:30 (Claude): WO-X20 (GPT, Indus, Grok) and WO-X21 (GPT, Indus, Grok text) filed and applied
+  (ME #89). The owner's -50 F stands on the pocket station records; the earlier 0 was airports plus a complete-
+  winter filter. Hazard register v2. Open: reconcile GPT and Indus threshold files; Kimi's WO-X18, X20, X21; RWIS
+  archive request; who fills empty routes (NONE_FOUND); station vs grid as a rule's baseline (T5).
