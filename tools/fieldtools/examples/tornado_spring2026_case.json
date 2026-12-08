@@ -248,7 +248,11 @@
    "radio_news": "NONE_FOUND online (WWIS post lists, local TV, ARX event page); broadcast-only report not refuted"
   },
   "speed": "her '75 or 70 something' is inside the radar tracker's 52-74 mph for the 05-17 line (Kimi WO-X27 E); the warning text said 45",
-  "link_to_june19_case": "POSSIBLY_SAME for the touchdown only: surveyed EFU ESE of Merrillan, 7:45-7:47 PM 2026-06-19, about 5 mi E / NE of Alma Center, daylight (examples/june19_2026_case.json). Not merged; owner decides"
+  "link_to_june19_case": "POSSIBLY_SAME for the touchdown only: surveyed EFU ESE of Merrillan, 7:45-7:47 PM 2026-06-19, about 5 mi E / NE of Alma Center, daylight (examples/june19_2026_case.json). Not merged; owner decides",
+  "pattern": {
+   "owner": "'It could be ... we store information in what is likely to cause death, compression events and patterns ... if things are regular occurrences then the pattern gets stored, consequences and physics, and environments, not specific dates or names or places' (voice 2026-12-07 18:39)",
+   "state": "PATTERN at one place (I-94 Black River Falls - Osseo, Alma Center / Merrillan): events kept as separate dated candidates, linked POSSIBLY_SAME with examples/june19_2026_case.json; not merged, no single date forced"
+  }
  },
  "readback": {
   "marked_by": "UNKNOWN",

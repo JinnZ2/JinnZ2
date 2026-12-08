@@ -160,6 +160,14 @@ CHANNEL CONDITIONS (the instrument's operating envelope)
                  consequence and the place; the AI supplies the date from records (NWS, DOT logs, GHCN) and returns it
                  as a CANDIDATE for her to confirm. Worked example, 2026-12-07: three storms dated this way, one
                  confirmed by her (Rothsay, 2025-11-25; ME biological-load-accounting field_vs_desk FIELD CASES)
+                 owner, voice 2026-12-07 18:39: "we store information in what is likely to cause death ...
+                 compression events and patterns ... if things are regular occurrences then the pattern gets stored,
+                 consequences and physics, and environments, not specific dates or names or places." So one account
+                 can carry a PATTERN built from several events at one place. A reader keeps each dated event the
+                 records support as its own candidate and links them POSSIBLY_SAME; no single date is forced on the
+                 pattern, and the pattern is not split into "her error" when two dates fit different parts.
+                 Worked case: tornado_spring2026 (May drive) and june19_2026 (surveyed touchdown near Alma Center),
+                 tools/fieldtools/examples
 
 SUBSTITUTIONS SEEN (failure mode 3, noun-substitution, under field noise)
   "stake" -> "steak"     "DEF" (diesel exhaust fluid) -> "depth"

@@ -180,7 +180,11 @@
    }
   ],
   "timeline": "6:25 PM SVR Clark Co (E) | 6:48-6:50 PM EF0 western Osseo (at I-94 exit 88) | 6:58 PM owner's photo, westbound I-94 | 7:42 PM SVR Strum, I-94 MM 88-91 | 7:45-7:47 PM EFU ESE of Merrillan | 7:57 PM SVR Arcadia, tornado possible | sunset about 8:50 PM",
-  "link_to_tornado_case": "POSSIBLY_SAME, not merged: the Merrillan EFU sits about 5 mi E / NE of Alma Center, the owner's 'just north ... maybe northeast of almeda' touchdown, before sunset. The tornado case's live record (Claude chat last updated 2026-05-19; tool commits 2026-05-18) holds the May drive. Owner decides whether the touchdown she remembers belongs to this evening"
+  "link_to_tornado_case": "POSSIBLY_SAME, not merged: the Merrillan EFU sits about 5 mi E / NE of Alma Center, the owner's 'just north ... maybe northeast of almeda' touchdown, before sunset. The tornado case's live record (Claude chat last updated 2026-05-19; tool commits 2026-05-18) holds the May drive. Owner decides whether the touchdown she remembers belongs to this evening",
+  "pattern": {
+   "owner": "'It could be ... we store information in what is likely to cause death, compression events and patterns ... if things are regular occurrences then the pattern gets stored, consequences and physics, and environments, not specific dates or names or places' (voice 2026-12-07 18:39)",
+   "state": "PATTERN at one place (I-94 Black River Falls - Osseo, Alma Center / Merrillan): events kept as separate dated candidates, linked POSSIBLY_SAME with examples/tornado_spring2026_case.json; not merged, no single date forced"
+  }
  },
  "readback": {
   "marked_by": "UNKNOWN",
