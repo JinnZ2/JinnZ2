@@ -49,6 +49,9 @@ NOT_THIS[negligent]="Blame, an accusation or a motive reading."
 FIELD_MEANING[funfun]="'Fun, fun': here it goes again, the real world's constraints coming up; kind of funny; now, what are you going to do? (owner)."
 NOT_THIS[funfun]="Complaining."
 
+FIELD_MEANING[underpaid]="A realistic fact: about 70 hours on the road, almost twice an office week, against the pay. It just is (owner)."
+NOT_THIS[underpaid]="A grievance or a complaint."
+
 lookup() {
     local term
     term=$(echo "$1" | tr '[:upper:]' '[:lower:]')
