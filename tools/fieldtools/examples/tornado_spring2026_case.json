@@ -215,7 +215,8 @@
    "against_2026-05-17": "sunset 8:25 PM CDT at Black River Falls; the line was over Rochester MN at 11:16 PM and reached the corridor at 11:29 PM (Kimi WO-X26 A). A pre-sunset crossing would need a storm ahead of that line; none on the warning record. Conflict",
    "against_2026-05-27": "SVR 7:46 PM to 8:30 PM, storm near Alma Center moving SE 25 mph, at Black River Falls about 7:50 PM; sunset about 8:35 PM: time FITS. Direction: a SE-moving storm moves away from a northbound truck; hail still falling at Osseo (about 30 mi NW of Black River Falls) needs storm cells there too [DERIVED, NC]. Commits of 05-18 conflict",
    "settle_by": "WO-X27 A/B: radar rows near Osseo and Black River Falls with times, both evenings"
-  }
+  },
+  "weekday": "[DERIVED from the owner's stated work week: out Friday through Tuesday, home Wednesday-Thursday unless Wednesday is worked] 2026-05-17 = Sunday, next day (drive back to Tomah after delivering, radio report) = Monday: inside the work week. 2026-05-27 = Wednesday, next day = Thursday: her usual home days; fits only if that week ran long. Not a filter; owner confirms"
  },
  "readback": {
   "marked_by": "UNKNOWN",
