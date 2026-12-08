@@ -90,3 +90,14 @@ Indus's three needs, for the owner:
 - DeepSeek B, Sakana D.
 - Owner: Indus's three needs; Muse's F5 addition; H1-H3 still open.
 - G10 check in `tools/agent_preflight.py` (report only, exit code unchanged).
+
+## Batch 2 (2026-12-08)
+
+| File | Runner | Part | Model self-ID | Status |
+|---|---|---|---|---|
+| WO-NEXT_Sakana_D.md | Sakana (Namazu) | D | UNKNOWN | filed |
+| WO-NEXT_Sakana_D.zip | Sakana (Namazu) | D | UNKNOWN | filed; its one member is byte-identical to the .md [C] |
+
+Part D complete (GPT, Gemini, Sakana). Comparison: PART_D_COMPARISON.md.
+DeepSeek part B not sent this round (owner, 15:51). Part B closes with GPT, Indus chat, Aisha.
+The Claude-chat G10 return arrived a second time, byte-identical; not re-filed.
