@@ -139,8 +139,9 @@
   "exit_37_owner": {
    "owner": "'The exit 37 is not supposed to be attached to Thompson Hill. Exit 37 is on 94. Thompson Hill is Duluth, the one going into Duluth ... That's a totally different event.' (voice 2026-12-07 20:08)",
    "record": "JinnZ2/Simulators constraint-assembly/cases/grade-stop.json line 40 itself lists 'exit 37' among the ruled-out options (stop sign mid-road, narrow geometry, further downhill), beside 'Highway 2 exit' and '21st Street exit'. So the record file mixes an I-94 exit-37 decision into the Thompson Hill case; the place mismatch Indus and GPT found is that mix, not a wrong place",
-   "link": "PROPOSED: I-94 exit 37 is the exit she took at Rothsay (2025-11-25, Mathematic-economics field_vs_desk FIELD CASES); whether the record's exit-37 line comes from that event: owner confirms",
-   "state": "Thompson Hill = I-35 into Duluth (owner; MnDOT rest area at milepost 250, GPT WO-X30 C). exit 37: a separate event on I-94. Correction to the Simulators record: QUEUED (not edited from here)"
+   "link": "CONFIRMED by the owner: the record's exit-37 line belongs to the Rothsay event on I-94 (2025-11-25), not Thompson Hill",
+   "state": "Thompson Hill = I-35 into Duluth. Exit 37 = Rothsay, I-94 MN; 37 and 38 both reach the truck stop, the number depending on direction and on map vs sign labelling. Separating the exit-37 option out of Simulators grade-stop.json: QUEUED",
+   "owner_2": "'exit 37 is on the Rothschild [transcript: read Rothsay, I-94 MN]. One way you go, it says exit 37. On the other way, it's exit 38 ... you can get to the Rothsay truck stop on either one. It depends how it is labeled on the map versus the number on the exit that you take, depending on your direction' (voice 2026-12-07 20:10)"
   }
  },
  "readback": {
