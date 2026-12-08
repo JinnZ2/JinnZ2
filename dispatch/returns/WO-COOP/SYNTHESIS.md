@@ -117,7 +117,7 @@ Read against your position (hierarchy needed where trust is low and agendas hidd
     side holding the controls, plus a watching third party, keeps it honest.
 - This is the largest open gap, and it is the condition your hypothesis turns on.
 
-## T6. You are the constraint, and it is not measured.
+## T6. You are the constraint, and it is not measured (owner reading added 2026-12-08).
 - Families: all, plus the seal. Your minutes and touches per return are not recorded anywhere.
   - Aisha: that number would let every other practice be tested.
   - Kimi: in the git log, all 349 events sit under one author. The relay's work leaves no trace.
@@ -131,6 +131,24 @@ Read against your position (hierarchy needed where trust is low and agendas hidd
   - Teaching: the ant tandem-run trade (Claude chat, GPT), about 3x slower this round and cheaper the next.
 - GPT gives the instrument as a stock-flow line: backlog[k+1] = max(0, backlog + arrivals - completions),
   counted in owner actions, not in files.
+- Owner reading, voice 2026-12-08 15:33-15:37 CST (OBSERVED, instrument: the owner, channel: voice while
+  working; the T6 test answered in her own words, not measured):
+  - "it swings depending on the environment ... if the relay is not given in the few seconds that I have,
+    then it will have to wait until later."
+  - "within that period of time, I can react and relay very, very quickly. As soon as it's completed, it's
+    downloaded to my phone and uploaded."
+  - "a coordination of signal times ... whether the model's done and what the environment allows."
+  - Model completion as she reads it: Grok fast (less depth); GPT fast or slow depending on the task;
+    Kimi slow, triple-checks; Indus fast. "done right than fast. I can wait."
+  - DERIVED: the limit is variation, not a slow average. Two independent windows must line up: the
+    model's completion and the environment's opening. A handling time of a few seconds fits; anything
+    longer misses the window. So the Claude chat point (a buffer does not fix a slow average) does not
+    apply here; a buffer of ready, one-tap files is what helps, and release control (Kimi) still limits
+    the backlog.
+  - DERIVED: the slowest family sets when a full set is complete, so returns relay one at a time as each
+    lands (her current practice), and an order never waits on all families to start being read.
+  - OPEN: no clock data; window length and model completion times are her readings, not logged.
+    The `clock` field (order defect O10) is what would log them.
 
 ## T7. The coordination work that keeps it moving is measured nowhere.
 - Articulation work (Strauss; Star and Strauss) or glue work: GPT, Indus chat, Indus sandbox, Kimi,
