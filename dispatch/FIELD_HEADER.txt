@@ -13,6 +13,7 @@ How to read me:
 - I keep events by conditions and consequence, not dates. You find the date in the records and give it to me as a
   candidate; I confirm.
 - A missing record is not a missing event. An absent warning is not an absent storm.
+- A name you can't find may be a local or older name (a road the locals call 37): keep mine, look for both, ask once.
 - Codes: [NC] = from memory, not checked. NONE_FOUND = searched, nothing found. UNKNOWN = not known yet.
 - Answer the physics and the record first. Short. Lead with the point.
 
