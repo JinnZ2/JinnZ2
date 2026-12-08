@@ -192,12 +192,55 @@ class IndusWoX33(unittest.TestCase):
         self.assertEqual(len(rows), 2)
         self.assertIn("date", next(r for r in rows if r["id"] == "bad")["unknown"])
         self_rows = dc.rank(q, [{"id": "SELF", "place_tags": ["i-94"], "text": "pipes froze on i-94"}])
-        self.assertEqual(dc.lead(q, self_rows), ("UNKNOWN", "SELF_MATCH_SUSPECT"))
+        self.assertEqual(dc.lead(q, self_rows), ("SELF", "LEADS_SELF_MATCH_SUSPECT"))   # Kimi WO-X35 D1
 
     def test_readback_refuses_dropped_slot(self):
         import subprocess, sys
         c = fc.new_case(); del c["slots"]["wind"]
         p = Path(tempfile.mkdtemp()) / "c.json"; p.write_text(json.dumps(c))
+        r = subprocess.run([sys.executable, str(Path(__file__).with_name("field_case.py")), "readback", str(p)],
+                           capture_output=True, text=True)
+        self.assertEqual(r.returncode, 1); self.assertNotIn("Traceback", r.stderr)
+
+
+class KimiWoX35(unittest.TestCase):
+    """Regression cases from Kimi's WO-X35 run."""
+    def test_precheck(self):
+        st = lambda a, b: pc.precheck(a, b)["state"]
+        self.assertEqual(st("the funnel crossed near Almeda, village maybe, moving fast.", "Funnel near Almeda, crossing east."), "LABEL_PROMOTED")
+        self.assertEqual(st("funnel west of 94 near almeda maybe, crossing east",
+                            "The crossing place is unconfirmed — Almeda or Merrillan; the closure time was confirmed by the log."), "NOTHING_ADDED")
+        self.assertEqual(st("pulled the tank trailer to the shop, drained the fuel.", "She was venting the tank before pulling the pump; the symptom was a hot bearing."), "NOTHING_ADDED")
+        self.assertEqual(st("wind steady from the north, -41 at the roadside.", "bitter north wind at -41."), "NOTHING_ADDED")
+        self.assertEqual(st("she chained up and waited out the squall.", "she was not frustrated, just cold."), "NOTHING_ADDED")
+        self.assertEqual(st("funnel west of 94 near almeda maybe, crossing east", "Almeda or not, she logged Almeda as the crossing site."), "LABEL_PROMOTED")
+        self.assertEqual(st("the drive was about 6 hours, gravel most of it.", "She said the drive was about 6 hours."), "NOTHING_ADDED")
+        self.assertEqual(st("i was venting the tank before pulling the pump.", "she was venting about the carrier again."), "ADDED_LAYERS")
+
+    def test_date_candidate(self):
+        ev = [{"id": "E1", "place_tags": ["i-94"], "features": {"road": ["closed to trucks"]}, "rejected_by": "the owner"},
+              {"id": "E2", "place_tags": ["i-94"], "features": {"road": ["Closed"]}, "rejected_by": "owner said no"}]
+        rows = dc.rank({"place_tags": ["i-94"], "conditions": {"road": ["closed"]}}, ev)
+        self.assertEqual({r["state"] for r in rows}, {"REJECTED"})
+        self.assertTrue(all("road" in r["matched"] for r in rows))
+        d = dc.rank({"consequence_terms": ["pipes froze"]}, [{"id": "x", "text": "the county said pipes froze, but the county was wrong"}])
+        self.assertFalse(d[0]["matched"])
+        t = dc.rank({"place_tags": ["a"]}, [{"id": "b2", "place_tags": ["a"]}, {"id": "a1", "place_tags": ["a"]}])
+        self.assertEqual([r["id"] for r in t], ["a1", "b2"])
+        self.assertTrue(all(r.get("tied_at_top") for r in t))
+        q = {"place_tags": ["r"], "conditions": {"min_temp_f_max": -20, "days_min": 3, "sequence": ["snow"]}}
+        rows = dc.rank(q, [{"id": "full", "place_tags": ["r"], "features": {"min_temp_f": -31, "days": 3, "sequence": ["snow"]}},
+                           {"id": "sparse", "place_tags": ["r"], "features": {"min_temp_f": -30}}])
+        self.assertEqual(dc.lead(q, rows), ("UNKNOWN", "UNKNOWNS_COULD_OVERTURN"))
+
+    def test_field_case_owner_forms_and_refusal(self):
+        c = fc.new_case(); c["date"].update(state="CONFIRMED", confirmed_by="the owner (voice 21:44)", source="RECORD")
+        self.assertNotIn("DATE_CONFIRMED_BY_OTHER", " ".join(fc.check(c)))
+        c["date"]["confirmed_by"] = "owner(voice)"
+        self.assertNotIn("DATE_CONFIRMED_BY_OTHER", " ".join(fc.check(c)))
+        import subprocess, sys
+        bad = fc.new_case(); del bad["date"]["owner_account"]
+        p = Path(tempfile.mkdtemp()) / "c.json"; p.write_text(json.dumps(bad))
         r = subprocess.run([sys.executable, str(Path(__file__).with_name("field_case.py")), "readback", str(p)],
                            capture_output=True, text=True)
         self.assertEqual(r.returncode, 1); self.assertNotIn("Traceback", r.stderr)

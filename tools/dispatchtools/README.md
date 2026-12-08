@@ -1,4 +1,4 @@
-Status: two tools built and tested (9 tests, stdlib unittest; WO-X33 adversarial runs: GPT 25 of its 26
+Status: two tools built and tested (12 tests, stdlib unittest; Kimi WO-X35 replayed both WO-X33 fixture sets MATCH and its break-the-fixes cases are answered in dispatch/returns/WO-X35-KIMI; WO-X33 adversarial runs: GPT 25 of its 26
 dispatchtools probes now CORRECT, Indus all 21 A-B cases but B1; the misses left are reworded old claims, outside
 text matching): TN11 return verifier (return_check.py) and TN22
 correction impact scanner (stale_scan.py). Run against the real WO-X27, WO-X30 and WO-X31 returns (STRUCTURE_OK) and

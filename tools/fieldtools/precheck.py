@@ -18,6 +18,11 @@ counts as moral only as blame ("at fault", "her fault"), not the geological or e
 ("I'd say", "roughly", "if I recall", "about" before a number) and hedges attach on both sides inside their clause,
 so "roughly 75" -> 75 and "Almeda village maybe" -> Almeda, village; the open-marker check reads the label's own
 sentence, not a 40-character window; a label called "confirmed" there is promoted whatever else the line says.
+Kimi WO-X35: a negated word in the READING adds no layer ("not frustrated"); an emotion or health word within five
+words of a machine noun is technical ("venting the tank", "symptom ... bearing"), and a technical source occurrence
+does not pay for an emotional reading occurrence; "or" keeps a label open only beside it and never as "or not";
+"confirmed" promotes only in the label's own clause; a hedge kept beside the label in the reading keeps it open
+("about 6 hours"); a generic noun after a comma ("Almeda, village maybe") points back to the name.
 Still a word-level screen, not a reader: it misses a layer added without these words, and flags a word used in a
 technical sense (both kinds of miss expected). A flag is a question for the reader, not a verdict.
 
@@ -72,17 +77,28 @@ GLOSSARY = {
 
 # the word in its technical sense when the next word is one of these (Indus WO-X33 C3 / C4)
 TECHNICAL_NEXT = {"defensive": {"driving", "driver", "position", "line", "posture", "perimeter", "stance"},
-                  "bitter": {"cold", "wind", "winds", "end", "taste"},
+                  "bitter": {"cold", "wind", "winds", "end", "taste", "frost", "chill"},
+                  "venting": {"gas", "air", "steam", "pressure", "off", "line", "tank", "vapor", "fumes"},
                   "anxious": set(), "emotional": set()}
+# machine / field context: an emotion or health word within 5 words of one of these is read technically
+# (Kimi WO-X35 C3: "venting the tank", "the symptom was a hot bearing"; C9: a technical source occurrence does
+# not pay for an emotional reading occurrence)
+MACHINE = {"tank", "pump", "bearing", "engine", "motor", "valve", "line", "brake", "brakes", "truck", "trailer",
+           "tire", "tires", "hose", "gear", "axle", "fuel", "reefer", "compressor", "battery", "alternator",
+           "radiator", "injector", "belt", "hub", "seal", "gasket", "boiler", "furnace", "pipe", "pipes"}
 
 
 def _has(text, phrase, affirmed=False):
     """Phrase present; with affirmed=True only an occurrence not under negation counts (GPT WO-X33 C13).
     An occurrence in a listed technical sense ("defensive driving", "bitter cold") does not count."""
     for m in re.finditer(r"(?<![a-z])" + re.escape(phrase) + r"(?![a-z])", text):
-        nxt = re.match(r"\s+([a-z]+)", text[m.end():])
-        if nxt and nxt.group(1) in TECHNICAL_NEXT.get(phrase, ()):
+        nxt = re.findall(r"[a-z]+", text[m.end(): m.end() + 30])[:2]   # one or two words on ("bitter north wind")
+        if any(w in TECHNICAL_NEXT.get(phrase, ()) for w in nxt):
             continue
+        if phrase in TECHNICAL_NEXT or phrase in ("symptom", "venting", "complaining"):
+            near = re.findall(r"[a-z]+", text[max(0, m.start() - 40): m.end() + 40])
+            if any(w in MACHINE for w in near):
+                continue
         if not affirmed or not NEGATED.search(text[max(0, m.start() - 40): m.start()]):
             return True
     return False
@@ -93,8 +109,12 @@ STOP = {"near", "with", "that", "this", "from", "into", "onto", "over", "just", 
         "north", "south", "east", "west", "northeast", "northwest", "southeast", "southwest", "past", "toward",
         "towards", "roughly", "approximately", "recall", "remember", "right", "believe", "would", "could", "kind",
         "sort", "sure", "the", "was", "it", "is", "say", "i'd", "of", "at", "in", "on", "by", "a", "an", "and"}
-KEEPS_OPEN = re.compile(r"unknown|candidate|unconfirmed|possibly|possible|maybe|perhaps|\?|\bor\b|which|"
+KEEPS_OPEN = re.compile(r"unknown|candidate|unconfirmed|possibly|possible|maybe|perhaps|\?|which|"
                         r"\bopen\b", re.I)
+# "or" keeps a label open only beside it ("Almeda or Merrillan"), never "or not" (Kimi WO-X35 C6)
+OR_NEAR = re.compile(r"\bor\b(?!\s+not\b)", re.I)
+GENERIC = {"village", "town", "road", "rd", "exit", "area", "place", "lake", "river", "creek", "street", "mile",
+           "miles", "hours", "hour", "minutes", "mph", "degrees", "feet", "ft", "county", "township", "junction"}
 PROMOTES = re.compile(r"\bconfirmed\b|\bdefinitely\b|\bcertainly\b|\bexactly\b", re.I)
 CLAUSE = re.compile(r"[,;.!?\n]")
 TOKEN = re.compile(r"[A-Za-z0-9][A-Za-z0-9'-]*")
@@ -104,6 +124,12 @@ def _sentence(text, start, end):
     lo = max((m.end() for m in re.finditer(r"[.!?\n]\s", text[:start])), default=0)
     m = re.search(r"[.!?](\s|$)|\n", text[end:])
     return text[lo: end + (m.start() + 1 if m else len(text))]
+
+
+def _clause(text, start, end):
+    lo = max((m.end() for m in re.finditer(r"[;.!?\n]", text[:start])), default=0)
+    m = re.search(r"[;.!?\n]", text[end:])
+    return text[lo: end + (m.start() if m else len(text))]
 
 
 def promoted_labels(source, reading, window=40, span=1):
@@ -126,11 +152,17 @@ def promoted_labels(source, reading, window=40, span=1):
         right_clause = right[: c.start()] if c else right
         before = []                                       # adjacent words just before the hedge, up to 2; a
         for w in reversed(TOKEN.findall(left_clause)):    # stop word ends the run ("94 near almeda" -> almeda)
-            if w.lower() in STOP or len(w) < 2 or len(before) >= max(span, 2):
+            if w.lower() in STOP or (len(w) < 2 and not w.isdigit()) or len(before) >= max(span, 2):
                 break
             before.insert(0, w)
-        after = [w for w in TOKEN.findall(right_clause) if w.lower() not in STOP and len(w) > 1][:1]
-        labels = before + after
+        if before and all(w.lower() in GENERIC for w in before):
+            # "near Almeda, village maybe": a generic noun alone points back past the comma (Kimi WO-X35 C1)
+            prev = left[:max((c.end() for c in CLAUSE.finditer(left)), default=0)].rstrip(" ,;")
+            prev_toks = [w for w in TOKEN.findall(prev) if w.lower() not in STOP]
+            if prev_toks:
+                before.insert(0, prev_toks[-1])
+        after = [w for w in TOKEN.findall(right_clause) if w.lower() not in STOP and (len(w) > 1 or w.isdigit())][:1]
+        labels = [w for w in before + after if w.lower() not in GENERIC]
         hedge_sent = source[max(0, m.start() - 60): m.end() + 20].strip()
         for w in labels:
             lw = w.lower()
@@ -139,7 +171,11 @@ def promoted_labels(source, reading, window=40, span=1):
             seen.add(lw)
             for r in re.finditer(r"(?<![a-z0-9])" + re.escape(lw) + r"(?![a-z0-9])", reading.lower()):
                 near = _sentence(reading, r.start(), r.end())
-                if PROMOTES.search(near) or not KEEPS_OPEN.search(near):
+                clause = _clause(reading, r.start(), r.end())          # "confirmed" counts only in the label's
+                beside = reading[max(0, r.start() - 25): r.end() + 25]  # own clause (Kimi WO-X35 C2)
+                hedged_here = HEDGES.search(reading[max(0, r.start() - 20): r.end()])   # "about 6 hours" kept
+                kept_open = KEEPS_OPEN.search(near) or OR_NEAR.search(beside) or hedged_here
+                if PROMOTES.search(clause) or not kept_open:
                     out.append({"label": w, "hedged_in_source": hedge_sent[-80:],
                                 "in_reading": near.strip(), "state": "LABEL_PROMOTED"})
                     break
@@ -151,7 +187,7 @@ def precheck(source, reading):
     added = []
     for layer, words in LAYERS.items():
         for w in words:
-            if _has(r, w):
+            if _has(r, w, affirmed=True):          # "she was not frustrated" adds no layer (Kimi WO-X35 C5)
                 added.append({"layer": layer, "word": w,
                               "state": "IN_SOURCE" if _has(s, w, affirmed=True) else "UNSUPPORTED"})
     terms = [{"term": t, "technical": d} for t, d in GLOSSARY.items() if _has(s, t)]
