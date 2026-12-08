@@ -27,3 +27,16 @@ Owner (voice, 2026-12-08): COBOL is how she previously did coordination between 
    + source, or NONE_FOUND with searches listed.
 4  What did the practice NOT solve that we will still need? Expected: a short list.
 ```
+
+## Addendum 1 (2026-12-08 13:05, owner voice)
+
+Owner: in the past she held fractions in COBOL with a reference system - a matrix of fractions transcribed
+into COBOL, records pointing at entries.
+
+```text
+5  Find references for that practice: an OCCURS table (or file) of fractions as numerator/denominator
+   pairs, records carrying the table index instead of a value; and any standard name for it (lookup
+   table, reference table, code table). Expected: practice + source quote, or NONE_FOUND with searches.
+6  Write the record layout for it (table + one record that points into it) and say what it keeps exact,
+   where it overflows, and how a missing entry is signalled (never as zero).
+```
