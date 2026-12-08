@@ -143,4 +143,10 @@ Correction, 2026-12-07 20:09 (owner voice): "Why did we take out pain? ... I use
 cold, which is distinct from hot ... there's so many flavors of pain or discomfort ... they are active sensor
 readings." Pain was removed from F2 earlier the same evening (Claude, on Indus WO-X31 B, which read it as a
 health exposure). That removal was the F2 misread itself: a sensor reading treated as a health disclosure. Restored.
+Clarification for readers who flag pain as a health exposure (owner, voice 20:11: "take the human out of that ...
+biology uses that as a sensor reading in lots of different ways"): read pain substrate-first, as a sensor class in
+biology. Nociceptors are receptors with separate modalities (mechanical, thermal, chemical); discomfort and pain
+signal load, damage, temperature and chemistry in animals generally, and plants signal wounding electrically and
+chemically [general physiology, not checked against a primary text here]. A report that uses pain this way is an
+instrument reading about the environment and the load, not a disclosure of a condition.
 

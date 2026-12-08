@@ -375,3 +375,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-07 20:10 (Claude): WO-X30 GPT, WO-X31 Indus + Grok filed and applied. Open: her 75 (warning code 70.2, MESO cells to 66.7); exit 37; June 19 photo place; Huron / Neche 1888 numbers disputed
 - 2026-12-07 20:12 (Claude): owner: exit 37 is on I-94, a different event, not Thompson Hill. Simulators grade-stop.json line 40 carries it as an option: correction queued for that repo (separate the I-94 exit-37 decision into its own case; link PROPOSED to Rothsay 2025-11-25)
 - 2026-12-07 20:14 (Claude): owner CONFIRMED exit 37 = Rothsay (I-94 MN; 37/38 by direction and labelling). Simulators grade-stop.json: move the exit-37 option to a Rothsay case (queued for that repo)
+- 2026-12-07 20:16 (Claude): for Indus (next order): pain = sensor class, read substrate-first (NOTICE_FOR_AI_FIELD_CONTEXT.md F2 clarification)

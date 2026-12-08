@@ -94,6 +94,9 @@ NOT_THIS[tension]="Interpersonal conflict."
 FIELD_MEANING[nooneiscoming]="'No one is coming': an operational boundary condition (no outside help within the window); plan inside it."
 NOT_THIS[nooneiscoming]="Pessimism or isolation."
 
+FIELD_MEANING[pain]="An active sensor reading, its own channel, distinct from cold and from heat, with many kinds; read substrate-first, as biology uses it (load, damage, temperature, chemistry; weather) (owner)."
+NOT_THIS[pain]="A health disclosure or a complaint."
+
 # key: lowercase, letters and digits only ("I can't" -> icant, "fun, fun" -> funfun) (Indus WO-X31 A)
 declare -A ALIAS=([icant]=cant [authoritiessaiditcouldnthappen]=authorities [acceptableloss]=expendable \
     [hostileenvironment]=hostile [abandoninplace]=abandon [failuremode]=failure)
