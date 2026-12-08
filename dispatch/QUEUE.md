@@ -407,3 +407,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-08 21:55 (Claude): Owner 15:51 CST: only Grok (WO-COOP) and Sakana (WO-NEXT part D) still to run. Relay files sent. DeepSeek part B not sent this round per that reading.
 - 2026-12-08 22:05 (Claude): WO-CORR Grok return filed (batch 2). All four in; seal opened, verify MATCH; COMPARISON.md: P1 MATCH, P2 MATCH, P3 REFUTED (0 of 4 propose a live channel), P4 UNTESTED. Duplicate of the filed Claude-chat WO-NEXT return arrived again (same sha bc3ad408), not re-filed.
 - 2026-12-08 22:10 (Claude): Sakana WO-NEXT part D filed; part D complete, PART_D_COMPARISON.md. Grok WO-COOP filed late (after seal opened). WO-NEXT part B closed with three runners.
+- 2026-12-08 22:15 (Claude): Owner: the 'Claude chat G10' WO-NEXT return is DeepSeek's. Relabelled. DeepSeek part B: MISREAD (took Claude's G10 part, self-reporting as Claude). Part B closed with four.

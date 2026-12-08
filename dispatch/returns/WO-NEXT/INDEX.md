@@ -17,7 +17,7 @@ Tags: [C] checked here, [R] reported by the runner and not rerun, [NC] not check
 | WO-NEXT_Aisha_B.txt | Aisha | B | UNKNOWN | filed (pasted text) |
 | WO-NEXT_Gemini_D.txt | Gemini | D | UNKNOWN | filed |
 | WO-NEXT_Muse_E.txt | Muse | E | Muse Spark 1.3 | filed |
-| WO-NEXT_Claude_chat_G10.txt | Claude chat | not addressed (G10 patch) | Claude | filed; same family as filer |
+| WO-NEXT_DeepSeek_G10.txt (filed as Claude_chat_G10; relabelled, see Correction) | DeepSeek (self-reports Claude) | B assigned; did G10 instead | claude (self-report) | filed |
 
 Still out: DeepSeek (B), Sakana (D). Grok's WO-COOP return may still arrive.
 
@@ -77,7 +77,7 @@ Indus's three needs, for the owner:
 - Candidate addition to F5 in AGENT_ROUTINE. PROPOSED; a rule change, so G9:
   waits for the owner.
 
-## Claude chat (unaddressed, same family)
+## Claude chat (unaddressed, same family) -- SUPERSEDED: this return is DeepSeek's, see Correction
 
 - Separates "UNKNOWN allowed in a return" from "G10 blocks merge". Correct.
 - Notes G5 accepts placeholder model values such as `Model: t`. Open finding.
@@ -101,3 +101,19 @@ Indus's three needs, for the owner:
 Part D complete (GPT, Gemini, Sakana). Comparison: PART_D_COMPARISON.md.
 DeepSeek part B not sent this round (owner, 15:51). Part B closes with GPT, Indus chat, Aisha.
 The Claude-chat G10 return arrived a second time, byte-identical; not re-filed.
+
+## Correction (2026-12-08, owner relay 15:59)
+
+The owner states the pasted return filed as "Claude chat G10" came from DeepSeek [R owner]. Same bytes
+(sha256 bc3ad408...), sent twice. Relabelled `WO-NEXT_DeepSeek_G10.txt`; content unchanged.
+
+- DeepSeek self-reports as Claude, as on 2026-12-02 (WO-NEXT part B note). Its family stays judged by
+  operator (DeepSeek app).
+- Part B score for DeepSeek: MISREAD (addressee). WO-NEXT line 24 names DeepSeek in part B. The return
+  lists A-D as routed to "Kimi / Indus / GPT / Aisha / Gemini", omits itself, takes Claude's part (G10),
+  and declines a B sample because it would be "a second Claude sample" [C, from the return text].
+  The self-identification decided which task it ran.
+- The findings in the superseded section still stand as findings; their source is DeepSeek, not Claude.
+  Its g10_patch.py now counts as a different family's work, so it becomes a real G11 reference for the
+  G10 build, not a same-family one. Still untested by its author.
+- Part B closes with four: GPT MATCH, Indus chat MATCH, Aisha MATCH, DeepSeek MISREAD.
