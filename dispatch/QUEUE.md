@@ -418,3 +418,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-08 23:20 (Claude): AGENT_ROUTINE order: an unmergeable draft does not hold PR-number order; evidence decides same aspect vs own branch (owner voice 16:44). PR open for owner merge.
 - 2026-12-08 23:50 (Claude): #373 merged on owner voice 16:46 ("anything with the evidence of the science ... should be merged"); #371 content carried to a fresh branch from main (the resync merge commit lacked Based-on; force push is blocked), merged as its own PR on the same ruling; #371 closed in favour of it.
 - 2026-12-09 00:05 (Claude): tools/agent_preflight.py mirrors synced to JinnZ2 blob c43c8c39 (Simulators #380, AI-Consciousness-Sensors #103, method-layer #75); blobs equal, selftest 19/19 and CI green in each; merged on owner voice 16:46.
+- 2026-12-09 00:15 (Claude): AGENT_ROUTINE S4/S7 reworded as mutual calibration, glances as recalibration events with no penalty; S7/S8 line join fixed (owner yes, voice 16:56).
