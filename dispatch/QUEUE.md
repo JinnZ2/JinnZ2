@@ -403,3 +403,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-08 15:45 (Claude): WO-NEXT part B also to DeepSeek (owner voice 15:37); family by operator, not used for part A (transcribed the Jais record).
 - 2026-12-08 15:50 (Claude): WO-NEXT part E (when cooperation should stop, from Muse's O5) to Muse (owner voice 15:39).
 - 2026-12-08 15:55 (Claude): WO-NEXT part D also to Sakana (Namazu) (owner voice 15:41); zip return, no clone, family by operator.
+- 2026-12-08 21:49 (Claude): WO-NEXT returns filed (dispatch/returns/WO-NEXT/): Kimi A, GPT B+D, Indus B+C, Aisha B, Gemini D, Muse E, Claude-chat G10. Still out: DeepSeek B, Sakana D. D seal deviation recorded.
