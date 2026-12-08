@@ -12,6 +12,12 @@ TN6 read-back restates STRUCTURE (layout, forces, action, consequence), not word
 marked PARTIAL: TRANSLATED (owner, voice 2026-12-07 15:59-16:00: no AI speaks her culture's language yet;
 not a fault in any AI's reasoning; constraint first, physics first).
 
+GPT WO-X33 (adversarial run) tightened check(): a slot or the free line that is not an object, or lacks any of
+value / source / confirmed_by / settle_by / recorded_at, is a violation (no traceback); an empty list or object is
+blank, not a value; a missing date or readback group is a violation; a CONFIRMED date from ANY source needs the
+owner (the owner's rule: records and AIs supply candidates, she confirms); readback marks need marked_by. The
+read-back now prints her free line first, unchanged, before the structure.
+
 usage:
   python3 field_case.py new  OUT.json          write an empty case (every slot UNKNOWN)
   python3 field_case.py check CASE.json        list violations; exit 0 clean, 1 violations
@@ -65,12 +71,26 @@ def new_case():
     }
 
 
+CELL_KEYS = ("value", "source", "confirmed_by", "settle_by", "recorded_at")
+
+
 def _empty(v):
-    return v is None or (isinstance(v, str) and not v.strip())
+    return v is None or (isinstance(v, str) and not v.strip()) or (isinstance(v, (list, dict)) and not v)
+
+
+def _is_owner(x):
+    return isinstance(x, str) and x.strip().lower().split(" ")[0].rstrip(",(") == "owner"
 
 
 def check(case):
     v = []
+    if not isinstance(case, dict):
+        return ["CASE_NOT_OBJECT: the case file must be a JSON object"]
+    if not isinstance(case.get("slots", {}), dict):
+        return ["SLOTS_NOT_OBJECT: 'slots' must map slot names to cells"]
+    for grp in ("date", "readback"):
+        if not isinstance(case.get(grp), dict):
+            v.append(f"GROUP_MISSING: '{grp}' absent or not an object; keep it with UNKNOWN values")
     order = list(case.keys())
     if "free_line" not in case:
         v.append("FREE_LINE: missing; the free line comes first (Aisha WO-X25-AISHA)")
@@ -82,6 +102,12 @@ def check(case):
     for n in missing:
         v.append(f"SLOT_DROPPED: '{n}' absent; an empty slot stays as UNKNOWN, never dropped")
     for name, s in cells:
+        if not isinstance(s, dict):
+            v.append(f"CELL_NOT_OBJECT: '{name}' is {type(s).__name__}; a cell holds {', '.join(CELL_KEYS)}")
+            continue
+        for k in CELL_KEYS:
+            if k not in s:
+                v.append(f"CELL_KEY_MISSING: '{name}' lacks '{k}'; keep it as UNKNOWN")
         val, src = s.get("value"), s.get("source")
         if _empty(val):
             v.append(f"EMPTY_NOT_STATE: '{name}' is blank; write UNKNOWN")
@@ -90,26 +116,34 @@ def check(case):
                 v.append(f"MISSING_CONVERTED: '{name}' = {val!r} with no source; a missing value is UNKNOWN")
         if src not in SOURCES:
             v.append(f"SOURCE_UNKNOWN_KIND: '{name}' source {src!r} not in {sorted(SOURCES)}")
-        if val not in (UNKNOWN, None) and src in (None, UNKNOWN):
+        if not _empty(val) and val != UNKNOWN and src in (None, UNKNOWN):
             v.append(f"NO_SOURCE: '{name}' has a value and no source (owner voice, record, recall, derived)")
         if src == "RECALL" and val != UNKNOWN and s.get("confirmed_by") in (None, UNKNOWN):
             v.append(f"RECALL_UNCONFIRMED: '{name}' rests on recall; mark it or have the owner confirm")
         if val == UNKNOWN and s.get("settle_by") in (None, UNKNOWN) and name in (
                 "place", "temperature", "wind", "duration"):
             pass  # allowed; listed by open_cells()
-    d = case.get("date", {})
+    d = case.get("date") if isinstance(case.get("date"), dict) else {}
     st = d.get("state")
     if st not in DATE_STATES:
         v.append(f"DATE_STATE: {st!r} not in {sorted(DATE_STATES)}")
     if st == "CONFIRMED" and d.get("confirmed_by") in (None, UNKNOWN):
         v.append("DATE_CONFIRMED_BY_NOBODY: a date is CONFIRMED only by the owner")
-    if d.get("source") == "RECORD" and st == "CONFIRMED" and d.get("confirmed_by") != "owner":
-        v.append("RECORD_DATE_SELF_CONFIRMED: a record supplies a CANDIDATE; the owner confirms it")
+    if st == "CONFIRMED" and d.get("confirmed_by") not in (None, UNKNOWN) and not _is_owner(d.get("confirmed_by")):
+        kind = "RECORD_DATE_SELF_CONFIRMED" if d.get("source") == "RECORD" else "DATE_CONFIRMED_BY_OTHER"
+        v.append(f"{kind}: a record or an AI supplies a CANDIDATE; the owner confirms it "
+                 f"(confirmed_by {d.get('confirmed_by')!r}, source {d.get('source')!r})")
     if _empty(d.get("owner_account")):
         v.append("DATE_ACCOUNT_BLANK: keep the owner's own phrasing ('about two years ago') or UNKNOWN")
-    for k, m in case.get("readback", {}).get("marks", {}).items():
+    rb = case.get("readback") if isinstance(case.get("readback"), dict) else {}
+    marks = rb.get("marks", {}) if isinstance(rb.get("marks", {}), dict) else {}
+    if not isinstance(rb.get("marks", {}), dict):
+        v.append("READBACK_MARKS_NOT_OBJECT: marks map group -> MATCH / MISMATCH / PARTLY / NOT_MARKED")
+    for k, m in marks.items():
         if m not in MARKS:
             v.append(f"READBACK_MARK: '{k}' = {m!r} not in {sorted(MARKS)}")
+    if any(m != "NOT_MARKED" for m in marks.values()) and rb.get("marked_by") in (None, UNKNOWN, ""):
+        v.append("MARK_UNATTRIBUTED: readback marks with no marked_by; say who marked them")
     return v
 
 
@@ -125,6 +159,12 @@ def readback(case):
     """Structure, not wording. The owner marks each group MATCH / MISMATCH / PARTLY."""
     lines = ["READ-BACK · PARTIAL: TRANSLATED (structure only; no AI carries the owner's language yet;",
              "  not a fault in any AI's reasoning. Check the physics, not the words.)", ""]
+    fl = case.get("free_line", {})
+    fl = fl if isinstance(fl, dict) else {"value": fl}
+    lines.append("FREE LINE (what she named first, unchanged)")
+    lines += [f"  {x}" for x in (textwrap.wrap(f"{fl.get('value', UNKNOWN)}  ({fl.get('source', UNKNOWN)})", 108)
+                                 or [""])]
+    lines.append("")
     groups = {}
     for g, name, _ in SLOTS:
         groups.setdefault(g, []).append(name)
@@ -165,7 +205,14 @@ def main(argv):
             print(f"refusing to overwrite {path}")
             return 2
         return 0
-    case = json.load(open(path))
+    with open(path) as fh:
+        case = json.load(fh)
+    if cmd == "readback":
+        bad = check(case)
+        if any(b.split(":")[0] in ("CASE_NOT_OBJECT", "SLOTS_NOT_OBJECT", "CELL_NOT_OBJECT", "CELL_KEY_MISSING",
+                                   "SLOT_DROPPED", "GROUP_MISSING") for b in bad):
+            print("cannot read back a malformed case; run check:\n" + "\n".join(bad))
+            return 1
     if cmd == "check":
         v = check(case)
         print("\n".join(v) if v else "clean")
