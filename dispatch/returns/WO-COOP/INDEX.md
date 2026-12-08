@@ -53,7 +53,7 @@ WO-COOP_Kimi.zip           Kimi, Kimi app, Kimi K3            A-D    3 pins, sha
 Two Indus files are two separate runs (different apps, different A sets, different dates); both kept,
 neither merged. For independence they count as ONE family, not two.
 
-still out: Grok (A-D). Gemini was not addressed; its return is a sixth family, filed and kept. The seal stays CLOSED until all returns are in, or the owner
+still out: Grok (A-D), not waited for (owner, voice 13:43). Seal OPENED: see SYNTHESIS.md. Gemini was not addressed; its return is a sixth family, filed and kept. The seal stays CLOSED until all returns are in, or the owner
 calls it. Not compared with the sealed answer; not compared with each other beyond the notes below.
 ```
 
@@ -91,7 +91,9 @@ calls it. Not compared with the sealed answer; not compared with each other beyo
   `header` line (line 103) does list model; the four "never merged" fields (line 7) do not. Both true;
   the next order should put model in the never-merged set.
 
-- O12 (Jais). Route (owner, voice 13:42): Jais has no copy button; screenshots go to DeepSeek, which
+- O12 (Jais). Owner, voice 13:44: the relay was 14 images. The text starts mid-sentence, so part A and
+  the header were in images the transcription did not carry (dropped by DeepSeek, or not in the 14):
+  UNKNOWN which. Route (owner, voice 13:42): Jais has no copy button; screenshots go to DeepSeek, which
   turns them into text. That is the only channel Jais has. A screenshot relay needs its own layer field: who transcribed, from how many images, and
   whether the first and last image are present. Without it, a cut return reads as a short one.
 
