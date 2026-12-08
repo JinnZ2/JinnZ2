@@ -216,7 +216,15 @@
    "against_2026-05-27": "SVR 7:46 PM to 8:30 PM, storm near Alma Center moving SE 25 mph, at Black River Falls about 7:50 PM; sunset about 8:35 PM: time FITS. Direction: a SE-moving storm moves away from a northbound truck; hail still falling at Osseo (about 30 mi NW of Black River Falls) needs storm cells there too [DERIVED, NC]. Commits of 05-18 conflict",
    "settle_by": "WO-X27 A/B: radar rows near Osseo and Black River Falls with times, both evenings"
   },
-  "weekday": "[DERIVED from the owner's stated work week: out Friday through Tuesday, home Wednesday-Thursday unless Wednesday is worked] 2026-05-17 = Sunday, next day (drive back to Tomah after delivering, radio report) = Monday: inside the work week. 2026-05-27 = Wednesday, next day = Thursday: her usual home days; fits only if that week ran long. Not a filter; owner confirms"
+  "weekday": "[DERIVED from the owner's stated work week: out Friday through Tuesday, home Wednesday-Thursday unless Wednesday is worked] 2026-05-17 = Sunday, next day (drive back to Tomah after delivering, radio report) = Monday: inside the work week. 2026-05-27 = Wednesday, next day = Thursday: her usual home days; fits only if that week ran long. Not a filter; owner confirms",
+  "touchdown_place": {
+   "owner": "'The touchdown was just north... maybe northeast of almeda??' (voice 2026-12-07 18:03)",
+   "transcript": "'almeda' read as ALMA CENTER (Jackson County, about 7 mi NW of Black River Falls, NE of I-94 at Hixton) [PROPOSED transcript repair; owner confirms]. Both candidate warnings name the storm 'near Alma Center'",
+   "fits": "her earlier account: funnel formed W of I-94, crossed, touched down E / NE; Alma Center lies NE of the interstate",
+   "against_2026-05-17": "storm near Alma Center moving NORTH at 45 mph (11:29 PM): carries the storm N of Alma Center [DERIVED]: direction fits; light conflicts",
+   "against_2026-05-27": "storm near Alma Center moving SOUTHEAST at 25 mph toward Black River Falls (7:46 PM): carries it SE of Alma Center [DERIVED]: direction conflicts; light fits",
+   "settle_by": "WO-X27 A: radar rotation rows near Alma Center (44.43 N, 90.91 W) with time and motion"
+  }
  },
  "readback": {
   "marked_by": "UNKNOWN",
