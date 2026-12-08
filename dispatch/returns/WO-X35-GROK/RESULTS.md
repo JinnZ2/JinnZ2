@@ -26,3 +26,19 @@ bundle the two_maps registry in the zip (Grok could not reach it by path); point
 file list; ask for 511 history and county highway department notices for E1, NIFC / InciWeb / MI DNR fire
 reports for E3
 ```
+
+## Grok's second return (same night, after issue 2): STRUCTURE_OK
+
+```text
+D  fire fetcher   Grok corrected its "not in package" line (an extraction timeout, Grok's own account) and scored
+                  firms_fetch.py against https://firms.modaps.eosdis.nasa.gov/api/area/: URL form, the three VIIRS
+                  NRT source names, DAY_RANGE 1..5, area west,south,east,north, required CSV columns, unpadded
+                  acq_time, missing FRP -> None, three fail-closed states: all MATCH; 12/12 offline tests pass
+   Claude check   the same page fetched 2026-12-08 01:19 UTC: URL form, sources, 1..5, coordinate order MATCH.
+                  One line re-scoped: the page does NOT document error bodies ("Error in processing:" heading
+                  only). "Errors come back as HTML / text, never CSV" is gods-eye-view-fork's live observation
+                  (firmsCsv.js, confirmed 2026-07-16), not FIRMS documentation. The tool's handling stands; its
+                  source is the live observation
+   still open     live fetch with a MAP_KEY (nobody has one in the loop yet)
+A, B, C, E        as in the first return: A GPT MATCH; Indus, B, C not run; E shallow
+```
