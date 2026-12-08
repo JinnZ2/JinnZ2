@@ -19,6 +19,11 @@ WO-COOP_Indus_chat.md      Indus, Sarvam AI chat, model       A-D    2 of 3 == o
 WO-COOP_Muse.txt           Muse, Meta AI app, Muse Spark 1.3  D      NOT CHECKED (D only)           copy-paste runner as ordered
 WO-COOP_Aisha.txt          Aisha, Aisha by Onyx Impact,       D      NOT_APPLICABLE (D only,        batch 3, relay 13:30 CST; every item [R]
                            model UNKNOWN                             no clone)                      reasoned, no sources read
+WO-COOP_Gemini.txt         Gemini, Gemini app, version not    A-D    NOT TESTED: header lists the   batch 4, relay 13:32 CST; NOT in the
+                           given                                     3 pins with "shallow: true",   order's addressee list (filed as runner,
+                                                                     same header says git BLOCKED   per the runner rule); all sources
+                                                                     (no repo or shell); read as    SNIPPET/ABSTRACT; A1-A6, stop rule
+                                                                     copied from the order          applied (two searches named)
 WO-COOP_Kimi.zip           Kimi, Kimi app, Kimi K3            A-D    3 pins, shallow YES, == order  batch 2, relay 13:28 CST; zip SHA256SUMS
                                                                                                         OK; A1-A8; only runner that grepped the
                                                                                                         repos for the exclusion list (greps in
@@ -32,7 +37,7 @@ WO-COOP_Kimi.zip           Kimi, Kimi app, Kimi K3            A-D    3 pins, sha
 Two Indus files are two separate runs (different apps, different A sets, different dates); both kept,
 neither merged. For independence they count as ONE family, not two.
 
-still out: Grok (A-D). The seal stays CLOSED until all returns are in, or the owner
+still out: Grok (A-D). Gemini was not addressed; its return is a sixth family, filed and kept. The seal stays CLOSED until all returns are in, or the owner
 calls it. Not compared with the sealed answer; not compared with each other beyond the notes below.
 ```
 
@@ -59,6 +64,10 @@ calls it. Not compared with the sealed answer; not compared with each other beyo
 - O8 (Aisha). No completion signal for the relay, and no rule for how a pasted return earns
   authentication; no measure of the owner's minutes or touches per return. Paste-only runners have no
   role in A-C; they can add [R] items labeled as such.
+
+- O9 (Gemini). A runner with no repo access copied the pinned heads into its header with "shallow: true".
+  The header has no state for "pins copied from the order, not tested". Next order: heads must be
+  TESTED / NOT_TESTED per pin.
 
 ## Overlaps seen on filing (from the returns only; NOT a comparison with the seal)
 
