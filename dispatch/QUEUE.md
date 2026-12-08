@@ -378,3 +378,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-07 20:16 (Claude): for Indus (next order): pain = sensor class, read substrate-first (NOTICE_FOR_AI_FIELD_CONTEXT.md F2 clarification)
 - 2026-12-07 20:36 (Claude): WO-X32 to Indus (owner): second read of the pain sections, P1-P7, with guideline checks
 - 2026-12-07 20:53 (Claude): WO-X33 (adversarial tests of the five built tools, code bundled) to any family; building continues on TN9 meanwhile
+- 2026-12-07 21:00 (Claude): UP fire PATTERN case opened (2026-06-01 M-95, 2026-10-13 US-41 / Ridge + Craig Lake). Open: the named fire for the June NIFC tile; where firms_fetch.py / thermal_to_ir.py were saved; Marinette candidate; further events
