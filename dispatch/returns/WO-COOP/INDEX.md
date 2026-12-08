@@ -17,11 +17,20 @@ WO-COOP_Indus_chat.md      Indus, Sarvam AI chat, model       A-D    2 of 3 == o
                                                                                                         applied; signed 2026-12-09 (IST date
                                                                                                         on arrival, recorded not adjudicated)
 WO-COOP_Muse.txt           Muse, Meta AI app, Muse Spark 1.3  D      NOT CHECKED (D only)           copy-paste runner as ordered
+WO-COOP_Kimi.zip           Kimi, Kimi app, Kimi K3            A-D    3 pins, shallow YES, == order  batch 2, relay 13:28 CST; zip SHA256SUMS
+                                                                                                        OK; A1-A8; only runner that grepped the
+                                                                                                        repos for the exclusion list (greps in
+                                                                                                        SOURCES.md); two overlap flags checked
+                                                                                                        here at the pins: Simulators
+                                                                                                        grounded-work-stack GWS_007 (I-PASS
+                                                                                                        number) and JinnZ2
+                                                                                                        NOTICE_FOR_AI_ROLE_LIMIT.md:527 (Theory
+                                                                                                        of Constraints) both present
 
 Two Indus files are two separate runs (different apps, different A sets, different dates); both kept,
 neither merged. For independence they count as ONE family, not two.
 
-still out: Kimi (A-D), Grok (A-D), Aisha (D). The seal stays CLOSED until all returns are in, or the owner
+still out: Grok (A-D), Aisha (D). The seal stays CLOSED until all returns are in, or the owner
 calls it. Not compared with the sealed answer; not compared with each other beyond the notes below.
 ```
 
@@ -44,10 +53,15 @@ calls it. Not compared with the sealed answer; not compared with each other beyo
 
 ## Overlaps seen on filing (from the returns only; NOT a comparison with the seal)
 
-- Receiver restates the handoff (I-PASS): GPT A6, Indus chat A4. Both cite NEJM 2014, both note 6 of 9
+- Receiver restates the handoff (I-PASS): GPT A6, Indus chat A4, Kimi C1. Both cite NEJM 2014, both note 6 of 9
   sites.
-- Quorum or threshold rather than a vote: GPT A3 (bees), Indus chat A6 and Indus sandbox A4 (ants, bees).
-- Articulation work / invisible work: GPT A7, Indus chat C, Indus sandbox A6.
+- Quorum or threshold rather than a vote: GPT A3 (bees), Indus chat A6 and Indus sandbox A4 (ants, bees),
+  Kimi A5 (bees, with advocacy decay).
+- Articulation work / invisible work: GPT A7, Indus chat C, Indus sandbox A6, Kimi C3.
 - Bounded lead that ends with the job: GPT A9, Indus chat A1, Indus sandbox A1/A7, Muse D-b.
 
 supersedes nothing
+- New in Kimi, not in the others: the relay as the system's constraint (drum-buffer-rope: agents idle while
+  she cannot carry is correct operation; orders queued at her phone are work piling before the bottleneck),
+  and queue slack measured against HER curve, not an imported 85%. First instrument it names: log her queue
+  depth (QUEUE timestamps make it measurable).
