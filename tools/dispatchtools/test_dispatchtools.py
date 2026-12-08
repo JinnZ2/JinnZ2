@@ -141,7 +141,8 @@ class IndusWoX33(unittest.TestCase):
         d = tempfile.mkdtemp(); p = os.path.join(d, "i.zip")
         tool = "# written by: Claude (claude-opus-5-5) · TN11 build · 2026-12-07\nprint(1)\n"
         js = '{\n "_signature": "written by: Kimi (kimi-k3) · WO-X99 · 2026-12-07",\n "a": 1\n}\n'
-        _zip(p, {"return.md": SIG + "ok\n", "tools/return_check.py": tool, "q.json": js, "e.json": "[]"})
+        _zip(p, {"return.md": SIG + "carried: tools/return_check.py; e.json is an empty fixture\n",
+                 "tools/return_check.py": tool, "q.json": js, "e.json": "[]"})
         r = rc.check(p, "WO-X99")
         self.assertEqual(r["state"], "STRUCTURE_OK", r["problems"])
         self.assertTrue(any(n.startswith("CARRIED") for n in r["notes"]))
@@ -150,6 +151,60 @@ class IndusWoX33(unittest.TestCase):
                                                "..\\..\\evil.txt": SIG})
         kinds = {x.split()[0] for x in rc.check(p2, "WO-X99")["problems"]}
         self.assertTrue({"UNSIGNED", "UNSAFE_PATH"} <= kinds)
+
+
+class KimiWoX35(unittest.TestCase):
+    """Regression cases from Kimi's WO-X35 run (fixtures rebuilt here)."""
+    def _scan(self, body):
+        d = tempfile.mkdtemp()
+        open(os.path.join(d, "n.md"), "w").write(body)
+        return [h["state"] for h in ss.scan(d, ["70-82 mph in the record are gusts"])]
+
+    def test_marker_phrases(self):
+        old = "70-82 mph in the record are gusts"
+        self.assertEqual(self._scan(f"WRONG, see CORR-12: {old}\n"), ["MARKED"])
+        self.assertEqual(self._scan(f"{old}, found wrong 2026-12-07\n"), ["MARKED"])
+        self.assertEqual(self._scan(f"I threaded it the wrong way and then wrote: {old}\n"), ["CURRENT"])
+        self.assertEqual(self._scan(f"the line is not only wrong but misleading: {old}\n"), ["MARKED"])
+        self.assertEqual(self._scan(f"that line is not even remotely wrong: {old}\n"), ["CURRENT"])
+        self.assertEqual(self._scan("70-82 mph in\nthe record\nare gusts\n"), ["CURRENT"])
+
+    def test_csv_read_by_default(self):
+        d = tempfile.mkdtemp()
+        open(os.path.join(d, "data.csv"), "w").write('2026,"70-82 mph in the record are gusts"\n')
+        self.assertEqual([h["file"] for h in ss.scan(d, ["70-82 mph in the record are gusts"])], ["data.csv"])
+
+    def test_return_check_declared_carried_bom_oneline_pins(self):
+        d = tempfile.mkdtemp()
+        kimi = "written by: Kimi (kimi-k3) · WO-X99 · 2026-12-08\n"
+        def z(name, members, sums_prefix=""):
+            p = os.path.join(d, name)
+            with zipfile.ZipFile(p, "w") as zz:
+                lines = []
+                for n, b in members.items():
+                    zz.writestr(n, b)
+                    lines.append(f"{hashlib.sha256(b.encode()).hexdigest()}  {n}")
+                zz.writestr("SHA256SUMS", sums_prefix + "\n".join(lines) + "\n")
+            return p
+        carried = "notes\n\nwritten by: Claude (claude-opus-5-5) · TN11 build · 2026-12-07\n"
+        r = rc.check(z("a.zip", {"return.md": kimi, "notes.txt": carried}), "WO-X99")
+        self.assertTrue(any(x.startswith("CARRIED_UNDECLARED") for x in r["problems"]))
+        r = rc.check(z("b.zip", {"return.md": kimi + "carried: notes.txt\n", "notes.txt": carried}), "WO-X99")
+        self.assertEqual(r["state"], "STRUCTURE_OK", r["problems"])
+        r = rc.check(z("c.zip", {"return.md": kimi, "n.adoc": "unsigned text\n"}), "WO-X99")
+        self.assertTrue(any(x.startswith("UNSIGNED n.adoc") for x in r["problems"]))
+        r = rc.check(z("d.zip", {"return.md": kimi}, sums_prefix="\ufeff"), "WO-X99")
+        self.assertEqual(r["state"], "STRUCTURE_OK", r["problems"])
+        one = '{"signature": "written by: Kimi (kimi-k3) · WO-X99 · 2026-12-08", "v": 1}\n'
+        r = rc.check(z("e.zip", {"return.md": kimi, "data.json": one}), "WO-X99")
+        self.assertEqual(r["state"], "STRUCTURE_OK", r["problems"])
+        full = "72df7e676784f0db9eb86160a2eac057eed04ecf"
+        r = rc.check(z("f.zip", {"return.md": kimi + f"heads: the dispatch repo, main {full}\n"}), "WO-X99",
+                     {"JinnZ2": full})
+        self.assertEqual(r["state"], "STRUCTURE_OK", r["problems"])
+        r = rc.check(z("g.zip", {"return.md": kimi + "heads: JinnZ2 main aaa111bbb222\nnotes: JinnZ2 issue 72df7e6 closed, not a head\n"}),
+                     "WO-X99", {"JinnZ2": full})
+        self.assertEqual(r["state"], "PROBLEMS")
 
 
 if __name__ == "__main__":

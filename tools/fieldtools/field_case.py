@@ -24,6 +24,7 @@ usage:
   python3 field_case.py readback CASE.json     print the structure read-back for the owner to mark
 """
 import json
+import re
 import sys
 import textwrap
 from datetime import datetime, timezone
@@ -78,8 +79,12 @@ def _empty(v):
     return v is None or (isinstance(v, str) and not v.strip()) or (isinstance(v, (list, dict)) and not v)
 
 
+OWNER_FORM = re.compile(r"^(the\s+)?owner(\s*$|\s*[(,:]|\s+(voice|written|said)\b)")
+
+
 def _is_owner(x):
-    return isinstance(x, str) and x.strip().lower().split(" ")[0].rstrip(",(") == "owner"
+    """'owner', 'the owner (voice 21:44)', 'owner(voice)' (Kimi WO-X35 E2)."""
+    return isinstance(x, str) and bool(OWNER_FORM.match(x.strip().lower()))
 
 
 def check(case):
@@ -133,6 +138,9 @@ def check(case):
         kind = "RECORD_DATE_SELF_CONFIRMED" if d.get("source") == "RECORD" else "DATE_CONFIRMED_BY_OTHER"
         v.append(f"{kind}: a record or an AI supplies a CANDIDATE; the owner confirms it "
                  f"(confirmed_by {d.get('confirmed_by')!r}, source {d.get('source')!r})")
+    for k in ("owner_account", "state", "value", "source", "confirmed_by"):
+        if isinstance(case.get("date"), dict) and k not in d:
+            v.append(f"DATE_KEY_MISSING: date lacks '{k}'; keep it as UNKNOWN")
     if _empty(d.get("owner_account")):
         v.append("DATE_ACCOUNT_BLANK: keep the owner's own phrasing ('about two years ago') or UNKNOWN")
     rb = case.get("readback") if isinstance(case.get("readback"), dict) else {}
@@ -181,8 +189,9 @@ def readback(case):
             lines.append(f"  {name:<38} {body[0]}")
             lines += [f"  {'':<38} {x}" for x in body[1:]]
         lines.append("")
-    d = case["date"]
-    lines.append(f"DATE  her account: {d['owner_account']} · {d['state']}: {d['value']} ({d.get('source', UNKNOWN)})")
+    d = case.get("date") or {}
+    lines.append(f"DATE  her account: {d.get('owner_account', UNKNOWN)} · {d.get('state', UNKNOWN)}: "
+                 f"{d.get('value', UNKNOWN)} ({d.get('source', UNKNOWN)})")
     oc = open_cells(case)
     if oc:
         lines.append("")
@@ -210,7 +219,8 @@ def main(argv):
     if cmd == "readback":
         bad = check(case)
         if any(b.split(":")[0] in ("CASE_NOT_OBJECT", "SLOTS_NOT_OBJECT", "CELL_NOT_OBJECT", "CELL_KEY_MISSING",
-                                   "SLOT_DROPPED", "GROUP_MISSING") for b in bad):
+                                   "SLOT_DROPPED", "GROUP_MISSING", "DATE_ACCOUNT_BLANK", "DATE_STATE",
+                                   "DATE_KEY_MISSING") for b in bad):      # Kimi WO-X35 E1: refuse, never crash
             print("cannot read back a malformed case; run check:\n" + "\n".join(bad))
             return 1
     if cmd == "check":

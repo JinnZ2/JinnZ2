@@ -33,7 +33,11 @@ the reason; an empty query leads nothing; "same event across parts" needs every 
 names must be present and unique (controlled error, exit 2); only "owner" alone or followed by "(", "," or
 "voice" / "written" applies a rejection ("ownership committee", "owner's friend" do not); tags and text are Unicode-normalized; a
 negated consequence ("no pipes froze") and a text that only echoes the query do not match; a top row whose text
-carries every query word leads nothing (SELF_MATCH_SUSPECT, Indus WO-X33 D6); a malformed date is kept unscored on
+carries every query word leads with lead_state LEADS_SELF_MATCH_SUSPECT (Indus WO-X33 D6 refused it; Kimi WO-X35 D1
+showed a real record refused, so the lead stays and the suspicion travels beside it); "the owner" / "owner said no"
+apply a rejection; road terms match case-free and inside a longer phrase; a consequence disputed later in its sentence
+is not counted; ties sort by id and carry tied_at_top (Kimi WO-X35); a lead also needs to hold against the missing data: if a
+lower row's UNKNOWN conditions could lift it to the top score, lead_state is UNKNOWNS_COULD_OVERTURN (Kimi WO-X35 C1); a malformed date is kept unscored on
 time (Indus D3); a feature written as
 "UNKNOWN" is read as unknown, not a crash.
 
@@ -52,7 +56,10 @@ import unicodedata
 from datetime import date, timedelta
 
 UNKNOWN = "UNKNOWN"
-OWNER_FORM = re.compile(r"^owner(\s*$|\s*[(,]|\s+(voice|written)\b)")   # "owner", "owner (voice 16:26)"
+# "owner", "the owner", "owner (voice 16:26)", "owner said no" (Kimi WO-X35 D2); not "ownership committee"
+OWNER_FORM = re.compile(r"^(the\s+)?owner(\s*$|\s*[(,:]|\s+(voice|written|said|rejected|ruled)\b)")
+DISPUTE = re.compile(r"\b(was|is|were|are)\s+wrong\b|\bnot true\b|\bdisputed\b|\bincorrect\b|\bfalse\b|"
+                     r"\bdenied\b|\bretracted\b")
 NEG = re.compile(r"\b(no|not|never|without|didn't|did not|wasn't|weren't)\s+(\w+\s+){0,2}$")
 
 
@@ -110,8 +117,8 @@ def score(query, ev):
         v = f.get("wind_gust_mph")
         cond("wind", None if v is None else v >= c["wind_gust_mph_min"], 2)
     if c.get("road"):
-        v = f.get("road")
-        cond("road", None if v is None else any(r in v for r in c["road"]), 2)
+        v = f.get("road")       # case-free, and "closed" matches "closed to trucks" (Kimi WO-X35 D4 / D6)
+        cond("road", None if v is None else any(_n(r) in _n(x) for r in c["road"] for x in v), 2)
     tags = set(_n(t) for t in query.get("place_tags", []))
     if tags:
         etags = set(_n(t) for t in ev.get("place_tags", []))
@@ -122,6 +129,11 @@ def score(query, ev):
     for term in terms:
         hits = [m.start() for m in re.finditer(re.escape(term), text)] if text else []
         affirmed = [h for h in hits if not NEG.search(text[max(0, h - 40): h])]
+        disputed = [h for h in affirmed if DISPUTE.search(re.split(r"[.;!?]", text[h:], maxsplit=1)[0])]
+        if disputed and len(disputed) == len(affirmed):     # "the county said pipes froze, but the county was
+            unknown.append(f"consequence:{term} (disputed in the text)")   # wrong" (Kimi WO-X35 D5)
+            notes.append(f"consequence '{term}' appears, then is disputed in the same sentence: not counted")
+            continue
         if not text:
             unknown.append(f"consequence:{term}")
         elif echo:
@@ -196,8 +208,25 @@ def rank(query, events):
         elif kind == "OTHER":
             r["rejection_claimed_by"] = ev["rejected_by"]
             r["notes"].append("a rejection by someone other than the owner is kept as a claim, not applied")
-    rows.sort(key=lambda r: (r["state"] == "REJECTED", -r["score"]))
+    rows.sort(key=lambda r: (r["state"] == "REJECTED", -r["score"], str(r["id"])))   # ties by id, not input order
+    open_ = [r for r in rows if r["state"] == "CANDIDATE"]
+    if len(open_) > 1 and open_[0]["score"] == open_[1]["score"]:
+        for r in open_:
+            if r["score"] == open_[0]["score"]:
+                r["tied_at_top"] = True     # rows[0] of a tie is first by id, not by evidence (Kimi WO-X35 D3)
     return rows
+
+
+UNKNOWN_WEIGHT = {"cold": 3, "duration": 2, "sequence": 3, "wind": 2, "road": 2, "place": 3, "date": 1}
+
+
+def _ceiling(row):
+    """Score the row could reach if every UNKNOWN condition turned out to match."""
+    extra = 0.0
+    for u in row["unknown"]:
+        key = u.split(":")[0].split(" ")[0]
+        extra += 3 if key == "consequence" else UNKNOWN_WEIGHT.get(key, 0)
+    return row["score"] + extra
 
 
 def lead(query, rows):
@@ -211,8 +240,14 @@ def lead(query, rows):
         return UNKNOWN, "NO_POSITIVE_SUPPORT"
     if len(open_) > 1 and open_[1]["score"] == open_[0]["score"]:
         return UNKNOWN, "TIE"
+    # a lead must hold against what is still missing: if a lower row's UNKNOWN conditions could lift it past the top,
+    # the known evidence has not separated them (Kimi WO-X35 C1: a fuller record outranked the owner's confirmed
+    # storm only because the confirmed record lacked fields)
+    if any(_ceiling(r) >= open_[0]["score"] for r in open_[1:]):
+        return UNKNOWN, "UNKNOWNS_COULD_OVERTURN"
     if any(n.startswith("SELF_MATCH_SUSPECT") for n in open_[0]["notes"]):
-        return UNKNOWN, "SELF_MATCH_SUSPECT"
+        # Indus D6 wanted no lead; Kimi D1 showed a real record refused. Kept: the lead, with the suspicion beside it
+        return open_[0]["id"], "LEADS_SELF_MATCH_SUSPECT"
     return open_[0]["id"], "LEADS"
 
 
