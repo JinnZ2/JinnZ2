@@ -129,3 +129,13 @@ A touch is one act that needs the owner to connect up to a model or a file:
 Supersedes the earlier voice-call proposal (download 1 + upload 1 = 2 per file relay; screenshots counted one
 per image): not adopted. Not yet decided: whether an upload of a file she just downloaded is a separate touch,
 and how a multi-image screenshot relay counts. Status: OBSERVED (owner's reading of her own channel).
+
+Addendum (owner voice 16:06 CST): most touches are made with eyes on the road, from memorized button
+positions on the phone. The cost appears when a button is not where expected (one app's layout differs,
+a press does nothing): then she has to glance down. So two counts, kept apart:
+- touch: as above
+- glance: a touch that needed her eyes, because the expected button or file was not where she reaches
+A consistent return shape (one downloadable file, same place every time) keeps glances near zero; a
+layout change from any model is a glance cost, whatever the touch count. Status: OBSERVED (owner channel).
+PROPOSED: log glances per relay beside touches; candidate for the AGENT_ROUTINE owner-as-sensor section
+(S1-S6), which is a rule change and waits for the owner (G9).
