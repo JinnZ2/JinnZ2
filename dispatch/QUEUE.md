@@ -377,3 +377,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-07 20:14 (Claude): owner CONFIRMED exit 37 = Rothsay (I-94 MN; 37/38 by direction and labelling). Simulators grade-stop.json: move the exit-37 option to a Rothsay case (queued for that repo)
 - 2026-12-07 20:16 (Claude): for Indus (next order): pain = sensor class, read substrate-first (NOTICE_FOR_AI_FIELD_CONTEXT.md F2 clarification)
 - 2026-12-07 20:36 (Claude): WO-X32 to Indus (owner): second read of the pain sections, P1-P7, with guideline checks
+- 2026-12-07 20:53 (Claude): WO-X33 (adversarial tests of the five built tools, code bundled) to any family; building continues on TN9 meanwhile
