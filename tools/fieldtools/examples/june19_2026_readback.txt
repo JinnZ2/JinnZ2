@@ -1,0 +1,48 @@
+READ-BACK · PARTIAL: TRANSLATED (structure only; no AI carries the owner's language yet;
+  not a fault in any AI's reasoning. Check the physics, not the words.)
+
+WHAT SAT WHERE  [NOT_MARKED]
+  place                                  'around the same place' as the spring-2026 storm (I-94 Black River
+                                         Falls - Osseo area); photo: a two-lane highway with a yellow centre
+                                         line, not the interstate; exact road UNKNOWN  (OWNER_VOICE)
+  exit_or_mile                           UNKNOWN  (open)
+  refuge                                 UNKNOWN  (open)
+
+WHICH FORCES ACTED  [NOT_MARKED]
+  temperature                            UNKNOWN  (open)
+  wind                                   UNKNOWN  (open)
+  precipitation_sequence                 photo: low shelf-shaped cloud base with ragged lower cloud across the
+                                         road ahead, dark base, pavement dry where the truck is [Claude reading
+                                         of the photo, PROPOSED]  (DERIVED)
+  road_state                             UNKNOWN  (open)
+  load_state                             UNKNOWN  (open)
+  duration                               UNKNOWN  (open)
+
+WHAT WAS DONE  [NOT_MARKED]
+  what_failed                            UNKNOWN  (open)
+  what_i_did                             UNKNOWN  (open)
+  who_helped_whom                        UNKNOWN  (open)
+  what_would_have_followed_without_it    UNKNOWN  (open)
+
+WHAT IT COST  [NOT_MARKED]
+  consequence_body                       UNKNOWN  (open)
+  consequence_machine                    UNKNOWN  (open)
+  consequence_others                     UNKNOWN  (open)
+
+DATE  her account: photo from that drive · CANDIDATE: 2026-06-19 18:58 (photo time, phone local = CDT; the Photos app shows no year, which it does for the current year: 2026 [DERIVED]) (RECORD (photo metadata, screenshot shown by the owner 2026-12-07 18:15))
+
+OPEN (UNKNOWN), with what would settle each:
+  exit_or_mile                           UNKNOWN
+  refuge                                 UNKNOWN
+  temperature                            UNKNOWN
+  wind                                   UNKNOWN
+  road_state                             UNKNOWN
+  load_state                             UNKNOWN
+  duration                               UNKNOWN
+  what_failed                            UNKNOWN
+  what_i_did                             UNKNOWN
+  who_helped_whom                        UNKNOWN
+  what_would_have_followed_without_it    UNKNOWN
+  consequence_body                       UNKNOWN
+  consequence_machine                    UNKNOWN
+  consequence_others                     UNKNOWN

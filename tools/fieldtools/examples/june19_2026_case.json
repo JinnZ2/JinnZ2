@@ -1,0 +1,171 @@
+{
+ "schema": "jinnz2/field_case/1",
+ "free_line": {
+  "value": "'No, but I have another one we can investigate around the same place' (owner, voice 2026-12-07 18:15), with a photo from the cab",
+  "source": "OWNER_VOICE",
+  "confirmed_by": "owner",
+  "settle_by": "UNKNOWN",
+  "recorded_at": "2026-12-07T18:15-06:00"
+ },
+ "slots": {
+  "place": {
+   "value": "'around the same place' as the spring-2026 storm (I-94 Black River Falls - Osseo area); photo: a two-lane highway with a yellow centre line, not the interstate; exact road UNKNOWN",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "the photo's info panel (map) if location was on",
+   "recorded_at": "UNKNOWN"
+  },
+  "exit_or_mile": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "refuge": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "temperature": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "wind": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "precipitation_sequence": {
+   "value": "photo: low shelf-shaped cloud base with ragged lower cloud across the road ahead, dark base, pavement dry where the truck is [Claude reading of the photo, PROPOSED]",
+   "source": "DERIVED",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "owner",
+   "recorded_at": "UNKNOWN"
+  },
+  "road_state": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "load_state": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "duration": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "what_failed": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "what_i_did": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "who_helped_whom": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "what_would_have_followed_without_it": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "consequence_body": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "consequence_machine": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "consequence_others": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  }
+ },
+ "date": {
+  "owner_account": "photo from that drive",
+  "state": "CANDIDATE",
+  "value": "2026-06-19 18:58 (photo time, phone local = CDT; the Photos app shows no year, which it does for the current year: 2026 [DERIVED])",
+  "source": "RECORD (photo metadata, screenshot shown by the owner 2026-12-07 18:15)",
+  "confirmed_by": "UNKNOWN",
+  "warnings_that_evening": [
+   {
+    "product": "ARX SVR, WUUS53 KARX 192325",
+    "issued": "6:25 PM CDT 2026-06-19, until 7:15 PM",
+    "area": "NW Clark County",
+    "storm": "8 mi N of Augusta, 21 mi E of Eau Claire, moving EAST 40 mph (261 deg / 34 kt)",
+    "hazards": "60 mph gusts, 1.00 in hail, radar indicated",
+    "locator": "https://dd.meteo.gc.ca/today/bulletins/alphanumeric/20260619/WU/KARX/23/WUUS53_KARX_192325___41372"
+   },
+   {
+    "product": "ARX SVR, WUUS53 KARX 200042",
+    "issued": "7:42 PM CDT, until 8:15 PM",
+    "area": "northern Trempealeau County",
+    "storm": "near Strum, moving SOUTHEAST (from 301 deg) at 26 kt / 30 mph",
+    "hazards": "60 mph gusts, quarter hail; I-94 mile markers 88 to 91",
+    "locator": "https://dd.meteo.gc.ca/today/bulletins/alphanumeric/20260620/WU/KARX/00/WUUS53_KARX_200042___63180"
+   },
+   {
+    "product": "ARX SVR, WUUS53 KARX 200057",
+    "issued": "7:57 PM CDT, until 8:45 PM",
+    "area": "Buffalo and Trempealeau counties",
+    "storm": "9 mi NW of Arcadia, moving SE (from 305 deg) 33 kt / 38 mph",
+    "hazards": "60 mph gusts, quarter hail, TORNADO POSSIBLE tag",
+    "locator": "https://dd.meteo.gc.ca/today/bulletins/alphanumeric/20260620/WU/KARX/00/WUUS53_KARX_200057___53766"
+   }
+  ],
+  "found_by": "Claude, web search 2026-12-07; ARX products before 6:25 PM and the warning covering the photo's place: UNKNOWN",
+  "note": "ARX's 2026 event-summary page lists June 17, not June 19 (Kimi WO-X26 'new'); the two dates are different events or a page gap: UNKNOWN",
+  "settle_by": "photo location (info panel); ARX warnings 2026-06-19 16:00-21:00 CDT in full; radar rows near the photo's place at 23:58Z"
+ },
+ "readback": {
+  "marked_by": "UNKNOWN",
+  "marks": {}
+ },
+ "written_by": "Claude (claude-opus-5-5) \u00b7 TN3 case \u00b7 2026-12-07 \u00b7 co-authored, CC0",
+ "photo": {
+  "held_by": "owner",
+  "in_repo": "no (metadata only; the image stays with the owner)",
+  "time": "2026-06-19 18:58",
+  "location": "UNKNOWN"
+ }
+}
