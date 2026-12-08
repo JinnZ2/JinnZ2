@@ -381,3 +381,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-07 21:00 (Claude): UP fire PATTERN case opened (2026-06-01 M-95, 2026-10-13 US-41 / Ridge + Craig Lake). Open: the named fire for the June NIFC tile; where firms_fetch.py / thermal_to_ir.py were saved; Marinette candidate; further events
 - 2026-12-07 21:18 (Claude): WO-X34-AISHA (lived names vs official records: categories, communities, AI failure, rule) sent as plain text
 - 2026-12-07 21:22 (Claude): two-maps registry opened (projects/core/two_maps): lived names vs official records, 6 entries; WO-X34-AISHA feeds it
+- 2026-12-07 21:55 (Claude): WO-X35 (third-family re-run of the WO-X33 fixes, chained tests, firms_fetch.py vs FIRMS docs, US-2 second bridge / Willis + Holloway roads / June fire name) to Kimi or Grok
