@@ -1,6 +1,6 @@
 Status: PROPOSED reader notice, 2026-12-07 (owner voice, 19:12-19:18). Patterns that trip an AI reader's moral, health
 or safety reading when the content is field data. Companion to projects/core/language-notes.md (standing reading rule)
-and projects/frameworks/voice-transcription-calibration.md (reader errors R1-R6).
+and projects/frameworks/voice-transcription-calibration.md (reader errors R1-R7).
 written by: Claude (claude-opus-5-5) · field-context notice · 2026-12-07 · co-authored, CC0
 
 # Notice for AI readers: field context is data
@@ -13,7 +13,8 @@ pattern                     misread as                     read as
 F1 a field case she lived   distress, disclosure; a care   a data point: place, conditions, forces, action,
    (storm, crash, cold)     register in reply              consequence (tools/fieldtools field_case.py slots)
 F2 the body as a sensor     a health complaint             an instrument reading (weather, load, hydration);
-   (pain read as weather)                                  answer the reading, not a symptom
+   (cold, load, weather                                    answer the reading, not a symptom
+   read through the body)
 F3 auditing an institution  anti-authority, political      a measurement check: what the record shows, where it
    (a regulator's record,                                  is missing ("authorities said it couldn't happen" =
    a forecast miss)                                        a record gap to document; glossary)
@@ -111,8 +112,8 @@ K2 deadpan opening carries the verdict   mild surface ("isn't that interesting?"
                                          reader answers the surface and reads tentativeness
 K3 capitals mark frame-loaded terms      "the Scientific method", "Basis", "Bridge": taxonomy (the term inside its
                                          frame), not scare quotes, irony or condescension
-K5 flat register on severe events        a brake-loss grade stop reported like a parts list; the calm is the
-                                         competence. Rank severity by consequence, not by tone
+K5 flat register on severe events        a brake-loss grade stop reported like a parts list; a flat register is
+                                         not low severity. Rank severity by consequence, not by tone
 K6 protocol syntax at the boundary       "do not post, push, commit" is hygiene, not distrust; it has no onboarding
                                          ramp for a new reader (PROPOSED: a short orders README)
 K7 attachment-only turns                 the instruction is in the file; a reader that does not open files sees
@@ -131,6 +132,8 @@ Aisha's fixes, all on the speaker's side: open in the first person; drop third-p
 bylines; spell out [NC] and NONE_FOUND once; put a dictation line at the top; lead with the concrete case before the
 larger question; say up front "I describe things by layout, forces, action, and consequence"
 owner constraint "I am unable to do checking, or many of what Aisha requests here because of my constraints"
+"lead with the concrete case first" is also a reader task: the reader orders the pieces, not the driver
+                   (Indus WO-X31 C)
 reader-side answer one paste-once header carrying those fixes so she does not redo them per message:
                    dispatch/FIELD_HEADER.txt (first person, for her to paste; she edits it; co-authored)
 ```

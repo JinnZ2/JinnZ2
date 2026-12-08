@@ -133,7 +133,8 @@
    "Kimi": "#1 August 2025 (owner's direct voice); #2 August 2026, days before the 2026-08-18 landing; #3 other / UNKNOWN. No news or incident trace either window: the expected shape for an assembled stop with no crash",
    "Indus": "C1 August 2026 on or before 08-18; C2 August 2025; C3 another month. NONE_FOUND for incident reports",
    "disagreement": "order of #1 and #2 differs (Kimi: owner's voice first; Indus: commit proximity first). T3-like weighting difference, both kept; owner confirms",
-   "place_check": "Indus: the record's 'exit 37' is not an I-35 Duluth exit (Duluth interchanges about 249-259; road knowledge, not fetched); 'Highway 2 exit' and '21st Street exit' fit the route shape. Thompson Hill identification is carried from the owner's voice, not established in the record file. OPEN: which road 'exit 37' is"
+   "place_check": "Indus: the record's 'exit 37' is not an I-35 Duluth exit (Duluth interchanges about 249-259; road knowledge, not fetched); 'Highway 2 exit' and '21st Street exit' fit the route shape. Thompson Hill identification is carried from the owner's voice, not established in the record file. OPEN: which road 'exit 37' is",
+   "place_check_WO-X30": "GPT: MnDOT names the Thompson Hill rest area at I-35 milepost 250; US-2 ramps near 250/253; US-53 / I-535 near 255; 21st Ave W historic at 255, 21st Ave E near 258. No grade found with all three labels (exit 37, Highway 2, 21st Street); WI US-151 exit 37 and ND I-29 exit 37 are elsewhere. Thompson Hill supported; 'exit 37' unmatched, OPEN"
   }
  },
  "readback": {
