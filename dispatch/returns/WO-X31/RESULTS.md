@@ -31,3 +31,6 @@ D  a simulated reply, not a run; its model reply wrote "near Almeda" (hedge drop
    (88 is the exit she named). Counted as a second label-test failure
 E  CASES frost lines vs its own partial WO-X29: SAYS MORE than Grok had; Kimi/Indus texts not in its zip
 ```
+
+Correction (owner, voice 20:09): pain restored to F2 as an active sensor channel, distinct from cold and heat. The
+removal applied Indus's B finding by reading a sensor reading as a health disclosure: the misread F2 describes.
