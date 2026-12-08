@@ -1,0 +1,163 @@
+{
+ "schema": "jinnz2/field_case/1",
+ "free_line": {
+  "value": "'I was up in the UP and there was fires and the crossing of the fires was questionable as to where. My reception was poor, so I couldn't pull up any of the fire reports on my phone, but I could talk to an AI ... Marinette or Marquette ... The smoke was heavy, I was going to be headed up towards where it looked like the smoke was' (owner, voice 2026-12-07 20:5x)",
+  "source": "OWNER_VOICE",
+  "confirmed_by": "owner",
+  "settle_by": "UNKNOWN",
+  "recorded_at": "2026-12-07T20:55-06:00"
+ },
+ "slots": {
+  "place": {
+   "value": "Upper Peninsula of Michigan, headed toward Marquette; label hedged: 'Marinette or Marquette' (owner). Both dated chats were headed to Marquette; Marinette sits on the Menominee River, where the June fire tile showed a fire",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "owner",
+   "recorded_at": "UNKNOWN"
+  },
+  "exit_or_mile": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "refuge": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "temperature": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "wind": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "precipitation_sequence": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "road_state": {
+   "value": "heavy smoke on the route; where the fires crossed or neared the road unknown from the cab; no fire reports reachable on the phone (poor reception); truck radio not working (June chat)",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "load_state": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "duration": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "what_failed": {
+   "value": "the information channel: fire reports unreachable from the cab; in June the AI could not read live fire maps and gave generic advice ('county emergency channels' that did not exist for her)",
+   "source": "RECORD",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "what_i_did": {
+   "value": "read the smoke: column colour and behaviour, wind direction, smell; asked an AI by voice; June: skirted the fire, turned north on M-95; October: continued on US-41, asked for location and fires",
+   "source": "RECORD",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "owner",
+   "recorded_at": "UNKNOWN"
+  },
+  "who_helped_whom": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "what_would_have_followed_without_it": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "consequence_body": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "consequence_machine": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "consequence_others": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  }
+ },
+ "date": {
+  "owner_account": "'Actually, both of them ... the memories is stored as patterns. So it could be two or three different events, could be four, could be eight. But there were new things in that pattern ... the same pattern as the tornadoes' (voice 2026-12-07 20:57)",
+  "state": "PATTERN",
+  "value": "two dated events from the owner's chats; more possible",
+  "events": [
+   {
+    "id": "2026-06-01",
+    "source": "Claude chat bdb796a3 (2026-06-01, private)",
+    "route": "delivered Iron Mountain; US-2 then north on M-95 toward Marquette (the chat wrote 'US-95'; M-95 is meant)",
+    "what": "black smoke above the treeline, white beneath (mature burn, active top); her NIFC perimeter screenshot: a fire near the Menominee River in the Escanaba River State Forest, river to the east, marsh and Mud Lake to the west, wind ~3.5 mph south; read as south of her route",
+    "records": "MI DNR 2026-05-29 and 2026-06-03 releases: fire danger rising, then EXTREME in the U.P.; the chat's search: multiple fires in Marquette County, Air Quality advisories. Named fire for her tile: UNKNOWN",
+    "new_in_pattern": "no usable fire data on the phone; tools designed in that chat: firms_fetch.py (NASA FIRMS active-fire CSV by named region, cached at home, read on the road) and thermal_to_ir.py; where they were saved: UNKNOWN"
+   },
+   {
+    "id": "2026-10-13",
+    "source": "Claude chat cca00466 (2026-10-13, private)",
+    "route": "US-41 near Covington, Baraga County (46.57, -88.32 by phone location), northeast toward Marquette",
+    "what": "heavy smoke; Claude found the Ridge Fire (~10 mi NW of Marquette, west of CR 510, north of the Dead River Basin) and the Craig Lake Fire (Baraga County); smoke pushed south-southwest over Marquette, Negaunee, Ishpeming, Michigamme; Air Quality Alert in five counties",
+    "records": "MI DNR 2026-10-14: Ridge Fire detected Oct 9, 434 acres, 30% contained, cause under investigation; Craig Lake Fire detected Oct 8, lightning, 604 acres, 50%; no evacuations at that release (North Basin Drive at 'Ready'); with the Black River Fire managed as the Rugged Terrain Complex, ~1,400 acres (later DNR releases)",
+    "new_in_pattern": "the AI had web search and her location and placed the fires relative to her road"
+   }
+  ],
+  "possibly_same_candidates": [
+   {
+    "id": "2025-06-02",
+    "what": "MI DNR: small fire near Carney Lake, Dickinson County (2025)",
+    "state": "CANDIDATE (search hit; owner not asked; not read)"
+   }
+  ],
+  "link": "POSSIBLY_SAME pattern: each event kept with its own date; none merged; no single date forced (date.pattern rule, tornado case)",
+  "settle_by": "owner names the parts; further events from chat search or DNR releases",
+  "source": "RECORD (two private Claude chats) + MI DNR releases",
+  "confirmed_by": "owner (both events, voice 20:57)"
+ },
+ "readback": {
+  "marked_by": "UNKNOWN",
+  "marks": {}
+ },
+ "written_by": "Claude (claude-opus-5-5) \u00b7 TN3 pattern case \u00b7 2026-12-07 \u00b7 co-authored, CC0"
+}

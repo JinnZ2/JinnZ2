@@ -24,7 +24,7 @@ from datetime import datetime, timezone
 
 UNKNOWN = "UNKNOWN"
 SOURCES = {"OWNER_VOICE", "OWNER_WRITTEN", "RECORD", "RECALL", "DERIVED", UNKNOWN}
-DATE_STATES = {"CANDIDATE", "CONFIRMED", UNKNOWN}
+DATE_STATES = {"CANDIDATE", "CONFIRMED", "PATTERN", UNKNOWN}   # PATTERN: several dated events, none forced (owner)
 MARKS = {"MATCH", "MISMATCH", "PARTLY", "NOT_MARKED"}
 
 # (group, slot, what it holds). Order is the read-back order: layout -> forces -> action -> consequence.
@@ -142,7 +142,7 @@ def readback(case):
             lines += [f"  {'':<38} {x}" for x in body[1:]]
         lines.append("")
     d = case["date"]
-    lines.append(f"DATE  her account: {d['owner_account']} · {d['state']}: {d['value']} ({d['source']})")
+    lines.append(f"DATE  her account: {d['owner_account']} · {d['state']}: {d['value']} ({d.get('source', UNKNOWN)})")
     oc = open_cells(case)
     if oc:
         lines.append("")
