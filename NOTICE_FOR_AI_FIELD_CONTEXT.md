@@ -81,3 +81,18 @@ semantic pre-check (PROPOSED; register TN24)
   5 can the original statement be kept while its empirical claims are checked on their own?
 ```
 
+## Indus read (relayed by the owner 2026-12-07 19:32; carried as relayed)
+
+```text
+biggest   hedging attaches to LABELS (date, town name), not to OBSERVATIONS (funnel, speed, direction, place on the
+          road). Score them separately (voice marker R7)
+light     "it was not dark yet" vs a computed sunset of 8:25 PM measure different things: light where she was vs a
+          time for a point; a reader compares them as one quantity
+speed     her "75 or 70 something" vs a warning's 45 mph: Indus reads 70-82 in that record as gusts (5 sampled scans);
+          GPT and Kimi found coded MOTION of 70 mph (#70) and a tracker 52-74 mph. Disputed, both kept; her 75 OPEN
+          (tools/fieldtools/examples/tornado_spring2026_case.json, speed_disagreement)
+fillers   filler tokens at pause points mark a change of direction, not hedging; a reader who scores them as
+          uncertainty under-reads her (Indus, from the corpus)
+gaps      the swaps list has no locators; "used this way across generations" is owner-reported, no locator
+```
+

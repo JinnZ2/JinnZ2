@@ -173,6 +173,10 @@ SUBSTITUTIONS SEEN (failure mode 3, noun-substitution, under field noise)
   "stake" -> "steak"     "DEF" (diesel exhaust fluid) -> "depth"
   recover by function: what the word does in the sentence suggests the term; keep the original token beside
   the proposed one and confirm where it matters (GPT WO-X24 A5)
+  locators: these swaps are filed without a transcript locator (no audio or raw transcript in the repo), so a reader
+  cannot check them against a source (Indus, 2026-12-07); add (date, file or chat, raw token) as new swaps arrive
+  on meeting a swap: keep the raw token, offer the reading by function, flag it if it changes a quantity, negation,
+  actor or constraint; no instruction is issued on a guessed word (GPT WO-X25 TN2)
 
 READER ERRORS (on the reader's side, not the speaker's)
   R1 directness read as mood     a flat statement ("that's negligent") answered as frustration or a stance;
@@ -198,4 +202,9 @@ READER ERRORS (on the reader's side, not the speaker's)
                                  measurement of it is UNKNOWN, never a reason to read motive. Field English
                                  glossary (projects/core/language-notes.md): sheltered, I can't, overlooked,
                                  negligent, underpaid, fun fun, authorities said it couldn't happen
+  R7 hedge on a label read as    (PROPOSED, Indus 2026-12-07, owner relay) the uncertainty sits on labels (a date,
+     doubt about the observation a town name: "maybe just prior or just afterwards", "almeda maybe? Hm. It is a
+                                 small town"); the observation under it is flat (a funnel, fast, moving northeast,
+                                 on that stretch). One confidence score across the sentence gets it backwards:
+                                 score the label and the observation separately
 ```
