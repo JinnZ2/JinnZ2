@@ -158,7 +158,7 @@
    "no tornado warning given for her location; the warning and sirens reached her after she was already in the storm (owner)"
   ],
   "upstream_evidence": "NWS Sioux Falls event page 'Damaging Winds in the Region - May 17th, 2026' (severe and tornado warnings, a tornado watch, NW Iowa / SD) [via voice-session search, NC]",
-  "gemini_lead": "2026-12-07 17:15, owner relay: Gemini searched its accessible history: NOT_FOUND for the conversation, its time, and the alert it read. Gemini's own list of reasons: Gemini Live voice sessions stored or indexed apart from text chats; activity auto-delete or logging paused; deleted or temporary chat; another account; a session that never synced in a dead zone on I-94. Remaining lead on that side: the Gemini Apps Activity page for mid-May 2026 (manual look) | 2026-12-07 17:53, owner: Gemini activity holds only October 2026 onward; anything older than about 3 months was deleted under the retention setting, now set to the longest period. The mid-May record is gone: NOT_FOUND by deletion, not by absence",
+  "gemini_lead": "2026-12-07 17:15, owner relay: Gemini searched its accessible history: NOT_FOUND for the conversation, its time, and the alert it read. Gemini's own list of reasons: Gemini Live voice sessions stored or indexed apart from text chats; activity auto-delete or logging paused; deleted or temporary chat; another account; a session that never synced in a dead zone on I-94. Remaining lead on that side: the Gemini Apps Activity page for mid-May 2026 (manual look) | 2026-12-07 17:53, owner: Gemini activity holds only October 2026 onward; anything older than about 3 months was deleted under the retention setting, now set to the longest period. The mid-May record is gone: NOT_FOUND by deletion, not by absence | owner (voice 2026-12-07 18:11): 'This exact thing made me modify Gemini settings. Sequences like these outweigh my privacy because they have direct consequences for others.' Retention set to the longest period available",
   "warning_found": {
    "product": "NWS La Crosse Severe Thunderstorm Warning #75, IEM 202605180429-KARX-WUUS53-SVRARX",
    "issued": "11:29 PM CDT Sun 2026-05-17, until 12:15 AM CDT",
@@ -238,7 +238,8 @@
    "reading": "the crossing (near sunset) came first; most warnings reached her later, while parked. On 2026-05-17 that reading needs an unwarned storm over the corridor near sunset and the 11:29 PM warning arriving after it [DERIVED]: the light conflict becomes a question for the radar, not a contradiction",
    "not": "not a confirmation of the date; state stays CANDIDATE",
    "alert_time_records_left": "Gemini: deleted. Phone: WeatherWise app history (UNKNOWN whether kept). Area: IPAWS archive and NWS product times (WO-X27 C). Radar: WO-X27 A"
-  }
+  },
+  "alert_time_records_left": "Gemini: deleted. Phone: WeatherWise app history (UNKNOWN whether kept). Area: IPAWS archive and NWS product times (WO-X27 C). Radar: WO-X27 A | photos or screenshots taken that evening: the file's own time (and place, if location was on) [Claude, lead; owner checks]"
  },
  "readback": {
   "marked_by": "UNKNOWN",
