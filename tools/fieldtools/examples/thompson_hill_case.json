@@ -9,16 +9,16 @@
  },
  "slots": {
   "place": {
-   "value": "Thompson Hill (owner, voice); the record's exits: exit 37, Highway 2 exit, 21st Street exit; locator JinnZ2/Simulators constraint-assembly/cases/grade-stop.json (operating record, recorded after the fact; commit c272cd3, 2026-08-18)",
+   "value": "Thompson Hill, I-35 descending into Duluth (owner, voice); MnDOT rest area of that name at I-35 milepost 250 (GPT WO-X30 C). Locator: JinnZ2/Simulators constraint-assembly/cases/grade-stop.json at 800498b55f0d2cca133b5dca4e1d640d1ac6da36",
    "source": "RECORD",
-   "confirmed_by": "UNKNOWN",
+   "confirmed_by": "owner (Thompson Hill = going into Duluth, voice 2026-12-07 20:08)",
    "settle_by": "UNKNOWN",
    "recorded_at": "2026-12-07"
   },
   "exit_or_mile": {
-   "value": "exits rejected in the record: exit 37 (stop sign mid-road, narrow, a further downhill beyond); Highway 2 exit (geometry and speed carried in); 21st Street (vehicles backed up on the ramp)",
-   "source": "RECORD",
-   "confirmed_by": "UNKNOWN",
+   "value": "rejected in the event: Highway 2 exit (geometry and speed carried into it); 21st Street exit (vehicles backed up on the ramp); full brake application on the roadway (not enough air, semi behind). Named only while retrieving the memory, not weighed in the event: 37th Street exit, 27th Street exit. NOT this event: I-94 exit 37 at Rothsay",
+   "source": "RECORD + OWNER_VOICE",
+   "confirmed_by": "owner (voice 2026-12-08 07:45-07:51, quoted in the Simulators record)",
    "settle_by": "UNKNOWN",
    "recorded_at": "2026-12-07"
   },
@@ -141,11 +141,22 @@
    "record": "JinnZ2/Simulators constraint-assembly/cases/grade-stop.json line 40 itself lists 'exit 37' among the ruled-out options (stop sign mid-road, narrow geometry, further downhill), beside 'Highway 2 exit' and '21st Street exit'. So the record file mixes an I-94 exit-37 decision into the Thompson Hill case; the place mismatch Indus and GPT found is that mix, not a wrong place",
    "link": "CONFIRMED by the owner: the record's exit-37 line belongs to the Rothsay event on I-94 (2025-11-25), not Thompson Hill",
    "state": "Thompson Hill = I-35 into Duluth. Exit 37 = Rothsay, I-94 MN; 37 and 38 both reach the truck stop, the number depending on direction and on map vs sign labelling. Separating the exit-37 option out of Simulators grade-stop.json: QUEUED",
-   "owner_2": "'exit 37 is on the Rothschild [transcript: read Rothsay, I-94 MN]. One way you go, it says exit 37. On the other way, it's exit 38 ... you can get to the Rothsay truck stop on either one. It depends how it is labeled on the map versus the number on the exit that you take, depending on your direction' (voice 2026-12-07 20:10)"
+   "owner_2": "'exit 37 is on the Rothschild [transcript: read Rothsay, I-94 MN]. One way you go, it says exit 37. On the other way, it's exit 38 ... you can get to the Rothsay truck stop on either one. It depends how it is labeled on the map versus the number on the exit that you take, depending on your direction' (voice 2026-12-07 20:10)",
+   "state_2026-12-08": "SUPERSEDES 'state' and 'link' above. The 'exit 37' row was the 37th Street exit on the Duluth descent: the label lost its street ('37th Street exit' -> 'exit 37') and was then read as I-94 exit 37 at Rothsay, a separate event. Owner 2026-12-08 07:48-07:51: the 37th and 27th Street exits were named while putting a shape-stored memory into words, not weighed during the descent; error class LABEL (name retrieval), not STRUCTURE. Settled in Simulators grade-stop.json corrections[0..2] at 800498b; this file synced 2026-12-08."
   }
  },
  "readback": {
   "marked_by": "UNKNOWN",
   "marks": {}
- }
+ },
+ "corrections": [
+  {
+   "date": "2026-12-08",
+   "by": "Claude (claude-opus-5-5, configured)",
+   "what": "place and exit_or_mile slots still carried 'exit 37' after the owner separated the events; synced to Simulators 800498b. Prior values kept verbatim below.",
+   "prior_place": "Thompson Hill (owner, voice); the record's exits: exit 37, Highway 2 exit, 21st Street exit; locator JinnZ2/Simulators constraint-assembly/cases/grade-stop.json (operating record, recorded after the fact; commit c272cd3, 2026-08-18)",
+   "prior_exit_or_mile": "exits rejected in the record: exit 37 (stop sign mid-road, narrow, a further downhill beyond); Highway 2 exit (geometry and speed carried in); 21st Street (vehicles backed up on the ramp)",
+   "trigger": "owner, voice 2026-12-08 13:07: 'I said there is no exit 37 with Thompson Hill ... Those are two separate events.'"
+  }
+ ]
 }
