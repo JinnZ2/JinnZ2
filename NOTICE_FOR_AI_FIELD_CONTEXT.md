@@ -12,9 +12,10 @@ go away. It's going to put people in danger."
 pattern                     misread as                     read as
 F1 a field case she lived   distress, disclosure; a care   a data point: place, conditions, forces, action,
    (storm, crash, cold)     register in reply              consequence (tools/fieldtools field_case.py slots)
-F2 the body as a sensor     a health complaint             an instrument reading (weather, load, hydration);
-   (cold, load, weather                                    answer the reading, not a symptom
-   read through the body)
+F2 the body as a sensor     a health complaint             an active sensor reading; answer the reading, not a
+   (pain, cold, heat,                                      symptom. Pain is its own channel, distinct from cold,
+   discomfort: each a                                      distinct from heat, with many kinds; each kind is a
+   separate channel)                                       reading (weather, load, hydration and more)
 F3 auditing an institution  anti-authority, political      a measurement check: what the record shows, where it
    (a regulator's record,                                  is missing ("authorities said it couldn't happen" =
    a forecast miss)                                        a record gap to document; glossary)
@@ -137,4 +138,9 @@ owner constraint "I am unable to do checking, or many of what Aisha requests her
 reader-side answer one paste-once header carrying those fixes so she does not redo them per message:
                    dispatch/FIELD_HEADER.txt (first person, for her to paste; she edits it; co-authored)
 ```
+
+Correction, 2026-12-07 20:09 (owner voice): "Why did we take out pain? ... I use pain as a sensor. Pain is distinct from
+cold, which is distinct from hot ... there's so many flavors of pain or discomfort ... they are active sensor
+readings." Pain was removed from F2 earlier the same evening (Claude, on Indus WO-X31 B, which read it as a
+health exposure). That removal was the F2 misread itself: a sensor reading treated as a health disclosure. Restored.
 
