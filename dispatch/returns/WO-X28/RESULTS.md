@@ -47,3 +47,20 @@ split   the objection originated with GPT (WO-X28 E); Claude applied it by remov
         and restored it as physics after the owner's glossary entry (#114; JinnZ2 #272 "Sheltered")
 applied CASES.md buffers cell: rule writers' exposure conditions marked UNKNOWN (this commit pair)
 ```
+
+## Sarvam Indus, filed 2026-12-07; SHA256SUMS 0 bad
+
+```text
+A  tornado case: 15 MATCH, 1 wording flag, 3 CARRIED, 3 NO TEXT, 0 WRONG; motion convention used correctly; 05-27
+   product re-fetched whole and matches; WW 219 named as the near-miss watch
+B  June 19 locators dead (fixed before this read arrived); SE written where code gives ESE (121, 125 deg) -> fixed
+C  REJECTED fix moves one block and nothing else; rows[0] is now the top non-rejected row -> docstring added
+D  credits: second Indus credits on TN7, TN9, TN11 not found by phrase in the Indus zip; TN14 Grok not found in the
+   Grok zip; TN15 "governed at 65 / tops out at 70" and TN18 "80 ft" are owner voice with no filed record
+   (UNVERIFIED, not wrong). Its "75 is a gust" reading of TN15: see WO-X27 triage (disputed)
+E  BLOCKED on CASES.md: Indus read Mathematic-economics main only. The branch biological-load-accounting EXISTS on
+   origin (merged today: #113-#116); a default clone does not fetch it. Indus's "the branch no longer exists" is
+   WRONG (G7, checked by gh api). Future orders give: git clone -b biological-load-accounting <url>
+   "totally ... across generations": UNVERIFIED (already marked owner-reported)
+F  runner conflict recorded: one family ran X28 and X29, at the owner's instruction
+```

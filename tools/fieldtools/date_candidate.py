@@ -123,6 +123,8 @@ def _owner_rejection(ev):
 
 
 def rank(query, events):
+    """Rows in order: open CANDIDATE rows by score, then REJECTED rows. rows[0] is the top NON-REJECTED row,
+    not necessarily the top score (Indus WO-X28 C)."""
     ids = [ev.get("id") for ev in events]
     dup = sorted({i for i in ids if ids.count(i) > 1}, key=str)
     if dup:

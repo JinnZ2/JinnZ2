@@ -48,3 +48,19 @@ Grok  A  agrees: first near-corridor MESO 8:11 PM on 05-17, stronger and longer 
 three readers (Kimi, GPT, Grok), one archive: same rows; GPT's and Grok's 05-27 "first" rows differ by filter (14 mi vs
 near Osseo); both kept. Part F (June 19 radar) still not run by any family
 ```
+
+## Sarvam Indus, filed 2026-12-07; SHA256SUMS 0 bad (run at the owner's instruction; order addressed to Kimi first)
+
+```text
+A  PARTIAL: 5 sampled scans (reading tool truncated the full pulls; direct HTTPS refused). Agrees on rows seen: 05-17
+   MESO 3 on I-94 Hixton-Osseo 11:20-11:40 PM, NNE 38-54 mph; 05-27 B3 MESO 2 0.7 mi, SSE 24 mph; no corridor TVS
+   "the radar test does not separate the two candidates"
+   DISAGREES: "fastest storm motion measured here is 54 mph; 70-82 mph in the record are gusts" -> T4 (5 scans vs
+   full windows); the gust line is the one GPT found WRONG (#70 codes 61 kt = 70 mph motion; Claude checked the
+   text). Kept as Indus's; her 75 stays OPEN
+C  IPAWS: no alert for the five corridor counties either evening; control queries (Cerro Gordo IA, Grant WI TORs)
+   return correctly. "the alert on her phone cannot have come from IPAWS": the app reading now rests on an archive
+D  NONE_FOUND for May. New: 05-27 7:57 PM LSR, hail on the north side of I-94 in Black River Falls; the next-day
+   radio touchdown record that exists is April 18 reporting April 17 (Osseo 4:27 PM, 4 NNE BRF 4:42 PM). Filed in the
+   case as a POSSIBLY_SAME element of the owner's pattern, not as evidence against her account
+```

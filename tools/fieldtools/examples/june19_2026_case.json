@@ -142,7 +142,7 @@
     "product": "ARX SVR, WUUS53 KARX 200042",
     "issued": "7:42 PM CDT, until 8:15 PM",
     "area": "northern Trempealeau County",
-    "storm": "near Strum, moving SOUTHEAST (from 301 deg) at 26 kt / 30 mph",
+    "storm": "near Strum, moving ESE per code (from 301 deg = toward 121 deg; prose: southeast) at 26 kt / 30 mph",
     "hazards": "60 mph gusts, quarter hail; I-94 mile markers 88 to 91",
     "locator": "https://mesonet.agron.iastate.edu/api/1/nwstext/202606200042-KARX-WUUS53-SVRARX [IEM product id, via GPT WO-X28 B]",
     "locator_superseded": "https://dd.meteo.gc.ca/today/bulletins/alphanumeric/20260620/WU/KARX/00/WUUS53_KARX_200042___63180 (404 by GPT WO-X28 B; dd.meteo 'today' copies expire)"
@@ -150,8 +150,8 @@
    {
     "product": "ARX SVR, WUUS53 KARX 200057",
     "issued": "7:57 PM CDT, until 8:45 PM",
-    "area": "Buffalo and Trempealeau counties",
-    "storm": "9 mi NW of Arcadia, moving SE (from 305 deg) 33 kt / 38 mph; prose says 40 mph, code 33 kt = 38 mph (both kept)",
+    "area": "east central Buffalo and southern Trempealeau counties",
+    "storm": "9 mi NW of Arcadia, moving ESE per code (from 305 deg = toward 125 deg; prose: southeast) 33 kt / 38 mph; prose says 40 mph, code 33 kt = 38 mph (both kept)",
     "hazards": "60 mph gusts, quarter hail, TORNADO POSSIBLE tag",
     "locator": "https://mesonet.agron.iastate.edu/api/1/nwstext/202606200057-KARX-WUUS53-SVRARX [IEM product id, via GPT WO-X28 B]",
     "locator_superseded": "https://dd.meteo.gc.ca/today/bulletins/alphanumeric/20260620/WU/KARX/00/WUUS53_KARX_200057___53766 (404 by GPT WO-X28 B; dd.meteo 'today' copies expire)"
