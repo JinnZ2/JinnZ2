@@ -235,13 +235,17 @@ python3 -I path/to/tool.py
 
 - `-I` (isolated mode) makes Python ignore `PYTHON*` environment variables and your
   user site-packages. It also keeps the script's own folder off the import path, so a
-  planted `json.py` beside the tool is not loaded. A reviewer confirmed this on 3.12;
-  this page re-checked on 3.13.
-- Two reviewers (Indus, Kimi) say that on Python 3.10 and older, `-I` does not keep
-  the script's folder off the import path, because the separate `-P` flag only
-  arrived in 3.11. The `-I` docs since 3.4 say isolated mode keeps it out. This is
-  DISPUTED and not tested on an old interpreter here. On 3.10 or older, rely on
-  section 2's manifest check, not on `-I`.
+  planted `json.py` beside the tool is not loaded. Run and confirmed (work order
+  WO-SEC-PY, 2026-12-08, returns in `dispatch/returns/WO-SEC-PY/`): Indus on 3.9.24,
+  3.10.19, 3.11.2, 3.12.16; Kimi on 3.9.25, 3.10.22, 3.11.2, 3.12.12; GPT on 3.12.16
+  and 3.13.5. In every run the planted `json.py` loaded without `-I` and did not load
+  with it. This settles an earlier dispute: both reviewers who had said 3.10 and older
+  were unprotected ran it and withdrew that claim. `-P` (3.11) is a narrower flag;
+  `-I` has excluded the script folder since 3.4. Scope: Linux only, and the 3.9/3.10
+  runs used python-build-standalone builds, not distro packages. Not tested: 3.8 and
+  older, Windows, macOS, PyPy, and `python -I -m`.
+- Under `-I`, `sys.path[0]` is not removed. It is replaced (by the standard library
+  zip path), so a check looking for an empty first entry will not see one.
 - Stronger form for the stdlib-only tools: `python3 -I -S tool.py`. `-S` also skips
   system site-packages and `.pth` startup files, which `-I` still loads. The tools need
   nothing from there by design. If one fails under `-S`, report it.
@@ -300,7 +304,7 @@ secret leaked, it has to be revoked or rotated. Deleting it from a file is not e
 - OPEN: signed releases or a signed manifest. Commits are not signed now. Section 2
   relies on a manifest you made from your own clone.
 - VOID: live testing on Termux, Working Copy or iOS Python apps; a real hostile
-  hotspot; a GitHub key rotation; Python 3.10 or older.
+  hotspot; a GitHub key rotation; Python 3.8 or older; `-I` on Windows or macOS.
 - Git commit ids are SHA-1. Matching a published id requires a second preimage,
   which no known attack provides. GitHub detects known SHA-1 collision attacks. A
   SHA-256 object format is not in use here.
