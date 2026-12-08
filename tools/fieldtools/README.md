@@ -1,5 +1,6 @@
-Status: two tools built and tested (11 tests, stdlib unittest): TN3 field-case intake with TN6 structure read-back
-(field_case.py), and TN1 date candidate (date_candidate.py). Not established: use in the field by the owner; the
+Status: three tools built and tested (16 tests, stdlib unittest): TN3 field-case intake with TN6 structure read-back
+(field_case.py), TN1 date candidate with REJECTED state and the pattern record (date_candidate.py), and TN24 semantic
+pre-check (precheck.py). Not established: use in the field by the owner; the
 date finder ranks events supplied to it and parses GHCN by_station CSV, but does not fetch NWS or DOT records
 itself (those sources were BLOCKED from the families' sandboxes; a pull is a separate step). PROPOSED until the
 owner and another family have used them.
@@ -26,6 +27,15 @@ date_candidate.py  (TN1)
   ghcn-spells STATION.csv[.gz] --tmax-f -20 --days 3 [--from --to]
                                 runs of days at or below a temperature; missing days counted and break a run
                                 (GHCN parsing after Kimi's WO-X25 sketch)
+date_candidate.py pattern PATTERN.json EVENTS.json   (TN1 / TN3 pattern record)
+                                one account, several parts (the drive, the touchdown), each ranked on its own;
+                                linked POSSIBLY_SAME; no single date forced (owner, 18:39: events are stored as
+                                patterns). Worked: examples/tornado_pattern*.json
+precheck.py SOURCE READING  (TN24)
+                                layers a reading added that the source does not carry (identity, emotion, motive,
+                                moral, health): UNSUPPORTED unless the source says it; glossary terms with their
+                                technical reading; hedged spans (keep the label UNKNOWN, R7). Word-level screen:
+                                a flag is a question, not a verdict
 examples/      the Rothsay case (owner's account, 2026-12-07) and the three candidate storms from WO-X24
 ```
 
