@@ -2,9 +2,9 @@ READ-BACK · PARTIAL: TRANSLATED (structure only; no AI carries the owner's lang
   not a fault in any AI's reasoning. Check the physics, not the words.)
 
 WHAT SAT WHERE  [NOT_MARKED]
-  place                                  US Highway 2, Wisconsin; detour '37 south' [transcript; candidate: WIS
-                                         27 south] to County Road A; US 53 nearby; super early in the morning
-                                         (OWNER_VOICE)
+  place                                  US Highway 2, Wisconsin, between Ashland and Iron River (owner,
+                                         21:12); detour '37 south' (owner: 37, not 27); County Road A; US 53
+                                         nearby; super early in the morning  (OWNER_VOICE)
   exit_or_mile                           UNKNOWN  (open)
   refuge                                 UNKNOWN  (open)
 

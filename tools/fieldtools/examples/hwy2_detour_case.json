@@ -9,7 +9,7 @@
  },
  "slots": {
   "place": {
-   "value": "US Highway 2, Wisconsin; detour '37 south' [transcript; candidate: WIS 27 south] to County Road A; US 53 nearby; super early in the morning",
+   "value": "US Highway 2, Wisconsin, between Ashland and Iron River (owner, 21:12); detour '37 south' (owner: 37, not 27); County Road A; US 53 nearby; super early in the morning",
    "source": "OWNER_VOICE",
    "confirmed_by": "UNKNOWN",
    "settle_by": "owner; WisDOT closure records",
@@ -127,8 +127,10 @@
   "value": "early December 2026 (a few days before 2026-12-07); closure candidate below",
   "source": "RECORD (WisDOT) + owner",
   "confirmed_by": "UNKNOWN",
-  "record_candidate": "WisDOT Northwest Region update 2026-11-25: WIS 27 closed at Sandy Run Creek, south of US 2, Douglas County, Aug 3 to 'late November'; detour 'via Bayfield County N, County A and US 2'. Matches County A and a closure south of US 2; '37 south' vs WIS 27: transcript candidate. If it is this closure, it was still posted after its scheduled late-November end. Second bridge: UNKNOWN",
-  "settle_by": "owner confirms the road and the two bridges; WisDOT 511 closure history"
+  "record_candidate": "WisDOT Northwest Region update 2026-11-25: WIS 27 closed at Sandy Run Creek, south of US 2, Douglas County, Aug 3 to 'late November'; detour 'via Bayfield County N, County A and US 2'. Matches County A and a closure south of US 2; '37 south' vs WIS 27: transcript candidate. If it is this closure, it was still posted after its scheduled late-November end. Second bridge: UNKNOWN | WEAKENED by the owner 21:12: her detour was 37, not 27; WIS 27 kept as a nearby closure she also met",
+  "settle_by": "the owner's look; WisDOT 511 history for a '37' detour off US-2 between Ashland and Iron River (a county trunk or a state route); the second bridge",
+  "owner_on_37": "'27 South was one of them that was shut, but that wasn't [it]. It was 37, I think ... 27 I know, but I was driving it before they posted it or before they ended up closing it on some kind of site. So the incident must have ended up happening relatively quickly' (voice 21:12). So: the detour sign read 37 (owner); WIS 27 was a separate closure",
+  "route_owner": "'that night ... delivered there. I was in Ashland, and then I ended up stopping in Iron River' (voice 21:12): US-2 between Ashland and Iron River, Wisconsin [owner]"
  },
  "readback": {
   "marked_by": "UNKNOWN",
