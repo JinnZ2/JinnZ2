@@ -5,8 +5,8 @@ Returns pasted by the owner. Files verbatim; hashes in SHA256SUMS.
 
 | file | agent | operator | note |
 |---|---|---|---|
-| review_A_attachment.txt | UNCONFIRMED (owner's message ended "Indus:"; placement unread) | UNCONFIRMED | built git/python fixtures |
-| review_B_redteam.md | UNCONFIRMED | UNCONFIRMED | no fixtures |
+| review_A_attachment.txt | Indus (owner, voice 11:30: "Indus was the copied paste") | Indus app (pasted text) | built git/python fixtures |
+| review_B_redteam.md | UNIDENTIFIED: no self-ID in the file | UNCONFIRMED | no fixtures |
 | review_C_GPT.md | GPT (self-report "GPT-6.2") | UNCONFIRMED | git 2.56.1 / Python 3.12.16 / OpenSSH 10.0p2 fixtures |
 
 ## Convergence (two or more returns)
@@ -37,3 +37,8 @@ Returns pasted by the owner. Files verbatim; hashes in SHA256SUMS.
 ## Not applied
 - C P2 / B: phone-app specifics (Termux, iOS) - not tested by anyone; left VOID.
 - C C2: signed release manifest - needs maintainer key infrastructure; OPEN.
+
+## Provenance note (2026-12-08 11:32)
+The red-team block Claude wrote for this order omitted the standing line that each model names itself
+(agent, operator, model self-report) inside its return. Review B has no self-ID as a result; it stays
+UNIDENTIFIED rather than being guessed. Future copy-paste orders carry the self-ID line at the top.
