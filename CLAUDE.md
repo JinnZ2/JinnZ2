@@ -166,7 +166,7 @@ Root-level files (`README.md`, `SCOPE.md`, `PROJECTS.md`, etc.) are the front do
 `PROJECTS.md` links to 14+ connected repositories across the ecosystem.
 
 ### Adding New Work
-- Any agent writing to any JinnZ2 repository follows [`AGENT_ROUTINE.md`](AGENT_ROUTINE.md): sync, branch, resync, preflight (`tools/agent_preflight.py`), provenance and reasoning blocks, merge gates.
+- Any agent writing to any JinnZ2 repository follows [`AGENT_ROUTINE.md`](AGENT_ROUTINE.md): sync, branch, resync, preflight (`tools/agent_preflight.py`), provenance and reasoning blocks, merge gates. An agent that cannot name its model may post but not merge (G10); review counts only from a named, different model family (G11); read the agent register (updates U1-U5) and the handoff sequence (H1-H6, fallbacks F1-F6) before acting on another agent's work.
 - Place it in the most resonant folder. If nothing fits, start in `field-notes/`.
 - Cross-reference in `projects/field-notes/wander.md` or `projects/core/to-do-cache.md`.
 - Nothing is forgotten — items in the cache are waiting, not lost.
