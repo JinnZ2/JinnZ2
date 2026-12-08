@@ -153,7 +153,13 @@
   "link": "POSSIBLY_SAME pattern: each event kept with its own date; none merged; no single date forced (date.pattern rule, tornado case)",
   "settle_by": "owner names the parts; further events from chat search or DNR releases",
   "source": "RECORD (two private Claude chats) + MI DNR releases",
-  "confirmed_by": "owner (both events, voice 20:57)"
+  "confirmed_by": "owner (both events, voice 20:57)",
+  "ai_channel_pattern": {
+   "owner": "'it was extremely helpful ... the very first one, that was kind of my test case for whether those kind of tools or what I would have available at the time or if AI would be able to help in these kind of situations ... the second time ... my phone shows the dips in reception, the ins and outs. The satellite data, even on my GPS, was in and out, probably because of the smoke, and there's not good reception there anyway ... what it's showing me is a pattern where yes, I can, in certain things, and then we come to perfect it' (voice 2026-12-07 20:59)",
+   "reading": "June 1 = first test of whether an AI could help from the cab in a fire (it could not read live fire maps; tools designed after); October 13 = second test (web search plus location placed the fires). The pattern: usable for some tasks, refined each time [owner]",
+   "gps_note": "her reading: GPS in and out, 'probably because of the smoke'. [Claude, NC] GPS L-band signals pass smoke with little loss; sky blocked by terrain or tree cover, a phone falling back to cell-assisted location in a coverage gap, or interference are other candidates. Kept as her observation (dropouts OBSERVED); the cause UNKNOWN",
+   "tool_need": "TN16 (road hazard ahead) and the June firms_fetch.py design: fetch at home or where reception exists, read from cache on the road"
+  }
  },
  "readback": {
   "marked_by": "UNKNOWN",
