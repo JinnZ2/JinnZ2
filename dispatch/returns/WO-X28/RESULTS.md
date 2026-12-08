@@ -32,3 +32,18 @@ F  superseded alert report labelled; slot wind source RECORD -> OWNER_VOICE (rel
 A-F  repo files not readable in Grok's sandbox: written as NONE_FOUND; by P3 that is BLOCKED (no access), not
      absence. Public: NWS MOT gives the direction FROM (agrees with GPT); Osseo EF0 June 19 confirmed by news
 ```
+
+## GPT correction to its own WO-X28 E finding (owner relay, 2026-12-07 19:07)
+
+```text
+GPT     "Characterizes desk reader and attributes cause/motive unsupported" was GPT's interpretive error: a motive
+        reading introduced where the original distinction concerned physical exposure and coupling to consequences.
+        "A sheltered observation point and an exposed observation point occupy different positions in a system.
+        Neither position implies a moral quality of the person occupying it." The legitimate evidence question:
+        whether the rule writers' exposure conditions had been documented.
+        Correction: preserve the physical distinction; mark unmeasured exposure conditions UNKNOWN; withdraw the
+        motive-reading objection
+split   the objection originated with GPT (WO-X28 E); Claude applied it by removing the line (Mathematic-economics #113)
+        and restored it as physics after the owner's glossary entry (#114; JinnZ2 #272 "Sheltered")
+applied CASES.md buffers cell: rule writers' exposure conditions marked UNKNOWN (this commit pair)
+```
