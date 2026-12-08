@@ -219,12 +219,20 @@
   "weekday": "[DERIVED from the owner's stated work week: out Friday through Tuesday, home Wednesday-Thursday unless Wednesday is worked] 2026-05-17 = Sunday, next day (drive back to Tomah after delivering, radio report) = Monday: inside the work week. 2026-05-27 = Wednesday, next day = Thursday: her usual home days; fits only if that week ran long. Not a filter; owner confirms",
   "touchdown_place": {
    "owner": "'The touchdown was just north... maybe northeast of almeda??' (voice 2026-12-07 18:03)",
-   "transcript": "'almeda' read as ALMA CENTER (Jackson County, about 7 mi NW of Black River Falls, NE of I-94 at Hixton) [PROPOSED transcript repair; owner confirms]. Both candidate warnings name the storm 'near Alma Center'",
+   "transcript": "town name UNKNOWN: 'almeda' / 'Alameda'. Candidates near I-94 Black River Falls-Osseo [Claude, PROPOSED]: Alma Center (named in both warnings), Merrillan, Humbird, Hixton, Taylor, Fairchild. Owner confirms; not chosen for her",
    "fits": "her earlier account: funnel formed W of I-94, crossed, touched down E / NE; Alma Center lies NE of the interstate",
    "against_2026-05-17": "storm near Alma Center moving NORTH at 45 mph (11:29 PM): carries the storm N of Alma Center [DERIVED]: direction fits; light conflicts",
    "against_2026-05-27": "storm near Alma Center moving SOUTHEAST at 25 mph toward Black River Falls (7:46 PM): carries it SE of Alma Center [DERIVED]: direction conflicts; light fits",
-   "settle_by": "WO-X27 A: radar rotation rows near Alma Center (44.43 N, 90.91 W) with time and motion"
-  }
+   "settle_by": "WO-X27 A: radar rotation rows near Alma Center (44.43 N, 90.91 W) with time and motion",
+   "owner_2": "'Alameda maybe? Hm. It is a small town' (voice 2026-12-07 18:07)"
+  },
+  "storm_motion_direction": {
+   "owner": "'the direction definitely was north east for storm direction, since I was doing the calculations for whether or not I had a chance to outrun it while heading in the north west direction' (voice 2026-12-07 18:07) [OBSERVED, owner; an intercept calculation made at the time]",
+   "against_2026-05-17": "corridor warning motion 201 deg / 39 kt = toward about 021 deg, NNE, 45 mph; the line's earlier warnings NE 55-60 mph: FITS",
+   "against_2026-05-27": "moving SOUTHEAST at 25 mph: CONFLICTS",
+   "speed": "her '75 or 70 something' vs 45 mph (corridor warning) and 55-60 mph (the line upstream): open; radar SKNT in WO-X27 A"
+  },
+  "standing_2026-12-07_18:07": "2026-05-17 fits: direction, weekday, commits, place, origin. Conflicts: light. 2026-05-27 fits: light, place. Conflicts: direction, weekday, commits. Both CANDIDATE until WO-X27 radar rows and the owner"
  },
  "readback": {
   "marked_by": "UNKNOWN",
