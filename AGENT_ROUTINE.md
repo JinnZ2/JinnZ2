@@ -101,6 +101,7 @@ Thin inference is marked (`*thin` or `volume: thin`). Disagreement with an earli
 
 - Overlapping PRs merge in PR-number order. After each merge, the next one resyncs, re-reads and re-runs preflight before it may merge.
 - A draft PR untouched for 7 days is reported as a stale claim in the repo's log; it is not closed by an agent (closing someone's claim is the user's call).
+- A draft that cannot merge (fails G10 with no review run, or otherwise blocked) does not hold the PR-number order; later PRs merge on their own evidence (owner, voice 2026-12-08 16:44 CST). The draft is then read on evidence: if it is the same aspect, it resyncs and merges later; if it is a different aspect or purpose, it lives on as its own branch in the repo, named for that purpose, and both branches are explored. Which one is decided by evidence, not by who opened it first.
 
 ## CI
 
