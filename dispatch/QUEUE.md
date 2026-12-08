@@ -367,3 +367,4 @@ CLAUDE RESUME, date/time CST
   and polygon; local radio (Black River Falls, Tomah, Eau Claire stations) reports of a touchdown the day after; ARX
   warnings 05-20..05-31 (the 2026-05-27 7:46 PM SVR names I-94 MM 102-119, 25 mph SE, before dark)
 - 2026-12-07 18:05 (Claude): WO-X27 written (NEXRAD tornado-vortex / mesocyclone rows near I-94 BRF-Osseo, both candidate evenings; IPAWS; next-day radio). Owner: phone alert = SVR warning + tornado watch; WeatherWise app showed a radar-indicated tornado
+- 2026-12-07 18:28 (Claude): families back. WO-X27 (radar, both cases) to Kimi and a second family; WO-X28 (second read of today's landings) to Grok, Indus or GPT; WO-X29 (Green Bay forecast vintage, Thompson Hill date, 1880s winters + frost depth) to another
