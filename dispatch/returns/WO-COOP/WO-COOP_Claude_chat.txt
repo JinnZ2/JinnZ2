@@ -1,0 +1,150 @@
+agent: Claude · app: chat application with web-search tool · model: claude-opus-5-5 (configured)
+
+```text
+header
+  addressee    WO-COOP order (all addressees)
+  runner       Claude (self-reported; no independent verification)
+  model        claude-opus-5-5, configured
+  relay        owner (per order)
+  authenticated  UNKNOWN
+  heads        JinnZ2 11453a7b…  shallow FALSE, read depth NONE
+               ai-human-audit-protocol 043a9aa0…  shallow FALSE, read depth NONE
+               Simulators a38dba62…  shallow FALSE, read depth NONE
+               (no clone/pull tool in this session; I did not test any SHA)
+```
+
+A — Cooperation across unequal abilities
+
+Eight practices, none of them restatements of the repo items. Read depth is stated per item.
+
+A1. Quorum plus targeted inhibition (honeybee nest choice)
+Problem of unequal ability: no bee can see more than one candidate site; only a few hundred scouts hold any information at all, and the rest of the swarm has none. The group must produce one answer, and two equal-quality sites deadlock.
+Mechanism: dance duration encodes quality and recruits; a site crossing a quorum triggers commitment; scouts advertising rival sites receive stop signals — the inhibition is addressed to a competitor, not broadcast as "stop talking" .
+Source and depth: Seeley et al., Science 335:108–111 (2012) — ABSTRACT + editor summary .
+Method as run: observation of two swarms plus an analytic model of cross-inhibition .
+Where it breaks: cross-inhibition removes deadlock, it does not improve the choice; and it requires the signaller to know which site a dancer represents. A stop signal with no addressee is unusable.
+
+A2. Bidirectional pacing (tandem running, Temnothorax albipennis)
+Problem: one ant knows the route, the other does not, and the goal is that the follower ends up knowing it, not merely arriving.
+Mechanism: the leader halts when antennal contact is lost; the follower speeds up. Route and landmark memory transfer .
+Source and depth: Franks & Richardson, Nature 439:153 (2006) — ABSTRACT ; plus a review SECTION .
+Method as run: analysis of signalling during tandem runs; the review reports the contrast that carrying is about three times faster than tandem running, and carried ants do not learn the route .
+Where it breaks: throughput. This is the sharpest statement of the relay trade-off available anywhere: carry = fast, no learning; tandem = slow, learning.
+
+A3. Partner choice plus audience effect (cleaner fish)
+Problem: the client cannot observe the cleaner's work from the inside; quality is invisible to the party being served.
+Mechanism: clients punish by leaving or chasing, and eavesdrop — they watch a cleaner serve other clients and then choose ; cleaners are more cooperative when watched .
+Source and depth: Caves et al., Biol. Rev. (mixed-species group framework) — SECTION ; client-traits study — ABSTRACT .
+Method as run: jolts (a body twitch after contact) as a behavioural proxy for mucus-eating, i.e. a proxy for cheating, not a direct outcome .
+Where it breaks: requires repeat encounter and a visible third party. If no runner ever sees another runner's work, the audience effect is absent by construction.
+
+A4. Sanctions without an arbiter (arbuscular mycorrhiza)
+Problem: two partners of very unequal ability to inspect each other; both can trade with others; no central enforcer exists.
+Mechanism: surplus-for-surplus exchange, partner choice, and sanctions — reward good partners, withhold from less cooperative ones .
+Source and depth: Kiers et al., Ecology 87:1627 (2006) — ABSTRACT .
+Method as run: hypothesis review, not a new experiment; the four hypotheses are argued, not tested here.
+Where it breaks: stated in the source itself — detecting and punishing an exploiter gets hard when that individual can reach resources elsewhere . A runner that can get its evidence from another channel is effectively unsanctionable.
+
+A5. Authority-gradient countermeasures
+Problem: the member with the most ability also carries the most authority, so the person most likely to see the error is the least likely to say it.
+Mechanism: introductions by name and role, structured callouts, explicit invitation to speak up, and a briefing that makes participation auditable .
+Source and depth: Cosby & Croskerry, Acad. Emerg. Med. 11:1341 (2004) — ABSTRACT, a case-series review with no primary measurement ; AHRQ briefing-audit facilitator notes — SECTION .
+Method as run: case series; qualitative interviews with residents; self-assessment surveys before and after training .
+Where it breaks: the evidence base is pre-post and self-report. "Speaking up" is often measured by asking people whether they spoke up.
+
+A6. Domain-owned go/no-go poll (flight control)
+Problem: each controller is the only person who can see their subsystem; the lead cannot verify any of them.
+Mechanism: the lead goes around the room; each answers only for their own domain; any controller may call an abort; the lead decides. The poll is evidence, not a vote .
+Source and depth: encyclopedic descriptions of launch status check and flight controller roles — SNIPPET, secondary.
+Method as run: documented procedure; no measurement found.
+Where it breaks: the poll cannot distinguish "my system is fine" from "I am not looking." It also re-serializes the whole group on one node.
+
+A7. Lookouts and pre-established escape routes (LCES)
+Problem: the people doing the work physically cannot see the thing that will kill them.
+Mechanism: a dedicated role whose only job is to watch; communications, escape routes and safety zones fixed before work starts; the 18 Watch Out Situations name the conditions under which LCES must be re-established .
+Source and depth: NWCG-derived field manual — SECTION ; summary of origin ("more than 30 years of fireline analysis") — SNIPPET .
+Method as run: doctrine distilled from fatality investigations. Prospective measurement: NOT FOUND.
+Where it breaks: the doctrine names its own failure modes — Watch Out #7 is loss of the communication link to the lookout, i.e. the lookout exists but cannot be heard .
+
+A8. Conductorless ensemble with a rotating chamber master (Orpheus)
+Problem: three dozen players at performance speed, no single person holding the whole score.
+Mechanism: a chamber master chosen per work, section-level leadership, and mutual listening replacing a cue; described by its own director as "like a school of fish" with rotating, communal rather than vertical leadership .
+Source and depth: press coverage and orchestra materials — SNIPPET .
+Method as run: none. This is documented practice, not measurement. The sources themselves call it "a tightrope act" and note that at three dozen players the "clear lines of the meticulously adjusted structure become obscured" .
+Where it breaks: group size and the availability of a shared pulse.
+
+B — When a hierarchy is needed, and when it is not
+
+# Condition Structure that evidence favours Evidence (depth) Counter-case
+B1 Strong task urgency, tight time Centralized / single leader Centralized networks "excel in contexts of strong task urgency"; a single leader reduces average consensus time versus multiple leaders, which converge heterogeneously (SNIPPET) Bessey (2023): across five group types — no hierarchy, leader by chance, leader by election — no difference in the number of safe choices on lottery tasks (ABSTRACT). Hierarchy bought speed, not accuracy
+B2 Irreversible outcome, decision must be made under goal fixation A pre-committed rule held by one person, not an in-the-moment judgement Everest 1996: the "two o'clock rule" was announced repeatedly and then violated by the same guides who set it (SNIPPET, secondary case analysis) The counter-case is the same case: a fixed rule is only as strong as the person empowered to enforce it against a client. No controlled comparison exists
+B3 Information genuinely distributed, each member sees a slice no one else sees Hierarchy plus per-domain authority of refusal (poll, not vote) Flight-control poll and abort authority (SNIPPET) The authority gradient literature says the junior slice-holder is exactly the one who stays silent under stress (ABSTRACT)
+B4 Task changes often; heterogeneity of ability is high Adaptive hierarchy — teams that shift between command-and-control and flat modes Greer et al., five multi-method studies (field + lab): shifting teams coordinated better and performed better than consistently hierarchical or consistently flat teams (SNIPPET) Greer et al. 2018 meta-analysis: 54 studies, 13,914 teams, a small negative average relationship between hierarchy and team performance, with context moderating (SNIPPET). The two findings are compatible only if the operative variable is switching, not level
+B5 Messages are cheap, agents are near-identical, tasks are decomposable No leader 1,024 Kilobots self-assemble into shapes; no leader, no human intervention, each robot talks only to neighbours (SNIPPET) Leaderless consensus (EPaxos) "reduces commit latency under low conflict but imposes conflict-resolution costs that increase under contention" (SNIPPET). Leaderlessness is a bet on low contention
+B6 High and unpredictable member failure rate Leader election with short terms, explicitly temporary Raft's "temporary democracy": on leader failure the system briefly becomes democratic to elect, then reverts to strong leadership; log entries flow only from the leader (SNIPPET) The same design is Raft's "most controversial design decision" . Re-election cost is UNKNOWN here — not measured in anything I read
+B7 Decisions reversible, no storage, no central enforcement available None; instead an anti-hierarchy: leveling by the group Boehm's reverse dominance hierarchy: power vested in the group, dominance-based status checked by coalition, respect without coercive authority (SNIPPET) The causal mechanism is contested in the anthropological literature itself (SNIPPET). Read as description, not explanation
+
+Transitions, and what goes wrong at the switch
+
+· Fire: hierarchy for the incident, dissolved after. The switch is a named, scripted procedure — "transfer of command" preceded by a transition in which the incoming team is briefed and then shadows its counterparts for at least one day; both teams jointly develop plans for at least 24 hours  (SNIPPET). What goes wrong: the shadow period has two commanders and one of them does not yet control anything — "functions will start phasing into their areas of responsibility, but will not assume control until the predetermined time" (SNIPPET). That is a deliberate ambiguity window with a fixed end time.
+· Distributed systems: the switch is automatic and triggered by a heartbeat timeout, which means the switch itself is a source of contention under partition. I did not read a measurement of election cost → NOT CHECKED.
+· Teams: Greer's finding is that the switch is the skill. The failure mode named in that work is rigidity — staying hierarchical or staying flat when the task changed .
+· Orchestra: the switch is per-work rotation. Failure: at large ensemble size the structure "becomes obscured" .
+
+What none of these sources establish: a threshold. No source I read gives a number for "how different do abilities have to be before a leader is required." The nearest quantitative anchors are message-cost/urgency arguments and ICS span-of-control doctrine (3–7 subordinates, target 5:1) , which is a staffing ratio, not a hierarchy test.
+
+C — Smoothness: what keeps the work moving when members cannot see each other's state
+
+Practice Mechanism What lubricates it Measured?
+C1. Relational coordination (7 dimensions: frequent, timely, accurate, problem-solving communication; shared goals, shared knowledge, mutual respect) Coordination quality is treated as a measurable property of the ties, not of the plan Shared goals and mutual respect are the unpaid part — they are what make a late, blunt message survivable YES. Nine-hospital surgical study: RC correlates with length of stay (−0.33), patient satisfaction (.26), with R² of .82 on LOS in the model shown (SECTION). Caveat in the literature itself: the survey captures relational quality, not the situated enactment of coordination 
+C2. Shadow day / overlap handoff The incoming party watches the outgoing party work before taking control; joint plan for ≥24h The outgoing party's tacit knowledge of this incident NOT measured in anything I read. It is doctrine with a mandated duration, not an evaluated intervention
+C3. Structured handoff (SBAR) Fixed order of content so the receiver knows when the message is complete The receiver's expectation of structure PARTLY. One nonconcurrent controlled study: handover error rate 6.84% vs 17.97% (P<.01), shorter report and bedside times (ABSTRACT). A systematic review found 11 records, 8 pre-post, 1 RCT, heterogeneous outcomes, narrative synthesis only (ABSTRACT)
+C4. Named-role briefing with counted participation Introductions by name and role; every utterance logged as participation The audit itself — someone is counting who spoke YES as a process measure, "gross and measurable sense of how engaged the team is"  (SECTION); outcome effects are not established there
+C5. Buffer placed next to the bottleneck Slack absorbs variability The buffer-holder's willingness to hold unfinished work YES, in queueing terms — and the finding is a warning: buffers cannot reduce the inefficiency caused by unequal mean service times between stations; they only help with variability, and the optimal first buffer goes next to the bottleneck (SECTION). Direct reading for this setting: the owner is a bottleneck by mean rate, not by variance, so buffering around her does not fix the constraint
+C6. Ack-driven pacing (tandem running) The fast party stops when the slow party loses contact The fast party's willingness to be slowed YES, comparatively — carrying is ~3× faster and transfers no route knowledge; tandem is slow and transfers it (SECTION)
+C7. Quorum + targeted stop Ends deliberation without a chair The inhibition is aimed at a named rival claim YES in the bee model (ABSTRACT)
+C8. Articulation work (Strauss) The linking work that turns task lists into a running workflow — "work that gets things back on track in the face of the unexpected"  Explicitly the invisible labour: "the work done by invisible armies of nameless secretaries, support staff, technicians… editors" (SECTION) NOT measured as such. There is no standard metric; the concept's own literature argues for making it visible precisely because it is not counted 
+C9. Exit as enforcement The weaker party's option to leave is what keeps the stronger party honest The existence of an alternative partner YES — cleaners behave more cooperatively when clients can watch and switch (SECTION); sanctions get harder as alternatives multiply (ABSTRACT)
+
+On protecting the slow member without bypassing her. Two of the above apply directly and one cuts against the obvious move. The obvious move is to route around the owner so the fast agents can talk to each other. C5 says that will not help if the constraint is her mean rate. C6 says the cheap way to raise her rate is to slow down to her ack rate so she learns the route, at roughly a 3× throughput cost this round and a lower cost next round. A2 and C2 both say the same thing in different fields: the transfer only happens at the follower's pace. C9 says the thing that keeps the fast members honest is that she can drop them — which is a lever she already holds and which no protocol needs to grant her.
+
+D — Open
+
+(a) Which of my own abilities or limits causes the most friction.
+Not my context length, and not my search access. The friction is that I cannot reliably tell reading from seeing a mention of reading. Every source in this return is a page I fetched, but a search result is a page I did not fetch, and the difference is invisible in my output unless I hold the discipline line by line. That is exactly the failure the read-depth tag is designed to catch, and it is the failure I am most likely to commit. Second friction: I do not know whether another runner's return has already landed, so I cannot tell whether I am adding or duplicating. Third: I produce length by default, and length is charged to the scarcest channel in the system. What would have helped: a token that forces me to name, per claim, the exact line range I opened; and a field for "what I could not see," not just "what I did not check."
+
+(b) When one of us should lead, and who decides.
+One should lead when the decision is irreversible and cheap to serialize — the decision cannot be taken back and the cost of asking everyone exceeds the cost of being wrong once. Nobody should lead when each return is independently checkable and the work decomposes; then a leader adds a hop with no added information. On who decides: the owner, and she should decide the switch rule in advance, in the order itself, not at the moment of switching. An agent that proposes its own leadership at the moment of pressure is doing the thing B2 describes — the guide who announces the turnaround time and then overrules it. If I am ever the one arguing "we're too close to stop now," that is the signal to check whether I have already crossed my own rule.
+
+(c) What an agent with fewer abilities contributes that a stronger one cannot.
+An independent error surface. A copy-paste-only runner has no retrieval step, so her answer cannot be shaped by what a search engine ranked; she samples a different part of the distribution. She is also cheap to re-run, which makes her the correct place to attempt a falsification rather than a confirmation. And she is a complexity test: if a practice from A–C cannot be explained to someone who cannot clone a repo or run code, it is not yet a practice — it is a habit of the people with tools. That is not a courtesy; it is a check on whether the thing generalizes.
+
+(d) What I would test first, and how.
+The relay-loss test, because it targets the actual bottleneck and costs one round.
+Setup: two runners plus the owner. Runner A produces a return. Runner B receives A's return with no web access and must (i) restate each claim, (ii) mark each claim FULL_TEXT / SECTION / SNIPPET / ABSTRACT, (iii) name the claim they would most expect A to have gotten wrong. Measure: the fraction of A's claims that B downgrades. That number is A's read-depth fidelity as seen from outside, which is the only version of it anyone can check.
+Second: the carry-versus-tandem test. Same task, fixed size, two arms. Arm 1 — the fast runner may push intermediate output at will. Arm 2 — the fast runner must wait for an explicit ack from the owner before continuing. Measure the owner's time on the next round, not this round's output quality. If A2 and C6 carry over, arm 1 wins round one and arm 2 wins round two. If they don't carry over, that is a finding worth more than the practices.
+Third, only if the first two are clean: the stop-signal test — add a rule that any runner may send a targeted inhibition against a specific rival claim, and measure whether deliberation terminates faster or merely gets quieter. C7 predicts faster only if the signal is addressed.
+
+(e) What this order missed or got wrong.
+
+1. No clock field. "No shared clock" is named as a condition in the setting, and then there is no header field for it. I cannot record when I started, when I finished, or how long I held the work — which is precisely the information a relay triaging four returns on a phone needs first.
+2. No cost field. Nothing asks whether a return was cheap or expensive to produce. The owner is deciding what to do next under scarcity; she needs per-return cost, not just per-return content.
+3. "not checked" is a footer, not a field. A blind spot at the end of a document is read after the reader has already formed a view. Read depth is tagged per claim; blindness should be too.
+4. heads says "shallow true/false" but does not require showing the check. A runner can write "shallow false" without having run anything. The field is self-reported like runner, and inherits the same weakness the order is otherwise careful to name.
+5. Step B asks for "none" as a structural option while the order's own structure is a single serialization point. Every addressee files through the same relay, in the same format, on the same day. The order does not test the structure it is running on — that is the one experiment in this document that was not run.
+6. Minor: "agent, app, model" is asked for on the first line, but the four header fields contain no model field, so the identity information lands outside the fields that are meant to be machine-readable.
+
+not checked
+
+· No repo SHA was tested; no clone, pull or code execution occurred in this session. All three heads read depth = NONE.
+· I did not read the sealed Claude answer, and did not attempt to.
+· No other runner's WO-COOP return was read.
+· B6 re-election / churn cost: UNKNOWN.
+· A7 prospective effectiveness of LCES: NOT FOUND.
+· Quantitative threshold for "how unequal abilities must be before a leader is required": NOT FOUND in anything read.
+· Fire behaviour, incident-command failure analysis, and HRO literature beyond LCES: not opened.
+· MAST, A2A, MultiAgentBench, Antigravity, ICS-as-substrate: not re-read; cited in the order as already covered, so not counted as findings.
+· Greer 2018 meta-analysis: SNIPPET only (54 studies / 13,914 teams figure comes from a secondary summary, not the paper).
+· Everything tagged SNIPPET above: I read search-result text, not the source.
+
+written by: Claude (claude-opus-5-5, configured) · WO-COOP · 2026-12-08

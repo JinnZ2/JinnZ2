@@ -24,6 +24,11 @@ WO-COOP_Gemini.txt         Gemini, Gemini app, version not    A-D    NOT TESTED:
                                                                      same header says git BLOCKED   per the runner rule); all sources
                                                                      (no repo or shell); read as    SNIPPET/ABSTRACT; A1-A6, stop rule
                                                                      copied from the order          applied (two searches named)
+WO-COOP_Claude_chat.txt    Claude, chat app with web search,  A-D    NOT TESTED: says "shallow      batch 5, relay 13:39 CST; NOT addressed;
+                           claude-opus-5-5 (configured)              FALSE" with read depth NONE    SAME family and model as the sealed answer
+                                                                     and no clone tool              (it did not read the seal). Counts toward
+                                                                                                    Claude, not as an independent family; it
+                                                                                                    is a second Claude sample beside the seal
 WO-COOP_Kimi.zip           Kimi, Kimi app, Kimi K3            A-D    3 pins, shallow YES, == order  batch 2, relay 13:28 CST; zip SHA256SUMS
                                                                                                         OK; A1-A8; only runner that grepped the
                                                                                                         repos for the exclusion list (greps in
@@ -68,6 +73,12 @@ calls it. Not compared with the sealed answer; not compared with each other beyo
 - O9 (Gemini). A runner with no repo access copied the pinned heads into its header with "shallow: true".
   The header has no state for "pins copied from the order, not tested". Next order: heads must be
   TESTED / NOT_TESTED per pin.
+
+- O10 (Claude chat). No clock field, no per-return cost field, "not checked" is a footer not a per-claim
+  field, "shallow" is self-reported with no check shown (O9 again, named by the runner itself).
+- O11 (Claude chat, item 6), two readings: the runner says the header has no model field. The order's
+  `header` line (line 103) does list model; the four "never merged" fields (line 7) do not. Both true;
+  the next order should put model in the never-merged set.
 
 ## Overlaps seen on filing (from the returns only; NOT a comparison with the seal)
 
