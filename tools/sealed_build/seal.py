@@ -29,6 +29,8 @@ def manifest(root):
 
 
 def verify(m, root):
+    if "manifest" in m and "files" not in m:  # a published seal record wraps the manifest
+        m = m["manifest"]
     now = {r["path"]: r["sha256"] for r in manifest(root)["files"]}
     was = {r["path"]: r["sha256"] for r in m["files"]}
     out = []

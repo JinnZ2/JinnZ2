@@ -30,3 +30,15 @@ not checked here: specialist models (no runner ran them); Kimi and Grok returns 
                   comparison against the sealed Claude run (seal opens when every return is in)
 supersedes nothing
 ```
+
+written by: Claude (claude-opus-5-5, configured) · WO-STANDIN returns, batch 2 · 2026-12-08 · co-authored, CC0
+
+```text
+file                  runner (self-report)   heads             known (theirs)                    rerun here [R]
+WO-STANDIN_kimi.zip   Kimi, kimi-k3          4 pins, shallow   37/37 MATCH (3.9, 3.10, 3.11, 3.12)  37/37 MATCH
+SHA256SUMS.txt checked on receipt. The zip's own SHA256SUMS: 135 non-.pyc lines OK; the 60 .pyc lines were not
+checked, because the bytecode caches were deleted before the rerun.
+Seal OPENED: dispatch/seals/2026-12-08_WO-STANDIN_opened/ verifies MATCH against the published manifest.
+Comparison and cross-runs: COMPARISON.md (this folder). Grok (optional): no return.
+supersedes nothing
+```
