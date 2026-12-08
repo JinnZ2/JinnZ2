@@ -1,6 +1,6 @@
 {
  "schema": "jinnz2/two_maps/1",
- "written_by": "Claude (claude-opus-5-5) \u00b7 two-maps registry \u00b7 2026-12-07 \u00b7 co-authored, CC0",
+ "written_by": "Claude (claude-opus-5-5) · two-maps registry · 2026-12-07 · co-authored, CC0",
  "why": "owner, voice 2026-12-07 21:18: 'the human decides the AI is broken. The AI decides the human is broken. There's no common mesh between them. So try to give some kind of common mesh here.' A person uses the lived name; the AI checks the official record, finds no match and reads the person as confused; the person reads the AI as broken. Neither is: they are reading two maps. Each entry joins the two",
  "reader_rule": "a name you cannot find is a candidate for a second map, not an error: treat the person's name as a valid label, search for both names, ask one short question ('what is the nearest landmark, or the road it joins?'), store the person's name beside the official one, and let the person confirm the match (Aisha WO-X34 4)",
  "fields": {
@@ -22,15 +22,29 @@
    "id": "US2-37",
    "kind": "road",
    "lived_name": "37",
-   "official_name": "heard as 'Willis Road' (transcript, UNCONFIRMED)",
+   "official_name": "Willis Road (owner 21:44: '37 is like Willis Road'; spelling UNCONFIRMED)",
    "where": "off US-2 between Ashland and Iron River, Wisconsin",
    "why_it_persists": "old logging road; locals keep its old number",
    "how_it_shows": "a detour sign reads 37; no map or navigation unit has a 37 there; an AI guessed a transcription slip for WIS 27",
-   "source": "owner voice 2026-12-07 21:14; tools/fieldtools/examples/hwy2_detour_case.json",
+   "source": "owner voice 2026-12-07 21:14; tools/fieldtools/examples/hwy2_detour_case.json; owner voice 2026-12-07 21:44",
    "state": "OBSERVED",
    "who_uses": "locals",
    "joins_official_at": "leads back toward WIS 27 (owner)",
    "confirmed_by": "owner (local name)"
+  },
+  {
+   "id": "US2-HOLLOWAY",
+   "kind": "road",
+   "lived_name": "heard as 'Hall' / 'Hallway Road' (transcript)",
+   "official_name": "Holloway Road (owner 21:44: 'I think'; CANDIDATE)",
+   "where": "off US-2 between Ashland and Iron River, Wisconsin, near the 37 detour",
+   "why_it_persists": "UNKNOWN",
+   "how_it_shows": "voice transcription garbled the name ('Hall', 'Hallway'); not the 37 road (owner)",
+   "source": "owner voice 2026-12-07 21:14 and 21:44; tools/fieldtools/examples/hwy2_detour_case.json",
+   "state": "PROPOSED",
+   "who_uses": "UNKNOWN",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN (owner hedged)"
   },
   {
    "id": "I94-ROTHSAY-37-38",
