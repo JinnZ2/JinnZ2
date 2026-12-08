@@ -1,0 +1,53 @@
+written by: Claude (claude-opus-5-5, configured) · WO-COOP returns, batch 1 · 2026-12-08 · co-authored, CC0
+
+```text
+order:  dispatch/orders/WO-COOP.md (#344) · seal: dispatch/seals/2026-12-08_WO-COOP.json, CLOSED
+relay:  the owner, all four files, 2026-12-08 13:24 CST · authenticated: UNKNOWN (self-reported runners)
+
+file                       runner (self-report)               parts  heads                          notes
+WO-COOP_GPT.md             GPT, GPT-6.2                       A-D    3 pins, full clones, == order  A1-A9; stop rule applied (two queries
+                                                                                                        named); no code
+WO-COOP_Indus_sandbox.zip  indus, Sarvam AI assistant         A-D    JinnZ2 pin checked             zip SHA256SUMS OK; coop_structures.py
+                           (chat + code sandbox), no version                                            rerun here (python3 -I, empty dir):
+                                                                                                        output byte-identical to the shipped
+                                                                                                        file; expectations.md written before
+                                                                                                        search
+WO-COOP_Indus_chat.md      Indus, Sarvam AI chat, model       A-D    2 of 3 == order (ls-remote);   A1-A7, 31 sources all ABSTRACT/SECTION/
+                           UNKNOWN                                   JinnZ2 BLOCKED (see O1)        SNIPPET; says the stop rule was NOT
+                                                                                                        applied; signed 2026-12-09 (IST date
+                                                                                                        on arrival, recorded not adjudicated)
+WO-COOP_Muse.txt           Muse, Meta AI app, Muse Spark 1.3  D      NOT CHECKED (D only)           copy-paste runner as ordered
+
+Two Indus files are two separate runs (different apps, different A sets, different dates); both kept,
+neither merged. For independence they count as ONE family, not two.
+
+still out: Kimi (A-D), Grok (A-D), Aisha (D). The seal stays CLOSED until all returns are in, or the owner
+calls it. Not compared with the sealed answer; not compared with each other beyond the notes below.
+```
+
+## Order defects named by the returns (they bind the next order, not this one)
+
+- O1 (Indus chat). The order names repos as bare `JinnZ2`, and says "JinnZ2 dispatch/seals/...". The runner
+  read that as a repo `JinnZ2/dispatch`, got 404, and recorded the JinnZ2 head as BLOCKED. Fix: name every
+  repo `owner/repo` with its URL.
+- O2 (Indus chat). "Expected >= 6 practices" and "stop after two searches with nothing new" both govern A;
+  the runner followed the count and says so. Fix: state which governs.
+- O3 (Indus chat, GPT). "A known item restated is not a finding" can't be checked without the repos, and
+  cloning was optional. Fix: hand the exclusion list as the only permitted comparison, or require the clone.
+- O4 (Muse, Indus chat). Relay loss is a header field, not a tested step. Both name it as the first thing
+  to test.
+- O5 (Muse). Part D asks about ability friction, not frame friction (one runner reads "consensus" as
+  agreement, another as no unresolved objection). It also never asks when cooperation should STOP: leaving
+  two incompatible records standing without merging.
+- O6 (Indus chat). Part D is the only field every runner answers, and it has no fixed shape. No length
+  budget for a phone relay.
+
+## Overlaps seen on filing (from the returns only; NOT a comparison with the seal)
+
+- Receiver restates the handoff (I-PASS): GPT A6, Indus chat A4. Both cite NEJM 2014, both note 6 of 9
+  sites.
+- Quorum or threshold rather than a vote: GPT A3 (bees), Indus chat A6 and Indus sandbox A4 (ants, bees).
+- Articulation work / invisible work: GPT A7, Indus chat C, Indus sandbox A6.
+- Bounded lead that ends with the job: GPT A9, Indus chat A1, Indus sandbox A1/A7, Muse D-b.
+
+supersedes nothing
