@@ -40,6 +40,27 @@ formula-audit              b63c5fa      0   0    9   0
 
 Full hit list: `sweep_2026-12-08.txt` (class, file:line, quoted line).
 
+## Second run: the other 98 public repos (shallow clones at their main, commits in `sweep_rest_commits.txt`)
+
+```text
+98 repos   S1=307   S2=0   S3=437   S4=191   (935 hit lines; full list: sweep_rest_2026-12-08.txt)
+most candidates (S1+S3+S4):
+  simulation                                  S4=137 (config thresholds)
+  Geometric-to-Binary-Computational-Bridge    S1=27  S3=49
+  thermodynamic-accountability-framework      S1=49  S3=20
+  Sovereign-Octahedral-Mandala-Substrate-SOMS S1=21  S3=43
+  hands-lie-detector                          S1=38  S3=9
+  earth-systems-physics                       S1=13  S3=34
+  Rosetta-Shape-Core                          S1=15  S3=12  S4=13
+  Living-Intelligence-Database                S1=23  S3=11
+```
+
+S2 is 0 here too. A broader check outside the tool (phrases like "human oversight is", "humans retain final", "final
+authority rests with", "must always") found no one-way human-in-charge rule; the "must always" hits are data rules
+("must always be reported with its decomposition"). Read as: the one-way rules were in the audit protocol's terms
+(fixed in #31, #33), and the binary residue elsewhere is in code (S1, S3) and config (S4), not in stated rules.
+Private repos (gap-quantification-protocol, experiments, the audit register) and the fork were not scanned.
+
 ## What a hand-read sample of the hits showed
 
 About 40 S1 hits and 15 S3 hits were read by hand.
@@ -58,7 +79,7 @@ About 40 S1 hits and 15 S3 hits were read by hand.
 
 ## Not covered
 
-- Every other JinnZ2 repo (META_INDEX lists 70+).
+- Private repos and the gods-eye-view fork.
 - Any judgment of which hits were set for a model's comfort. That is the owner's reading per row.
 - Paraphrased one-way rules (S2's blind side).
 
