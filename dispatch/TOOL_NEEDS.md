@@ -177,8 +177,9 @@ TN25  field intermediary and per-family dispatch (owner, 2026-12-07 19:46: "mayb
         Aisha   plain text in the chat, no zip; first person, concrete case first (WO-X25-AISHA, 19:42 read)
         Kimi    order zip + repo clones; reads attachments and full archive pulls
         GPT     order zip + clones; keeps writer and verifier apart; may decline on independence
-        Indus   order zip; its sandbox refuses some hosts (IEM, FEMA), so give direct URLs and expect PARTIAL;
-                give the clone command with the branch (-b biological-load-accounting)
+        Indus   order zip; its sandbox refuses some hosts (IEM, FEMA) at the proxy, so direct URLs do not help; its
+                web reader truncates long bodies: give narrow time windows or accept a sample, expect PARTIAL
+                (Indus WO-X31 F2); clone with the branch named and without --depth 1 (-b biological-load-accounting)
         Grok    could not read the repo this round: send the needed files inside the zip, not paths
       plus dispatch/FIELD_HEADER.txt for any model she speaks to directly. PROPOSED; the orders written today already
       run this by hand

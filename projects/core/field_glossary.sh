@@ -94,29 +94,43 @@ NOT_THIS[tension]="Interpersonal conflict."
 FIELD_MEANING[nooneiscoming]="'No one is coming': an operational boundary condition (no outside help within the window); plan inside it."
 NOT_THIS[nooneiscoming]="Pessimism or isolation."
 
+# key: lowercase, letters and digits only ("I can't" -> icant, "fun, fun" -> funfun) (Indus WO-X31 A)
+declare -A ALIAS=([icant]=cant [authoritiessaiditcouldnthappen]=authorities [acceptableloss]=expendable \
+    [hostileenvironment]=hostile [abandoninplace]=abandon [failuremode]=failure)
+
+key_of() {
+    local k
+    k=$(echo "$1" | tr '[:upper:]' '[:lower:]' | tr -cd 'a-z0-9')
+    [[ -n "${ALIAS[$k]+x}" ]] && k=${ALIAS[$k]}
+    echo "$k"
+}
+
+found() { [[ -n "${FIELD_MEANING[$(key_of "$1")]+x}" ]]; }
+
 lookup() {
     local term
-    term=$(echo "$1" | tr '[:upper:]' '[:lower:]')
+    term=$(key_of "$1")
     if [[ -n "${FIELD_MEANING[$term]+x}" ]]; then
-        echo "  $term"
+        echo "  $1"
         echo "    Field meaning : ${FIELD_MEANING[$term]}"
         echo "    NOT this      : ${NOT_THIS[$term]}"
         echo ""
     else
-        echo "  $term — not in glossary. Check projects/core/language-notes.md"
+        echo "  $1 — not in glossary. Check projects/core/language-notes.md"
         echo ""
     fi
 }
 
+lookup_phrase() {
+    # whole phrase first, then word by word
+    if found "$*"; then lookup "$*"; else for word in $*; do lookup "$word"; done; fi
+}
+
 if [[ $# -gt 0 ]]; then
-    for word in "$@"; do
-        lookup "$word"
-    done
+    lookup_phrase "$*"
 elif [[ ! -t 0 ]]; then
     while IFS= read -r line; do
-        for word in $line; do
-            lookup "$word"
-        done
+        lookup_phrase "$line"
     done
 else
     echo "Field English Glossary"

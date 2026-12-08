@@ -157,8 +157,8 @@
     "locator_superseded": "https://dd.meteo.gc.ca/today/bulletins/alphanumeric/20260620/WU/KARX/00/WUUS53_KARX_200057___53766 (404 by GPT WO-X28 B; dd.meteo 'today' copies expire)"
    }
   ],
-  "found_by": "Claude, web search 2026-12-07; ARX products before 6:25 PM and the warning covering the photo's place: UNKNOWN",
-  "note": "ARX's 2026 event-summary page lists June 17, not June 19 (Kimi WO-X26 'new'); the two dates are different events or a page gap: UNKNOWN",
+  "found_by": "Claude, web search 2026-12-07; ARX products before 6:25 PM and the warning covering the photo's place: UNKNOWN | SUPERSEDED in part (GPT WO-X30 D): within the 16:00-21:00 CDT listing there are five initial ARX SVRs (#120-#124); earlier than 6:25 PM: none listed from 16:00 to 18:25 (scoped, not a global absence); missed before: #121 and #122",
+  "note": "ARX's 2026 event-summary page lists June 17, not June 19 (Kimi WO-X26 'new'); the two dates are different events or a page gap: UNKNOWN | GPT WO-X30 A: the June 17 ARX page and the June 19 MPX page / PNS are different events and places",
   "settle_by": "the road and nearest town from the owner; ARX warnings 2026-06-19 16:00-21:00 CDT in full; radar rows near the photo's place at 23:58Z",
   "candidate_warning_on_I94": "7:42 PM ARX SVR names I-94 mile markers 88 to 91 (Osseo); the photo is 44 minutes earlier. Whether the 6:58 PM view is that storm approaching: UNKNOWN [PROPOSED]",
   "direction_check": "SUPERSEDED (GPT WO-X28 B: SAYS MORE): with her position, view bearing and the cells' paths unknown, which storm was ahead of her at 6:58 PM is UNKNOWN; an east-moving storm can still approach a westbound observer depending on start points. Earlier text: [DERIVED, NC] facing west / northwest at 6:58 PM: the 7:42 PM storm near Strum moving SE onto I-94 MM 88-91 would be ahead of a westbound truck and coming toward it; the 6:25 PM Clark County storm moved east, north of I-94, away from the view. Radar rows at 23:58Z near I-94 between Black River Falls and Eau Claire would settle which cell is in the photo",
@@ -187,7 +187,9 @@
   "pattern": {
    "owner": "'It could be ... we store information in what is likely to cause death, compression events and patterns ... if things are regular occurrences then the pattern gets stored, consequences and physics, and environments, not specific dates or names or places' (voice 2026-12-07 18:39)",
    "state": "PATTERN at one place (I-94 Black River Falls - Osseo, Alma Center / Merrillan): events kept as separate dated candidates, linked POSSIBLY_SAME with examples/tornado_spring2026_case.json; not merged, no single date forced"
-  }
+  },
+  "warning_121": "ARX SVR #121, 23:44Z = 6:44 PM CDT, near Price, prose east 40 mph, code from 291 deg 33 kt = 38 mph toward 111 deg; I-94 MM 88-98; its polygon held the Osseo tornado start at 6:48 PM; Trempealeau cancelled 23:59Z (GPT WO-X30 A). Before the photo (6:58 PM); whether she was inside it: UNKNOWN (position unknown)",
+  "radar_WO-X30": "GPT, full ARX pull 23:00-02:00Z: no TVS; at 23:58Z the only corridor row is T4 (MESO 1) 4.9 mi EAST of the straight BRF-Eau Claire line, moving toward 101 deg at 20 mph; no cell west / NW within 15 mi at that scan. T4 is the nearest cell to both tornado starts (3.1 mi at 23:43Z to Osseo; 4.6 mi at 00:43Z to Merrillan): an association, not proof of one vortex. Centroids are not cloud edges: what the photo shows is not settled by these rows"
  },
  "readback": {
   "marked_by": "UNKNOWN",
