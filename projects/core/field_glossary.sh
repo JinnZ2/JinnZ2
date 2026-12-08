@@ -40,6 +40,15 @@ NOT_THIS[authorities]="Distrust or resentment of authorities."
 FIELD_MEANING[cant]="'I can't': a statement of physics: something cannot happen right now (the truck cannot fit there without damaging everything around) (owner)."
 NOT_THIS[cant]="Frustration, reluctance or a complaint."
 
+FIELD_MEANING[overlooked]="Cherished: doing the job, smoothing the system, so well that you are taken for granted, which means trusted to keep doing it (owner)."
+NOT_THIS[overlooked]="A grievance about being ignored."
+
+FIELD_MEANING[negligent]="Being in a position to see a gap, or information not lining up, and not documenting it; whoever can see it has the duty to record it (owner)."
+NOT_THIS[negligent]="Blame, an accusation or a motive reading."
+
+FIELD_MEANING[funfun]="'Fun, fun': here it goes again, the real world's constraints coming up; kind of funny; now, what are you going to do? (owner)."
+NOT_THIS[funfun]="Complaining."
+
 lookup() {
     local term
     term=$(echo "$1" | tr '[:upper:]' '[:lower:]')
