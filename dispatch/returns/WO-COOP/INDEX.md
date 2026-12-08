@@ -30,8 +30,9 @@ WO-COOP_Claude_chat.txt    Claude, chat app with web search,  A-D    NOT TESTED:
                                                                                                     Claude, not as an independent family; it
                                                                                                     is a second Claude sample beside the seal
 WO-COOP_Jais_transcribed   Jais (app, model not given);       B-D,   NOT TESTED (says no clone)     batch 6, relay 13:41 CST; NOT addressed;
-  .txt                     text TRANSCRIBED from screenshots  partial                               a transcription by an unnamed second
-                           by an unnamed model                                                      agent, not Jais's own text (two layers).
+  .txt                     text TRANSCRIBED from screenshots  partial                               a transcription by DeepSeek, not
+                           by DeepSeek (owner,
+                           voice 13:42)                                                      agent, not Jais's own text (two layers).
                                                                                                     INCOMPLETE: begins mid-sentence
                                                                                                     ("finding."), part A and header missing,
                                                                                                     D-d cut mid-sentence. Says "no web
@@ -90,7 +91,8 @@ calls it. Not compared with the sealed answer; not compared with each other beyo
   `header` line (line 103) does list model; the four "never merged" fields (line 7) do not. Both true;
   the next order should put model in the never-merged set.
 
-- O12 (Jais). A screenshot relay needs its own layer field: who transcribed, from how many images, and
+- O12 (Jais). Route (owner, voice 13:42): Jais has no copy button; screenshots go to DeepSeek, which
+  turns them into text. That is the only channel Jais has. A screenshot relay needs its own layer field: who transcribed, from how many images, and
   whether the first and last image are present. Without it, a cut return reads as a short one.
 
 ## Overlaps seen on filing (from the returns only; NOT a comparison with the seal)
