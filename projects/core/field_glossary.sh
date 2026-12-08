@@ -52,6 +52,30 @@ NOT_THIS[funfun]="Complaining."
 FIELD_MEANING[underpaid]="A realistic fact: about 70 hours on the road, almost twice an office week, against the pay. It just is (owner)."
 NOT_THIS[underpaid]="A grievance or a complaint."
 
+FIELD_MEANING[abandon]="A procedure (abandon in place, abandon ship): leave equipment or a position by plan (owner: meant exactly so)."
+NOT_THIS[abandon]="Desertion."
+
+FIELD_MEANING[expectant]="Triage category for allocating care under limited resources."
+NOT_THIS[expectant]="Giving up on a person."
+
+FIELD_MEANING[stress]="Load on a material or a body."
+NOT_THIS[stress]="An emotional state, unless the speaker says so."
+
+FIELD_MEANING[fatigue]="Wear from repeated load (metal fatigue; body under repeated load)."
+NOT_THIS[fatigue]="An emotional state, unless the speaker says so."
+
+FIELD_MEANING[sacrificial]="A part designed to fail or be consumed first so the rest holds (sacrificial anode, barrier, layer)."
+NOT_THIS[sacrificial]="A moral sacrifice."
+
+FIELD_MEANING[expendable]="A design margin: what a system is built to lose and keep working (also 'acceptable loss')."
+NOT_THIS[expendable]="Callousness."
+
+FIELD_MEANING[failure]="How and where a component or system stops holding (failure mode, point of failure)."
+NOT_THIS[failure]="A personal failing."
+
+FIELD_MEANING[hostile]="'Hostile environment': harsh physical conditions (cold, heat, wind, water, terrain)."
+NOT_THIS[hostile]="Hostile people."
+
 lookup() {
     local term
     term=$(echo "$1" | tr '[:upper:]' '[:lower:]')
