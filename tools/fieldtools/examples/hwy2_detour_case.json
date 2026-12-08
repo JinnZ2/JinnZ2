@@ -127,10 +127,11 @@
   "value": "early December 2026 (a few days before 2026-12-07); closure candidate below",
   "source": "RECORD (WisDOT) + owner",
   "confirmed_by": "UNKNOWN",
-  "record_candidate": "WisDOT Northwest Region update 2026-11-25: WIS 27 closed at Sandy Run Creek, south of US 2, Douglas County, Aug 3 to 'late November'; detour 'via Bayfield County N, County A and US 2'. Matches County A and a closure south of US 2; '37 south' vs WIS 27: transcript candidate. If it is this closure, it was still posted after its scheduled late-November end. Second bridge: UNKNOWN | WEAKENED by the owner 21:12: her detour was 37, not 27; WIS 27 kept as a nearby closure she also met",
+  "record_candidate": "WisDOT Northwest Region update 2026-11-25: WIS 27 closed at Sandy Run Creek, south of US 2, Douglas County, Aug 3 to 'late November'; detour 'via Bayfield County N, County A and US 2'. Matches County A and a closure south of US 2; '37 south' vs WIS 27: transcript candidate. If it is this closure, it was still posted after its scheduled late-November end. Second bridge: UNKNOWN | WEAKENED by the owner 21:12: her detour was 37, not 27; WIS 27 kept as a nearby closure she also met | partly RESTORED 21:14: the '37' detour (local logging-road name) leads back toward WIS 27",
   "settle_by": "the owner's look; WisDOT 511 history for a '37' detour off US-2 between Ashland and Iron River (a county trunk or a state route); the second bridge",
   "owner_on_37": "'27 South was one of them that was shut, but that wasn't [it]. It was 37, I think ... 27 I know, but I was driving it before they posted it or before they ended up closing it on some kind of site. So the incident must have ended up happening relatively quickly' (voice 21:12). So: the detour sign read 37 (owner); WIS 27 was a separate closure",
-  "route_owner": "'that night ... delivered there. I was in Ashland, and then I ended up stopping in Iron River' (voice 21:12): US-2 between Ashland and Iron River, Wisconsin [owner]"
+  "route_owner": "'that night ... delivered there. I was in Ashland, and then I ended up stopping in Iron River' (voice 21:12): US-2 between Ashland and Iron River, Wisconsin [owner]",
+  "local_name_37": "'they called it 37, but it was Willis Road, but somehow it's supposed to get back to 27 ... the locals call it 37 because it's an old logging road ... There it is, back to Hall[way] Road' (owner, voice 21:14). So '37' is the LOCAL name of an old logging road (map name heard as 'Willis Road'; a second road heard as 'Hall' / 'Hallway Road'; spellings from the transcript, UNCONFIRMED), and the detour connects back toward WIS 27. The 27 closure and her detour are linked after all, through the local road"
  },
  "readback": {
   "marked_by": "UNKNOWN",
@@ -139,6 +140,7 @@
  "written_by": "Claude (claude-opus-5-5) \u00b7 TN3 case \u00b7 2026-12-07 \u00b7 co-authored, CC0",
  "source_rule": {
   "owner": "'in the rural areas, the most accurate way of knowing things is either to get a detour sign ... if somebody is putting detour signs up on the main road and warning that the bridge is out in nine miles, and posting detour signs, it's something pretty darn reliable. Because Wisconsin and northern Minnesota is not known very well for updating their construction records' (voice 21:09)",
-  "ranking": "posted detour and closure signs on the road > her route knowledge > navigation units (whose closure data lag); feeds TN16 and TN18"
+  "ranking": "posted detour and closure signs on the road > her route knowledge > navigation units (whose closure data lag); feeds TN16 and TN18",
+  "local_names": "local road names and numbers ('37' for an old logging road) are not in navigation data; the posted sign used the name the locals use. Another reason signs and route knowledge rank above the units [owner, DERIVED]"
  }
 }
