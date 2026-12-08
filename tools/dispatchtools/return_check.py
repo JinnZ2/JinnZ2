@@ -11,7 +11,12 @@ What it does, mechanically, for one return zip (the steps done by hand for every
     reported
   - return.md: present; its heads line SHAs extracted; with --pin NAME=SHA each pin is looked for in return.md
   - order fingerprint: with --order FILE, the order's sha256 is printed (identical re-sent order -> same print)
-It checks FORM, not truth: STRUCTURE_OK is not a finding about the content (GPT WO-X25 C).
+It checks FORM, not truth: STRUCTURE_OK is not a finding about the content (GPT WO-X25 C). A signature line is
+syntax, not authentication.
+GPT WO-X33 (adversarial run, 66 probes) tightened it: an unlisted member, a malformed hash line, a duplicate member
+name, a backslash or drive-letter path, a signature without a date, two different signers, a pin matched only on its
+first 7 characters or on another repo's line, and a return file not named exactly return.md are now PROBLEMS;
+the whole member is searched for its signature, not the first 4000 bytes.
 
 usage:
   python3 return_check.py ZIP --order-id WO-X27 [--pin JinnZ2=a2506ee...] [--order ORDER.md]
@@ -25,17 +30,26 @@ import zipfile
 
 HASH_LINE = re.compile(r"^([0-9a-f]{64})\s+\*?(.+)$")
 SHA = re.compile(r"\b[0-9a-f]{7,40}\b")
-TEXT_EXT = (".md", ".txt", ".csv", ".json", ".py", ".jsonl")
+TEXT_EXT = (".md", ".txt", ".csv", ".json", ".py", ".jsonl", ".sh", ".tsv", ".yml", ".yaml", ".toml", ".cfg", ".ini",
+            ".html", ".js", ".mjs", ".xml", ".log")   # Indus WO-X33 A3: an unsigned .sh passed silently
+
+
+DRIVE = re.compile(r"^[A-Za-z]:")
+SIG_LINE = re.compile(r"^[#>*\s]*(?:\"_?signature\"\s*:\s*\")?written by:\s*(.+?)\s*\((.+?)\)\s*·\s*(WO-[A-Z0-9-]+)\s*·\s*(\d{4}-\d{2}-\d{2})",
+                      re.I | re.M)
 
 
 def _safe(name):
-    return not (name.startswith("/") or ".." in name.split("/"))
+    return not (name.startswith("/") or "\\" in name or DRIVE.match(name) or ".." in name.split("/"))
 
 
 def check(zip_path, order_id, pins=None, order_file=None):
     problems, notes = [], []
     with zipfile.ZipFile(zip_path) as z:
         names = [n for n in z.namelist() if not n.endswith("/")]
+        for n in sorted({n for n in names if names.count(n) > 1}):
+            problems.append(f"DUPLICATE_MEMBER {n}: two entries under one name, the bytes are ambiguous")
+        names = list(dict.fromkeys(names))
         for n in names:
             if not _safe(n):
                 problems.append(f"UNSAFE_PATH {n}")
@@ -54,7 +68,10 @@ def check(zip_path, order_id, pins=None, order_file=None):
                     continue
                 m = HASH_LINE.match(line.strip())
                 if not m:
-                    notes.append(f"SHA256SUMS line {i} is not a hash line: {line.strip()[:80]}")
+                    if line.lstrip().startswith("#") or "written by:" in line.lower():
+                        notes.append(f"SHA256SUMS line {i} is not a hash line: {line.strip()[:80]}")
+                    else:
+                        problems.append(f"BAD_HASH_LINE SHA256SUMS line {i}: {line.strip()[:80]}")
                     continue
                 want, rel = m.group(1), m.group(2).strip()
                 member = root + rel[2:] if rel.startswith("./") else root + rel
@@ -67,22 +84,36 @@ def check(zip_path, order_id, pins=None, order_file=None):
                     problems.append(f"HASH_MISMATCH {rel}")
         for n in names:
             if n not in listed and n.split("/")[-1] != "SHA256SUMS":
-                notes.append(f"not listed in SHA256SUMS: {n}")
-        sig = re.compile(r"written by:\s*(.+?)\s*\((.+?)\)\s*·\s*(WO-[A-Z0-9-]+)", re.I)
+                problems.append(f"NOT_LISTED {n}: not covered by SHA256SUMS")
         runners = set()
+        carried = re.compile(r"^[#>*\s]*written by:\s*(.+?)\s*\((.+?)\)\s*·\s*([^·\n]+?)\s*·\s*\d{4}-\d{2}-\d{2}", re.M)
         for n in names:
-            if not n.lower().endswith(TEXT_EXT) or n.split("/")[-1] == "SHA256SUMS":
+            if n.split("/")[-1] == "SHA256SUMS":
                 continue
-            head = z.read(n)[:4000].decode("utf-8", "replace")
-            ms = sig.findall(head)
+            if not n.lower().endswith(TEXT_EXT):
+                notes.append(f"NOT_SIGNATURE_CHECKED {n}: not a text type this tool reads (hash checked only)")
+                continue
+            raw = z.read(n)
+            body = raw.decode("utf-16") if raw[:2] in (b"\xff\xfe", b"\xfe\xff") else raw.decode("utf-8", "replace")
+            ms = SIG_LINE.findall(body)
+            if not ms and n.lower().endswith(".json") and body.strip() in ("[]", "{}"):
+                notes.append(f"UNSIGNABLE {n}: an empty JSON value cannot carry a signature (Indus WO-X33 F6)")
+                continue
+            if not ms and carried.search(body):
+                c = carried.search(body)
+                notes.append(f"CARRIED {n}: signed '{c.group(3)}' by {c.group(1)}, not this order: a carried file"
+                             " (Indus WO-X33 A13); say so in return.md")
+                continue
             if not ms:
-                problems.append(f"UNSIGNED {n}")
+                problems.append(f"UNSIGNED {n} (no line 'written by: <runner> (<model>) · <ORDER> · <YYYY-MM-DD>')")
                 continue
-            for runner, model, oid in ms:
+            for runner, model, oid, _day in ms:
                 runners.add(f"{runner.strip()} ({model.strip()})")
                 if oid.upper() != order_id.upper():
                     problems.append(f"OTHER_ORDER_SIGNATURE {n}: {oid}")
-        rets = [n for n in names if n.split("/")[-1].lower().startswith("return") and n.lower().endswith(".md")]
+        if len({r.split(" (")[0].lower() for r in runners}) > 1:
+            problems.append(f"MIXED_SIGNERS {sorted(runners)}: one return, more than one runner; say why in return.md")
+        rets = [n for n in names if n.split("/")[-1] == "return.md"]
         if not rets:
             problems.append("NO_RETURN_MD")
         heads = []
@@ -92,9 +123,16 @@ def check(zip_path, order_id, pins=None, order_file=None):
                 if "head" in line.lower() or "JinnZ2" in line or "Mathematic" in line:
                     heads += SHA.findall(line)
             for name, pin in (pins or {}).items():
-                found = pin[:7] in text
+                pin = pin.lower()
+                found = False
+                for line in text.splitlines():
+                    if name.lower() not in line.lower():
+                        continue            # the pin must sit on its own repo's line (GPT WO-X33 A11)
+                    for tok in SHA.findall(line.lower()):
+                        if pin.startswith(tok) or tok.startswith(pin):   # one is a prefix of the other, >= 7 chars
+                            found = True
                 (notes if found else problems).append(
-                    f"PIN {name}={pin[:12]} {'named in' if found else 'NOT named in'} {r}")
+                    f"PIN {name}={pin[:12]} {'named in' if found else 'NOT named on a ' + name + ' line in'} {r}")
     fingerprint = None
     if order_file:
         fingerprint = hashlib.sha256(open(order_file, "rb").read()).hexdigest()

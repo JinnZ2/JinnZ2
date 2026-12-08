@@ -13,25 +13,63 @@ every line in the tree that still carries it, and sorts each hit:
 The whole tree is read, returns included (Indus WO-X32 follow-up: a skipped directory certified clean while a
 live copy sat in it); the scanner skips only its own source and test fixtures.
 It finds text, not meaning: a reworded copy of the old claim is not found (GPT WO-X25: no semantic entailment).
+GPT WO-X33 tightened it: whitespace and one line break inside the old text no longer hide a hit; a marker counts only
+in the same clause as the hit (comma, semicolon, sentence end) and not negated ("; not wrong" is CURRENT); a file that cannot be decoded is listed as
+UNREAD and the run reports COVERAGE_INCOMPLETE (exit 3), never clean; the records folder is matched by path
+components, so dispatch/returns_live is not a record.
 
 usage:
   python3 stale_scan.py ROOT --old "TEXT" [--old "TEXT2"] [--ext .md .py .json .txt]
   python3 stale_scan.py ROOT --corrections FILE.json     [{"old": "...", "new": "...", "note": "..."}]
-exit: 0 no CURRENT hits; 1 CURRENT hits; 2 usage error
+exit: 0 no CURRENT hits and every file read; 1 CURRENT hits; 3 no CURRENT hits but files UNREAD; 2 usage error
 """
 import argparse
 import json
 import os
+import re
 import sys
 
 MARKERS = ("superseded", "wrong", "corrected", "withdrawn", "earlier text", "kept as history", "historical",
            "was wrong", "retired", "replaced", "stale", "found wrong", "old line", "no longer")
 SKIP_DIRS = {".git", "__pycache__", "node_modules"}
-RECORD_DIR = os.path.join("dispatch", "returns")   # returns are records: reported as RECORD, never edited
+RECORD_PARTS = ("dispatch", "returns")   # returns are records: reported as RECORD, never edited
+NEGATION = re.compile(r"\b(not|never|no|isn't|wasn't|is not|was not)\s+(\w+\s+)?$", re.I)
+CLAUSE_END = re.compile(r";|,|\.\s|\n")   # Indus WO-X33 B5: "the wrong way first, then wrote: <claim>"
 SELF = {"stale_scan.py", "test_dispatchtools.py"}   # the scanner does not read its own source and fixtures
 
 
-def scan(root, olds, exts=(".md", ".py", ".json", ".txt", ".sh")):
+def _decode(raw):
+    for enc in (("utf-16",) if raw[:2] in (b"\xff\xfe", b"\xfe\xff") else ()) + ("utf-8-sig",):
+        try:
+            return raw.decode(enc)
+        except UnicodeDecodeError:
+            continue
+    return None
+
+
+def _norm(t):
+    return re.sub(r"\s+", " ", t).strip().lower()
+
+
+def _marked(text, start, end):
+    """A marker counts only in the hit's own clause, and not negated (GPT WO-X33 B06 / B10)."""
+    lo = max((m.end() for m in CLAUSE_END.finditer(text, 0, start)), default=0)
+    m_hi = CLAUSE_END.search(text, end)
+    hi = m_hi.start() if m_hi else len(text)
+    clause = text[lo:hi]
+    for mk in MARKERS:
+        for m in re.finditer(re.escape(mk), clause):
+            if not NEGATION.search(clause[:m.start()]):
+                return True
+    return False
+
+
+def _is_record(rel):
+    parts = rel.replace("\\", "/").split("/")
+    return tuple(parts[:2]) == RECORD_PARTS and parts[-1] != "RESULTS.md"
+
+
+def scan(root, olds, exts=(".md", ".py", ".json", ".txt", ".sh"), unread=None):
     hits = []
     for dp, dns, fns in os.walk(root):
         dns[:] = [d for d in dns if d not in SKIP_DIRS]
@@ -39,24 +77,38 @@ def scan(root, olds, exts=(".md", ".py", ".json", ".txt", ".sh")):
             if not fn.endswith(tuple(exts)) or fn in SELF:
                 continue
             path = os.path.join(dp, fn)
+            rel = os.path.relpath(path, root)
             try:
-                with open(path, encoding="utf-8") as fh:
-                    lines = fh.read().splitlines()
-            except (UnicodeDecodeError, OSError):
+                with open(path, "rb") as fh:
+                    text = _decode(fh.read())
+            except OSError:
+                text = None
+            if text is None:
+                if unread is not None:
+                    unread.append(rel)
                 continue
+            lines = text.splitlines()
             for i, line in enumerate(lines, 1):
-                low = line.lower()
                 for old in olds:
-                    if old.lower() in low:
-                        rel = os.path.relpath(path, root)
-                        if any(m in low for m in MARKERS):
-                            state = "MARKED"
-                        elif rel.startswith(RECORD_DIR) and not rel.endswith("RESULTS.md"):
-                            state = "RECORD"     # inside a family's return: kept as filed; correct it in RESULTS.md
-                        else:
-                            state = "CURRENT"
-                        hits.append({"file": os.path.relpath(path, root), "line": i, "old": old,
-                                     "state": state, "text": line.strip()[:200]})
+                    want = _norm(old)
+                    one = _norm(line)
+                    span = one
+                    pos = one.find(want)
+                    if pos < 0 and i < len(lines):          # the old text broken across one line end
+                        two = _norm(line + " " + lines[i])
+                        pos = two.find(want)
+                        if pos < 0 or pos + len(want) <= len(one) or pos >= len(one):
+                            continue                         # not split across this line end
+                        span = two
+                    elif pos < 0:
+                        continue
+                    if _marked(span, pos, pos + len(want)):
+                        state = "MARKED"
+                    elif _is_record(rel):
+                        state = "RECORD"     # inside a family's return: kept as filed; correct it in RESULTS.md
+                    else:
+                        state = "CURRENT"
+                    hits.append({"file": rel, "line": i, "old": old, "state": state, "text": line.strip()[:200]})
     return hits
 
 
@@ -72,14 +124,19 @@ def main(argv=None):
         olds += [c["old"] for c in json.load(open(a.corrections))]
     if not olds:
         ap.error("give --old or --corrections")
-    hits = scan(a.root, olds, a.ext)
+    unread = []
+    hits = scan(a.root, olds, a.ext, unread)
     cur = [h for h in hits if h["state"] == "CURRENT"]
     for h in hits:
         print(f"{h['state']:8} {h['file']}:{h['line']}  [{h['old']}]  {h['text']}")
     rec = [h for h in hits if h["state"] == "RECORD"]
     print(f"{len(hits)} hits in the whole tree; {len(cur)} CURRENT (read these, RESULTS.md included); "
           f"{len(rec)} RECORD (inside filed returns: kept as filed, correct them in that order's RESULTS.md)")
-    return 1 if cur else 0
+    for u in unread:
+        print(f"UNREAD   {u}  (could not decode: not scanned)")
+    if unread:
+        print(f"COVERAGE_INCOMPLETE: {len(unread)} files not read; a zero here is not 'no stale line'")
+    return 1 if cur else (3 if unread else 0)
 
 
 if __name__ == "__main__":

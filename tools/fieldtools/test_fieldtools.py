@@ -128,6 +128,81 @@ class DateCandidate(unittest.TestCase):
         self.assertEqual(missing, 3)  # Feb 10, 14, 16 have no row: counted, never filled; 14 breaks the run
 
 
+class GptWoX33(unittest.TestCase):
+    """Regression cases from GPT's WO-X33 adversarial run."""
+    def test_precheck_negation_fault_hedges(self):
+        self.assertEqual(pc.precheck("She was not angry.", "She was angry.")["state"], "ADDED_LAYERS")
+        self.assertEqual(pc.precheck("A fracture crosses the bedrock.", "A fault crosses the bedrock.")["state"],
+                         "NOTHING_ADDED")
+        for src, rd in [("Almeda, I'd say.", "The place is Almeda."), ("Roughly 75 mph.", "The speed was 75 mph."),
+                        ("Almeda, if I recall.", "The place is Almeda."), ("Almeda village maybe.", "It was Almeda."),
+                        ("Almeda maybe.", "Almeda is confirmed. Temperature unknown.")]:
+            self.assertEqual(pc.precheck(src, rd)["state"], "LABEL_PROMOTED", src)
+        far = "Almeda is one entry in this list of possible roads, villages, towns and areas; the location is unconfirmed."
+        self.assertEqual(pc.precheck("Almeda maybe.", far)["state"], "NOTHING_ADDED")
+
+    def test_date_lead_needs_support(self):
+        ev = [{"id": "a", "place_tags": ["CAFÉ"]}, {"id": "b", "text": "No pipes froze."},
+              {"id": "c", "text": "pipes froze", "read_depth": "NOT_FETCHED"}]
+        rows = dc.rank({"place_tags": ["Café"]}, ev)
+        self.assertIn("place", rows[0]["matched"])
+        rows = dc.rank({"consequence_terms": ["pipes froze"]}, ev)
+        self.assertFalse(any(m.startswith("consequence:") for r in rows for m in r["matched"]))
+        self.assertEqual(dc.lead({}, rows), ("UNKNOWN", "EMPTY_QUERY"))
+        p = dc.rank_pattern({"parts": [{"name": "x", "query": {}}, {"name": "y", "query": {}}]}, ev)
+        self.assertEqual(p["same_event_across_parts"], "UNKNOWN")
+        with self.assertRaises(ValueError):
+            dc.rank_pattern({"parts": [{"name": "x"}, {"name": "x"}]}, ev)
+        with self.assertRaises(ValueError):
+            dc.rank({}, [{"place_tags": []}])
+        r = dc.rank({"place_tags": ["o"]}, [{"id": "r", "place_tags": ["o"], "rejected_by": "ownership committee"}])
+        self.assertEqual(r[0]["state"], "CANDIDATE")
+        w = dc.rank({"conditions": {"wind_gust_mph_min": 50}}, [{"id": "r", "features": {"wind_gust_mph": "UNKNOWN"}}])
+        self.assertIn("wind", w[0]["unknown"])
+
+    def test_field_case_shape_owner_marks_freeline(self):
+        c = fc.new_case()
+        c["slots"]["place"] = ["x"]
+        c["date"].update(state="CONFIRMED", source="DERIVED", confirmed_by="GPT")
+        c["readback"]["marks"] = {"layout": "MATCH"}
+        del c["slots"]["refuge"]["recorded_at"]
+        kinds = {v.split(":")[0] for v in fc.check(c)}
+        self.assertTrue({"CELL_NOT_OBJECT", "DATE_CONFIRMED_BY_OTHER", "MARK_UNATTRIBUTED", "CELL_KEY_MISSING"} <= kinds)
+        c2 = fc.new_case(); c2["free_line"]["value"] = "FREE_SENTINEL"; c2["free_line"]["source"] = "OWNER_VOICE"
+        self.assertIn("FREE_SENTINEL", fc.readback(c2))
+
+
+class IndusWoX33(unittest.TestCase):
+    """Regression cases from Sarvam Indus's WO-X33 run."""
+    def test_technical_senses_and_roles(self):
+        for src, rd in [("the bearing is noisy", "The machine logged a complaint about the bearing."),
+                        ("slow down, ice on the ramp", "Defensive driving means slowing before the ramp."),
+                        ("it is minus 20 with wind", "Bitter cold on the ramp."),
+                        ("loaded, ice on the ramp", "She is a truck driver on I-94.")]:
+            self.assertEqual(pc.precheck(src, rd)["state"], "NOTHING_ADDED", rd)
+        self.assertEqual(pc.precheck("funnel near almeda maybe, 75 or 70 something",
+                                     "Funnel near Almeda. Do not stop on the shoulder or under it.")["state"],
+                         "LABEL_PROMOTED")
+
+    def test_bad_date_kept_and_self_match(self):
+        q = {"place_tags": ["i-94"], "consequence_terms": ["pipes froze"], "time_hint_days_ago": 365,
+             "as_of": "2026-12-07"}
+        rows = dc.rank(q, [{"id": "bad", "date_start": "2025-13-01", "place_tags": ["i-94"]},
+                           {"id": "ok", "date_start": "2025-12-01", "place_tags": ["i-94"]}])
+        self.assertEqual(len(rows), 2)
+        self.assertIn("date", next(r for r in rows if r["id"] == "bad")["unknown"])
+        self_rows = dc.rank(q, [{"id": "SELF", "place_tags": ["i-94"], "text": "pipes froze on i-94"}])
+        self.assertEqual(dc.lead(q, self_rows), ("UNKNOWN", "SELF_MATCH_SUSPECT"))
+
+    def test_readback_refuses_dropped_slot(self):
+        import subprocess, sys
+        c = fc.new_case(); del c["slots"]["wind"]
+        p = Path(tempfile.mkdtemp()) / "c.json"; p.write_text(json.dumps(c))
+        r = subprocess.run([sys.executable, str(Path(__file__).with_name("field_case.py")), "readback", str(p)],
+                           capture_output=True, text=True)
+        self.assertEqual(r.returncode, 1); self.assertNotIn("Traceback", r.stderr)
+
+
 if __name__ == "__main__":
     unittest.main()
 

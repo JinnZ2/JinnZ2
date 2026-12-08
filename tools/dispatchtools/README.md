@@ -1,4 +1,6 @@
-Status: two tools built and tested (5 tests, stdlib unittest): TN11 return verifier (return_check.py) and TN22
+Status: two tools built and tested (9 tests, stdlib unittest; WO-X33 adversarial runs: GPT 25 of its 26
+dispatchtools probes now CORRECT, Indus all 21 A-B cases but B1; the misses left are reworded old claims, outside
+text matching): TN11 return verifier (return_check.py) and TN22
 correction impact scanner (stale_scan.py). Run against the real WO-X27, WO-X30 and WO-X31 returns (STRUCTURE_OK) and
 the JinnZ2 tree (no current stale line for the corrections tested). Not established: use by another family; both
 check FORM and TEXT, not truth or meaning. PROPOSED until a second family has used them.

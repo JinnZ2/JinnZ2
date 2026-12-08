@@ -13,7 +13,12 @@ layers the reading added that the source does not carry:
 A flagged word is UNSUPPORTED unless the source itself uses it. Also lists glossary terms present in the source with
 their technical reading (projects/core/field_glossary.sh), and hedged labels ("maybe", "?", "I think") so a reader
 keeps the label UNKNOWN (voice marker R7).
-It is a word-level screen, not a reader: it misses a layer added without these words, and flags a word used in a
+GPT WO-X33 (adversarial run) tightened it: a source word under negation ("not angry") is not support; "fault"
+counts as moral only as blame ("at fault", "her fault"), not the geological or electrical term; more hedge forms
+("I'd say", "roughly", "if I recall", "about" before a number) and hedges attach on both sides inside their clause,
+so "roughly 75" -> 75 and "Almeda village maybe" -> Almeda, village; the open-marker check reads the label's own
+sentence, not a 40-character window; a label called "confirmed" there is promoted whatever else the line says.
+Still a word-level screen, not a reader: it misses a layer added without these words, and flags a word used in a
 technical sense (both kinds of miss expected). A flag is a question for the reader, not a verdict.
 
 usage:
@@ -28,19 +33,24 @@ import re
 import sys
 
 LAYERS = {
-    "identity": ["kind of person", "type of person", "personality", "she is a", "he is a", "they are a",
+    "identity": ["kind of person", "type of person", "personality", "she is a person", "he is a person",
+                 "she is someone", "he is someone", "they are someone",
                  "her nature", "his nature", "by temperament"],
     "emotion": ["frustrated", "frustration", "angry", "anger", "upset", "anxious", "anxiety", "distressed",
                 "distress", "resentful", "resentment", "bitter", "annoyed", "overwhelmed", "scared", "afraid",
-                "defensive", "emotional", "venting", "complaining", "complaint"],
+                "defensive", "emotional", "venting", "complaining"],
     "motive": ["wants to", "trying to", "in order to prove", "because she feels", "because he feels",
                "seeking validation", "agenda", "to get attention", "her motive", "his motive"],
-    "moral": ["blame", "fault", "privileged", "condescending", "callous", "irresponsible", "lazy", "selfish",
+    "moral": ["blame", "at fault", "her fault", "his fault", "their fault", "your fault", "my fault", "fault of",
+              "privileged", "condescending", "callous", "irresponsible", "lazy", "selfish",
               "ignorant", "arrogant", "judgmental", "accusation", "accusing", "disrespect"],
     "health": ["symptom", "diagnosis", "disorder", "medical attention", "see a doctor", "health condition",
                "health issue", "seek help", "mental health", "medication"],
 }
-HEDGES = re.compile(r"\b(maybe|perhaps|i think|i guess|probably|something|or so|around)\b|\?", re.I)
+HEDGES = re.compile(r"\b(maybe|perhaps|i think|i guess|i'd say|i would say|probably|something|or so|around|roughly|"
+                    r"approximately|about(?=\s+\d)|if i recall|if i remember(?: right)?|i believe|not sure|"
+                    r"could be|kind of|sort of|-ish)\b|\?", re.I)
+NEGATED = re.compile(r"\b(not|never|no|wasn't|isn't|weren't|aren't|didn't|without)\s+(\w+\s+){0,2}$", re.I)
 GLOSSARY = {
     "sheltered": "physical condition of the work site (heated, lit, dry, out of the wind, help nearby)",
     "exposed": "position inside the weather / outside shelter",
@@ -59,13 +69,40 @@ GLOSSARY = {
 }
 
 
-def _has(text, phrase):
-    return re.search(r"(?<![a-z])" + re.escape(phrase) + r"(?![a-z])", text) is not None
+# the word in its technical sense when the next word is one of these (Indus WO-X33 C3 / C4)
+TECHNICAL_NEXT = {"defensive": {"driving", "driver", "position", "line", "posture", "perimeter", "stance"},
+                  "bitter": {"cold", "wind", "winds", "end", "taste"},
+                  "anxious": set(), "emotional": set()}
+
+
+def _has(text, phrase, affirmed=False):
+    """Phrase present; with affirmed=True only an occurrence not under negation counts (GPT WO-X33 C13).
+    An occurrence in a listed technical sense ("defensive driving", "bitter cold") does not count."""
+    for m in re.finditer(r"(?<![a-z])" + re.escape(phrase) + r"(?![a-z])", text):
+        nxt = re.match(r"\s+([a-z]+)", text[m.end():])
+        if nxt and nxt.group(1) in TECHNICAL_NEXT.get(phrase, ()):
+            continue
+        if not affirmed or not NEGATED.search(text[max(0, m.start() - 40): m.start()]):
+            return True
+    return False
 
 
 STOP = {"near", "with", "that", "this", "from", "into", "onto", "over", "just", "then", "there", "their", "what",
-        "maybe", "perhaps", "think", "guess", "probably", "something", "around", "going", "about", "were", "have"}
-KEEPS_OPEN = re.compile(r"unknown|candidate|unconfirmed|possibly|maybe|perhaps|\?|or |which", re.I)
+        "maybe", "perhaps", "think", "guess", "probably", "something", "around", "going", "about", "were", "have",
+        "north", "south", "east", "west", "northeast", "northwest", "southeast", "southwest", "past", "toward",
+        "towards", "roughly", "approximately", "recall", "remember", "right", "believe", "would", "could", "kind",
+        "sort", "sure", "the", "was", "it", "is", "say", "i'd", "of", "at", "in", "on", "by", "a", "an", "and"}
+KEEPS_OPEN = re.compile(r"unknown|candidate|unconfirmed|possibly|possible|maybe|perhaps|\?|\bor\b|which|"
+                        r"\bopen\b", re.I)
+PROMOTES = re.compile(r"\bconfirmed\b|\bdefinitely\b|\bcertainly\b|\bexactly\b", re.I)
+CLAUSE = re.compile(r"[,;.!?\n]")
+TOKEN = re.compile(r"[A-Za-z0-9][A-Za-z0-9'-]*")
+
+
+def _sentence(text, start, end):
+    lo = max((m.end() for m in re.finditer(r"[.!?\n]\s", text[:start])), default=0)
+    m = re.search(r"[.!?](\s|$)|\n", text[end:])
+    return text[lo: end + (m.start() + 1 if m else len(text))]
 
 
 def promoted_labels(source, reading, window=40, span=1):
@@ -75,17 +112,33 @@ def promoted_labels(source, reading, window=40, span=1):
     labels and are not flagged."""
     out, seen = [], set()
     for m in HEDGES.finditer(source):
-        before = re.findall(r"[A-Za-z][A-Za-z'-]{3,}", source[max(0, m.start() - 60): m.start()])
-        labels = [w for w in before if w.lower() not in STOP][-span:]
-        hedge_sent = source[max(0, m.start() - 60): m.end()].strip()
+        # the hedge's clause on each side (GPT WO-X33: "Almeda, I'd say", "Roughly 75 mph")
+        left = source[: m.start()]
+        cut = max((c.end() for c in CLAUSE.finditer(left)), default=0)
+        left_clause = left[cut:]
+        if not left_clause.strip():                       # "Almeda, I'd say." -> the clause before the comma
+            prev = left[:cut].rstrip(" ,;")
+            cut2 = max((c.end() for c in CLAUSE.finditer(prev)), default=0)
+            left_clause = prev[cut2:]
+        right = source[m.end():]
+        c = CLAUSE.search(right)
+        right_clause = right[: c.start()] if c else right
+        before = []                                       # adjacent words just before the hedge, up to 2; a
+        for w in reversed(TOKEN.findall(left_clause)):    # stop word ends the run ("94 near almeda" -> almeda)
+            if w.lower() in STOP or len(w) < 2 or len(before) >= max(span, 2):
+                break
+            before.insert(0, w)
+        after = [w for w in TOKEN.findall(right_clause) if w.lower() not in STOP and len(w) > 1][:1]
+        labels = before + after
+        hedge_sent = source[max(0, m.start() - 60): m.end() + 20].strip()
         for w in labels:
             lw = w.lower()
             if lw in seen:
                 continue
             seen.add(lw)
-            for r in re.finditer(r"(?<![a-z])" + re.escape(lw) + r"(?![a-z])", reading.lower()):
-                near = reading[max(0, r.start() - window): r.end() + window]
-                if not KEEPS_OPEN.search(near):
+            for r in re.finditer(r"(?<![a-z0-9])" + re.escape(lw) + r"(?![a-z0-9])", reading.lower()):
+                near = _sentence(reading, r.start(), r.end())
+                if PROMOTES.search(near) or not KEEPS_OPEN.search(near):
                     out.append({"label": w, "hedged_in_source": hedge_sent[-80:],
                                 "in_reading": near.strip(), "state": "LABEL_PROMOTED"})
                     break
@@ -99,7 +152,7 @@ def precheck(source, reading):
         for w in words:
             if _has(r, w):
                 added.append({"layer": layer, "word": w,
-                              "state": "IN_SOURCE" if _has(s, w) else "UNSUPPORTED"})
+                              "state": "IN_SOURCE" if _has(s, w, affirmed=True) else "UNSUPPORTED"})
     terms = [{"term": t, "technical": d} for t, d in GLOSSARY.items() if _has(s, t)]
     hedged = []
     for sent in re.split(r"(?<=[.!?\n])\s+|,\s*", source):

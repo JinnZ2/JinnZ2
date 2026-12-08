@@ -76,5 +76,81 @@ class StaleScan(unittest.TestCase):
         self.assertEqual(states[(os.path.join("returns", "r.md"), 1)], "CURRENT")  # not the records dir
 
 
+class GptWoX33(unittest.TestCase):
+    """Regression cases from GPT's WO-X33 adversarial run (66 probes), fixtures rebuilt here."""
+    def setUp(self):
+        self.d = tempfile.mkdtemp()
+
+    def _z(self, members, sums):
+        p = os.path.join(self.d, f"z{len(os.listdir(self.d))}.zip")
+        with zipfile.ZipFile(p, "w") as z:
+            for n, b in members:
+                z.writestr(n, b)
+            z.writestr("SHA256SUMS", sums)
+        return rc.check(p, "WO-X99")
+
+    def _h(self, b):
+        return hashlib.sha256(b.encode()).hexdigest()
+
+    def test_unlisted_bad_line_drive_dup_mixed_undated(self):
+        ret = SIG + "ok\n"
+        kinds = lambda r: {x.split()[0] for x in r["problems"]}
+        self.assertIn("NOT_LISTED", kinds(self._z([("return.md", ret), ("x.bin", "B")], f"{self._h(ret)}  return.md\n")))
+        self.assertIn("BAD_HASH_LINE", kinds(self._z([("return.md", ret)], f"{self._h(ret)}  return.md\nzz  junk\n")))
+        self.assertIn("UNSAFE_PATH", kinds(self._z([("return.md", ret), ("C:/x.txt", SIG)], f"{self._h(ret)}  return.md\n")))
+        other = "written by: Someone (Other) · WO-X99 · 2026-12-07\n"
+        self.assertIn("MIXED_SIGNERS", kinds(self._z([("return.md", ret), ("a.txt", other)],
+                                                     f"{self._h(ret)}  return.md\n{self._h(other)}  a.txt\n")))
+        undated = "quoted: written by: Someone (Other) · WO-X99\n"
+        self.assertIn("UNSIGNED", kinds(self._z([("return.md", ret), ("a.txt", undated)],
+                                               f"{self._h(ret)}  return.md\n{self._h(undated)}  a.txt\n")))
+        late = "x" * 5000 + "\n" + SIG
+        self.assertEqual(self._z([("return.md", ret), ("a.csv", late)],
+                                 f"{self._h(ret)}  return.md\n{self._h(late)}  a.csv\n")["state"], "STRUCTURE_OK")
+
+    def test_pin_needs_its_repo_line_and_full_agreement(self):
+        p = os.path.join(self.d, "pin.zip")
+        ret = SIG + "heads Other=1234567fffffffffffffffffffffffffffffffff\n"
+        _zip(p, {"return.md": ret})
+        r = rc.check(p, "WO-X99", {"JinnZ2": "1234567000000000000000000000000000000000"})
+        self.assertEqual(r["state"], "PROBLEMS")
+
+    def test_stale_split_negated_unreadable_prefix(self):
+        d = tempfile.mkdtemp()
+        old = "Heat loss is zero"
+        os.makedirs(os.path.join(d, "dispatch", "returns_live"))
+        files = {"split.md": "Heat loss is\nzero\n", "neg.md": "Heat loss is zero; not wrong.\n",
+                 "inv.md": "Heat loss is zero; wrong address on the invoice.\n",
+                 os.path.join("dispatch", "returns_live", "r.md"): "Heat loss is zero\n",
+                 "ok.md": "Heat loss is zero (WRONG, corrected 2026-12-07)\n"}
+        for n, b in files.items():
+            open(os.path.join(d, n), "w").write(b)
+        open(os.path.join(d, "bad.md"), "wb").write(b"\xff\xfe\x00\xd8\x00")   # undecodable
+        unread = []
+        st = {h["file"]: h["state"] for h in ss.scan(d, [old], unread=unread)}
+        self.assertEqual(st["split.md"], "CURRENT")
+        self.assertEqual(st["neg.md"], "CURRENT")
+        self.assertEqual(st["inv.md"], "CURRENT")
+        self.assertEqual(st[os.path.join("dispatch", "returns_live", "r.md")], "CURRENT")
+        self.assertEqual(st["ok.md"], "MARKED")
+        self.assertEqual(unread, ["bad.md"])
+
+
+class IndusWoX33(unittest.TestCase):
+    def test_sh_backslash_carried_json_sig_unsignable(self):
+        d = tempfile.mkdtemp(); p = os.path.join(d, "i.zip")
+        tool = "# written by: Claude (claude-opus-5-5) · TN11 build · 2026-12-07\nprint(1)\n"
+        js = '{\n "_signature": "written by: Kimi (kimi-k3) · WO-X99 · 2026-12-07",\n "a": 1\n}\n'
+        _zip(p, {"return.md": SIG + "ok\n", "tools/return_check.py": tool, "q.json": js, "e.json": "[]"})
+        r = rc.check(p, "WO-X99")
+        self.assertEqual(r["state"], "STRUCTURE_OK", r["problems"])
+        self.assertTrue(any(n.startswith("CARRIED") for n in r["notes"]))
+        self.assertTrue(any(n.startswith("UNSIGNABLE") for n in r["notes"]))
+        p2 = os.path.join(d, "j.zip"); _zip(p2, {"return.md": SIG + "ok\n", "run.sh": "echo hi\n",
+                                               "..\\..\\evil.txt": SIG})
+        kinds = {x.split()[0] for x in rc.check(p2, "WO-X99")["problems"]}
+        self.assertTrue({"UNSIGNED", "UNSAFE_PATH"} <= kinds)
+
+
 if __name__ == "__main__":
     unittest.main()

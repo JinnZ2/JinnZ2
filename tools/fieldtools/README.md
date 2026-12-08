@@ -1,4 +1,6 @@
-Status: three tools built and tested (16 tests, stdlib unittest): TN3 field-case intake with TN6 structure read-back
+Status: three tools built and tested (23 tests, stdlib unittest; WO-X33 adversarial runs: GPT 38 of its 40
+fieldtools probes now CORRECT (E08 by GPT's own whitespace recheck); the 2 left, implicit emotion / motive with no
+lexicon word, are outside a word-level screen's scope; Indus C-E all but C1 (same class) and D2 (families disagree)): TN3 field-case intake with TN6 structure read-back
 (field_case.py), TN1 date candidate with REJECTED state and the pattern record (date_candidate.py), and TN24 semantic
 pre-check (precheck.py). Not established: use in the field by the owner; the
 date finder ranks events supplied to it and parses GHCN by_station CSV, but does not fetch NWS or DOT records

@@ -28,6 +28,15 @@ Inputs (JSON):
           rejected_by: "owner ..." -> state REJECTED, kept, sorted after the open ones; UNKNOWN or empty is ignored;
           any other value is kept as a claim (rejection_claimed_by), not applied. Duplicate ids are an error
 
+GPT WO-X33 (adversarial run) tightened it: a lead (top_open) needs a positive score and no tie, else UNKNOWN with
+the reason; an empty query leads nothing; "same event across parts" needs every part to have a lead; ids and part
+names must be present and unique (controlled error, exit 2); only "owner" alone or followed by "(", "," or
+"voice" / "written" applies a rejection ("ownership committee", "owner's friend" do not); tags and text are Unicode-normalized; a
+negated consequence ("no pipes froze") and a text that only echoes the query do not match; a top row whose text
+carries every query word leads nothing (SELF_MATCH_SUSPECT, Indus WO-X33 D6); a malformed date is kept unscored on
+time (Indus D3); a feature written as
+"UNKNOWN" is read as unknown, not a crash.
+
 usage:
   python3 date_candidate.py rank QUERY.json EVENTS.json
   python3 date_candidate.py pattern PATTERN.json EVENTS.json   each part ranked on its own, linked POSSIBLY_SAME
@@ -37,10 +46,25 @@ import csv
 import gzip
 import io
 import json
+import re
 import sys
+import unicodedata
 from datetime import date, timedelta
 
 UNKNOWN = "UNKNOWN"
+OWNER_FORM = re.compile(r"^owner(\s*$|\s*[(,]|\s+(voice|written)\b)")   # "owner", "owner (voice 16:26)"
+NEG = re.compile(r"\b(no|not|never|without|didn't|did not|wasn't|weren't)\s+(\w+\s+){0,2}$")
+
+
+def _n(t):
+    """NFC + casefold: 'CAFÉ' and 'Café' (any composition) are one tag (GPT WO-X33 D06)."""
+    return unicodedata.normalize("NFC", str(t)).casefold()
+
+
+def _query_empty(q):
+    c = q.get("conditions", {}) or {}
+    return not (any(v not in (None, [], "") for v in c.values()) or q.get("place_tags")
+                or q.get("consequence_terms") or q.get("time_hint_days_ago") is not None)
 
 
 def _d(s):
@@ -50,7 +74,8 @@ def _d(s):
 def score(query, ev):
     """Returns (score, matched, mismatched, unknown, notes). Higher score = better. Nothing is filtered out."""
     c = query.get("conditions", {})
-    f = ev.get("features", {}) or {}
+    f = {k: (None if isinstance(v, str) and v.strip().upper() == UNKNOWN else v)
+         for k, v in (ev.get("features", {}) or {}).items()}        # "UNKNOWN" written out = unknown (F01)
     matched, mismatched, unknown, notes = [], [], [], []
     s = 0.0
 
@@ -87,24 +112,38 @@ def score(query, ev):
     if c.get("road"):
         v = f.get("road")
         cond("road", None if v is None else any(r in v for r in c["road"]), 2)
-    tags = set(t.lower() for t in query.get("place_tags", []))
+    tags = set(_n(t) for t in query.get("place_tags", []))
     if tags:
-        etags = set(t.lower() for t in ev.get("place_tags", []))
+        etags = set(_n(t) for t in ev.get("place_tags", []))
         cond("place", None if not etags else bool(tags & etags), 3)
-    text = (ev.get("text") or "").lower()
-    for term in query.get("consequence_terms", []):
+    text = _n(ev.get("text") or "")
+    terms = [_n(t) for t in query.get("consequence_terms", [])]
+    echo = bool(text) and re.sub(r"[\W_]+", " ", text).strip() in {re.sub(r"[\W_]+", " ", t).strip() for t in terms}
+    for term in terms:
+        hits = [m.start() for m in re.finditer(re.escape(term), text)] if text else []
+        affirmed = [h for h in hits if not NEG.search(text[max(0, h - 40): h])]
         if not text:
             unknown.append(f"consequence:{term}")
-        elif term.lower() in text:
+        elif echo:
+            notes.append(f"consequence '{term}': the text only repeats the query; an echo is not corroboration")
+        elif hits and not affirmed:
+            mismatched.append(f"consequence:{term} (negated in the text)")
+        elif affirmed:
             matched.append(f"consequence:{term}")
             s += 3
         else:
             notes.append(f"consequence '{term}' not in this source's text (absence in a text is not a mismatch)")
     # time hint: scored, never a filter
     hint = query.get("time_hint_days_ago")
-    if hint is not None and ev.get("date_start"):
+    try:
+        start = _d(ev["date_start"]) if hint is not None and ev.get("date_start") else None
+    except (ValueError, TypeError):           # Indus WO-X33 D3: "2025-13-01" stopped the whole ranking
+        start = None
+        unknown.append("date")
+        notes.append(f"date_start {ev.get('date_start')!r} is not a date: kept, not scored on time")
+    if start is not None:
         as_of = _d(query.get("as_of", date.today().isoformat()))
-        ago = (as_of - _d(ev["date_start"])).days
+        ago = (as_of - start).days
         tol = query.get("time_tolerance_days", 365)
         off = abs(ago - hint)
         if tol <= 0:                            # zero tolerance: exact day only (GPT WO-X28 C: crashed before)
@@ -112,6 +151,10 @@ def score(query, ev):
         else:
             s += max(0.0, 1.0 - off / tol)      # at most +1: weaker than any one condition
         notes.append(f"{ago} days before as_of vs hint {hint} (off {off}; scored, not filtered)")
+    words = [_n(t) for t in query.get("place_tags", [])] + terms + [_n(x) for x in c.get("sequence") or []]
+    if text and len(words) >= 2 and all(w in text for w in words):
+        notes.append("SELF_MATCH_SUSPECT: this text carries every query word; check it is not the case's own note "
+                     "filed as an event (Indus WO-X33 D6)")
     return round(s, 2), matched, mismatched, unknown, notes
 
 
@@ -120,13 +163,16 @@ def _owner_rejection(ev):
     rb = ev.get("rejected_by")
     if rb is None or not str(rb).strip() or str(rb).strip().upper() == UNKNOWN:
         return None
-    return "OWNER" if str(rb).strip().lower().startswith("owner") else "OTHER"
+    return "OWNER" if OWNER_FORM.match(str(rb).strip().lower()) else "OTHER"
 
 
 def rank(query, events):
     """Rows in order: open CANDIDATE rows by score, then REJECTED rows. rows[0] is the top NON-REJECTED row,
     not necessarily the top score (Indus WO-X28 C)."""
     ids = [ev.get("id") for ev in events]
+    blank = [i for i, x in enumerate(ids) if x is None or not str(x).strip()]
+    if blank:
+        raise ValueError(f"events without an id at positions {blank}")
     dup = sorted({i for i in ids if ids.count(i) > 1}, key=str)
     if dup:
         raise ValueError(f"duplicate event ids: {dup}")
@@ -154,20 +200,44 @@ def rank(query, events):
     return rows
 
 
+def lead(query, rows):
+    """The top open row leads only with a positive score and no tie; else (UNKNOWN, reason)."""
+    if _query_empty(query):
+        return UNKNOWN, "EMPTY_QUERY"
+    open_ = [r for r in rows if r["state"] == "CANDIDATE"]
+    if not open_:
+        return UNKNOWN, "NO_OPEN_CANDIDATE"
+    if open_[0]["score"] <= 0:
+        return UNKNOWN, "NO_POSITIVE_SUPPORT"
+    if len(open_) > 1 and open_[1]["score"] == open_[0]["score"]:
+        return UNKNOWN, "TIE"
+    if any(n.startswith("SELF_MATCH_SUSPECT") for n in open_[0]["notes"]):
+        return UNKNOWN, "SELF_MATCH_SUSPECT"
+    return open_[0]["id"], "LEADS"
+
+
 # --- pattern record (TN1 / TN3; owner 2026-12-07 18:39: one account can carry a PATTERN of recurring events) ---------
 def rank_pattern(pattern, events):
     """Each part of the account is ranked on its own against the same events; nothing is merged and no single date
     is forced. Output links the parts' candidates as POSSIBLY_SAME; the owner decides."""
     parts = []
+    names = [p.get("name") for p in pattern.get("parts", [])]
+    bad = sorted({str(n) for n in names if n is None or not str(n).strip() or names.count(n) > 1})
+    if bad:
+        raise ValueError(f"part names must be present and unique: {bad}")
     for part in pattern.get("parts", []):
-        rows = rank(part.get("query", {}), events)
-        parts.append({"name": part.get("name", UNKNOWN), "owner_words": part.get("owner_words", UNKNOWN),
-                      "candidates": rows,
-                      "top_open": next((r["id"] for r in rows if r["state"] == "CANDIDATE"), UNKNOWN)})
+        q = part.get("query", {})
+        rows = rank(q, events)
+        top, why = lead(q, rows)
+        parts.append({"name": part["name"], "owner_words": part.get("owner_words", UNKNOWN),
+                      "candidates": rows, "top_open": top, "lead_state": why})
     tops = {p["name"]: p["top_open"] for p in parts}
+    vals = set(tops.values())
+    same = ("ONE_CANDIDATE_LEADS_ALL_PARTS" if len(parts) >= 2 and len(vals) == 1 and UNKNOWN not in vals
+            else UNKNOWN)
     return {"pattern": pattern.get("id", UNKNOWN), "place": pattern.get("place", UNKNOWN),
             "parts": parts, "top_open_per_part": tops,
-            "same_event_across_parts": "UNKNOWN" if len(set(tops.values())) > 1 else "ONE_CANDIDATE_LEADS_ALL_PARTS",
+            "same_event_across_parts": same,
             "link": "POSSIBLY_SAME", "single_date_forced": False, "state": "PATTERN"}
 
 
@@ -220,15 +290,25 @@ def cold_spells(obs, tmax_f, days_min, start, end):
 def main(argv):
     if len(argv) >= 4 and argv[1] == "rank":
         q, ev = json.load(open(argv[2])), json.load(open(argv[3]))
-        rows = rank(q, ev)
-        print(json.dumps({"query": q, "candidates": rows or UNKNOWN,
+        try:
+            rows = rank(q, ev)
+        except ValueError as e:
+            print(f"input error: {e}")
+            return 2
+        top, why = lead(q, rows)
+        print(json.dumps({"query": q, "lead": top, "lead_state": why, "candidates": rows or UNKNOWN,
                           "rule": "ranked set; the owner confirms; a record date never overwrites her account"},
                          indent=1))
         return 0
     if len(argv) >= 4 and argv[1] == "pattern":
         with open(argv[2]) as f2, open(argv[3]) as f3:
             pat, ev = json.load(f2), json.load(f3)
-        print(json.dumps(rank_pattern(pat, ev), indent=1))
+        try:
+            out = rank_pattern(pat, ev)
+        except ValueError as e:
+            print(f"input error: {e}")
+            return 2
+        print(json.dumps(out, indent=1))
         return 0
     if len(argv) >= 3 and argv[1] == "ghcn-spells":
         args = dict(zip(argv[3::2], argv[4::2]))

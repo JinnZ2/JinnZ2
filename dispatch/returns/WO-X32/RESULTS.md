@@ -20,7 +20,7 @@ E  pain line added to FIELD_HEADER.txt; MPQ "patients changed it" re-scoped to t
 verified   16 + 5 tests; TN11 exit codes usable; TN11 caught Indus's own defect: WO-X27_SarvamIndus.zip PROBLEMS,
            UNSIGNED wo_x27_A_rows.csv (Indus: "mine to fix, not the tool's"); Indus's other four zips STRUCTURE_OK
 fixed 1    TN22 skipped dispatch/returns/ and so certified clean while WO-X26/RESULTS.md line 22 still carried
-           "70-82 are gusts" unmarked. Now the whole tree is read; filed returns are RECORD (kept as filed), RESULTS.md
+           "70-82 are gusts" (the old line, found wrong) unmarked. Now the whole tree is read; filed returns are RECORD (kept as filed), RESULTS.md
            lines are CURRENT; WO-X26 and WO-X27 RESULTS lines marked SUPERSEDED / found wrong
 fixed 2    TN22 markers lacked "stale" (four of nine hits were the tool reading itself): "stale", "found wrong",
            "old line", "no longer" added; the scanner skips its own source and fixtures
