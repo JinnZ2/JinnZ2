@@ -232,7 +232,13 @@
    "against_2026-05-27": "moving SOUTHEAST at 25 mph: CONFLICTS",
    "speed": "her '75 or 70 something' vs 45 mph (corridor warning) and 55-60 mph (the line upstream): open; radar SKNT in WO-X27 A"
   },
-  "standing_2026-12-07_18:07": "2026-05-17 fits: direction, weekday, commits, place, origin. Conflicts: light. 2026-05-27 fits: light, place. Conflicts: direction, weekday, commits. Both CANDIDATE until WO-X27 radar rows and the owner"
+  "standing_2026-12-07_18:07": "2026-05-17 fits: direction, weekday, commits, place, origin. Conflicts: light. 2026-05-27 fits: light, place. Conflicts: direction, weekday, commits. Both CANDIDATE until WO-X27 radar rows and the owner | 18:09: owner agrees with this reading; warnings mostly after the event",
+  "warnings_after": {
+   "owner": "'That sounds correct. Wish I had Gemini logs because much of the warnings came after the really exciting event' (voice 2026-12-07 18:09), replying to the standing table and the two radar outcomes for 2026-05-17",
+   "reading": "the crossing (near sunset) came first; most warnings reached her later, while parked. On 2026-05-17 that reading needs an unwarned storm over the corridor near sunset and the 11:29 PM warning arriving after it [DERIVED]: the light conflict becomes a question for the radar, not a contradiction",
+   "not": "not a confirmation of the date; state stays CANDIDATE",
+   "alert_time_records_left": "Gemini: deleted. Phone: WeatherWise app history (UNKNOWN whether kept). Area: IPAWS archive and NWS product times (WO-X27 C). Radar: WO-X27 A"
+  }
  },
  "readback": {
   "marked_by": "UNKNOWN",
