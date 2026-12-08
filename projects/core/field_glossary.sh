@@ -55,6 +55,9 @@ NOT_THIS[underpaid]="A grievance or a complaint."
 FIELD_MEANING[abandon]="A procedure (abandon in place, abandon ship): leave equipment or a position by plan (owner: meant exactly so)."
 NOT_THIS[abandon]="Desertion."
 
+FIELD_MEANING[abandoned]="A state: nobody else is there; nothing is coming to save the vehicle or the person still there; nobody to get that person out of the vicinity right away. No emotional content (owner, 2026-12-07 21:46)."
+NOT_THIS[abandoned]="Deserted, betrayed or neglected by someone: the Western emotional / moral reading."
+
 FIELD_MEANING[expectant]="Triage category for allocating care under limited resources."
 NOT_THIS[expectant]="Giving up on a person."
 
