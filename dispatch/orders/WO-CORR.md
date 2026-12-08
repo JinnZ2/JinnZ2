@@ -94,3 +94,21 @@ step D:      a-d
 new:         anything outside the steps
 not checked: what this return did not look at
 ```
+
+## Addendum 1 (2026-12-08 13:05, before any return; owner voice: "Yes, please", "look in our past conversations")
+
+```text
+more data   ai-human-audit-protocol experiments/agent-correspondence/ (merged after #24):
+            QUEUE_VS_GIT_JinnZ2_2a0f1eba03e6.txt  QUEUE.md (the human log) vs git: the file comes before the log
+                                                   line in 18 of 20 orders; 86 orders never logged; every QUEUE
+                                                   line and commit is Claude's though the file names Muse keeper
+            events_Simulators_*.jsonl, events_Living-Intelligence-Database_*.jsonl,
+            events_Mathematic-economics_*.jsonl     (extract.py --any; Simulators = 104 WORK_ORDER files,
+                                                   one-builder shape, Aug-Dec 2026)
+            HISTORY_FAILURES.md                     13 failure classes from past conversations (H01-H13)
+            heads: ai-human-audit-protocol main after #24 merges (state the SHA you read)
+add to A    replay your design against H01-H13 too: which would it have caught, which not
+add to B    method-layer experimental/instrument-dispatch/ (PR #50, branch, unmerged): correspondence matrix,
+            dispatcher, shared envelope; read it as prior art. Compare, do not rebuild.
+add to D    e  which of H01-H13 have you caused, or seen another family cause? (one line each)
+```
