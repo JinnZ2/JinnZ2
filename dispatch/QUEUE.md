@@ -382,3 +382,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-07 21:18 (Claude): WO-X34-AISHA (lived names vs official records: categories, communities, AI failure, rule) sent as plain text
 - 2026-12-07 21:22 (Claude): two-maps registry opened (projects/core/two_maps): lived names vs official records, 6 entries; WO-X34-AISHA feeds it
 - 2026-12-07 21:55 (Claude): WO-X35 (third-family re-run of the WO-X33 fixes, chained tests, firms_fetch.py vs FIRMS docs, US-2 second bridge / Willis + Holloway roads / June fire name) to Kimi or Grok
+- 2026-12-07 22:02 (Claude): WO-X35 Grok return filed: A (GPT fixtures) MATCH 66/66; B C D not run; E shallow NONE_FOUND; order stays OPEN for Kimi
