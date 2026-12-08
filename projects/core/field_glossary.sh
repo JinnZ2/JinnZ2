@@ -37,6 +37,9 @@ NOT_THIS[sheltered]="A social judgement or a condescending remark about the peop
 FIELD_MEANING[authorities]="'Authorities said it couldn't happen': they did not know, and it happened; so it must be documented, and the one who saw it becomes the authority who records it (owner)."
 NOT_THIS[authorities]="Distrust or resentment of authorities."
 
+FIELD_MEANING[cant]="'I can't': a statement of physics: something cannot happen right now (the truck cannot fit there without damaging everything around) (owner)."
+NOT_THIS[cant]="Frustration, reluctance or a complaint."
+
 lookup() {
     local term
     term=$(echo "$1" | tr '[:upper:]' '[:lower:]')
