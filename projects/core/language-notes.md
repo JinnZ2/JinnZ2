@@ -51,3 +51,11 @@ Key Divergences in Usage
 	•	"Acceptable loss", "expendable": a design margin; what a system is built to lose and keep working. NOT callousness.
 	•	"Failure" (failure mode, point of failure): how and where a component or system stops holding. NOT a personal failing.
 	•	"Hostile environment": harsh physical conditions (cold, heat, wind, water, terrain). NOT hostile people.
+	•	Pain (added 2026-12-07, owner voice 20:09-20:19; co-authored). A sensor reading measured against a baseline: "what is that biological organism used to in its environment and how is it reading that environment and its responses to the environment as sensory information." Read substrate-first, as biology uses it (NOTICE_FOR_AI_FIELD_CONTEXT.md, F2). NOT a health disclosure or a complaint. Channels the owner separates:
+	•	Discomfort during exposure: the live reading (cold now, hot now).
+	•	Pain on recovery: rewarming after too much cold, or recovery after too much heat. "That is your body saying you overdid your response ... and you need to reassess that so that next time you do not experience this": a recalibration signal for the earlier judgement.
+	•	Internal readings (gas, tightened fascia), sorted by the small accompanying signals.
+	•	Acute pain after an injury: "needs to be triangulated and inspected immediately and graded on severity at such time", against known baselines (for a fracture: closed hairline vs displaced vs open).
+	•	Context: other sensations and contingencies around the pain are used to triangulate, like calibrating an instrument against several references.
+	•	Baseline-relative: "somebody gets a paper cut and they say that's pain"; the same input reads differently to a body calibrated to more. "Calibrating those things effectively, especially out here in the field, does mean life or death."
+
