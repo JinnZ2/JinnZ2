@@ -155,7 +155,7 @@
   ],
   "found_by": "Claude, web search 2026-12-07; ARX products before 6:25 PM and the warning covering the photo's place: UNKNOWN",
   "note": "ARX's 2026 event-summary page lists June 17, not June 19 (Kimi WO-X26 'new'); the two dates are different events or a page gap: UNKNOWN",
-  "settle_by": "photo location (info panel); ARX warnings 2026-06-19 16:00-21:00 CDT in full; radar rows near the photo's place at 23:58Z"
+  "settle_by": "the road and nearest town from the owner; ARX warnings 2026-06-19 16:00-21:00 CDT in full; radar rows near the photo's place at 23:58Z"
  },
  "readback": {
   "marked_by": "UNKNOWN",
@@ -166,6 +166,6 @@
   "held_by": "owner",
   "in_repo": "no (metadata only; the image stays with the owner)",
   "time": "2026-06-19 18:58",
-  "location": "UNKNOWN"
+  "location": "UNKNOWN: the info panel shows only 'June 19 18:58', no map (owner, voice 2026-12-07 18:16); location was not recorded with the photo"
  }
 }
