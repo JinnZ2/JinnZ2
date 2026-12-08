@@ -413,3 +413,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-08 22:40 (Claude): AGENT_ROUTINE S7 delivery shape (announce any delivery change first; touches vs glances), owner voice 16:09.
 - 2026-12-08 22:50 (Claude): WO-DSID results: DeepSeek takes the name it is addressed by (Manus 3/3); V2 did not reproduce the WO-NEXT misread (0/3). RESULTS.md.
 - 2026-12-08 22:55 (Claude): AGENT_ROUTINE S8 addressing (owner yes, voice 16:17). Owner's carry-over reading added to WO-DSID RESULTS.
+- 2026-12-08 23:05 (Claude): G10 report-only check in tools/agent_preflight.py (selftest 19/19; two mutations caught). PR left open for the owner (G9).
