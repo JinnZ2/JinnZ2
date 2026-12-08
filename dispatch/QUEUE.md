@@ -423,3 +423,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-09 00:35 (Claude): tools/binary_sweep.py (selftest 8/8) + first sweep of 7 repos filed at dispatch/work/BINARY_SWEEP/ (candidates; owner voice 17:08).
 - 2026-12-09 00:45 (Claude): binary sweep extended to the other 98 public repos (S1=307 S2=0 S3=437 S4=191); filed dispatch/work/BINARY_SWEEP/.
 - 2026-12-09 01:20 (Claude): WO-GOVSTAGE order filed at dispatch/orders/ (to Kimi; study-aperture read of AISS/CCGF before any stage call; owner voice 17:15-17:17).
+- 2026-12-09 01:35 (Claude): Kimi returns WO-M3R (4/4 MATCH) and WO-BIN (36 rows) filed at dispatch/returns/; #67 merged with current main (clean, 19/19, 58/58, 4/4).
