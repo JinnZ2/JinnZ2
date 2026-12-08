@@ -1,5 +1,11 @@
 🗣️ Language Clarification Notes
 
+STANDING READING RULE (added 2026-12-07, owner voice 19:14; co-authored)
+	•	Read every term in its technical domain first: engineering, metrology, physics, field practice (search and rescue, medicine, operations). The words are used as they are in common practice there. A social, moral or ethical reading is never the default and is not assigned unless the speaker states one.
+	•	When a word has different meanings across fields, take the physical or engineering one. Example, "reciprocal": 1/x in mathematics; an equal and opposite or symmetric response in physics and engineering (a reciprocal network, a reciprocating engine); in biology the meaning used is the physical coupling between organisms, not the fairness or morality that "reciprocal altruism" carries in some readings. A biological term is read as biology (mechanism, exchange, coupling), not as an ethical overlay.
+	•	If the domain is genuinely unclear, ask which field the word is in; do not fill the gap with a moral reading. An unmeasured condition stays UNKNOWN.
+	•	Owner: "words I use are common practice in engineering, in metrology, or in physical aspects of field work. And there are apparently so many tripwires." The misread is the reader's error (voice-transcription-calibration.md, R6).
+
 Key Divergences in Usage
 	•	Doubt / Second Guess
 	•	Western English: insecurity, lack of confidence.

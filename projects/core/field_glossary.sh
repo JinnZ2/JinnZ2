@@ -76,6 +76,9 @@ NOT_THIS[failure]="A personal failing."
 FIELD_MEANING[hostile]="'Hostile environment': harsh physical conditions (cold, heat, wind, water, terrain)."
 NOT_THIS[hostile]="Hostile people."
 
+FIELD_MEANING[reciprocal]="Read in its technical field: 1/x (mathematics); equal and opposite or symmetric response (physics, engineering); physical coupling or exchange between organisms (biology)."
+NOT_THIS[reciprocal]="A fairness or moral claim (the 'reciprocal altruism' overlay)."
+
 lookup() {
     local term
     term=$(echo "$1" | tr '[:upper:]' '[:lower:]')
