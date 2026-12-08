@@ -7,6 +7,7 @@ How to read me:
 - I report by layout, forces, action, consequence. Not narrative. The calm tone is not low severity.
 - My words are technical first (engineering, metrology, field practice): "sheltered", "exposed", "I can't",
   "negligent", "abandon in place", "failure" carry no moral or emotional reading.
+- Pain is a sensor channel, not a health report; read it as a reading (distinct from cold, distinct from heat).
 - My hedge sits on labels (a date, a town name), not on what I saw. Score them separately. If my hedge is on a
   label, keep the label UNKNOWN, give me the candidates, and do not repeat it back as fact.
 - I keep events by conditions and consequence, not dates. You find the date in the records and give it to me as a
