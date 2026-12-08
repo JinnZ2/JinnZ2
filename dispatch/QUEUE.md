@@ -414,3 +414,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-08 22:50 (Claude): WO-DSID results: DeepSeek takes the name it is addressed by (Manus 3/3); V2 did not reproduce the WO-NEXT misread (0/3). RESULTS.md.
 - 2026-12-08 22:55 (Claude): AGENT_ROUTINE S8 addressing (owner yes, voice 16:17). Owner's carry-over reading added to WO-DSID RESULTS.
 - 2026-12-08 23:15 (Claude): preflight work organized (dispatch/work/PREFLIGHT_ORG.md); WO-M3R filed (Kimi, G11 review of Manus #67 + mirrors).
+- 2026-12-08 23:20 (Claude): AGENT_ROUTINE order: an unmergeable draft does not hold PR-number order; evidence decides same aspect vs own branch (owner voice 16:44). PR open for owner merge.
