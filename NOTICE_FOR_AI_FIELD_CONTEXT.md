@@ -34,3 +34,50 @@ instance (PROPOSED) the May 2026 storm chat (tools/fieldtools/examples/tornado_s
          highway" with no exit available, a storm speed taken from another county. Whether a safety reading
          caused them: UNKNOWN; the errors are recorded, the cause is not assigned
 ```
+
+## Tripwire table and the common mechanism (relayed by the owner 2026-12-07 19:26, labelled "Claude has some trip wires ideas": text from another session, carried as relayed)
+
+```text
+term or pattern        common misread                             reading procedure
+sheltered              privileged, ignorant, morally inferior     identify the difference in physical exposure
+totally                unconditional or absolute agreement        identify the dimensions and boundary of agreement
+doubt                  insecurity                                 read as a request for remeasurement
+feeling                emotional state                            check whether it describes sensed relationships
+                                                                  or gradients
+harm                   moral condemnation                         identify the affected substrate and measurable
+                                                                  consequences
+resistance             unwillingness or opposition                first examine the constraint or opposing force
+intelligence           human-like cognition                       identify the functional capacities examined
+tension                interpersonal conflict                     examine incompatibilities between models or frames
+no one is coming       pessimism or isolation                     read as an operational boundary condition
+```
+
+```text
+less obvious tripwires
+T1 structural criticism read as social criticism    a defective mechanism named = an accusation against the people
+                                                    operating it ("sheltered", 2026-12-07)
+T2 differential statement read as identity          what something does under stated conditions turned into what it
+                                                    permanently is; the changing variables are lost
+T3 physical consequence read as moral position      tracing who absorbs a cost does not assign blame; trace the
+                                                    transfer without inventing a culpable party
+T4 observational boundary read as universal claim   complete across the dimensions observed, not across all ("totally")
+T5 repeated examination read as disagreement        returning from another angle adds a measurement; it does not reject
+                                                    the previous answer
+T6 preservation read as endorsement                 keeping a knowledge system, practice, account or competing
+                                                    explanation does not assert every proposition in it
+T7 exploratory construction read as advocacy        building a model to see its consequences is not recommending it
+T8 missing institutional record read as missing     instrument coverage is not the boundary of physical reality
+   physical event                                   (the storm cases: no report, no survey, no warning != no storm)
+
+common mechanism (PROPOSED)
+  physical relationship -> social interpretation -> inferred motive -> judgement
+  each step adds information the original statement may not contain
+
+semantic pre-check (PROPOSED; register TN24)
+  1 what physical or relational variable could this term represent?
+  2 what is its stated boundary?
+  3 did the reader introduce an identity, emotion, motive or moral evaluation?
+  4 is that added information supported?
+  5 can the original statement be kept while its empirical claims are checked on their own?
+```
+
