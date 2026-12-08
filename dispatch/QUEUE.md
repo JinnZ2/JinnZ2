@@ -409,3 +409,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-08 22:10 (Claude): Sakana WO-NEXT part D filed; part D complete, PART_D_COMPARISON.md. Grok WO-COOP filed late (after seal opened). WO-NEXT part B closed with three runners.
 - 2026-12-08 22:15 (Claude): Owner: the 'Claude chat G10' WO-NEXT return is DeepSeek's. Relabelled. DeepSeek part B: MISREAD (took Claude's G10 part, self-reporting as Claude). Part B closed with four.
 - 2026-12-08 22:25 (Claude): WO-DSID opened (owner voice 16:03): does the addressing set DeepSeek's self-name and part? Three arms x 3 runs, relay files dispatch/work/WO-DSID/R1-R9.
+- 2026-12-08 22:30 (Claude): owner ruling on counting touches recorded in WO-NEXT INDEX (Indus need 3).
