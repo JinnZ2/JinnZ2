@@ -31,6 +31,9 @@ NOT_THIS[respect]="Mere politeness or deference."
 FIELD_MEANING[totally]="Holding across every coupled dimension the speaker can currently see at once (not a sum of unlike quantities), with that boundary kept: 'I totally agree' = agreed across all I am observing, silent on what I do not see."
 NOT_THIS[totally]="An intensifier meaning 'very' or 'completely, no exceptions'."
 
+FIELD_MEANING[sheltered]="A physical condition of the work site: heated or cooled, lit, dry, out of the wind, help nearby, as a given (office, home office, hotel room, airliner cabin). Read as physics and systems; the cab in a storm is the unsheltered case."
+NOT_THIS[sheltered]="A social judgement or a condescending remark about the people who work there."
+
 lookup() {
     local term
     term=$(echo "$1" | tr '[:upper:]' '[:lower:]')
