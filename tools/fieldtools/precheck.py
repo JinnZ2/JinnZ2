@@ -60,6 +60,7 @@ GLOSSARY = {
     "underpaid": "hours against pay, a stated fact",
     "fun, fun": "the constraint again; what next",
     "abandon": "a procedure (abandon in place)",
+    "abandoned": "a state: nobody else there, nothing coming to save the vehicle or person (no emotion)",
     "failure": "where and how something stops holding",
     "stress": "load", "fatigue": "wear from repeated load",
     "pain": "a sensor reading against a baseline",
