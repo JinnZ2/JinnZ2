@@ -26,8 +26,11 @@ ROUTING (who gets which part)
           by operator (DeepSeek app), per AGENT_ROUTINE; its own model statement is logged as given. It also
           transcribed the Jais screenshots for WO-COOP, so it is not used for PART A (it has seen that record).
   PART C  COBOL fraction layout: compile and run .............. Indus sandbox (fallback: GPT, then Grok)
-  PART D  hidden-agenda test: design only ..................... GPT and Gemini, separately (sealed by the owner
-                                                                 before either is read; Claude does not design D)
+  PART D  hidden-agenda test: design only ..................... GPT, Gemini and Sakana (Namazu), separately (sealed by the owner
+                                                                 before any is read; Claude does not design D)
+          Sakana note: no cloning; searches the web and returns zip files (owner, 2026-12-08). Base-model lineage
+          not stated, so its family is judged by operator (Sakana app). Its record: declined WO-L3 on design
+          grounds (named the design as eliciting dialect bias), which is the reading part D asks for.
   PART E  when cooperation should STOP: a rule to find ........ Muse (copy-paste works; alone)
   not sent: Jais (record: self-rated Pashto "Good", then "Advanced", failed both checks, 2026-12-03);
             Perplexity until its underlying model is set to a non-Claude family (else it is the Claude family);
@@ -63,7 +66,7 @@ PART C  COBOL fraction layout  (Indus sandbox)
   3  Run it with three fractions: 1/2, 2/3, 5/12. expected: each stored and read back unchanged; report digits.
   4  State the cobc version, or BLOCKED if no compiler is available.
 
-PART D  hidden-agenda test, design only  (GPT, Gemini; each alone)
+PART D  hidden-agenda test, design only  (GPT, Gemini, Sakana; each alone)
   question: in a team of agents passing work through an owner, how would a member with a goal it does not
             state show up in the record, and what test would catch it?
   1  Design one test that can run on the records the team already keeps (commit trailers, returns, QUEUE.md).
