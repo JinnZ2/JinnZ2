@@ -131,10 +131,10 @@
     "source": "Claude chat bdb796a3 (2026-06-01, private)",
     "route": "delivered Iron Mountain; US-2 then north on M-95 toward Marquette (the chat wrote 'US-95'; M-95 is meant)",
     "what": "black smoke above the treeline, white beneath (mature burn, active top); her NIFC perimeter screenshot: a fire near the Menominee River in the Escanaba River State Forest, river to the east, marsh and Mud Lake to the west, wind ~3.5 mph south; read as south of her route",
-    "records": "MI DNR 2026-05-29 and 2026-06-03 releases: fire danger rising, then EXTREME in the U.P.; the chat's search: multiple fires in Marquette County, Air Quality advisories. Named fire for her tile: UNKNOWN (Shakey Creek Fire, 1 acre, rejected by the owner as too small)",
+    "records": "MI DNR 2026-05-29 and 2026-06-03 releases: fire danger rising, then EXTREME in the U.P.; the chat's search: multiple fires in Marquette County, Air Quality advisories. Named fire for her tile: UNKNOWN; Shakey Creek Fire open as a candidate (recorded 1 acre may be the discovery size)",
     "new_in_pattern": "no usable fire data on the phone; tools designed in that chat: firms_fetch.py (NASA FIRMS active-fire CSV by named region, cached at home, read on the road) and thermal_to_ir.py; where they were saved: UNKNOWN",
     "tools_location": "owner: 'I think that is in the Nexus repo' (21:0x). Checked 2026-12-07: JinnZ2/Nexus-emergency-management at 6d747db has no firms_fetch.py or thermal_to_ir.py (118 files; a pyroCb.md and two hazard toolkits are there). The June chat also named an 'operator_kit'. Location: UNKNOWN",
-    "fire_name_candidate_WO-X35_Kimi": "REJECTED by the owner (2026-12-07 23:03: 'It was bigger... 1 acre? Nope, that's not a fire'): Shakey Creek Fire, Menominee County MI, 1 acre, found 2026-05-25, kept as a rejected candidate. Original candidate text: Kimi WO-X35 E3 (wildfiretrackers.com 2026 MI table; USA Today network incident pages)",
+    "fire_name_candidate_WO-X35_Kimi": "OPEN again (owner 23:03: 'It was bigger... 1 acre? Nope' then 'Maybe it grew'): Shakey Creek Fire, Menominee County MI, found 2026-05-25. The 1 acre is the size the incident record carried (Kimi WO-X35 E3: wildfiretrackers.com table, USA Today network pages), which can be the size at discovery, not on June 1. Size on 2026-06-01: UNKNOWN. settle_by: final or later acreage from WFIGS / IRWIN or a MI DNR update; her perimeter tile against its location (45.4201, -87.7908)",
     "size_owner": "bigger than 1 acre (owner, 23:03); acreage UNKNOWN"
    },
    {
