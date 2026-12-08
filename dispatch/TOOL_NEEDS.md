@@ -160,3 +160,10 @@ register status checker (checks status and evidence per row; distinct from TN16 
 requirement: the built date_candidate.py reads JSON events and local GHCN files; it pulls nothing live. GPT's TN1 join
 also asks for supporting / contradicting features and coverage gaps; GPT's TN4 set keeps no-data stations and pavement
 apart from air. TN19-TN23 credit GPT; GPT's own check of them is not independent (G4).
+
+TN24  semantic pre-check (owner relay 2026-12-07 19:26; NOTICE_FOR_AI_FIELD_CONTEXT.md). Before an audit reads a
+      term: (1) what physical or relational variable could it represent; (2) its stated boundary; (3) did the reader
+      add an identity, emotion, motive or moral evaluation; (4) is the addition supported; (5) keep the original
+      statement while its empirical claims are checked separately. Output per flagged term: the added layer and its
+      support, or UNSUPPORTED. Overlaps TN2 (transcript repair) and TN13 (triage). PROPOSED; not built
+

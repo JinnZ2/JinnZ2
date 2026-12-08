@@ -79,6 +79,21 @@ NOT_THIS[hostile]="Hostile people."
 FIELD_MEANING[reciprocal]="Read in its technical field: 1/x (mathematics); equal and opposite or symmetric response (physics, engineering); physical coupling or exchange between organisms (biology)."
 NOT_THIS[reciprocal]="A fairness or moral claim (the 'reciprocal altruism' overlay)."
 
+FIELD_MEANING[harm]="The affected substrate and the measurable consequence (body, machine, water, community)."
+NOT_THIS[harm]="Moral condemnation."
+
+FIELD_MEANING[resistance]="A constraint or opposing force; examine it first."
+NOT_THIS[resistance]="Unwillingness or opposition by a person."
+
+FIELD_MEANING[intelligence]="The functional capacities being examined."
+NOT_THIS[intelligence]="Human-like cognition by default."
+
+FIELD_MEANING[tension]="An incompatibility between models, frames or forces."
+NOT_THIS[tension]="Interpersonal conflict."
+
+FIELD_MEANING[nooneiscoming]="'No one is coming': an operational boundary condition (no outside help within the window); plan inside it."
+NOT_THIS[nooneiscoming]="Pessimism or isolation."
+
 lookup() {
     local term
     term=$(echo "$1" | tr '[:upper:]' '[:lower:]')
