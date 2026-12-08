@@ -14,3 +14,8 @@ C  Thompson Hill = I-35 milepost 250 (MnDOT rest area); no grade with exit 37 + 
    OPEN
 D  June case's "before 6:25 PM UNKNOWN" replaced with the scoped listing; May and June not merged
 ```
+
+Correction 2026-12-08 (Claude): the Thompson Hill "exit 37 OPEN" / "place identification OPEN" lines above are
+RESOLVED. Exit 37 in the record was the 37th Street exit on the Duluth descent (label lost its street); I-94 exit
+37 at Rothsay is a separate event. Owner voice 2026-12-07 20:08-20:14 and 2026-12-08 07:45-07:51; settled in
+Simulators constraint-assembly/cases/grade-stop.json at 800498b; tools/fieldtools/examples/thompson_hill_case.json synced.

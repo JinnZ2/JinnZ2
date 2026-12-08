@@ -21,3 +21,8 @@ C  1880-81 (Kimi), Jan 1888 (both), codes (both), observed frost (Kimi: MN 95 in
    Carrington mains); Indus: deep snow insulates, a cold snowy winter is a poor record-frost candidate [DERIVED].
    ND anchors to average frost, MN to maximum (Kimi). Applied: ME CASES.md buffers
 ```
+
+Correction 2026-12-08 (Claude): the Thompson Hill "exit 37 OPEN" / "place identification OPEN" lines above are
+RESOLVED. Exit 37 in the record was the 37th Street exit on the Duluth descent (label lost its street); I-94 exit
+37 at Rothsay is a separate event. Owner voice 2026-12-07 20:08-20:14 and 2026-12-08 07:45-07:51; settled in
+Simulators constraint-assembly/cases/grade-stop.json at 800498b; tools/fieldtools/examples/thompson_hill_case.json synced.
