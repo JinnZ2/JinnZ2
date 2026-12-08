@@ -385,3 +385,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-07 22:02 (Claude): WO-X35 Grok return filed: A (GPT fixtures) MATCH 66/66; B C D not run; E shallow NONE_FOUND; order stays OPEN for Kimi
 - 2026-12-07 22:09 (Claude): WO-X35 Grok issue-2 return: D firms_fetch.py MATCH against FIRMS area API page (Claude spot-checked); A-C, E unchanged; order OPEN for Kimi
 - 2026-12-07 22:58 (Claude): WO-X35 Kimi return filed (all parts); tools fixed (JinnZ2, Nexus #15); WO-X35 closed for A-D
+- 2026-12-08 11:20 (Claude): queue reconcile, Kimi. The "pending" lines for Kimi's WO-X18, X20, X21, X22 above are stale: all four returns are on main (X20 + X21 ddca846 13:55, X22 c8f39c8 14:27, X18 cde3a37 16:10 with breaks closed in ME #110, #111). Lines kept as written; this note supersedes them. Not checked here: whether every X20/X21/X22 Kimi finding was applied, beyond the commit messages.
