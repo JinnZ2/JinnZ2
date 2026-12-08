@@ -180,5 +180,15 @@ P6 self-triage in the field             the operator's loop: can I keep moving? 
                                         about the injury and the route to help; "see a doctor" alone is not an answer
                                         where no one can reach the operator (F5, "no one is coming")
 ```
+P7 evidence for that injury, not the    (owner, voice 20:3x: "medical information, according to the real medical
+   common default                       information of what is known, is more important than what the most common
+                                        response is") the standard is what the clinical evidence says for that injury
+                                        under those conditions and that distance from care. Examples of where the
+                                        common default is wrong: with serious trauma that may need surgery, food and
+                                        drink are withheld (aspiration risk under anaesthesia); aspirin and ibuprofen
+                                        can worsen bleeding; a reading may need to stay clear long enough to assess
+                                        the injury [field-medicine practice, NC: check against TCCC and Wilderness
+                                        Medical Society guidelines]. "Take something and rest" is a sheltered-setting
+                                        default
 Personal injury history is not filed here; the principles stand without it.
 
