@@ -171,6 +171,8 @@ CHANNEL CONDITIONS (the instrument's operating envelope)
 
 SUBSTITUTIONS SEEN (failure mode 3, noun-substitution, under field noise)
   "stake" -> "steak"     "DEF" (diesel exhaust fluid) -> "depth"     "JSON" -> "Jason" (Kimi, 2026-12-07)
+  "Rothsay" -> "Rothschild" (2026-12-07 20:10 voice; Rothschild is a real Wisconsin town: a swap onto a real place,
+  caught by context: I-94, exits 37/38, the truck stop)
   the dangerous swaps land on a real word and still parse (Kimi): a surprising name or word that does not fit the
   topic is tested as a possible swap before anyone acts on it
   recover by function: what the word does in the sentence suggests the term; keep the original token beside
