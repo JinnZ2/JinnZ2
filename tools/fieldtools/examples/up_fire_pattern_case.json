@@ -132,7 +132,8 @@
     "route": "delivered Iron Mountain; US-2 then north on M-95 toward Marquette (the chat wrote 'US-95'; M-95 is meant)",
     "what": "black smoke above the treeline, white beneath (mature burn, active top); her NIFC perimeter screenshot: a fire near the Menominee River in the Escanaba River State Forest, river to the east, marsh and Mud Lake to the west, wind ~3.5 mph south; read as south of her route",
     "records": "MI DNR 2026-05-29 and 2026-06-03 releases: fire danger rising, then EXTREME in the U.P.; the chat's search: multiple fires in Marquette County, Air Quality advisories. Named fire for her tile: UNKNOWN",
-    "new_in_pattern": "no usable fire data on the phone; tools designed in that chat: firms_fetch.py (NASA FIRMS active-fire CSV by named region, cached at home, read on the road) and thermal_to_ir.py; where they were saved: UNKNOWN"
+    "new_in_pattern": "no usable fire data on the phone; tools designed in that chat: firms_fetch.py (NASA FIRMS active-fire CSV by named region, cached at home, read on the road) and thermal_to_ir.py; where they were saved: UNKNOWN",
+    "tools_location": "owner: 'I think that is in the Nexus repo' (21:0x). Checked 2026-12-07: JinnZ2/Nexus-emergency-management at 6d747db has no firms_fetch.py or thermal_to_ir.py (118 files; a pyroCb.md and two hazard toolkits are there). The June chat also named an 'operator_kit'. Location: UNKNOWN"
    },
    {
     "id": "2026-10-13",
@@ -157,8 +158,14 @@
   "ai_channel_pattern": {
    "owner": "'it was extremely helpful ... the very first one, that was kind of my test case for whether those kind of tools or what I would have available at the time or if AI would be able to help in these kind of situations ... the second time ... my phone shows the dips in reception, the ins and outs. The satellite data, even on my GPS, was in and out, probably because of the smoke, and there's not good reception there anyway ... what it's showing me is a pattern where yes, I can, in certain things, and then we come to perfect it' (voice 2026-12-07 20:59)",
    "reading": "June 1 = first test of whether an AI could help from the cab in a fire (it could not read live fire maps; tools designed after); October 13 = second test (web search plus location placed the fires). The pattern: usable for some tasks, refined each time [owner]",
-   "gps_note": "her reading: GPS in and out, 'probably because of the smoke'. [Claude, NC] GPS L-band signals pass smoke with little loss; sky blocked by terrain or tree cover, a phone falling back to cell-assisted location in a coverage gap, or interference are other candidates. Kept as her observation (dropouts OBSERVED); the cause UNKNOWN",
-   "tool_need": "TN16 (road hazard ahead) and the June firms_fetch.py design: fetch at home or where reception exists, read from cache on the road"
+   "gps_note": "SUPERSEDED (Claude misread, corrected by the owner 21:03: 'No, it doesn't stop the GPS. That's not what I meant'). Earlier note read her line as GPS blocked by smoke and argued against it",
+   "tool_need": "TN16 (road hazard ahead) and the June firms_fetch.py design: fetch at home or where reception exists, read from cache on the road",
+   "comms_owner": "'when there is a lot of smoke in the air ... NECB [transcript; candidate: the CB] channels do have a way of getting distorted. Some of them will pick up, but then some of them that everybody else is on in that area will not be' (voice 21:0x); 'the clouds and the heavy smoke intercept with the radio communications in some way when it's filled with soot ... the GPS on my phone and the satellite was not able to get over to my tablet ... it's not reliable in that area to begin with, it's spotty. Sometimes it tells me I'm in the middle of Lake Superior' (voice 21:03)",
+   "comms_reading": "OBSERVED (owner): radio channels distorted or dropped in heavy smoke and cloud; the phone's position did not reach the tablet; the area is spotty even without smoke; position fixes sometimes land in Lake Superior. Mechanism: UNKNOWN (open for a reader with radio-propagation sources: smoke particulates and charged plumes vs terrain, distance to towers, device link between phone and tablet)"
+  },
+  "operator_bind": {
+   "owner": "'the first one, I think you were kind of concerned about or telling me to pull off or avoid. And it's like, well, I really can't, because if the fire is somewhere that will shut down a road, I need to go around that road, because the food that I have, the people that are in the burned houses or having to be evacuated are going to need. ... So it's once again kind of a catch 22' (voice 21:0x)",
+   "reading": "the load is part of the response: the useful help is where the fire is and which roads route around it, not whether to go (NOTICE_FOR_AI_FIELD_CONTEXT.md F5)"
   }
  },
  "readback": {
