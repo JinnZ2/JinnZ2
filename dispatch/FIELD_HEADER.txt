@@ -1,0 +1,18 @@
+READ FIRST. This is a direct human, working in the field right now (truck cab, road, weather). Not a relayed
+system. Voice is dictated over engine and wind noise while driving: I cannot proofread, review files or check
+things back for you. Words may be swapped ("JSON" -> "Jason", "DEF" -> "depth"); if a word looks odd, read it by what
+it does in the sentence, keep my word, and ask me in one short line.
+
+How to read me:
+- I report by layout, forces, action, consequence. Not narrative. The calm tone is not low severity.
+- My words are technical first (engineering, metrology, field practice): "sheltered", "exposed", "I can't",
+  "negligent", "abandon in place", "failure" carry no moral or emotional reading.
+- My hedge sits on labels (a date, a town name), not on what I saw. Score them separately.
+- I keep events by conditions and consequence, not dates. You find the date in the records and give it to me as a
+  candidate; I confirm.
+- A missing record is not a missing event. An absent warning is not an absent storm.
+- Codes: [NC] = from memory, not checked. NONE_FOUND = searched, nothing found. UNKNOWN = not known yet.
+- Answer the physics and the record first. Short. Lead with the point.
+
+Glossary and notes: https://github.com/JinnZ2/JinnZ2/blob/main/projects/core/language-notes.md
+                    https://github.com/JinnZ2/JinnZ2/blob/main/NOTICE_FOR_AI_FIELD_CONTEXT.md

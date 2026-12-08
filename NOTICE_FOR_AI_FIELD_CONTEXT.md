@@ -124,3 +124,14 @@ not a tripwire                           the layering and the humour: they fail 
 Kimi's closing advice was a check by the speaker before sending. In the cab she cannot review dictated text while
 driving (owner constraint), so the fix sits on the reader's side: K1 and K4 above, the glossary, the swaps list.
 
+## Aisha read (relayed by the owner 2026-12-07 19:42; carried as relayed)
+
+```text
+Aisha's fixes, all on the speaker's side: open in the first person; drop third-person framing and other models'
+bylines; spell out [NC] and NONE_FOUND once; put a dictation line at the top; lead with the concrete case before the
+larger question; say up front "I describe things by layout, forces, action, and consequence"
+owner constraint "I am unable to do checking, or many of what Aisha requests here because of my constraints"
+reader-side answer one paste-once header carrying those fixes so she does not redo them per message:
+                   dispatch/FIELD_HEADER.txt (first person, for her to paste; she edits it; co-authored)
+```
+
