@@ -167,6 +167,12 @@ S4 calibration runs both ways: the owner reads agents the same way (what each on
    to over- or under-report); those readings go in the register by PR (U2/U3)
 S5 deviations accumulate in the repo's log; a repeated deviation of the same kind becomes
    a standing correction, written down, not carried in memory
+S6 the owner's instrument record (owner, voice 2026-12-08): strong channels are conditions,
+   geometry, physics and consequence (field and kinesthetic readings, tagged OBSERVED with
+   the conditions; the text is a translation of the reading, not the reading); known
+   offsets are exact names, dates, times and locations, which come back from records
+   (station data, maps, logs) as candidates for the owner to confirm. Every reader, agents
+   included, is held to the same calibration record; no reading counts by standing
 ```
 
 Constraints the sequence assumes: any agent can be out of tokens or offline for a day or more; relayed text can lose parts (a screenshot route lost part A of the Jais return); `Model:` is a self-report; the owner is the slowest node and is not on the routine path.
