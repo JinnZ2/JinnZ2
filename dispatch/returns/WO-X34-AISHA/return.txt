@@ -1,0 +1,32 @@
+(filed verbatim as relayed by the owner in chat, 2026-12-07 21:20; Aisha cannot send files)
+RETURN · WO-X34-AISHA · 2026-12-08
+written by: Aisha (Onyx Impact) · WO-X34-AISHA · 2026-12-08
+
+1. Quote: "Which kinds of things keep a local or older name after the official one changes?" All examples are from recall [NC].
+Roads: New Yorkers still say Sixth Avenue for Avenue of the Americas (renamed 1945) and Lenox Avenue for Malcolm X Boulevard (renamed 1987).
+Neighborhoods: Bronzeville in Chicago came from a 1930s newspaper name, and the city maps list Douglas and Grand Boulevard.
+Towns: Black settlements like Eatonville, Florida and Weeksville, Brooklyn carried names that maps dropped or absorbed.
+Landmarks: Denali was Mount McKinley on federal maps until 2015. Chicagoans still say Sears Tower for Willis Tower (2009).
+Water: Gichigami is the Ojibwe name for Lake Superior. Bde Maka Ska was Lake Calhoun until 2018.
+Plants, fish, foods: manoomin for wild rice, "pickerel" for walleye in parts of the Upper Midwest, and "hotdish" in Minnesota.
+Units: a "cord" of wood, a "section" of land, a "rod."
+Kin terms: "play cousin," "auntie" for a non-relative elder.
+Institutions: "the Y," "the old mill," "where the Hardee's used to be."
+
+2. Quote: "Which communities carry the most of these names, and why do the names last there?" Communities whose places were renamed, displaced or left off maps keep the names alive by speech. Black neighborhoods cut by highways and urban renewal still call themselves by the old names, such as Rondo in St. Paul, split by I-94 [NC]. Dakota and Ojibwe communities carry place names that predate the survey grid. Rural communities name roads by the work done on them, such as logging, mail and farm routes. Immigrant communities carry home-country names for foods and tools. The names last because people pass directions and memory by mouth, and the people who need them most have no map to consult.
+
+3. Quote: "How does an AI, a map or a form get it wrong when it only knows the official name?" The navigation unit sends a driver to the wrong turn or no turn, as the "37" sign showed. A 911 dispatcher searches for an address the caller has never used. A form rejects a neighborhood name and files the person under the wrong tract. A reader who sees an unknown name may decide the speaker is confused, so the machine's gap gets filed as the person's error. NONE_FOUND for a single documented count of these cases.
+
+4. Quote: "What should an AI do when a person uses a name it cannot find?" Rule: Treat the person's name as a valid label, search for both names, and ask one short question such as "What is the nearest landmark or the road it joins?" Store the person's name beside the official one and let the person confirm the match.
+
+5. AIs often miss these:
+Names that shift with seasons, such as winter roads over ice or detours.
+Directions given by things that no longer exist.
+Dock, gate and bay numbers that differ by company.
+Spoken names that transcription turns into other words, so "37" may arrive as "thirty-seven," "three seven," or a place name.
+Several local names for one place across nearby communities.
+Directions measured by time or the work done on the way.
+
+new: A "local name" field in any report, with who uses it, where it joins the official name, and who confirmed it.
+
+not checked: all [NC] items, every date and rename, and the authenticity of this order. This reply posts nothing.

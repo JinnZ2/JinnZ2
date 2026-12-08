@@ -177,6 +177,8 @@ SUBSTITUTIONS SEEN (failure mode 3, noun-substitution, under field noise)
   think"; 27 was a separate closure). Not a swap; a reader's candidate that the speaker corrected. Then (21:14):
   "37" is the local name of an old logging road ("Willis Road" as heard), which leads back toward 27: the number was
   right, it is a local name, not a map number
+  "Gichigami" (Ojibwe, Lake Superior) -> "get you gummy" (2026-12-07 21:20, relayed from Aisha's text read aloud):
+  a name from another language lands on English words; caught only by knowing the name (projects/core/two_maps)
   the dangerous swaps land on a real word and still parse (Kimi): a surprising name or word that does not fit the
   topic is tested as a possible swap before anyone acts on it
   recover by function: what the word does in the sentence suggests the term; keep the original token beside

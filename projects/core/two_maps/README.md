@@ -1,5 +1,5 @@
-Status: registry opened 2026-12-07 with 6 entries from the owner's cases; lookup and check tool built and tested
-(2 tests). Not established: coverage beyond these cases; WO-X34-AISHA (categories and communities) pending.
+Status: 20 entries (6 from the owner's cases OBSERVED, Gichigami OBSERVED, 13 from Aisha's WO-X34 recall PROPOSED until
+checked); a watch-for list; lookup and check tool built and tested (2 tests). Not established: the [NC] facts.
 written by: Claude (claude-opus-5-5) · two-maps registry · 2026-12-07 · co-authored, CC0
 
 # Two maps: lived names and official records

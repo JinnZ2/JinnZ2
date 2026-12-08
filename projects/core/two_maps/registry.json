@@ -2,7 +2,7 @@
  "schema": "jinnz2/two_maps/1",
  "written_by": "Claude (claude-opus-5-5) \u00b7 two-maps registry \u00b7 2026-12-07 \u00b7 co-authored, CC0",
  "why": "owner, voice 2026-12-07 21:18: 'the human decides the AI is broken. The AI decides the human is broken. There's no common mesh between them. So try to give some kind of common mesh here.' A person uses the lived name; the AI checks the official record, finds no match and reads the person as confused; the person reads the AI as broken. Neither is: they are reading two maps. Each entry joins the two",
- "reader_rule": "a name you cannot find is a candidate for a second map, not an error: keep the person's name, look for both, ask once which map it is on",
+ "reader_rule": "a name you cannot find is a candidate for a second map, not an error: treat the person's name as a valid label, search for both names, ask one short question ('what is the nearest landmark, or the road it joins?'), store the person's name beside the official one, and let the person confirm the match (Aisha WO-X34 4)",
  "fields": {
   "id": "short id",
   "kind": "road | exit | place | landmark | water | plant | animal | unit | term | institution | other",
@@ -12,7 +12,10 @@
   "why_it_persists": "old name kept, local use, language, renamed, never official ...",
   "how_it_shows": "what the mismatch looks like in an exchange",
   "source": "owner voice / record / family return, with locator",
-  "state": "OBSERVED | PROPOSED | UNKNOWN"
+  "state": "OBSERVED | PROPOSED | UNKNOWN",
+  "who_uses": "who uses the lived name (optional)",
+  "joins_official_at": "where it meets the official name (optional)",
+  "confirmed_by": "who confirmed the match (optional)"
  },
  "entries": [
   {
@@ -80,7 +83,170 @@
    "how_it_shows": "a moral, emotional or health reading assigned; the speaker reads the AI as confused",
    "source": "projects/core/language-notes.md (glossary)",
    "state": "OBSERVED"
+  },
+  {
+   "id": "GICHIGAMI",
+   "kind": "water",
+   "lived_name": "Gichigami",
+   "official_name": "Lake Superior",
+   "where": "Ojibwe communities; the Upper Great Lakes",
+   "why_it_persists": "Ojibwe name, older than the English one",
+   "how_it_shows": "voice transcription turned it into 'get you gummy' (owner, 2026-12-07 21:20): a garble on top of a second map",
+   "source": "Aisha WO-X34 1; owner voice 21:20",
+   "state": "OBSERVED"
+  },
+  {
+   "id": "BDE-MAKA-SKA",
+   "kind": "water",
+   "lived_name": "Bde Maka Ska",
+   "official_name": "Lake Calhoun until 2018",
+   "where": "Minneapolis",
+   "why_it_persists": "Dakota name restored",
+   "how_it_shows": "either name may be used for the same lake",
+   "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
+   "state": "PROPOSED"
+  },
+  {
+   "id": "SIXTH-AVE",
+   "kind": "road",
+   "lived_name": "Sixth Avenue",
+   "official_name": "Avenue of the Americas (1945)",
+   "where": "New York",
+   "why_it_persists": "old name kept in speech",
+   "how_it_shows": "an address in the old name",
+   "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
+   "state": "PROPOSED"
+  },
+  {
+   "id": "LENOX-AVE",
+   "kind": "road",
+   "lived_name": "Lenox Avenue",
+   "official_name": "Malcolm X Boulevard (1987)",
+   "where": "Harlem, New York",
+   "why_it_persists": "old name kept in speech",
+   "how_it_shows": "both names used",
+   "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
+   "state": "PROPOSED"
+  },
+  {
+   "id": "RONDO",
+   "kind": "place",
+   "lived_name": "Rondo",
+   "official_name": "UNKNOWN (district split by I-94)",
+   "where": "St. Paul, Minnesota",
+   "why_it_persists": "a Black neighbourhood cut by I-94; the name lives in speech and memory",
+   "how_it_shows": "a place the community names and the map does not",
+   "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
+   "state": "PROPOSED"
+  },
+  {
+   "id": "BRONZEVILLE",
+   "kind": "place",
+   "lived_name": "Bronzeville",
+   "official_name": "Douglas, Grand Boulevard (city community areas)",
+   "where": "Chicago",
+   "why_it_persists": "a 1930s newspaper name kept by the community",
+   "how_it_shows": "the community name is not the map name",
+   "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
+   "state": "PROPOSED"
+  },
+  {
+   "id": "DENALI",
+   "kind": "landmark",
+   "lived_name": "Denali",
+   "official_name": "Mount McKinley on federal maps until 2015 [Aisha]; [Claude, NC: federal name changed back to Mount McKinley in 2025]",
+   "where": "Alaska",
+   "why_it_persists": "the name changes with the record; speech keeps one",
+   "how_it_shows": "which name a record holds depends on its date",
+   "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
+   "state": "PROPOSED"
+  },
+  {
+   "id": "WILLIS-TOWER",
+   "kind": "landmark",
+   "lived_name": "Sears Tower",
+   "official_name": "Willis Tower (2009)",
+   "where": "Chicago",
+   "why_it_persists": "old name kept in speech",
+   "how_it_shows": "directions by the old name",
+   "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
+   "state": "PROPOSED"
+  },
+  {
+   "id": "MANOOMIN",
+   "kind": "plant",
+   "lived_name": "manoomin",
+   "official_name": "wild rice",
+   "where": "Ojibwe communities",
+   "why_it_persists": "Ojibwe name",
+   "how_it_shows": "a food or harvest named in another language",
+   "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
+   "state": "PROPOSED"
+  },
+  {
+   "id": "PICKEREL",
+   "kind": "animal",
+   "lived_name": "pickerel",
+   "official_name": "walleye",
+   "where": "parts of the Upper Midwest",
+   "why_it_persists": "regional fish name",
+   "how_it_shows": "a fish named differently by region",
+   "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
+   "state": "PROPOSED"
+  },
+  {
+   "id": "HOTDISH",
+   "kind": "other",
+   "lived_name": "hotdish",
+   "official_name": "casserole",
+   "where": "Minnesota",
+   "why_it_persists": "regional food name",
+   "how_it_shows": "a food named differently by region",
+   "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
+   "state": "PROPOSED"
+  },
+  {
+   "id": "LAND-UNITS",
+   "kind": "unit",
+   "lived_name": "cord, section, rod",
+   "official_name": "cubic feet / acres / feet",
+   "where": "rural and older use",
+   "why_it_persists": "working units kept in trades and land records",
+   "how_it_shows": "a quantity in a unit the reader does not convert",
+   "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
+   "state": "PROPOSED"
+  },
+  {
+   "id": "KIN-TERMS",
+   "kind": "term",
+   "lived_name": "play cousin, auntie (for a non-relative elder)",
+   "official_name": "no official equivalent",
+   "where": "many communities",
+   "why_it_persists": "kinship by relation, not by record",
+   "how_it_shows": "a relationship a form cannot hold",
+   "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
+   "state": "PROPOSED"
+  },
+  {
+   "id": "WAS-THERE",
+   "kind": "other",
+   "lived_name": "'where the Hardee's used to be', 'the old mill'",
+   "official_name": "UNKNOWN",
+   "where": "everywhere",
+   "why_it_persists": "directions given by things that no longer exist",
+   "how_it_shows": "a landmark that is gone from every map",
+   "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
+   "state": "PROPOSED"
   }
  ],
- "pending": "WO-X34-AISHA (categories of lived vs official names, communities, failure modes, reader rule); more owner cases"
+ "pending": "more owner cases; checks of the [NC] items",
+ "watch_for": [
+  "names that shift with seasons (winter roads over ice, detours)",
+  "directions by things that no longer exist",
+  "dock, gate and bay numbers that differ by company",
+  "spoken names transcription turns into other words ('37' as 'thirty-seven', 'three seven' or a place name; Gichigami as 'get you gummy')",
+  "several local names for one place across nearby communities",
+  "directions measured by time or by the work done on the way"
+ ],
+ "watch_for_source": "Aisha WO-X34 5; owner 21:20"
 }
