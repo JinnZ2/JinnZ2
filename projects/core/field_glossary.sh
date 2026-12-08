@@ -106,7 +106,7 @@ NOT_THIS[carriedrecord]="Hearsay, folklore or anecdote ranked below the written 
 FIELD_MEANING[lubrication]="Work that keeps the system moving; usually unpaid and unacknowledged; it just lubricates the system (owner, 2026-12-07 21:46). See overlooked."
 NOT_THIS[lubrication]="Flattery, schmoozing or social niceness."
 
-FIELD_MEANING[recordcarriesnoclock]="The record has no date assigned; it holds the conditions and the consequences whether or not it is dated or written down; no expiration date, it keeps going (owner, 2026-12-07 21:46; edges open)."
+FIELD_MEANING[recordcarriesnoclock]="The record has no date assigned; it holds the conditions and the consequences whether or not it is dated or written down; no expiration date, it keeps going (owner, 2026-12-07 21:46; edges open). A clock is a human measure of time laid over an event, not something the event follows: a tornado does tornado things, the weather does weather things; we can forecast a clock to it, but it does not start or end when we want; finding a place to park, the reality of the situation decides, not the clock (owner, 21:49)."
 NOT_THIS[recordcarriesnoclock]="A vague or unreliable record because it lacks a date."
 
 # key: lowercase, letters and digits only ("I can't" -> icant, "fun, fun" -> funfun) (Indus WO-X31 A)
