@@ -425,3 +425,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-09 01:20 (Claude): WO-GOVSTAGE order filed at dispatch/orders/ (to Kimi; study-aperture read of AISS/CCGF before any stage call; owner voice 17:15-17:17).
 - 2026-12-09 01:35 (Claude): Kimi returns WO-M3R (4/4 MATCH) and WO-BIN (36 rows) filed at dispatch/returns/; #67 merged with current main (clean, 19/19, 58/58, 4/4).
 - 2026-12-09 01:50 (Claude): Kimi WO-GOVSTAGE return filed (16 claims, check VALID; stage call rides on Tests 5-6, which carry no cut point; 12 author questions; phase call NONE). Claude's abstract-depth evidence pass filed beside it, marked same-family. #67 + mirrors merged (JinnZ2 #381, Simulators #381, ACS #104, method-layer #76).
+- 2026-12-09 02:05 (Claude): WO-M3X order filed (to Kimi; cross-test the two WO-M3 builds, #67 merged vs #66 unmerged). Claude merged #67 before checking for #66: recorded.
