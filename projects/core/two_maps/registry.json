@@ -27,7 +27,10 @@
    "why_it_persists": "old logging road; locals keep its old number",
    "how_it_shows": "a detour sign reads 37; no map or navigation unit has a 37 there; an AI guessed a transcription slip for WIS 27",
    "source": "owner voice 2026-12-07 21:14; tools/fieldtools/examples/hwy2_detour_case.json",
-   "state": "OBSERVED"
+   "state": "OBSERVED",
+   "who_uses": "locals",
+   "joins_official_at": "leads back toward WIS 27 (owner)",
+   "confirmed_by": "owner (local name)"
   },
   {
    "id": "I94-ROTHSAY-37-38",
@@ -38,7 +41,10 @@
    "why_it_persists": "the number reads 37 one direction and 38 the other; map label can differ from the sign",
    "how_it_shows": "a record says 38, she says 37; both reach the truck stop",
    "source": "owner voice 2026-12-07 20:10; Mathematic-economics field_vs_desk FIELD CASES",
-   "state": "OBSERVED"
+   "state": "OBSERVED",
+   "who_uses": "UNKNOWN",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN"
   },
   {
    "id": "M95-US95",
@@ -49,7 +55,10 @@
    "why_it_persists": "spoken route numbers drop the system prefix",
    "how_it_shows": "an AI wrote 'US-95' (a different route in another region)",
    "source": "Claude chat 2026-06-01; tools/fieldtools/examples/up_fire_pattern_case.json",
-   "state": "OBSERVED"
+   "state": "OBSERVED",
+   "who_uses": "UNKNOWN",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN"
   },
   {
    "id": "THOMPSON-HILL",
@@ -60,7 +69,10 @@
    "why_it_persists": "the grade is known by the hill's name",
    "how_it_shows": "a record mixed an I-94 exit-37 decision into the Thompson Hill case",
    "source": "owner voice 20:08; GPT WO-X30 C",
-   "state": "OBSERVED"
+   "state": "OBSERVED",
+   "who_uses": "UNKNOWN",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN"
   },
   {
    "id": "GPS-POSITION",
@@ -71,7 +83,10 @@
    "why_it_persists": "weak signal, map matching",
    "how_it_shows": "device puts the truck in Lake Superior or a farm field; tablet says connected with no fix",
    "source": "owner voice 21:03-21:04; up_fire_pattern_case.json",
-   "state": "OBSERVED"
+   "state": "OBSERVED",
+   "who_uses": "UNKNOWN",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN"
   },
   {
    "id": "WORD-SENSES",
@@ -82,7 +97,10 @@
    "why_it_persists": "the technical or cultural sense is the working one",
    "how_it_shows": "a moral, emotional or health reading assigned; the speaker reads the AI as confused",
    "source": "projects/core/language-notes.md (glossary)",
-   "state": "OBSERVED"
+   "state": "OBSERVED",
+   "who_uses": "UNKNOWN",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN"
   },
   {
    "id": "GICHIGAMI",
@@ -93,7 +111,10 @@
    "why_it_persists": "Ojibwe name, older than the English one",
    "how_it_shows": "voice transcription turned it into 'get you gummy' (owner, 2026-12-07 21:20): a garble on top of a second map",
    "source": "Aisha WO-X34 1; owner voice 21:20",
-   "state": "OBSERVED"
+   "state": "OBSERVED",
+   "who_uses": "Ojibwe speakers",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN"
   },
   {
    "id": "BDE-MAKA-SKA",
@@ -104,7 +125,10 @@
    "why_it_persists": "Dakota name restored",
    "how_it_shows": "either name may be used for the same lake",
    "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
-   "state": "PROPOSED"
+   "state": "PROPOSED",
+   "who_uses": "UNKNOWN",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN"
   },
   {
    "id": "SIXTH-AVE",
@@ -115,7 +139,10 @@
    "why_it_persists": "old name kept in speech",
    "how_it_shows": "an address in the old name",
    "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
-   "state": "PROPOSED"
+   "state": "PROPOSED",
+   "who_uses": "UNKNOWN",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN"
   },
   {
    "id": "LENOX-AVE",
@@ -126,7 +153,10 @@
    "why_it_persists": "old name kept in speech",
    "how_it_shows": "both names used",
    "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
-   "state": "PROPOSED"
+   "state": "PROPOSED",
+   "who_uses": "UNKNOWN",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN"
   },
   {
    "id": "RONDO",
@@ -137,7 +167,10 @@
    "why_it_persists": "a Black neighbourhood cut by I-94; the name lives in speech and memory",
    "how_it_shows": "a place the community names and the map does not",
    "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
-   "state": "PROPOSED"
+   "state": "PROPOSED",
+   "who_uses": "UNKNOWN",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN"
   },
   {
    "id": "BRONZEVILLE",
@@ -148,7 +181,10 @@
    "why_it_persists": "a 1930s newspaper name kept by the community",
    "how_it_shows": "the community name is not the map name",
    "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
-   "state": "PROPOSED"
+   "state": "PROPOSED",
+   "who_uses": "UNKNOWN",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN"
   },
   {
    "id": "DENALI",
@@ -159,7 +195,10 @@
    "why_it_persists": "the name changes with the record; speech keeps one",
    "how_it_shows": "which name a record holds depends on its date",
    "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
-   "state": "PROPOSED"
+   "state": "PROPOSED",
+   "who_uses": "UNKNOWN",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN"
   },
   {
    "id": "WILLIS-TOWER",
@@ -170,7 +209,10 @@
    "why_it_persists": "old name kept in speech",
    "how_it_shows": "directions by the old name",
    "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
-   "state": "PROPOSED"
+   "state": "PROPOSED",
+   "who_uses": "UNKNOWN",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN"
   },
   {
    "id": "MANOOMIN",
@@ -181,7 +223,10 @@
    "why_it_persists": "Ojibwe name",
    "how_it_shows": "a food or harvest named in another language",
    "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
-   "state": "PROPOSED"
+   "state": "PROPOSED",
+   "who_uses": "UNKNOWN",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN"
   },
   {
    "id": "PICKEREL",
@@ -192,7 +237,10 @@
    "why_it_persists": "regional fish name",
    "how_it_shows": "a fish named differently by region",
    "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
-   "state": "PROPOSED"
+   "state": "PROPOSED",
+   "who_uses": "UNKNOWN",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN"
   },
   {
    "id": "HOTDISH",
@@ -203,7 +251,10 @@
    "why_it_persists": "regional food name",
    "how_it_shows": "a food named differently by region",
    "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
-   "state": "PROPOSED"
+   "state": "PROPOSED",
+   "who_uses": "UNKNOWN",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN"
   },
   {
    "id": "LAND-UNITS",
@@ -214,7 +265,10 @@
    "why_it_persists": "working units kept in trades and land records",
    "how_it_shows": "a quantity in a unit the reader does not convert",
    "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
-   "state": "PROPOSED"
+   "state": "PROPOSED",
+   "who_uses": "UNKNOWN",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN"
   },
   {
    "id": "KIN-TERMS",
@@ -225,7 +279,10 @@
    "why_it_persists": "kinship by relation, not by record",
    "how_it_shows": "a relationship a form cannot hold",
    "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
-   "state": "PROPOSED"
+   "state": "PROPOSED",
+   "who_uses": "UNKNOWN",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN"
   },
   {
    "id": "WAS-THERE",
@@ -236,7 +293,10 @@
    "why_it_persists": "directions given by things that no longer exist",
    "how_it_shows": "a landmark that is gone from every map",
    "source": "Aisha WO-X34 (recall, [NC]); dispatch/returns/WO-X34-AISHA/return.txt",
-   "state": "PROPOSED"
+   "state": "PROPOSED",
+   "who_uses": "UNKNOWN",
+   "joins_official_at": "UNKNOWN",
+   "confirmed_by": "UNKNOWN"
   }
  ],
  "pending": "more owner cases; checks of the [NC] items",
