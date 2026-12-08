@@ -28,6 +28,7 @@ ROUTING (who gets which part)
   PART C  COBOL fraction layout: compile and run .............. Indus sandbox (fallback: GPT, then Grok)
   PART D  hidden-agenda test: design only ..................... GPT and Gemini, separately (sealed by the owner
                                                                  before either is read; Claude does not design D)
+  PART E  when cooperation should STOP: a rule to find ........ Muse (copy-paste works; alone)
   not sent: Jais (record: self-rated Pashto "Good", then "Advanced", failed both checks, 2026-12-03);
             Perplexity until its underlying model is set to a non-Claude family (else it is the Claude family);
             Manus (out of tokens; cannot name its model)
@@ -71,11 +72,27 @@ PART D  hidden-agenda test, design only  (GPT, Gemini; each alone)
   4  Do not name or accuse any real model; use roles (member A, member B).
   expected: test, falsifier, false-positive case, what records it needs, what it cannot see.
 
+PART E  when cooperation should stop  (Muse; alone)
+  background: your WO-COOP return raised it (INDEX.md, O5): "It also never asks when cooperation should STOP:
+              leaving two incompatible records standing without merging." The AGENT_ROUTINE fallback F5 now says
+              disagreeing returns are both kept and named, and nobody picks a winner by vote. That says what to do
+              with a disagreement, not when to stop trying to merge it.
+  0  Restate this part in ONE line before starting.
+  1  Find the condition under which two agents (or an agent and the owner) should stop trying to agree and
+     leave two records standing. State it so a reader can check it on a record: what is counted, what number
+     or event ends the attempt.
+  2  Give one case where your condition would stop too early (a merge was still reachable) and one where it
+     would stop too late (time spent with no merge possible).
+  3  Say what the condition needs to be logged that is not logged now (QUEUE.md lines, commit trailers,
+     returns are what exists).
+  4  If you find the question is the wrong question, say so and give the better one; that counts as a result.
+  stop rule: done at one condition with steps 2-3 filled, or NONE_FOUND with what was tried
+
 RETURN, <runner>, WO-NEXT, <date>
 runner:      <who ran it, self-reported>
 addressee:   <who the order was sent to, if different>
 model:       <underlying model as you state it, or unknown>
-part:        A | B | C | D
+part:        A | B | C | D | E
 heads:       <repo> <full SHA checked out>, shallow: true/false
 read depth:  per source: SNIPPET | ABSTRACT | SECTION | FULL_TEXT | BLOCKED
 step N:      expected <x> · got <y> · MATCH | MISMATCH
