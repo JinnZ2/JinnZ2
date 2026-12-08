@@ -9,11 +9,12 @@
  },
  "slots": {
   "place": {
-   "value": "'around the same place' as the spring-2026 storm (I-94 Black River Falls - Osseo area); photo: a two-lane highway with a yellow centre line, not the interstate; exact road UNKNOWN",
+   "value": "I-94 (owner, voice 2026-12-07 18:19): 'The yellow line is on the left. There are patches of I-94 in that area ... all through Spring Valley to Madison that separate from each other.' One carriageway of a divided interstate where the two directions run apart (wide wooded median); which segment and direction: UNKNOWN",
    "source": "OWNER_VOICE",
-   "confirmed_by": "UNKNOWN",
-   "settle_by": "the photo's info panel (map) if location was on",
-   "recorded_at": "UNKNOWN"
+   "confirmed_by": "owner",
+   "settle_by": "the owner's direction of travel and destination; then construction maps, topographic maps or satellite views of I-94 segments with separated carriageways (owner's leads)",
+   "recorded_at": "UNKNOWN",
+   "correction": "Claude first read the photo as 'a two-lane highway with a yellow centre line, not the interstate': WRONG. A yellow line on the left is the left edge line of one direction of a divided highway (owner)"
   },
   "exit_or_mile": {
    "value": "UNKNOWN",
@@ -155,7 +156,8 @@
   ],
   "found_by": "Claude, web search 2026-12-07; ARX products before 6:25 PM and the warning covering the photo's place: UNKNOWN",
   "note": "ARX's 2026 event-summary page lists June 17, not June 19 (Kimi WO-X26 'new'); the two dates are different events or a page gap: UNKNOWN",
-  "settle_by": "the road and nearest town from the owner; ARX warnings 2026-06-19 16:00-21:00 CDT in full; radar rows near the photo's place at 23:58Z"
+  "settle_by": "the road and nearest town from the owner; ARX warnings 2026-06-19 16:00-21:00 CDT in full; radar rows near the photo's place at 23:58Z",
+  "candidate_warning_on_I94": "7:42 PM ARX SVR names I-94 mile markers 88 to 91 (Osseo); the photo is 44 minutes earlier. Whether the 6:58 PM view is that storm approaching: UNKNOWN [PROPOSED]"
  },
  "readback": {
   "marked_by": "UNKNOWN",
