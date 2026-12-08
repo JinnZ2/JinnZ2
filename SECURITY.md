@@ -63,6 +63,39 @@ SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU
 If ssh shows a different fingerprint for github.com, stop. Do not type "yes". Check
 the page above from a different network.
 
+### Short windows of reception
+
+Many people here push in brief windows: a truck stop, a hotspot, one bar of signal,
+then offline again. The risky moment is the **first** connection from a device. If the
+host key is not already pinned, ssh asks "continue connecting?". On an unknown network,
+whoever controls that network can answer in GitHub's place. Prepare while you are on a
+network you trust, so a short window needs no decisions:
+
+```
+# once, on a trusted network: pin GitHub's key before you ever need it
+echo 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' >> ~/.ssh/known_hosts
+
+# ~/.ssh/config: never accept an unknown or changed key, fail fast on a weak link
+Host github.com
+    HostKeyAlgorithms ssh-ed25519
+    StrictHostKeyChecking yes
+    ConnectTimeout 20
+    ServerAliveInterval 15
+    ServerAliveCountMax 2
+```
+
+- With `StrictHostKeyChecking yes`, a fake server gets a refusal, not a prompt. You
+  lose nothing: the push waits for the next window.
+- Commit offline whenever you like. A push only sends what is already committed, so a
+  dropped connection loses nothing. Re-run `git push` next window.
+- Key on the device: protected by a passphrase. If you use `ssh-agent`, add it with a
+  time limit (`ssh-add -t 1h`), so a lost or seized phone does not stay unlocked.
+- Phone apps (Termux, Working Copy, etc.) keep their own known_hosts. Compare the
+  fingerprint the app shows with the one above before the first push.
+- If a device is lost, remove its key at github.com/settings/keys from any other
+  device. Use one key per device so you can remove one without the others.
+- No reception is needed to *use* anything here. Only pushing needs a connection.
+
 Two different jobs happen in an SSH connection. They age differently:
 
 | line in `ssh -v` output | job | what could break it |
