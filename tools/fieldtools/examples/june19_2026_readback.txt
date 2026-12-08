@@ -2,9 +2,11 @@ READ-BACK · PARTIAL: TRANSLATED (structure only; no AI carries the owner's lang
   not a fault in any AI's reasoning. Check the physics, not the words.)
 
 WHAT SAT WHERE  [NOT_MARKED]
-  place                                  'around the same place' as the spring-2026 storm (I-94 Black River
-                                         Falls - Osseo area); photo: a two-lane highway with a yellow centre
-                                         line, not the interstate; exact road UNKNOWN  (OWNER_VOICE)
+  place                                  I-94 (owner, voice 2026-12-07 18:19): 'The yellow line is on the left.
+                                         There are patches of I-94 in that area ... all through Spring Valley
+                                         to Madison that separate from each other.' One carriageway of a
+                                         divided interstate where the two directions run apart (wide wooded
+                                         median); which segment and direction: UNKNOWN  (OWNER_VOICE)
   exit_or_mile                           UNKNOWN  (open)
   refuge                                 UNKNOWN  (open)
 
