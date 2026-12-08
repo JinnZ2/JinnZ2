@@ -1,7 +1,7 @@
 Status: PROPOSED, first entries 2026-12-07. BUILT (tested, not yet field-used): TN1, TN3 with TN6 in tools/fieldtools/. A register of tools AI readers say they need to work with an operator
 who is directly coupled to the environment (field, road, weather) rather than the general use case. Owner request
 (voice, 2026-12-07 16:36): "let's mark those and save those aspects because that is something that I want to
-provide tools for everybody's needs." None built yet. Entries from other families are added as their returns come
+provide tools for everybody's needs." (At opening, 2026-12-07 16:36, none was built; current build state is the Status line.) Entries from other families are added as their returns come
 in (WO-X25), each credited.
 written by: Claude (claude-opus-5-5) · tool needs register · 2026-12-07 · co-authored, CC0
 
@@ -84,7 +84,7 @@ TN19  source capsule                GPT           claim -> exact quote, edition,
                                                   (primary / reporter / carried); same source reused != new
                                                   evidence; changed hash or locator flagged
 TN20  estimand contract and         GPT           two targets aligned or NOT_COMPARABLE, with left-only / right-
-      coverage-preserving join                    only / both counts and the unmatched extremes; 0 of N != 0;
+      coverage-preserving join                    only / both counts and the unmatched extremes; an observed 0 of N is a sample count, not a population zero;
                                                   N = 0 -> UNKNOWN; ratio on a zero denominator undefined
 TN21  bearer / clock / boundary     GPT           parallel columns (energy, worker time, money, dose, missing
       ledger                                      controls); unlike units never summed; a transfer has two
@@ -107,8 +107,9 @@ TN15  storm intercept (owner's need, voice 2026-12-07 16:19, spring 2026 tornado
       ahead / on / behind her at her speed, and at a faster and slower speed. Rules: her direct reading of the sky
       ranks above a lagging product (the warning came after she was in it; the AIs she asked said there was no alert
       and that she was mistaken); no "seek shelter" answer where there is none; an absent warning is not an absent
-      storm. Needs live data on a phone with poor reception: the hard part. The truck's governed speed is an input (owner: governed at 65, the truck tops out at 70; a storm at 75 mph
-      cannot be outrun, so the answer is timing and position, never "outrun it")
+      storm. Needs live data on a phone with poor reception: the hard part. The truck's governed speed is an input (owner: governed at 65, the truck tops out at 70). Whether a storm can
+      be outrun depends on both paths, speed AND direction, not speed alone (GPT WO-X28 D): the tool computes the
+      intercept from both vectors with the radar's age and uncertainty, and gives no directive from stale data
 
 TN16  road hazard ahead (owner, voice 2026-12-07 16:29-16:31): wildfire, washout, flooded road. "If I'm driving like
       I was up north this year, and there is roads being shut down due to wildfire, I have to back up two miles if
@@ -133,7 +134,7 @@ TN18  truck-fit pulloffs (owner, voice 2026-12-07 17:19-17:23). The advice she g
       flow); (3) large truck stops LAST: she has been struck while parked in the sleeper berth only at large stops
       (each strike puts her back on duty and costs her reset), and the security incidents she reports were all at
       large stops, none at small stops, rest areas or weigh stations; she reads the large lots as where newer
-      drivers go; (4) a known fallback where
+      drivers go; tiers 1-3 are ranked; (4) is a fallback, used when tiers 1-3 are full or out of reach: a known spot where
       a truck can stand without blocking anything even when every marked spot is taken (her example: a truck stop
       near Green Bay / Appleton where she can park by the scale; "not going to be awesome, but I know that that can
       be done"). Inputs: position, heading, rig length and turning needs, hours-of-service time left, time of day
@@ -152,3 +153,10 @@ TN1 / TN3 pattern cases (owner, voice 2026-12-07 18:39; worked on the tornado an
 PATTERN built from recurring events at one place, stored by consequence, physics and environment. The tools carry a
 pattern record that links several dated candidates (POSSIBLY_SAME), each scored on its own; date_candidate does not
 force one date onto a pattern. PROPOSED; not built.
+
+Second read (GPT WO-X28 D, 2026-12-07), applied: TN2 also carries GPT's guard (WO-X25 A): KEEP_RAW and UNKNOWN are always
+candidates; no global replace; no instruction is issued on a guessed word. TN14 gains Grok's G2 (WO-X25): a hazard-
+register status checker (checks status and evidence per row; distinct from TN16 routing). TN1 "pulls" are a
+requirement: the built date_candidate.py reads JSON events and local GHCN files; it pulls nothing live. GPT's TN1 join
+also asks for supporting / contradicting features and coverage gaps; GPT's TN4 set keeps no-data stations and pavement
+apart from air. TN19-TN23 credit GPT; GPT's own check of them is not independent (G4).

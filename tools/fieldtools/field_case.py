@@ -159,7 +159,8 @@ def main(argv):
     cmd, path = argv[1], argv[2]
     if cmd == "new":
         try:
-            open(path, "x").write(json.dumps(new_case(), indent=1) + "\n")
+            with open(path, "x") as fh:
+                fh.write(json.dumps(new_case(), indent=1) + "\n")
         except FileExistsError:
             print(f"refusing to overwrite {path}")
             return 2
