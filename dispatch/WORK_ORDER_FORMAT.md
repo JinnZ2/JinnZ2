@@ -46,6 +46,14 @@ do not:      post, push, commit (unless the order says otherwise)
 return:      the block below, filled in
 ```
 
+## Transmission (owner rule, 2026-12-08)
+
+Every order, return and delivered file travels as **one downloadable file** (a document, or a
+.zip for several). The owner relays from a phone on the road: save with one finger, upload to
+the next model with one finger. Long chat text with breaks cannot be copied safely there, and
+pulling over to copy is not an option worth the road risk. An app that cannot make files puts
+the whole return in ONE code block. Orders state this in their `return:` line.
+
 ## The return block (runner fills it in; done when every line is filled)
 
 ```text
