@@ -150,3 +150,35 @@ signal load, damage, temperature and chemistry in animals generally, and plants 
 chemically [general physiology, not checked against a primary text here]. A report that uses pain this way is an
 instrument reading about the environment and the load, not a disclosure of a condition.
 
+## Pain as information: principles for AIs working with field operators (owner voice 2026-12-07 20:2x-20:31; co-authored)
+
+Owner: "when you are dealing with field operators, a lot of times this is what you're going to come across ...
+instead of going to a classroom to sit, you are in the field having to calibrate to your body ... It's equal to
+college, it just happens to be with what their body can handle and the conditions in their environment."
+
+```text
+P1 pain is information, not only harm   the response can be read and calibrate, not suppress. Biology agrees: people
+                                        born unable to feel pain (congenital insensitivity to pain) take damage that
+                                        goes unreported [general physiology, NC]
+P2 separate channels                    discomfort during exposure; pain on recovery (rewarming, healing: a
+                                        recalibration signal); internal readings; acute pain after injury; misfire
+                                        (nerve pain, a phantom signal from tissue that is gone). Each means something
+                                        different and calls for a different response (glossary: pain)
+P3 a baseline beats a scale             a 1-10 scale is one channel; burning, pulling, pressure are different signals.
+                                        A trained reader of their own body is a calibrated instrument, not someone
+                                        exaggerating. Multi-descriptor tools exist (McGill Pain Questionnaire,
+                                        Melzack 1975 [NC]); patients writing channels the form lacked helped change it
+P4 a misfire can still be a cue         a phantom or nerve signal, learned well, can mark tissue tightening that needs
+                                        work; touch, vibration or rubbing can quiet it (gate control, Melzack and Wall
+                                        1965 [NC])
+P5 silencing a signal hides the problem the tightening, the infection or the load goes on unseen; treating the
+                                        misfiring instrument is different from switching off every reading
+P6 self-triage in the field             the operator's loop: can I keep moving? can help reach me here? if not,
+                                        stabilize (stop bleeding first, splint, improvise support), manage the pain,
+                                        and move toward help. Blister, trench foot, fracture, bleeding: each graded on
+                                        severity at once and acted on. The AI supports that loop with information
+                                        about the injury and the route to help; "see a doctor" alone is not an answer
+                                        where no one can reach the operator (F5, "no one is coming")
+```
+Personal injury history is not filed here; the principles stand without it.
+
