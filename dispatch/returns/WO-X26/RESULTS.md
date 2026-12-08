@@ -19,7 +19,7 @@ C  storm reports in the five corridor counties: NONE_FOUND (SPC 680 rows; IEM LS
 D  one system: SD -> Sioux Falls -> Worthington -> NE into WI; gusts 60-82 mph measured upstream; motion 45-60 mph
 E  fits: place (exact), Winona origin (SVR #74, 11:16 PM), nothing forecast, warning after she was in it, unwarned
    flooded exit, fast line. Does not fit, both kept: tornado warning (none on record for her road), "not dark yet"
-   (sunset 8:25 PM vs warning 11:29 PM), "75 or 70 something" (record: 45 mph motion; 70-82 are gusts), no survey
+   (sunset 8:25 PM vs warning 11:29 PM), "75 or 70 something" (record: 45 mph motion; 70-82 are gusts [SUPERSEDED: found wrong by GPT WO-X28, Claude, GPT WO-X30: #70 codes 61 kt = 70 mph of motion]), no survey
 new  ARX's 2026 event-summary page lists no May 17 event
 ```
 

@@ -55,7 +55,7 @@ near Osseo); both kept. Part F (June 19 radar) still not run by any family
 A  PARTIAL: 5 sampled scans (reading tool truncated the full pulls; direct HTTPS refused). Agrees on rows seen: 05-17
    MESO 3 on I-94 Hixton-Osseo 11:20-11:40 PM, NNE 38-54 mph; 05-27 B3 MESO 2 0.7 mi, SSE 24 mph; no corridor TVS
    "the radar test does not separate the two candidates"
-   DISAGREES: "fastest storm motion measured here is 54 mph; 70-82 mph in the record are gusts" -> T4 (5 scans vs
+   DISAGREES: "fastest storm motion measured here is 54 mph; 70-82 mph in the record are gusts" [found wrong] -> T4 (5 scans vs
    full windows); the gust line is the one GPT found WRONG (#70 codes 61 kt = 70 mph motion; Claude checked the
    text). Kept as Indus's; her 75 stays OPEN
 C  IPAWS: no alert for the five corridor counties either evening; control queries (Cerro Gordo IA, Grant WI TORs)

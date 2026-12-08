@@ -19,7 +19,9 @@ technical sense (both kinds of miss expected). A flag is a question for the read
 usage:
   python3 precheck.py SOURCE.txt READING.txt
   python3 precheck.py --source "text" --reading "text"
-exit: 0 nothing added; 1 one or more UNSUPPORTED layers; 2 usage error
+It also checks the reverse: a hedged label repeated in the reading with no open marker near it (UNKNOWN, candidate,
+maybe, ?) is LABEL_PROMOTED (R7).
+exit: 0 nothing added or promoted; 1 UNSUPPORTED layers or a promoted label; 2 usage error
 """
 import argparse
 import re
@@ -61,6 +63,35 @@ def _has(text, phrase):
     return re.search(r"(?<![a-z])" + re.escape(phrase) + r"(?![a-z])", text) is not None
 
 
+STOP = {"near", "with", "that", "this", "from", "into", "onto", "over", "just", "then", "there", "their", "what",
+        "maybe", "perhaps", "think", "guess", "probably", "something", "around", "going", "about", "were", "have"}
+KEEPS_OPEN = re.compile(r"unknown|candidate|unconfirmed|possibly|maybe|perhaps|\?|or |which", re.I)
+
+
+def promoted_labels(source, reading, window=40, span=1):
+    """The hedge attaches to the label next to it (voice marker R7): the word just before a hedge word
+    ("near almeda MAYBE" -> almeda). A label the reading repeats with no open marker nearby is LABEL_PROMOTED
+    (Indus WO-X32 follow-up: 'near almeda maybe' came back 'near Almeda'). The observation words around it are not
+    labels and are not flagged."""
+    out, seen = [], set()
+    for m in HEDGES.finditer(source):
+        before = re.findall(r"[A-Za-z][A-Za-z'-]{3,}", source[max(0, m.start() - 60): m.start()])
+        labels = [w for w in before if w.lower() not in STOP][-span:]
+        hedge_sent = source[max(0, m.start() - 60): m.end()].strip()
+        for w in labels:
+            lw = w.lower()
+            if lw in seen:
+                continue
+            seen.add(lw)
+            for r in re.finditer(r"(?<![a-z])" + re.escape(lw) + r"(?![a-z])", reading.lower()):
+                near = reading[max(0, r.start() - window): r.end() + window]
+                if not KEEPS_OPEN.search(near):
+                    out.append({"label": w, "hedged_in_source": hedge_sent[-80:],
+                                "in_reading": near.strip(), "state": "LABEL_PROMOTED"})
+                    break
+    return out
+
+
 def precheck(source, reading):
     s, r = source.lower(), reading.lower()
     added = []
@@ -75,8 +106,10 @@ def precheck(source, reading):
         if HEDGES.search(sent):
             hedged.append(sent.strip()[:120])
     unsupported = [a for a in added if a["state"] == "UNSUPPORTED"]
+    promoted = promoted_labels(source, reading)
+    state = "ADDED_LAYERS" if unsupported else ("LABEL_PROMOTED" if promoted else "NOTHING_ADDED")
     return {"added": added, "unsupported": unsupported, "glossary_terms": terms, "hedged_spans": hedged,
-            "state": "ADDED_LAYERS" if unsupported else "NOTHING_ADDED",
+            "promoted": promoted, "state": state,
             "scope": "word-level screen; a flag is a question, not a verdict"}
 
 
@@ -98,9 +131,11 @@ def main(argv=None):
         print(f"  {x['state']:11} {x['layer']:8} '{x['word']}'")
     for t in r["glossary_terms"]:
         print(f"  term        '{t['term']}': read technically: {t['technical']}")
+    for p_ in r["promoted"]:
+        print(f"  PROMOTED    '{p_['label']}' hedged in the source, repeated as fact: '{p_['in_reading']}'")
     for h in r["hedged_spans"]:
         print(f"  hedged      '{h}': hedge on a label? keep the label UNKNOWN, give candidates (R7)")
-    return 1 if r["unsupported"] else 0
+    return 1 if (r["unsupported"] or r["promoted"]) else 0
 
 
 if __name__ == "__main__":

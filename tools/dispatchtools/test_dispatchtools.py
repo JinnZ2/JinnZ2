@@ -62,8 +62,18 @@ class StaleScan(unittest.TestCase):
                                                  "'the 70-82 mph in the record are gusts' was WRONG\n")
         os.makedirs(os.path.join(d, "returns")); open(os.path.join(d, "returns", "r.md"), "w").write(
             "the 70-82 mph in the record are gusts\n")
-        hits = ss.scan(d, ["70-82 mph in the record are gusts"])
-        self.assertEqual([h["state"] for h in hits], ["CURRENT", "MARKED"])  # returns/ skipped
+        os.makedirs(os.path.join(d, "dispatch", "returns", "X")); open(os.path.join(d, "dispatch", "returns", "X",
+            "RESULTS.md"), "w").write("70-82 mph in the record are gusts\n")
+        open(os.path.join(d, "dispatch", "returns", "X", "return.md"), "w").write("70-82 mph in the record are gusts\n")
+        open(os.path.join(d, "b.md"), "w").write("the stale line: 70-82 mph in the record are gusts\n")
+        hits = sorted(ss.scan(d, ["70-82 mph in the record are gusts"]), key=lambda h: (h["file"], h["line"]))
+        states = {(h["file"], h["line"]): h["state"] for h in hits}
+        self.assertEqual(states[("a.md", 1)], "CURRENT")
+        self.assertEqual(states[("a.md", 2)], "MARKED")
+        self.assertEqual(states[("b.md", 1)], "MARKED")                       # "stale" is a marker
+        self.assertEqual(states[(os.path.join("dispatch", "returns", "X", "RESULTS.md"), 1)], "CURRENT")
+        self.assertEqual(states[(os.path.join("dispatch", "returns", "X", "return.md"), 1)], "RECORD")
+        self.assertEqual(states[(os.path.join("returns", "r.md"), 1)], "CURRENT")  # not the records dir
 
 
 if __name__ == "__main__":
