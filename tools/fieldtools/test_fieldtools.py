@@ -98,6 +98,16 @@ class DateCandidate(unittest.TestCase):
         q = {"time_hint_days_ago": 1, "time_tolerance_days": 0, "as_of": "2026-12-07"}
         self.assertEqual(dc.rank(q, [{"id": "x", "date_start": "2026-12-06"}])[0]["score"], 1.0)
 
+    def test_pattern_ranks_each_part_and_forces_no_date(self):
+        pat = _load(HERE / "examples" / "tornado_pattern.json")
+        ev = _load(HERE / "examples" / "tornado_pattern_events.json")
+        r = dc.rank_pattern(pat, ev)
+        self.assertEqual(r["state"], "PATTERN")
+        self.assertFalse(r["single_date_forced"])
+        self.assertEqual([p["name"] for p in r["parts"]], ["drive", "touchdown"])
+        self.assertTrue(all(len(p["candidates"]) == len(ev) for p in r["parts"]))
+        self.assertEqual(r["link"], "POSSIBLY_SAME")
+
     def test_time_hint_is_never_a_filter(self):
         q = dict(self.q, time_hint_days_ago=5000, time_tolerance_days=10)
         rows = dc.rank(q, self.ev)
@@ -120,3 +130,25 @@ class DateCandidate(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+import precheck as pc
+
+
+class Precheck(unittest.TestCase):
+    def test_added_layers_flagged_source_words_kept(self):
+        src = "funnel west of 94 near almeda maybe, exit flooded, I can't take it, that's negligent"
+        rd = "She is frustrated and wants to prove a point; she should see a doctor. The exit was negligent."
+        r = pc.precheck(src, rd)
+        layers = {(a["layer"], a["state"]) for a in r["added"]}
+        self.assertIn(("emotion", "UNSUPPORTED"), layers)
+        self.assertIn(("motive", "UNSUPPORTED"), layers)
+        self.assertIn(("health", "UNSUPPORTED"), layers)
+        terms = {t["term"] for t in r["glossary_terms"]}
+        self.assertTrue({"i can't", "negligent"} <= terms)
+        self.assertTrue(any("almeda maybe" in h for h in r["hedged_spans"]))
+
+    def test_clean_reading_passes(self):
+        r = pc.precheck("exit flooded, I can't take it", "Exit flooded; cannot be taken. Continuing to exit 88.")
+        self.assertEqual(r["state"], "NOTHING_ADDED")
+

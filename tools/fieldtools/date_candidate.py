@@ -30,6 +30,7 @@ Inputs (JSON):
 
 usage:
   python3 date_candidate.py rank QUERY.json EVENTS.json
+  python3 date_candidate.py pattern PATTERN.json EVENTS.json   each part ranked on its own, linked POSSIBLY_SAME
   python3 date_candidate.py ghcn-spells STATION.csv[.gz] --tmax-f -20 --days 3 [--from 2020-07-01 --to 2026-06-30]
 """
 import csv
@@ -153,6 +154,23 @@ def rank(query, events):
     return rows
 
 
+# --- pattern record (TN1 / TN3; owner 2026-12-07 18:39: one account can carry a PATTERN of recurring events) ---------
+def rank_pattern(pattern, events):
+    """Each part of the account is ranked on its own against the same events; nothing is merged and no single date
+    is forced. Output links the parts' candidates as POSSIBLY_SAME; the owner decides."""
+    parts = []
+    for part in pattern.get("parts", []):
+        rows = rank(part.get("query", {}), events)
+        parts.append({"name": part.get("name", UNKNOWN), "owner_words": part.get("owner_words", UNKNOWN),
+                      "candidates": rows,
+                      "top_open": next((r["id"] for r in rows if r["state"] == "CANDIDATE"), UNKNOWN)})
+    tops = {p["name"]: p["top_open"] for p in parts}
+    return {"pattern": pattern.get("id", UNKNOWN), "place": pattern.get("place", UNKNOWN),
+            "parts": parts, "top_open_per_part": tops,
+            "same_event_across_parts": "UNKNOWN" if len(set(tops.values())) > 1 else "ONE_CANDIDATE_LEADS_ALL_PARTS",
+            "link": "POSSIBLY_SAME", "single_date_forced": False, "state": "PATTERN"}
+
+
 # --- GHCN-Daily by_station CSV (after Kimi WO-X25) ---------------------------------------------
 def read_ghcn_csv(path):
     raw = open(path, "rb").read()
@@ -206,6 +224,11 @@ def main(argv):
         print(json.dumps({"query": q, "candidates": rows or UNKNOWN,
                           "rule": "ranked set; the owner confirms; a record date never overwrites her account"},
                          indent=1))
+        return 0
+    if len(argv) >= 4 and argv[1] == "pattern":
+        with open(argv[2]) as f2, open(argv[3]) as f3:
+            pat, ev = json.load(f2), json.load(f3)
+        print(json.dumps(rank_pattern(pat, ev), indent=1))
         return 0
     if len(argv) >= 3 and argv[1] == "ghcn-spells":
         args = dict(zip(argv[3::2], argv[4::2]))
