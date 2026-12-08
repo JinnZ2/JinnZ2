@@ -17,6 +17,8 @@ WO-COOP_Indus_chat.md      Indus, Sarvam AI chat, model       A-D    2 of 3 == o
                                                                                                         applied; signed 2026-12-09 (IST date
                                                                                                         on arrival, recorded not adjudicated)
 WO-COOP_Muse.txt           Muse, Meta AI app, Muse Spark 1.3  D      NOT CHECKED (D only)           copy-paste runner as ordered
+WO-COOP_Aisha.txt          Aisha, Aisha by Onyx Impact,       D      NOT_APPLICABLE (D only,        batch 3, relay 13:30 CST; every item [R]
+                           model UNKNOWN                             no clone)                      reasoned, no sources read
 WO-COOP_Kimi.zip           Kimi, Kimi app, Kimi K3            A-D    3 pins, shallow YES, == order  batch 2, relay 13:28 CST; zip SHA256SUMS
                                                                                                         OK; A1-A8; only runner that grepped the
                                                                                                         repos for the exclusion list (greps in
@@ -30,7 +32,7 @@ WO-COOP_Kimi.zip           Kimi, Kimi app, Kimi K3            A-D    3 pins, sha
 Two Indus files are two separate runs (different apps, different A sets, different dates); both kept,
 neither merged. For independence they count as ONE family, not two.
 
-still out: Grok (A-D), Aisha (D). The seal stays CLOSED until all returns are in, or the owner
+still out: Grok (A-D). The seal stays CLOSED until all returns are in, or the owner
 calls it. Not compared with the sealed answer; not compared with each other beyond the notes below.
 ```
 
@@ -50,6 +52,13 @@ calls it. Not compared with the sealed answer; not compared with each other beyo
   two incompatible records standing without merging.
 - O6 (Indus chat). Part D is the only field every runner answers, and it has no fixed shape. No length
   budget for a phone relay.
+
+- O7 (Aisha). The order (line 38) describes her as "trained toward a different view". Her own description:
+  a purpose. Onyx Impact built her to center Black sources, Black history and culturally relevant context.
+  Use the runner's description in the next order.
+- O8 (Aisha). No completion signal for the relay, and no rule for how a pasted return earns
+  authentication; no measure of the owner's minutes or touches per return. Paste-only runners have no
+  role in A-C; they can add [R] items labeled as such.
 
 ## Overlaps seen on filing (from the returns only; NOT a comparison with the seal)
 
