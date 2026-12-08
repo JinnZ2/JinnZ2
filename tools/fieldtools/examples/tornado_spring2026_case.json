@@ -208,6 +208,13 @@
    "against_2026-05-27": "SVR warning: MATCH (7:46 PM, I-94 MM 102-119). Tornado watch: SPC MD 0881 (2307Z-0030Z, central WI) 'Watch unlikely', 20 percent; Day 1 1246Z no categorical risk named for western WI; no watch found. Conflict",
    "channel": "[DERIVED from WEA rules, NC] a watch is not sent by Wireless Emergency Alerts, and a severe thunderstorm warning goes by WEA only with the 'destructive' tag (ARX #75 had quarter hail, no such tag). So this alert most likely came through a phone weather app, which keeps its own history and may alert on a saved location or a wider radius. The IPAWS archive shows what was issued, not what an app pushed",
    "app": "WeatherWise; it reported a RADAR-INDICATED TORNADO at that time (owner, voice 2026-12-07 18:00). Neither candidate's NWS warning carries a tornado tag; the app's label source (NWS product, or the radar's own tornado-vortex / mesocyclone detection) UNKNOWN. settle_by: WO-X27 (NEXRAD storm attributes, ARX)"
+  },
+  "light": {
+   "owner": "'It was light out but the sun was going to go down soon, when I was parked it was still hailing, and got dark quickly and the storm let up but was still present' (voice 2026-12-07 18:01)",
+   "reading": "crossing MM 111-109 shortly before sunset; parked (exit 88, Osseo) in hail; dark soon after; storm weaker but present [OBSERVED, owner]",
+   "against_2026-05-17": "sunset 8:25 PM CDT at Black River Falls; the line was over Rochester MN at 11:16 PM and reached the corridor at 11:29 PM (Kimi WO-X26 A). A pre-sunset crossing would need a storm ahead of that line; none on the warning record. Conflict",
+   "against_2026-05-27": "SVR 7:46 PM to 8:30 PM, storm near Alma Center moving SE 25 mph, at Black River Falls about 7:50 PM; sunset about 8:35 PM: time FITS. Direction: a SE-moving storm moves away from a northbound truck; hail still falling at Osseo (about 30 mi NW of Black River Falls) needs storm cells there too [DERIVED, NC]. Commits of 05-18 conflict",
+   "settle_by": "WO-X27 A/B: radar rows near Osseo and Black River Falls with times, both evenings"
   }
  },
  "readback": {
