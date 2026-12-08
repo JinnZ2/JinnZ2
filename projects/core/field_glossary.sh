@@ -34,6 +34,9 @@ NOT_THIS[totally]="An intensifier meaning 'very' or 'completely, no exceptions'.
 FIELD_MEANING[sheltered]="A physical condition of the work site: heated or cooled, lit, dry, out of the wind, help nearby, as a given (office, home office, hotel room, airliner cabin). Read as physics and systems; the cab in a storm is the unsheltered case."
 NOT_THIS[sheltered]="A social judgement or a condescending remark about the people who work there."
 
+FIELD_MEANING[authorities]="'Authorities said it couldn't happen': they did not know, and it happened; so it must be documented, and the one who saw it becomes the authority who records it (owner)."
+NOT_THIS[authorities]="Distrust or resentment of authorities."
+
 lookup() {
     local term
     term=$(echo "$1" | tr '[:upper:]' '[:lower:]')
