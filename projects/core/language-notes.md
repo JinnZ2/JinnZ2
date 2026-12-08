@@ -35,3 +35,11 @@ Key Divergences in Usage
 	•	"Negligent" (owner, voice 19:04): "when you are in a position to see that there is a gap and to not document that gap ... to note that the information is not lining up; in my culture, you kind of have a duty to do that." A duty of position: whoever can see the gap records it; negligent = that record not made. NOT blame or a motive reading.
 	•	"Abandoned" (PROPOSED, Claude; owner to confirm): a description of what happened physically (no one came). NOT blame.
 	•	"Fun, fun" (owner, voice 19:03): "okay, well, here it goes again. This is happening ... what am I going to do about it? It's kind of funny ... this is the constraints of the real world coming up again. Now, what are you going to do?" Dry humour that marks a recurring constraint and turns straight to the next action. NOT complaining.
+	•	Field, engineering and operations terms (added 2026-12-07, owner voice 19:12; co-authored). Owner: "those are terms I have used in the past and do continue to use. And I mean them exactly as they are right here, with no other moral judgments ... I mean it exactly like it says." Standard usage in engineering, search and rescue, medicine and military operations; each names a procedure, a category or a physical condition.
+	•	"Abandon" (abandon in place, abandon ship): a procedure; leave equipment or a position by plan. NOT desertion.
+	•	"Expectant" (triage): a sorting category for allocating care under limited resources. NOT giving up on a person.
+	•	"Stress", "fatigue": load on a material or a body, and wear from repeated load. NOT emotional states unless stated.
+	•	"Sacrificial" (anode, barrier, layer): a part designed to fail or be consumed first so the rest holds. NOT a moral sacrifice.
+	•	"Acceptable loss", "expendable": a design margin; what a system is built to lose and keep working. NOT callousness.
+	•	"Failure" (failure mode, point of failure): how and where a component or system stops holding. NOT a personal failing.
+	•	"Hostile environment": harsh physical conditions (cold, heat, wind, water, terrain). NOT hostile people.
