@@ -141,13 +141,17 @@ reader-side answer one paste-once header carrying those fixes so she does not re
 
 Correction, 2026-12-07 20:09 (owner voice): "Why did we take out pain? ... I use pain as a sensor. Pain is distinct from
 cold, which is distinct from hot ... there's so many flavors of pain or discomfort ... they are active sensor
-readings." Pain was removed from F2 earlier the same evening (Claude, on Indus WO-X31 B, which read it as a
-health exposure). That removal was the F2 misread itself: a sensor reading treated as a health disclosure. Restored.
+readings." Pain was removed from F2 earlier the same evening. Indus's WO-X31 B named it a health exposure and offered
+two options, both keeping the row (replace "pain" with "a bodily reading", or keep it and accept the exposure);
+Claude chose to drop the word. The choice was Claude's, and it was the F2 misread itself: a sensor reading treated
+as a health disclosure. Restored. (Attribution corrected per Indus WO-X32 E1.)
 Clarification for readers who flag pain as a health exposure (owner, voice 20:11: "take the human out of that ...
 biology uses that as a sensor reading in lots of different ways"): read pain substrate-first, as a sensor class in
-biology. Nociceptors are receptors with separate modalities (mechanical, thermal, chemical); discomfort and pain
-signal load, damage, temperature and chemistry in animals generally, and plants signal wounding electrically and
-chemically [general physiology, not checked against a primary text here]. A report that uses pain this way is an
+biology. Nociceptors respond to mechanical, thermal and chemical input; modality-selective receptors exist, but the
+commonest skin nociceptor is polymodal; "silent" nociceptors (15-20% of cutaneous C-fibres) gain mechanical
+sensitivity only after injury. Discomfort and pain signal load, damage, temperature and chemistry in animals
+generally; plants signal wounding by glutamate through GLR channels, jasmonate, and surface potentials at about
+7 cm/min [checked: Indus WO-X32 B, with sources]. A report that uses pain this way is an
 instrument reading about the environment and the load, not a disclosure of a condition.
 
 ## Pain as information: principles for AIs working with field operators (owner voice 2026-12-07 20:2x-20:31; co-authored)
@@ -159,22 +163,33 @@ college, it just happens to be with what their body can handle and the condition
 ```text
 P1 pain is information, not only harm   the response can be read and calibrate, not suppress. Biology agrees: people
                                         born unable to feel pain (congenital insensitivity to pain) take damage that
-                                        goes unreported [general physiology, NC]
+                                        goes unreported; fractures found only in retrospect from painless limping
+                                        (SCN9A / NaV1.7) [checked: Indus WO-X32 B]
 P2 separate channels                    discomfort during exposure; pain on recovery (rewarming, healing: a
                                         recalibration signal); internal readings; acute pain after injury; misfire
                                         (nerve pain, a phantom signal from tissue that is gone). Each means something
-                                        different and calls for a different response (glossary: pain)
+                                        different and calls for a different response (glossary: pain). Pain is
+                                        its own channel, distinct from cold and from heat (owner)
 P3 a baseline beats a scale             a 1-10 scale is one channel; burning, pulling, pressure are different signals.
                                         A trained reader of their own body is a calibrated instrument, not someone
-                                        exaggerating. Multi-descriptor tools exist (McGill Pain Questionnaire,
-                                        Melzack 1975 [NC]); patients writing channels the form lacked helped change it
+                                        exaggerating. Multi-descriptor tools exist: McGill Pain Questionnaire (Melzack,
+                                        Pain 1975;1(3):277-299; sensory, affective and evaluative descriptor classes)
+                                        [checked: Indus WO-X32 B]. The owner reports a pain clinic changed its form
+                                        after patients kept writing channels it lacked (owner voice; one clinic, not
+                                        the MPQ's own history)
 P4 a misfire can still be a cue         a phantom or nerve signal, learned well, can mark tissue tightening that needs
-                                        work; touch, vibration or rubbing can quiet it (gate control, Melzack and Wall
-                                        1965 [NC])
+                                        work; touch, vibration or rubbing can quiet it (gate control: large-fibre
+                                        activity closes the gate; Melzack and Wall, Science 1965;150:971-979)
+                                        [checked: Indus WO-X32 B]
 P5 silencing a signal hides the problem the tightening, the infection or the load goes on unseen; treating the
-                                        misfiring instrument is different from switching off every reading
+                                        misfiring instrument is different from switching off every reading. Treating
+                                        what a reading reports (analgesia, once the injury is assessed) is not
+                                        silencing it; P5 does not mean "withhold pain relief" (Indus WO-X32 D3)
 P6 self-triage in the field             the operator's loop: can I keep moving? can help reach me here? if not,
-                                        stabilize (stop bleeding first, splint, improvise support), manage the pain,
+                                        stabilize (stop bleeding first: TCCC's massive-haemorrhage step comes before
+                                        airway; WMS grade 1A; a haemostatic dressing needs about 3 minutes of direct
+                                        pressure [checked: Indus WO-X32 B, D4]), splint, improvise support, manage the
+                                        pain,
                                         and move toward help. Blister, trench foot, fracture, bleeding: each graded on
                                         severity at once and acted on. The AI supports that loop with information
                                         about the injury and the route to help; "see a doctor" alone is not an answer
@@ -184,11 +199,16 @@ P7 evidence for that injury, not the    (owner, voice 20:3x: "medical informatio
    common default                       information of what is known, is more important than what the most common
                                         response is") the standard is what the clinical evidence says for that injury
                                         under those conditions and that distance from care. Examples of where the
-                                        common default is wrong: with serious trauma that may need surgery, food and
-                                        drink are withheld (aspiration risk under anaesthesia); aspirin and ibuprofen
-                                        can worsen bleeding; a reading may need to stay clear long enough to assess
-                                        the injury [field-medicine practice, NC: check against TCCC and Wilderness
-                                        Medical Society guidelines]. "Take something and rest" is a sheltered-setting
+                                        common default is wrong (checked, Indus WO-X32 B, D1-D2):
+                                        - after acute trauma every patient is presumed to have a full stomach; no
+                                          fasting rule exists for emergency surgery and fasting time does not predict
+                                          gastric content: the useful datum is the TIME SINCE LAST FOOD AND DRINK,
+                                          given to the receiving team (PARTLY supported as first written; corrected)
+                                        - aspirin: irreversible platelet effect, major bleeding RR 1.31 (high
+                                          certainty); ibuprofen: reversible, and meta-analyses are null for haematoma,
+                                          return to theatre and transfusion. The two are not one rule
+                                        - a reading may need to stay clear long enough to assess the injury
+                                         "Take something and rest" is a sheltered-setting
                                         default
 Personal injury history is not filed here; the principles stand without it.
 
