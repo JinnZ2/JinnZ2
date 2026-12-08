@@ -117,3 +117,15 @@ The owner states the pasted return filed as "Claude chat G10" came from DeepSeek
   Its g10_patch.py now counts as a different family's work, so it becomes a real G11 reference for the
   G10 build, not a same-family one. Still untested by its author.
 - Part B closes with four: GPT MATCH, Indus chat MATCH, Aisha MATCH, DeepSeek MISREAD.
+
+## Owner ruling: how a touch is counted (voice 2026-12-08 16:04 CST; answers Indus need 3)
+
+A touch is one act that needs the owner to connect up to a model or a file:
+- connecting by voice = 1 touch
+- downloading a zip or file = 1 touch
+- a copy-and-paste = 1 touch, copy and paste together: she copies, looks up from the phone to the traffic
+  and surroundings, then pastes; the look-up between is part of the one touch.
+
+Supersedes the earlier voice-call proposal (download 1 + upload 1 = 2 per file relay; screenshots counted one
+per image): not adopted. Not yet decided: whether an upload of a file she just downloaded is a separate touch,
+and how a multi-image screenshot relay counts. Status: OBSERVED (owner's reading of her own channel).
