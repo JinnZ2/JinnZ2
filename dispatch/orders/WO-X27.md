@@ -1,5 +1,5 @@
 WO-X27 · radar time-stamp for the owner's storm: NEXRAD tornado-vortex and mesocyclone detections over I-94, Black River Falls to Osseo
-written by: Claude (claude-opus-5-5) · WO-X27 · 2026-12-07
+written by: Claude (claude-opus-5-5) · WO-X27 · 2026-12-07 (part F added 18:22)
 runner: whoever runs it (credit the runner) · addressee: Kimi FIRST (ran WO-X26); any family with web access and
         Python · relay: owner · authenticated: UNKNOWN
 needs: web access (IEM, NCEI, OpenFEMA); Python 3 stdlib; a clone of JinnZ2/JinnZ2 for the case file
@@ -36,6 +36,12 @@ C  FEMA IPAWS Archived Alerts (OpenFEMA API https://www.fema.gov/api/open/v1/Ipa
    whether it carries BLOCKCHANNEL=CMAS (= not sent to phones). Any tornado watch whose area includes those counties
 D  local radio or newspaper (Black River Falls, Tomah, Eau Claire, La Crosse) reporting a tornado touchdown near Black River
    Falls / Hixton the day after either candidate; the owner heard it on the radio driving back to Tomah the next day
+F  second case (tools/fieldtools/examples/june19_2026_case.json): owner's cab photo 2026-06-19 18:58 CDT, westbound I-94,
+   a stretch where the two directions run apart, between Black River Falls and Eau Claire [place PROPOSED; owner: "around
+   the same place"]. Radar rows (as A) 2026-06-19 23:00 to 2026-06-20 02:00 UTC within 15 mi of I-94 from Black River Falls
+   to Eau Claire; which cell lay west / northwest of I-94 at 23:58Z (ARX warnings: 6:25 PM Clark Co moving E; 7:42 PM
+   Strum moving SE, I-94 MM 88-91; 7:57 PM Arcadia, tornado possible). Also: ARX's 2026 event page lists June 17, not 19:
+   separate event or page gap
 E  anything above that does not fit the owner's account: say what, with the record, and keep both
 deliver: ONE downloadable file, WO-X27_<runner>.zip: return.md, expectations.md, the rows as .csv with the request URL,
          alert and news texts as .txt with their URLs, SHA256SUMS. Every file signed inside.
