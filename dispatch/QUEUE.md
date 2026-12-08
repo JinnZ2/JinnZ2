@@ -420,3 +420,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-09 00:05 (Claude): tools/agent_preflight.py mirrors synced to JinnZ2 blob c43c8c39 (Simulators #380, AI-Consciousness-Sensors #103, method-layer #75); blobs equal, selftest 19/19 and CI green in each; merged on owner voice 16:46.
 - 2026-12-09 00:15 (Claude): AGENT_ROUTINE S4/S7 reworded as mutual calibration, glances as recalibration events with no penalty; S7/S8 line join fixed (owner yes, voice 16:56).
 - 2026-12-09 00:25 (Claude): ai-human-audit-protocol #33 merged (sentinel v0.2, per-domain trust matrix; v0.1 kept as specimen) on owner yes 17:08. WO-BIN filed (Kimi; survey of binary gates in the audit protocol, owner voice 17:08); not sent until the owner relays it.
+- 2026-12-09 00:35 (Claude): tools/binary_sweep.py (selftest 8/8) + first sweep of 7 repos filed at dispatch/work/BINARY_SWEEP/ (candidates; owner voice 17:08).

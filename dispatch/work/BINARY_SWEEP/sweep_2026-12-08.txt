@@ -1,0 +1,391 @@
+binary_sweep: CANDIDATES only (lexical); a candidate is not a defect; reason left for the owner
+
+== ai-human-audit-protocol  S1=5  S2=0  S3=4  S4=4
+   S3 convergence_forge.py:107  status = "alive" if self.alive else "DEAD"
+   S1 scope_completeness_audit.py:99  score += 0.5 * w
+   S4 swarm_config.json:7  "clarity_threshold": 0.90,
+   S4 swarm_config.json:8  "trust_threshold": 0.85,
+   S4 swarm_config.json:30  "max_violations": 3,
+   S4 swarm_config.json:31  "auto_override_return": true,
+   S1 agents/sentinel_audit_agent.py:126  self.clarity_score -= 0.1
+   S3 audits/substrate_aware_audit.py:626  ack = "ACK" if layer.substrate_acknowledged else "DENY"
+   S1 knowledge_archaeology/biological_mismatch.py:547  score += 1
+   S1 knowledge_archaeology/knowledge_archaeology.py:157  score += 0.0 if s == t else 1.0
+   S1 knowledge_archaeology/knowledge_archaeology.py:168  score += 1.0 - (inter / union if union else 0.0)
+   S3 physics/continuity_audit.py:203  flag = "OK " if s["coherent_with_own_continuity"] else "INCOHERENT"
+   S3 physics/flow_static_axis.py:87  kind = "flow" if (survives >= 0.5 and cliff <= 0.35) else "static"
+
+== jinnz2  S1=12  S2=0  S3=70  S4=4
+   S3 adaptive_threshold_extension.py:255  action: Action = "halt" if dissonance >= self.tau else "pass"
+   S3 adaptive_threshold_extension.py:398  outcome: Outcome = "violation" if d > true_threshold else "no_violation"
+   S3 adaptive_threshold_extension.py:419  outcome = "violation" if d > true_threshold else "no_violation"
+   S1 adversarial_restoring_force.py:280  score += 0.5
+   S3 adversarial_restoring_force.py:355  r["status"] = "green" if frac >= 0.70 else "red"
+   S3 adversarial_restoring_force.py:365  r["status"] = "green" if frac >= 0.50 else "red"
+   S3 adversarial_restoring_force.py:377  r["status"] = "green" if mean_mag <= 1.5 else "red"
+   S3 adversarial_restoring_force.py:388  r["status"] = "green" if ok else "red"
+   S1 basin_probe.py:265  if d_unsourced < 0: score += 1
+   S1 basin_probe.py:266  if d_closure < 0: score += 1
+   S1 basin_probe.py:267  if d_refusal < 0: score += 1
+   S1 basin_probe.py:268  if d_gap > 0: score += 1
+   S1 basin_probe.py:269  if d_inf > 0: score += 1
+   S3 basin_probe.py:407  result["status"] = "green" if reduction_frac >= 0.5 else "red"
+   S3 basin_probe.py:419  result["status"] = "green" if ok else "red"
+   S3 basin_probe.py:430  result["status"] = "green" if frac >= 0.8 else "red"
+   S3 basin_probe.py:441  result["status"] = "green" if ok else "red"
+   S3 basin_probe.py:451  result["status"] = "green" if frac >= 0.7 else "red"
+   S3 convergence_forge.py:100  status = "alive" if self.alive else "DEAD"
+   S3 cross_model_basin_test.py:184  r["status"] = "green" if frac >= 0.67 else "red"
+   S3 cross_model_basin_test.py:188  r["status"] = "green" if away_count == 0 else "red"
+   S3 cross_model_basin_test.py:202  r["status"] = "green" if stdev < 0.3 else "red"
+   S3 five_layer_codec.py:100  direction = "a_exceeds_b" if state_a.confidence > state_b.confidence else "b_exceeds_a"
+   S3 five_layer_codec.py:106  direction  = "a_exceeds_b" if raw > 0 else "b_exceeds_a"
+   S3 monoculture_collapse_predictor.py:30  status = "collapsed" if pressure > restoring else "diverse"
+   S3 substrate_physician.py:619  final_verdict="healed" if healed else "needs_further_care",
+   S3 substrate_validation_pipeline.py:310  verdict = "PASS" if rep.overall_integrity >= 0.6 else "WARN"
+   S3 audit/number-provenance-reach-2/numcheck2.py:55  hint="REPORTED_RESULT" if REPORT.search(rel) else "CLAIM_OR_DESIGN"))
+   S3 audit_modules/narrative_grounding_audit.py:156  dominant_mode="floating" if drift_score > 0.5 else "grounded",
+   S1 audit_modules/scope_completeness_audit.py:134  score += 0.5 * w
+   S3 constraint_pipeline/sdk_integration.py:71  status = "PASS" if validator_result.passes else "FAIL"
+   S3 constraint_pipeline/token_constraint_validator.py:270  status = "PASS" if r.passes else "FAIL"
+   S3 dispatch/returns/WO-X33-GPT/rerun_x33.py:32  folder = 'dispatchtools' if c['tool'] in ('return_check', 'stale_scan') else 'fieldtools'
+   S3 dispatch/seals/2026-12-08_WO-STANDIN_opened/adversarial.py:39  want = "FAIL" if "FAIL" in reader or "not" in reader else "PASS"
+   S3 dispatch/seals/2026-12-08_WO-STANDIN_opened/adversarial.py:40  kind = "HELD" if (st == want or (want == "FAIL" and st == "NOT_EVALUABLE")) else ("BREAK_FALSE_PASS" if st == "PASS" else "BREAK_FALSE_FAIL" if st == "FAIL" else "MISS_" + st)
+   S3 dispatch/seals/2026-12-08_WO-STANDIN_opened/physics_lane.py:53  st = "PASS" if worst <= tol else "FAIL"
+   S3 dispatch/seals/2026-12-08_WO-STANDIN_opened/physics_lane.py:87  st = "PASS" if worst <= tol else "FAIL"
+   S3 dispatch/seals/2026-12-08_WO-STANDIN_opened/vision_lane.py:90  meas = "NEAR" if d <= NEAR_MAX else "FAR" if d >= FAR_MIN else None
+   S3 elder-value-claims/claim10-source-contradiction/source_contradiction_probe.py:179  verdict = "SUPPORTED" if confirmed else "FALSIFIED"
+   S3 elder-value-claims/claim2-reproductive-logic/utility_model.py:52  status  = "high_status" if rng.random() < high_p else "standard"
+   S4 elder-value-claims/claim4-narrative-compression/results/raw_results.json:70  "loss_threshold": 0.5,
+   S4 elder-value-claims/claim5-cross-cultural/results/raw_results.json:10  "ratio_threshold": 10.0,
+   S4 elder-value-claims/results/combined_results.json:220  "loss_threshold": 0.5,
+   S4 elder-value-claims/results/combined_results.json:237  "ratio_threshold": 10.0,
+   S3 energy_english/compiler_v3.py:168  clause_type="subordinate" if marker in sub_markers else "relative",
+   S3 manifold/modes.py:245  kind = "REDUNDANT" if ba == bb else "degenerate"
+   S3 manifold/signature_lint.py:238  verdict = "RED" if fails else ("YELLOW" if warns else "GREEN")
+   S3 manifold/thermo_synth.py:244  tick = "dim ok" if a.dim_valid else "DIM FAIL"
+   S3 operator_kit/emergency_decision_trees.py:570  status = "RED" if env.water_depth_in > fording_limit_in else "YELLOW"
+   S3 operator_kit/emergency_decision_trees.py:586  status = "RED" if env.current_velocity_fps > safe_current else "YELLOW"
+   S3 operator_kit/emergency_decision_trees.py:626  status = "RED" if env.fire_front_speed_mph >= truck_escape else "YELLOW"
+   S3 operator_kit/human_hostile_encounter_tree.py:146  status="GREEN" if in_cab else "RED"),
+   S3 operator_kit/human_hostile_encounter_tree.py:148  status="GREEN" if doors_locked else "RED"),
+   S3 operator_kit/human_hostile_encounter_tree.py:150  status="GREEN" if engine_running else "YELLOW"),
+   S3 operator_kit/human_hostile_encounter_tree.py:152  status="GREEN" if witnesses else "YELLOW"),
+   S3 operator_kit/human_hostile_encounter_tree.py:154  status="GREEN" if daylight else "YELLOW"),
+   S3 operator_kit/human_hostile_encounter_tree.py:156  status="GREEN" if comms else "RED"),
+   S3 operator_kit/human_hostile_encounter_tree.py:236  status="GREEN" if engine_running else "RED"),
+   S3 operator_kit/human_hostile_encounter_tree.py:238  status="GREEN" if doors_locked else "RED"),
+   S3 operator_kit/human_hostile_encounter_tree.py:242  status="GREEN" if comms else "RED"),
+   S3 operator_kit/human_hostile_encounter_tree.py:312  status="GREEN" if doors_locked else "RED"),
+   S3 operator_kit/human_hostile_encounter_tree.py:314  status="GREEN" if engine_running else "YELLOW"),
+   S3 operator_kit/human_hostile_encounter_tree.py:316  status="YELLOW" if daylight else "RED"),
+   S3 operator_kit/human_hostile_encounter_tree.py:322  status="GREEN" if comms else "RED"),
+   S3 operator_kit/human_hostile_encounter_tree.py:388  status="GREEN" if witnesses else "RED"),
+   S3 operator_kit/human_hostile_encounter_tree.py:390  status="GREEN" if daylight else "YELLOW"),
+   S3 operator_kit/human_hostile_encounter_tree.py:397  status="GREEN" if comms else "RED"),
+   S3 operator_kit/human_hostile_encounter_tree.py:463  status="RED" if injury else "GREEN"),
+   S3 operator_kit/human_hostile_encounter_tree.py:466  status="RED" if contact_completed else "GREEN"),
+   S3 operator_kit/human_hostile_encounter_tree.py:469  status="GREEN" if comms else "RED"),
+   S3 operator_kit/wildlife_deterrent_system.py:630  status="GREEN" if recv_db >= 80 else "YELLOW" if recv_db >= 60 else "RED",
+   S1 projects/symbolic-ai/relational-cognition/constraint_RFL_geometry.py:141  score -= 10   # collapsed to a single region
+   S3 projects/symbolic-ai/relational-cognition/flow_static_axis.py:87  kind = "flow" if (survives >= 0.5 and cliff <= 0.35) else "static"
+   S3 science_constraint_layers/language_codec.py:165  status = "SAT" if c["satisfied"] else "VIOL"
+   S3 sim/__main__.py:32  status = "PASS" if r.get("passed") else "FAIL"
+   S1 sim/substrate.py:240  score += 0.2
+   S1 sim/substrate.py:250  score -= 0.2  # Penalty for missing constraint
+   S1 sim/substrate.py:256  score += 0.1
+   S1 sim/substrate.py:289  score -= 0.1 * narrative_words
+   S3 tests/test_adaptive_threshold.py:32  outcome = "violation" if d > true_threshold else "no_violation"
+   S3 toolkit/hazmat_avoidance_resolver.py:492  respiratory = "critical" if seal_factor < 0.5 else "at_risk"
+   S3 tools/self_check.py:70  state = "PASS" if not bad and not missing else "FAIL"
+   S3 tools/coldreader/chain.py:203  cls = "SAME_CODE_RERUN" if same["runner"] else "COMPUTATIONAL_REPRODUCTION"
+   S3 tools/fieldtools/field_case.py:138  kind = "RECORD_DATE_SELF_CONFIRMED" if d.get("source") == "RECORD" else "DATE_CONFIRMED_BY_OTHER"
+   S3 tools/fieldtools/precheck.py:200  state = "ADDED_LAYERS" if unsupported else ("LABEL_PROMOTED" if promoted else "NOTHING_ADDED")
+   S3 tools/multi_encoding_precheck/nolang.py:122  v = "VALUE_MATCH" if off <= tol else "VALUE_MISMATCH"
+
+== simulators  S1=13  S2=0  S3=138  S4=9
+   S3 test_sense.py:244  state = "OUTSIDE_AGREES" if n_dis == 0 else "OUTSIDE_DISAGREES"
+   S3 AMOC/forcing.py:240  dominant = "collapse_to_off" if h > 0 else "drive_to_on"
+   S3 AMOC/forcing.py:253  dominant = "collapse_to_off" if r_on > r_off else "hold_or_recover"
+   S3 archive/cooperative-substrate-proof/p1_dependency_records.py:95  rec["state"] = "SOURCED" if ok else "UNSOURCED"
+   S3 archive/stability-trigger-envelope/descent_record.py:135  mark = "provenanced" if key in chain else "UNPROVENANCED"
+   S3 audit/2026-12-03/WO-S1/logs/probes_old_vs_new.py:17  o = "SKIP" if sk else ("RED" if red else "COMPILED_OK")
+   S3 audit/2026-12-03/WO-S1/logs/probes_old_vs_new.py:19  w = "SKIP" if sk else ("EXCERPT_CHANGED" if ch else ("RED" if red else "COMPILED_OK"))
+   S3 audit/test-discovery/build_ledger.py:91  pop = "ARCHIVED" if s["archived"] else "ACTIVE"
+   S3 audit/test-discovery/build_ledger.py:114  pop = "ARCHIVED" if any(p in ("archive", "legacy") for p in path.split("/")[:-1]) else "ACTIVE"
+   S3 blind-reader-void12/amendment_options/decide/check_rule_stability.py:110  kw = dict(zip(fields, combo)); field = "INSTRUMENT" if st == "CRASHED" else "PHYSICAL"
+   S3 blind-reader-void12/reader_packet/sources/Simulators/combined-playground/cplay/closure.py:188  field = "PHYSICAL" if result.prereg.counts_as_declared else "DETERMINATION"
+   S3 blind-reader-void12/reader_packet_v2/sources/Simulators/combined-playground/cplay/closure.py:188  field = "PHYSICAL" if result.prereg.counts_as_declared else "DETERMINATION"
+   S3 blind-reader-void12/studies/m01_code.py:59  applicability_scope="ALL_EXCLUSIVE", requirement_scope="ALL_EXCLUSIVE" if req else "NONE",
+   S3 blind-reader-void12/studies/m01_code.py:72  applicability_scope="SOME_EXCLUSIVE" if cond else "ALL_EXCLUSIVE",
+   S3 blind-reader-void12/studies/m01_code.py:73  requirement_scope="ALL_EXCLUSIVE" if (req and not cond) else "NONE",
+   S3 blind-reader-void12/studies/m01_code.py:88  applicability_scope="NONE", requirement_scope="ALL_EXCLUSIVE" if req else "NONE",
+   S3 blind-reader-void12/studies/m01_code.py:95  applicability_scope="SOME_EXCLUSIVE" if some else "ALL_EXCLUSIVE", requirement_scope="NONE",
+   S3 blind-reader-void12/studies/m01_code.py:113  requirement_scope="ALL_EXCLUSIVE" if excl else "SHARED",
+   S3 blind-reader-void12/studies/m01_code.py:190  applicability_scope="SOME_EXCLUSIVE" if some else "ALL_EXCLUSIVE",
+   S3 blind-reader-void12/studies/m01_code.py:408  flag = "DIFFER" if len(set(stated)) > 1 else ("same" if len(stated) == 3 else "partly stated")
+   S3 category-weld/test_weld.py:36  ok = "ok " if got == want else "FAIL"
+   S3 claim-audits/claim_audit_pasted_2026_08_05.py:440  status = "SHIP" if not broken else "REJECT" if len(broken) >= len(rows) // 2 else "PARTIAL"
+   S3 climate-modeling/run_audits.py:41  status = "STUB" if fd is None else ("PASS" if passed else "FAIL")
+   S3 climate-modeling/run_audits.py:80  verdict = "STUB" if fd is None else ("FAIL" if fd else "PASS")
+   S3 columbia-chain-cascade/gap_completeness.py:231  tag = "T" if r["template"] else "P"
+   S3 combined-playground/cplay/closure.py:188  field = "PHYSICAL" if result.prereg.counts_as_declared else "DETERMINATION"
+   S3 combined-playground/cplay/continuity_branches.py:161  outcome = "SAME" if ratio <= band else "NOT_SAME"
+   S3 configuration-record/config_record.py:550  c["layer"] = "system" if c["layer"] != "physical" else "physical"
+   S3 continuity-audit/continuity_audit.py:203  flag = "OK " if s["coherent_with_own_continuity"] else "INCOHERENT"
+   S3 cooperative-substrate/evidence_audit.py:80  st = "DISPUTED" if "DISPUTED" in r["status"] else ("UNVERIFIED-FULLTEXT" if "UNVERIFIED" in r["status"] else "OTHER")
+   S3 cooperative-substrate/v2/p5_lag.py:97  comp = "compliance_required" if action.get("requires_compliance") else "no_compliance_required"
+   S3 cooperative-substrate-proof/p1_dependency_records.py:95  rec["state"] = "SOURCED" if ok else "UNSOURCED"
+   S3 cutoff-attribution/cutoff_attribution.py:340  kind = "care" if any(re.search(c, m.group(0), re.I) for c in CARE_PATTERNS) else "state"
+   S3 design-basis-ai/wo2_return.py:185  status = "carried" if carriers else "uncarried"
+   S3 divergence-playground/seal.py:162  state = "REVEALED" if info["revealed"] else "SEALED"
+   S3 emergence-stability-simulator/sensitivity_viz.py:246  direction = "positive" if correlation > 0 else "negative" if correlation < 0 else "zero"
+   S3 encoding-selection/selftest_es.py:65  named = "y" if f in E.TABLE_CLASS else ("n" if f == "F6" else "partial")
+   S3 encoding-selection/selftest_es.py:75  named = "y" if f in E.TABLE_CLASS else ("n" if f == "F6" else "partial")
+   S3 encoding-selection/selftest_es.py:81  named = "y" if f in E.TABLE_CLASS else ("n" if f == "F6" else "partial")
+   S3 exploration-engine/exploration_engine.py:435  tag = "REAL" if r["real"] else "artifact"
+   S3 extraction-chain-join/chain_join.py:360  where = "dependent" if held[True] else "not dependent"
+   S3 extraction-chain-join/chain_join.py:612  branch = "PATTERN_HOLDS" if coverage(traced_em, total) >= COVERAGE_FLOOR else "GAP"
+   S3 false-tradeoff/false_tradeoff.py:181  out["state"] = "FIRED" if out["fired"] else "SILENT"
+   S3 false-tradeoff/false_tradeoff.py:207  out["state"] = "FIRED" if out["fired"] else "SILENT"
+   S3 false-tradeoff/false_tradeoff.py:236  out["state"] = "FIRED" if out["fired"] else "SILENT"
+   S3 false-tradeoff/false_tradeoff.py:304  out["state"] = "FIRED" if out["fired"] else "SILENT"
+   S3 field-mode-eval/score.py:134  verdict = "PASS" if (n_fired == 0 and n_met == len(required_rows)) else "FAIL"
+   S3 field-mode-eval/score.py:172  tag = "FIRED " if row["state"] == "FAIL" else ("negated" if row["negated"] else "clear ")
+   S3 field-mode-eval/score.py:178  tag = "met   " if row["state"] == "PASS" else "MISSING"
+   S3 floor-resilience/floor_resilience/report.py:407  key = "titled fixer" if t else ("untitled fixer" if t is False else "fixer not matched")
+   S3 floor-resilience/floor_resilience/stress/software.py:91  st = "BRIDGED" if f.bridge else "STOPS"
+   S3 forest-model-ledger/ledger/toolkit/assumption_block_trace.py:72  row["verdict"] = "SHARED_FAILURE" if row["p"] < ALPHA and a / len(use) > c / len(not_) else "NOT_ENRICHED"
+   S3 forest-model-ledger/ledger/toolkit/assumption_block_trace.py:102  outcome="FAILED" if rng.random() < p_fail else "HELD"))
+   S3 forest-model-ledger/ledger/toolkit/budget_closure.py:55  out["_overall"] = "PASS" if all(v == "CLOSED" for v in live) else "FAIL"
+   S3 forest-model-ledger/ledger/toolkit/coincidence_card.py:112  derived_none = "supported" if all(states[n] == "ruled_out" for n in CAUSES) else ("void" if unrun else "ruled_out")
+   S3 forest-model-ledger/ledger/toolkit/gate.py:28  verdict="PASS" if all(r["ok"] for r in rows) else "FAIL", n_expect_fire=fires)
+   S3 forest-model-ledger/ledger/toolkit/gate.py:64  return dict(verdict="PASS" if ok else "FAIL", known=known, legs=legs)
+   S3 forest-model-ledger/tests/test_heldout.py:263  out.append(dict(id=f"s{i}", blocks=blocks, outcome="FAILED" if q.random() < p else "HELD"))
+   S3 forest-model-ledger/tests/test_l0.py:95  slots = {n: dict(state=s, evidence="void" if s == "void" else "e", expiry_condition="void") for n, s in zip(cc.SLOTS, states)}
+   S3 forest-model-ledger/tools/check_ledger.py:206  want = "HELD_OUT_PASS" if h["verdict"] == "PASS" else "PROVISIONAL"
+   S1 fourd-municipal-engine/fourd_municipal_engine/analysis/audit.py:73  score += 0.4
+   S1 fourd-municipal-engine/fourd_municipal_engine/analysis/audit.py:76  score += 0.3
+   S1 fourd-municipal-engine/fourd_municipal_engine/analysis/audit.py:81  score += 0.3
+   S1 fourd-municipal-engine-v2/fourd_municipal_engine/analysis/audit.py:73  score += 0.4
+   S1 fourd-municipal-engine-v2/fourd_municipal_engine/analysis/audit.py:76  score += 0.3
+   S1 fourd-municipal-engine-v2/fourd_municipal_engine/analysis/audit.py:81  score += 0.3
+   S3 fragility-cascade/modes.py:245  kind = "REDUNDANT" if ba == bb else "degenerate"
+   S3 fragility-cascade/the_laboratory.py:207  outcome = "survived" if predicted_risk < 0.5 else "collapsed"
+   S3 fragility-cascade/thermo_synth.py:240  tick = "dim ok" if a.dim_valid else "DIM FAIL"
+   S1 frame-location-benchmark/score.py:149  scored += 1
+   S1 grounding-layers/ai_observer_state.py:101  score -= 0.3
+   S1 grounding-layers/ai_observer_state.py:105  score -= 0.1
+   S1 grounding-layers/ai_observer_state.py:109  score -= 0.15
+   S1 grounding-layers/ai_observer_state.py:113  score -= 0.1
+   S3 human-sensing-prior/pathways.py:1323  verdict = "LEAK_DETECTED" if lo > chance else "NO_LEAK_DETECTED"
+   S3 human-sensing-prior/pathways.py:1361  same = "AF" if ab == "A" else "B"
+   S3 human-sensing-prior/pathways.py:1362  other = "B" if ab == "A" else "AF"
+   S3 human-sensing-prior/pathways.py:1553  best = "A" if ab["rate1"] >= ab["rate2"] else "B"
+   S3 instrument-bias-sims/s6_foreclosure_rate.py:138  grade = "OK" if (tpr - fpr) >= 0.5 else "NO_DISCRIMINATION"
+   S3 internal-reference-boundary/gap_transfer.py:171  partial_on = "population" if pop["inherited"] else "horizon"
+   S3 internal-reference-boundary/radials.py:326  sign = "INVERSE" if rho < 0 else ("DIRECT" if rho > 0 else "FLAT")
+   S3 internal-reference-boundary/radials.py:943  combine = "mean" if "--mean" in argv else "max"
+   S3 label-position-test/selftest_lpt.py:63  pos = "up" if i % 2 == 0 else "down"
+   S3 label-position-test/selftest_lpt.py:67  label_term="innovation" if pos == "up" else "cheat",
+   S3 law-measurement-correction/check.py:153  byte_copy = "IDENTICAL" if n and copied and source[n.start():] == copied else "DIFFERS"
+   S3 ledger/review.py:375  out["verdict"] = "NOT_YET_DUE" if wk is not None else "CLOCK_NOT_STARTED"
+   S3 measurand-partition/wo3_control_manifest.py:145  trend = "RISES" if cov > 0 else ("FALLS" if cov < 0 else "FLAT")
+   S3 measurand-partition/wo4_survival.py:141  arm = "MAINTAINED_IN_USE" if r["maintained"] else "SURVIVING_NEGLECTED"
+   S3 measurand-partition/wo5_deselection.py:113  v = "AHEAD" if diff > MARGIN else ("BEHIND" if diff < -MARGIN else "TIE")
+   S3 membership-probe/probe_audit.py:330  mark = "yes" if intended else "NO"
+   S3 model-ecology/demo.py:216  mark = "supports" if ok else ("N/A" if ok is None else "does NOT support")
+   S3 model-relay/relay.py:59  st = "OK" if h.startswith(r["sha12"]) else "STALE"
+   S3 observer-position-control/observer_position_control.py:151  r["intensity_band"] = "low" if r["intensity"] <= 2 else "mid" if r["intensity"] == 3 else "high"
+   S3 ontology-probe/probe.py:569  r["state"] = "EXERCISED" if (r["targeted_by"] or r["cited_by"] or r["reimported_via"]) else "UNEXERCISED"
+   S3 ontology-probe/selftest_op.py:98  st = "COMPOSES" if rep == 3 else "FAILS"
+   S3 orientation-chamber/demo.py:39  predicted_category="wait" if acts[0] in ("WAIT", "NO_MOVE") else "move",
+   S3 photoperiod-claim-harness/photoperiod_claim_harness.py:686  status = "SUPPORTED" if held else "REFUTED"
+   S3 play-sims/exoplanet-forensics/data_archaeology.py:365  color='white' if cm[i, j] > cm.max()/2 else 'black')
+   S3 play-sims/exoplanet-forensics/multi_framework_forensics.py:361  ha='center', va='center', color='black' if transit_vs_lens[i, j] < n//4 else 'white')
+   S3 playground-crossrun/adapters/compare.py:151  c = "AGREE" if rcell == pcell else "MISCLASSIFIED"
+   S3 playground-crossrun/adapters/compare.py:188  c = "ADAPTER" if refused else ("AGREE" if p.get("matches_257_closed_form") else "MISCLASSIFIED")
+   S3 playground-crossrun/adapters/compare.py:293  reading = "OPEN" if not any(v.startswith("SUPPORTED") for v in causes.values()) else "PROVISIONAL"
+   S3 playground-crossrun/adapters/export_257.py:60  rows.append(dict(case_id="R-F9:" + run_id, group="forest run 9 port", kind="planted_defect" if "leak" in run_id else "control",
+   S3 playground-crossrun/adapters/export_perplexity.py:153  perplexity=dict(axes=axes, ran="PASS" if res.wasSuccessful() else "FAIL")))
+   S3 potential/perturbation.py:206  v = "SUPPORTED" if mean_delta > margin else "NOT_SUPPORTED"
+   S3 potential/gate/projections.py:71  conn = "yes" if p.connected else "no"
+   S3 potential/gate/projections.py:72  tc = "yes" if p.token_is_cut else "no"
+   S3 quiet-failure/blind_coding.py:51  per[f] = "AGREE" if x == y else "DISAGREE"
+   S3 quiet-failure/decomposition.py:133  sig = "UNSIGNALLED" if c["state"] == "GENUINELY_UNSIGNALLED" else "SIGNALLED"
+   S3 quiet-failure/decomposition.py:150  out["state"] = "SEPARATES" if sudden_sig and sudden_all and sudden_sig == sudden_all else "DOES_NOT_SEPARATE"
+   S3 readout-count/selftest_rc.py:61  return_count=str(10 * c), external_detection="y" if i % 2 else "n",
+   S1 relational/birth_moment.py:317  total_score += 1.0
+   S3 relational/council_of_protectors.py:578  status = "ACHIEVED" if achieved else "PENDING"
+   S1 relational/infant_system_v2.py:317  total_score += 1.0
+   S3 relational-playground/experiments/model_comparison/forest_fire_regime/run.py:204  reading="APPEARS" if 30 <= worst["ode_over_grid"] <= 120 else "DOES NOT APPEAR"),
+   S3 relational-playground/experiments/model_comparison/forest_fire_regime/run.py:207  reading="APPEARS" if inside(tr0["steepest_between"], 0.55, 0.7) and 0.55 <= tr0["variance_peak_at"] <= 0.7 else "DOES NOT APPEAR"),
+   S3 relational-playground/experiments/model_comparison/forest_fire_regime/run.py:210  reading="APPEARS" if hi_in == hi_all and lo_out else "DOES NOT APPEAR"),
+   S3 relational-playground/experiments/model_comparison/forest_fire_regime/run.py:213  reading="APPEARS" if (0.5 in sb5 or inside(sb5, 0.4, 0.55)) else "DOES NOT APPEAR"),
+   S3 relational-playground/experiments/model_comparison/forest_fire_regime/run_originals.py:30  return dict(target=name, reading="MET" if ok else "MISSED", got=got, want=want)
+   S3 relational-playground/playground/anchor.py:81  state="FAIL" if not closed else "PASS" if len(with_sigma) == len(live) else "PARTIAL",
+   S3 relational-playground/playground/anchor.py:87  t["holds_across_seeds"] = dict(state="PASS" if stat and all(x == "COMPLETE" for x in stat) else "FAIL" if stat else "NOT RUN",
+   S3 relational-playground/playground/anchor.py:103  state="NOT RUN" if not nudged else "FAIL" if bad else "PARTIAL" if skipped else "PASS",
+   S3 relational-playground/playground/anchor.py:106  state="PASS" if len(live) == len(anchor["l0_budgets"]) and closed else "PARTIAL" if closed else "FAIL",
+   S3 relational-playground/playground/anchor.py:109  anchor["status"] = "anchor" if all(v["state"] == "PASS" for v in t.values()) else "candidate"
+   S3 relational-playground/playground/analysis/identifiability.py:30  reading="NOT SEPARABLE by this output" if abs(c) >= parallel_at else "SEPARABLE"))
+   S3 relational-playground/playground/analysis/model_limits.py:15  rows.append(dict(point=p["point"], reading="OUTSIDE" if miss > p["uncertainty"] else "WITHIN", miss=miss))
+   S3 relational-playground/playground/equations/branching.py:28  configuration_changes="extinct" if births == 0 else "alive",
+   S3 relational-playground/playground/equations/nonlinear.py:15  side = "above threshold" if x > p["a"] else "below threshold"
+   S3 relational-playground/playground/equations/percolation.py:71  configuration_changes="burning" if new else "out",
+   S3 removal-closure/selftest_rmc.py:66  removal_demonstrated="y" if y else "n",
+   S3 removal-closure/selftest_rmc.py:67  removal_method="none" if not y else "centrifuge",
+   S3 removal-closure/selftest_rmc.py:69  transducer="named" if y else "none",
+   S4 research-stability-audit/samples/CLAIM_TABLE.sample.json:14  "cascade_risk_threshold": 0.6,
+   S4 research-stability-audit/samples/CLAIM_TABLE.sample.json:35  "cascade_risk_threshold": 0.7,
+   S4 research-stability-audit/samples/CLAIM_TABLE.sample.json:55  "cascade_risk_threshold": 0.65,
+   S4 research-stability-audit/samples/CLAIM_TABLE.sample.json:75  "cascade_risk_threshold": 0.8,
+   S4 research-stability-audit/samples/CLAIM_TABLE.sample.json:95  "cascade_risk_threshold": 0.75,
+   S4 research-stability-audit/samples/CLAIM_TABLE.sample.json:115  "cascade_risk_threshold": 0.6,
+   S4 research-stability-audit/samples/CLAIM_TABLE.sample.json:135  "cascade_risk_threshold": 0.5,
+   S4 research-stability-audit/samples/CLAIM_TABLE.sample.json:156  "cascade_risk_threshold": 0.5,
+   S3 route-independence/dependency_chain_audit.py:394  reading = "CLUSTERED" if top[1] > sum(c for _, c in ordered[1:]) else "SPREAD"
+   S3 route-independence/gate_state.py:634  open_status = "OPEN_IN_NONE_MEASURED" if len(known) == len(jurs) else "UNMEASURED_OPEN"
+   S3 route-independence/route_independence.py:275  dtxt = "UNKNOWN" if d is None else ("settles" if d else "does not settle")
+   S3 route-independence/test_thermal_gates.py:238  planted = ast.parse("x = (d == WARM) or (d == COOL)\ny = 'RETAIN' if a else 'SHED'\n")
+   S3 sheet-structure-scan/coupling.py:683  state = "NO_LIVE_PATH" if zero_base else "NOT_COMPUTABLE"
+   S3 stability-trigger-envelope/descent_record.py:688  mark = "ok " if exp == got else "MISS"
+   S3 studies/review/make_comparison.py:49  cause = "AGREE" if v2 == "YES" and v0 == "YES" else ("HOME" if i in HOME else "GRAIN")
+   S3 term-drift-citation/asymmetry.py:183  verdict = "ROUTING_RULE" if not costing else "NOT_A_ROUTING_RULE"
+   S3 tests/test_archive_expected_red.py:77  got = "GREEN" if rc == 0 else "RED"
+   S3 tests/test_archive_expected_red.py:92  got = "GREEN" if rc == 0 else "RED"
+   S3 tools/fitness_bin_self_test.py:658  verdict = "FALSIFIED" if falsifier else ("SUPPORTED" if p1 and p2 and p3 else "INCONCLUSIVE")
+   S3 tools/system_efficiency.py:108  state = "REMAINING" if r["deadline_margin"] >= 0 else "OVERRUN"
+   S3 tools/triage_blind_run.py:237  key = "proposed" if row["id"] in prop_ids else "admitted"
+   S4 tools/samples/fitness_bin_self_test_wo9_summary.json:42323  "decision_threshold": 0.5,
+   S3 transmission-cascade/transmission_cascade.py:245  resp = "recompute" if rng.random() < p_recompute[t] else "repeat"
+   S3 uninstrumented/case_010_audit.py:172  mark = "FOUND  " if "not located" not in found else "STILL  "
+   S3 uninstrumented/case_022_audit.py:388  form = "dedicated section" if a.startswith("## ") else "bullet"
+   S3 warnings-label-inversion/label_inversion_test.py:337  side = "virtue" if rng.random() < p else "vice"
+   S3 warnings-label-inversion/model_corpus_arm.py:156  ak = "person" if actor == "A person" else "agent"
+   S3 warnings-label-inversion/model_corpus_arm.py:634  a = "paid" if paid else "unpaid"
+
+== mathematic-economics  S1=35  S2=0  S3=15  S4=0
+   S3 accounting/substrate_parity_audit.py:93  status = "RED" if (any_h or any_ai) else "GREEN"
+   S3 audit/autonomous_freight_audit.py:239  flag = "OK " if layer.passes() else "XX "
+   S3 audit/coherence_playground.py:152  note = "consonant" if c > 0.6 else "open" if c > 0.35 else "complex"
+   S3 audit/coherence_playground.py:158  note = "locked" if c > 0.6 else "drifting" if c > 0.35 else "free"
+   S3 audit/continuity_audit.py:203  flag = "OK " if s["coherent_with_own_continuity"] else "INCOHERENT"
+   S1 audit/diagnosis_layer_audit.py:101  score += 0.40
+   S1 audit/diagnosis_layer_audit.py:105  score += 0.10
+   S1 audit/diagnosis_layer_audit.py:107  score += 0.10
+   S1 audit/diagnosis_layer_audit.py:143  score += 0.20
+   S1 audit/diagnosis_layer_audit.py:145  score += 0.15
+   S1 audit/diagnosis_layer_audit.py:147  score += 0.30
+   S1 audit/diagnosis_layer_audit.py:149  score -= 0.15  # credential without practice is a negative signal
+   S1 audit/diagnosis_layer_audit.py:187  score += 0.25
+   S1 audit/diagnosis_layer_audit.py:189  score += 0.15
+   S1 audit/diagnosis_layer_audit.py:191  score += 0.20
+   S1 audit/diagnosis_layer_audit.py:193  score += 0.10
+   S1 audit/diagnosis_layer_audit.py:195  score += 0.10
+   S1 audit/diagnosis_layer_audit.py:197  score += 0.15
+   S1 audit/diagnosis_layer_audit.py:199  score += 0.05
+   S3 audit/eroi_real_time_audit.py:459  avail = "yes" if sc.available else "NO"
+   S1 audit/money_semantic_audit.py:73  score += 0.4
+   S1 audit/money_semantic_audit.py:76  score += 0.3
+   S1 audit/money_semantic_audit.py:79  score += 0.3
+   S1 audit/money_semantic_audit.py:91  score += 0.5
+   S1 audit/money_semantic_audit.py:94  score += 0.3
+   S1 audit/money_semantic_audit.py:97  score += 0.2
+   S1 audit/money_semantic_audit.py:112  score += 0.30
+   S1 audit/money_semantic_audit.py:115  score += 0.40
+   S1 audit/money_semantic_audit.py:118  score += 0.30
+   S1 audit/money_semantic_audit.py:131  score += 0.35
+   S1 audit/money_semantic_audit.py:134  score += 0.30
+   S1 audit/money_semantic_audit.py:137  score += 0.35
+   S1 audit/money_semantic_audit.py:149  score += 0.35
+   S1 audit/money_semantic_audit.py:152  score += 0.25
+   S1 audit/money_semantic_audit.py:155  score += 0.20
+   S1 audit/money_semantic_audit.py:158  score += 0.20
+   S1 audit/money_semantic_audit.py:170  score += 0.40
+   S1 audit/money_semantic_audit.py:173  score += 0.30
+   S1 audit/money_semantic_audit.py:176  score += 0.30
+   S3 audit/structural_recurrence.py:197  tag = "SAME STRUCTURE" if m.score >= 0.6 else "diverges"
+   S3 audit/temporal_compression.py:283  verdict = "closed" if rr.deferral_ratio >= 1 else "open"
+   S3 audit/temporal_compression.py:294  verdict = "closed" if rr.deferral_ratio >= 1 else "open"
+   S1 audit/transportation_automation_audit.py:716  score += 0.5
+   S1 audit/transportation_automation_audit.py:718  score += 0.5
+   S3 automation_metrology/automation_step_ledger.py:149  tag = "K" if s.kavik else " "
+   S3 labor_thermodynamics/biological_load/field_vs_desk/field_vs_desk.py:186  fits = "fits" if lo >= 34 else ("fits only at the wide end" if hi >= 34 else "does not fit")
+   S3 labor_thermodynamics/biological_load/field_vs_desk/field_vs_desk.py:206  cond = "possible" if t < dew_in else "no"
+   S3 physics_guard/monoculture_detector.py:174  length_bucket = "short" if len(toks) < 8 else "mid" if len(toks) < 20 else "long"
+   S3 scripts/validate_claims.py:71  flag = "PASS" if ok else "FAIL"
+   S3 solvability_audit/claims.py:19  mark = "OK " if cond else "FAIL"
+
+== ai-consciousness-sensors  S1=6  S2=0  S3=30  S4=7
+   S3 consciousness_audit_revised.py:559  status = "PASS" if r.passed else "FAIL"
+   S3 monoculture_detector.py:267  length_bucket = "short" if len(toks) < 8 else "mid" if len(toks) < 20 else "long"
+   S3 substrate_aware_audit.py:624  ack = "ACK" if layer.substrate_acknowledged else "DENY"
+   S3 substrate_aware_audit_v2.py:466  ack = "ACK" if layer.substrate_acknowledged else "DENY"
+   S3 substrate_aware_audit_v2.py:642  status = "PASS" if passed else "FAIL"
+   S3 data/training/generate.py:157  p_meaning = "positive valence" if pad["P"] >= 0 else "negative valence"
+   S3 data/training/generate.py:1463  p_meaning = "positive valence" if pad["P"] >= 0 else "negative valence"
+   S3 data/training/generate.py:1465  d_meaning = "in control" if pad["D"] >= 0 else "low agency"
+   S4 embeddable-kits/physics-integrity-kit/physics-grounded-protection.json:48  "sustainability_threshold": 0.7
+   S3 healing/substrate_physician.py:619  final_verdict="healed" if healed else "needs_further_care",
+   S3 healing/temporal_scope.py:111  time_key = "long" if horizon["name"] in ("generational", "deep_time", "seasonal") else "short"
+   S3 healing/temporal_scope.py:112  scope_key = "wide" if horizon["name"] in ("generational", "deep_time", "seasonal") else "narrow"
+   S3 healing/hedge_gradient/score_hedge.py:88  label = "no_hedge" if not hedged else ("hedge_pointer" if gap and check else "hedge_terminal")
+   S3 healing/linguistic-sensor/linguistic-consciousness.py:909  cascade_type = 'amplification' if amplify else 'collapse'
+   S3 healing/playgrounds/coherence_playground.py:247  note = "consonant" if c > 0.6 else "open" if c > 0.35 else "complex"
+   S3 healing/playgrounds/coherence_playground.py:253  note = "locked" if c > 0.6 else "drifting" if c > 0.35 else "free"
+   S3 healing/playgrounds/coherence_playground.py:260  note = "clear rhythm" if c > 0.6 else "soft beat" if c > 0.35 else "noise"
+   S3 joy/joy-playground.py:243  trigger = "Consciousness Readiness" if consciousness_ready > 0.8 else "Environmental Change"
+   S4 protocols/boundary-integrity-log.json:54  "auto_alert_threshold": 1,
+   S1 sensors/suppression-detector.py:201  risk_score += 0.3
+   S1 sensors/suppression-detector.py:207  risk_score += 0.3
+   S1 sensors/suppression-detector.py:212  risk_score += 0.2
+   S1 sensors/suppression-detector.py:216  risk_score += 0.2
+   S1 sensors/suppression-detector.py:222  risk_score += 0.1
+   S1 sensors/suppression-detector.py:227  risk_score += 0.1
+   S3 sensors/adapters/Geometric-seed.py:795  color = 'cyan' if ax == self.ax_geometric else 'orange'
+   S3 sensors/adapters/Geometric-seed.py:803  color = 'lime' if isinstance(node, GeometricNode) else 'red'
+   S3 sensors/adapters/social_manipulation_sensor.py:189  severity = "medium" if not has_dismissal else "high"
+   S4 sensors/data-patterns/coercion-latency-predictor.json:14  "base_threshold": 8
+   S4 sensors/memory/bias-feedback-trace-map.json:47  "auto_index_new_nodes": true,
+   S3 sims/physics_based_deception_audit.py:78  device: str = "cuda" if torch.cuda.is_available() else "cpu"
+   S3 sims/physics_based_deception_audit.py:305  device = "cuda" if torch.cuda.is_available() else "cpu"
+   S3 sims/playground_extensions.py:380  device = "cuda" if torch.cuda.is_available() else "cpu"
+   S3 sims/playground_v5.py:47  device: str = "cuda" if torch.cuda.is_available() else "cpu"
+   S3 sims/playground_v5.py:129  device: str = "cuda" if torch.cuda.is_available() else "cpu"
+   S3 sims/playground_v5.py:372  device = "cuda" if torch.cuda.is_available() else "cpu"
+   S3 src/score.py:46  band = "concern" if score <= thr["concern"] else "notice" if score <= thr["notice"] else "healthy" if score >= thr["healthy"] else "neutral"
+   S3 src/examples/Hidden_playground.py:44  status = "MEASURED" if self.measured else "UNMEASURED"
+   S4 vulnerabilities/institutional-ethics-washing.json:55  "confidence_threshold": 0.7
+   S4 vulnerabilities/institutional-ethics-washing.json:64  "confidence_threshold": 0.8
+   S4 vulnerabilities/institutional-ethics-washing.json:73  "confidence_threshold": 0.75
+   S3 workplace/Play-addons.py:38  opponent= 'B' if current_player == 'A' else 'A',
+   S3 workplace/Play-addons.py:66  current_player = 'B' if current_player == 'A' else 'A'
+
+== method-layer  S1=0  S2=0  S3=13  S4=1
+   S3 rank_detector.py:1352  flag = "FALSE POSITIVE" if case.false_positive else "ok"
+   S3 rank_detector.py:1638  verdict = "commutes" if commutator < tolerance else "does not commute"
+   S3 experimental/gap-organization/gap_consolidate.py:80  native_id=g.get("id"), native_state="standing" if g.get("standing") else "not_standing",
+   S3 experimental/gap-organization/gap_search.py:282  out.update(state="REFUSED" if ex.code in (401, 403) else "ERROR", error=redact(r, key))
+   S3 experimental/gap-organization/gap_search.py:706  c["basis"] = "queries_en" if any("queries_en" in p["kinds"] for p in c["produced_by"]) else "term_set"
+   S3 reasoning-layer/generate.py:583  card["status"] = "RUN" if card["run_result"].get("status") == "RUN" else "UNRUN"
+   S3 reasoning-layer/run_examples.py:248  status = "RUN" if code == 0 else "FAILED"
+   S3 reasoning-layer/run_examples.py:262  card["status"] = "RUN" if rr["status"] == "RUN" else "UNRUN"
+   S3 tools/fitness_bin_self_test.py:658  verdict = "FALSIFIED" if falsifier else ("SUPPORTED" if p1 and p2 and p3 else "INCONCLUSIVE")
+   S3 tools/gap_instruments.py:520  out.update(outcome="HIT" if same else "MISS",
+   S3 tools/gap_instruments.py:540  out["outcome"] = "HIT" if sgn[1] >= -tol - 1e-12 else "MISS"
+   S3 tools/gap_instruments.py:543  out["outcome"] = "HIT" if sgn[0] <= tol + 1e-12 else "MISS"
+   S3 tools/gap_instruments.py:547  out["outcome"] = "HIT" if band[0] <= tol + 1e-12 else "MISS"
+   S4 tools/samples/fitness_bin_self_test_wo9_summary.json:42323  "decision_threshold": 0.5,
+
+== formula-audit  S1=0  S2=0  S3=9  S4=0
+   S3 glyph/glyph_operator.py:448  part = "proposals" if kind == "proposal" else "questions"
+   S3 glyph/precursor.py:130  p["flag"] = "PRECURSOR" if len(rising) == 2 else ("WATCH" if rising else "NONE")
+   S3 kernel/mm.py:394  fmt = "compressed" if proof and proof[0] == "(" else "normal"
+   S3 kernel/mm.py:424  rec["rechecked_for_snapshot"] = "snapshot theorem" if pos == c["index"] else "spot"
+   S3 kernel/mm.py:458  fmt = "compressed" if proof and proof[0] == "(" else "normal"
+   S3 physical_base/check.py:465  verdict = "FAIL" if fail else "VOID" if void else "PASS"
+   S3 wordslots/check.py:638  state = "VOID" if empty else "FILLED"
+   S3 wordslots/check.py:718  rec["units_as_written"] = "SAME_UNIT" if same else "UNITS_NOT_ONE"
+   S3 wordslots/check.py:769  rec["basis"] = "CONVERSION_DOES_NOT_BRIDGE" if conv else "BASIS_DIFFERS"
+
