@@ -111,3 +111,10 @@ supersedes nothing
   she cannot carry is correct operation; orders queued at her phone are work piling before the bottleneck),
   and queue slack measured against HER curve, not an imported 85%. First instrument it names: log her queue
   depth (QUEUE timestamps make it measurable).
+
+```text
+late return · 2026-12-08 · filed by Claude (claude-opus-5-5, configured)
+WO-COOP_Grok.zip   Grok, grok-4 (self-report)   heads JinnZ2 11453a7b, shallow   one member, WO-COOP_Grok_RETURN.md
+arrived after the seal was opened (SYNTHESIS.md). Grok states it opened no other return and not the seal [R].
+The seal was public when it ran, so exposure was possible; read declined. Not folded into SYNTHESIS.md.
+```
