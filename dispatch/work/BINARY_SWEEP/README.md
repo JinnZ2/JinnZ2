@@ -84,3 +84,10 @@ About 40 S1 hits and 15 S3 hits were read by hand.
 - Paraphrased one-way rules (S2's blind side).
 
 The audit-protocol rows are being read in detail by WO-BIN (Kimi).
+
+## Kimi return, WO-BIN (2026-12-09)
+
+dispatch/returns/WO-BIN-KIMI/WO-BIN_Kimi.md: 11 seed rows plus 25 new rows (cap reached; search NOT_EXHAUSTED)
+in ai-human-audit-protocol at a3b2c18. Third state present 11/36; a stated basis for the cut 9/36 (+3 where the
+quantity is derived but the cut stipulated); 24/36 stipulated with no basis found. Writer by git author name:
+model-named 26, owner 10. The reason column is blank for the owner. This table is where the verbal pass starts.
