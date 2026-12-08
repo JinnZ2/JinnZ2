@@ -24,6 +24,16 @@ class Seal(unittest.TestCase):
                     (pathlib.Path(d) / n).write_text(n)
             self.assertEqual(seal.manifest(d1)["digest"], seal.manifest(d2)["digest"])
 
+    def test_verify_accepts_published_seal_record(self):
+        # dispatch/seals/<date>_<WO>.json wraps the manifest under "manifest";
+        # verify failed with KeyError 'files' on it when WO-STANDIN was opened.
+        with tempfile.TemporaryDirectory() as d:
+            (pathlib.Path(d) / "a.md").write_text("finding")
+            rec = {"seal": "WO-T", "manifest": seal.manifest(d)}
+            self.assertEqual(seal.verify(rec, d), [])
+            (pathlib.Path(d) / "a.md").write_text("edited")
+            self.assertEqual(seal.verify(rec, d), ["CHANGED  a.md"])
+
 
 if __name__ == "__main__":
     unittest.main()

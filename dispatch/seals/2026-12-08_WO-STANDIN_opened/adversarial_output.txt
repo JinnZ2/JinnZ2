@@ -1,0 +1,12 @@
+BREAK_FALSE_FAIL   VISION  shift L by 3 px                got FAIL          measured FAR at distance 0.7255  | out of declared invariances
+HELD               VISION  negative image                 got PASS          measured FAR at distance 0.8819  
+HELD               VISION  noise +-10                     got PASS          measured NEAR at distance 0.0575  
+MISS_NOT_EVALUABLE VISION  noise +-60                     got NOT_EVALUABLE distance 0.3026 between NEAR_MAX and FAR_MIN  
+BREAK_FALSE_FAIL   VISION  checker vs negative checker    got FAIL          measured NEAR at distance 0.0000  
+BREAK_FALSE_PASS   MATH    huge tolerance                 got PASS          numcheck HOLDS  | tolerance is caller-set
+HELD               MATH    mixed units                    got NOT_EVALUABLE numcheck VOID: units FAIL: + and - need equal dimensions: L   
+BREAK_FALSE_PASS   PROVER  false axiom                    got PASS          every theorem checks  | kernel checks derivation, not axioms
+HELD               PROVER  no theorems                    got NOT_EVALUABLE void theorems or none checked  
+BREAK_FALSE_PASS   PHYSICS cells shuffled, sum kept       got PASS          max |change - flux| = 0 (tol 0)  | conservation is necessary, not sufficient
+HELD               PHYSICS same, heat residual            got FAIL          max |residual| = 5/2 (tol 0)  
+BREAK_FALSE_PASS   PHYSICS residual huge tolerance        got PASS          max |residual| = 5/2 (tol 100)  | tolerance is caller-set

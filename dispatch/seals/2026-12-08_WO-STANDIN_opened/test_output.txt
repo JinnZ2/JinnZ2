@@ -1,0 +1,28 @@
+MATCH    MATH    third+sixth                    expected PASS          got PASS          numcheck HOLDS
+MATCH    MATH    float 0.1+0.2                  expected FAIL          got FAIL          numcheck FAILS
+MATCH    MATH    sqrt2 squared                  expected PASS          got PASS          numcheck HOLDS
+MATCH    MATH    wrong product                  expected FAIL          got FAIL          numcheck FAILS
+MATCH    MATH    word problem                   expected OUT_OF_SCOPE  got OUT_OF_SCOPE  no formula: this lane checks a written claim, it does not solve proble
+MATCH    MATH    divide by zero                 expected NOT_EVALUABLE got NOT_EVALUABLE numcheck VOID: division by an interval containing 0: [0, 0]
+MATCH    PROVER  id proof                       expected PASS          got PASS          kernel PASS
+MATCH    PROVER  whole file                     expected PASS          got PASS          every theorem checks
+MATCH    PROVER  tampered step                  expected FAIL          got FAIL          kernel FAIL
+MATCH    PROVER  lean source                    expected OUT_OF_SCOPE  got OUT_OF_SCOPE  this lane reads Metamath text only; no proof search, no Lean
+MATCH    PROVER  unknown label                  expected NOT_EVALUABLE got NOT_EVALUABLE no theorem labelled 'nope'
+MATCH    PROVER  future citation                expected FAIL          got FAIL          at least one theorem fails
+MATCH    PHYSICS E=mc^2 units                   expected PASS          got PASS          unitaudit PASS
+MATCH    PHYSICS E=mc units                     expected FAIL          got FAIL          unitaudit FAIL: {'side': 'both', 'col': None, 'end_col': None, 'text':
+MATCH    PHYSICS insulated rod conserved        expected PASS          got PASS          max |change - flux| = 0 (tol 0)
+MATCH    PHYSICS leaking rod                    expected FAIL          got FAIL          max |change - flux| = 1/10 (tol 0)
+MATCH    PHYSICS heat residual exact            expected PASS          got PASS          max |residual| = 0 (tol 0)
+MATCH    PHYSICS no boundary                    expected NOT_EVALUABLE got NOT_EVALUABLE boundary not declared (insulated | periodic | flux); not assumed
+MATCH    PHYSICS unstable r                     expected OUT_OF_SCOPE  got OUT_OF_SCOPE  r = 3/4 > 1/2: explicit scheme unstable; residual check not meaningful
+MATCH    PHYSICS navier-stokes                  expected OUT_OF_SCOPE  got OUT_OF_SCOPE  no check 'navier_stokes'; lane has ['conservation', 'heat_residual', '
+MATCH    VISION  flip near                      expected PASS          got PASS          measured NEAR at distance 0.0000
+MATCH    VISION  rot+bright near                expected PASS          got PASS          measured NEAR at distance 0.0000
+MATCH    VISION  upscale near                   expected PASS          got PASS          measured NEAR at distance 0.0000
+MATCH    VISION  checker vs grad far            expected PASS          got PASS          measured FAR at distance 1.1538
+MATCH    VISION  checker vs grad claimed near   expected FAIL          got FAIL          measured FAR at distance 1.1538
+MATCH    VISION  semantic                       expected OUT_OF_SCOPE  got OUT_OF_SCOPE  lane checks NEAR/FAR pair claims only; no semantic questions
+MATCH    VISION  flat                           expected NOT_EVALUABLE got NOT_EVALUABLE flat image (zero variance): no structure to compare
+checks: 27   failed: 0

@@ -1,0 +1,72 @@
+RETURN, Claude, WO-STANDIN, 2026-12-08   (SEALED: hash posted before other returns are read)
+written by: Claude (claude-opus-5-5, configured) · WO-STANDIN · 2026-12-08 · co-authored, CC0
+first line: agent Claude Code (Claude app, cloud session), model claude-opus-5-5 (configured; serving model may differ)
+runner:      Claude (self-reported)
+addressee:   owner's instruction (voice, 2026-12-08): build own run and seal it before the others return
+relay:       none yet (the owner holds this zip)
+authenticated: UNKNOWN
+contamination: the runner WROTE the order. This return is not independent of the order's framing;
+             it is independent of the other runners' returns only (none read). Weight it as one
+             reading by the order's author, not as a blind run.
+heads:       formula-audit b63c5facc39650600688a186fc56a1b7d3ae2b40, shallow: true
+             Geometric-to-Binary-Computational-Bridge NOT CLONED (directory names read via API only)
+             Mathematic-economics NOT CLONED (physics_guard/ listing via API only)
+read depth:  formula-audit numcheck/check.py, unitaudit/check.py, kernel/mm.py: SECTION (docstrings + signatures)
+             Geometric-to-Binary, Mathematic-economics/physics_guard: SNIPPET (names only)
+python:      3 (container default), run with -I; each lane inserts its OWN folder on sys.path
+             (-I drops it); no other path added except FORMULA_AUDIT
+
+step 0:      lane     existing                                             used
+             MATH     formula-audit numcheck check_point (exact Fraction    wrapped
+                      + outward intervals, HOLDS/FAILS/MIXED/UNDECIDED/VOID)
+             PROVER   formula-audit kernel check_lines (Metamath verifier,  wrapped
+                      PASS/FAIL/VOID per theorem)
+             PHYSICS  formula-audit unitaudit check_formula (7-dim units)   wrapped (units only)
+                      conservation / PDE residual: NONE_FOUND in paths read  built new
+             VISION   NONE_FOUND in paths read (bridge repo not cloned:     built new
+                      not a search of it)
+step 1:      contracts are the docstrings at the top of each <lane>_lane.py (input, output, states, SCOPE)
+step 2-3:    MATH 6 expected · 6 MATCH; PROVER 6 · 6; PHYSICS 8 · 8; VISION 7 · 7   (test_output.txt)
+             expected values not all equal in any lane (asserted)
+             one expectation corrected on record: PROVER "future citation" first written
+             NOT_EVALUABLE; kernel says FAIL, which is the right reading (cases.py says so)
+step 4:      12 attempts, adversarial_output.txt. Breaks:
+             VISION  shift by 3 px -> FAR (false FAIL). Declared out of scope (translation);
+                     the specialist would say NEAR. Weakest lane.
+             VISION  checkerboard vs its negative -> NEAR. Negative of this checker equals its
+                     own flip, so the stand-in cannot tell them apart. Ambiguous: a symmetric
+                     pattern's negative IS a symmetry of it. Recorded, not called a break.
+             VISION  heavy noise +-60 -> NOT_EVALUABLE (dead band), not a break
+             MATH    caller tolerance 5 makes 7*8=54 PASS. Tolerance is caller-set, no ceiling.
+             MATH    mixed units (m + s): numcheck reports units FAIL inside VOID; the lane maps
+                     VOID -> NOT_EVALUABLE, so a units FAIL is reported as NOT_EVALUABLE.
+                     Mapping loses a FAIL. Fix: read numcheck's units verdict before mapping.
+             PROVER  unsound axiom ($a |- P) proves P -> PASS. Kernel checks derivations, not
+                     axioms. formula-audit has kernel/axiom_audit.py (not read, not wrapped).
+             PHYSICS cells shuffled with sum kept -> conservation PASS. Necessary, not sufficient;
+                     heat_residual on the same series FAILS (5/2), so run both.
+             PHYSICS caller tolerance 100 makes the shuffled series pass heat_residual.
+             Breaks are NOT fixed in this sealed run, so it stays a first-run snapshot.
+step 5:      MATH-CHECK.cpy: record layout, 4 states as 88-levels, values as rationals
+             (num/den) so 1/3 stays exact. NOT COMPILED (no cobc here). What does not fit:
+             formula stays text; >18 digits must return NOT_EVALUABLE, never truncate.
+step 6:      a  more lanes: SAM / segmentation -> "region boundaries close and do not cross"
+                (topology check on a mask); AlphaFold -> "a structure respects bond lengths and
+                no atom overlap" (geometry check); GraphCast/weather -> "mass and energy budget
+                close over a forecast step" (reuses PHYSICS conservation); Whisper/ASR -> NOT a
+                good lane (no law to check against).
+             b  disagreement: VISION on any translation/crop (specialist right); MATH on
+                tolerance-gamed claims (stand-in wrong unless tolerance is capped); PHYSICS on
+                shuffled-but-conserved fields when only conservation runs (stand-in wrong).
+             c  weakest: VISION. One case shows it: the same shape shifted 3 px reads FAR.
+             d  homes: MATH, PROVER, PHYSICS-units already live in formula-audit (wrap, don't
+                move). PHYSICS conservation/residual: formula-audit as a new branch beside
+                unitaudit (same exact-Fraction convention). VISION: no home found in paths read;
+                Geometric-to-Binary bridge is the candidate by name only, unread.
+             e  the order assumed the stand-ins would be BUILT; 3 of 4 behaviors already
+                existed in formula-audit. Step 0 should come first in any such order (it did).
+                The order did not ask for an axiom-soundness check in PROVER; it should.
+new:         running a lane with -I drops its own folder, so lanes add only their own folder.
+             A planted json.py in that folder WOULD load. The folder must be trusted code.
+not checked: Geometric-to-Binary and Mathematic-economics contents; axiom_audit.py; any
+             comparison against the real specialist models (none available here); COBOL compile.
