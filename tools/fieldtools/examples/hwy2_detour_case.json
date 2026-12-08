@@ -1,0 +1,142 @@
+{
+ "schema": "jinnz2/field_case/1",
+ "free_line": {
+  "value": "'I am going down Highway 2 ... the road sign ... bridge is out in nine miles ... detour 37 south ... go down this County Road A ... my phone picked that up ... my tablet wanted me to do this weird turnaround thing or take this left on this road that would have put my trailer quite literally into a gully ... my phone wanted to route me to the right over to 53 ... another sign told me that that bridge is out in two miles ... none of the GPSs are up to date ... How about I just go this way because I know what I'm doing' (owner, voice 2026-12-07 21:0x)",
+  "source": "OWNER_VOICE",
+  "confirmed_by": "owner",
+  "settle_by": "UNKNOWN",
+  "recorded_at": "2026-12-07T21:08-06:00"
+ },
+ "slots": {
+  "place": {
+   "value": "US Highway 2, Wisconsin; detour '37 south' [transcript; candidate: WIS 27 south] to County Road A; US 53 nearby; super early in the morning",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "owner; WisDOT closure records",
+   "recorded_at": "UNKNOWN"
+  },
+  "exit_or_mile": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "refuge": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "temperature": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "wind": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "precipitation_sequence": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "road_state": {
+   "value": "two bridges out in two places (signs: 'bridge out 9 miles', then 'bridge out in 2 miles'); detour posted on signs; neither navigation unit carried either closure",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "load_state": {
+   "value": "UNKNOWN; rig about 80 ft",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "duration": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "what_failed": {
+   "value": "navigation data: the phone followed County Road A, then routed toward US 53 into the second closure; the tablet sent a left turn a trailer cannot make (into a gully), loops through a residential area, a turnaround",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "what_i_did": {
+   "value": "followed the posted detour signs and her own route knowledge over both navigation units",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "who_helped_whom": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "what_would_have_followed_without_it": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "consequence_body": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "consequence_machine": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "consequence_others": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  }
+ },
+ "date": {
+  "owner_account": "'just happened a few days ago'; 'super early in the morning' (voice 21:0x)",
+  "state": "CANDIDATE",
+  "value": "early December 2026 (a few days before 2026-12-07); closure candidate below",
+  "source": "RECORD (WisDOT) + owner",
+  "confirmed_by": "UNKNOWN",
+  "record_candidate": "WisDOT Northwest Region update 2026-11-25: WIS 27 closed at Sandy Run Creek, south of US 2, Douglas County, Aug 3 to 'late November'; detour 'via Bayfield County N, County A and US 2'. Matches County A and a closure south of US 2; '37 south' vs WIS 27: transcript candidate. If it is this closure, it was still posted after its scheduled late-November end. Second bridge: UNKNOWN",
+  "settle_by": "owner confirms the road and the two bridges; WisDOT 511 closure history"
+ },
+ "readback": {
+  "marked_by": "UNKNOWN",
+  "marks": {}
+ },
+ "written_by": "Claude (claude-opus-5-5) \u00b7 TN3 case \u00b7 2026-12-07 \u00b7 co-authored, CC0",
+ "source_rule": {
+  "owner": "'in the rural areas, the most accurate way of knowing things is either to get a detour sign ... if somebody is putting detour signs up on the main road and warning that the bridge is out in nine miles, and posting detour signs, it's something pretty darn reliable. Because Wisconsin and northern Minnesota is not known very well for updating their construction records' (voice 21:09)",
+  "ranking": "posted detour and closure signs on the road > her route knowledge > navigation units (whose closure data lag); feeds TN16 and TN18"
+ }
+}

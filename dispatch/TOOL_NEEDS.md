@@ -184,3 +184,8 @@ TN25  field intermediary and per-family dispatch (owner, 2026-12-07 19:46: "mayb
       plus dispatch/FIELD_HEADER.txt for any model she speaks to directly. PROPOSED; the orders written today already
       run this by hand
 
+TN16 / TN18 source rule (owner, voice 2026-12-07 21:09; tools/fieldtools/examples/hwy2_detour_case.json): in rural
+Wisconsin and northern Minnesota, posted detour and closure signs on the road are the most reliable source; state
+construction records and navigation units lag. Rank: signs > her route knowledge > navigation data. A navigation
+instruction a trailer cannot follow (a turn into a gully) is rejected by geometry, not obeyed.
+
