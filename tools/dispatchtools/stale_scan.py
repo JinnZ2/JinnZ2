@@ -9,6 +9,9 @@ every line in the tree that still carries it, and sorts each hit:
   MARKED   the same line says it is historical (SUPERSEDED, WRONG, CORRECTED, withdrawn, superseded, earlier, kept
            as history, was WRONG) -> a kept record, not an error
   CURRENT  no such marker on the line -> a line that may still state the old claim as current: read it
+  RECORD   inside a filed return under dispatch/returns/ (not RESULTS.md): kept as filed, listed so it is seen
+The whole tree is read, returns included (Indus WO-X32 follow-up: a skipped directory certified clean while a
+live copy sat in it); the scanner skips only its own source and test fixtures.
 It finds text, not meaning: a reworded copy of the old claim is not found (GPT WO-X25: no semantic entailment).
 
 usage:
@@ -22,8 +25,10 @@ import os
 import sys
 
 MARKERS = ("superseded", "wrong", "corrected", "withdrawn", "earlier text", "kept as history", "historical",
-           "was wrong", "retired", "replaced")
-SKIP_DIRS = {".git", "__pycache__", "node_modules", "returns"}
+           "was wrong", "retired", "replaced", "stale", "found wrong", "old line", "no longer")
+SKIP_DIRS = {".git", "__pycache__", "node_modules"}
+RECORD_DIR = os.path.join("dispatch", "returns")   # returns are records: reported as RECORD, never edited
+SELF = {"stale_scan.py", "test_dispatchtools.py"}   # the scanner does not read its own source and fixtures
 
 
 def scan(root, olds, exts=(".md", ".py", ".json", ".txt", ".sh")):
@@ -31,7 +36,7 @@ def scan(root, olds, exts=(".md", ".py", ".json", ".txt", ".sh")):
     for dp, dns, fns in os.walk(root):
         dns[:] = [d for d in dns if d not in SKIP_DIRS]
         for fn in fns:
-            if not fn.endswith(tuple(exts)):
+            if not fn.endswith(tuple(exts)) or fn in SELF:
                 continue
             path = os.path.join(dp, fn)
             try:
@@ -43,7 +48,13 @@ def scan(root, olds, exts=(".md", ".py", ".json", ".txt", ".sh")):
                 low = line.lower()
                 for old in olds:
                     if old.lower() in low:
-                        state = "MARKED" if any(m in low for m in MARKERS) else "CURRENT"
+                        rel = os.path.relpath(path, root)
+                        if any(m in low for m in MARKERS):
+                            state = "MARKED"
+                        elif rel.startswith(RECORD_DIR) and not rel.endswith("RESULTS.md"):
+                            state = "RECORD"     # inside a family's return: kept as filed; correct it in RESULTS.md
+                        else:
+                            state = "CURRENT"
                         hits.append({"file": os.path.relpath(path, root), "line": i, "old": old,
                                      "state": state, "text": line.strip()[:200]})
     return hits
@@ -65,7 +76,9 @@ def main(argv=None):
     cur = [h for h in hits if h["state"] == "CURRENT"]
     for h in hits:
         print(f"{h['state']:8} {h['file']}:{h['line']}  [{h['old']}]  {h['text']}")
-    print(f"{len(hits)} hits; {len(cur)} CURRENT (read these); dispatch/returns/ skipped (records, not edited)")
+    rec = [h for h in hits if h["state"] == "RECORD"]
+    print(f"{len(hits)} hits in the whole tree; {len(cur)} CURRENT (read these, RESULTS.md included); "
+          f"{len(rec)} RECORD (inside filed returns: kept as filed, correct them in that order's RESULTS.md)")
     return 1 if cur else 0
 
 

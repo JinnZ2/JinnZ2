@@ -152,3 +152,11 @@ class Precheck(unittest.TestCase):
         r = pc.precheck("exit flooded, I can't take it", "Exit flooded; cannot be taken. Continuing to exit 88.")
         self.assertEqual(r["state"], "NOTHING_ADDED")
 
+    def test_label_promotion_caught(self):
+        src = "funnel west of 94 near almeda maybe, crossing east, fast"
+        bad = pc.precheck(src, "Funnel reported west of I-94 near Almeda, moving east.")
+        self.assertEqual(bad["state"], "LABEL_PROMOTED")
+        self.assertEqual(bad["promoted"][0]["label"].lower(), "almeda")
+        good = pc.precheck(src, "Funnel west of I-94 near 'almeda' (place UNKNOWN; candidates: Alma Center, Merrillan).")
+        self.assertEqual(good["state"], "NOTHING_ADDED")
+
