@@ -29,6 +29,16 @@ WO-COOP_Claude_chat.txt    Claude, chat app with web search,  A-D    NOT TESTED:
                                                                      and no clone tool              (it did not read the seal). Counts toward
                                                                                                     Claude, not as an independent family; it
                                                                                                     is a second Claude sample beside the seal
+WO-COOP_Jais_transcribed   Jais (app, model not given);       B-D,   NOT TESTED (says no clone)     batch 6, relay 13:41 CST; NOT addressed;
+  .txt                     text TRANSCRIBED from screenshots  partial                               a transcription by an unnamed second
+                           by an unnamed model                                                      agent, not Jais's own text (two layers).
+                                                                                                    INCOMPLETE: begins mid-sentence
+                                                                                                    ("finding."), part A and header missing,
+                                                                                                    D-d cut mid-sentence. Says "no web
+                                                                                                    access" yet cites doi.org / jems.com /
+                                                                                                    apsf.org / pmc links: recorded, not
+                                                                                                    adjudicated (sources may have come from
+                                                                                                    the missing part A or from the relay)
 WO-COOP_Kimi.zip           Kimi, Kimi app, Kimi K3            A-D    3 pins, shallow YES, == order  batch 2, relay 13:28 CST; zip SHA256SUMS
                                                                                                         OK; A1-A8; only runner that grepped the
                                                                                                         repos for the exclusion list (greps in
@@ -79,6 +89,9 @@ calls it. Not compared with the sealed answer; not compared with each other beyo
 - O11 (Claude chat, item 6), two readings: the runner says the header has no model field. The order's
   `header` line (line 103) does list model; the four "never merged" fields (line 7) do not. Both true;
   the next order should put model in the never-merged set.
+
+- O12 (Jais). A screenshot relay needs its own layer field: who transcribed, from how many images, and
+  whether the first and last image are present. Without it, a cut return reads as a short one.
 
 ## Overlaps seen on filing (from the returns only; NOT a comparison with the seal)
 
