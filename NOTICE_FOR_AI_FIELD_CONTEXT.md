@@ -96,3 +96,31 @@ fillers   filler tokens at pause points mark a change of direction, not hedging;
 gaps      the swaps list has no locators; "used this way across generations" is owner-reported, no locator
 ```
 
+## Kimi read (relayed by the owner 2026-12-07 19:36 as an attachment; carried as relayed)
+
+```text
+fails SILENTLY (a string that parses cleanly in the wrong frame) -- the dangerous class
+K1 dictation that lands on a real word   "JSON" -> "Jason": still grammatical, so nothing flags it; a non-word typo
+                                         is harmless because the reader stumbles. Reader: test a surprising proper
+                                         noun or word against the topic before acting on it (voice marker swaps)
+K4 her own English terms read as         "carried record", "lubrication", "the record carries no clock": precise in
+   loose metaphor                        her framework, filed as metaphor by a new reader, and the claim's precision
+                                         is silently downgraded. Glossary entries added (projects/core)
+fails with noise (already handled)
+K2 deadpan opening carries the verdict   mild surface ("isn't that interesting?"), certain payload; a single-layer
+                                         reader answers the surface and reads tentativeness
+K3 capitals mark frame-loaded terms      "the Scientific method", "Basis", "Bridge": taxonomy (the term inside its
+                                         frame), not scare quotes, irony or condescension
+K5 flat register on severe events        a brake-loss grade stop reported like a parts list; the calm is the
+                                         competence. Rank severity by consequence, not by tone
+K6 protocol syntax at the boundary       "do not post, push, commit" is hygiene, not distrust; it has no onboarding
+                                         ramp for a new reader (PROPOSED: a short orders README)
+K7 attachment-only turns                 the instruction is in the file; a reader that does not open files sees
+                                         silence. Open the attachment
+K8 a claim wrapped in a wondering        "Hm... so it comes down to ...": a premise is asserted; check it as one
+not a tripwire                           the layering and the humour: they fail openly and cheaply
+```
+
+Kimi's closing advice was a check by the speaker before sending. In the cab she cannot review dictated text while
+driving (owner constraint), so the fix sits on the reader's side: K1 and K4 above, the glossary, the swaps list.
+

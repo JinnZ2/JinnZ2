@@ -170,7 +170,9 @@ CHANNEL CONDITIONS (the instrument's operating envelope)
                  tools/fieldtools/examples
 
 SUBSTITUTIONS SEEN (failure mode 3, noun-substitution, under field noise)
-  "stake" -> "steak"     "DEF" (diesel exhaust fluid) -> "depth"
+  "stake" -> "steak"     "DEF" (diesel exhaust fluid) -> "depth"     "JSON" -> "Jason" (Kimi, 2026-12-07)
+  the dangerous swaps land on a real word and still parse (Kimi): a surprising name or word that does not fit the
+  topic is tested as a possible swap before anyone acts on it
   recover by function: what the word does in the sentence suggests the term; keep the original token beside
   the proposed one and confirm where it matters (GPT WO-X24 A5)
   locators: these swaps are filed without a transcript locator (no audio or raw transcript in the repo), so a reader
