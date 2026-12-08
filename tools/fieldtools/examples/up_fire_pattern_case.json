@@ -174,5 +174,14 @@
   "marked_by": "UNKNOWN",
   "marks": {}
  },
- "written_by": "Claude (claude-opus-5-5) \u00b7 TN3 pattern case \u00b7 2026-12-07 \u00b7 co-authored, CC0"
+ "written_by": "Claude (claude-opus-5-5) · TN3 pattern case · 2026-12-07 · co-authored, CC0",
+ "tools_location": {
+  "operator_kit_in_JinnZ2": "FOUND: operator_kit/ (7 files, added 2026-05-27); no fire tools in it",
+  "firms_fetch_and_thermal_to_ir_in_git_history": "NOT FOUND in any JinnZ2 commit",
+  "original_copy": "owner: probably saved to her computer, now packed; UNKNOWN when recoverable",
+  "design_source": "2026-06-01 chat (firms_fetch.py full text in the chat)",
+  "rebuild": "Nexus-emergency-management tools/fire-heat-toolkit/firms_fetch.py, PR #11 (7e1e34e), updated from gods-eye-view-fork FIRMS handling; live API run UNKNOWN",
+  "thermal_to_ir": "not rebuilt; PROPOSED",
+  "written by": "Claude (claude-opus-5-5) · fire tools location · 2026-12-07"
+ }
 }
