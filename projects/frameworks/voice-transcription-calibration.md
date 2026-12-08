@@ -174,7 +174,9 @@ SUBSTITUTIONS SEEN (failure mode 3, noun-substitution, under field noise)
   "Rothsay" -> "Rothschild" (2026-12-07 20:10 voice; Rothschild is a real Wisconsin town: a swap onto a real place,
   caught by context: I-94, exits 37/38, the truck stop)
   "37 south" on US-2 in Wisconsin: candidate WIS 27 was PROPOSED and REJECTED by the owner (21:12: "It was 37, I
-  think"; 27 was a separate closure). Not a swap; a reader's candidate that the speaker corrected
+  think"; 27 was a separate closure). Not a swap; a reader's candidate that the speaker corrected. Then (21:14):
+  "37" is the local name of an old logging road ("Willis Road" as heard), which leads back toward 27: the number was
+  right, it is a local name, not a map number
   the dangerous swaps land on a real word and still parse (Kimi): a surprising name or word that does not fit the
   topic is tested as a possible swap before anyone acts on it
   recover by function: what the word does in the sentence suggests the term; keep the original token beside
