@@ -135,7 +135,8 @@
     "new_in_pattern": "no usable fire data on the phone; tools designed in that chat: firms_fetch.py (NASA FIRMS active-fire CSV by named region, cached at home, read on the road) and thermal_to_ir.py; where they were saved: UNKNOWN",
     "tools_location": "owner: 'I think that is in the Nexus repo' (21:0x). Checked 2026-12-07: JinnZ2/Nexus-emergency-management at 6d747db has no firms_fetch.py or thermal_to_ir.py (118 files; a pyroCb.md and two hazard toolkits are there). The June chat also named an 'operator_kit'. Location: UNKNOWN",
     "fire_name_candidate_WO-X35_Kimi": "OPEN again (owner 23:03: 'It was bigger... 1 acre? Nope' then 'Maybe it grew'): Shakey Creek Fire, Menominee County MI, found 2026-05-25. The 1 acre is the size the incident record carried (Kimi WO-X35 E3: wildfiretrackers.com table, USA Today network pages), which can be the size at discovery, not on June 1. Size on 2026-06-01: UNKNOWN. settle_by: final or later acreage from WFIGS / IRWIN or a MI DNR update; her perimeter tile against its location (45.4201, -87.7908)",
-    "size_owner": "bigger than 1 acre (owner, 23:03); acreage UNKNOWN"
+    "size_owner": "bigger than 1 acre (owner, 23:03); acreage UNKNOWN",
+    "tile_crosshair_2026-06-01": "45.35856, -87.88141: the crosshair on her NIFC-All perimeter tile, read 2026-06-01 15:10 in the June chat (W bank Menominee River near Mud Lake, T34N/T33N line, sections 4/9, Menominee Co MI). The map's centre point, not a device location; no device location was shared that day (she was at her first stop, Iron Mountain, then north on M-95). Against the Shakey Creek location (45.4201, -87.7908): 9.84 km / 6.1 mi apart, bearing 46 deg (NE of the crosshair) [DERIVED, haversine]. Whether the crosshair sat on the polygon: UNKNOWN; the polygon's extent read 'few hundred ac scale' (June chat), unmeasured"
    },
    {
     "id": "2026-10-13",
