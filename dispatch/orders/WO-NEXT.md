@@ -21,7 +21,10 @@ if missing:  1 the file at the head above  2 JinnZ2 main  3 stop and return NEED
 
 ROUTING (who gets which part)
   PART A  handoff restatement, on the existing record ........ Kimi   (fallback: GPT)
-  PART B  handoff restatement, live ........................... Indus chat, GPT, Aisha (each runs B alone)
+  PART B  handoff restatement, live ........................... Indus chat, GPT, Aisha, DeepSeek (each runs B alone)
+          DeepSeek note: its app reader self-reported "Claude (Anthropic)" on 2026-12-02, so its family is judged
+          by operator (DeepSeek app), per AGENT_ROUTINE; its own model statement is logged as given. It also
+          transcribed the Jais screenshots for WO-COOP, so it is not used for PART A (it has seen that record).
   PART C  COBOL fraction layout: compile and run .............. Indus sandbox (fallback: GPT, then Grok)
   PART D  hidden-agenda test: design only ..................... GPT and Gemini, separately (sealed by the owner
                                                                  before either is read; Claude does not design D)
