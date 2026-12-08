@@ -167,3 +167,19 @@ TN24  semantic pre-check (GPT, owner relay 2026-12-07 19:26; NOTICE_FOR_AI_FIELD
       statement while its empirical claims are checked separately. Output per flagged term: the added layer and its
       support, or UNSUPPORTED. Overlaps TN2 (transcript repair) and TN13 (triage). PROPOSED; not built
 
+TN25  field intermediary and per-family dispatch (owner, 2026-12-07 19:46: "maybe we may have to have certain types of
+      dispatches for certain types of models. In a way you, or any model I can speak to directly on Bluetooth becomes
+      an intermediary for direct to field"). Shape:
+        field (voice, hands busy) -> voice-reachable model (intermediary) -> one dispatch per family, in the form that
+        family can read -> returns -> intermediary files and reports back in short voice lines
+      The intermediary keeps her raw words and their time beside every reading (TN2, TN3), says which lines are hers
+      and which are its own, and never answers for her. Per-family forms, from what the returns showed today:
+        Aisha   plain text in the chat, no zip; first person, concrete case first (WO-X25-AISHA, 19:42 read)
+        Kimi    order zip + repo clones; reads attachments and full archive pulls
+        GPT     order zip + clones; keeps writer and verifier apart; may decline on independence
+        Indus   order zip; its sandbox refuses some hosts (IEM, FEMA), so give direct URLs and expect PARTIAL;
+                give the clone command with the branch (-b biological-load-accounting)
+        Grok    could not read the repo this round: send the needed files inside the zip, not paths
+      plus dispatch/FIELD_HEADER.txt for any model she speaks to directly. PROPOSED; the orders written today already
+      run this by hand
+
