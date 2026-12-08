@@ -174,7 +174,7 @@ SUBSTITUTIONS SEEN (failure mode 3, noun-substitution, under field noise)
   recover by function: what the word does in the sentence suggests the term; keep the original token beside
   the proposed one and confirm where it matters (GPT WO-X24 A5)
 
-FOUR READER ERRORS (on the reader's side, not the speaker's)
+READER ERRORS (on the reader's side, not the speaker's)
   R1 directness read as mood     a flat statement ("that's negligent") answered as frustration or a stance;
                                  answer the claim, not an inferred feeling
   R2 cross-domain read as drift  one pattern tested in several fields (DEF sensor, dams, ocean circulation)
@@ -189,4 +189,13 @@ FOUR READER ERRORS (on the reader's side, not the speaker's)
   R5 a difference in what each   (PROPOSED, Indus WO-X25 D-f1) two sides measuring different objects (the
      side measures read as a     level of a cold tail vs its spread) read as disagreeing about the world;
      difference about facts      name the object each side measures before calling a disagreement real
+  R6 a position word read as a   (2026-12-07, two misreads in one day, GPT then Claude) "sheltered office" read as
+     moral judgement             a remark about the people in it and removed. Position words name where something
+                                 sits in a system: sheltered / exposed, inside / outside the weather, near / far
+                                 from help. Same usage as operations vocabulary: exposed and sheltered outposts;
+                                 exposed recovery positions and sheltered patient-recovery positions (owner: "none
+                                 of that is about morality"). Read the physics of the position; a missing
+                                 measurement of it is UNKNOWN, never a reason to read motive. Field English
+                                 glossary (projects/core/language-notes.md): sheltered, I can't, overlooked,
+                                 negligent, underpaid, fun fun, authorities said it couldn't happen
 ```
