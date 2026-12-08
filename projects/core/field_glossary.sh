@@ -97,9 +97,19 @@ NOT_THIS[nooneiscoming]="Pessimism or isolation."
 FIELD_MEANING[pain]="A sensor reading against a baseline, its own channel, distinct from cold and heat: discomfort during exposure; pain on recovery (a recalibration signal); internal readings; acute pain graded on severity at once; triangulated with context. Read substrate-first, as biology uses it (owner)."
 NOT_THIS[pain]="A health disclosure or a complaint."
 
+FIELD_MEANING[carriedrecord]="Knowledge held and passed on by the people who lived or experienced it, or by secondhand recounting from those who carry it forward from them; not written down as such. Set beside the official record (owner, 2026-12-07 21:46)."
+NOT_THIS[carriedrecord]="Hearsay, folklore or anecdote ranked below the written record."
+
+FIELD_MEANING[lubrication]="Work that keeps the system moving; usually unpaid and unacknowledged; it just lubricates the system (owner, 2026-12-07 21:46). See overlooked."
+NOT_THIS[lubrication]="Flattery, schmoozing or social niceness."
+
+FIELD_MEANING[recordcarriesnoclock]="The record has no date assigned; it holds the conditions and the consequences whether or not it is dated or written down; no expiration date, it keeps going (owner, 2026-12-07 21:46; edges open)."
+NOT_THIS[recordcarriesnoclock]="A vague or unreliable record because it lacks a date."
+
 # key: lowercase, letters and digits only ("I can't" -> icant, "fun, fun" -> funfun) (Indus WO-X31 A)
 declare -A ALIAS=([icant]=cant [authoritiessaiditcouldnthappen]=authorities [acceptableloss]=expendable \
-    [hostileenvironment]=hostile [abandoninplace]=abandon [failuremode]=failure)
+    [hostileenvironment]=hostile [abandoninplace]=abandon [failuremode]=failure \
+    [sociallubrication]=lubrication [therecordcarriesnoclock]=recordcarriesnoclock [carriesnoclock]=recordcarriesnoclock)
 
 key_of() {
     local k
