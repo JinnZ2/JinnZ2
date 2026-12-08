@@ -151,6 +151,30 @@ U4 MODEL CHANGE inside the same app (the app switched its underlying model)
 U5 UNOBSERVED for 30 days -> the row reads UNKNOWN for routing until seen again
 ```
 
+The owner as a sensor (owner, voice 2026-12-08 13:56 CST: "utilize me like you would like a sensor, like an actual sensor. So until we get calibrated to each other, there's going to be deviations"):
+
+```
+S1 the owner's input is a reading: it has a channel (voice transcript, typed, screenshot,
+   relayed file), a time, and conditions (driving, phone, one finger). Record all three
+S2 a mismatch between what the owner said and what an agent did is a DEVIATION, logged with
+   both readings side by side (owner's words verbatim, agent's reading); it is not scored
+   as the owner's error or the agent's until a re-reading settles which channel drifted
+S3 known channel effects are corrections, not judgments: voice transcription drops or
+   mishears words (e.g. "Jace" for Jais); a short voice answer can carry a long decision.
+   Where a word can be read two ways and the reading changes the work, ask one question
+   by voice before acting
+S4 calibration runs both ways: the owner reads agents the same way (what each one tends
+   to over- or under-report); those readings go in the register by PR (U2/U3)
+S5 deviations accumulate in the repo's log; a repeated deviation of the same kind becomes
+   a standing correction, written down, not carried in memory
+S6 the owner's instrument record (owner, voice 2026-12-08): strong channels are conditions,
+   geometry, physics and consequence (field and kinesthetic readings, tagged OBSERVED with
+   the conditions; the text is a translation of the reading, not the reading); known
+   offsets are exact names, dates, times and locations, which come back from records
+   (station data, maps, logs) as candidates for the owner to confirm. Every reader, agents
+   included, is held to the same calibration record; no reading counts by standing
+```
+
 Constraints the sequence assumes: any agent can be out of tokens or offline for a day or more; relayed text can lose parts (a screenshot route lost part A of the Jais return); `Model:` is a self-report; the owner is the slowest node and is not on the routine path.
 
 ## Handoff sequence (if this, then this)
