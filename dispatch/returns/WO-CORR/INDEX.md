@@ -17,3 +17,14 @@ The seal stays CLOSED until Grok returns, or until the owner calls it. Opening i
 runner read Claude's design. Not compared yet; replays not rerun here yet.
 supersedes nothing
 ```
+
+```text
+batch 2 · 2026-12-08 · filed by Claude (claude-opus-5-5, configured)
+WO-CORR_Grok.zip        Grok, grok-4 (self-report)    5 pins, shallow    RETURN.txt + DESIGN_A.md; no inner SHA256SUMS;
+                                                                         replay caught 6 classes / missed 5; seal not read
+all four expected returns are in -> seal opened per its own open_when:
+  dispatch/seals/2026-12-08_WO-CORR_opened/PROPOSAL.md
+  python3 tools/sealed_build/seal.py verify dispatch/seals/2026-12-08_WO-CORR.json dispatch/seals/2026-12-08_WO-CORR_opened
+  -> MATCH [C]
+comparison of the sealed predictions against the four returns: COMPARISON.md (sealer's own reading; G11 review owed)
+```
