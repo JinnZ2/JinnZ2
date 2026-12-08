@@ -15,7 +15,7 @@ WHICH FORCES ACTED  [NOT_MARKED]
   road_state                             two bridges out in two places (signs: 'bridge out 9 miles', then
                                          'bridge out in 2 miles'); detour posted on signs; neither navigation
                                          unit carried either closure  (OWNER_VOICE)
-  load_state                             UNKNOWN; rig about 80 ft  (UNKNOWN)
+  load_state                             UNKNOWN  (open)
   duration                               UNKNOWN  (open)
 
 WHAT WAS DONE  [NOT_MARKED]
@@ -41,6 +41,7 @@ OPEN (UNKNOWN), with what would settle each:
   temperature                            UNKNOWN
   wind                                   UNKNOWN
   precipitation_sequence                 UNKNOWN
+  load_state                             UNKNOWN
   duration                               UNKNOWN
   who_helped_whom                        UNKNOWN
   what_would_have_followed_without_it    UNKNOWN
