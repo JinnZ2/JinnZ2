@@ -47,6 +47,26 @@
    "settle_by": "owner confirms; motion 45 mph vs her 75; issued 11:29 PM, 3 h after sunset, vs her 'not dark yet'"
   },
   {
+   "id": "2026-05-27 19:46 CDT",
+   "date": "2026-05-27..2026-05-27",
+   "score": 6.6,
+   "matched": [
+    "place",
+    "consequence:hail"
+   ],
+   "mismatched": [],
+   "unknown": [],
+   "notes": [
+    "consequence 'tornado' not in this source's text (absence in a text is not a mismatch)",
+    "consequence 'flood' not in this source's text (absence in a text is not a mismatch)",
+    "194 days before as_of vs hint 230 (off 36; scored, not filtered)"
+   ],
+   "source": "ARX SVR WUUS53 KARX 280046 (Claude web search; Kimi WO-X27 texts/202605280046-KARX-WUUS53-SVRARX.txt)",
+   "read_depth": "FULL_TEXT",
+   "state": "CANDIDATE",
+   "settle_by": "owner; direction SE vs her NE; after the 05-18 commits"
+  },
+  {
    "id": "2026-05-15 evening",
    "date": "2026-05-15..2026-05-16",
    "score": 2.23,

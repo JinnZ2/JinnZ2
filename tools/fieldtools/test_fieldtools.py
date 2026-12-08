@@ -10,6 +10,11 @@ from pathlib import Path
 import date_candidate as dc
 import field_case as fc
 
+def _load(p):
+    with open(p) as fh:
+        return json.load(fh)
+
+
 HERE = Path(__file__).parent
 
 
@@ -43,7 +48,7 @@ class FieldCase(unittest.TestCase):
         self.assertTrue(any(x.startswith("RECORD_DATE_SELF_CONFIRMED") for x in fc.check(c)))
 
     def test_readback_is_structure_and_marked_partial(self):
-        c = json.load(open(HERE / "examples" / "rothsay_case.json"))
+        c = _load(HERE / "examples" / "rothsay_case.json")
         self.assertEqual(fc.check(c), [])
         rb = fc.readback(c)
         self.assertIn("PARTIAL: TRANSLATED", rb)
@@ -60,8 +65,8 @@ class FieldCase(unittest.TestCase):
 
 class DateCandidate(unittest.TestCase):
     def setUp(self):
-        self.q = json.load(open(HERE / "examples" / "rothsay_query.json"))
-        self.ev = json.load(open(HERE / "examples" / "rothsay_events.json"))
+        self.q = _load(HERE / "examples" / "rothsay_query.json")
+        self.ev = _load(HERE / "examples" / "rothsay_events.json")
 
     def test_rothsay_ranks_confirmed_storm_first(self):
         rows = dc.rank(self.q, self.ev)
@@ -71,13 +76,27 @@ class DateCandidate(unittest.TestCase):
 
     def test_owner_rejection_kept_and_sorted_last(self):
         # WO-X26 test: before the REJECTED state, the owner-rejected 2026-04-17 ranked first in the tornado case
-        q = json.load(open(HERE / "examples" / "tornado_spring2026_query.json"))
-        ev = json.load(open(HERE / "examples" / "tornado_spring2026_events.json"))
+        q = _load(HERE / "examples" / "tornado_spring2026_query.json")
+        ev = _load(HERE / "examples" / "tornado_spring2026_events.json")
         rows = dc.rank(q, ev)
-        self.assertEqual(len(rows), 3)
+        self.assertEqual(len(rows), len(ev))
         self.assertEqual(rows[-1]["id"], "2026-04-17")
         self.assertEqual(rows[-1]["state"], "REJECTED")
         self.assertTrue(all(r["state"] == "CANDIDATE" for r in rows[:-1]))
+
+    def test_rejection_gate_and_input_guards(self):
+        # GPT WO-X28 C probes: UNKNOWN / non-owner rejections, duplicate ids, zero tolerance
+        ev = [{"id": "a", "rejected_by": "UNKNOWN"}, {"id": "b"}, {"id": "d", "rejected_by": "not owner"},
+              {"id": "e", "rejected_by": "owner (voice)"}]
+        rows = {r["id"]: r for r in dc.rank({}, ev)}
+        self.assertEqual(rows["a"]["state"], "CANDIDATE")
+        self.assertEqual(rows["d"]["state"], "CANDIDATE")
+        self.assertEqual(rows["d"]["rejection_claimed_by"], "not owner")
+        self.assertEqual(rows["e"]["state"], "REJECTED")
+        with self.assertRaises(ValueError):
+            dc.rank({}, [{"id": "b"}, {"id": "b"}])
+        q = {"time_hint_days_ago": 1, "time_tolerance_days": 0, "as_of": "2026-12-07"}
+        self.assertEqual(dc.rank(q, [{"id": "x", "date_start": "2026-12-06"}])[0]["score"], 1.0)
 
     def test_time_hint_is_never_a_filter(self):
         q = dict(self.q, time_hint_days_ago=5000, time_tolerance_days=10)

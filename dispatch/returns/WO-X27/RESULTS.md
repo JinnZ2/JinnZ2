@@ -32,3 +32,19 @@ link the owner's touchdown "just north ... maybe northeast of almeda" fits the M
 
 Triage: speed, owner 75 vs warning 45: T3 (warning motion text vs radar tracker are different instruments); the
 tracker sides with the owner within its range; residue: none on the number, the tracker's error bars UNKNOWN.
+
+## GPT (GPT-6.2) and Grok (Grok 4.5), filed 2026-12-07; SHA256SUMS 0 bad in each
+
+```text
+GPT   A  same IEM archive, own pull: 05-17 X8 MESO 2 at 8:11 PM, 6.9 mi from the segment, toward NE ~36 mph (a
+         rotation association, not a tornado, not proof it crossed her route); A0 MESO 1 near Alma Center 9:35 PM;
+         no TVS on ARX, MPX or DLH. 05-27 B3 MESO 1-2 near Black River Falls 7:25-7:59 PM toward ESE/SSE 18-24 mph
+         "the existence of earlier radar detections breaks the assumption that no cell could have been there
+         before the 11:29 warning"
+      C  IPAWS: no record for the target counties either evening; phone receipt UNKNOWN; SPC direct pages 403
+      D  NONE_FOUND; E no unique timestamp, both CANDIDATE; do not use the maximum tracker speed as tornado speed
+Grok  A  agrees: first near-corridor MESO 8:11 PM on 05-17, stronger and longer that evening; 05-27 first 6:56 PM
+         near Osseo, weaker; no TVS in the corridor. C IPAWS not completed. D NONE_FOUND for the two evenings
+three readers (Kimi, GPT, Grok), one archive: same rows; GPT's and Grok's 05-27 "first" rows differ by filter (14 mi vs
+near Osseo); both kept. Part F (June 19 radar) still not run by any family
+```

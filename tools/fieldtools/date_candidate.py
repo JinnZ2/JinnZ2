@@ -25,7 +25,8 @@ Inputs (JSON):
             "features": {"min_temp_f": .., "days": .., "sequence": [...], "wind_gust_mph": ..,
             "road": [...]}, "text": "...", "rejected_by": "owner", "why": "..."}]
                                         missing feature = absent key or null = UNKNOWN
-          rejected_by: the candidate stays in the output, state REJECTED, sorted after the open ones
+          rejected_by: "owner ..." -> state REJECTED, kept, sorted after the open ones; UNKNOWN or empty is ignored;
+          any other value is kept as a claim (rejection_claimed_by), not applied. Duplicate ids are an error
 
 usage:
   python3 date_candidate.py rank QUERY.json EVENTS.json
@@ -105,12 +106,27 @@ def score(query, ev):
         ago = (as_of - _d(ev["date_start"])).days
         tol = query.get("time_tolerance_days", 365)
         off = abs(ago - hint)
-        s += max(0.0, 1.0 - off / tol)          # at most +1: weaker than any one condition
+        if tol <= 0:                            # zero tolerance: exact day only (GPT WO-X28 C: crashed before)
+            s += 1.0 if off == 0 else 0.0
+        else:
+            s += max(0.0, 1.0 - off / tol)      # at most +1: weaker than any one condition
         notes.append(f"{ago} days before as_of vs hint {hint} (off {off}; scored, not filtered)")
     return round(s, 2), matched, mismatched, unknown, notes
 
 
+def _owner_rejection(ev):
+    """An owner's rejection is applied; any other value is kept as a claim, not applied (GPT WO-X28 C)."""
+    rb = ev.get("rejected_by")
+    if rb is None or not str(rb).strip() or str(rb).strip().upper() == UNKNOWN:
+        return None
+    return "OWNER" if str(rb).strip().lower().startswith("owner") else "OTHER"
+
+
 def rank(query, events):
+    ids = [ev.get("id") for ev in events]
+    dup = sorted({i for i in ids if ids.count(i) > 1}, key=str)
+    if dup:
+        raise ValueError(f"duplicate event ids: {dup}")
     rows = []
     for ev in events:
         sc, m, mm, u, n = score(query, ev)
@@ -123,10 +139,14 @@ def rank(query, events):
     for r, ev in zip(rows, events):
         # an owner's rejection is a confirmation in the other direction: kept and shown, never re-ranked above
         # the open candidates (tornado case, WO-X26 test: 2026-04-17 scored first after the owner had ruled it out)
-        if ev.get("rejected_by"):
+        kind = _owner_rejection(ev)
+        if kind == "OWNER":
             r["state"] = "REJECTED"
             r["rejected_by"] = ev["rejected_by"]
             r["why"] = ev.get("why", UNKNOWN)
+        elif kind == "OTHER":
+            r["rejection_claimed_by"] = ev["rejected_by"]
+            r["notes"].append("a rejection by someone other than the owner is kept as a claim, not applied")
     rows.sort(key=lambda r: (r["state"] == "REJECTED", -r["score"]))
     return rows
 

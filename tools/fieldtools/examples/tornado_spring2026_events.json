@@ -19,6 +19,22 @@
   "settle_by": "owner confirms; motion 45 mph vs her 75; issued 11:29 PM, 3 h after sunset, vs her 'not dark yet'"
  },
  {
+  "id": "2026-05-27 19:46 CDT",
+  "date_start": "2026-05-27",
+  "date_end": "2026-05-27",
+  "source": "ARX SVR WUUS53 KARX 280046 (Claude web search; Kimi WO-X27 texts/202605280046-KARX-WUUS53-SVRARX.txt)",
+  "read_depth": "FULL_TEXT",
+  "place_tags": [
+   "I-94 MM 102-119",
+   "Hixton",
+   "Jackson County WI",
+   "Black River Falls"
+  ],
+  "features": {},
+  "text": "severe thunderstorm near Alma Center, 7 miles northwest of Black River Falls, moving southeast at 25 mph. quarter size hail. Interstate 94 between mile markers 102 and 119. Hixton",
+  "settle_by": "owner; direction SE vs her NE; after the 05-18 commits"
+ },
+ {
   "id": "2026-05-15 evening",
   "date_start": "2026-05-15",
   "date_end": "2026-05-16",
