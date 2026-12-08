@@ -158,7 +158,29 @@
   "note": "ARX's 2026 event-summary page lists June 17, not June 19 (Kimi WO-X26 'new'); the two dates are different events or a page gap: UNKNOWN",
   "settle_by": "the road and nearest town from the owner; ARX warnings 2026-06-19 16:00-21:00 CDT in full; radar rows near the photo's place at 23:58Z",
   "candidate_warning_on_I94": "7:42 PM ARX SVR names I-94 mile markers 88 to 91 (Osseo); the photo is 44 minutes earlier. Whether the 6:58 PM view is that storm approaching: UNKNOWN [PROPOSED]",
-  "direction_check": "[DERIVED, NC] facing west / northwest at 6:58 PM: the 7:42 PM storm near Strum moving SE onto I-94 MM 88-91 would be ahead of a westbound truck and coming toward it; the 6:25 PM Clark County storm moved east, north of I-94, away from the view. Radar rows at 23:58Z near I-94 between Black River Falls and Eau Claire would settle which cell is in the photo"
+  "direction_check": "[DERIVED, NC] facing west / northwest at 6:58 PM: the 7:42 PM storm near Strum moving SE onto I-94 MM 88-91 would be ahead of a westbound truck and coming toward it; the 6:25 PM Clark County storm moved east, north of I-94, away from the view. Radar rows at 23:58Z near I-94 between Black River Falls and Eau Claire would settle which cell is in the photo",
+  "surveyed_tornadoes_that_evening": [
+   {
+    "rating": "EF0",
+    "place": "western Osseo, Trempealeau County",
+    "start": "44.5817 N, 91.2436 W",
+    "time": "23:48-23:50 UTC = 6:48-6:50 PM CDT 2026-06-19",
+    "path": "0.92 mi, 30 yd",
+    "summary": "weak, brief; destroyed a storage garage, damaged sheds, trees, a power pole",
+    "source": "https://en.wikipedia.org/wiki/List_of_United_States_tornadoes_from_May_to_June_2026 (read by Claude 2026-12-07; first surfaced by Kimi WO-X27 D)"
+   },
+   {
+    "rating": "EFU",
+    "place": "ESE of Merrillan, Jackson County",
+    "start": "44.4403 N, 90.8072 W",
+    "time": "00:45-00:47 UTC June 20 = 7:45-7:47 PM CDT 2026-06-19, before sunset (about 8:50 PM)",
+    "path": "0.24 mi, 30 yd",
+    "summary": "a photo showed faint dust lofting with surface circulation; location from radar and photo triangulation; no damage, so no rating",
+    "source": "https://en.wikipedia.org/wiki/List_of_United_States_tornadoes_from_May_to_June_2026"
+   }
+  ],
+  "timeline": "6:25 PM SVR Clark Co (E) | 6:48-6:50 PM EF0 western Osseo (at I-94 exit 88) | 6:58 PM owner's photo, westbound I-94 | 7:42 PM SVR Strum, I-94 MM 88-91 | 7:45-7:47 PM EFU ESE of Merrillan | 7:57 PM SVR Arcadia, tornado possible | sunset about 8:50 PM",
+  "link_to_tornado_case": "POSSIBLY_SAME, not merged: the Merrillan EFU sits about 5 mi E / NE of Alma Center, the owner's 'just north ... maybe northeast of almeda' touchdown, before sunset. The tornado case's live record (Claude chat last updated 2026-05-19; tool commits 2026-05-18) holds the May drive. Owner decides whether the touchdown she remembers belongs to this evening"
  },
  "readback": {
   "marked_by": "UNKNOWN",

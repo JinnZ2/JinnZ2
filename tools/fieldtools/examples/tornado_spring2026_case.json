@@ -239,7 +239,16 @@
    "not": "not a confirmation of the date; state stays CANDIDATE",
    "alert_time_records_left": "Gemini: deleted. Phone: WeatherWise app history (UNKNOWN whether kept). Area: IPAWS archive and NWS product times (WO-X27 C). Radar: WO-X27 A"
   },
-  "alert_time_records_left": "Gemini: deleted. Phone: WeatherWise app history (UNKNOWN whether kept). Area: IPAWS archive and NWS product times (WO-X27 C). Radar: WO-X27 A | photos or screenshots taken that evening: the file's own time (and place, if location was on) [Claude, lead; owner checks]"
+  "alert_time_records_left": "Gemini: deleted. Phone: WeatherWise app history (UNKNOWN whether kept). Area: IPAWS archive and NWS product times (WO-X27 C). Radar: WO-X27 A | photos or screenshots taken that evening: the file's own time (and place, if location was on) [Claude, lead; owner checks]",
+  "radar_WO-X27": {
+   "by": "Kimi (kimi-k3), WO-X27, dispatch/returns/WO-X27/WO-X27_Kimi.zip",
+   "2026-05-17": "no tornado-vortex detection near the corridor; mesocyclone 3-4 ON I-94 between Hixton and Osseo 11:20-11:34 PM (full dark), tracker speed 54 mph; an unwarned weak-mesocyclone cell 5-7 mi E of I-94 S of Black River Falls 8:11-8:23 PM (last daylight); the line's radar speed 52-74 mph between Winona and the corridor around midnight (warning text: 45 mph)",
+   "2026-05-27": "no tornado-vortex detection near the corridor; mesocyclone 1-2 on the highway at 7:45 PM, daylight, moving SE 18-24 mph",
+   "phones": "FEMA IPAWS: nothing for the corridor counties went to phones either evening; no tornado watch over them either evening. Her alerts came from the app side",
+   "radio_news": "NONE_FOUND online (WWIS post lists, local TV, ARX event page); broadcast-only report not refuted"
+  },
+  "speed": "her '75 or 70 something' is inside the radar tracker's 52-74 mph for the 05-17 line (Kimi WO-X27 E); the warning text said 45",
+  "link_to_june19_case": "POSSIBLY_SAME for the touchdown only: surveyed EFU ESE of Merrillan, 7:45-7:47 PM 2026-06-19, about 5 mi E / NE of Alma Center, daylight (examples/june19_2026_case.json). Not merged; owner decides"
  },
  "readback": {
   "marked_by": "UNKNOWN",

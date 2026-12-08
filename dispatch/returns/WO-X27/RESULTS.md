@@ -1,0 +1,34 @@
+Status: Kimi's return filed 2026-12-07 (runner clock 2026-12-08). SHA256SUMS inside the zip: all files OK; one line is
+the signature. Part F (June 19 photo) was added after Kimi read the order: NOT RUN by Kimi; covered in part by the
+surveyed-tornado rows Kimi surfaced in D. Applied to both case files.
+written by: Claude (claude-opus-5-5) · WO-X27 results · 2026-12-07 · co-authored, CC0
+
+# WO-X27 results
+
+## Kimi (kimi-k3)
+
+```text
+A  radar rows near I-94 (ARX): no tornado-vortex detection over her road either evening
+     05-17  mesocyclone 3-4 ON I-94 Hixton-Osseo 11:20-11:34 PM (dark), 54 mph; unwarned weak cell 5-7 mi E of
+            I-94 S of Black River Falls 8:11-8:23 PM (last daylight)
+     05-27  mesocyclone 1-2 on the highway 7:45 PM (daylight), SE 18-24 mph
+     only TVS either evening: 05-27 6:27 PM, Clark County, 26 mi E of the corridor
+B  gated off (both evenings had rotation rows): NOT RUN
+C  IPAWS: nothing for the corridor counties went to phones either evening; no tornado watch over them either
+   evening; SVR #75 never pushed. Her alerts came from the app side
+D  radio / news: NONE_FOUND online. Surfaced: Osseo EF0 and ESE-of-Merrillan EFU, 2026-06-19
+E  her "75 or 70 something" sits inside the radar tracker's 52-74 mph for the 05-17 line (warning text: 45)
+```
+
+## Claude, after reading the Wikipedia rows Kimi pointed to (June 19 section)
+
+```text
+EF0  western Osseo, 6:48-6:50 PM CDT 2026-06-19 (at I-94 exit 88)       10 min before the owner's cab photo
+EFU  ESE of Merrillan, 7:45-7:47 PM CDT (photo + radar triangulation)  about 5 mi E / NE of Alma Center, daylight
+link the owner's touchdown "just north ... maybe northeast of almeda" fits the Merrillan EFU in place and light;
+     the May drive (MM 111 -> 109, flooded exit 105, exit 88) is held by the May chat and the 05-18 commits.
+     POSSIBLY_SAME, not merged (GPT WO-X25 TN3 rule); the owner decides
+```
+
+Triage: speed, owner 75 vs warning 45: T3 (warning motion text vs radar tracker are different instruments); the
+tracker sides with the owner within its range; residue: none on the number, the tracker's error bars UNKNOWN.
