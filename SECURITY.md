@@ -1,8 +1,8 @@
 # Security: using and connecting to JinnZ2 repositories
 
-Status: PROPOSED v0.2, 2026-12-08, co-authored. v0.1 was red-teamed by three outside
-reviews the same day (filed in `dispatch/returns/WO-SEC333/`); v0.2 applies their
-findings. This page sits in JinnZ2/JinnZ2. It is not copied into the other repositories
+Status: PROPOSED v0.2, 2026-12-08, co-authored. v0.1 was red-teamed by four outside
+reviews the same day: Indus, Grok, GPT and Kimi (filed in
+`dispatch/returns/WO-SEC333/`). v0.2 applies their findings. This page sits in JinnZ2/JinnZ2. It is not copied into the other repositories
 yet, so a copy of another repository may not carry it.
 
 Most of this work is small, stdlib-only, and made to run offline on a phone or an old
@@ -66,6 +66,9 @@ Use your own clone instead.
   It may be fine. Do not run its code, and check anything safety-critical against
   your own copy.
 - Get expected hashes only from your own clone, never from the place you got the file.
+- A repository's current commits page is not the comparison. The repository keeps
+  moving, so a mismatch there is normal and teaches you to ignore mismatches. Compare
+  against the commit id and manifest **you wrote down** when you cloned.
 - A manifest goes stale when the repository changes. Note the date. When you have
   reception again, re-clone if you need newer material.
 - No real copy asks for a password, a token, a payment, or network access "to
@@ -84,9 +87,12 @@ Get the key from GitHub's own page, opened by typing the address, over a connect
 you have a reason to trust:
 https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints
 
-If you cannot say *why* the network is trusted, wait. Or check the page from a second,
-different connection and make sure both show the same key. The Ed25519 key on that
-page (fetched 2026-10-26) is the line below. It was re-hashed by this page and by three
+If you cannot say *why* the network is trusted, wait. Do not trust a key just because
+it is printed on this page: if this page came to you as a copy, the key in it could be
+swapped. Get the same fingerprint from **two places on two different connections**:
+GitHub's fingerprints page above, and `https://api.github.com/meta` (its `ssh_keys`
+list). Pin only if both match. The Ed25519 key on that
+page (fetched 2026-10-26) is the line below. It was re-hashed by this page and by four
 reviewers, and all of them matched the published fingerprint:
 
 ```
@@ -144,9 +150,20 @@ ssh -G github.com | grep -iE 'stricthostkeychecking|userknownhostsfile|forwardag
   `core.hooksPath` lines you did not set yourself.
 - Back up work that is not committed yet. A push carries only commits. Power loss,
   a dead phone or an app reset can lose anything that has not been pushed.
-- If port 22 is blocked, GitHub also takes SSH on port 443 at `ssh.github.com`.
-  Pin it before you need it (`[ssh.github.com]:443` with the same key, from GitHub's
-  "SSH over the HTTPS port" page). Do not weaken any setting to get a push through.
+- **If port 22 is blocked** (common on hotspots), GitHub takes SSH on port 443 at
+  `ssh.github.com`, with the same key. Set it up now, not in the window. Otherwise
+  strict checking refuses, and the advice you will find online (`ssh-keyscan ... >>
+  known_hosts`) accepts whatever key the hostile network hands you:
+  ```
+  printf '%s\n' '[ssh.github.com]:443 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' >> ~/.ssh/known_hosts_github
+  ```
+  Add a second block in `~/.ssh/config` with the same settings plus
+  `Port 443` under `Host ssh.github.com`. Then push with
+  `git push ssh://git@ssh.github.com:443/JinnZ2/<repo>.git`.
+  Keep one block per host name. If two blocks share a name, ssh silently ignores
+  the later one.
+- Never switch to `StrictHostKeyChecking accept-new` or `no` "just this once". **The
+  push waits for the next window.**
 
 ### Keys and devices
 
@@ -154,12 +171,16 @@ ssh -G github.com | grep -iE 'stricthostkeychecking|userknownhostsfile|forwardag
   key with a time limit (`ssh-add -t 1h`). A passphrase protects the key file, not a
   key that is already unlocked in the agent.
 - If a device is lost, remove its key at github.com/settings/keys from another
-  device.
+  device. If it was your **only** device, you need your account recovery codes. Write
+  them on paper before you need them, and keep them with a paper copy of the
+  fingerprint above.
 - Phone apps (Termux, Working Copy, etc.) may keep their own key store and their own
   settings. Compare the fingerprint the app shows with the one above before the first
   push. Test the whole push on the app before you travel.
-- **If GitHub changes its key** (rare), strict checking will refuse. Confirm the new
-  key on GitHub's page from two different connections. Then replace the line in
+- **If GitHub changes its key** (rare, but it happened to GitHub's RSA key on
+  2023-03-24), strict checking will refuse. GitHub announces a rotation on its blog and
+  changelog, and lists the keys in `api.github.com/meta`. Confirm the new key there
+  and on the fingerprints page, from two different connections. Then replace the line in
   `~/.ssh/known_hosts_github` by hand. Never accept a key just because it was offered
   over the network.
 
@@ -193,7 +214,13 @@ ssh -vv git@github.com 2>&1 | grep 'kex: algorithm'   # what was actually negoti
 ```
 
 If the last line shows a classical exchange while your client lists a hybrid, something
-forced it: look for `KexAlgorithms` in `~/.ssh/config` and `/etc/ssh/ssh_config*`. Do
+forced it. Look for `KexAlgorithms` in `~/.ssh/config`, `/etc/ssh/ssh_config*`, and
+on a **Mac**, `/etc/ssh/crypto.conf`. A reviewer reports that macOS ships it with
+`ecdh-sha2-nistp256` first, so an up-to-date Mac with no user setting negotiates a
+classical exchange with GitHub (CARRIED, third-party test). To put the hybrid first
+without replacing the rest of the default list, add this to the `Host github.com` block:
+`KexAlgorithms ^mlkem768x25519-sha256`. The `^` means "prepend". Use it only if
+`ssh -Q kex` lists that name. Do
 not paste an algorithm name your client does not list into `KexAlgorithms`. An
 unknown name makes ssh refuse to start.
 
@@ -210,10 +237,17 @@ python3 -I path/to/tool.py
   user site-packages. It also keeps the script's own folder off the import path, so a
   planted `json.py` beside the tool is not loaded. A reviewer confirmed this on 3.12;
   this page re-checked on 3.13.
-- One reviewer says that on Python 3.10 and older, `-I` does not keep the script's
-  folder off the import path. The Python docs describe it as doing so since 3.4. This
-  is DISPUTED and not tested on an old interpreter here, so on 3.10 or older rely on
+- Two reviewers (Indus, Kimi) say that on Python 3.10 and older, `-I` does not keep
+  the script's folder off the import path, because the separate `-P` flag only
+  arrived in 3.11. The `-I` docs since 3.4 say isolated mode keeps it out. This is
+  DISPUTED and not tested on an old interpreter here. On 3.10 or older, rely on
   section 2's manifest check, not on `-I`.
+- Stronger form for the stdlib-only tools: `python3 -I -S tool.py`. `-S` also skips
+  system site-packages and `.pth` startup files, which `-I` still loads. The tools need
+  nothing from there by design. If one fails under `-S`, report it.
+- **iOS apps** (Pythonista, Pyto, a-Shell, etc.) have no `-I` switch, and the script's
+  folder is always importable. There is no isolation available there. Verify the copy
+  (section 2) and run only from the verified folder.
 - **`-I` is not a sandbox.** A script run with it can still read and write any file
   you can, start programs and open network connections. It protects Python's setup,
   not you from the script.
@@ -223,6 +257,8 @@ python3 -I path/to/tool.py
 - Keep keys, tokens and private files out of the app or account you run untrusted code
   in. On a phone, the operating system isolates **apps**, not separate scripts inside
   one app.
+- `-I` does not touch the environment below Python (for example `LD_PRELOAD`; Termux
+  sets one by default). That only matters if something is already in your shell.
 - Turning the network off limits sending data out right away. It does not stop local
   reads or writes. If a tool tries to connect somewhere, report it (section 6).
 - Folders marked non-stdlib list their needs in `requirements.txt`. Read that file in

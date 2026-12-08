@@ -7,6 +7,7 @@ Returns pasted by the owner. Files verbatim; hashes in SHA256SUMS.
 |---|---|---|---|
 | review_A_attachment.txt | Indus (owner, voice 11:30: "Indus was the copied paste") | Indus app (pasted text) | built git/python fixtures |
 | review_B_redteam.md | Grok (owner, voice 11:30: "That was Grok"; no self-ID in the file) | Grok app | no fixtures |
+| review_D_Kimi.md | Kimi (self-report "kimi-k3") | Kimi app | read v0.1 (44f6a5d); applied in v0.2 follow-up |
 | review_C_GPT.md | GPT (self-report "GPT-6.2") | UNCONFIRMED | git 2.56.1 / Python 3.12.16 / OpenSSH 10.0p2 fixtures |
 
 ## Convergence (two or more returns)
@@ -41,3 +42,14 @@ Returns pasted by the owner. Files verbatim; hashes in SHA256SUMS.
 ## Provenance note (2026-12-08 11:32)
 The red-team block Claude wrote for this order omitted the standing line that each model names itself
 (agent, operator, model self-report) inside its return. Review B has no self-ID as a result; the owner identified it as Grok (11:30). Future copy-paste orders carry the self-ID line at the top.
+
+## Review D (Kimi), applied 2026-12-08 11:35
+- 1B port-443 alias unpinned -> [ssh.github.com]:443 line + separate Host block; keyscan named as the trap. (new)
+- 1C pin bootstrap through a swapped copy -> two sources (fingerprints page + api.github.com/meta), two connections. (new)
+- 1D accept-new "just this once" -> forbidden in bold.
+- 2D moving-tip alarm fatigue -> compare against the id you wrote down. (new)
+- 3C system site / .pth still load under -I -> `python3 -I -S` for stdlib tools (checked here: a stdlib script runs, sys.flags.no_site=1). (new)
+- 3D LD_PRELOAD below Python -> one line. 3E iOS apps have no -I -> no-isolation line. (new)
+- 3A -P only from 3.11: second reviewer for the <=3.10 claim; still DISPUTED against the -I docs, untested here.
+- 4: macOS /etc/ssh/crypto.conf puts ecdh-sha2-nistp256 first (third-party test, CARRIED) -> named, with `KexAlgorithms ^mlkem768x25519-sha256`. This likely explains the owner's 11:08 screenshot (Mac, OpenSSH 10.2p1, nistp256 negotiated). (new)
+- 5: RSA host key rotation 2023-03-24 precedent; single-device loss -> paper recovery codes. (new)
