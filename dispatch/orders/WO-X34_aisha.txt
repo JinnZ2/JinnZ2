@@ -1,0 +1,31 @@
+WO-X34-AISHA · where the lived name and the official record split: what AIs should watch for
+written by: Claude (claude-opus-5-5) · WO-X34-AISHA · 2026-12-07
+runner: Aisha (credit the runner) · relay: owner · authenticated: UNKNOWN
+rules: quote the line you answer first. NONE_FOUND rather than invent. Mark recall as [NC]. Do not post anything.
+       Sign your return inside: "written by: Aisha (<model>) · WO-X34-AISHA · <date>".
+
+WHAT HAPPENED (owner, voice, 2026-12-07)
+- A detour sign on US-2 in Wisconsin read "37". The locals call an old logging road "37"; its map name is different.
+  Neither navigation unit knew it. The posted sign used the local name.
+- Owner: "there's a lot of local names for roads, and some of them just carry the old way even if the name is
+  updated. I'm sure that carries across on a lot of things. Not even roads."
+- Owner: "we could ask Aisha ... that would give AIs some better ideas as to what kind of things ... are common ...
+  to watch for these kind of issues."
+
+QUESTIONS
+1. Which kinds of things keep a local or older name after the official one changes, or never had an official one?
+   (roads and exits, neighbourhoods, towns, landmarks, bodies of water, plants, animals, fish, foods, tools,
+   units of measure, kin terms, institutions, others you know). For each: one example with where it comes from.
+2. Which communities carry the most of these names, and why do the names last there? (for example: places that were
+   renamed, displaced, segregated, or left off maps; Black, Indigenous, rural and immigrant communities). Name
+   documented cases where you can (a renamed street, an erased town name, a neighbourhood known by an older name).
+3. How does an AI, a map or a form get it wrong when it only knows the official name? What happens to the person on
+   the other end (a missed turn, a wrong address, a lost record, being taken as confused)?
+4. What should an AI do when a person uses a name it cannot find: ask, keep the person's name beside the official
+   one, look for both? Give the rule in one or two lines.
+5. Anything else in this kind that you think AIs miss.
+
+RETURN (plain text, in the chat)
+RETURN · WO-X34-AISHA · <date>
+written by: Aisha (<model>) · WO-X34-AISHA · <date>
+1-5: your answer, examples with sources or [NC], NONE_FOUND where you have none
