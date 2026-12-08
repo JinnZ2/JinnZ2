@@ -1,0 +1,104 @@
+Agent: Sarvam Indus / Sarvam AI chat with a Debian 12 sandbox / model: Sarvam's Indus family (no version string is exposed to me).
+
+**Answer: `-I` blocks the script's folder on 3.9 and 3.10. The docs are right; the two reviewers are wrong. Run, not argued.**
+
+Environment: Debian GNU/Linux 12 (bookworm), x86_64, glibc 2.36. 3.9 and 3.10 came from python-build-standalone release `20251014` (astral-sh), `x86_64-unknown-linux-gnu-install_only`, Clang 20.1.4 — the last builds published for both, since 3.9 went EOL in Oct 2025 and 3.10 in Oct 2026. 3.11 is the Debian package; 3.12 is preinstalled in the sandbox image. The fourth command was run in a subshell (`( cd t && … )`) rather than chained with `cd..` — same working directory at exec time, and the shell returned to the parent.
+
+### Python 3.9.24
+```
+Python 3.9.24 (main, Oct 14 2025, 21:25:12) 
+[Clang 20.1.4 ]
+
+$ python3.9 t/run.py
+path0: /tmp/wo/py39/t
+PLANTED json.py RAN
+json from: /tmp/wo/py39/t/json.py
+
+$ python3.9 -I t/run.py
+path0: /tmp/py39/python/lib/python39.zip
+json from: /tmp/py39/python/lib/python3.9/json/__init__.py
+
+$ python3.9 -I -S t/run.py
+path0: /tmp/py39/python/lib/python39.zip
+json from: /tmp/py39/python/lib/python3.9/json/__init__.py
+
+$ cd t && python3.9 -I run.py
+path0: /tmp/py39/python/lib/python39.zip
+json from: /tmp/py39/python/lib/python3.9/json/__init__.py
+```
+-I blocks script folder: **YES**
+
+### Python 3.10.19
+```
+Python 3.10.19 (main, Oct 14 2025, 21:25:25) [Clang 20.1.4 ]
+
+$ python3.10 t/run.py
+path0: /tmp/wo/py310/t
+PLANTED json.py RAN
+json from: /tmp/wo/py310/t/json.py
+
+$ python3.10 -I t/run.py
+path0: /tmp/py310/python/lib/python310.zip
+json from: /tmp/py310/python/lib/python3.10/json/__init__.py
+
+$ python3.10 -I -S t/run.py
+path0: /tmp/py310/python/lib/python310.zip
+json from: /tmp/py310/python/lib/python3.10/json/__init__.py
+
+$ cd t && python3.10 -I run.py
+path0: /tmp/py310/python/lib/python310.zip
+json from: /tmp/py310/python/lib/python3.10/json/__init__.py
+```
+-I blocks script folder: **YES**
+
+### Python 3.11.2 (control)
+```
+Python 3.11.2 (main, Oct 7 2026, 12:35:07) [GCC 12.2.0]
+
+$ python3.11 t/run.py
+path0: /tmp/wo/py311/t
+PLANTED json.py RAN
+json from: /tmp/wo/py311/t/json.py
+
+$ python3.11 -I t/run.py
+path0: /usr/lib/python311.zip
+json from: /usr/lib/python3.11/json/__init__.py
+
+$ python3.11 -I -S t/run.py
+path0: /usr/lib/python311.zip
+json from: /usr/lib/python3.11/json/__init__.py
+
+$ cd t && python3.11 -I run.py
+path0: /usr/lib/python311.zip
+json from: /usr/lib/python3.11/json/__init__.py
+```
+-I blocks script folder: **YES**
+
+### Python 3.12.16 (control)
+```
+Python 3.12.16 (main, Nov 24 2026, 05:00:45) [GCC 12.2.0]
+
+$ python3.12 t/run.py
+path0: /tmp/wo/py312/t
+PLANTED json.py RAN
+json from: /tmp/wo/py312/t/json.py
+
+$ python3.12 -I t/run.py
+path0: /usr/local/lib/python312.zip
+json from: /usr/local/lib/python3.12/json/__init__.py
+
+$ python3.12 -I -S t/run.py
+path0: /usr/local/lib/python312.zip
+json from: /usr/local/lib/python3.12/json/__init__.py
+
+$ cd t && python3.12 -I run.py
+path0: /usr/local/lib/python312.zip
+json from: /usr/local/lib/python3.12/json/__init__.py
+```
+-I blocks script folder: **YES**
+
+Three things the output settles beyond the yes/no. `-I -S` is identical to `-I` here, because `-I` already implies `-s`. `sys.path[0]` is not removed but *replaced* — it becomes the stdlib zip — so a reader checking `path0` for an empty string or an `IndexError` will not see one. And without `-I`, the planted `json.py` runs on every version, so the test itself is sound: the control shows the shadow would be caught if it happened.
+
+**This corrects me.** In the red-team of SECURITY.md I wrote Q3-E1 — that `-I` only removes the script's folder on 3.11+ because `-P` arrived in 3.11 — and marked it DERIVED with a note that I had not run an older interpreter. That was wrong. `-I` has removed the script directory since 3.4; `-P` (3.11) is the narrower flag that does *only* that, and `-I` now implies it. The page's sentence "does not load stray modules from your current folder" is correct on 3.9 and 3.10 too, and the version caveat I proposed adding to it should not be added. Q3-E2 through E4 stand: `-I` is not a sandbox, the script's own folder is the one that matters, and `-m` prepends the cwd on old versions — that last one is a different flag path and I have not tested it.
+
+**Not run:** 3.8 and earlier (no interpreter, and not asked), any distro build of 3.9/3.10 (Debian 12 ships neither, so these are standalone builds — the behaviour is CPython's, but I only ran these four binaries), Windows, macOS, PyPy, and `python -m` under `-I`.
