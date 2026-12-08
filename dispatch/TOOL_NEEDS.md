@@ -147,3 +147,8 @@ after OCAP / CARE practice [NC]).
 TN1 field test (WO-X26, tornado case, 2026-12-07): the owner-rejected candidate ranked first before a REJECTED state
 existed (fixed, tested). Still not scorable: storm motion, warning type, light (before / after dark), forecast state.
 dispatch/returns/WO-X26/RESULTS.md
+
+TN1 / TN3 pattern cases (owner, voice 2026-12-07 18:39; worked on the tornado and June 19 cases): an account can hold a
+PATTERN built from recurring events at one place, stored by consequence, physics and environment. The tools carry a
+pattern record that links several dated candidates (POSSIBLY_SAME), each scored on its own; date_candidate does not
+force one date onto a pattern. PROPOSED; not built.
