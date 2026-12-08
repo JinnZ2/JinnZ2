@@ -35,7 +35,7 @@ instance (PROPOSED) the May 2026 storm chat (tools/fieldtools/examples/tornado_s
          caused them: UNKNOWN; the errors are recorded, the cause is not assigned
 ```
 
-## Tripwire table and the common mechanism (relayed by the owner 2026-12-07 19:26, labelled "Claude has some trip wires ideas": text from another session, carried as relayed)
+## Tripwire table and the common mechanism (GPT, relayed by the owner 2026-12-07 19:26; first labelled "Claude", corrected by the owner 19:27: "GPT"; carried as relayed, not a signed file)
 
 ```text
 term or pattern        common misread                             reading procedure
