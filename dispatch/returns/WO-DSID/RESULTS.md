@@ -40,3 +40,8 @@ message, so whether each was a fresh chat rests on the owner's relay.
 
 Rule consequence, for the owner (G9): address every order to a model by its app name in the first line,
 and file its return by channel, never by the name it gives itself.
+
+Owner reading (voice 16:17 CST), a further candidate cause for the WO-NEXT misread: earlier material in
+the same DeepSeek chat was addressed to Claude, so the name may have carried over from chat context, not
+from the order. PROPOSED test: one arm in a fresh chat, one arm in a chat that first received a
+Claude-addressed file, same order in both. Until then: one fresh chat per order for DeepSeek.
