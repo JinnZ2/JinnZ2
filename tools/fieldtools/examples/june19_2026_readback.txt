@@ -7,7 +7,8 @@ WHAT SAT WHERE  [NOT_MARKED]
                                          to Madison that separate from each other.' One carriageway of a
                                          divided interstate where the two directions run apart (wide wooded
                                          median); which segment and direction: UNKNOWN  (OWNER_VOICE)
-  exit_or_mile                           UNKNOWN  (open)
+  exit_or_mile                           westbound I-94 ('West again', owner, voice 2026-12-07 18:20); mile
+                                         marker UNKNOWN  (OWNER_VOICE)
   refuge                                 UNKNOWN  (open)
 
 WHICH FORCES ACTED  [NOT_MARKED]
@@ -34,7 +35,6 @@ WHAT IT COST  [NOT_MARKED]
 DATE  her account: photo from that drive · CANDIDATE: 2026-06-19 18:58 (photo time, phone local = CDT; the Photos app shows no year, which it does for the current year: 2026 [DERIVED]) (RECORD (photo metadata, screenshot shown by the owner 2026-12-07 18:15))
 
 OPEN (UNKNOWN), with what would settle each:
-  exit_or_mile                           UNKNOWN
   refuge                                 UNKNOWN
   temperature                            UNKNOWN
   wind                                   UNKNOWN

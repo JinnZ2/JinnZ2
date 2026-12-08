@@ -17,9 +17,9 @@
    "correction": "Claude first read the photo as 'a two-lane highway with a yellow centre line, not the interstate': WRONG. A yellow line on the left is the left edge line of one direction of a divided highway (owner)"
   },
   "exit_or_mile": {
-   "value": "UNKNOWN",
-   "source": "UNKNOWN",
-   "confirmed_by": "UNKNOWN",
+   "value": "westbound I-94 ('West again', owner, voice 2026-12-07 18:20); mile marker UNKNOWN",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
    "settle_by": "UNKNOWN",
    "recorded_at": "UNKNOWN"
   },
@@ -157,7 +157,8 @@
   "found_by": "Claude, web search 2026-12-07; ARX products before 6:25 PM and the warning covering the photo's place: UNKNOWN",
   "note": "ARX's 2026 event-summary page lists June 17, not June 19 (Kimi WO-X26 'new'); the two dates are different events or a page gap: UNKNOWN",
   "settle_by": "the road and nearest town from the owner; ARX warnings 2026-06-19 16:00-21:00 CDT in full; radar rows near the photo's place at 23:58Z",
-  "candidate_warning_on_I94": "7:42 PM ARX SVR names I-94 mile markers 88 to 91 (Osseo); the photo is 44 minutes earlier. Whether the 6:58 PM view is that storm approaching: UNKNOWN [PROPOSED]"
+  "candidate_warning_on_I94": "7:42 PM ARX SVR names I-94 mile markers 88 to 91 (Osseo); the photo is 44 minutes earlier. Whether the 6:58 PM view is that storm approaching: UNKNOWN [PROPOSED]",
+  "direction_check": "[DERIVED, NC] facing west / northwest at 6:58 PM: the 7:42 PM storm near Strum moving SE onto I-94 MM 88-91 would be ahead of a westbound truck and coming toward it; the 6:25 PM Clark County storm moved east, north of I-94, away from the view. Radar rows at 23:58Z near I-94 between Black River Falls and Eau Claire would settle which cell is in the photo"
  },
  "readback": {
   "marked_by": "UNKNOWN",
