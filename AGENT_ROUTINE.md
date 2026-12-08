@@ -1,6 +1,6 @@
 # Agent routine: submit and merge across JinnZ2 repositories (PROPOSED, v0.1)
 
-Status: drafted 2026-12-02 at the user's request, co-authored; ratified by merge (#52). v0.2 adds claiming, naming, ID allocation, ordering and CI (2026-12-02). v0.3 adds the Operator trailer and PRE_ROUTINE handling in G5 (2026-12-02, owner approval). v0.4 adds G10 identity, G11 independent review, the agent register and the handoff sequence with fallbacks (2026-12-08, owner approval by voice, 13:51 and 13:53 CST). Applies to every agent (Claude, Perplexity, Manus, Kimi, GPT, local models, scripts) that writes to any JinnZ2 repository. A repository's own `CLAUDE.md`, `AGENTS.md` or contributing file wins where it is stricter or names its own ID scheme.
+Status: drafted 2026-12-02 at the user's request, co-authored; ratified by merge (#52). v0.2 adds claiming, naming, ID allocation, ordering and CI (2026-12-02). v0.3 adds the Operator trailer and PRE_ROUTINE handling in G5 (2026-12-02, owner approval). v0.4 adds G10 identity, G11 independent review, the agent register and the handoff sequence with fallbacks (2026-12-08, owner approval by voice, 13:51 and 13:53 CST). S1-S6 (owner as sensor, 13:56 and 14:04) and S7 delivery shape (16:09) added the same day. Applies to every agent (Claude, Perplexity, Manus, Kimi, GPT, local models, scripts) that writes to any JinnZ2 repository. A repository's own `CLAUDE.md`, `AGENTS.md` or contributing file wins where it is stricter or names its own ID scheme.
 
 The user's request, verbatim: "I also dont need that rule to commit and merge as long as we can organize a structure that is stable. A routine for AIs to pull any new information in any repo before submit or merge, with clear provenance, IDs or whatever organisation that repo needs, knowing there may be other agents, providing their scope and clear marking with chain of reasoning??"
 
@@ -173,6 +173,20 @@ S6 the owner's instrument record (owner, voice 2026-12-08): strong channels are 
    offsets are exact names, dates, times and locations, which come back from records
    (station data, maps, logs) as candidates for the owner to confirm. Every reader, agents
    included, is held to the same calibration record; no reading counts by standing
+S7 delivery shape is a safety property (owner, voice 2026-12-08 16:04-16:09 CST: "if it can
+   alert me to any kind of ... changes on this interface or how it can do things, that should
+   probably be in the rules"). The owner relays by touch from memorized button positions,
+   eyes on the road; a touch costs nothing until the expected button or file is not there,
+   and then she has to glance at the phone.
+   - keep the return shape fixed: one downloadable file, same kind, every time
+   - any change an agent makes to how it delivers (file to code block, md to zip, one file to
+     several, a new download step, a capability gained or lost) is ANNOUNCED in the first line
+     of that message, before the changed delivery, in words that read aloud
+   - a change the agent cannot see (the vendor moved a button in its app) is outside its view;
+     the owner reports it, and it is logged as a glance (below), not as the owner's error
+   - touches and glances are counted apart: touch = one voice connection, one download, or
+     one copy-and-paste; glance = a touch that needed her eyes because the button or file was
+     not where expected. Glances are the cost; log them per agent in the register (U2/U3)
 ```
 
 Constraints the sequence assumes: any agent can be out of tokens or offline for a day or more; relayed text can lose parts (a screenshot route lost part A of the Jais return); `Model:` is a self-report; the owner is the slowest node and is not on the routine path.

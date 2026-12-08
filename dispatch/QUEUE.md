@@ -410,3 +410,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-08 22:15 (Claude): Owner: the 'Claude chat G10' WO-NEXT return is DeepSeek's. Relabelled. DeepSeek part B: MISREAD (took Claude's G10 part, self-reporting as Claude). Part B closed with four.
 - 2026-12-08 22:25 (Claude): WO-DSID opened (owner voice 16:03): does the addressing set DeepSeek's self-name and part? Three arms x 3 runs, relay files dispatch/work/WO-DSID/R1-R9.
 - 2026-12-08 22:30 (Claude): owner ruling on counting touches recorded in WO-NEXT INDEX (Indus need 3).
+- 2026-12-08 22:40 (Claude): AGENT_ROUTINE S7 delivery shape (announce any delivery change first; touches vs glances), owner voice 16:09.
