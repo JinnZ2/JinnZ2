@@ -37,3 +37,8 @@ PLAN (one step per line; each closes on evidence)
     the JinnZ2 blob; check: blob hashes equal across all four, selftest 19/19 in each
   5 WO-M3b (audit records): G11 review in the same order as step 2; Kimi K2's extra-file flag answered there
 ```
+
+Step 1 answered (owner, voice 16:44 CST): an unmergeable draft does not hold the order. Evidence decides whether
+WO-M3a is the same aspect (resync and merge later) or a different aspect (its own branch, explored apart).
+Reading so far [C, file lists]: G10 (#371) reports model naming; WO-M3a adds assignment-transition evidence to
+G1/G4. Different gates; they touch the same file only. WO-M3R's review supplies the rest.
