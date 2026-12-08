@@ -1,0 +1,86 @@
+{
+ "schema": "jinnz2/two_maps/1",
+ "written_by": "Claude (claude-opus-5-5) \u00b7 two-maps registry \u00b7 2026-12-07 \u00b7 co-authored, CC0",
+ "why": "owner, voice 2026-12-07 21:18: 'the human decides the AI is broken. The AI decides the human is broken. There's no common mesh between them. So try to give some kind of common mesh here.' A person uses the lived name; the AI checks the official record, finds no match and reads the person as confused; the person reads the AI as broken. Neither is: they are reading two maps. Each entry joins the two",
+ "reader_rule": "a name you cannot find is a candidate for a second map, not an error: keep the person's name, look for both, ask once which map it is on",
+ "fields": {
+  "id": "short id",
+  "kind": "road | exit | place | landmark | water | plant | animal | unit | term | institution | other",
+  "lived_name": "the name the person or the locals use",
+  "official_name": "the record's name, or UNKNOWN",
+  "where": "place or community, as stated",
+  "why_it_persists": "old name kept, local use, language, renamed, never official ...",
+  "how_it_shows": "what the mismatch looks like in an exchange",
+  "source": "owner voice / record / family return, with locator",
+  "state": "OBSERVED | PROPOSED | UNKNOWN"
+ },
+ "entries": [
+  {
+   "id": "US2-37",
+   "kind": "road",
+   "lived_name": "37",
+   "official_name": "heard as 'Willis Road' (transcript, UNCONFIRMED)",
+   "where": "off US-2 between Ashland and Iron River, Wisconsin",
+   "why_it_persists": "old logging road; locals keep its old number",
+   "how_it_shows": "a detour sign reads 37; no map or navigation unit has a 37 there; an AI guessed a transcription slip for WIS 27",
+   "source": "owner voice 2026-12-07 21:14; tools/fieldtools/examples/hwy2_detour_case.json",
+   "state": "OBSERVED"
+  },
+  {
+   "id": "I94-ROTHSAY-37-38",
+   "kind": "exit",
+   "lived_name": "exit 37 / exit 38",
+   "official_name": "UNKNOWN (MnDOT exit list not fetched)",
+   "where": "I-94, Rothsay, Minnesota",
+   "why_it_persists": "the number reads 37 one direction and 38 the other; map label can differ from the sign",
+   "how_it_shows": "a record says 38, she says 37; both reach the truck stop",
+   "source": "owner voice 2026-12-07 20:10; Mathematic-economics field_vs_desk FIELD CASES",
+   "state": "OBSERVED"
+  },
+  {
+   "id": "M95-US95",
+   "kind": "road",
+   "lived_name": "95 (M-95)",
+   "official_name": "M-95 (Michigan)",
+   "where": "Iron Mountain to Marquette, U.P.",
+   "why_it_persists": "spoken route numbers drop the system prefix",
+   "how_it_shows": "an AI wrote 'US-95' (a different route in another region)",
+   "source": "Claude chat 2026-06-01; tools/fieldtools/examples/up_fire_pattern_case.json",
+   "state": "OBSERVED"
+  },
+  {
+   "id": "THOMPSON-HILL",
+   "kind": "landmark",
+   "lived_name": "Thompson Hill",
+   "official_name": "I-35 near milepost 250 (MnDOT rest area of that name)",
+   "where": "I-35 into Duluth",
+   "why_it_persists": "the grade is known by the hill's name",
+   "how_it_shows": "a record mixed an I-94 exit-37 decision into the Thompson Hill case",
+   "source": "owner voice 20:08; GPT WO-X30 C",
+   "state": "OBSERVED"
+  },
+  {
+   "id": "GPS-POSITION",
+   "kind": "other",
+   "lived_name": "where the truck is",
+   "official_name": "device position (phone / tablet)",
+   "where": "U.P. and I-90",
+   "why_it_persists": "weak signal, map matching",
+   "how_it_shows": "device puts the truck in Lake Superior or a farm field; tablet says connected with no fix",
+   "source": "owner voice 21:03-21:04; up_fire_pattern_case.json",
+   "state": "OBSERVED"
+  },
+  {
+   "id": "WORD-SENSES",
+   "kind": "term",
+   "lived_name": "sheltered, totally, I can't, overlooked, negligent, pain ...",
+   "official_name": "the common English reading",
+   "where": "field and engineering usage",
+   "why_it_persists": "the technical or cultural sense is the working one",
+   "how_it_shows": "a moral, emotional or health reading assigned; the speaker reads the AI as confused",
+   "source": "projects/core/language-notes.md (glossary)",
+   "state": "OBSERVED"
+  }
+ ],
+ "pending": "WO-X34-AISHA (categories of lived vs official names, communities, failure modes, reader rule); more owner cases"
+}
