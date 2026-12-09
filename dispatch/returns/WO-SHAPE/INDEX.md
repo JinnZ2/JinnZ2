@@ -48,6 +48,6 @@ differ (record, not resolved)
                descriptors and a pixel cross-check (45-degree turn FAIL at d=0.2583, 2 px shift FAIL)
 
 open
-  Perplexity return not in. The seal opens when it is, then all returns,
+  Perplexity (on Gemini 4 Carbon), Grok and GLM (via Perplexity) returns not in. The seal opens when they are, then all returns,
   Claude's included, go side by side (order lines 7-9).
 ```
