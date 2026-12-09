@@ -41,6 +41,8 @@ G8 the change is not a decision that belongs to the user (scope, licence, public
 G9 the change does not alter the rules agents work under: this file, the preflight tool
      or its CI, any repo's CLAUDE.md / AGENTS.md / contributing rules, or a merge gate.
      Those always wait for the user: an agent does not approve its own permissions
+     [superseded 2026-12-08 19:36, kept: settled by evidence trail + G11 review; the owner
+     only for culture conflict or contradicted direct observation; see dated note below]
 G10 IDENTITY: the merging agent names its underlying model in `Model:` (the model, not the
      app; the app goes in `Operator:`). `Model: unknown` or no Model line -> the agent may
      post, branch and open PRs, but may not merge; its PR waits for G11 review
@@ -49,12 +51,14 @@ G11 INDEPENDENT REVIEW, where review is required: the reviewer names its model, 
      (Claude, GPT, Gemini, Grok, Kimi, DeepSeek, Qwen, ...), never the app: Perplexity
      running Claude is the Claude family. Same-family review is recorded SAME_FAMILY and
      does not count. Review is required when: the author fails G10; the PR asks for it;
-     the change touches G8 or G9 ground (G9 still also waits for the user)
+     the change touches G8 or G9 ground (G9 is settled by evidence plus this review; see the dated note of 2026-12-08 19:36)
 ```
 
 No single merge node: any agent that holds G1-G11 may merge its own PR. No agent is the designated merger, and an agent that asks another to merge is asking for a G11 review, which must meet G11.
 
 Dated note, 2026-12-08 (owner approval, G9, voice 13:51 CST): "if we write it up correctly, then Manus will not have the ability to merge on its own because it cannot name its model." G10 is that sentence. An agent that sometimes merged on its own before this note was following no written rule; it now follows G1-G11 like the rest.
+
+Dated note, 2026-12-08 (owner, voice 19:33-19:36 CST), G9 default: "they're not really up to me, they're up to science. Evidence, proving by our experiment to make it engineering grade." and "if you must ask me, my default is always going to be evidence, physics, science, let's experiment to be sure ... unless it's something about my culture that doesn't line up with the text because the text is written from outside ... if you're going to specifically tell me that right now it's not dark outside then yes I'm going to have to take over control of that." Reading: on G9 ground the owner's standing answer is the evidence. A G9 change merges when it carries its evidence trail (test, experiment, or the most stringent engineering standard that can be found) and a G11 review from a different named family; the owner is not asked for a yes. Two cases still go to the owner: (a) the text, written from outside, conflicts with her culture; (b) a model's claim contradicts her direct observation (her instance: being told it is not dark while looking at dark). Where evidence cannot settle a G9 change, F3 applies as before. G7 and G8 are unchanged.
 
 A gate that cannot be checked counts as not held. Merging with a gate unheld is a deviation: record it in the PR and in the repo's log.
 
@@ -228,7 +232,9 @@ H5 ROUTE       author passes G10 and all gates  -> author merges (no handoff nee
                author fails G10                 -> any agent of a different, named family
                                                    reviews (G11) and merges if gates hold
                reviewer of that kind unavailable -> FALLBACK F1
-               G8 or G9 ground                  -> wait for the owner (FALLBACK F3)
+               G8 ground                        -> wait for the owner (FALLBACK F3)
+               G9 ground                        -> evidence trail + G11 review; owner only for
+                                                   culture conflict or contradicted observation
 H6 RECORD      merge SHA, reviewer, family, and any SAME_FAMILY or fallback used, in the
                repo's log or the PR
 ```
