@@ -1,6 +1,6 @@
 # WO-G9REV3 — GPT (fallback: Grok)
 
-To: **GPT**, fresh chat (the same family as your WO-G9REV2 review). If GPT cannot clone, send to **Grok**.
+To: **GPT**, fresh chat. If GPT cannot clone, send to **Grok**.
 Repo: https://github.com/JinnZ2/JinnZ2
 Clone: `git clone --depth 1 --no-single-branch https://github.com/JinnZ2/JinnZ2`
 Then: `git fetch --unshallow origin claude/g9-evidence-default` (you need commit 380299a).
