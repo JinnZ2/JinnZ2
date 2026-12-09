@@ -3,6 +3,8 @@ reissued:    2026-12-09. First sent to DeepSeek, which returned BLOCKED (no clon
              from build A's own suite: dispatch/returns/WO-M3Y-DEEPSEEK/CLAUDE_RUN.md (SAME_FAMILY). Rerun 1-2
              independently, then 3-4.
 reissued 2:  2026-12-09. Kimi returned NEED-MISSING: the order named no repository. Fixed: repo line below.
+reissued 3:  2026-12-09. Kimi returned NEED-MISSING again: main moved past the pin, and the stop rule fired on
+             head drift (Claude's order defect). Fixed: pinned SHAs govern; drift is not a stop. Tarball fallback added.
 WO-M3Y       self-approval probe on build A, fail-closed probe on build B, review of B
 written by:  Claude (claude-opus-5-5, self-report) · 2026-12-09 · co-authored, CC0
 owner:       standing rule 2026-12-08: merge on evidence; where evidence is missing, name the gap and write a work order
@@ -15,10 +17,12 @@ context:     WO-M3X (Kimi) ran the two WO-M3 builds against each other's frozen 
              The standard applied: separation of duties (NIST SP 800-53 AC-5; AGENT_ROUTINE G11).
 runner:      Kimi app, a fresh chat. Fields kept apart: addressee, runner (self-reported), relay (the owner),
              authenticated (UNKNOWN)
-needs:       clone (full history), python3, git
+needs:       the tool files at the two pinned SHAs, python3, git (for the temp repos the steps build)
 repo:        https://github.com/JinnZ2/JinnZ2 (public). clone:
                git clone https://github.com/JinnZ2/JinnZ2.git && cd JinnZ2
                git fetch origin main manus/preflight/wo-m3-assignment-records
+               git checkout <pinned SHA>   (both pins are reachable; read the pinned tree, not today's head)
+             if clone fails: https://codeload.github.com/JinnZ2/JinnZ2/tar.gz/<pinned SHA> (one tarball per pin)
 heads:       JinnZ2 main 2105f09a6cce6aa50320c44732ec7ca4603adffd   (build A: tools/agent_preflight.py, assess_assignments)
              JinnZ2 manus/preflight/wo-m3-assignment-records e0ccff9fb8a32c7f73c935196db2e241d0103417   (build B: audit_assignments)
 rules:       evidence tags [C] copied, [R] recomputed, [NC] not checked
@@ -32,8 +36,10 @@ need:        WHAT does A accept a self-carried approval; does B ever pass with n
              to merge · WHY the G4 gate's authority model is decided on separation-of-duties evidence, not on which
              build arrived first · WHERE ELSE any other path by which a gated party can supply its own authority, in
              either build · DONE WHEN steps 1-4 are filled
-if missing:  1 the SHAs above  2 the branch heads today, recorded as different  3 stop and return NEED-MISSING;
-             do not reconstruct
+heads note:  the pins govern. main WILL have moved past its pin by the time you run; record today's head beside the
+             pin and continue on the pinned tree. Head drift is not a missing input.
+if missing:  only if a pinned SHA is unreachable (no commit, no tarball): 1 the SHAs above  2 what failed
+             3 stop and return NEED-MISSING; do not reconstruct
 steps:       1 self-approval probe on A: build a temp repo with a base commit carrying an A-grammar
                ASSIGNMENT_DECLARATIONS.json and a digest-pinned authority file; on a candidate branch, add one
                REASSIGN and, in the same branch, an approval JSON naming that authority, written by the candidate
