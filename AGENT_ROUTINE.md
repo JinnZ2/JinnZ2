@@ -122,7 +122,12 @@ The sequence below routes on this table, so it is data: an agent updates a row b
 agent        can push  names model           can merge (G10)  observed 2026-12-08 (owner)
 Claude       yes       yes (self-report)     yes              code sessions, this repo
 Perplexity   yes       yes, varies by run    yes, per run     posts; usually asks for merge
+             2026-12-08 (U4): formula-audit#29 commits read Model: gemini-4-carbon
+             (self-report); earlier runs Claude Opus 5.5. G11 family follows each PR's
+             own Model: line, not the app.
 Manus        yes       no ("unknown")        NO -> G11        out of tokens 2026-12-08
+             2026-12-08 22:06 (owner): 1600 credits left; returned
+             WO-SCITE3-PREP-MANUS the same night. Merge column unchanged (G10).
 GPT          no        yes                   n/a              returns go through the owner
 Gemini, Kimi, Grok, Muse, Indus, Aisha, Jais, DeepSeek
              no        varies                n/a              returns relayed as files;
