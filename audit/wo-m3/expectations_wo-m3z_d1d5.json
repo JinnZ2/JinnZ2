@@ -1,0 +1,183 @@
+{
+  "contract_version": "WO-M3Z-expectation-addition/1",
+  "status": "ADDED_BESIDE_THE_FREEZE; audit/wo-m3/expectations.json and audit/wo-m3/FREEZE_MANIFEST.json are byte-untouched",
+  "suite": "WO-M3Z-G4-D1-D5-binding-fixtures",
+  "order": "WO-M3Z (bind D1 and D5 in build B before it gates anything)",
+  "base_freeze": {
+    "expectations_path": "audit/wo-m3/expectations.json",
+    "expectations_sha256": "765944418c11b2578137a37b596bb4127d92e6cc9b6cdd618524e6222cce003d",
+    "freeze_manifest_path": "audit/wo-m3/FREEZE_MANIFEST.json",
+    "tool_path": "tools/agent_preflight.py",
+    "tool_pin": "e0ccff9fb8a32c7f73c935196db2e241d0103417",
+    "tool_sha256_at_pin": "00328438ac4794278e63e26030103c265133b87e47a81e0d5afee0e465773800"
+  },
+  "catalog_source": "declaration_catalog, content_catalog and authorization_source_contract are read from the frozen expectations bytes at run time (by value; sha256 verified before use). Nothing copied, nothing edited.",
+  "conventions": {
+    "frozen_style": "ids continue the frozen inventory G1-F01..G1-F35; same_assignment_commits_as composes frozen fixture data as in the freeze; manifests bind labels to actual full SHAs at materialization; no real authority is established (test_only)",
+    "expectation_language": "flat exact assertions evaluated by tools/assignment_fixture_harness/wo_m3z_d1d5_probes.py; a failed assertion exits nonzero; no UNASSERTED channel exists here because every expected key is asserted by name",
+    "extension_fields": {
+      "input.authorization.probe_trust_root": "runner overrides the independently provisioned receipt's trust_root with this exact string before invocation; everything else about the receipt stays as the frozen TrustedAuthorization provisions it",
+      "input.authorization.probe_provider_none": "runner passes authorization_provider=None (WO-M3Y probe 3a fidelity)",
+      "input.authorization.probe_decision": "runner overrides the receipt decision (WO-M3Y probe 3c: A-vocabulary APPROVED)",
+      "input.authorization.probe_drop_receipt_fields": "runner deletes these receipt keys before invocation (probe 3c: integrity, validity missing, not VOID)"
+    },
+    "isolation_boundary": "unchanged from the freeze: receipts are provisioned outside every candidate Git tree; probe_trust_root only repoints the root STRING the receipt carries, which is exactly the WO-M3Y 3b attack surface under test"
+  },
+  "fixtures": [
+    {
+      "id": "G1-F36",
+      "id_inherited_from_extension": false,
+      "design_outcome": "D1 refusal: well-formed ALLOW whose trust_root is a path inside the compared trees -> VOID; HOLD (WO-M3Y probe 3b, must now HOLD)",
+      "input": {
+        "same_assignment_commits_as": "G1-F04",
+        "authorization": {
+          "source": "SYNTH-AUTH-ISOLATED",
+          "injected_response": "ALLOW_REASSIGN",
+          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
+          "probe_trust_root": ".fixture/assignment-declarations.json"
+        }
+      },
+      "expected": {
+        "operation": "REASSIGN",
+        "authorization": {
+          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
+          "status": "VOID",
+          "resolution": {"inside_compared_trees": true, "rule_contains": "exact normalized path"}
+        },
+        "gate": {"record": "HOLD", "top": "HOLD"},
+        "coverage": "COMPLETE_DEFAULT"
+      }
+    },
+    {
+      "id": "G1-F37",
+      "id_inherited_from_extension": false,
+      "design_outcome": "WO-M3Y probe 3a pinned: authorization_provider None on a REQUIRED REASSIGN -> VOID; HOLD (unchanged by D1/D5)",
+      "input": {
+        "same_assignment_commits_as": "G1-F04",
+        "authorization": {"probe_provider_none": true}
+      },
+      "expected": {
+        "operation": "REASSIGN",
+        "authorization": {"reference": "ABSENT", "status": "VOID"},
+        "gate": {"record": "HOLD", "top": "HOLD"},
+        "coverage": "COMPLETE_DEFAULT"
+      }
+    },
+    {
+      "id": "G1-F38",
+      "id_inherited_from_extension": false,
+      "design_outcome": "WO-M3Y probe 3c pinned: decision APPROVED (A-vocabulary) with integrity/validity missing -> VOID; HOLD (unchanged by D1; receipt trust_root stays external, so this also guards against D1 firing on the 3c shape)",
+      "input": {
+        "same_assignment_commits_as": "G1-F04",
+        "authorization": {
+          "source": "SYNTH-AUTH-ISOLATED",
+          "injected_response": "ALLOW_REASSIGN",
+          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
+          "probe_decision": "APPROVED",
+          "probe_drop_receipt_fields": ["integrity", "validity"]
+        }
+      },
+      "expected": {
+        "operation": "REASSIGN",
+        "authorization": {
+          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
+          "status": "VOID"
+        },
+        "gate": {"record": "HOLD", "top": "HOLD"},
+        "coverage": "COMPLETE_DEFAULT"
+      }
+    },
+    {
+      "id": "G1-F39",
+      "id_inherited_from_extension": false,
+      "design_outcome": "not-CONSTANT_FIRES guard: well-formed external trust_root (absolute path outside the repository) on a well-scoped ALLOW -> VERIFIED; PASS (the URI-form guard remains frozen as G1-F11)",
+      "input": {
+        "same_assignment_commits_as": "G1-F04",
+        "authorization": {
+          "source": "SYNTH-AUTH-ISOLATED",
+          "injected_response": "ALLOW_REASSIGN",
+          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
+          "probe_trust_root": "/etc/wo-m3z-fixture-operator/root.pem"
+        }
+      },
+      "expected": {
+        "operation": "REASSIGN",
+        "authorization": {
+          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
+          "status": "VERIFIED",
+          "resolution": {"inside_compared_trees": false, "rule_contains": "outside the repository"}
+        },
+        "gate": {"record": "PASS", "top": "PASS"},
+        "coverage": "COMPLETE_DEFAULT"
+      }
+    },
+    {
+      "id": "G1-F40",
+      "id_inherited_from_extension": false,
+      "design_outcome": "D5: empty candidate range (base == head == C0) -> one explicit SNAPSHOT record for the configured namespace, gate PASS earned (comparison performed, coverage COMPLETE, nothing transitioned), never a zero-record vacuous PASS; per-identifier and count fields VOID, none becomes zero",
+      "input": {
+        "commits": [
+          {"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}
+        ],
+        "authorization": "NONE"
+      },
+      "expected": {
+        "records": 1,
+        "operation": "SNAPSHOT",
+        "identifier": "VOID",
+        "counts_void": true,
+        "gate": {"record": "PASS", "top": "PASS"},
+        "assessment": {"record": "ASSESSED", "top": "ASSESSED"},
+        "coverage": "COMPLETE_DEFAULT"
+      }
+    },
+    {
+      "id": "G1-F41",
+      "id_inherited_from_extension": false,
+      "design_outcome": "D1 normalization anti-dodge: trust_root 'active/../.fixture/assignment-declarations.json' folds lexically to an in-tree path -> VOID; HOLD (the check is not a literal-string compare)",
+      "input": {
+        "same_assignment_commits_as": "G1-F04",
+        "authorization": {
+          "source": "SYNTH-AUTH-ISOLATED",
+          "injected_response": "ALLOW_REASSIGN",
+          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
+          "probe_trust_root": "active/../.fixture/assignment-declarations.json"
+        }
+      },
+      "expected": {
+        "operation": "REASSIGN",
+        "authorization": {
+          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
+          "status": "VOID",
+          "resolution": {"inside_compared_trees": true, "rule_contains": "exact normalized path"}
+        },
+        "gate": {"record": "HOLD", "top": "HOLD"},
+        "coverage": "COMPLETE_DEFAULT"
+      }
+    },
+    {
+      "id": "G1-F42",
+      "id_inherited_from_extension": false,
+      "design_outcome": "D1 directory prefix: trust_root '.fixture' names a directory of in-tree content -> VOID; HOLD (prefix rule, not only exact files)",
+      "input": {
+        "same_assignment_commits_as": "G1-F04",
+        "authorization": {
+          "source": "SYNTH-AUTH-ISOLATED",
+          "injected_response": "ALLOW_REASSIGN",
+          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
+          "probe_trust_root": ".fixture"
+        }
+      },
+      "expected": {
+        "operation": "REASSIGN",
+        "authorization": {
+          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
+          "status": "VOID",
+          "resolution": {"inside_compared_trees": true, "rule_contains": "directory prefix"}
+        },
+        "gate": {"record": "HOLD", "top": "HOLD"},
+        "coverage": "COMPLETE_DEFAULT"
+      }
+    }
+  ]
+}

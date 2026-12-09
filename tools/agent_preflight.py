@@ -946,7 +946,90 @@ def _git_authorization_references(acquisition, revision, repository):
   return evidence
 
 
-def _verify_authorization(provider, request, carried):
+def _normalize_root_path(value):
+  """Lexical '/'-segment normalization only: empty and '.' segments dropped, '..'
+  folded without escaping the root (returns None if it would escape). No symlink,
+  case, or Unicode resolution; a backslash is data, not a separator."""
+  parts = []
+  for segment in value.split("/"):
+    if segment in ("", "."):
+      continue
+    if segment == "..":
+      if not parts:
+        return None
+      parts.pop()
+    else:
+      parts.append(segment)
+  return "/".join(parts)
+
+
+def _trust_root_in_compared_trees(trust_root, repo, compared_paths):
+  """WO-M3Z D1: decide whether a verifier's trust_root resolves to a path present
+  in the base or head tree of the comparison. Returns (inside, detail).
+
+  Resolution, exactly: a local file:// prefix (case-insensitive scheme, empty or
+  localhost authority only) is stripped; an absolute path is made repo-relative
+  against os.path.realpath(repo) (the repository root itself is inside; anything
+  outside cannot name tree content); the remainder is normalized by
+  _normalize_root_path; INSIDE means an exact string match in the recursively
+  flattened base/head tree path sets, a directory prefix (root + '/') of such a
+  path, or the tree root itself. The sets come from _AssignmentGit.tree
+  (ls-tree -rz --full-tree: recursive, flattened, directories not listed).
+
+  Cannot catch: roots outside the compared trees that the gated party controls
+  (URIs, other hosts or repos, digests, opaque identifiers); symlink, hardlink,
+  or bind-mount aliases (tree path strings are compared, never resolved through
+  the filesystem); case or Unicode aliases of tree paths (comparison is
+  byte-exact after segment normalization); paths present only at some other
+  revision; '..' escapes above the repository root. Passing means only
+  'not inside the compared trees', never 'independent of the gated party'.
+  """
+  detail = {"trust_root": trust_root}
+  candidate = trust_root
+  if candidate.lower().startswith("file://"):
+    authority, _, remainder = candidate[7:].partition("/")
+    if authority not in ("", "localhost"):
+      detail.update(rule="file:// authority is not local; cannot resolve into the compared trees",
+                    inside_compared_trees=False)
+      return False, detail
+    candidate = "/" + remainder
+  if os.path.isabs(candidate):
+    relative = os.path.relpath(os.path.normpath(candidate), os.path.realpath(os.fspath(repo)))
+    if relative == ".":
+      detail.update(rule="absolute path is the repository root itself; every tree path is beneath it",
+                    normalized=".", matched=".", inside_compared_trees=True)
+      return True, detail
+    if relative == ".." or relative.startswith(".." + os.sep):
+      detail.update(rule="absolute path outside the repository; cannot name content of the compared trees",
+                    inside_compared_trees=False)
+      return False, detail
+    candidate = relative.replace(os.sep, "/")
+  normalized = _normalize_root_path(candidate)
+  if normalized is None:
+    detail.update(rule="lexical '..' escapes the tree root; not a tree path",
+                  inside_compared_trees=False)
+    return False, detail
+  detail["normalized"] = normalized if normalized else "."
+  if normalized == "":
+    detail.update(rule="names the tree root; every tree path is beneath it", matched=".",
+                  inside_compared_trees=True)
+    return True, detail
+  if normalized in compared_paths:
+    detail.update(rule="exact normalized path present in base or head tree", matched=normalized,
+                  inside_compared_trees=True)
+    return True, detail
+  prefix = normalized + "/"
+  for path in sorted(compared_paths):
+    if path.startswith(prefix):
+      detail.update(rule="directory prefix of a path present in base or head tree", matched=path,
+                    inside_compared_trees=True)
+      return True, detail
+  detail.update(rule="no exact or directory-prefix match in the compared trees",
+                inside_compared_trees=False)
+  return False, detail
+
+
+def _verify_authorization(provider, request, carried, repo, compared_paths):
   evidence = {"acquisition_status": "UNAVAILABLE", "authority": VOID, "integrity": VOID,
               "validity": VOID, "decision": VOID, "git_assertions": carried}
   reference = ([e["reference"] for e in carried] if len(carried) > 1 else
@@ -978,6 +1061,14 @@ def _verify_authorization(provider, request, carried):
     isinstance(response.get("trust_root"), str) and response["trust_root"] not in ("", VOID, ABSENT) and
     _declared(reference) and reference != "")
   if not independently_verified:
+    return reference, VOID, evidence
+  inside, resolution = _trust_root_in_compared_trees(response["trust_root"], repo, compared_paths)
+  evidence["trust_root_resolution"] = resolution
+  if inside:
+    # WO-M3Z D1: a trust root resolving into the base or head tree under comparison
+    # is content the gated party can write; nothing derived from it can authorize
+    # the transition. Refuse before scope is read: its scope echo is not evidence.
+    evidence["error"] = "trust_root resolves inside the compared trees: " + resolution["rule"]
     return reference, VOID, evidence
   scope = response.get("scope")
   required = ("repository", "namespace", "identifier", "previous", "new", "operation", "revision")
@@ -1110,9 +1201,42 @@ def _unknown_transition(repository, namespace, parent, revision, declaration, di
   return AssignmentTransition(**value).to_dict()
 
 
+def _snapshot_assignment_record(repository, namespace, base_sha, head_sha, declaration_reference,
+                                digest, version, before_state, after_state, graph_complete, relation):
+  """WO-M3Z D5: explicit marker record for an empty candidate range. Not a
+  transition. Per-identifier and count channels stay VOID (none becomes zero);
+  the observed per-identifier state of the namespace is in the run's history
+  section. Gate PASS is earned, not vacuous: the comparison ran, coverage is
+  COMPLETE, and no transition exists that could require authorization."""
+  value = {field.name: VOID for field in fields(AssignmentTransition)}
+  value.update(record_schema_version="1", repository=repository, namespace=namespace,
+    identifier=VOID, parent_commit=base_sha, transition_commit=head_sha,
+    assignment_declaration_reference=declaration_reference, declaration_digest=digest,
+    declaration_version=version, operation="SNAPSHOT", operation_status="ASSESSED",
+    authorization_reference=ABSENT, authorization_status=VOID, authorization_requirement=VOID,
+    coverage_status={"before": "COMPLETE" if before_state["identifiers_complete"] else "UNAVAILABLE",
+      "after": "COMPLETE" if after_state["identifiers_complete"] else "UNAVAILABLE",
+      "semantics": "COMPLETE" if after_state["semantics_complete"] else "UNAVAILABLE",
+      "history": "COMPLETE" if graph_complete else "PARTIAL",
+      "authorization": "NOT_CONFIGURED",
+      "references": "COMPLETE" if before_state["references_complete"] and
+        after_state["references_complete"] else "UNAVAILABLE"},
+    history_boundary="NOT_CONFIGURED",
+    gate_disposition="PASS", assessment_status="ASSESSED",
+    unresolved_fields=["empty candidate range (" + relation + "); comparison performed, no "
+      "transition exists to assess; SNAPSHOT marks the compared scope explicitly; "
+      "per-identifier and count fields are VOID, none becomes zero"],
+    assessor="agent_preflight.py/WO-M3", observation_date=VOID,
+    acquisition_method="LOCAL_GIT_COMPLETE_BLOBS_AND_PARENT_CHILD_DAG",
+    occurrence_accounting="RAW_DIFF_ASSIGNMENT_MATCHES",
+    evidence_references=[declaration_reference], candidate_pairings=[], merge_parents=[],
+    claims=[], exclusion_evidence=_unique_evidence(before_state["exclusions"] + after_state["exclusions"]))
+  return AssignmentTransition(**value).to_dict()
+
+
 def _build_assignment_transition(acquisition, repository, declaration, declaration_reference,
     digest, ns, identifier, parent, revision, merge_parents, before_state, after_state, states,
-    history, history_boundary, diff, additions, removals, provider, carried):
+    history, history_boundary, diff, additions, removals, provider, carried, compared_paths):
   before = before_state["assignments"].get(identifier, [])
   after = after_state["assignments"].get(identifier, [])
   before_complete, after_complete = before_state["identifiers_complete"], after_state["identifiers_complete"]
@@ -1166,7 +1290,8 @@ def _build_assignment_transition(acquisition, repository, declaration, declarati
   request = {"repository": repository, "namespace": ns["namespace"], "identifier": identifier,
     "previous": _scoped_bindings(before, before_complete), "new": _scoped_bindings(after, after_complete),
     "operation": operation, "revision": revision, "authorization_references": copy.deepcopy(carried)}
-  auth_reference, auth_status, auth_evidence = _verify_authorization(provider, request, carried)
+  auth_reference, auth_status, auth_evidence = _verify_authorization(provider, request, carried,
+                                                                      acquisition.repo, compared_paths)
   authorization = ns.get("authorization")
   requirement = authorization.get(operation, VOID) if isinstance(authorization, dict) else VOID
   unresolved = []
@@ -1296,6 +1421,15 @@ def audit_assignments(repo, base, head="HEAD", declaration_path=None, repository
   """
   acquisition = _AssignmentGit(repo, evidence_overrides)
   base_sha, head_sha = acquisition.resolve(base), acquisition.resolve(head)
+  # WO-M3Z D1: path sets of exactly the two compared trees, read once via
+  # _AssignmentGit.tree (recursive flattened paths). An unreadable tree
+  # contributes nothing; that case already cannot PASS (declaration/coverage
+  # gates), so the refusal degrades without extending it.
+  compared_paths = set()
+  for compared_revision in (base_sha, head_sha):
+    compared_tree = acquisition.tree(compared_revision)
+    if compared_tree:
+      compared_paths.update(compared_tree)
   repository = repository if repository is not None else os.path.realpath(os.fspath(repo))
   if not isinstance(repository, str) or not repository:
     raise ValueError("repository must be an explicit identity string")
@@ -1478,8 +1612,25 @@ def audit_assignments(repo, base, head="HEAD", declaration_path=None, repository
           record = _build_assignment_transition(acquisition, repository, declaration, declaration_reference,
             digest, ns, identifier, parent, revision, merge_parents, before_state, after_state, states,
             history_maps[(name, identifier)][revision], result["history_boundary"], diff,
-            additions, removals, authorization_provider, carried_cache[revision])
+            additions, removals, authorization_provider, carried_cache[revision], compared_paths)
           result["records"].append(record)
+  if candidate_raw is not None and not candidates and configured:
+    # WO-M3Z D5: empty candidate range. Emit one explicit SNAPSHOT record per
+    # configured namespace rather than a zero-record vacuous PASS. Gate stays
+    # PASS: coverage is COMPLETE and nothing transitioned (VOID would claim the
+    # evidence is unknown, which it is not; HOLD would fire on every no-op
+    # re-audit, the constant-fire mode the suite's PASS fixtures guard against).
+    # A failed traversal (candidate_raw None) is unknown, not empty: no snapshot.
+    relation = ("head == base" if head_sha == base_sha else
+                "head not ahead of base; base..head empty")
+    for name in configured:
+      before_state = states.get((base_sha, name))
+      after_state = states.get((head_sha, name))
+      if before_state is None or after_state is None:
+        continue  # traversal incomplete; no state to snapshot, coverage already HOLDs the run
+      result["records"].append(_snapshot_assignment_record(
+        repository, name, base_sha, head_sha, declaration_reference, digest,
+        declaration["version"], before_state, after_state, graph_complete, relation))
   for (name, identifier), histories in sorted(history_maps.items()):
     if head_sha in histories:
       result["history"].append(dict(namespace=name, identifier=identifier, **histories[head_sha]))
