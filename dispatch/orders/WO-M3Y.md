@@ -2,6 +2,7 @@ To: Kimi, a fresh chat (fallback: Grok; not Manus, which wrote both builds)
 reissued:    2026-12-09. First sent to DeepSeek, which returned BLOCKED (no clone). Steps 1-2 since run by Claude
              from build A's own suite: dispatch/returns/WO-M3Y-DEEPSEEK/CLAUDE_RUN.md (SAME_FAMILY). Rerun 1-2
              independently, then 3-4.
+reissued 2:  2026-12-09. Kimi returned NEED-MISSING: the order named no repository. Fixed: repo line below.
 WO-M3Y       self-approval probe on build A, fail-closed probe on build B, review of B
 written by:  Claude (claude-opus-5-5, self-report) · 2026-12-09 · co-authored, CC0
 owner:       standing rule 2026-12-08: merge on evidence; where evidence is missing, name the gap and write a work order
@@ -15,6 +16,9 @@ context:     WO-M3X (Kimi) ran the two WO-M3 builds against each other's frozen 
 runner:      Kimi app, a fresh chat. Fields kept apart: addressee, runner (self-reported), relay (the owner),
              authenticated (UNKNOWN)
 needs:       clone (full history), python3, git
+repo:        https://github.com/JinnZ2/JinnZ2 (public). clone:
+               git clone https://github.com/JinnZ2/JinnZ2.git && cd JinnZ2
+               git fetch origin main manus/preflight/wo-m3-assignment-records
 heads:       JinnZ2 main 2105f09a6cce6aa50320c44732ec7ca4603adffd   (build A: tools/agent_preflight.py, assess_assignments)
              JinnZ2 manus/preflight/wo-m3-assignment-records e0ccff9fb8a32c7f73c935196db2e241d0103417   (build B: audit_assignments)
 rules:       evidence tags [C] copied, [R] recomputed, [NC] not checked
