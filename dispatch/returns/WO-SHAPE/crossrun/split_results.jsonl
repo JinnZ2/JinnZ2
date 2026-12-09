@@ -1,0 +1,28 @@
+{"runner": "Claude", "case": "S1_doubled_point", "claim": "same", "verdict": "FAIL", "why": "measured DIFFERENT: n differs: 3 vs 4"}
+{"runner": "Claude", "case": "S2_scaled_x2", "claim": "same", "verdict": "PASS", "why": "measured SAME: distance-preserving bijection found"}
+{"runner": "Claude", "case": "S3_2d_vs_3d", "claim": "same", "verdict": "PASS", "why": "measured SAME: distance-preserving bijection found"}
+{"runner": "Claude", "case": "S4_chiral_mirror", "claim": "same", "verdict": "PASS", "why": "measured SAME: distance-preserving bijection found"}
+{"runner": "GPT", "case": "S1_doubled_point", "claim": "same", "verdict": "NOT_EVALUABLE", "why": "mode=exact duplicate coordinates; point-set sampling multiplicity ambiguous"}
+{"runner": "GPT", "case": "S2_scaled_x2", "claim": "same", "verdict": "PASS", "why": "mode=exact all edges checked under witness"}
+{"runner": "GPT", "case": "S3_2d_vs_3d", "claim": "same", "verdict": "PASS", "why": "mode=exact all edges checked under witness"}
+{"runner": "GPT", "case": "S4_chiral_mirror", "claim": "same", "verdict": "PASS", "why": "mode=exact all edges checked under witness"}
+{"runner": "Indus", "case": "S1_doubled_point", "claim": "same", "verdict": "FAIL", "why": "cardinality differs: 3 point(s) vs 4; a shape cannot be the same shape as one with a different number of points"}
+{"runner": "Indus", "case": "S2_scaled_x2", "claim": "same", "verdict": "FAIL", "why": "distance multisets differ (3 vs 3 entries; first divergence at sorted position 0: 9 vs 36)"}
+{"runner": "Indus", "case": "S3_2d_vs_3d", "claim": "same", "verdict": "PASS", "why": "an isometry of R^3 carries A onto B; bijection found by exact Gram search"}
+{"runner": "Indus", "case": "S4_chiral_mirror", "claim": "same", "verdict": "PASS", "why": "an isometry of R^3 carries A onto B; bijection found by exact Gram search"}
+{"runner": "Kimi", "case": "S1_doubled_point", "claim": "same", "verdict": "FAIL", "why": "{'verdict': 'FAIL', 'reason': 'point count differs (3 vs 4)', 'congruent': False}"}
+{"runner": "Kimi", "case": "S2_scaled_x2", "claim": "same", "verdict": "PASS", "why": "{'verdict': 'PASS', 'reason': 'verified correspondence: every pairwise squared distance matches', 'congruent': True}"}
+{"runner": "Kimi", "case": "S3_2d_vs_3d", "claim": "same", "verdict": "NOT_EVALUABLE", "why": "{'verdict': 'NOT_EVALUABLE', 'reason': 'dimension mismatch: 2 vs 3', 'congruent': None}"}
+{"runner": "Kimi", "case": "S4_chiral_mirror", "claim": "same", "verdict": "PASS", "why": "{'verdict': 'PASS', 'reason': 'verified correspondence: every pairwise squared distance matches', 'congruent': True}"}
+{"runner": "Grok", "case": "S1_doubled_point", "claim": "same", "verdict": "FAIL", "why": "signatures differ; claim was same"}
+{"runner": "Grok", "case": "S2_scaled_x2", "claim": "same", "verdict": "PASS", "why": "signatures match under similarity"}
+{"runner": "Grok", "case": "S3_2d_vs_3d", "claim": "same", "verdict": "PASS", "why": "signatures match under similarity"}
+{"runner": "Grok", "case": "S4_chiral_mirror", "claim": "same", "verdict": "PASS", "why": "signatures match under similarity"}
+{"runner": "GLM", "case": "S1_doubled_point", "claim": "same", "verdict": "PASS", "why": "congruent: matched under translation + orthogonal map + relabeling; mirrors allowed (3 nodes)"}
+{"runner": "GLM", "case": "S2_scaled_x2", "claim": "same", "verdict": "FAIL", "why": "same shape up to uniform scale k = 2, but size is part of the shape by default (use --allow_scale for similarity)"}
+{"runner": "GLM", "case": "S3_2d_vs_3d", "claim": "same", "verdict": "PASS", "why": "congruent: matched under translation + orthogonal map + relabeling; mirrors allowed (3 nodes)"}
+{"runner": "GLM", "case": "S4_chiral_mirror", "claim": "same", "verdict": "PASS", "why": "congruent: matched under translation + orthogonal map + relabeling; mirrors allowed (4 nodes)"}
+{"runner": "Perplexity", "case": "S1_doubled_point", "claim": "same", "verdict": "NOT_EVALUABLE", "why": "duplicate/near-coincident vertices in points_b (relative separation <= tol)"}
+{"runner": "Perplexity", "case": "S2_scaled_x2", "claim": "same", "verdict": "PASS", "why": "O(2) similarity/isometry matched within tol=1.00e-07 (PROPER_ONLY, err=0.000e+00)"}
+{"runner": "Perplexity", "case": "S3_2d_vs_3d", "claim": "same", "verdict": "NOT_EVALUABLE", "why": "ambient dimension mismatch (d_a=2, d_b=3) with allow_ambient_lift=False"}
+{"runner": "Perplexity", "case": "S4_chiral_mirror", "claim": "same", "verdict": "PASS", "why": "O(3) similarity/isometry matched within tol=1.00e-07 (MIRROR_ONLY, err=1.272e-16)"}
