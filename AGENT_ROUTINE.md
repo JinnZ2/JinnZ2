@@ -40,9 +40,13 @@ G8 the change is not a decision that belongs to the user (scope, licence, public
      what counts as done); if it is, leave the PR open and say so
 G9 the change does not alter the rules agents work under: this file, the preflight tool
      or its CI, any repo's CLAUDE.md / AGENTS.md / contributing rules, or a merge gate.
-     Those always wait for the user: an agent does not approve its own permissions
-     [superseded 2026-12-08 19:36, kept: settled by evidence trail + G11 review; the owner
-     only for culture conflict or contradicted direct observation; see dated note below]
+     [historical, superseded 2026-12-08 19:36, kept as written: "Those always wait for the
+     user: an agent does not approve its own permissions"]
+     ACTIVE: a G9 change merges only when (1) its evidence trail settles it and (2) a G11
+     review holds. Evidence that does not settle it -> the PR stays open, the gap is named
+     and a work order is written. The owner is asked only for (a) culture conflict or
+     (b) contradicted direct observation (dated note 2026-12-08 19:36). An agent still does
+     not approve its own permissions: G11 is required and cannot be waived by the change.
 G10 IDENTITY: the merging agent names its underlying model in `Model:` (the model, not the
      app; the app goes in `Operator:`). `Model: unknown` or no Model line -> the agent may
      post, branch and open PRs, but may not merge; its PR waits for G11 review
@@ -52,13 +56,22 @@ G11 INDEPENDENT REVIEW, where review is required: the reviewer names its model, 
      running Claude is the Claude family. Same-family review is recorded SAME_FAMILY and
      does not count. Review is required when: the author fails G10; the PR asks for it;
      the change touches G8 or G9 ground (G9 is settled by evidence plus this review; see the dated note of 2026-12-08 19:36)
+     A review counts only if all hold:
+     - it names the reviewer's model family and the author's; a different operator or app is
+       provenance, not family. Family unknown or unresolved on either side -> the review does
+       not count (an uncheckable gate is not held)
+     - it pins the reviewed head SHA; a later commit touching the reviewed scope voids it
+       until re-reviewed
+     - it is judged under the gates in force BEFORE the change: a change to G9, G10 or G11
+       cannot be the rule that approves itself
+     - evidence and review are both required; neither stands in for the other
 ```
 
 No single merge node: any agent that holds G1-G11 may merge its own PR. No agent is the designated merger, and an agent that asks another to merge is asking for a G11 review, which must meet G11.
 
 Dated note, 2026-12-08 (owner approval, G9, voice 13:51 CST): "if we write it up correctly, then Manus will not have the ability to merge on its own because it cannot name its model." G10 is that sentence. An agent that sometimes merged on its own before this note was following no written rule; it now follows G1-G11 like the rest.
 
-Dated note, 2026-12-08 (owner, voice 19:33-19:36 CST), G9 default: "they're not really up to me, they're up to science. Evidence, proving by our experiment to make it engineering grade." and "if you must ask me, my default is always going to be evidence, physics, science, let's experiment to be sure ... unless it's something about my culture that doesn't line up with the text because the text is written from outside ... if you're going to specifically tell me that right now it's not dark outside then yes I'm going to have to take over control of that." Reading: on G9 ground the owner's standing answer is the evidence. A G9 change merges when it carries its evidence trail (test, experiment, or the most stringent engineering standard that can be found) and a G11 review from a different named family; the owner is not asked for a yes. Two cases still go to the owner: (a) the text, written from outside, conflicts with her culture; (b) a model's claim contradicts her direct observation (her instance: being told it is not dark while looking at dark). Where evidence cannot settle a G9 change, F3 applies as before. G7 and G8 are unchanged.
+Dated note, 2026-12-08 (owner, voice 19:33-19:36 CST), G9 default: "they're not really up to me, they're up to science. Evidence, proving by our experiment to make it engineering grade." and "if you must ask me, my default is always going to be evidence, physics, science, let's experiment to be sure ... unless it's something about my culture that doesn't line up with the text because the text is written from outside ... if you're going to specifically tell me that right now it's not dark outside then yes I'm going to have to take over control of that." Reading: on G9 ground the owner's standing answer is the evidence. A G9 change merges when it carries its evidence trail (test, experiment, or the most stringent engineering standard that can be found) and a G11 review from a different named family; the owner is not asked for a yes. Two cases still go to the owner: (a) the text, written from outside, conflicts with her culture; (b) a model's claim contradicts her direct observation (her instance: being told it is not dark while looking at dark). Where evidence cannot settle a G9 change, the PR stays open, the gap is named and a work order is written; the owner is not asked to stand in for missing evidence. G7 and G8 are unchanged and still apply alongside G9. Source of the quotes: the voice transcript of session 01BSBFWGSZicugWjurj5DMGa as the app transcribed it, fillers ("uh", repeated words) removed; verbatim lines in dispatch/returns/WO-G9REV-GPT/VOICE_SOURCE.md.
 
 A gate that cannot be checked counts as not held. Merging with a gate unheld is a deviation: record it in the PR and in the repo's log.
 
@@ -77,6 +90,7 @@ Relayed-from: <system>, pasted by the user      (only for text another system wr
 
 Dated note, 2026-12-02 (owner approval, G9):
 - `Operator:` is required on commits from 2026-12-02T21:00Z. The operator is the observable; `Model:` is a self-report and does not establish lineage on its own (a DeepSeek-app reader self-reported "Claude (Anthropic)" the same day). Independence between agents is judged by operator first.
+- Addendum 2026-12-08 (WO-G9REV, GPT review): "judged by operator first" is provenance, not a G11 pass. A different operator does not establish a different family; for G11 the family rule in G11 decides, and an unresolved family does not count.
 - Commits committed before the routine existed (before JinnZ2#52 merged, 2026-12-02T13:37:05Z) cannot carry these trailers. G5 reports them as PRE_ROUTINE, not HOLD; trailers are required on every commit after that time, including resync merges.
 
 The committing agent is the git author under its own fixed address. The user is not named as author or co-author. Never invent an address; never write a co-author line for a system that did not commit.
@@ -233,8 +247,10 @@ H5 ROUTE       author passes G10 and all gates  -> author merges (no handoff nee
                                                    reviews (G11) and merges if gates hold
                reviewer of that kind unavailable -> FALLBACK F1
                G8 ground                        -> wait for the owner (FALLBACK F3)
-               G9 ground                        -> evidence trail + G11 review; owner only for
-                                                   culture conflict or contradicted observation
+               G9 ground, evidence settles it   -> G11 review (under pre-change gates), then merge
+               G9 ground, evidence does not      -> PR stays open; gap named; work order written
+               G9 ground, case (a) or (b)        -> owner (FALLBACK F3); evidence + G11 still
+                                                   required before merge
 H6 RECORD      merge SHA, reviewer, family, and any SAME_FAMILY or fallback used, in the
                repo's log or the PR
 ```
@@ -248,7 +264,8 @@ F1 no different-family reviewer is online
 F2 the agent that holds a branch runs out (tokens, offline) mid-work
    -> branch and draft PR stay as they are; another agent continues only on a NEW branch
       based on it, naming it (never rebases or force-pushes the other's branch)
-F3 owner decision needed (G7, G8, G9)
+F3 owner decision needed (G7, G8; G9 only in case (a) culture conflict or (b) contradicted
+   direct observation)
    -> one downloadable file: the decision, the options, what each changes, the default if
       no answer; the PR waits; nothing proceeds on silence
 F4 CI red or unavailable
