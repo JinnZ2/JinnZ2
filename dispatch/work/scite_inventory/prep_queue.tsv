@@ -1,0 +1,446 @@
+rank	id	kind	worst_status	n	task	citation	first_location
+1	S165	NAME_YEAR	NOT_FOUND	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Khalid et al. 2026	Simulators/optical-switching-constraint-chain/samples/citations.sample.txt:6
+2	S166	NAME_YEAR	NOT_FOUND	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Khalid et al. 2026)	Simulators/CLAUDE.md:14128
+3	S262	NAME_YEAR	NOT_FOUND	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Vomir et al. 2017	Simulators/optical-switching-constraint-chain/samples/citations.sample.txt:12
+4	S270	NAME_YEAR	NOT_FOUND	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Yun et al. 2014	Simulators/optical-switching-constraint-chain/samples/citations.sample.txt:11
+5	S271	NAME_YEAR	NOT_FOUND	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Yun et al. 2014)	Simulators/optical-switching-constraint-chain/CLAIM_TABLE.md:19
+6	S278	ARXIV	NOT_FOUND	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:1710.10341	Simulators/optical-switching-constraint-chain/samples/citations.sample.txt:12
+7	S067	ARXIV	UNREACHABLE	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28541	Geometric-manifold-/data/findings_log.jsonl:244
+8	S068	ARXIV	UNREACHABLE	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28557	Geometric-manifold-/data/findings_log.jsonl:243
+9	S071	ARXIV	UNREACHABLE	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28577	Geometric-manifold-/data/cross_domain.jsonl:75
+10	S072	ARXIV	UNREACHABLE	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28588	Geometric-manifold-/data/cross_domain.jsonl:63
+11	S074	ARXIV	UNREACHABLE	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.13478	Simulators/tools/external_report_audit_okcomputer.md:374
+12	S098	NAME_YEAR	UNREACHABLE	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Bennett (1982)	Simulators/simulation-hypothesis-budget/CLAIM_TABLE.md:64
+13	S141	NAME_YEAR	UNREACHABLE	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Gonzalez-Alcalde et al. 2024	Simulators/optical-switching-constraint-chain/samples/citations.sample.txt:36
+14	S169	NAME_YEAR	UNREACHABLE	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Landauer (1961)	Simulators/simulation-hypothesis-budget/CLAIM_TABLE.md:64
+15	S204	NAME_YEAR	UNREACHABLE	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nezhurina et al. 2024	chain-position-detectability/okcomputer-regulatory-cost-bearer/rpf01/TEST_PROTOCOL.md:18
+16	S249	NAME_YEAR	UNREACHABLE	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Takahashi et al. 2016	Simulators/optical-switching-constraint-chain/samples/citations.sample.txt:27
+17	S263	NAME_YEAR	UNREACHABLE	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Wang et al. 2021	Simulators/optical-switching-constraint-chain/samples/citations.sample.txt:39
+18	S268	NAME_YEAR	UNREACHABLE	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Yang et al., 2024	simulation/hypothesis-engine/data/findings_log.jsonl:203
+19	S273	NAME_YEAR	UNREACHABLE	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Zhang et al. 2011	Simulators/optical-switching-constraint-chain/samples/citations.sample.txt:24
+20	S282	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2006.03242	Simulators/tools/external_report_audit_okcomputer.md:425
+21	S286	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2202.04643	Simulators/tools/external_report_audit_okcomputer.md:470
+22	S292	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2401.04088	Simulators/tools/external_report_audit_okcomputer.md:456
+23	S301	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2501.00663	Simulators/tools/external_report_audit_okcomputer.md:464
+24	S306	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2506.10876	Simulators/tools/external_report_audit_okcomputer.md:431
+25	S309	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2508.05460	Simulators/optical-switching-constraint-chain/samples/citations.sample.txt:17
+26	S312	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2601.07372	Simulators/tools/external_report_audit_okcomputer.md:384
+27	S315	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2602.11506	Simulators/tools/external_report_audit_okcomputer.md:444
+28	S317	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2603.06626	Simulators/tools/external_report_audit_okcomputer.md:452
+29	S322	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2605.25002	Simulators/tools/external_report_audit_okcomputer.md:413
+30	S323	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2606.08705	Simulators/tools/external_report_audit_okcomputer.md:419
+31	S324	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2606.21345	Simulators/tools/external_report_audit_okcomputer.md:415
+32	S327	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2607.26455	Simulators/tools/external_report_audit_okcomputer.md:407
+33	S347	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28458	Geometric-manifold-/data/findings_log.jsonl:246
+34	S350	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28521	simulation/hypothesis-engine/data/findings_log.jsonl:207
+35	S351	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28532	simulation/hypothesis-engine/data/findings_log.jsonl:206
+36	S354	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28546	simulation/hypothesis-engine/data/findings_log.jsonl:204
+37	S355	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28547	simulation/hypothesis-engine/data/findings_log.jsonl:203
+38	S359	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28571	Geometric-manifold-/data/findings_log.jsonl:247
+39	S362	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28578	Geometric-manifold-/data/findings_log.jsonl:242
+40	S363	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28580	Geometric-manifold-/data/findings_log.jsonl:241
+41	S365	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28583	Geometric-manifold-/data/findings_log.jsonl:245
+42	S367	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.03825	Simulators/tools/external_report_audit_okcomputer.md:421
+43	S370	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.06986	Simulators/tools/external_report_audit_okcomputer.md:392
+44	S387	ARXIV	UNREACHABLE	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2610.07207	Simulators/tools/external_report_audit_okcomputer.md:403
+45	S457	DOI	UNREACHABLE	1	stage1: exact DOI lookup (1 call)	doi:10.1073/pnas.2508144123	Simulators/tools/external_report_audit_okcomputer.md:465
+46	S063	ARXIV	UNVERIFIED	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2511.19933	Simulators/failure-mode-register/WORK_ORDER_V4.md:61
+47	S082	DOI	UNVERIFIED	2	stage1: exact DOI lookup (1 call)	doi:10.1007/s00442-017-4011-3`	chain-position-detectability/research/wo-5/discovery-inventory.md:22
+48	S083	DOI	UNVERIFIED	2	stage1: exact DOI lookup (1 call)	doi:10.1029/2021ef002612	Non-equilibrium-atmospheric-forcing/SPECIES.md:238
+49	S084	DOI	UNVERIFIED	2	stage1: exact DOI lookup (1 call)	doi:10.1111/1758-2229.70175	Simulators/cooperative-substrate/CLAIM_TABLE.md:67
+50	S085	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Alexander & Vernon (1975)	Living-Intelligence-Database/docs/existence_check.md:133
+51	S096	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Baudinette et al. (1992)	Living-Intelligence-Database/docs/existence_check.md:134
+52	S097	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Bender et al. 1984	JinnZ2/audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt:32
+53	S103	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Bolten (2003)	Living-Intelligence-Database/docs/existence_check.md:153
+54	S109	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Bshary & Grutter (2002)	JinnZ2/dispatch/returns/WO-COOP/WO-COOP_Gemini.txt:27
+55	S119	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Dawson & Taylor (1973)	Living-Intelligence-Database/docs/existence_check.md:135
+56	S124	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Dunn et al. (2005)	JinnZ2/audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt:19
+57	S128	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Fahrenholz et al. (1989)	Living-Intelligence-Database/docs/existence_check.md:117
+58	S132	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Fossati et al. (2011)	Living-Intelligence-Database/docs/existence_check.md:131
+59	S134	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Frisch (1967)	Living-Intelligence-Database/docs/existence_check.md:114
+60	S138	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Gaspar et al. (2006)	Living-Intelligence-Database/docs/existence_check.md:154
+61	S140	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Golimblevskaia et al. 2026)	Simulators/reasoning-dial/CLAIM_TABLE.md:220
+62	S142	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Gordon (2010)	Living-Intelligence-Database/docs/existence_check.md:157
+63	S143	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Goss et al. (1989)	Living-Intelligence-Database/docs/existence_check.md:155
+64	S145	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Hales (1999)	Living-Intelligence-Database/docs/existence_check.md:112
+65	S146	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Hanlon & Messenger (2018)	Living-Intelligence-Database/docs/existence_check.md:127
+66	S147	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Hanlon et al. (2009)	Living-Intelligence-Database/docs/existence_check.md:130
+67	S153	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Hochner (2012)	Living-Intelligence-Database/docs/existence_check.md:129
+68	S162	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Karakostis et al. 2017	hands-lie-detector/REFERENCES/related_fields.md:23
+69	S170	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Langridge (2009)	Living-Intelligence-Database/docs/existence_check.md:126
+70	S173	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Luschi et al. (1998)	Living-Intelligence-Database/docs/existence_check.md:152
+71	S184	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Name (2008)	JinnZ2/dispatch/returns/2026-12-05_gpt_WO-G6.extracted.md:253
+72	S186	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nature (2024	Simulators/falsifier-survey/survey/batches/batch_7_hits.jsonl:190
+73	S187	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nature (2024)	Simulators/falsifier-survey/survey/batches/batch_7_hits.jsonl:190
+74	S188	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nature (2025	Simulators/falsifier-survey/survey/batches/batch_7_hits.jsonl:191
+75	S189	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nature (2025)	Simulators/falsifier-survey/survey/batches/batch_7_hits.jsonl:191
+76	S198	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nature Communications* 2020	Simulators/cooperative-substrate/EVIDENCE_PACK.md:62
+77	S200	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nature* 2026	Simulators/deep-research-correction/CLAIM_TABLE.md:25
+78	S210	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Packard & Sanders (1971)	Living-Intelligence-Database/docs/existence_check.md:125
+79	S212	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Phys. Rev. D 111, 046001 (2025	explorative-math/REFERENCES/related_studies.md:56
+80	S224	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Rohrbach & Schmidtberg (2006)	Living-Intelligence-Database/docs/existence_check.md:132
+81	S225	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Rolshausen et al. 2018	Simulators/cooperative-substrate/EVIDENCE_PACK.md:112
+82	S231	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Science 309:2072–2075	JinnZ2/audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt:19
+83	S232	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Science* (2021	Non-equilibrium-atmospheric-forcing/DEEP_TIME.md:208
+84	S236	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Seeley & Visscher (2004)	Living-Intelligence-Database/docs/existence_check.md:115
+85	S237	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Seeley (2010)	Living-Intelligence-Database/docs/existence_check.md:116
+86	S243	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Smith et al. (2023)	AI-Consciousness-Sensors/data/extracted/docs/psychology/hallucinations.json:1425
+87	S244	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Snell et al. 2024	Simulators/reasoning-dial/CLAIM_TABLE.md:224
+88	S246	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Stabentheiner et al. (2010)	Living-Intelligence-Database/docs/existence_check.md:118
+89	S248	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Sumbre et al. (2001)	Living-Intelligence-Database/docs/existence_check.md:128
+90	S250	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Tehrani (2013)	JinnZ2/audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt:22
+91	S253	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Thompson (1917)	Living-Intelligence-Database/docs/existence_check.md:113
+92	S257	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Treadway & McCloskey (1987)	JinnZ2/audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt:20
+93	S258	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Tschinkel (2003)	Living-Intelligence-Database/docs/existence_check.md:156
+94	S259	NAME_YEAR	UNVERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Vaswani et al. (2017)	Living-Intelligence-Database/docs/existence_check.md:136
+95	S281	ARXIV	UNVERIFIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:1911.11034	Simulators/failure-mode-register/WORK_ORDER_V4.md:54
+96	S297	ARXIV	UNVERIFIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2408.15316	explorative-math/REFERENCES/related_studies.md:55
+97	S298	ARXIV	UNVERIFIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2410.21680	Simulators/failure-mode-register/WORK_ORDER_V4.md:70
+98	S303	ARXIV	UNVERIFIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2502.17424	Simulators/cooperative-substrate/EVIDENCE_PACK.md:47
+99	S311	ARXIV	UNVERIFIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2510.11557	Simulators/cooperative-substrate/EVIDENCE_PACK.md:59
+100	S314	ARXIV	UNVERIFIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2602.07852	Simulators/cooperative-substrate/EVIDENCE_PACK.md:48
+101	S325	ARXIV	UNVERIFIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2607.10810	Geometric-manifold-/data/findings_log.jsonl:393
+102	S343	ARXIV	UNVERIFIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.26123	Simulators/cooperative-substrate/EVIDENCE_PACK.md:60
+103	S374	ARXIV	UNVERIFIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.10515	Geometric-manifold-/data/findings_log.jsonl:391
+104	S375	ARXIV	UNVERIFIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.10517	Geometric-manifold-/data/findings_log.jsonl:390
+105	S376	ARXIV	UNVERIFIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.10518	Geometric-manifold-/data/findings_log.jsonl:389
+106	S379	ARXIV	UNVERIFIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.24967	thermodynamic-accountability-framework/judgment_registry/records/README.md:163
+107	S415	ARXIV	UNVERIFIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.12865	study-aperture/audits/gemini-assessment-records-2026-11-11/data/attempt-01.txt:29
+108	S431	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1002/ecy.70465	Simulators/cooperative-substrate/EVIDENCE_PACK.md:17
+109	S433	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1007/s00442-019-04404-1	Simulators/cooperative-substrate/EVIDENCE_PACK.md:22
+110	S434	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1007/s00799-025-00431-x	Simulators/external-audit/DEEP_RESEARCH_2026_09_14.md:148
+111	S436	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1007/s13199-018-0572-1	Simulators/cooperative-substrate/EVIDENCE_PACK.md:111
+112	S441	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1016/j.neunet.2025.108458	Geometric-manifold-/data/findings_log.jsonl:394
+113	S442	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1016/j.renene.2018.04.048	dyed-fuel-diff/REVIEW_NOTE.md:11
+114	S447	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1038/s41467-024-51702-1	Simulators/cooperative-substrate/EVIDENCE_PACK.md:95
+115	S448	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1038/s41467-024-52532-x	Simulators/cooperative-substrate/EVIDENCE_PACK.md:20
+116	S452	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1038/s41559-026-03200-4	Simulators/habitat-lag-dependency/CLAIM_TABLE.md:14
+117	S456	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1073/pnas.2001913117	Simulators/cooperative-substrate/EVIDENCE_PACK.md:114
+118	S461	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1093/ismeco/ycaf011	Simulators/cooperative-substrate/EVIDENCE_PACK.md:96
+119	S462	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1103/physrevd.111.046001	explorative-math/REFERENCES/related_studies.md:56
+120	S468	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1109/tase.2023.3302794	Geometric-manifold-/data/findings_log.jsonl:395
+121	S471	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1111/ele.12913	chain-position-detectability/research/wo-5/discovery-inventory.md:22
+122	S472	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1111/ele.12913`	chain-position-detectability/research/wo-5/candidate-corpora/02-warming-top-down-control.md:103
+123	S473	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1111/ele.14364	chain-position-detectability/research/wo-5/discovery-inventory.md:23
+124	S475	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1111/mec.16814	Simulators/cooperative-substrate/EVIDENCE_PACK.md:113
+125	S476	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1111/oik.08366	chain-position-detectability/research/wo-5/discovery-inventory.md:24
+126	S477	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1126/sciadv.adq7275	Non-equilibrium-atmospheric-forcing/DEEP_TIME.md:207
+127	S478	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1126/science.1114615	JinnZ2/audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt:19
+128	S479	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1126/science.abb8677	Non-equilibrium-atmospheric-forcing/DEEP_TIME.md:208
+129	S485	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1371/journal.pcbi.1006213	Simulators/cooperative-substrate/EVIDENCE_PACK.md:94
+130	S486	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1371/journal.pcbi.1007169	Simulators/cooperative-substrate/EVIDENCE_PACK.md:19
+131	S491	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.3389/fmicb.2021.774839	Simulators/cooperative-substrate/EVIDENCE_PACK.md:110
+132	S492	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.3389/fmicb.2023.1276438	Simulators/cooperative-substrate/EVIDENCE_PACK.md:21
+133	S497	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.5061/dryad.hx3ffbgfb	chain-position-detectability/research/wo-5/discovery-inventory.md:24
+134	S498	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.5061/dryad.n2z34tn35	chain-position-detectability/research/wo-5/discovery-inventory.md:23
+135	S504	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.6084/m9.figshare.5702812.v1	chain-position-detectability/research/wo-5/discovery-inventory.md:22
+136	S505	DOI	UNVERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.70267/aitia.2026473481	Geometric-manifold-/data/findings_log.jsonl:392
+137	S073	ARXIV	UNCONFIRMED	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.10525	Geometric-manifold-/data/findings_log.jsonl:355
+138	S089	NAME_YEAR	UNCONFIRMED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Aoki et al. 2006	simulation/research/briefs/cosmology_regime_transitions_brief.md:147
+139	S104	NAME_YEAR	UNCONFIRMED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Bond et al. 1991	simulation/research/briefs/cosmology_regime_transitions_brief.md:148
+140	S105	NAME_YEAR	UNCONFIRMED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Borsanyi et al. 2020)	simulation/research/briefs/cosmology_regime_transitions_brief.md:19
+141	S115	NAME_YEAR	UNCONFIRMED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Csikor et al. 1999	simulation/research/briefs/cosmology_regime_transitions_brief.md:147
+142	S152	NAME_YEAR	UNCONFIRMED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Hidding et al. 2014	simulation/research/briefs/cosmology_regime_transitions_brief.md:148
+143	S161	NAME_YEAR	UNCONFIRMED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Kajantie et al. 1996	simulation/research/briefs/cosmology_regime_transitions_brief.md:147
+144	S190	NAME_YEAR	UNCONFIRMED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nature (QCD crossover); Weinberg 1989	simulation/research/briefs/cosmology_regime_transitions_brief.md:147
+145	S201	NAME_YEAR	UNCONFIRMED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nature* 443 (2006	simulation/research/briefs/cosmology_regime_transitions_brief.md:19
+146	S213	NAME_YEAR	UNCONFIRMED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Phys. Rev. Lett.* 81 (1998	simulation/research/briefs/cosmology_regime_transitions_brief.md:20
+147	S214	NAME_YEAR	UNCONFIRMED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Piao et al. 2024	Simulators/mining-increment/CLAIM_TABLE.md:62
+148	S256	NAME_YEAR	UNCONFIRMED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Travis et al. 2016	Simulators/reg-uncertainty-registry/tools/curation_cases.py:237
+149	S275	NAME_YEAR	UNCONFIRMED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Zlatev et al. 1999	simulation/research/briefs/cosmology_regime_transitions_brief.md:147
+150	S288	ARXIV	UNCONFIRMED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2302.10825	simulation/hypothesis-engine/data/findings_log.jsonl:357
+151	S290	ARXIV	UNCONFIRMED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2306.00978	simulation/hypothesis-engine/data/findings_log.jsonl:363
+152	S368	ARXIV	UNCONFIRMED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.05314	Geometric-manifold-/data/findings_log.jsonl:352
+153	S369	ARXIV	UNCONFIRMED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.05396	Geometric-manifold-/data/findings_log.jsonl:353
+154	S371	ARXIV	UNCONFIRMED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.10487	Geometric-manifold-/data/findings_log.jsonl:358
+155	S372	ARXIV	UNCONFIRMED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.10494	Geometric-manifold-/data/findings_log.jsonl:357
+156	S373	ARXIV	UNCONFIRMED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.10505	Geometric-manifold-/data/findings_log.jsonl:356
+157	S377	ARXIV	UNCONFIRMED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.10520	simulation/hypothesis-engine/data/findings_log.jsonl:361
+158	S378	ARXIV	UNCONFIRMED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.10534	Geometric-manifold-/data/findings_log.jsonl:354
+159	S440	DOI	UNCONFIRMED	1	stage1: exact DOI lookup (1 call)	doi:10.1016/j.ijtb.2025.10.010	simulation/hypothesis-engine/data/findings_log.jsonl:359
+160	S482	DOI	UNCONFIRMED	1	stage1: exact DOI lookup (1 call)	doi:10.1145/3714983.3714987	simulation/hypothesis-engine/data/findings_log.jsonl:362
+161	S087	NAME_YEAR	NOT VERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Allport & Postman (1947)	JinnZ2/audit/work-orders/2026-12-02/K1_RETURN_Kimi-K3.txt:23
+162	S111	NAME_YEAR	NOT VERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Carney et al. 2010	study-aperture/examples/power-pose/FINDINGS.md:35
+163	S113	NAME_YEAR	NOT VERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Ceunen et al. (2014)	study-aperture/examples/power-pose/FINDINGS.md:37
+164	S116	NAME_YEAR	NOT VERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Cuddy et al. 2018)	study-aperture/examples/power-pose/report.md:111
+165	S137	NAME_YEAR	NOT VERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Garrison et al. (2016)	study-aperture/examples/power-pose/FINDINGS.md:35
+166	S139	NAME_YEAR	NOT VERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Giovagnoli et al. 2016	Simulators/floor-resilience/research/Dyslexia-Spatial-Measurement-Gaps-Handoff-v4.1.md:64
+167	S158	NAME_YEAR	NOT VERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	J. Lin, and Rexnord Technical Services (2007	Component-failure-repurposing-database/data/README_ims_bearings.md:21
+168	S175	NAME_YEAR	NOT VERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Maas (1958)	JinnZ2/audit/work-orders/2026-12-02/K1_RETURN_Kimi-K3.txt:27
+169	S185	NAME_YEAR	NOT VERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Narratives (1979)	JinnZ2/dispatch/returns/2026-12-05_gpt_WO-G6.extracted.md:169
+170	S219	NAME_YEAR	NOT VERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Proesmans et al. 2020	Simulators/tools/blind_run_wo3/scores_S.txt:93
+171	S220	NAME_YEAR	NOT VERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Ranehill et al. (2015)	study-aperture/examples/power-pose/FINDINGS.md:35
+172	S226	NAME_YEAR	NOT VERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Ronay et al. (2016)	study-aperture/examples/power-pose/FINDINGS.md:35
+173	S238	NAME_YEAR	NOT VERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Services (2007)	Component-failure-repurposing-database/data/README_ims_bearings.md:21
+174	S242	NAME_YEAR	NOT VERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Slavery (1945)	JinnZ2/dispatch/returns/2026-12-05_gpt_WO-G6.extracted.md:167
+175	S265	NAME_YEAR	NOT VERIFIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Winner et al. 2001)	Simulators/floor-resilience/research/Dyslexia-Spatial-Measurement-Gaps-Handoff-v4.1.md:65
+176	S305	ARXIV	NOT VERIFIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2505.23836	Simulators/notes/FINDINGS_MEMORY_EXPORT.md:259
+177	S450	DOI	NOT VERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1038/s41559-020-01322-x	chain-position-detectability/research/wo-5/discovery-inventory.md:21
+178	S458	DOI	NOT VERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1080/23743603.2016.1248081	study-aperture/examples/power-pose/FINDINGS.md:35
+179	S484	DOI	NOT VERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.1177/0956797617746749	study-aperture/examples/power-pose/FINDINGS.md:31
+180	S500	DOI	NOT VERIFIED	1	stage1: exact DOI lookup (1 call)	doi:10.5061/dryad.wpzgmsbjn	chain-position-detectability/research/wo-5/discovery-inventory.md:21
+181	S192	NAME_YEAR	NOT_CHECKED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nature 2024	thermodynamic-accountability-framework/judgment_registry/records/J10b.json:37
+182	S245	NAME_YEAR	NOT_CHECKED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Spira et al. 2026	study-aperture/examples/aaiw-reversal-2026/report.md:61
+183	S400	ARXIV	NOT_CHECKED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.00166	study-aperture/audits/gemini-assessment-records-2026-11-11/data/attempt-02.txt:1
+184	S401	ARXIV	NOT_CHECKED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.00496	study-aperture/audits/gemini-assessment-records-2026-11-11/data/attempt-01.txt:1
+185	S414	ARXIV	NOT_CHECKED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.12122	study-aperture/audits/gemini-assessment-records-2026-11-11/data/attempt-01.txt:15
+186	S061	ARXIV	EGRESS	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2211.02065	Component-failure-repurposing-database/QUANTITY_TAXONOMY.md:349
+187	S088	NAME_YEAR	EGRESS	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Almudevar & Almudevar (2026)	study-aperture/examples/reproducibility-model/assessment.json:3
+188	S112	NAME_YEAR	EGRESS	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Carroll et al. 2020	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/t3_decision_anchor/cases.jsonl:2
+189	S149	NAME_YEAR	EGRESS	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Hashemi et al. 2026	Simulators/clustering-axes/CLAIM_TABLE.md:247
+190	S159	NAME_YEAR	EGRESS	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	J. Res. Dev.* **5**(3), 183–191 (1961	Component-failure-repurposing-database/QUANTITY_TAXONOMY.md:350
+191	S277	ARXIV	EGRESS	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:1709.08071	curly-octo-happiness/data/findings_log.jsonl:28
+192	S284	ARXIV	EGRESS	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2111.06318	curly-octo-happiness/data/findings_log.jsonl:27
+193	S289	ARXIV	EGRESS	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2305.09349	curly-octo-happiness/data/findings_log.jsonl:23
+194	S304	ARXIV	EGRESS	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2504.00727	curly-octo-happiness/data/findings_log.jsonl:26
+195	S313	ARXIV	EGRESS	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2602.04518	curly-octo-happiness/data/findings_log.jsonl:22
+196	S316	ARXIV	EGRESS	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2602.15006	curly-octo-happiness/data/findings_log.jsonl:24
+197	S318	ARXIV	EGRESS	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2603.17419	curly-octo-happiness/data/findings_log.jsonl:25
+198	S503	DOI	EGRESS	1	stage1: exact DOI lookup (1 call)	doi:10.60752/102376.32136697	Simulators/railcar-containment/README.md:18
+199	S062	ARXIV	CARRIED	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2511.07659	Geometric-manifold-/docs/research/residual-audit/tooling-report/Tooling_the_Residual_Check_Survey_and_Build_Plan.md:138
+200	S064	ARXIV	CARRIED	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2605.13275	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/durability_register/register.jsonl:7
+201	S065	ARXIV	CARRIED	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.26064	Geometric-manifold-/data/findings_log.jsonl:227
+202	S066	ARXIV	CARRIED	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.26095	Geometric-manifold-/data/cross_domain.jsonl:57
+203	S069	ARXIV	CARRIED	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28568	Geometric-manifold-/data/cross_domain.jsonl:80
+204	S070	ARXIV	CARRIED	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28574	Geometric-manifold-/data/findings_log.jsonl:263
+205	S075	ARXIV	CARRIED	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2610.08144	Simulators/scope-audit-lab/check.py:171
+206	S076	ARXIV	CARRIED	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.09892	Geometric-manifold-/data/findings_log.jsonl:754
+207	S077	ARXIV	CARRIED	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.18530	Geometric-manifold-/data/findings_log.jsonl:831
+208	S078	ARXIV	CARRIED	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.18558	Geometric-manifold-/data/findings_log.jsonl:833
+209	S079	ARXIV	CARRIED	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.18561	Geometric-manifold-/data/findings_log.jsonl:832
+210	S080	ARXIV	CARRIED	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.24940	Geometric-manifold-/data/cross_domain.jsonl:309
+211	S081	ARXIV	CARRIED	2	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.24941	Geometric-manifold-/data/cross_domain.jsonl:308
+212	S086	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Ali et al. 2022	Simulators/tools/clean_run_wo3/last_answer.txt:1
+213	S090	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Ardizzone et al. 2019	Simulators/tools/experiment_fruitfulness_triage.md:709
+214	S091	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Arnold et al. 2019)	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/durability_register/register.jsonl:8
+215	S092	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Axelrod (1995)	JinnZ2/dispatch/returns/WO-TRUST3/WO-TRUST3_GPT.md:84
+216	S093	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Baird et al. 2014	Simulators/publication-loop-work-orders/README.md:93
+217	S094	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Baker et al. 2014	study-aperture/examples/arase-may2024/report.md:41
+218	S095	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Banfield & Nealson (1997)	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:180
+219	S099	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Bewley (1979)	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:182
+220	S100	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Bloem et al. 2015	explorative-math/docs/outside/2026-11-30_kimi-okcomputer/as_received/The-Generative-Residual-Deep-Research-Report.md:11
+221	S101	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Bloom et al. 2020	Simulators/potential/README.md:134
+222	S102	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Boddy et al. (2010)	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:185
+223	S106	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Brady et al. (1999)	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:180
+224	S107	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Brilliant et al. 1990	JinnZ2/dispatch/returns/WO-X16/RESULTS.md:25
+225	S108	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Brummitt et al. 2012)	Simulators/potential/CLAIM_TABLE.md:19
+226	S110	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Buldyrev et al. 2010	Simulators/potential/CLAIM_TABLE.md:19
+227	S114	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Committee (2006)	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/substrate_pilot_v0/fixtures/katrina_locus.jsonl:2
+228	S117	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Damour et al. (2004)	simulation/hypothesis-engine/data/findings_log.jsonl:651
+229	S118	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Dannegger et al. 2021	Simulators/optical-switching-constraint-chain/SOURCE_DROP.md:108
+230	S120	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Dayan et al. 1995)	Simulators/tools/experiment_fruitfulness_triage.md:715
+231	S121	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Deutsch et al. 2015)	earth-systems-physics/CLAUDE.md:324
+232	S122	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Dinh et al. 2014)	Simulators/tools/experiment_fruitfulness_triage.md:705
+233	S123	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Donato et al. (2011)	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:181
+234	S125	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Egger et al. 2022	Simulators/potential/README.md:135
+235	S126	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Ellis et al. 2016	Simulators/optical-switching-constraint-chain/SOURCE_DROP.md:108
+236	S127	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Fadaei et al. 2026	Simulators/clustering-axes/CLAIM_TABLE.md:246
+237	S129	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Felsenstein (1985)	Simulators/human-sensing-prior/PREDICTIONS.md:630
+238	S130	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Ferrer et al. 2026	earth-systems-physics/CLAUDE.md:324
+239	S131	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Fort et al. 2025	Simulators/potential/README.md:135
+240	S133	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Fricker et al. (2017)	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:185
+241	S135	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Froehlich (2008)	Simulators/columbia-chain-cascade/UNDERGRADUATE_RESEARCH_GAPS_V2.md:241
+242	S136	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Garcia & Gordon (1992)	earth-systems-physics/CLAUDE.md:324
+243	S144	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Gray and Marshall (1998)	study-aperture/audits/arxiv-2611.05459-llm-review-benchmark-2026-11-14/CHECKS.md:75
+244	S148	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Harmon et al. (1990)	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:186
+245	S150	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	He et al. 2023	Simulators/clustering-axes/CLAIM_TABLE.md:245
+246	S151	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Henrich et al. 2005	Simulators/route-independence/CLAIM_TABLE.md:355
+247	S154	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	House (2006)	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/substrate_pilot_v0/fixtures/katrina_locus.jsonl:4
+248	S155	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Initiative' (2006)	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/substrate_pilot_v0/fixtures/katrina_locus.jsonl:1
+249	S156	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	J. Glaciology Sentinel-1 2014-2024	earth-systems-physics/CLAUDE.md:330
+250	S157	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	J. Glaciology, doi:10.1017/jog.2024.64; Sentinel-1 2014	earth-systems-physics/CLAUDE.md:328
+251	S160	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Jr et al. 2019	Simulators/corn-stunt-forensics/external/OKC_REPORT.md:13
+252	S163	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Katrina' (2006)	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/substrate_pilot_v0/fixtures/katrina_locus.jsonl:1
+253	S164	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Keith et al. (2009)	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:186
+254	S167	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Klein et al. 2014)	study-aperture/examples/reproducibility-model/report.md:36
+255	S168	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Kohlmann et al. 2024	Simulators/optical-switching-constraint-chain/SOURCE_DROP.md:108
+256	S171	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Larsen et al. 1993	Simulators/corn-stunt-forensics/external/OKC_REPORT.md:9
+257	S172	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Learned' (2006)	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/substrate_pilot_v0/fixtures/katrina_locus.jsonl:1
+258	S174	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Lynch et al. (2026)	simulation/hypothesis-engine/data/findings_log.jsonl:651
+259	S176	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Maguire et al. 2000	study-aperture/audits/maguire-taxi-hippocampus-2026-11-14/README.md:3
+260	S177	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Maguire et al. 2003	study-aperture/audits/maguire-taxi-hippocampus-2026-11-14/manifest.json:78
+261	S178	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Maguire et al. 2006	study-aperture/audits/maguire-taxi-hippocampus-2026-11-14/README.md:3
+262	S179	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Mani et al. 2013	Simulators/potential/README.md:134
+263	S180	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	McLeod et al. (2011)	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:181
+264	S181	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Mitchell et al. 2019)	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/durability_register/register.jsonl:8
+265	S182	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Mora et al. (2011)	Simulators/habitat-lag-dependency/SOURCE_DROP.md:48
+266	S183	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Myhre et al. (1998)	earth-systems-physics/CLAUDE.md:325
+267	S191	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nature 2023	Simulators/seam-gaps/SOURCES.md:46
+268	S193	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nature 2026	Simulators/deep-research-correction/Simulators_Last_5_Folders_Deep_Research.md:149
+269	S194	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nature 388:579-582; Simard (2018	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:183
+270	S195	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nature 439:153 (2006	JinnZ2/dispatch/returns/WO-COOP/WO-COOP_Claude_chat.txt:30
+271	S196	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nature Climate Change* 10, 1096-1101 (2020	Simulators/extraction-chain-join/SOURCES.md:11
+272	S197	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nature Communications 2015	Simulators/seam-gaps/SOURCES.md:70
+273	S199	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nature Geoscience 4:293-297; McLeod et al. (2011	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:181
+274	S202	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nature* 653:1047-1051 (2026	Simulators/publication-loop-work-orders/README.md:91
+275	S203	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nature, Oct 2024	Simulators/uninstrumented/CLAIM_TABLE.md:547
+276	S205	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nieuwenhove et al. 2016	Simulators/corn-stunt-forensics/external/OKC_REPORT.md:9
+277	S206	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Nowak and Sigmund (1992)	JinnZ2/dispatch/returns/WO-TRUST3/WO-TRUST3_GPT.md:83
+278	S207	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	PNAS 2022	Simulators/seam-gaps/SOURCES.md:90
+279	S208	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	PNAS* 107, 5687-5692 (2010	Simulators/extraction-chain-join/SOURCES.md:12
+280	S209	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	PNAS/UIUC (July 2026	Simulators/tools/experiment_fruitfulness_triage.md:50
+281	S211	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Pettit et al. 2021	earth-systems-physics/CLAUDE.md:328
+282	S216	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Pozebon et al. 2025	Simulators/corn-stunt-forensics/external/OKC_REPORT.md:282
+283	S217	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Pratt et al. 2002	JinnZ2/dispatch/returns/WO-COOP/WO-COOP_Indus_chat.md:82
+284	S218	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Proctor (2008)	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:182
+285	S221	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Read et al. (2004)	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:184
+286	S222	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	RealNVP (2017)	Simulators/tools/experiment_fruitfulness_triage.md:705
+287	S223	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Ritov et al. 2024	Simulators/potential/CLAIM_TABLE.md:18
+288	S227	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Rose et al. 2024	earth-systems-physics/CLAUDE.md:324
+289	S228	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Samia et al. 2013	Simulators/threshold-states-in-animal-escape.md:223
+290	S229	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Sanchez et al. 2010	JinnZ2/audit/work-orders/2026-12-02/K2_RETURN_Kimi-K3.md:420
+291	S230	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Science 247:699-702; Keith et al. (2009	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:186
+292	S233	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Science, 2025	explorative-math/REFERENCES/related_studies.md:23
+293	S234	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Science, 27 Aug 2026	Simulators/seam-gaps/SOURCES.md:37
+294	S235	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Science, Jan 2026	Simulators/seam-gaps/SOURCES.md:52
+295	S239	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Shumailov et al., 2023)	Geometric-manifold-/data/findings_log.jsonl:61
+296	S240	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Simard (2018)	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:183
+297	S241	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Simard et al. (1997)	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:183
+298	S247	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Still et al. 2012	Simulators/tools/experiment_fruitfulness_triage.md:625
+299	S251	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Theiler et al. 1992	AI-Consciousness-Sensors/healing/TAIL_WATCH_SENSOR.md:98
+300	S252	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Theiler et al. 1992)	AI-Consciousness-Sensors/healing/tail_watch.py:48
+301	S254	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Tlalka et al. (2008)	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:185
+302	S255	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Tower (2009)	JinnZ2/dispatch/returns/WO-X34-AISHA/return.txt:9
+303	S260	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Vennemeyer et al. (2026)	Simulators/uninstrumented/cases/016agreementasmode.md:121
+304	S261	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Vennemeyer et al. 2026	Simulators/notes/memory-export/files/agreement-mode.md:165
+305	S264	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Wild et al. 2024	earth-systems-physics/CLAUDE.md:328
+306	S266	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Woollett et al. 2009	study-aperture/audits/maguire-taxi-hippocampus-2026-11-14/manifest.json:78
+307	S267	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Yamada et al. 2022	Simulators/optical-switching-constraint-chain/SOURCE_DROP.md:110
+308	S269	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Ye et al. 2025	Simulators/cooperative-substrate/CLAIM_TABLE.md:67
+309	S272	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Zhang (2009)	Simulators/columbia-chain-cascade/UNDERGRADUATE_RESEARCH_GAPS_V2.md:241
+310	S274	NAME_YEAR	CARRIED	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Zhu et al. 2025	Simulators/clustering-axes/CLAIM_TABLE.md:245
+311	S276	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:1504.01550	explorative-math/docs/outside/2026-11-30_kimi-okcomputer/as_received/The-Generative-Residual-Deep-Research-Report.md:11
+312	S279	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:1808.04730	Simulators/tools/experiment_fruitfulness_triage.md:709
+313	S280	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:1905.05669	Simulators/tools/experiment_fruitfulness_triage.md:626
+314	S283	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2104.11820	Simulators/optical-switching-constraint-chain/SOURCE_DROP.md:108
+315	S285	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2112.13398	curly-octo-happiness/data/findings_log.jsonl:206
+316	S287	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2207.05221	Simulators/deep-research-correction/Simulators_Last_5_Folders_Deep_Research.md:147
+317	S291	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2311.04850	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/durability_register/register.jsonl:11
+318	S293	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2404.05090	Geometric-manifold-/data/findings_log.jsonl:61
+319	S294	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2404.13076	AI-Consciousness-Sensors/healing/hedge_gradient/DESIGN.md:11
+320	S295	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2407.07662	Geometric-manifold-/data/findings_log.jsonl:57
+321	S296	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2408.01253	formula-audit/README.md:514
+322	S299	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2410.21819	Geometric-manifold-/docs/research/residual-audit/tooling-report/Tooling_the_Residual_Check_Survey_and_Build_Plan.md:138
+323	S300	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2412.13341	Geometric-manifold-/data/findings_log.jsonl:56
+324	S302	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2502.14425	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/durability_register/register.jsonl:11
+325	S307	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2506.15333	simulation/hypothesis-engine/data/findings_log.jsonl:220
+326	S308	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2507.14805	Geometric-manifold-/docs/research/residual-audit/tooling-report/Tooling_the_Residual_Check_Survey_and_Build_Plan.md:35
+327	S310	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2509.23886	Geometric-manifold-/docs/research/residual-audit/tooling-report/Tooling_the_Residual_Check_Survey_and_Build_Plan.md:35
+328	S319	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2604.07315	Geometric-to-Binary-Computational-Bridge/Silicon/topological_switch_bounds.py:22
+329	S320	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2604.19768	Simulators/notes/memory-export/files/agreement-mode.md:169
+330	S321	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2605.21778	Simulators/notes/memory-export/files/agreement-mode.md:164
+331	S326	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2607.21325	curly-octo-happiness/data/findings_log.jsonl:205
+332	S328	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.05850	curly-octo-happiness/data/findings_log.jsonl:204
+333	S329	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.12290	Geometric-manifold-/data/findings_log.jsonl:55
+334	S330	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.14537	simulation/hypothesis-engine/data/findings_log.jsonl:27
+335	S331	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.14538	simulation/hypothesis-engine/data/findings_log.jsonl:26
+336	S332	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.26035	Geometric-manifold-/data/findings_log.jsonl:226
+337	S333	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.26058	Geometric-manifold-/data/cross_domain.jsonl:62
+338	S334	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.26070	Geometric-manifold-/data/findings_log.jsonl:222
+339	S335	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.26076	Geometric-manifold-/data/cross_domain.jsonl:58
+340	S336	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.26088	Geometric-manifold-/data/findings_log.jsonl:223
+341	S337	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.26091	Geometric-manifold-/data/findings_log.jsonl:228
+342	S338	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.26092	simulation/hypothesis-engine/data/findings_log.jsonl:197
+343	S339	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.26094	simulation/hypothesis-engine/data/findings_log.jsonl:170
+344	S340	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.26101	simulation/hypothesis-engine/data/findings_log.jsonl:166
+345	S341	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.26103	simulation/hypothesis-engine/data/findings_log.jsonl:165
+346	S342	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.26105	simulation/hypothesis-engine/data/findings_log.jsonl:164
+347	S344	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28393	Geometric-manifold-/data/findings_log.jsonl:267
+348	S345	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28406	Geometric-manifold-/data/findings_log.jsonl:266
+349	S346	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28442	Geometric-manifold-/data/findings_log.jsonl:262
+350	S348	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28476	Geometric-manifold-/data/findings_log.jsonl:261
+351	S349	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28516	simulation/hypothesis-engine/data/findings_log.jsonl:231
+352	S352	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28542	Geometric-manifold-/data/cross_domain.jsonl:76
+353	S353	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28543	simulation/hypothesis-engine/data/findings_log.jsonl:230
+354	S356	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28553	simulation/hypothesis-engine/data/findings_log.jsonl:223
+355	S357	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28566	simulation/hypothesis-engine/data/findings_log.jsonl:226
+356	S358	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28570	simulation/hypothesis-engine/data/findings_log.jsonl:224
+357	S360	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28573	simulation/hypothesis-engine/data/findings_log.jsonl:227
+358	S361	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28576	simulation/hypothesis-engine/data/findings_log.jsonl:221
+359	S364	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28582	Geometric-manifold-/data/cross_domain.jsonl:81
+360	S366	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2608.28586	simulation/hypothesis-engine/data/findings_log.jsonl:220
+361	S380	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.40335	simulation/hypothesis-engine/data/findings_log.jsonl:437
+362	S381	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.40337	simulation/hypothesis-engine/data/findings_log.jsonl:436
+363	S382	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.40338	simulation/hypothesis-engine/data/findings_log.jsonl:439
+364	S383	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.40342	simulation/hypothesis-engine/data/findings_log.jsonl:438
+365	S384	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.40344	simulation/hypothesis-engine/data/findings_log.jsonl:435
+366	S385	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.40347	simulation/hypothesis-engine/data/findings_log.jsonl:434
+367	S386	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2609.40354	simulation/hypothesis-engine/data/findings_log.jsonl:433
+368	S388	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2610.30030	simulation/hypothesis-engine/data/findings_log.jsonl:653
+369	S389	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2610.30054	simulation/hypothesis-engine/data/findings_log.jsonl:652
+370	S390	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2610.30064	simulation/hypothesis-engine/data/findings_log.jsonl:651
+371	S391	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2610.30083	simulation/hypothesis-engine/data/findings_log.jsonl:655
+372	S392	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2610.30087	simulation/hypothesis-engine/data/findings_log.jsonl:650
+373	S393	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2610.30097	Geometric-manifold-/data/findings_log.jsonl:628
+374	S394	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2610.30102	Geometric-manifold-/data/findings_log.jsonl:629
+375	S395	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2610.30105	Geometric-manifold-/data/findings_log.jsonl:627
+376	S396	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2610.32940	Geometric-manifold-/data/findings_log.jsonl:633
+377	S397	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2610.32941	Geometric-manifold-/data/findings_log.jsonl:632
+378	S398	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2610.32943	Geometric-manifold-/data/findings_log.jsonl:631
+379	S399	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2610.32955	Geometric-manifold-/data/findings_log.jsonl:630
+380	S402	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.06759	Geometric-manifold-/data/findings_log.jsonl:751
+381	S403	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.06887	Geometric-manifold-/data/findings_log.jsonl:753
+382	S404	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.06892	Geometric-manifold-/data/findings_log.jsonl:752
+383	S405	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.06902	simulation/hypothesis-engine/data/findings_log.jsonl:787
+384	S406	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.09847	Geometric-manifold-/data/findings_log.jsonl:757
+385	S407	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.09863	Geometric-manifold-/data/findings_log.jsonl:756
+386	S408	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.09881	simulation/hypothesis-engine/data/findings_log.jsonl:793
+387	S409	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.09882	Geometric-manifold-/data/findings_log.jsonl:755
+388	S410	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.09890	simulation/hypothesis-engine/data/findings_log.jsonl:792
+389	S411	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.09891	simulation/hypothesis-engine/data/findings_log.jsonl:791
+390	S412	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.09893	simulation/hypothesis-engine/data/findings_log.jsonl:789
+391	S413	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.09894	simulation/hypothesis-engine/data/findings_log.jsonl:788
+392	S416	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.18542	simulation/hypothesis-engine/data/findings_log.jsonl:886
+393	S417	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.18551	simulation/hypothesis-engine/data/findings_log.jsonl:889
+394	S418	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.18553	Geometric-manifold-/data/findings_log.jsonl:835
+395	S419	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.18556	simulation/hypothesis-engine/data/findings_log.jsonl:885
+396	S420	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.18560	simulation/hypothesis-engine/data/findings_log.jsonl:887
+397	S421	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.24908	Geometric-manifold-/data/findings_log.jsonl:837
+398	S422	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.24932	Geometric-manifold-/data/findings_log.jsonl:836
+399	S423	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2611.24939	Geometric-manifold-/data/cross_domain.jsonl:310
+400	S424	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2612.07703	Geometric-manifold-/data/findings_log.jsonl:1056
+401	S425	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2612.07744	Geometric-manifold-/data/findings_log.jsonl:1055
+402	S426	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2612.07756	Geometric-manifold-/data/findings_log.jsonl:1054
+403	S427	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2612.07792	Geometric-manifold-/data/findings_log.jsonl:1053
+404	S428	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2612.07869	Geometric-manifold-/data/findings_log.jsonl:1052
+405	S429	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2612.07973	Geometric-manifold-/data/findings_log.jsonl:1051
+406	S430	ARXIV	CARRIED	1	stage0: confirm id+title on arxiv.org; record published DOI if any (then stage1)	arXiv:2612.07979	Geometric-manifold-/data/findings_log.jsonl:1050
+407	S432	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1002/lno.70434	earth-systems-physics/CLAUDE.md:324
+408	S435	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1007/s10443-025-10337-1	simulation/hypothesis-engine/data/findings_log.jsonl:195
+409	S437	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1007/s13744-025-01303-4	Simulators/corn-stunt-forensics/external/OKC_REPORT.md:282
+410	S438	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1016/j.compstruct.2021.113597	simulation/hypothesis-engine/data/findings_log.jsonl:194
+411	S439	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1016/j.compstruct.2025.119550	simulation/hypothesis-engine/data/findings_log.jsonl:191
+412	S443	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1017/jog.2024.64	earth-systems-physics/CLAUDE.md:328
+413	S444	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1029/2025gl118885	earth-systems-physics/research.md:853
+414	S445	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1038/355250a0	JinnZ2/dispatch/returns/WO-TRUST3/WO-TRUST3_GPT.md:83
+415	S446	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1038/s41467-021-27630-9	Simulators/cooperative-substrate/EVIDENCE_PACK.md:76
+416	S449	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1038/s41558-020-0895-9	Simulators/extraction-chain-join/SOURCES.md:11
+417	S451	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1038/s41559-024-02448-y	earth-systems-physics/CLAUDE.md:324
+418	S453	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1038/s41586-026-10888-8	Simulators/uninstrumented/cases/011rebuildabandonmentcycles.md:17
+419	S454	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1038/s41586-026-11017-1	earth-systems-physics/research.md:848
+420	S455	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1073/pnas.0906974107	Simulators/extraction-chain-join/SOURCES.md:12
+421	S459	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1086/706199	chain-position-detectability/research/wo-5/discovery-inventory.md:25
+422	S460	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1093/beheco/arq030	Simulators/threshold-states-in-animal-escape.md:410
+423	S463	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1109/icbdsc.2016.7460360	simulation/hypothesis-engine/data/findings_log.jsonl:192
+424	S464	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1109/ichi64645.2025.00080	simulation/hypothesis-engine/data/findings_log.jsonl:25
+425	S465	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1109/jcc72984.2026.00034	simulation/hypothesis-engine/data/findings_log.jsonl:196
+426	S466	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1109/saner64311.2025.00040	Geometric-manifold-/data/findings_log.jsonl:60
+427	S467	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1109/smc54092.2024.10831438	simulation/hypothesis-engine/data/findings_log.jsonl:21
+428	S469	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1109/tip.2014.2383324	simulation/hypothesis-engine/data/findings_log.jsonl:193
+429	S470	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1111/afe.12118	Simulators/corn-stunt-forensics/external/OKC_REPORT.md:9
+430	S474	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1111/j.1570-7458.1993.tb01657.x	Simulators/corn-stunt-forensics/external/OKC_REPORT.md:9
+431	S480	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1126/science.adt2495	explorative-math/REFERENCES/related_studies.md:23
+432	S481	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1139/z99-099	Simulators/move-set/CLAIM_TABLE.md:278
+433	S483	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.1177/0022002795039001008	JinnZ2/dispatch/returns/WO-TRUST3/WO-TRUST3_GPT.md:84
+434	S487	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.18653/v1/2026.acl-long.1069	simulation/hypothesis-engine/data/findings_log.jsonl:23
+435	S488	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.20944/preprints202609.1967.v1	curly-octo-happiness/data/findings_log.jsonl:203
+436	S489	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.2139/ssrn.4880892	simulation/hypothesis-engine/data/findings_log.jsonl:22
+437	S490	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.2307/743812:	Simulators/route-independence/CLAIM_TABLE.md:191
+438	S493	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.3389/fnano.2022.765848/full	Simulators/optical-switching-constraint-chain/SOURCE_DROP.md:110
+439	S494	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.3390/pharmaceutics17111405	Geometric-manifold-/data/findings_log.jsonl:59
+440	S495	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.37899/journallamedihealtico.v5i5.1596	Geometric-manifold-/data/findings_log.jsonl:58
+441	S496	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.4153/cmb-1985-045-5	explorative-math/REFERENCES/related_studies.md:98
+442	S499	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.5061/dryad.sn02v6x0q	chain-position-detectability/research/wo-5/discovery-inventory.md:25
+443	S501	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.5194/egusphere-egu26-20967	simulation/hypothesis-engine/data/findings_log.jsonl:24
+444	S502	DOI	CARRIED	1	stage1: exact DOI lookup (1 call)	doi:10.5670/oceanog.2009.52	explorative-math/REFERENCES/wave_piloting.md:25
+445	S215	NAME_YEAR	OTHER	1	stage0: resolve to exact DOI+title+venue, quote the repo line it matches	Pobiner (2016)	Simulators/uninstrumented/CLAIM_TABLE.md:419
