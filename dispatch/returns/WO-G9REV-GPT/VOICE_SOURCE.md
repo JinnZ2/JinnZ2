@@ -11,3 +11,5 @@ Audio not available to any agent. Lines exactly as transcribed, transcription no
 The "..." inside the 19:36 line are in the transcript as carried into this session's record; the
 words between them are not recoverable here. AGENT_ROUTINE removes fillers ("uh", "I mean",
 repeated words) without marking each removal.
+
+20:39 (clarifying case (b), asked what the transcription said): "Well, it just means that if models that do not have access to dark or are telling me that it is not presently dark when I have I can take a picture and prove it is dark."
