@@ -452,3 +452,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-08 WO-SHAPE: Claude run sealed (private register 9b223b0, seal record dispatch/seals/2026-12-08_WO-SHAPE.json); orders to Kimi, GPT, Indus, Perplexity (open questions only)
 - 2026-12-08 WO-SCITE3-PREP Kimi filed: 95/95 (86 R, 6 MISMATCH, 3 NF); XCHECK total 34/36 agree, S128 and S214 explained; prep stage complete for S061-S505
 - 2026-12-08 WO-SHAPE: orders added for Grok (app) and GLM (via Perplexity); Perplexity runs on Gemini 4 Carbon (owner, 23:25). New orders say not to open dispatch/returns/WO-SHAPE/ before sealing.
+- 2026-12-09 WO-SHAPE: all seven returns in; seal opened (MATCH); COMPARISON.md + crossrun. Grok's checker fails 4/4 truth-different shared cases (distance fingerprint only).
