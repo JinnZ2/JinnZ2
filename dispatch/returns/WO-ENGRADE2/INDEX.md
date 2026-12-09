@@ -31,4 +31,4 @@ Hashes in SHA256SUMS.
 - The 3-of-6 rule needs an UNREAD state.
 - asis.md is canonical for Tests 1-6; the g2b ASSESSMENT_PANEL is commentary.
 
-All replacements are PROPOSED. Rule changes need the owner's yes (G9). Nothing in ACS is edited by this filing.
+All replacements are PROPOSED. Owner voice 19:33 CST: they are settled by evidence, proven by experiment to engineering grade, not by owner preference. Gap: no experiment has run any replacement yet; a work order is owed. Nothing in ACS is edited by this filing.
