@@ -1,0 +1,506 @@
+id	n	citation	repos	statuses	first_location
+S001	12	arXiv:2609.35591	thermodynamic-accountability-framework	UNVERIFIED	thermodynamic-accountability-framework/CLAUDE.md:3309
+S002	11	arXiv:2611.02153	thermodynamic-accountability-framework	UNVERIFIED	thermodynamic-accountability-framework/CLAUDE.md:3327
+S003	10	Science Blog, \"Agentic Misalignment in Summer 2026	thermodynamic-accountability-framework	UNVERIFIED	thermodynamic-accountability-framework/judgment_registry/records/J13/J13-A6.json:11
+S004	9	doi:10.1073/pnas.2422633122	JinnZ2,study-aperture	CARRIED	JinnZ2/dispatch/returns/2026-12-03_gpt_WO-GB2_toolkit-run.md:37
+S005	7	arXiv:2611.16833	study-aperture	CARRIED	study-aperture/examples/arxiv-2611.16833-grok-specimen/README.md:1
+S006	6	Hales (2001)	Living-Intelligence-Database	CARRIED,UNREACHABLE	Living-Intelligence-Database/conflict-review/pr-25-2026-12-02/snapshots/original-head/audit/2026-11-24/reference/reference_trace_BE_hex_v0.5.json:50
+S007	6	arXiv:2603.19426	Simulators	CARRIED	Simulators/falsifier-survey/survey/raw_hits.jsonl:1562
+S008	6	arXiv:2609.22512	JinnZ2,study-aperture	CARRIED	JinnZ2/tools/family_dependence/README.md:10
+S009	6	doi:10.1073/pnas.2422633122/suppl_file/pnas.2422633122.sapp.pdf	JinnZ2,study-aperture	CARRIED,UNVERIFIED	JinnZ2/dispatch/returns/2026-12-03_gpt_WO-GB2_toolkit-run.md:39
+S010	5	Dorigo & Gambardella (1997)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/conflict-review/pr-25-2026-12-02/snapshots/original-head/registry/DECLARED.json:328
+S011	5	arXiv:1312.7301	Simulators	EGRESS,NOT_FOUND,NOT_LOCATED	Simulators/optical-switching-constraint-chain/check.py:167
+S012	5	arXiv:2606.22019	Geometric-manifold-	CARRIED,UNVERIFIED	Geometric-manifold-/docs/research/residual-audit/CHANNEL_SCOPE.md:4
+S013	4	arXiv:2405.20947	Simulators	NOT_FOUND	Simulators/law-measurement-correction/VERIFICATION_2026-10-04.md:33
+S014	4	arXiv:2509.21224	Simulators	CARRIED	Simulators/CLAUDE.md:14337
+S015	3	Beals (1997)	Geometric-manifold-,simulation	CARRIED	Geometric-manifold-/data/findings_log.jsonl:264
+S016	3	Cheng et al. 2023	Simulators	CARRIED,UNREACHABLE,UNVERIFIED	Simulators/optical-switching-constraint-chain/CLAIM_TABLE.md:20
+S017	3	Cuddy et al. 2018	study-aperture	NOT VERIFIED	study-aperture/examples/power-pose/FINDINGS.md:33
+S018	3	Kawano and Sekigawa (2016)	Geometric-manifold-,simulation	CARRIED	Geometric-manifold-/data/findings_log.jsonl:264
+S019	3	Nature 653, 2026	Simulators	CARRIED	Simulators/route-independence/CLAIM_TABLE.md:71
+S020	3	Segundo-Ortin (2026)	Living-Intelligence-Database	NOT CONFIRMED	Living-Intelligence-Database/docs/failure_mode_label_lock.md:107
+S021	3	arXiv:1509.01696	Simulators,earth-systems-physics	UNVERIFIED	Simulators/thwaites-risk-audit/SOURCE_DROP.md:464
+S022	3	arXiv:2507.01786	Simulators	CARRIED	Simulators/falsifier-survey/survey/raw_hits.jsonl:1562
+S023	3	arXiv:2602.15697	study-aperture	EGRESS	study-aperture/examples/reproducibility-model/FINDINGS.md:5
+S024	3	arXiv:2602.21369	Simulators	CARRIED,EGRESS	Simulators/CLAUDE.md:9419
+S025	3	arXiv:2606.20158	JinnZ2,study-aperture	CARRIED	JinnZ2/dispatch/returns/WO-X16/RESULTS.md:72
+S026	3	arXiv:2608.26099	Geometric-manifold-,simulation	CARRIED	Geometric-manifold-/data/findings_log.jsonl:224
+S027	3	arXiv:2608.26100	Geometric-manifold-,simulation	CARRIED	Geometric-manifold-/data/findings_log.jsonl:225
+S028	3	arXiv:2608.28563	Geometric-manifold-,simulation	CARRIED	Geometric-manifold-/data/findings_log.jsonl:265
+S029	3	arXiv:2608.28569	Geometric-manifold-,simulation	CARRIED	Geometric-manifold-/data/findings_log.jsonl:264
+S030	3	arXiv:2611.18554	Geometric-manifold-,simulation	CARRIED	Geometric-manifold-/data/findings_log.jsonl:834
+S031	3	arXiv:2612.05742	study-aperture	CARRIED	study-aperture/audits/arxiv-2609.22512-2612.05742-error-dependence-2026-12-06/assessment_2612.05742.json:3
+S032	3	doi:10.1016/j.isci.2026.116511	Living-Intelligence-Database	NOT CONFIRMED	Living-Intelligence-Database/docs/failure_mode_label_lock.md:105
+S033	3	doi:10.1038/s41467-026-77572-3	Simulators	CARRIED,NOT_FOUND,NOT_LOCATED	Simulators/optical-switching-constraint-chain/check.py:166
+S034	3	doi:10.1038/s41586-026-10549-w	Simulators	CARRIED,EGRESS	Simulators/route-independence/dependency_chain_audit.py:258
+S035	3	doi:10.2307/743812	Simulators	CARRIED,NOT VERIFIED	Simulators/route-independence/gate_state.py:769
+S036	2	Berut et al. 2012	Simulators	CARRIED,NOT VERIFIED	Simulators/tools/experiment_fruitfulness_triage.md:623
+S037	2	Bouthillier et al. 2021	Sovereign-Octahedral-Mandala-Substrate-SOMS-	CARRIED,UNVERIFIED	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/durability_register/register.jsonl:6
+S038	2	Ceunen et al. 2014	study-aperture	NOT VERIFIED	study-aperture/examples/power-pose/report.md:114
+S039	2	Couvillon et al. 2007	AI-Consciousness-Sensors	CARRIED	AI-Consciousness-Sensors/healing/examples/twinija-round-01/transcript.txt:1117
+S040	2	Dacke et al. 2003	Geometric-to-Binary-Computational-Bridge	CARRIED	Geometric-to-Binary-Computational-Bridge/Negentropic/oral-record/oral_record_case_01.md:62
+S041	2	Dakos et al. 2012	AI-Consciousness-Sensors	CARRIED	AI-Consciousness-Sensors/healing/tail_watch.py:44
+S042	2	Dodge et al. 2019	Sovereign-Octahedral-Mandala-Substrate-SOMS-	CARRIED,UNVERIFIED	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/durability_register/register.jsonl:12
+S043	2	Garrison et al. 2016)	study-aperture	NOT VERIFIED	study-aperture/examples/power-pose/report.md:114
+S044	2	Gronau et al. 2017	study-aperture	NOT VERIFIED	study-aperture/examples/power-pose/report.md:114
+S045	2	Henderson et al. 2018	Sovereign-Octahedral-Mandala-Substrate-SOMS-	CARRIED,UNVERIFIED	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/durability_register/register.jsonl:12
+S046	2	Lamantia et al. 2026	Simulators	UNVERIFIED	Simulators/CLAUDE.md:7473
+S047	2	Li et al. 2023	Simulators	UNREACHABLE,UNVERIFIED	Simulators/optical-switching-constraint-chain/CLAIM_TABLE.md:20
+S048	2	Luo et al. 2025	Simulators	CARRIED,UNVERIFIED	Simulators/cooperative-substrate/CLAIM_TABLE.md:67
+S049	2	Mauder et al. (2006)	JinnZ2	NOT CONFIRMED,UNVERIFIED	JinnZ2/audit/work-orders/2026-12-02/README.md:141
+S050	2	Moffett et al. 2026	Simulators	NOT_FOUND,UNVERIFIED	Simulators/CLAUDE.md:14127
+S051	2	Nature 653:1047-1051 (2026	Simulators	CARRIED,EGRESS	Simulators/route-independence/dependency_chain_audit.py:258
+S052	2	Nosek et al. 2015)	study-aperture	EGRESS	study-aperture/examples/reproducibility-model/report.md:7
+S053	2	Ouellet (1994)	Simulators,thermodynamic-accountability-framework	UNCONFIRMED	Simulators/automation-gap/driver_hours_evidence_register.py:152
+S054	2	Padhy et al. 2026	Simulators	UNCONFIRMED	Simulators/mining-increment/CLAIM_TABLE.md:62
+S055	2	Roediger et al. (2014)	JinnZ2	NOT VERIFIED,UNVERIFIED	JinnZ2/audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt:21
+S056	2	Roediger et al. 2014	JinnZ2	UNVERIFIED	JinnZ2/audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt:32
+S057	2	Streby et al. 2015	GlyphAI,YouTube-Wisdom-Lens	CARRIED	GlyphAI/coupling_cues.json:32
+S058	2	Thomas (1979)	Simulators,thermodynamic-accountability-framework	UNCONFIRMED	Simulators/automation-gap/driver_hours_evidence_register.py:153
+S059	2	Turner & Soar (2008)	Simulators	CARRIED,UNVERIFIED	Simulators/habitat-lag-dependency/CLAIM_TABLE.md:12
+S060	2	Vernier et al. 2019	AI-Consciousness-Sensors	CARRIED	AI-Consciousness-Sensors/healing/examples/twinija-round-01/transcript.txt:1117
+S061	2	arXiv:2211.02065	Component-failure-repurposing-database	EGRESS	Component-failure-repurposing-database/QUANTITY_TAXONOMY.md:349
+S062	2	arXiv:2511.07659	Geometric-manifold-	CARRIED	Geometric-manifold-/docs/research/residual-audit/tooling-report/Tooling_the_Residual_Check_Survey_and_Build_Plan.md:138
+S063	2	arXiv:2511.19933	Simulators	CARRIED,UNVERIFIED	Simulators/failure-mode-register/WORK_ORDER_V4.md:61
+S064	2	arXiv:2605.13275	Sovereign-Octahedral-Mandala-Substrate-SOMS-	CARRIED	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/durability_register/register.jsonl:7
+S065	2	arXiv:2608.26064	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:227
+S066	2	arXiv:2608.26095	Geometric-manifold-,simulation	CARRIED	Geometric-manifold-/data/cross_domain.jsonl:57
+S067	2	arXiv:2608.28541	Geometric-manifold-,simulation	UNREACHABLE	Geometric-manifold-/data/findings_log.jsonl:244
+S068	2	arXiv:2608.28557	Geometric-manifold-,simulation	CARRIED,UNREACHABLE	Geometric-manifold-/data/findings_log.jsonl:243
+S069	2	arXiv:2608.28568	Geometric-manifold-,simulation	CARRIED	Geometric-manifold-/data/cross_domain.jsonl:80
+S070	2	arXiv:2608.28574	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:263
+S071	2	arXiv:2608.28577	Geometric-manifold-,simulation	CARRIED,UNREACHABLE	Geometric-manifold-/data/cross_domain.jsonl:75
+S072	2	arXiv:2608.28588	Geometric-manifold-,simulation	CARRIED,UNREACHABLE	Geometric-manifold-/data/cross_domain.jsonl:63
+S073	2	arXiv:2609.10525	Geometric-manifold-,simulation	UNCONFIRMED	Geometric-manifold-/data/findings_log.jsonl:355
+S074	2	arXiv:2609.13478	Simulators	UNREACHABLE	Simulators/tools/external_report_audit_okcomputer.md:374
+S075	2	arXiv:2610.08144	Simulators	CARRIED	Simulators/scope-audit-lab/check.py:171
+S076	2	arXiv:2611.09892	Geometric-manifold-,simulation	CARRIED	Geometric-manifold-/data/findings_log.jsonl:754
+S077	2	arXiv:2611.18530	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:831
+S078	2	arXiv:2611.18558	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:833
+S079	2	arXiv:2611.18561	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:832
+S080	2	arXiv:2611.24940	Geometric-manifold-,simulation	CARRIED	Geometric-manifold-/data/cross_domain.jsonl:309
+S081	2	arXiv:2611.24941	Geometric-manifold-,simulation	CARRIED	Geometric-manifold-/data/cross_domain.jsonl:308
+S082	2	doi:10.1007/s00442-017-4011-3`	chain-position-detectability	UNVERIFIED	chain-position-detectability/research/wo-5/discovery-inventory.md:22
+S083	2	doi:10.1029/2021ef002612	Non-equilibrium-atmospheric-forcing	UNVERIFIED	Non-equilibrium-atmospheric-forcing/SPECIES.md:238
+S084	2	doi:10.1111/1758-2229.70175	Simulators	CARRIED,UNVERIFIED	Simulators/cooperative-substrate/CLAIM_TABLE.md:67
+S085	1	Alexander & Vernon (1975)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:133
+S086	1	Ali et al. 2022	Simulators	CARRIED	Simulators/tools/clean_run_wo3/last_answer.txt:1
+S087	1	Allport & Postman (1947)	JinnZ2	NOT VERIFIED	JinnZ2/audit/work-orders/2026-12-02/K1_RETURN_Kimi-K3.txt:23
+S088	1	Almudevar & Almudevar (2026)	study-aperture	EGRESS	study-aperture/examples/reproducibility-model/assessment.json:3
+S089	1	Aoki et al. 2006	simulation	UNCONFIRMED	simulation/research/briefs/cosmology_regime_transitions_brief.md:147
+S090	1	Ardizzone et al. 2019	Simulators	CARRIED	Simulators/tools/experiment_fruitfulness_triage.md:709
+S091	1	Arnold et al. 2019)	Sovereign-Octahedral-Mandala-Substrate-SOMS-	CARRIED	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/durability_register/register.jsonl:8
+S092	1	Axelrod (1995)	JinnZ2	CARRIED	JinnZ2/dispatch/returns/WO-TRUST3/WO-TRUST3_GPT.md:84
+S093	1	Baird et al. 2014	Simulators	CARRIED	Simulators/publication-loop-work-orders/README.md:93
+S094	1	Baker et al. 2014	study-aperture	CARRIED	study-aperture/examples/arase-may2024/report.md:41
+S095	1	Banfield & Nealson (1997)	Rosetta-Shape-Core	CARRIED	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:180
+S096	1	Baudinette et al. (1992)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:134
+S097	1	Bender et al. 1984	JinnZ2	UNVERIFIED	JinnZ2/audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt:32
+S098	1	Bennett (1982)	Simulators	UNREACHABLE	Simulators/simulation-hypothesis-budget/CLAIM_TABLE.md:64
+S099	1	Bewley (1979)	Rosetta-Shape-Core	CARRIED	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:182
+S100	1	Bloem et al. 2015	explorative-math	CARRIED	explorative-math/docs/outside/2026-11-30_kimi-okcomputer/as_received/The-Generative-Residual-Deep-Research-Report.md:11
+S101	1	Bloom et al. 2020	Simulators	CARRIED	Simulators/potential/README.md:134
+S102	1	Boddy et al. (2010)	Rosetta-Shape-Core	CARRIED	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:185
+S103	1	Bolten (2003)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:153
+S104	1	Bond et al. 1991	simulation	UNCONFIRMED	simulation/research/briefs/cosmology_regime_transitions_brief.md:148
+S105	1	Borsanyi et al. 2020)	simulation	UNCONFIRMED	simulation/research/briefs/cosmology_regime_transitions_brief.md:19
+S106	1	Brady et al. (1999)	Rosetta-Shape-Core	CARRIED	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:180
+S107	1	Brilliant et al. 1990	JinnZ2	CARRIED	JinnZ2/dispatch/returns/WO-X16/RESULTS.md:25
+S108	1	Brummitt et al. 2012)	Simulators	CARRIED	Simulators/potential/CLAIM_TABLE.md:19
+S109	1	Bshary & Grutter (2002)	JinnZ2	UNVERIFIED	JinnZ2/dispatch/returns/WO-COOP/WO-COOP_Gemini.txt:27
+S110	1	Buldyrev et al. 2010	Simulators	CARRIED	Simulators/potential/CLAIM_TABLE.md:19
+S111	1	Carney et al. 2010	study-aperture	NOT VERIFIED	study-aperture/examples/power-pose/FINDINGS.md:35
+S112	1	Carroll et al. 2020	Sovereign-Octahedral-Mandala-Substrate-SOMS-	EGRESS	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/t3_decision_anchor/cases.jsonl:2
+S113	1	Ceunen et al. (2014)	study-aperture	NOT VERIFIED	study-aperture/examples/power-pose/FINDINGS.md:37
+S114	1	Committee (2006)	Sovereign-Octahedral-Mandala-Substrate-SOMS-	CARRIED	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/substrate_pilot_v0/fixtures/katrina_locus.jsonl:2
+S115	1	Csikor et al. 1999	simulation	UNCONFIRMED	simulation/research/briefs/cosmology_regime_transitions_brief.md:147
+S116	1	Cuddy et al. 2018)	study-aperture	NOT VERIFIED	study-aperture/examples/power-pose/report.md:111
+S117	1	Damour et al. (2004)	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:651
+S118	1	Dannegger et al. 2021	Simulators	CARRIED	Simulators/optical-switching-constraint-chain/SOURCE_DROP.md:108
+S119	1	Dawson & Taylor (1973)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:135
+S120	1	Dayan et al. 1995)	Simulators	CARRIED	Simulators/tools/experiment_fruitfulness_triage.md:715
+S121	1	Deutsch et al. 2015)	earth-systems-physics	CARRIED	earth-systems-physics/CLAUDE.md:324
+S122	1	Dinh et al. 2014)	Simulators	CARRIED	Simulators/tools/experiment_fruitfulness_triage.md:705
+S123	1	Donato et al. (2011)	Rosetta-Shape-Core	CARRIED	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:181
+S124	1	Dunn et al. (2005)	JinnZ2	UNVERIFIED	JinnZ2/audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt:19
+S125	1	Egger et al. 2022	Simulators	CARRIED	Simulators/potential/README.md:135
+S126	1	Ellis et al. 2016	Simulators	CARRIED	Simulators/optical-switching-constraint-chain/SOURCE_DROP.md:108
+S127	1	Fadaei et al. 2026	Simulators	CARRIED	Simulators/clustering-axes/CLAIM_TABLE.md:246
+S128	1	Fahrenholz et al. (1989)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:117
+S129	1	Felsenstein (1985)	Simulators	CARRIED	Simulators/human-sensing-prior/PREDICTIONS.md:630
+S130	1	Ferrer et al. 2026	earth-systems-physics	CARRIED	earth-systems-physics/CLAUDE.md:324
+S131	1	Fort et al. 2025	Simulators	CARRIED	Simulators/potential/README.md:135
+S132	1	Fossati et al. (2011)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:131
+S133	1	Fricker et al. (2017)	Rosetta-Shape-Core	CARRIED	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:185
+S134	1	Frisch (1967)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:114
+S135	1	Froehlich (2008)	Simulators	CARRIED	Simulators/columbia-chain-cascade/UNDERGRADUATE_RESEARCH_GAPS_V2.md:241
+S136	1	Garcia & Gordon (1992)	earth-systems-physics	CARRIED	earth-systems-physics/CLAUDE.md:324
+S137	1	Garrison et al. (2016)	study-aperture	NOT VERIFIED	study-aperture/examples/power-pose/FINDINGS.md:35
+S138	1	Gaspar et al. (2006)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:154
+S139	1	Giovagnoli et al. 2016	Simulators	NOT VERIFIED	Simulators/floor-resilience/research/Dyslexia-Spatial-Measurement-Gaps-Handoff-v4.1.md:64
+S140	1	Golimblevskaia et al. 2026)	Simulators	UNVERIFIED	Simulators/reasoning-dial/CLAIM_TABLE.md:220
+S141	1	Gonzalez-Alcalde et al. 2024	Simulators	UNREACHABLE	Simulators/optical-switching-constraint-chain/samples/citations.sample.txt:36
+S142	1	Gordon (2010)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:157
+S143	1	Goss et al. (1989)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:155
+S144	1	Gray and Marshall (1998)	study-aperture	CARRIED	study-aperture/audits/arxiv-2611.05459-llm-review-benchmark-2026-11-14/CHECKS.md:75
+S145	1	Hales (1999)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:112
+S146	1	Hanlon & Messenger (2018)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:127
+S147	1	Hanlon et al. (2009)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:130
+S148	1	Harmon et al. (1990)	Rosetta-Shape-Core	CARRIED	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:186
+S149	1	Hashemi et al. 2026	Simulators	EGRESS	Simulators/clustering-axes/CLAIM_TABLE.md:247
+S150	1	He et al. 2023	Simulators	CARRIED	Simulators/clustering-axes/CLAIM_TABLE.md:245
+S151	1	Henrich et al. 2005	Simulators	CARRIED	Simulators/route-independence/CLAIM_TABLE.md:355
+S152	1	Hidding et al. 2014	simulation	UNCONFIRMED	simulation/research/briefs/cosmology_regime_transitions_brief.md:148
+S153	1	Hochner (2012)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:129
+S154	1	House (2006)	Sovereign-Octahedral-Mandala-Substrate-SOMS-	CARRIED	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/substrate_pilot_v0/fixtures/katrina_locus.jsonl:4
+S155	1	Initiative' (2006)	Sovereign-Octahedral-Mandala-Substrate-SOMS-	CARRIED	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/substrate_pilot_v0/fixtures/katrina_locus.jsonl:1
+S156	1	J. Glaciology Sentinel-1 2014-2024	earth-systems-physics	CARRIED	earth-systems-physics/CLAUDE.md:330
+S157	1	J. Glaciology, doi:10.1017/jog.2024.64; Sentinel-1 2014	earth-systems-physics	CARRIED	earth-systems-physics/CLAUDE.md:328
+S158	1	J. Lin, and Rexnord Technical Services (2007	Component-failure-repurposing-database	NOT VERIFIED	Component-failure-repurposing-database/data/README_ims_bearings.md:21
+S159	1	J. Res. Dev.* **5**(3), 183–191 (1961	Component-failure-repurposing-database	EGRESS	Component-failure-repurposing-database/QUANTITY_TAXONOMY.md:350
+S160	1	Jr et al. 2019	Simulators	CARRIED	Simulators/corn-stunt-forensics/external/OKC_REPORT.md:13
+S161	1	Kajantie et al. 1996	simulation	UNCONFIRMED	simulation/research/briefs/cosmology_regime_transitions_brief.md:147
+S162	1	Karakostis et al. 2017	hands-lie-detector	UNVERIFIED	hands-lie-detector/REFERENCES/related_fields.md:23
+S163	1	Katrina' (2006)	Sovereign-Octahedral-Mandala-Substrate-SOMS-	CARRIED	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/substrate_pilot_v0/fixtures/katrina_locus.jsonl:1
+S164	1	Keith et al. (2009)	Rosetta-Shape-Core	CARRIED	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:186
+S165	1	Khalid et al. 2026	Simulators	NOT_FOUND	Simulators/optical-switching-constraint-chain/samples/citations.sample.txt:6
+S166	1	Khalid et al. 2026)	Simulators	NOT_FOUND	Simulators/CLAUDE.md:14128
+S167	1	Klein et al. 2014)	study-aperture	CARRIED	study-aperture/examples/reproducibility-model/report.md:36
+S168	1	Kohlmann et al. 2024	Simulators	CARRIED	Simulators/optical-switching-constraint-chain/SOURCE_DROP.md:108
+S169	1	Landauer (1961)	Simulators	UNREACHABLE	Simulators/simulation-hypothesis-budget/CLAIM_TABLE.md:64
+S170	1	Langridge (2009)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:126
+S171	1	Larsen et al. 1993	Simulators	CARRIED	Simulators/corn-stunt-forensics/external/OKC_REPORT.md:9
+S172	1	Learned' (2006)	Sovereign-Octahedral-Mandala-Substrate-SOMS-	CARRIED	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/substrate_pilot_v0/fixtures/katrina_locus.jsonl:1
+S173	1	Luschi et al. (1998)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:152
+S174	1	Lynch et al. (2026)	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:651
+S175	1	Maas (1958)	JinnZ2	NOT VERIFIED	JinnZ2/audit/work-orders/2026-12-02/K1_RETURN_Kimi-K3.txt:27
+S176	1	Maguire et al. 2000	study-aperture	CARRIED	study-aperture/audits/maguire-taxi-hippocampus-2026-11-14/README.md:3
+S177	1	Maguire et al. 2003	study-aperture	CARRIED	study-aperture/audits/maguire-taxi-hippocampus-2026-11-14/manifest.json:78
+S178	1	Maguire et al. 2006	study-aperture	CARRIED	study-aperture/audits/maguire-taxi-hippocampus-2026-11-14/README.md:3
+S179	1	Mani et al. 2013	Simulators	CARRIED	Simulators/potential/README.md:134
+S180	1	McLeod et al. (2011)	Rosetta-Shape-Core	CARRIED	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:181
+S181	1	Mitchell et al. 2019)	Sovereign-Octahedral-Mandala-Substrate-SOMS-	CARRIED	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/durability_register/register.jsonl:8
+S182	1	Mora et al. (2011)	Simulators	CARRIED	Simulators/habitat-lag-dependency/SOURCE_DROP.md:48
+S183	1	Myhre et al. (1998)	earth-systems-physics	CARRIED	earth-systems-physics/CLAUDE.md:325
+S184	1	Name (2008)	JinnZ2	UNVERIFIED	JinnZ2/dispatch/returns/2026-12-05_gpt_WO-G6.extracted.md:253
+S185	1	Narratives (1979)	JinnZ2	NOT VERIFIED	JinnZ2/dispatch/returns/2026-12-05_gpt_WO-G6.extracted.md:169
+S186	1	Nature (2024	Simulators	UNVERIFIED	Simulators/falsifier-survey/survey/batches/batch_7_hits.jsonl:190
+S187	1	Nature (2024)	Simulators	UNVERIFIED	Simulators/falsifier-survey/survey/batches/batch_7_hits.jsonl:190
+S188	1	Nature (2025	Simulators	UNVERIFIED	Simulators/falsifier-survey/survey/batches/batch_7_hits.jsonl:191
+S189	1	Nature (2025)	Simulators	UNVERIFIED	Simulators/falsifier-survey/survey/batches/batch_7_hits.jsonl:191
+S190	1	Nature (QCD crossover); Weinberg 1989	simulation	UNCONFIRMED	simulation/research/briefs/cosmology_regime_transitions_brief.md:147
+S191	1	Nature 2023	Simulators	CARRIED	Simulators/seam-gaps/SOURCES.md:46
+S192	1	Nature 2024	thermodynamic-accountability-framework	NOT_CHECKED	thermodynamic-accountability-framework/judgment_registry/records/J10b.json:37
+S193	1	Nature 2026	Simulators	CARRIED	Simulators/deep-research-correction/Simulators_Last_5_Folders_Deep_Research.md:149
+S194	1	Nature 388:579-582; Simard (2018	Rosetta-Shape-Core	CARRIED	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:183
+S195	1	Nature 439:153 (2006	JinnZ2	CARRIED	JinnZ2/dispatch/returns/WO-COOP/WO-COOP_Claude_chat.txt:30
+S196	1	Nature Climate Change* 10, 1096-1101 (2020	Simulators	CARRIED	Simulators/extraction-chain-join/SOURCES.md:11
+S197	1	Nature Communications 2015	Simulators	CARRIED	Simulators/seam-gaps/SOURCES.md:70
+S198	1	Nature Communications* 2020	Simulators	UNVERIFIED	Simulators/cooperative-substrate/EVIDENCE_PACK.md:62
+S199	1	Nature Geoscience 4:293-297; McLeod et al. (2011	Rosetta-Shape-Core	CARRIED	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:181
+S200	1	Nature* 2026	Simulators	UNVERIFIED	Simulators/deep-research-correction/CLAIM_TABLE.md:25
+S201	1	Nature* 443 (2006	simulation	UNCONFIRMED	simulation/research/briefs/cosmology_regime_transitions_brief.md:19
+S202	1	Nature* 653:1047-1051 (2026	Simulators	CARRIED	Simulators/publication-loop-work-orders/README.md:91
+S203	1	Nature, Oct 2024	Simulators	CARRIED	Simulators/uninstrumented/CLAIM_TABLE.md:547
+S204	1	Nezhurina et al. 2024	chain-position-detectability	UNREACHABLE	chain-position-detectability/okcomputer-regulatory-cost-bearer/rpf01/TEST_PROTOCOL.md:18
+S205	1	Nieuwenhove et al. 2016	Simulators	CARRIED	Simulators/corn-stunt-forensics/external/OKC_REPORT.md:9
+S206	1	Nowak and Sigmund (1992)	JinnZ2	CARRIED	JinnZ2/dispatch/returns/WO-TRUST3/WO-TRUST3_GPT.md:83
+S207	1	PNAS 2022	Simulators	CARRIED	Simulators/seam-gaps/SOURCES.md:90
+S208	1	PNAS* 107, 5687-5692 (2010	Simulators	CARRIED	Simulators/extraction-chain-join/SOURCES.md:12
+S209	1	PNAS/UIUC (July 2026	Simulators	CARRIED	Simulators/tools/experiment_fruitfulness_triage.md:50
+S210	1	Packard & Sanders (1971)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:125
+S211	1	Pettit et al. 2021	earth-systems-physics	CARRIED	earth-systems-physics/CLAUDE.md:328
+S212	1	Phys. Rev. D 111, 046001 (2025	explorative-math	UNVERIFIED	explorative-math/REFERENCES/related_studies.md:56
+S213	1	Phys. Rev. Lett.* 81 (1998	simulation	UNCONFIRMED	simulation/research/briefs/cosmology_regime_transitions_brief.md:20
+S214	1	Piao et al. 2024	Simulators	UNCONFIRMED	Simulators/mining-increment/CLAIM_TABLE.md:62
+S215	1	Pobiner (2016)	Simulators	NOT CONFIRMED	Simulators/uninstrumented/CLAIM_TABLE.md:419
+S216	1	Pozebon et al. 2025	Simulators	CARRIED	Simulators/corn-stunt-forensics/external/OKC_REPORT.md:282
+S217	1	Pratt et al. 2002	JinnZ2	CARRIED	JinnZ2/dispatch/returns/WO-COOP/WO-COOP_Indus_chat.md:82
+S218	1	Proctor (2008)	Rosetta-Shape-Core	CARRIED	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:182
+S219	1	Proesmans et al. 2020	Simulators	NOT VERIFIED	Simulators/tools/blind_run_wo3/scores_S.txt:93
+S220	1	Ranehill et al. (2015)	study-aperture	NOT VERIFIED	study-aperture/examples/power-pose/FINDINGS.md:35
+S221	1	Read et al. (2004)	Rosetta-Shape-Core	CARRIED	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:184
+S222	1	RealNVP (2017)	Simulators	CARRIED	Simulators/tools/experiment_fruitfulness_triage.md:705
+S223	1	Ritov et al. 2024	Simulators	CARRIED	Simulators/potential/CLAIM_TABLE.md:18
+S224	1	Rohrbach & Schmidtberg (2006)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:132
+S225	1	Rolshausen et al. 2018	Simulators	UNVERIFIED	Simulators/cooperative-substrate/EVIDENCE_PACK.md:112
+S226	1	Ronay et al. (2016)	study-aperture	NOT VERIFIED	study-aperture/examples/power-pose/FINDINGS.md:35
+S227	1	Rose et al. 2024	earth-systems-physics	CARRIED	earth-systems-physics/CLAUDE.md:324
+S228	1	Samia et al. 2013	Simulators	CARRIED	Simulators/threshold-states-in-animal-escape.md:223
+S229	1	Sanchez et al. 2010	JinnZ2	CARRIED	JinnZ2/audit/work-orders/2026-12-02/K2_RETURN_Kimi-K3.md:420
+S230	1	Science 247:699-702; Keith et al. (2009	Rosetta-Shape-Core	CARRIED	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:186
+S231	1	Science 309:2072–2075	JinnZ2	UNVERIFIED	JinnZ2/audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt:19
+S232	1	Science* (2021	Non-equilibrium-atmospheric-forcing	UNVERIFIED	Non-equilibrium-atmospheric-forcing/DEEP_TIME.md:208
+S233	1	Science, 2025	explorative-math	CARRIED	explorative-math/REFERENCES/related_studies.md:23
+S234	1	Science, 27 Aug 2026	Simulators	CARRIED	Simulators/seam-gaps/SOURCES.md:37
+S235	1	Science, Jan 2026	Simulators	CARRIED	Simulators/seam-gaps/SOURCES.md:52
+S236	1	Seeley & Visscher (2004)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:115
+S237	1	Seeley (2010)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:116
+S238	1	Services (2007)	Component-failure-repurposing-database	NOT VERIFIED	Component-failure-repurposing-database/data/README_ims_bearings.md:21
+S239	1	Shumailov et al., 2023)	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:61
+S240	1	Simard (2018)	Rosetta-Shape-Core	CARRIED	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:183
+S241	1	Simard et al. (1997)	Rosetta-Shape-Core	CARRIED	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:183
+S242	1	Slavery (1945)	JinnZ2	NOT VERIFIED	JinnZ2/dispatch/returns/2026-12-05_gpt_WO-G6.extracted.md:167
+S243	1	Smith et al. (2023)	AI-Consciousness-Sensors	UNVERIFIED	AI-Consciousness-Sensors/data/extracted/docs/psychology/hallucinations.json:1425
+S244	1	Snell et al. 2024	Simulators	UNVERIFIED	Simulators/reasoning-dial/CLAIM_TABLE.md:224
+S245	1	Spira et al. 2026	study-aperture	NOT_CHECKED	study-aperture/examples/aaiw-reversal-2026/report.md:61
+S246	1	Stabentheiner et al. (2010)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:118
+S247	1	Still et al. 2012	Simulators	CARRIED	Simulators/tools/experiment_fruitfulness_triage.md:625
+S248	1	Sumbre et al. (2001)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:128
+S249	1	Takahashi et al. 2016	Simulators	UNREACHABLE	Simulators/optical-switching-constraint-chain/samples/citations.sample.txt:27
+S250	1	Tehrani (2013)	JinnZ2	UNVERIFIED	JinnZ2/audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt:22
+S251	1	Theiler et al. 1992	AI-Consciousness-Sensors	CARRIED	AI-Consciousness-Sensors/healing/TAIL_WATCH_SENSOR.md:98
+S252	1	Theiler et al. 1992)	AI-Consciousness-Sensors	CARRIED	AI-Consciousness-Sensors/healing/tail_watch.py:48
+S253	1	Thompson (1917)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:113
+S254	1	Tlalka et al. (2008)	Rosetta-Shape-Core	CARRIED	Rosetta-Shape-Core/data/rosetta/entries.lid.jsonl:185
+S255	1	Tower (2009)	JinnZ2	CARRIED	JinnZ2/dispatch/returns/WO-X34-AISHA/return.txt:9
+S256	1	Travis et al. 2016	Simulators	UNCONFIRMED	Simulators/reg-uncertainty-registry/tools/curation_cases.py:237
+S257	1	Treadway & McCloskey (1987)	JinnZ2	UNVERIFIED	JinnZ2/audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt:20
+S258	1	Tschinkel (2003)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:156
+S259	1	Vaswani et al. (2017)	Living-Intelligence-Database	UNVERIFIED	Living-Intelligence-Database/docs/existence_check.md:136
+S260	1	Vennemeyer et al. (2026)	Simulators	CARRIED	Simulators/uninstrumented/cases/016agreementasmode.md:121
+S261	1	Vennemeyer et al. 2026	Simulators	CARRIED	Simulators/notes/memory-export/files/agreement-mode.md:165
+S262	1	Vomir et al. 2017	Simulators	NOT_FOUND	Simulators/optical-switching-constraint-chain/samples/citations.sample.txt:12
+S263	1	Wang et al. 2021	Simulators	UNREACHABLE	Simulators/optical-switching-constraint-chain/samples/citations.sample.txt:39
+S264	1	Wild et al. 2024	earth-systems-physics	CARRIED	earth-systems-physics/CLAUDE.md:328
+S265	1	Winner et al. 2001)	Simulators	NOT VERIFIED	Simulators/floor-resilience/research/Dyslexia-Spatial-Measurement-Gaps-Handoff-v4.1.md:65
+S266	1	Woollett et al. 2009	study-aperture	CARRIED	study-aperture/audits/maguire-taxi-hippocampus-2026-11-14/manifest.json:78
+S267	1	Yamada et al. 2022	Simulators	CARRIED	Simulators/optical-switching-constraint-chain/SOURCE_DROP.md:110
+S268	1	Yang et al., 2024	simulation	UNREACHABLE	simulation/hypothesis-engine/data/findings_log.jsonl:203
+S269	1	Ye et al. 2025	Simulators	CARRIED	Simulators/cooperative-substrate/CLAIM_TABLE.md:67
+S270	1	Yun et al. 2014	Simulators	NOT_FOUND	Simulators/optical-switching-constraint-chain/samples/citations.sample.txt:11
+S271	1	Yun et al. 2014)	Simulators	NOT_FOUND	Simulators/optical-switching-constraint-chain/CLAIM_TABLE.md:19
+S272	1	Zhang (2009)	Simulators	CARRIED	Simulators/columbia-chain-cascade/UNDERGRADUATE_RESEARCH_GAPS_V2.md:241
+S273	1	Zhang et al. 2011	Simulators	UNREACHABLE	Simulators/optical-switching-constraint-chain/samples/citations.sample.txt:24
+S274	1	Zhu et al. 2025	Simulators	CARRIED	Simulators/clustering-axes/CLAIM_TABLE.md:245
+S275	1	Zlatev et al. 1999	simulation	UNCONFIRMED	simulation/research/briefs/cosmology_regime_transitions_brief.md:147
+S276	1	arXiv:1504.01550	explorative-math	CARRIED	explorative-math/docs/outside/2026-11-30_kimi-okcomputer/as_received/The-Generative-Residual-Deep-Research-Report.md:11
+S277	1	arXiv:1709.08071	curly-octo-happiness	EGRESS	curly-octo-happiness/data/findings_log.jsonl:28
+S278	1	arXiv:1710.10341	Simulators	NOT_FOUND	Simulators/optical-switching-constraint-chain/samples/citations.sample.txt:12
+S279	1	arXiv:1808.04730	Simulators	CARRIED	Simulators/tools/experiment_fruitfulness_triage.md:709
+S280	1	arXiv:1905.05669	Simulators	CARRIED	Simulators/tools/experiment_fruitfulness_triage.md:626
+S281	1	arXiv:1911.11034	Simulators	UNVERIFIED	Simulators/failure-mode-register/WORK_ORDER_V4.md:54
+S282	1	arXiv:2006.03242	Simulators	UNREACHABLE	Simulators/tools/external_report_audit_okcomputer.md:425
+S283	1	arXiv:2104.11820	Simulators	CARRIED	Simulators/optical-switching-constraint-chain/SOURCE_DROP.md:108
+S284	1	arXiv:2111.06318	curly-octo-happiness	EGRESS	curly-octo-happiness/data/findings_log.jsonl:27
+S285	1	arXiv:2112.13398	curly-octo-happiness	CARRIED	curly-octo-happiness/data/findings_log.jsonl:206
+S286	1	arXiv:2202.04643	Simulators	UNREACHABLE	Simulators/tools/external_report_audit_okcomputer.md:470
+S287	1	arXiv:2207.05221	Simulators	CARRIED	Simulators/deep-research-correction/Simulators_Last_5_Folders_Deep_Research.md:147
+S288	1	arXiv:2302.10825	simulation	UNCONFIRMED	simulation/hypothesis-engine/data/findings_log.jsonl:357
+S289	1	arXiv:2305.09349	curly-octo-happiness	EGRESS	curly-octo-happiness/data/findings_log.jsonl:23
+S290	1	arXiv:2306.00978	simulation	UNCONFIRMED	simulation/hypothesis-engine/data/findings_log.jsonl:363
+S291	1	arXiv:2311.04850	Sovereign-Octahedral-Mandala-Substrate-SOMS-	CARRIED	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/durability_register/register.jsonl:11
+S292	1	arXiv:2401.04088	Simulators	UNREACHABLE	Simulators/tools/external_report_audit_okcomputer.md:456
+S293	1	arXiv:2404.05090	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:61
+S294	1	arXiv:2404.13076	AI-Consciousness-Sensors	CARRIED	AI-Consciousness-Sensors/healing/hedge_gradient/DESIGN.md:11
+S295	1	arXiv:2407.07662	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:57
+S296	1	arXiv:2408.01253	formula-audit	CARRIED	formula-audit/README.md:514
+S297	1	arXiv:2408.15316	explorative-math	UNVERIFIED	explorative-math/REFERENCES/related_studies.md:55
+S298	1	arXiv:2410.21680	Simulators	UNVERIFIED	Simulators/failure-mode-register/WORK_ORDER_V4.md:70
+S299	1	arXiv:2410.21819	Geometric-manifold-	CARRIED	Geometric-manifold-/docs/research/residual-audit/tooling-report/Tooling_the_Residual_Check_Survey_and_Build_Plan.md:138
+S300	1	arXiv:2412.13341	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:56
+S301	1	arXiv:2501.00663	Simulators	UNREACHABLE	Simulators/tools/external_report_audit_okcomputer.md:464
+S302	1	arXiv:2502.14425	Sovereign-Octahedral-Mandala-Substrate-SOMS-	CARRIED	Sovereign-Octahedral-Mandala-Substrate-SOMS-/experiments/durability_register/register.jsonl:11
+S303	1	arXiv:2502.17424	Simulators	UNVERIFIED	Simulators/cooperative-substrate/EVIDENCE_PACK.md:47
+S304	1	arXiv:2504.00727	curly-octo-happiness	EGRESS	curly-octo-happiness/data/findings_log.jsonl:26
+S305	1	arXiv:2505.23836	Simulators	NOT VERIFIED	Simulators/notes/FINDINGS_MEMORY_EXPORT.md:259
+S306	1	arXiv:2506.10876	Simulators	UNREACHABLE	Simulators/tools/external_report_audit_okcomputer.md:431
+S307	1	arXiv:2506.15333	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:220
+S308	1	arXiv:2507.14805	Geometric-manifold-	CARRIED	Geometric-manifold-/docs/research/residual-audit/tooling-report/Tooling_the_Residual_Check_Survey_and_Build_Plan.md:35
+S309	1	arXiv:2508.05460	Simulators	UNREACHABLE	Simulators/optical-switching-constraint-chain/samples/citations.sample.txt:17
+S310	1	arXiv:2509.23886	Geometric-manifold-	CARRIED	Geometric-manifold-/docs/research/residual-audit/tooling-report/Tooling_the_Residual_Check_Survey_and_Build_Plan.md:35
+S311	1	arXiv:2510.11557	Simulators	UNVERIFIED	Simulators/cooperative-substrate/EVIDENCE_PACK.md:59
+S312	1	arXiv:2601.07372	Simulators	UNREACHABLE	Simulators/tools/external_report_audit_okcomputer.md:384
+S313	1	arXiv:2602.04518	curly-octo-happiness	EGRESS	curly-octo-happiness/data/findings_log.jsonl:22
+S314	1	arXiv:2602.07852	Simulators	UNVERIFIED	Simulators/cooperative-substrate/EVIDENCE_PACK.md:48
+S315	1	arXiv:2602.11506	Simulators	UNREACHABLE	Simulators/tools/external_report_audit_okcomputer.md:444
+S316	1	arXiv:2602.15006	curly-octo-happiness	EGRESS	curly-octo-happiness/data/findings_log.jsonl:24
+S317	1	arXiv:2603.06626	Simulators	UNREACHABLE	Simulators/tools/external_report_audit_okcomputer.md:452
+S318	1	arXiv:2603.17419	curly-octo-happiness	EGRESS	curly-octo-happiness/data/findings_log.jsonl:25
+S319	1	arXiv:2604.07315	Geometric-to-Binary-Computational-Bridge	CARRIED	Geometric-to-Binary-Computational-Bridge/Silicon/topological_switch_bounds.py:22
+S320	1	arXiv:2604.19768	Simulators	CARRIED	Simulators/notes/memory-export/files/agreement-mode.md:169
+S321	1	arXiv:2605.21778	Simulators	CARRIED	Simulators/notes/memory-export/files/agreement-mode.md:164
+S322	1	arXiv:2605.25002	Simulators	UNREACHABLE	Simulators/tools/external_report_audit_okcomputer.md:413
+S323	1	arXiv:2606.08705	Simulators	UNREACHABLE	Simulators/tools/external_report_audit_okcomputer.md:419
+S324	1	arXiv:2606.21345	Simulators	UNREACHABLE	Simulators/tools/external_report_audit_okcomputer.md:415
+S325	1	arXiv:2607.10810	Geometric-manifold-	UNVERIFIED	Geometric-manifold-/data/findings_log.jsonl:393
+S326	1	arXiv:2607.21325	curly-octo-happiness	CARRIED	curly-octo-happiness/data/findings_log.jsonl:205
+S327	1	arXiv:2607.26455	Simulators	UNREACHABLE	Simulators/tools/external_report_audit_okcomputer.md:407
+S328	1	arXiv:2608.05850	curly-octo-happiness	CARRIED	curly-octo-happiness/data/findings_log.jsonl:204
+S329	1	arXiv:2608.12290	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:55
+S330	1	arXiv:2608.14537	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:27
+S331	1	arXiv:2608.14538	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:26
+S332	1	arXiv:2608.26035	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:226
+S333	1	arXiv:2608.26058	Geometric-manifold-	CARRIED	Geometric-manifold-/data/cross_domain.jsonl:62
+S334	1	arXiv:2608.26070	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:222
+S335	1	arXiv:2608.26076	Geometric-manifold-	CARRIED	Geometric-manifold-/data/cross_domain.jsonl:58
+S336	1	arXiv:2608.26088	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:223
+S337	1	arXiv:2608.26091	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:228
+S338	1	arXiv:2608.26092	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:197
+S339	1	arXiv:2608.26094	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:170
+S340	1	arXiv:2608.26101	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:166
+S341	1	arXiv:2608.26103	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:165
+S342	1	arXiv:2608.26105	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:164
+S343	1	arXiv:2608.26123	Simulators	UNVERIFIED	Simulators/cooperative-substrate/EVIDENCE_PACK.md:60
+S344	1	arXiv:2608.28393	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:267
+S345	1	arXiv:2608.28406	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:266
+S346	1	arXiv:2608.28442	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:262
+S347	1	arXiv:2608.28458	Geometric-manifold-	UNREACHABLE	Geometric-manifold-/data/findings_log.jsonl:246
+S348	1	arXiv:2608.28476	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:261
+S349	1	arXiv:2608.28516	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:231
+S350	1	arXiv:2608.28521	simulation	UNREACHABLE	simulation/hypothesis-engine/data/findings_log.jsonl:207
+S351	1	arXiv:2608.28532	simulation	UNREACHABLE	simulation/hypothesis-engine/data/findings_log.jsonl:206
+S352	1	arXiv:2608.28542	Geometric-manifold-	CARRIED	Geometric-manifold-/data/cross_domain.jsonl:76
+S353	1	arXiv:2608.28543	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:230
+S354	1	arXiv:2608.28546	simulation	UNREACHABLE	simulation/hypothesis-engine/data/findings_log.jsonl:204
+S355	1	arXiv:2608.28547	simulation	UNREACHABLE	simulation/hypothesis-engine/data/findings_log.jsonl:203
+S356	1	arXiv:2608.28553	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:223
+S357	1	arXiv:2608.28566	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:226
+S358	1	arXiv:2608.28570	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:224
+S359	1	arXiv:2608.28571	Geometric-manifold-	UNREACHABLE	Geometric-manifold-/data/findings_log.jsonl:247
+S360	1	arXiv:2608.28573	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:227
+S361	1	arXiv:2608.28576	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:221
+S362	1	arXiv:2608.28578	Geometric-manifold-	UNREACHABLE	Geometric-manifold-/data/findings_log.jsonl:242
+S363	1	arXiv:2608.28580	Geometric-manifold-	UNREACHABLE	Geometric-manifold-/data/findings_log.jsonl:241
+S364	1	arXiv:2608.28582	Geometric-manifold-	CARRIED	Geometric-manifold-/data/cross_domain.jsonl:81
+S365	1	arXiv:2608.28583	Geometric-manifold-	UNREACHABLE	Geometric-manifold-/data/findings_log.jsonl:245
+S366	1	arXiv:2608.28586	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:220
+S367	1	arXiv:2609.03825	Simulators	UNREACHABLE	Simulators/tools/external_report_audit_okcomputer.md:421
+S368	1	arXiv:2609.05314	Geometric-manifold-	UNCONFIRMED	Geometric-manifold-/data/findings_log.jsonl:352
+S369	1	arXiv:2609.05396	Geometric-manifold-	UNCONFIRMED	Geometric-manifold-/data/findings_log.jsonl:353
+S370	1	arXiv:2609.06986	Simulators	UNREACHABLE	Simulators/tools/external_report_audit_okcomputer.md:392
+S371	1	arXiv:2609.10487	Geometric-manifold-	UNCONFIRMED	Geometric-manifold-/data/findings_log.jsonl:358
+S372	1	arXiv:2609.10494	Geometric-manifold-	UNCONFIRMED	Geometric-manifold-/data/findings_log.jsonl:357
+S373	1	arXiv:2609.10505	Geometric-manifold-	UNCONFIRMED	Geometric-manifold-/data/findings_log.jsonl:356
+S374	1	arXiv:2609.10515	Geometric-manifold-	UNVERIFIED	Geometric-manifold-/data/findings_log.jsonl:391
+S375	1	arXiv:2609.10517	Geometric-manifold-	UNVERIFIED	Geometric-manifold-/data/findings_log.jsonl:390
+S376	1	arXiv:2609.10518	Geometric-manifold-	UNVERIFIED	Geometric-manifold-/data/findings_log.jsonl:389
+S377	1	arXiv:2609.10520	simulation	UNCONFIRMED	simulation/hypothesis-engine/data/findings_log.jsonl:361
+S378	1	arXiv:2609.10534	Geometric-manifold-	UNCONFIRMED	Geometric-manifold-/data/findings_log.jsonl:354
+S379	1	arXiv:2609.24967	thermodynamic-accountability-framework	UNVERIFIED	thermodynamic-accountability-framework/judgment_registry/records/README.md:163
+S380	1	arXiv:2609.40335	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:437
+S381	1	arXiv:2609.40337	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:436
+S382	1	arXiv:2609.40338	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:439
+S383	1	arXiv:2609.40342	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:438
+S384	1	arXiv:2609.40344	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:435
+S385	1	arXiv:2609.40347	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:434
+S386	1	arXiv:2609.40354	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:433
+S387	1	arXiv:2610.07207	Simulators	UNREACHABLE	Simulators/tools/external_report_audit_okcomputer.md:403
+S388	1	arXiv:2610.30030	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:653
+S389	1	arXiv:2610.30054	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:652
+S390	1	arXiv:2610.30064	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:651
+S391	1	arXiv:2610.30083	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:655
+S392	1	arXiv:2610.30087	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:650
+S393	1	arXiv:2610.30097	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:628
+S394	1	arXiv:2610.30102	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:629
+S395	1	arXiv:2610.30105	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:627
+S396	1	arXiv:2610.32940	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:633
+S397	1	arXiv:2610.32941	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:632
+S398	1	arXiv:2610.32943	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:631
+S399	1	arXiv:2610.32955	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:630
+S400	1	arXiv:2611.00166	study-aperture	NOT_CHECKED	study-aperture/audits/gemini-assessment-records-2026-11-11/data/attempt-02.txt:1
+S401	1	arXiv:2611.00496	study-aperture	NOT_CHECKED	study-aperture/audits/gemini-assessment-records-2026-11-11/data/attempt-01.txt:1
+S402	1	arXiv:2611.06759	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:751
+S403	1	arXiv:2611.06887	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:753
+S404	1	arXiv:2611.06892	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:752
+S405	1	arXiv:2611.06902	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:787
+S406	1	arXiv:2611.09847	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:757
+S407	1	arXiv:2611.09863	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:756
+S408	1	arXiv:2611.09881	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:793
+S409	1	arXiv:2611.09882	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:755
+S410	1	arXiv:2611.09890	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:792
+S411	1	arXiv:2611.09891	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:791
+S412	1	arXiv:2611.09893	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:789
+S413	1	arXiv:2611.09894	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:788
+S414	1	arXiv:2611.12122	study-aperture	NOT_CHECKED	study-aperture/audits/gemini-assessment-records-2026-11-11/data/attempt-01.txt:15
+S415	1	arXiv:2611.12865	study-aperture	UNVERIFIED	study-aperture/audits/gemini-assessment-records-2026-11-11/data/attempt-01.txt:29
+S416	1	arXiv:2611.18542	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:886
+S417	1	arXiv:2611.18551	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:889
+S418	1	arXiv:2611.18553	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:835
+S419	1	arXiv:2611.18556	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:885
+S420	1	arXiv:2611.18560	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:887
+S421	1	arXiv:2611.24908	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:837
+S422	1	arXiv:2611.24932	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:836
+S423	1	arXiv:2611.24939	Geometric-manifold-	CARRIED	Geometric-manifold-/data/cross_domain.jsonl:310
+S424	1	arXiv:2612.07703	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:1056
+S425	1	arXiv:2612.07744	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:1055
+S426	1	arXiv:2612.07756	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:1054
+S427	1	arXiv:2612.07792	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:1053
+S428	1	arXiv:2612.07869	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:1052
+S429	1	arXiv:2612.07973	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:1051
+S430	1	arXiv:2612.07979	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:1050
+S431	1	doi:10.1002/ecy.70465	Simulators	UNVERIFIED	Simulators/cooperative-substrate/EVIDENCE_PACK.md:17
+S432	1	doi:10.1002/lno.70434	earth-systems-physics	CARRIED	earth-systems-physics/CLAUDE.md:324
+S433	1	doi:10.1007/s00442-019-04404-1	Simulators	UNVERIFIED	Simulators/cooperative-substrate/EVIDENCE_PACK.md:22
+S434	1	doi:10.1007/s00799-025-00431-x	Simulators	UNVERIFIED	Simulators/external-audit/DEEP_RESEARCH_2026_09_14.md:148
+S435	1	doi:10.1007/s10443-025-10337-1	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:195
+S436	1	doi:10.1007/s13199-018-0572-1	Simulators	UNVERIFIED	Simulators/cooperative-substrate/EVIDENCE_PACK.md:111
+S437	1	doi:10.1007/s13744-025-01303-4	Simulators	CARRIED	Simulators/corn-stunt-forensics/external/OKC_REPORT.md:282
+S438	1	doi:10.1016/j.compstruct.2021.113597	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:194
+S439	1	doi:10.1016/j.compstruct.2025.119550	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:191
+S440	1	doi:10.1016/j.ijtb.2025.10.010	simulation	UNCONFIRMED	simulation/hypothesis-engine/data/findings_log.jsonl:359
+S441	1	doi:10.1016/j.neunet.2025.108458	Geometric-manifold-	UNVERIFIED	Geometric-manifold-/data/findings_log.jsonl:394
+S442	1	doi:10.1016/j.renene.2018.04.048	dyed-fuel-diff	UNVERIFIED	dyed-fuel-diff/REVIEW_NOTE.md:11
+S443	1	doi:10.1017/jog.2024.64	earth-systems-physics	CARRIED	earth-systems-physics/CLAUDE.md:328
+S444	1	doi:10.1029/2025gl118885	earth-systems-physics	CARRIED	earth-systems-physics/research.md:853
+S445	1	doi:10.1038/355250a0	JinnZ2	CARRIED	JinnZ2/dispatch/returns/WO-TRUST3/WO-TRUST3_GPT.md:83
+S446	1	doi:10.1038/s41467-021-27630-9	Simulators	CARRIED	Simulators/cooperative-substrate/EVIDENCE_PACK.md:76
+S447	1	doi:10.1038/s41467-024-51702-1	Simulators	UNVERIFIED	Simulators/cooperative-substrate/EVIDENCE_PACK.md:95
+S448	1	doi:10.1038/s41467-024-52532-x	Simulators	UNVERIFIED	Simulators/cooperative-substrate/EVIDENCE_PACK.md:20
+S449	1	doi:10.1038/s41558-020-0895-9	Simulators	CARRIED	Simulators/extraction-chain-join/SOURCES.md:11
+S450	1	doi:10.1038/s41559-020-01322-x	chain-position-detectability	NOT VERIFIED	chain-position-detectability/research/wo-5/discovery-inventory.md:21
+S451	1	doi:10.1038/s41559-024-02448-y	earth-systems-physics	CARRIED	earth-systems-physics/CLAUDE.md:324
+S452	1	doi:10.1038/s41559-026-03200-4	Simulators	UNVERIFIED	Simulators/habitat-lag-dependency/CLAIM_TABLE.md:14
+S453	1	doi:10.1038/s41586-026-10888-8	Simulators	CARRIED	Simulators/uninstrumented/cases/011rebuildabandonmentcycles.md:17
+S454	1	doi:10.1038/s41586-026-11017-1	earth-systems-physics	CARRIED	earth-systems-physics/research.md:848
+S455	1	doi:10.1073/pnas.0906974107	Simulators	CARRIED	Simulators/extraction-chain-join/SOURCES.md:12
+S456	1	doi:10.1073/pnas.2001913117	Simulators	UNVERIFIED	Simulators/cooperative-substrate/EVIDENCE_PACK.md:114
+S457	1	doi:10.1073/pnas.2508144123	Simulators	UNREACHABLE	Simulators/tools/external_report_audit_okcomputer.md:465
+S458	1	doi:10.1080/23743603.2016.1248081	study-aperture	NOT VERIFIED	study-aperture/examples/power-pose/FINDINGS.md:35
+S459	1	doi:10.1086/706199	chain-position-detectability	CARRIED	chain-position-detectability/research/wo-5/discovery-inventory.md:25
+S460	1	doi:10.1093/beheco/arq030	Simulators	CARRIED	Simulators/threshold-states-in-animal-escape.md:410
+S461	1	doi:10.1093/ismeco/ycaf011	Simulators	UNVERIFIED	Simulators/cooperative-substrate/EVIDENCE_PACK.md:96
+S462	1	doi:10.1103/physrevd.111.046001	explorative-math	UNVERIFIED	explorative-math/REFERENCES/related_studies.md:56
+S463	1	doi:10.1109/icbdsc.2016.7460360	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:192
+S464	1	doi:10.1109/ichi64645.2025.00080	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:25
+S465	1	doi:10.1109/jcc72984.2026.00034	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:196
+S466	1	doi:10.1109/saner64311.2025.00040	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:60
+S467	1	doi:10.1109/smc54092.2024.10831438	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:21
+S468	1	doi:10.1109/tase.2023.3302794	Geometric-manifold-	UNVERIFIED	Geometric-manifold-/data/findings_log.jsonl:395
+S469	1	doi:10.1109/tip.2014.2383324	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:193
+S470	1	doi:10.1111/afe.12118	Simulators	CARRIED	Simulators/corn-stunt-forensics/external/OKC_REPORT.md:9
+S471	1	doi:10.1111/ele.12913	chain-position-detectability	UNVERIFIED	chain-position-detectability/research/wo-5/discovery-inventory.md:22
+S472	1	doi:10.1111/ele.12913`	chain-position-detectability	UNVERIFIED	chain-position-detectability/research/wo-5/candidate-corpora/02-warming-top-down-control.md:103
+S473	1	doi:10.1111/ele.14364	chain-position-detectability	UNVERIFIED	chain-position-detectability/research/wo-5/discovery-inventory.md:23
+S474	1	doi:10.1111/j.1570-7458.1993.tb01657.x	Simulators	CARRIED	Simulators/corn-stunt-forensics/external/OKC_REPORT.md:9
+S475	1	doi:10.1111/mec.16814	Simulators	UNVERIFIED	Simulators/cooperative-substrate/EVIDENCE_PACK.md:113
+S476	1	doi:10.1111/oik.08366	chain-position-detectability	UNVERIFIED	chain-position-detectability/research/wo-5/discovery-inventory.md:24
+S477	1	doi:10.1126/sciadv.adq7275	Non-equilibrium-atmospheric-forcing	UNVERIFIED	Non-equilibrium-atmospheric-forcing/DEEP_TIME.md:207
+S478	1	doi:10.1126/science.1114615	JinnZ2	UNVERIFIED	JinnZ2/audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt:19
+S479	1	doi:10.1126/science.abb8677	Non-equilibrium-atmospheric-forcing	UNVERIFIED	Non-equilibrium-atmospheric-forcing/DEEP_TIME.md:208
+S480	1	doi:10.1126/science.adt2495	explorative-math	CARRIED	explorative-math/REFERENCES/related_studies.md:23
+S481	1	doi:10.1139/z99-099	Simulators	CARRIED	Simulators/move-set/CLAIM_TABLE.md:278
+S482	1	doi:10.1145/3714983.3714987	simulation	UNCONFIRMED	simulation/hypothesis-engine/data/findings_log.jsonl:362
+S483	1	doi:10.1177/0022002795039001008	JinnZ2	CARRIED	JinnZ2/dispatch/returns/WO-TRUST3/WO-TRUST3_GPT.md:84
+S484	1	doi:10.1177/0956797617746749	study-aperture	NOT VERIFIED	study-aperture/examples/power-pose/FINDINGS.md:31
+S485	1	doi:10.1371/journal.pcbi.1006213	Simulators	UNVERIFIED	Simulators/cooperative-substrate/EVIDENCE_PACK.md:94
+S486	1	doi:10.1371/journal.pcbi.1007169	Simulators	UNVERIFIED	Simulators/cooperative-substrate/EVIDENCE_PACK.md:19
+S487	1	doi:10.18653/v1/2026.acl-long.1069	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:23
+S488	1	doi:10.20944/preprints202609.1967.v1	curly-octo-happiness	CARRIED	curly-octo-happiness/data/findings_log.jsonl:203
+S489	1	doi:10.2139/ssrn.4880892	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:22
+S490	1	doi:10.2307/743812:	Simulators	CARRIED	Simulators/route-independence/CLAIM_TABLE.md:191
+S491	1	doi:10.3389/fmicb.2021.774839	Simulators	UNVERIFIED	Simulators/cooperative-substrate/EVIDENCE_PACK.md:110
+S492	1	doi:10.3389/fmicb.2023.1276438	Simulators	UNVERIFIED	Simulators/cooperative-substrate/EVIDENCE_PACK.md:21
+S493	1	doi:10.3389/fnano.2022.765848/full	Simulators	CARRIED	Simulators/optical-switching-constraint-chain/SOURCE_DROP.md:110
+S494	1	doi:10.3390/pharmaceutics17111405	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:59
+S495	1	doi:10.37899/journallamedihealtico.v5i5.1596	Geometric-manifold-	CARRIED	Geometric-manifold-/data/findings_log.jsonl:58
+S496	1	doi:10.4153/cmb-1985-045-5	explorative-math	CARRIED	explorative-math/REFERENCES/related_studies.md:98
+S497	1	doi:10.5061/dryad.hx3ffbgfb	chain-position-detectability	UNVERIFIED	chain-position-detectability/research/wo-5/discovery-inventory.md:24
+S498	1	doi:10.5061/dryad.n2z34tn35	chain-position-detectability	UNVERIFIED	chain-position-detectability/research/wo-5/discovery-inventory.md:23
+S499	1	doi:10.5061/dryad.sn02v6x0q	chain-position-detectability	CARRIED	chain-position-detectability/research/wo-5/discovery-inventory.md:25
+S500	1	doi:10.5061/dryad.wpzgmsbjn	chain-position-detectability	NOT VERIFIED	chain-position-detectability/research/wo-5/discovery-inventory.md:21
+S501	1	doi:10.5194/egusphere-egu26-20967	simulation	CARRIED	simulation/hypothesis-engine/data/findings_log.jsonl:24
+S502	1	doi:10.5670/oceanog.2009.52	explorative-math	CARRIED	explorative-math/REFERENCES/wave_piloting.md:25
+S503	1	doi:10.60752/102376.32136697	Simulators	EGRESS	Simulators/railcar-containment/README.md:18
+S504	1	doi:10.6084/m9.figshare.5702812.v1	chain-position-detectability	UNVERIFIED	chain-position-detectability/research/wo-5/discovery-inventory.md:22
+S505	1	doi:10.70267/aitia.2026473481	Geometric-manifold-	UNVERIFIED	Geometric-manifold-/data/findings_log.jsonl:392
