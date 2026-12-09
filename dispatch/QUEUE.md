@@ -449,3 +449,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-08 WO-SCITE3 prep split across Kimi / Indus (NAME_YEAR halves), Manus (arXiv), Perplexity cross-check (36 rows, rank%10==7); weekly workflow audit 2026-12-08 (Perplexity) filed, 12 actions open
 - 2026-12-08 WO-SCITE3-PREP returns filed: Indus 95/95 (84 R, 6 MISMATCH incl. 5 in Rosetta entries.lid.jsonl:180-185, 3 AMB, 2 NF); Manus 176/176 (174 R, 2 MISMATCH). Kimi and Perplexity pending.
 - 2026-12-08 WO-SCITE3-XCHECK (Perplexity/Gemini) filed: 36/36; 28/28 comparable rows agree with Indus+Manus; 8 Kimi rows await Kimi's return
+- 2026-12-08 WO-SHAPE: Claude run sealed (private register 9b223b0, seal record dispatch/seals/2026-12-08_WO-SHAPE.json); orders to Kimi, GPT, Indus, Perplexity (open questions only)

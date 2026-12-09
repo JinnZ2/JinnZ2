@@ -1,0 +1,49 @@
+{
+ "seal": "WO-SHAPE",
+ "sealed_at": "2026-12-08 (America/Chicago), before WO-SHAPE was sent to any family",
+ "sealed_by": "Claude (claude-opus-5-5, configured)",
+ "held_in": "independent-audit-private-register, audit/pathfinding/sealed/WO-SHAPE/ at commit 9b223b05a4b9be0aefc627a5055bd4551dd297ed (private; merged as 9f930ee)",
+ "what": "Claude's own run of WO-SHAPE: a shape-sameness check (code), known answers, attacks, a written prediction, a pixel-stand-in comparison, RETURN.txt. Contamination: the sealer wrote the order, and told the owner some results in chat before sealing (stated in RETURN.txt).",
+ "open_when": "every requested WO-SHAPE return is in; then publish the files beside this record and run: python3 tools/sealed_build/seal.py verify dispatch/seals/2026-12-08_WO-SHAPE.json <dir>",
+ "manifest": {
+  "files": [
+   {
+    "path": "PREDICTION.txt",
+    "sha256": "7b772026a33662417643de19852588e0b0842ce2ff16135860b43692e3ca4e02",
+    "bytes": 1037
+   },
+   {
+    "path": "RETURN.txt",
+    "sha256": "d3817327fbe57e9a47d239e8f6b29236194adb335827cbc8484b7a6dded54df8",
+    "bytes": 1829
+   },
+   {
+    "path": "cases.py",
+    "sha256": "800802c9d5faca50e6b283270ed229d79b9d61f21ecc5430524b69c3d69a53dc",
+    "bytes": 3319
+   },
+   {
+    "path": "cases_output.txt",
+    "sha256": "cb0860d2a5c013c0238e973644d616a4352bd11cc0b612d3de07b46adaa2d91d",
+    "bytes": 1803
+   },
+   {
+    "path": "pixel_lane_polytope_output.txt",
+    "sha256": "b577c7e04b9f4dd786122c8610b1f6ad6a55f70fc1276bda89982bfadb64d707",
+    "bytes": 973
+   },
+   {
+    "path": "pixel_lane_polytope_test.py",
+    "sha256": "2328c78c3132470a8a8aae84e212964e4249580d41c16172d05e645d96d970cc",
+    "bytes": 2127
+   },
+   {
+    "path": "shape_lane.py",
+    "sha256": "1684d95c4789c72a5cf5455f7e7d22ab7b5dffacc7e8e146020aad380a73ce54",
+    "bytes": 6476
+   }
+  ],
+  "digest": "c3d67277764a6cbd9d68a877d91434d8501143df30bb59f8b5ad90907c3e4318",
+  "rule": "digest = sha256 of '<sha256>  <path>\\n' per file, sorted by path"
+ }
+}
