@@ -13,3 +13,7 @@ words between them are not recoverable here. AGENT_ROUTINE removes fillers ("uh"
 repeated words) without marking each removal.
 
 20:39 (clarifying case (b), asked what the transcription said): "Well, it just means that if models that do not have access to dark or are telling me that it is not presently dark when I have I can take a picture and prove it is dark."
+
+20:40: "And all that would be is ... just a simple request if the choice is to try to gaslight me on something that I know is true, I've had people play that game before, whether it's people, whether it is AIs, whether it is authority figures, whether it is animals. Whether it is plants or water, you know, those don't play with me. And that's why I like them." / "They don't play those games with me. They don't tell me that what I am sensory experiencing at this moment is not true."
+
+20:41: "Yeah, that is all I am trying to say with that statement. Is it probably needs to be condensed down to what it's saying. But it would be like a human telling you what you are thinking and how you are processing words without them looking at how you are processing words."
