@@ -446,3 +446,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-08 22:20 CST (Claude): GPT WO-SCITE1 filed (scite): 27 rows -> 16 VERIFIED, 3 CORRECTED, 8 UNREACHABLE, reproduced; landed Simulators #383 with GM_016 (USACE ER 1110-2-1806 covers mainshock-aftershock; STR-01 narrowed). Other branches touching QUEUE.md: claude/tools/g10-report, claude/wo-m3x-return, claude/routine/g9-evidence-default.
 - 2026-12-08 WO-SCITE2 b1 (GPT): filed; 36 V / 2 C / 22 U; S050+S059 landed Simulators #384; scite quota out to 2027-01-08
 - 2026-12-08 WO-SCITE3-PREP (Kimi, no scite) and WO-SCITE3 (GPT, scite, from 2027-01-08) written; prep_queue.tsv ranks S061-S505
+- 2026-12-08 WO-SCITE3 prep split across Kimi / Indus (NAME_YEAR halves), Manus (arXiv), Perplexity cross-check (36 rows, rank%10==7); weekly workflow audit 2026-12-08 (Perplexity) filed, 12 actions open

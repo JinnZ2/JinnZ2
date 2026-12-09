@@ -6,7 +6,8 @@ Repo: https://github.com/JinnZ2/JinnZ2
 
 ## Input
 1. prep_queue.tsv, kind DOI rows (79), in rank order.
-2. Every RESOLVED row in dispatch/returns/WO-SCITE3-PREP-*/ with a doi or published_doi.
+2. Every RESOLVED row in dispatch/returns/WO-SCITE3-PREP-*/ with a doi or published_doi,
+   where the Perplexity cross-check did not disagree (Claude marks those rows in the filing note).
 Do not search by name or title in scite. Exact DOI lookups only.
 
 ## Call budget (250 for the month)

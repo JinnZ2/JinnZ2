@@ -1,3 +1,6 @@
+> SUPERSEDED 2026-12-08 before anyone ran it: split into WO-SCITE3-PREP-KIMI, -INDUS,
+> -MANUS and WO-SCITE3-XCHECK-PERPLEXITY (owner added runners). Kept as written.
+
 # WO-SCITE3-PREP — for Kimi (app). No scite. Web search + clone.
 
 Repo: https://github.com/JinnZ2/JinnZ2
