@@ -1,4 +1,4 @@
-# WO-SCITE1 — GPT (scite trial)
+# WO-SCITE1 — GPT (scite)
 
 To: **GPT**, fresh chat, with scite enabled. No fallback: the scite access is the point.
 Repo: https://github.com/JinnZ2/Simulators
@@ -11,8 +11,7 @@ date, pin. License CC0. Read only; do not push, comment or merge.
 
 Many citations in Simulators are carried UNVERIFIED or UNREACHABLE only because the writing
 session's network could not reach publisher hosts. scite can reach the literature and shows how each
-paper is cited (supporting / contrasting / mentioning). This order closes as many as it can while the
-7-day trial lasts. Unreached is not absent: keep the states apart.
+paper is cited (supporting / contrasting / mentioning). This order closes as many as it can. Unreached is not absent: keep the states apart.
 
 ## Part A — the 27 UNREACHABLE rows (do first)
 
@@ -35,7 +34,7 @@ For each row:
    `python3 tools/check_citations.py --ledger <your_file>`. Paste its table. Any refused row: fix or
    report why.
 
-## Part B — carried literature claims (if trial time remains)
+## Part B — carried literature claims (after Part A)
 
 Each of these claims is UNVERIFIED in its claim table because the source could not be read:
 - anchor-interval/CLAIM_TABLE.md ANC_010
