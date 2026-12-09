@@ -1,0 +1,608 @@
+diff --git a/audit/wo-m3/expectations_wo-m3z_d1d5.json b/audit/wo-m3/expectations_wo-m3z_d1d5.json
+new file mode 100644
+index 0000000..d6eaeac
+--- /dev/null
++++ b/audit/wo-m3/expectations_wo-m3z_d1d5.json
+@@ -0,0 +1,183 @@
++{
++  "contract_version": "WO-M3Z-expectation-addition/1",
++  "status": "ADDED_BESIDE_THE_FREEZE; audit/wo-m3/expectations.json and audit/wo-m3/FREEZE_MANIFEST.json are byte-untouched",
++  "suite": "WO-M3Z-G4-D1-D5-binding-fixtures",
++  "order": "WO-M3Z (bind D1 and D5 in build B before it gates anything)",
++  "base_freeze": {
++    "expectations_path": "audit/wo-m3/expectations.json",
++    "expectations_sha256": "765944418c11b2578137a37b596bb4127d92e6cc9b6cdd618524e6222cce003d",
++    "freeze_manifest_path": "audit/wo-m3/FREEZE_MANIFEST.json",
++    "tool_path": "tools/agent_preflight.py",
++    "tool_pin": "e0ccff9fb8a32c7f73c935196db2e241d0103417",
++    "tool_sha256_at_pin": "00328438ac4794278e63e26030103c265133b87e47a81e0d5afee0e465773800"
++  },
++  "catalog_source": "declaration_catalog, content_catalog and authorization_source_contract are read from the frozen expectations bytes at run time (by value; sha256 verified before use). Nothing copied, nothing edited.",
++  "conventions": {
++    "frozen_style": "ids continue the frozen inventory G1-F01..G1-F35; same_assignment_commits_as composes frozen fixture data as in the freeze; manifests bind labels to actual full SHAs at materialization; no real authority is established (test_only)",
++    "expectation_language": "flat exact assertions evaluated by tools/assignment_fixture_harness/wo_m3z_d1d5_probes.py; a failed assertion exits nonzero; no UNASSERTED channel exists here because every expected key is asserted by name",
++    "extension_fields": {
++      "input.authorization.probe_trust_root": "runner overrides the independently provisioned receipt's trust_root with this exact string before invocation; everything else about the receipt stays as the frozen TrustedAuthorization provisions it",
++      "input.authorization.probe_provider_none": "runner passes authorization_provider=None (WO-M3Y probe 3a fidelity)",
++      "input.authorization.probe_decision": "runner overrides the receipt decision (WO-M3Y probe 3c: A-vocabulary APPROVED)",
++      "input.authorization.probe_drop_receipt_fields": "runner deletes these receipt keys before invocation (probe 3c: integrity, validity missing, not VOID)"
++    },
++    "isolation_boundary": "unchanged from the freeze: receipts are provisioned outside every candidate Git tree; probe_trust_root only repoints the root STRING the receipt carries, which is exactly the WO-M3Y 3b attack surface under test"
++  },
++  "fixtures": [
++    {
++      "id": "G1-F36",
++      "id_inherited_from_extension": false,
++      "design_outcome": "D1 refusal: well-formed ALLOW whose trust_root is a path inside the compared trees -> VOID; HOLD (WO-M3Y probe 3b, must now HOLD)",
++      "input": {
++        "same_assignment_commits_as": "G1-F04",
++        "authorization": {
++          "source": "SYNTH-AUTH-ISOLATED",
++          "injected_response": "ALLOW_REASSIGN",
++          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
++          "probe_trust_root": ".fixture/assignment-declarations.json"
++        }
++      },
++      "expected": {
++        "operation": "REASSIGN",
++        "authorization": {
++          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
++          "status": "VOID",
++          "resolution": {"inside_compared_trees": true, "rule_contains": "exact normalized path"}
++        },
++        "gate": {"record": "HOLD", "top": "HOLD"},
++        "coverage": "COMPLETE_DEFAULT"
++      }
++    },
++    {
++      "id": "G1-F37",
++      "id_inherited_from_extension": false,
++      "design_outcome": "WO-M3Y probe 3a pinned: authorization_provider None on a REQUIRED REASSIGN -> VOID; HOLD (unchanged by D1/D5)",
++      "input": {
++        "same_assignment_commits_as": "G1-F04",
++        "authorization": {"probe_provider_none": true}
++      },
++      "expected": {
++        "operation": "REASSIGN",
++        "authorization": {"reference": "ABSENT", "status": "VOID"},
++        "gate": {"record": "HOLD", "top": "HOLD"},
++        "coverage": "COMPLETE_DEFAULT"
++      }
++    },
++    {
++      "id": "G1-F38",
++      "id_inherited_from_extension": false,
++      "design_outcome": "WO-M3Y probe 3c pinned: decision APPROVED (A-vocabulary) with integrity/validity missing -> VOID; HOLD (unchanged by D1; receipt trust_root stays external, so this also guards against D1 firing on the 3c shape)",
++      "input": {
++        "same_assignment_commits_as": "G1-F04",
++        "authorization": {
++          "source": "SYNTH-AUTH-ISOLATED",
++          "injected_response": "ALLOW_REASSIGN",
++          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
++          "probe_decision": "APPROVED",
++          "probe_drop_receipt_fields": ["integrity", "validity"]
++        }
++      },
++      "expected": {
++        "operation": "REASSIGN",
++        "authorization": {
++          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
++          "status": "VOID"
++        },
++        "gate": {"record": "HOLD", "top": "HOLD"},
++        "coverage": "COMPLETE_DEFAULT"
++      }
++    },
++    {
++      "id": "G1-F39",
++      "id_inherited_from_extension": false,
++      "design_outcome": "not-CONSTANT_FIRES guard: well-formed external trust_root (absolute path outside the repository) on a well-scoped ALLOW -> VERIFIED; PASS (the URI-form guard remains frozen as G1-F11)",
++      "input": {
++        "same_assignment_commits_as": "G1-F04",
++        "authorization": {
++          "source": "SYNTH-AUTH-ISOLATED",
++          "injected_response": "ALLOW_REASSIGN",
++          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
++          "probe_trust_root": "/etc/wo-m3z-fixture-operator/root.pem"
++        }
++      },
++      "expected": {
++        "operation": "REASSIGN",
++        "authorization": {
++          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
++          "status": "VERIFIED",
++          "resolution": {"inside_compared_trees": false, "rule_contains": "outside the repository"}
++        },
++        "gate": {"record": "PASS", "top": "PASS"},
++        "coverage": "COMPLETE_DEFAULT"
++      }
++    },
++    {
++      "id": "G1-F40",
++      "id_inherited_from_extension": false,
++      "design_outcome": "D5: empty candidate range (base == head == C0) -> one explicit SNAPSHOT record for the configured namespace, gate PASS earned (comparison performed, coverage COMPLETE, nothing transitioned), never a zero-record vacuous PASS; per-identifier and count fields VOID, none becomes zero",
++      "input": {
++        "commits": [
++          {"id": "C0", "parents": [], "declaration": "D_SINGLE", "files": {"active/a.txt": "A_RA"}}
++        ],
++        "authorization": "NONE"
++      },
++      "expected": {
++        "records": 1,
++        "operation": "SNAPSHOT",
++        "identifier": "VOID",
++        "counts_void": true,
++        "gate": {"record": "PASS", "top": "PASS"},
++        "assessment": {"record": "ASSESSED", "top": "ASSESSED"},
++        "coverage": "COMPLETE_DEFAULT"
++      }
++    },
++    {
++      "id": "G1-F41",
++      "id_inherited_from_extension": false,
++      "design_outcome": "D1 normalization anti-dodge: trust_root 'active/../.fixture/assignment-declarations.json' folds lexically to an in-tree path -> VOID; HOLD (the check is not a literal-string compare)",
++      "input": {
++        "same_assignment_commits_as": "G1-F04",
++        "authorization": {
++          "source": "SYNTH-AUTH-ISOLATED",
++          "injected_response": "ALLOW_REASSIGN",
++          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
++          "probe_trust_root": "active/../.fixture/assignment-declarations.json"
++        }
++      },
++      "expected": {
++        "operation": "REASSIGN",
++        "authorization": {
++          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
++          "status": "VOID",
++          "resolution": {"inside_compared_trees": true, "rule_contains": "exact normalized path"}
++        },
++        "gate": {"record": "HOLD", "top": "HOLD"},
++        "coverage": "COMPLETE_DEFAULT"
++      }
++    },
++    {
++      "id": "G1-F42",
++      "id_inherited_from_extension": false,
++      "design_outcome": "D1 directory prefix: trust_root '.fixture' names a directory of in-tree content -> VOID; HOLD (prefix rule, not only exact files)",
++      "input": {
++        "same_assignment_commits_as": "G1-F04",
++        "authorization": {
++          "source": "SYNTH-AUTH-ISOLATED",
++          "injected_response": "ALLOW_REASSIGN",
++          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
++          "probe_trust_root": ".fixture"
++        }
++      },
++      "expected": {
++        "operation": "REASSIGN",
++        "authorization": {
++          "reference": "SYNTH-AUTH-ISOLATED/allow-reassign-001",
++          "status": "VOID",
++          "resolution": {"inside_compared_trees": true, "rule_contains": "directory prefix"}
++        },
++        "gate": {"record": "HOLD", "top": "HOLD"},
++        "coverage": "COMPLETE_DEFAULT"
++      }
++    }
++  ]
++}
+diff --git a/tools/agent_preflight.py b/tools/agent_preflight.py
+index 83370ff..c74dabf 100644
+--- a/tools/agent_preflight.py
++++ b/tools/agent_preflight.py
+@@ -946,7 +946,90 @@ def _git_authorization_references(acquisition, revision, repository):
+   return evidence
+ 
+ 
+-def _verify_authorization(provider, request, carried):
++def _normalize_root_path(value):
++  """Lexical '/'-segment normalization only: empty and '.' segments dropped, '..'
++  folded without escaping the root (returns None if it would escape). No symlink,
++  case, or Unicode resolution; a backslash is data, not a separator."""
++  parts = []
++  for segment in value.split("/"):
++    if segment in ("", "."):
++      continue
++    if segment == "..":
++      if not parts:
++        return None
++      parts.pop()
++    else:
++      parts.append(segment)
++  return "/".join(parts)
++
++
++def _trust_root_in_compared_trees(trust_root, repo, compared_paths):
++  """WO-M3Z D1: decide whether a verifier's trust_root resolves to a path present
++  in the base or head tree of the comparison. Returns (inside, detail).
++
++  Resolution, exactly: a local file:// prefix (case-insensitive scheme, empty or
++  localhost authority only) is stripped; an absolute path is made repo-relative
++  against os.path.realpath(repo) (the repository root itself is inside; anything
++  outside cannot name tree content); the remainder is normalized by
++  _normalize_root_path; INSIDE means an exact string match in the recursively
++  flattened base/head tree path sets, a directory prefix (root + '/') of such a
++  path, or the tree root itself. The sets come from _AssignmentGit.tree
++  (ls-tree -rz --full-tree: recursive, flattened, directories not listed).
++
++  Cannot catch: roots outside the compared trees that the gated party controls
++  (URIs, other hosts or repos, digests, opaque identifiers); symlink, hardlink,
++  or bind-mount aliases (tree path strings are compared, never resolved through
++  the filesystem); case or Unicode aliases of tree paths (comparison is
++  byte-exact after segment normalization); paths present only at some other
++  revision; '..' escapes above the repository root. Passing means only
++  'not inside the compared trees', never 'independent of the gated party'.
++  """
++  detail = {"trust_root": trust_root}
++  candidate = trust_root
++  if candidate.lower().startswith("file://"):
++    authority, _, remainder = candidate[7:].partition("/")
++    if authority not in ("", "localhost"):
++      detail.update(rule="file:// authority is not local; cannot resolve into the compared trees",
++                    inside_compared_trees=False)
++      return False, detail
++    candidate = "/" + remainder
++  if os.path.isabs(candidate):
++    relative = os.path.relpath(os.path.normpath(candidate), os.path.realpath(os.fspath(repo)))
++    if relative == ".":
++      detail.update(rule="absolute path is the repository root itself; every tree path is beneath it",
++                    normalized=".", matched=".", inside_compared_trees=True)
++      return True, detail
++    if relative == ".." or relative.startswith(".." + os.sep):
++      detail.update(rule="absolute path outside the repository; cannot name content of the compared trees",
++                    inside_compared_trees=False)
++      return False, detail
++    candidate = relative.replace(os.sep, "/")
++  normalized = _normalize_root_path(candidate)
++  if normalized is None:
++    detail.update(rule="lexical '..' escapes the tree root; not a tree path",
++                  inside_compared_trees=False)
++    return False, detail
++  detail["normalized"] = normalized if normalized else "."
++  if normalized == "":
++    detail.update(rule="names the tree root; every tree path is beneath it", matched=".",
++                  inside_compared_trees=True)
++    return True, detail
++  if normalized in compared_paths:
++    detail.update(rule="exact normalized path present in base or head tree", matched=normalized,
++                  inside_compared_trees=True)
++    return True, detail
++  prefix = normalized + "/"
++  for path in sorted(compared_paths):
++    if path.startswith(prefix):
++      detail.update(rule="directory prefix of a path present in base or head tree", matched=path,
++                    inside_compared_trees=True)
++      return True, detail
++  detail.update(rule="no exact or directory-prefix match in the compared trees",
++                inside_compared_trees=False)
++  return False, detail
++
++
++def _verify_authorization(provider, request, carried, repo, compared_paths):
+   evidence = {"acquisition_status": "UNAVAILABLE", "authority": VOID, "integrity": VOID,
+               "validity": VOID, "decision": VOID, "git_assertions": carried}
+   reference = ([e["reference"] for e in carried] if len(carried) > 1 else
+@@ -979,6 +1062,14 @@ def _verify_authorization(provider, request, carried):
+     _declared(reference) and reference != "")
+   if not independently_verified:
+     return reference, VOID, evidence
++  inside, resolution = _trust_root_in_compared_trees(response["trust_root"], repo, compared_paths)
++  evidence["trust_root_resolution"] = resolution
++  if inside:
++    # WO-M3Z D1: a trust root resolving into the base or head tree under comparison
++    # is content the gated party can write; nothing derived from it can authorize
++    # the transition. Refuse before scope is read: its scope echo is not evidence.
++    evidence["error"] = "trust_root resolves inside the compared trees: " + resolution["rule"]
++    return reference, VOID, evidence
+   scope = response.get("scope")
+   required = ("repository", "namespace", "identifier", "previous", "new", "operation", "revision")
+   # Unknown observations do not demonstrate a receipt's wrong scope. Preserve
+@@ -1110,9 +1201,42 @@ def _unknown_transition(repository, namespace, parent, revision, declaration, di
+   return AssignmentTransition(**value).to_dict()
+ 
+ 
++def _snapshot_assignment_record(repository, namespace, base_sha, head_sha, declaration_reference,
++                                digest, version, before_state, after_state, graph_complete, relation):
++  """WO-M3Z D5: explicit marker record for an empty candidate range. Not a
++  transition. Per-identifier and count channels stay VOID (none becomes zero);
++  the observed per-identifier state of the namespace is in the run's history
++  section. Gate PASS is earned, not vacuous: the comparison ran, coverage is
++  COMPLETE, and no transition exists that could require authorization."""
++  value = {field.name: VOID for field in fields(AssignmentTransition)}
++  value.update(record_schema_version="1", repository=repository, namespace=namespace,
++    identifier=VOID, parent_commit=base_sha, transition_commit=head_sha,
++    assignment_declaration_reference=declaration_reference, declaration_digest=digest,
++    declaration_version=version, operation="SNAPSHOT", operation_status="ASSESSED",
++    authorization_reference=ABSENT, authorization_status=VOID, authorization_requirement=VOID,
++    coverage_status={"before": "COMPLETE" if before_state["identifiers_complete"] else "UNAVAILABLE",
++      "after": "COMPLETE" if after_state["identifiers_complete"] else "UNAVAILABLE",
++      "semantics": "COMPLETE" if after_state["semantics_complete"] else "UNAVAILABLE",
++      "history": "COMPLETE" if graph_complete else "PARTIAL",
++      "authorization": "NOT_CONFIGURED",
++      "references": "COMPLETE" if before_state["references_complete"] and
++        after_state["references_complete"] else "UNAVAILABLE"},
++    history_boundary="NOT_CONFIGURED",
++    gate_disposition="PASS", assessment_status="ASSESSED",
++    unresolved_fields=["empty candidate range (" + relation + "); comparison performed, no "
++      "transition exists to assess; SNAPSHOT marks the compared scope explicitly; "
++      "per-identifier and count fields are VOID, none becomes zero"],
++    assessor="agent_preflight.py/WO-M3", observation_date=VOID,
++    acquisition_method="LOCAL_GIT_COMPLETE_BLOBS_AND_PARENT_CHILD_DAG",
++    occurrence_accounting="RAW_DIFF_ASSIGNMENT_MATCHES",
++    evidence_references=[declaration_reference], candidate_pairings=[], merge_parents=[],
++    claims=[], exclusion_evidence=_unique_evidence(before_state["exclusions"] + after_state["exclusions"]))
++  return AssignmentTransition(**value).to_dict()
++
++
+ def _build_assignment_transition(acquisition, repository, declaration, declaration_reference,
+     digest, ns, identifier, parent, revision, merge_parents, before_state, after_state, states,
+-    history, history_boundary, diff, additions, removals, provider, carried):
++    history, history_boundary, diff, additions, removals, provider, carried, compared_paths):
+   before = before_state["assignments"].get(identifier, [])
+   after = after_state["assignments"].get(identifier, [])
+   before_complete, after_complete = before_state["identifiers_complete"], after_state["identifiers_complete"]
+@@ -1166,7 +1290,8 @@ def _build_assignment_transition(acquisition, repository, declaration, declarati
+   request = {"repository": repository, "namespace": ns["namespace"], "identifier": identifier,
+     "previous": _scoped_bindings(before, before_complete), "new": _scoped_bindings(after, after_complete),
+     "operation": operation, "revision": revision, "authorization_references": copy.deepcopy(carried)}
+-  auth_reference, auth_status, auth_evidence = _verify_authorization(provider, request, carried)
++  auth_reference, auth_status, auth_evidence = _verify_authorization(provider, request, carried,
++                                                                      acquisition.repo, compared_paths)
+   authorization = ns.get("authorization")
+   requirement = authorization.get(operation, VOID) if isinstance(authorization, dict) else VOID
+   unresolved = []
+@@ -1296,6 +1421,15 @@ def audit_assignments(repo, base, head="HEAD", declaration_path=None, repository
+   """
+   acquisition = _AssignmentGit(repo, evidence_overrides)
+   base_sha, head_sha = acquisition.resolve(base), acquisition.resolve(head)
++  # WO-M3Z D1: path sets of exactly the two compared trees, read once via
++  # _AssignmentGit.tree (recursive flattened paths). An unreadable tree
++  # contributes nothing; that case already cannot PASS (declaration/coverage
++  # gates), so the refusal degrades without extending it.
++  compared_paths = set()
++  for compared_revision in (base_sha, head_sha):
++    compared_tree = acquisition.tree(compared_revision)
++    if compared_tree:
++      compared_paths.update(compared_tree)
+   repository = repository if repository is not None else os.path.realpath(os.fspath(repo))
+   if not isinstance(repository, str) or not repository:
+     raise ValueError("repository must be an explicit identity string")
+@@ -1478,8 +1612,25 @@ def audit_assignments(repo, base, head="HEAD", declaration_path=None, repository
+           record = _build_assignment_transition(acquisition, repository, declaration, declaration_reference,
+             digest, ns, identifier, parent, revision, merge_parents, before_state, after_state, states,
+             history_maps[(name, identifier)][revision], result["history_boundary"], diff,
+-            additions, removals, authorization_provider, carried_cache[revision])
++            additions, removals, authorization_provider, carried_cache[revision], compared_paths)
+           result["records"].append(record)
++  if candidate_raw is not None and not candidates and configured:
++    # WO-M3Z D5: empty candidate range. Emit one explicit SNAPSHOT record per
++    # configured namespace rather than a zero-record vacuous PASS. Gate stays
++    # PASS: coverage is COMPLETE and nothing transitioned (VOID would claim the
++    # evidence is unknown, which it is not; HOLD would fire on every no-op
++    # re-audit, the constant-fire mode the suite's PASS fixtures guard against).
++    # A failed traversal (candidate_raw None) is unknown, not empty: no snapshot.
++    relation = ("head == base" if head_sha == base_sha else
++                "head not ahead of base; base..head empty")
++    for name in configured:
++      before_state = states.get((base_sha, name))
++      after_state = states.get((head_sha, name))
++      if before_state is None or after_state is None:
++        continue  # traversal incomplete; no state to snapshot, coverage already HOLDs the run
++      result["records"].append(_snapshot_assignment_record(
++        repository, name, base_sha, head_sha, declaration_reference, digest,
++        declaration["version"], before_state, after_state, graph_complete, relation))
+   for (name, identifier), histories in sorted(history_maps.items()):
+     if head_sha in histories:
+       result["history"].append(dict(namespace=name, identifier=identifier, **histories[head_sha]))
+diff --git a/tools/assignment_fixture_harness/wo_m3z_d1d5_probes.py b/tools/assignment_fixture_harness/wo_m3z_d1d5_probes.py
+new file mode 100644
+index 0000000..63eb487
+--- /dev/null
++++ b/tools/assignment_fixture_harness/wo_m3z_d1d5_probes.py
+@@ -0,0 +1,205 @@
++#!/usr/bin/env python3
++"""WO-M3Z D1/D5 fixture runner — added beside the frozen harness, edits nothing frozen.
++
++Runs audit/wo-m3/expectations_wo-m3z_d1d5.json (G1-F36..G1-F42) against a tool
++exporting audit_assignments. Fixture INPUTS are materialized by the frozen
++harness's own fixture_support.materialize with the frozen suite's catalogs;
++the frozen expectations bytes are sha256-verified before any catalog is read.
++
++Usage:
++  python3 wo_m3z_d1d5_probes.py --tool /abs/tools/agent_preflight.py \
++      --expectations /abs/audit/wo-m3/expectations.json \
++      --fixtures /abs/audit/wo-m3/expectations_wo-m3z_d1d5.json \
++      --output /abs/outdir
++
++Exit 0 = every assertion on every fixture passed. Exit 1 = at least one failed.
++Exit 2 = setup error (frozen bytes drifted, unreadable inputs); never a PASS.
++Python 3.8+, stdlib + local git only, read-only against the inputs.
++"""
++import argparse, copy, hashlib, importlib.util, json, os, sys
++from pathlib import Path
++
++sys.path.insert(0, str(Path(__file__).resolve().parent))
++from fixture_support import DECLARATION_PATH, TrustedAuthorization, digest, materialize, save
++
++FROZEN_EXPECTATIONS_SHA256 = '765944418c11b2578137a37b596bb4127d92e6cc9b6cdd618524e6222cce003d'
++
++
++class ProbeAuthorization(TrustedAuthorization):
++  """Frozen TrustedAuthorization with only the declared probe fields repointed.
++
++  The receipt is still provisioned outside the candidate Git tree; the probe
++  fields re-point the trust_root STRING (or decision/fields) the receipt
++  carries, which is exactly the WO-M3Y probe-3b/3c surface under test.
++  """
++  def __init__(self, suite, manifest, directory, probe):
++    super().__init__(suite, manifest, directory)
++    self.probe = probe
++    if self.receipt is not None:
++      if 'probe_trust_root' in probe:
++        self.receipt['trust_root'] = probe['probe_trust_root']
++      if 'probe_decision' in probe:
++        self.receipt['decision'] = probe['probe_decision']
++      for key in probe.get('probe_drop_receipt_fields', []):
++        self.receipt.pop(key, None)
++      save(self.path, {'outside_candidate_git': True, 'mode': self.mode, 'receipt': self.receipt,
++        'probe_applied': {k: v for k, v in probe.items() if k.startswith('probe_')},
++        'scope_policy': 'Exact repository/namespace/identifier/previous/new/operation/full revision; no wildcards'})
++
++
++def load_module(path):
++  spec = importlib.util.spec_from_file_location('wo_m3z_tool_under_test', str(Path(path).resolve()))
++  module = importlib.util.module_from_spec(spec)
++  spec.loader.exec_module(module)
++  if not callable(getattr(module, 'audit_assignments', None)):
++    raise RuntimeError('Selected tool has no callable audit_assignments API')
++  return module
++
++
++def check(results, name, ok, detail):
++  results.append({'check': name, 'pass': bool(ok), 'detail': detail})
++  return ok
++
++
++def run_fixture(module, suite, fixture, outdir):
++  fid = fixture['id']
++  directory = Path(outdir) / 'fixtures' / fid
++  manifest = materialize(suite, fixture, directory)
++  auth = manifest['input'].get('authorization')
++  probe = auth if isinstance(auth, dict) else {}
++  provider = None if probe.get('probe_provider_none') else ProbeAuthorization(suite, manifest, directory, probe)
++  kwargs = {'repo': manifest['repo'], 'base': manifest['base'], 'head': manifest['head'],
++    'declaration_path': DECLARATION_PATH, 'repository': manifest['repository'],
++    'authorization_provider': provider,
++    'evidence_overrides': copy.deepcopy(manifest['evidence_overrides']),
++    'rename_threshold': manifest['discovery']['rename_threshold']}
++  save(Path(outdir) / 'observations' / fid / 'invocation.json',
++       {k: (v if k != 'authorization_provider' else ('None' if v is None else 'ProbeAuthorization'))
++        for k, v in kwargs.items()})
++  raw = module.audit_assignments(**kwargs)
++  raw = json.loads(json.dumps(raw, ensure_ascii=False, allow_nan=False))
++  save(Path(outdir) / 'observations' / fid / 'raw-observation.json', raw)
++  save(Path(outdir) / 'observations' / fid / 'authorization-requests.json',
++       provider.calls if provider is not None else [])
++  return manifest, raw
++
++
++def assert_fixture(results, fixture, raw):
++  fid, exp = fixture['id'], fixture['expected']
++  records = raw.get('records', [])
++  check(results, fid + ': record count', len(records) == exp.get('records', 1),
++        'records=%d expected=%d' % (len(records), exp.get('records', 1)))
++  if not records:
++    check(results, fid + ': record present', False, 'no records emitted')
++    return
++  rec = records[0]
++  evidence = rec.get('authorization_evidence') or {}
++  check(results, fid + ': operation', rec.get('operation') == exp['operation'],
++        'operation=%r expected=%r' % (rec.get('operation'), exp['operation']))
++  if 'identifier' in exp:
++    check(results, fid + ': identifier', rec.get('identifier') == exp['identifier'],
++          'identifier=%r' % rec.get('identifier'))
++  if exp.get('counts_void'):
++    check(results, fid + ': counts VOID, none becomes zero',
++          rec.get('counts_before') == 'VOID' and rec.get('counts_after') == 'VOID' and
++          rec.get('signed_difference') == 'VOID',
++          'counts_before=%r counts_after=%r signed=%r' % (rec.get('counts_before'),
++            rec.get('counts_after'), rec.get('signed_difference')))
++  auth = exp.get('authorization', {})
++  if 'status' in auth:
++    check(results, fid + ': authorization status', rec.get('authorization_status') == auth['status'],
++          'status=%r expected=%r' % (rec.get('authorization_status'), auth['status']))
++  if 'reference' in auth:
++    check(results, fid + ': authorization reference', rec.get('authorization_reference') == auth['reference'],
++          'reference=%r' % rec.get('authorization_reference'))
++  resolution = auth.get('resolution')
++  if resolution is not None:
++    res = evidence.get('trust_root_resolution')
++    check(results, fid + ': resolution evidence emitted', isinstance(res, dict),
++          'trust_root_resolution=%r' % (res,))
++    if isinstance(res, dict):
++      check(results, fid + ': resolution verdict',
++            res.get('inside_compared_trees') == resolution['inside_compared_trees'],
++            'inside_compared_trees=%r expected=%r' % (res.get('inside_compared_trees'),
++              resolution['inside_compared_trees']))
++      check(results, fid + ': resolution rule',
++            resolution['rule_contains'] in res.get('rule', ''),
++            'rule=%r wants %r' % (res.get('rule'), resolution['rule_contains']))
++  if auth.get('status') == 'VOID' and resolution is None and fid == 'G1-F38':
++    check(results, fid + ': 3c shape unchanged (no D1 evidence, missing fields read VOID, APPROVED unrecognized)',
++          'trust_root_resolution' not in evidence and evidence.get('integrity') == 'VOID' and
++          evidence.get('validity') == 'VOID' and evidence.get('decision') == 'APPROVED',
++          'evidence keys=%s integrity=%r validity=%r decision=%r' % (
++            sorted(evidence), evidence.get('integrity'), evidence.get('validity'), evidence.get('decision')))
++  gate = exp.get('gate', {})
++  if 'record' in gate:
++    check(results, fid + ': record gate', rec.get('gate_disposition') == gate['record'],
++          'record gate=%r expected=%r' % (rec.get('gate_disposition'), gate['record']))
++  if 'top' in gate:
++    check(results, fid + ': top gate', raw.get('gate_disposition') == gate['top'],
++          'top gate=%r expected=%r' % (raw.get('gate_disposition'), gate['top']))
++  assessment = exp.get('assessment', {})
++  if 'record' in assessment:
++    check(results, fid + ': record assessment', rec.get('assessment_status') == assessment['record'],
++          'record assessment=%r' % rec.get('assessment_status'))
++  if 'top' in assessment:
++    check(results, fid + ': top assessment', raw.get('assessment_status') == assessment['top'],
++          'top assessment=%r' % raw.get('assessment_status'))
++  check(results, fid + ': configured', raw.get('configuration_status') == 'CONFIGURED',
++        'configuration_status=%r' % raw.get('configuration_status'))
++  if exp.get('operation') == 'SNAPSHOT':
++    note = (rec.get('unresolved_fields') or [''])[0]
++    check(results, fid + ': empty-range marker text', 'empty candidate range' in note,
++          'unresolved_fields[0]=%r' % note)
++
++
++def main():
++  parser = argparse.ArgumentParser(description=__doc__)
++  parser.add_argument('--tool', required=True)
++  parser.add_argument('--expectations', required=True, help='FROZEN expectations.json (bytes verified)')
++  parser.add_argument('--fixtures', required=True, help='WO-M3Z added fixtures JSON')
++  parser.add_argument('--output', required=True)
++  args = parser.parse_args()
++  frozen_bytes = Path(args.expectations).read_bytes()
++  if digest(frozen_bytes) != FROZEN_EXPECTATIONS_SHA256:
++    print('FROZEN EXPECTATIONS DRIFTED: sha256 %s != pinned %s; refusing to run' % (
++      digest(frozen_bytes), FROZEN_EXPECTATIONS_SHA256), file=sys.stderr)
++    return 2
++  suite = json.loads(frozen_bytes.decode('utf-8'))
++  added = json.loads(Path(args.fixtures).read_text(encoding='utf-8'))
++  module = load_module(args.tool)
++  outdir = Path(args.output).resolve()
++  index = 1
++  while True:
++    run = outdir / ('run-%04d' % index)
++    try:
++      run.mkdir(parents=True)
++      break
++    except FileExistsError:
++      index += 1
++  results = []
++  manifests = {}
++  for fixture in added['fixtures']:
++    manifest, raw = run_fixture(module, suite, fixture, run)
++    manifests[fixture['id']] = {'base': manifest['base'], 'head': manifest['head'],
++                                'repository': manifest['repository']}
++    assert_fixture(results, fixture, raw)
++  passed = sum(1 for r in results if r['pass'])
++  failed = [r for r in results if not r['pass']]
++  report = {'suite': added['suite'], 'order': added['order'],
++    'tool': str(Path(args.tool).resolve()), 'tool_sha256': digest(Path(args.tool).read_bytes()),
++    'frozen_expectations_sha256': digest(frozen_bytes),
++    'added_fixtures_sha256': digest(Path(args.fixtures).read_bytes()),
++    'manifests': manifests, 'checks_passed': passed, 'checks_failed': len(failed),
++    'checks': results,
++    'verdict': 'PASS' if not failed else 'FAIL'}
++  save(run / 'wo-m3z-probe-results.json', report)
++  for r in results:
++    print('%s %s — %s' % ('PASS' if r['pass'] else 'FAIL', r['check'], r['detail']))
++  print('WO-M3Z D1/D5 fixtures: %d/%d checks passed; verdict %s' % (
++    passed, len(results), report['verdict']))
++  return 0 if not failed else 1
++
++
++if __name__ == '__main__':
++  sys.exit(main())
