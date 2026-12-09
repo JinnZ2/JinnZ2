@@ -107,3 +107,24 @@ the wiring (edges, faces), which the points do not carry
   not by error; none was run.
 - Runner identities self-reported; G11 does not apply (no rule change).
 ```
+
+## Split cases: does each checker do what it declares? (2026-12-09)
+
+Prediction written from the definition table above and committed before any run
+(`crossrun/SPLIT_PREDICTION.txt`, sha256 16e2ab2f...0c71, first committed a5bf531, kept on
+branch claude/archive/wo-shape-split-prediction; re-committed with trailers before this run was filed). Cases in `crossrun/split_cases.json`,
+results in `crossrun/split_results.jsonl`, same harness, each checker's defaults, every case claims "same".
+
+| case | Claude | GPT | Indus | Kimi | Grok | GLM | Perplexity |
+|---|---|---|---|---|---|---|---|
+| S1 triangle vs same with one point doubled | FAIL | NE | FAIL | FAIL | FAIL | PASS | NE |
+| S2 triangle vs triangle x2 | PASS | PASS | FAIL | PASS | PASS | FAIL | PASS |
+| S3 2D triangle vs same triangle in 3D | PASS | PASS | PASS | NE | PASS | PASS | NE |
+| S4 scalene tetrahedron vs its mirror | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
+
+```text
+result   28 of 28 verdicts match the prediction: every checker behaves as its return declares on these four splits.
+note     Perplexity alone reports the mirror relation with the verdict (S4: MIRROR_ONLY); the others read same silently.
+         GLM's S2 reason names the scale factor (k = 2) while reading different.
+scope    one case per split, constructed here; a match shows declaration and code agree on these inputs, nothing wider.
+```
