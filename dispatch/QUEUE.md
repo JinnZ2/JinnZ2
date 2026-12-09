@@ -447,3 +447,4 @@ CLAUDE RESUME, date/time CST
 - 2026-12-08 WO-SCITE2 b1 (GPT): filed; 36 V / 2 C / 22 U; S050+S059 landed Simulators #384; scite quota out to 2027-01-08
 - 2026-12-08 WO-SCITE3-PREP (Kimi, no scite) and WO-SCITE3 (GPT, scite, from 2027-01-08) written; prep_queue.tsv ranks S061-S505
 - 2026-12-08 WO-SCITE3 prep split across Kimi / Indus (NAME_YEAR halves), Manus (arXiv), Perplexity cross-check (36 rows, rank%10==7); weekly workflow audit 2026-12-08 (Perplexity) filed, 12 actions open
+- 2026-12-08 WO-SCITE3-PREP returns filed: Indus 95/95 (84 R, 6 MISMATCH incl. 5 in Rosetta entries.lid.jsonl:180-185, 3 AMB, 2 NF); Manus 176/176 (174 R, 2 MISMATCH). Kimi and Perplexity pending.
