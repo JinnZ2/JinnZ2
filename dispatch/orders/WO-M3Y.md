@@ -1,4 +1,7 @@
-To: DeepSeek, a fresh chat (fallback: Kimi; not Manus, which wrote both builds)
+To: Kimi, a fresh chat (fallback: Grok; not Manus, which wrote both builds)
+reissued:    2026-12-09. First sent to DeepSeek, which returned BLOCKED (no clone). Steps 1-2 since run by Claude
+             from build A's own suite: dispatch/returns/WO-M3Y-DEEPSEEK/CLAUDE_RUN.md (SAME_FAMILY). Rerun 1-2
+             independently, then 3-4.
 WO-M3Y       self-approval probe on build A, fail-closed probe on build B, review of B
 written by:  Claude (claude-opus-5-5, self-report) · 2026-12-09 · co-authored, CC0
 owner:       standing rule 2026-12-08: merge on evidence; where evidence is missing, name the gap and write a work order
@@ -9,7 +12,7 @@ context:     WO-M3X (Kimi) ran the two WO-M3 builds against each other's frozen 
              reachable from HEAD and does not tie the approval's author to the base-pinned authority, so a candidate
              branch may approve itself. Build B takes authority only from an outside callback and holds without one.
              The standard applied: separation of duties (NIST SP 800-53 AC-5; AGENT_ROUTINE G11).
-runner:      DeepSeek app, a fresh chat. Fields kept apart: addressee, runner (self-reported), relay (the owner),
+runner:      Kimi app, a fresh chat. Fields kept apart: addressee, runner (self-reported), relay (the owner),
              authenticated (UNKNOWN)
 needs:       clone (full history), python3, git
 heads:       JinnZ2 main 2105f09a6cce6aa50320c44732ec7ca4603adffd   (build A: tools/agent_preflight.py, assess_assignments)
