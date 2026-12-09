@@ -5,7 +5,7 @@ and Kimi. Coverage checked mechanically: 36 of 36 assigned rows, runner field ma
 Blindness is self-declared by the order; not verifiable here.
 
 ## Agreement with runners (state and DOI, compared mechanically)
-- Indus rows: 9 of 9 agree. Manus rows: 19 of 19 agree (incl. the S415 MISMATCH).
+- Indus rows: 10 of 10 agree. Manus rows: 18 of 18 agree (incl. the S415 MISMATCH). (Corrected same night: first filing said 9 and 19; per-runner tally miscounted, total 28 unchanged.)
 - Kimi rows (8): Kimi's return not yet filed; compare on arrival.
 28 of 28 comparable rows agree. No disagreement to adjudicate.
 
