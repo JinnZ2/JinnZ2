@@ -88,7 +88,7 @@ Indus's three needs, for the owner:
 ## Open
 
 - DeepSeek B, Sakana D.
-- Owner: Indus's three needs; Muse's F5 addition; H1-H3 still open.
+- Owner: Indus's three needs; H1-H3 still open. Muse's F5 addition: owner yes 2026-12-08 18:52, in AGENT_ROUTINE F5.
 - G10 check in `tools/agent_preflight.py` (report only, exit code unchanged).
 
 ## Batch 2 (2026-12-08)

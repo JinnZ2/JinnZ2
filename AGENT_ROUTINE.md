@@ -250,10 +250,23 @@ F4 CI red or unavailable
 F5 two agents' returns disagree
    -> both kept, the disagreement named (OBSERVED / DERIVED), the next test written as a
       work order; no agent picks a winner by its own vote
+   -> STOP MERGING (Muse's Two-Empty-Pass rule, owner yes 2026-12-08 18:52) when all hold:
+      same claim verbatim on both sides (same source, version, locator); two consecutive
+      passes add zero new [C]/[R] evidence; at least one blind pass; owner asked once,
+      only once, for the deciding piece. Then both stay standing, named; reopen only with
+      a new evidence item, not a new argument. Log per disagreement: id + verbatim claim,
+      pass number + evidence delta + blind flag, owner asks + what was asked, reopen line.
+   -> the stop is a marker that the TEST is wrong, not that the matter is settled: evidence
+      on both sides means something is missing from how it is tested or evaluated. Next
+      work order examines the method (what are we doing that produces this split), not
+      more passes. Known hole (Muse): a frame mismatch (one word, two meanings) never
+      reaches zero delta; name it as the disagreement instead of counting more evidence.
 F6 relay damage (missing part, transcription route)
    -> mark the item with its route and what is missing; ask the source again when it is
       back; never reconstruct the missing part
 ```
+
+Dated note, 2026-12-08 (owner approval, G9, voice 18:52 CST), F5 stop rule: "I agree with Muse ... If there's still disagreements, adding more disagreements ... is not the correct way. We obviously are doing something wrong in how we're testing or how we're evaluating ... The evidence is on both sides, and there is something that is missing." Source: dispatch/returns/WO-NEXT/WO-NEXT_Muse_E.txt.
 
 Dated note, 2026-12-08 (owner approval, G9, voice 13:53 CST): "how do they handle information, knowing that information is going to be coming from other agents, that they are aware of other agents' capabilities, their limitations, their constraints, including my own ... What happens if this? Then this ... with a fallback ... set this up in an engineering way." The register, U1-U5 and H1-H6 / F1-F6 are that request, with the owner's follow-up at 13:53: "as agents are able to grow ... there needs to be a way to update their protocols according to their abilities if they're upgraded or downgraded." The register rows are the owner's observations on 2026-12-08 and go stale; correct them by PR.
 
