@@ -1,0 +1,104 @@
+{
+  "schema": "study-aperture/2",
+  "title": "OpenAI: Superpolynomial graph diameter of simple polytopes (openai/math, 24 Nov 2026)",
+  "pub_type": "EMPIRICAL",
+  "citation": "UNDECLARED",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://github.com/openai/math (git clone at 231fff3d; CONTENTS.md line 9258)",
+      "depth": "FULL_TEXT",
+      "detail": "CONTENTS.md entry and README read in full from a git clone; paper.pdf not read"
+    },
+    {
+      "id": "S2",
+      "location": "https://github.com/openai/math/blob/main/README.md",
+      "depth": "FULL_TEXT",
+      "detail": "README read in full from git clone at 231fff3d"
+    },
+    {
+      "id": "S3",
+      "location": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/Hirsch.json",
+      "depth": "FULL_TEXT",
+      "detail": "artifact JSON read in full; Lean not built here"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "We disprove the polynomial Hirsch conjecture.",
+      "evidence_location": "CONTENTS.md:9258, sentence 1",
+      "support": "UNDETERMINED",
+      "label": "OBSERVED",
+      "source": "https://github.com/openai/math (git clone at 231fff3d; CONTENTS.md line 9258)",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "FULL_TEXT"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "This repository contains mathematical manuscripts and supporting proof artifacts produced by an unnamed internal OpenAI model.",
+      "evidence_location": "README.md:3",
+      "support": "UNDETERMINED",
+      "label": "OBSERVED",
+      "source": "https://github.com/openai/math/blob/main/README.md",
+      "rests_on": [
+        {
+          "source": "S2",
+          "depth": "FULL_TEXT"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Some of the unformalized results could have issues.",
+      "evidence_location": "README.md:9",
+      "support": "UNDETERMINED",
+      "label": "OBSERVED",
+      "source": "https://github.com/openai/math/blob/main/README.md",
+      "rests_on": [
+        {
+          "source": "S2",
+          "depth": "FULL_TEXT"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "In our view, these manuscripts are best understood as a form of raw research data, rather than polished academic papers.",
+      "evidence_location": "README.md:12",
+      "support": "UNDETERMINED",
+      "label": "OBSERVED",
+      "source": "https://github.com/openai/math/blob/main/README.md",
+      "rests_on": [
+        {
+          "source": "S2",
+          "depth": "FULL_TEXT"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "We defer to the math community completely on matters of credit, precedence, and concurrent work.",
+      "evidence_location": "README.md:12",
+      "support": "UNDETERMINED",
+      "label": "OBSERVED",
+      "source": "https://github.com/openai/math/blob/main/README.md",
+      "rests_on": [
+        {
+          "source": "S2",
+          "depth": "FULL_TEXT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}
