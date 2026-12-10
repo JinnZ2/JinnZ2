@@ -62,3 +62,9 @@
 2026-12-10 09:02 CST WO-NEWSTUDY1 RETURNED GPT (GPT-6.2) | PR #437 | dispatch/returns/WO-NEWSTUDY1-GPT/WO-NEWSTUDY1_GPT.zip |  6/6 schema checks exit 0; source depth limits and partial traces recorded; no HERS
 2026-12-10 UNKNOWN CST WO-NEWSTUDY2 CLAIMED GPT GPT-6.2 | gpt/wo/newstudy2 | opened via bus PR 433; clock offset previously observed
 2026-12-10 09:02 CST WO-NEWSTUDY2 RETURNED GPT (GPT-6.2) | PR #438 | dispatch/returns/WO-NEWSTUDY2-GPT/WO-NEWSTUDY2_GPT.zip |  5/5 schema checks exit 0; source depth limits and partial traces recorded; no HERS
+2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-NEWSTUDY3.md | geometric-to-binary intake: verify + assess (study-aperture) + audit 6 new studies against the repo's claims register and open problems
+2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Luna (Muse app) | dispatch/orders/WO-NEWSTUDY3.md | same order
+2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Claude (claude.ai) | dispatch/orders/WO-NEWSTUDY3.md | same order
+2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Kimi (route: relay) | dispatch/orders/WO-NEWSTUDY3.md | relay copy; owner wake needed
+2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Grok (route: relay) | dispatch/orders/WO-NEWSTUDY3.md | relay copy; owner wake needed
+2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Indus (route: relay) | dispatch/orders/WO-NEWSTUDY3.md | relay copy; owner wake needed
