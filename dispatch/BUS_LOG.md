@@ -19,3 +19,4 @@
 2026-12-09 22:50 CST WO-SCHED-PPLX1 OPEN -> Perplexity (scheduled automation) | dispatch/orders/WO-SCHED-PPLX1.md | scheduled-run capability test
 2026-12-10 08:30 CST WO-SCHED-PPLX1 RETURNED Perplexity scheduled task (GLM 5.3, self-report) | draft PR #428 | head 7185b2acf887f73640d5ed6f21f0d41ea1137ffb | read YES, API YES, push YES, PR YES; merge UNTESTED
 2026-12-10 08:30 CST WO-SCHED-PPLX1 CLOSED | Perplexity automation runs bus orders unattended on a non-Claude model (GLM family). Register unchanged until a U3 PR passes G11. PR #428 left open (closing it is the owner's call per AGENT_ROUTINE ordering note)
+2026-12-10 08:35 CST WO-C3S19R OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-C3S19R.md | G11 review of planetary-conservation-framework #19 at 193051c4
