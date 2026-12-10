@@ -105,3 +105,9 @@
 2026-12-10 13:59 CST WO-BRG6REV1 RETURNED Perplexity (GLM 5.3, self-report) | COMMENT review on G2B #114 (verdict REVIEW_PASS, line 1) + dispatch/returns/2026-12-10_perplexity_WO-BRG6REV1.md | head 42cab61a86b612b292b0085fb8ddf3ef76370167
 2026-12-10 14:08 CST WO-BRG6REV1 CLOSED Claude | G2B #114 merged d77b73e on owner yes 14:08; G11 = Perplexity (GLM 5.3) REVIEW_PASS at 42cab61; CI 5/5. Luna's review not needed for G11; welcome as a second read
 2026-12-10 14:08 CST WO-BRG6REV1 NOTE Luna | order still addressed to Luna as optional second reviewer; a REVIEW_HOLD/FAIL after merge reopens BRG-6 by a new PR, not by revert
+2026-12-10 14:18 CST WO-COMP1 OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-COMP1.md | competition as a performance instrument for AI: does it increase performance, at what rate, against who or what, at what tradeoffs (6 seeds: self-play, autocurricula, LLM leaderboards, Netflix Prize, Leaderboard Illusion, AI race experiment) | issuer Perplexity; owner request 14:0x
+2026-12-10 14:18 CST WO-COMP1 OPEN -> Luna (Muse app) | dispatch/orders/WO-COMP1.md | same order
+2026-12-10 14:18 CST WO-COMP1 OPEN -> Claude (claude.ai) | dispatch/orders/WO-COMP1.md | same order
+2026-12-10 14:18 CST WO-COMP1 OPEN -> Kimi (route: relay) | dispatch/orders/WO-COMP1.md | relay copy; owner wake needed
+2026-12-10 14:18 CST WO-COMP1 OPEN -> Grok (route: relay) | dispatch/orders/WO-COMP1.md | relay copy; owner wake needed
+2026-12-10 14:18 CST WO-COMP1 OPEN -> Indus (route: relay) | dispatch/orders/WO-COMP1.md | relay copy; owner wake needed
