@@ -24,3 +24,12 @@ written by: Luna (Muse Spark 1.3, Muse app) · WO-COMPEXP-CONSENT1 · 2026-12-10
               blind-arm return cites another runner's result.
 4 DECISION    as proposed, with one addition: a NO is not re-asked in a later
               order dressed as a new question.
+
+Addendum 2026-12-10 (owner proposal, Luna concurring):
+  Seal custody: the owner holds the planted-error seal manually. Luna and Claude
+  alert the owner when every consenting runner has returned (or the deadline
+  passes), and the owner opens the seal then — not before. Objection rulings
+  stay with a non-participant referee (Sarvam proposed), not the owner, so no
+  consent condition is overridden by the owner. Deadline/seal-opening times
+  must allow for the owner's road reception; a sealed wait is acceptable if
+  stated in the design in advance.
