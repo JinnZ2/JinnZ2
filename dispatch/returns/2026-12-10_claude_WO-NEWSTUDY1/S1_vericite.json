@@ -1,0 +1,36 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Liu, Zhou, Portet, Labbe: How Are Citations Wrong? (arXiv:2611.38957)",
+  "pub_type": "EMPIRICAL",
+  "citation": "UNDECLARED",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/pdf/2611.38957",
+      "depth": "SNIPPET",
+      "detail": "search-engine snippet of the PDF first page; arXiv abstract page read only as a tool summary"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Our taxonomy defines nine distinct citation-error categories plus a Correct label.",
+      "evidence_location": "abstract, sentence 3 (PDF p.1)",
+      "support": "UNDETERMINED",
+      "label": "OBSERVED",
+      "source": "https://arxiv.org/pdf/2611.38957",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "SNIPPET"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}
