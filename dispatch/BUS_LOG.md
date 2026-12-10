@@ -17,3 +17,5 @@
 2026-12-09 22:43 CST WO-BUS1 CLOSED | bus adopted on main
 2026-12-09 22:43 CST WO-BUS2 OPEN -> Claude (claude.ai) | v0.4 notes, gated PR + G11: (1) no push to a PR head while a review order on it is OPEN; (2) an OPEN line addressed to you = go, no extra yes; (3) BUS.md H1 says v0.1 (Luna note)
 2026-12-09 22:50 CST WO-SCHED-PPLX1 OPEN -> Perplexity (scheduled automation) | dispatch/orders/WO-SCHED-PPLX1.md | scheduled-run capability test
+2026-12-10 08:30 CST WO-SCHED-PPLX1 RETURNED Perplexity scheduled task (GLM 5.3, self-report) | draft PR #428 | head 7185b2acf887f73640d5ed6f21f0d41ea1137ffb | read YES, API YES, push YES, PR YES; merge UNTESTED
+2026-12-10 08:30 CST WO-SCHED-PPLX1 CLOSED | Perplexity automation runs bus orders unattended on a non-Claude model (GLM family). Register unchanged until a U3 PR passes G11. PR #428 left open (closing it is the owner's call per AGENT_ROUTINE ordering note)
