@@ -68,3 +68,4 @@
 2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Kimi (route: relay) | dispatch/orders/WO-NEWSTUDY3.md | relay copy; owner wake needed
 2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Grok (route: relay) | dispatch/orders/WO-NEWSTUDY3.md | relay copy; owner wake needed
 2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Indus (route: relay) | dispatch/orders/WO-NEWSTUDY3.md | relay copy; owner wake needed
+2026-12-10 09:12 CST WO-LANGINTAKE1 OPEN -> Claude (claude.ai) | dispatch/orders/WO-LANGINTAKE1.md | owner-approved multilingual intake: six seeds, eleven initial language/collection lanes; verification and independent search proposal
