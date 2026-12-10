@@ -1,0 +1,42 @@
+{
+ "ids": [
+  "AIS_001",
+  "AIS_002",
+  "AIS_003",
+  "AIS_004"
+ ],
+ "rates": [
+  "MISSING"
+ ],
+ "bounds": [
+  "instance,per_session,outbound_words",
+  "instance,one_session,labels",
+  "instance,error_log,derived_vs_primary",
+  "instance,calibration_log,thresholds"
+ ],
+ "cond": [
+  "readings_logged_before_correction",
+  "label_named_at_firing",
+  "derived_has_two_parents",
+  "same_log_replayed_twice",
+  "constants_fixed_2_6_3_4"
+ ],
+ "rel": [],
+ "fail": [
+  "firing_readings_agree_le_random_draw",
+  "post_label_correct_rate_le_pre_rate",
+  "every_derived_flag_also_a_parent_flag",
+  "false_rate_computed_ge_fixed_threshold_2"
+ ],
+ "meas": [
+  "word_choice_reading",
+  "later_correction_score",
+  "was_reading_correct_pre",
+  "was_reading_correct_post",
+  "primaries_fired",
+  "derived_fired",
+  "derived_only_count",
+  "false_reading_rate_computed",
+  "false_reading_rate_fixed_2"
+ ]
+}
