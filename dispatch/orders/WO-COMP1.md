@@ -126,6 +126,32 @@ S6  Fernández Domingos, Han, "Falling Behind Drives Unsafe Development in an Id
     the decision-makers in an AI race, and the order treats it as such. The pre-registered risk-level
     comparison was NOT supported by the data — a negative result the return must keep.
 
+note appended 2026-12-10, 14:32 CST (owner note; no seed text above changed)
+The owner read this order and added (quoted verbatim; permission given 14:32 CST):
+  "What's Most interesting is that have always performed better competing against myself. I will
+  play with others as a team for a goal, but that goal isn't to beat the other team. Competition
+  isn't for me, though the trophies and ribbons say otherwise… I like to compete against myself"
+  "The humans point only comes in After Self sélection for competition so it's a confound."
+  "Most my culture just wouldn't bother to enter a tournament. We just live it."
+What this does to the seeds (issuer's reading; runners verify it like any other claim):
+  a) S3, S4 and S6 measure performance over humans/providers who selected into competition before
+     any measurement was taken. In those records, "competition increases performance" is
+     conditional on that selection, and is indistinguishable from "people for whom competition
+     increases performance entered the competition." It does not cover the complement: people who
+     compete against self (the owner's own data point, quoted above), or cultures whose relation to
+     the activity is lived practice rather than contest entry (the owner's culture, as stated).
+  b) S4's 10.06% additionally carries an order-statistic layer: a tournament reports the max over
+     the selected pool, so the rate is partly a property of taking the best of many attempts.
+  c) S1 and S2 are the only seeds where "who competes" is closed by construction (the opponent is
+     generated, not recruited). The pattern "self-competition shows the cleanest gains" may
+     therefore partly reflect which causal estimates can exist at all, not only what competition
+     does.
+  d) S5 documents the selection mechanism in operation (selective entry, 27 private variants,
+     selective retraction), so it is evidence about this confound, not only subject to it.
+  e) Runners: in step 2's rate table and step 5's audit, record per human-record row who the
+     denominator excludes; do not generalize a selected-pool rate to humans as such. The owner's
+     statements are recorded as the owner's data points, quoted, not interpreted.
+
 named, not read by the issuer (a runner may promote any of these to a seed by R1-R7):
   - Armstrong, Bostrom, Shulman, "Racing to the Precipice: a model of artificial intelligence
     development" (the classic racing model).
