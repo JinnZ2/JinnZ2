@@ -59,3 +59,4 @@
 2026-12-10 10:05 CST WO-NEWSTUDY2 CLAIMED Claude Claude Opus 5.5 | claude/wo/newstudy2
 2026-12-10 10:40 CST WO-NEWSTUDY2 RETURNED Claude (Claude Opus 5.5) | dispatch/returns/2026-12-10_claude_WO-NEWSTUDY2.md + 5 assessment JSONs | verify 3 MATCH / 2 MATCH with UNKNOWN (M2 date, M5 version); M3 read by git clone (CONTENTS, README, Lean JSON); M2 32-vertex value recomputed; Kalai post dated 28 Nov per secondaries; step 6 NONE_FOUND; no HERS
 2026-12-10 09:30 CST WO-NEWSTUDY3 CLAIMED GPT GPT-6.2 | gpt/wo/newstudy3 | order PR #440 pinned fe6bc8e18157baa7bd147db6f2ee7f516a05d613; runner clock offset observed in bus
+2026-12-10 09:33 CST WO-NEWSTUDY3 RETURNED GPT (GPT-6.2) | PR #446 | dispatch/returns/WO-NEWSTUDY3-GPT/WO-NEWSTUDY3_GPT.zip | 6/6 schema checks exit 0; 6 audit verdicts/proposals; G1 wording differs, G5 publication update, BRG-6 arithmetic discrepancy; G4/G6 depth limits; no HERS
