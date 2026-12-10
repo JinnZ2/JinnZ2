@@ -1,0 +1,46 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Superpolynomial graph diameter of simple polytopes (OpenAI math repository preprint, 24 Nov 2026)",
+  "pub_type": "THEORETICAL",
+  "citation": "github.com/openai/math, preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "SRC2",
+      "location": "https://raw.githubusercontent.com/openai/math/main/lean/ComparatorChallenges/Hirsch.json",
+      "depth": "FULL_TEXT",
+      "detail": "Lean artifact JSON read in full (10 lines)"
+    },
+    {
+      "id": "SRC1",
+      "location": "https://raw.githubusercontent.com/openai/math/main/CONTENTS.md (+ README.md)",
+      "depth": "FULL_TEXT",
+      "detail": "sections read: CONTENTS.md entry 380 only; README.md in full"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "We disprove the polynomial Hirsch conjecture. For every sufficiently large n, we construct a bounded simple rational polytope with exactly n facets whose graph diameter grows faster than every fixed power of n.",
+      "evidence_location": "CONTENTS.md entry 380, verbatim quote; math n flattened",
+      "support": "UNDETERMINED"
+    },
+    {
+      "id": "C2",
+      "text": "This repository contains mathematical manuscripts and supporting proof artifacts produced by an unnamed internal OpenAI model",
+      "evidence_location": "README.md, verbatim quote (repository's own caveat)",
+      "support": "UNDETERMINED"
+    },
+    {
+      "id": "C3",
+      "text": "In our view, these manuscripts are best understood as a form of raw research data, rather than polished academic papers. We defer to the math community completely on matters of credit, precedence, and concurrent work.",
+      "evidence_location": "README.md, verbatim quote (repository's own caveat)",
+      "support": "UNDETERMINED"
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

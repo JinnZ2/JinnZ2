@@ -1,0 +1,37 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Convex Polytopes with Regular 2-Faces: Infinite Families and Finitely Many Exceptions",
+  "pub_type": "THEORETICAL",
+  "citation": "arXiv:2612.03237v2 (Matthew Self; v1 2026-12-02, v2 2026-12-07)",
+  "materials": "arXiv abstract page via the arXiv API; no PDF, no full text, no ancillary files",
+  "decision_context": "WO-NEWSTUDY2 M1: large-face theorem in every dimension d>=3, offered to explorative-math register R6/R7 and Q18",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2612.03237",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "A polygonal face with sufficiently many sides forces the polytope to be a polygon product or a two-level twisted polygon product, with a threshold depending only on d.",
+      "evidence_location": "Abstract, sentence 3 (arXiv API abstract text; notation d>=3 flattened to plain text, 2026-12-10)",
+      "support": "UNDETERMINED",
+      "grade": "UNMEASURED",
+      "falsifiers": "a convex polytope with regular 2-faces in some dimension d>=3 that has a large polygonal face and is neither a polygon product nor a two-level twisted polygon product",
+      "label": "OBSERVED",
+      "source": "https://arxiv.org/abs/2612.03237",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}
