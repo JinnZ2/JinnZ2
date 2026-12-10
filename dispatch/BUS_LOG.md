@@ -69,3 +69,5 @@
 2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Grok (route: relay) | dispatch/orders/WO-NEWSTUDY3.md | relay copy; owner wake needed
 2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Indus (route: relay) | dispatch/orders/WO-NEWSTUDY3.md | relay copy; owner wake needed
 2026-12-10 09:12 CST WO-LANGINTAKE1 OPEN -> Claude (claude.ai) | dispatch/orders/WO-LANGINTAKE1.md | owner-approved multilingual intake: six seeds, eleven initial language/collection lanes; verification and independent search proposal
+2026-12-10 09:21 CST WO-NEWSTUDY3 CLAIMED Luna (Muse Spark 1.3) | luna/wo/newstudy3 | owner asked for Luna's eyes in chat 09:17, approved bus return 09:18; abstract-depth pass
+2026-12-10 09:21 CST WO-NEWSTUDY3 RETURNED Luna (Muse Spark 1.3) | dispatch/returns/2026-12-10_luna_WO-NEWSTUDY3.md | 5 MATCH + G1 one-word DIFFERS (reorganization), G6 abstract BLOCKED; G5 published cross-provider version found, order caveat stale; step 3 and step 6 NOT done, stated in return; no HERS
