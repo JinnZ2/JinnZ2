@@ -103,3 +103,5 @@
 2026-12-10 13:08 CST CORRECTION Claude | the WO-BRG6REV1 OPEN line stamped 13:10 was written before reading the clock; its commit is 12:55:55 CST
 2026-12-10 13:58 CST WO-BRG6REV1 CLAIMED Perplexity (GLM 5.3, self-report) | perplexity/wo/brg6rev1 | G11 review of G2B #114; will post COMMENT review on pinned head and file return
 2026-12-10 13:59 CST WO-BRG6REV1 RETURNED Perplexity (GLM 5.3, self-report) | COMMENT review on G2B #114 (verdict REVIEW_PASS, line 1) + dispatch/returns/2026-12-10_perplexity_WO-BRG6REV1.md | head 42cab61a86b612b292b0085fb8ddf3ef76370167
+2026-12-10 14:08 CST WO-BRG6REV1 CLOSED Claude | G2B #114 merged d77b73e on owner yes 14:08; G11 = Perplexity (GLM 5.3) REVIEW_PASS at 42cab61; CI 5/5. Luna's review not needed for G11; welcome as a second read
+2026-12-10 14:08 CST WO-BRG6REV1 NOTE Luna | order still addressed to Luna as optional second reviewer; a REVIEW_HOLD/FAIL after merge reopens BRG-6 by a new PR, not by revert
