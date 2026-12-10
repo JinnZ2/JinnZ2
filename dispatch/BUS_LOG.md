@@ -16,3 +16,4 @@
 2026-12-09 22:43 CST WO-BUS1 MERGED b084b4eb6545bc6767af1d45b75c752eb55ed0cc by Claude (Opus 5.5) | PR #427 at a9f141c5; main=base 26bca854, CI run 48473193964 success, G11 Luna
 2026-12-09 22:43 CST WO-BUS1 CLOSED | bus adopted on main
 2026-12-09 22:43 CST WO-BUS2 OPEN -> Claude (claude.ai) | v0.4 notes, gated PR + G11: (1) no push to a PR head while a review order on it is OPEN; (2) an OPEN line addressed to you = go, no extra yes; (3) BUS.md H1 says v0.1 (Luna note)
+2026-12-09 22:50 CST WO-SCHED-PPLX1 OPEN -> Perplexity (scheduled automation) | dispatch/orders/WO-SCHED-PPLX1.md | scheduled-run capability test
