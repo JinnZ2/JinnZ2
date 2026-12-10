@@ -13,7 +13,18 @@ read from       JinnZ2/method-layer main @ 9a0ba15 (2026-12-08)
                 branch gap-search/weekly-2026-12-10 @ fccd668 (automated loop, 369 candidates)
                 branch claude/gap-evidence-3month @ 8116803 (manual pass to 2026-11-30, not re-logged)
                 JinnZ2/curly-octo-happiness hypotheses/RESEARCH_GAPS.md (CFA/RVC ids)
-                owner's notes: 4 gaps not in the register (ORG-1..4)
+                owner's notes: 4 gaps not in the register (ORG-1..4), stated here because the
+                register does not hold them (added after review, G6):
+                  ORG-1 operator logs / operator influence in "LLM agents left alone" experiments
+                        (Szeider, arXiv 2509.21224) and follow-ups
+                  ORG-2 face-saving reframing after a model's self-prediction failure, base vs RL-tuned
+                  ORG-3 self-assessment anchored on in-run memory vs corpus weight
+                  ORG-4 self-preference / family preference in LLM judges (familiarity, authorship
+                        obfuscation)
+                  counts_as_fill for ORG-1..4: none filed. PROPOSED (Claude, unreviewed) for ORG-4:
+                        a measured study that separates familiarity (perplexity) from authorship or
+                        family label, with authorship obfuscation, across >=2 model families.
+                        Until filed, ORG rows cap at TOWARD_FILL_PARTIAL, bearing PROPOSED.
 window          2026-09-10 .. 2026-12-10 (90 days); loop candidates 2026-11-26 .. 2026-12-10
 lanes           LOOP   read 31 of the loop's 369 candidates; 338 triaged by title only
                 GEO    web scan, geohazard/infrastructure gaps (52 queries, 24 non-English)
@@ -27,8 +38,17 @@ audit           decisions go to search/audit.jsonl by a person; this file decide
 ## Counts
 
 ```
+count rule          a row = one work x one gap x one lane; a work = one DOI / arXiv id / URL,
+                    counted once however many rows or gaps it appears under. Rows of the same
+                    work carry "same work as ..." lines.
 rows total          107  (LOOP 31 · GEO 47 · AI 29)
-in-window hits      37 rows on 31 works  {'TOWARD_FILL_PARTIAL': 23, 'BOUNDS': 6, 'CONFIRMS_OPEN': 6, 'TOWARD_FILL': 2}
+in-window hits      35 rows on 29 works  {'TOWARD_FILL_PARTIAL': 23, 'BOUNDS': 6, 'CONFIRMS_OPEN': 6}
+                    (was 37 rows on 31 works at c66e395: G-004/L-023 downgraded to UNASSESSED,
+                    ORG-4 TOWARD_FILL x2 capped to TOWARD_FILL_PARTIAL, and the old work count
+                    had counted arXiv 2611.37612 twice)
+review              WO-STUDYWATCH1, Perplexity (Gemini 4 Carbon, self-report), REVIEW_FAIL at
+                    c66e395f821a2f05cd6b6a467c12a52a0ca2d4e5; amendments in the next commit,
+                    listed under "Review amendments" at the end of this file
 anchors (old)       25
 library (UNASSESSED)  45
 ```
@@ -140,7 +160,9 @@ found_by: WEB:arXiv October 2026 LLM user modeling across turns "user state" tra
 A-012 · GR-0007 · Simulators,Sovereign-Octahedral-Mandala-Substrate-SOMS-
 direction TOWARD_FILL_PARTIAL · bearing DERIVED  · claim OBSERVED · read FULL_TEXT
 Critical Model Lifecycle Dependency for Scientific Progress
-Dong, Locatelli, Almeida, Cha | arXiv | 2026-11-30 (arXiv abs v1 2026-11-30) | en
+Dong, Locatelli, Almeida, Cha | arXiv | 2026-11-27 (v1 upload per review [C] and L-004; corrected
+    from 2026-11-30, which is the announce date seen on a stored abs copy: T3, one event) | en
+same work as L-004 (counted once)
 N: 74,029 ACL Anthology papers 2018-2026; model mentions extracted by Gemma4-31B-it, validated on
     425 mentions from 100 papers (94.6%), second-model agreement kappa 0.93
 measured/modeled: measured (LLM-assisted bibliometric extraction)
@@ -190,6 +212,7 @@ direction TOWARD_FILL_PARTIAL · bearing DERIVED  · claim OBSERVED · read FULL
 Critical Model Lifecycle Dependency for Scientific Progress
 Dong, Locatelli, Almeida, Cha | arXiv preprint 2611.37612 | 2026-11-27 (candidate record (arXiv id
     2611.*); PDF shows no date line, corpus snapshot 2026-06-24) | en
+same work as A-012 (counted once)
 N: 74,029 ACL Anthology full-text papers 2018-2026; 689,588 model mentions (LLM-extracted, 94.6% on
     425 manual checks); ~46 commercial versions in lifecycle table
 measured/modeled: measured (corpus audit) + proposed checklist
@@ -372,9 +395,11 @@ found_by: WEB:arXiv November 2026 introspection language models self-report grou
 ### ORG-4
 ```
 A-022 · ORG-4 · unfiled (owner's notes)
-direction TOWARD_FILL · bearing DERIVED  · claim OBSERVED · read FULL_TEXT
+direction TOWARD_FILL_PARTIAL · bearing PROPOSED * · (was TOWARD_FILL · DERIVED; capped after review:
+    ORG-4 has no filed counts_as_fill) · claim OBSERVED · read FULL_TEXT
 Who Judges Matters: Measuring Family-Conditioned Preference in LLM-as-Judge Panels
-Awuni, Achenie, Partey, Nii-Nai, Sowah | arXiv | 2026-09-15 (arXiv id/v1 date as reported in full
+David Ababio Awuni, Luke E. K. Achenie, Benjamin Tei Partey, Elvis Gyasi Owusu, Nii-Nai Derrick
+    Sowah | arXiv | 2026-09-15 (arXiv id/v1 date as reported in full
     text read) | en
 N: 8 open-weight judges (4 families x 2 scales); 194 prompts; 9,312 raw judgments; 400 human-
     labelled pairs (266 consensus)
@@ -394,7 +419,8 @@ found_by: WEB:arXiv 2026 LLM-as-judge self-preference bias familiarity perplexit
 ```
 ```
 A-023 · ORG-4 · unfiled (owner's notes)
-direction TOWARD_FILL · bearing DERIVED  · claim OBSERVED · read FULL_TEXT
+direction TOWARD_FILL_PARTIAL · bearing PROPOSED * · (was TOWARD_FILL · DERIVED; capped after review:
+    ORG-4 has no filed counts_as_fill) · claim OBSERVED · read FULL_TEXT
 Self- and Other-Labels Induce Bidirectional Bias in LLM Judges
 Chae, Kim, Jung, Choi, Jung | Findings of EMNLP 2026, pp. 33466-33482 | date VOID (Findings of EMNLP
     2026, October 2026 as printed) | en
@@ -406,7 +432,9 @@ suff/nec: n/a
 shows: blind controlled self-preference ~0 (+0.003, 95% CI -0.05..0.06); label alone shifts scores
     (+0.43); source identifiable from selections 50.7% vs 10% chance; per-judge direction differs
 does not show: perplexity not measured directly; authorship obfuscation not tested
-quote: None
+quote: Under blind evaluation, self-preference disappears, with a small effect remaining in the
+    opposite direction once selection quality and judge severity are controlled. (Abstract, p. 33466;
+    supplied by [review WO-STUDYWATCH1, Perplexity (Gemini 4 Carbon), PR #470], not re-read by Claude)
 why: In-window: when stylistic familiarity is removed, blind self-preference vanishes while
     attribution labels drive bias; argues against a pure familiarity account.
 feeds: agreement-mode-self-preference-literature
@@ -517,7 +545,9 @@ found_by: WEB:compound flooding joint probability "design" standard storm surge 
 ```
 ```
 L-015 · SCR-04-COMPOUND-DESIGN-CASE · Simulators
-direction TOWARD_FILL_PARTIAL · bearing DERIVED * · claim OBSERVED · read FULL_TEXT
+direction TOWARD_FILL_PARTIAL · bearing DERIVED * · claim OBSERVED · read SECTION (was labelled
+    FULL_TEXT; last ~20k chars not read; corrected after review)
+same work as G-008 (counted once); G-008 holds the numerical examples
 Development of a Probabilistic Risk Assessment Method for Combined External Hazards: Modeling
     Frameworks and Application Examples for Multi-Hazard Events
 Choi, Itoi, Nishida, Takada | Journal of Nuclear Engineering 7(4):71 (MDPI) | 2026-12-02 (publisher
@@ -530,8 +560,9 @@ suff/nec: neither
 shows: formulas for simultaneous-occurrence frequency under independence (Poisson), common-cause
     dependence and causal dependence; time-lagged occurrence; failure frequency integrating hazard
     and fragility surfaces; states design load combinations are insufficient
-does not show: a calibrated real-site result; chains longer than two hazards; numerical example
-    results (last ~20k chars of page not read)
+does not show: a calibrated real-site result; chains longer than two hazards. (Earlier text said it
+    does not show numerical example results: wrong. Sec. 5.1-5.2 hold two worked examples on a
+    hypothetical site, incl. earthquake+tornado < 1e-10/yr vs EPRI 1e-5/yr; see G-008. [review WO-STUDYWATCH1, Perplexity (Gemini 4 Carbon), PR #470])
 quote: "Traditional approaches, which mainly address load combinations in structural design, are
     insufficient"
 why: SCR-04 fill = full-text, located, dated design method using joint probability across >=2 hazard
@@ -763,7 +794,8 @@ found_by: LOOP:C-1e5d37b07b1a
 ### STR-01-SEQUENCE-VS-EVENT
 ```
 G-004 · STR-01-SEQUENCE-VS-EVENT · Simulators
-direction TOWARD_FILL_PARTIAL · bearing PROPOSED ** · claim DERIVED · read SNIPPET
+direction UNASSESSED (downgraded from TOWARD_FILL_PARTIAL after review; row kept here so the change
+    shows; not counted as a hit) · was: bearing PROPOSED ** · claim DERIVED · read SNIPPET
 State-Dependent Seismic Fragility and Resilience of Three-Segment Asymmetric Block-Type Gravity Quay
     Walls under Multiple Mainshock-Aftershock Sequences in Liquefiable Soils
 - | Zenodo preprint | 2026-12-03 (loop record (OpenAlex) date) | en
@@ -781,11 +813,13 @@ why: State-dependent (damaged-state) fragility over multiple sequences for a wat
     retaining structure; adjacent structure class to levees; read only via loop abstract snippet.
 feeds: SUB-04-CAPPING-PRESSURE-REDIRECT; TRA-01-MUTUAL-ALTERNATE
 url: https://doi.org/10.5281/zenodo.24794112 | doi 10.5281/zenodo.24794112
+same work as L-023
 found_by: LOOP:C-f3a28e8b8bd0
 ```
 ```
 L-023 · STR-01-SEQUENCE-VS-EVENT · Simulators
-direction TOWARD_FILL_PARTIAL · bearing DERIVED * · claim OBSERVED · read ABSTRACT
+direction UNASSESSED (downgraded from TOWARD_FILL_PARTIAL after review; row kept here so the change
+    shows; not counted as a hit) · was: bearing DERIVED * · claim OBSERVED · read ABSTRACT
 State-Dependent Seismic Fragility and Resilience of Three-Segment Asymmetric Block-Type Gravity Quay
     Walls under Multiple Mainshock–Aftershock Sequences in Liquefiable Soils
 Ala | Zenodo preprint v1 (not peer-reviewed) | 2026-12-03 (Zenodo record page) | en
@@ -807,14 +841,23 @@ why: STR-01: evaluates a waterfront retaining structure from a damaged starting 
     (retained pore pressure carried into later shocks): directly models carry-over of excess pore
     pressure between events - strong partial at abstract depth. SUB-03 (pavement as crust): no
     bearing. Also appears as C-38109bd688c7 (SUB-03), C-24968c11eff1 (SUB-04).
-also: {"fill_key": "SUB-04-CAPPING-PRESSURE-REDIRECT", "direction": "TOWARD_FILL_PARTIAL", "volume":
-    "*", "why": "retained excess pore pressure carried into aftershocks (modeled, quay backfill, no
-    capping)"}
+also: {"fill_key": "SUB-04-CAPPING-PRESSURE-REDIRECT", "direction": "UNASSESSED", "was":
+    "TOWARD_FILL_PARTIAL", "why": "no study text deposited (see review lines above)"}
 also: {"fill_key": "SUB-03-PAVEMENT-AS-CRUST", "direction": "UNASSESSED", "why": "no crust/pavement
     content"}
 feeds: SUB-04: modeled carry-over of excess pore pressure between shocks with inter-event
     dissipation; STR-05: state-dependent fragility method transferable to embankments
 url: https://zenodo.org/records/24794113 | doi 10.5281/zenodo.24794112
+review (DIFF-04, T4 read depth, both kept):
+    review [C]: the record's only file (21.1 kB PDF, md5 c79bf60b...) is a one-page, 310-word
+      prospective abstract: "The anticipated results indicate ...", "are expected to increase ...";
+      no simulations, tables, figures or fragility curves deposited
+    Claude, record page re-fetched 2026-12-10: one file, 21.1 kB, same md5; the HTML description is
+      written in past/present tense ("The comparative results demonstrate ..."). PDF not re-read.
+    reading: the deposit holds claims of results but no study text. STR-01 counts_as_fill needs
+      FULL_TEXT of a study evaluating a sequence; none is deposited -> UNASSESSED until a manuscript
+      appears. The SUB-04 also-line below is UNASSESSED for the same reason.
+same work as G-004
 found_by: LOOP:C-f3a28e8b8bd0
 ```
 ```
@@ -967,7 +1010,8 @@ shows: Noto 2024: large runway cracks and steps up to 75 cm, mainly shaking-indu
     days
 does not show: fill embankments, not alluvium; fuel/handling node not addressed; Japan not central
     US
-quote: None
+quote: 能登半島地震により、能登空港の切盛土境界部周辺において滑走路に大きな亀裂、着陸帯に最大75㎝の段差等が生じている。
+    (slide 2; supplied by [review WO-STUDYWATCH1, Perplexity (Gemini 4 Carbon), PR #470], not re-read by Claude)
 why: Dated, located runway-survivability analysis with recovery-time numbers for a donor country;
     covers the runway half of TRA-04, not the fuel/handling node.
 feeds: SUB-01-FILL-INVENTORY
@@ -2662,6 +2706,56 @@ C-01606812d9cf STR-03-DUAL-FUNCTION-STRUCTURES | Safer Hydropower Development in
     flag_title_level: hydropower hazard-exposure; possible chain donor
 ```
 Full per-candidate list: study-watch/2026-12-10/loop_triage.json in the project files.
+
+## Review additions: in-window works the first scan missed (carried, not re-read by Claude)
+
+```
+R-001 · CFA_020 · curly-octo-happiness   (also feeds GR-0007)
+direction TOWARD_FILL_PARTIAL (reviewer's reading) · bearing PROPOSED · claim CARRIED · read FULL_TEXT by reviewer
+Pick Your Poison: Effects of Miscalibrated AI Advice and Silent Updates on Reliance
+Spillner, Rockstroh, Wenig, Drescher, Ringe, Zargham, Porzel, Malaka | HAI '26 (ACM) art. 11 pp. 93-101 | 2026-11-15 | en
+N: 90 participants (3 groups x 30) x 15 binary decisions = 1,350 trials (reviewer's count)
+measured/modeled: measured (human advice-seeking and reliance/override)
+shows (reviewer): reliance higher after exposure to miscalibrated versions; most participants missed a silent update
+does not show: not re-read here; Protocol R replication conditions not checked
+url: https://dl.acm.org/doi/10.1145/3841580.3841606 | doi 10.1145/3841580.3841606
+found_by: REVIEW WO-STUDYWATCH1 step 4
+```
+```
+R-002 · GR-0007 · Simulators,Sovereign-Octahedral-Mandala-Substrate-SOMS-
+direction BOUNDS / TOWARD_FILL_PARTIAL (reviewer's reading, two offered) · bearing PROPOSED · claim CARRIED · read FULL_TEXT by reviewer
+API-TAIL: Detecting Model Substitution in LLM APIs through Temperature-Aligned Likelihood Tails
+Mei, Tian, Yuan, Xu, Chen, Han, Wang | arXiv 2610.36801 | 2026-10-27 | en
+N: 26 honest endpoints + 6 substitute models, 143,955 responses (reviewer's count)
+measured/modeled: measured
+shows (reviewer): detects 10% partial substitution at N=200 queries, false-alarm rate <= 0.069 -
+    the known-answer / substitution check GR-0007's stability half lacks; no reporting checklist
+does not show: not re-read here
+url: https://arxiv.org/abs/2610.36801
+found_by: REVIEW WO-STUDYWATCH1 step 4
+```
+
+## Review amendments (WO-STUDYWATCH1, Perplexity / Gemini 4 Carbon, REVIEW_FAIL at c66e395)
+
+```
+F01 STR-01 G-004 + L-023 (Zenodo 24794113): TOWARD_FILL_PARTIAL -> UNASSESSED; SUB-04 also-line the
+    same. Both readings kept in L-023 (review: deposited PDF is a prospective abstract; Claude's
+    re-fetch: HTML description in past tense, same single 21.1 kB file). DIFF-04, T4.   ACCEPTED
+F02a ORG-4 A-022, A-023: TOWARD_FILL · DERIVED -> TOWARD_FILL_PARTIAL · PROPOSED; ORG-1..4
+    statements written into the header. DIFF-06.                                       ACCEPTED
+F02b A-022 author list corrected (5 authors; Owusu restored, Nii-Nai Derrick Sowah one name);
+    Claude re-fetched the arXiv abs page: matches the review. DIFF-02.                 ACCEPTED, CHECKED
+F02c quotes added to A-023 and G-030 from the review, marked as supplied, not re-read.  ACCEPTED (CARRIED)
+F03a L-015 read depth FULL_TEXT -> SECTION; wrong "does not show numerical examples" corrected.
+    DIFF-03.                                                                            ACCEPTED
+F03b A-012 date 2026-11-30 -> 2026-11-27. Claude's fetch returned a stored abs copy reading
+    2026-11-30; the review's live page and L-004 read 27 Nov (v1 upload). T3: one event, upload vs
+    announce; both in window.                                                           ACCEPTED, BOTH KEPT
+F03c duplicates: count rule added; work count recomputed (29); "same work as" lines added. ACCEPTED
+step 4: two missed works added above as R-001, R-002 (carried).                        ACCEPTED (CARRIED)
+DIFF-05, DIFF-07, DIFF-08: settled in the review with no change needed here.
+not re-done: the ~96 rows outside the review's 10 slots; same read-depth defects may exist there.
+```
 
 ## Searched / not read / nothing found
 
