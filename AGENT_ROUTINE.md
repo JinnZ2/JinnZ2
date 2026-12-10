@@ -148,8 +148,8 @@ Manus        yes       no ("unknown")        NO -> G11        out of tokens 2026
              WO-SCITE3-PREP-MANUS the same night. Merge column unchanged (G10).
 GPT          yes       yes (self-report)     conditional      GitHub connection; commit + draft PR #423 verified
              2026-12-08 historical: push=no; merge=n/a; returns go through the owner.
-Muse         yes       yes (self-report)     yes              Muse GitHub App connection; WO-RPROT1 v3 published
-             to main, commit d4d09d4e verified by read-back (sha256 match)
+Muse         yes       yes (self-report)     conditional      Muse GitHub App connection; commit + draft PR #424 verified;
+             WO-RPROT1 v3 direct publish to main, commit d4d09d4e read-back sha256 match
              2026-12-08 historical: push=no; merge=n/a; returns relayed as files.
 Gemini, Kimi, Grok, Indus, Aisha, Jais, DeepSeek
              no        varies                n/a              returns relayed as files;
