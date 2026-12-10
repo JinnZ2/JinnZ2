@@ -1,0 +1,34 @@
+{
+  "schema": "study-aperture/2",
+  "title": "On maximum volume polytopes inscribed in the sphere",
+  "pub_type": "THEORETICAL",
+  "citation": "arXiv:2611.10777v1. Steven Hoehner. Atom published 2026-11-07. Comment: 69 pages, 7 figures.",
+  "materials": "arXiv Atom API abstract and citation metadata only. PDF not read. Volume formula left in latex.",
+  "decision_context": "WO-NEWSTUDY2 step 3. Claim support left UNDETERMINED at abstract depth.",
+  "sources": [
+    {
+      "id": "SRC",
+      "location": "https://arxiv.org/abs/2611.10777",
+      "depth": "ABSTRACT",
+      "abstract_text": "We combine degree sequence bounds with a supporting tangent plane method to study maximum volume polytopes inscribed in the sphere $\\mathbb S^2$. Building on the vertex-star estimates and combinatorial reductions in Wimmer's dissertation, we determine the exact maximum for ten vertices and the unique maximizing combinatorial type for eleven vertices. Moreover, using explicit computational certificates we identify a unique possible maximizing type for polytopes with thirteen and fifteen vertices, and two possible types for sixteen vertices; this approach also recovers Wimmer's fourteen-vertex combinatorial theorem. Finally, we derive a facial inequality which holds for every degree pattern, and prove that the maximum volume for polytopes with thirty-two vertices is $\\frac{2}{3}\\sqrt{10(5-\\sqrt{5})}$, attained precisely by an inscribed realization of the pentakis dodecahedron, which is the convex hull of the regular icosahedron together with its normalized facet centers. Wimmer had already determined this configuration and its optimality within its own combinatorial type. We also obtain a global degree sequence envelope and a universal affine volume bound."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Moreover, using explicit computational certificates we identify a unique possible maximizing type for polytopes with thirteen and fifteen vertices, and two possible types for sixteen vertices; this approach also recovers Wimmer's fourteen-vertex combinatorial theorem.",
+      "evidence_location": "abstract, arXiv:2611.10777v1",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "SRC",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}
