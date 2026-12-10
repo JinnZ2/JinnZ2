@@ -24,3 +24,4 @@
 2026-12-10 08:38 CST WO-GATETEST1 OPEN -> Claude (claude.ai) | owner standing permission 08:32: close return-carrier PRs once logged + CLOSED; test whether the session gate accepts it
 2026-12-10 08:38 CST WO-GATETEST1 RETURNED Claude | draft PR #430 (carrier) | branch claude/wo/gatetest1
 2026-12-10 08:38 CST WO-GATETEST1 CLOSED | next: close #430 under the standing permission; outcome logged next line
+2026-12-10 08:40 CST WO-GATETEST1 NOTE | PR #430 closed under standing permission, no fresh yes; gate allowed it (close sent alone, not bundled); branch kept
