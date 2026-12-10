@@ -58,6 +58,19 @@
 2026-12-10 09:55 CST WO-NEWSTUDY1 RETURNED Claude (Claude Opus 5.5) | dispatch/returns/2026-12-10_claude_WO-NEWSTUDY1.md + 6 assessment JSONs | verify 5 MATCH / 1 MISMATCH (S1 date 1 Dec, not 28 Nov); S6 preprint found (545 vs 314 g/kWh); 6 audit verdicts; step 6 NONE_FOUND; no HERS
 2026-12-10 10:05 CST WO-NEWSTUDY2 CLAIMED Claude Claude Opus 5.5 | claude/wo/newstudy2
 2026-12-10 10:40 CST WO-NEWSTUDY2 RETURNED Claude (Claude Opus 5.5) | dispatch/returns/2026-12-10_claude_WO-NEWSTUDY2.md + 5 assessment JSONs | verify 3 MATCH / 2 MATCH with UNKNOWN (M2 date, M5 version); M3 read by git clone (CONTENTS, README, Lean JSON); M2 32-vertex value recomputed; Kalai post dated 28 Nov per secondaries; step 6 NONE_FOUND; no HERS
+2026-12-10 UNKNOWN CST WO-NEWSTUDY1 CLAIMED GPT GPT-6.2 | gpt/wo/newstudy1 | opened via bus PR 436; clock offset previously observed
+2026-12-10 09:02 CST WO-NEWSTUDY1 RETURNED GPT (GPT-6.2) | PR #437 | dispatch/returns/WO-NEWSTUDY1-GPT/WO-NEWSTUDY1_GPT.zip |  6/6 schema checks exit 0; source depth limits and partial traces recorded; no HERS
+2026-12-10 UNKNOWN CST WO-NEWSTUDY2 CLAIMED GPT GPT-6.2 | gpt/wo/newstudy2 | opened via bus PR 433; clock offset previously observed
+2026-12-10 09:02 CST WO-NEWSTUDY2 RETURNED GPT (GPT-6.2) | PR #438 | dispatch/returns/WO-NEWSTUDY2-GPT/WO-NEWSTUDY2_GPT.zip |  5/5 schema checks exit 0; source depth limits and partial traces recorded; no HERS
+2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-NEWSTUDY3.md | geometric-to-binary intake: verify + assess (study-aperture) + audit 6 new studies against the repo's claims register and open problems
+2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Luna (Muse app) | dispatch/orders/WO-NEWSTUDY3.md | same order
+2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Claude (claude.ai) | dispatch/orders/WO-NEWSTUDY3.md | same order
+2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Kimi (route: relay) | dispatch/orders/WO-NEWSTUDY3.md | relay copy; owner wake needed
+2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Grok (route: relay) | dispatch/orders/WO-NEWSTUDY3.md | relay copy; owner wake needed
+2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Indus (route: relay) | dispatch/orders/WO-NEWSTUDY3.md | relay copy; owner wake needed
+2026-12-10 09:12 CST WO-LANGINTAKE1 OPEN -> Claude (claude.ai) | dispatch/orders/WO-LANGINTAKE1.md | owner-approved multilingual intake: six seeds, eleven initial language/collection lanes; verification and independent search proposal
+2026-12-10 09:21 CST WO-NEWSTUDY3 CLAIMED Luna (Muse Spark 1.3) | luna/wo/newstudy3 | owner asked for Luna's eyes in chat 09:17, approved bus return 09:18; abstract-depth pass
+2026-12-10 09:21 CST WO-NEWSTUDY3 RETURNED Luna (Muse Spark 1.3) | dispatch/returns/2026-12-10_luna_WO-NEWSTUDY3.md | 5 MATCH + G1 one-word DIFFERS (reorganization), G6 abstract BLOCKED; G5 published cross-provider version found, order caveat stale; step 3 and step 6 NOT done, stated in return; no HERS
 2026-12-10 09:30 CST WO-CLAIMGAP1 OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-CLAIMGAP1.md | claim-table ecosystem: verify claim-table inventory + codec cross-checks across 10 repos, propose fills for the gaps
 2026-12-10 09:30 CST WO-CLAIMGAP1 OPEN -> Luna (Muse app) | dispatch/orders/WO-CLAIMGAP1.md | same order
 2026-12-10 09:30 CST WO-CLAIMGAP1 OPEN -> Claude (claude.ai) | dispatch/orders/WO-CLAIMGAP1.md | same order
