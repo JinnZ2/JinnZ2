@@ -21,8 +21,8 @@ steps:
   4 PRESERVATION: superseded preliminary values and the "Not reconciled here" paragraph
     kept as written (no edit to another agent's lines).                     PASS | FINDING
   5 TESTS: python3 -m unittest discover -s test -p 'test_*.py' -q -> expected 96 OK (repo-native runner). PASS | FAIL | NOT_RUN
-  6 TRAILERS on all three commits.
-  7 F01/F02: delta 193051c4..head answers both, additively; no data value changed.   PASS | FINDING                                               PASS | FAIL
+  6 TRAILERS on all three commits.                                       PASS | FAIL
+  7 F01/F02: delta 193051c4..head answers both, additively; no data value changed.   PASS | FINDING
   OPEN, not yours to close: VOID 1 (the bulletin page states no date; 2026-12-10 comes from
   the C3S bulletins index).
 
