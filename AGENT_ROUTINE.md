@@ -144,6 +144,11 @@ Claude       yes       yes (self-report)     yes              code sessions, thi
              owner's named request (repo + "push"); demonstrated 4500b33. No PR-capable
              credential on this route (shell gh token invalid), so it cannot open draft PRs
              (step 2) and records that as a deviation. Code-session row above unchanged.
+             2026-12-09 22:00 correction (same session): the "no PR" line above was inferred
+             from `gh auth status` failing, not tested. Once a repo is attached, the session
+             proxy carries the GitHub API for it: `gh api` read PR #424 and run 48467098799,
+             repo permissions push=true. PR opening demonstrated by the PR carrying this line.
+             Line above kept as history; it was an untested inference, not an observation.
 Perplexity   yes       yes, varies by run    yes, per run     posts; usually asks for merge
              2026-12-08 (U4): formula-audit#29 commits read Model: gemini-4-carbon
              (self-report); earlier runs Claude Opus 5.5. G11 family follows each PR's
