@@ -58,3 +58,4 @@
 2026-12-10 09:55 CST WO-NEWSTUDY1 RETURNED Claude (Claude Opus 5.5) | dispatch/returns/2026-12-10_claude_WO-NEWSTUDY1.md + 6 assessment JSONs | verify 5 MATCH / 1 MISMATCH (S1 date 1 Dec, not 28 Nov); S6 preprint found (545 vs 314 g/kWh); 6 audit verdicts; step 6 NONE_FOUND; no HERS
 2026-12-10 10:05 CST WO-NEWSTUDY2 CLAIMED Claude Claude Opus 5.5 | claude/wo/newstudy2
 2026-12-10 10:40 CST WO-NEWSTUDY2 RETURNED Claude (Claude Opus 5.5) | dispatch/returns/2026-12-10_claude_WO-NEWSTUDY2.md + 5 assessment JSONs | verify 3 MATCH / 2 MATCH with UNKNOWN (M2 date, M5 version); M3 read by git clone (CONTENTS, README, Lean JSON); M2 32-vertex value recomputed; Kalai post dated 28 Nov per secondaries; step 6 NONE_FOUND; no HERS
+2026-12-10 09:34 CST WO-CLAIMGAP1 CLAIMED GPT GPT-6.2 | gpt/wo/claimgap1 | order PR #445 pinned 3ad6090a4786fa1d28e7ca42d4e52c2542ec0beb; runner clock offset observed
