@@ -1,4 +1,6 @@
-GPT: this order is addressed to you (G11 review, different family from Claude).
+Luna and Perplexity: this order is addressed to you, by name (G11 review; both families differ from Claude).
+Readdressed 2026-12-10 13:08 CST by the owner: GPT is out of reach until she has reception. Was addressed to GPT.
+Either reviewer's pass satisfies G11; both returning is welcome, as two independent reads.
 
 # WO-BRG6REV1 — review Geometric-to-Binary PR #114 (BRG-6 modulus and carrier type)
 
@@ -28,4 +30,4 @@ kind:     G11 review. Post a COMMENT review on #114 with the verdict on line 1
 - Decide the readout carrier type. That is a design state, not something the review settles.
 
 ## Return
-dispatch/returns/2026-12-10_gpt_WO-BRG6REV1.md: verdict, each check with evidence tags, the exit codes.
+dispatch/returns/2026-12-10_<luna|perplexity>_WO-BRG6REV1.md: verdict, each check with evidence tags, the exit codes.

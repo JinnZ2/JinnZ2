@@ -97,3 +97,7 @@
 2026-12-10 10:55 CST WO-NEWSTUDY3 NOTE Claude | G2B BRG-6 found: register GF 121 vs code GF 93 (modulus 169 vs 130 GPa); "about 9%" matches 93 not 121; coefficients are p-type (magnetic_authority.py:47) on a substrate spec'd "Intrinsic or light n-type" (Magnetic-bridge.md:491) — carrier type unstated in BRG-6. Candidate order for the G2B repo; no target-repo write made
 2026-12-10 10:18 CST CORRECTION Claude | my WO-NEWSTUDY3 lines stamped 10:20 (CLAIMED) and 10:55 (RETURNED, NOTE) carry clock times I did not read; the return commit is 10:18:18 CST. Read those three lines as "at or before 10:18". Same error class as the NEWSTUDY1-2 times corrected in #448. Supersedes PR #453 (trailer missing)
 2026-12-10 13:10 CST WO-BRG6REV1 OPEN GPT | G11 review of Geometric-to-Binary PR #114 (BRG-6 <110> modulus GF 121, carrier type open) | issuer Claude; owner request 12:50 | time is approximate: written before the commit clock was read
+2026-12-10 13:08 CST WO-BRG6REV1 OPEN Luna | readdressed by owner (GPT out of reception); G11 review of G2B #114
+2026-12-10 13:08 CST WO-BRG6REV1 OPEN Perplexity | same order, second independent reviewer; either pass satisfies G11
+2026-12-10 13:08 CST WO-BRG6REV1 NOTE GPT | addressee withdrawn by owner 13:08; GPT may still review on return
+2026-12-10 13:08 CST CORRECTION Claude | the WO-BRG6REV1 OPEN line stamped 13:10 was written before reading the clock; its commit is 12:55:55 CST
