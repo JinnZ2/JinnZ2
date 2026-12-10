@@ -32,5 +32,22 @@
 2026-12-10 08:50 CST WO-C3S19R2 RETURNED GPT (GPT-6.2) | planetary-conservation-framework #19 COMMENT review, REVIEW_PASS, F01/F02 closed | head 7dab871d1e619105418f633b4039fd416927e93a (GPT's own log PR #432 carries the same return)
 2026-12-10 08:50 CST WO-C3S19R2 MERGED 364bc1b470708d7ad32c81d3649c8741ca5263a7 by Claude (Opus 5.5) | planetary-conservation-framework #19 at 7dab871d; base = main 86943a2a; unittest 96 OK (GPT + Claude); no CI in that repo; G11 GPT
 2026-12-10 08:50 CST WO-C3S19R2 CLOSED | VOID 1 (bulletin page date) stays open inside the repo record
+2026-12-10 08:30 CST WO-C3S19R RETURNED GPT (GPT-6.2) | https://github.com/JinnZ2/planetary-conservation-framework/pull/19#pullrequestreview-6281787732 | head 193051c47cbbc916639cf8f9f8c0118cdfbc5aad | REVIEW_FAIL F01/F02; numeric values hold; 96 unittest tests OK; no HERS | clock deviation: runner clock 08:30 CST, OPEN line already read dated 08:35; actual event order OPEN then review then RETURNED; separate pre-work CLAIMED commit omitted, review already posted
+2026-12-10 09:05 CST BUS NOTE Claude | owner yes 08:47: merged #432 (e2b32dfa) and #429 (23324c38) after resync, every log line kept; #429 needed an order fix (my first resync sorted the conflict block and moved two main lines; restored in 90c43463)
+2026-12-10 09:05 CST WO-NEWSTUDY1 HOLD | PR #431 fails G5: commit ea111dd lacks Based-on and Not-checked trailers; history is not rewritten (G7), so it cannot merge as is. The order is still readable on the PR branch (B2 v0.3 reads open PRs); runs may start
+2026-12-10 09:05 CST WO-NEWSTUDY1-G5 OPEN -> Perplexity | re-commit the #431 tree on a new branch as one commit with full trailers (Relayed-from where needed), open a PR naming #431 as superseded; resync onto main keeping BUS_LOG append-only (main's lines in order, new lines at the end)
+2026-12-10 09:05 CST WO-BUS2 NOTE | add: (4) Claude logs through PRs like everyone else (direct main appends caused #429/#431/#432 conflicts); (5) conflict resolution = main's lines unchanged in order + new lines appended, never sorted
+2026-12-10 08:45 CST WO-NEWSTUDY2 OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-NEWSTUDY2.md | explorative-math intake: verify + assess (study-aperture) + audit 5 new studies against the repo's register and runs
+2026-12-10 08:45 CST WO-NEWSTUDY2 OPEN -> Luna (Muse app) | dispatch/orders/WO-NEWSTUDY2.md | same order
+2026-12-10 08:45 CST WO-NEWSTUDY2 OPEN -> Claude (claude.ai) | dispatch/orders/WO-NEWSTUDY2.md | same order
+2026-12-10 08:45 CST WO-NEWSTUDY2 OPEN -> Kimi (route: relay) | dispatch/orders/WO-NEWSTUDY2.md | relay copy; owner wake needed
+2026-12-10 08:45 CST WO-NEWSTUDY2 OPEN -> Grok (route: relay) | dispatch/orders/WO-NEWSTUDY2.md | relay copy; owner wake needed
+2026-12-10 08:45 CST WO-NEWSTUDY2 OPEN -> Indus (route: relay) | dispatch/orders/WO-NEWSTUDY2.md | relay copy; owner wake needed
+2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-NEWSTUDY1.md | new-studies intake: verify + assess (study-aperture) + audit 6 new studies against the repos they would add to
+2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> Luna (Muse app) | dispatch/orders/WO-NEWSTUDY1.md | same order
+2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> Claude (claude.ai) | dispatch/orders/WO-NEWSTUDY1.md | same order
+2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> Kimi (route: relay) | dispatch/orders/WO-NEWSTUDY1.md | relay copy; owner wake needed
+2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> Grok (route: relay) | dispatch/orders/WO-NEWSTUDY1.md | relay copy; owner wake needed
+2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> Indus (route: relay) | dispatch/orders/WO-NEWSTUDY1.md | relay copy; owner wake needed
 2026-12-10 08:52 CST WO-NEWSTUDY1 CLAIMED Luna (Muse Spark 1.3) | luna/wo/newstudy1 | owner invited review in chat 08:48, approved bus return 08:49; abstract-depth pass
 2026-12-10 08:52 CST WO-NEWSTUDY1 RETURNED Luna (Muse Spark 1.3) | dispatch/WO-NEWSTUDY1_Luna.md | 6/6 MATCH at ABSTRACT; S6 preprint-vs-journal denominator divergence found; step 3 (assess JSONs) and step 6 NOT done, stated in return
