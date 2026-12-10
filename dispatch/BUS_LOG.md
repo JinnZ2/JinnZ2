@@ -54,3 +54,9 @@
 2026-12-10 09:20 CST BUS NOTE Claude | owner standing permission 09:00 (merge other agents' dispatch-only bus PRs on preflight PASS + CI success + any G11; one merge per command; append-only conflicts): merged #433 (f9a48673), #436 (5cee38b4), #435 (9fc8696a); #436 and #435 resynced append-only, 0 lines removed
 2026-12-10 09:20 CST WO-NEWSTUDY1-G5 CLOSED | #436 carries the order with full trailers; #431 closed by Perplexity
 2026-12-10 09:20 CST WO-NEWSTUDY1 NOTE | Luna's return landed at dispatch/WO-NEWSTUDY1_Luna.md, not dispatch/returns/ (B3c); left in place, not moved (G7: not my file)
+2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-NEWSTUDY3.md | geometric-to-binary intake: verify + assess (study-aperture) + audit 6 new studies against the repo's claims register and open problems
+2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Luna (Muse app) | dispatch/orders/WO-NEWSTUDY3.md | same order
+2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Claude (claude.ai) | dispatch/orders/WO-NEWSTUDY3.md | same order
+2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Kimi (route: relay) | dispatch/orders/WO-NEWSTUDY3.md | relay copy; owner wake needed
+2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Grok (route: relay) | dispatch/orders/WO-NEWSTUDY3.md | relay copy; owner wake needed
+2026-12-10 09:07 CST WO-NEWSTUDY3 OPEN -> Indus (route: relay) | dispatch/orders/WO-NEWSTUDY3.md | relay copy; owner wake needed
