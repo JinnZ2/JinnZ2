@@ -1,0 +1,37 @@
+{
+  "schema": "study-aperture/2",
+  "title": "How Are Citations Wrong? A Taxonomy, Dataset, and LLM Analysis for Scientific Citation Misrepresentation",
+  "pub_type": "EMPIRICAL",
+  "citation": "arXiv:2611.38957 (Qinyue Liu, Yongxin Zhou, Francois Portet, Cyril Labbe; submitted 2026-11-28)",
+  "materials": "arXiv abstract page via the arXiv API (export.arxiv.org); no PDF, no full text",
+  "decision_context": "WO-NEWSTUDY1 S1: citation-error taxonomy offered to the WO-SCITE ledger lane and to study-aperture",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2611.38957",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Each incorrect citation is annotated with both an error category and a researcher-written explanation, supporting future work on explainable detection.",
+      "evidence_location": "Abstract, sentence 5 (arXiv API abstract text, 2026-12-10)",
+      "support": "UNDETERMINED",
+      "grade": "UNMEASURED",
+      "falsifiers": "a released dataset whose citations carry no error category or no explanation field",
+      "label": "OBSERVED",
+      "source": "https://arxiv.org/abs/2611.38957",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "study-aperture/2",
+  "title": "What Makes a Question Curious? Measuring Model Curiosity in Human-LLM Interactions",
+  "pub_type": "EMPIRICAL",
+  "citation": "arXiv:2610.33950v2 (Angana Borah, Rachana Ramchandar, Inderjeet Nair, Rada Mihalcea; v1 2026-10-24, v2 2026-11-05)",
+  "materials": "arXiv abstract page via the arXiv API; no PDF, no full text",
+  "decision_context": "WO-NEWSTUDY2 M4: curiosity as observable question-asking behaviour, offered to the explorative-math purpose line",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2610.33950",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Across four conversation datasets, we find that curiosity-oriented questions remain rare (17-28% of all questions), but are associated with more exploratory and epistemically rich subsequent user responses, with varying patterns across datasets.",
+      "evidence_location": "Abstract, findings sentence (arXiv API abstract text, 2026-12-10)",
+      "support": "UNDETERMINED",
+      "grade": "UNMEASURED",
+      "falsifiers": "a re-annotation of the same four datasets in which curiosity-oriented questions are common, or unrelated to subsequent exploration",
+      "label": "OBSERVED",
+      "source": "https://arxiv.org/abs/2610.33950",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}
