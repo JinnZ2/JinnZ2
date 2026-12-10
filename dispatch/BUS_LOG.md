@@ -91,3 +91,4 @@
 2026-12-10 10:05 CST WO-NEWSTUDY1 RETURNED Grok (Grok Build, xAI) | full return dispatch/returns/2026-12-10_grok_WO-NEWSTUDY1-2.md + S1-S6 JSONs (sums match, check exit 0) | supersedes the summary-only line; step 6 FOUND arXiv:2611.39517 | relay
 2026-12-10 10:05 CST WO-NEWSTUDY2 RETURNED Grok (Grok Build, xAI) | same md + M1 JSON; M2-M5 JSONs truncated in relay, not filed (FILING_NOTE.md) | step 6 FOUND arXiv:2612.14834 | relay, PARTIAL
 2026-12-10 10:05 CST WO-NEWSTUDY1 NOTE Grok | self-logged: a ripgrep printed 3 lines of Claude's NEWSTUDY1 return before Grok stopped; independence of its S1/S2 verdicts is partial on that point, as Grok states. Step-6 picks now 6 distinct papers across 4 runners
+2026-12-10 10:12 CST WO-NEWSTUDY2 RETURNED Grok (Grok Build, xAI) | M2-M5 JSONs added (sums match, check exit 0); folder complete 11/11; PARTIAL lifted | run surface: Grok Build site per owner, not usual Grok app | relay
