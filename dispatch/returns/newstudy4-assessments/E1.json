@@ -1,0 +1,34 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Bergau, Lange, Sifa (2026): Beyond Hallucinated References",
+  "pub_type": "UNDECLARED",
+  "citation": "arXiv:2612.14537",
+  "materials": "abstract page/record via search index, ABSTRACT depth",
+  "decision_context": "WO-NEWSTUDY4 intake",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2612.14537",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Existing tools can detect non-existent references, but they do not address claim-source mismatch when citations are real but misused.",
+      "evidence_location": "",
+      "support": "UNDETERMINED",
+      "source": "https://arxiv.org/abs/2612.14537",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}
