@@ -1,0 +1,33 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Residual Allan Stability under Periodic Auxiliary Ramsey Sampling",
+  "pub_type": "THEORETICAL",
+  "citation": "Zhiqian Su. arXiv:2611.24928v1. Reader reported 'Submitted: 2026-11-19' from a stored copy (2026-12-01); the order says 2026-11-18; dateline not quoted verbatim.",
+  "materials": "arXiv abstract page via a summarizing reader (stored copy 2026-12-01): exact-substring checks of the three issuer fragments (all present) and the first sentence, truncated.",
+  "decision_context": "WO-NEWSTUDY3 step 3, Claude (Claude Opus 5.5), 2026-12-10. Support UNDETERMINED at the stated depth.",
+  "sources": [
+    {
+      "id": "SRC",
+      "location": "https://arxiv.org/abs/2611.24928",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Relative to a continuous Kalman reference at the same information rate, periodic estimation increases the cycle-averaged estimation-error variance, reduces the short-time residual Allan variance, and increases its long-time value.",
+      "evidence_location": "abstract, arXiv:2611.24928v1",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "SRC",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

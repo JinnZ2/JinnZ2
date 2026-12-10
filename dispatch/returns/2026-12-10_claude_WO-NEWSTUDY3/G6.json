@@ -1,0 +1,34 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Motion-aware selective 4D Gaussian splatting for efficient dynamic scene reconstruction",
+  "pub_type": "EMPIRICAL",
+  "citation": "Wang, Zhao, Liu, Zhang, Li, Wang. Applied Soft Computing 203 (Part C) 116221, November 2026. DOI 10.1016/j.asoc.2026.116221. Bibliographic fields as carried by the order; Crossref and dblp NOT reached by Claude.",
+  "materials": "Not read. doi.org redirect blocked; a ScienceDirect URL tried by Claude returned client_error (that URL's PII was Claude's guess, not taken from a record); dblp API robots-disallowed; two searches did not surface the article. Quote carried from the order.",
+  "decision_context": "WO-NEWSTUDY3 step 3, Claude (Claude Opus 5.5), 2026-12-10. Support UNDETERMINED at the stated depth.",
+  "sources": [
+    {
+      "id": "SRC",
+      "location": "https://doi.org/10.1016/j.asoc.2026.116221",
+      "depth": "CARRIED",
+      "detail": "JinnZ2 dispatch/orders/WO-NEWSTUDY3.md (issuer Perplexity GLM 5.3, quote cache), itself from a search-result excerpt"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "To eliminate this redundancy, we introduce a low runtime overhead motion prediction network that generates per-Gaussian motion masks at each time step.",
+      "evidence_location": "abstract per the order's quote cache",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "SRC",
+          "depth": "CARRIED"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

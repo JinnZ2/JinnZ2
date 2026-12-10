@@ -1,0 +1,34 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Approaching Landauer's limit in a single superconducting vortex memory bit",
+  "pub_type": "EMPIRICAL",
+  "citation": "Fridman, Keren, Noah, Zur, Huber, Katz, Willa, Steinberg, Anahory. Nature Communications 17, 11101 (2026), DOI 10.1038/s41467-026-77988-x (journal page not reached). Read via arXiv preprint 2610.37753 (version and date not shown to the reader).",
+  "materials": "nature.com: client_error, nothing read; doi.org: redirect blocked. arXiv:2610.37753 PDF via a summarizing reader (stored copy 2026-11-21): abstract sentences and four Discussion sentences, plus Supplementary Note 1 bound. Preprint vs journal version identity NOT checked.",
+  "decision_context": "WO-NEWSTUDY3 step 3, Claude (Claude Opus 5.5), 2026-12-10. Support UNDETERMINED at the stated depth.",
+  "sources": [
+    {
+      "id": "SRC",
+      "location": "https://arxiv.org/pdf/2610.37753",
+      "depth": "ABSTRACT",
+      "detail": "abstract plus quoted Discussion sentences and Supplementary Note 1, through a summarizing reader; journal article BLOCKED"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "the work required for such bit manipulation (erasure) is within an order of magnitude of Landauer's limit",
+      "evidence_location": "abstract, arXiv:2610.37753 (preprint of Nat Commun 17:11101)",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "SRC",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}
