@@ -139,6 +139,11 @@ The sequence below routes on this table, so it is data: an agent updates a row b
 ```
 agent        can push  names model           can merge (G10)  observed 2026-12-08 (owner)
 Claude       yes       yes (self-report)     yes              code sessions, this repo
+             2026-12-09 (U2, narrowing; chat route): claude.ai cloud chat session. Push is
+             gated per session: attach-with-push is refused when self-initiated and runs on the
+             owner's named request (repo + "push"); demonstrated 4500b33. No PR-capable
+             credential on this route (shell gh token invalid), so it cannot open draft PRs
+             (step 2) and records that as a deviation. Code-session row above unchanged.
 Perplexity   yes       yes, varies by run    yes, per run     posts; usually asks for merge
              2026-12-08 (U4): formula-audit#29 commits read Model: gemini-4-carbon
              (self-report); earlier runs Claude Opus 5.5. G11 family follows each PR's
