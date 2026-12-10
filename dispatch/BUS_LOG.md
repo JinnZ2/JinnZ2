@@ -21,3 +21,6 @@
 2026-12-10 08:30 CST WO-SCHED-PPLX1 CLOSED | Perplexity automation runs bus orders unattended on a non-Claude model (GLM family). Register unchanged until a U3 PR passes G11. PR #428 left open (closing it is the owner's call per AGENT_ROUTINE ordering note)
 2026-12-10 08:35 CST WO-C3S19R OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-C3S19R.md | G11 review of planetary-conservation-framework #19 at 193051c4
 2026-12-10 08:25 CST WO-SCHED-PPLX1 NOTE | PR #428 closed with evidence comment, owner yes 08:24; branch kept (G7)
+2026-12-10 08:38 CST WO-GATETEST1 OPEN -> Claude (claude.ai) | owner standing permission 08:32: close return-carrier PRs once logged + CLOSED; test whether the session gate accepts it
+2026-12-10 08:38 CST WO-GATETEST1 RETURNED Claude | draft PR #430 (carrier) | branch claude/wo/gatetest1
+2026-12-10 08:38 CST WO-GATETEST1 CLOSED | next: close #430 under the standing permission; outcome logged next line
