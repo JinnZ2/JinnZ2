@@ -1,0 +1,33 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Evaluating and Improving LLM Self-Modeling",
+  "pub_type": "EMPIRICAL",
+  "citation": "Zeng, Assis, Wang. Proceedings of EMNLP 2026, pp. 11978-12062. ACL Anthology 2026.emnlp-main.522. Preprint arXiv:2608.30980 (31 Aug 2026), a version of the same work, not independent.",
+  "materials": "Not read beyond the stated depth.",
+  "decision_context": "WO-NEWSTUDY4 step 3, Claude (Claude Opus 5.5), 2026-12-10. Support UNDETERMINED at the stated depth. Reader: WebFetch summarizing reader, stored copies, quotes capped near 125 characters.",
+  "sources": [
+    {
+      "id": "SRC",
+      "location": "https://aclanthology.org/2026.emnlp-main.522/",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "We study self-modeling: an LLM's ability to answer questions about its own behavior.",
+      "evidence_location": "abstract, first sentence",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "SRC",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "ACL Anthology page, reader output",
+  "design_checks": []
+}

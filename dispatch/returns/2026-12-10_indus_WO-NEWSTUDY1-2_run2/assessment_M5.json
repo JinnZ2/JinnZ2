@@ -1,0 +1,35 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Language Model Goal Selection Differs from Humans' in a Self-Directed Learning Task",
+  "pub_type": "EMPIRICAL",
+  "citation": "arXiv:2603.03295v3 (v1 2026-02-06, v3 2026-10-16; NeurIPS 2026)",
+  "materials": "arXiv abstract page metadata and abstract via export.arxiv.org API, 2026-12-11. Full text not read.",
+  "decision_context": "WO-NEWSTUDY intake: record one quoted claim per study at the depth the runner actually read, for a cross-family check. Assessment only; no judgement of the study's validity.",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2603.03295",
+      "depth": "ABSTRACT",
+      "basis": "abstract and citation metadata read from the source page on 2026-12-11",
+      "abstract_text": "Whether in agentic workflows, social studies, or chat settings, large language models (LLMs) are increasingly being asked to replace humans in choosing which goals to pursue, rather than completing predefined tasks. However, the assumption that LLMs accurately reflect human preferences for goal setting remains largely untested. We assess the validity of LLMs as proxies for human goal selection in a controlled, self-directed learning task borrowed from cognitive science. Across five models (GPT-5, Gemini 2.5 Pro, Claude Sonnet 4.5, Qwen3 32B, and Centaur), we find substantial divergence from human behavior. While people gradually explore and learn to achieve goals with diversity across individuals, most models exploit a single identified solution or show surprisingly low performance, with distinct patterns across models and little variability across instances of the same model. Chain-of-thought reasoning and persona steering provide limited improvements, and our conclusions hold across experimental settings. While they await confirmation in applied settings, these findings highlight the uniqueness of human goal selection and caution against its replacement with current models."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "While people gradually explore and learn to achieve goals with diversity across individuals, most models exploit a single identified solution or show surprisingly low performance, with distinct patterns across models and little variability across instances of the same model.",
+      "evidence_location": "abstract, sentence 3 (arXiv:2603.03295v3)",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}
