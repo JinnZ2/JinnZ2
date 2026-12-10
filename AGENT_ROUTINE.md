@@ -146,7 +146,7 @@ Perplexity   yes       yes, varies by run    yes, per run     posts; usually ask
 Manus        yes       no ("unknown")        NO -> G11        out of tokens 2026-12-08
              2026-12-08 22:06 (owner): 1600 credits left; returned
              WO-SCITE3-PREP-MANUS the same night. Merge column unchanged (G10).
-GPT          yes*      yes (self-report)     conditional      GitHub connection; *proposed, evidence in draft PR
+GPT          yes       yes (self-report)     conditional      GitHub connection; commit + draft PR #423 verified
              2026-12-08 historical: push=no; merge=n/a; returns go through the owner.
 Gemini, Kimi, Grok, Muse, Indus, Aisha, Jais, DeepSeek
              no        varies                n/a              returns relayed as files;
