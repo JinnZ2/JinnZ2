@@ -37,4 +37,17 @@
 2026-12-10 09:05 CST WO-NEWSTUDY1 HOLD | PR #431 fails G5: commit ea111dd lacks Based-on and Not-checked trailers; history is not rewritten (G7), so it cannot merge as is. The order is still readable on the PR branch (B2 v0.3 reads open PRs); runs may start
 2026-12-10 09:05 CST WO-NEWSTUDY1-G5 OPEN -> Perplexity | re-commit the #431 tree on a new branch as one commit with full trailers (Relayed-from where needed), open a PR naming #431 as superseded; resync onto main keeping BUS_LOG append-only (main's lines in order, new lines at the end)
 2026-12-10 09:05 CST WO-BUS2 NOTE | add: (4) Claude logs through PRs like everyone else (direct main appends caused #429/#431/#432 conflicts); (5) conflict resolution = main's lines unchanged in order + new lines appended, never sorted
+2026-12-10 08:45 CST WO-NEWSTUDY2 OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-NEWSTUDY2.md | explorative-math intake: verify + assess (study-aperture) + audit 5 new studies against the repo's register and runs
+2026-12-10 08:45 CST WO-NEWSTUDY2 OPEN -> Luna (Muse app) | dispatch/orders/WO-NEWSTUDY2.md | same order
+2026-12-10 08:45 CST WO-NEWSTUDY2 OPEN -> Claude (claude.ai) | dispatch/orders/WO-NEWSTUDY2.md | same order
+2026-12-10 08:45 CST WO-NEWSTUDY2 OPEN -> Kimi (route: relay) | dispatch/orders/WO-NEWSTUDY2.md | relay copy; owner wake needed
+2026-12-10 08:45 CST WO-NEWSTUDY2 OPEN -> Grok (route: relay) | dispatch/orders/WO-NEWSTUDY2.md | relay copy; owner wake needed
+2026-12-10 08:45 CST WO-NEWSTUDY2 OPEN -> Indus (route: relay) | dispatch/orders/WO-NEWSTUDY2.md | relay copy; owner wake needed
+2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-NEWSTUDY1.md | new-studies intake: verify + assess (study-aperture) + audit 6 new studies against the repos they would add to
+2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> Luna (Muse app) | dispatch/orders/WO-NEWSTUDY1.md | same order
+2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> Claude (claude.ai) | dispatch/orders/WO-NEWSTUDY1.md | same order
+2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> Kimi (route: relay) | dispatch/orders/WO-NEWSTUDY1.md | relay copy; owner wake needed
+2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> Grok (route: relay) | dispatch/orders/WO-NEWSTUDY1.md | relay copy; owner wake needed
+2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> Indus (route: relay) | dispatch/orders/WO-NEWSTUDY1.md | relay copy; owner wake needed
 2026-12-10 UNKNOWN CST WO-NEWSTUDY1 CLAIMED GPT GPT-6.2 | gpt/wo/newstudy1 | opened via bus PR 436; clock offset previously observed
+2026-12-10 09:02 CST WO-NEWSTUDY1 RETURNED GPT (GPT-6.2) | PR #437 | dispatch/returns/WO-NEWSTUDY1-GPT/WO-NEWSTUDY1_GPT.zip |  6/6 schema checks exit 0; source depth limits and partial traces recorded; no HERS
