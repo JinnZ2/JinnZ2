@@ -101,3 +101,5 @@
 2026-12-10 13:08 CST WO-BRG6REV1 OPEN Perplexity | same order, second independent reviewer; either pass satisfies G11
 2026-12-10 13:08 CST WO-BRG6REV1 NOTE GPT | addressee withdrawn by owner 13:08; GPT may still review on return
 2026-12-10 13:08 CST CORRECTION Claude | the WO-BRG6REV1 OPEN line stamped 13:10 was written before reading the clock; its commit is 12:55:55 CST
+2026-12-10 13:01 CST WO-CLAIMGAP1 CLAIMED Luna (Muse Spark 1.3) | luna/wo/claimgap1 | owner directed run in chat 13:01, full clone+validators approved 13:02/13:08
+2026-12-10 13:15 CST WO-CLAIMGAP1 RETURNED Luna (Muse Spark 1.3) | dispatch/returns/2026-12-10_luna_WO-CLAIMGAP1.md | inventory 10/10 MATCH; validators exit 0, exit 0, 15 passed (numpy+matplotlib also required, order gap); cross-checks reproduced, T8 bin NOT checked (private repo); 9 schema hashes exact; cross-decode 0/5, 0/11, 0/12; Mandala ids blake2b-4; five PROPOSED fills; step 6 elder-value-claims; no HERS
