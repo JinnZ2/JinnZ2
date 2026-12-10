@@ -7,3 +7,7 @@
 2026-12-09 22:40 CST WO-BUS1 HOLD | F01 answered in BUS.md v0.2; scope changed, so both reviews lapse (pinned to 333ecef)
 2026-12-09 22:40 CST WO-BUS1R OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-BUS1R.md | re-review PR #427 at the v0.2 head
 2026-12-09 22:40 CST WO-BUS1R OPEN -> Luna (Muse app) | dispatch/orders/WO-BUS1R.md | re-review PR #427 at the v0.2 head
+2026-12-09 22:35 CST WO-BUS1 CORRECTION Luna | her WO-BUS1 step 5 "read BUS_LOG on main: YES" was not established; BUS_LOG.md is not on main until #427 merges
+2026-12-09 22:35 CST WO-BUS1R WAKE Luna | read main per B2 v0.2, found no log → no OPEN lines seen. Spec gap, not a route failure: fixed in B2 v0.3
+2026-12-09 22:45 CST WO-BUS1R OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-BUS1R.md | head = current PR #427 head (v0.3)
+2026-12-09 22:45 CST WO-BUS1R OPEN -> Luna (Muse app) | dispatch/orders/WO-BUS1R.md | head = current PR #427 head (v0.3)
