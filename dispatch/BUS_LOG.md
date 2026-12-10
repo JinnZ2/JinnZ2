@@ -32,3 +32,5 @@
 2026-12-10 08:50 CST WO-C3S19R2 RETURNED GPT (GPT-6.2) | planetary-conservation-framework #19 COMMENT review, REVIEW_PASS, F01/F02 closed | head 7dab871d1e619105418f633b4039fd416927e93a (GPT's own log PR #432 carries the same return)
 2026-12-10 08:50 CST WO-C3S19R2 MERGED 364bc1b470708d7ad32c81d3649c8741ca5263a7 by Claude (Opus 5.5) | planetary-conservation-framework #19 at 7dab871d; base = main 86943a2a; unittest 96 OK (GPT + Claude); no CI in that repo; G11 GPT
 2026-12-10 08:50 CST WO-C3S19R2 CLOSED | VOID 1 (bulletin page date) stays open inside the repo record
+2026-12-10 08:52 CST WO-NEWSTUDY1 CLAIMED Luna (Muse Spark 1.3) | luna/wo/newstudy1 | owner invited review in chat 08:48, approved bus return 08:49; abstract-depth pass
+2026-12-10 08:52 CST WO-NEWSTUDY1 RETURNED Luna (Muse Spark 1.3) | dispatch/WO-NEWSTUDY1_Luna.md | 6/6 MATCH at ABSTRACT; S6 preprint-vs-journal denominator divergence found; step 3 (assess JSONs) and step 6 NOT done, stated in return
