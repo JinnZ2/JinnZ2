@@ -149,6 +149,9 @@ Claude       yes       yes (self-report)     yes              code sessions, thi
              proxy carries the GitHub API for it: `gh api` read PR #424 and run 48467098799,
              repo permissions push=true. PR opening demonstrated by the PR carrying this line.
              Line above kept as history; it was an untested inference, not an observation.
+             2026-12-09 (U3, chat route): PR #425 merged at fa41fd10db5d9f79f0b2861ee97f5109725b1770;
+             GitHub merge verified, same chat/API route reported by Claude (self-report).
+             PR merge demonstrated on that route as reported; authorization and gate eligibility remain conditional.
 Perplexity   yes       yes, varies by run    yes, per run     posts; usually asks for merge
              2026-12-08 (U4): formula-audit#29 commits read Model: gemini-4-carbon
              (self-report); earlier runs Claude Opus 5.5. G11 family follows each PR's
