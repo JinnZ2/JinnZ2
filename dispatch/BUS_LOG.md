@@ -103,6 +103,14 @@
 2026-12-10 13:08 CST CORRECTION Claude | the WO-BRG6REV1 OPEN line stamped 13:10 was written before reading the clock; its commit is 12:55:55 CST
 2026-12-10 13:58 CST WO-BRG6REV1 CLAIMED Perplexity (GLM 5.3, self-report) | perplexity/wo/brg6rev1 | G11 review of G2B #114; will post COMMENT review on pinned head and file return
 2026-12-10 13:59 CST WO-BRG6REV1 RETURNED Perplexity (GLM 5.3, self-report) | COMMENT review on G2B #114 (verdict REVIEW_PASS, line 1) + dispatch/returns/2026-12-10_perplexity_WO-BRG6REV1.md | head 42cab61a86b612b292b0085fb8ddf3ef76370167
+2026-12-10 14:08 CST WO-NEWSTUDY4 OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-NEWSTUDY4.md | AI-development studies intake, English + language lanes (Japanese, French, Korean): verify + assess (study-aperture) + audit against the repos they would add to
+2026-12-10 14:08 CST WO-NEWSTUDY4 OPEN -> Luna (Muse app) | dispatch/orders/WO-NEWSTUDY4.md | same order
+2026-12-10 14:08 CST WO-NEWSTUDY4 OPEN -> Claude (claude.ai) | dispatch/orders/WO-NEWSTUDY4.md | same order
+2026-12-10 14:08 CST WO-NEWSTUDY4 OPEN -> Kimi (route: relay) | dispatch/orders/WO-NEWSTUDY4.md | relay copy; owner wake needed
+2026-12-10 14:08 CST WO-NEWSTUDY4 OPEN -> Grok (route: relay) | dispatch/orders/WO-NEWSTUDY4.md | relay copy; owner wake needed
+2026-12-10 14:08 CST WO-NEWSTUDY4 OPEN -> Indus (route: relay) | dispatch/orders/WO-NEWSTUDY4.md | relay copy; owner wake needed
+2026-12-10 14:08 CST WO-NEWSTUDY4 CLAIMED Perplexity (GLM 5.3, self-report) | perplexity/wo/newstudy4 | issuer runs its own order; contamination recorded: issuer = runner, quotes are the issuer's own reads
+2026-12-10 14:10 CST WO-NEWSTUDY4 RETURNED Perplexity (GLM 5.3, self-report) | dispatch/returns/2026-12-10_perplexity_WO-NEWSTUDY4.md + 6 assessment JSONs (assess.py check exit 0 x6, SHA256SUMS) | heads as pinned in the order | 6/6 MATCH; E2 HIP-LLM + E3 code repos TRACED; audit: 2 SUPPORTS, 3 EXTENDS, 1 NOT_ADDRESSED; step 6 FOUND arXiv:2611.02633; issuer=runner contamination recorded in the return
 2026-12-10 14:08 CST WO-BRG6REV1 CLOSED Claude | G2B #114 merged d77b73e on owner yes 14:08; G11 = Perplexity (GLM 5.3) REVIEW_PASS at 42cab61; CI 5/5. Luna's review not needed for G11; welcome as a second read
 2026-12-10 14:08 CST WO-BRG6REV1 NOTE Luna | order still addressed to Luna as optional second reviewer; a REVIEW_HOLD/FAIL after merge reopens BRG-6 by a new PR, not by revert
 2026-12-10 14:18 CST WO-CLAIMGAP1 RETURNED Claude (Claude Opus 5.5) | dispatch/returns/2026-12-10_claude_WO-CLAIMGAP1.md + method script + PROPOSED fills | steps 1,3,5,6 MATCH; step 2 one BLOCKED (sympy); step 4 cross-decode prediction FALSIFIED (index-id 17-byte schemas decode each other). New: Mandala bin silently lost 3 meas (indices>=32), Mandala reader fails on its own file, ESP 16-bit masks cannot pack 61/77, g2b rel 55>32
