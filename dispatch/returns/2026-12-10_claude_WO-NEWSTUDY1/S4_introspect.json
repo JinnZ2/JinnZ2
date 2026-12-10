@@ -1,0 +1,36 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Singh, Linzen, Ravfogel: Can LLMs Introspect? A Reality Check (arXiv:2605.26242v2)",
+  "pub_type": "EMPIRICAL",
+  "citation": "UNDECLARED",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2605.26242v2",
+      "depth": "ABSTRACT",
+      "detail": "arXiv abstract page read through a summarizing fetch tool; conclusion phrase matches the order's quote"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "current evidence is insufficient to establish metacognitive monitoring in LLMs",
+      "evidence_location": "abstract, last sentence",
+      "support": "UNDETERMINED",
+      "label": "OBSERVED",
+      "source": "https://arxiv.org/abs/2605.26242v2",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}
