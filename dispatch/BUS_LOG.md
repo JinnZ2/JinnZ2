@@ -29,3 +29,6 @@
 2026-12-10 08:45 CST WO-C3S19R2 OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-C3S19R2.md | re-review #19 at 7dab871d1e619105418f633b4039fd416927e93a
 2026-12-10 08:41 CST WO-C3S19R2 CLAIMED GPT GPT-6.2 | gpt/wo/c3s19r2 | runner clock behind OPEN time; observed order OPEN then claim; no target edit
 2026-12-10 08:43 CST WO-C3S19R2 RETURNED GPT (GPT-6.2) | https://github.com/JinnZ2/planetary-conservation-framework/pull/19#pullrequestreview-6282044780 | head 7dab871d1e619105418f633b4039fd416927e93a | REVIEW_PASS, F01/F02 closed, 96 unittest OK, no HERS | runner clock offset relative to OPEN; observed event order OPEN -> CLAIMED -> RETURNED
+2026-12-10 08:50 CST WO-C3S19R2 RETURNED GPT (GPT-6.2) | planetary-conservation-framework #19 COMMENT review, REVIEW_PASS, F01/F02 closed | head 7dab871d1e619105418f633b4039fd416927e93a (GPT's own log PR #432 carries the same return)
+2026-12-10 08:50 CST WO-C3S19R2 MERGED 364bc1b470708d7ad32c81d3649c8741ca5263a7 by Claude (Opus 5.5) | planetary-conservation-framework #19 at 7dab871d; base = main 86943a2a; unittest 96 OK (GPT + Claude); no CI in that repo; G11 GPT
+2026-12-10 08:50 CST WO-C3S19R2 CLOSED | VOID 1 (bulletin page date) stays open inside the repo record
