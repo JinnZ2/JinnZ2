@@ -1,0 +1,35 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Knowles et al.: \u00c9valuer et att\u00e9nuer les diff\u00e9rences de performance des GLM (TALN 2026, paper 42)",
+  "pub_type": "EMPIRICAL",
+  "citation": "TALN 2026 paper 42",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://talnarchives.atala.org/TALN/TALN-2026/42.html",
+      "depth": "ABSTRACT",
+      "detail": "TALN abstract page; direct fetch failed (crawl_failed, recorded); French R\u00e9sum\u00e9 read via a snippet reader"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Une annotation humaine des r\u00e9ponses de trois GML r\u00e9v\u00e8le que les r\u00e9ponses en fran\u00e7ais souffrent d'un d\u00e9ficit de pr\u00e9cision factuelle, comparativement aux r\u00e9ponses en anglais.",
+      "evidence_location": "R\u00e9sum\u00e9 (abstract), sentence 4",
+      "support": "UNDETERMINED",
+      "label": "OBSERVED",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

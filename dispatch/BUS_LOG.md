@@ -110,3 +110,4 @@
 2026-12-10 14:08 CST WO-NEWSTUDY4 OPEN -> Grok (route: relay) | dispatch/orders/WO-NEWSTUDY4.md | relay copy; owner wake needed
 2026-12-10 14:08 CST WO-NEWSTUDY4 OPEN -> Indus (route: relay) | dispatch/orders/WO-NEWSTUDY4.md | relay copy; owner wake needed
 2026-12-10 14:08 CST WO-NEWSTUDY4 CLAIMED Perplexity (GLM 5.3, self-report) | perplexity/wo/newstudy4 | issuer runs its own order; contamination recorded: issuer = runner, quotes are the issuer's own reads
+2026-12-10 14:10 CST WO-NEWSTUDY4 RETURNED Perplexity (GLM 5.3, self-report) | dispatch/returns/2026-12-10_perplexity_WO-NEWSTUDY4.md + 6 assessment JSONs (assess.py check exit 0 x6, SHA256SUMS) | heads as pinned in the order | 6/6 MATCH; E2 HIP-LLM + E3 code repos TRACED; audit: 2 SUPPORTS, 3 EXTENDS, 1 NOT_ADDRESSED; step 6 FOUND arXiv:2611.02633; issuer=runner contamination recorded in the return
