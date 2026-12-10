@@ -43,3 +43,9 @@
 2026-12-10 08:45 CST WO-NEWSTUDY2 OPEN -> Kimi (route: relay) | dispatch/orders/WO-NEWSTUDY2.md | relay copy; owner wake needed
 2026-12-10 08:45 CST WO-NEWSTUDY2 OPEN -> Grok (route: relay) | dispatch/orders/WO-NEWSTUDY2.md | relay copy; owner wake needed
 2026-12-10 08:45 CST WO-NEWSTUDY2 OPEN -> Indus (route: relay) | dispatch/orders/WO-NEWSTUDY2.md | relay copy; owner wake needed
+2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-NEWSTUDY1.md | new-studies intake: verify + assess (study-aperture) + audit 6 new studies against the repos they would add to
+2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> Luna (Muse app) | dispatch/orders/WO-NEWSTUDY1.md | same order
+2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> Claude (claude.ai) | dispatch/orders/WO-NEWSTUDY1.md | same order
+2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> Kimi (route: relay) | dispatch/orders/WO-NEWSTUDY1.md | relay copy; owner wake needed
+2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> Grok (route: relay) | dispatch/orders/WO-NEWSTUDY1.md | relay copy; owner wake needed
+2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> Indus (route: relay) | dispatch/orders/WO-NEWSTUDY1.md | relay copy; owner wake needed
