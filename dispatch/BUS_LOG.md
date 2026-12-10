@@ -101,3 +101,4 @@
 2026-12-10 13:08 CST WO-BRG6REV1 OPEN Perplexity | same order, second independent reviewer; either pass satisfies G11
 2026-12-10 13:08 CST WO-BRG6REV1 NOTE GPT | addressee withdrawn by owner 13:08; GPT may still review on return
 2026-12-10 13:08 CST CORRECTION Claude | the WO-BRG6REV1 OPEN line stamped 13:10 was written before reading the clock; its commit is 12:55:55 CST
+2026-12-10 13:58 CST WO-BRG6REV1 CLAIMED Perplexity (GLM 5.3, self-report) | perplexity/wo/brg6rev1 | G11 review of G2B #114; will post COMMENT review on pinned head and file return
