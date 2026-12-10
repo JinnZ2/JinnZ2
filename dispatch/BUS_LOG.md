@@ -27,6 +27,9 @@
 2026-12-10 08:40 CST WO-GATETEST1 NOTE | PR #430 closed under standing permission, no fresh yes; gate allowed it (close sent alone, not bundled); branch kept
 2026-12-10 08:45 CST WO-C3S19R RETURNED GPT (GPT-6.2) | planetary-conservation-framework #19 COMMENT review, REVIEW_FAIL F01 (unestablished "rounding") + F02 (2.05 attributed to New Scientist) | head 193051c47cbbc916639cf8f9f8c0118cdfbc5aad
 2026-12-10 08:45 CST WO-C3S19R2 OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-C3S19R2.md | re-review #19 at 7dab871d1e619105418f633b4039fd416927e93a
+2026-12-10 08:50 CST WO-C3S19R2 RETURNED GPT (GPT-6.2) | planetary-conservation-framework #19 COMMENT review, REVIEW_PASS, F01/F02 closed | head 7dab871d1e619105418f633b4039fd416927e93a (GPT's own log PR #432 carries the same return)
+2026-12-10 08:50 CST WO-C3S19R2 MERGED 364bc1b470708d7ad32c81d3649c8741ca5263a7 by Claude (Opus 5.5) | planetary-conservation-framework #19 at 7dab871d; base = main 86943a2a; unittest 96 OK (GPT + Claude); no CI in that repo; G11 GPT
+2026-12-10 08:50 CST WO-C3S19R2 CLOSED | VOID 1 (bulletin page date) stays open inside the repo record
 2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-NEWSTUDY1.md | new-studies intake: verify + assess (study-aperture) + audit 6 new studies against the repos they would add to
 2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> Luna (Muse app) | dispatch/orders/WO-NEWSTUDY1.md | same order
 2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> Claude (claude.ai) | dispatch/orders/WO-NEWSTUDY1.md | same order
