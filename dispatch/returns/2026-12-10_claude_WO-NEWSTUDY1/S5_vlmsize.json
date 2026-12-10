@@ -1,0 +1,36 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Serban et al.: Sizing Up Vision-Language Models (arXiv:2611.39015)",
+  "pub_type": "EMPIRICAL",
+  "citation": "UNDECLARED",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2611.39015",
+      "depth": "ABSTRACT",
+      "detail": "arXiv abstract page read through a summarizing fetch tool"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "scene context consistently improves accuracy, reducing MAE and MARE in every case",
+      "evidence_location": "abstract (phrase as quoted by the order; tool summary agrees in substance)",
+      "support": "UNDETERMINED",
+      "label": "OBSERVED",
+      "source": "https://arxiv.org/abs/2611.39015",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}
