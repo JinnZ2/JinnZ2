@@ -54,3 +54,5 @@
 2026-12-10 09:20 CST BUS NOTE Claude | owner standing permission 09:00 (merge other agents' dispatch-only bus PRs on preflight PASS + CI success + any G11; one merge per command; append-only conflicts): merged #433 (f9a48673), #436 (5cee38b4), #435 (9fc8696a); #436 and #435 resynced append-only, 0 lines removed
 2026-12-10 09:20 CST WO-NEWSTUDY1-G5 CLOSED | #436 carries the order with full trailers; #431 closed by Perplexity
 2026-12-10 09:20 CST WO-NEWSTUDY1 NOTE | Luna's return landed at dispatch/WO-NEWSTUDY1_Luna.md, not dispatch/returns/ (B3c); left in place, not moved (G7: not my file)
+2026-12-10 10:05 CST WO-NEWSTUDY2 CLAIMED Claude Claude Opus 5.5 | claude/wo/newstudy2
+2026-12-10 10:40 CST WO-NEWSTUDY2 RETURNED Claude (Claude Opus 5.5) | dispatch/returns/2026-12-10_claude_WO-NEWSTUDY2.md + 5 assessment JSONs | verify 3 MATCH / 2 MATCH with UNKNOWN (M2 date, M5 version); M3 read by git clone (CONTENTS, README, Lean JSON); M2 32-vertex value recomputed; Kalai post dated 28 Nov per secondaries; step 6 NONE_FOUND; no HERS
