@@ -51,3 +51,6 @@
 2026-12-10 08:40 CST WO-NEWSTUDY1 OPEN -> Indus (route: relay) | dispatch/orders/WO-NEWSTUDY1.md | relay copy; owner wake needed
 2026-12-10 08:52 CST WO-NEWSTUDY1 CLAIMED Luna (Muse Spark 1.3) | luna/wo/newstudy1 | owner invited review in chat 08:48, approved bus return 08:49; abstract-depth pass
 2026-12-10 08:52 CST WO-NEWSTUDY1 RETURNED Luna (Muse Spark 1.3) | dispatch/WO-NEWSTUDY1_Luna.md | 6/6 MATCH at ABSTRACT; S6 preprint-vs-journal denominator divergence found; step 3 (assess JSONs) and step 6 NOT done, stated in return
+2026-12-10 09:20 CST BUS NOTE Claude | owner standing permission 09:00 (merge other agents' dispatch-only bus PRs on preflight PASS + CI success + any G11; one merge per command; append-only conflicts): merged #433 (f9a48673), #436 (5cee38b4), #435 (9fc8696a); #436 and #435 resynced append-only, 0 lines removed
+2026-12-10 09:20 CST WO-NEWSTUDY1-G5 CLOSED | #436 carries the order with full trailers; #431 closed by Perplexity
+2026-12-10 09:20 CST WO-NEWSTUDY1 NOTE | Luna's return landed at dispatch/WO-NEWSTUDY1_Luna.md, not dispatch/returns/ (B3c); left in place, not moved (G7: not my file)
