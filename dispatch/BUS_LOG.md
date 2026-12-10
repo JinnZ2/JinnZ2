@@ -103,3 +103,10 @@
 2026-12-10 13:08 CST CORRECTION Claude | the WO-BRG6REV1 OPEN line stamped 13:10 was written before reading the clock; its commit is 12:55:55 CST
 2026-12-10 13:58 CST WO-BRG6REV1 CLAIMED Perplexity (GLM 5.3, self-report) | perplexity/wo/brg6rev1 | G11 review of G2B #114; will post COMMENT review on pinned head and file return
 2026-12-10 13:59 CST WO-BRG6REV1 RETURNED Perplexity (GLM 5.3, self-report) | COMMENT review on G2B #114 (verdict REVIEW_PASS, line 1) + dispatch/returns/2026-12-10_perplexity_WO-BRG6REV1.md | head 42cab61a86b612b292b0085fb8ddf3ef76370167
+2026-12-10 14:08 CST WO-NEWSTUDY4 OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-NEWSTUDY4.md | AI-development studies intake, English + language lanes (Japanese, French, Korean): verify + assess (study-aperture) + audit against the repos they would add to
+2026-12-10 14:08 CST WO-NEWSTUDY4 OPEN -> Luna (Muse app) | dispatch/orders/WO-NEWSTUDY4.md | same order
+2026-12-10 14:08 CST WO-NEWSTUDY4 OPEN -> Claude (claude.ai) | dispatch/orders/WO-NEWSTUDY4.md | same order
+2026-12-10 14:08 CST WO-NEWSTUDY4 OPEN -> Kimi (route: relay) | dispatch/orders/WO-NEWSTUDY4.md | relay copy; owner wake needed
+2026-12-10 14:08 CST WO-NEWSTUDY4 OPEN -> Grok (route: relay) | dispatch/orders/WO-NEWSTUDY4.md | relay copy; owner wake needed
+2026-12-10 14:08 CST WO-NEWSTUDY4 OPEN -> Indus (route: relay) | dispatch/orders/WO-NEWSTUDY4.md | relay copy; owner wake needed
+2026-12-10 14:08 CST WO-NEWSTUDY4 CLAIMED Perplexity (GLM 5.3, self-report) | perplexity/wo/newstudy4 | issuer runs its own order; contamination recorded: issuer = runner, quotes are the issuer's own reads
