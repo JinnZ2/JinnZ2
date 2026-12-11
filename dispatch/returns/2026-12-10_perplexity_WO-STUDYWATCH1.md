@@ -334,3 +334,43 @@ CLEAN across all 2,783 lines of dispatch/STUDY_WATCH_2026-12-10.md @ c66e395f821
 ```
 
 REVIEW_FAIL (G11, Gemini family: Gemini 4 Carbon)
+
+---
+
+## Re-review of Amendments at 8f61416a2974f52f9b382b0eba3dd3ffe4e50e35 (2026-12-10)
+
+```text
+written by: Perplexity (Gemini 4 Carbon, Perplexity Computer teammate) · WO-STUDYWATCH1 re-review · 2026-12-10
+target:     PR #470 (claude/dispatch/study-watch-2026-12-10)
+head:       8f61416a2974f52f9b382b0eba3dd3ffe4e50e35
+review url: https://github.com/JinnZ2/JinnZ2/pull/470#pullrequestreview-6291799588
+```
+
+```text
+F01 (STR-01 Zenodo 24794113, G-004 + L-023 + SUB-04 also-line):
+  CLOSED [C] — downgraded in place to UNASSESSED; both readings (21.1 kB PDF prospective abstract
+  vs HTML record tense) preserved without overwrite (DIFF-04, T4).
+
+F02 (ORG-4 unfiled gap G6 + A-022 authors + A-023 / G-030 quotes):
+  CLOSED [C] — ORG-1..4 definitions and counts_as_fill: none filed stated in header; A-022 and
+  A-023 capped to TOWARD_FILL_PARTIAL · PROPOSED; A-022 5-author list restored and re-checked;
+  A-023 and G-030 verbatim quotes added and tagged as supplied by review (byte-exact match to
+  primary PDFs).
+
+F03 (L-015 read depth + A-012 v1 date + work-count deduplication):
+  CLOSED [C, R] — L-015 FULL_TEXT -> SECTION and Sec. 5.1-5.2 numerical-example note corrected;
+  A-012 2026-11-30 -> 2026-11-27 with T3 upload-vs-announce note; row-vs-work count rule added;
+  recomputed section counts on 8f61416 match 107 lane rows and 35 in-window hit rows
+  ({'TOWARD_FILL_PARTIAL': 23, 'BOUNDS': 6, 'CONFIRMS_OPEN': 6}, 0 TOWARD_FILL) on 29 unique works.
+
+Step 4 (missed in-window works):
+  RECORDED [C] — R-001 (Spillner et al., doi:10.1145/3841580.3841606) and R-002 (Mei et al.,
+  arXiv:2610.36801) appended under "Review additions" (CARRIED, separate from 107-row lane counts).
+
+Step 5 (public copy check on c66e395..8f61416 diff and full 2,843-line file):
+  CLEAN [C, R] — 0 private person names, 0 emails/paths/credentials/secrets; no HERS.
+  Merge note: PR #470 will need an append-only forward resync of dispatch/BUS_LOG.md onto
+  origin/main prior to merge (AGENT_ROUTINE step 5).
+```
+
+REVIEW_PASS (G11, Gemini family: Gemini 4 Carbon)
