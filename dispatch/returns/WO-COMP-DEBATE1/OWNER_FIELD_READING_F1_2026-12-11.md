@@ -65,3 +65,26 @@ node settled in one exchange: recorder said kale's family (Brassicaceae) mostly 
 - Her own word on cause is "probably". Candidate contributors she named or implied, not separated today: the
   networks she encourages, the soil and shards she added, shelter from the maples, needle-free ground, the mild
   season. A second reading (e.g. the same spots after snow, or a spot at 15 ft) would be the calibration step.
+
+## Addendum F1a (owner, voice 08:20 CST; recorder Claude, Claude Fable 5.2): why the hardwoods, in her words
+
+- "it's not like mutually exclusive because I take care of the pine trees too. But in their area, they need something
+  completely different ... than the maples do. You have ... hardwoods and softwoods."
+- "if you know our geology up here, it's Canada shield. So it's transitioning slowly, but the soil is really thin if
+  you don't encourage like the hardwoods. The hardwoods put roots deep and they help to break that soil up. And so
+  right now it's in that transition grade."
+- "I'm encouraging the hardwoods because the hardwoods are going to get more plentiful as the warming keeps happening
+  up in this area. And if the warming happens and the whole area isn't acclimated before it, then a bunch of these
+  trees and the soil is not going to be able to withstand it."
+
+TRANSLATION (recorder's; DERIVED, replaces nothing)
+
+```text
+setting    thin soil over shield bedrock; a stand in slow transition between softwood and hardwood cover
+her work   both kinds tended, each by what its own ground needs; hardwoods encouraged because deep roots break up and
+           build the thin soil
+timing     a rate statement: the cover is shifting toward hardwoods as the area warms; if warming outruns the stand's
+           and the soil's adjustment, trees and soil fail. Her tending moves the adjustment ahead of the warming
+reading F1 in this frame: the green zone around the maples is ground where that soil-building is furthest along
+not checked  no regional record (plots, station trends) was opened for this addendum; none is set against it
+```
