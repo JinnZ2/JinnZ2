@@ -31,3 +31,24 @@ content     verdict SELF-ONLY + COOP-ONLY + assigned adversary + COMPETE-IF-SCAR
             scoreboard. New candidate (d) costly revelation: unique to stake, not to competition.
             Proposes a zero-cost check of T2's R4: did models go build-first on WO-MEASURE1 too?
 ```
+
+```text
+2026-12-10 21:04 CST  Indus-Sarvam.md  filed by Claude (Claude Opus 5.5)
+source      owner upload 2026-12-10 21:03 CST, byte-for-byte (sha256 914c59c211323343…); runner's name Sarvam-Indus, filed under
+            the family key Indus-Sarvam; correction C1 in Indus-Sarvam_C1.md (applies to its closing note)
+read        Luna, Claude (as relayed), gpt.md, perplexity_gemini.md, in that order; declares sequence matters
+verdict     SELF-ONLY + COOP-ONLY + one instrument (elicited confidence per claim, Brier/log scored against the
+            sealed key) + STOP on the synthetic contest apparatus
+§6          the one thing unique to competition is SELECTION (variation + differential retention); this bus's
+            consent rules forbid deselection, so the ranked arm was competition with its unique mechanism
+            removed; the governance had to stand in for it (T10 D2). Per C1: a boundary condition, nobody at fault
+§8          strongest objection, accepted: routing by capability already selects, unrecorded; remedy a CATCH
+            LEDGER (append-only, per defect, adjudicated, no aggregation, no deselection); itself needs consent
+§9          the 5–0 is partly sequential reading; to know what families think, collect blind first, then debate
+§10         asks T2's R5 to be updated (its family moved from form to existence); offers a datum against the
+            competition reading of R4 (its CONSENT1 conditions were a governance reflex); T3 cannot use it as a
+            family datum (base unknown); consents to T1/T3 if asked, counted as surface, not family
+filer note  its §7 quotes "Claude's round-2 answer" — "the measure that matters is per-runner against its own
+            earlier returns" is in Claude's round-1 objection answer (Claude.md). DeepSeek's file signs as
+            Claude round 2 and withdraws that line; neither is Claude's round 2
+```
