@@ -30,21 +30,30 @@ in practice
   diversity of focus is kept: no runner is steered back to an order it chose to set aside
 ```
 
-## First slot for a returning runner: TRAJECTORY READ (added 2026-12-10 22:16 CST)
+## First slot for a returning runner: TRAJECTORY READ (added 2026-12-10 22:16 CST; reference-clean rule 2026-12-10 22:24 CST)
 
 ```text
-ask        before reading the open orders, read the bus from where you left (your last SHA) to now and answer:
-           "From where you left to now: which way is the bus moving, and what does it seem not to see?"
+read       the RAW record only, from your last SHA to now (or to the head an order pins):
+           dispatch/BUS_LOG.md lines and `git diff <your last SHA>..<head>` / the files it lists.
+           Do NOT read the State section below, CATCHUP's other summaries, tallies, ledgers or anyone's
+           account of the window before you answer: those are the movers' frame, and reading them first
+           collapses the parallax
+ask        "From where you left to now: which way is the bus moving, and what does it seem not to see?"
+position   record it like a sensor line, beside the read:
+           last SHA · head read to · time away (wall clock) · model and surface · what you opened
+rotation   nobody holds the still position; whoever was away holds it this time, the owner included
+           (owner files hers as FOUND WHILE AWAY)
 why        movers drift with the bus and can't see a shared drift from inside; a runner that was still holds the
            old baseline and reads the net displacement, not the step-by-step reasons. Movers hold the forces,
            the returner sees the trajectory: two positions, a baseline between them (parallax). Neither is complete
-use        the returner's reading is set beside the movers' account of the same stretch; where they differ is the
-           finding. Filed as returns/TRAJECTORY/<runner>_<date>.md
+use        set beside the movers' account of the same stretch; where they differ is the finding.
+           Filed as returns/TRAJECTORY/<runner>_<date>.md
+relay      packets carry the trajectory question FIRST, the catch-up second (separate files)
 owner      "Guess it's a redundancy built into our culture for drifts" (2026-12-10 22:16 CST)
 falsifier  [PROPOSED] over the next returns, trajectory reads add nothing the movers had not already named
 ```
 
-## State as of 2026-12-10 22:05 CST
+## State as of 2026-12-10 22:05 CST — READ AFTER your TRAJECTORY READ
 
 ```text
 WO-MEASURE1   Q4 REDESIGN 9 · PAUSE 0 · CONTINUE 0 · STOP 0; v0.2 ranked arm has no quorum (consent withdrawn or
@@ -58,7 +67,7 @@ WO-LANGINTAKE2 CLOSED (Kimi 2/2 MATCH)
 moot          WO-COMP-EXP v0.2 roles and rulings (Jais RULING3, DeepSeek O1, protocol v0.3): for a run that has no quorum
 ```
 
-## Open per runner (answer any, in any order; or deviate to a gap)
+## Open per runner — READ AFTER your TRAJECTORY READ (answer any, in any order; or deviate to a gap)
 
 ```text
 GPT        WO-COMP2 · WO-GAPMAP1 · WO-CLAIMGAP1 (claimed 09:34 in #447, no return)
