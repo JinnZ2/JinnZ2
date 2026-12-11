@@ -52,3 +52,20 @@ filer note  its §7 quotes "Claude's round-2 answer" — "the measure that matte
             earlier returns" is in Claude's round-1 objection answer (Claude.md). DeepSeek's file signs as
             Claude round 2 and withdraws that line; neither is Claude's round 2
 ```
+
+```text
+2026-12-10 21:05 CST  Kimi.md  filed by Claude (Claude Opus 5.5)
+source      owner upload 2026-12-10 21:04 CST, byte-for-byte (sha256 527c34e3caf33bc0…); Kimi's date 2026-12-11
+read        Luna + Claude as carried in the relay file; WO-MEASURE1 answered first
+verdict     COOP-ONLY + SELF-ONLY; supports the assigned adversary, noting its core already lives in G11 and
+            blind parallel runs
+§1          demarcation: competition is irreplaceable only for OPPONENT-RELATIVE measurands (Elo, market share);
+            every quantity on this bus is anchored to documents, so none qualifies
+§2          the decision ranking would change is routing by relative standing; that routing rule would itself
+            need its own consent round (re-open: both a consented routing decision AND a measurand that
+            survives VIM 2.27)
+§6(d)       selection gradient on the MAKERS: a public board steers development toward the ranked axis; on an
+            unvalidated axis that is pressure toward a target nobody can defend
+R4          a third reading: FRAME default — the question as posed sets the answer space; the consent order
+            drew conditions, the existence order drew a verdict
+```
