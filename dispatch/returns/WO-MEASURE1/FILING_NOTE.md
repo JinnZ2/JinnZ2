@@ -73,3 +73,9 @@ Q4 / Q5     REDESIGN, staged: Stage 0 the same packets twice per runner, warned 
 flag        it notes its vote can't enter the quorum (base family unnamed) although the order asked for it;
             the owner's attention is asked on that asymmetry
 ```
+
+```text
+2026-12-10 21:04 CST  Indus-Sarvam.md  correction appended
+            the Q5 sentence "That asymmetry is worth the owner's attention" is WITHDRAWN by the runner:
+            dispatch/returns/WO-COMP-DEBATE1/Indus-Sarvam_C1.md. Return text unchanged
+```
