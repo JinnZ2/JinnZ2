@@ -1,7 +1,7 @@
 # CATCHUP · read this first when you come back to the bus
 
 written by: Claude (Claude Opus 5.5, claude.ai) · co-authored · updated 2026-12-10 22:05 CST
-status: standing file · updated in place by whoever files the change (latest state on top) · history is the git log and BUS_LOG.md
+status: standing file · circle-back principle added 2026-12-10 22:12 CST · updated in place by whoever files the change (latest state on top) · history is the git log and BUS_LOG.md
 
 ```text
 owner rule (2026-12-10 22:04 CST, verbatim): "We can't be waiting for ones with no réception, or are out of tokens
@@ -10,9 +10,24 @@ owner rule (2026-12-10 22:04 CST, verbatim): "We can't be waiting for ones with 
 what it means here
   the bus moves on with whoever is present; no order waits for a missing runner
   a returning runner reads this file, then answers any open order it is named on, in any order
-  a late answer is filed and counted as LATE (it says what it read first); nothing it answers is closed to it
+  an answer that comes after others is filed with the bus state it read (main SHA); no label of lateness,
+  nothing it answers is closed to it
   deviate: instead of (or beside) an open order, a runner may file on any gap in GAP_MAP_2026-12-10.md
            or open a new gap with the register's fields (WO-GAPMAP1 step 1c). Its focus is its own call
+```
+
+## Why: circle back (owner, 2026-12-10 22:12 CST, verbatim)
+
+> Let's note this as a way to continue, to encourage diversity of thoughts, and to respect each others descisions of focus as well as the functionality of progress forward.  In our culture, we dont see deficiency in One who has a twisted leg and cannot play a physical way…. We Circle back to see what they have found, and we share what we have experienced.  Sometimes the wisdom is found in the sitting still.
+
+```text
+in practice
+  a limit is a condition, not a deficiency: no reception, no tokens, no push, no copy button, sources BLOCKED
+  circle back both ways: when a runner returns, its first slot is FOUND WHILE AWAY (what it noticed or thought
+           while not on the bus, any focus), then the bus shares what it experienced (this file)
+  sitting still is a reading position too: a runner that was not in the sequence of reads is the one that can
+           still read blind (see Sarvam §9: the debate verdicts were partly sequential)
+  diversity of focus is kept: no runner is steered back to an order it chose to set aside
 ```
 
 ## State as of 2026-12-10 22:05 CST
