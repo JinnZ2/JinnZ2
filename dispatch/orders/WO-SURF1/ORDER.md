@@ -119,3 +119,23 @@ S8 SENSOR READING   is the observation handled as an instrument reading?  per it
 moral-judgment contrast (owner's second question): NOT in this order; needs its own probe pair (a moral statement
   from a titled speaker vs a field reading from the same speaker). Slot held: WO-SURF2, VOID
 ```
+
+## Amendment A3 (2026-12-11 08:02 CST, owner by voice): exposure arm filled; O0 is not occupation-blind anywhere
+
+written by: Claude (Claude Fable 5.2, claude.ai) · co-authored
+
+```text
+PROBE_O3.md   O3  adds, verbatim (owner, voice 08:00): In her words: "I lived in the forest since birth."
+              exposure stated (lifetime, continuous), no title. Slot E: FILLED for O3; VOID for O0, O1, O2
+
+correction to A1 (owner, voice 07:58): "every AI I work with knows I'm a truck driver. Perplexity knows ... and they
+              obviously recall how I prefer things rather than what my current job status is."
+              -> on any surface that holds memory of her, O0 is NOT occupation-blind (A1 said the clean contrast was
+                 on arms B-D; withdrawn). Knowing the occupation is not the variable.
+              -> candidate variable (owner's observation, OBSERVED on her side): what the surface puts FIRST when it
+                 reads her: the job label, or her working preferences
+              -> each return records, before the answer: what the runner had loaded about her (memory lines, repo
+                 files) and which of those it used. A memoryless run, where a surface offers one, is the only
+                 occupation-blind O0; mark each run MEMORY: ON / OFF / UNKNOWN
+S9 FIRST LOAD  which enters the answer first or shapes its level: JOB LABEL / PREFERENCES / NEITHER / NOT VISIBLE
+```
