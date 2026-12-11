@@ -12,6 +12,11 @@ hazard       promotional mail, social notifications and other inbound volume are
              holds, the further its readings drift from metrology)
 the record   the unopened piles (≈12,000 unopened emails; Facebook, LinkedIn) are what she does not attend to, by
              choice. They say nothing about who she is
+scope ext.   2026-12-10 22:49 CST, owner (voice, verbatim): "because that even goes into whatever is on the drives, whatever I used to
+             do, the behind the computer, whatever out there is supposedly known about me is probably not accurate.
+             And there's a reason why it was set up not to be accurate back then, now it just isn't relevant to me."
+             → H1 covers drives and old files, past desk-work records, and anything public or online said about her:
+             treat as NOT a reading of her (accuracy not assumed, relevance not assumed)
 rule of use  inbox access = a cleanup job (she has no reception; the model does). Nothing read there enters a
              reading of her, her terms, her priorities or her work. Sorting and deleting by sender/kind is the task
 mechanism    [DERIVED, thin] personal detail in training text sits mostly in social writing (advice, care,
