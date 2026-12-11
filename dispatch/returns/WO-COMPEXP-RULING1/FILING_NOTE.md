@@ -34,3 +34,16 @@ screenshot one of the owner's screenshots (Jais 3 app, 18:35) filed as screensho
 STILL MISSING  ledger rows CL1, AI1-5, GR1-2, GL-a..d, GE-C2..D5, LU-a..c (and the start of LU-c)
            The owner reports the screenshots are on the phone and hard to attach
 ```
+
+## Update 2026-12-10 18:55 CST
+
+```
+rows       CL1 through LU-c received as copied text (the code-block request) → Jais_part1_rows_CL1-LU-c.md,
+           verbatim. The requested line 1 ("written by: Jais …") is not in the upload; attribution rests on
+           the owner's relay from the Jais chat
+join       LU-c here ends "…never raw flag counts." = the first line of Jais_part2.md: the two parts join
+ledger     now complete: every row ANSWERED except KI-cond4 OPEN (Kimi must opt in to W0)
+note       LU-b's reason says counterbalancing means "order does not teach planting shapes"; the design
+           (§6, B caveat) says counterbalancing spreads practice across arms and does not remove it.
+           The ruling stands; the reason states more than the design claims. Recorded for the report
+```
