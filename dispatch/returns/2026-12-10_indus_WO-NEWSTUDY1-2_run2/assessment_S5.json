@@ -1,0 +1,35 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Sizing Up Vision-Language Models: Metric Size Estimation and Comparison on Real-World Product Images",
+  "pub_type": "EMPIRICAL",
+  "citation": "arXiv:2611.39015v1 (submitted 2026-11-28; accepted at VISAPP 2027)",
+  "materials": "arXiv abstract page metadata and abstract via export.arxiv.org API, 2026-12-11. Full text not read.",
+  "decision_context": "WO-NEWSTUDY intake: record one quoted claim per study at the depth the runner actually read, for a cross-family check. Assessment only; no judgement of the study's validity.",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2611.39015",
+      "depth": "ABSTRACT",
+      "basis": "abstract and citation metadata read from the source page on 2026-12-11",
+      "abstract_text": "Estimating real-world object dimensions from a single image is a long-standing computer vision challenge with practical relevance to e-commerce, interior design, and product visualization. Vision-language models (VLMs) are increasingly used for such perception tasks, yet whether they can recover metric size accurately, rather than merely plausibly, remains open. We investigate this using a curated, manually verified 4,725-item subset of the Amazon Berkeley Objects (ABO) dataset, benchmarking four VLMs on direct three-axis size estimation with native reasoning disabled where the provider's API permits it. All four models clearly outperform a category-median baseline that knows only the product type (8-19 cm vs. 26 cm mean absolute error on the longest side), so their estimates are not merely category priors. Comparing a product-cutout-only condition against one adding scene context, we find scene context consistently improves accuracy, reducing MAE and MARE in every case, with the largest gains for product types whose scale is ambiguous from the cutout alone. A separate sweep of elaborate prompting strategies yielded no benefit beyond run-to-run noise. Scene context, not prompt engineering, is the more reliable lever for grounding VLM size estimates in visual evidence."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "All four models clearly outperform a category-median baseline that knows only the product type (8-19 cm vs. 26 cm mean absolute error on the longest side), so their estimates are not merely category priors.",
+      "evidence_location": "abstract, sentence 4 (arXiv:2611.39015v1)",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

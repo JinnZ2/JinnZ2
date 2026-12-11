@@ -1,0 +1,37 @@
+{
+  "schema": "study-aperture/2",
+  "title": "When a Real PMID Is Not Evidence: A Three-Level Evaluation of Biomedical LLM Citations",
+  "pub_type": "EMPIRICAL",
+  "citation": "arXiv:2612.11795 (Ye Ye; submitted 2026-11-23; comment: accepted, IEEE BIBM 2026 workshop LLMBDA)",
+  "materials": "arXiv abstract page via the arXiv API; no PDF, no full text",
+  "decision_context": "WO-NEWSTUDY1 S2: three-level citation evaluation (L0/L1/L2) offered to the WO-SCITE ledger fields exist/says/found",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2612.11795",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "On 456 SciFact SUPPORT claims, lexical retrieval always returns a real abstract, and one that passes the topical-overlap check for 93.0% of claims, yet it retrieves the expert-labeled supporting abstract for only 70.4%.",
+      "evidence_location": "Abstract, results paragraph (arXiv API abstract text, 2026-12-10)",
+      "support": "UNDETERMINED",
+      "grade": "UNMEASURED",
+      "falsifiers": "a re-run of BioCite-3 on the same 456 claims giving a materially different L1/L2 pass rate",
+      "label": "OBSERVED",
+      "source": "https://arxiv.org/abs/2612.11795",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

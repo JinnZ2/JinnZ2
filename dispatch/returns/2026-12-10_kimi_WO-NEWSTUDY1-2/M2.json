@@ -1,0 +1,28 @@
+{
+  "schema": "study-aperture/2",
+  "title": "On maximum volume polytopes inscribed in the sphere",
+  "pub_type": "THEORETICAL",
+  "citation": "arXiv:2611.10777",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "SRC1",
+      "location": "https://arxiv.org/abs/2611.10777",
+      "depth": "ABSTRACT",
+      "detail": "arXiv abstract page: title, authors, dateline, full abstract, comments (69 pages, 7 figures)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "we determine the exact maximum for ten vertices and the unique maximizing combinatorial type for eleven vertices",
+      "evidence_location": "arXiv abstract, verbatim quote",
+      "support": "UNDETERMINED"
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

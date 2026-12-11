@@ -1,0 +1,45 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Assessing the carbon emissions and energy consumption of US hyperscale data centres",
+  "pub_type": "EMPIRICAL",
+  "citation": "Nature Sustainability, doi 10.1038/s41893-026-01985-7 (Guidi, Dominici, Squartini, Sprinkle, Gilmour, Butler, Bell, Delaney, Bargagli-Stoffi; published 2026-11-16)",
+  "materials": "Article page abstract; full text subscription-walled (attempt recorded as tool T1 BLOCKED); public reproducibility README read",
+  "decision_context": "WO-NEWSTUDY1 S6: named attribution denominator, offered to thermodynamic-accountability-framework",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://www.nature.com/articles/s41893-026-01985-7",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Roughly 54% of attributed generation was supplied by fossil-fuel sources.",
+      "evidence_location": "Abstract, results sentence (article page, 2026-12-10)",
+      "support": "UNDETERMINED",
+      "grade": "UNMEASURED",
+      "falsifiers": "a facility-level re-attribution in which the fossil share of attributed generation falls materially below half",
+      "label": "OBSERVED",
+      "source": "https://www.nature.com/articles/s41893-026-01985-7",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "T1",
+      "card": "07",
+      "state": "BLOCKED",
+      "output": "full text subscription-walled at nature.com; abstract and public reproducibility README only",
+      "source": "https://www.nature.com/articles/s41893-026-01985-7"
+    }
+  ],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

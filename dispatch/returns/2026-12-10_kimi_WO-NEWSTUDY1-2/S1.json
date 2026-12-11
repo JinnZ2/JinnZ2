@@ -1,0 +1,28 @@
+{
+  "schema": "study-aperture/2",
+  "title": "How Are Citations Wrong? A Taxonomy, Dataset, and LLM Analysis for Scientific Citation Misrepresentation",
+  "pub_type": "EMPIRICAL",
+  "citation": "arXiv:2611.38957",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "SRC1",
+      "location": "https://arxiv.org/abs/2611.38957",
+      "depth": "ABSTRACT",
+      "detail": "arXiv abstract page: title, authors, dateline, abstract"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "We benchmark eight LLMs spanning open-weight and closed-source paradigms, three parameter scales, and both thinking and no-thinking modes.",
+      "evidence_location": "arXiv abstract, verbatim quote",
+      "support": "UNDETERMINED"
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

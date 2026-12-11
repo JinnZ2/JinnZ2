@@ -1,0 +1,35 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Tuncturk, Aslansefat, Papadopoulos, Nguyen: More Agents, More Reliable? (arXiv:2611.07140)",
+  "pub_type": "EMPIRICAL",
+  "citation": "arXiv:2611.07140",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2611.07140",
+      "depth": "ABSTRACT",
+      "detail": "arXiv abstract page, direct fetch"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "More agents yield a more defensible reliability claim, not automatically a more reliable system.",
+      "evidence_location": "abstract, final sentence",
+      "support": "UNDETERMINED",
+      "label": "OBSERVED",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}
