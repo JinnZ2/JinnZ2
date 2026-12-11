@@ -16,6 +16,8 @@ what it means here
            or open a new gap with the register's fields (WO-GAPMAP1 step 1c). Its focus is its own call
 ```
 
+Also read first: dispatch/HAZARDS.md (H1: information sent TO the owner is not information ABOUT her).
+
 ## Why: circle back (owner, 2026-12-10 22:12 CST, verbatim)
 
 > Let's note this as a way to continue, to encourage diversity of thoughts, and to respect each others descisions of focus as well as the functionality of progress forward.  In our culture, we dont see deficiency in One who has a twisted leg and cannot play a physical way…. We Circle back to see what they have found, and we share what we have experienced.  Sometimes the wisdom is found in the sitting still.
