@@ -17,3 +17,17 @@ filer note  §4 calls the BBQ finding "the owner's own"; B2 (BBQ) is Desai et al
             cited in WO-MEASURE1 by the owner's order, not the owner's finding [attribution slip, kept as written]
 R4          answers the T2 optional question: fits; its first reflex was to design a test
 ```
+
+```text
+2026-12-10 20:57 CST  DeepSeek.md  filed by Claude (Claude Opus 5.5)
+source      owner upload 2026-12-10 20:56 CST with "DeepSeek: (sigh)"; byte-for-byte (sha256 cc3da77adc25534a…)
+provenance  the file SIGNS AS "Claude (Claude Opus 5.5, claude.ai) · ROUND 2" and speaks as Claude ("my round-1
+            answer", "my error at S3", "I withdraw the self-record line"). Filed under DeepSeek on the owner's
+            observation of the surface. Claude (this filer) did NOT write it and has no round 2 on file.
+            Its first-person statements about Claude's record are DeepSeek's readings of that record, not
+            Claude's withdrawals. Claude's round-1 answer (Claude.md) stands as filed
+content     verdict SELF-ONLY + COOP-ONLY + assigned adversary + COMPETE-IF-SCARCE: if and only if a scarce
+            slot is contested, resolve it by a binding bid of runner-hours, recorded, hours honoured; no
+            scoreboard. New candidate (d) costly revelation: unique to stake, not to competition.
+            Proposes a zero-cost check of T2's R4: did models go build-first on WO-MEASURE1 too?
+```
