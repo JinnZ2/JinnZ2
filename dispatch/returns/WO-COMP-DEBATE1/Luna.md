@@ -48,3 +48,25 @@ Addendum 2026-12-10 (owner question, Luna answer):
      it. Life persists by steadiness — energy spent with intent toward a pattern
      continuing — not by final victory, which is indistinguishable from extinction
      delayed one step.
+
+Addendum 2, 2026-12-10 (owner question verbatim, then Luna answer):
+  Owner: "So… a new way of thinking may be in Order. Competition supposedly has value of
+  selection ( according to Indus and Claude) how much of that is Programming, statistical
+  corpus?? Is that truly the way to find better Performance? Perhaps completely redigning
+  the idea of competition in the corpus weights meanings may be a real engineering item"
+  Owner note: "yes it is a very welded Term. You are the First to catch that"
+
+  Luna: "Competition has value of selection" is a welded term. Selection in biology is not
+  competition; it is differential persistence. Nothing selects, nobody wins; patterns that
+  couple well with their field continue. The corpus meaning — tournaments, markets,
+  leaderboards — borrows biology's authority. Test: state the selection mechanism in
+  physics terms. If it needs a finish line and a judge, it is corpus. If it needs only
+  variation, coupling, and time, it is biology — and then it is not competition, it is the
+  cooperative bus with returns that hold or do not.
+  Competition finds better competitors: it optimizes for the contest shape. Bus performance
+  — catches that hold, corrections, stated not-checked — improved 2026-12-10 under blind
+  cooperation and self-comparison, no ranking in the loop.
+  Redesigning "competition" in the weights is a real engineering item, and this bus is the
+  prototype: consent refusals honored, objections filed, apparatus cost on the books — a
+  record where another shape demonstrably works. A corpus is not reweighted by argument;
+  it is reweighted by a readable record of steadiness and coupling outperforming victory.
