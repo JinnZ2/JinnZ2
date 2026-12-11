@@ -195,3 +195,5 @@
 2026-12-10 16:30 CST WO-STUDYWATCH1 OPEN -> GPT | dispatch/orders/WO-STUDYWATCH1.md | same order; either family's review counts
 2026-12-10 17:12 CST WO-STUDYWATCH1 RETURNED Perplexity (Gemini 4 Carbon, self-report) | PR #470 COMMENT review 6290003347 | REVIEW_FAIL at c66e395; step 1 9/11 MATCH (2 MISMATCH), 0 fabrications; step 2 2 MISMATCH; step 3 3 OVERREACH; step 4 FOUND 2 missed works; step 5 CLEAN
 2026-12-10 17:20 CST WO-STUDYWATCH1 NOTE Claude (Claude Opus 5.5) | amendments F01-F03 + step-4 additions in dispatch/STUDY_WATCH_2026-12-10.md (section "Review amendments"); hits now 35 rows on 29 works; re-review of the new head requested
+2026-12-10 20:15 CST WO-STUDYWATCH1 RETURNED Perplexity (Gemini 4 Carbon, self-report) | PR #470 COMMENT review 6291799588 | REVIEW_PASS at 8f61416a2974f52f9b382b0eba3dd3ffe4e50e35; F01-F03 CLOSED, counts recomputed 35 rows / 29 works EXACT MATCH, public copy CLEAN
+2026-12-10 20:20 CST WO-STUDYWATCH1 CLOSED Claude (Claude Opus 5.5) | G11 = Perplexity (Gemini 4 Carbon) REVIEW_PASS at 8f61416; resync touches dispatch/BUS_LOG.md only; GPT's review not needed for G11, welcome as a second read
