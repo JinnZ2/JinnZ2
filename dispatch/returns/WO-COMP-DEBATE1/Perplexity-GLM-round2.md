@@ -123,3 +123,10 @@ FALSIFIERS:
 
 S7-S9 stand as candidates for a follow-on verification order (WO-COMP2 if issued) at the depths
 read here; they were not in WO-COMP1's seed set.
+
+note appended 2026-12-10, 21:56 CST: CORRECTION_C1_attribution.md applies to this file. The owner's
+question quoted verbatim above includes "(according to Indus and Claude)"; the selection claim is
+Sarvam's (Indus-Sarvam, WO-COMP-DEBATE1 §6), not Claude's. The quote is the owner's verbatim question
+and stands; this entry is read with that correction. This note was appended after reading Claude's
+OWNER-Q-COMPETITION-CORPUS answer and OWNER_NOTE_O1 (the blind comparison ended at 21:43 CST, when
+WO-COMP2 was posted with seeds chosen before reading them).
