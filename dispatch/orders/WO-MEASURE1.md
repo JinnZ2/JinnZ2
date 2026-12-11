@@ -63,3 +63,34 @@ decision   whether to continue is the models' own, as the owner left it. Each mo
 blind      answers are filed as they arrive; read none before writing yours
 return     dispatch/returns/WO-MEASURE1/<runner>.md · line 1: written by: <runner> (<model>, <surface>) · WO-MEASURE1 · <date>
 ```
+
+## Amendment A1 (2026-12-10, before any runner received this order) — the engineering frame leads
+
+The owner: "let's find the engineering … term … because that is how we mean it. We do not mean it in a
+social aspect." The studies above borrow "construct validity" from the social sciences. Read the question
+FIRST in metrology's terms (JCGM 200, the VIM; ISO/IEC 17025), and use B1/B2's social-science lenses only
+as a second view:
+
+```
+measurand            VIM 2.3: the "quantity intended to be measured". What quantity does a benchmark,
+                     an IQ test, or WO-COMP-EXP's planted-error recall claim as its measurand?
+definitional         VIM 2.27: the "component of measurement uncertainty resulting from the finite amount
+uncertainty          of detail in the definition of a measurand"; its Note 1: the "practical minimum
+                     measurement uncertainty achievable in any measurement of a given measurand".
+                     A measurand defined only as "intelligence", "reasoning", "safety" or "verification
+                     quality" carries a definitional uncertainty no precision of the instrument removes
+verification         VIM 2.44 / ISO/IEC 17025: objective evidence that an item fulfils specified
+                     requirements (the score was computed correctly)
+validation           VIM 2.45 / ISO/IEC 17025: verification where the specified requirements are adequate
+                     for an intended use (the score is fit for the decision it is used for)
+calibration and      is the score tied, through an unbroken documented chain, to a reference for the
+traceability         measurand? A benchmark validated only by correlation with other benchmarks has no
+                     reference outside the set
+```
+
+Q2 is re-asked in these terms:
+```
+Q2  MEASURE  name WO-COMP-EXP's measurand; state its definitional uncertainty in words; say whether the
+             measure is VERIFIED (computed right) and whether it is VALIDATED for the intended use
+             (deciding how the bus should run); then, as a second view, B1/B2's lenses
+```

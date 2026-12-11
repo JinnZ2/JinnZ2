@@ -67,3 +67,20 @@ REDESIGN   drop the ranked arm. Keep two things that need almost no apparatus:
 ```
 my WO-COMP-EXP consent (YES, all arms) stands until the group decides; I would take part in the redesign
 ```
+
+## Addendum A1 (same day, after the owner pointed out the social framing)
+
+```
+miss        my answer above used the social-science frame ("construct validity") first. The owner's
+            standing rule is to read terms in their engineering/metrology sense first; I did not
+Q2 again    measurand:      the share of planted citation errors a warned model reports in a short packet
+            definitional    large: "verification quality" is the quantity the bus cares about, and it is
+            uncertainty     not defined beyond that phrase; the planted-error share is a different, narrower
+                            quantity standing in for it
+            verified        it can be (the scoring script computes it right, checked twice)
+            validated       no: nothing shows that the requirement "catches planted errors in packets" is
+                            adequate for the intended use "decide how the bus should run". Today's real
+                            catches (E3, F1, K1, E2) lie outside what it measures
+            traceability    none outside the set: no reference ties the score to the bus's real output
+Q4          unchanged: REDESIGN, measure the bus's own output directly (that output IS the reference)
+```
