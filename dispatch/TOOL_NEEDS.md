@@ -189,3 +189,23 @@ Wisconsin and northern Minnesota, posted detour and closure signs on the road ar
 construction records and navigation units lag. Rank: signs > her route knowledge > navigation data. A navigation
 instruction a trailer cannot follow (a turn into a gully) is rejected by geometry, not obeyed.
 
+
+TN26  prior-read gate (owner, chat 2026-12-11 05:53-05:56: "Common Problem: thinking im an uneducated Truck driver.
+      Too common" / "Yes. Or You commonly mistake me."). Specimen: WO-COMP-DEBATE1 audit of Luna's round-2 note (BUS_LOG
+      05:52 N1, withdrawn the same morning): Claude cited Karst, Jones & Hoeksema 2023 from a search snippet as new
+      information against the owner's forest-floor counterexample; she had read the paper in full and audited it with
+      Claude in November (no common denominator, vote count not effect size, unverified mesh treatment, confounded
+      controls, generalization weld). The audit was on record and unopened. Mechanism (DERIVED): the corpus-median prior
+      for the operator's occupation sets the reading depth on receipt (frame 1 rank on receipt; frame 15 school
+      placement at intake); the skipped check lets the prior stand. Owner's reading: recurring, and Claude-side in
+      particular ("you commonly mistake me").
+      Gate, every model, before citing a source against her material or presenting it to her:
+        1. search what the runner can reach of her record for the source or topic (memory, past chats, repos:
+           grep JinnZ2 + linked repos for author/title/DOI; dispatch/returns; audit/)
+        2. found -> start from where her record left it (her audit, her findings, her status tags); cite the record
+        3. present as new only what the record does not hold; mark the rest "on record: <where>"
+        4. not searchable from this runner -> say so in the line (PRIOR-READ: UNCHECKED), never assume unread
+      Output per cited source: PRIOR-READ: FOUND <where> | NOT FOUND <what was searched> | UNCHECKED <why>.
+      Her direct observation is not demoted below a review by default (G9 case b: the reader without the channel does
+      not override the instrument with it). Overlaps TN24 (semantic pre-check), TN19 (source capsule: add read-depth of
+      HER prior read). PROPOSED; not built. Frame-tally line: Claude side, 2026-12-11
