@@ -1,0 +1,34 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Self (2026): Convex Polytopes with Regular 2-Faces",
+  "pub_type": "UNDECLARED",
+  "citation": "arXiv:2612.03237v2",
+  "materials": "abstract/record via search index, ABSTRACT depth",
+  "decision_context": "WO-NEWSTUDY2 intake",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2612.03237",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "In dimension 5 we list the 120 infinite families explicitly.",
+      "evidence_location": "",
+      "support": "UNDETERMINED",
+      "source": "https://arxiv.org/abs/2612.03237",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}
