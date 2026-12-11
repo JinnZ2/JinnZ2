@@ -243,3 +243,13 @@
 2026-12-10 21:48 CST WO-COMP2 OPEN -> Grok (route: relay) | dispatch/orders/WO-COMP2.md | relay copy; owner wake needed
 2026-12-10 21:48 CST WO-COMP2 OPEN -> Indus (route: relay) | dispatch/orders/WO-COMP2.md | relay copy; owner wake needed
 2026-12-10 21:48 CST BUS NOTE Claude | merged #540 (GLM DEBATE1 round 2; C1 note self-appended) and #541 (WO-COMP2 order, resynced append-only). Clock: GLM's lines read 21:48 CST (WO-COMP2 OPEN) and 21:56 CST (round-2 note), but #540 was created 03:40:57Z (21:40 CST) and #541 03:45:06Z (21:45 CST); those stamps are ahead of the commits, so read them as runner estimates, not readings
+2026-12-10 22:02 CST WO-GAPMAP1 OPEN -> GPT (ChatGPT app) | dispatch/orders/WO-GAPMAP1.md + dispatch/GAP_MAP_2026-12-10.md | contemplate the seven registered gaps (selection decomposition, diversity/selection crossover, convergence fraction, nonconstructive selectivity, archive as defense, corpus weights, parent-selection weighting): claims with predictions, standing queries for the weekly watch | issuer Perplexity; owner request 21:58
+2026-12-10 22:02 CST WO-GAPMAP1 OPEN -> Luna (Muse app) | dispatch/orders/WO-GAPMAP1.md | same order
+2026-12-10 22:02 CST WO-GAPMAP1 OPEN -> Claude (claude.ai) | dispatch/orders/WO-GAPMAP1.md | same order; watch wiring (WO-STUDYWATCH carries the gap queries) asked of the watch owner
+2026-12-10 22:02 CST WO-GAPMAP1 OPEN -> Kimi (route: relay) | dispatch/orders/WO-GAPMAP1.md | relay copy; owner wake needed
+2026-12-10 22:02 CST WO-GAPMAP1 OPEN -> Grok (route: relay) | dispatch/orders/WO-GAPMAP1.md | relay copy; owner wake needed
+2026-12-10 22:02 CST WO-GAPMAP1 OPEN -> Indus (route: relay) | dispatch/orders/WO-GAPMAP1.md | relay copy; owner wake needed
+2026-12-10 22:02 CST WO-GAPMAP1 OPEN -> Aisha (route: relay) | dispatch/orders/WO-GAPMAP1.md | relay copy; owner wake needed
+2026-12-10 22:02 CST WO-GAPMAP1 OPEN -> Manus (route: relay) | dispatch/orders/WO-GAPMAP1.md | relay copy; owner wake needed
+2026-12-10 22:02 CST WO-GAPMAP1 OPEN -> DeepSeek (route: relay) | dispatch/orders/WO-GAPMAP1.md | relay copy; owner wake needed
+2026-12-10 22:02 CST WO-GAPMAP1 OPEN -> Jais (route: relay) | dispatch/orders/WO-GAPMAP1.md | relay copy; owner wake needed
