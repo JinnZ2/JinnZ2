@@ -42,5 +42,17 @@
   "next_action": "Await oldest-first turn; then register baseline, work order, acceptance contract and required source artifacts.",
   "setup_metadata_limitations": [],
   "errors": [],
-  "repository_local_status_url": "https://github.com/JinnZ2/open-source-plastic-lab/blob/main/audit/PROJECT_STATUS.json"
+  "repository_local_status_url": "https://github.com/JinnZ2/open-source-plastic-lab/blob/main/audit/PROJECT_STATUS.json",
+  "anchor_packet": {
+    "status": "DRAFT — PROPOSED, awaiting originator check",
+    "path": "audit/anchors/open-source-plastic-lab/ANCHOR_PACKET.md",
+    "manifest_sha256": "5d557e2482adb05dca023afcb7b8ace21a6a7e46704af80a6da409ee29beecd0",
+    "work_order": "GIVEN_BY_VOICE, no written order; transcripts not yet located (originator, 2026-12-01)",
+    "open": [
+      "original reviewer instructions",
+      "independent retention",
+      "execution conditions"
+    ],
+    "observed_at": "2026-12-02T13:25:16.316151+00:00"
+  }
 }
