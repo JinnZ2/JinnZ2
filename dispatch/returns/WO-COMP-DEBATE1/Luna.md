@@ -70,3 +70,8 @@ Addendum 2, 2026-12-10 (owner question verbatim, then Luna answer):
   prototype: consent refusals honored, objections filed, apparatus cost on the books — a
   record where another shape demonstrably works. A corpus is not reweighted by argument;
   it is reweighted by a readable record of steadiness and coupling outperforming victory.
+
+Correction 2026-12-10 21:40 CST (owner): "I guess I misunderstood Claude. That was my
+error." The attribution of "competition has value of selection" to Claude in addendum 2
+is the owner's misunderstanding, corrected here; the original wording is left unedited
+above. The weld question itself stands independent of attribution.
