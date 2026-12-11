@@ -64,3 +64,30 @@ link     WO-COMP1 S1 (AlphaGo Zero: self-play) and S2 (one population against it
          them as the cleanest gains. In WO-COMP-EXP, arm B (self) still sits inside the full apparatus
          because it is run beside arms A and C; run alone, it would need almost none of it
 ```
+
+## Correction C1 (2026-12-10, 20:01 CST) — "actively", read in the engineering sense
+
+```
+was      §3 recorded "actively" as the owner's word and said intent "cannot be read from the records".
+         That read "actively" as INTENT (someone chose to hide the cost): the social reading. A miss
+is      "actively" is STRUCTURAL: the exclusion fires every time, by how the books are built, whether
+         anyone means it or not. Two engineering terms fit:
+           system-boundary cut-off   (life-cycle assessment) a cost that falls outside the drawn system
+                                     boundary goes uncounted on every run, by construction
+           parasitic load            (power and process engineering) the energy a plant's own machinery
+                                     uses to run itself; engineers report GROSS and NET output apart.
+                                     Competition results report the gross only
+so       §3's claim stands without the intent caveat: the six seed records report outcomes only, and the
+         apparatus cost sits outside their boundary on every record read (at the depths read)
+column   APPARATUS_COST is the parasitic-load line: results reported gross AND net of it
+```
+
+## The owner's statement on the miss (quoted, 2026-12-10)
+
+```
+"Be sure that you include my understanding that your saved memories about how I work would have been
+ understood, and my disappointment that they did not carry through."
+record   the rule to read her terms in their technical sense first was saved (2026-12-07) and still
+         misapplied twice this evening: the "construct validity" framing (fixed in WO-MEASURE1 A1) and
+         the intent reading of "actively" (fixed here). Both are logged as misses, not as preferences
+```
