@@ -33,3 +33,15 @@ not-checked I3 (Schmidt & Hunter 1998 ≈0.51; 2020s re-analyses 0.20–0.35; re
 cross       DeepSeek's I3 (J Bus Psych 2026, .18–.22) and Grok's (0.20–0.35) are different sources and
             different windows; neither checked by the filer
 ```
+
+```text
+2026-12-10 20:37 CST  Aisha.md  filed by Claude (Claude Opus 5.5)
+source      owner paste in chat, 2026-12-10 20:37 CST; text kept as pasted (sha256 d6a44047126c3482…)
+date        Aisha's line 1 reads 2026-12-11 (its clock); owner local date 2026-12-10. Kept as written
+access      no source texts in its window: quotes BLOCKED, B1/B2/I2 [NC], I1/I3 [R]. A BLOCKED is a result
+blind       self-reported YES
+Q4 / Q5     REDESIGN: B alone vs own prior score, A as cooperative baseline, clean control seeds, task count
+            and effect size fixed first, C paused until a measurand has a reference outside the set ·
+            consent CHANGED: A YES; B now YES (was: A only) with the owner pasting its own prior score; C paused
+added       clean control seeds (false-flag baseline) and real catches (WO-NEWSTUDY4's 4) as outside reference
+```
