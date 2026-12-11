@@ -47,3 +47,14 @@ note       LU-b's reason says counterbalancing means "order does not teach plant
            (§6, B caveat) says counterbalancing spreads practice across arms and does not remove it.
            The ruling stands; the reason states more than the design claims. Recorded for the report
 ```
+
+## Update 2026-12-10 19:07 CST — RULING2 (O2)
+
+```
+file       Jais_RULING2_O2.md: the three rulings verbatim; line 1 absent again; one closing
+           conversational paragraph to the owner left out (not a ruling), marked in the file
+result     O2-a FIXED (scores of Aisha and Sarvam kept out of every comparison, reported apart as
+           "base lineage unknown"; must be written into the protocol text; both re-asked at CONFIRM)
+           O2-b ANSWERED (Manus's unknown base does not matter for the name-keeper role)
+           O2-c ANSWERED (O2 closed for DeepSeek once O1, O3 are settled and O2-a is in the protocol)
+```
