@@ -74,3 +74,19 @@ T3 cross-family     T1 on families trained differently (Aisha, Sarvam, a local o
 consent             T1 and T3 put models in a test: per the owner's rule, each model is asked first.
                     Not asked here. PROPOSED only
 ```
+
+## Update U1 · 2026-12-10 21:04 CST · appended, readings above unchanged
+
+```text
+R5 update    Sarvam (Indus-Sarvam) has moved from objecting to the board's form (CONSENT1) to its existence
+             (WO-MEASURE1 Q5 C NO; WO-COMP-DEBATE1 §10). R5 stays true of the CONSENT1 record and is out of date
+             for the family's current position
+R4 datum     Sarvam reads its own CONSENT1 conditions as a governance reflex (a rulebook, not a scoreboard):
+             one datum against the competition-specific reading, not enough to separate R4's two readings
+R6 candidate (Indus, after the owner's statement, C1): given a constraint, models litigate the constraint
+             instead of stating what follows from it. N = 1 (Indus). PROPOSED
+T3 limit     a runner whose base family is unknown cannot supply a family datum to T3; its slot would test
+             surface, not lineage (Sarvam §10)
+sequential   the DEBATE1 verdicts are not independent: runners read earlier answers by design (Sarvam §9);
+             a blind-first collection would be needed to read them as family positions
+```
