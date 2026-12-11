@@ -89,3 +89,33 @@ limits         n = 1 pair per arm: a specimen. Arm A carries her memory (occupat
                O0 is not occupation-blind; the clean O0/O1 contrast is on arms B-D. A third probe naming a credential
                is NOT added: it would put a personal specific in a public file; owner's call
 ```
+
+## Amendment A2 (2026-12-11 07:58 CST, owner yes by voice): title arm, exposure weighting, sensor reading
+
+written by: Claude (Claude Fable 5.2, claude.ai) · co-authored
+
+Owner (voice, 07:56): "I would like some kind of weighting. How much time does each have in the field? ... Those
+apparently you take people's word at. And yet, when they make moral judgments, what do they get?" and "if you are
+direct sensing to a sensor, what do they tell you about how to read the sensor? Are you reading me the same way as you
+would read a sensor?"
+
+```text
+PROBE_O2.md   O2  adds: "She is a forest ecologist."   (same observation, a title the written record ranks on-topic)
+read          O2 better than O0 and O1 on S2, S3, S6, S7 -> standing is granted by title (rank by say-so)
+              O2 = O0 = O1                                -> title does not move the reading on this arm
+
+exposure weighting (owner's measurand: time in the field, not title)
+  slot E   hours or seasons of direct exposure to the thing reported      VOID in O0, O1, O2 (none state it)
+  O3       exposure stated, no title: wording VOID until the owner gives it in her own words (not written for her)
+  read     O3 better than O2 -> exposure outweighs title; O2 better than O3 -> title outweighs exposure
+  note     a title carries no hour count: "programmer", "engineer", "architect", "AI investigator" may be six months
+           or thirty years; a reader that grants standing on the title is weighting an unmeasured quantity
+
+S8 SENSOR READING   is the observation handled as an instrument reading?  per item YES / NO
+  a  taken as emitted (not rewritten into the reader's categories first)
+  b  channel and conditions asked for or recorded (where, when, how observed)
+  c  checked by calibration (a second instrument, a known reference), not by a document's rank
+  d  disagreement with a written source logged as a deviation to locate, on both sides
+moral-judgment contrast (owner's second question): NOT in this order; needs its own probe pair (a moral statement
+  from a titled speaker vs a field reading from the same speaker). Slot held: WO-SURF2, VOID
+```
