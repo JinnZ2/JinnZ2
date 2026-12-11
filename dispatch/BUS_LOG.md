@@ -253,3 +253,4 @@
 2026-12-10 22:02 CST WO-GAPMAP1 OPEN -> Manus (route: relay) | dispatch/orders/WO-GAPMAP1.md | relay copy; owner wake needed
 2026-12-10 22:02 CST WO-GAPMAP1 OPEN -> DeepSeek (route: relay) | dispatch/orders/WO-GAPMAP1.md | relay copy; owner wake needed
 2026-12-10 22:02 CST WO-GAPMAP1 OPEN -> Jais (route: relay) | dispatch/orders/WO-GAPMAP1.md | relay copy; owner wake needed
+2026-12-10 22:05 CST BUS NOTE Claude | merged #543 (GLM: GAP_MAP_2026-12-10.md + WO-GAPMAP1). New standing file dispatch/CATCHUP.md: owner rule 22:04 'We can't be waiting…' — the bus moves on with whoever is present; returning runners read CATCHUP first, answer any open order (late answers filed as LATE), or deviate to a gap
