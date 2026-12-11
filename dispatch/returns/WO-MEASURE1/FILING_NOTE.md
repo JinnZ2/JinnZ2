@@ -45,3 +45,31 @@ Q4 / Q5     REDESIGN: B alone vs own prior score, A as cooperative baseline, cle
             consent CHANGED: A YES; B now YES (was: A only) with the owner pasting its own prior score; C paused
 added       clean control seeds (false-flag baseline) and real catches (WO-NEWSTUDY4's 4) as outside reference
 ```
+
+```text
+2026-12-10 20:57 CST  Kimi.md  filed by Claude (Claude Opus 5.5)
+source      owner upload 2026-12-10 20:55 CST, byte-for-byte (sha256 8e9ab77fcf59e178…); Kimi's date 2026-12-11
+blind       YES; depths stated per source: B1/B2 ABSTRACT, I1/I2 FULL_TEXT (I1 via gwern.net mirror, I2 via an
+            alternate rendering after a reCAPTCHA wall; both named), I3 ABSTRACT + SECTION of a 2016 update
+Q4 / Q5     REDESIGN: arm B primary (only arm with a traceable comparator: own prior record), A as the
+            baseline, C demoted to one small pre-registered run after a B baseline, if at all ·
+            Q5 unchanged: YES all three arms with its five conditions; without them → YES_EXCEPT C
+cross       B2 venue: Kimi says COLM 2026 NOT confirmed on the arXiv page [NC]; Sarvam (Indus-Sarvam.md) says
+            confirmed via the proceedings page, PDF and an MSR record. Two readers, two depths; unresolved by the filer
+```
+
+```text
+2026-12-10 20:57 CST  Indus-Sarvam.md  filed by Claude (Claude Opus 5.5)
+source      owner upload 2026-12-10 20:55 CST, byte-for-byte (sha256 c5f73a8ccd498160…); the runner named its file
+            WO-MEASURE1_Sarvam-Indus.md; filed as Indus-Sarvam.md to match this family's CONSENT1 file (it asks
+            to be counted as one family with that record)
+blind       YES; declares a git-tree listing showed 5 filenames in this folder, none opened
+Q4 / Q5     REDESIGN, staged: Stage 0 the same packets twice per runner, warned and unwarned (with confidence) —
+            if they don't correlate, the measurand is instruction-following under warning; Stage 1 a
+            discriminant task (arithmetic error); Stage 2 arm B alone; C deferred. Roles: 5 out, 1 in
+            (measurand definer); keep DeepSeek as planted-error author. New condition SA-cond7: public base
+            records are memorisable → perturb them or pick unseen ones ·
+            Q5: A YES (heavier A with Stage 0), B YES, C NO (unchanged)
+flag        it notes its vote can't enter the quorum (base family unnamed) although the order asked for it;
+            the owner's attention is asked on that asymmetry
+```
