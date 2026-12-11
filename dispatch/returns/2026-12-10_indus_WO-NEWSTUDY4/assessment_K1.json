@@ -1,0 +1,35 @@
+{
+ "schema": "study-aperture/2",
+ "title": "인공지능의 한국어 수행 양상과 정렬 분석─공무원 국어 시험 기반 벤치마크를 중심으로─",
+ "pub_type": "EMPIRICAL",
+ "citation": "한글 (Hangeul, The Korean Language Society) 87(2), 통권 352호, pp. 671-725, 2026, DOI 10.22557/HG.2026.6.87.2.671, KCI ART003350972",
+ "materials": "Korean 초록 and the English abstract read from the KCI article record, 2026-12-11 (kci.go.kr is outside this sandbox's egress allowlist; read through a page-text extraction). PDF not read.",
+ "decision_context": "WO-NEWSTUDY4 intake: record one quoted claim per study at the depth the runner actually read, in the source language, for a cross-family check. Assessment only; no judgement of the study's validity.",
+ "sources": [
+  {
+   "id": "S1",
+   "location": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003350972",
+   "depth": "ABSTRACT",
+   "basis": "abstract read from the source page on 2026-12-11; language as published",
+   "abstract_text": "한국어 자연어처리 분야에서 거대언어모델(LLM)의 언어 수행 능력을 정밀하게 평가하려는 수요가 높아지고 있으나 기존 벤치마크는 정답이 없거나 복수 정답인 문항을 포함한 단일 정답 선택형 문항에 편중되어 모델의 언어 이해 능력과 형식 적응 능력을 변별하는 데 한계가 있다. 본 연구는 이러한 문제를 해결하기 위해 공무원 국어 시험 문항을 기반으로 벤치마크 데이터셋을 구축하고 인지적 정렬(cognitive alignment)과 형식적 정렬(formal alignment)이라는 두 층위에서 LLM의 언어 수행 양상을 분석하는 평가 프레임워크를 제안하였다. 인지적 정렬 평가를 위해 각 문항에 Bloom(1956)의 교육목표 분류학에 기반한 이해 수준(지식적·사실적·추론적·비판적 이해)과 국어 교육과정 기준의 언어 영역(문법·어휘·문학·독서·쓰기·의사소통) 주석을 부여하였고, 형식적 정렬 평가를 위해 원본 문항에 복수 정답 선택 및 ‘정답 없음’ 선지 추가라는 두 가지 형식 변형 조건을 설계하였다. 상용·오픈소스·한국어 특화 모델을 포함한 9개 LLM을 대상으로 정확도 기반 정량 평가와 정확성·사실성·관련성·조직·표현 적합성 5개 축의 정성 평가를 진행한 결과, 추론 특화 상용 모델인 Gemini 2.5 Pro, Claude, GPT-4.1이 정량·정성 평가 모두에서 우수한 성능을 보였다. 언어 영역별로는 대부분의 LLM들이 독서·문학에서 강세를, 문법·어휘에서 일관된 저성능을 나타냈으며 이해 수준별로는 지식적 이해 문항에서 가장 낮은 정답률을 기록하였다. 이는 현재 LLM이 텍스트 기반 정보 이해에는 일정 수준 정렬되어 있으나 한국어 언어 지식 인출을 요구하는 인지적 목표와의 정렬은 구조적으로 취약함을 보여준다. 형식 변경 후에는 GPT-4.1을 제외한 전 모델에서 정답률이 하락하였으며, 특히 독서·문학 영역과 사실적 이해 수준에서 하락폭이 두드러졌다. 정량-정성 상관 분석에서는 사실성과 관련성이 정답 여부와 유의한 상관을 보인 것과 다르게 표현 적합성은 전·후 조건 모두에서 정답과 무관한 것으로 나타났다. 본 연구를 통해 한국어 LLM 평가에서 표면적 유창성보다 내용적 정확성·사실성 중심의 정성 지표를 우선해야 하며 세부적인 평가 분석 프레임워크를 적용하는 것이 모델의 언어 이해 능력을 측정하는 데 필수적임을 확인하였다."
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "text": "상용·오픈소스·한국어 특화 모델을 포함한 9개 LLM을 대상으로 정확도 기반 정량 평가와 정확성·사실성·관련성·조직·표현 적합성 5개 축의 정성 평가를 진행한 결과, 추론 특화 상용 모델인 Gemini 2.5 Pro, Claude, GPT-4.1이 정량·정성 평가 모두에서 우수한 성능을 보였다.",
+   "evidence_location": "초록, final sentence of the Korean abstract (KCI ART003350972)",
+   "support": "UNDETERMINED",
+   "rests_on": [
+    {
+     "source": "S1",
+     "depth": "ABSTRACT"
+    }
+   ]
+  }
+ ],
+ "tools": [],
+ "decisions": [],
+ "notes": "UNDECLARED",
+ "design_checks": []
+}

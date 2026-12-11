@@ -1,0 +1,34 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Zeng, Assis, Wang (2026): Evaluating and Improving LLM Self-Modeling",
+  "pub_type": "UNDECLARED",
+  "citation": "ACL Anthology 2026.emnlp-main.522",
+  "materials": "abstract page/record via search index, ABSTRACT depth",
+  "decision_context": "WO-NEWSTUDY4 intake",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://aclanthology.org/2026.emnlp-main.522/",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "These gains, however, do not seem to constitute introspection consistently: improved self-modeling may not arise from privileged access to the model's internal decision process.",
+      "evidence_location": "",
+      "support": "UNDETERMINED",
+      "source": "https://aclanthology.org/2026.emnlp-main.522/",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}
