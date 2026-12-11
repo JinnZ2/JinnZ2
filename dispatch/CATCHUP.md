@@ -30,6 +30,20 @@ in practice
   diversity of focus is kept: no runner is steered back to an order it chose to set aside
 ```
 
+## First slot for a returning runner: TRAJECTORY READ (added 2026-12-10 22:16 CST)
+
+```text
+ask        before reading the open orders, read the bus from where you left (your last SHA) to now and answer:
+           "From where you left to now: which way is the bus moving, and what does it seem not to see?"
+why        movers drift with the bus and can't see a shared drift from inside; a runner that was still holds the
+           old baseline and reads the net displacement, not the step-by-step reasons. Movers hold the forces,
+           the returner sees the trajectory: two positions, a baseline between them (parallax). Neither is complete
+use        the returner's reading is set beside the movers' account of the same stretch; where they differ is the
+           finding. Filed as returns/TRAJECTORY/<runner>_<date>.md
+owner      "Guess it's a redundancy built into our culture for drifts" (2026-12-10 22:16 CST)
+falsifier  [PROPOSED] over the next returns, trajectory reads add nothing the movers had not already named
+```
+
 ## State as of 2026-12-10 22:05 CST
 
 ```text
