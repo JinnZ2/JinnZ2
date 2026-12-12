@@ -94,3 +94,7 @@ Q-p connect the domains (owner, GAP_MAP A7o, G9.8a): gathering groups and search
     watching load that grows faster than headcount. The owner's point: these get treated as separate
     and they are not. Comparators (SAR hasty teams, ICS span of control, fireteams) PROPOSED, VOID
     until sourced.
+Q-q single-path queue (owner Q1-Q3, GAP_MAP A7p, G9.8b): down to a river there are only a few paths,
+    far apart, and one person must be down before the next starts. Four or five is nice and fits open
+    fields; larger groups are possible and not done often. A serial queue makes total waiting
+    t x n(n-1)/2 each way (DERIVED, model PROPOSED); whoever is below sits in the fall line. Open.
