@@ -129,6 +129,9 @@ Q1  OPEN      What do you think about this? (owner, voice 2026-12-11 19:18 CST, 
                 errands around it?
               - text: any federal rule that limits a decision-maker's hours or fatigue by consequence
                 (quote it, or NOT FOUND with what you searched)
+    optional  evidence notes for Q1/C3 (added 2026-12-11, not part of the order, not scored):
+              dispatch/orders/WO-BIOEXEMPT1_Q1-evidence-notes.md. For an unanchored step 7, read it after
+              writing yours, and say in step 6 ANCHOR whether you read it.
 ```
 
 ## What to do (in this order)
