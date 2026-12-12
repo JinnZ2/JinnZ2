@@ -190,3 +190,50 @@ QR1  STATED     Owner's challenge: "Are you sure that recycling recovers some of
                  Mark VOID what cannot be counted (named, not dropped). Score QR0 HOLDS · BREAKS ·
                  UNRESOLVED per metal at a located node.
 ```
+
+## AMENDMENT A3 (2026-12-11 20:21 CST, appended): THESIS, TEST 1 and Q-SHIFT (owner, voice, STATED; open questions)
+
+Returns filed before A3 do not cover it; a runner may add an A3 addendum any time. Claude's sealed answer
+does not cover it. Source tags: Q-SHIFT is quoted from the owner's message on the call; TH0 and T1-0 are
+the owner's words as quoted by the call's relay; the method line and counterpoint are the call assistant's.
+
+```text
+TH0  STATED     THESIS (owner, background; ties Q-ENERGY, A1 Q-SHARED-SUPPLY, A2 Q-TRAJECTORY,
+                Q-RECYCLING and INC1-INC6 together): "take better damn care of the workers and have the
+                human bodies do what human bodies can ... if the plan is AI to assist in making smart
+                decisions and reasoning through these things, then give the AIs the potential to do so.
+                Don't put that out there trying to compete right now with trying to automate everything
+                ... [bodies] are self sustainable mostly, when they are able to care for themselves. So
+                there is a benefit to biology ... Take care of their biology so their biology can give you
+                the cushion you need so that the future can be built and engineered to be built. Right now,
+                it's all just on a wish and a prayer ... bottlenecks ... bubbles and booms and busts ...
+                adds to the waste of energy, and adds to no structure for the future."
+
+T1-0 STATED     TEST 1, task vs desk split: "which jobs break bodies? And is it the job or is it the
+                scheduling of the desk? Those things need to be separated."
+T1-1 DERIVED    (call assistant) Method: compare the same task under different schedules (shift length,
+                rotation, staffing, pace). If injuries track the schedule, the schedule is the hazard; if
+                they track the task under every schedule, the task is.
+T1-2 UNCHECKED  (call assistant counterpoint, NOT a premise) some jobs break bodies regardless of care, so
+                automate those first. Open until TEST 1 is run per task.
+
+QS-0 STATED     Q-SHIFT: "if it's that hard on a body, then why isn't that 4 hours a day? Why is it
+                mandated to be 12 hours or 10 hours or 8 hours a day? if that is hard on the biology. You
+                need that cushion. So if you know you need that cushion and that job is hard on the bodies,
+                then you're scheduling or doing something around that is wrong for that biology. So what
+                are you doing wrong?"
+```
+
+```text
+4f TEST 1 / Q-SHIFT  Per task (start with the INC items and the bodily-hazard jobs you name):
+                 provenance of the 8 / 10 / 12 h cut: where each norm came from (law, contract, rule,
+                   industry practice), the year, and whether it was set on biology, output or money
+                   (follow the money as a trail; physics stays the anchor);
+                 evidence tying shift length, rotation, staffing and pace to injury or illness for that
+                   task (source, design, n, measured vs modeled, scope);
+                 split per T1-1: does harm track the schedule, the task, or both? Score HOLDS · BREAKS ·
+                   UNRESOLVED at a located node; score T1-2 the same way per task;
+                 what data would settle it where it is open (who holds it, whether it is public);
+                 tie the cushion to QE-A: energy to keep a cared-for body working vs the automation chain.
+                 Mark VOID what cannot be counted (named, not dropped).
+```
