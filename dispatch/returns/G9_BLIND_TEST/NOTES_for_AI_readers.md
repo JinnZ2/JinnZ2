@@ -141,3 +141,9 @@ Q-x (cont., owner D4, GAP_MAP A7w): add the hunt success rate p as a parameter o
     meat counts only on kill days: expected supply = yield x p. Placeholders r1-r2 (Hadza ~3-4% of
     hunter-days; Ju/'hoansi ~1 hunt in 4) are VOID and come from other climates; find rates for the Upper
     Midwest (G9bn-G9bp). With p small, what carries the party on the days with no kill?
+Q-y winter round (owner M4 reading, GAP_MAP A7x): the owner's winter is the same round as any season,
+    dressed for the conditions (W1); chaga is a winter harvest (W2); six months indoors burns the woodpile
+    to nothing (W3). Build the fuel check k1-k3: cords per winter for a dwelling heated every hour versus
+    one left for outdoor work, and kcal for outdoor work at -40. Inputs VOID until sourced (G9bs, G9bt).
+    Read Mauss and Binford at source (G9bq, G9br): where does the "winter on stores in one camp" picture
+    come from, which climate, and was it recorded only when people were gathered in one place?
