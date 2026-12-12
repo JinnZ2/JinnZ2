@@ -1030,3 +1030,26 @@ Rural 1980 bar-report coding; WI/MN license call-point series; trespass-order co
 
 ### Sources
 FBI UCR 1980 estimates (opencrime.us, from FBI CDE); FBI Summary of Crime in the Nation 2023; Rosenfeld in Lynch & Addington (eds.), Understanding Crime Statistics, Cambridge 2007; Desmond & Valdez 2013 ASR; Wis. Stat. 125.12; Sharkey et al. 2024 JAMA Network Open; Black 1976; BJS Victimizations Not Reported to the Police 2006-2010; BJS Reporting to Police by Type of Crime and Location of Residence 2020-2023; BJS Urban, Suburban, and Rural Victimization 1993-98; A9 G2 (Elks, Legion, VFW).
+
+## A14 (appended): CHANNEL SUBSTITUTION: POLICE REPORT vs CIVIL COURT vs INSURANCE (V11)
+Appended 2026-12-12 09:21 CST. Owner OBSERVED by voice: in the 1980s-90s lawsuits were costly, lawyers took only blatant cases and needed money up front, so a police report was the easier channel. Money as breadcrumb: who pays, through which channel, then and now. Items below were proposed before verification; each carries a HOLDS / WEAK / DOES NOT HOLD flag.
+
+| Item | Finding | Flag | Direction on recorded crime | Tag | Source |
+|---|---|---|---|---|---|
+| WI dram-shop immunity | Wis. Stat. 125.035 created by 1985 Wis. Act 47; immunity from civil liability for procuring, selling or giving alcohol to another; exceptions: forced or deceptive serving, and serving someone known or should-have-known underage where alcohol was a substantial factor in injury to a 3rd party | HOLDS on date; WEAK as a 1980-vs-now change for adult bar fights (adult-serving immunity stands both sides of 1985; pre-1985 common-law position UNCHECKED) | none for adult bar fights | STATED | Wis. Stat. 125.035 history note and annotations (Justia) |
+| Liquor-liability insurance | SC insurers lost about $1.77 per $1 of liquor premium 2017-2022 (worst year $2.60); MN has an assigned-risk pool (Joint Underwriting Association); WI, SD, ND have none per a WI broker; some MN carriers require assault-and-battery limits equal to liquor limits when liquor is over 75% of receipts | HOLDS as a present gauge; 1980 premiums VOID | present: insurer cost tied to incident history gives a bar a reason to keep incidents off record (DERIVED, UNCHECKED) | OBSERVED (secondary) | Insurance Journal 2024-03-18, A Look at the Liquor Liability Landscape |
+| Lawyer advertising | allowed by Bates v. State Bar of Arizona (1977); lawyer TV advertising called a billion-dollar-a-year industry (2022, attorney quote) | HOLDS on date; growth series VOID | civil channel more visible now | OBSERVED (secondary) | Bates 1977; CBS News 2022 |
+| Contingency fees | already the standard personal-injury fee before 1980 | DOES NOT HOLD as a post-1980 spread | none | STATED, source UNCHECKED | none fetched |
+| State tort filings | about 10 per 1,000 people (1993) to under 2 per 1,000 (2015); tort share of civil filings 16% to 4%; drop over 1.7M cases; contract share 18% to 51% | HOLDS; splits from "more litigation now": tort filings fell | civil court absorbs fewer injury events now than in 1993 | OBSERVED (secondary) | NCSC data via WSJ, ABA Journal |
+| 1980 tort filings | not found | VOID | - | VOID | none |
+| Vanishing trial | federal civil cases reaching trial 11% (1962) to 1.8% (2002); state civil jury dispositions 2% to 1% (1976-2001); 1992 large-county torts: 73% settled, 3% by trial, premises liability 17% of torts | HOLDS | outcomes move from public verdicts to private settlements | OBSERVED | Galanter, Senate Judiciary testimony 2005; BJS Tort Cases in Large Counties 1992 |
+| Settlements and NDAs keeping incidents out of crime and court counts | no count series | VOID | removes events from both records (direction only) | DERIVED | none |
+| Civil protection and harassment orders | WI circuit courts 2024: 14,429 injunction cases opened (all types), 5,782 granted, 2,328 denied, 6,319 dismissed before hearing; by-type and time series not extracted | HOLDS as a channel; trend VOID | a civil order can replace a criminal report for the same conflict | OBSERVED (2024 only) | Wisconsin Court System, restraining order disposition summary, state, 2024 |
+
+DERIVED (channel map, money as breadcrumb):
+- 1980 (owner OBSERVED): civil route costly and selective; insurance route not tied to incident counts on record (UNCHECKED); police report was the low-cost route, and it bought a sanction (barring). More events routed to the crime record.
+- Now: tort filings down sharply since 1993; trials rare, settlements private; insurers price incident history; civil injunctions available without a criminal charge. Some events route to private or civil channels or are kept off record. Fewer events routed to the crime record per underlying event.
+- Owner's reading and data split on one leg: the civil-court leg did not grow in filings. The channels that grew are the private ones (settlement, insurer pricing, injunctions), which no crime or court count sees.
+- Net effect on the 1980-vs-now violent count: points toward a lower present count per underlying event; size VOID.
+
+VOID list: 1980 tort filings; 1980 liquor premiums; settlement and NDA counts; WI injunction time series; pre-1985 WI dram-shop common law; MN dram-shop statute text (not fetched).
