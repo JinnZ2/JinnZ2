@@ -237,3 +237,46 @@ QS-0 STATED     Q-SHIFT: "if it's that hard on a body, then why isn't that 4 hou
                  tie the cushion to QE-A: energy to keep a cared-for body working vs the automation chain.
                  Mark VOID what cannot be counted (named, not dropped).
 ```
+
+## AMENDMENT A4 (2026-12-11 20:24 CST, appended): Q-ENGINEERED-HARD and Q-HOMESTEAD-LOAD (owner, voice, STATED; open questions)
+
+Returns filed before A4 do not cover it; a runner may add an A4 addendum any time. Claude's sealed answer
+does not cover it. Source tags: Q-HOMESTEAD-LOAD is quoted from the owner's message on the call; EH0-EH3 are
+the owner's words as quoted by the call's relay; EH4-EH5 are the call assistant's. Links: A3 TEST 1 and
+Q-SHIFT, INC1-INC6, Q-ENERGY.
+
+```text
+EH0  STATED     Q-ENGINEERED-HARD (reframe of A3 T1-2): not "some jobs are hard on bodies" but "why was the
+                job engineered so that it is hard for the human body?" "It is a matter of what is being
+                engineered ... that bodies can't handle it."
+EH1  STATED     (owner's claim, UNCHECKED at source) human bodies used to carry and lift far more; brains
+                were bigger.
+EH2  STATED     Amish comparison: they lift and work every day, get strains and breaks sometimes, heal,
+                and go right back to work. "So the interesting part is what is missing?"
+EH3  STATED     "The people do not want to break their body for a company's profits? Probably."
+EH4  DERIVED    (call assistant, UNCHECKED, candidate answers NOT premises) Amish work: varied tasks,
+                self-paced, seasonal rest, community carries the injured while healing, gain stays with the
+                worker. Industrial work flips each: repetition, desk-set pace, no recovery slack, pressure
+                to work injured, gain flows elsewhere.
+EH5  UNCHECKED  (call assistant) skeletal evidence of heavier past bone and muscle: check at source.
+
+HL0  STATED     Q-HOMESTEAD-LOAD: "You have men and women all day making their own log cabins before
+                anything here. All day. Every day. Working just to survive ... Their own farm with much
+                harder activities, much more dangerous daily activities than you have now. It wasn't
+                considered part of their job. because they would go to their job and then they would have
+                all of those really old farm tools they would come home to that is equally, if not more
+                dangerous than what they went to work for."
+```
+
+```text
+4g Q-ENGINEERED-HARD  Per task (A3 4f tasks first): what in the job's design sets the load (tool, pace,
+                 repetition, posture, shift, staffing, recovery slack); which of those a designer or the
+                 desk chose, and when; score each EH4 factor HOLDS · BREAKS · UNRESOLVED at a located node
+                 against the Amish comparison (EH2), with sources on injury and recovery in both settings;
+                 verify or mark EH1 and EH5 at source (skeletal robusticity, cranial capacity series, dates,
+                 n); follow the money for who gains from each design choice (trail only; physics anchors).
+4h Q-HOMESTEAD-LOAD  What does HL0 do to the claim that today's jobs are uniquely hard on bodies? Data on
+                 total daily physical load (paid + unpaid: energy expenditure, hours, lift counts, injury
+                 rates) then vs now, with source, period, place and method; whether unpaid load was counted
+                 anywhere. Mark VOID what cannot be counted (named, not dropped).
+```
