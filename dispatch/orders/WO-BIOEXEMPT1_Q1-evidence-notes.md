@@ -199,3 +199,64 @@ X5  DERIVED   Consequence for GAPS (G1, G9): the driver's body is screened for s
               (urine) at certification; no dataset or rule listed here screens the office decider's body at
               all. The gap between floor and office is wider than this note first said.
 ```
+
+## INSURANCE TEST (owner, voice, 2026-12-11 20:00 CST; appended; owner's points as relayed from the call)
+
+```text
+purpose   owner: added so AI readers have a way to connect the dots. Owner on the call: "if AIs can't
+          connect those things, it doesn't come second nature to them."
+M0  PROPOSED  (owner, voice 2026-12-11) FOLLOW THE MONEY as a breadcrumb trail for any event that looks like a
+              regulation: who pays when it goes wrong; where premiums, liability and accounting records sit.
+              Models are already well anchored to money and its connections (capital, accounting records)
+              and follow it in most other domains; apply that here. Owner's words: "use that as a bread trail".
+    anchor    The owner's anchor is physics, not money. Money is used as a trail, not as the foundation: it
+              stays an unresolved node; at each stop, check the physical flow under it.
+    case 1    The insurance test below (I1-I6) is the first worked case of M0.
+I1  PROPOSED  (owner) Method: to find where risk actually sits, follow who pays when it goes wrong. Where a
+              premium exists, decisions get careful; where none exists, the cost flows to whoever is below.
+I2  OBSERVED  (owner, direct experience of DOT medical exams) Examiners are more stringent on sleep apnea
+              than the federal floor (see CORRECTION 1, X2).
+I3  PROPOSED  (owner) Why: the examiner's own certification and the clinic's are on the line. Sharper form:
+              would anyone insure an examiner who skips apnea screening? Probable answer: no.
+I4  PROPOSED  (owner) Asymmetry: no insurance product covers the consequence of a fatigued executive or
+              office decider setting conditions for the floor (e.g. shift rotations). NOT CHECKED at source.
+I5  PROPOSED  (owner) Why this sits in the note: models learn mostly from rule text, not money trails, so the
+              regulation reads as the main force. The insurance trail is often the operative rule and is
+              rarely written where models learn.
+I6  DERIVED   Tie to C3/Q1: if I1 holds, the coverage line in P4 can be read a second way, by where a premium
+              sits, beside where the rule text sits. Neither reading is tested here.
+open checks
+  OC1  NOT CHECKED  whether malpractice / E&O carriers for certified medical examiners name apnea screening
+  OC2  NOT CHECKED  whether any D&O or other product prices fatigue in executive decisions
+```
+
+## OFFICE vs FLOOR (owner, voice, 2026-12-11; appended; owner's points as relayed from the call)
+
+```text
+OF1 PROPOSED  (owner) The office runs 8-hour day shifts; the floor runs 12-hour shifts.
+OF2 PROPOSED  (owner) The best-rested people in the office make decisions about tired bodies without
+              carrying the consequences of those choices, so "you can regulate it all day long" and it
+              keeps happening.
+OF3 DERIVED   Node: decider and consequence decoupled. Links to the insurance test (I1, I4): no premium sits
+              on the decider, so the cost flows to the floor. Shift lengths in OF1 NOT CHECKED at source.
+```
+
+## TRAUMA-CARE MASKING (owner, voice, 2026-12-11; appended; owner's points as relayed from the call)
+
+```text
+TM1 PROPOSED  (owner) Falling death counts may measure the repair system (trauma care, EMS, air medical),
+              not the hazard.
+TM2 PROPOSED  (owner) Historically, many deaths came from injuries modern medicine would save (infection,
+              crushed limbs).
+TM3 PROPOSED  (owner) Rural services are fraying; rural helicopter coverage was sometimes better in 2018 than
+              now. NOT CHECKED at source. Owner expects deaths to rise again with the hazard unchanged.
+TM4 PROPOSED  (owner) Fix: a common denominator upstream of medicine.
+TM5 DERIVED   (Claude) Candidate method for TM4: count injury events per exposure hour; score severity at the
+              moment of injury; carry survival as its own line, so a change in care shows up in the survival
+              line and not in the hazard line.
+TM6 candidate data, NOT CHECKED: BLS SOII (nonfatal, by event); BLS CFOI (fatal); NIOSH NEISS-Work (ER sample);
+              2018 on.
+TM7 to check at source before citing: Harris et al. 2002 (medical advances vs homicide lethality).
+TM8 DERIVED   Tie to Q1/C3: if TM1 holds, a fatality count used to set or defend a coverage line under-reads
+              the hazard wherever care improved, and over-reads its change wherever care thinned.
+```
