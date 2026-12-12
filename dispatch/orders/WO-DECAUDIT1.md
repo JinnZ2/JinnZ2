@@ -396,3 +396,18 @@ S5 HORIZON        time horizon each decision is scored on: quarterly-profit acco
                without carrying the burden (S1 rule). Give physical units and sources; mark every gap open as
                VOID, named. Where an answer is offered before S0 is met, mark it PROPOSED-EARLY.
 ```
+
+## AMENDMENT A7 (2026-12-11 20:51 CST, appended): Q-COMPETITION and the SECOND-LAW RULE (owner, voice; PROPOSED)
+
+Evidence file: dispatch/orders/WO-DECAUDIT1_A7_competition-evidence.md (11 nodes: 10 studies plus the
+DeepSeek-V3 report as a constraint case; iron ore worked first). Owner's rule, STATED: "Anytime you get more
+efficient in one thing, now you need to explain where that efficiency went ... second law of thermodynamics".
+Owner's claims OC1-OC4 are logged with tests. Returns filed before A7 do not cover it; Claude's seal does not.
+
+```text
+4n Q-COMPETITION  For each study in the evidence file (and any you add, strongest pro-competition first):
+                  fill the node fields and the DISPLACEMENT LEDGER (energy, labor, body load, material, waste:
+                  moved to whom or where, at what physical cost; VOID where silent); score OC1-OC4 HOLDS ·
+                  BREAKS · UNRESOLVED at a located node; fill VOID slots V1-V5, V1 first (energy per unit
+                  output under competition vs without).
+```
