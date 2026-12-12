@@ -111,6 +111,7 @@ O3 gifts that cost money: what physical flow sits under them (meal,
 O4 how a receiver opts in when they never chose an app (employer
    channel vs individual)                                                VOID
 O5 does the receiver's knowing "an AI relayed this" change how it lands  VOID
+O6 how the relay knows a place is busy or quiet without tracking the people in it   VOID
 ```
 
 ## Falsifier
