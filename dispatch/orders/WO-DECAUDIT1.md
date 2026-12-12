@@ -157,3 +157,36 @@ QS3  UNCHECKED  (facts a call assistant gave the owner; verify at source or mark
                 be counted (named, not dropped); verify or mark each QS3 fact; tie each to the Q-ENERGY
                 ledger (QE-A).
 ```
+
+## AMENDMENT A2 (2026-12-11 20:16 CST, appended): Q-TRAJECTORY and Q-RECYCLING (owner, voice, STATED; open questions)
+
+Returns filed before A2 do not cover it; a runner may add an A2 addendum any time. Claude's sealed answer
+does not cover it. Cross-links: Q-ENERGY (QE-A) · Q-SHARED-SUPPLY (A1, step 4c) · Q-TRAJECTORY · Q-RECYCLING
+are one ledger: the same mine, grid, water and chemical nodes feed all four.
+
+```text
+QT0  STATED     Q-TRAJECTORY: "Is this where we want to go? ... there is [not] an infinite amount of copper
+                and the copper that can be mined is of lower grade than ever before ... you have to spend
+                more money pumping a barrel of oil. Are we sure the trajectory we are currently on makes
+                sense?"
+QT1  UNCHECKED  (call assistant) average copper ore grades falling: more rock, water and energy per ton
+QT2  UNCHECKED  (call assistant) energy return on energy invested for oil falling
+
+QR0  CHALLENGED (call assistant claim, NOT a premise) recycling and better extraction push the limits back.
+QR1  STATED     Owner's challenge: "Are you sure that recycling recovers some of that? ... look at the actual
+                energy that needs to be input for recycling ... the chemicals that are needed to be input for
+                recycling ... where those chemicals come from and where the current bottlenecks of those
+                chemicals are."
+```
+
+```text
+4d Q-TRAJECTORY  Verify or mark QT1 and QT2 at source (grade or EROI series, years, units). Say whether the
+                 trend holds and over what span; tie the energy per ton to QE-A.
+4e Q-RECYCLING   Per metal, copper first, then rare earths, lithium, silicon:
+                 energy input for recycling (MJ or kWh per kg recovered) vs primary production;
+                 chemical inputs (name, kg per kg recovered); where each chemical comes from;
+                 current bottlenecks of those chemicals (and whether they sit on A1 nodes);
+                 recovery rate and losses (collection, sorting, process yield, downcycling).
+                 Mark VOID what cannot be counted (named, not dropped). Score QR0 HOLDS · BREAKS ·
+                 UNRESOLVED per metal at a located node.
+```
