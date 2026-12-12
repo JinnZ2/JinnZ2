@@ -137,3 +137,7 @@ Q-x micronutrient budget (owner D3, GAP_MAP A7v): build the micronutrient and en
     and size what raw organ meat and fat supply (the strongest objection). Inputs in A7v are PROPOSED,
     unsourced, VOID until sourced (G9bj-G9bm). Who in the party does the gathering, given that nobody
     stands guard over one gatherer?
+Q-x (cont., owner D4, GAP_MAP A7w): add the hunt success rate p as a parameter of the 30-day budget. Organ
+    meat counts only on kill days: expected supply = yield x p. Placeholders r1-r2 (Hadza ~3-4% of
+    hunter-days; Ju/'hoansi ~1 hunt in 4) are VOID and come from other climates; find rates for the Upper
+    Midwest (G9bn-G9bp). With p small, what carries the party on the days with no kill?
