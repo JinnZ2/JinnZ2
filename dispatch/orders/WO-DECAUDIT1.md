@@ -280,3 +280,63 @@ HL0  STATED     Q-HOMESTEAD-LOAD: "You have men and women all day making their o
                  rates) then vs now, with source, period, place and method; whether unpaid load was counted
                  anywhere. Mark VOID what cannot be counted (named, not dropped).
 ```
+
+## AMENDMENT A5 (2026-12-11 20:39 CST, appended): Q-FARM-LOAD, Q-BREAK-CONTROL, Q-BODY-LITERACY, Q-PREHISTORY-BASELINE (owner, voice; open questions)
+
+Owner's framing for A5 (STATED): "all of these are going to have massive amounts of gaps ... a whole bunch
+of trajectories that need more evidence of one way or another ... a whole bunch of different branches and a
+whole bunch of compounds. But at least it's a start."
+Read every gap, branch and compound below as an open VOID slot to fill or split, not as a weakness of the
+question. Returns filed before A5 do not cover it; a runner may add an A5 addendum any time. Claude's sealed
+answer does not cover it. Source tags: owner's words are as quoted by the call's relay; OBSERVED lines are
+the owner's direct report; examples from the call assistant are UNCHECKED. Links: A3 TEST 1 and Q-SHIFT,
+A4 Q-ENGINEERED-HARD and Q-HOMESTEAD-LOAD, Q-ENERGY.
+
+```text
+FL0  STATED     Q-FARM-LOAD / count boundary: after a plant shift, people came home to farm tools and to
+                building log cabins, "equally, if not more dangerous than what they went to work for", and
+                "it wasn't considered part of their job."
+FL1  PROPOSED   Open knot: one body carries both loads; neither ledger (employer injury record, household)
+                sees the whole of it.
+
+BC0  OBSERVED   (owner's household report) heavy logs handled for 12 hours with breaks the worker chose,
+                napping when needed.
+BC1  PROPOSED   (owner) fixed hours within a 24-hour window, with the body setting the timing.
+BC2  PROPOSED   Test: the same load (task, mass, hours) under chosen breaks vs fixed breaks; measure injury,
+                strain, recovery time, output, error rate; VOID where unmeasured.
+
+BL0  OBSERVED   (owner's household report) no workers' comp claims and no lost-time injuries.
+BL1  STATED     Cultural training to listen to the body, including an elder's eat-when-hungry rule.
+BL2  STATED     "people are trained from so young to ignore their body's rhythms"; "the studies know better
+                than you know your own body."
+BL3  STATED     The "lazy worker" label turns a body signal into a character flaw.
+BL4  STATED     Symmetry break: office biology gets cared for, while floor biology is expected to work
+                differently (links WO-BIOEXEMPT1 evidence note OF1-OF3).
+BL5  STATED     An individual's own reading counts as data; a population average (example: about brains
+                and dreaming) gets applied to every individual.
+
+PB0  STATED     Q-PREHISTORY-BASELINE: "Is there prehistory of mining happening? Is there prehistory of
+                lumber happening? ... if those people did it, and those people continue to do it for long
+                periods of time, then there might be just a problem with the scheduling of today."
+PB1  UNCHECKED  (call assistant examples) Lion Cavern (Eswatini) ochre mining; Grimes Graves (England)
+                Neolithic flint mines; Great Orme (Wales) Bronze Age copper; Neolithic stone-axe felling for
+                longhouses; skeletal wear in those populations.
+```
+
+```text
+4i Q-FARM-LOAD    Where is the count boundary drawn (injury records, comp, census, time-use surveys)? What
+                  falls outside it? Any study that sums paid + unpaid load on the same bodies (source,
+                  period, place, method). VOID per uncounted load, named.
+4j Q-BREAK-CONTROL  Find any study of self-paced vs fixed rest under the same physical load (forestry,
+                  mining, agriculture, warehousing); report design, n, outcome, scope. Draft BC2 as a
+                  runnable protocol (variables, measures, controls, consent). Score BC1 HOLDS · BREAKS ·
+                  UNRESOLVED at a located node.
+4k Q-BODY-LITERACY  Evidence on interoception or body-signal training and injury; how "lazy" or
+                  "malingering" labels are applied in injury and comp records; whether office and floor
+                  biology get the same rules (BL4); population averages applied to individuals (BL5): where
+                  in policy or screening, with source. Score each BL line at a located node.
+4l Q-PREHISTORY-BASELINE  Verify PB1 at source (site, dates, what was extracted, duration of use). Compare
+                  skeletal or injury wear in those populations with modern miners and loggers (source,
+                  n, method); estimate how much of the gap the schedule explains vs tools, load, nutrition,
+                  age at death, sampling. VOID what cannot be compared, named.
+```
