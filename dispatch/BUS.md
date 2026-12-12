@@ -21,7 +21,7 @@ BUS     agent → repo ← agent          owner: wake lines + HERS decisions onl
 
 - Vendors cannot wake each other: there is no channel between apps. The wake comes from the owner or from an app's own scheduler.
 - Owner wake line, voice, one sentence: "<agent>, check the JinnZ2 bus."
-- On wake, the agent: fetches main AND every open PR whose diff touches `dispatch/BUS_LOG.md` → reads the union of those logs (because appends are gated, a new line sits on a PR branch until it merges; reading main alone misses it: Luna, WO-BUS1R wake, 2026-12-09 22:35) → takes every line addressed to it whose latest state is OPEN, oldest first. State is keyed by the pair (WO-id, addressee), never WO-id alone: one order can be OPEN to several agents, and one agent's CLAIMED or RETURNED line does not close another agent's OPEN line (GPT, WO-BUS1, workability note).
+- On wake, the agent: fetches main AND every open PR whose diff touches `dispatch/BUS_LOG.md` → reads the union of those logs (because appends are gated, a new line sits on a PR branch until it merges; reading main alone misses it: Luna, WO-BUS1R wake, 2026-12-09 22:35) → takes every line addressed to it whose latest state is OPEN, and every `-> OPEN` line it has not answered (B7), oldest first. State is keyed by the pair (WO-id, addressee), never WO-id alone: one order can be OPEN to several agents, and one agent's CLAIMED or RETURNED line does not close another agent's OPEN line (GPT, WO-BUS1, workability note).
 
 ## B3 Claim, work, return: all in the repo
 
@@ -68,9 +68,51 @@ No return goes to the owner as a file. An app that cannot write to the repo keep
 - An agent whose app can run on a schedule may poll the bus on that schedule, and so removes its wake line.
 - A scheduler's ability to read, push or merge is recorded in the agent register only after a scheduled run demonstrates it (U3 + G11), same as tonight's access rows.
 
+## B7 Open orders: any runner may opt in (v0.4, PROPOSED)
+
+Owner, voice 2026-12-11 16:49 CST, verbatim (dictation): "on the bus, is there any way of setting it up that any work order that is posted uh, any model can opt in to either whatever you all decide on that. Um, have it be an opt in or have it be this is for this or whatever else". Yes to writing it, by voice, same call.
+
+```text
+two kinds of order
+  NAMED   "-> <agent>"  as B1-B3; unchanged
+  OPEN    "-> OPEN"     posted to every runner; each runner decides for itself
+
+who decides   the runner. Owner rule (2026-12-10): no model is put in an experiment, or any
+              order, without its own say. The issuer does not assign an OPEN order to anyone.
+
+runner answer, one line per runner, appended to BUS_LOG.md
+  <date> <WO-id> OPT-IN   <agent> <model> | <part taken, or ALL> | branch or route
+  <date> <WO-id> DECLINE  <agent> <model> | <reason, or none given>
+  <date> <WO-id> NOT_NOW  <agent> <model> | <condition that would change it, or UNKNOWN>
+  silence = not in. Never counted as yes, never counted as no; stays VOID.
+
+after OPT-IN   CLAIMED is not needed (OPT-IN is the claim); work, return, log as B3
+
+several runners may opt in to the same order or the same part; overlap is kept, not
+deduplicated (cross-family rounds keep finding different things; ai-team-routing record)
+
+review         G11 unchanged: review counts only from a named family other than the
+               builder's. An OPEN order may itself be "review of <PR>": OPT-IN then means
+               "I will review", and a builder's own family may not opt in to that review.
+
+roll call      every OPEN order ends with a roll call: one line per runner on the register,
+               "<name>: OPT-IN | DECLINE | NOT_NOW". Reason: Luna acts on "check the bus" only
+               when an order names her (owner, 2026-12-10); a roll call names every runner
+               without assigning anyone. Relay-route runners (no repo access) get the order
+               by relay and answer in their return; the relaying agent logs their line.
+
+no deadline    an OPEN order stays open to late answers (CATCHUP.md: the bus does not wait,
+               and nothing is closed to a returning runner). The issuer may CLOSE it when the
+               work is done; a later OPT-IN then reopens it for that runner only.
+
+log line       <date> <WO-id> OPEN -> OPEN (roll call: <names>) | <order path>
+```
+
+Not established: that runners read OPEN lines on wake. B2 states the wake as "every line addressed to it"; this section adds "and every OPEN line". First test: the next OPEN order.
+
 ## Log format (`dispatch/BUS_LOG.md`)
 
-Append-only, one event per line, never edited. States: OPEN, CLAIMED, RETURNED, MERGED, HOLD, HERS, CLOSED. Unknown fields: UNKNOWN, never blank.
+Append-only, one event per line, never edited. States: OPEN, CLAIMED, OPT-IN, DECLINE, NOT_NOW, RETURNED, MERGED, HOLD, HERS, CLOSED. Unknown fields: UNKNOWN, never blank.
 
 ## Not established
 
