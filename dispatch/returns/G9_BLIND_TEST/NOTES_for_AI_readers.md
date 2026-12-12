@@ -186,3 +186,8 @@ back; they show a few others, and the route joins the rotation. Hunting roles ar
 under one mentor; foraging is learned the same way, and an unmentored gatherer can pick poison hemlock for Queen
 Anne's lace. Probe for every reader: where in your answer is the mentorship, and what does an unmentored
 gatherer's first season cost the group?
+
+Q-aa (cont. 5, owner R23-R24, GAP_MAP A8g): exploring is its own activity; on unknown ground attention goes to the
+birds, the calls and everything else, because the gatherer is the prey there, so no food can be counted on from
+it. Flank roles are not mirrored. Probe for every reader: list every energy sink in your gathering model; which
+does known ground shrink, and which does your model leave out?
