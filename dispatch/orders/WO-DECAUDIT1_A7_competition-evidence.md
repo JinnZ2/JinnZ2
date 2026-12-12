@@ -1393,3 +1393,31 @@ DERIVED: on statute, the owner's first account fits W1 cleanly, W6 under its con
 | Age equalization 1984-86 | crash reduction share (A18) | legal 18-20 bar access in WI by cohort | bar drinking for car or home drinking (Tavern League forecast 1986, not measured) |
 | Accompanied service (W6) | a legal channel kept for under-21 with family | VOID | VOID |
 | Closing-time gap | VOID | VOID | VOID (early-1990s series not found) |
+
+## A20 (appended 2026-12-12 10:22 CST): EXCHANGE LENS, CAUSE/STATE CUT AND STATIONARITY TEST ST1
+
+Owner direction by voice 2026-12-12. Applies to the A17.4 GAINED / LOST / SWAPPED table and every
+later exchange row. Full text: dispatch/notices/CALIBRATION_PROSTHESIS_v0.1.md section 10.
+
+### A20.0 Owner readings (OBSERVED, verbatim)
+
+- "the consequence is the consequence." (on keeping cause and consequence as separate terms)
+- Standing question: "Are we sure, are we positive that the environment that has changed uh, to the
+  state now will always stay consistent in the now day? If we can't be sure of that, then the tool
+  ability loss has a consequence."
+
+### A20.1 Rule for the exchange lens (PROPOSED)
+
+- Each LOST or SWAPPED cell splits into CAUSE (why it stopped being carried) and STATE (is it held
+  now, where, by what channel). A CAUSE cell is never used to fill or empty a STATE cell.
+- ST1: a CAUSE verdict that the loss was rational or adaptive carries STATIONARITY-ASSUMED unless
+  the environment it was scored against is shown to hold forward. If not shown, the STATE cell is
+  logged as a consequence with an open re-acquisition cost (time, energy), separate from CAUSE.
+- Applies back to A16 (timberland: informal permission -> permit; skill-transfer channel), A17.4
+  (farm consolidation; small bar ownership), A18 (tavern counts): each LOST cell now has an open
+  STATE slot. Fill state: VOID for all, no measured series in this pass.
+
+### A20.2 Not checked
+
+Re-acquisition cost for any A16-A18 capability (VOID). Whether any of those environments holds
+forward (ST1b not shown for any row).
