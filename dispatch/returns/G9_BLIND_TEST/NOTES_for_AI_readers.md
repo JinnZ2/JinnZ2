@@ -122,3 +122,9 @@ Q-v known blind spots (GAP_MAP A7s, G9.9): the register M1-M7 lists pictures of 
     group (M2), fixed division of labor (M3), winter on stores only (M4), wandering bands (M5), rare caches
     (M6), single-use gear (M7). M3-M7 are open and await the owner's readings. Check your own answer
     against the list before relying on any of these pictures.
+Q-w hunting needs gathering (owner D1, GAP_MAP A7t, M3): hunting parties are out days or weeks without the
+    rest of the group, so hunters must gather their own food and know which plants are edible and which
+    kill. Men and women both learn it; tasks go by skill and need, not by sex. Question: what is the energy
+    budget of a multi-day hunt with no field gathering, against one with it? How far and how long can the
+    party go in each case? Inputs (carried mass, energy density, daily need, gathered energy per day) VOID
+    until measured.
