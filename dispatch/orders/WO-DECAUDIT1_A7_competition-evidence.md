@@ -660,3 +660,59 @@ C3 other 1980 events (open list, fill with sources)
    VOID      recessions 1980 and 1981-82; steel collapse 1979-82 (in N1 already, OBSERVED via Schmitz);
              farm credit crisis of the 1980s (land prices); others to add
 ```
+
+## A9 (appended): OFF-MARKET FOOD PATHS under LAND (home gardens; community food networks)
+
+Owner (voice, 2026-12-12 08:56): "in 1980s almost everybody whether they were suburban or or rural had their potatoes they would grow on their food. So they would grow their own gardens." / "That was pretty consistent."
+Owner (voice, 2026-12-12 08:57): "in 1980 we had the farmers markets and community shares of thing, whether it was the Moose Lodge, the Elk Lodge, uh, any of the VA centers. Uh, we had we had the Booyah, the community Booyah. So any of that was always ongoing in the communities. None of that is in, in existence any longer."
+
+### Flag on A8 (CHALLENGED, by owner; accepted)
+- The A8 row "labor hour to food joules" counts only food that passes a money gate. It is INCOMPLETE without the off-market paths below. The potato ×0.72 and flour/eggs ×1.75 ratios stand as market-price ratios only; they do not measure food reaching a body. DERIVED.
+- Gate tree placement: both paths hang under ROOT LAND. A garden needs ground the household can dig; a lodge, post or market needs a shared building or lot. PROPOSED.
+
+### G1 HOME GARDENS (off-market path 1)
+| Node | 1980 | Now | Tag, source |
+|---|---|---|---|
+| Households with a backyard vegetable plot | 34 M (43% of households), plus 8 M container-only | 42 M food gardening, 35% (2013); 33.1% (2019); 41.7% (2020); 41.3% (2021) | OBSERVED survey: Gallup for Gardens-for-All 1980-81 (CS Monitor 1980-12-01); NGA Garden to Table 2014; NGA via FOX9 2022 |
+| Plot size | "averaging just over 600 sq ft" (1980-81); 1.2 M acres over 33 M households = mean 1,584 sq ft (1984) | mean 547 sq ft, median 75 sq ft (2013) | OBSERVED survey; 1984 mean DERIVED (CS Monitor 1985-11-12). The two 1980s sizes disagree by ×2.6: VOID which holds. 1980 median VOID |
+| Retail value of produce | $15 B/yr (1980-81, backyard + container) = $357 per gardening household = 52 labor h at $6.84 | VOID (NGA 2014 gives spend only: $85/household, $3.5 B) | OBSERVED survey value; per-household and hours DERIVED |
+| Joules per plot, potatoes only | 600 sq ft at ~270 cwt/acre ≈ 169 kg ≈ 543 MJ ≈ 43 days of K2 for one body | 547 sq ft ≈ 495 MJ ≈ 39 days; median 75 sq ft ≈ 68 MJ ≈ 5 days | DERIVED; inputs UNCHECKED: 1980 US potato yield ~270 cwt/acre (NASS, not fetched), raw potato 3.22 MJ/kg (USDA SR), garden yield assumed = field yield |
+| Money-gate hours that plot replaces (potatoes) | 8.2 labor h (at $0.15/lb, $6.84/h) | 11.4 h for 600 sq ft; 1.4 h for the median 75 sq ft (at $0.957/lb, $31.35/h) | DERIVED from A8 prices (1980 price UNCHECKED secondary) |
+| Labor joules to grow it | VOID (hours per season) | VOID | K1 applies once hours are found |
+| Land under it | VOID (lot size, yard access, rental share) | VOID | homeownership rate and lot-size series not fetched |
+
+Split at the node (data beside owner's reading, neither overwritten):
+- COUNT: share of households with a food plot fell from 43% to 33–42% depending on year. A smaller drop than "almost everybody" to now would suggest; the 1980 survey itself gives 43%, not "almost everybody". OBSERVED survey vs OBSERVED owner (owner's region: Upper Midwest suburban and rural; the survey is national). Regional 1980 share VOID.
+- SIZE: the median plot now is 75 sq ft, about 5 days of potato joules for one body. 1980 median VOID; 1980 mean 600–1,584 sq ft. If the 1980 median sat near the mean, the off-market joules per gardening household fell far more than the household count. PROPOSED, needs the 1980 median.
+- WORTH PER AREA: a square foot of potatoes now replaces ×1.39 more labor hours at the money gate than in 1980 (potatoes got dearer per labor hour, A8). So the path is worth more per square foot now and is run on less ground per household. DERIVED.
+
+### G2 COMMUNITY FOOD NETWORKS (off-market or low-money path 2)
+| Node | 1980 | Now | Tag, source |
+|---|---|---|---|
+| Owner's field reading | lodges (Moose, Elks), VA/veterans posts, community booyah, farmers markets, "community shares" ongoing | "None of that is in, in existence any longer" | OBSERVED (owner, direct, region Upper Midwest) |
+| Elks national membership | 1.64 M (1980, start of decline) | 802,592 (2012), −51% | OBSERVED (AP, Washington Times 2014-10-18) |
+| One Elks lodge (Lafayette No. 143) | >2,000 (1970) | 322 (2010) | OBSERVED (same) |
+| American Legion + VFW | — | >1 M members lost, >2,000 posts closed; period not given | OBSERVED, period VOID (American Homefront Project) |
+| Moose, Eagles membership and lodge counts | VOID | VOID | not found this pass |
+| Community booyah / lodge meal events per year | VOID | VOID | no count found; owner's reading stands as the only data |
+| Price per MJ at a lodge meal vs grocery | VOID | VOID | |
+| Farmers markets, national count | 1970s–1980 count VOID; USDA AMS 1978 report notes a "current revival" of farmers markets, no figure | 1,755 (1994) → 8,771 (2019) | OBSERVED (USDA AMS directory, voluntary self-reported listings) |
+| Farmers market access per household, rural Upper Midwest | VOID | VOID | |
+| Farmers market price per MJ vs grocery | VOID | VOID | |
+| "community shares" | owner's term; meaning VOID until owner defines it (lodge shares, church shares, harvest shares, or other) | | not classified by Claude |
+
+Split at the node:
+- LODGES AND POSTS: data matches owner's reading in direction (Elks −51% 1980–2012; Legion/VFW >2,000 posts closed). Membership is a proxy; the food node (meals served, booyah events, price per MJ) is VOID. DERIVED.
+- FARMERS MARKETS: the national listing count rose ×5 from 1994 to 2019; owner reads them gone. Split located at COUNT (national listings, self-reported, starts 1994) vs ACCESS (rural Upper Midwest, per household, distance) vs PRICE (per MJ against grocery) vs FUNCTION (a 1980 market as a low-money route vs a present market as a premium retail channel). Only the count has data; access, price and function are VOID. Owner's reading is not overwritten. PROPOSED.
+- A count rise and a route loss can hold together: more listings, each at higher price per MJ or farther from a rural household, can leave fewer joules reaching bodies off the money gate. Untested. PROPOSED.
+
+### VOID for runners (A9)
+- 1980 and now median garden size; regional garden share (Upper Midwest)
+- garden labor hours per season; seed and tool inputs in joules
+- household land access: homeownership, rental share, lot size, yard access, 1980 vs now
+- Moose, Eagles, VFW, Legion counts by year; lodge and post closures by year and region
+- community meal events (booyah, fish fry, pancake breakfast) per year and price per MJ
+- farmers market count 1970–1993; rural access distance; price per MJ vs grocery
+- owner's meaning of "community shares" (ask owner)
+
+Sources (A9): CS Monitor 1980-12-01 "34 million backyard garden plots" (Gallup for Gardens-for-All); CS Monitor 1985-11-12 NGA/Gallup poll; NGA "Garden to Table" 2014; FOX9 2022 (NGA 2018–2021); USDA AMS National Count of Farmers Market Directory Listings 2019; USDA NAL exhibit, AMS Report 575 (1978); AP via Washington Times 2014-10-18; American Homefront Project (WUNC), veterans groups.
