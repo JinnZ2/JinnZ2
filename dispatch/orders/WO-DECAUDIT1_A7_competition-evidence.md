@@ -1319,3 +1319,77 @@ No row is marked net gain or net loss.
 ### A18.6 Not checked
 
 Pre-1985 MN dram shop insurance; WI local insurance ordinances; workers' comp threshold dates; wage, tip and OSHA changes for bars; 1980 WI tavern count; 1984 grandfathering; border-county crash or arrest series; Figlio 1995 results.
+
+## A19 (appended): DRINKING-AGE NODE RECHECK: STATUTE vs DIRECT OBSERVATION, MN-WI WINDOWS, HUDSON
+
+Appended 2026-12-12 09:50 CST by Claude (claude-opus-5-5, self-report). Owner direction by voice 2026-12-12. Claude's seal unchanged, does not cover A19. The A18 statute timeline is the thing under audit here, not the owner's readings.
+
+### A19.0 Owner readings (OBSERVED, voice 2026-12-12)
+
+- First-hand: at 19, could not be served in MN; a friend drove the owner across into WI, where the owner was served a drink legally.
+- Bars in Hudson, WI served 19-year-olds in the early 1990s.
+
+### A19.1 Statute text rechecked (primary sources)
+
+| Cell | Value | Status | Source |
+|---|---|---|---|
+| WI 1933-1972: under-21 could buy beer only (18 for malt beverages; 21 for spirits and wine) and could not enter places selling spirits | beer-only taverns open to 18-20 | OBSERVED (secondary, thesis) | Benzschawel 2007, "A Heated Debate", UW (pp. 11, 17) |
+| WI all beverages at 18 | from March 1972 | OBSERVED | A18 |
+| WI to 19, 1983 Wis. Act 74 | in effect July 1, 1984 | OBSERVED | Benzschawel p. 27; A18 |
+| WI 1984 grandfather | anyone who turned 18 before July 1, 1984 kept the earlier rules | OBSERVED (secondary) | Benzschawel p. 28 (fills the A18 VOID) |
+| WI to 21, 1985 Wis. Act 337 | effective Sept 1, 1986; 21 "first applies to persons who attain the age of 19 years after August 31, 1986" (sec. 55(1)) | OBSERVED | docs.legis 1985 Act 337 |
+| WI Act 337: license holders under 21 on Sept 1, 1986 keep license or permit | holds | OBSERVED | Act 337 sec. 54(1) |
+| WI Act 337: separate fermented-malt (beer) age | none in text read | OBSERVED (absence) | Act 337 sec. 4 (one "legal drinking age") |
+| MN to 21, Laws 1986 c. 330 | effective Sept 1, 1986; anyone born on or before Sept 1, 1967 may keep buying and drinking | OBSERVED | revisor.mn.gov Laws 1986 c. 330, secs. 8-9 |
+| MN 19 from Sept 1, 1976; 18 from June 1, 1973; 21 before | as logged in A18 | OBSERVED (secondary) | A18 |
+| WI under-21 served when accompanied by parent, guardian or spouse of legal age; parent must supervise, presence alone is not enough | holds; applies to any furnishing, bars included | OBSERVED | Wis. Stat. 125.07(1)(a)1 and annotations; history from 1981 c. 79 |
+| A18 cell "WI border state restriction lifted 1977" | 1977 ch. 64 concerns under-18 beer with parent, guardian or adult spouse, not nonresidents | CHALLENGED (A18 cell) | docs.legis 1977 Act 64 |
+| 1983 attempt to limit sales to nonresidents | dropped from the final law | OBSERVED (secondary) | Benzschawel p. 27 |
+
+### A19.2 Windows where "19, barred in MN, served legally in WI" fits statute
+
+| Window | MN | WI | Fits owner's first account? |
+|---|---|---|---|
+| W1: before June 1, 1973 | 21 | beer at 18 in beer taverns (to Mar 1972); all beverages at 18 (Mar 1972 on) | YES on statute |
+| W2: June 1973 to Aug 1976 | 18 | 18 | no |
+| W3: Sept 1976 to June 1984 | 19 | 18 | fits an 18-year-old, not a 19-year-old |
+| W4: July 1984 to Aug 1986 | 19 | 19 | no |
+| W5: Sept 1986 on | 21; born on or before Sept 1, 1967 kept | 21; reached 19 by Aug 31, 1986 kept | no (the two cutoffs match within one day) |
+| W6: any year, accompanied | MN parent/spouse rule for bar service: VOID (not checked) | under-21 may be served with a supervising parent, guardian or spouse of legal age | fits only if accompanied |
+| W7: practice | VOID | 1980 legislative report: statutes did not require proof of age at bars (Benzschawel p. 24); border-town carding records: VOID | not testable from sources read |
+
+DERIVED: on statute, the owner's first account fits W1 cleanly, W6 under its condition, and W7 as practice. The owner's reading stays OBSERVED; no year is assigned.
+
+### A19.3 Hudson, early 1990s
+
+| Cell | Value | Status | Source / where looked |
+|---|---|---|---|
+| Statute for a 19-year-old in WI, 1990-1995 | not legal unless accompanied (W6): anyone 19 then reached 19 after Aug 31, 1986 | OBSERVED (statute) | Act 337 sec. 55(1); 125.07(1)(a)1 |
+| Hudson bars served 19-year-olds, early 1990s | owner first-hand | OBSERVED (owner) | owner |
+| Statute cell vs owner's observation | CONTESTED by direct observation; split kept at the node, neither overwritten | DERIVED | above |
+| St. Croix County or Hudson licensing or enforcement records 1988-1995 | none | VOID | looked: web search; Wikipedia "Hudson, Wisconsin" (no bar history) |
+| Star Tribune, Pioneer Press, Hudson Star-Observer stories on Hudson drawing Twin Cities drinkers, 1988-1995 | none | VOID | archives not reached from this session |
+| Federal-compliance or enforcement gap report for WI border towns, early 1990s | none | VOID | not found in sources read |
+| Hudson stance in the 1970s-80s age debate | among the most outspoken border towns against a lowered age | OBSERVED (secondary) | Benzschawel p. 20 |
+| Border counties with more crashes | counties bordering MN and IL had many more accidents | OBSERVED (secondary, citing Figlio) | Benzschawel p. 20 |
+| MN closing time | 2003 law let cities extend closing to 2 a.m. (for a fee of $200-600) | OBSERVED | MPR 2003-05-23 |
+| MN 1 a.m. statewide before 2003 | 1 a.m. | UNCHECKED (article does not state the prior time) | MPR 2003-05-23 |
+| WI closing time | 2 a.m. Sun-Thu, 2:30 a.m. Fri-Sat (now) | OBSERVED | Wikipedia "Last call" |
+| WI closing time, early 1990s | none | VOID | not checked |
+| Closing-time gap as a documented draw to Hudson, early 1990s | none | VOID | not found; later draw: Hudson curfew after an influx of Minnesotans (2020-21), titles only, not read |
+
+### A19.4 Corrections to A18
+
+- A18 "MN grandfather: those 19 before that date" -> precise: born on or before Sept 1, 1967 (Laws 1986 c. 330 sec. 8).
+- A18 "WI grandfather: those 19 on Sept 1, 1986" -> precise: 21 first applies to those reaching 19 after Aug 31, 1986 (Act 337 sec. 55(1)).
+- A18 VOID "1984 grandfathering" -> filled: turned 18 before July 1, 1984 kept the earlier rules (Benzschawel p. 28).
+- A18 "border state restriction lifted 1977" -> CHALLENGED: 1977 ch. 64 is not about nonresidents.
+- A18 "WI service at 18 ended June 30, 1984 for anyone not yet 18 then" -> holds.
+
+### A19.5 Exchange lens
+
+| Node | GAINED | LOST | SWAPPED |
+|---|---|---|---|
+| Age equalization 1984-86 | crash reduction share (A18) | legal 18-20 bar access in WI by cohort | bar drinking for car or home drinking (Tavern League forecast 1986, not measured) |
+| Accompanied service (W6) | a legal channel kept for under-21 with family | VOID | VOID |
+| Closing-time gap | VOID | VOID | VOID (early-1990s series not found) |

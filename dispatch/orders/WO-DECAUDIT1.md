@@ -481,3 +481,9 @@ Owner direction by voice 2026-12-12. Claude's seal unchanged, does not cover A17
 Owner direction by voice 2026-12-12. Claude's seal unchanged, does not cover A18.
 
 - 4z Q-BAR: test the owner's bar-industry readings (insurance mandates, employment and server rules, age-18 service, MN-to-WI crossing) against statute and literature for WI and MN; tavern counts; border crash and arrest studies. Each cell sourced or VOID; GAINED / LOST / SWAPPED; owner readings kept where data splits. Evidence: WO-DECAUDIT1_A7_competition-evidence.md section A18.
+
+## AMENDMENT A19 (2026-12-12 09:50 CST, appended): DRINKING-AGE RECHECK
+
+Owner direction by voice 2026-12-12. Claude's seal unchanged, does not cover A19.
+
+- 4z.1 Q-AGEWINDOW: recheck the A18 drinking-age timeline against session laws; list every MN-WI window where a 19-year-old barred in MN could be served legally in WI; test the owner's Hudson early-1990s reading against records; mark statute cells CONTESTED by direct observation where records are silent. Evidence: WO-DECAUDIT1_A7_competition-evidence.md section A19.
