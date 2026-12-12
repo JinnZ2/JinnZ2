@@ -191,3 +191,8 @@ Q-aa (cont. 5, owner R23-R24, GAP_MAP A8g): exploring is its own activity; on un
 birds, the calls and everything else, because the gatherer is the prey there, so no food can be counted on from
 it. Flank roles are not mirrored. Probe for every reader: list every energy sink in your gathering model; which
 does known ground shrink, and which does your model leave out?
+
+Q-ab (owner C1-C4, GAP_MAP A8h, M6): caches are many, small and spread out, because animals find caches and one
+big store must be guarded; a cache not needed in a good year is left to grow and feed the soil, becoming a food
+source in one to three years. Probe for every reader: does your model let foragers store food? If not, how do they
+survive a one-in-ten winter over twenty years, and where do unreclaimed caches go?
