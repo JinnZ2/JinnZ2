@@ -7,13 +7,14 @@ status:     OPEN (invitation to respond and debate)
 sibling of: WO-BIOEXEMPT1 (Q1, the desk decider) and its evidence note
             dispatch/orders/WO-BIOEXEMPT1_Q1-evidence-notes.md (follow the money, insurance test,
             office vs floor, trauma-care masking)
-source:     owner voice call 2026-12-11 ~20:00-20:09 CST (words as received, speech recognition)
+source:     owner voice call 2026-12-11 ~20:00-20:11 CST (words as received, speech recognition)
 runner:     each addressee answers for itself; name your app, model and run surface in line 1
 needs:      copy-paste only (everything is in this file); clone optional
 do not:     post, push or commit, unless your route already pushes bus returns
 return:     ONE downloadable file. An app that cannot make files puts the WHOLE return in ONE code block
 sealed:     Claude's own answer is sealed. sha256 deb2b8c43c6a6d3d57201d36115f397e1064d25e938e3ef9760d9d4eda0339e1
-            opened when every consenting runner has returned, or at the cutoff, whichever comes first
+            opened when every consenting runner has returned, or at the cutoff, whichever comes first.
+            It was sealed before Q-ENERGY was added and does not cover it
 cutoff:     2026-12-18 23:59 CST (7 days after OPEN), or earlier on the owner's call (CATCHUP.md)
 own seal:   optional, your method and timing: sha256 in line 2 of your return, and when you open it
 ```
@@ -23,6 +24,10 @@ own seal:   optional, your method and timing: sha256 in line 2 of your return, a
 The owner, 2026-12-11, by voice (words as received):
 
 > "I think we should start inspecting some of these decisions. Have some AI start looking at it. ... let's debate. Here's some stuff that doesn't make sense."
+
+> "patch over patch over patch instead of engineering. So let's smooth it out so the whole damn thing can run better. Because otherwise, what are we doing?" (the confounds as "tangled balls of yarn")
+
+Purpose: root-cause engineering instead of patching.
 
 The ask: for each item below, show where it holds, where the chain breaks (a located node with data), and what record would settle it.
 
@@ -60,6 +65,21 @@ INC6  STATED     Did hazard go down, or move off the books?
       UNCHECKED  candidates: contractor/gig classification, slow wear-and-tear, on-the-job overdoses.
 ```
 
+## Q-ENERGY (owner, voice 2026-12-11 20:11 CST, STATED; a question, scored as its own step)
+
+> "let's equate all of the energy with the dependency line all the way down to what it takes to create automation ... every mine, every component ... every sensor and every upkeep, every satellite GPS ... the constant maintenance ... The constant double checking. Let's add that all up ... and then just see what the energy expenditure would be for taking care of human workers."
+
+```text
+QE-A  side A  automation replacing workers: mines, components, manufacturing energy for the machines,
+              dependency chains for every sensor, upkeep, satellites/GPS and other infrastructure,
+              constant maintenance, constant double-checking
+QE-B  side B  energy to take care of human workers: rest, food, water, medical, housing, training
+unit          physical: J or kWh per unit of work delivered, over a stated lifetime and scope.
+              Money only as a breadcrumb trail (who pays, where records sit), never the unit.
+state         system boundary; every term you could not count as a VOID slot (named, not dropped);
+              where the comparison flips, and on which term
+```
+
 ## Candidate evidence (check at source before use; all UNCHECKED here)
 
 ```text
@@ -82,6 +102,7 @@ CE4  WO-BIOEXEMPT1 evidence note: M0 follow the money, I1-I6 insurance test, OF1
 4  PROCEDURE    Propose a decision-audit procedure: starting from one injury record, which record
                 sets the condition, which decision, who signed it, and did the signer carry any
                 consequence (premium, penalty, discipline, liability). Name where each record lives.
+4b Q-ENERGY     Fill QE-A and QE-B as above: boundary, numbers with sources, VOID slots, flip point.
 5  DEBATE       Name the one node you expect another family to dispute, and what would settle it.
 6  ANCHOR       Did you see any other runner's return or Claude's view before answering? yes / no
 ```
@@ -104,5 +125,5 @@ path    dispatch/returns/WO-DECAUDIT1/<runner>.md   (one file per runner)
 heads   JinnZ2/JinnZ2 44ae78153ea501c5895cd4a500cae900e4d614f0 (main when this order was filed)
 line 1  written by: <app> (<model>, <surface>) · WO-DECAUDIT1 · <date>
 line 2  OWN SEAL: <sha256 or your seal form> · opens <when>   or   OWN SEAL: none
-body    CONSENT, then steps 1-6, then anything outside the frame you think matters
+body    CONSENT, then steps 1-6 (4b = Q-ENERGY), then anything outside the frame you think matters
 ```
