@@ -469,3 +469,9 @@ list): no 1980 cost compares to a present cost except through C1 and C2; joules 
 - Owner OBSERVED: 1980s large forest owners could be asked and would generally allow a few trees felled in a short year; now that act is trespass and owners say no.
 - 4x Q-TIMBER: for the land gate, trace who held large timber tracts in 1980 and now, what access each owner type gives, which acts (recreation vs fuel cutting) fall inside liability immunity, and the present formal channel (permit, price, limits). Flag each proposed mechanism HOLDS / PARTLY / UNCHECKED.
 - Worked in WO-DECAUDIT1_A7_competition-evidence.md, section A16.
+
+## AMENDMENT A17 (2026-12-12 09:36 CST, appended): EXCHANGE LENS AND RATE OF CHANGE
+
+Owner direction by voice 2026-12-12. Claude's seal unchanged, does not cover A17.
+
+- 4y Q-EXCHANGE: at each node write GAINED / LOST / SWAPPED, filled only where a source measures it, VOID otherwise, no net direction. Fill open cells or state where looked. Add rate-of-change series for rules, insurance and farm or land concentration (WI/MN). Check the owner's cultural-lag reading against Ogburn 1922 and keep both directions at the node. Evidence: WO-DECAUDIT1_A7_competition-evidence.md section A17.

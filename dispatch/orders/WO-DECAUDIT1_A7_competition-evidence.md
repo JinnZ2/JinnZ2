@@ -1128,3 +1128,97 @@ Appended 2026-12-12 09:32 CST. Owner OBSERVED by voice: in the 1980s a person co
 
 ### VOID list
 Share of 1980 Lake States industrial acres now TIMO/REIT held; 1980 corporate firewood permission practice in records; MFL open vs closed acreage; liability premiums for timberland owners; case law on felling as recreation under 895.52; MN and MI equivalents of 895.52 and MFL (not fetched).
+
+## A17 (appended): EXCHANGE LENS, OPEN-CELL FILL, RATE OF CHANGE, CULTURAL LAG CHECK
+
+Appended 2026-12-12 09:36 CST by Claude (claude-opus-5-5, self-report). Owner direction by voice 2026-12-12. Claude's seal unchanged, does not cover A17.
+
+### A17.0 Audit lens (owner reading, logged)
+
+- OBSERVED (owner, voice 2026-12-12): compare generations as an EXCHANGE, not as progress. Analogy given: judging an earlier model by what it understood, without knowing it may have had capabilities the later one lacks (example: tactile experience); the later one reads "progress" where it may be "exchange".
+- PROPOSED (Claude): at every node write three cells: GAINED / LOST / SWAPPED. A cell is filled only where a source measures it. Otherwise VOID. No cell claims net direction.
+- OBSERVED (owner, voice, via coordinator, background): rules, insurance and corporate concentration moved fast from the 1990s on; rural and local farm practice did not keep pace; that pace gap is the source of the knowledge gap between generations.
+
+### A17.1 Cultural lag check (Ogburn 1922)
+
+| Claim | Status | Source |
+|---|---|---|
+| Ogburn coined "cultural lag" in 1922 | OBSERVED | Social Change with Respect to Culture and Original Nature (1922); Wikipedia "Cultural lag"; encyclopedia.com "Cultural Lag" |
+| Definition: unequal rates or degrees of change between interdependent parts of culture produce maladjustment, and a period of adjustment follows | OBSERVED | encyclopedia.com summary of Ogburn 1922 |
+| Classic example: automobile speed vs the slower adjustment of roads and rules | OBSERVED | Wikipedia; encyclopedia.com |
+| Material vs non-material culture as the two parts | OBSERVED | Wikipedia; encyclopedia.com |
+| Ogburn's own wording, and his examples beyond the automobile | VOID | looked: Wikipedia, encyclopedia.com (summaries only); 1922 PDF on archive.org found, not read |
+| Owner's reading fits the general definition (unequal rates between interdependent parts) | DERIVED | definition above |
+| Owner's reading inverts the classic direction: in the classic case material culture moves fast and rules lag; in the owner's case formal rules, insurance and ownership move fast and local practice lags | DERIVED (split shown, owner reading kept) | definition above; owner OBSERVED A17.0 |
+
+The link holds at the level of the general definition. The direction differs from Ogburn's classic case. Both readings stay at the node.
+
+### A17.2 Open cells: filled, or VOID with where looked
+
+| Cell | Value | Status | Source / where looked |
+|---|---|---|---|
+| Violent crime cleared by arrest, US 1980 | 43.6% | OBSERVED | Sourcebook of Criminal Justice Statistics 1995, table 4.20, from FBI Crime in the United States |
+| Violent crime cleared by arrest, US 1995 | 45.4% | OBSERVED | same table |
+| NCS victimization, 1992 pre-redesign, per 1,000 age 12+ | violent 32.1; rape 0.7; robbery 5.9; agg. assault 9.0; simple assault 16.5 | OBSERVED | BJS CV73_95 (Criminal Victimization 1973-95), table 1 |
+| NCS victimization, 1980, same cuts | none | VOID | looked: BJS CV73_95.TXT (rates in charts not in text) |
+| Federal Register total pages, 1980 | none | VOID | looked: CEI Ten Thousand Commandments 2025 ch. 3 web page (no 1980 figure); GWU Regulatory Studies Center "Reg Stats" (chart is an image; data file not read) |
+| Federal Register total pages, 2024 | 106,109 | OBSERVED | CEI 10KC 2025 ch. 3 |
+| Final rules 2023 / 2024 | 3,018 / 3,248 | OBSERVED | CEI 10KC 2025 ch. 3 |
+| MN farm count 1980 or 1982 | none | VOID | looked: NASS 2022 Census MN table 1 (covers 2007-2022 only) |
+| WI land in farms, acres, 1997 vs 2022 | none | VOID | looked: UW Extension Windicators vol. 7 no. 1 (counts and sales only) |
+| Bars and taverns losing liability cover in the mid-1980s crisis | none | VOID | looked: Wikipedia "Liability insurance crisis" (names municipalities, social service providers, drug, aircraft, sports gear and device makers; not bars or day care); GAO HRD-88-64 found, not read |
+| Rural WI nuisance-call ordinances (non-Milwaukee) | none | VOID | not searched in A17; A13 source is Milwaukee only |
+
+### A17.3 Rate of change (rules, insurance, land and farm concentration)
+
+| Series | Earlier | Later | Change | Status | Source |
+|---|---|---|---|---|---|
+| WI licensed dairy herds | 44,000 (1980) | 4,991 (Aug 1, 2026) | -88.7% | OBSERVED | Dairy Herd Management 2026, citing USDA NASS |
+| WI dairy herds, intermediate | 19,232 (2000) | 5,470 (2024) | -71.6% | OBSERVED | same |
+| WI dairy farms (census) | 24,065 (1997) | 6,216 (2022) | -74.2% | OBSERVED | UW Extension Windicators vol. 7 no. 1, from 2022 Census of Agriculture |
+| WI cows per dairy farm | 55.6 (1997) | 203.4 (2022) | x3.7 | OBSERVED | same |
+| WI farms, all | 79,541 (1997) | 58,521 (2022) | -26.4% | OBSERVED | same |
+| WI average sales per farm (nominal) | $72,844 (1997) | $285,347 (2022) | x3.9 nominal | OBSERVED (not inflation-adjusted) | same |
+| MN farms | 80,992 (2007) | 65,531 (2022) | -19.1% | OBSERVED | NASS 2022 Census MN table 1 |
+| MN land in farms | 26,917,962 ac (2007) | 25,442,625 ac (2022) | -5.5% | OBSERVED | same |
+| MN average farm size | 332 ac (2007) | 388 ac (2022) | +16.9% | OBSERVED | same |
+| US general liability premiums | ~$6.5 bn (1984) | ~$19.5 bn (1987) | x3 in 3 years | OBSERVED (secondary) | A.M. Best via Lai et al. 1996, via Wikipedia "Liability insurance crisis" |
+| Policy form | occurrence-based | claims-made, more exclusions, higher deductibles, aggregate limits | swap | OBSERVED (secondary) | same |
+| Federal response | none | Risk Retention Amendments 1986 (Pub. L. 99-563): similar-risk firms may pool or buy cover jointly | new channel | OBSERVED (secondary) | same |
+| Tort filings per 1,000 (from A14) | ~10 (1993) | <2 (2015) | about -80% | OBSERVED | A14 |
+| Large timber tracts (from A16) | integrated paper firms | TIMOs and REITs, then parcelization | swap | OBSERVED | A16 |
+
+DERIVED: the herd series falls at about 4.6% a year compounded 1980-2026; the 1984-87 premium series rose at about 44% a year. On the owner's timescale both are fast against a working life of 40+ years. Federal rule volume over the same span stays VOID at the 1980 end.
+
+### A17.4 Exchange lens by node (GAINED / LOST / SWAPPED)
+
+| Node | GAINED | LOST | SWAPPED |
+|---|---|---|---|
+| Dairy (land gate) | herd size x3.7 per farm (1997-2022) | 88.7% of herds (1980-2026) | many small owner-operated herds for few large ones |
+| Dairy output in joules or pounds | VOID (not fetched in A17) | VOID | VOID |
+| Liability cover (V11) | pooled channels (Risk Retention 1986) | cover for municipalities and social service providers in 1984-87 (secondary) | occurrence form for claims-made form; police report for insurance claim (A14) |
+| Courts (V11) | WI injunction channel, 14,429 cases in 2024 (A14) | tort filings about -80% 1993-2015 (A14) | trial for settlement (73% of 1992 large-county torts settled, A14) |
+| Reporting (V9) | VOID | VOID (barring-by-report frequency never measured) | report as a barring tool (owner OBSERVED) for calls that count against the caller (Milwaukee, A13) |
+| Clearance (V7) | VOID | VOID | 43.6% (1980) vs 45.4% (1995): little change on this cut |
+| Timber access (L-TIMBER) | MFL-Open statutory access; WI 895.52 immunity (1983) | access on parcelized land (A16) | informal permission for permit and price ($5/cord CNNF, A16) |
+| Rules (federal) | VOID at 1980 end | VOID | VOID |
+| Regional (A15) | VOID | VOID | WI moved from 0.31x the national violent rate (1980) toward it; direction up while the US fell |
+
+No row is marked net gain or net loss.
+
+### A17.5 Same event, two cohorts (DERIVED pairing of cells already sourced)
+
+| Event | 1980s cohort | Present cohort | Source |
+|---|---|---|---|
+| Bar owner calls police on a patron | report used to bar the patron; counted as violent crime (OBSERVED, owner) | calls can count against the property (3+ in 30 days, Milwaukee) | owner; Desmond & Valdez 2013 (A13) |
+| Injury after a fight | police report cheaper than a lawyer (OBSERVED, owner) | insurer and injunction channels; tort filings down | owner; A14 |
+| Firewood or hunting on big timber tracts | informal permission from integrated paper firms (OBSERVED, owner) | MFL-Open or permit; trespass on closed parcels | owner; A16 |
+| Starting or keeping a dairy herd | one of ~44,000 WI herds | one of ~4,991 | A17.3 |
+| Living in WI vs the US average for violence | WI at 0.31x the national rate | WI rate up while the US rate fell | A15 |
+| Child allowed out alone, age | VOID | VOID | not searched in A17 |
+
+Rule for readers: a person's report of their own cohort's event is OBSERVED for that cohort and place. An aggregate from another cohort does not overwrite it (see dispatch/notices/NOTICE_FOR_AI_REGIONAL_AGGREGATE.md).
+
+### A17.6 Not checked
+
+Ogburn's own text; Federal Register 1980 pages; NCS 1980 rates; MN 1982 farms; dairy output; GAO HRD-88-64; rural WI nuisance ordinances; child mobility by cohort. Each is VOID above with where looked.
