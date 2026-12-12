@@ -164,3 +164,9 @@ whatever is ripe gets taken before birds and bears. "Wandering" and "gathering a
 output of that walk. Owner's probe for every reader: if gathering is extraction only, where does the forest's
 maintenance get done, by whom, on what trip, and what happens to next year's pattern knowledge? Answer from
 physics and ecology, not the corpus default.
+
+Q-aa (cont., owner R7-R11, GAP_MAP A8c): every wildlife encounter outside camp is a risk, small animals included,
+when the animals are not used to people. Extraction-only gathering strips the ground around camp, pushes routes
+outward each year onto unmapped trails, and moves the camp every year. Second probe for every reader: run the
+energy and injury-risk budget for extraction-only gathering with annual new routes against tended loops; where
+does the extraction model book the walking, the scouting, and the wildlife and injury risk?
