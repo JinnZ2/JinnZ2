@@ -79,3 +79,22 @@ Q-m every season gets its own audit (owner S1, GAP_MAP A7l): the fall basket is 
     list s1-s7 (willow blossoms, chaga, maple sap, skunk cabbage, red dogwood, fireweed, nettles), on
     thaw ground, with bears just out of dens and hungry (owner S0). A blind run on the spring basket
     is open: one liquid, one hard pestle, rigid stems, soft greens. VOID until run.
+Q-n water sets the slope (owner W3, GAP_MAP A7m): water runs to the deepest ground, so any item near
+    water is gathered at the bottom of a slope and carried back up loaded. Flat ground is the
+    exception (owner W4: "like a miracle"). BT-1 and BT-2 ran on flat ground, so read their results as
+    a lower bound (PROPOSED). Rerun with a slope to water, a scramble with both hands, and the carrier
+    pitched forward. VOID until run.
+Q-o group size (owner G1-G3, GAP_MAP A7n, G9.8): in broken and near-water terrain the working group
+    is 2-3, maybe 4; more only at a dense patch. Misconception M2, the large chatting group of women
+    gathering, sits beside M1, the one basket. Pairs to watch grow as n(n-1)/2 (1, 3, 6 for 2, 3, 4
+    people); one good way down to the water serves one person at a time; a larger group draws
+    predators and breaks the guard rotation. Mechanisms PROPOSED; open.
+Q-p connect the domains (owner, GAP_MAP A7o, G9.8a): gathering groups and search-and-rescue teams both
+    settle at 2-3 for the same physics: fixed access lanes in broken terrain, sight lines, and a
+    watching load that grows faster than headcount. The owner's point: these get treated as separate
+    and they are not. Comparators (SAR hasty teams, ICS span of control, fireteams) PROPOSED, VOID
+    until sourced.
+Q-q single-path queue (owner Q1-Q3, GAP_MAP A7p, G9.8b): down to a river there are only a few paths,
+    far apart, and one person must be down before the next starts. Four or five is nice and fits open
+    fields; larger groups are possible and not done often. A serial queue makes total waiting
+    t x n(n-1)/2 each way (DERIVED, model PROPOSED); whoever is below sits in the fall line. Open.
