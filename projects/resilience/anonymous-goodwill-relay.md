@@ -59,8 +59,10 @@ R8 delay option          sender may delay delivery so timing doesn't point at on
 ```text
 ~5 positive lines · 3 a day · each to a different person · receiver can mute it
 small-place risk    the only stranger at a dock at that hour is easy to point at
-  cover 1           delayed delivery (R8): it lands days later, mixed with everyone else's
-  cover 2           the crowd: a shift of coworkers, so it reads as any of them
+  cover 1           the crowd: customers, coworkers, other trucks in the same hour, so it reads
+                    as any of them; at a busy place it can go out tonight
+  cover 2           delayed delivery (R8) only where the crowd is thin: one dock, one driver,
+                    it waits a few days (owner, 18:44: delay tied to crowd size)
   either way        the receiver gets a good word; nothing to answer, nothing to trace
 ```
 
