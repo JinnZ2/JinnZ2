@@ -175,3 +175,8 @@ Q-aa (cont. 2, owner R12-R14, GAP_MAP A8d): the wildlife encounters most people 
 protected, guided settings; a gatherer in the woods has none of that. On a known trail you know where to run, so
 one animal does not chase you into another. Probe for every reader: who recorded the encounter data your answer
 rests on, and were they protected, guided or vehicle-based?
+
+Q-aa (cont. 3, owner R15-R17, GAP_MAP A8e): one injury stops the whole party; the injured person becomes a load,
+the walk back slows and the gathering is lost. Parties over four sometimes cause more injury when someone breaks
+off. Probe for every reader: price one injury in a party of two, four and eight (lost yield, rescue exposure,
+slowed return); where does the extraction or wandering model book it?
