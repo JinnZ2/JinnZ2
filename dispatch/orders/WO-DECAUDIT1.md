@@ -411,3 +411,21 @@ Owner's claims OC1-OC4 are logged with tests. Returns filed before A7 do not cov
                   BREAKS · UNRESOLVED at a located node; fill VOID slots V1-V5, V1 first (energy per unit
                   output under competition vs without).
 ```
+
+## AMENDMENT A8 (2026-12-11 21:02 CST, appended): BIG-BOX LEDGER IN JOULES and HOMEOSTASIS GATES (owner, voice; PROPOSED)
+
+Appended to dispatch/orders/WO-DECAUDIT1_A7_competition-evidence.md, section A8. Owner's unit rule, STATED:
+"well put per joules because energy a human body works on joules"; money "cannot be a denominator".
+
+```text
+4o Q-JOULES  For each study node: fill L1 real waste removed, L2 safety/body cuts (incl. displaced bodies),
+             L3 dumped waste, L4 public inputs, L5 rebound, NET in joules per unit output; dollars as a side
+             column only. Iron ore is worked first; close its VOIDs (per-ton energy 1980/1988, MSHA SIC 1011
+             injuries, tailings joules, import freight).
+4p Q-GATES   Fill the HOMEOSTASIS GATES tree (root LAND; thermal, water incl. stream sub-row, sanitation,
+             food, rest place): no-money route 1980 vs now, gate count, joules direct vs via money,
+             enforcement; 1980 baselines first.
+```
+
+A8 also carries the owner's 1980 BASELINE CONFOUND (C1 money not constant, C2 oil import dependence, C3 open
+list): no 1980 cost compares to a present cost except through C1 and C2; joules and labor hours are primary.
