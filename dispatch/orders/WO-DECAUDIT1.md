@@ -487,3 +487,9 @@ Owner direction by voice 2026-12-12. Claude's seal unchanged, does not cover A18
 Owner direction by voice 2026-12-12. Claude's seal unchanged, does not cover A19.
 
 - 4z.1 Q-AGEWINDOW: recheck the A18 drinking-age timeline against session laws; list every MN-WI window where a 19-year-old barred in MN could be served legally in WI; test the owner's Hudson early-1990s reading against records; mark statute cells CONTESTED by direct observation where records are silent. Evidence: WO-DECAUDIT1_A7_competition-evidence.md section A19.
+
+## AMENDMENT A20 (2026-12-12 10:22 CST, appended): CAUSE/STATE CUT, STATIONARITY TEST
+
+Owner direction by voice 2026-12-12. Claude's seal unchanged, does not cover A20.
+
+- 4z.2 Q-STATIONARITY: in every exchange row, split LOST/SWAPPED into CAUSE and STATE; tag any "rational/adaptive to drop" verdict STATIONARITY-ASSUMED unless the environment is shown to hold forward; log STATE as a consequence with its own cost slot. Owner's question kept verbatim in the evidence file. Evidence: WO-DECAUDIT1_A7_competition-evidence.md section A20; CALIBRATION_PROSTHESIS_v0.1.md section 10.

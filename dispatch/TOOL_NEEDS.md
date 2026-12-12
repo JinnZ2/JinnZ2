@@ -213,3 +213,6 @@ TN26  prior-read gate (owner, chat 2026-12-11 05:53-05:56: "Common Problem: thin
 TN27  calibration prosthesis (owner, voice 2026-12-12): prediction ledger, mentor channel, gain profile, AI-to-AI
       transmission packet; architecture v0.1 PROPOSED in dispatch/notices/CALIBRATION_PROSTHESIS_v0.1.md;
       links TN9 (open items), TN19 (source capsule), TN26 (prior-read gate). Open call for AI feedback (Q1-Q7).
+TN28  session-break consolidation as pattern (owner, voice 2026-12-12): CPAT/0.1 JSON Lines (header, nodes with
+      scope+envelope, edges, open predictions, kept misfires, hit/miss weights, English gloss); blind pass before
+      read; stdlib validator tested. CALIBRATION_PROSTHESIS_v0.1.md sections 8-10; gap GAP_MAP G8; ST1 stationarity.
