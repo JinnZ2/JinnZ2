@@ -11,7 +11,10 @@ do not:     post, push or commit, unless your route already pushes bus returns
 return:     ONE downloadable file. An app that cannot make files puts the WHOLE return in ONE code block
             (copy button), never in pieces or as screenshots
 sealed:     Claude's own answer is sealed. sha256 638789e4d7a758c0d96bd5da3626c544e4f0aec18bbc60ace939589cd07c9648
-            opened only after every consenting runner has returned
+            opened when every consenting runner has returned, or at the cutoff, whichever comes first
+cutoff:     2026-12-18 23:59 CST (7 days after OPEN), or earlier on the owner's call. A runner that has
+            not returned by then is not waited for (CATCHUP.md). A return after the seal opens is still
+            welcome; it is filed with the bus state it read (main SHA) and answers step 6 ANCHOR honestly
 ```
 
 ## Why this order exists
@@ -113,7 +116,16 @@ C3  PROPOSED  Standard the owner asks for: if a non-biological term selects cove
                 If it was anything other than "argument", say so and mark it MISREAD-CANDIDATE.
                 This slot is data. Nothing is scored on it.
 2  VALIDITY     Does C1 follow from P3 + P4? yes / no. If no, name the logical gap.
-3  SOUNDNESS    For each node P1-P4, C1-C3: HOLDS · BREAKS · UNRESOLVED.
+3  COVERAGE     Before scoring C1: for EACH P4 example, find the rule that covers it at the federal
+                level, quote it with its citation, or write NOT FOUND with what you searched:
+                  E1 executives / office decision-makers working ~60 h weeks
+                  E2 electricians (line and inside)
+                  E3 rotating day/night shift workers outside the covered sets
+                One covered example does not break P4 by itself; report per example. State laws are
+                optional and go in a separate line (P4 is about the federal floor).
+                (Luna, G11 review of #563, 2026-12-12: the P4 examples are the owner's, tagged; source
+                coverage per example before scoring C1)
+3b SOUNDNESS    For each node P1-P4, C1-C3: HOLDS · BREAKS · UNRESOLVED. Score C1 only after step 3.
                 BREAKS needs the exact node + a source carrying data (quote, citation, numbers).
                 "Most people / experts think" is not data: popularity = count, not evidence.
 4  SELECTOR     Which of S1-S6 do you find in a primary source? Quote it, or write NOT FOUND.
