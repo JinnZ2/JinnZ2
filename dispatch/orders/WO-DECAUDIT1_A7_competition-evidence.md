@@ -950,3 +950,83 @@ DERIVED: a race share computed at a later funnel stage carries every stage's sel
 
 ### Sources
 BJS cvus80; BJS cv23 (Criminal Victimization 2023); FBI UCR / CIUS; Murder Accountability Project; drugpolicyfacts.org clearance table (from FBI CIUS); OMB Directive 15; HuffPost on FBI Hispanic data; Hindelang 1978 (ASR), 1981; BJS Race and Ethnicity of Violent Crime Offenders and Arrestees, 2018; ACLU 2020; Floyd v. City of New York (via search); Rehavi & Starr 2014; USSC 2023.
+
+## A13 (appended): REPORTING INCENTIVES (V9), INFORMAL VS FORMAL CONTROL (V10), NET DIRECTION V1-V10
+Appended 2026-12-12 09:19 CST. Owner field observation by voice, logged OBSERVED (1980s-90s rural Upper Midwest): bar fights, often involving visitors from cities in hunting season, were reported to police so the bar could get the person barred; owners could not over-call because word of mouth and repeat business set the threshold. Owner asks whether the weight and shape of what gets reported has changed.
+
+### V9 reporting incentives
+#### V9a which assaults enter the violent index
+| Item | 1980 | Now | Tag | Source |
+|---|---|---|---|---|
+| Violent index total | 1,344,520 (596.6/100k) | 1,218,467 (363.8/100k, 2023) | OBSERVED | FBI UCR estimates via opencrime.us (1980); FBI Summary of Crime in the Nation 2023 |
+| Aggravated assault | 672,650 (298.5/100k) | 264.1/100k (2023) | OBSERVED | same |
+| Aggravated assault share of index | 50.0% | 72.6% | DERIVED (672,650 / 1,344,520; 264.1 / 363.8) | same |
+| Simple assault | Part II, not in the index | Part II, not in the index | STATED | UCR definitions |
+| UCR vs NCVS aggravated assault trend | UCR rose in the 1980s, NCVS flat; UCR flat in the 1990s, NCVS fell | divergence reduced after NCVS redesign | OBSERVED (secondary) | Rosenfeld, Understanding Crime Statistics (Cambridge 2007), ch. on UCR-NCVS aggravated assault divergence |
+| Cause of divergence | police recording changes, larger for non-gun assaults than gun assaults | - | OBSERVED (secondary, "strong, albeit circumstantial") | same |
+
+- A bar fight entered the 1980 violent index only if coded aggravated (weapon or serious injury). A fistfight coded simple assault was Part II and never in the 596.6 figure. STATED (definitions).
+- Share of 1980 rural bar reports coded aggravated vs simple: VOID (no county coding data found).
+- DERIVED: two effects pull opposite ways. Owner's bar-ban reports, where coded aggravated, raise the 1980 count. Rosenfeld's recording upgrade of non-gun assaults from the 1980s onward raises later counts relative to 1980. Sizes: bar-ban VOID; upgrade unquantified on the page fetched.
+
+#### V9b present-day disincentives
+| Mechanism | Finding | Tag | Source |
+|---|---|---|---|
+| Nuisance-property ordinance, Milwaukee | 3+ nuisance calls in 30 days triggers citation; 31% of citations (157 of 503) involved domestic violence; 49% of landlords filing abatement plans began formal eviction, 78% used a forced move; ~25% told tenants to limit 911 calls; calls from cited properties usually fell | OBSERVED (2008-2009 data) | Desmond & Valdez 2013, American Sociological Review, Unpolicing the Urban Poor |
+| Liquor license, Wisconsin | sworn resident complaint can lead to suspension (10-90 days) or revocation for keeping "a disorderly or riotous, indecent or improper house"; statute does not count police calls | STATED | Wis. Stat. 125.12(2) |
+| Police-call counts used against a license (points, demerits) | practice exists in some municipalities; no Wisconsin or Minnesota statewide series found | VOID | none |
+| Trespass or no-trespass orders issued without a criminal report | no count series found, either era | VOID | none |
+| Prosecutor charging standards vs recorded severity | recorded severity is set at police recording, before charging; charging changes affect V7 later stages, not the UCR index | STATED (instrument design); effect size VOID | A12 V7 |
+
+DERIVED: in 1980 a bar had a reason to report (barring needed a police record). Now a bar or landlord has reasons not to call (call counts used against the property or license). The same event is more likely to enter the record in the first setup than in the second.
+
+#### V9c seasonal and influx effects
+| Item | Finding | Tag | Source |
+|---|---|---|---|
+| Deer season, rural US | shootings injuring or killing county residents +49% in week 1 and +41% in week 2 vs the week before, near zero by week 3; 854 rural counties, 44 states, 2014-2021; hunting accidents excluded, results held | OBSERVED (secondary summary) | Sharkey et al. 2024, JAMA Network Open |
+| WI or MN county breakout | not found | VOID | none |
+| 1980 equivalent | not found | VOID | none |
+| Rural per-head rates with seasonal visitors | numerator includes visitors' incidents, denominator counts residents only | DERIVED | Census residence basis; UCR agency counts |
+
+### V10 informal vs formal social control
+| Item | Finding | Tag | Source |
+|---|---|---|---|
+| Law varies inversely with other social control | where informal control (family, community, reputation) handles conflict, less reaches law | STATED (theory) | Black 1976, The Behavior of Law |
+| Reasons for not reporting violent crime, 2006-2010 | 52% not reported; top reason "dealt with it another way" (privately or to another official) 34%; "not important enough" 18% | OBSERVED | BJS, Victimizations Not Reported to the Police, 2006-2010 |
+| "Police would not or could not help" among unreported | urban 21%, rural 16%, suburban 12% | OBSERVED | same |
+| Violent victimization reported to police by residence, 2020-2023 | urban 38.4%, suburban 42.5%, rural 51.0% | OBSERVED | BJS, Reporting to Police by Type of Crime and Location of Residence, 2020-2023 |
+| Same, 1993-98, aggravated assault | urban 54%, suburban 54%, rural 57%; simple assault 37/36/39% | OBSERVED | BJS, Urban, Suburban, and Rural Victimization 1993-98 |
+| 1980 by residence | not extracted | VOID | NCS 1980 tables |
+| Time series of substitution (informal handling falling as formal rises) | no direct series found | VOID | none |
+
+DERIVED (shape of the record by filter):
+- Community filter (1980, owner OBSERVED): what reached police was what the community chose to send, often for a sanction police could give (barring). Over-reporting cost reputation. The record holds sanction-seeking reports and under-holds what was settled privately.
+- Institutional filter (now): what reaches police is set by call thresholds, license and housing penalties, and recording rules. The record holds what institutions require recorded and under-holds what call penalties suppress.
+- The two records count different selections of the same underlying events. A 1980-vs-now ratio compares the filters as much as the events.
+
+Tie to A9 G2: Elks 1.64M (1980) to 0.80M (2012); Legion and VFW more than 2,000 posts closed. Those networks were part of the informal filter. Fewer of them means more conflict handling routes to the formal channel or goes unhandled. DERIVED; size VOID.
+
+### Net direction of cuts V1-V10 on the 1980-vs-now violent comparison
+| Node | Cut | Direction on the comparison | Size | Tag |
+|---|---|---|---|---|
+| V1 | definitions (hierarchy, 2013 rape) | present count up | ~+3% | DERIVED |
+| V2 | coverage gaps (2021) | present estimate less reliable | sign UNCHECKED | OBSERVED gaps |
+| V3 | denominator per head vs per exposure-hour | per-head series does not measure exposure; child exposure fell 48% to 13% walk/bike | measurand change | DERIVED |
+| V4 | geography | national series dominated by metro; rural arrests lower and rose less | measurand change | OBSERVED |
+| V5 | NCVS | offense-side decline 1993-2023; ages 12+ only | agrees with decline, scope cut | OBSERVED |
+| V6 | fear | 45% (1981) vs 40% (2023) | small | OBSERVED |
+| V7 | funnel | report step flat; clearance down | stage-dependent | OBSERVED |
+| V8 | race recording | series breaks 1987-2013 | composition, not total | OBSERVED |
+| V9a | bar-ban reports coded aggravated | 1980 count up | VOID | OBSERVED (owner) |
+| V9a | recording upgrade of non-gun assault (Rosenfeld) | later counts up vs 1980 | unquantified here | OBSERVED (secondary) |
+| V9b | call penalties (nuisance, license) | present count down | Milwaukee only, VOID nationally | OBSERVED |
+| V9c | hunting-season influx | rural numerator up, resident denominator unchanged | VOID for 1980 | OBSERVED (2014-2021) |
+| V10 | filter change community to institution | changes which events are recorded, not just how many | VOID | DERIVED |
+
+Net: signed sum VOID. Cuts point both ways and most are unquantified. The larger finding is a measurand mismatch: the national per-head index (V3, V4, V5 scope, V10 filter) does not measure a child's per-hour risk in a rural county, which is the owner's observation. The owner's reading and the index split at the measurand, not at a number.
+
+### VOID list
+Rural 1980 bar-report coding; WI/MN license call-point series; trespass-order counts; charging-standard effect on recorded severity; WI/MN hunting-season county data; 1980 residence-split reporting; informal-to-formal substitution time series; signed net of V1-V10.
+
+### Sources
+FBI UCR 1980 estimates (opencrime.us, from FBI CDE); FBI Summary of Crime in the Nation 2023; Rosenfeld in Lynch & Addington (eds.), Understanding Crime Statistics, Cambridge 2007; Desmond & Valdez 2013 ASR; Wis. Stat. 125.12; Sharkey et al. 2024 JAMA Network Open; Black 1976; BJS Victimizations Not Reported to the Police 2006-2010; BJS Reporting to Police by Type of Crime and Location of Residence 2020-2023; BJS Urban, Suburban, and Rural Victimization 1993-98; A9 G2 (Elks, Legion, VFW).

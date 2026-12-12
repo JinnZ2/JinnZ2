@@ -449,3 +449,8 @@ list): no 1980 cost compares to a present cost except through C1 and C2; joules 
 - Owner asks whether reported vs convicted crime differs between 1980 and now, and how race was recorded and assumed back then.
 - 4t Q-FUNNEL-RACE: for any crime comparison, name the funnel stage counted (offense, reported, recorded, cleared, charged, convicted) and the instrument; compare eras stage by stage with a source or VOID. For race, state the recorder (officer, victim, self), the category scheme in force, and the offense type (victim-witnessed vs police-found). Measurement only; no conclusion about any group.
 - Worked nodes V7-V8 in WO-DECAUDIT1_A7_competition-evidence.md, section A12.
+
+## AMENDMENT A13 (2026-12-12 09:19 CST, appended): REPORTING INCENTIVES AND INFORMAL VS FORMAL CONTROL (owner, voice)
+- Owner OBSERVED: 1980s-90s rural bars reported fights to get people barred; word of mouth and repeat business set the reporting threshold.
+- 4u Q-FILTER: for any crime comparison across eras, name who decided what reached police (community, owner, institution), what the reporter gained or lost by reporting, which assaults enter the index (aggravated only), and seasonal population in the numerator. State the direction of each cut and mark the net VOID unless sizes are sourced.
+- Worked nodes V9-V10 and the V1-V10 net table in WO-DECAUDIT1_A7_competition-evidence.md, section A13.
