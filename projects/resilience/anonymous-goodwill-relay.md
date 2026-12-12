@@ -5,7 +5,7 @@ origin: owner, voice 2026-12-11 18:00-18:23 CST, from a dock stop: a way for any
 gift or kind word to a stranger who seems to need one, hidden from the receiver, traceable on the system side.
 status: design only. Nothing built, nothing tested.
 v0.2 (owner, voice 2026-12-11 18:30-18:36 CST): fixed positive menu, seal held by the sender's AI,
-3 a day to 3 different people. Answers Luna's review notes on content gate and writing style (WO-REV-LUNA1).
+3 a day to 3 different people; ~5 menu choices; receiver mute; crowd cover (18:38-18:41). Answers Luna's review notes on content gate and writing style (WO-REV-LUNA1).
 
 ## The problem (as observed)
 
@@ -45,13 +45,23 @@ R3 seal at the sender   the sender's own AI holds who sent what (owner, v0.2). N
 R4 fixed menu only      no free text. Positive items only, e.g. "wishing you a wonderful night",
                         "you're doing a wonderful job", "thank you for everything you do", a happy face.
                         Closes two holes at once: nothing negative can be sent, and no writing style
-                        can identify the sender (Luna, WO-REV-LUNA1)
+                        can identify the sender (Luna, WO-REV-LUNA1). Size: about 5 choices (owner)
 R5 no back-channel       the receiver can't reply to the sender, and the sender gets no read receipt
                          (owner: "nothing comes back")
 R6 rate limit            per sender: up to 3 a day, each to a different receiver (owner, v0.2:
                          "one a day or two a day... three a day, who cares... sent to a different person")
-R7 stop button           receiver opts out at any time; one abuse report pauses that sender at once
+R7 mute / stop           receiver mutes or opts out at any time; one abuse report pauses that sender at once
 R8 delay option          sender may delay delivery so timing doesn't point at one visit
+```
+
+## Why little is left to abuse (owner, v0.2)
+
+```text
+~5 positive lines · 3 a day · each to a different person · receiver can mute it
+small-place risk    the only stranger at a dock at that hour is easy to point at
+  cover 1           delayed delivery (R8): it lands days later, mixed with everyone else's
+  cover 2           the crowd: a shift of coworkers, so it reads as any of them
+  either way        the receiver gets a good word; nothing to answer, nothing to trace
 ```
 
 ## Addressing without a name
