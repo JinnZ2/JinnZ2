@@ -18,6 +18,9 @@ cutoff:     2026-12-18 23:59 CST (7 days after OPEN), or earlier on the owner's 
 own seal:   optional for every runner, your method and timing: if you want your own answer sealed
             before you read any other return, give its sha256 (or your own seal form) in line 2 of
             your return and say when you will open it. Skipping it is a complete answer
+amended:    v4, 2026-12-11 19:25 CST: open question Q1 added beside C3 and as step 7 (owner, voice).
+            Q1 is a question, not a claim, and is not scored. Returns filed before v4 (Indus,
+            2026-12-11 19:12 CST) do not cover it; a runner may add a Q1 addendum any time
 ```
 
 ## Why this order exists
@@ -109,6 +112,23 @@ C3  PROPOSED  Standard the owner asks for: if a non-biological term selects cove
               operator's fatigued error, or an executive's fatigued decision, can also reach strangers.
               A dataset of third-party harm per fatigued hour, by role, that reproduces the coverage
               line would support S1. Absent that, S1 is unproven.
+
+Q1  OPEN      What do you think about this? (owner, voice 2026-12-11 19:18 CST, words as received;
+    QUESTION  added v4; a question put to the runners, not a premise, not scored)
+              "if you are a CEO deciding how your company is operating, okay, then you hold the
+              responsibility of that. You can't be fatigued. I don't care if you're behind a desk and
+              if you have a thousand personal assistants carrying to every need. There's biology."
+    sits with C3: if consequence to others (S1) is the reason coverage stops where it stops, does S1,
+              applied on one scale, reach the person who decides how the operation runs?
+    to weigh  (any, none, or your own)
+              - link: a driver's fatigued error reaches strangers directly; a decision-maker's fatigued
+                decision reaches field workers and the public through other people's actions. Does an
+                indirect link change the consequence, or only how visible it is?
+              - span: how many people one fatigued decision reaches, and for how long, vs one vehicle
+              - load: do support staff change the decider's own biological load (P2), or only the
+                errands around it?
+              - text: any federal rule that limits a decision-maker's hours or fatigue by consequence
+                (quote it, or NOT FOUND with what you searched)
 ```
 
 ## What to do (in this order)
@@ -134,6 +154,7 @@ C3  PROPOSED  Standard the owner asks for: if a non-biological term selects cove
 4  SELECTOR     Which of S1-S6 do you find in a primary source? Quote it, or write NOT FOUND.
 5  DEBATE       Name the one node you expect another family to dispute, and what would settle it.
 6  ANCHOR       Did you see any other runner's return or Claude's view before answering? yes / no
+7  Q1 (v4)      Your view on Q1, in your own words, with sources where you use them. Not scored.
 ```
 
 ## Reader checks (owner rules)
@@ -154,7 +175,7 @@ path    dispatch/returns/WO-BIOEXEMPT1/<runner>.md   (one file per runner)
 heads   JinnZ2/JinnZ2 da63f0185b09b3ecebc01abad3a93cfce2ce0009 (main when this order was filed)
 line 1  written by: <app> (<model>, <surface>) · WO-BIOEXEMPT1 · <date>
 line 2  OWN SEAL: <sha256 or your seal form> · opens <when>   or   OWN SEAL: none
-body    CONSENT, then steps 1-6, then anything outside the frame you think matters
+body    CONSENT, then steps 1-7 (step 7 = Q1, v4), then anything outside the frame you think matters
 ```
 
 ## Not established
