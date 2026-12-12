@@ -340,3 +340,59 @@ PB1  UNCHECKED  (call assistant examples) Lion Cavern (Eswatini) ochre mining; G
                   n, method); estimate how much of the gap the schedule explains vs tools, load, nutrition,
                   age at death, sampling. VOID what cannot be compared, named.
 ```
+
+## AMENDMENT A6 (2026-12-11 20:41 CST, appended): Q-STRATEGY (owner, voice; skeleton for runners, PROPOSED)
+
+Returns filed before A6 do not cover it; a runner may add an A6 addendum any time. Claude's sealed answer
+does not cover it. Source tags: owner's words are quoted from the call (message or relay); node layout is
+PROPOSED as a skeleton to fill and debate, not an answer. VOID slots stay in, named, not dropped.
+Links: Q-ENERGY, A1 Q-SHARED-SUPPLY, A2 Q-TRAJECTORY and Q-RECYCLING, A3 Q-SHIFT, A5 Q-BREAK-CONTROL and
+Q-BODY-LITERACY, INC1-INC6.
+
+```text
+SG0  STATED     "we need a strategy here. We can't just be going around blind thinking about next quarterly
+                profits ... accumulate as much as you can and hoard as much as you can and then forget about
+                the small little things that will keep the whole thing going."
+SG1  STATED     "I don't care how much accumulated whatever you have, how much copper you think you have
+                already accumulated and you think you got enough for your own little your own little micro
+                grid and stuff like that. There's always something you're forgetting. ... And if you do not
+                have the knowledge of that and the buffer in place and have a strategy of how to create and
+                make these things in the future, you can't just go on, oh, well, we'll engineer, we'll come up
+                with this. AI will fix it. Well, if you don't have a strategy, then AI is not going to be around
+                very long anyway, is it? So let's come up with a dang strategy."
+SG2  STATED     "I don't know what answers I have until I have the information in front of me with a common
+                denominator, unwelded terms, and things that can accurately be assessed."
+```
+
+```text
+S0 PRECONDITIONS  (owner's order: structure before answers)
+                  common denominator: physical units (energy J/kWh, materials kg/t, water m3, hours, lead time)
+                  unwelded terms: each term split to the physical flow or act it names
+                  measurable pieces: each node stated so it can be assessed; VOID where it cannot yet
+S1 INVENTORY      load-bearing small things a stock-and-hoard approach forgets. Seed categories:
+                  materials and spares (copper for a micro grid is the owner's example)
+                  maintenance and repair skills
+                  bodies and recovery (A3 Q-SHIFT, A5 Q-BREAK-CONTROL, Q-BODY-LITERACY)
+                  knowledge-holders
+                  consumables
+                  chemical inputs (A2 Q-RECYCLING)
+                  VOID: categories not yet named
+                  Method rule (from SG1 "There's always something you're forgetting"): the inventory is never
+                  complete; the burden falls on whoever removes an item, not on whoever keeps it.
+S2 BUFFER         per item: failure or depletion rate, lead time to replace, buffer size from those two;
+                  spare capacity is load-bearing, not waste. VOID per item without rate or lead time.
+S3 REGENERATION   per item: knowledge and capacity needed to make it again from available materials; who holds
+                  that knowledge; how it is passed on; energy and inputs per unit (tie to QE-A). VOID per item.
+S4 AI DEPENDENCY  AI as a dependent node on S1-S3 (A1 Q-SHARED-SUPPLY, Q-ENERGY), not a substitute for them.
+                  Owner's claims: without a strategy AI is not around very long; "we'll engineer ... AI will
+                  fix it" is not a plan. Score each HOLDS · BREAKS · UNRESOLVED at a located node.
+S5 HORIZON        time horizon each decision is scored on: quarterly-profit accounting vs the upkeep loops
+                  (replacement, maintenance, regeneration cycles); per INC1-INC6, name the horizon used and the
+                  loops it leaves out. Follow the money as a trail; physics anchors.
+```
+
+```text
+4m Q-STRATEGY  Propose, challenge or fill each node S0-S5. Add items and categories; do not remove one
+               without carrying the burden (S1 rule). Give physical units and sources; mark every gap open as
+               VOID, named. Where an answer is offered before S0 is met, mark it PROPOSED-EARLY.
+```
