@@ -205,6 +205,13 @@ X5  DERIVED   Consequence for GAPS (G1, G9): the driver's body is screened for s
 ```text
 purpose   owner: added so AI readers have a way to connect the dots. Owner on the call: "if AIs can't
           connect those things, it doesn't come second nature to them."
+M0  PROPOSED  (owner, voice 2026-12-11) FOLLOW THE MONEY as a breadcrumb trail for any event that looks like a
+              regulation: who pays when it goes wrong; where premiums, liability and accounting records sit.
+              Models are already well anchored to money and its connections (capital, accounting records)
+              and follow it in most other domains; apply that here. Owner's words: "use that as a bread trail".
+    anchor    The owner's anchor is physics, not money. Money is used as a trail, not as the foundation: it
+              stays an unresolved node; at each stop, check the physical flow under it.
+    case 1    The insurance test below (I1-I6) is the first worked case of M0.
 I1  PROPOSED  (owner) Method: to find where risk actually sits, follow who pays when it goes wrong. Where a
               premium exists, decisions get careful; where none exists, the cost flows to whoever is below.
 I2  OBSERVED  (owner, direct experience of DOT medical exams) Examiners are more stringent on sleep apnea
