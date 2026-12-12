@@ -229,3 +229,34 @@ open checks
   OC1  NOT CHECKED  whether malpractice / E&O carriers for certified medical examiners name apnea screening
   OC2  NOT CHECKED  whether any D&O or other product prices fatigue in executive decisions
 ```
+
+## OFFICE vs FLOOR (owner, voice, 2026-12-11; appended; owner's points as relayed from the call)
+
+```text
+OF1 PROPOSED  (owner) The office runs 8-hour day shifts; the floor runs 12-hour shifts.
+OF2 PROPOSED  (owner) The best-rested people in the office make decisions about tired bodies without
+              carrying the consequences of those choices, so "you can regulate it all day long" and it
+              keeps happening.
+OF3 DERIVED   Node: decider and consequence decoupled. Links to the insurance test (I1, I4): no premium sits
+              on the decider, so the cost flows to the floor. Shift lengths in OF1 NOT CHECKED at source.
+```
+
+## TRAUMA-CARE MASKING (owner, voice, 2026-12-11; appended; owner's points as relayed from the call)
+
+```text
+TM1 PROPOSED  (owner) Falling death counts may measure the repair system (trauma care, EMS, air medical),
+              not the hazard.
+TM2 PROPOSED  (owner) Historically, many deaths came from injuries modern medicine would save (infection,
+              crushed limbs).
+TM3 PROPOSED  (owner) Rural services are fraying; rural helicopter coverage was sometimes better in 2018 than
+              now. NOT CHECKED at source. Owner expects deaths to rise again with the hazard unchanged.
+TM4 PROPOSED  (owner) Fix: a common denominator upstream of medicine.
+TM5 DERIVED   (Claude) Candidate method for TM4: count injury events per exposure hour; score severity at the
+              moment of injury; carry survival as its own line, so a change in care shows up in the survival
+              line and not in the hazard line.
+TM6 candidate data, NOT CHECKED: BLS SOII (nonfatal, by event); BLS CFOI (fatal); NIOSH NEISS-Work (ER sample);
+              2018 on.
+TM7 to check at source before citing: Harris et al. 2002 (medical advances vs homicide lethality).
+TM8 DERIVED   Tie to Q1/C3: if TM1 holds, a fatality count used to set or defend a coverage line under-reads
+              the hazard wherever care improved, and over-reads its change wherever care thinned.
+```
