@@ -716,3 +716,86 @@ Split at the node:
 - owner's meaning of "community shares" (ask owner)
 
 Sources (A9): CS Monitor 1980-12-01 "34 million backyard garden plots" (Gallup for Gardens-for-All); CS Monitor 1985-11-12 NGA/Gallup poll; NGA "Garden to Table" 2014; FOX9 2022 (NGA 2018–2021); USDA AMS National Count of Farmers Market Directory Listings 2019; USDA NAL exhibit, AMS Report 575 (1978); AP via Washington Times 2014-10-18; American Homefront Project (WUNC), veterans groups.
+
+## A10 (appended): OUTCOME SIGNALS under LAND (tentative, "that's for research")
+
+Owner (voice, 2026-12-12 09:04): "we could tie in uh, possible avenues of research, which is anxiety increasing, um, violence, frustration, uh, suicide rates, depression, things like that. Now, that's kind of more tentative, but nonetheless, they are generally connected. And they show animal behaviors that act and react in similar aspects. But it might also describe um, some aspects of what's going on. To what extent? I don't know. That's for research, right?"
+Owner (voice, 2026-12-12 09:05): "let's add um, having children or desire to have children or to start families because that is something if it is gated and they can't find a way outside of that gate then of course the biological instinct is not to have children"
+Owner (voice, earlier, relayed): "when you do that at a countrywide level... you take away their hope"; "you are going to get a biological being that is acting the same way as... a dog... whether it's a wolf or a dog... we need to be able to separate these kind of things out, figure out where they are, where the gaps are, and look at it objectively."
+
+Whole block: PROPOSED, tentative. A covariance found here would be a lead, not a cause.
+
+### S0 GATE VARIABLE (the x axis)
+| Node | 1980 | Now | Tag, source |
+|---|---|---|---|
+| Labor hours per acre of farmland | 107.7 h | 138.8 h (+29%) | DERIVED, A8 (ERS 1980 $737, NASS 2025 $4,350; ERP wages) |
+| Federal homestead entry | lower 48 closed by FLPMA 1976; Alaska open to 1986 | none | OBSERVED, A8 |
+| Land per household vs land needed for food, water, heat | VOID | VOID | needs acres per household (owned or usable) and acres per person for diet, woodlot, water; no series fetched |
+| Housing cost per labor hour, by state | VOID | VOID | needed for the S2 family test |
+| Off-market food ground per household (A9) | mean plot ~600 sq ft | median 75 sq ft | OBSERVED survey, A9 |
+
+### S1 OUTCOME SIGNALS (the y axis)
+| Signal | 1980 | Now | Split against owner's reading | Tag, source |
+|---|---|---|---|---|
+| Suicide, age-adjusted per 100k | 12.2 | 14.1 (2023), 13.7 (2024); low point 10.4 (2000) | same direction: up 12-16% from 1980, after a dip to 2000 | OBSERVED, NCHS Health US 2019 Table 9; NCHS Data Brief 572 |
+| Violent crime per 100k | ~597 (UCR, UNCHECKED, not fetched); peak ~750 early 1990s | 387.8 (2023, NIBRS-based estimate) | SPLIT: reported violent crime is lower now than 1980. Owner's reading stands at its own node; the count measures reported offenses, not frustration or aggression short of an offense. Method changed in 2021 (UCR to NIBRS) | OBSERVED, BJS 2023; Our World in Data; 1980 value UNCHECKED |
+| "Not too happy" (GSS) | 12.1% | 12.9% (2012); 2020 record high (figure not fetched) | split by period: flat 1980-2012, then a jump around 2020 | OBSERVED, NORC GSS well-being trends; FlowingData on the 2020 study |
+| Not at all satisfied with finances (GSS) | 22.6% (1972) | 28.0% (2012) | same direction | OBSERVED, NORC |
+| Depression prevalence | VOID comparable | VOID comparable | 1980s ECA used a different instrument than present NSDUH; the two series cannot be laid end to end without a bridge study | confound D1 |
+| Anxiety prevalence | VOID comparable | VOID comparable | same instrument break | confound D1 |
+| Hopelessness item | VOID | VOID | no 1980 series found | |
+
+### S2 FAMILY FORMATION (signal added by owner)
+| Node | 1980 | Now | Tag, source |
+|---|---|---|---|
+| Total fertility rate | 1.84 | 1.60 (2024) | OBSERVED, Pew from NCHS |
+| General fertility rate per 1,000 women 15-44 | 68.4 | 53.8 (2024, lowest on record) | OBSERVED, Pew from NCHS |
+| Completed fertility, women 40-44 | 2.99 | 1.92 (2024) | OBSERVED, Pew from CPS. The 1980 figure is a 1936-40 birth cohort (mostly 1960s births) |
+| Women's median age, first marriage | 22.0 | 28.4 (2023) | OBSERVED, Census MS-2 via NCFMR |
+| Women's median age, first birth | 22.6 | 27.9 (2023) | OBSERVED, NCHS via NCFMR |
+| Ideal number of children (Gallup) | VOID for 1980; in 1986, 64% said one or two is ideal | mean 2.7, 45% say three or more (2023) | OBSERVED, Gallup 2023 |
+| DESIRED minus ACTUAL (the key discriminator) | VOID (1980 ideal not fetched; cohort mismatch) | 2.7 ideal vs 1.92 completed = gap ~0.8 child per woman | DERIVED, two sources, different populations (all adults vs women 40-44) |
+| Household formation | VOID | VOID | Census HH series not fetched |
+
+Read of S2 (DERIVED):
+- A gap between wanted and had children separates two groups: those who do not want children, and those who want them and do not have them. A gap of ~0.8 now points to the second group being large. That fits the owner's reading of a gated instinct. It does not show the gate is land or money; that is the S3 test.
+- Animal branch link: Clubb & Mason (below) found captive infant mortality rising with the wild range size a species lost. That is a confinement effect on reproduction in another order of animal; transfer is untested.
+
+### S3 MECHANISM BRANCH: ANIMAL CONFINEMENT
+| Study | Finding | Scope | Where transfer to humans breaks | Tag |
+|---|---|---|---|---|
+| Clubb & Mason 2003, Nature 425:473 | Across 35 carnivore species (~300 captive animals, zoos and fur farms), wider wild minimum home range predicted more stereotypic pacing and higher captive infant mortality; not wild infant mortality, not body weight | carnivores, captivity vs wild range, species-level; effect sizes not in the secondary source; an outside zoo scientist called it "very simplistic" | a zoo enclosure is total and fixed; humans can move, substitute through money and shared routes, and hold symbolic futures; species-level, not individual | OBSERVED (Science News summary); paper itself not read |
+| Seligman & Maier 1967, learned helplessness in dogs | uncontrollable aversive events led to later failure to escape | dogs in a lab shock paradigm | lab shock is not a land gate; transfer needs a human analog of uncontrollability, which the gate tree may supply | UNCHECKED (not fetched this pass) |
+| Wolf vs dog | owner's pairing | VOID | VOID | literature not pulled this pass |
+| Density studies (Calhoun) | crowding, not land access | rodents | density is a different variable from land per household | UNCHECKED, kept apart as its own node |
+
+### S4 TEST DESIGN (PROPOSED)
+- Unit: state x decade (1980, 1990, 2000, 2010, 2020), plus county where rural and urban split.
+- x: S0 gate (labor hours per acre, land per household vs need, housing cost per labor hour, homestead access, off-market food ground).
+- y: each S1 and S2 signal, kept separate; no composite index.
+- Question per signal: does it covary with the land gap across states and decades, and does the lag order go gate first, signal after?
+- Discriminator for S2: test the desired-actual gap, not fertility alone.
+
+### S5 CONFOUNDS (separate nodes, not dismissals)
+- D1 diagnosis and instrument change: ECA (1980s) vs NCS/NSDUH; DSM-III (1980) to DSM-5; screening campaigns
+- D2 reporting and method: UCR to NIBRS (2021); hospital coding; death certificate practice
+- D3 opioids and means: overdose deaths; firearm access (suicide method)
+- D4 income and debt: real wages, student debt (A8 C1 money confound applies)
+- D5 contraception access: pill, Roe 1973, Dobbs 2022
+- D6 education: years in school delay marriage and birth
+- D7 women's labor participation: 1980 vs now, VOID values this pass
+- D8 cultural preference shift: stated ideal vs norm surveys
+- D9 age structure and urbanization: rural share of population; county mix
+- D10 COVID period (2020-21) as a shock across all signals
+- D11 the gate itself may act through money (A8 C1) rather than land; the test has to carry both
+
+### VOID for runners (A10)
+- 1980 violent crime rate, fetched at source; homicide 1980 vs now
+- GSS "not too happy" 2018-2024 values; hopelessness or future items
+- a bridge study linking ECA and NSDUH depression and anxiety
+- Gallup or GSS ideal family size for 1980; desired-actual gap by state
+- household formation 1980 vs now; housing cost per labor hour by state
+- acres per household and acres needed per person for food, water, heat
+- wolf vs dog literature; Clubb & Mason effect sizes from the paper itself
+
+Sources (A10): NCHS Health, United States 2019 Table 9; NCHS Data Brief 572 (2025); BJS Criminal Victimization / NIBRS estimates 2023; Our World in Data US crime rates; NORC GSS "Trends in Psychological Well-Being"; FlowingData 2021-04-27; Pew Research 2026-06-17 fertility measures; NCFMR FP-25-13 (Census MS-2, NCHS); Gallup 2023 ideal family size; Science News on Clubb & Mason 2003.

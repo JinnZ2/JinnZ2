@@ -434,3 +434,8 @@ list): no 1980 cost compares to a present cost except through C1 and C2; joules 
 - Owner's correction: the A8 food-per-labor-hour row counts only food through the money gate; 1980 households grew their own potatoes and gardens, and community food networks (lodges, veterans posts, booyah, farmers markets, community shares) ran beside the market. A8 food row flagged INCOMPLETE.
 - 4q Q-OFFMARKET: for each study and for the homeostasis tree, count joules that reach a body without passing a money gate (home plot, community meal, market at low money), 1980 vs now, hung under ROOT LAND. Split every node into COUNT, SIZE or ACCESS, PRICE per MJ, and FUNCTION; where data and the owner's field reading differ, show both at the node.
 - Worked rows G1 (home gardens) and G2 (community networks) in WO-DECAUDIT1_A7_competition-evidence.md, section A9. VOID list there.
+
+## AMENDMENT A10 (2026-12-12 09:06 CST, appended): OUTCOME SIGNALS under LAND (owner, voice; PROPOSED, tentative)
+- Owner's research avenue: anxiety, violence, frustration, suicide, depression, and family formation (desire to have children) as signals that may covary with the land gate; animal confinement behavior as a mechanism branch; "To what extent? I don't know. That's for research."
+- 4r Q-SIGNALS: for each signal, 1980 vs now with source or VOID; test covariance with the land gap across states and decades, gate before signal; family formation tested on the desired-minus-actual gap; confounds D1-D11 kept as their own nodes; where data splits from the owner's reading, show both at the node.
+- Worked rows S0-S5 in WO-DECAUDIT1_A7_competition-evidence.md, section A10.
