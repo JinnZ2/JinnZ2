@@ -117,3 +117,8 @@ Q-t rice modes (owner R2, GAP_MAP A7q G9.7e-1b): wading solo, canoe solo, canoe 
 Q-u tacit-obvious gap (owner R3, GAP_MAP A7r): it runs both ways. A practitioner doesn't state the obvious,
     and the record keeps only the formal or communal event (the once-a-year canoe harvest), so the
     everyday household gathering drops out. An absence in the record is not an absence of practice.
+Q-v known blind spots (GAP_MAP A7s, G9.9): the register M1-M7 lists pictures of gathering life that may be
+    an endpoint, an aggregate or an absence in the record read as the whole: one basket (M1), large chatting
+    group (M2), fixed division of labor (M3), winter on stores only (M4), wandering bands (M5), rare caches
+    (M6), single-use gear (M7). M3-M7 are open and await the owner's readings. Check your own answer
+    against the list before relying on any of these pictures.
