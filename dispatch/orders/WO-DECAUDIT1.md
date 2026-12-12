@@ -464,3 +464,8 @@ list): no 1980 cost compares to a present cost except through C1 and C2; joules 
 - Owner asks for regional data so an AI speaking with someone from a region can see why that region differs from the national figure.
 - 4w Q-REGION: for every node with a 1980-vs-now comparison, give the WI, MN, MI UP and rural-county values beside the national value, or VOID; list nodes where the regional and national directions differ.
 - Worked in WO-DECAUDIT1_A7_competition-evidence.md, section A15. Reader notice PROPOSED at dispatch/notices/NOTICE_FOR_AI_REGIONAL_AGGREGATE.md.
+
+## AMENDMENT A16 (2026-12-12 09:32 CST, appended): LAND GATE NODE L-TIMBER (owner, voice)
+- Owner OBSERVED: 1980s large forest owners could be asked and would generally allow a few trees felled in a short year; now that act is trespass and owners say no.
+- 4x Q-TIMBER: for the land gate, trace who held large timber tracts in 1980 and now, what access each owner type gives, which acts (recreation vs fuel cutting) fall inside liability immunity, and the present formal channel (permit, price, limits). Flag each proposed mechanism HOLDS / PARTLY / UNCHECKED.
+- Worked in WO-DECAUDIT1_A7_competition-evidence.md, section A16.

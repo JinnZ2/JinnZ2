@@ -1091,3 +1091,40 @@ dispatch/notices/NOTICE_FOR_AI_REGIONAL_AGGREGATE.md (PROPOSED, v0.1). Placed un
 
 ### VOID list
 MI Upper Peninsula series; WI and MN rural-county crime 1980 vs now; WI and MN suicide 1980; MN TFR; state garden, land and lodge series; state breakouts of V1-V11 cuts.
+
+## A16 (appended): LAND GATE NODE L-TIMBER: LARGE TIMBERLAND OWNERSHIP AND ACCESS, 1980 vs NOW
+Appended 2026-12-12 09:32 CST. Owner OBSERVED by voice: in the 1980s a person could talk to someone at a company holding large forest land and generally be allowed to fell a few trees when their own wood was short; that managed route is gone now and the same act is trespass; owners say no, generally for insurance or similar reasons. A voice-call offer was checked item by item; each carries HOLDS / PARTLY / UNCHECKED.
+
+### T1 ownership change (Upper Midwest)
+| Item | Finding | Flag on offer | Tag | Source |
+|---|---|---|---|---|
+| Paper and timber companies selling | WI paper companies sold large holdings from the late 1990s (paper glut); corporate forest about 7% of WI's 16M forest acres (~1.1M, 2006) | HOLDS on timing | OBSERVED (secondary) | Minneapolis Fed, Fedgazette 2006, The state's industrial forests sold |
+| Named sales | Stora Enso to Plum Creek (REIT), northern WI and UP, 2002; Boise Cascade 300,000+ acres northern MN to Forest Capital Partners (TIMO), 2004; International Paper ~444,000 acres incl. UP to GMO Renewable Resources (TIMO); Escanaba Timber ~650,000 acres UP to Plum Creek (REIT), 2006 | HOLDS on buyer type | OBSERVED (secondary) | Minneapolis Fed, Fedgazette 2007, Not out of the woods yet |
+| "Most of their land" | share of 1980 industrial acres now TIMO/REIT held, Lake States | UNCHECKED; no share found | VOID | none |
+| Parcelization | WI corporate owners sold 37,000 acres to small private owners 2003-05; non-timber price per acre more than doubled to $3,452 (2000-05); 12,600+ acres withdrawn from MFL since 2001, mostly large owners such as Plum Creek | adds a second path the offer omitted | OBSERVED (secondary) | Fedgazette 2007 |
+| Access by owner type | former industrial owners generally allowed public hunting and hiking; only 20% of individual owners opened land to public recreation (1997 FS survey); smaller tracts less often open | PARTLY: loss of access runs more through parcelization to small owners than through TIMO/REIT holding itself | OBSERVED (secondary) | Fedgazette 2007 |
+| "Remote, no local relationships, manage around liability" | no source checked | UNCHECKED | PROPOSED | none |
+
+### T2 what access covers now (WI)
+| Item | Finding | Flag | Tag | Source |
+|---|---|---|---|---|
+| MFL-Open land | public may hunt, fish, hike, sight-see, cross-country ski; FCL: hunt and fish; all other uses need the owner's permission; no motorized vehicles | HOLDS: cutting wood is not a public use on open MFL | STATED | WI DNR, MFL/FCL public access FAQ |
+| Recreational-use immunity | Wis. Stat. 895.52, created by 1983 Wis. Act 418: owner immune for injuries during "any outdoor activity undertaken for the purpose of exercise, relaxation or pleasure"; immunity lost if payments for the use exceed $2,000 in the year, with a carve-out for up to $5 per person per day to gather natural products | in force from 1983, so it straddles the 1980 baseline | STATED | Wis. Stat. 895.52 (1999 text) |
+| Is felling trees for heat a "recreational activity"? | purpose test is exercise, relaxation or pleasure; felling for household fuel reads outside it | UNCHECKED (no case law fetched) | DERIVED | 895.52(1)(g) |
+| Present formal channel, national forest | Chequamegon-Nicolet: $5 per cord, 4-12 cords per year, personal use, dead trees only (25%+ bark lost), standing dead 18 in. DBH or less, within 150 ft of open roads, not within 100 ft of water, permit holder present with photo ID; live trees only if a ranger designates them in writing | HOLDS | STATED | USFS Chequamegon-Nicolet firewood permits page |
+| Present formal channel, WI DNR land | about $20 per cord, personal use, mostly dead and down, written permit (form 2460-008) from the property manager | HOLDS | STATED | WI DNR miscellaneous forest products permits page |
+| 1980 company permissions | no written record found | - | OBSERVED (owner), records VOID | owner |
+
+### Split at the node (owner reading kept, data beside it)
+- Owner OBSERVED: 1980 access ran by conversation with a company person, could include felling live trees, and filled a short year.
+- Data: the public route now runs by permit on public land, dead wood only, near roads, priced per cord. Private industrial land passed to TIMO/REIT and small owners; small owners open land less often. Open MFL land excludes cutting.
+- Agreement: both show the relationship route replaced by a rule route. Split: the offer's "TIMOs closed it" is only partly supported; parcelization to small owners is the documented access loss. Timing of the liability shift is not supported by 895.52, which predates the sales.
+
+### Links
+- A14 V11 liability and insurance: a landowner's injury exposure for a chainsaw felling by a non-employee sits outside recreational immunity if the act is not recreation (DERIVED, UNCHECKED); insurer pricing of that exposure: VOID (no premium data fetched). Direction: pushes owners toward "no".
+- Land gate access: the household fuel buffer for a short year moved from a relationship with a nearby large owner to a federal or state permit with dead-wood limits and fixed cord caps.
+- Skill transmission (land gate): felling live standing timber under a landowner's eye was a skill-practice route; the permit route narrows cutting to dead, small-diameter, road-edge stems. DERIVED.
+- Joule frame: one air-dried hardwood cord holds about 20-25 million BTU (about 21-26 GJ), species-dependent. UNCHECKED (standard extension figure, not fetched). A 4-12 cord permit cap bounds a household's public-land fuel at roughly 85-310 GJ per year. DERIVED.
+
+### VOID list
+Share of 1980 Lake States industrial acres now TIMO/REIT held; 1980 corporate firewood permission practice in records; MFL open vs closed acreage; liability premiums for timberland owners; case law on felling as recreation under 895.52; MN and MI equivalents of 895.52 and MFL (not fetched).
