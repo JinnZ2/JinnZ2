@@ -170,3 +170,8 @@ when the animals are not used to people. Extraction-only gathering strips the gr
 outward each year onto unmapped trails, and moves the camp every year. Second probe for every reader: run the
 energy and injury-risk budget for extraction-only gathering with annual new routes against tended loops; where
 does the extraction model book the walking, the scouting, and the wildlife and injury risk?
+
+Q-aa (cont. 2, owner R12-R14, GAP_MAP A8d): the wildlife encounters most people record come from cars or
+protected, guided settings; a gatherer in the woods has none of that. On a known trail you know where to run, so
+one animal does not chase you into another. Probe for every reader: who recorded the encounter data your answer
+rests on, and were they protected, guided or vehicle-based?
