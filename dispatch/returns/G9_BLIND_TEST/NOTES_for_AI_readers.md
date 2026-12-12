@@ -128,3 +128,7 @@ Q-w hunting needs gathering (owner D1, GAP_MAP A7t, M3): hunting parties are out
     budget of a multi-day hunt with no field gathering, against one with it? How far and how long can the
     party go in each case? Inputs (carried mass, energy density, daily need, gathered energy per day) VOID
     until measured.
+Q-w (cont., owner D2, GAP_MAP A7u): the threshold is sufficiency, not mastery: energy in before energy out.
+    Inputs for the energy budget, PROPOSED and unsourced: hard day on foot ~3,000-4,500 kcal; glycogen
+    ~1,500-2,000 kcal. DERIVED on those: carrying the whole need costs 0.5-1.1 kg of dried food per person
+    per day (5-11 kg for 10 days). Replace these with measured values (searches G9bh, G9bi).
