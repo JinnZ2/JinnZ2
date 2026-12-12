@@ -475,3 +475,9 @@ list): no 1980 cost compares to a present cost except through C1 and C2; joules 
 Owner direction by voice 2026-12-12. Claude's seal unchanged, does not cover A17.
 
 - 4y Q-EXCHANGE: at each node write GAINED / LOST / SWAPPED, filled only where a source measures it, VOID otherwise, no net direction. Fill open cells or state where looked. Add rate-of-change series for rules, insurance and farm or land concentration (WI/MN). Check the owner's cultural-lag reading against Ogburn 1922 and keep both directions at the node. Evidence: WO-DECAUDIT1_A7_competition-evidence.md section A17.
+
+## AMENDMENT A18 (2026-12-12 09:43 CST, appended): BAR ROW
+
+Owner direction by voice 2026-12-12. Claude's seal unchanged, does not cover A18.
+
+- 4z Q-BAR: test the owner's bar-industry readings (insurance mandates, employment and server rules, age-18 service, MN-to-WI crossing) against statute and literature for WI and MN; tavern counts; border crash and arrest studies. Each cell sourced or VOID; GAINED / LOST / SWAPPED; owner readings kept where data splits. Evidence: WO-DECAUDIT1_A7_competition-evidence.md section A18.
