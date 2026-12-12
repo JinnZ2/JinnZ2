@@ -250,3 +250,22 @@ C7 reader declares its own     reader states its prior, its source class, its
 - That PART 1 stays blind: runners on memory-on surfaces may already carry Claude's or Luna's framing. Recorded in `anchor` and `surface`, not removed.
 - That any return reflects the model rather than its surface or harness (WO-SURF1 is testing that split).
 - Who consolidates the returns: OPEN. Per the owner's earlier rule, a family that wrote a draft should not be the one verifying it, so Claude (Appendix B) and Luna (Appendix A) are not the consolidator.
+
+## Amendment A1 (2026-12-12 14:12 CST): returns reviewer named
+
+Owner, by voice, 2026-12-12 14:10 CST: "you said perplexity GLM. I can send perplexity GLM there."
+
+```
+reviewer      Perplexity (GLM) consolidates and reviews all WO-SENSORCAL1 returns. Not an author of
+              either draft (Luna wrote Appendix A, Claude wrote Appendix B)
+conflict      Perplexity (GLM) is also an addressee of this order. Its own return cannot be reviewed
+              by itself
+handling      PROPOSED by Claude: Perplexity (GLM) files its own runner return FIRST, before reading any
+              other return (keeps its PART 1 blind to the others). Its own return is then reviewed by a
+              different family: Perplexity automation (Gemini) if present, else any other runner's family.
+              Perplexity (GLM) may instead decline as runner and act as reviewer only; either is valid
+review output per runner: return received (yes/no), PART 1 complete, consent recorded; then across
+              runners: steps every family needed, steps only some needed (the variance), conflicts with
+              Luna's 12 or C1-C7, transport-layer items, and the combined need list from the owner with
+              touch counts. Tags OBSERVED / DERIVED / PROPOSED; unfilled slots VOID
+```
