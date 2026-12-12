@@ -439,3 +439,8 @@ list): no 1980 cost compares to a present cost except through C1 and C2; joules 
 - Owner's research avenue: anxiety, violence, frustration, suicide, depression, and family formation (desire to have children) as signals that may covary with the land gate; animal confinement behavior as a mechanism branch; "To what extent? I don't know. That's for research."
 - 4r Q-SIGNALS: for each signal, 1980 vs now with source or VOID; test covariance with the land gap across states and decades, gate before signal; family formation tested on the desired-minus-actual gap; confounds D1-D11 kept as their own nodes; where data splits from the owner's reading, show both at the node.
 - Worked rows S0-S5 in WO-DECAUDIT1_A7_competition-evidence.md, section A10.
+
+## AMENDMENT A11 (2026-12-12 09:10 CST, appended): VIOLENT CRIME NODE AUDIT (owner challenge, voice)
+- Owner challenged the A10 violent crime row from direct 1980 rural observation (children moving alone through woods and between places).
+- 4s Q-CRIMECUTS: split any crime-rate comparison into definitions, coverage, denominator (per head vs per exposure-hour), geography, second instrument, and other measures; state the direction each cut moves the count; show where instruments agree and where they split from the owner's reading, without overwriting it.
+- Worked nodes V1-V6 in WO-DECAUDIT1_A7_competition-evidence.md, section A11.

@@ -799,3 +799,86 @@ Read of S2 (DERIVED):
 - wolf vs dog literature; Clubb & Mason effect sizes from the paper itself
 
 Sources (A10): NCHS Health, United States 2019 Table 9; NCHS Data Brief 572 (2025); BJS Criminal Victimization / NIBRS estimates 2023; Our World in Data US crime rates; NORC GSS "Trends in Psychological Well-Being"; FlowingData 2021-04-27; Pew Research 2026-06-17 fertility measures; NCFMR FP-25-13 (Census MS-2, NCHS); Gallup 2023 ideal family size; Science News on Clubb & Mason 2003.
+
+## A11 (appended): VIOLENT CRIME NODE AUDIT (A10 S1 row, CHALLENGED by owner)
+
+Owner (voice, 2026-12-12 09:08): "we need to look at what was considered violent crime then, and then we need to look at what is considered violent crime and how they're making those cuts now. Because I can tell you that in 1980, Um, the streets were a lot safer. I used to play alone out there in the woods. Going from place to place by myself as a kid, everybody, everybody in school did. Back in 1980, okay? So something is wrong with that statistic."
+
+OBSERVED (owner, direct): rural, 1980, children routinely moving alone through woods and between places; owner reads that as safer streets.
+
+### V1 DEFINITIONS (what the count includes)
+| Cut | 1980 (UCR Summary Reporting System) | Now (NIBRS, and SRS until 2020) | Direction on the "now" count | Tag, source |
+|---|---|---|---|---|
+| Violent crime set | murder, forcible rape, robbery, aggravated assault | same four | none | OBSERVED, FBI |
+| Hierarchy rule | one offense per incident, the most serious | all offenses in the incident counted | UP ~0.5% for violent crime (robbery +0.5%, agg. assault +0.6%, murder 0, rape ~0) | OBSERVED (FBI, "Effects of NIBRS on Crime Statistics", 2011 data); total DERIVED |
+| Rape definition | "carnal knowledge of a female forcibly and against her will" (legacy) | revised 2013: any penetration, any sex, without consent | UP: 26,994 legacy vs 38,250 revised in 2013 NIBRS, +41.7%. Rape was 36.8 of 596.6 in 1980 (6%), so ~+2.6% on the violent total | OBSERVED (FBI rape addendum 2014); share DERIVED |
+| Aggravated assault coding, domestic cases | police practice before mandatory-arrest laws | mandatory or preferred arrest in many states from the mid-1980s | likely UP now (more domestic assaults recorded) | UNCHECKED (not fetched); size VOID |
+| Net of definition cuts | | | about +3% UP on the present count, before coding practice | DERIVED |
+
+Read: definition changes push the present count UP, not down. They do not explain a lower present rate. DERIVED.
+
+### V2 COVERAGE (who reports)
+| Node | 1980 | Now | Direction | Tag, source |
+|---|---|---|---|---|
+| Agency reporting | SRS, national estimate published | 2021: 63% of >18,000 agencies, ~65% of population; 52% sent a full year; LAPD and NYPD sent nothing; 2% of California agencies; two Florida agencies | 2021 national figure leans on estimation; direction unknown | OBSERVED (CNN 2022-10-05 from FBI) |
+| NIBRS population coverage | — | ~two-thirds of population (2022) | rest estimated (BJS/FBI NIBRS estimation program) | OBSERVED (BJS NIBRS estimation doc) |
+| 2023 rate used in A10 | — | 387.8 per 100k, a NIBRS-based estimate | carries estimation error; share imputed VOID | OBSERVED (BJS) |
+
+### V3 DENOMINATOR (per head vs per hour exposed)
+| Node | Then | Now | Tag, source |
+|---|---|---|---|
+| Rate base | per 100,000 residents | per 100,000 residents | OBSERVED |
+| K-8 children walking or biking to school | 48% (1969) | 13% (2009) | OBSERVED (NHTS school travel report 2011) |
+| Same, children living within 1 mile | 89% (1969) | 35% (2009) | OBSERVED (same) |
+| Children's unsupervised outdoor hours, 1980 vs now | VOID | VOID | time-use series not fetched |
+| Rate per exposure-hour | VOID | VOID | needs hours outside, alone, by age |
+
+Read (DERIVED): a per-head rate falls when people spend fewer hours exposed, even if the hazard per exposed hour stays the same or rises. The per-head rate cannot test the owner's reading. The owner's reading measures exposure (children free to move alone), which the travel data shows fell by roughly three-quarters from 1969 to 2009.
+
+### V4 GEOGRAPHY
+| Node | 1980 | Now | Tag, source |
+|---|---|---|---|
+| Violent crime arrests per 100k, 1980-99 average | metro 160.7, rural 110.5 | — | OBSERVED (NIJ grant report 208344, rural and urban trends) |
+| Arrest change 1980-85 to 1995-99 | metro +29.2%, rural +16.1% | | OBSERVED (same) |
+| Homicide, rural vs metro, 1980-84 | rural higher in every type (family 3.7 vs 1.0; intimate partner 5.6 vs 2.0) | intimate partner rural rose to 9.0 by 1995-99 | OBSERVED (same); "all other" values exceed the national murder rate, so the report's denominators need checking: UNCHECKED |
+| Fear of walking alone at night, by place | VOID for 1980 | 2023: town or rural 30%, suburb 39%, city 50% | OBSERVED (Gallup 2023) |
+| Wisconsin and Upper Midwest rural series | VOID | VOID | not fetched |
+
+Read: the national 596.6 is a blend; rural rates sit under urban ones for arrests. A rural child's 1980 risk is not the national rate. DERIVED.
+
+### V5 SECOND INSTRUMENT (NCVS victim survey)
+| Node | Value | Tag, source |
+|---|---|---|
+| Violent victimization per 1,000 age 12+ | 79.8 (1993), 23.5 (2022), 22.5 (2023) | OBSERVED (BJS Criminal Victimization 2023) |
+| 1973-1991 series | collected under the older design; BJS scales it by the NCVS/NCS ratio 1.49 (1992); 1981 was the peak of a rise from 1977; 1980 adjusted value not fetched (VOID) | OBSERVED method (BJS Criminal Victimization 1973-95) |
+| Share reported to police | 44.7% (2023) | OBSERVED (BJS) |
+| Scope | age 12+ in households; no homicide; no children under 12; no institutions | OBSERVED (BJS) |
+
+Read: the victim survey falls from the early 1990s to now, matching the police count in direction. Neither instrument sees children under 12. DERIVED.
+
+### V6 OTHER MEASURES
+| Node | Value | Tag, source |
+|---|---|---|
+| Afraid to walk alone at night within a mile | 45% (1981), 48% (1982), low 29% (2020), 40% (2023) | OBSERVED (Gallup) |
+| Child homicide series, 1980 vs now | VOID | not fetched |
+| Child abduction by strangers, 1980 vs now | VOID; national incidence studies begin 1988 (UNCHECKED) | |
+
+### AGREE AND SPLIT
+- AGREE: police counts (596.6 in 1980; ~750 early-1990s peak; 387.8 in 2023) and victim surveys (79.8 in 1993; 22.5 in 2023) both show a lower per-head rate now than at the early-1990s peak; police counts show lower now than 1980 (-35%). OBSERVED.
+- AGREE: national fear was higher in 1981-82 (45-48%) than in 2023 (40%). OBSERVED.
+- SPLIT 1, measurand: the owner's reading measures children's freedom to move alone through woods and between places (exposure). The counts measure reported offenses per resident. These are different quantities; neither overwrites the other. DERIVED.
+- SPLIT 2, denominator: child independent travel fell from 48% to 13% (1969-2009). Fewer exposed hours lowers a per-head count with no change in hazard per hour. Rate per exposure-hour is VOID; until it is filled, the statistic cannot confirm or refute the owner's reading. DERIVED.
+- SPLIT 3, scope: no national instrument counts victimization of children under 12 except homicide; the age band the owner describes is largely outside both instruments. OBSERVED scope.
+- NOT A SPLIT: definition changes run the other way (+~3% on the present count); they do not account for a lower present rate. DERIVED.
+- OPEN: why children stopped moving alone while the per-head rate fell. Candidate nodes, untested: traffic, parental perception and media, legal exposure of parents (neglect reports), schedules, land access (A8 gate tree). PROPOSED.
+
+### VOID for runners (A11)
+- children's unsupervised outdoor hours by age, 1980 vs now (time-use)
+- rate per exposure-hour for children
+- NCVS 1980 adjusted violent rate
+- Wisconsin and rural Upper Midwest violent crime, 1980 vs now
+- child homicide and stranger-abduction series
+- size of the domestic-assault coding change after mandatory-arrest laws
+- share of the 2021-2023 national estimate that is imputed
+
+Sources (A11): OpenCrime 1980 (FBI CDE national estimates); FBI "Effects of NIBRS on Crime Statistics" (2011 data); FBI CIUS 2014 rape addendum; CNN 2022-10-05 on 2021 FBI coverage; BJS NIBRS estimation document; BJS Criminal Victimization 2023; BJS Criminal Victimization 1973-95; NHTS school travel report 2011; NIJ grant report 208344 (rural and urban trends); Gallup personal safety 2023.
