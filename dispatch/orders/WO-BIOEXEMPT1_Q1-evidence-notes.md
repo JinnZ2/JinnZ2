@@ -180,3 +180,22 @@ Q1  DERIVED   E-A and E-B show approvals changing with session position or time 
 - Perplexity's federal "Text" search (E-D2): not repeated.
 - FMCSA guidance on sleep disorders outside 391.41(b).
 - Indus's return: not cited here.
+
+## CORRECTION 1 (owner, voice, 2026-12-11 19:53 CST; appended, earlier lines left as written)
+
+```text
+X1  context   F2 and G9 said the driver medical screen has no sleep or hydration item. That holds for the
+              text of 49 CFR 391.41(b) as read, and understates the screen as it is run.
+X2  PROPOSED  (owner) Sleep: the screen covers sleep apnea. Owner's words: "Actually, it does cover sleep and
+              hydration because, I mean, sleep apnea, it covers sleep apnea."
+              Examiners screen through breathing and fatigue questions and may refer a driver for a sleep
+              study (e.g. on neck size or BMI); no formal FMCSA sleep apnea rule. NOT CHECKED at source.
+X3  OBSERVED  (owner, direct experience at sampling) Hydration: checked indirectly through the urine sample
+              (drug test, diabetes check). Owner's words: "if I'm dehydrated, I can only, I, I know that even
+              if I even slightly know that I'm dehydrated and turn something in, they are lecturing me uh,
+              about hydration so they're obviously looking at that."
+X4  PROPOSED  (owner) X3 read as a screen: the examiners are looking at hydration.
+X5  DERIVED   Consequence for GAPS (G1, G9): the driver's body is screened for sleep (apnea) and hydration
+              (urine) at certification; no dataset or rule listed here screens the office decider's body at
+              all. The gap between floor and office is wider than this note first said.
+```
