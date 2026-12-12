@@ -71,3 +71,7 @@ Q-j where each item grows sets the route: ridge (acorns, sumac, milkweed), banks
     dock, dandelion), bog (bulrush, cranberry, skunk cabbage), water (wild rice), overhead (old man's
     beard). PROPOSED transect, UNCHECKED. How many climbs and crossings per route? VOID.
 Q-k do the items ripen in one window? PROPOSED check, needs a source (A7j timing, G9an).
+Q-l route order by end state (owner W1, verbatim in GAP_MAP A7k): wild rice by wading on a warm day,
+    as the last stop, so the gatherer walks home wet and changes, and water never rides with the dry
+    load. With H1 (berries not on the bottom), order is set by the end state of gatherer and load.
+    PROPOSED rule; which other stops have a forced position? Open.
