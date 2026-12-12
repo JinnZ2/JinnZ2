@@ -75,3 +75,7 @@ Q-l route order by end state (owner W1, verbatim in GAP_MAP A7k): wild rice by w
     as the last stop, so the gatherer walks home wet and changes, and water never rides with the dry
     load. With H1 (berries not on the bottom), order is set by the end state of gatherer and load.
     PROPOSED rule; which other stops have a forced position? Open.
+Q-m every season gets its own audit (owner S1, GAP_MAP A7l): the fall basket is one sample. Spring
+    list s1-s7 (willow blossoms, chaga, maple sap, skunk cabbage, red dogwood, fireweed, nettles), on
+    thaw ground, with bears just out of dens and hungry (owner S0). A blind run on the spring basket
+    is open: one liquid, one hard pestle, rigid stems, soft greens. VOID until run.
