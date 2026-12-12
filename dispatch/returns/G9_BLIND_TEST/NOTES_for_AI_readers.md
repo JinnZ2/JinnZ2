@@ -89,3 +89,8 @@ Q-o group size (owner G1-G3, GAP_MAP A7n, G9.8): in broken and near-water terrai
     gathering, sits beside M1, the one basket. Pairs to watch grow as n(n-1)/2 (1, 3, 6 for 2, 3, 4
     people); one good way down to the water serves one person at a time; a larger group draws
     predators and breaks the guard rotation. Mechanisms PROPOSED; open.
+Q-p connect the domains (owner, GAP_MAP A7o, G9.8a): gathering groups and search-and-rescue teams both
+    settle at 2-3 for the same physics: fixed access lanes in broken terrain, sight lines, and a
+    watching load that grows faster than headcount. The owner's point: these get treated as separate
+    and they are not. Comparators (SAR hasty teams, ICS span of control, fireteams) PROPOSED, VOID
+    until sourced.
