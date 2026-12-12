@@ -1222,3 +1222,100 @@ Rule for readers: a person's report of their own cohort's event is OBSERVED for 
 ### A17.6 Not checked
 
 Ogburn's own text; Federal Register 1980 pages; NCS 1980 rates; MN 1982 farms; dairy output; GAO HRD-88-64; rural WI nuisance ordinances; child mobility by cohort. Each is VOID above with where looked.
+
+## A18 (appended): BAR ROW: INSURANCE MANDATES, SERVER AND AGE RULES, TAVERN COUNTS, MN-WI BORDER
+
+Appended 2026-12-12 09:43 CST by Claude (claude-opus-5-5, self-report). Owner direction by voice 2026-12-12. Claude's seal unchanged, does not cover A18. Fills the A17.2 VOID cell "bars and taverns losing liability cover".
+
+### A18.0 Owner readings (OBSERVED, voice 2026-12-12; owner's direct vantage at the time, role not recorded here)
+
+- In the 80s and 90s many bars carried no insurance, because none was required.
+- Later rules mandated certain kinds of insurance.
+- Rules on how employees were treated also moved fast.
+- Together these changed the whole bar industry and small ownership.
+- Owner agreed with those rules at the time and logs them as a trade-off.
+- In the 80s and 90s Wisconsin was still serving people at 18; people came from Minnesota into Wisconsin to drink; that produced unusual scenarios.
+
+### A18.1 Insurance mandates
+
+| Cell | Value | Status | Source / where looked |
+|---|---|---|---|
+| MN: retail license requires proof of financial responsibility (liquor liability policy, bond, or $100,000 deposit) | holds now | OBSERVED | Minn. Stat. 340A.409 subd. 1 |
+| MN minimum cover | bodily injury $50k/person, $100k/occurrence; property $10k; loss of support $50k/$100k; annual aggregate may be $310k | OBSERVED | 340A.409 subd. 1 |
+| MN exemptions | small on-sale 3.2 beer (<$25k sales), off-sale 3.2 (<$50k), small wine, temporary wine | OBSERVED | 340A.409 subd. 4 |
+| MN mandate start | history line starts 1985 (chapter 340A recodification), amended 1986-2017 | OBSERVED (start of current section) | 340A.409 history |
+| MN mandate before 1985 (predecessor chapter 340) | none | VOID | looked: revisor history line only |
+| WI: statewide liquor liability insurance mandate for retail licensees | none found | OBSERVED (absence in source) | WI DOR Publication 309 (retail licensing; no insurance requirement listed); MCW WI Alcohol Policy Project licensing page (none listed) |
+| WI: local ordinances requiring insurance | none | VOID | not searched beyond the two sources above |
+| WI: seller civil immunity | 125.035, 1985 Wis. Act 47 | OBSERVED | A14 |
+| WI workers' compensation required | 3+ employees, or $500+ gross wages in any quarter | OBSERVED (current) | WI DWD WKC-13328 |
+| WI workers' comp threshold start year | none | VOID | looked: DWD WKC-13328 (no year) |
+| US general liability premiums | ~$6.5 bn (1984) to ~$19.5 bn (1987) | OBSERVED (secondary) | A17.3 |
+
+Split at the node: the owner's reading (mandated insurance) HOLDS for MN liquor liability on statute (from 1985). For WI, no statewide liquor liability mandate was found; WI took the opposite path (seller immunity, 1985). The WI part of the reading may sit in workers' comp, in lender, landlord or municipal conditions, or in local ordinances: VOID, not found in sources read. Owner reading stays at the node unchanged.
+
+### A18.2 Server and age rules (the employment-rule side)
+
+| Cell | Value | Status | Source |
+|---|---|---|---|
+| WI drinking age 18, all beverages | from March 1972 | OBSERVED | Wikipedia "History of alcohol minimum purchase age by U.S. jurisdiction" |
+| WI "border state restriction" lifted | 1977 | OBSERVED (detail VOID) | same |
+| WI drinking age 19 | July 1, 1984 (1983 Wis. Act 74) | OBSERVED | Wikipedia "Alcohol laws of Wisconsin" |
+| WI drinking age 21 | Sept 1, 1986 (1985 Wis. Act 337) | OBSERVED | same; UPI 1986-09-01 |
+| WI grandfather | those already 19 on Sept 1, 1986 kept the right; uniform 21 not until Sept 1, 1988 | OBSERVED | same; UPI |
+| WI under-21 served with parent, legal guardian or spouse of legal age | holds now; start year VOID | OBSERVED | Wikipedia "Alcohol laws of Wisconsin" |
+| MN drinking age 18 | June 1, 1973 | OBSERVED | Wikipedia jurisdiction history |
+| MN drinking age 19 | Sept 1, 1976 (first state to raise after lowering) | OBSERVED | same |
+| MN drinking age 21 | Sept 1, 1986, with grandfather for those 19 before that date | OBSERVED | UPI 1986-09-01 |
+| WI responsible beverage server training required for new operator's licenses | 1989 Wis. Act 253, enacted Apr 18, 1990; requirement effective July 1, 1991 | OBSERVED | docs.legis 1989 Act 253; Wis. Stat. 125.17(6) |
+| WI Class B (liquor) quota | about 1 license per 500 residents now; start year VOID | OBSERVED | MCW WI Alcohol Policy Project |
+| Other employment rules (wage, OSHA, tip rules) changed for bars 1980-now | none | VOID | not searched in A18 |
+
+DERIVED timeline of the MN-WI age gap:
+- Sept 1976 to June 1984 (about 7.8 years): WI 18, MN 19. An 18-year-old Minnesotan could drink legally only in WI.
+- July 1984 to Aug 1986: both 19.
+- Sept 1986 on: both 21 on paper. Grandfathered 19- and 20-year-olds were legal in both until Sept 1988.
+- Illinois 19- and 20-year-olds also crossed into WI before Sept 1986 (UPI 1986).
+
+Split at the node: on statute, WI service at 18 ended June 30, 1984 for anyone not yet 18 then (whether those already 18 were grandfathered in 1984: VOID). The owner reports service at 18 in the 80s and 90s. Candidates for the 90s part, none tested: grandfathering to 1988; the parent/guardian/spouse exception; enforcement lag or local practice. Owner reading stays OBSERVED and is not overwritten.
+
+### A18.3 Tavern counts
+
+| Cell | Value | Status | Source / where looked |
+|---|---|---|---|
+| WI taverns, statewide | over 15,000 (mid-1990s) to near 11,000 (2016), about -27% | OBSERVED (trade association figure) | Tavern League of WI, via PBS Wisconsin/WisContext "The Bygone Era of Marshfield's Rural Taverns" |
+| WI taverns, 1980 | none | VOID | looked: PBS Wisconsin article; Census County Business Patterns API (host blocked from this session) |
+| Marshfield-area rural taverns | at least 29 closed 1960-2016; most closures (9) in the 1980s; over three-quarters of the 1960s-70s set closed by 2000 | OBSERVED (interviews) | same article |
+| City of Marshfield bars | about 40 (mid-1980s) to about 15 (now) | STATED (former mayor and tavern owner) | same article |
+| Causes named for Marshfield closures | drinking age to 21; drunk-driving enforcement; farm decline (Marathon Co. farms 4,629 in 1964 to 2,237 in 2017); grocery and gas-station sales; operating costs | STATED (interviews; the article says per-closure reasons are unknown) | same article |
+| Insurance as a cause in that article | not named | VOID | same article |
+| Tavern League forecast, Sept 1986 | "Drinking by young people under 21 will now move from the bars to the cars" | STATED (not measured) | UPI 1986-09-01 |
+
+### A18.4 Border differential literature
+
+| Cell | Value | Status | Source / where looked |
+|---|---|---|---|
+| Youth fatal crashes near a lower-age border | within 25 miles, a higher drinking age did not cut youth fatal-crash involvement; for 18-year-olds involvement rose 0.5 pp (mean 8.9%) vs a 0.6 pp cut beyond 75 miles; effects at night only | OBSERVED | Lovenheim & Slemrod 2010, J. Health Econ. 29:62-77 (FARS 1977-2002) |
+| Share of the age-law crash decline due to ending unequal ages | about 23% for 18-year-olds, 16% for 19-year-olds (range 21.6-37.8% and 15-27%) | OBSERVED | same |
+| MN simulation (1980 ages imposed on 2002) | 18-year-old drivers +3.67%, all from unequal ages | OBSERVED | same, Table 5 |
+| WI simulation | 18-year-old drivers +11.23% (9.58 from the lower age, 1.64 from unequal ages) | OBSERVED | same, Table 5 |
+| Border-county results (Pierce, St. Croix, Polk, La Crosse, Douglas) | none | VOID | looked: Lovenheim & Slemrod (no state-pair county results) |
+| WI time series on drinking age and crashes | Figlio 1995, J. Policy Anal. Manage. | VOID (abstract unreachable) | Wiley page failed |
+| Effect of the border flow on arrests, bar-fight reports, or violent crime counts | none | VOID | not found in sources read; ties to V9 and A13 |
+
+### A18.5 Exchange lens (bar row)
+
+| Node | GAINED | LOST | SWAPPED |
+|---|---|---|---|
+| MN liquor liability mandate (1985) | statutory minimum cover for injured parties | VOID (no closure count tied to it) | owner's uninsured exposure for a premium cost |
+| WI seller immunity (1985) | VOID | VOID | civil liability channel for immunity (opposite path to MN) |
+| Age equalization 1984-88 | about 23% of the 18-year-old crash decline from ending unequal ages (study) | VOID for bars specifically | cross-border bar trips for, per Tavern League forecast, cars (not measured) |
+| Server training (1991) | trained new servers | VOID | informal on-the-job norms for a certified course |
+| WI taverns mid-1990s to 2016 | VOID | about 4,000 taverns | VOID |
+| Rural Marshfield taverns | VOID | most of the 1960s-70s set; 9 closures in the 1980s | buildings to housing (11 of 29) or other uses (5) |
+
+No row is marked net gain or net loss.
+
+### A18.6 Not checked
+
+Pre-1985 MN dram shop insurance; WI local insurance ordinances; workers' comp threshold dates; wage, tip and OSHA changes for bars; 1980 WI tavern count; 1984 grandfathering; border-county crash or arrest series; Figlio 1995 results.
