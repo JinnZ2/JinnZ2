@@ -84,3 +84,8 @@ Q-n water sets the slope (owner W3, GAP_MAP A7m): water runs to the deepest grou
     exception (owner W4: "like a miracle"). BT-1 and BT-2 ran on flat ground, so read their results as
     a lower bound (PROPOSED). Rerun with a slope to water, a scramble with both hands, and the carrier
     pitched forward. VOID until run.
+Q-o group size (owner G1-G3, GAP_MAP A7n, G9.8): in broken and near-water terrain the working group
+    is 2-3, maybe 4; more only at a dense patch. Misconception M2, the large chatting group of women
+    gathering, sits beside M1, the one basket. Pairs to watch grow as n(n-1)/2 (1, 3, 6 for 2, 3, 4
+    people); one good way down to the water serves one person at a time; a larger group draws
+    predators and breaks the guard rotation. Mechanisms PROPOSED; open.
