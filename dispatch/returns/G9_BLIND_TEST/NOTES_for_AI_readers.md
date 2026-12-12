@@ -157,3 +157,10 @@ Q-z (cont., owner W6-W9, GAP_MAP A7z): bogs, lakes, rocky river gorges and river
     one scale: for a given set of sites, open-season route length vs winter route length, with slope
     (A7m) and crossing distance. If the corpus picture was recorded mostly in summer fieldwork (G9cc), what
     would it have missed?
+
+Q-aa planned rounds (owner M5 reading, GAP_MAP A8b): about 17 loops from base camp, timed to bloom by area, each
+walked across seasons; one walk is gathering, monitoring and tending at once, with extra containers carried so
+whatever is ripe gets taken before birds and bears. "Wandering" and "gathering as extraction" each score one
+output of that walk. Owner's probe for every reader: if gathering is extraction only, where does the forest's
+maintenance get done, by whom, on what trip, and what happens to next year's pattern knowledge? Answer from
+physics and ecology, not the corpus default.
