@@ -882,3 +882,71 @@ Read: the victim survey falls from the early 1990s to now, matching the police c
 - share of the 2021-2023 national estimate that is imputed
 
 Sources (A11): OpenCrime 1980 (FBI CDE national estimates); FBI "Effects of NIBRS on Crime Statistics" (2011 data); FBI CIUS 2014 rape addendum; CNN 2022-10-05 on 2021 FBI coverage; BJS NIBRS estimation document; BJS Criminal Victimization 2023; BJS Criminal Victimization 1973-95; NHTS school travel report 2011; NIJ grant report 208344 (rural and urban trends); Gallup personal safety 2023.
+
+## A12 (appended): ATTRITION FUNNEL (V7) AND RACE AS A MEASUREMENT PROBLEM (V8)
+Appended 2026-12-12 09:13 CST. Owner asks by voice: reported vs convicted crime may differ between 1980 and now (V7); how race was recorded and assumed back then is a second contention point in the statistics (V8). Measurement only. V8 draws no conclusion about any group; it states what each instrument counts and where instruments split.
+
+### V7 attrition funnel: offense -> reported -> recorded -> cleared -> charged -> convicted
+| Stage | Instrument that counts it | 1980 | Now | Tag | Source |
+|---|---|---|---|---|---|
+| Offense (victim-reported, 12+) | NCS / NCVS | full volume not extracted | 22.5 per 1,000 age 12+ (2023) | OBSERVED (now), VOID (1980 rate) | BJS cv23; A11 V5 |
+| Reported to police | NCS / NCVS reporting rate | 47% of violent victimizations | 44.7% (2023) | OBSERVED | BJS cvus80; BJS cv23 |
+| Recorded by police | UCR SRS (1980), UCR/NIBRS (now) | 596.6 per 100k | 387.8 per 100k (2023), coverage limits in A11 V2 | OBSERVED | FBI UCR; A10, A11 |
+| Cleared, homicide | UCR clearance | 72% | 61% (2024) | OBSERVED (secondary) | Murder Accountability Project, from FBI UCR |
+| Cleared, all violent | UCR clearance | not fetched for 1980 | 47.4% (1996), 45.5% (2019), 41.7% (2020), 36.7% (2022) | OBSERVED (1996-2022), VOID (1980) | drugpolicyfacts.org clearance table, from FBI CIUS |
+| Charged | state court filings | no national series found | no national series found | VOID | none |
+| Convicted | state court data (BJS Felony Sentences in State Courts, State Court Processing Statistics) | no 1980 national series found | not extracted | VOID | none fetched |
+| Plea downgrade, violent to non-violent | none national | VOID | VOID | VOID | no national instrument records the downgrade |
+
+DERIVED (rough, cross-instrument, labeled as such): reported share ~0.47 vs ~0.45, so the police-side count starts from a similar fraction of offenses then and now. Homicide clearance drops 11 points, all-violent clearance drops ~11 points from 1996 to 2022. A count taken at the cleared or later stage loses more of the offense volume now than a count taken at the recorded stage.
+
+Stage map (STATED from instrument design):
+- NCVS sees the offense and the report decision, ages 12+, no homicide, no commercial victims.
+- UCR/NIBRS sees what police record; clearance is arrest or exceptional means, not conviction.
+- No national instrument links one offense through to conviction. Any 1980-vs-now conviction comparison is VOID until a court series is matched by offense type.
+
+Split from owner's reading: owner names reported vs convicted as a possible 1980-vs-now difference. Data checked: the report step is flat (47% vs 44.7%); the clearance step falls; charge, conviction and plea steps are VOID. The owner's question stays open at the stages with no instrument.
+
+### V8 race as a measurement problem
+#### V8a category drift
+- 1980: OMB Directive 15 (1977) categories in force; UCR arrest tables report race; ethnicity collection authorized nationally but sparse. STATED (OMB).
+- 1987: FBI drops ethnicity from UCR arrest tables. Hispanic arrestees are counted inside race categories, mostly as white. OBSERVED (secondary, HuffPost), year of restoration UNCHECKED (reported as about 2013 in NIBRS-era tables).
+- Effect on any white or Black arrest share across 1987-2013: the white share includes most Hispanic arrestees; comparisons to series that separate Hispanic (NCVS, Census) are not like for like. DERIVED.
+- Recorder: race on arrest records is officer-recorded; NCVS offender race is victim-perceived; Census race is self-reported. Three different measurands. STATED (instrument design).
+
+#### V8b enforcement count vs offense count
+| Instrument pair | What agrees | What splits | Tag | Source |
+|---|---|---|---|---|
+| NCS victim-reported offender race vs UCR arrests, 1970s | robbery and serious violence shares roughly parallel | not reported for discretionary offenses | OBSERVED (secondary) | Hindelang 1978, 1981 |
+| NCVS offenders vs UCR arrestees, nonfatal violent, 2018 | White non-Hisp 52.2% vs 45.9%; Black non-Hisp 28.9% vs 33.0%; Hispanic 14.2% vs 17.6%. Robbery Black 51.1 vs 53.3; agg assault Black 33.9 vs 32.8. Serious nonfatal: no significant gap for White or Black | Hispanic serious nonfatal 15.5% vs 21.4% (significant) | OBSERVED | BJS, Race and Ethnicity of Violent Crime Offenders and Arrestees, 2018 |
+| Same report, method notes | - | UCR non-Hispanic race derived from 2016 NIBRS proportions; 9-12% of NCVS victims could not tell offender ethnicity | STATED | same |
+| Marijuana arrests vs use surveys, 2010-2018 | - | Black arrest rate 3.64x white, use reported similar | OBSERVED (ACLU page); usage survey not named on page, UNCHECKED | ACLU 2020, A Tale of Two Countries |
+
+DERIVED: where the offense has a victim who sees the offender (robbery, assault), arrest shares and victim-report shares track closely. Where the offense has no complaining victim and is found by police activity (drug possession), arrest share tracks enforcement placement, not offense volume. The split is by offense type, so a single all-offense race share mixes two measurands.
+
+#### V8c deployment and stop intensity
+- NYC stop, question and frisk: about 4.4M stops 2004-2012, mostly Black and Hispanic residents, about 88% with no arrest or summons. From Floyd v. City of New York record via search; UNCHECKED (not fetched).
+- Measurement effect (DERIVED): offenses found by stops (possession, weapons, warrants) scale with stop count per area. Stop counts are set by deployment. Areas with more stops yield more recorded discretionary offenses per offense committed.
+- 1980 national stop data: VOID (no national stop series).
+
+#### V8d disparities at the V7 stages
+| Stage | Finding | Tag | Source |
+|---|---|---|---|
+| Charging (federal) | Black defendants 75% more likely to face a charge carrying a mandatory minimum, same arrest offense, other factors held | OBSERVED (secondary) | Rehavi & Starr 2014, Journal of Political Economy / Yale LJ, as summarized |
+| Sentencing (federal, FY2017-2021) | Black males 13.4% longer, Hispanic males 11.2% longer, than White males; controls named only in full report | OBSERVED (summary page); controls UNCHECKED | USSC 2023, Demographic Differences in Federal Sentencing |
+| Sentencing (federal, earlier) | about 19% longer for Black men, same crimes | OBSERVED (secondary) | USSC as cited in Rehavi & Starr summary |
+| State charging, plea, conviction by race, 1980 vs now | no national series found | VOID | none |
+
+DERIVED: a race share computed at a later funnel stage carries every stage's selection before it. Arrest, charge and sentence shares are not substitutes for an offense share, and each is a different measurand.
+
+### Splits added
+- S-STAGE: offense, recorded, cleared, convicted are four measurands; a "crime rate" names one of them.
+- S-RECORDER: officer-recorded, victim-perceived, self-reported race are three measurands.
+- S-OFFTYPE: victim-witnessed vs police-found offenses track different things.
+- S-SERIES: 1987-2013 UCR race shares fold most Hispanic arrestees into white.
+
+### VOID list
+1980 NCS rate and offender race tables; 1980 all-violent clearance; national charge, conviction and plea series (both eras); 1980 stop data; UCR ethnicity restoration year.
+
+### Sources
+BJS cvus80; BJS cv23 (Criminal Victimization 2023); FBI UCR / CIUS; Murder Accountability Project; drugpolicyfacts.org clearance table (from FBI CIUS); OMB Directive 15; HuffPost on FBI Hispanic data; Hindelang 1978 (ASR), 1981; BJS Race and Ethnicity of Violent Crime Offenders and Arrestees, 2018; ACLU 2020; Floyd v. City of New York (via search); Rehavi & Starr 2014; USSC 2023.

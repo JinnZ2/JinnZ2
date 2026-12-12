@@ -444,3 +444,8 @@ list): no 1980 cost compares to a present cost except through C1 and C2; joules 
 - Owner challenged the A10 violent crime row from direct 1980 rural observation (children moving alone through woods and between places).
 - 4s Q-CRIMECUTS: split any crime-rate comparison into definitions, coverage, denominator (per head vs per exposure-hour), geography, second instrument, and other measures; state the direction each cut moves the count; show where instruments agree and where they split from the owner's reading, without overwriting it.
 - Worked nodes V1-V6 in WO-DECAUDIT1_A7_competition-evidence.md, section A11.
+
+## AMENDMENT A12 (2026-12-12 09:13 CST, appended): ATTRITION FUNNEL AND RACE AS MEASUREMENT (owner, voice)
+- Owner asks whether reported vs convicted crime differs between 1980 and now, and how race was recorded and assumed back then.
+- 4t Q-FUNNEL-RACE: for any crime comparison, name the funnel stage counted (offense, reported, recorded, cleared, charged, convicted) and the instrument; compare eras stage by stage with a source or VOID. For race, state the recorder (officer, victim, self), the category scheme in force, and the offense type (victim-witnessed vs police-found). Measurement only; no conclusion about any group.
+- Worked nodes V7-V8 in WO-DECAUDIT1_A7_competition-evidence.md, section A12.
