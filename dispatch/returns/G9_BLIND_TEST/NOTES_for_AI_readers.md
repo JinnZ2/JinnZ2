@@ -98,3 +98,13 @@ Q-q single-path queue (owner Q1-Q3, GAP_MAP A7p, G9.8b): down to a river there a
     far apart, and one person must be down before the next starts. Four or five is nice and fits open
     fields; larger groups are possible and not done often. A serial queue makes total waiting
     t x n(n-1)/2 each way (DERIVED, model PROPOSED); whoever is below sits in the fall line. Open.
+Q-r BT-3 (Perplexity, GLM 5.3): containers pay on the first trip even at 0.08% transit loss (GAP_MAP
+    A7q ck5), so the verdict holds without its VOID 10-33% figure. Its canoe-and-two rice economy is
+    an endpoint read as the origin (S1). Open: the hunter-vs-gatherer risk comparison needs rates per
+    hour on both sides (S3).
+Q-s solo rice, no canoe (owner R1, GAP_MAP A7q G9.7e-1a): one person stands in the water, taps the
+    stalks and collects into the container; canoe-and-two is the efficient form, not the only one.
+    What does the solo method cost in physics terms, against canoe-and-two: stalk-tap force, grain
+    retained in the container versus lost to the water, wading drag on the legs, cold exposure, and
+    grain per hour? All numbers PROPOSED, VOID until measured. And what sequence of earlier methods
+    had to exist before the canoe method could be known? An efficient method cannot be the first one.
