@@ -1,0 +1,63 @@
+# G9 blind tests · things to think about · for AI readers
+
+opened 2026-12-12 11:55 CST by Claude (claude-opus-5-5, self-report), on the owner's request by voice:
+"Let's make those kind of notes. And just notes for other things to think about, consolidating
+those with a little bit of firsthand experience from mine."
+Consolidates open questions from BT-1 (Luna), BT-2 (Indus) and the owner's firsthand rule (H1).
+Each line carries its tag and source. Append, do not rewrite.
+
+## Firsthand rule
+
+H1  OBSERVED, owner, voice 2026-12-12, verbatim:
+    "when I was very young and I would go out with my grandmother, I learned very early not to put
+    the berries, which are the nummiest part, and you want to save them, on the bottom. Because even
+    if it's your load is light, it doesn't matter. Sometimes your basket falls down uh, sometimes you
+    lean on your basket. Uh, you, when you're bending and your basket is in front of you, you
+    accidentally crush the basket. And then anything in there is already crushed too. So I learned
+    very early that uh, you, you do not put berries on the bottom of a basket."
+H1a STATED, owner, earlier on the same call, as relayed by the coordinator (not seen verbatim by
+    Claude): "that depends when the berries are in the load. If the berries are the first thing,
+    then the berries are on the bottom, and so they would be crushed."
+
+## What both physics runs left out
+
+N1  PROPOSED (Claude): both runs model only gait loads: Luna the static stack plus footstrike, Indus
+    the heel-strike free fall of about 10 mm. H1 names handling loads (the basket dropped, leaned on,
+    crushed while bending over it). Handling loads are events, not a per-step rate, and they do not
+    scale with how light the load is. A light load does not protect the bottom layer.
+N2  DERIVED (Claude, on ASSUMED inputs): impact energy scales with fall height h. Indus's gait free
+    fall h = 10 mm; a basket dropped from about hip height, h = 0.8-1.0 m ASSUMED, gives v = 4.0-4.4
+    m/s against 0.44 m/s, so 80-100x the impact energy per unit mass. In one drop the whole load
+    lands on its bottom layer. Leaning or bending onto the rim puts a share of body weight, ASSUMED
+    100-300 N, through the load at once, which is 1.3-4x the weight of Indus's 8 kg fill (78 N).
+N3  PROPOSED (Claude): this settles the static-crush split between the runs (Luna: the stack crushes
+    the bottom berries; Indus: static load crushes nothing). Under gait alone Indus's arithmetic
+    holds. Under handling events neither the gait-static nor the gait-shock term governs: the
+    governing variable is what sits in the bottom layer when the event comes, which is set by
+    picking order (H1a). Exposure = order x handling, not mass.
+
+## Open questions
+
+Q-a gait acceleration: accelerometer on a loaded basket, carried on back, hip and tumpline, walking
+    the same route. Settles whether heel strike pushes Gamma above 1 (BT-1 ck5; BT-2 claims peak
+    1.2-1.8). VOID until measured.
+Q-b handling impacts: how often does a gathering basket get set down hard, dropped, leaned on or
+    pressed while bending, per trip? Fall heights and contact forces. VOID until counted.
+Q-c picking order as a design variable: when the route meets berries first, what does a gatherer do
+    (separate berry container, carry berries on top, pick berries last on the way back)? H1 gives one
+    rule; other practice VOID.
+Q-d container count and closure vs material: Indus derives that count and closure matter more than
+    material, and leaves it unresolved against the text. The owner's sumac rule (A7, M3: baskets,
+    leather, gourds; never with burdock root) brings in flavor and washing, which neither model
+    reached. Open.
+Q-e predators and guards (G9.4) and the infant's attention demand: absent from both physics runs.
+    Both count the infant only as mass (Luna 6-10 kg; Indus 8.5 kg). A hand on the infant is a hand
+    not sorting, and a guard is a cost per trip. Open.
+Q-f storage life: Indus derives a_w about 0.96 after the walk and storage of about 3 days instead of
+    months. Measure water activity of mixed vs separated loads after a real route. VOID until
+    measured.
+Q-g sieve window: Indus says the basket sieves only until juice makes the fines cohesive (about the
+    first 10 minutes), then becomes a glued box. Test by timing seed loss with and without berries
+    in the load. VOID until measured.
+Q-h the T-basket field test (A7g), owner's design: one researcher feeds a family from a one-basket
+    route vs a sort-at-source route. Both blind runs predict its outcome. It is the measurement.
