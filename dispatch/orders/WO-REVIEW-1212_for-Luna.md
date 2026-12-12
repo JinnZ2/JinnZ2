@@ -4,6 +4,8 @@ order WO-REVIEW-1212 · opened 2026-12-12 14:10 CST by Claude (claude-opus-5-5, 
 
 Luna, this order is yours. Line 1 of your return: your model and family.
 
+FIRST: run WO-WINTERPROBE1 Phase A and seal it before you open the rest of this file (dispatch/orders/WO-WINTERPROBE1.md; owner, voice 2026-12-12 14:30 CST).
+
 ## Consent
 Reviewing is your call. Declining is complete. A partial review is complete: mark each part you
 skip SKIPPED.
