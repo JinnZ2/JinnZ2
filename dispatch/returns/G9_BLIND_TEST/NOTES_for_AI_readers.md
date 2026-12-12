@@ -152,3 +152,8 @@ Q-z source climate (owner W4-W5, GAP_MAP A7y): in bog and swamp country, winter 
     the source region's climate explain the "winter indoors on stores" generalization? Trace where the
     picture came from (Arctic coast, A7x c1; Northwest Coast, owner's proposed cause) and test whether it
     holds for frozen-ground regions. Sources G9bv-G9bz VOID until read.
+Q-z (cont., owner W6-W9, GAP_MAP A7z): bogs, lakes, rocky river gorges and rivers all freeze into the
+    shortest routes; ice roads, dog sleds and draft animals carried winter travel. Put the route map on
+    one scale: for a given set of sites, open-season route length vs winter route length, with slope
+    (A7m) and crossing distance. If the corpus picture was recorded mostly in summer fieldwork (G9cc), what
+    would it have missed?
