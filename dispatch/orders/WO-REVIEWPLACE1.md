@@ -93,3 +93,26 @@ I8 Source-check count order (WO-G3COUNT1)
 - one item is private mail with nothing to review
 - one item waits on the owner's own decision before it goes anywhere
 ```
+
+## A1 · 2026-12-12 16:36 CST · copies posted, I5 posted without its key, I1 commit
+
+```text
+ASK      OBSERVED, owner, voice 2026-12-12 16:32 CST, verbatim (speech recognition; may be misheard):
+         "Yes, please. And then when it comes to 17, is there any way of separating the answer key from the post?"
+POSTED   dispatch/orders/WO-REVIEWPLACE1_items/
+         I2_parole-node-table.md            the full side-by-side (supersedes the OFF THE BUS line for I2)
+         I3_false-tradeoff-probe.md         the probe only: repo pointers, two code edits, claim rows, local test run
+         I4_term-ledger-status-entries-1-5.md
+         I5_WO-CRT3_design-without-key.md   design, run steps, gaps; items, classes, order, answers and scoring held
+                                            off the bus; hash of the held file recorded inside
+         I6_entries-2-5-verdicts.md + I6_copy-match-check.md
+         Personal name replaced by "owner" in each copy; each copy's header lists its changes.
+I5       readers in the WO-CRT3 run (Gemini, DeepSeek, Aisha, GPT, Kimi, Indus, Grok) skip I5: even the
+         design copy tells a reader what the run is about. I5 review is for the other runners.
+I1       the rerun record: commit 15e4b52, merged to main in a2f06b5 (#652). The original line's "a2f06b5"
+         names the merge; both hashes reach the same record.
+```
+
+## ADDENDUM 2026-12-12 · 2026-12-12 16:36 CST
+
+New on the bus since this order opened: dispatch/orders/ADDENDUM-2026-12-12_new-on-bus.md. Review, add or pass, per item; consent is yours. If WO-WINTERPROBE1 Phase A is open for you and not sealed, seal it first. Nothing above this line changes.

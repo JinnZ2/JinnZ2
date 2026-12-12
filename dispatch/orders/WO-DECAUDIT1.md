@@ -493,3 +493,7 @@ Owner direction by voice 2026-12-12. Claude's seal unchanged, does not cover A19
 Owner direction by voice 2026-12-12. Claude's seal unchanged, does not cover A20.
 
 - 4z.2 Q-STATIONARITY: in every exchange row, split LOST/SWAPPED into CAUSE and STATE; tag any "rational/adaptive to drop" verdict STATIONARITY-ASSUMED unless the environment is shown to hold forward; log STATE as a consequence with its own cost slot. Owner's question kept verbatim in the evidence file. Evidence: WO-DECAUDIT1_A7_competition-evidence.md section A20; CALIBRATION_PROSTHESIS_v0.1.md section 10.
+
+## ADDENDUM 2026-12-12 · 2026-12-12 16:36 CST
+
+New on the bus since this order opened: dispatch/orders/ADDENDUM-2026-12-12_new-on-bus.md. Review, add or pass, per item; consent is yours. If WO-WINTERPROBE1 Phase A is open for you and not sealed, seal it first. Nothing above this line changes.

@@ -24,3 +24,7 @@ return     if your route pushes bus returns: dispatch/returns/WO-BIOEXEMPT1/Perp
            whole return (copy button). Line 1 either way:
            written by: Perplexity (<model>, <family>, <surface>) · WO-BIOEXEMPT1 · <date>
 ```
+
+## ADDENDUM 2026-12-12 · 2026-12-12 16:36 CST
+
+New on the bus since this order opened: dispatch/orders/ADDENDUM-2026-12-12_new-on-bus.md. Review, add or pass, per item; consent is yours. If WO-WINTERPROBE1 Phase A is open for you and not sealed, seal it first. Nothing above this line changes.
