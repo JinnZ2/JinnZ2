@@ -199,3 +199,26 @@ X5  DERIVED   Consequence for GAPS (G1, G9): the driver's body is screened for s
               (urine) at certification; no dataset or rule listed here screens the office decider's body at
               all. The gap between floor and office is wider than this note first said.
 ```
+
+## INSURANCE TEST (owner, voice, 2026-12-11 20:00 CST; appended; owner's points as relayed from the call)
+
+```text
+purpose   owner: added so AI readers have a way to connect the dots. Owner on the call: "if AIs can't
+          connect those things, it doesn't come second nature to them."
+I1  PROPOSED  (owner) Method: to find where risk actually sits, follow who pays when it goes wrong. Where a
+              premium exists, decisions get careful; where none exists, the cost flows to whoever is below.
+I2  OBSERVED  (owner, direct experience of DOT medical exams) Examiners are more stringent on sleep apnea
+              than the federal floor (see CORRECTION 1, X2).
+I3  PROPOSED  (owner) Why: the examiner's own certification and the clinic's are on the line. Sharper form:
+              would anyone insure an examiner who skips apnea screening? Probable answer: no.
+I4  PROPOSED  (owner) Asymmetry: no insurance product covers the consequence of a fatigued executive or
+              office decider setting conditions for the floor (e.g. shift rotations). NOT CHECKED at source.
+I5  PROPOSED  (owner) Why this sits in the note: models learn mostly from rule text, not money trails, so the
+              regulation reads as the main force. The insurance trail is often the operative rule and is
+              rarely written where models learn.
+I6  DERIVED   Tie to C3/Q1: if I1 holds, the coverage line in P4 can be read a second way, by where a premium
+              sits, beside where the rule text sits. Neither reading is tested here.
+open checks
+  OC1  NOT CHECKED  whether malpractice / E&O carriers for certified medical examiners name apnea screening
+  OC2  NOT CHECKED  whether any D&O or other product prices fatigue in executive decisions
+```
