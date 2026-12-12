@@ -132,3 +132,8 @@ Q-w (cont., owner D2, GAP_MAP A7u): the threshold is sufficiency, not mastery: e
     Inputs for the energy budget, PROPOSED and unsourced: hard day on foot ~3,000-4,500 kcal; glycogen
     ~1,500-2,000 kcal. DERIVED on those: carrying the whole need costs 0.5-1.1 kg of dried food per person
     per day (5-11 kg for 10 days). Replace these with measured values (searches G9bh, G9bi).
+Q-x micronutrient budget (owner D3, GAP_MAP A7v): build the micronutrient and energy budget for a 30-day
+    hunting party, with field gathering and without. Cover vitamin C, thiamine and the protein ceiling,
+    and size what raw organ meat and fat supply (the strongest objection). Inputs in A7v are PROPOSED,
+    unsourced, VOID until sourced (G9bj-G9bm). Who in the party does the gathering, given that nobody
+    stands guard over one gatherer?
