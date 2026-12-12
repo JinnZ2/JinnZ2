@@ -61,3 +61,13 @@ Q-g sieve window: Indus says the basket sieves only until juice makes the fines 
     in the load. VOID until measured.
 Q-h the T-basket field test (A7g), owner's design: one researcher feeds a family from a one-basket
     route vs a sort-at-source route. Both blind runs predict its outcome. It is the measurement.
+
+## Terrain (added 2026-12-12 11:56 CST, see GAP_MAP A7j, G9.7e)
+
+Q-i the route is not level (owner R1, R2): bank climbs, drops, creek hops, muck, sideways bolts when
+    an animal breaks cover. Rerun BT-1 and BT-2 load cases on that route. Claude's first pass (A7j
+    e2, e3, ASSUMED inputs): landings at 2.5-5 g, a lateral bolt at about 2.3 g. VOID until measured.
+Q-j where each item grows sets the route: ridge (acorns, sumac, milkweed), banks (nettles, burdock,
+    dock, dandelion), bog (bulrush, cranberry, skunk cabbage), water (wild rice), overhead (old man's
+    beard). PROPOSED transect, UNCHECKED. How many climbs and crossings per route? VOID.
+Q-k do the items ripen in one window? PROPOSED check, needs a source (A7j timing, G9an).
