@@ -114,3 +114,6 @@ Q-t rice modes (owner R2, GAP_MAP A7q G9.7e-1b): wading solo, canoe solo, canoe 
     pole-and-knock from a stable stance? What does each cost in grain per hour, boat drift, and grain
     lost over the side? On a hot day wading also cools the gatherer: how much body heat does the water
     carry off per hour? Numbers VOID until measured.
+Q-u tacit-obvious gap (owner R3, GAP_MAP A7r): it runs both ways. A practitioner doesn't state the obvious,
+    and the record keeps only the formal or communal event (the once-a-year canoe harvest), so the
+    everyday household gathering drops out. An absence in the record is not an absence of practice.
