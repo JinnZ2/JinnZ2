@@ -108,3 +108,9 @@ Q-s solo rice, no canoe (owner R1, GAP_MAP A7q G9.7e-1a): one person stands in t
     retained in the container versus lost to the water, wading drag on the legs, cold exposure, and
     grain per hour? All numbers PROPOSED, VOID until measured. And what sequence of earlier methods
     had to exist before the canoe method could be known? An efficient method cannot be the first one.
+Q-t rice modes (owner R2, GAP_MAP A7q G9.7e-1b): wading solo, canoe solo, canoe with two. One person
+    in a canoe works; the second person only makes it easier, because one steers. PROPOSED question:
+    how does one person both steer and knock? Alternating (pole or paddle a stretch, then knock), or
+    pole-and-knock from a stable stance? What does each cost in grain per hour, boat drift, and grain
+    lost over the side? On a hot day wading also cools the gatherer: how much body heat does the water
+    carry off per hour? Numbers VOID until measured.
