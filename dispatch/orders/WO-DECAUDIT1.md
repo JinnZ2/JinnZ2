@@ -454,3 +454,8 @@ list): no 1980 cost compares to a present cost except through C1 and C2; joules 
 - Owner OBSERVED: 1980s-90s rural bars reported fights to get people barred; word of mouth and repeat business set the reporting threshold.
 - 4u Q-FILTER: for any crime comparison across eras, name who decided what reached police (community, owner, institution), what the reporter gained or lost by reporting, which assaults enter the index (aggravated only), and seasonal population in the numerator. State the direction of each cut and mark the net VOID unless sizes are sourced.
 - Worked nodes V9-V10 and the V1-V10 net table in WO-DECAUDIT1_A7_competition-evidence.md, section A13.
+
+## AMENDMENT A14 (2026-12-12 09:21 CST, appended): CHANNEL SUBSTITUTION, POLICE vs CIVIL vs INSURANCE (owner, voice)
+- Owner OBSERVED: 1980s-90s lawsuits costly and selective, so police reports were the easier channel.
+- 4v Q-CHANNEL: for any era comparison of recorded crime, list every channel an event could take (police report, civil suit, settlement, insurance claim, civil injunction, informal handling), who pays in each, and which channels any count can see. Flag each proposed mechanism HOLDS / WEAK / DOES NOT HOLD against a source.
+- Worked node V11 in WO-DECAUDIT1_A7_competition-evidence.md, section A14.
