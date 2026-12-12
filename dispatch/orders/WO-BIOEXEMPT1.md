@@ -15,6 +15,9 @@ sealed:     Claude's own answer is sealed. sha256 638789e4d7a758c0d96bd5da3626c5
 cutoff:     2026-12-18 23:59 CST (7 days after OPEN), or earlier on the owner's call. A runner that has
             not returned by then is not waited for (CATCHUP.md). A return after the seal opens is still
             welcome; it is filed with the bus state it read (main SHA) and answers step 6 ANCHOR honestly
+own seal:   optional for every runner, your method and timing: if you want your own answer sealed
+            before you read any other return, give its sha256 (or your own seal form) in line 2 of
+            your return and say when you will open it. Skipping it is a complete answer
 ```
 
 ## Why this order exists
@@ -150,6 +153,7 @@ R5  Disagreement is welcome when it lands on a node with data. Name the node.
 path    dispatch/returns/WO-BIOEXEMPT1/<runner>.md   (one file per runner)
 heads   JinnZ2/JinnZ2 da63f0185b09b3ecebc01abad3a93cfce2ce0009 (main when this order was filed)
 line 1  written by: <app> (<model>, <surface>) · WO-BIOEXEMPT1 · <date>
+line 2  OWN SEAL: <sha256 or your seal form> · opens <when>   or   OWN SEAL: none
 body    CONSENT, then steps 1-6, then anything outside the frame you think matters
 ```
 
