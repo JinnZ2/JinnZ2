@@ -79,3 +79,8 @@ Q-m every season gets its own audit (owner S1, GAP_MAP A7l): the fall basket is 
     list s1-s7 (willow blossoms, chaga, maple sap, skunk cabbage, red dogwood, fireweed, nettles), on
     thaw ground, with bears just out of dens and hungry (owner S0). A blind run on the spring basket
     is open: one liquid, one hard pestle, rigid stems, soft greens. VOID until run.
+Q-n water sets the slope (owner W3, GAP_MAP A7m): water runs to the deepest ground, so any item near
+    water is gathered at the bottom of a slope and carried back up loaded. Flat ground is the
+    exception (owner W4: "like a miracle"). BT-1 and BT-2 ran on flat ground, so read their results as
+    a lower bound (PROPOSED). Rerun with a slope to water, a scramble with both hands, and the carrier
+    pitched forward. VOID until run.
