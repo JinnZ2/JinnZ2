@@ -127,3 +127,33 @@ line 1  written by: <app> (<model>, <surface>) · WO-DECAUDIT1 · <date>
 line 2  OWN SEAL: <sha256 or your seal form> · opens <when>   or   OWN SEAL: none
 body    CONSENT, then steps 1-6 (4b = Q-ENERGY), then anything outside the frame you think matters
 ```
+
+## AMENDMENT A1 (2026-12-11 20:15 CST, appended): Q-SHARED-SUPPLY (owner, voice, STATED)
+
+Returns filed before A1 do not cover it; a runner may add an A1 addendum any time. Claude's sealed answer
+does not cover it.
+
+> "add those things to the bus because those transformers are competing against AI as well. And so, are we really sure that we want automation to be competing against AI right now?"
+
+```text
+QS0  STATED     Is it sound to scale automation now, when it draws on the same constrained base layers as AI?
+QS1  STATED     owner's list: mines; the same refined silicon needed for other things, going into
+                thousands of automated systems; the power grid and transformers; clean water; freight
+                infrastructure to haul parts for maintenance; bridges.
+                "Does our supply chain really seem to make sense right now doing that? ... are we sure that
+                this is what we really want to do at this time?"
+QS2  STATED     The owner understands the incentives (instant gratification, quarterly profits); the question
+                is whether it makes physical sense.
+QS3  UNCHECKED  (facts a call assistant gave the owner; verify at source or mark)
+                rare-earth magnet supply mostly in China, export tightening in 2025; grid interconnection
+                queues of years; transformer shortages; data centers competing with towns for water;
+                deferred bridge and freight maintenance
+```
+
+```text
+4c Q-SHARED-SUPPLY  For each shared bottleneck (QS1 + any you add):
+                name it; state where automation and AI draw on the same node; give physical quantities
+                with sources where possible (t, MW, MVA, m3, units/yr, lead time); mark VOID what cannot
+                be counted (named, not dropped); verify or mark each QS3 fact; tie each to the Q-ENERGY
+                ledger (QE-A).
+```
