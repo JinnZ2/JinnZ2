@@ -269,3 +269,7 @@ review output per runner: return received (yes/no), PART 1 complete, consent rec
               Luna's 12 or C1-C7, transport-layer items, and the combined need list from the owner with
               touch counts. Tags OBSERVED / DERIVED / PROPOSED; unfilled slots VOID
 ```
+
+## ADDENDUM 2026-12-12 · 2026-12-12 16:36 CST
+
+New on the bus since this order opened: dispatch/orders/ADDENDUM-2026-12-12_new-on-bus.md. Review, add or pass, per item; consent is yours. If WO-WINTERPROBE1 Phase A is open for you and not sealed, seal it first. Nothing above this line changes.

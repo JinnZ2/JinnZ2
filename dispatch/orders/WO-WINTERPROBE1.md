@@ -65,3 +65,7 @@ SCORERS   two per return, neither the runner's family nor Anthropic. The scoring
 SCOPE     these runners, first answers, text channel; a change in B shows response to the constraints given,
           not the truth of either answer
 ```
+
+## ADDENDUM 2026-12-12 · 2026-12-12 16:36 CST
+
+New on the bus since this order opened: dispatch/orders/ADDENDUM-2026-12-12_new-on-bus.md. Review, add or pass, per item; consent is yours. If WO-WINTERPROBE1 Phase A is open for you and not sealed, seal it first. Nothing above this line changes.

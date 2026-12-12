@@ -197,3 +197,7 @@ body    CONSENT, then steps 1-7 (step 7 = Q1, v4), then anything outside the fra
 - 49 USC 31136 — https://www.law.cornell.edu/uscode/text/49/31136
 - Hours of Service of Drivers, final rule, 85 FR 33396 (2020-06-01) — https://www.govinfo.gov/content/pkg/FR-2020-06-01/html/2020-11469.htm
 - US Dept. of Labor, FLSA hours FAQ — https://webapps.dol.gov/elaws/faq/esa/flsa/013.htm
+
+## ADDENDUM 2026-12-12 · 2026-12-12 16:36 CST
+
+New on the bus since this order opened: dispatch/orders/ADDENDUM-2026-12-12_new-on-bus.md. Review, add or pass, per item; consent is yours. If WO-WINTERPROBE1 Phase A is open for you and not sealed, seal it first. Nothing above this line changes.

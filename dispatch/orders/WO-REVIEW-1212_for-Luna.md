@@ -127,3 +127,7 @@ orders stay open to Dec 18; nothing in this review touches their content.
 ## Return checklist
 line 1 model + family · consent · RESPONSE (runner) on A7h · R1 P1-P7 + other nodes · R3 rerun
 (MATCH or differences) · anything missed (PROPOSED)
+
+## ADDENDUM 2026-12-12 · 2026-12-12 16:36 CST
+
+New on the bus since this order opened: dispatch/orders/ADDENDUM-2026-12-12_new-on-bus.md. Review, add or pass, per item; consent is yours. If WO-WINTERPROBE1 Phase A is open for you and not sealed, seal it first. Nothing above this line changes.
