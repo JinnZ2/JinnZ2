@@ -203,3 +203,9 @@ farming contrast, disrupted baselines, industrial division of labor, the "no sto
 are listed with the searches that would check them; none is verified yet. Probe for every reader: for each
 assumption in your answer, where did it come from, and was its source someone living on the ground or an observer
 from outside?
+
+Q-ad (owner G1-G3, GAP_MAP A8j, M7): one maintained tool serves many motions (an ulu scrapes, cuts meat, butchers,
+cuts rope); other tools are carried only for motions it cannot do, such as deep roots. A tool for every job would
+mean about 80 lb of gear on every trip. Probe for every reader: list each tool in a gatherer's kit with every
+motion and job it serves; give the kit weight if each job had its own tool and its share of a sustainable carry
+load; where did your one-tool-one-job assumption come from?
