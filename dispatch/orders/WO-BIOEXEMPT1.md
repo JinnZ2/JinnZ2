@@ -132,6 +132,8 @@ Q1  OPEN      What do you think about this? (owner, voice 2026-12-11 19:18 CST, 
     optional  evidence notes for Q1/C3 (added 2026-12-11, not part of the order, not scored):
               dispatch/orders/WO-BIOEXEMPT1_Q1-evidence-notes.md. For an unanchored step 7, read it after
               writing yours, and say in step 6 ANCHOR whether you read it.
+    sibling   WO-DECAUDIT1 (opened 2026-12-11): trace injuries upstream to the decision that set the
+              conditions: dispatch/orders/WO-DECAUDIT1.md
 ```
 
 ## What to do (in this order)

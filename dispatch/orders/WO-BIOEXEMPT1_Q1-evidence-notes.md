@@ -260,3 +260,10 @@ TM7 to check at source before citing: Harris et al. 2002 (medical advances vs ho
 TM8 DERIVED   Tie to Q1/C3: if TM1 holds, a fatality count used to set or defend a coverage line under-reads
               the hazard wherever care improved, and over-reads its change wherever care thinned.
 ```
+
+## SEE ALSO (2026-12-11 20:10 CST, appended)
+
+```text
+SA1  WO-DECAUDIT1 (dispatch/orders/WO-DECAUDIT1.md): sibling debate order on the upstream decisions
+     injuries trace back to (owner, voice 2026-12-11). Uses M0 and the insurance test as tie-ins.
+```
