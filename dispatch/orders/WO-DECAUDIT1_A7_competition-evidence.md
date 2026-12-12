@@ -358,3 +358,305 @@ P6  second-law ledger: where a ledger can be built (N1, N7), the gain moved load
 - DeepSeek-V3: https://arxiv.org/html/2412.19437v1
 
 Not checked: Syverson full text, Olley-Pakes full text, the last ~20% of N7, N8 and N11, Netflix primary blog.
+
+---
+
+## A8 (appended): BIG-BOX LEDGER IN JOULES and HOMEOSTASIS GATES (owner, voice; PROPOSED)
+
+Owner's rules, STATED (quoted from voice, speech-recognized):
+- "well put per joules because energy a human body works on joules"
+- "to make decisions off of money, a free floating idea... cannot be a denominator"
+- Efficiency boundary: "where's that cut coming from? ... But then waste, where is that waste going? ... that's
+  just displacing your waste" and "how much of efficiency is being counted while being externalized through
+  subsidies, through tax breaks, through use of roads and electrical grids ... such as Jevons ... Those joules
+  need to be accounted for."
+
+```text
+J0 UNIT RULE  every ledger line in joules per unit of output. Human labor = metabolic joules (work-hours x
+              metabolic rate, rate source stated). Machine, freight, grid, process energy = joules. Dollars
+              only in a side column ($), never the denominator.
+J1 BOUNDARY   big box: firm + workers (kept and displaced) + land and water + freight + buyer + public inputs.
+J2 LINES      L1 real waste removed · L2 safety/body cuts · L3 dumped waste · L4 public inputs ·
+              L5 rebound (per-unit vs absolute joules and throughput) · NET (share of claimed gain surviving
+              at the big boundary in joules, or why it cannot be computed). VOID names the missing data.
+```
+
+Shared constants (each tagged):
+
+```text
+K1 metabolic rate at work   1.26 MJ/h (300 kcal/h; ~4 MET x 75 kg, MET method 1 MET ~ 1 kcal/kg/h,
+                            Compendium of Physical Activities)            UNCHECKED (rate not fetched);
+                            band 1.0-1.7 MJ/h carried in every result
+K2 whole-body food          12.6 MJ/day (3,000 kcal), 4.6 GJ/yr per person UNCHECKED
+K3 work-hours per worker    2,000 h/yr                                     UNCHECKED (actual hours VOID)
+K4 1 Btu = 1,055 J; 1 kcal = 4,184 J; 1 Mcf natural gas ~ 1.036 MMBtu ~ 1.09 GJ (EIA heat content)  UNCHECKED
+```
+
+### N1 iron ore (Minnesota taconite), big-box ledger in joules — worked first
+
+Data (OBSERVED unless tagged): Minnesota Mining Tax Guide 1989 (MN Dept of Revenue, Minerals Tax Division;
+leg.mn.gov 890664), Tables 1, 4, 11, 12; DOE/EERE "Energy and Environmental Profile of the U.S. Mining
+Industry", iron chapter; EPA taconite economic impact analysis 2024; Schmitz 2005 Appendix B; Time, 1980-03-31.
+
+```text
+output     taconite pellets, Minnesota, "tons" (taxable ton; gross vs metric UNCHECKED)
+           1979 55,333,032 · 1980 43,059,750 · 1982 23,445,104 · 1987 32,043,049 · 1988 39,485,232
+workers    (thousands) 1979 14.0 (intro) · 1980 13.8 · 1981 13.9 · 1982 7.7 · 1983 6.5 · 1984 7.4 ·
+           1985 6.7 · 1986 5.4 · 1987 4.9-5.0 · 1988 5.5
+tons/worker DERIVED 1979 3,952 · 1980 3,120 · 1982 3,045 · 1987 6,539 · 1988 7,179 ; 1988/1980 = x2.30
+           (matches Schmitz "more than doubled")
+```
+
+```text
+L0 per-ton joule budget (final energy, per ton of pellet)
+   mining+beneficiation   94,400 Btu/t crude ore = 99.6 MJ/t crude  OBSERVED (DOE profile, 1999-2002 model)
+                          x 3.4 t crude per t pellet               DERIVED (EPA 2024 Table 2-1, 2019 ratio;
+                                                                    1980s ratio UNCHECKED) = ~339 MJ/t
+   pellet furnace heat    300,000-450,000 Btu/t magnetite after recuperation = 317-475 MJ/t
+                          OBSERVED (DOE profile citing 1970s data)
+   pellet electricity     100-150 kWh/t = 360-540 MJ/t final        OBSERVED (DOE citing Bureau of Mines 1985)
+                          (~1.1-1.6 GJ/t primary at ~33% generation efficiency: UNCHECKED)
+   total final            ~1,020-1,350 MJ/t                         DERIVED
+   US iron ore mining all 62.3 trillion Btu in 1992                 OBSERVED (DOE profile)
+
+L1 real waste removed
+   labor  OBSERVED  repair job classes ~30 -> single digits; repair staff ~50% -> 25-28% of hours (Schmitz)
+          DERIVED   metabolic joules at work per ton: 1980 0.81 MJ/t -> 1988 0.35 MJ/t (K1-K3);
+                    saved 0.46 MJ/t (band 0.36-0.62) = ~0.04% of the ~1,200 MJ/t per-ton budget
+   fuels  OBSERVED  1982->87: tons +45%; vehicle fuel (diesel) down >15%; furnace fuel up ~3%;
+                    electricity up "a bit faster than tons" (Schmitz App. B)
+          DERIVED   per ton 1982->87: diesel about -41%, furnace fuel about -29%, electricity flat or up.
+                    1982 is a trough year (plants running far below capacity): part of the per-ton fuel drop
+                    is capacity use, not work practice (UNRESOLVED split)
+          VOID      joule levels per ton for 1980 and 1988 (Census of Mineral Industries quantities not read)
+   management layers VOID (supervisor counts before/after not in the paper)
+
+L2 safety / body cuts
+   VOID      iron-ore-specific injury rates 1978-1990 (MSHA Part 50 data by SIC 1011; MSHA historical
+             tables reached today are all metal/nonmetal only; NIOSH archive not reachable this pass)
+   context   all metal/nonmetal FY1980: 306,651 workers, 114 fatalities, all-injury IR 6.56 per 200,000 h
+             OBSERVED (Secretary of Labor annual report FY1980), not iron ore
+   DERIVED   operator load rose (repair moved onto operators, L1); body cost of that shift unmeasured
+
+L2b displaced bodies (owner's "where did that efficiency go", whole-body food joules, K2)
+   DERIVED   1980: 13.8k workers x 4.6 GJ = 63.5 TJ/yr = 1.47 MJ per ton
+             1988: 5.5k employed = 0.64 MJ per ton; the ~8.3k no longer employed still eat 38.2 TJ/yr
+             = 0.97 MJ per 1988 ton, outside the firm ledger
+             all 13.8k bodies per 1988 ton = 1.61 MJ/t (+9% vs 1980): inside the big box the human-joule
+             cost per ton did not fall; the labor gain shows only when the displaced bodies leave the box
+   VOID      where the 8.3k went (other work, migration, out of labor force): Iron Range records not read
+
+L3 dumped waste
+   OBSERVED  Reserve Mining dumped 67,000 tons of tailings a day into Lake Superior until March 1980
+             (1976 court order); = ~24.5 Mt/yr DERIVED; on-land basin $370M ($ side column)
+   DERIVED   tailings ~2.4 t per t pellet (3.4 crude - 1 pellet; 2019 ratio, 1980s UNCHECKED)
+             -> 1988: ~95 Mt tailings for 39.5 Mt pellets. Waste rock: 45% of crude tonnage 1994-2000 avg
+             OBSERVED (DOE). Over 125 Mt tailings a year in Minnesota now OBSERVED (EPA 2024)
+   VOID      joules to pump, store and hold tailings basins; water drawn and returned; reform changed the
+             tailings ratio? (no evidence either way)
+
+L4 public inputs (joules VOID; $ side column)
+   OBSERVED  MN production tax per taxable ton: 1982 $2.078 -> 1986-88 $1.900 (Table 11)
+   OBSERVED  court-case production tax credits, 1988 production year: $22,155,396 (Table 12)
+   OBSERVED  M.S. 298.40 taxes not collected: over $56.3M (p. 23)
+   OBSERVED  federal percentage depletion: 15% of gross income from US iron ore deposits
+             (26 U.S.C. 613(b)(2)(A)); 1980s dollar amount VOID
+   OBSERVED  Brazil side: Carajas rail and port funded by the World Bank (N1 D9)
+   UNCHECKED Great Lakes locks and channels federally operated without tolls (not fetched)
+   VOID      steel import restraints 1984-92 and their effect on ore demand (not fetched)
+
+L5 rebound (Jevons)
+   OBSERVED  Minnesota output 1979 55.3 -> 1988 39.5 Mt (-29%); workforce 14.0k -> 5.5k (-61%)
+   DERIVED   no domestic rebound: per-ton fuel fell and throughput fell, so absolute Minnesota process
+             joules fell (size VOID without per-ton levels). Demand, not efficiency, set throughput.
+   freight   OBSERVED ocean charge Brazil->Chicago $24.35 vs Brazil->Europe $6.50 per ton (1994 NRC)
+             DERIVED  ~10,000 km x 0.05-0.12 MJ per t-km bulk carrier (both UNCHECKED) = 0.5-1.2 GJ/t,
+                      the same size as the whole pellet process budget, outside the US ledger
+   VOID      world/Brazil/Australia ore output 1980-1990 and import tonnages to the Great Lakes
+
+NET (iron ore)
+   DERIVED   the headline gain (tons per worker x2.30) is ~0.46 MJ/t of metabolic joules, ~0.04% of a
+             ~1,200 MJ/t budget, and it reverses (+9% human joules per ton) once displaced workers stay in
+             the box. Real physical gains sit in fuels (diesel ~-41%, furnace fuel ~-29% per ton 1982-87),
+             partly from capacity use. Tailings (~2.4 t/t) and competing-ore freight (0.5-1.2 GJ/t) sit
+             outside the firm. Whole NET: CANNOT COMPUTE — missing per-ton energy levels 1980 and 1988,
+             MSHA iron-ore injury data, tailings-management joules, import tonnages and freight.
+```
+
+### N2-N11 big-box lines (short; VOID names what is missing)
+
+```text
+N2 concrete     L1 selection by transport-time constraint (exit of slow plants) · L2 VOID (BLS SOII ready-mix)
+                L3 VOID (returned concrete, wash water) · L4 trucks on public roads (joules VOID) · L5 VOID
+                NET cannot compute: productivity in deflated money at depth read
+N3 FHS          NET DERIVED: net entry/exit = 39% of growth in revenue TFP but 20% in physical TFPQ, so about
+                half (20/39 = 51%) of the selection gain survives in physical units; joules VOID
+N4 Olley-Pakes  all lines VOID (abstract depth; money units)
+N5 Aghion       units = patents and Lerner index; L1-L5 VOID; no joules
+N6 Bloom-VR     units = money; L2 VOID; ~50% survey response (selection); joules VOID
+N7 airlines     $: claimed $28B gain shrinks ~72% after load adjustment (<=28% survives, money) · load factor
+                rose to 77% (fewer seat-miles flown empty: real per-seat fuel cut, joules VOID) · L2 labor rent
+                10-15% of wages moved · L4 public ATC and airports (VOID) · L5 Jevons: passenger-miles and
+                total jet fuel before/after VOID (BTS series not read this pass)
+N8 priority     L3 dumped error: repair cost $1.5-8.8B downstream ($); joules VOID
+N9 leaderboard  L1 negative (27 private variants tested, gains up to 112% from overfitting); compute
+                joules VOID
+N10 Netflix     L1 negative if the winning ensemble was not deployed in full (UNCHECKED, Netflix 2012
+                blog not read); contest joules VOID
+N11 DeepSeek    DERIVED GPU-board upper bound: 2.788M H800 GPU-hours x 700 W (TDP, UNCHECKED) = 1.95 GWh
+                = 7.0 TJ for the final run; excludes cooling, CPUs, prior research and ablations (VOID);
+                L5 rebound of cheaper training: VOID
+```
+
+### Labor hour -> food joules, 1980 vs now (owner's comparison row)
+
+```text
+wage     production and nonsupervisory, private, $/h: 1980 6.84 · 2025 31.35
+         OBSERVED (Economic Report of the President 2026, Table B-30)
+prices   1980: flour $0.20/lb, eggs $0.88/doz, potatoes $0.15/lb  UNCHECKED (GOBankingRates citing BLS;
+         BLS series pages not reachable this pass)
+         Nov 2026: flour $0.525/lb, eggs $2.301/doz, potatoes $0.957/lb  OBSERVED (BLS average prices)
+kcal     flour 1,651/lb, eggs 864/doz, potatoes 349/lb  UNCHECKED (USDA FoodData values, not fetched)
+
+per hour of labor   1980                 now                  now/1980
+flour               34.2 lb = 236 MJ     59.7 lb = 412 MJ     x1.75   DERIVED
+eggs                7.8 doz = 28 MJ      13.6 doz = 49 MJ     x1.75   DERIVED
+potatoes            45.6 lb = 67 MJ      32.8 lb = 48 MJ      x0.72   DERIVED
+natural gas (heat)  1.86 Mcf = 2.03 GJ   2.04 Mcf = 2.23 GJ   x1.10   DERIVED (EIA residential
+                                                                       $/Mcf 1980 3.68, 2025 15.34 OBSERVED)
+farm land           107.7 h per acre     138.8 h per acre     x1.29 more hours  DERIVED
+                    (USDA ERS avg farm real estate $/acre: 1980 737 OBSERVED; NASS 2025 4,350 OBSERVED)
+land in flour J     25.4 GJ per acre     57.2 GJ per acre     x2.25   DERIVED
+scope   gross wage before tax, rent, transport; national averages; not the owner's region
+```
+
+### HOMEOSTASIS GATES (owner's claim, PROPOSED): money now stands between a body and every homeostasis need;
+### in 1980 there were fewer gatekeepers. Tree: LAND is the root gate (owner: "to cut your own wood, you need to
+### have land. To find shade, you need to have land too.") Enforcement column per owner: "if you find shade in
+### the wrong place, you could get arrested."
+
+```text
+ROOT  LAND / ACCESS
+  no-money route 1980  OBSERVED  federal homesteading open in Alaska until 1986 (Homestead Act repealed 1976
+                                 with an Alaska-only extension); filing fee + "five years continuous residence";
+                                 last patent 1988, 80 acres, Stony River (National Archives at Seattle).
+                                 Alaska state "homestead and homesite programs of the 1970s, 1980s, and 1990s
+                                 that allowed people to 'claim' land" (Alaska DNR). Owner's Alaska case: MATCH
+  now                  OBSERVED  "Homesteading programs no longer exist"; the state "does not offer land sale
+                                 programs that allow people to obtain land at little to no cost"; routes are
+                                 auction, over-the-counter at appraised value, stake-it-yourself cabin sites
+                                 (residents of 1+ year), 5% down, $360 document fee, $45 recording fee (DNR)
+  price in labor       DERIVED   farm land 107.7 h/acre (1980) -> 138.8 h/acre (2025); in flour joules
+                                 25.4 -> 57.2 GJ per acre
+  public routes        VOID      USFS firewood permit costs and limits 1980 vs now; BLM/USFS dispersed
+                                 camping limits (commonly 14 days, UNCHECKED); accessible public acreage
+  gates 1980 / now     DERIVED   Alaska: 1 (filing + residence labor) / 3+ (price, down payment, fees,
+                                 residency for some routes)
+  enforcement          VOID      trespass law change 1980 -> now
+
+  ├─ THERMAL (owner: clothing, heating, cooling; "a big difference")     land-gated: wood YES, shade YES
+  │   money route      DERIVED   natural gas per labor hour 2.03 GJ (1980) vs 2.23 GJ (2025): not worse
+  │   VOID             heating oil, propane, electricity per hour 1980 vs now; clothing CPI; used/handmade
+  │                    clothing routes; public cooled spaces
+  │   enforcement      OBSERVED  Grants Pass v. Johnson, decided 2024-06-28, 6-3: city ordinances barring
+  │                    use of blankets, pillows or cardboard for protection from the elements while sleeping
+  │                    in city limits do not violate the Eighth Amendment; fines from $295; after two
+  │                    citations an exclusion order, then criminal trespass up to 30 days jail and $1,250
+  │                    (SCOTUSblog). Owner's "arrested" claim: MATCH for shelter-from-elements in cities
+  │
+  ├─ WATER                                                                land-gated: streams YES
+  │   ask a business   1980 VOID (no record of free-water norms); now VOID (no US law found requiring free
+  │                    water on request). England/Wales licensed premises must give free tap water on
+  │                    request since 2010 (mandatory licensing condition) UNCHECKED (text not read)
+  │   bottled water    OBSERVED 16.4 billion gal, 47.3 gal/person (2024, IBWA/BMC); 1980 per capita VOID
+  │                    at primary depth; ERS: per capita +90% 1997-2005 to 25.4 gal OBSERVED
+  │   fountains        VOID (fountain counts then vs now)
+  │   stream/river sub-row (owner's question)
+  │     (a) legal reach   VOID at depth read: bank access vs trespass, navigable-water and public-trust
+  │                       rules vary by state; Western prior appropriation; rainwater rules. Not fetched
+  │     (b) consequence   VOID (trespass citations for water drawing: no data found)
+  │     (c) safety        VOID (EPA impaired-waters counts 1980s vs now, PFAS, runoff, Giardia trend)
+  │     (d) joules        DERIVED heat 1 L from 10 C to 100 C = 377 kJ; 3 L/day = 1.13 MJ, ~2.3 MJ fuel
+  │                       at 50% stove efficiency (efficiency UNCHECKED); buying: joules VOID
+  │     (e) land-gated    YES -> ROOT
+  │
+  ├─ SANITATION                                                           land-gated: woods YES
+  │   toilets          OBSERVED (The Nation, secondary) >50,000 pay toilets in 1970, mostly gone by 1980,
+  │                    free replacements often not built; US 8 public toilets per 100,000 people (2021
+  │                    report), NYC ~1,000 (1 per 7,700). 1980 count VOID
+  │   enforcement      OBSERVED HRW 2007: at least 13 states require sex-offender registration for public
+  │                    urination (AZ, CA, CT, GA, ID, KY, MA, MI, NH, OK, SC, UT, VT); federal registry law
+  │                    1994 (Wetterling), Adam Walsh Act 2006. DERIVED: the registry penalty layer arrived
+  │                    after 1980. Ordinance spread and citation counts VOID. Owner's report: MATCH on the
+  │                    penalty layer; ordinance count UNRESOLVED
+  │
+  ├─ FOOD (foraging, hunting, gathering)                                  land-gated: YES
+  │   money route      DERIVED flour and eggs x1.75 more joules per labor hour now; potatoes x0.72
+  │   non-money        VOID license fees and gathering rules on public land, 1980 vs now
+  │
+  └─ REST PLACE (sleep, parking, camping)                                 land-gated: YES
+      enforcement      OBSERVED same 187 cities tracked since 2006: in 2019, 72% had at least one camping
+                       ban; 50% restrict living in a vehicle; 22 vehicle laws added in three years (+31%)
+                       (Route Fifty on NLHCP Housing Not Handcuffs 2019). 1980 baseline VOID.
+                       Grants Pass 2024 (above) OBSERVED
+```
+
+```text
+GATE TREE READ (DERIVED, at depth read)
+   - The money price of food and heating gas per labor hour is the same or lower now (flour, eggs, gas);
+     potatoes and land cost more hours.
+   - The gates that grew sit on LAND and ENFORCEMENT: the Alaska labor-for-land route closed (1986 federal,
+     state programs gone); registration penalties for public urination (13+ states, post-1994);
+     camping and vehicle-living bans (72% / 50% of 187 cities, 2019); criminal penalties for sheltering
+     from the elements upheld (2024).
+   - Every non-money route (wood, shade, stream water, woods sanitation, foraging, rest) is land-gated.
+   - OPEN: 1980 baselines for ordinances, fountains, toilets, bottled water; stream-access law by state.
+```
+
+Sources added in A8: Minnesota Mining Tax Guide 1989 (leg.mn.gov/docs/pre2003/other/890664.pdf); DOE/EERE
+mining profile, iron (energy.gov/sites/prod/files/2013/11/f4/iron.pdf); EPA taconite EIA 2024
+(epa.gov/system/files/documents/2024-02/taconite-eia-12866-final.pdf); Schmitz 2005 App. B
+(web.stanford.edu/~klenow/Schmitz.pdf); Time 1980-03-31 "Cleaner days for Silver Bay"; MSHA FY1980 report
+(osti.gov/servlets/purl/5631871); 26 U.S.C. 613; ERP 2026 Table B-30; BLS average retail food and energy
+prices table; EIA residential natural gas price (n3010us3a); USDA ERS farm real estate chart; NASS 2025 land
+values; National Archives at Seattle, last homestead; Alaska DNR land sales FAQ; SCOTUSblog 2024-06-28;
+HRW "No Easy Answers" 2007; Route Fifty 2019-12; IBWA/BMC 2025 stats; USDA ERS Amber Waves 2007;
+The Nation, "Where Did Our Public Toilets Go?".
+
+### 1980 BASELINE CONFOUND (owner, voice, PROPOSED): every 1980-vs-now row passes through C1 and C2
+
+Owner, STATED: "in 1980 there was other geopolitical events that were going on that had interest rates very
+high and so money was tampered ... you can't co- really compare the cost of land back then or the cost of
+anything back then to back to right now ... That was when the United States did not have oil. So that has to
+be added in as a confound."
+
+```text
+RULE  no 1980 cost compares to a present cost except through C1 and C2. Joules and labor hours are the primary
+      comparison (they do not depend on the money unit). CPI adjustment is itself a model choice, so all four
+      columns stand side by side; a missing column is VOID.
+
+C1 money not constant
+   OBSERVED  bank prime loan rate 21.50% on 1980-12-19 (20.00% on 12-15) (Federal Reserve H.15, 1980-12-22)
+   OBSERVED  CPI-U annual average 1980 82.4, 2025 321.9 (Minneapolis Fed table of BLS CPI); ratio 3.91
+   row        nominal 1980   CPI-adj (2025$)   nominal now        labor hours 1980/now    joules per labor hour
+   wage       $6.84/h        $26.72/h          $31.35/h (2025)    -                       -
+   flour/lb   $0.20 U        $0.78             $0.525 (Nov 2026)  0.029 h / 0.017 h       236 / 412 MJ
+   eggs/doz   $0.88 U        $3.44             $2.301 (Nov 2026)  0.129 h / 0.073 h       28 / 49 MJ
+   potato/lb  $0.15 U        $0.59             $0.957 (Nov 2026)  0.022 h / 0.031 h       67 / 48 MJ
+   gas/Mcf    $3.68          $14.38            $15.34 (2025)      0.54 h / 0.49 h         2.03 / 2.23 GJ
+   land/acre  $737           $2,879            $4,350 (2025)      107.7 h / 138.8 h       25.4 / 57.2 GJ (flour)
+   tags: CPI-adj DERIVED; U = 1980 price UNCHECKED (secondary); food "now" is Nov 2026 against a 2025 wage
+   (mismatch noted); interest cost of land (mortgage at 1980 rates vs now): VOID
+
+C2 oil and energy shock
+   OBSERVED  US net imports of crude oil and petroleum products: 1977 8,565 · 1979 7,985 · 1980 6,365 ·
+             1985 4,286 · 2025 -2,848 thousand barrels per day (negative = net exporter) (EIA MTTNTUS2)
+   STATED    owner: "the United States did not have oil" — the record shows the US a large net importer in
+             1980 and a net exporter in 2025 (domestic output in 1980 not fetched: VOID)
+   UNCHECKED 1979-80 second oil shock (Iranian revolution 1979; Iran-Iraq war from September 1980): not fetched
+   applies to every fuel row, every joule-per-dollar row, and the iron ore 1980-88 fuel and freight lines
+
+C3 other 1980 events (open list, fill with sources)
+   VOID      recessions 1980 and 1981-82; steel collapse 1979-82 (in N1 already, OBSERVED via Schmitz);
+             farm credit crisis of the 1980s (land prices); others to add
+```
