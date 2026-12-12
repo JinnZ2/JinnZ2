@@ -209,3 +209,9 @@ cuts rope); other tools are carried only for motions it cannot do, such as deep 
 mean about 80 lb of gear on every trip. Probe for every reader: list each tool in a gatherer's kit with every
 motion and job it serves; give the kit weight if each job had its own tool and its share of a sustainable carry
 load; where did your one-tool-one-job assumption come from?
+
+Q-ad (cont., owner G4-G8, GAP_MAP A8k, M7): "wandering" and "one tool per job" cannot both hold, since a tool per
+job needs the target known in advance. Tools are built for the motion (thrust, lever, sweep, slice, chop), not the
+target, and root tools sort by underground shape: deep taproot, shallow taproot, lateral rhizome. Kitchen tools stay
+home for hygiene; the field carries one. Probe for every reader: sort a gatherer's toolkit by motion and the shape it
+meets; which of your tool names come from the target instead of the motion, and what changes if you rename them?
