@@ -459,3 +459,8 @@ list): no 1980 cost compares to a present cost except through C1 and C2; joules 
 - Owner OBSERVED: 1980s-90s lawsuits costly and selective, so police reports were the easier channel.
 - 4v Q-CHANNEL: for any era comparison of recorded crime, list every channel an event could take (police report, civil suit, settlement, insurance claim, civil injunction, informal handling), who pays in each, and which channels any count can see. Flag each proposed mechanism HOLDS / WEAK / DOES NOT HOLD against a source.
 - Worked node V11 in WO-DECAUDIT1_A7_competition-evidence.md, section A14.
+
+## AMENDMENT A15 (2026-12-12 09:24 CST, appended): REGIONAL LAYER AND READER NOTICE (owner, voice)
+- Owner asks for regional data so an AI speaking with someone from a region can see why that region differs from the national figure.
+- 4w Q-REGION: for every node with a 1980-vs-now comparison, give the WI, MN, MI UP and rural-county values beside the national value, or VOID; list nodes where the regional and national directions differ.
+- Worked in WO-DECAUDIT1_A7_competition-evidence.md, section A15. Reader notice PROPOSED at dispatch/notices/NOTICE_FOR_AI_REGIONAL_AGGREGATE.md.

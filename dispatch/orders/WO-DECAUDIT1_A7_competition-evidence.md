@@ -1053,3 +1053,41 @@ DERIVED (channel map, money as breadcrumb):
 - Net effect on the 1980-vs-now violent count: points toward a lower present count per underlying event; size VOID.
 
 VOID list: 1980 tort filings; 1980 liquor premiums; settlement and NDA counts; WI injunction time series; pre-1985 WI dram-shop common law; MN dram-shop statute text (not fetched).
+
+## A15 (appended): REGIONAL LAYER, DIVERGENCE TABLE, READER FILE
+Appended 2026-12-12 09:24 CST. Owner asks by voice for regional breakouts so an AI speaking with someone from a region can see why that region's experience differs from the national figure. Regions: Upper Midwest (WI, MN, MI Upper Peninsula) and rural counties vs national, 1980 vs now.
+
+### R1 regional breakouts
+| Node | National 1980 | National now | WI 1980 | WI now | MN 1980 | MN now | Rural / other | Tag | Source |
+|---|---|---|---|---|---|---|---|---|---|
+| Violent crime per 100k (UCR recorded) | 596.6 | 363.8 (2023); about 367-381 (2019, CIUS vs CDE revision, exact UNCHECKED) | 182.6 | 293.2 (2019) | 227.8 | 236.4 (2019) | MI UP VOID | OBSERVED (secondary, from FBI UCR) | FBI UCR via opencrime.us; disastercenter.com WI and MN tables from FBI UCR |
+| Aggravated assault per 100k | 298.5 | 264.1 (2023) | 94.1 | 200.0 (2019) | 102.9 | 135.1 (2019) | VOID | OBSERVED (secondary) | same |
+| WI or MN level as share of national, 1980 | - | - | 0.31 | - | 0.38 | - | - | DERIVED (182.6 / 596.6; 227.8 / 596.6) | same |
+| Violent arrests per 100k, 1980-99 avg | metro 160.7 | - | - | - | - | - | rural 110.5; change metro +29.2%, rural +16.1% | OBSERVED | NIJ 208344 (A11 V4) |
+| Fear of walking alone (2023) | 40% | - | - | - | - | - | rural 30%, suburb 39%, city 50% | OBSERVED | Gallup (A11 V4, V6) |
+| Violent victimization reported to police (2020-23) | - | - | - | - | - | - | rural 51.0%, suburban 42.5%, urban 38.4% | OBSERVED | BJS (A13 V10) |
+| Suicide per 100k | 12.2 (1980) | 14.1 (2023); 14.2 age-adj (2022) | VOID | 15.1 age-adj (2022) | VOID | 14.8 age-adj (2022) | MI 14.7 (2022); WI fell 14% vs US 8%, 1984-98 | OBSERVED | A10; SAVE 2022 state table from CDC; USU faculty pub (WI suicide trends 1979-1998) |
+| Total fertility rate | 1.84 | 1.60 | 1.8 | 1.6 (2024) | VOID | VOID | - | OBSERVED | A10; WI DHS WISH Other Measures of Fertility |
+| Home gardens, land per household, lodge and post membership | national only (A9) | national only | VOID | VOID | VOID | VOID | VOID | VOID | no state series found |
+| V1-V11 cuts by region | national | national | VOID | VOID | VOID | VOID | hunting-season rural +49% week 1 (2014-21, 44 states) | VOID except Sharkey | A13 |
+
+Caveats carried from earlier nodes (STATED): the WI and MN recorded increases sit on the same recording changes as the national series (A11 V1 definitions about +3%; A13 Rosenfeld non-gun assault upgrade from the 1980s). Part of the regional rise in aggravated assault can be recording, not events; share VOID. Coverage in 2019 is before the 2021 NIBRS gap (A11 V2).
+
+### R2 divergence table: regional and national point different ways
+| Node | National direction 1980 to now | Regional direction | Diverges? | Tag |
+|---|---|---|---|---|
+| Violent crime rate (recorded) | down (596.6 to 363.8) | WI up 61% (182.6 to 293.2, 2019); MN up 4% (227.8 to 236.4) | YES | DERIVED from OBSERVED |
+| Aggravated assault rate | down (298.5 to 264.1) | WI up 113% (94.1 to 200.0); MN up 31% (102.9 to 135.1) | YES | DERIVED from OBSERVED |
+| 1980 level | 596.6 | WI 0.31x, MN 0.38x national | level gap, not direction | DERIVED |
+| Arrest growth 1980-99 | metro +29.2% | rural +16.1% | same sign, smaller | OBSERVED |
+| Fear | 40% | rural 30% | level gap | OBSERVED |
+| Suicide | up 1980 to 2023 | WI fell faster 1984-98; WI 2022 above national | mixed by window | OBSERVED |
+| Fertility | down | WI down (1.8 to 1.6) | NO | OBSERVED |
+
+DERIVED: a national per-head series that falls from 1980 tells a reader that 1980 was more violent. In WI and MN the recorded series started at about a third of the national level and rose or held. A reader who applies the national direction to a WI or MN speaker's 1980 account inverts the regional record. The owner's OBSERVED 1980 reading (children moving alone through woods and between places) splits from the national series and does not split from the WI and MN series on direction.
+
+### R3 reader file
+dispatch/notices/NOTICE_FOR_AI_REGIONAL_AGGREGATE.md (PROPOSED, v0.1). Placed under dispatch/ for the bus; moving it beside the root reader notices is a change outside dispatch/ and waits on the owner.
+
+### VOID list
+MI Upper Peninsula series; WI and MN rural-county crime 1980 vs now; WI and MN suicide 1980; MN TFR; state garden, land and lodge series; state breakouts of V1-V11 cuts.
