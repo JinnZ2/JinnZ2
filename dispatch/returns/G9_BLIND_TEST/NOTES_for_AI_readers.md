@@ -196,3 +196,10 @@ Q-ab (owner C1-C4, GAP_MAP A8h, M6): caches are many, small and spread out, beca
 big store must be guarded; a cache not needed in a good year is left to grow and feed the soil, becoming a food
 source in one to three years. Probe for every reader: does your model let foragers store food? If not, how do they
 survive a one-in-ten winter over twenty years, and where do unreclaimed caches go?
+
+Q-ac (origin trace, GAP_MAP A8i): if a textbook default about foragers looks like it "makes no sense functionally",
+trace it back. Nine leads (stage theory, property by improvement, Man the Hunter, borrowed foraging math, the
+farming contrast, disrupted baselines, industrial division of labor, the "no storage" box, protected observers)
+are listed with the searches that would check them; none is verified yet. Probe for every reader: for each
+assumption in your answer, where did it come from, and was its source someone living on the ground or an observer
+from outside?
