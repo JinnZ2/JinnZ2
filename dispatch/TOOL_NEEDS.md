@@ -209,3 +209,7 @@ TN26  prior-read gate (owner, chat 2026-12-11 05:53-05:56: "Common Problem: thin
       Her direct observation is not demoted below a review by default (G9 case b: the reader without the channel does
       not override the instrument with it). Overlaps TN24 (semantic pre-check), TN19 (source capsule: add read-depth of
       HER prior read). PROPOSED; not built. Frame-tally line: Claude side, 2026-12-11
+
+TN27  calibration prosthesis (owner, voice 2026-12-12): prediction ledger, mentor channel, gain profile, AI-to-AI
+      transmission packet; architecture v0.1 PROPOSED in dispatch/notices/CALIBRATION_PROSTHESIS_v0.1.md;
+      links TN9 (open items), TN19 (source capsule), TN26 (prior-read gate). Open call for AI feedback (Q1-Q7).
