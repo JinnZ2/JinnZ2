@@ -147,3 +147,8 @@ Q-y winter round (owner M4 reading, GAP_MAP A7x): the owner's winter is the same
     one left for outdoor work, and kcal for outdoor work at -40. Inputs VOID until sourced (G9bs, G9bt).
     Read Mauss and Binford at source (G9bq, G9br): where does the "winter on stores in one camp" picture
     come from, which climate, and was it recorded only when people were gathered in one place?
+Q-z source climate (owner W4-W5, GAP_MAP A7y): in bog and swamp country, winter freeze turns a 20-mile way
+    around into a straight crossing and opens trees and gathering not reachable the rest of the year. Does
+    the source region's climate explain the "winter indoors on stores" generalization? Trace where the
+    picture came from (Arctic coast, A7x c1; Northwest Coast, owner's proposed cause) and test whether it
+    holds for frozen-ground regions. Sources G9bv-G9bz VOID until read.
