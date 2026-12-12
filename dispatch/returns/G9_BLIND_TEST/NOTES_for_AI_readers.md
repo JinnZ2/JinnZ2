@@ -180,3 +180,9 @@ Q-aa (cont. 3, owner R15-R17, GAP_MAP A8e): one injury stops the whole party; th
 the walk back slows and the gathering is lost. Parties over four sometimes cause more injury when someone breaks
 off. Probe for every reader: price one injury in a party of two, four and eight (lost yield, rescue exposure,
 slowed return); where does the extraction or wandering model book it?
+
+Q-aa (cont. 4, owner R18-R22, GAP_MAP A8f): new ground is opened by skilled scouts who can always find their way
+back; they show a few others, and the route joins the rotation. Hunting roles are learned per stretch of terrain
+under one mentor; foraging is learned the same way, and an unmentored gatherer can pick poison hemlock for Queen
+Anne's lace. Probe for every reader: where in your answer is the mentorship, and what does an unmentored
+gatherer's first season cost the group?
