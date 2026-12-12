@@ -429,3 +429,8 @@ Appended to dispatch/orders/WO-DECAUDIT1_A7_competition-evidence.md, section A8.
 
 A8 also carries the owner's 1980 BASELINE CONFOUND (C1 money not constant, C2 oil import dependence, C3 open
 list): no 1980 cost compares to a present cost except through C1 and C2; joules and labor hours are primary.
+
+## AMENDMENT A9 (2026-12-12 08:59 CST, appended): OFF-MARKET FOOD PATHS under LAND (owner, voice; PROPOSED)
+- Owner's correction: the A8 food-per-labor-hour row counts only food through the money gate; 1980 households grew their own potatoes and gardens, and community food networks (lodges, veterans posts, booyah, farmers markets, community shares) ran beside the market. A8 food row flagged INCOMPLETE.
+- 4q Q-OFFMARKET: for each study and for the homeostasis tree, count joules that reach a body without passing a money gate (home plot, community meal, market at low money), 1980 vs now, hung under ROOT LAND. Split every node into COUNT, SIZE or ACCESS, PRICE per MJ, and FUNCTION; where data and the owner's field reading differ, show both at the node.
+- Worked rows G1 (home gardens) and G2 (community networks) in WO-DECAUDIT1_A7_competition-evidence.md, section A9. VOID list there.
