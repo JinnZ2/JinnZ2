@@ -1,0 +1,245 @@
+SCENARIO  FR-002 · Catalhoyuk East (Konya plain, Neolithic c. 7100-5950 cal BC): why houses were entered through the roof
+CLAIM     Houses at Catalhoyuk were entered through a hole in the roof by ladder because they were packed wall to wall with no streets, and for protection  [CLAIM]
+          source: composite popular/textbook account, SRC-RECALL at build time; verify against excavators' own texts after the seal
+
+FRAMES    field                     writer                         | actor
+          standing_where            excavation trench and dig hous | on the roofscape: the roof is the yard, stre
+          unit_counted              the building and its rebuild l | the building plus its roof surface, inside a
+          what_counts_as_a_move     key kept for engine v1 (pendin | key kept for engine v1. Here: the hatch is t
+          actor activities, writer position: sourced Y 0 · sourced N 0 · VOID 6 of 6
+            VOID standing walls, floors, ovens, ladder scars, burials (excavated)
+            VOID summer heat and summer insects on site
+            VOID spring snowmelt flood on the plain
+            VOID winter cold, snow on roofs, indoor smoke with the hatch the only opening
+            VOID living through a year in a roof-entry house
+            VOID predator and scavenger pressure at night
+
+ERA ASSUMPTIONS (writer frame)
+  E1   the street-and-door town is the default; no streets and no doors read as an anomaly that needs a special cause (defense, symbol)
+  E2   the summer-season observer: what the site is like in the dig season stands for the year; spring flood, winter cold and the insect season weigh less in the reading
+  E3   ritual/symbol is the residual category: a built feature with no readily seen practical cause is read as symbolic
+  E4   the house is the unit; heat, smoke, drainage and access are worked out per house, not per block or roofscape
+  E5   'protection' means protection from people; water, insects, animals and cold are not counted as the threat
+
+PHYSICS                       winter_mild      winter_cold  units / tag
+  T_in_K                                    285              285  K [ASM]
+  dT                                         10               20  K indoor-outdoor [ASM]
+  A_floor_main                               25               25  m2 [SRC-RECALL]
+  A_floor_side                                8                8  m2 [SRC-RECALL]
+  h_room                                    2.8              2.8  m [ASM]
+  V_room                                   92.4             92.4  m3 [DERIVED]
+  A_roof                                     33               33  m2 [DERIVED]
+  A_hatch                                   0.5              0.5  m2 [ASM]
+  D_hatch                                 0.798            0.798  m [DERIVED]
+  A_door                                      1                1  m2 [ASM]
+  H_stack                                     2                2  m [ASM]
+  Cd                                        0.6              0.6  - [SRC-RECALL]
+  Q_hatch                                0.0183            0.026  m3/s [DERIVED]
+  ACH_hatch                               0.715             1.01  air changes/h [DERIVED]
+  A_eff                                   0.447            0.447  m2 [DERIVED]
+  Q_door_hatch                            0.315            0.445  m3/s [DERIVED]
+  ACH_door_hatch                           12.3             17.3  air changes/h [DERIVED]
+  P_vent_hatch                              231              652  W [DERIVED]
+  P_vent_door                             3,955           11,187  W [DERIVED]
+  door_vs_hatch_ratio                      17.2             17.2  x (door+hatch / hatch only) [DERIVED]
+  A_leak_curtain                            0.1              0.1  m2 [ASM]
+  A_eff_curtain                          0.0981           0.0981  m2 [DERIVED]
+  P_vent_curtain                            867            2,453  W [DERIVED]
+  curtain_vs_hatch_ratio                   3.76             3.76  x [DERIVED]
+  U_roof                                      1                1  W/(m2 K) [ASM]
+  U_wall                                    1.2              1.2  W/(m2 K) [ASM]
+  A_wall_free                              64.3             64.3  m2 [DERIVED]
+  A_wall_packed                               0                0  m2 [ASM]
+  A_wall_edge                              16.1             16.1  m2 [DERIVED]
+  P_roof                                    330              660  W [DERIVED]
+  P_packed                                  561            1,312  W [DERIVED]
+  P_edge                                    754            1,698  W [DERIVED]
+  P_free                                  1,333            2,856  W [DERIVED]
+  P_packed_door                           4,285           11,847  W [DERIVED]
+  P_free_door                             5,057           13,392  W [DERIVED]
+  LHV_wood                           15,000,000       15,000,000  J/kg air-dry wood [SRC-RECALL]
+  eta_fire                                  0.6              0.6  - [ASM]
+  winter_days                               120              120  days [ASM]
+  t_wood_packed                           0.646             1.51  t wood/winter (space heat only) [DERIVED]
+  t_wood_free                              1.54             3.29  t wood/winter [DERIVED]
+  t_wood_free_door                         5.83             15.4  t wood/winter [DERIVED]
+  free_vs_packed_ratio                     2.38             2.18  x [DERIVED]
+  km_fuel                                    15               15  km one way [UNCHECKED]
+  load_kg                                    30               30  kg/carrier/trip [ASM]
+  walk_kmh                                    4                4  km/h [ASM]
+  day_h                                       9                9  h [ASM]
+  pdays_per_t                              27.8             27.8  person-days per t carried (one carrier = one person-day; not team-days) [DERIVED]
+  pdays_packed                             17.9               42  person-days/winter [DERIVED]
+  pdays_free_door                           162              429  person-days/winter [DERIVED]
+  body_kg                                    65               65  kg [ASM]
+  eff_muscle                               0.25             0.25  - [ASM]
+  kcal_climb                               2.49             2.49  kcal per loaded climb [DERIVED]
+  mound_rise_m                               17               17  m [SRC-RECALL]
+  seq_years                               1,150            1,150  years [SRC-RECALL]
+  rise_cm_yr                               1.48             1.48  cm/yr (mean, no plain aggradation) [DERIVED]
+  flood_depth_m                               1                1  m [ASM]
+  plain_aggr_cm_yr                         VOID             VOID  cm/yr [VOID]
+  yrs_floor_in_flood_gross                 67.6             67.6  years until floors clear flood (no aggradation) [DERIVED]
+  yrs_floor_in_flood_net        VOID-PROPAGATED  VOID-PROPAGATED  years (net of aggradation) [DERIVED]
+  leopard_leap_m                              3                3  m vertical [SRC-RECALL]
+  canid_reach_m                             1.8              1.8  m [ASM]
+  wall_top_m                                  3                3  m [ASM]
+  insect_band_m                               1                1  m [SRC-RECALL]
+  insect_ratio                             VOID             VOID  winter/summer activity [VOID]
+  flood_ratio                              VOID             VOID  winter/spring water on plain [VOID]
+  predator_ratio                           VOID             VOID  winter/summer pressure [VOID]
+  town_ha                                    13               13  ha [SRC-RECALL]
+  street_frac                              0.25             0.25  - [ASM]
+  street_ha                                3.25             3.25  ha that streets would take (roofs carry that traffic instead) [DERIVED]
+  quantity VOIDs over 2 cases: declared 8 · propagated 2 · expr errors 0
+
+CASE SPREAD  winter_cold/winter_mild for inputs that differ between cases, and for residuals
+  input    dT                       2.00x
+  residual R1                       2.83x
+  residual R1c                      2.83x
+  residual R2                       2.00x
+  residual R3                       2.69x
+  residual R4                       1.00x
+  residual R6                       1.00x
+  residual R7                       1.00x
+
+RESIDUAL  = account minus physics-favoured pattern, per reading of the actor frame
+  R1   W          winter_mild: 3,725 (665 % more heat needed) | winter_cold: 10,535 (803 % more heat needed)
+       reading: THERMAL/SMOKE single penetration: cost of adding a ground doorway to a packed house while the hatch stays open for smoke. Large = a low opening must be shut all winter, so the top hole is the only hole
+  R1c  W          winter_mild: 637 (114 % more heat needed) | winter_cold: 1,801 (137 % more heat needed)
+       reading: same as R1 with the door closed by a curtain (leak 0.1 m2, ASM): what a shut-but-leaky low opening still costs
+  R2   W          winter_mild: 772 (138 % more heat needed) | winter_cold: 1,544 (118 % more heat needed)
+       reading: PACKING: cost of standing free (walls exposed), same hatch. Packing pays in fuel; 'no wall face for a door' is then downstream of the fuel saving
+  R3   W          winter_mild: 4,497 (802 % more heat needed) | winter_cold: 12,080 (921 % more heat needed)
+       reading: street-and-door town (the writer default, E1) against the observed design, equal room and fire
+  R4   years      winter_mild: 1,082 | winter_cold: 1,082
+       reading: FLOOD alone: years roof entry continued after floors cleared a 1 m flood (gross, no aggradation). Large = flood cannot carry the later levels alone
+  R4n  years      winter_mild: VOID-PROPAGATED | winter_cold: VOID-PROPAGATED
+       reading: same, net of plain aggradation (VOID until a rate is found)
+  R5   m          winter_mild: 0 | winter_cold: 0
+       reading: PREDATOR, climber: margin of block-edge wall over a leopard's leap (<=0: walls do not stop leopards)
+  R6   m          winter_mild: 1.2 | winter_cold: 1.2
+       reading: PREDATOR/SCAVENGER, non-climber: margin over a wolf's reach (>0: perimeter stops them)
+  R7   m          winter_mild: 2 | winter_cold: 2
+       reading: INSECTS: entry height above the low-flight band
+  R8   -          winter_mild: VOID-PROPAGATED | winter_cold: VOID-PROPAGATED  IDENTITY: zero by construction, not evidence
+       reading: DEFENSE against people: no physical budget written; evidence is skeletal trauma and destruction layers (markers)
+
+INTEGRATION  welded variable -> split parts (direction under the stressor)
+  'the entrance' (stressor: VOID)  parts move opposite: NO
+     up    heat lost through a low doorway when the hatch is also open (stack flow, W)  (ratio: winter_mild 17.2, winter_cold 17.2)
+     up    smoke cleared through the hatch alone (exchange flow rises with indoor-outdoor dT)  (ratio: winter_mild 0.715, winter_cold 1.01)
+     up    work to climb in (per entry, kcal)  (ratio: winter_mild 2.49, winter_cold 2.49)
+  'ground-level hazard' (stressor: VOID)  parts move opposite: YES
+     down  insects (low-flying biters active above ~10 C)  (ratio: winter_mild VOID, winter_cold VOID)
+     down  standing and flood water on the plain (frozen in winter, peaks at spring melt)  (ratio: winter_mild VOID, winter_cold VOID)
+     up    predator and scavenger pressure near settlement  (ratio: winter_mild VOID, winter_cold VOID)
+     up    heat loss through any ground-level opening  (ratio: winter_mild 17.2, winter_cold 17.2)
+
+CARRY-OVER PREDICTIONS  (era blind spot -> other domains)
+  PH1  p=0.90 [PHYS] site record: hearth/oven position  POST-HOC (not scored)
+       predicts: ovens and hearths sit directly under or beside the hatch (shortest smoke path; ladder and fire share the opening)
+       test: excavated plans: oven/hearth position vs ladder scar/hatch  result: held
+       seal: ok
+  PH2  p=0.75 [PHYS] site record: edge houses
+       predicts: houses on a block edge, with a free wall facing open midden space, still have no ground-level doorway (packing alone would let them have one)
+       test: plans of block-edge buildings: any blocked or open ground doorway on the free face  result: failed
+       seal: ok
+  PH3  p=0.80 [PHYS] site record: upper levels
+       predicts: roof entry continues in upper levels where floors stand metres above the plain (flood alone cannot carry it)
+       test: entrance evidence by level vs height above plain  result: held
+       seal: ok
+  PH4  p=0.80 [PHYS] site record: internal openings  POST-HOC (not scored)
+       predicts: openings from the main room to side rooms are small crawl-holes (<= ~0.7 m), keeping the heated volume compact
+       test: dimensions of internal openings  result: held
+       seal: ok
+  PH5  p=0.80 [PHYS] bodies and walls: smoke load
+       predicts: heavy indoor smoke exposure shows: soot bands in wall plaster sequences and anthracotic/carbon deposits in skeletons (~1 air change per hour with one opening)
+       test: plaster micro-stratigraphy; skeletal carbon deposits  result: VOID
+       seal: ok
+  PH6  p=0.80 [PHYS] site record: block perimeter
+       predicts: outer faces of house blocks toward the plain carry no ground-level openings
+       test: perimeter walls in plans  result: VOID
+       seal: ok
+  PH7  p=0.85 [PHYS] site record: open spaces  POST-HOC (not scored)
+       predicts: ground surfaces between house clusters are middens/pens/latrines, not walkways (the ground is the waste layer)
+       test: deposit type of open areas  result: held
+       seal: ok
+  PH8  p=0.60 [PHYS] site record: late levels spacing
+       predicts: where houses stand more apart in late levels, roof entry still continues (packing is not the only cause)
+       test: late-level building spacing vs entrance type  result: failed
+       seal: ok
+  PH9  p=0.55 [PHYS] later buildings on the Konya plain (West Mound, Chalcolithic)
+       predicts: where ground-level doors appear, smoke handling changes with them (oven moved out of the living room, exterior cooking, or a flue)
+       test: West Mound building plans: door presence vs oven location  result: VOID
+       seal: ok
+  PH10 p=0.70 [PHYS] Anatolian plateau, dry setting
+       predicts: packed houses on the cold plateau without a wetland setting (e.g. Asikli Hoyuk, Cappadocia) also use roof entry
+       test: site reports  result: held
+       seal: ok
+  PH11 p=0.65 [PHYS] warm-winter lowland Neolithic, packed houses
+       predicts: in mild-winter lowland sites (southern Levant PPNB) houses have ground-level doorways
+       test: site reports: Jericho / Levant PPNB plans  result: VOID
+       seal: ok
+  C1   p=0.65 [E5,E1] Ancestral Puebloan / Pueblo roof entry (other continent, cold winters, packed rooms)
+       predicts: written accounts lead with defense; the physical record (fire pits under hatches, cold-season use) fits smoke/thermal at least as well
+       test: count stated reasons in standard accounts vs hearth/vent evidence  result: VOID
+       seal: ok
+  C2   p=0.70 [E2,E3] Catalhoyuk literature itself
+       predicts: quantitative heating, fuel or ventilation budgets for the houses are few next to symbolic/social studies
+       test: bibliography count: thermal/fuel/air-quality papers vs symbolism/ritual papers  result: VOID
+       seal: ok
+  C3   p=0.90 [E3] Mellaart's 'shrines'  POST-HOC (not scored)
+       predicts: rooms filed as shrines are later re-read as ordinary houses with heavy decoration
+       test: Hodder-era reports  result: VOID
+       seal: ok
+  C4   p=0.75 [E2] excavation calendar
+       predicts: field seasons ran in summer; no excavator text describes the spring flood or a winter in a roof-entry house from experience
+       test: season dates in archive reports; search for spring/winter observation  result: VOID
+       seal: ok
+
+SCORE     predictions 15 · tested 7 · scored 4 · held 2 · failed 2 · untested 8 · Brier 0.263
+          post-hoc excluded ['PH1', 'PH4', 'PH7', 'C3'] · tested but not scorable []
+          failed, 'why this domain' still VOID: ['PH2', 'PH8']
+VOID      127 declared fields open in the scenario file (kept, not dropped)
+          writer_frame.paid_by
+          writer_frame.observable_from_writer_position[5].seen_by_writer
+          physics.quantities[8].source
+          physics.quantities[16].source
+          physics.quantities[19].source
+          physics.quantities[20].source
+          physics.quantities[21].source
+          physics.quantities[22].source
+          physics.quantities[31].source
+          physics.quantities[32].source
+          physics.quantities[34].source
+          physics.quantities[35].source
+          physics.quantities[41].source
+          physics.quantities[42].source
+          physics.quantities[43].source
+          physics.quantities[44].source
+          physics.quantities[48].source
+          physics.quantities[49].source
+          physics.quantities[50].source
+          physics.quantities[51].source
+          physics.quantities[52].source
+          physics.quantities[54].source
+          physics.quantities[57].source
+          physics.quantities[59].tag
+          physics.quantities[59].value
+          physics.quantities[60].source
+          physics.quantities[61].source
+          physics.quantities[66].tag
+          physics.quantities[66].value
+          physics.quantities[67].tag
+          physics.quantities[67].value
+          physics.quantities[68].tag
+          physics.quantities[68].value
+          physics.quantities[71].source
+          physics.residuals[9].account_expr
+          physics.residuals[9].physics_expr
+          markers[3].result
+          markers[6].result
+          markers[7].result
+          markers[8].energy_terms.baby gate
+          ... 87 more
