@@ -326,6 +326,20 @@ def report(sc):
           f"          post-hoc excluded {s['post_hoc']} · tested but not scorable {s['not_scorable']}"]
     if s["failed_with_why_open"]:
         L.append(f"          failed, 'why this domain' still VOID: {s['failed_with_why_open']}")
+    cc = sc.get("comparison_cases", [])
+    if cc:  # report only: printed as filed, nothing computed from them
+        L += ["", "COMPARISON CASES  (other groups or sites that test the readings)"]
+        for c in cc:
+            L.append(f"  {c.get('id', VOID):4s} [{c.get('status', VOID)}] {c.get('case', VOID)}")
+            L.append(f"       question: {c.get('question', VOID)}")
+            g = c.get("inference_guard")
+            if g:
+                L.append(f"       inference guard: {g.get('rule', VOID)}")
+            for b in c.get("body_check_chain", []):
+                L.append(f"       body check {b.get('need', VOID)}: {b.get('passes_at_dead_stand', b.get('passes', VOID))}")
+            obs = sum(1 for e in c.get("owner_observations", []) + c.get("evidence", []) if e.get("tag") == "OBSERVED")
+            nv = len(voids(c))
+            L.append(f"       observed {obs} · VOID fields {nv} · verdict: {c.get('bears_on_verdict', VOID)}")
     v = voids(sc)
     L += [f"VOID      {len(v)} declared fields open in the scenario file (kept, not dropped)"]
     for p in v[:40]:

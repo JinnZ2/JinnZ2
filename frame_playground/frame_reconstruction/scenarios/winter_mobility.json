@@ -908,6 +908,316 @@
           "note": "no source opened yet"
         }
       ]
+    },
+    {
+      "id": "C3",
+      "added": "2026-12-13, owner on the call; question put by the coordinator and answered yes",
+      "case": "move the village to a stand of dead wood in winter",
+      "question": "does a large stand of standing dead wood make a winter home site, given the body's daily water, heat and food needs?",
+      "inference_guard": {
+        "rule": "dead wood near water != drinkable water",
+        "why": "an AI in this session took beaver-flood-killed trees as a water source; owner corrected it (2026-12-13)",
+        "check": "before a resource counts, it must (1) pass the body's daily need and (2) answer why it is there"
+      },
+      "owner_observations": [
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call",
+          "note": "firewood takes its energy the fall before the winter it is burned, not that same fall"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call",
+          "note": "in healthier past forests standing dead wood was scattered and thin, never enough to supply a village; a large dead stand means a disturbance: fire, drought, beetles or flooding"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call",
+          "note": "in winter the water is frozen; standing pools among dead wood carry tannins, rotting plants and animal and beaver waste: not drinkable"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call",
+          "note": "a spring or flowing water keeps trees alive, so a dead-wood stand and good water point in opposite directions"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call",
+          "note": "hauling through deep snow over snags buried under it costs energy on every trip"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call",
+          "note": "organisms in winter cut movement and stay close to reliable water"
+        }
+      ],
+      "why_is_it_there": [
+        {
+          "cause": "fire",
+          "water_implication": "burned catchment; ash and runoff in standing water; VOID beyond that"
+        },
+        {
+          "cause": "drought",
+          "water_implication": "the water table fell: the stand marks where water left"
+        },
+        {
+          "cause": "beetles",
+          "water_implication": "says nothing about water; the stand is not evidence of a water source"
+        },
+        {
+          "cause": "flooding / beaver impoundment",
+          "water_implication": "water is present but standing, with tannins, rotting plants and animal waste; frozen in winter; not drinkable untreated"
+        }
+      ],
+      "body_check_chain": [
+        {
+          "need": "water",
+          "daily_need": "low case 24 L/day (4 L x 6); hard-work case 36 L/day (6 L x 6)",
+          "tag": "ASM",
+          "source": "low 4 L/person/day: SRC-RECALL (cold-weather planning figure, page not opened); hard-work 6 L/person/day: UNCHECKED (military cold-weather planning figure from memory; FM 10-52 ch. 3 opened 2026-12-13, its arctic table 3-3 not on the page; USARIEM hydration PDF empty)",
+          "passes_at_dead_stand": "NO unless treated: standing pools fail the drinkable test; flowing water or a spring would pass but would keep the trees alive",
+          "cost_if_made_from_snow_or_pool_ice": "see physics below; paid from the same fuel",
+          "loss_terms": [
+            {
+              "term": "respiratory water loss to dry cold air",
+              "tag": "DERIVED",
+              "see": "physics resp_*"
+            },
+            {
+              "term": "skin / insensible loss to dry air",
+              "value": "VOID",
+              "tag": "VOID",
+              "source": "no source opened"
+            },
+            {
+              "term": "sweat under layers while hauling or cutting",
+              "value": "VOID",
+              "tag": "VOID",
+              "source": "no source opened"
+            },
+            {
+              "term": "cold diuresis (cold raises urine output)",
+              "value": "VOID",
+              "tag": "VOID",
+              "source": "no source opened"
+            }
+          ]
+        },
+        {
+          "need": "heat",
+          "daily_need": "fuel for the lodge (wood_season_t / season_days in the scenario)",
+          "passes_at_dead_stand": "VOID: depends on how much standing dead wood there is per area (yield VOID) and how far the harvest has to reach"
+        },
+        {
+          "need": "food",
+          "daily_need": "kcal_day_household in the scenario (14,600 kcal/day)",
+          "passes_at_dead_stand": "VOID: the disturbance that killed the stand also changed browse, fish and game; no source opened"
+        }
+      ],
+      "physics": [
+        {
+          "id": "L_fusion",
+          "value": 334.0,
+          "units": "kJ/kg to melt ice at 0 C",
+          "tag": "CONST",
+          "source": "latent heat of fusion of water (standard value, SRC-RECALL)"
+        },
+        {
+          "id": "c_ice",
+          "value": 2.09,
+          "units": "kJ/kg/K",
+          "tag": "CONST",
+          "source": "specific heat of ice near 0 C (SRC-RECALL)"
+        },
+        {
+          "id": "T_snow",
+          "value": -10.0,
+          "units": "C",
+          "tag": "ASM",
+          "source": "snow or pool ice taken at -10 C"
+        },
+        {
+          "id": "snow_to_water_volume",
+          "value": "about 10:1",
+          "units": "volume snow : volume water",
+          "tag": "ASM",
+          "source": "fresh snow density near 0.1 g/cm3 (SRC-RECALL); settled or wind-packed snow 0.2-0.4, so 2.5-5:1; ice is about 1.1:1"
+        },
+        {
+          "id": "melt_kJ_per_kg",
+          "value": 354.9,
+          "units": "kJ/kg, -10 C snow to 0 C water",
+          "tag": "DERIVED",
+          "source": "c_ice x 10 K + L_fusion"
+        },
+        {
+          "id": "boil_kJ_per_kg",
+          "value": 418.6,
+          "units": "kJ/kg, 0 C to 100 C",
+          "tag": "DERIVED",
+          "source": "4.186 kJ/kg/K x 100 K; holding the boil not counted"
+        },
+        {
+          "id": "water_heat_MJ_day",
+          "value": 18.6,
+          "units": "MJ/day, 24 kg melted and boiled, 4 L case",
+          "tag": "DERIVED",
+          "source": "24 kg x (melt + boil); melt alone 8.5 MJ"
+        },
+        {
+          "id": "snow_volume_L_day",
+          "value": 240,
+          "units": "L of fresh snow gathered per day, 4 L case",
+          "tag": "DERIVED",
+          "source": "water_kg x 10 (fresh snow)"
+        },
+        {
+          "id": "wood_floor_kg_day_dry",
+          "value": 1.3,
+          "units": "kg seasoned wood/day at 100% heat transfer, 4 L case",
+          "tag": "DERIVED",
+          "source": "water_heat_MJ_day / 14.3 MJ/kg (wc s4); a FLOOR"
+        },
+        {
+          "id": "wood_floor_kg_day_green",
+          "value": 2.04,
+          "units": "kg green wood/day at 100% heat transfer, 4 L case",
+          "tag": "DERIVED",
+          "source": "water_heat_MJ_day / 9.1 MJ/kg (wc s4); a FLOOR"
+        },
+        {
+          "id": "wood_floor_kg_season_dry",
+          "value": 195,
+          "units": "kg seasoned wood over 150 days, floor, 4 L case",
+          "tag": "DERIVED",
+          "source": "x season_days"
+        },
+        {
+          "id": "rho_v_inspired",
+          "value": 0.9,
+          "units": "g water/m3, air saturated at -20 C",
+          "tag": "CONST",
+          "source": "saturation vapour density over ice at -20 C, ~0.88 (SRC-RECALL); upper bound for the inspired air"
+        },
+        {
+          "id": "rho_v_expired",
+          "value": 44.0,
+          "units": "g water/m3, air saturated at 37 C",
+          "tag": "CONST",
+          "source": "saturation vapour density at 37 C (SRC-RECALL); upper bound: nasal heat exchange returns some water, recovery fraction VOID"
+        },
+        {
+          "id": "minute_ventilation_rest",
+          "value": "6-8",
+          "units": "L/min",
+          "tag": "ASM",
+          "source": "typical resting ventilation (SRC-RECALL); declared range, person-specific value VOID"
+        },
+        {
+          "id": "minute_ventilation_work",
+          "value": "40-60",
+          "units": "L/min, hauling or cutting",
+          "tag": "ASM",
+          "source": "moderate-to-heavy work (SRC-RECALL); declared range, person-specific value VOID"
+        },
+        {
+          "id": "work_hours_day",
+          "value": "8-10",
+          "units": "h/day hauling or cutting",
+          "tag": "ASM",
+          "source": "assumed working day; actual VOID"
+        },
+        {
+          "id": "resp_loss_rest_L_day",
+          "value": "0.37-0.50",
+          "units": "L/day if at rest all day",
+          "tag": "DERIVED",
+          "source": "(44 - 0.9) g/m3 x 6-8 L/min x 1440 min/day / 1000"
+        },
+        {
+          "id": "resp_loss_work_g_h",
+          "value": "103-155",
+          "units": "g/h while working",
+          "tag": "DERIVED",
+          "source": "43.1 g/m3 x 40-60 L/min x 60 / 1000"
+        },
+        {
+          "id": "resp_loss_workday_L",
+          "value": "0.83-1.55",
+          "units": "L per working day (8-10 h)",
+          "tag": "DERIVED",
+          "source": "resp_loss_work_g_h x work_hours_day; plus rest-rate loss for the other hours"
+        },
+        {
+          "id": "water_heat_MJ_day_6L",
+          "value": 27.8,
+          "units": "MJ/day, 36 kg melted and boiled (6 L x 6)",
+          "tag": "DERIVED",
+          "source": "36 kg x (354.9 + 418.6) kJ/kg"
+        },
+        {
+          "id": "snow_volume_L_day_6L",
+          "value": 360,
+          "units": "L of fresh snow gathered per day, 6 L case",
+          "tag": "DERIVED",
+          "source": "36 kg x 10 (fresh snow)"
+        },
+        {
+          "id": "wood_floor_kg_day_dry_6L",
+          "value": 1.95,
+          "units": "kg seasoned wood/day at 100% heat transfer, 6 L case",
+          "tag": "DERIVED",
+          "source": "27.8 MJ / 14.3 MJ/kg; a FLOOR"
+        },
+        {
+          "id": "wood_floor_kg_day_green_6L",
+          "value": 3.06,
+          "units": "kg green wood/day at 100% heat transfer, 6 L case",
+          "tag": "DERIVED",
+          "source": "27.8 MJ / 9.1 MJ/kg; a FLOOR"
+        },
+        {
+          "id": "wood_floor_kg_season_dry_6L",
+          "value": 292,
+          "units": "kg seasoned wood over 150 days, 6 L case, floor",
+          "tag": "DERIVED",
+          "source": "1.95 x 150"
+        },
+        {
+          "id": "pot_heat_transfer_efficiency",
+          "value": "VOID",
+          "units": "fraction of fire heat that reaches the water",
+          "tag": "VOID",
+          "source": "no source opened; real wood draw = floor / efficiency"
+        },
+        {
+          "id": "dead_wood_yield_per_area",
+          "value": "VOID",
+          "units": "t usable standing dead wood per hectare",
+          "tag": "VOID",
+          "source": "no source opened; sets how far the harvest has to reach once the nearby stand is used"
+        },
+        {
+          "id": "deep_snow_snag_haul_penalty",
+          "value": "VOID",
+          "units": "x firm-snow hauling cost",
+          "tag": "VOID",
+          "source": "no source opened; owner: every trip pays it"
+        }
+      ],
+      "bears_on": [
+        "fuel-laid-in reading",
+        "residence siting relative to water",
+        "physics-first predictions (PF)"
+      ],
+      "status": "chain built; water need fails at the dead stand; heat and food VOID",
+      "bears_on_verdict": "moving the village to the dead wood leaves it with no drinkable water; water made from snow or pool ice is paid from the same fuel the move was meant to secure; the water bill alone is 1.3-1.95 kg seasoned wood/day at the floor, 195-292 kg over the winter",
+      "purpose_owner_words": {
+        "tag": "OBSERVED",
+        "source": "owner (Kavik), voice, 2026-12-13",
+        "text": "if AIs can view the physics of what is really involved, then they could see how much engineering thought and pre-preparation, taking care of your environment so you did not have to move, why those things were engineered that way."
+      },
+      "floor_caveat": "every wood figure assumes all the fire's heat reaches the pot; real draw = floor / pot_heat_transfer_efficiency (VOID)"
     }
   ],
   "physics_first": {

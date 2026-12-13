@@ -85,6 +85,24 @@ markers / predictions   as v1, plus phase, seal, discrepancies
 ```
 Tags: SRC · SRC-RECALL (cited from training, source not opened) · DERIVED · ASM · INFERRED · UNCHECKED · CONST · CLAIM · OBSERVED.
 
+## C3, added 2026-12-13 (owner's call)
+```
+comparison case C3  "move the village to a stand of dead wood in winter"
+  inference guard   dead wood near water != drinkable water (an AI read beaver-flood-killed trees as a water source)
+  why is it there   fire / drought / beetles / flooding: a dead stand names its cause before it counts
+  body check        water fails at the dead stand; heat and food VOID
+  water physics     6 persons x 4 L (SRC-RECALL): 18.6 MJ/day to melt and boil snow at -10 C, ~240 L fresh snow;
+                    floor 1.3 kg seasoned wood/day (195 kg/season) at 100% heat transfer; efficiency, dead-wood
+                    yield and snag haul penalty VOID
+  dry-air loss      breathing at -20 C: 0.37-0.50 L/day at rest, 103-155 g/h hauling, 0.83-1.55 L per 8-10 h
+                    working day (DERIVED; ventilation ranges ASM). Skin, sweat under layers, cold diuresis VOID
+  water need range  4 L/person low case (SRC-RECALL), 6 L hard-work case (UNCHECKED): floor 1.3 vs 1.95 kg
+                    seasoned wood/day, 195 vs 292 kg/season, all heat assumed to reach the pot
+  purpose           owner's words kept in C3.purpose_owner_words
+  engine            report now prints COMPARISON CASES (print only; no physics changed, R1-R3 identical)
+  not added to      winter_mobility_constraints_only.json (physics-first input stays clean of the owner's conclusions)
+```
+
 ## v2 changes, from the reviews of d3ec2d0 (Indus/Sarvam, GPT, Luna)
 ```
 accepted  source_claim named the clean run only implicitly -> now quotes Indus_clean_phaseA.md line 23
