@@ -1,0 +1,10 @@
+P-KIMI-G3COUNT1 · sealed 2026-12-13 · do not open until reconcile (step 4) closes
+
+prediction: In reconcile (step 4), at least one divergence between the two
+counters' arm-G rows will be a granularity divergence — disagreement about what
+constitutes one cross-family agreement under the strict rule — not a reading
+divergence on a shared row.
+
+falsifier: Reconcile completes with both counter files containing the identical
+arm-G row set, and every logged divergence is a reading difference on a shared
+row.
