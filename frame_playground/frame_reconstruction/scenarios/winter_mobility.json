@@ -1278,6 +1278,150 @@
           "corpus_gap": "worked example of the 'everyone knows, so it is unwritten' gap: practice kept alive by being taught, not written"
         }
       ]
+    },
+    {
+      "id": "C4",
+      "added": "2026-12-13, owner on the call: 'Let's note that as part of an aspect'",
+      "case": "human waste in winter, at a home site and on the move, and on return to a used place",
+      "question": "what must any group living in this climate have engineered for daily body waste, and does 'nomadic' exempt it?",
+      "inference_guard": {
+        "rule": "silence in the record != no system; 'mobility solves it' fails on any return within a predator's scent range",
+        "why": "sanitation is near-absent from the hunter-gatherer literature; AI fills the gap with summer cat-hole advice for one hiker or a 'simple nomad' picture (Claude, same call)",
+        "check": "start from the body's daily output (mass balance), then ask what the engineering looked like, not whether it existed"
+      },
+      "owner_observations": [
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "a biological being has to respire, eat, urinate and defecate every day or two to stay healthy; anchor the reasoning to those components"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "going outside at -30 to relieve yourself is not something done without an engineered process; anyone who has done it has the bodily awareness of that"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "interior containment is a last resort, used only when the weather is too bad and nothing exterior is prepared; it is emptied as soon as you are able"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "you cook around that smell inside, so you do not want it in the house"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "known, practiced controls inside: sawdust when available, lye from the cooking stove, charcoal; still, the waste stays in the containment with you"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "inside the house is not frozen, so nothing in the pot freezes; it keeps its smell"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "warm liquid poured outside and any solids keep their smell until they freeze, so dumping it around camp is not a workable practice"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "waste is a main attractor for predators; without sled dogs there is nothing to clear it"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "on the move: if your waste trails toward where you stopped, you draw predators along that line to your camp"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "the waste still has to be dealt with at thaw; left, it teaches predators the place (polar bears, for Inuit) for the next year"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "if a nomadic group returns to any area within smelling distance of these predators, they learn it by smell, even from miles away; 'nomadic' is not exempt"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "back then it was easier for predators to smell, because there were fewer people around"
+        }
+      ],
+      "claude_physics": [
+        {
+          "tag": "ASM",
+          "source": "Claude (claude-opus-5-5, self-report), same call",
+          "note": "mass balance: an adult puts out about 1.5 L urine/day; a band of 25 makes ~40 L/day plus a few kg of solids, every day all winter"
+        },
+        {
+          "tag": "DERIVED",
+          "source": "Claude (claude-opus-5-5, self-report), same call",
+          "note": "each trip out at -30 costs body heat and risks frostbite on exposed skin, several times a day per person"
+        },
+        {
+          "tag": "DERIVED",
+          "source": "Claude (claude-opus-5-5, self-report), same call",
+          "note": "warm waste steams and carries scent until it freezes; a frozen pile still holds scent at the surface"
+        },
+        {
+          "tag": "SRC-RECALL",
+          "source": "Claude (claude-opus-5-5, self-report), same call",
+          "note": "Churchill, Manitoba: polar bears learned an open dump and returned yearly until it was replaced by a sealed facility (mid-2000s); a used site must be left clean or bears learn it as food"
+        },
+        {
+          "tag": "SRC-RECALL",
+          "source": "Claude (claude-opus-5-5, self-report), same call",
+          "note": "written record (Arctic coast): an inside pot for night and storms, emptied first thing; urine saved for tanning and cleaning; dogs ate much of the solid waste; spring move out of the thawing winter house was partly cleanup. Boreal-forest bands: volume thin"
+        },
+        {
+          "tag": "SRC-RECALL",
+          "source": "Claude (claude-opus-5-5, self-report), same call",
+          "note": "sphagnum moss, absorbent and acidic, used as diaper packing in Cree and Anishinaabe cradleboards: documented know-how the literature does not carry through to adults and villages"
+        }
+      ],
+      "body_check_chain": [
+        {
+          "need": "urine and solid waste, daily",
+          "passes": "only with a system: inside buffer (last resort, emptied at once) + set exterior site at distance, downwind of house, cooking and travel line, covered (snow, ash, lye) + thaw cleanup before return",
+          "tag": "DERIVED"
+        }
+      ],
+      "bears_on": [
+        "any reading that a winter group, settled or 'nomadic', ran without engineered waste handling"
+      ],
+      "status": "FILED",
+      "bears_on_verdict": "a group that returns to places within predator scent range cannot skip waste engineering; the open question is what the engineering looked like, not whether it existed",
+      "open": [
+        {
+          "id": "Q1",
+          "text": "what the thaw cleanup was in detail (burned, buried, moved, where)",
+          "value": "VOID"
+        },
+        {
+          "id": "Q2",
+          "text": "scent range of wolves, bears and foxes for frozen vs warm human waste, by wind and temperature",
+          "value": "VOID"
+        },
+        {
+          "id": "Q3",
+          "text": "how far from the house and travel line the exterior site sat, by group",
+          "value": "VOID"
+        },
+        {
+          "id": "Q4",
+          "text": "boreal-forest (not Arctic coast) records of waste handling",
+          "value": "VOID"
+        }
+      ],
+      "markers": [
+        "mass balance before story",
+        "return within scent range voids the mobility exemption",
+        "record silence is a gap, not a zero"
+      ]
     }
   ],
   "physics_first": {
