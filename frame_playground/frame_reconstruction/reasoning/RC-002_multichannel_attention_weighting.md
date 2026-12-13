@@ -12,7 +12,7 @@ RETURN  (read first)
 
 ```
 id          RC-002
-version     0.1 (2026-12-13)
+version     0.2 (2026-12-13; ice section 2.7 and guard G8 added from the same call)
 status      proposed in a PR; not merged
 authorship  co-authored: owner (Kavik) states the method and the field observations;
             Claude (Duet thread session) encodes it; the translation lines are Claude's
@@ -100,6 +100,7 @@ owner       ice slide: "that becomes kind of a lack. And that is something to de
 TRANS       a channel that goes quiet against its baseline is a deviation, often the largest one
             a model trained to react to signals that appear will read the dropout as "nothing"
 rule        store the expected signal, not only the received one; score the gap
+response    see 2.7: on the dropout the owner's response is to take inputs away, not add one
 ```
 
 ### 2.4 Coupled risks stack on one axis
@@ -144,6 +145,56 @@ TRANS       output = A(t): what, when, which resources; a push cue raises alertn
             fire one fixed action
 ```
 
+### 2.7 Ice (owner, voice call 2026-12-13, 19:21-19:23 UTC)
+
+```
+I1  DROPOUT RESPONSE
+owner       "if you hear that tire where there's there's no uh, there's no sound"
+            "get off of the gas keep your steering wheel straight do not apply brakes"
+            context: "these kind of patches end up happening sometimes when all of the
+            variables have been accounted for or looked at"
+TRANS       the absence of the tire signal is the channel reading (2.3); the response
+            removes every input: no drive torque, no steering demand, no brake torque
+UNCHECKED   friction-circle reading (Claude): on a near-zero grip patch any longitudinal
+            or lateral demand can exceed the grip there is; removing all demand lets the
+            tires roll back toward grip on their own; mu values VOID
+
+I2  NO TRAFFIC, SO FORECAST FROM CONDITIONS
+owner       "a lot of times there is no way to see spray up on a car because I'm in rural
+            areas where there are no cars. How would you see spray on something that doesn't
+            exist? So you have to reason through all of these things look at the temperature
+            look at the bridges look at the gradients everything like that"
+TRANS       a channel that needs other vehicles (spray) is empty on a rural road;
+            the weight moves to channels that read conditions: temperature, bridges, grades
+            (empty because nothing is there != dropout against a baseline; 2.3 covers only
+            the second)
+UNCHECKED   bridges: deck open to air above and below, so it can ice before the road
+            surface on fill (Claude, not sourced here); thresholds VOID
+
+I3  ICE IS THE BASELINE FOR THE SEASON
+owner       "thinking that you would have no ice on the road at any time up in these
+            conditions means that nothing would be done at all travel would be stopping"
+            "deal with the ice because it's not like your ice is going to disappear not until
+            late spring"
+TRANS       in these conditions ice is the season's road surface, not an exception;
+            the baselines in 2.2 are set on ice; "avoid ice" is not an available action
+
+I4  WHICH ICE
+owner       "if they're like chunk ice are they are they sprayed ice are they is it black ice
+            with snow on top that's the most dangerous um, what is what is it that we're
+            looking at"
+            chunk ice: "any one of those chunks can throw you off uh, where you should be in
+            the lane and it could have other ice underneath it but you just you know you slow
+            down you just be as careful as you can on that chunk ice"
+TRANS       ice is classified by type, each with its own grip and failure; the question is
+            "which ice", not "is there ice"
+            chunk      = repeated lateral kicks + unknown layer beneath
+            sprayed    = owner type named; behaviour VOID (not described on the call)
+            black ice under snow = most dangerous (owner)
+UNCHECKED   black ice under snow (Claude): the snow hides the ice from sight and changes the
+            tire sound, so the visual and acoustic channels can read "snow" over the ice
+```
+
 ## 3 · Trigger
 
 ```
@@ -179,6 +230,9 @@ G7  UNWRITTEN != UNKNOWN  practitioners rarely write this down because everyone 
                           knows it; absence from the corpus is not absence of the knowledge.
                           Ask the practitioner, channel by channel (the owner: "you're going to
                           have to ask me because this stuff is just things I know").
+G8  THE SEASON'S HAZARD IS THE BASELINE   where a hazard is the surface for the season (ice
+                          until late spring, 2.7 I3), set baselines on it and ask which kind;
+                          a reader that treats it as an exception to avoid has no action left.
 ```
 
 ## 6 · Worked cases
@@ -230,7 +284,7 @@ gap                                scenarios/winter_mobility.json, marker M-unsa
   "S4_axes": [{"axis": "VOID", "contributors": ["VOID"], "margin_left": "VOID"}],
   "S5_coming": {"segment_or_change": "VOID", "reweighted_channels": ["VOID"]},
   "S6_attention": {"channels": ["VOID"], "intensity": "VOID", "duration": "VOID", "action": "VOID"},
-  "guards_checked": {"G1": "VOID", "G2": "VOID", "G3": "VOID", "G4": "VOID", "G5": "VOID", "G6": "VOID", "G7": "VOID"},
+  "guards_checked": {"G1": "VOID", "G2": "VOID", "G3": "VOID", "G4": "VOID", "G5": "VOID", "G6": "VOID", "G7": "VOID", "G8": "VOID"},
   "tags": "every value carries OBSERVED / OWNER-SUM / TRANS / UNCHECKED / VOID"
 }
 ```
@@ -241,7 +295,7 @@ gap                                scenarios/winter_mobility.json, marker M-unsa
 {
   "id": "RC-002",
   "name": "multi-channel attention weighting (not if-then rules)",
-  "version": "0.1",
+  "version": "0.2",
   "date": "2026-12-13",
   "origin": "owner (Kavik), voice call 2026-12-13, while driving; encoded by Claude, co-authored",
   "trigger": [
@@ -264,7 +318,14 @@ gap                                scenarios/winter_mobility.json, marker M-unsa
     "G4": "baseline travels with conditions",
     "G5": "no action is not no state",
     "G6": "unformatted channels still count; record raw",
-    "G7": "unwritten is not unknown; ask channel by channel"
+    "G7": "unwritten is not unknown; ask channel by channel",
+    "G8": "where a hazard is the season's surface, it is the baseline; ask which kind"
+  },
+  "ice": {
+    "I1": "tire signal drops out -> off the gas, wheel straight, no brakes (owner, OBSERVED)",
+    "I2": "rural, no traffic: no spray to watch; forecast from temperature, bridges, grades (owner, OBSERVED)",
+    "I3": "ice is the road surface until late spring; it is the baseline, not the exception (owner, OBSERVED)",
+    "I4": "which ice: chunk, sprayed, black ice under snow (most dangerous) (owner, OBSERVED); sprayed behaviour VOID"
   },
   "numbers": "all VOID (baselines, weights, thresholds)",
   "links": ["RC-001", "scenarios/winter_mobility.json#M-unsaid"],
@@ -275,6 +336,6 @@ gap                                scenarios/winter_mobility.json, marker M-unsa
 ## 10 · Sources
 
 ```
-owner, voice call 2026-12-13, 19:08-19:19 UTC (verbatim lines above; project message record)
-no outside source opened for this card; physics readings in 2.1 are UNCHECKED
+owner, voice call 2026-12-13, 19:08-19:24 UTC (verbatim lines above; project message record)
+no outside source opened for this card; physics readings in 2.1 and 2.7 are UNCHECKED
 ```
