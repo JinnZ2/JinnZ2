@@ -3,7 +3,7 @@
 For scorers and models coding "moves" in ethnographic and historical records of seasonal movement.
 A reading key, not one rule for every people.
 
-provenance: OBSERVED (owner, voice, 2026-12-12 20:44-21:09 CST; section 11 21:21-22:14 CST); written up by Claude (claude-opus-5-5, self-report) · co-authored, CC0
+provenance: OBSERVED (owner, voice, 2026-12-12 20:44-21:09 CST; section 11 21:21-22:14 CST; section 12 22:24-22:29 CST); written up by Claude (claude-opus-5-5, self-report) · co-authored, CC0
 Lines marked [Claude] are Claude's wording or links, not hers.
 
 ## 1 · home
@@ -124,6 +124,23 @@ cannot show them -> the reading fails the test
 
 Closing (her words): "these are things that are thought of. prepared, uh, engineered in, and become engineered part of living. And so, to us, it's like, well, of course you wouldn't do that. But I can understand why anybody exterior might have questions." This section sets the physics out so a reader from outside can reason it through.
 
+## 12 · the conditions select, not competition
+provenance: OBSERVED (owner, voice, 2026-12-12 22:24-22:29 CST); science column [Claude], every item unchecked against a source · co-authored, CC0
+Links: section 11 (the cost of a move) gives the physical tests; this section names what does the selecting.
+
+Why it is here (her words): "I think that that might need to be added so that AI might be able to understand"
+
+| point | her words | science [Claude] (unchecked against a source) |
+|---|---|---|
+| conditions make the world | "people can choose whatever they want in these kind of conditions, and you can choose to live or you could choose to have your entire village die. And, uh, choices don't much matter in these kind of conditions. When the conditions make your world." | where margins are thin, practices that do not fit the physics do not last long enough to be remembered; what survives in the record is what the conditions kept (see section 11) |
+| selection by the environment, not competition | "the reality is is you don't compete with others, y the only thing that you are doing is selecting for the environment." | stress-gradient hypothesis (Bertness and Callaway 1994): facilitation increases and competition gives way under harsh physical stress; competition dominates where conditions are mild enough that the limit is other organisms, not the cold |
+| helping the stranger | "it doesn't matter if there's a s a stranger that is out on the road and it's freezing out and their car doesn't start. You somehow find a way to help them. I mean, that's just what life is like up in this region." | Kropotkin, "Mutual Aid" (1902), drawn from Siberian fieldwork, set against the Malthusian setting (crowded, mild) behind Darwin's emphasis on competition |
+| comparable regions | "Siberia would be a great place that would have a lot of similar aspects. And probably be more similar, um, than someplace nice someplace really nice that doesn't have, uh serious swings like this that might end up l being life or death" | Siberia: deep continental cold, early freeze-up, long snow cover, wide seasonal swings; a comparison case by climate, not by people |
+| self-selection of settlers | "the people that came up to this region anyway, and that wanted to leave in this kind of region without going back somewhere else when the conditions were harsh ... Swedes, uh, Finnish, uh, you know, people that were generally used to the harder conditions are the ones that ended up there because that it was a similar environment, it was kind of a self-selection back then." | Steckel (1983): 19th-century US migration ran mostly east to west along the same latitude, as farming skills, crops and cold-season knowledge carried over; Finnish and Swedish settlement on the Minnesota Iron Range and in Michigan's Copper Country |
+
+Use: a reading that explains winter practice by competition between groups, or by preference alone, is first checked against the conditions doing the selecting (this section) and the physical cost of a move (section 11).
+
 ## use in WO-WINTERPROBE1
 - Node 1 ("where people lived, and how often they moved"): code each reported move with the fields in section 3 before scoring it as a relocation.
 - Node 1 and node 5 (fuel): a reported winter move is scored against section 11 before it is read as wandering or resource-driven relocation.
+- Any node that explains winter practice by competition or preference: check it against section 12 (the conditions select) first.
