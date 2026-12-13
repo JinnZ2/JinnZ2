@@ -12,7 +12,7 @@ RETURN  (read first)
 
 ```
 id          RC-001
-version     0.5 (2026-12-13; door-side culture cost (2.0), G7; fire discipline removed as common to both designs, G8)
+version     0.6 (2026-12-13; carbon monoxide differential added (G-f), as a G8 differential)
 status      local draft, not posted
 authorship  co-authored: owner (Kavik) states the rule and the field observations;
             Claude (Duet thread session) encodes it and adds the physics links
@@ -94,6 +94,11 @@ G-c elders, injured         ground access                       assistance, or a
 G-d fire exit               the door                            if the roof is burning: out through the   VOID          VOID     OBSERVED (owner, O7)
                                                                 walls, taking the house apart (axe)
 G-e summer through-draft    door + hatch                        VOID                                      VOID          VOID     DERIVED
+G-f CO margin, badly        leaky envelope (door, unsealed      tight envelope: a negligent fire builds   CO: VOID      VOID     OBSERVED (owner, O12)
+    tended fire             gaps) dilutes CO                    CO faster; differential only (G8): both
+                                                                designs carry CO risk; the door's gain
+                                                                is paid as heat loss, already counted
+                                                                in F6 / D4 (do not count twice)
 ```
 
 O7 (owner, OBSERVED, voice call 2026-12-13): with a lot of flammable material on the house, getting out in a fire means going out through the walls, and that means taking the house apart. Costly and unpleasant, and you do have to do it, but you do not die in a house with the opening above; you have to take it apart.
@@ -103,6 +108,22 @@ O8 (owner, OBSERVED, voice call 2026-12-13): loads are not a problem. Pulley sys
 O9 (owner, OBSERVED, voice call 2026-12-13): fire safety is "like gun safety for anybody that grows up with firearms... comes in from training from birth... literally part of the culture." Fires are rare; when one happens, "you literally have to take your axe and cut through your own wall." (The axe line stays with G-d.)
 
 O11 (owner, OBSERVED, voice call 2026-12-13, correction to v0.4): "a regular door they had they had to learn fire safety too, or they would be burning down more ... It's not a cost that only had the cultures at the rooftop with the rooftop openings." Fire safety training is common to both designs; it cancels and goes on neither side (G8).
+
+O12 (owner, OBSERVED, voice call 2026-12-13): with the opening at the top, a fire that is not set or tended correctly can build up carbon monoxide and get people killed more easily. Carbon monoxide builds up in door houses as well, but they had more ventilation through the door and openings not sealed as strongly as the walls, so less propensity for carbon monoxide poisoning; the cost of that is the extra ventilation.
+
+CO differential (DERIVED / SRC / VOID):
+
+```
+physics (DERIVED)   steady-state indoor concentration C = C_out + G / Q
+                    (G = CO generation rate, Q = air exchange); same fire, lower Q -> higher C
+                    Q_hatch 0.0183 | 0.026 m3/s vs Q_door_hatch 0.315 | 0.445 m3/s
+                    (winter_mild | winter_cold, from the scenario) -> ~17x less dilution with
+                    the hatch alone; G for a smouldering vs well-burning fire: VOID
+particulates (SRC)  reconstructed house, 2-3 h mean PM2.5 10,000-45,000 ug/m3 (wood),
+                    13,000-60,000 (dung) (Shillito et al. 2022) -- particulates, not CO
+CO values           VOID (no measured CO for a roof-entry house opened)
+site test           scenario marker M11
+```
 
 Rope network (SRC / DERIVED / VOID):
 
@@ -195,6 +216,9 @@ G8  CANCELS OUT   a cost both designs pay goes on neither side. Before assigning
                   a roof-entry cost; door cultures need it too or they burn down more (O11).
                   Same family as the G1 misses: PH2/PH8 (door gains uncounted) and v0.2
                   (load cost already engineered away by rope networks, O8).
+                  Partial cancel (v0.6): carbon monoxide risk is on both sides; only the
+                  margin goes on the roof side (G-f), and the door's matching cost is the
+                  heat loss already in F6, not a new line.
 ```
 
 ## 6 · Worked case · roof entry vs ground door
@@ -313,7 +337,7 @@ open (VOID)                               does the two-design package (O5) show 
 {
   "id": "RC-001",
   "name": "function before recency",
-  "version": "0.5",
+  "version": "0.6",
   "date": "2026-12-13",
   "origin": "owner (Kavik), voice call 2026-12-13; encoded by Claude, co-authored",
   "trigger": [
@@ -337,7 +361,7 @@ open (VOID)                               does the two-design package (O5) show 
     "G8": "a cost both designs pay cancels and goes on neither side; check the other design before assigning"
   },
   "centre": "replacement-cost ledger (section 2): functions F1-F6 bought back by the ground door; G-a to G-e paid by the roof hatch, incl. fire exit through the walls (O7); loads solved by rope network (O8); door-side culture cost (O10); fire-safety training cancels (O11, G8)",
-  "worked_case": "scenarios/catalhoyuk_roof_entry.json (FR-002), markers M8, M9, M10",
+  "worked_case": "scenarios/catalhoyuk_roof_entry.json (FR-002), markers M8, M9, M10, M11",
   "tags": ["OBSERVED", "DERIVED", "SRC", "ASM", "VOID"]
 }
 ```

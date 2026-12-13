@@ -891,6 +891,34 @@
       ],
       "source": "OBSERVED (owner, 2026-12-13 call) for the cost; test DERIVED",
       "result": "VOID"
+    },
+    {
+      "id": "M11",
+      "added": "post-seal, 2026-12-13, from the owner's carbon monoxide point (OBSERVED O12 in RC-001)",
+      "marker": "smoke-inhalation signs in skeletons by entrance type",
+      "expected": {
+        "tight envelope raises exposure (O12)": "more carbon or soot deposits on ribs, or other smoke-inhalation signs, in packed roof-entry houses than in the late door houses (B.61, B.62)",
+        "no envelope effect": "no difference in such signs by entrance type"
+      },
+      "test_method": "skeletal reports: carbon deposits on visceral rib surfaces, respiratory pathology; compare packed roof-entry houses against late door houses B.61/B.62; check in-life vs burial-soil origin",
+      "evidence": [
+        {
+          "tag": "SRC",
+          "finding": "indoor PM2.5 in a reconstructed house: 2-3 h means 10,000-45,000 ug/m3 (wood), 13,000-60,000 (dung); particulates, not CO",
+          "source": "Shillito et al. 2022, Environ Geochem Health 44:1033-1048 (opened 2026-12-13)"
+        },
+        {
+          "tag": "UNCHECKED",
+          "finding": "carbon deposits on ribs reported, in-life origin debated (see PH5); source not recorded in this file, per-house comparison not made"
+        },
+        {
+          "tag": "VOID",
+          "finding": "CO concentrations for a roof-entry house"
+        }
+      ],
+      "physics": "C = C_out + G/Q; hatch-only Q is ~17x lower than door+hatch (Q_hatch vs Q_door_hatch); G VOID",
+      "source": "OBSERVED (owner, 2026-12-13 call) for the risk differential; test DERIVED",
+      "result": "VOID"
     }
   ],
   "predictions": [
@@ -1422,6 +1450,12 @@
       "was": "fire-safety training booked as a roof-entry cost",
       "now": "removed: common to both designs, cancels (owner O11); guard G8 added",
       "source": "owner, 2026-12-13 call (OBSERVED)"
+    },
+    {
+      "id": "RC-001 v0.6 and marker M11",
+      "was": "no carbon monoxide line",
+      "now": "CO margin on the roof side as a G8 differential (owner O12); door's matching cost is the heat loss already counted; M11 skeletal smoke-inhalation test added, unscored",
+      "source": "owner, 2026-12-13 call (OBSERVED); Shillito et al. 2022 (SRC)"
     }
   ],
   "readings": {
@@ -1685,7 +1719,7 @@
       "id": "RC-001",
       "name": "function before recency",
       "path": "../reasoning/RC-001_function_before_recency.md",
-      "applies_to": "why the roof entrance looks abnormal against today's ground-door norm; centre = replacement-cost ledger (section 2); worked case section 6; markers M8, M9, M10"
+      "applies_to": "why the roof entrance looks abnormal against today's ground-door norm; centre = replacement-cost ledger (section 2); worked case section 6; markers M8, M9, M10, M11"
     }
   ]
 }

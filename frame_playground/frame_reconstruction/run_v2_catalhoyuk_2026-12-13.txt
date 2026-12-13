@@ -201,7 +201,7 @@ CARRY-OVER PREDICTIONS  (era blind spot -> other domains)
 SCORE     predictions 15 · tested 7 · scored 4 · held 2 · failed 2 · untested 8 · Brier 0.263
           post-hoc excluded ['PH1', 'PH4', 'PH7', 'C3'] · tested but not scorable []
           failed, 'why this domain' still VOID: ['PH2', 'PH8']
-VOID      125 declared fields open in the scenario file (kept, not dropped)
+VOID      127 declared fields open in the scenario file (kept, not dropped)
           writer_frame.paid_by
           writer_frame.observable_from_writer_position[5].seen_by_writer
           physics.quantities[8].source
@@ -242,4 +242,4 @@ VOID      125 declared fields open in the scenario file (kept, not dropped)
           markers[6].result
           markers[7].result
           markers[8].energy_terms.baby gate
-          ... 85 more
+          ... 87 more
