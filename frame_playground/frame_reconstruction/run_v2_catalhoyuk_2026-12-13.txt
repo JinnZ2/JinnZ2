@@ -74,6 +74,7 @@ PHYSICS                       winter_mild      winter_cold  units / tag
   body_kg                                    65               65  kg [ASM]
   eff_muscle                               0.25             0.25  - [ASM]
   kcal_climb                               2.49             2.49  kcal per loaded climb [DERIVED]
+  kcal_per_m_loaded                       0.891            0.891  kcal per metre of loaded ascent [DERIVED]
   mound_rise_m                               17               17  m [SRC-RECALL]
   seq_years                               1,150            1,150  years [SRC-RECALL]
   rise_cm_yr                               1.48             1.48  cm/yr (mean, no plain aggradation) [DERIVED]
@@ -201,7 +202,7 @@ CARRY-OVER PREDICTIONS  (era blind spot -> other domains)
 SCORE     predictions 15 · tested 7 · scored 4 · held 2 · failed 2 · untested 8 · Brier 0.263
           post-hoc excluded ['PH1', 'PH4', 'PH7', 'C3'] · tested but not scorable []
           failed, 'why this domain' still VOID: ['PH2', 'PH8']
-VOID      127 declared fields open in the scenario file (kept, not dropped)
+VOID      138 declared fields open in the scenario file (kept, not dropped)
           writer_frame.paid_by
           writer_frame.observable_from_writer_position[5].seen_by_writer
           physics.quantities[8].source
@@ -224,22 +225,22 @@ VOID      127 declared fields open in the scenario file (kept, not dropped)
           physics.quantities[51].source
           physics.quantities[52].source
           physics.quantities[54].source
-          physics.quantities[57].source
-          physics.quantities[59].tag
-          physics.quantities[59].value
-          physics.quantities[60].source
+          physics.quantities[55].source
+          physics.quantities[58].source
+          physics.quantities[60].tag
+          physics.quantities[60].value
           physics.quantities[61].source
-          physics.quantities[66].tag
-          physics.quantities[66].value
+          physics.quantities[62].source
           physics.quantities[67].tag
           physics.quantities[67].value
           physics.quantities[68].tag
           physics.quantities[68].value
-          physics.quantities[71].source
+          physics.quantities[69].tag
+          physics.quantities[69].value
+          physics.quantities[72].source
           physics.residuals[9].account_expr
           physics.residuals[9].physics_expr
           markers[3].result
           markers[6].result
           markers[7].result
-          markers[8].energy_terms.baby gate
-          ... 87 more
+          ... 98 more
