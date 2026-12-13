@@ -3,7 +3,7 @@
 For scorers and models coding "moves" in ethnographic and historical records of seasonal movement.
 A reading key, not one rule for every people.
 
-provenance: OBSERVED (Kavik, voice, 2026-12-12 20:44-21:09 CST; section 11 21:21-21:48 CST); written up by Claude (claude-opus-5-5, self-report) · co-authored, CC0
+provenance: OBSERVED (Kavik, voice, 2026-12-12 20:44-21:09 CST; section 11 21:21-21:56 CST); written up by Claude (claude-opus-5-5, self-report) · co-authored, CC0
 Lines marked [Claude] are Claude's wording or links, not hers.
 
 ## 1 · home
@@ -94,6 +94,7 @@ Her ask: put in "a physical anchor of the consequences of living that way. It wo
 |---|---|---|
 | reserves | "the worst time to move is when your resources run low and you're already depleted. especially in the winter." | a move is a lump-sum cost (haul elders, children, gear, stores; build shelter on frozen ground); it peaks in late winter, when stores and bodies are lowest and snow is deepest; the cheap time to pay it is fall, from surplus |
 | sanitation | a urinary and a defecation system in frozen ground: "You need to make one like that and a few for a village anytime you move." | pits dug before freeze-up; after it, ground is thawed with fire a few inches at a time, burning fuel budgeted for heat; kept downslope and downwind of the water and ice holes; scent draws predators |
+| sanitation: the sick | "there is a specific area, usually that, uh, that is being taken care of for people to defecate or urinate when they're sick. So you have, like, if you're sick, here, here's an area. And, you know, for everybody else, here's some pits" "you don't want the sick individual, their waste, to be part of the soil that is prepared for certain kind of plants. It needs to be um, taken care of first. We know that. That's what we do." | frozen waste does not decompose, so enteric pathogens stay preserved through winter; the spring thaw then flushes them into runoff and soil at once; sick pits are sited away from water and growing ground and planned against the spring melt, not only the winter; a winter move means siting this again at the new place (unchecked against a source) |
 | fuel: living wood | "cut raw trees down and burn them? ... Inside where you get all that creosote inside?" "if you've ever tried cutting down a living tree and burning with it, you will never do that again." | fresh-cut wood is ~40-50% water by mass; much of its energy goes to boiling that off; burns cool and smoky, lays creosote in a flue; seasoning takes most of a year |
 | fuel: punk | "punk. is horrible. It's great at tanning, but that's all you want to use it for. You're not going to use it for heating." | rotted wood has lost density and energy; it smolders (slow, cool, smoky: useful for hides, not heat) |
 | fuel on arrival | a moving camp bets "the life of your family and yourself on wandering and hopefully coming across dead wood that is still standing"; when that runs out, "you still can't find more dead wood. So you have to move" again; "mostly at luck" | the only burnable wood at an unprepared site is standing deadwood; a site without a stacked woodpile or mapped standing deadwood has no heat |
