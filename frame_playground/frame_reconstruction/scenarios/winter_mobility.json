@@ -1384,6 +1384,11 @@
           "tag": "OBSERVED",
           "source": "owner, 2026-12-13 call (voice, 16:50-16:58 EST)",
           "note": "the cleanup fire is not wasted burning: it also heats water for washing clothes and whatever else needs fire"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:59 EST)",
+          "note": "how far scent carries depends on wind, the ground and the terrain, the topology for sure; keep the waste site very far out, as far as you can safely"
         }
       ],
       "claude_physics": [
@@ -1444,12 +1449,12 @@
         {
           "id": "Q2",
           "text": "scent range of wolves, bears and foxes for frozen vs warm human waste, by wind and temperature",
-          "value": "VOID"
+          "value": "PARTIAL 2026-12-13 owner: variables are wind, ground and terrain/topology; numeric ranges VOID"
         },
         {
           "id": "Q3",
           "text": "how far from the house and travel line the exterior site sat, by group",
-          "value": "VOID"
+          "value": "PARTIAL 2026-12-13 owner: rule = as far out as can be reached safely (trade-off: scent distance vs the trip's own exposure); distances by group VOID"
         },
         {
           "id": "Q4",
