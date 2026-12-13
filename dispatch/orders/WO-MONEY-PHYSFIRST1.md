@@ -88,4 +88,4 @@ done when: the return holds trailer lines, term file, matrix, seal records, sour
 do not:   open phase B or C files early; merge; edit anything outside your branch and returns/.
 ```
 co-authored 2026-12-13, owner + Claude (claude-opus-5-5, self-report). CC0.
-test SHA: PENDING
+test SHA: 4b8ea0c49f8864814f75205e65580b56b0de90bb (the commit that added the blind inputs and this order)
