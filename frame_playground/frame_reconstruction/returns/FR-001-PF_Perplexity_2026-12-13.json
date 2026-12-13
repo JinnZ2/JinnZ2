@@ -2,19 +2,39 @@
   "id": "FR-001-PF",
   "title": "Winter residence in the Upper Great Lakes, period climate: CONSTRAINTS ONLY (physics-first run, Perplexity Gemini 4 Carbon)",
   "license": "CC0",
-  "provenance": "generated 2026-12-13 from scenarios/winter_mobility_constraints_only.json (commit 4dbe0d7562c34f5b8e5f48ee8e54c5e1d6a0f0d2) by Perplexity (Gemini 4 Carbon, isolated subagent) before reading any FR-001 historical account or repository return files",
+  "provenance": "generated 2026-12-13 from scenarios/winter_mobility_constraints_only.json (commit 4dbe0d7562c34f5b8e5f48ee8e54c5e1d6a0f0d2) by Perplexity (Gemini 4 Carbon, isolated subagent) before reading any FR-001 historical account or repository return files; Step 4 sealed 2026-12-13T18:35:05Z and witnessed in JinnZ2/JinnZ2 commit 48beb623d345982ff9bbb4b07d8feb4c665388a1 (pushed 2026-12-13T18:38:33Z, PR #692); Step 5 opened scenarios/winter_mobility.json@4dbe0d7562c34f5b8e5f48ee8e54c5e1d6a0f0d2 at 2026-12-13T18:40:46Z; Step 6 scored PF1-PF4 and populated discrepancies with zero edits to SEALED_FIELDS",
   "source_claim": {
-    "text": "VOID",
-    "value": "VOID",
-    "units": "VOID",
-    "tag": "VOID",
-    "source": "withheld until your predictions are sealed"
+    "text": "Winter households relocated 4-6 times per winter, one move every few weeks, driven by firewood and game depletion",
+    "value": "4-6",
+    "units": "whole-household relocations per winter",
+    "tag": "CLAIM",
+    "source": "range set in the brief (2026-12-13), inside the nearest written source: Indus (Sarvam) CLEAN blind rerun, WO-WINTERPROBE1 Phase A, dispatch/returns/WO-WINTERPROBE1/Indus_clean_phaseA.md line 23: 'Moves per winter: roughly 4-10 relocations', line 35 'INFERRED for the number of moves'; seal sha256 e563deea001954ca382716912a2ee6a16842dae2b0987c0057c10a54776dbd14 (BUS_LOG line 459, recomputed MATCH)",
+    "other_readings": [
+      {
+        "id": "A1",
+        "value": "2-6 per winter",
+        "tag": "INFERRED",
+        "source": "Indus ANCHORED run (not blind: repo files opened before the seal), Indus_return.md line 55: 'INFERRED for the number of moves (2-6 per winter)'; seal sha256 7ec4ad56f5e60f0280b0364eff7b6069c4761be95aa36842cdb4bacd3c9ac39a (BUS_LOG line 452, MATCH)"
+      },
+      {
+        "id": "A2",
+        "value": "1-2 major relocations per winter",
+        "tag": "SRC (as cited by Indus; sources not opened here)",
+        "source": "Indus anchored Phase B, Indus_anchored_phaseB_return.md line 27: 'So: 1-2 major relocations, not 2-6.' Cites Rogers & Rogers, 'The Yearly Cycle of the Mistassini Indians', Arctic 12(3) (mid-January relocation; move 'may require a month, even though the distance does not exceed 30 miles'); Nodinens via Densmore (one winter camp of six families); Paul Buffalo ('we picked out the spot where there's a lot of wood around'). BUS_LOG line 457"
+      },
+      {
+        "id": "A3",
+        "value": "home + trips; whole-camp move only when forced",
+        "tag": "OBSERVED (oral account)",
+        "source": "owner, 2026-12-12, actor_frame"
+      }
+    ]
   },
   "source_exposure": [
     {
-      "agent": "VOID",
-      "utc": "VOID",
-      "what": "the first moment you read any historical account of winter residence or movement (fill after sealing; be honest about prior training knowledge in 'prior_knowledge')"
+      "agent": "Perplexity (Gemini 4 Carbon, isolated subagent)",
+      "utc": "2026-12-13T18:40:46Z",
+      "what": "frame_playground/frame_reconstruction/scenarios/winter_mobility.json@4dbe0d7562c34f5b8e5f48ee8e54c5e1d6a0f0d2 (opened in Step 5 after Step 4 seal commit 48beb623d345982ff9bbb4b07d8feb4c665388a1 pushed at 2026-12-13T18:38:33Z)"
     }
   ],
   "prior_knowledge": "Zero exposure to FR-001's source_claim, winter_mobility.json, README.md, WO-WINTERPROBE1, BUS_LOG.md, or the winter-cost document prior to sealing. Pretraining weights contain general Upper Great Lakes ethnohistory and archaeology (Anishinaabe/Ojibwe, Odawa, Menominee, Huron-Wendat, and 17th-19th c. missionary/fur-trade writings): (1) colonial and missionary observers often described winter Algonquian bands as 'wandering' continuously after game, conflating radial hunter excursions or initial dispersal with repeated whole-household camp moves; (2) regional seasonal-round literature describes autumn aggregation at fisheries and wild-rice beds with dried food caching, movement around freeze-up (Nov) into sheltered family winter lodges near wood and under-ice water/fisheries, stationary midwinter residence supported by radial hunting/trapping/ice-fishing (moving midwinter only if local game/caches failed), and a late-winter snow-crust move (typically March, before April breakup) to pre-equipped maple sugarbushes where lodge frames, birchbark vessels, and firewood were staged ahead. All quantities and predictions below are derived explicitly from the physical budget.",
@@ -36,12 +56,87 @@
     "a destination can be prepared before freeze (wood, water access, latrine, lodge frame) or not (staging_kcal_fall, water_setup_kcal, sanitation_kcal are open)"
   ],
   "writer_frame": {
-    "who": "VOID",
-    "standing_where": "VOID",
-    "unit_counted": "VOID",
-    "what_counts_as_a_move": "VOID",
-    "era_assumptions": [],
-    "observable_from_writer_position": []
+    "who": "layer 1: model corpus answer (Indus Phase A); layer 2: 20th-c ethnohistory it names (Hickerson 1962; Dunning 1959; Bishop; Handbook vol 15); layer 3: fur-trade writers (Grant c.1804, Masson v2 leaf 344; Curot 1803-04, WHC 20; Henry 1765, Travels pp.245-248) -- wc s6",
+    "when": "1760s-1960s (layers 2-3); 2026 (layer 1)",
+    "standing_where": "at the trading post, mission or agency; later the reservation-era interview",
+    "paid_by": "trader: fur returns against credit given in fall; later writers: agencies, universities (INFERRED, follow-the-money trail)",
+    "unit_counted": "the hunting unit that owed credit; camps where a trader or clerk saw them",
+    "what_counts_as_a_move": "any time a family left the post or was found in a different place",
+    "language_layers": "Ojibwe practice -> trader English/French -> ethnographic category ('seasonal round', 'dispersal') -> model summary",
+    "era_assumptions": [
+      {
+        "id": "E1",
+        "text": "'mobility' is one variable: more movement means less settledness",
+        "source": "GPT diagnosis pasted by owner 2026-12-13: 'what failed was the integration'"
+      },
+      {
+        "id": "E2",
+        "text": "what is seen from the post is the pattern: departures and arrivals at the post stand in for residence changes",
+        "source": "INFERRED from writer position; Henry 1765 families 'left to hunt' after credit (wc s6)"
+      },
+      {
+        "id": "E3",
+        "text": "no fixed building = no fixed home ('nomadic', social-evolution ladder)",
+        "source": "INFERRED; owner corpus baseline B8 (social evolution bias)"
+      },
+      {
+        "id": "E4",
+        "text": "the producing unit is the unit: the person who stays to keep the lodge, and the home itself, are not counted because they owe no fur",
+        "source": "INFERRED from paid_by; owner account (who keeps the house at the village)"
+      },
+      {
+        "id": "E5",
+        "text": "the crisis is the norm: late-winter hunger dispersal (seen when families came in hungry) generalized to the whole winter",
+        "source": "Curot 1803-04: lodges hungry Jan-Mar (wc s6); Grant c.1804 'in the beginning of winter, to separate in single families'"
+      }
+    ],
+    "observable_from_writer_position": [
+      {
+        "activity": "family leaves the post in fall with credit to hunt",
+        "seen_by_writer": "Y",
+        "source": "Henry 1765, Travels pp.245-248, Chequamegon families left to hunt 'about a hundred leagues' after credit (as quoted in wc s6)"
+      },
+      {
+        "activity": "hunters arrive at the post with furs, mid and late winter",
+        "seen_by_writer": "VOID",
+        "source": "VOID",
+        "inferred": "Y"
+      },
+      {
+        "activity": "hungry lodges, late winter",
+        "seen_by_writer": "Y",
+        "source": "Curot 1803-04, WHC 20 pp.435-452: lodges hungry Jan-Mar (as summarized in wc s6)"
+      },
+      {
+        "activity": "home village / main lodge kept through winter",
+        "seen_by_writer": "VOID",
+        "source": "VOID",
+        "inferred": "N"
+      },
+      {
+        "activity": "who stays to keep the lodge (often an elder)",
+        "seen_by_writer": "VOID",
+        "source": "VOID",
+        "inferred": "N"
+      },
+      {
+        "activity": "day and week trips out from home and back",
+        "seen_by_writer": "VOID",
+        "source": "VOID",
+        "inferred": "N"
+      },
+      {
+        "activity": "fuel laid in at home before freeze",
+        "seen_by_writer": "VOID",
+        "source": "VOID",
+        "inferred": "N"
+      },
+      {
+        "activity": "forced whole-camp move (e.g. moose trail through camp)",
+        "seen_by_writer": "VOID",
+        "source": "VOID"
+      }
+    ]
   },
   "actor_frame": {
     "who": "the household above",
@@ -733,7 +828,7 @@
         "sha256": "d3a1f152228d127b0740dac26a24b74c49f6b125ec5fef896aadd1edbcb7437c",
         "utc": "2026-12-13T18:35:05Z",
         "agent": "Perplexity (Gemini 4 Carbon, isolated subagent)",
-        "witness": "VOID",
+        "witness": "JinnZ2/JinnZ2 commit 48beb623d345982ff9bbb4b07d8feb4c665388a1 (branch perplexity/frame-reconstruction/physfirst1, PR #692, pushed 2026-12-13T18:38:33Z)",
         "fields": [
           "id",
           "phase",
@@ -744,16 +839,25 @@
           "test"
         ]
       },
-      "result": "VOID",
+      "result": "held",
       "post_hoc": false,
       "discrepancies": [
         {
-          "physics": "VOID",
-          "account": "VOID",
-          "missing_variable": "VOID",
-          "side_that_moves": "VOID"
+          "id": "D1a",
+          "physics": "0 unprepared bulk-wood-hauling midwinter moves and 0-2 total whole-household moves/winter; >=10-15 km foraging via 2-adult radial trips (7,314 kcal for 200 kg meat vs 42,710-109,783 kcal unprepared move)",
+          "account": "source_claim states 4-6 whole-household relocations/winter driven by firewood and game depletion (Indus clean 4-10; A1 2-6)",
+          "missing_variable": "unit_counted boundary (post-observed departures and 2-adult radial trips vs whole-household + 3.9-13.2 t woodstock move under E1/E2/E4) plus unmeasured archaeological markers M1-M5 and affordable_frac_intake",
+          "side_that_moves": "account moves on unit_counted conflation (supported by A3 oral account and A2 Nodinens/Paul Buffalo); VOID on direct archaeological camp-count verification until markers M1-M5 are measured"
+        },
+        {
+          "id": "D1b",
+          "physics": "n_moves = 1 point estimate inside 0-2 range (allowing 1 pre-staged late-winter move)",
+          "account": "A3 (owner oral account) records 0 routine whole-camp moves (at home through winter; whole-camp move only when forced, e.g. moose trail through camp), whereas A2 cites 1 camp (Nodinens) or 1-2 major moves (Rogers & Rogers Mistassini)",
+          "missing_variable": "permanent multi-season home-village infrastructure vs seasonal camp shift, and regional ecology (Upper Great Lakes rice/fishery/maple zone vs Mistassini subarctic shield)",
+          "side_that_moves": "physics baseline moves from n_moves=1 to n_moves=0 for a permanent cared-for village (R1=0 is the strict physical minimum); VOID between A2 (1-2) and A3 (0 unless forced) across sub-regions without opened primary Upper Great Lakes ledgers"
         }
-      ]
+      ],
+      "score_rationale": "Held against actor-level readings A2 (1-2 major relocations; Nodinens via Densmore: 1 winter camp of 6 families) and A3 (home + radial trips; whole-camp move only when forced, with C1 confirming fuel is not cut green and burned at serial camps), while diverging directly from literal surface source_claim (4-6 whole-household moves; Indus clean Phase A 4-10) and A1 (2-6, Indus anchored). Under sealed test criteria, <=2 whole-household moves with radial trips explaining higher apparent move counts holds."
     },
     {
       "id": "PF2",
@@ -767,7 +871,7 @@
         "sha256": "2619c797e3d7635d48e016509aa148dc69c4fcda5ac42159ff5aa3b295a43a4c",
         "utc": "2026-12-13T18:35:05Z",
         "agent": "Perplexity (Gemini 4 Carbon, isolated subagent)",
-        "witness": "VOID",
+        "witness": "JinnZ2/JinnZ2 commit 48beb623d345982ff9bbb4b07d8feb4c665388a1 (branch perplexity/frame-reconstruction/physfirst1, PR #692, pushed 2026-12-13T18:38:33Z)",
         "fields": [
           "id",
           "phase",
@@ -778,16 +882,18 @@
           "test"
         ]
       },
-      "result": "VOID",
+      "result": "held",
       "post_hoc": false,
       "discrepancies": [
         {
-          "physics": "VOID",
-          "account": "VOID",
-          "missing_variable": "VOID",
-          "side_that_moves": "VOID"
+          "id": "D2a",
+          "physics": "lodge sited inside sheltered timber (<300 m to dry fuelwood) and <250 m from thin-ice spring/stream/inlet/bay liquid water hole (saving 0.37-0.67 t snowmelt wood)",
+          "account": "A2 (Paul Buffalo) confirms siting where there is a lot of wood around and owner welded_variables confirm an ice water hole at camp, whereas source_claim implies firewood around camp depletes every few weeks and gives no metric distances",
+          "missing_variable": "local stand fuelwood density (t/ha within 300 m haul radius) and metric camp-to-wood / camp-to-water-hole distances at Upper Great Lakes winter sites",
+          "side_that_moves": "VOID (qualitative wood + water-hole co-location agrees; neither physics metric bounds nor source_claim local wood depletion rate is directly measured in winter_mobility.json)"
         }
-      ]
+      ],
+      "score_rationale": "Held qualitatively against A2 (Paul Buffalo: we picked out the spot where there is a lot of wood around) and A3/owner welded_variables (wood, water hole, latrine, lodge frame staged before freeze), confirming co-location inside abundant standing fuelwood at an under-ice liquid water hole rather than treeless barrens or waterless uplands relying on snowmelt. Surface source_claim notes firewood depletion without siting distances; metric bounds (<300 m wood, <250 m water) and spring-inlet hydrography are unmeasured in winter_mobility.json."
     },
     {
       "id": "PF3",
@@ -801,7 +907,7 @@
         "sha256": "7eaf1a03af34e3397acf261a1267c47c9043eb64b12abeb3f5239bf4962599ce",
         "utc": "2026-12-13T18:35:05Z",
         "agent": "Perplexity (Gemini 4 Carbon, isolated subagent)",
-        "witness": "VOID",
+        "witness": "JinnZ2/JinnZ2 commit 48beb623d345982ff9bbb4b07d8feb4c665388a1 (branch perplexity/frame-reconstruction/physfirst1, PR #692, pushed 2026-12-13T18:38:33Z)",
         "fields": [
           "id",
           "phase",
@@ -812,16 +918,25 @@
           "test"
         ]
       },
-      "result": "VOID",
+      "result": "held",
       "post_hoc": false,
       "discrepancies": [
         {
-          "physics": "VOID",
-          "account": "VOID",
-          "missing_variable": "VOID",
-          "side_that_moves": "VOID"
+          "id": "D3a",
+          "physics": "pre-freeze staging of seasoned fuelwood, lodge frame, unfrozen pits/latrine, and food caches cuts move-time cost from 9.49x-24.4x to 2.04x a hunting trip",
+          "account": "source_claim / R2 reading implies moving to unstocked sites every few weeks and cutting green wood on arrival; A3, welded_variables, and C1 state fuel, stores, water access, latrine, and frame are prepared ahead",
+          "missing_variable": "hearth charcoal radial-crack green-wood index (M2) and pit wall fire-reddening / reuse stratigraphy (M3) at winter sites",
+          "side_that_moves": "account surface reading (unprepared green-wood serial moves) moves toward staged-fuel/frame model per C1 and actor_frame; VOID on archaeological prevalence until M2 and M3 are measured"
+        },
+        {
+          "id": "D3b",
+          "physics": "PF3 placed fuelwood cutting/stacking in autumn (Sep-Nov) before freeze to achieve 20% MC seasoned heating value (14.3 MJ/kg)",
+          "account": "comparison_case C1 (owner observation + state extension guides) notes firewood requires 6-12+ months seasoning and winter snow is used to move out logs prepared the year before",
+          "missing_variable": "wood drying kinetics (months to drop from 45% to 20% MC by species/diameter vs availability of standing deadwood air-seasoned on the stump)",
+          "side_that_moves": "physics moves (2-month cool Sep-Nov air is insufficient to season green-felled hardwood to 20% MC; requires prior-year felling/girdling per C1 or standing deadwood harvest)"
         }
-      ]
+      ],
+      "score_rationale": "Held against actor_frame (fuel and stores laid in before freeze), owner welded_variables (wood, water hole, latrine, lodge frame staged before freeze, matching 2.04x prepared-move ratio), P1 (reused plots with cached kettles/gear), and comparison_case C1 (no group moves its camp to a new area, cuts wood and burns it that winter). Contradicts R2 green-wood-as-you-go reading implied by unprepared serial moves in source_claim, while C1 reveals a longer fuel-seasoning lead time (prior year, 6-12+ months) than PF3 Sep-Nov window."
     },
     {
       "id": "PF4",
@@ -829,13 +944,13 @@
       "domain": "seasonal timing (month) of household relocations",
       "era_assumptions": [],
       "prediction": "Whole-household relocations cluster in two transition windows: (1) late October to November (moving into sheltered winter quarters just before or at freeze-up) and (2) late February to March — peaking in March — on diurnal melt-freeze snow crust with 11-12.5 h daylight to reach pre-staged late-winter/early-spring resource sites (e.g. sap-flow stands or early open-water/spawning leads) BEFORE April ice-out and spring slush/mud immobilize sleds and canoes alike. Deep midwinter (December-January, 8.5-9.5 h daylight, -15.4 C mean T, uncrusted snow) has 0 routine whole-household moves.",
-      "probability": 0.80,
+      "probability": 0.8,
       "test": "Held if documented actor-level household moves occur at freeze-up entry (Oct-Nov) and/or in late Feb-March on spring snow crust prior to April breakup, with Dec-Jan stationary except for adult radial hunting or acute famine; failed if whole-household relocations peak in December-January or occur randomly throughout midwinter.",
       "seal": {
         "sha256": "89eae17eb23fa4eaa900b973040b05294175b1b85903ddfafaa9bd0264051ce7",
         "utc": "2026-12-13T18:35:05Z",
         "agent": "Perplexity (Gemini 4 Carbon, isolated subagent)",
-        "witness": "VOID",
+        "witness": "JinnZ2/JinnZ2 commit 48beb623d345982ff9bbb4b07d8feb4c665388a1 (branch perplexity/frame-reconstruction/physfirst1, PR #692, pushed 2026-12-13T18:38:33Z)",
         "fields": [
           "id",
           "phase",
@@ -846,16 +961,25 @@
           "test"
         ]
       },
-      "result": "VOID",
+      "result": "failed",
       "post_hoc": false,
       "discrepancies": [
         {
-          "physics": "VOID",
-          "account": "VOID",
-          "missing_variable": "VOID",
-          "side_that_moves": "VOID"
+          "id": "D4a",
+          "physics": "PF4 predicted 0 routine Dec-Jan whole-household moves due to 8.5-9.5 h daylight bottleneck and -15.4 C cold, clustering moves in Oct-Nov and late Feb-Mar",
+          "account": "A2 cites Rogers & Rogers (Mistassini) mid-January relocation requiring up to 1 month for <=30 miles; Curot 1803-04 notes hungry lodges across Jan-Mar; source_claim says every few weeks",
+          "missing_variable": "multi-week relay shuttling across short stages (which spreads 6.6-22.2 team-days across a month, relaxing the single-day 8.5 h daylight constraint) and subarctic Mistassini vs Upper Great Lakes storage ecology",
+          "side_that_moves": "physics moves on single-day daylight exclusion (a month-long relay makes a mid-January move physically feasible, matching S1 team_days); VOID on Upper Great Lakes monthly move distribution until P7 journal dating is executed"
+        },
+        {
+          "id": "D4b",
+          "physics": "PF4 predicted a routine late Feb-March household relocation on low-friction diurnal melt-freeze snow crust before April breakup",
+          "account": "A3 states the household stays at home through winter and moves whole camp only when forced (unscheduled hazard); P7 characterizes Feb-Mar as wet snow and slush rather than fast crust, with P1 naming spring sugar-bush reuse without month/crust data",
+          "missing_variable": "welded snow-state variable in Feb-Mar (subfreezing dawn crust lowering mu vs afternoon isothermal slush raising mu and wetting risk) and whether sugar-bush entry is a whole-household move from a permanent village or a work trip",
+          "side_that_moves": "physics + prior_knowledge moves on assuming a mandatory fall/March residential shift where permanent home villages exist (A3); VOID on Feb-Mar crust vs slush net transport effect without diurnal travel-hour and snow-traction data"
         }
-      ]
+      ],
+      "score_rationale": "Failed under strict application of sealed test criteria against evidence present in winter_mobility.json. Although Henry 1765 / Grant c.1804 support fall/early-winter post departure and A3/Nodinens support 0 routine Dec-Jan household moves, (1) the only explicitly month-dated within-winter relocation in A1-A3 is Rogers & Rogers (A2, Mistassini) in mid-January (inside the excluded Dec-Jan window, accomplished via a month-long relay), (2) A3 records staying at home all winter with whole-camp moves occurring only when forced by unscheduled events (e.g. moose trail through camp) rather than a scheduled March move, and (3) P7 hypothesis that dispersal clusters in Feb-Mar remains observed: VOID in winter_mobility.json (Curot spans Jan-Mar, and P7 notes wet snow/slush rather than snow-crust speed)."
     }
   ]
 }
