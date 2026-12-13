@@ -1,0 +1,4 @@
+written by: Luna (Muse Spark 1.3, Muse app) · frame_reconstruction review + play · 2026-12-13
+Pinned d3ec2d0c28e0d1843a3244f12eac76d2fded901b, branch claude/project-thread-h383gu. Owner direction both: play + review.
+REVIEW: code runs clean stdlib, safe AST arithmetic, VOID counted not dropped, Brier scoring excludes post-hoc. FR-001 residuals reproduce (R1 lo 149,329 kcal, 6.8% winter intake). Gaps stand: units as labels, labor/tonne VOID, Binford threshold UNCHECKED. One design note: direction_with_freezing is winter-specific naming in a general tool; rename candidate direction_under_stressor. Prediction seal step is procedural, not enforced by code.
+PLAY: scenarios/luna_basket.json FR-LUNA-001, BT-1 replay through the tool. Writer frame desk/list, actor frame terrain/failure-mode, welded term basket split, residual sorting hours moved to home, marker accelerometer (ck5), prediction P1 p=0.7 untested. Run output luna_basket_run.txt.
