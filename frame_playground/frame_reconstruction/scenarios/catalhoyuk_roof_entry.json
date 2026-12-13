@@ -1456,6 +1456,12 @@
       "was": "no carbon monoxide line",
       "now": "CO margin on the roof side as a G8 differential (owner O12); door's matching cost is the heat loss already counted; M11 skeletal smoke-inhalation test added, unscored",
       "source": "owner, 2026-12-13 call (OBSERVED); Shillito et al. 2022 (SRC)"
+    },
+    {
+      "id": "RC-001 v0.7",
+      "was": "G-b loads: solved by rope network, neutral",
+      "now": "loads are a roof-side gain: one haul to an anchor height, gravity descent on the travois, items placed at height; door side pays floor-to-placement lifts (F7) (owner O13); site evidence UNCHECKED",
+      "source": "owner, 2026-12-13 call (OBSERVED)"
     }
   ],
   "readings": {
@@ -1565,6 +1571,15 @@
             "tag": "OBSERVED",
             "finding": "owner: in packed roofscapes loads move by rope lifts and roof-to-roof traverses, so the roofscape works as the street",
             "source": "owner (Kavik), 2026-12-13 call"
+          },
+          {
+            "tag": "OBSERVED",
+            "finding": "owner: loads come in from above on a travois or inclined line, hauled once to an anchor height and lowered by gravity, each item set at its height; a ground door still needs every item lifted off the floor",
+            "source": "owner (Kavik), 2026-12-13 call"
+          },
+          {
+            "tag": "UNCHECKED",
+            "finding": "travois, inclined lines or rope at Catalhoyuk: no site source read (cordage chapter, Bender Jorgensen, Rast-Eicher & Wendrich 2021, not opened)"
           }
         ]
       },

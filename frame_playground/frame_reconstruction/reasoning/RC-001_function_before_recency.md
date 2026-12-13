@@ -12,7 +12,7 @@ RETURN  (read first)
 
 ```
 id          RC-001
-version     0.6 (2026-12-13; carbon monoxide differential added (G-f), as a G8 differential)
+version     0.7 (2026-12-13; loads moved to the GAIN side: travois / inclined line, gravity-fed placement)
 status      local draft, not posted
 authorship  co-authored: owner (Kavik) states the rule and the field observations;
             Claude (Duet thread session) encodes it and adds the physics links
@@ -77,6 +77,8 @@ F2 insects stay out         smoke column at the only opening    screens, insect 
 F3 animals stay out         fire + smoke; no ground opening     closed door, pet door for the ones let in VOID     VOID     OBSERVED (owner)
 F4 people stay out          one opening, on the roof            lock, security system                     VOID     VOID     OBSERVED (owner)
 F5 smoke leaves             hatch is the chimney (Düring 2001)  chimney / flue, exhaust fan               VOID     VOID     DERIVED
+F7 placement height         load arrives from above, set at     floor-to-shelf lift for every item:       VOID     VOID     OBSERVED (owner, O13); DERIVED
+                            height on the way down              m*g*h per item, by people
 F6 heat stays in            one penetration, top of room        door seals, storm door, added heating:    see D4   VOID     DERIVED
                                                                 door + hatch 3,955-11,187 W vs hatch
                                                                 231-652 W (winter_mild | winter_cold)
@@ -87,9 +89,12 @@ F6 heat stays in            one penetration, top of room        door seals, stor
 ```
 function served             served by (ground door)             roof design pays instead                  energy        upkeep   tag
 G-a entry per trip          walk in                             ladder climb                              2.49 kcal     VOID     DERIVED (kcal_climb)
-G-b loads in and out        carry through                       SOLVED: rope network, paid once + upkeep  VOID          VOID     OBSERVED (owner, O8)
-                                                                (lift lines into the house; traverse
-                                                                lines roof to roof; roofscape = street)
+G-b loads in and out        carry through, then lift each       GAIN: haul once to an anchor height,      VOID          VOID     OBSERVED (owner, O8, O13)
+                            item off the floor (F7)             load comes down the travois to you;
+                                                                gravity does the descent; each item is
+                                                                set at its height on the way down, so
+                                                                the floor-to-placement lift is avoided;
+                                                                traverse lines roof to roof
 G-c elders, injured         ground access                       assistance, or a second (door) house      VOID          VOID     OBSERVED (owner, O5)
 G-d fire exit               the door                            if the roof is burning: out through the   VOID          VOID     OBSERVED (owner, O7)
                                                                 walls, taking the house apart (axe)
@@ -104,6 +109,24 @@ G-f CO margin, badly        leaky envelope (door, unsealed      tight envelope: 
 O7 (owner, OBSERVED, voice call 2026-12-13): with a lot of flammable material on the house, getting out in a fire means going out through the walls, and that means taking the house apart. Costly and unpleasant, and you do have to do it, but you do not die in a house with the opening above; you have to take it apart.
 
 O8 (owner, OBSERVED, voice call 2026-12-13): loads are not a problem. Pulley systems raise and lower loads, including into your own house, and traverse ropes run a network between roofs, so a load goes straight across instead of down, across and back up.
+
+O13 (owner, OBSERVED, voice call 2026-12-13): "you always use the travois ... the most efficient way of you traversing and of getting any kind of loads up or down or across." Entering at ground level you still carry the load in and then have to lift it off the ground to wherever it goes. With the load coming down, you move objects from the travois to where they need to be placed. "When you get up to a certain height or if you have an angle, they just kind of float on in ... hook it up to another side of the cliff, you wrench it up to that side of the cliff, and it'll just come down the Travoy to you." Her word travois here = an inclined carrying line or frame, not only a ground drag. "people don't think about it because they think it's primitive, but it ... really isn't."
+
+Load physics (DERIVED; numbers VOID):
+
+```
+door house   E_door = sum_i m_i * g * h_i        each item lifted from the floor to its place
+             (h_i = placement height above floor), done by people, every item, every time
+roof house   E_haul = M * g * H_anchor            one haul to the anchor (cliff side, roof, mast);
+                                                  can be shared across loads and households
+             descent along the inclined line: gravity supplies the work; friction and braking
+             losses VOID; items leave the line at their placement height -> sum m_i g h_i ~ 0
+             for the placement step
+result       the roof design converts many human floor lifts into one shared haul plus a
+             gravity descent; it is a gain, not a cost (G1), and not "primitive" (G2)
+site evidence travois, inclined lines or rope at Çatalhöyük: UNCHECKED (cordage chapter not
+             opened; no rope wear on beams found)
+```
 
 O9 (owner, OBSERVED, voice call 2026-12-13): fire safety is "like gun safety for anybody that grows up with firearms... comes in from training from birth... literally part of the culture." Fires are rare; when one happens, "you literally have to take your axe and cut through your own wall." (The axe line stays with G-d.)
 
@@ -199,8 +222,13 @@ G1  SYMMETRY      count gains as well as costs for both designs.
                   entered as a cost without checking whether the culture had already
                   engineered it away. It had: rope lifts and roof-to-roof traverses (O8).
                   Before entering a cost, ask whether a practice already solves it.
+                  Third miss (v0.3-v0.6): loads were then booked as "solved, neutral". They
+                  are a gain: the travois brings each item down to its placement height,
+                  while the door house still lifts every item off the floor (O13, F7, G-b).
 G2  NO RESIDUAL BIN  "ritual", "primitive", "symbolic", "status" are not answers
                   until S2-S3 are filled; they are what is left when function is unasked.
+                  Owner on the travois: "people don't think about it because they think it's
+                  primitive, but it ... really isn't" (O13).
 G3  NON-MONOTONE HISTORY  do not assume old -> new = worse -> better.
 G4  PACKAGES      two designs can coexist for different users (see 6.4).
 G5  CONDITIONS TRAVEL WITH THE FORM  a design compared outside its conditions
@@ -271,7 +299,7 @@ D4  heat: hatch alone vs door + hatch, winter_mild | winter_cold
                           GROUND DOOR (norm)                     ROOF HATCH + SMOKE COLUMN
 costs paid                containment + exclusion stack (O6)     ladder climb per entry (2.49 kcal, DERIVED)
                                                                  fire exit through the walls (O7)
-                          winter air exchange (D4)               loads: solved by rope network (O8)
+                          winter air exchange (D4)               loads: GAIN, travois descent (O13)
                                                                  access for elders/injured: high (O5)
 costs avoided             climb                                  O6 stack (below), most of D4
 gains                     ground access for loads, elders,       containment by geometry (O3, D2)
@@ -337,7 +365,7 @@ open (VOID)                               does the two-design package (O5) show 
 {
   "id": "RC-001",
   "name": "function before recency",
-  "version": "0.6",
+  "version": "0.7",
   "date": "2026-12-13",
   "origin": "owner (Kavik), voice call 2026-12-13; encoded by Claude, co-authored",
   "trigger": [
@@ -360,7 +388,7 @@ open (VOID)                               does the two-design package (O5) show 
     "G7": "count culture-level costs (training, vigilance) on both designs, not just hardware",
     "G8": "a cost both designs pay cancels and goes on neither side; check the other design before assigning"
   },
-  "centre": "replacement-cost ledger (section 2): functions F1-F6 bought back by the ground door; G-a to G-e paid by the roof hatch, incl. fire exit through the walls (O7); loads solved by rope network (O8); door-side culture cost (O10); fire-safety training cancels (O11, G8)",
+  "centre": "replacement-cost ledger (section 2): functions F1-F6 bought back by the ground door; G-a to G-e paid by the roof hatch, incl. fire exit through the walls (O7); loads are a roof-side gain: travois / inclined line, gravity-fed placement (O8, O13); door-side culture cost (O10); fire-safety training cancels (O11, G8)",
   "worked_case": "scenarios/catalhoyuk_roof_entry.json (FR-002), markers M8, M9, M10, M11",
   "tags": ["OBSERVED", "DERIVED", "SRC", "ASM", "VOID"]
 }
