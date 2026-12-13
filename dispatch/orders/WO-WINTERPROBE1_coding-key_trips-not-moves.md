@@ -3,7 +3,7 @@
 For scorers and models coding "moves" in ethnographic and historical records of seasonal movement.
 A reading key, not one rule for every people.
 
-provenance: OBSERVED (Kavik, voice, 2026-12-12 20:44-21:09 CST; section 11 21:21-21:30 CST); written up by Claude (claude-opus-5-5, self-report) · co-authored, CC0
+provenance: OBSERVED (Kavik, voice, 2026-12-12 20:44-21:09 CST; section 11 21:21-21:42 CST); written up by Claude (claude-opus-5-5, self-report) · co-authored, CC0
 Lines marked [Claude] are Claude's wording or links, not hers.
 
 ## 1 · home
@@ -100,6 +100,11 @@ Her ask: put in "a physical anchor of the consequences of living that way. It wo
 | water | chopping "10 inch, 12 inch, 13 inch ice all the time to try to get water ... do you know how much energy that takes?"; camps sit where "that water has enough momentum to keep" an opening: "That is a very good winter spot." | VOID (no Claude figure added) |
 | prepared site | "If you don't have this kind of stuff set up beforehand, then you don't have a place to move to in winter." "have your sanitation pre-prepared. And your wood pre-prepared" | a move abandons the woodpile and caches already laid in |
 | every family place, before winter | the holes and the rest "all needs to be pre-prepared before winter, you need to go to your family's spots that they are going to be visiting, and you need to have all of that stuff pre-set up before winter comes." | links section 5: each second and third family place is a prepared site; a winter trip goes to one already set up, which section 3 codes as a trip to a family place, not a move |
+| cutting window | cut "the fall either the year before or two years before. You do not want to cut it in spring because from spring until winter does not give enough time for it to dry completely ... you're not going to be able to check on it to see if it's prepared properly ... the spring is when the sap is running." | dormant-season wood starts drier (sap drawn down); a fall cut gets a winter of slow drying, then a summer of evaporation before it is burned; a spring cut starts at peak moisture with under one season to dry; lead time one to two years |
+| hauling window | "it is easier in winter when you find um, dead trees. Or when you have them pre-prepared at that site, like a few years beforehand, it is nice to haul in winter, a lot nicer, than it is to try to haul in spring or summer." | sled on packed snow: friction coefficient roughly 0.05-0.1, many times lower than dragging over bare ground; frozen bogs and rivers become straight, firm haul roads; winter is the transport window, not the cutting window |
+| fresh-cut wood in winter | "you're going to fell a tree in winter, uh, cut it up, put all that effort into sledding it out, and then poison yourselves? ... You're going to put all that energy in to that" | see "fuel: living wood": the felling, bucking and hauling energy buys wet wood that burns cool and smoky |
+| smoke hole | "if you're talking about like a teepee or a wigwam ... creosote will build up on that top hole. I can tell you that." | the smoke hole is the coldest surface the exhaust meets, so it acts as a short flue and tar condenses on the poles and cover there |
+| depletion | "anything that you do deplete, or if it starts getting depleted, you have to now regenerate that place again. And that takes a while." "That is your responsibility." | VOID (no Claude figure added) |
 
 Test (co-authored):
 ```
@@ -111,6 +116,8 @@ winter move works  <=> destination already stocked (dry wood, sanitation, water 
   water through ice, abandoned woodpile and caches, and the luck it assumes
 cannot show them -> the reading fails the test
 ```
+
+Closing (her words): "these are things that are thought of. prepared, uh, engineered in, and become engineered part of living. And so, to us, it's like, well, of course you wouldn't do that. But I can understand why anybody exterior might have questions." This section sets the physics out so a reader from outside can reason it through.
 
 ## use in WO-WINTERPROBE1
 - Node 1 ("where people lived, and how often they moved"): code each reported move with the fields in section 3 before scoring it as a relocation.
