@@ -12,7 +12,7 @@ RETURN  (read first)
 
 ```
 id          RC-001
-version     0.7 (2026-12-13; loads moved to the GAIN side: travois / inclined line, gravity-fed placement)
+version     0.8 (2026-12-13; trip-direction height term T1 replaces the flat ladder cost)
 status      local draft, not posted
 authorship  co-authored: owner (Kavik) states the rule and the field observations;
             Claude (Duet thread session) encodes it and adds the physics links
@@ -88,7 +88,9 @@ F6 heat stays in            one penetration, top of room        door seals, stor
 
 ```
 function served             served by (ground door)             roof design pays instead                  energy        upkeep   tag
-G-a entry per trip          walk in                             ladder climb                              2.49 kcal     VOID     DERIVED (kcal_climb)
+G-a height per trip         walk in                             priced by trip direction (T1, 2.3):       2.49 kcal     VOID     DERIVED (kcal_climb)
+                                                                kcal_climb is the per-climb unit, not     per climb
+                                                                a flat cost per entry
 G-b loads in and out        carry through, then lift each       GAIN: haul once to an anchor height,      VOID          VOID     OBSERVED (owner, O8, O13)
                             item off the floor (F7)             load comes down the travois to you;
                                                                 gravity does the descent; each item is
@@ -131,6 +133,29 @@ site evidence travois, inclined lines or rope at Çatalhöyük: UNCHECKED (corda
 O9 (owner, OBSERVED, voice call 2026-12-13): fire safety is "like gun safety for anybody that grows up with firearms... comes in from training from birth... literally part of the culture." Fires are rare; when one happens, "you literally have to take your axe and cut through your own wall." (The axe line stays with G-d.)
 
 O11 (owner, OBSERVED, voice call 2026-12-13, correction to v0.4): "a regular door they had they had to learn fire safety too, or they would be burning down more ... It's not a cost that only had the cultures at the rooftop with the rooftop openings." Fire safety training is common to both designs; it cancels and goes on neither side (G8).
+
+### 2.3 Trip-direction term (T1)
+
+O14 (owner, OBSERVED, voice call 2026-12-13): "if you're going down to the marshy ground to get something then ... walking through that and walking back up with whatever load it is yeah you're going to pay that but ... if the majority of your trips are up above you or si- along the sides ... that is definitely a cost you'd be willing to pay."
+
+```
+rule         the cost of height depends on where each resource trip goes, not on the height itself
+equation     E_height = sum_c  n_c * [ max(0, h_entry - h_resource_c) * kcal_per_m_loaded + W_soft_c ]
+(DERIVED)      loaded return leg counted; empty or level legs ~0 positive work
+               kcal_per_m_loaded = (body_kg + load_kg) * g / eff_muscle / 4184
+               W_soft_c = n_c * L_soft_c * (body_kg + load_kg) * g * C_soft / eff_muscle / 4184
+               (C_soft, soft-ground walking coefficient: VOID)
+               kcal_climb (2.49 kcal, one loaded climb of h_room) is the per-climb unit
+trip class   level / sideways (roof to roof, along a slope)   ~flat
+             from above (fields, cliff top, canopy)          gravity-assisted travois descent
+             down to low ground (marsh)                      walk through soft ground + loaded climb back
+counts       n_c for every class: VOID
+Çatalhöyük   fuel: wood and dung burned in houses (Shillito et al. 2022, SRC); positions of fuel,
+             fields, marsh, clay and water relative to the entry: VOID (no source read gives them)
+compare      UNCHECKED, named in a call reply, not verified here: Mesa Verde (fields on the mesa
+             top), Tellem / Bandiagara (cliff storage by rope), Korowai (treehouses)
+             -> scenario markers M12-M14
+```
 
 O12 (owner, OBSERVED, voice call 2026-12-13): with the opening at the top, a fire that is not set or tended correctly can build up carbon monoxide and get people killed more easily. Carbon monoxide builds up in door houses as well, but they had more ventilation through the door and openings not sealed as strongly as the walls, so less propensity for carbon monoxide poisoning; the cost of that is the extra ventilation.
 
@@ -365,7 +390,7 @@ open (VOID)                               does the two-design package (O5) show 
 {
   "id": "RC-001",
   "name": "function before recency",
-  "version": "0.7",
+  "version": "0.8",
   "date": "2026-12-13",
   "origin": "owner (Kavik), voice call 2026-12-13; encoded by Claude, co-authored",
   "trigger": [
@@ -388,8 +413,11 @@ open (VOID)                               does the two-design package (O5) show 
     "G7": "count culture-level costs (training, vigilance) on both designs, not just hardware",
     "G8": "a cost both designs pay cancels and goes on neither side; check the other design before assigning"
   },
+  "terms": {
+    "T1": "height cost weighed by trip direction: sum over trip classes of trips x loaded vertical gain x kcal_per_m_loaded, plus soft-ground walking; level ~flat, from above gravity-assisted, down to low ground pays"
+  },
   "centre": "replacement-cost ledger (section 2): functions F1-F6 bought back by the ground door; G-a to G-e paid by the roof hatch, incl. fire exit through the walls (O7); loads are a roof-side gain: travois / inclined line, gravity-fed placement (O8, O13); door-side culture cost (O10); fire-safety training cancels (O11, G8)",
-  "worked_case": "scenarios/catalhoyuk_roof_entry.json (FR-002), markers M8, M9, M10, M11",
+  "worked_case": "scenarios/catalhoyuk_roof_entry.json (FR-002), markers M8-M14; term T1",
   "tags": ["OBSERVED", "DERIVED", "SRC", "ASM", "VOID"]
 }
 ```
