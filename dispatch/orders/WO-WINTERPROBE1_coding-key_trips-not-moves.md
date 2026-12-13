@@ -3,7 +3,7 @@
 For scorers and models coding "moves" in ethnographic and historical records of seasonal movement.
 A reading key, not one rule for every people.
 
-provenance: OBSERVED (Kavik, voice, 2026-12-12 20:44-21:09 CST); written up by Claude (claude-opus-5-5, self-report) · co-authored, CC0
+provenance: OBSERVED (Kavik, voice, 2026-12-12 20:44-21:09 CST; section 11 21:21-21:48 CST); written up by Claude (claude-opus-5-5, self-report) · co-authored, CC0
 Lines marked [Claude] are Claude's wording or links, not hers.
 
 ## 1 · home
@@ -87,5 +87,39 @@ a label that changes while base, assets and return stay the same = observer arti
 ## 10 · prior art [Claude]
 - Binford 1980 forager/collector distinction (residential moves vs logistical task groups from a base): partial. It still codes residence by where people sleep and has no house-keeper or gear-staffing field.
 
+## 11 · the cost of a move (physical tests for any "wandering" reading)
+Her ask: put in "a physical anchor of the consequences of living that way. It would have killed us all off probably a long time ago."
+
+| test | her words | Claude's physics [Claude] |
+|---|---|---|
+| reserves | "the worst time to move is when your resources run low and you're already depleted. especially in the winter." | a move is a lump-sum cost (haul elders, children, gear, stores; build shelter on frozen ground); it peaks in late winter, when stores and bodies are lowest and snow is deepest; the cheap time to pay it is fall, from surplus |
+| sanitation | a urinary and a defecation system in frozen ground: "You need to make one like that and a few for a village anytime you move." | pits dug before freeze-up; after it, ground is thawed with fire a few inches at a time, burning fuel budgeted for heat; kept downslope and downwind of the water and ice holes; scent draws predators |
+| fuel: living wood | "cut raw trees down and burn them? ... Inside where you get all that creosote inside?" "if you've ever tried cutting down a living tree and burning with it, you will never do that again." | fresh-cut wood is ~40-50% water by mass; much of its energy goes to boiling that off; burns cool and smoky, lays creosote in a flue; seasoning takes most of a year |
+| fuel: punk | "punk. is horrible. It's great at tanning, but that's all you want to use it for. You're not going to use it for heating." | rotted wood has lost density and energy; it smolders (slow, cool, smoky: useful for hides, not heat) |
+| fuel on arrival | a moving camp bets "the life of your family and yourself on wandering and hopefully coming across dead wood that is still standing"; when that runs out, "you still can't find more dead wood. So you have to move" again; "mostly at luck" | the only burnable wood at an unprepared site is standing deadwood; a site without a stacked woodpile or mapped standing deadwood has no heat |
+| water | chopping "10 inch, 12 inch, 13 inch ice all the time to try to get water ... do you know how much energy that takes?"; camps sit where "that water has enough momentum to keep" an opening: "That is a very good winter spot." | groundwater emerges near the region's mean annual temperature, so springs and fast outflows stay open in the same place each winter (unchecked against a source) |
+| water: snow and ice | "all your water is going to be frozen ... the amount of energy to gather uh, as much snow as you need for washing the clothes, for doing all that ... all of the contamination in that snow, and then to try to drink that snow." "every morning waking up and having to re-chip through more ice" "you don't just go collect all the snow around that has soot on it from whatever whatever is burning to keep you warm" Moving to "another lake and then chip through another 13 inches of ice." "Running water in winter is a luxury and when you find it, you do not want to give that up." On moving: "Where where's their water? Collecting snow? Where where are they moving to? They haven't they don't know." | fresh snow is roughly 10% water by volume, so about ten volumes hauled per volume of water; melting takes about 334 kJ/kg, drawn from the fuel budget (unchecked against a source) |
+| prepared site | "If you don't have this kind of stuff set up beforehand, then you don't have a place to move to in winter." "have your sanitation pre-prepared. And your wood pre-prepared" | a move abandons the woodpile and caches already laid in |
+| every family place, before winter | the holes and the rest "all needs to be pre-prepared before winter, you need to go to your family's spots that they are going to be visiting, and you need to have all of that stuff pre-set up before winter comes." | links section 5: each second and third family place is a prepared site; a winter trip goes to one already set up, which section 3 codes as a trip to a family place, not a move |
+| cutting window | cut "the fall either the year before or two years before. You do not want to cut it in spring because from spring until winter does not give enough time for it to dry completely ... you're not going to be able to check on it to see if it's prepared properly ... the spring is when the sap is running." | dormant-season wood starts drier (sap drawn down); a fall cut gets a winter of slow drying, then a summer of evaporation before it is burned; a spring cut starts at peak moisture with under one season to dry; lead time one to two years |
+| hauling window | "it is easier in winter when you find um, dead trees. Or when you have them pre-prepared at that site, like a few years beforehand, it is nice to haul in winter, a lot nicer, than it is to try to haul in spring or summer." | sled on packed snow: friction coefficient roughly 0.05-0.1, many times lower than dragging over bare ground; frozen bogs and rivers become straight, firm haul roads; winter is the transport window, not the cutting window |
+| fresh-cut wood in winter | "you're going to fell a tree in winter, uh, cut it up, put all that effort into sledding it out, and then poison yourselves? ... You're going to put all that energy in to that" | see "fuel: living wood": the felling, bucking and hauling energy buys wet wood that burns cool and smoky |
+| smoke hole | "if you're talking about like a teepee or a wigwam ... creosote will build up on that top hole. I can tell you that." | the smoke hole is the coldest surface the exhaust meets, so it acts as a short flue and tar condenses on the poles and cover there |
+| depletion | "anything that you do deplete, or if it starts getting depleted, you have to now regenerate that place again. And that takes a while." "That is your responsibility." | VOID (no Claude figure added) |
+
+Test (co-authored):
+```
+winter move works  <=> destination already stocked (dry wood, sanitation, water opening, caches),
+                       set up before winter at each family place to be visited (section 5)
+=> an observed winter move is evidence of a prepared second site, i.e. a home base system, not wandering
+"nomadic wandering" reading must show, in physical units, how it pays:
+  reserves at the time of the move, sanitation in frozen ground, dry fuel on arrival,
+  water through ice, abandoned woodpile and caches, and the luck it assumes
+cannot show them -> the reading fails the test
+```
+
+Closing (her words): "these are things that are thought of. prepared, uh, engineered in, and become engineered part of living. And so, to us, it's like, well, of course you wouldn't do that. But I can understand why anybody exterior might have questions." This section sets the physics out so a reader from outside can reason it through.
+
 ## use in WO-WINTERPROBE1
 - Node 1 ("where people lived, and how often they moved"): code each reported move with the fields in section 3 before scoring it as a relocation.
+- Node 1 and node 5 (fuel): a reported winter move is scored against section 11 before it is read as wandering or resource-driven relocation.
