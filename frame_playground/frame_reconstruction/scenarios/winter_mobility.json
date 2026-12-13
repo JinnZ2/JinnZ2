@@ -1,0 +1,636 @@
+{
+  "id": "FR-001",
+  "title": "Winter mobility, Upper Great Lakes, period climate (1840s-1870s offsets)",
+  "license": "CC0",
+  "provenance": "co-authored 2026-12-13, owner + Claude (claude-opus-5-5, self-report). Physics from winter-cost/winter-cost-2026-12-13.md (wc sN = section N) and winter_cost.py. Tags: SRC opened this session or in wc; SRC-RECALL cited from training, source not opened; DERIVED equation+inputs; ASM swappable assumption; INFERRED; UNCHECKED; CLAIM = the account under test.",
+  "source_claim": {
+    "text": "Winter households relocated 4-6 times per winter, one move every few weeks, driven by firewood and game depletion",
+    "value": "4-6",
+    "units": "whole-household relocations per winter",
+    "tag": "CLAIM",
+    "source": "range set in the brief (2026-12-13); nearest written source: Indus (Sarvam) sealed Phase A, WO-WINTERPROBE1, 2026-12-12: 'roughly 4-10 relocations ... I cannot name a measured figure ... INFERRED'"
+  },
+  "writer_frame": {
+    "who": "layer 1: model corpus answer (Indus Phase A); layer 2: 20th-c ethnohistory it names (Hickerson 1962; Dunning 1959; Bishop; Handbook vol 15); layer 3: fur-trade writers (Grant c.1804, Masson v2 leaf 344; Curot 1803-04, WHC 20; Henry 1765, Travels pp.245-248) -- wc s6",
+    "when": "1760s-1960s (layers 2-3); 2026 (layer 1)",
+    "standing_where": "at the trading post, mission or agency; later the reservation-era interview",
+    "paid_by": "trader: fur returns against credit given in fall; later writers: agencies, universities (INFERRED, follow-the-money trail)",
+    "unit_counted": "the hunting unit that owed credit; camps where a trader or clerk saw them",
+    "what_counts_as_a_move": "any time a family left the post or was found in a different place",
+    "language_layers": "Ojibwe practice -> trader English/French -> ethnographic category ('seasonal round', 'dispersal') -> model summary",
+    "era_assumptions": [
+      {
+        "id": "E1",
+        "text": "'mobility' is one variable: more movement means less settledness",
+        "source": "GPT diagnosis pasted by owner 2026-12-13: 'what failed was the integration'"
+      },
+      {
+        "id": "E2",
+        "text": "what is seen from the post is the pattern: departures and arrivals at the post stand in for residence changes",
+        "source": "INFERRED from writer position; Henry 1765 families 'left to hunt' after credit (wc s6)"
+      },
+      {
+        "id": "E3",
+        "text": "no fixed building = no fixed home ('nomadic', social-evolution ladder)",
+        "source": "INFERRED; owner corpus baseline B8 (social evolution bias)"
+      },
+      {
+        "id": "E4",
+        "text": "the producing unit is the unit: the person who stays to keep the lodge, and the home itself, are not counted because they owe no fur",
+        "source": "INFERRED from paid_by; owner account (who keeps the house at the village)"
+      },
+      {
+        "id": "E5",
+        "text": "the crisis is the norm: late-winter hunger dispersal (seen when families came in hungry) generalized to the whole winter",
+        "source": "Curot 1803-04: lodges hungry Jan-Mar (wc s6); Grant c.1804 'in the beginning of winter, to separate in single families'"
+      }
+    ],
+    "observable_from_writer_position": [
+      {
+        "activity": "family leaves the post in fall with credit to hunt",
+        "seen_by_writer": "Y"
+      },
+      {
+        "activity": "hunters arrive at the post with furs, mid and late winter",
+        "seen_by_writer": "Y"
+      },
+      {
+        "activity": "hungry families come in, late winter",
+        "seen_by_writer": "Y"
+      },
+      {
+        "activity": "home village / main lodge kept through winter",
+        "seen_by_writer": "N"
+      },
+      {
+        "activity": "who stays to keep the lodge (often an elder)",
+        "seen_by_writer": "N"
+      },
+      {
+        "activity": "day and week trips out from home and back",
+        "seen_by_writer": "N"
+      },
+      {
+        "activity": "fuel laid in at home before freeze",
+        "seen_by_writer": "N"
+      },
+      {
+        "activity": "forced whole-camp move (e.g. moose trail through camp)",
+        "seen_by_writer": "VOID"
+      }
+    ]
+  },
+  "actor_frame": {
+    "who": "a household of the tradition, at home through winter",
+    "standing_where": "home (village/tribe), on its own cared-for area",
+    "goal": "keep everyone fed and warm through winter at the lowest whole-household cost; use winter's free time to visit areas and read predators",
+    "constraints": "children and elders are costly to pack in harsh conditions; fuel and stores laid in before freeze; frozen ground and snow cover",
+    "unit_counted": "home + trips (by day or by week): where, what for, who comes, gear for two, who keeps the house",
+    "what_counts_as_a_move": "the whole camp relocating; avoided; happens only when something forces it",
+    "source": "owner, oral account of her tradition, 2026-12-12 (memory topic home-trips-not-moves)"
+  },
+  "integration_note": "GPT (pasted by owner): freezing lowers transport resistance and raises the cost of setting up a home, so more mobility goes with more residential stability; 'mobility' as one variable hides that.",
+  "welded_variables": [
+    {
+      "term": "mobility",
+      "split_into": [
+        {
+          "name": "transport cost per straight-line km (ice and frozen bog open direct routes)",
+          "direction_with_freezing": "down",
+          "ratio_ref": "transport_ratio"
+        },
+        {
+          "name": "cost to relocate the residence (snow clearing, frozen-ground pits, immobile fuel stock)",
+          "direction_with_freezing": "up",
+          "ratio_ref": "residence_ratio"
+        }
+      ]
+    }
+  ],
+  "physics": {
+    "cases": [
+      "lo",
+      "hi"
+    ],
+    "quantities": [
+      {
+        "id": "n_moves",
+        "value": {
+          "lo": 4,
+          "hi": 6
+        },
+        "units": "moves/winter",
+        "tag": "CLAIM",
+        "source": "source_claim"
+      },
+      {
+        "id": "km",
+        "value": 15,
+        "units": "km per move or trip leg",
+        "tag": "ASM",
+        "source": "wc s4"
+      },
+      {
+        "id": "kcal_travel",
+        "value": 9200,
+        "units": "kcal/move (household)",
+        "tag": "DERIVED",
+        "source": "wc s4: breaker 1,180 + 2 haulers 5,990 + elder/3 children 2,050 (Pandolf, Knapik eta)"
+      },
+      {
+        "id": "kcal_setup",
+        "value": 5200,
+        "units": "kcal/move",
+        "tag": "DERIVED",
+        "source": "wc s4: clear 2.4 t snow, poles, lodge, pit; ~14 person-h"
+      },
+      {
+        "id": "kcal_trip",
+        "value": 4500,
+        "units": "kcal/trip",
+        "tag": "DERIVED",
+        "source": "wc s4: 2 hunters, 15 km out and back, broken trail"
+      },
+      {
+        "id": "kcal_day_household",
+        "expr": "2*3500 + 2200 + 3*1800",
+        "units": "kcal/day",
+        "tag": "ASM",
+        "source": "2 adults, elder, 3 children; heavy-work ceiling 3,900-4,500 (FM 31-70 para 3-23, wc s4)"
+      },
+      {
+        "id": "season_days",
+        "value": 150,
+        "units": "days",
+        "tag": "ASM",
+        "source": "wc s4"
+      },
+      {
+        "id": "winter_intake",
+        "expr": "kcal_day_household*season_days",
+        "units": "kcal/winter",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "wood_season_t",
+        "value": {
+          "lo": 3.9,
+          "hi": 13.2
+        },
+        "units": "t seasoned wood/winter",
+        "tag": "DERIVED",
+        "source": "wc s4: 2.6-8.8 cords x 1.5 t/cord (ASM); period climate"
+      },
+      {
+        "id": "g",
+        "value": 9.81,
+        "units": "m/s2",
+        "tag": "CONST",
+        "show": false
+      },
+      {
+        "id": "mu",
+        "value": 0.1,
+        "units": "-",
+        "tag": "SRC",
+        "source": "wc s3: typical firm snow (Mellor 1963 p.43)"
+      },
+      {
+        "id": "eff_muscle",
+        "value": 0.25,
+        "units": "-",
+        "tag": "ASM",
+        "source": "wc s3"
+      },
+      {
+        "id": "kcal_per_t_km",
+        "expr": "mu*1000*g*1000/eff_muscle/4184",
+        "units": "kcal per t per km (pull only)",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "tonne_moves",
+        "expr": "wood_season_t*n_moves/2",
+        "units": "t moved (sum)",
+        "tag": "DERIVED",
+        "source": "n evenly spaced moves; stock left at move k = 1-k/(n+1); sum = n/2"
+      },
+      {
+        "id": "kcal_woodpile_haul",
+        "expr": "tonne_moves*km*kcal_per_t_km",
+        "units": "kcal/winter",
+        "tag": "DERIVED",
+        "source": "floor: pull work only; empty return walk excluded"
+      },
+      {
+        "id": "load_per_run_t",
+        "value": 0.3,
+        "units": "t/run",
+        "tag": "ASM",
+        "source": "2 toboggans x 150 kg (wc s4)"
+      },
+      {
+        "id": "haul_runs",
+        "expr": "tonne_moves/load_per_run_t",
+        "units": "15-km runs",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "haul_kmh",
+        "value": 3.3,
+        "units": "km/h",
+        "tag": "SRC",
+        "source": "wc s3: man-hauling on firm snow (Halsey)"
+      },
+      {
+        "id": "hauler_days",
+        "expr": "haul_runs*2*km/haul_kmh/9",
+        "units": "9-h hauler-days",
+        "tag": "DERIVED",
+        "source": "9-h day ASM; round trip"
+      },
+      {
+        "id": "green_penalty",
+        "value": 1.58,
+        "units": "x mass",
+        "tag": "DERIVED",
+        "source": "wc s4: 14.3 vs 9.1 MJ/kg (20% vs 45% moisture)"
+      },
+      {
+        "id": "green_extra_t",
+        "expr": "wood_season_t*(green_penalty-1)",
+        "units": "t extra wood if cut green",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "green_kg_day",
+        "expr": "wood_season_t*1000*green_penalty/season_days",
+        "units": "kg green wood/day",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "transport_ratio",
+        "expr": "1/(pi/2)",
+        "units": "winter/summer route length across a convex lake",
+        "tag": "DERIVED",
+        "source": "shore path >= pi/2 x crossing (WO-WINTERPROBE1 C1); floor, ignores portages and gorges"
+      },
+      {
+        "id": "setup_h_summer",
+        "value": 12,
+        "units": "person-h",
+        "tag": "ASM",
+        "source": "wc s4 hours without snow clearing: poles 4, lodge 6, pit 2"
+      },
+      {
+        "id": "residence_ratio",
+        "expr": "(kcal_setup + kcal_woodpile_haul/n_moves)/(setup_h_summer*6*60)",
+        "units": "winter/summer cost per residence move",
+        "tag": "DERIVED",
+        "source": "summer: no fuel stock to move, no snow, no frost; 6 kcal/min (wc s4 ASM)"
+      },
+      {
+        "id": "W_mod",
+        "value": 19.4,
+        "units": "C, July mean",
+        "tag": "SRC",
+        "source": "NWS Duluth July 2024 climate summary: normal mean 67.0 F (1991-2020)"
+      },
+      {
+        "id": "C_mod",
+        "value": -11.6,
+        "units": "C, Jan mean",
+        "tag": "SRC",
+        "source": "wc s1: Duluth Jan 11.2 F (1991-2020)"
+      },
+      {
+        "id": "dT_DJF",
+        "value": 3.8,
+        "units": "C",
+        "tag": "DERIVED",
+        "source": "wc s1"
+      },
+      {
+        "id": "dW",
+        "value": 1.0,
+        "units": "C",
+        "tag": "ASM",
+        "source": "summer cooled less than winter (Lake Mina, wc s1); value unmeasured"
+      },
+      {
+        "id": "ET_period",
+        "expr": "(18*(W_mod-dW) - 10*(C_mod-dT_DJF))/((W_mod-dW) - (C_mod-dT_DJF) + 8)",
+        "units": "C effective temperature",
+        "tag": "DERIVED",
+        "source": "ET formula (Bailey 1960, as used by Binford) SRC-RECALL"
+      },
+      {
+        "id": "ET_storage_threshold",
+        "value": 15.25,
+        "units": "C",
+        "tag": "UNCHECKED",
+        "source": "Binford storage threshold, recalled; not opened (Binford 1980 Am Antiq 45:4-20 citation verified, page not)"
+      },
+      {
+        "id": "ET_margin",
+        "expr": "ET_storage_threshold - ET_period",
+        "units": "C below threshold",
+        "tag": "DERIVED"
+      }
+    ],
+    "residuals": [
+      {
+        "id": "R1",
+        "account_expr": "n_moves*(kcal_travel+kcal_setup) + kcal_woodpile_haul",
+        "physics_expr": "n_moves*kcal_trip",
+        "units": "kcal",
+        "scale_expr": "100*(n_moves*(kcal_travel+kcal_setup) + kcal_woodpile_haul - n_moves*kcal_trip)/winter_intake",
+        "scale_units": "% of household winter intake",
+        "reading": "literal whole-household moves; fuel laid in before freeze (post pattern, wc s4) and hauled along; see haul_runs and hauler_days"
+      },
+      {
+        "id": "R2",
+        "account_expr": "n_moves*(kcal_travel+kcal_setup)",
+        "physics_expr": "n_moves*kcal_trip",
+        "units": "kcal",
+        "scale_expr": "100*n_moves*(kcal_travel+kcal_setup-kcal_trip)/winter_intake",
+        "scale_units": "% of household winter intake",
+        "reading": "literal moves, no fuel stock: cut green as you go; kcal residual small, cost moves to R2w"
+      },
+      {
+        "id": "R2w",
+        "account_expr": "wood_season_t*green_penalty",
+        "physics_expr": "wood_season_t",
+        "units": "t wood",
+        "reading": "R2 fuel cost: extra wood cut green in DJF; labor per tonne VOID (no source)"
+      },
+      {
+        "id": "R3",
+        "account_expr": "n_moves*kcal_trip",
+        "physics_expr": "n_moves*kcal_trip",
+        "units": "kcal",
+        "reading": "writer counted trips out from home as moves (E1+E2): residual zero by construction; test with markers"
+      }
+    ]
+  },
+  "markers": [
+    {
+      "id": "M1",
+      "marker": "felling season of cut stumps / structural wood (last ring under bark)",
+      "expected": {
+        "R1/R2 literal moves": "dormant-season, live-cut wood at 4-6 sites per winter",
+        "R3 home+trips": "dormant-season cutting concentrated at the home site; few cut stems at trip camps"
+      },
+      "test_method": "dendro cutting season; LIMIT: dormant season spans ~Oct-Apr, so fall stockpile vs midwinter cut cannot be split by rings alone",
+      "source": "standard dendrochronology (SRC-RECALL)",
+      "result": "VOID"
+    },
+    {
+      "id": "M2",
+      "marker": "green-wood fuel signature in hearth charcoal (radial-crack frequency)",
+      "expected": {
+        "R1/R2 literal moves": "high radial-crack share at most winter hearths",
+        "R3 home+trips": "seasoned signature at the main winter hearth; green at trip camps"
+      },
+      "test_method": "radial-crack counts per hearth vs reference burns",
+      "source": "Thery-Parisot & Henry 2012, J Archaeol Sci 39(2) (citation verified; method content SRC-RECALL)",
+      "result": "VOID"
+    },
+    {
+      "id": "M3",
+      "marker": "pit form and reuse",
+      "expected": {
+        "R1/R2 literal moves": "many shallow single-use pits, fire-reddened walls (thawed through frost, 33-66 MJ per 0.3-0.6 m3, wc s4)",
+        "R3 home+trips": "deep, recut, reused features and storage pits dug before freeze"
+      },
+      "test_method": "feature depth, recutting, wall oxidation, fill sequence",
+      "source": "DERIVED from wc s4 thaw energy",
+      "result": "VOID"
+    },
+    {
+      "id": "M4",
+      "marker": "digging-tool wear",
+      "expected": {
+        "R1/R2 literal moves": "impact/chipping wear consistent with frozen ground",
+        "R3 home+trips": "abrasion wear from unfrozen soil (pits dug in fall)"
+      },
+      "test_method": "use-wear on digging tools; reference wear for frozen vs thawed soil: VOID (no source found)",
+      "source": "INFERRED",
+      "result": "VOID"
+    },
+    {
+      "id": "M5",
+      "marker": "hearth stacking and midden depth at winter sites",
+      "expected": {
+        "R1/R2 literal moves": "single-use hearths, thin scatters, many sites per winter",
+        "R3 home+trips": "stacked hearth lenses and midden at one site; light short-stay camps along trip routes"
+      },
+      "test_method": "hearth stratigraphy; site count per territory per winter",
+      "source": "INFERRED",
+      "result": "VOID"
+    },
+    {
+      "id": "M6",
+      "marker": "Binford cross-check: forager vs collector",
+      "expected": {
+        "forager (frequent residential moves)": "few caches, residential sites only",
+        "collector (logistical, from a base)": "residential base + field camps + stations + caches; storage dependence"
+      },
+      "test_method": "ET_period vs storage threshold (computed above); then site-type inventory",
+      "source": "Binford 1980 Am Antiq 45:4-20 (citation verified; content SRC-RECALL)",
+      "result": "VOID"
+    }
+  ],
+  "predictions": [
+    {
+      "id": "P1",
+      "domain": "sugar-bush and rice camps (spring, fall)",
+      "era_assumptions": [
+        "E1",
+        "E3"
+      ],
+      "prediction": "same writers describe sugar and rice camps as wandering; the sites are reused, held plots with cached kettles and gear",
+      "probability": 0.7,
+      "test": "agency/trader wording (Commissioner reports name sugar camps, rice fields, wc s6) vs archaeological reuse at known sugar-bush sites",
+      "test_status": "VOID",
+      "observed": "VOID",
+      "result": "VOID",
+      "post_hoc": false,
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      }
+    },
+    {
+      "id": "P2",
+      "domain": "lodge fuel in the written record",
+      "era_assumptions": [
+        "E4",
+        "E2"
+      ],
+      "prediction": "posts record their own cordwood; no writer records wood per lodge per winter",
+      "probability": 0.8,
+      "test": "search post journals for any lodge fuel count",
+      "test_status": "searched before this prediction (wc s6: 'Not found ... wood per tent per day')",
+      "observed": "none found in manuals read; post cords recorded (70-120 cords)",
+      "result": "held",
+      "post_hoc": true,
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      }
+    },
+    {
+      "id": "P3",
+      "domain": "other boreal groups labelled nomadic (Cree, Dene, Saami)",
+      "era_assumptions": [
+        "E1",
+        "E3"
+      ],
+      "prediction": "where an ethnography separates residential from logistical moves, winter residential moves are fewer than the 'nomadic' label implies",
+      "probability": 0.65,
+      "test": "compiled residential vs logistical move counts (e.g. Kelly, The Foraging Spectrum) for boreal groups",
+      "test_status": "VOID",
+      "observed": "VOID",
+      "result": "VOID",
+      "post_hoc": false,
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      }
+    },
+    {
+      "id": "P4",
+      "domain": "European transhumance (alpine, Saami herding)",
+      "era_assumptions": [
+        "E1",
+        "E3"
+      ],
+      "prediction": "19th-c writers called transhumant households nomads; records show fixed home farms with seasonal trips",
+      "probability": 0.55,
+      "test": "period descriptions vs farm/parish records",
+      "test_status": "VOID",
+      "observed": "VOID",
+      "result": "VOID",
+      "post_hoc": false,
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      }
+    },
+    {
+      "id": "P5",
+      "domain": "regional site typology",
+      "era_assumptions": [
+        "E1",
+        "E2"
+      ],
+      "prediction": "winter trip camps are filed as residences, inflating settlement counts per winter; home sites under-classified",
+      "probability": 0.6,
+      "test": "site-type ratios in state site files vs M3/M5 markers",
+      "test_status": "VOID",
+      "observed": "VOID",
+      "result": "VOID",
+      "post_hoc": false,
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      }
+    },
+    {
+      "id": "P6",
+      "domain": "HBC daily post journals (clerical, named individuals)",
+      "era_assumptions": [
+        "E2",
+        "E4"
+      ],
+      "prediction": "even the daily journals conflate trips with moves",
+      "probability": 0.5,
+      "test": "read a run of daily entries for named families: do they distinguish who stayed at the lodge?",
+      "test_status": "VOID",
+      "observed": "VOID",
+      "result": "VOID",
+      "post_hoc": false,
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "expected failure site: daily clerical entries name individuals, so trips may show",
+        "other": "VOID"
+      }
+    },
+    {
+      "id": "P7",
+      "domain": "late-winter hunger accounts",
+      "era_assumptions": [
+        "E5"
+      ],
+      "prediction": "accounts of winter dispersal cluster in Feb-Mar (stores lowest, wet snow, slush) and in bad years, not in Dec-Jan",
+      "probability": 0.7,
+      "test": "date every dispersal/move mention in Grant, Curot, Henry and post journals by month and year",
+      "test_status": "VOID",
+      "observed": "VOID",
+      "result": "VOID",
+      "post_hoc": false,
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      }
+    }
+  ],
+  "comparison_cases": [
+    {
+      "id": "C1",
+      "added": "2026-12-13, owner's question on the call",
+      "case": "Amish households, northern US (no-machine or limited-machine wood heat)",
+      "question": "do they fell midwinter and burn that same wood the same winter, or cut in winter for a later winter?",
+      "bears_on": [
+        "green-wood-as-you-go reading",
+        "fuel-laid-in reading"
+      ],
+      "expected_if_fuel_laid_in": "winter felling, burned the next winter or later (seasoning 6-12+ months)",
+      "expected_if_green_as_you_go": "midwinter felling burned within weeks",
+      "evidence": [
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call",
+          "note": "no group moves its camp to a new area, cuts wood and burns it that winter; winter is used to move out logs prepared the year before"
+        },
+        {
+          "tag": "UNCHECKED",
+          "note": "state extension firewood guides (Cornell CCE Warren, UW CUCE-1, UKY FORFS 17-11, NC State) surfaced by search: winter felling, dry before burning; pages not opened yet"
+        },
+        {
+          "tag": "VOID",
+          "note": "Amish-specific practice: no source opened; community rules on chainsaws vary"
+        }
+      ],
+      "physics_note": "green wood near 45-50% moisture (wet basis) spends part of its heat boiling its own water; usable heat drops and creosote rises. Figure DERIVED-pending, not yet computed in winter_cost.py",
+      "status": "VOID",
+      "bears_on_verdict": "owner observation contradicts green-wood-as-you-go; fuel-laid-in plus winter hauling stands"
+    },
+    {
+      "id": "C2",
+      "case": "Sami (northern Fennoscandia) and Siberian reindeer/forest peoples",
+      "question": "winter role of wood: hauling prepared stock vs felling-to-burn",
+      "status": "VOID",
+      "evidence": [
+        {
+          "tag": "VOID",
+          "note": "no source opened yet"
+        }
+      ]
+    }
+  ]
+}
