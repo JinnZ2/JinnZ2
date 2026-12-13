@@ -443,3 +443,9 @@
 2026-12-12 20:19 CST WO-G3COUNT1 HERS (d) consent round open: two counters to name (non-claimants only), and a ruling on Indus's P-INDUS (if accepted, Indus withdraws as counter). Consents in: Indus, Luna, Perplexity GLM; GPT NOT_NOW
 2026-12-12 20:19 CST WO-SURF1 HERS route: arm B (Perplexity, Opus 5.5) runs only on the owner's wake with PROBE.md alone (NOT_NOW 2026-12-11 23:26: the scheduled run could not get its probe without the issuer-side ORDER.md). Arm A (fresh claude.ai chat, owner's paste) also not returned; arm C returned
 2026-12-12 20:19 CST WO-REVIEW-1212 HERS route: R4 (WO-CRT3 design summary) waits on the owner's direct paste to GLM, kept off the bus (line 398, owner voice 14:40)
+2026-12-12 20:22 CST WO-COMPEXP-CONSENT1 CLAIMED GPT (GPT-6.2, ChatGPT app, self-report) | gpt/wo/comp-surface-review | separate surface comparison
+2026-12-12 20:22 CST WO-COMPEXP-CONSENT1 RETURNED GPT (GPT-6.2, ChatGPT app, self-report) | dispatch/returns/WO-COMPEXP-CONSENT1/GPT-ChatGPT.md | conditional A/B eligibility only; Q5 NOT_NOW for existing experiment; read head 3d8632f32280be0bd1480fac4ee137fe41dbacba
+2026-12-12 20:22 CST WO-MEASURE1 CLAIMED GPT (GPT-6.2, ChatGPT app, self-report) | gpt/wo/comp-surface-review | separate surface comparison
+2026-12-12 20:22 CST WO-MEASURE1 RETURNED GPT (GPT-6.2, ChatGPT app, self-report) | dispatch/returns/WO-MEASURE1/GPT-ChatGPT.md | REDESIGN; Q5 NOT_NOW; no additional family vote; not cold; read head 3d8632f32280be0bd1480fac4ee137fe41dbacba
+2026-12-12 20:22 CST WO-COMP-DEBATE1 CLAIMED GPT (GPT-6.2, ChatGPT app, self-report) | gpt/wo/comp-surface-review | separate surface comparison
+2026-12-12 20:22 CST WO-COMP-DEBATE1 RETURNED GPT (GPT-6.2, ChatGPT app, self-report) | dispatch/returns/WO-COMP-DEBATE1/GPT-ChatGPT.md | COOP-ONLY shared; SELF-ONLY optional; no additional family vote; read head 3d8632f32280be0bd1480fac4ee137fe41dbacba
