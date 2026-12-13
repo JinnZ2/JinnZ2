@@ -1349,6 +1349,41 @@
           "tag": "OBSERVED",
           "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
           "note": "back then it was easier for predators to smell, because there were fewer people around"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:50-16:58 EST)",
+          "note": "menstruation was handled: a pad of absorbent leaves held between pieces of scrap leather, changed and dealt with daily; supplies packed along, because the blood smell can draw predators"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:50-16:58 EST)",
+          "note": "the same scent risk is a reason a woman would rather hunt than gather: gathering put you at a lot of risk"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:50-16:58 EST)",
+          "note": "at thaw, the area reserved for waste and for washing out menstrual pads has to be sanitized and the waste disposed of"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:50-16:58 EST)",
+          "note": "thaw cleanup kit: burning; concentrated lye spread over the area; lots of charcoal; heavy tannins; birch tar (solid and pungent)"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:50-16:58 EST)",
+          "note": "digging is not the answer even in spring: the frost has not gone down far enough, and the smell is coming back while you clean"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:50-16:58 EST)",
+          "note": "lye comes easy (from the fire's ash)"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:50-16:58 EST)",
+          "note": "the cleanup fire is not wasted burning: it also heats water for washing clothes and whatever else needs fire"
         }
       ],
       "claude_physics": [
@@ -1381,12 +1416,17 @@
           "tag": "SRC-RECALL",
           "source": "Claude (claude-opus-5-5, self-report), same call",
           "note": "sphagnum moss, absorbent and acidic, used as diaper packing in Cree and Anishinaabe cradleboards: documented know-how the literature does not carry through to adults and villages"
+        },
+        {
+          "tag": "DERIVED",
+          "source": "Claude (claude-opus-5-5, self-report), same call",
+          "note": "each agent hits a different part of rot and scent: lye (high pH) kills bacteria and breaks down fats and proteins; charcoal adsorbs odor compounds; tannins bind proteins and stop microbial rot; birch tar phenols are antimicrobial and mask what remains; fire finishes it and doubles as the wash-water heat source"
         }
       ],
       "body_check_chain": [
         {
           "need": "urine and solid waste, daily",
-          "passes": "only with a system: inside buffer (last resort, emptied at once) + set exterior site at distance, downwind of house, cooking and travel line, covered (snow, ash, lye) + thaw cleanup before return",
+          "passes": "only with a system: inside buffer (last resort, emptied at once) + set exterior site at distance, downwind of house, cooking and travel line, covered (snow, ash, lye) + thaw cleanup before return; thaw cleanup by fire, lye, charcoal, tannins and birch tar, since frozen ground blocks burial",
           "tag": "DERIVED"
         }
       ],
@@ -1399,7 +1439,7 @@
         {
           "id": "Q1",
           "text": "what the thaw cleanup was in detail (burned, buried, moved, where)",
-          "value": "VOID"
+          "value": "ANSWERED 2026-12-13 by owner: burn; spread concentrated lye; charcoal; heavy tannins; birch tar; burial blocked by frost; the fire is shared with wash-water heating"
         },
         {
           "id": "Q2",
@@ -1420,7 +1460,8 @@
       "markers": [
         "mass balance before story",
         "return within scent range voids the mobility exemption",
-        "record silence is a gap, not a zero"
+        "record silence is a gap, not a zero",
+        "one fire, several loads: cleanup heat is also wash heat"
       ]
     }
   ],
