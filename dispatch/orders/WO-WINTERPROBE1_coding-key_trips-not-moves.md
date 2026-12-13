@@ -3,7 +3,7 @@
 For scorers and models coding "moves" in ethnographic and historical records of seasonal movement.
 A reading key, not one rule for every people.
 
-provenance: OBSERVED (Kavik, voice, 2026-12-12 20:44-21:09 CST; section 11 21:21-21:28 CST); written up by Claude (claude-opus-5-5, self-report) · co-authored, CC0
+provenance: OBSERVED (Kavik, voice, 2026-12-12 20:44-21:09 CST; section 11 21:21-21:30 CST); written up by Claude (claude-opus-5-5, self-report) · co-authored, CC0
 Lines marked [Claude] are Claude's wording or links, not hers.
 
 ## 1 · home
@@ -99,10 +99,12 @@ Her ask: put in "a physical anchor of the consequences of living that way. It wo
 | fuel on arrival | a moving camp bets "the life of your family and yourself on wandering and hopefully coming across dead wood that is still standing"; when that runs out, "you still can't find more dead wood. So you have to move" again; "mostly at luck" | the only burnable wood at an unprepared site is standing deadwood; a site without a stacked woodpile or mapped standing deadwood has no heat |
 | water | chopping "10 inch, 12 inch, 13 inch ice all the time to try to get water ... do you know how much energy that takes?"; camps sit where "that water has enough momentum to keep" an opening: "That is a very good winter spot." | VOID (no Claude figure added) |
 | prepared site | "If you don't have this kind of stuff set up beforehand, then you don't have a place to move to in winter." "have your sanitation pre-prepared. And your wood pre-prepared" | a move abandons the woodpile and caches already laid in |
+| every family place, before winter | the holes and the rest "all needs to be pre-prepared before winter, you need to go to your family's spots that they are going to be visiting, and you need to have all of that stuff pre-set up before winter comes." | links section 5: each second and third family place is a prepared site; a winter trip goes to one already set up, which section 3 codes as a trip to a family place, not a move |
 
 Test (co-authored):
 ```
-winter move works  <=> destination already stocked (dry wood, sanitation, water opening, caches)
+winter move works  <=> destination already stocked (dry wood, sanitation, water opening, caches),
+                       set up before winter at each family place to be visited (section 5)
 => an observed winter move is evidence of a prepared second site, i.e. a home base system, not wandering
 "nomadic wandering" reading must show, in physical units, how it pays:
   reserves at the time of the move, sanitation in frozen ground, dry fuel on arrival,
