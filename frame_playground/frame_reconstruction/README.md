@@ -99,6 +99,11 @@ comparison case C3  "move the village to a stand of dead wood in winter"
   water need range  4 L/person low case (SRC-RECALL), 6 L hard-work case (UNCHECKED): floor 1.3 vs 1.95 kg
                     seasoned wood/day, 195 vs 292 kg/season, all heat assumed to reach the pot
   purpose           owner's words kept in C3.purpose_owner_words
+  diuresis controls C-a drink back at least what you pass; C-b arms or legs cold -> go in and layer (OBSERVED,
+                    owner's words); diuresis term itself stays VOID
+  local alarm       cold hands and feet: frostbite as cost, pain as sensor; separate from the systemic C-b alarm
+  surface area      MN Dept of Health rule of nines: arm 9%, leg 18%, palm+fingers 1% TBSA (SRC); whole hand ~2% UNCHECKED
+  marker M-unsaid   similar unspoken rules in other cold-climate cultures: UNCHECKED, sources VOID
   engine            report now prints COMPARISON CASES (print only; no physics changed, R1-R3 identical)
   not added to      winter_mobility_constraints_only.json (physics-first input stays clean of the owner's conclusions)
 ```

@@ -999,7 +999,28 @@
               "term": "cold diuresis (cold raises urine output)",
               "value": "VOID",
               "tag": "VOID",
-              "source": "no source opened"
+              "source": "no source opened",
+              "controls": [
+                {
+                  "id": "C-a",
+                  "tag": "OBSERVED",
+                  "source": "owner (Kavik), voice, 2026-12-13",
+                  "rule": "drink back at least what you pass",
+                  "owner_words": "If you go to urinate, you're supposed to drink. At least as much as you urinate... That's just kind of a running rule.",
+                  "taught": "from childhood (owner: \"your mom will tell you\")",
+                  "effect": "closes the water loop without measuring the loss; the diuresis term can stay VOID and the balance still holds"
+                },
+                {
+                  "id": "C-b",
+                  "tag": "OBSERVED",
+                  "source": "owner (Kavik), voice, 2026-12-13",
+                  "rule": "arms or legs getting cold -> go inside and add clothing, wrappings or fur; get the core warm",
+                  "owner_words": "If you start feeling your arms or your legs getting cold, that is an immediate time you are supposed to go inside and put more clothing or wrappings or fur... you have to get yourself warm.",
+                  "effect": "systemic trigger: set where a large skin area is vasoconstricting; keeping the core warm keeps the kidneys from over-dumping (owner)",
+                  "mechanism_tag": "UNCHECKED",
+                  "mechanism_note": "link from limb vasoconstriction to diuresis not sourced here"
+                }
+              ]
             }
           ]
         },
@@ -1217,7 +1238,46 @@
         "source": "owner (Kavik), voice, 2026-12-13",
         "text": "if AIs can view the physics of what is really involved, then they could see how much engineering thought and pre-preparation, taking care of your environment so you did not have to move, why those things were engineered that way."
       },
-      "floor_caveat": "every wood figure assumes all the fire's heat reaches the pot; real draw = floor / pot_heat_transfer_efficiency (VOID)"
+      "floor_caveat": "every wood figure assumes all the fire's heat reaches the pot; real draw = floor / pot_heat_transfer_efficiency (VOID)",
+      "local_alarm_frostbite": {
+        "tag": "OBSERVED",
+        "source": "owner (Kavik), voice, 2026-12-13",
+        "trigger": "cold hands, fingers, feet or toes",
+        "cost_signal": "frostbite",
+        "sensor": "pain: frostbite damage hurts every time afterwards, so people avoid repeating it (owner: \"pain as a sensor\")",
+        "distinct_from": "C-b systemic alarm: this one guards the tissue, not the water and heat balance",
+        "owner_point": "hands, fingers and toes are a small fraction of body surface next to arms and legs, so they drive little of the diuresis"
+      },
+      "surface_area_scaling": {
+        "tag": "SRC",
+        "source": "Minnesota Department of Health, 'Determining Total Body Surface Area: Wallace Rule of Nines and Palmar Method' (health.mn.gov, read 2026-12-13); adult, 14+",
+        "values": {
+          "each_arm_pct_TBSA": "9 (4.5 anterior + 4.5 posterior), hand included",
+          "each_leg_pct_TBSA": "18 (9 anterior + 9 posterior), foot included",
+          "palmar_surface_with_fingers_pct_TBSA": "1"
+        },
+        "derived": {
+          "tag": "DERIVED",
+          "arms_plus_legs_pct_TBSA": "54 (2 x 9 + 2 x 18), hands and feet inside it"
+        },
+        "unchecked": {
+          "tag": "UNCHECKED",
+          "one_whole_hand_pct_TBSA": "about 2 (palmar 1% doubled for the back of the hand; page gives no back-of-hand figure)",
+          "feet_pct_TBSA": "VOID: page gives no separate foot figure"
+        },
+        "reading": "limbs carry about half the skin; hands are of order 1-2% each, consistent with the owner's point that cold hands drive little diuresis next to cold arms and legs"
+      },
+      "markers": [
+        {
+          "id": "M-unsaid",
+          "tag": "UNCHECKED",
+          "claim": "most cold-climate cultures carry similar unspoken rules (drink back what you pass; cold limbs -> go in and layer)",
+          "owner_words": "I'm pretty sure that almost every culture that does that has something similar to that... it has just gone on, and every culture has something similar. just unsaid.",
+          "source": "owner (Kavik), voice, 2026-12-13 (hypothesis)",
+          "to_verify": "ethnographic and cold-weather field-manual sources for Inuit, Sami, Siberian, Athabascan and northern Anishinaabe practice: VOID, none opened",
+          "corpus_gap": "worked example of the 'everyone knows, so it is unwritten' gap: practice kept alive by being taught, not written"
+        }
+      ]
     }
   ],
   "physics_first": {
