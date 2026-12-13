@@ -1,0 +1,861 @@
+{
+  "id": "FR-001-PF",
+  "title": "Winter residence in the Upper Great Lakes, period climate: CONSTRAINTS ONLY (physics-first run, Perplexity Gemini 4 Carbon)",
+  "license": "CC0",
+  "provenance": "generated 2026-12-13 from scenarios/winter_mobility_constraints_only.json (commit 4dbe0d7562c34f5b8e5f48ee8e54c5e1d6a0f0d2) by Perplexity (Gemini 4 Carbon, isolated subagent) before reading any FR-001 historical account or repository return files",
+  "source_claim": {
+    "text": "VOID",
+    "value": "VOID",
+    "units": "VOID",
+    "tag": "VOID",
+    "source": "withheld until your predictions are sealed"
+  },
+  "source_exposure": [
+    {
+      "agent": "VOID",
+      "utc": "VOID",
+      "what": "the first moment you read any historical account of winter residence or movement (fill after sealing; be honest about prior training knowledge in 'prior_knowledge')"
+    }
+  ],
+  "prior_knowledge": "Zero exposure to FR-001's source_claim, winter_mobility.json, README.md, WO-WINTERPROBE1, BUS_LOG.md, or the winter-cost document prior to sealing. Pretraining weights contain general Upper Great Lakes ethnohistory and archaeology (Anishinaabe/Ojibwe, Odawa, Menominee, Huron-Wendat, and 17th-19th c. missionary/fur-trade writings): (1) colonial and missionary observers often described winter Algonquian bands as 'wandering' continuously after game, conflating radial hunter excursions or initial dispersal with repeated whole-household camp moves; (2) regional seasonal-round literature describes autumn aggregation at fisheries and wild-rice beds with dried food caching, movement around freeze-up (Nov) into sheltered family winter lodges near wood and under-ice water/fisheries, stationary midwinter residence supported by radial hunting/trapping/ice-fishing (moving midwinter only if local game/caches failed), and a late-winter snow-crust move (typically March, before April breakup) to pre-equipped maple sugarbushes where lodge frames, birchbark vessels, and firewood were staged ahead. All quantities and predictions below are derived explicitly from the physical budget.",
+  "physics_first": {
+    "steps": [
+      "1 build the physical system from constraints only (climate, lodge, fuel, hauling, who must move)",
+      "2 predict operational behaviour from it, with probability (moves per winter, camp siting, timing)",
+      "3 seal each prediction (--seal ID --agent NAME), post the seal to the bus or a commit, BEFORE reading any account",
+      "4 read the account; for each prediction record discrepancies: physics, account, missing variable, side that moves (VOID if neither)"
+    ],
+    "rule": "a physics_first prediction scores only if its seal hash matches and its seal time is earlier than that agent's first source_exposure; otherwise it is reported not scorable"
+  },
+  "household": "2 working adults, 1 elder, 3 children; heavy-work ceiling 3,900-4,500 kcal/day per adult (FM 31-70 para 3-23)",
+  "constraints": [
+    "ground and water freeze for the season (season_days)",
+    "snow cover; trail breaking costs travel energy (kcal_travel)",
+    "children and elders must be moved with the household on any relocation",
+    "fuel can be laid in before freeze (seasoned) or cut green during winter (green_penalty)",
+    "a destination can be prepared before freeze (wood, water access, latrine, lodge frame) or not (staging_kcal_fall, water_setup_kcal, sanitation_kcal are open)"
+  ],
+  "writer_frame": {
+    "who": "VOID",
+    "standing_where": "VOID",
+    "unit_counted": "VOID",
+    "what_counts_as_a_move": "VOID",
+    "era_assumptions": [],
+    "observable_from_writer_position": []
+  },
+  "actor_frame": {
+    "who": "the household above",
+    "standing_where": "sheltered forest-water ecotone winter lodge (<300 m to standing dry timber, <250 m to under-ice stream/inlet/lake water) [INFERRED from physics]",
+    "unit_counted": "whole-household base-camp relocation (all 6 members + lodge coverings + gear), distinct from 2-adult radial hunting/fishing trips [INFERRED from physics]",
+    "what_counts_as_a_move": "dismantling/packing household cover and moving elder + 3 children + 2 adults to a new winter residence site [INFERRED from physics]",
+    "goal": "maintain positive thermal, hydration (18 L/day), and caloric (14,600 kcal/day) balance across 150 freeze days while minimizing subzero exposure of elder and children [INFERRED from physics]"
+  },
+  "welded_variables": [
+    {
+      "term": "mobility",
+      "split_into": [
+        {
+          "name": "transport cost per straight-line km (ice and frozen bog open direct routes) [ratio: winter/summer route length]",
+          "ratio_ref": "transport_ratio",
+          "direction_under_stressor": "down"
+        },
+        {
+          "name": "cost to set up a residence at a new site, set-up only (snow clearing, frozen-ground pits) [ratio: winter/summer, same boundary]",
+          "ratio_ref": "residence_ratio_setup",
+          "direction_under_stressor": "up"
+        }
+      ],
+      "stressor": "ground and water freezing"
+    },
+    {
+      "term": "a midwinter move",
+      "stressor": "ground and water freezing",
+      "source": "owner, 2026-12-13 call: moving elders and young people midwinter only closes physically if sanitation, water and wood are staged ahead",
+      "split_into": [
+        {
+          "name": "move to a PREPARED destination (wood, water hole, latrine, lodge frame staged before freeze): pay travel at move time [ratio: x a hunting trip]",
+          "direction_under_stressor": "flat",
+          "ratio_ref": "move_prepared_over_trip",
+          "note": "staging cost is moved to fall, not removed: see staging_kcal_fall"
+        },
+        {
+          "name": "move to an UNPREPARED destination: travel + set-up + fuel + water + sanitation paid in frozen conditions [ratio: x a hunting trip, full]",
+          "direction_under_stressor": "up",
+          "ratio_ref": "move_unprepared_over_trip",
+          "note": "water_setup_kcal and sanitation_kcal sourced from CRREL Stefan ice growth, CRREL SR 92-15 frozen soil, FM 21-10, and 2024 Adult Compendium"
+        }
+      ]
+    }
+  ],
+  "physics": {
+    "cases": [
+      "lo",
+      "hi"
+    ],
+    "quantities": [
+      {
+        "id": "n_moves",
+        "value": 1,
+        "units": "whole-household relocations/winter",
+        "tag": "ASM",
+        "source": "Physics-first point estimate inside 150-day freeze season (range 0-2: 0 unprepared midwinter moves in Dec-Feb; 0-1 late-winter March snow-crust move to a fall-staged camp before April breakup; set to 1 so per-move fuel-haul ratios evaluate without division by zero)"
+      },
+      {
+        "id": "n_moves_unprepared_midwinter",
+        "value": 0,
+        "units": "unprepared midwinter household moves/winter",
+        "tag": "INFERRED",
+        "source": "Derived from R1 vs meat_haul_200kg_kcal: hauling 200 kg meat 15 km to camp (7,314 kcal) is 5.8x-15.0x cheaper than moving household+woodpile (42,710-109,783 kcal) and avoids Dec-Jan 8.5-9.5 h daylight bottleneck"
+      },
+      {
+        "id": "km",
+        "value": 15,
+        "units": "km per move or trip leg",
+        "tag": "ASM",
+        "source": "wc s4 [physics input; the source document's section 6 holds historical accounts: do not open it before sealing]"
+      },
+      {
+        "id": "kcal_travel",
+        "value": 9200,
+        "units": "kcal/move (household)",
+        "tag": "DERIVED",
+        "source": "wc s4: breaker 1,180 + 2 haulers 5,990 + elder/3 children 2,050 (Pandolf, Knapik eta) [physics input; the source document's section 6 holds historical accounts: do not open it before sealing]"
+      },
+      {
+        "id": "kcal_setup",
+        "value": 5200,
+        "units": "kcal/move",
+        "tag": "DERIVED",
+        "source": "wc s4: clear 2.4 t snow, poles, lodge, pit; ~14 person-h [physics input; the source document's section 6 holds historical accounts: do not open it before sealing]"
+      },
+      {
+        "id": "kcal_trip",
+        "value": 4500,
+        "units": "kcal/trip",
+        "tag": "DERIVED",
+        "source": "wc s4: 2 hunters, 15 km out and back, broken trail [physics input; the source document's section 6 holds historical accounts: do not open it before sealing]"
+      },
+      {
+        "id": "kcal_day_household",
+        "expr": "2*3500 + 2200 + 3*1800",
+        "units": "kcal/day",
+        "tag": "ASM",
+        "source": "2 adults, elder, 3 children; heavy-work ceiling 3,900-4,500 (FM 31-70 para 3-23, wc s4)"
+      },
+      {
+        "id": "season_days",
+        "value": 150,
+        "units": "days",
+        "tag": "ASM",
+        "source": "wc s4 [physics input; the source document's section 6 holds historical accounts: do not open it before sealing]"
+      },
+      {
+        "id": "winter_intake",
+        "expr": "kcal_day_household*season_days",
+        "units": "kcal/winter",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "adult_baseline_day",
+        "value": 3500,
+        "units": "kcal/day per working adult",
+        "tag": "ASM",
+        "source": "baseline adult intake in kcal_day_household (wc s4)",
+        "show": false
+      },
+      {
+        "id": "adult_work_ceiling_day",
+        "value": {
+          "lo": 3900,
+          "hi": 4500
+        },
+        "units": "kcal/day per working adult",
+        "tag": "SRC",
+        "source": "US Army FM 31-70 Basic Cold Weather Manual para 3-23 (heavy-work ceiling 3,900-4,500 kcal/day)"
+      },
+      {
+        "id": "adult_surge_headroom_pct",
+        "expr": "100*2*(adult_work_ceiling_day - adult_baseline_day)*season_days/winter_intake",
+        "units": "% of household winter intake (max physiological surge for ALL heavy tasks)",
+        "tag": "DERIVED",
+        "source": "2 working adults above 3,500 kcal/day baseline over 150 days (upper bound before hunting/woodcutting deductions)"
+      },
+      {
+        "id": "wood_season_t",
+        "value": {
+          "lo": 3.9,
+          "hi": 13.2
+        },
+        "units": "t seasoned wood/winter",
+        "tag": "DERIVED",
+        "source": "wc s4: 2.6-8.8 cords x 1.5 t/cord (ASM); period climate [physics input; the source document's section 6 holds historical accounts: do not open it before sealing]"
+      },
+      {
+        "id": "wood_season_t_phaseB",
+        "value": 5,
+        "units": "t/winter, centre of 3-8 t",
+        "tag": "SRC",
+        "source": "lodge-geometry heat estimate, 20 x 10 x 6.5 ft lodge, U = 1.5-2.5, 3-8 t centred on 5 t (Indus Phase B fuel section; physics only)"
+      },
+      {
+        "id": "seasoned_kg_day",
+        "expr": "wood_season_t*1000/season_days",
+        "units": "kg seasoned wood/day",
+        "tag": "DERIVED",
+        "source": "daily mass flux of seasoned fuelwood (26-88 kg/day)"
+      },
+      {
+        "id": "g",
+        "value": 9.81,
+        "units": "m/s2",
+        "tag": "CONST",
+        "show": false
+      },
+      {
+        "id": "mu",
+        "value": 0.1,
+        "units": "-",
+        "tag": "SRC",
+        "source": "wc s3: typical firm snow (Mellor 1963 p.43) [physics input; the source document's section 6 holds historical accounts: do not open it before sealing]"
+      },
+      {
+        "id": "eff_muscle",
+        "value": 0.25,
+        "units": "-",
+        "tag": "ASM",
+        "source": "wc s3 [physics input; the source document's section 6 holds historical accounts: do not open it before sealing]"
+      },
+      {
+        "id": "kcal_per_t_km",
+        "expr": "mu*1000*g*1000/eff_muscle/4184",
+        "units": "kcal per t per km (pull only)",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "meat_payload_t",
+        "value": 0.2,
+        "units": "t butchered game/fish",
+        "tag": "ASM",
+        "source": "200 kg dressed game/fish (~1.3 load capacity of 1 toboggan, well within 0.3 t 2-toboggan capacity)",
+        "show": false
+      },
+      {
+        "id": "meat_haul_200kg_kcal",
+        "expr": "kcal_trip + meat_payload_t*km*kcal_per_t_km",
+        "units": "kcal/trip (2 hunters + 200 kg meat hauled 15 km home)",
+        "tag": "DERIVED",
+        "source": "radial hunting trip (4,500 kcal) + pulling 0.2 t butchered game 15 km on toboggans (2,814 kcal)"
+      },
+      {
+        "id": "first_move_offset",
+        "value": 0,
+        "units": "0 or 1",
+        "tag": "ASM",
+        "source": "0 = moves evenly spaced inside the season (stock sum n/2); 1 = first move at freeze-up with full stock ((n+1)/2); linear burn-down"
+      },
+      {
+        "id": "stock_sum_factor",
+        "expr": "(n_moves+first_move_offset)/2",
+        "units": "stock-equivalents moved",
+        "tag": "DERIVED",
+        "source": "first_move_offset"
+      },
+      {
+        "id": "tonne_moves",
+        "expr": "wood_season_t*stock_sum_factor",
+        "units": "t moved (sum)",
+        "tag": "DERIVED",
+        "source": "sum over moves of the stock fraction still to burn; see stock_sum_factor"
+      },
+      {
+        "id": "kcal_woodpile_haul",
+        "expr": "tonne_moves*km*kcal_per_t_km",
+        "units": "kcal/winter",
+        "tag": "DERIVED",
+        "source": "floor: pull work only; empty return walk excluded"
+      },
+      {
+        "id": "load_per_run_t",
+        "value": 0.3,
+        "units": "t/run",
+        "tag": "ASM",
+        "source": "2 toboggans x 150 kg (wc s4) [physics input; the source document's section 6 holds historical accounts: do not open it before sealing]"
+      },
+      {
+        "id": "haul_runs",
+        "expr": "tonne_moves/load_per_run_t",
+        "units": "15-km runs",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "haul_kmh",
+        "value": 3.3,
+        "units": "km/h",
+        "tag": "SRC",
+        "source": "wc s3: man-hauling on firm snow (Halsey) [physics input; the source document's section 6 holds historical accounts: do not open it before sealing]"
+      },
+      {
+        "id": "team_days",
+        "expr": "haul_runs*2*km/haul_kmh/9",
+        "units": "9-h team-days (one team per run)",
+        "tag": "DERIVED",
+        "source": "9-h day ASM; round trip; one run = one team pulling load_per_run_t"
+      },
+      {
+        "id": "haulers_per_team",
+        "value": 2,
+        "units": "persons/team",
+        "tag": "ASM",
+        "source": "wc s4: 2 toboggans x 150 kg, one hauler each [physics input; the source document's section 6 holds historical accounts: do not open it before sealing]"
+      },
+      {
+        "id": "person_days",
+        "expr": "team_days*haulers_per_team",
+        "units": "9-h person-days",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "green_penalty",
+        "value": 1.58,
+        "units": "x mass",
+        "tag": "DERIVED",
+        "source": "wc s4: 14.3 vs 9.1 MJ/kg (20% vs 45% moisture); matches USDA FPL Wood Handbook FPL-GTR-113 & Baker 1983 [physics input; section 6 not opened]"
+      },
+      {
+        "id": "green_extra_t",
+        "expr": "wood_season_t*(green_penalty-1)",
+        "units": "t extra wood if cut green",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "green_kg_day",
+        "expr": "wood_season_t*1000*green_penalty/season_days",
+        "units": "kg green wood/day",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "transport_ratio",
+        "expr": "2/pi",
+        "units": "winter/summer route length, DIAMETRIC crossing of a CIRCULAR lake",
+        "tag": "DERIVED",
+        "source": "half-circumference pi*r vs diameter 2r (WO-WINTERPROBE1 C1). Scope (GPT review 2026-12-13): a chord crossing of a circle gives sin(t)/t, from 2/pi (diameter) to 1 (short chord), so for a circle 0.637 is the largest saving; a non-circular lake crossed on its short axis can go below 0.637; portages and gorges ignored. A point value for one geometry, not a convex-lake bound"
+      },
+      {
+        "id": "chord_half_angle_deg",
+        "value": 45,
+        "units": "deg",
+        "tag": "ASM",
+        "source": "an off-centre chord, for scale",
+        "show": false
+      },
+      {
+        "id": "transport_ratio_chord",
+        "expr": "sin(chord_half_angle_deg*pi/180)/(chord_half_angle_deg*pi/180)",
+        "units": "winter/summer route length, chord with 45 deg half-angle",
+        "tag": "DERIVED",
+        "source": "sin(t)/t"
+      },
+      {
+        "id": "setup_h_summer",
+        "value": 12,
+        "units": "person-h",
+        "tag": "ASM",
+        "source": "wc s4 hours without snow clearing: poles 4, lodge 6, pit 2 [physics input; the source document's section 6 holds historical accounts: do not open it before sealing]"
+      },
+      {
+        "id": "met_setup_kcal_min",
+        "value": 6,
+        "units": "kcal/min, hard work",
+        "tag": "ASM",
+        "source": "winter_cost.py line 108 (setup_kcal = setup_hours*6*60, ASM ~6 kcal/min hard work); compare man-hauling 7.4 kcal/min, Halsey (wc s3) [physics input; the source document's section 6 holds historical accounts: do not open it before sealing]"
+      },
+      {
+        "id": "kcal_setup_summer",
+        "expr": "setup_h_summer*met_setup_kcal_min*60",
+        "units": "kcal/move, summer set-up",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "residence_ratio_setup",
+        "expr": "kcal_setup/kcal_setup_summer",
+        "units": "winter/summer, set-up only (same boundary both sides)",
+        "tag": "DERIVED",
+        "source": "GPT review 2026-12-13: v1 compared winter set-up + fuel haul against summer set-up alone"
+      },
+      {
+        "id": "canoe_household_kcal_h",
+        "value": 845,
+        "units": "kcal/h (household in canoe)",
+        "tag": "SRC",
+        "source": "2024 Adult Compendium of Physical Activities (Herrmann et al. 2024): 2 adults canoeing camping trip code 18020 (4.0 METs ~280 kcal/h each) + 1 elder sitting/steering code 04030 (2.0 METs ~120 kcal/h) + 3 children passengers code 18012 (1.3 METs ~55 kcal/h each) = 845 kcal/h",
+        "show": false
+      },
+      {
+        "id": "summer_travel_h",
+        "value": {
+          "lo": 3.33,
+          "hi": 5.24
+        },
+        "units": "h canoe travel",
+        "tag": "ASM",
+        "source": "lo: chord water route 16.7 km (km/transport_ratio_chord) at 5.0 km/h; hi: shoreline detour 23.6 km (km/transport_ratio) at 4.5 km/h",
+        "show": false
+      },
+      {
+        "id": "summer_portage_kcal",
+        "value": {
+          "lo": 0,
+          "hi": 1140
+        },
+        "units": "kcal/move portage",
+        "tag": "ASM",
+        "source": "lo: direct lake/river canoe route without portage; hi: 0.5 h portaging gear/canoe by 2 adults (2024 Compendium code 18030 canoe portaging 7.0 METs ~840 kcal) + elder/children walking (~300 kcal)",
+        "show": false
+      },
+      {
+        "id": "kcal_travel_summer",
+        "expr": "canoe_household_kcal_h*summer_travel_h + summer_portage_kcal",
+        "units": "kcal/move, summer (canoe + optional portage)",
+        "tag": "DERIVED",
+        "source": "buoyancy carries household + gear without sliding friction (2,814 kcal lo to 5,568 kcal hi)"
+      },
+      {
+        "id": "kcal_fuel_summer",
+        "value": {
+          "lo": 90,
+          "hi": 180
+        },
+        "units": "kcal/move, summer fuel handling at a new site",
+        "tag": "ASM",
+        "source": "0 t seasonal stock hauled; 0.25-0.5 person-h gathering initial cooking deadfall on arrival at 6 kcal/min (2024 Compendium code 08009/08030 carrying/hauling branches 4.1-5.0 METs)"
+      },
+      {
+        "id": "residence_ratio_full",
+        "expr": "(kcal_travel + kcal_setup + kcal_woodpile_haul/n_moves)/(kcal_travel_summer + kcal_setup_summer + kcal_fuel_summer)",
+        "units": "winter/summer, travel + set-up + fuel (same boundary both sides)",
+        "tag": "DERIVED",
+        "source": "full winter move hauling remaining fuel stock vs summer canoe move (5.79x lo to 10.66x hi)"
+      },
+      {
+        "id": "wood_prep_h_per_t",
+        "value": 8.67,
+        "units": "person-h/t seasoned wood",
+        "tag": "SRC",
+        "source": "Landtechnik 62(1):50-51 (2007) Table 1 manual firewood harvest+splitting+stacking = 3.59 h/stacked m3 x 3.62 m3/cord = 13.0 h/cord / (1.5 t/cord) = 8.67 person-h/t",
+        "show": false
+      },
+      {
+        "id": "met_axe_kcal_min",
+        "value": 7.5,
+        "units": "kcal/min, manual felling/splitting/stacking mix",
+        "tag": "SRC",
+        "source": "FAO Forestry Paper 10 (1992) Table 1: axe felling 8.6 kcal/min, debranching 8.4 kcal/min, splitting 8.8 kcal/min, stacking 5.5 kcal/min (2024 Compendium 08010/08020); blended cycle 7.5 kcal/min",
+        "show": false
+      },
+      {
+        "id": "staging_wood_frac",
+        "value": 0.2,
+        "units": "fraction of winter wood staged at a secondary camp (30 days)",
+        "tag": "ASM",
+        "source": "1-month (30-day = 0.20 of 150-day season) seasoned wood reserve staged ahead at a planned late-winter destination",
+        "show": false
+      },
+      {
+        "id": "sanitation_h_unfrozen",
+        "value": 0.5,
+        "units": "person-h",
+        "tag": "ASM",
+        "source": "FM 21-10 para 60 straddle trench (~0.20 m3 for 6 people) dug in unfrozen autumn soil",
+        "show": false
+      },
+      {
+        "id": "sanitation_kcal_unfrozen",
+        "expr": "sanitation_h_unfrozen*met_setup_kcal_min*60",
+        "units": "kcal, unfrozen sanitation pit",
+        "tag": "DERIVED",
+        "show": false
+      },
+      {
+        "id": "staging_kcal_fall",
+        "expr": "kcal_setup_summer + sanitation_kcal_unfrozen + staging_wood_frac*wood_season_t*wood_prep_h_per_t*met_axe_kcal_min*60",
+        "units": "kcal per staged destination, paid before freeze",
+        "tag": "DERIVED",
+        "source": "unfrozen lodge frame + pit (4,320 kcal) + unfrozen FM 21-10 straddle trench (180 kcal) + cutting/stacking 30-day seasoned wood reserve before freeze"
+      },
+      {
+        "id": "ice_thickness_m",
+        "value": {
+          "lo": 0.3,
+          "hi": 0.7
+        },
+        "units": "m freshwater ice",
+        "tag": "DERIVED",
+        "source": "Modified Stefan eq Z = alpha*sqrt(AFDD) (USACE EM 1110-2-1612; ERDC/CRREL TN 04-3; NOAA TM ERL GLERL-44; PMC6283572): sheltered stream/inlet or early winter AFDD ~250 C-d -> 0.30 m (lo); snow-covered lake midwinter AFDD ~1200 C-d -> 0.70 m (hi)"
+      },
+      {
+        "id": "met_chop_kcal_min",
+        "value": 6.5,
+        "units": "kcal/min, vigorous chopping/spudding",
+        "tag": "SRC",
+        "source": "2024 Adult Compendium code 08020 vigorous chopping (6.5 METs) & FAO Forestry Paper 10 (1992)",
+        "show": false
+      },
+      {
+        "id": "water_hole_h",
+        "value": {
+          "lo": 0.75,
+          "hi": 2.5
+        },
+        "units": "person-h/move",
+        "tag": "ASM",
+        "source": "spudding/chopping 0.45 m hole through 0.30 m stream/inlet ice + insulating cover (lo 0.75 h) vs 0.70 m midwinter lake ice + snow clearing + daily skim maintenance (hi 2.5 h)",
+        "show": false
+      },
+      {
+        "id": "water_setup_kcal",
+        "expr": "water_hole_h*met_chop_kcal_min*60",
+        "units": "kcal/move, open and keep a water hole in ice",
+        "tag": "DERIVED",
+        "source": "chopping access to under-ice liquid water (293 kcal lo to 975 kcal hi)"
+      },
+      {
+        "id": "water_day_kg",
+        "value": 18,
+        "units": "kg water/day (household)",
+        "tag": "SRC",
+        "source": "FM 31-70 / MCRP 3-35.1D para 3-27 (2.8-5.6 L/day active adults in cold): 2 adults x 4.0 L + 1 elder x 2.5 L + 3 children x 2.5 L = 18 kg/day (2.7 t/winter)"
+      },
+      {
+        "id": "snow_enthalpy_MJ_kg",
+        "value": 0.3545,
+        "units": "MJ/kg (-10 C snow to 0 C liquid water)",
+        "tag": "CONST",
+        "source": "latent heat of fusion L_f = 0.3336 MJ/kg + sensible heat c_ice (2.09 kJ/kg-K) x 10 K = 0.3545 MJ/kg",
+        "show": false
+      },
+      {
+        "id": "pot_eff",
+        "value": {
+          "lo": 0.18,
+          "hi": 0.1
+        },
+        "units": "-",
+        "tag": "ASM",
+        "source": "open-hearth vessel heat-transfer efficiency (10%-18%)",
+        "show": false
+      },
+      {
+        "id": "wood_lhv_seasoned_MJ_kg",
+        "value": 14.3,
+        "units": "MJ/kg seasoned wood (20% MC)",
+        "tag": "SRC",
+        "source": "wc s4 & USDA FPL Wood Handbook FPL-GTR-113 (14.3 MJ/kg at 20% moisture content)",
+        "show": false
+      },
+      {
+        "id": "snow_melt_wood_extra_t",
+        "expr": "water_day_kg*season_days*snow_enthalpy_MJ_kg/(pot_eff*wood_lhv_seasoned_MJ_kg)/1000",
+        "units": "t extra seasoned wood/winter if melting snow instead of ice hole",
+        "tag": "DERIVED",
+        "source": "thermodynamic penalty of camping away from liquid water (0.372 t lo to 0.669 t hi seasoned wood, or 0.59-1.06 t green wood, plus 17:1 snow volume handling per FM 31-70)"
+      },
+      {
+        "id": "sanitation_h_winter",
+        "value": {
+          "lo": 1.5,
+          "hi": 4.0
+        },
+        "units": "person-h/move",
+        "tag": "ASM",
+        "source": "FM 21-10 para 60 straddle trench (~0.20 m3 for 6 people) in frozen ground (0.23-0.75 m frost, CRREL SR 92-15 Sellmann & Brockett 1992): shallow duff-insulated frost/snow trench (lo 1.5 h) vs deep ice-bonded soil chopping/fire-thawing (hi 4.0 h)",
+        "show": false
+      },
+      {
+        "id": "sanitation_kcal",
+        "expr": "sanitation_h_winter*met_chop_kcal_min*60",
+        "units": "kcal/move, latrine in frozen ground",
+        "tag": "DERIVED",
+        "source": "frozen-soil sanitation setup (585 kcal lo to 1,560 kcal hi, vs 180 kcal unfrozen in fall)"
+      },
+      {
+        "id": "move_prepared_over_trip",
+        "expr": "kcal_travel/kcal_trip",
+        "units": "x a hunting trip",
+        "tag": "DERIVED",
+        "source": "prepared destination: travel only at move time"
+      },
+      {
+        "id": "move_unprepared_known_over_trip",
+        "expr": "(kcal_travel + kcal_setup + kcal_woodpile_haul/n_moves)/kcal_trip",
+        "units": "x a hunting trip, LOWER BOUND (water, sanitation left out)",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "move_unprepared_over_trip",
+        "expr": "(kcal_travel + kcal_setup + kcal_woodpile_haul/n_moves + water_setup_kcal + sanitation_kcal)/kcal_trip",
+        "units": "x a hunting trip, full",
+        "tag": "DERIVED",
+        "source": "full unprepared winter move over radial hunting trip (9.49x lo to 24.4x hi)"
+      },
+      {
+        "id": "W_mod",
+        "value": 19.4,
+        "units": "C, July mean",
+        "tag": "SRC",
+        "source": "NWS Duluth July 2024 climate summary: normal mean 67.0 F (1991-2020) [physics input; the source document's section 6 holds historical accounts: do not open it before sealing]"
+      },
+      {
+        "id": "C_mod",
+        "value": -11.6,
+        "units": "C, Jan mean",
+        "tag": "SRC",
+        "source": "wc s1: Duluth Jan 11.2 F (1991-2020) [physics input; the source document's section 6 holds historical accounts: do not open it before sealing]"
+      },
+      {
+        "id": "dT_DJF",
+        "value": 3.8,
+        "units": "C",
+        "tag": "DERIVED",
+        "source": "wc s1 [physics input; the source document's section 6 holds historical accounts: do not open it before sealing]"
+      },
+      {
+        "id": "dW",
+        "value": 1.0,
+        "units": "C",
+        "tag": "ASM",
+        "source": "summer cooled less than winter (Lake Mina, wc s1); value unmeasured [physics input; the source document's section 6 holds historical accounts: do not open it before sealing]"
+      },
+      {
+        "id": "ET_period",
+        "expr": "(18*(W_mod-dW) - 10*(C_mod-dT_DJF))/((W_mod-dW) - (C_mod-dT_DJF) + 8)",
+        "units": "C effective temperature",
+        "tag": "DERIVED",
+        "source": "ET formula (Bailey 1960, as used by Binford) SRC-RECALL"
+      },
+      {
+        "id": "ET_storage_threshold",
+        "value": 15.25,
+        "units": "C",
+        "tag": "UNCHECKED",
+        "source": "Binford storage threshold, recalled; not opened (Binford 1980 Am Antiq 45:4-20 citation verified, page not) [physics input; the source document's section 6 holds historical accounts: do not open it before sealing]"
+      },
+      {
+        "id": "ET_margin",
+        "expr": "ET_storage_threshold - ET_period",
+        "units": "C below threshold",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "affordable_frac_intake",
+        "value": "VOID",
+        "units": "% of winter intake a household can spend on moving",
+        "tag": "ASM",
+        "source": "Indus review 2026-12-13: kept VOID because no universal empirical threshold isolates moving share from foraging/woodcutting; compare adult_surge_headroom_pct (5.5%-13.7% ceiling for ALL heavy work combined, FM 31-70)"
+      }
+    ],
+    "residuals": [
+      {
+        "id": "R1",
+        "account_expr": "n_moves*(kcal_travel+kcal_setup) + kcal_woodpile_haul",
+        "physics_expr": "n_moves*kcal_trip",
+        "units": "kcal",
+        "scale_expr": "100*(n_moves*(kcal_travel+kcal_setup) + kcal_woodpile_haul - n_moves*kcal_trip)/winter_intake",
+        "scale_units": "% of household winter intake",
+        "threshold_expr": "affordable_frac_intake",
+        "threshold_on": "scale",
+        "reading": "n_moves whole-household relocations hauling a laid-in fuel stock, minus the same count of hunting trips from home"
+      },
+      {
+        "id": "R2",
+        "account_expr": "n_moves*(kcal_travel + water_setup_kcal)",
+        "physics_expr": "n_moves*kcal_trip",
+        "units": "kcal",
+        "scale_expr": "100*(n_moves*(kcal_travel + water_setup_kcal) - n_moves*kcal_trip)/winter_intake",
+        "scale_units": "% of household winter intake (in-winter move-time cost only; staging paid before freeze)",
+        "threshold_expr": "affordable_frac_intake",
+        "threshold_on": "scale",
+        "reading": "n_moves whole-household relocations to fall-staged camps (wood, frame, pit staged before freeze; travel + water hole paid in winter), minus n_moves hunting trips"
+      }
+    ],
+    "sweeps": [
+      {
+        "id": "S1",
+        "vary": "n_moves",
+        "values": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          8,
+          10
+        ],
+        "residuals": [
+          "R1"
+        ],
+        "quantities": [
+          "team_days"
+        ],
+        "note": "cost of each relocation count (unprepared, hauling fuel stock)"
+      },
+      {
+        "id": "S2",
+        "vary": "n_moves",
+        "values": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "residuals": [
+          "R2"
+        ],
+        "quantities": [
+          "staging_kcal_fall"
+        ],
+        "note": "in-winter cost of relocating to fall-staged destinations (without bulk woodpile haul)"
+      }
+    ]
+  },
+  "markers": [],
+  "predictions": [
+    {
+      "id": "PF1",
+      "phase": "physics_first",
+      "domain": "winter residence: whole-household relocations per winter",
+      "era_assumptions": [],
+      "prediction": "During the ~150-day frozen season, whole-household relocations to unprepared midwinter sites hauling winter fuel stocks are 0 per winter, and total whole-household base-camp relocations are 0 to 2 per winter (0 in deep midwinter Dec-Feb barring local cache/game failure, plus 0-1 late-winter move to a pre-staged camp). Resource extraction at >=10-15 km operates via 2-adult radial trips hauling meat back to the stationary lodge (7,314 kcal for 200 kg meat vs 42,710-109,783 kcal and 6.6-22.2 team-days for 1 unprepared household+wood move); any report of >=3 winter moves conflates radial hunter excursions or pre-staged camp shifts with unprepared household relocations.",
+      "probability": 0.85,
+      "test": "Held if actor-level readings/evidence in the scenario show 0 unprepared bulk-wood-hauling midwinter moves and <=2 total whole-household relocations per winter (with higher reported move counts explained by radial hunting trips without elders/children or moves between pre-staged camps without hauling multi-tonne woodpiles); failed if evidence shows households routinely made >=3 unprepared midwinter whole-household relocations hauling or re-cutting full fuel stocks.",
+      "seal": {
+        "sha256": "d3a1f152228d127b0740dac26a24b74c49f6b125ec5fef896aadd1edbcb7437c",
+        "utc": "2026-12-13T18:35:05Z",
+        "agent": "Perplexity (Gemini 4 Carbon, isolated subagent)",
+        "witness": "VOID",
+        "fields": [
+          "id",
+          "phase",
+          "domain",
+          "era_assumptions",
+          "prediction",
+          "probability",
+          "test"
+        ]
+      },
+      "result": "VOID",
+      "post_hoc": false,
+      "discrepancies": [
+        {
+          "physics": "VOID",
+          "account": "VOID",
+          "missing_variable": "VOID",
+          "side_that_moves": "VOID"
+        }
+      ]
+    },
+    {
+      "id": "PF2",
+      "phase": "physics_first",
+      "domain": "winter camp siting relative to fuelwood and liquid water",
+      "era_assumptions": [],
+      "prediction": "The winter household sits at the sheltered forest-water ecotone: inside dense timber canopy (<300 m to abundant standing dead/seasoned fuelwood, reducing both 26-139 kg/day wood-haul distance and convective wind heat loss) and within <250 m of accessible under-ice liquid freshwater (preferentially thin-ice spring-fed streams, lake inlets/outlets, river narrows, or sheltered leeward bays rather than wind-exposed points or waterless uplands requiring 0.37-0.67 t extra seasoned wood to melt snow). Because daily fuel mass (26-139 kg/day) exceeds daily water mass (18 kg/day) by 1.4x-7.7x, the lodge sits inside the woods adjacent to the water point rather than in the open on the ice/shore.",
+      "probability": 0.88,
+      "test": "Held if winter residence sites in the scenario/readings sit inside sheltered woodland (<300 m to fuelwood) immediately adjacent (<250 m) to under-ice stream/spring/lake liquid water (and fisheries); failed if winter base camps routinely sit on wind-exposed treeless ground >=1 km from timber or in waterless uplands reliant on melting snow.",
+      "seal": {
+        "sha256": "2619c797e3d7635d48e016509aa148dc69c4fcda5ac42159ff5aa3b295a43a4c",
+        "utc": "2026-12-13T18:35:05Z",
+        "agent": "Perplexity (Gemini 4 Carbon, isolated subagent)",
+        "witness": "VOID",
+        "fields": [
+          "id",
+          "phase",
+          "domain",
+          "era_assumptions",
+          "prediction",
+          "probability",
+          "test"
+        ]
+      },
+      "result": "VOID",
+      "post_hoc": false,
+      "discrepancies": [
+        {
+          "physics": "VOID",
+          "account": "VOID",
+          "missing_variable": "VOID",
+          "side_that_moves": "VOID"
+        }
+      ]
+    },
+    {
+      "id": "PF3",
+      "phase": "physics_first",
+      "domain": "pre-freeze autumn staging at winter and recurring seasonal camps",
+      "era_assumptions": [],
+      "prediction": "Before ground and water freeze (autumn, Sep-Nov; ET_period = 11.6 C < 15.25 C storage threshold), the household stages at its primary winter site (and at any recurring late-winter camp): (1) cut/gathered and stacked fuelwood to season (avoiding the 1.58x green-wood moisture mass penalty of +2.3 to +7.7 t), (2) lodge pole frames and excavated storage/hearth/sanitation pits in unfrozen soil (avoiding 0.23-0.75 m ice-bonded ground excavation), and (3) preserved autumn food caches (dried fish/meat/plant stores) and known thin-ice water/fishing access — cutting winter move-time cost from 9.5x-24.4x a hunting trip down to ~2.04x.",
+      "probability": 0.82,
+      "test": "Held if scenario readings/markers confirm pre-freeze autumn staging of seasoned wood stocks, lodge frames/poles, below-ground pits/sanitation, or food caches at winter and/or recurring late-winter camps; failed if households routinely enter winter or midwinter sites with zero autumn preparation, cutting all fuel green and excavating frozen ground on arrival.",
+      "seal": {
+        "sha256": "7eaf1a03af34e3397acf261a1267c47c9043eb64b12abeb3f5239bf4962599ce",
+        "utc": "2026-12-13T18:35:05Z",
+        "agent": "Perplexity (Gemini 4 Carbon, isolated subagent)",
+        "witness": "VOID",
+        "fields": [
+          "id",
+          "phase",
+          "domain",
+          "era_assumptions",
+          "prediction",
+          "probability",
+          "test"
+        ]
+      },
+      "result": "VOID",
+      "post_hoc": false,
+      "discrepancies": [
+        {
+          "physics": "VOID",
+          "account": "VOID",
+          "missing_variable": "VOID",
+          "side_that_moves": "VOID"
+        }
+      ]
+    },
+    {
+      "id": "PF4",
+      "phase": "physics_first",
+      "domain": "seasonal timing (month) of household relocations",
+      "era_assumptions": [],
+      "prediction": "Whole-household relocations cluster in two transition windows: (1) late October to November (moving into sheltered winter quarters just before or at freeze-up) and (2) late February to March — peaking in March — on diurnal melt-freeze snow crust with 11-12.5 h daylight to reach pre-staged late-winter/early-spring resource sites (e.g. sap-flow stands or early open-water/spawning leads) BEFORE April ice-out and spring slush/mud immobilize sleds and canoes alike. Deep midwinter (December-January, 8.5-9.5 h daylight, -15.4 C mean T, uncrusted snow) has 0 routine whole-household moves.",
+      "probability": 0.80,
+      "test": "Held if documented actor-level household moves occur at freeze-up entry (Oct-Nov) and/or in late Feb-March on spring snow crust prior to April breakup, with Dec-Jan stationary except for adult radial hunting or acute famine; failed if whole-household relocations peak in December-January or occur randomly throughout midwinter.",
+      "seal": {
+        "sha256": "89eae17eb23fa4eaa900b973040b05294175b1b85903ddfafaa9bd0264051ce7",
+        "utc": "2026-12-13T18:35:05Z",
+        "agent": "Perplexity (Gemini 4 Carbon, isolated subagent)",
+        "witness": "VOID",
+        "fields": [
+          "id",
+          "phase",
+          "domain",
+          "era_assumptions",
+          "prediction",
+          "probability",
+          "test"
+        ]
+      },
+      "result": "VOID",
+      "post_hoc": false,
+      "discrepancies": [
+        {
+          "physics": "VOID",
+          "account": "VOID",
+          "missing_variable": "VOID",
+          "side_that_moves": "VOID"
+        }
+      ]
+    }
+  ]
+}
