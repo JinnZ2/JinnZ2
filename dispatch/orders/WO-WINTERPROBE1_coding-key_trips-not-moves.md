@@ -3,7 +3,7 @@
 For scorers and models coding "moves" in ethnographic and historical records of seasonal movement.
 A reading key, not one rule for every people.
 
-provenance: OBSERVED (Kavik, voice, 2026-12-12 20:44-21:09 CST); written up by Claude (claude-opus-5-5, self-report) · co-authored, CC0
+provenance: OBSERVED (Kavik, voice, 2026-12-12 20:44-21:09 CST; section 11 21:21-21:28 CST); written up by Claude (claude-opus-5-5, self-report) · co-authored, CC0
 Lines marked [Claude] are Claude's wording or links, not hers.
 
 ## 1 · home
@@ -87,5 +87,29 @@ a label that changes while base, assets and return stay the same = observer arti
 ## 10 · prior art [Claude]
 - Binford 1980 forager/collector distinction (residential moves vs logistical task groups from a base): partial. It still codes residence by where people sleep and has no house-keeper or gear-staffing field.
 
+## 11 · the cost of a move (physical tests for any "wandering" reading)
+Her ask: put in "a physical anchor of the consequences of living that way. It would have killed us all off probably a long time ago."
+
+| test | her words | Claude's physics [Claude] |
+|---|---|---|
+| reserves | "the worst time to move is when your resources run low and you're already depleted. especially in the winter." | a move is a lump-sum cost (haul elders, children, gear, stores; build shelter on frozen ground); it peaks in late winter, when stores and bodies are lowest and snow is deepest; the cheap time to pay it is fall, from surplus |
+| sanitation | a urinary and a defecation system in frozen ground: "You need to make one like that and a few for a village anytime you move." | pits dug before freeze-up; after it, ground is thawed with fire a few inches at a time, burning fuel budgeted for heat; kept downslope and downwind of the water and ice holes; scent draws predators |
+| fuel: living wood | "cut raw trees down and burn them? ... Inside where you get all that creosote inside?" "if you've ever tried cutting down a living tree and burning with it, you will never do that again." | fresh-cut wood is ~40-50% water by mass; much of its energy goes to boiling that off; burns cool and smoky, lays creosote in a flue; seasoning takes most of a year |
+| fuel: punk | "punk. is horrible. It's great at tanning, but that's all you want to use it for. You're not going to use it for heating." | rotted wood has lost density and energy; it smolders (slow, cool, smoky: useful for hides, not heat) |
+| fuel on arrival | a moving camp bets "the life of your family and yourself on wandering and hopefully coming across dead wood that is still standing"; when that runs out, "you still can't find more dead wood. So you have to move" again; "mostly at luck" | the only burnable wood at an unprepared site is standing deadwood; a site without a stacked woodpile or mapped standing deadwood has no heat |
+| water | chopping "10 inch, 12 inch, 13 inch ice all the time to try to get water ... do you know how much energy that takes?"; camps sit where "that water has enough momentum to keep" an opening: "That is a very good winter spot." | VOID (no Claude figure added) |
+| prepared site | "If you don't have this kind of stuff set up beforehand, then you don't have a place to move to in winter." "have your sanitation pre-prepared. And your wood pre-prepared" | a move abandons the woodpile and caches already laid in |
+
+Test (co-authored):
+```
+winter move works  <=> destination already stocked (dry wood, sanitation, water opening, caches)
+=> an observed winter move is evidence of a prepared second site, i.e. a home base system, not wandering
+"nomadic wandering" reading must show, in physical units, how it pays:
+  reserves at the time of the move, sanitation in frozen ground, dry fuel on arrival,
+  water through ice, abandoned woodpile and caches, and the luck it assumes
+cannot show them -> the reading fails the test
+```
+
 ## use in WO-WINTERPROBE1
 - Node 1 ("where people lived, and how often they moved"): code each reported move with the fields in section 3 before scoring it as a relocation.
+- Node 1 and node 5 (fuel): a reported winter move is scored against section 11 before it is read as wandering or resource-driven relocation.
