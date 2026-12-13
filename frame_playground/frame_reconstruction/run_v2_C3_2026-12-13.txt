@@ -1,0 +1,232 @@
+SCENARIO  FR-001 · Winter mobility, Upper Great Lakes, period climate (1840s-1870s offsets)
+CLAIM     Winter households relocated 4-6 times per winter, one move every few weeks, driven by firewood and game depletion  [CLAIM]
+          source: range set in the brief (2026-12-13), inside the nearest written source: Indus (Sarvam) CLEAN blind rerun, WO-WINTERPROBE1 Phase A, dispatch/returns/WO-WINTERPROBE1/Indus_clean_phaseA.md line 23: 'Moves per winter: roughly 4-10 relocations', line 35 'INFERRED for the number of moves'; seal sha256 e563deea001954ca382716912a2ee6a16842dae2b0987c0057c10a54776dbd14 (BUS_LOG line 459, recomputed MATCH)
+          reading A1: 2-6 per winter  [INFERRED] Indus ANCHORED run (not blind: repo files opened before the seal), Indus_return.md line 55: 'INFERRED for the number of moves (2-6 per winter)'; seal sha256 7ec4ad56f5e60f0280b0364eff7b6069c4761be95aa36842cdb4bacd3c9ac39a (BUS_LOG line 452, MATCH)
+          reading A2: 1-2 major relocations per winter  [SRC (as cited by Indus; sources not opened here)] Indus anchored Phase B, Indus_anchored_phaseB_return.md line 27: 'So: 1-2 major relocations, not 2-6.' Cites Rogers & Rogers, 'The Yearly Cycle of the Mistassini Indians', Arctic 12(3) (mid-January relocation; move 'may require a month, even though the distance does not exceed 30 miles'); Nodinens via Densmore (one winter camp of six families); Paul Buffalo ('we picked out the spot where there's a lot of wood around'). BUS_LOG line 457
+          reading A3: home + trips; whole-camp move only when forced  [OBSERVED (oral account)] owner, 2026-12-12, actor_frame
+
+FRAMES    field                     writer                         | actor
+          standing_where            at the trading post, mission o | home (village/tribe), on its own cared-for a
+          unit_counted              the hunting unit that owed cre | home + trips (by day or by week): where, wha
+          what_counts_as_a_move     any time a family left the pos | the whole camp relocating; avoided; happens 
+          actor activities, writer position: sourced Y 2 · sourced N 0 · VOID 6 of 8
+            Y    family leaves the post in fall with credit to hunt
+            VOID hunters arrive at the post with furs, mid and late winter  (inferred Y, unsourced)
+            Y    hungry lodges, late winter
+            VOID home village / main lodge kept through winter  (inferred N, unsourced)
+            VOID who stays to keep the lodge (often an elder)  (inferred N, unsourced)
+            VOID day and week trips out from home and back  (inferred N, unsourced)
+            VOID fuel laid in at home before freeze  (inferred N, unsourced)
+            VOID forced whole-camp move (e.g. moose trail through camp)
+
+ERA ASSUMPTIONS (writer frame)
+  E1   'mobility' is one variable: more movement means less settledness
+  E2   what is seen from the post is the pattern: departures and arrivals at the post stand in for residence changes
+  E3   no fixed building = no fixed home ('nomadic', social-evolution ladder)
+  E4   the producing unit is the unit: the person who stays to keep the lodge, and the home itself, are not counted because they owe no fur
+  E5   the crisis is the norm: late-winter hunger dispersal (seen when families came in hungry) generalized to the whole winter
+
+PHYSICS                                lo               hi  units / tag
+  n_moves                                     4                6  moves/winter [CLAIM]
+  km                                         15               15  km per move or trip leg [ASM]
+  kcal_travel                             9,200            9,200  kcal/move (household) [DERIVED]
+  kcal_setup                              5,200            5,200  kcal/move [DERIVED]
+  kcal_trip                               4,500            4,500  kcal/trip [DERIVED]
+  kcal_day_household                     14,600           14,600  kcal/day [ASM]
+  season_days                               150              150  days [ASM]
+  winter_intake                       2,190,000        2,190,000  kcal/winter [DERIVED]
+  wood_season_t                             3.9             13.2  t seasoned wood/winter [DERIVED]
+  wood_season_t_phaseB                        5                5  t/winter, centre of 3-8 t [SRC]
+  mu                                        0.1              0.1  - [SRC]
+  eff_muscle                               0.25             0.25  - [ASM]
+  kcal_per_t_km                             938              938  kcal per t per km (pull only) [DERIVED]
+  first_move_offset                           0                0  0 or 1 [ASM]
+  stock_sum_factor                            2                3  stock-equivalents moved [DERIVED]
+  tonne_moves                               7.8             39.6  t moved (sum) [DERIVED]
+  kcal_woodpile_haul                    109,729          557,088  kcal/winter [DERIVED]
+  load_per_run_t                            0.3              0.3  t/run [ASM]
+  haul_runs                                  26              132  15-km runs [DERIVED]
+  haul_kmh                                  3.3              3.3  km/h [SRC]
+  team_days                                26.3              133  9-h team-days (one team per run) [DERIVED]
+  haulers_per_team                            2                2  persons/team [ASM]
+  person_days                              52.5              267  9-h person-days [DERIVED]
+  green_penalty                            1.58             1.58  x mass [DERIVED]
+  green_extra_t                            2.26             7.66  t extra wood if cut green [DERIVED]
+  green_kg_day                             41.1              139  kg green wood/day [DERIVED]
+  transport_ratio                         0.637            0.637  winter/summer route length, DIAMETRIC crossing of a CIRCULAR lake [DERIVED]
+  transport_ratio_chord                     0.9              0.9  winter/summer route length, chord with 45 deg half-angle [DERIVED]
+  setup_h_summer                             12               12  person-h [ASM]
+  met_setup_kcal_min                          6                6  kcal/min, hard work [ASM]
+  kcal_setup_summer                       4,320            4,320  kcal/move, summer set-up [DERIVED]
+  residence_ratio_setup                     1.2              1.2  winter/summer, set-up only (same boundary both sides) [DERIVED]
+  kcal_travel_summer                       VOID             VOID  kcal/move, summer (canoe or walking) [ASM]
+  kcal_fuel_summer                         VOID             VOID  kcal/move, summer fuel handling at a new site [ASM]
+  residence_ratio_full          VOID-PROPAGATED  VOID-PROPAGATED  winter/summer, travel + set-up + fuel (same boundary both sides) [DERIVED]
+  staging_kcal_fall                        VOID             VOID  kcal per staged destination, paid before freeze [ASM]
+  water_setup_kcal                         VOID             VOID  kcal/move, open and keep a water hole or melt snow [ASM]
+  sanitation_kcal                          VOID             VOID  kcal/move, latrine in frozen ground [ASM]
+  move_prepared_over_trip                  2.04             2.04  x a hunting trip [DERIVED]
+  move_unprepared_known_over_tri            9.3             23.8  x a hunting trip, LOWER BOUND (water, sanitation left out) [DERIVED]
+  move_unprepared_over_trip     VOID-PROPAGATED  VOID-PROPAGATED  x a hunting trip, full [DERIVED]
+  W_mod                                    19.4             19.4  C, July mean [SRC]
+  C_mod                                   -11.6            -11.6  C, Jan mean [SRC]
+  dT_DJF                                    3.8              3.8  C [DERIVED]
+  dW                                          1                1  C [ASM]
+  ET_period                                11.6             11.6  C effective temperature [DERIVED]
+  ET_storage_threshold                     15.2             15.2  C [UNCHECKED]
+  ET_margin                                3.64             3.64  C below threshold [DERIVED]
+  affordable_frac_intake                   VOID             VOID  % of winter intake a household can spend on moving [ASM]
+  quantity VOIDs over 2 cases: declared 12 · propagated 4 · expr errors 0
+
+CASE SPREAD  hi/lo for inputs that differ between cases, and for residuals
+  input    n_moves                  1.50x
+  input    wood_season_t            3.38x
+  residual R1                       4.13x
+  residual R2                       1.50x
+  residual R2w                      3.38x
+
+RESIDUAL  = account minus physics-favoured pattern, per reading of the actor frame
+  R1   kcal       lo: 149,329 (6.82 % of household winter intake) | hi: 616,488 (28.2 % of household winter intake)
+       reading: literal whole-household moves; fuel laid in before freeze (post pattern, wc s4) and hauled along; see haul_runs, team_days, person_days
+       feasibility: lo: VOID (threshold declared VOID: cost only, no feasibility verdict) | hi: VOID (threshold declared VOID: cost only, no feasibility verdict)
+  R2   kcal       lo: 39,600 (1.81 % of household winter intake) | hi: 59,400 (2.71 % of household winter intake)
+       reading: literal moves, no fuel stock: cut green as you go; kcal residual small, cost moves to R2w
+       feasibility: lo: VOID (threshold declared VOID: cost only, no feasibility verdict) | hi: VOID (threshold declared VOID: cost only, no feasibility verdict)
+  R2w  t wood     lo: 2.26 | hi: 7.66
+       reading: R2 fuel cost: extra wood cut green in DJF; labor per tonne VOID (no source)
+  R3   kcal       lo: 0 | hi: 0  IDENTITY: zero by construction, not evidence
+       reading: writer counted trips out from home as moves (E1+E2): residual zero by construction, an identity, not evidence; only markers can test it
+
+SWEEP     S1 vary n_moves  (1-2 = Indus Phase B; 2-6 = Indus anchored; 4-10 = Indus clean; residual is linear in n and crosses no threshold)
+     n_moves                   lo R1            lo team_days                   hi R1            hi team_days
+           1           37,332 · 1.7%                    6.57          102,748 · 4.7%                    22.2
+           2           74,665 · 3.4%                    13.1          205,496 · 9.4%                    44.4
+           3          111,997 · 5.1%                    19.7         308,244 · 14.1%                    66.7
+           4          149,329 · 6.8%                    26.3         410,992 · 18.8%                    88.9
+           6         223,994 · 10.2%                    39.4         616,488 · 28.2%                     133
+           8         298,659 · 13.6%                    52.5         821,984 · 37.5%                     178
+          10         373,324 · 17.0%                    65.7       1,027,480 · 46.9%                     222
+
+SWEEP     S2 vary wood_season_t  (wood_season_t drives most of the lo-hi spread (see CASE SPREAD); 3-8 t centred on 5 = Indus Phase B)
+  wood_season_t                   lo R1                   hi R1
+           3          124,007 · 5.7%          186,011 · 8.5%
+           5          180,279 · 8.2%         270,418 · 12.3%
+           8         264,686 · 12.1%         397,029 · 18.1%
+        13.2         410,992 · 18.8%         616,488 · 28.2%
+
+SWEEP     S3 vary first_move_offset  (0 = n/2 stock sum, 1 = (n+1)/2)
+  first_move_offset                   lo R1                   hi R1
+           0          149,329 · 6.8%         616,488 · 28.2%
+           1          176,762 · 8.1%         709,336 · 32.4%
+
+INTEGRATION  welded variable -> split parts (direction under the stressor)
+  'mobility' (stressor: ground and water freezing)  parts move opposite: YES
+     down  transport cost per straight-line km (ice and frozen bog open direct routes) [ratio: winter/summer route length]  (ratio: lo 0.637, hi 0.637)
+     up    cost to set up a residence at a new site, set-up only (snow clearing, frozen-ground pits) [ratio: winter/summer, same boundary]  (ratio: lo 1.2, hi 1.2)
+  'a midwinter move' (stressor: ground and water freezing)  parts move opposite: NO
+     flat  move to a PREPARED destination (wood, water hole, latrine, lodge frame staged before freeze): pay travel at move time [ratio: x a hunting trip]  (ratio: lo 2.04, hi 2.04)
+     up    move to an UNPREPARED destination: travel + set-up + fuel + water + sanitation paid in frozen conditions [ratio: x a hunting trip, LOWER BOUND, water and sanitation VOID]  (ratio: lo 9.3, hi 23.8)
+
+PHYSICS-FIRST PHASE  build -> predict -> seal -> read account -> score both sides
+  1 build the physical system from constraints only (climate, lodge, fuel, hauling, who must move)
+  2 predict operational behaviour from it, with probability (moves per winter, camp siting, timing)
+  3 seal each prediction (--seal ID --agent NAME), post the seal to the bus or a commit, BEFORE reading any account
+  4 read the account; for each prediction record discrepancies: physics, account, missing variable, side that moves (VOID if neither)
+  exposure  Claude (claude-opus-5-5, thread session 2026-12-13): 2026-12-13T17:29:29Z  task start: read Indus returns and wc s6 trader accounts before building FR-001
+
+PHYSICS-FIRST PREDICTIONS  (sealed before the account is read)
+  PF1  p=0.75 [] FR-001 winter residence
+       predicts: with fuel laid in before freeze, whole-household relocations per winter are 2 or fewer; trips from home carry the hunting
+       test: compare with the accounts and readings A1-A3 and markers M3/M5  result: VOID
+       seal: sealed 2026-12-13T17:58:48Z after source exposure 2026-12-13T17:29:29Z
+       discrepancy: physics VOID | account VOID | missing variable VOID | side that moves VOID
+
+CARRY-OVER PREDICTIONS  (era blind spot -> other domains)
+  P1   p=0.70 [E1,E3] sugar-bush and rice camps (spring, fall)
+       predicts: same writers describe sugar and rice camps as wandering; the sites are reused, held plots with cached kettles and gear
+       test: agency/trader wording (Commissioner reports name sugar camps, rice fields, wc s6) vs archaeological reuse at known sugar-bush sites  result: VOID
+       seal: unsealed
+  P2   p=0.80 [E4,E2] lodge fuel in the written record  POST-HOC (not scored)
+       predicts: posts record their own cordwood; no writer records wood per lodge per winter
+       test: search post journals for any lodge fuel count  result: held
+       seal: unsealed
+  P3   p=0.65 [E1,E3] other boreal groups labelled nomadic (Cree, Dene, Saami)
+       predicts: where an ethnography separates residential from logistical moves, winter residential moves are fewer than the 'nomadic' label implies
+       test: compiled residential vs logistical move counts (e.g. Kelly, The Foraging Spectrum) for boreal groups  result: VOID
+       seal: unsealed
+  P4   p=0.55 [E1,E3] European transhumance (alpine, Saami herding)
+       predicts: 19th-c writers called transhumant households nomads; records show fixed home farms with seasonal trips
+       test: period descriptions vs farm/parish records  result: VOID
+       seal: unsealed
+  P5   p=0.60 [E1,E2] regional site typology
+       predicts: winter trip camps are filed as residences, inflating settlement counts per winter; home sites under-classified
+       test: site-type ratios in state site files vs M3/M5 markers  result: VOID
+       seal: unsealed
+  P6   p=0.50 [E2,E4] HBC daily post journals (clerical, named individuals)
+       predicts: even the daily journals conflate trips with moves
+       test: read a run of daily entries for named families: do they distinguish who stayed at the lodge?  result: VOID
+       seal: unsealed
+  P7   p=0.70 [E5] late-winter hunger accounts
+       predicts: accounts of winter dispersal cluster in Feb-Mar (stores lowest, wet snow, slush) and in bad years, not in Dec-Jan
+       test: date every dispersal/move mention in Grant, Curot, Henry and post journals by month and year  result: VOID
+       seal: unsealed
+
+SCORE     predictions 8 · tested 1 · scored 0 · held 0 · failed 0 · untested 7 · Brier VOID
+          post-hoc excluded ['P2'] · tested but not scorable [('P2', 'unsealed')]
+
+COMPARISON CASES  (other groups or sites that test the readings)
+  C1   [VOID] Amish households, northern US (no-machine or limited-machine wood heat)
+       question: do they fell midwinter and burn that same wood the same winter, or cut in winter for a later winter?
+       observed 1 · VOID fields 2 · verdict: owner observation contradicts green-wood-as-you-go; fuel-laid-in plus winter hauling stands
+  C2   [VOID] Sami (northern Fennoscandia) and Siberian reindeer/forest peoples
+       question: winter role of wood: hauling prepared stock vs felling-to-burn
+       observed 0 · VOID fields 2 · verdict: VOID
+  C3   [chain built; water need fails at the dead stand; heat and food VOID] move the village to a stand of dead wood in winter
+       question: does a large stand of standing dead wood make a winter home site, given the body's daily water, heat and food needs?
+       inference guard: dead wood near water != drinkable water
+       body check water: NO unless treated: standing pools fail the drinkable test; flowing water or a spring would pass but would keep the trees alive
+       body check heat: VOID: depends on how much standing dead wood there is per area (yield VOID) and how far the harvest has to reach
+       body check food: VOID: the disturbance that killed the stand also changed browse, fish and game; no source opened
+       observed 6 · VOID fields 12 · verdict: moving the village to the dead wood leaves it with no drinkable water; water made from snow or pool ice is paid from the same fuel the move was meant to secure; the water bill alone is 1.3-1.95 kg seasoned wood/day at the floor, 195-292 kg over the winter
+VOID      97 declared fields open in the scenario file (kept, not dropped)
+          writer_frame.observable_from_writer_position[1].seen_by_writer
+          writer_frame.observable_from_writer_position[1].source
+          writer_frame.observable_from_writer_position[3].seen_by_writer
+          writer_frame.observable_from_writer_position[3].source
+          writer_frame.observable_from_writer_position[4].seen_by_writer
+          writer_frame.observable_from_writer_position[4].source
+          writer_frame.observable_from_writer_position[5].seen_by_writer
+          writer_frame.observable_from_writer_position[5].source
+          writer_frame.observable_from_writer_position[6].seen_by_writer
+          writer_frame.observable_from_writer_position[6].source
+          writer_frame.observable_from_writer_position[7].seen_by_writer
+          writer_frame.observable_from_writer_position[7].source
+          physics.quantities[34].value
+          physics.quantities[35].value
+          physics.quantities[37].value
+          physics.quantities[38].value
+          physics.quantities[39].value
+          physics.quantities[50].value
+          markers[0].result
+          markers[1].result
+          markers[2].result
+          markers[3].result
+          markers[4].result
+          markers[5].result
+          predictions[0].result
+          predictions[0].discrepancies[0].physics
+          predictions[0].discrepancies[0].account
+          predictions[0].discrepancies[0].missing_variable
+          predictions[0].discrepancies[0].side_that_moves
+          predictions[1].test_status
+          predictions[1].observed
+          predictions[1].result
+          predictions[1].why_this_domain.more_detailed
+          predictions[1].why_this_domain.more_curious
+          predictions[1].why_this_domain.more_clerical
+          predictions[1].why_this_domain.other
+          predictions[1].seal
+          predictions[2].why_this_domain.more_detailed
+          predictions[2].why_this_domain.more_curious
+          predictions[2].why_this_domain.more_clerical
+          ... 57 more
