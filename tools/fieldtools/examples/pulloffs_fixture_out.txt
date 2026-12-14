@@ -1,0 +1,235 @@
+{
+ "tool": "pulloffs (TN18)",
+ "as_of": "2026-12-14T20:30-06:00",
+ "route": "fixture corridor",
+ "position_mile": 10.0,
+ "direction": 1,
+ "rig": {
+  "length_ft": 80,
+  "length_source": "owner voice 2026-12-07 (TN18); no filed record",
+  "entry_ok": [
+   "pull_through"
+  ]
+ },
+ "speed_mph": 65,
+ "hos_minutes_left": 90,
+ "ranked": [
+  {
+   "key": "ws-b",
+   "name": "Weigh station B",
+   "ids": [
+    "ws-b"
+   ],
+   "source": "RECORD",
+   "tier": 1,
+   "tier_why": "weigh_station with full truck parking",
+   "fit": "FITS",
+   "fit_why": "stated 95 ft >= rig 80 ft",
+   "mile": 55.0,
+   "ahead_mi": 45.0,
+   "side": "UNKNOWN",
+   "entry": "pull_through",
+   "status": "UNKNOWN",
+   "status_from": "UNKNOWN",
+   "minutes_at_speed": 41.5,
+   "reach": "IN_REACH",
+   "arrival": "2026-12-14T21:11-06:00",
+   "fill": "UNKNOWN",
+   "use": "OFFER"
+  },
+  {
+   "key": "ts-small-c",
+   "name": "Small truck stop C",
+   "ids": [
+    "ts-small-c"
+   ],
+   "source": "ROUTE_KNOWLEDGE",
+   "tier": 2,
+   "tier_why": "small truck stop",
+   "fit": "TRUCK_LOT_LENGTH_UNKNOWN",
+   "fit_why": "truck lot, length not stated",
+   "mile": 30.0,
+   "ahead_mi": 20.0,
+   "side": "UNKNOWN",
+   "entry": "pull_through",
+   "status": "UNKNOWN",
+   "status_from": "UNKNOWN",
+   "minutes_at_speed": 18.5,
+   "reach": "IN_REACH",
+   "arrival": "2026-12-14T20:48-06:00",
+   "fill": "UNKNOWN",
+   "use": "OFFER"
+  },
+  {
+   "key": "ts-large-e",
+   "name": "Large truck stop E",
+   "ids": [
+    "ts-large-e"
+   ],
+   "source": "RECORD",
+   "tier": 3,
+   "tier_why": "large truck stop (last of the ranked tiers)",
+   "fit": "TRUCK_LOT_LENGTH_UNKNOWN",
+   "fit_why": "truck lot, length not stated",
+   "mile": 40.0,
+   "ahead_mi": 30.0,
+   "side": "UNKNOWN",
+   "entry": "pull_through",
+   "status": "UNKNOWN",
+   "status_from": "UNKNOWN",
+   "minutes_at_speed": 27.7,
+   "reach": "IN_REACH",
+   "arrival": "2026-12-14T20:57-06:00",
+   "fill": "UNKNOWN",
+   "use": "OFFER"
+  }
+ ],
+ "fallback": {
+  "use_fallback": false,
+  "held_in_reserve": [
+   "fb-j"
+  ]
+ },
+ "not_offered": [
+  {
+   "key": "rest-A",
+   "name": "Rest area A",
+   "ids": [
+    "ra-sign",
+    "ra-dir"
+   ],
+   "source": "SIGN",
+   "tier": 1,
+   "tier_why": "rest_area with full truck parking",
+   "fit": "TRUCK_LOT_LENGTH_UNKNOWN",
+   "fit_why": "truck lot, length not stated",
+   "mile": 70.0,
+   "ahead_mi": 60.0,
+   "side": "UNKNOWN",
+   "entry": "pull_through",
+   "status": "FULL",
+   "status_from": "SIGN at 2026-12-14T20:25-06:00",
+   "minutes_at_speed": 55.4,
+   "reach": "IN_REACH",
+   "arrival": "2026-12-14T21:25-06:00",
+   "fill": "UNKNOWN",
+   "use": "FULL"
+  },
+  {
+   "key": "ts-far-i",
+   "name": "Small truck stop I",
+   "ids": [
+    "ts-far-i"
+   ],
+   "source": "RECORD",
+   "tier": 2,
+   "tier_why": "small truck stop",
+   "fit": "TRUCK_LOT_LENGTH_UNKNOWN",
+   "fit_why": "truck lot, length not stated",
+   "mile": 150.0,
+   "ahead_mi": 140.0,
+   "side": "UNKNOWN",
+   "entry": "pull_through",
+   "status": "UNKNOWN",
+   "status_from": "UNKNOWN",
+   "minutes_at_speed": 129.2,
+   "reach": "OUT_OF_REACH",
+   "arrival": "2026-12-14T22:39-06:00",
+   "fill": "UNKNOWN",
+   "use": "OUT_OF_REACH"
+  },
+  {
+   "key": "ts-short-g",
+   "name": "Truck stop G (short stalls)",
+   "ids": [
+    "ts-short-g"
+   ],
+   "source": "RECORD",
+   "tier": 2,
+   "tier_why": "small truck stop",
+   "fit": "NO_FIT",
+   "fit_why": "stated 70 ft < rig 80 ft",
+   "mile": 25.0,
+   "ahead_mi": 15.0,
+   "side": "UNKNOWN",
+   "entry": "UNKNOWN",
+   "status": "UNKNOWN",
+   "status_from": "UNKNOWN",
+   "minutes_at_speed": 13.8,
+   "reach": "IN_REACH",
+   "arrival": "2026-12-14T20:43-06:00",
+   "fill": "UNKNOWN",
+   "use": "REJECTED"
+  },
+  {
+   "key": "ts-backin-h",
+   "name": "Truck stop H (back-in only)",
+   "ids": [
+    "ts-backin-h"
+   ],
+   "source": "RECORD",
+   "tier": 2,
+   "tier_why": "small truck stop",
+   "fit": "NO_FIT_ENTRY",
+   "fit_why": "entry 'back_in' not in the rig's entry_ok ['pull_through']",
+   "mile": 35.0,
+   "ahead_mi": 25.0,
+   "side": "UNKNOWN",
+   "entry": "back_in",
+   "status": "UNKNOWN",
+   "status_from": "UNKNOWN",
+   "minutes_at_speed": 23.1,
+   "reach": "IN_REACH",
+   "arrival": "2026-12-14T20:53-06:00",
+   "fill": "UNKNOWN",
+   "use": "REJECTED"
+  },
+  {
+   "key": "ts-large-d",
+   "name": "Large truck stop D",
+   "ids": [
+    "ts-large-d"
+   ],
+   "source": "RECORD",
+   "tier": 3,
+   "tier_why": "large truck stop (last of the ranked tiers)",
+   "fit": "FITS",
+   "fit_why": "stated 120 ft >= rig 80 ft",
+   "mile": 20.0,
+   "ahead_mi": 10.0,
+   "side": "UNKNOWN",
+   "entry": "pull_through",
+   "status": "UNKNOWN",
+   "status_from": "UNKNOWN",
+   "minutes_at_speed": 9.2,
+   "reach": "IN_REACH",
+   "arrival": "2026-12-14T20:39-06:00",
+   "fill": "LIKELY_FULL_BY_ARRIVAL",
+   "use": "LIKELY_FULL"
+  },
+  {
+   "key": "cstore-f",
+   "name": "Convenience store F",
+   "ids": [
+    "cstore-f"
+   ],
+   "source": "NAV",
+   "tier": "UNKNOWN",
+   "tier_why": "kind 'convenience_store' has no truck parking: never a car-sized answer",
+   "fit": "REJECTED_CAR_SIZED",
+   "fit_why": "kind 'convenience_store' has no truck parking: never a car-sized answer",
+   "mile": 15.0,
+   "ahead_mi": 5.0,
+   "side": "UNKNOWN",
+   "entry": "UNKNOWN",
+   "status": "UNKNOWN",
+   "status_from": "UNKNOWN",
+   "minutes_at_speed": 4.6,
+   "reach": "IN_REACH",
+   "arrival": "2026-12-14T20:34-06:00",
+   "fill": "UNKNOWN",
+   "use": "REJECTED"
+  }
+ ],
+ "rule": "tiers 1-3 ranked, tier 4 only when 1-3 are full or out of reach; never a car-sized answer; signs and her reading > her route knowledge > records > navigation; the owner confirms"
+}
