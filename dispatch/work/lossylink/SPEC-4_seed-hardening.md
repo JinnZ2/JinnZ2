@@ -112,4 +112,20 @@ l NON-IDENTIFIABLE RECOVERY (Claude, from O2)
          check (O3) as the tie-breaker; more observation time before commit
   test   T17: noise sweep; count recoveries accepted with margin below threshold → must be 0
 ```
+## OPEN: owed in orbital-phycom itself (owner, voice 2026-12-14 14:32 UTC: "we have to fix that in" orbital-phycom too)
+```
+ID        fix owed in JinnZ2/orbital-phycom (@5f1b2540 read)                       maps to   status
+OPH-1     quantized, platform-stable expansion hash; integrator + tolerance in      k, h      OPEN
+          an expander_id; test: same seed, two platforms/library versions agree
+OPH-2     recovery margin (best vs second-best fit) reported; below margin ->      l         OPEN
+          UNVERIFIED; cross-channel check as tie-breaker; test: noise sweep
+OPH-3     README "seed + header + CRC": add a cryptographic hash / MAC over the     b, i      OPEN
+          seed, so integrity and authenticity are not left to a CRC
+OPH-4     seed domain check (O4 is in candidate search only) enforced on any       b         OPEN
+          received or recovered seed -> REJECTED(domain)
+OPH-5     re-seed interval from measured drift (O5 perturbation drift)              c         OPEN
+not edited here: orbital-phycom is changed only on the owner's ask. A repo agent with access opens these
+as issues or a PR there when she says so.
+```
+
 not checked: no code run; seed-expander not read; O5 is the repo's own claim.

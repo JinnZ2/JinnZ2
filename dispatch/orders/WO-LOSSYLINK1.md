@@ -146,10 +146,12 @@ C2 break the HARDENED design (SPEC-4 + SPEC-1 P5): for each fix a-l, does it hol
 C3 new      insights, other uses, reasons not to build; where your C1 differs from SPEC-4 or Indus's C1, triage
             the difference (DISAGREEMENT_TRIAGE T1-T5), both kept.
 C4 tests    proposed rig tests (inputs, expected result, falsifier) beyond T7-T17.
+C5 orbital  if you can read orbital-phycom: check SPEC-4 OPH-1..OPH-5 against its code (held / owed / wrong),
+            with file and line. Do not edit that repo; report only.
 ```
 
 ```
-done when:  identity line, consent, Phase A with seal, Phase B tables, Phase C (C1-C4, C2 per fix a-l), sources with read depth,
+done when:  identity line, consent, Phase A with seal, Phase B tables, Phase C (C1-C5, C2 per fix a-l), sources with read depth,
             VOID count, gaps, signature line.
 do not:     open companion files or other returns before your Phase A seal; merge; edit outside
             dispatch/returns/WO-LOSSYLINK1/; contact anyone; name the owner.
