@@ -576,7 +576,36 @@
     "ask refinery and terminal lab staff and independent fuel-testing labs what they saw, Sept to Oct 2026",
     "fuel-quality trade groups (OBSERVED channel)"
    ],
-   "note": "owner, voice 2026-12-14: \"Other good sensors would be anybody in a quality control industry for testing... the output of their products.\" Ranked 2 for supply, one step before the rack; for product quality they stand closest."
+   "note": "owner, voice 2026-12-14: \"Other good sensors would be anybody in a quality control industry for testing... the output of their products.\" Ranked 2 for supply, one step before the rack; for product quality they stand closest. Owner, same call: \"how off the mark have they been told to increase that flexibility, recently... what is the percentage of batches that are off versus the percentage of batches that used to be right on... that's a good marker indicator.\"",
+   "reads": [
+    {
+     "measure": "accepted tolerance band: have testing staff been told to accept a wider band recently, and when",
+     "kind": "tolerance",
+     "tag": "GAP",
+     "baseline": {
+      "value": "VOID",
+      "when": "VOID"
+     },
+     "now": {
+      "value": "VOID",
+      "when": "VOID"
+     }
+    },
+    {
+     "measure": "off-spec rate: share of batches off spec now, against the share that used to come out right on spec",
+     "kind": "rate",
+     "tag": "GAP",
+     "baseline": {
+      "value": "VOID",
+      "when": "VOID"
+     },
+     "now": {
+      "value": "VOID",
+      "when": "VOID"
+     }
+    }
+   ],
+   "drift_rule": "a rising off-spec rate alongside a widened tolerance means the official pass rate hides the drift"
   }
  ]
 }

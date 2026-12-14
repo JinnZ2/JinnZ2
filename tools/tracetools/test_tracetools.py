@@ -270,6 +270,22 @@ class Sensors(unittest.TestCase):
         del case["field_sensors"][0]["closeness"]
         self.assertIn("SENSOR_NO_ORDER:", {p.split()[0] for p in rt.check(case)})
 
+    def test_qc_sensor_reads_drift_against_its_own_past(self):
+        case = load_diesel()
+        fs2 = [f for f in case["field_sensors"] if f["id"] == "fs2"][0]
+        rows, verdict = rt.sensor_drift(fs2)
+        self.assertEqual([r["kind"] for r in rows], ["tolerance", "rate"])
+        self.assertTrue(all(r["tag"] == "GAP" and r["change"] == "VOID" for r in rows))
+        self.assertTrue(verdict.startswith("VOID"))
+        fs2["reads"][0]["baseline"]["value"], fs2["reads"][0]["now"]["value"] = 1.0, 1.5   # band widened
+        fs2["reads"][1]["baseline"]["value"], fs2["reads"][1]["now"]["value"] = 0.02, 0.07  # off-spec share rose
+        self.assertTrue(rt.sensor_drift(fs2)[1].startswith("DRIFT_HIDDEN_BY_TOLERANCE"))
+        fs2["reads"][1]["now"]["value"] = 0.02
+        self.assertTrue(rt.sensor_drift(fs2)[1].startswith("NO_HIDDEN_DRIFT"))
+        fs2["reads"][1]["tag"] = "OBSERVED"
+        fs2["reads"][1]["now"]["value"] = "VOID"
+        self.assertIn("SENSOR_READ_INCOMPLETE", {p.split()[0] for p in rt.check(case)})
+
     def test_both_cases_name_a_sensor_tagged_gap(self):
         for case, who in ((load_diesel(), "rack"), (load(), "comp-room")):
             fs = rt.trace(case)["field_sensors"]

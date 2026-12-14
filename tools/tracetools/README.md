@@ -1,4 +1,4 @@
-Status: TN29 record-deviation trace (record_trace.py) built and tested 2026-12-14 (30 tests, stdlib unittest; run on
+Status: TN29 record-deviation trace (record_trace.py) built and tested 2026-12-14 (31 tests, stdlib unittest; run on
 two worked cases: the Cloquet match mill, reproduced node for node, and the Midwest diesel 2026 trace, which added the
 measurand, corrections, stock-as-flow and field-sensor blocks). Not established: use by another family. PROPOSED until a second family has audited it and run it on a case of its own
 (dispatch/orders/WO-RECTRACE1.md).
@@ -45,6 +45,8 @@ FLOW
                               a list, ranked by closeness (1 = closest) with the event each stands closest to
                               (diesel: 1 drivers who load at the rack and deliver, 2 refinery and independent
                               fuel-testing labs; Cloquet: comp-room, QC and maintenance workforce)
+                              reads: drift against the sensor's own past (baseline vs now), not one-off events;
+                              a widened tolerance beside a rising off-spec rate -> DRIFT_HIDDEN_BY_TOLERANCE
   account status              CORROBORATED | CONSISTENT | NOT_CONTRADICTED | CONTRADICTED_BY_RECORD
                               GAP and VOID never count either way
 
@@ -58,7 +60,8 @@ COMMANDS
       UNKNOWN_LAYER, BAD_TAG, BAD_RELATION, DUPLICATE_ID, SCOPE missing, DEFAULT_CLAIM, LOGISTICS,
       MEASURAND_UNPINNED, CORRECTION_NO_BASIS, CORRECTION (field missing), STOCK_NO_TURNOVER,
       STOCK_BAD_TURNOVER, STOCK_UNTAGGED, STOCK_NO_BASIS, SENSOR_INCOMPLETE, SENSOR_BAD_TAG,
-      SENSOR_NO_FILLER, SENSOR_NO_READING, SENSOR_NO_ORDER
+      SENSOR_NO_FILLER, SENSOR_NO_READING, SENSOR_NO_ORDER,
+      SENSOR_READ_INCOMPLETE
   record_trace.py trace CASE.json [--json]
       the scaffold readout: deviation, status, default-claim correction, logistics, layers, chain, check
 
@@ -82,7 +85,8 @@ WORKED
                                           year, plus refills after events that hit many sites at once; two
                                           reader errors and four figure checks kept as corrections; field
                                           sensors: rack and delivery drivers, then QC and fuel-testing labs
-                                          (both GAP, no direct reading yet)
+                                          (both GAP, no direct reading yet); the labs read tolerance widening
+                                          and off-spec rate, baseline vs now, all VOID
 
 TESTS
   cd tools/tracetools && python3 -m unittest test_tracetools

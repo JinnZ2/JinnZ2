@@ -61,6 +61,11 @@ Optional blocks (added 2026-12-14 with the second worked case, the Midwest diese
                SENSOR_NO_READING. A list: a trace can name several positions, each with closeness (1 = closest
                to the physical event) and event (what it stands closest to); printed in closeness order.
                SENSOR_NO_ORDER when two or more sensors lack a closeness rank.
+               reads (optional): what the sensor measures as drift against its own past, not one-off events:
+               measure, kind (rate | tolerance | other), baseline {value, when}, now {value, when}, tag (GAP until
+               read, then OBSERVED with both values). When a tolerance read has widened and a rate read has risen,
+               the trace reports DRIFT_HIDDEN_BY_TOLERANCE (DERIVED): the official pass rate hides the drift.
+               SENSOR_READ_INCOMPLETE when a read lacks a measure, or is OBSERVED without both values.
 
 usage:
   python3 record_trace.py new --observed TEXT --channel worker|operator|field --observer ROLE --conditions TEXT
@@ -285,7 +290,40 @@ def _check_extras(case, ids, by_id):
                 probs.append(f"SENSOR_NO_READING {sid}: an OBSERVED sensor points to its OBSERVED entry")
         if fs.get("basis") and fs.get("basis") not in ids:
             probs.append(f"SENSOR basis not found -> {fs.get('basis')}")
+        for rd in fs.get("reads", []):
+            if _blank(rd.get("measure")):
+                probs.append(f"SENSOR_READ_INCOMPLETE {sid}: a read needs a measure")
+            if rd.get("tag") not in ("GAP", "OBSERVED"):
+                probs.append(f"SENSOR_BAD_TAG {sid} read {rd.get('measure', '?')}: GAP until read, then OBSERVED")
+            if rd.get("tag") == "OBSERVED" and (_blank((rd.get("baseline") or {}).get("value")) or
+                                                _blank((rd.get("now") or {}).get("value"))):
+                probs.append(f"SENSOR_READ_INCOMPLETE {sid}: an OBSERVED read needs a baseline value and a now value")
     return probs
+
+
+def sensor_drift(fs):
+    """Each read's change against its own baseline, and whether widened tolerance hides a rising rate."""
+    rows, widened, rose = [], False, False
+    for rd in fs.get("reads", []):
+        b, n = _num((rd.get("baseline") or {}).get("value")), _num((rd.get("now") or {}).get("value"))
+        ch = round(n - b, 4) if (b is not None and n is not None) else "VOID"
+        if ch != "VOID" and ch > 0:
+            widened |= rd.get("kind") == "tolerance"
+            rose |= rd.get("kind") == "rate"
+        rows.append({"measure": rd.get("measure"), "kind": rd.get("kind", "other"), "tag": rd.get("tag", "VOID"),
+                     "baseline": rd.get("baseline", {"value": "VOID"}), "now": rd.get("now", {"value": "VOID"}),
+                     "change": ch})
+    kinds = {r["kind"] for r in rows}
+    if {"rate", "tolerance"} <= kinds:
+        if any(r["change"] == "VOID" for r in rows if r["kind"] in ("rate", "tolerance")):
+            verdict = "VOID (a rate or tolerance read has no values yet)"
+        elif widened and rose:
+            verdict = "DRIFT_HIDDEN_BY_TOLERANCE (DERIVED): the off-spec rate rose while the accepted band widened"
+        else:
+            verdict = "NO_HIDDEN_DRIFT (DERIVED)"
+    else:
+        verdict = None
+    return rows, verdict
 
 
 def stock_flow(case):
@@ -521,6 +559,14 @@ def render(t):
                 w(f"        no direct reading yet · fill by: {_src(fs.get('fill_by'))}")
             else:
                 w(f"        reading: {fs.get('reading')}")
+            rows, verdict = sensor_drift(fs)
+            for r in rows:
+                b, n = r["baseline"] or {}, r["now"] or {}
+                w(f"        reads [{r['tag']}] {r['measure']} ({r['kind']}): baseline {b.get('value', 'VOID')} "
+                  f"({b.get('when', 'VOID')}) -> now {n.get('value', 'VOID')} ({n.get('when', 'VOID')}) · "
+                  f"change {r['change']}")
+            if verdict:
+                w(f"        drift: {verdict}")
             if fs.get("note"):
                 w(f"        note: {fs.get('note')}")
     if t.get("corrections"):

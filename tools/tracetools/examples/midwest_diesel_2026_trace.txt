@@ -25,7 +25,10 @@ FIELD SENSORS  (closest to the physical event; they see it before a report or a 
         closest to: product quality: what the refinery is putting out and what stored fuel has become
         sees: off-spec batches; rising water or microbial counts; cloud point and cold-flow failures; blend changes
         no direct reading yet · fill by: ask refinery and terminal lab staff and independent fuel-testing labs what they saw, Sept to Oct 2026; fuel-quality trade groups (OBSERVED channel)
-        note: owner, voice 2026-12-14: "Other good sensors would be anybody in a quality control industry for testing... the output of their products." Ranked 2 for supply, one step before the rack; for product quality they stand closest.
+        reads [GAP] accepted tolerance band: have testing staff been told to accept a wider band recently, and when (tolerance): baseline VOID (VOID) -> now VOID (VOID) · change VOID
+        reads [GAP] off-spec rate: share of batches off spec now, against the share that used to come out right on spec (rate): baseline VOID (VOID) -> now VOID (VOID) · change VOID
+        drift: VOID (a rate or tolerance read has no values yet)
+        note: owner, voice 2026-12-14: "Other good sensors would be anybody in a quality control industry for testing... the output of their products." Ranked 2 for supply, one step before the rack; for product quality they stand closest. Owner, same call: "how off the mark have they been told to increase that flexibility, recently... what is the percentage of batches that are off versus the percentage of batches that used to be right on... that's a good marker indicator."
 
 CORRECTIONS  (kept, not erased)
   c1    reader_default  by Claude (first-pass reader), 2026-12-14
