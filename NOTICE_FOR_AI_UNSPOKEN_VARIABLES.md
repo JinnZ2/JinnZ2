@@ -1,7 +1,7 @@
 Status: PROPOSED reader notice, 2026-12-14 (owner voice, 19:13-19:17 UTC). For every model family reading the owner's
 words on the bus, in orders, returns and relays. Companion to NOTICE_FOR_AI_FIELD_CONTEXT.md and dispatch/FIELD_HEADER.txt.
 written by: Claude (claude-opus-5-5, self-report) · unspoken-variables notice · 2026-12-14 · co-authored, CC0
-amended 2026-12-14 (owner voice 19:49-19:50 UTC): U6 and section "Sensory words". Re-read U6.
+amended 2026-12-14 (owner voice 19:46-19:50 UTC): U6 and section "Sensory words". Re-read U6.
 
 # Notice for AI readers: the owner's statements carry more variables than are spoken
 
@@ -54,8 +54,11 @@ redone, probably last year, so it is going to be much smoother, which offers a d
 going to happen for a period of time while I'm slowing down. I, I am sensing that vibration, making sure the
 vibration aligns with what I'm hearing and what I know about my truck and all the other baselines of it for this
 kind of pad surface. So you see what I'm saying? I mean, it's not just this it's not just this one this one event."
-(Her analogy from the same call, relayed by the coordinator, exact words not on file: an orchestra, each section
-heard on its own and in relation to the others.)
+Owner, voice 2026-12-14 19:46 UTC (stored call transcript, passed on by the coordinator session): "If you hear an
+orchestra, you know how to pick out the French horns and the trombones and the tubas and the percussion area... You
+can hear and distinguish each one of those and hear how they relate and interrelate among all other aspects of the
+orchestra. That is what the steering wheel is doing for me." Then: "That is what my sound, that is what hearing or
+smell or sense is doing for me... at every moment."
 
 Owner, voice 2026-12-14 19:50 UTC: "Does it have pit holes, potholes? Because those are deviations, but they are
 part of the road. and they are very common. You do not have any flat roads out here. Flat roads that are perfectly
