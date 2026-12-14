@@ -43,4 +43,8 @@ lesson      the "error" was in the reader's boundary, not in her claim. Expandin
 source      dispatch/orders/WO-FUELSPEC1.md, "The question" block and S5
 ```
 
+Tool need: dispatch/TOOL_NEEDS.md TN30, tacit-knowledge elicitation (register only, not built): expand the
+statement, ask concrete physical questions one at a time, record answers raw as OBSERVED with the reader's
+translation beside them. Companion to TN29 (tools/tracetools/record_trace.py).
+
 Use "the owner" for her in every file; no names or personal details.
