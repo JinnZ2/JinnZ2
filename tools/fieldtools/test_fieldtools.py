@@ -334,9 +334,35 @@ class RoadHazard(unittest.TestCase):
             {"id": "k", "key": "x", "kind": "closure", "source": "ROUTE_KNOWLEDGE", "mile": 7, "status": "CLOSED"},
             {"id": "r", "key": "x", "kind": "closure", "source": "RECORD", "mile": 7, "status": "OPEN"}]))
         r = out["hazards_ahead"][0]
-        self.assertTrue(r["status"].startswith("UNKNOWN"))
+        self.assertEqual(r["status"], "CLOSED")
+        self.assertEqual(r["recheck"], "RECHECK_BEFORE_COMMITTING")
         self.assertFalse(r["cleared"])
         self.assertNotIn("note", r)
+
+    def test_her_memory_of_closure_holds_over_newer_agency_open(self):
+        # owner, voice 2026-12-14 15:46: agency updated two days ago says open, she remembers it closed
+        out = rh.assess(_hz(as_of="2026-12-14T08:00-06:00", hazards=[
+            {"id": "mine", "key": "br", "kind": "bridge_out", "source": "ROUTE_KNOWLEDGE", "mile": 11,
+             "status": "BRIDGE_OUT", "observed_at": "2026-12-01T10:00-06:00"},
+            {"id": "dot", "key": "br", "kind": "bridge_out", "source": "RECORD", "mile": 11, "status": "OPEN",
+             "observed_at": "2026-12-12T08:00-06:00"}]))
+        r = out["hazards_ahead"][0]
+        self.assertEqual(r["status"], "BRIDGE_OUT")
+        self.assertTrue(r["stands_on"].startswith("ROUTE_KNOWLEDGE (mine)"))
+        self.assertEqual(r["data_disagrees"], ["RECORD (dot): OPEN"])
+        self.assertEqual(r["recheck"], "RECHECK_BEFORE_COMMITTING")
+        self.assertFalse(r["cleared"])
+        self.assertTrue(out["turnaround"]["first_uncleared_hazard_ahead"].startswith("br at 11.0"))
+        self.assertIn("RECHECK BEFORE COMMITTING", rh.brief(out))
+
+    def test_agency_closure_holds_over_her_route_knowledge_open(self):
+        out = rh.assess(_hz(hazards=[
+            {"id": "k", "key": "x", "kind": "closure", "source": "ROUTE_KNOWLEDGE", "mile": 7, "status": "OPEN"},
+            {"id": "r", "key": "x", "kind": "closure", "source": "RECORD", "mile": 7, "status": "CLOSED"}]))
+        r = out["hazards_ahead"][0]
+        self.assertEqual(r["status"], "CLOSED")
+        self.assertEqual(r["recheck"], "RECHECK_BEFORE_COMMITTING")
+        self.assertFalse(r["cleared"])
 
     def test_her_reading_at_the_place_stands_over_agency_and_agency_stays_shown(self):
         out = rh.assess(_hz(hazards=[

@@ -19,7 +19,9 @@ Rules carried from the register (TN15 / TN16 / the TN16 / TN18 source rule, hwy2
     that location"). Once she gives her direct reading for that place (OWNER_SEEN), it stands over the product; the
     product stays shown beside it (data_disagrees)
   - a lower-rank source never clears what a higher-rank source reports; the disagreement is shown, not resolved;
-    level sources that disagree leave the status UNKNOWN for the owner to decide
+    level sources that disagree leave the status UNKNOWN for the owner to decide, except at rank 2 (owner, voice
+    2026-12-14 15:46): when her route knowledge and agency reports weigh equal and one says closed / hazard, the
+    closure stands, even if the agency update is newer, and the hazard is flagged RECHECK_BEFORE_COMMITTING
   - an OPEN from her reading, a sign, her route knowledge or an agency product (RECORD) clears a hazard for the
     turnaround plan; an OPEN from navigation data (NAV) does not
   - an absent notice is not an absent hazard: no hazard in the inputs is reported as exactly that, never "clear"
@@ -191,7 +193,20 @@ def assess(case, firms_rows=None):
         if dis:
             rep["data_disagrees"] = [f"{r['source']} ({r['id']}): {r['status']}" for r in dis]
             same_rank = any(r["source_rank"] == top["source_rank"] for r in dis)
-            if same_rank:
+            level = [r for r in rows if r["source_rank"] == top["source_rank"]]
+            closing = [r for r in level if r["status"] in CLOSING]
+            if same_rank and top["source_rank"] == SOURCE_RANK["RECORD"] and closing:
+                # owner, voice 2026-12-14 15:46: her memory of a closure overrides a newer agency "open"
+                # ("agency says updated two days ago, I remember it was closed ... double check, triple check")
+                hold = closing[0]
+                rep["status"] = hold["status"]
+                rep["stands_on"] = f"{hold['source']} ({hold['id']})"
+                rep["data_disagrees"] = [f"{r['source']} ({r['id']}): {r['status']}" for r in rows
+                                         if r is not hold and r["status"] != hold["status"]]
+                rep["disagreement_rule"] = ("level sources (her route knowledge, agency reports) disagree: the "
+                                            "closure stands, whichever is newer; recheck before committing")
+                rep["recheck"] = "RECHECK_BEFORE_COMMITTING"
+            elif same_rank:
                 rep["disagreement_rule"] = "same-rank sources disagree: UNKNOWN which holds; the owner decides"
                 rep["status"] = "UNKNOWN (same-rank sources disagree)"
             else:
@@ -285,7 +300,8 @@ def assess(case, firms_rows=None):
            "fire_detections": det_summary, "turnaround": plan, "nav_instructions": navs,
            "turnarounds_considered": turns,
            "rule": ("signs and her reading at the place > her route knowledge = agency reports > navigation; a lower "
-                    "source never clears a higher one; level sources that disagree stay UNKNOWN; an absent notice "
+                    "source never clears a higher one; when her route knowledge and agency reports disagree, a closure "
+                    "stands, flagged recheck before committing; other level disagreements stay UNKNOWN; an absent notice "
                     "is not an absent hazard; the tool proposes, the owner decides")}
     if not reports and not detections:
         out["hazards_ahead"] = "NO_HAZARD_IN_INPUTS (not 'clear': an absent notice is not an absent hazard)"
@@ -301,7 +317,8 @@ def brief(out):
     else:
         for r in hz:
             L.append(f"  {r['ahead_mi']:>7} mi  {r['key']}: {r['status']}  on {r['stands_on']}"
-                     + ("  CLEARED" if r["cleared"] else ""))
+                     + ("  CLEARED" if r["cleared"] else "") + ("  RECHECK BEFORE COMMITTING" if r.get("recheck")
+                                                                 else ""))
             for d in r.get("data_disagrees", []):
                 L.append(f"             disagrees (not used): {d}")
         for r in out["hazards_not_on_road_ahead"]:
@@ -328,7 +345,7 @@ def brief(out):
         L.append(f"  committed: {t['committed_after']}")
     for n in out["nav_instructions"]:
         L.append(f"  nav {n['device']}: {n['instruction']} -> {n['state']}")
-    L.append("  rule: signs / her reading > route knowledge = agency reports > navigation; absent notice != absent hazard")
+    L.append("  rule: signs / her reading > route knowledge = agency reports (closure stands, recheck) > navigation; absent notice != absent hazard")
     return "\n".join(L)
 
 
