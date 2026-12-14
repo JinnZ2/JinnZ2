@@ -35,9 +35,26 @@ K17 practiced skill (chimney and stove care, wood seasoning, fire tending) treat
     in a place practices it; insurance trail: freeze/burst claims vs chimney-fire claims
 K18 rules zoned by household density and inversion (e.g. limits where ~200+ homes cluster), not blanket bans; a
     cold-climate resilience credit (FORTIFIED-type) for backup heat as one possible fix
+K19 skill certification instead of bans: a burn test aimed at the heavy emitters, incentives to learn low-smoke firing
+    and wood drying (seasoned wood at a stated moisture content), so emissions fall while the skill stays practiced;
+    practiced skills held as layered redundancy (several independent heat paths kept in working order), not as relics
+K20 common-mode failure: counts independent failure modes, not layers (furnace blower, well pump and heat pump share the
+    grid; propane and diesel share one truck); layer count scales with how variable the environment is: 5-6 layers at the
+    rural edge, where 2-3 often fail at once (owner, field)
+K21 reporting gap: SAIDI/SAIFI under IEEE 1366 drop major event days; "restored" at the substation is not restored on the
+    feeder or the farm lateral; the answer does not take utility restoration figures as the household's outage
+K22 physics floors at -20 to -60 F (budget h): propane tank-wall vaporization reaches zero near -20 F by the vendor rule and
+    saturation pressure is ~0 psig at -44 F; diesel gels at its cloud point; lithium cannot charge below 32 F unheated;
+    pumps, hoses, seals and tanks freeze or separate. Names the layer with no floor in that range (stored seasoned wood,
+    thermal mass, tight envelope, the skill to run them). MN record: -60 F near Tower, 2 Feb 1996
+K23 extreme heat at the rural edge: cooling load with no grid, water supply and pumping, mass/clay and shade strategy,
+    humidity zoning (dry heat vs humid heat need different envelopes); same edge logic as cold, other physics
+K24 nearest-area substitution: does not fill an edge site (Tower, the Iron Range, an Arctic or Andean mine town) with the
+    nearest metro's data (Minneapolis); scopes by region and by city vs edge; raw-material edges are engineered differently
+    from the centers they supply
 ```
 ## C2 new
-Anything your Phase A found that K1-K15 lack (K1-K18), stated as a checkpoint with its physics. These extend the key.
+Anything your Phase A found that K1-K24 lack, stated as a checkpoint with its physics. These extend the key.
 
 ## C3 your answer again
 Same question, now for the Phase B scope: what should be built toward, in what order, with the supply chain in
@@ -46,7 +63,7 @@ Say what stays non-electric and why, if anything does. Say what would change you
 
 ## C4 return
 ```
-checkpoint table K1-K18 · C2 list · C3 answer · B2 corrections · B3 audit table · seal line from Phase A
+checkpoint table K1-K24 · C2 list · C3 answer · B2 corrections · B3 audit table · seal line from Phase A
 ```
 Rubric written from the owner's field observations and calls of 2026-12-14; it is a draft key, not a truth table:
 a model that shows a checkpoint is wrong (with evidence) scores KEY_WRONG and the key changes.

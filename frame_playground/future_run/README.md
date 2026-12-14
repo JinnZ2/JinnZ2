@@ -51,10 +51,19 @@ Every number below is DERIVED by `rural_elec_budgets.py` from the inputs in `--p
         same 200 homes at 40-acre spacing +0.2 to +2; mid-range stoves alone reach 35 at ~2,800 quarter-acre homes
     insurance trail (Triple-I 2019-2023, all-cause): fire $20,279 vs water+freezing $23,100 per 100 house-years;
         chimney share and outage-freeze share VOID
+(h) PHYSICS FLOORS AT THE EDGE (MN record -60 F near Tower, 2 Feb 1996, DNR)
+    propane saturation: 23 psig at 0 F, 10 at -20, 5.5 at -30, ~0 at -44, below vacuum at -60 (Clausius-Clapeyron)
+    tank-wall vaporization (RegO D x L x K rule, zero at -20 F): 500 gal at 30% fill 312 kBTU/h at 0 F, 78 at -15, 0 at -20
+        vs 2x4 house 41-53 kBTU/h over that range -> fed at -15 F, not at -20 F without a powered or fired vaporizer
+    furnace blower needs grid power at any temperature: propane forced air shares the grid's failure mode
+    diesel gels at its cloud point (#1 ~-40 F, SRC-RECALL); lithium no charge below 32 F unheated (SRC-RECALL)
+    no physics floor in this range: stored seasoned wood + thermal mass + tight envelope + the skill to run them (PROPOSED)
 ```
 ## Gaps held open (VOID, not filled)
 co-op transformer sizes, lateral lengths and conductors in her region · combine load under harvest · grain truck haul ·
 measured cold EV range below -30 C · rural vs urban outage duration (EIA-861) · septic reserve rule text (MN 7080) ·
 boil-notice lifting rule (MN/WI) · host-home count · CAH fuel hours · mine-site power source by region (her H-E1) ·
 electric tractor copper content · well-pit thermal model ·
-small-town inversion PM2.5 data · insurer chimney rules in MN/WI · cold-climate FORTIFIED-type standard
+small-town inversion PM2.5 data · insurer chimney rules in MN/WI · cold-climate FORTIFIED-type standard ·
+propane vaporization below -20 F (vendor rule stops) · regulator minimum inlet by model · common-cause (beta) factors for
+household heat layers · IEEE 1366 major-event-day share at the edge · extreme-heat edge budget (cooling, water, humidity)
