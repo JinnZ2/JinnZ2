@@ -256,10 +256,23 @@ class FlowRules(unittest.TestCase):
 class Sensors(unittest.TestCase):
     """Field sensors: who stands closest to the physical event (owner, voice 2026-12-14)."""
 
+    def test_diesel_sensors_listed_in_closeness_order(self):
+        case = load_diesel()
+        case["field_sensors"].reverse()
+        fs = rt.trace(case)["field_sensors"]
+        self.assertEqual([f["id"] for f in fs], ["fs1", "fs2"])
+        self.assertIn("rack", fs[0]["who"])
+        self.assertIn("quality-control", fs[1]["who"])
+        for m in ("off-spec batches", "rising water or microbial counts", "cloud point and cold-flow failures",
+                  "blend changes"):
+            self.assertIn(m, fs[1]["sees"])
+        self.assertTrue(all(f["tag"] == "GAP" for f in fs))
+        del case["field_sensors"][0]["closeness"]
+        self.assertIn("SENSOR_NO_ORDER:", {p.split()[0] for p in rt.check(case)})
+
     def test_both_cases_name_a_sensor_tagged_gap(self):
         for case, who in ((load_diesel(), "rack"), (load(), "comp-room")):
             fs = rt.trace(case)["field_sensors"]
-            self.assertEqual(len(fs), 1)
             self.assertIn(who, fs[0]["who"])
             self.assertEqual(fs[0]["tag"], "GAP")
             self.assertTrue(fs[0]["fill_by"])

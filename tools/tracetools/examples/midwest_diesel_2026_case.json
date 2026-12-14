@@ -554,7 +554,29 @@
     "ask drivers who load at Midwest racks what they saw, Sept to Oct 2026",
     "driver forums and trade groups (OBSERVED channel)"
    ],
-   "note": "owner, voice 2026-12-14: \"mark that as a possible sensor to use. Try to find the people that are delivering directly to it and see what is really happening on the ground.\""
+   "note": "owner, voice 2026-12-14: \"mark that as a possible sensor to use. Try to find the people that are delivering directly to it and see what is really happening on the ground.\"",
+   "closeness": 1,
+   "event": "supply: whether the barrels are physically there at the rack and the site"
+  },
+  {
+   "id": "fs2",
+   "closeness": 2,
+   "who": "quality-control and testing staff: refinery product-testing labs and independent fuel-testing facilities (a role; no labs named)",
+   "stands_at": "refinery output and the fuel samples sent in for testing",
+   "event": "product quality: what the refinery is putting out and what stored fuel has become",
+   "sees": [
+    "off-spec batches",
+    "rising water or microbial counts",
+    "cloud point and cold-flow failures",
+    "blend changes"
+   ],
+   "tag": "GAP",
+   "basis": "L6.2",
+   "fill_by": [
+    "ask refinery and terminal lab staff and independent fuel-testing labs what they saw, Sept to Oct 2026",
+    "fuel-quality trade groups (OBSERVED channel)"
+   ],
+   "note": "owner, voice 2026-12-14: \"Other good sensors would be anybody in a quality control industry for testing... the output of their products.\" Ranked 2 for supply, one step before the rack; for product quality they stand closest."
   }
  ]
 }

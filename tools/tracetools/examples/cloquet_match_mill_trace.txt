@@ -25,7 +25,8 @@ LOGISTICS  input white phosphorus (upstream of phosphorus sesquisulfide comp) ->
   DERIVED distances from DOCUMENTED producer sites; the tool sets no threshold and does not assert cause: whether transport forced in-house manufacture stays with the tagged entries
 
 FIELD SENSORS  (closest to the physical event; they see it before a report or a price does)
-  fs1   GAP       comp-room, QC and maintenance workforce (a role; no names)  at the comp room and the match line
+  1. fs1   GAP       comp-room, QC and maintenance workforce (a role; no names)  at the comp room and the match line
+        closest to: the comp mix and the line, as made
         sees: which phosphorus forms and mixes were used; how mixes were tuned to each splint wood; the year premade comp failed; the change-down of the line
         no direct reading yet · fill by: direct questions to the comp-room and maintenance workforce
         note: relayed workforce readings are already in the OBSERVED entries; no direct reading taken for this trace yet

@@ -16,10 +16,16 @@ STOCK AS FLOW  diesel held in backup-generator and on-site tanks across the Midw
   rule: stored stock that perishes is a hidden flow: it is cycled, so it draws every year, not once
 
 FIELD SENSORS  (closest to the physical event; they see it before a report or a price does)
-  fs1   GAP       drivers who load at the rack and deliver to sites (a role; no carriers named)  at the terminal rack and the delivery sites
+  1. fs1   GAP       drivers who load at the rack and deliver to sites (a role; no carriers named)  at the terminal rack and the delivery sites
+        closest to: supply: whether the barrels are physically there at the rack and the site
         sees: which products are out; a limit of one load per order; a grade down to a single tank; allocation to priority buyers; longer truck waits; stale fuel at the site
         no direct reading yet · fill by: ask drivers who load at Midwest racks what they saw, Sept to Oct 2026; driver forums and trade groups (OBSERVED channel)
         note: owner, voice 2026-12-14: "mark that as a possible sensor to use. Try to find the people that are delivering directly to it and see what is really happening on the ground."
+  2. fs2   GAP       quality-control and testing staff: refinery product-testing labs and independent fuel-testing facilities (a role; no labs named)  at refinery output and the fuel samples sent in for testing
+        closest to: product quality: what the refinery is putting out and what stored fuel has become
+        sees: off-spec batches; rising water or microbial counts; cloud point and cold-flow failures; blend changes
+        no direct reading yet · fill by: ask refinery and terminal lab staff and independent fuel-testing labs what they saw, Sept to Oct 2026; fuel-quality trade groups (OBSERVED channel)
+        note: owner, voice 2026-12-14: "Other good sensors would be anybody in a quality control industry for testing... the output of their products." Ranked 2 for supply, one step before the rack; for product quality they stand closest.
 
 CORRECTIONS  (kept, not erased)
   c1    reader_default  by Claude (first-pass reader), 2026-12-14

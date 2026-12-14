@@ -58,7 +58,9 @@ Optional blocks (added 2026-12-14 with the second worked case, the Midwest diese
                directly to it and see what is really happening on the ground"). Each: who (a role, never a name),
                stands_at, sees (the pre-markers), tag GAP (named, no direct reading yet; needs fill_by) or OBSERVED
                (needs reading: an OBSERVED entry id). SENSOR_INCOMPLETE / SENSOR_BAD_TAG / SENSOR_NO_FILLER /
-               SENSOR_NO_READING.
+               SENSOR_NO_READING. A list: a trace can name several positions, each with closeness (1 = closest
+               to the physical event) and event (what it stands closest to); printed in closeness order.
+               SENSOR_NO_ORDER when two or more sensors lack a closeness rank.
 
 usage:
   python3 record_trace.py new --observed TEXT --channel worker|operator|field --observer ROLE --conditions TEXT
@@ -265,7 +267,10 @@ def _check_extras(case, ids, by_id):
         for b in sf.get("basis", []):
             if b not in ids:
                 probs.append(f"STOCK basis not found -> {b}")
-    for fs in case.get("field_sensors", []):
+    sensors = case.get("field_sensors", [])
+    if len(sensors) > 1 and any(_num(fs.get("closeness")) is None for fs in sensors):
+        probs.append("SENSOR_NO_ORDER: with several sensors, give each a closeness rank (1 = closest to the event)")
+    for fs in sensors:
         sid = fs.get("id", "?")
         if any(_blank(fs.get(k)) for k in ("who", "stands_at", "sees")):
             probs.append(f"SENSOR_INCOMPLETE {sid}: who, stands_at and sees (the pre-markers) are all needed")
@@ -440,7 +445,9 @@ def trace(case):
             "account_status": st, "open_slots": open_n,
             "absence_rule": "GAP and VOID are open questions, never disproof and never support",
             "measurand": case.get("measurand"), "corrections": case.get("corrections", []),
-            "stock_flow": stock_flow(case), "field_sensors": case.get("field_sensors", []),
+            "stock_flow": stock_flow(case),
+            "field_sensors": sorted(case.get("field_sensors", []),
+                                    key=lambda fs: (_num(fs.get("closeness")) is None, _num(fs.get("closeness")) or 0)),
             "default_claim": correct_default(case), "logistics": logistics(case),
             "layers": layers, "nodes": nodes, "problems": check(case)}
 
@@ -506,7 +513,9 @@ def render(t):
         w("")
         w("FIELD SENSORS  (closest to the physical event; they see it before a report or a price does)")
         for fs in t["field_sensors"]:
-            w(f"  {fs.get('id', '?'):<5} {fs.get('tag'):<9} {fs.get('who')}  at {fs.get('stands_at')}")
+            w(f"  {fs.get('closeness', '?')}. {fs.get('id', '?'):<5} {fs.get('tag'):<9} {fs.get('who')}  at {fs.get('stands_at')}")
+            if fs.get("event"):
+                w(f"        closest to: {fs.get('event')}")
             w(f"        sees: {_src(fs.get('sees'))}")
             if fs.get("tag") == "GAP":
                 w(f"        no direct reading yet · fill by: {_src(fs.get('fill_by'))}")

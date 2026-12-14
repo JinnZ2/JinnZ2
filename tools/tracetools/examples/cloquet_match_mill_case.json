@@ -39,7 +39,8 @@
   "forcing_claim": "OBSERVED (node 1): transport was judged unsafe, so comp was made in house. GAP: no refusal letter or carrier record found."
  },
  "field_sensors": [
-  {"id": "fs1", "who": "comp-room, QC and maintenance workforce (a role; no names)",
+  {"id": "fs1", "closeness": 1, "event": "the comp mix and the line, as made",
+   "who": "comp-room, QC and maintenance workforce (a role; no names)",
    "stands_at": "the comp room and the match line",
    "sees": ["which phosphorus forms and mixes were used", "how mixes were tuned to each splint wood",
             "the year premade comp failed", "the change-down of the line"],

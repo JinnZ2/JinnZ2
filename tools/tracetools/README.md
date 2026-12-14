@@ -1,4 +1,4 @@
-Status: TN29 record-deviation trace (record_trace.py) built and tested 2026-12-14 (29 tests, stdlib unittest; run on
+Status: TN29 record-deviation trace (record_trace.py) built and tested 2026-12-14 (30 tests, stdlib unittest; run on
 two worked cases: the Cloquet match mill, reproduced node for node, and the Midwest diesel 2026 trace, which added the
 measurand, corrections, stock-as-flow and field-sensor blocks). Not established: use by another family. PROPOSED until a second family has audited it and run it on a case of its own
 (dispatch/orders/WO-RECTRACE1.md).
@@ -42,8 +42,9 @@ FLOW
                               (a reader default rests on an OBSERVED or DOCUMENTED entry, never on a GAP)
   field sensors (optional)    who stands closest to the physical event and sees it before a report or a price
                               does; a role, never a name; GAP until a direct reading comes in
-                              (diesel: drivers who load at the rack and deliver; Cloquet: comp-room, QC and
-                              maintenance workforce)
+                              a list, ranked by closeness (1 = closest) with the event each stands closest to
+                              (diesel: 1 drivers who load at the rack and deliver, 2 refinery and independent
+                              fuel-testing labs; Cloquet: comp-room, QC and maintenance workforce)
   account status              CORROBORATED | CONSISTENT | NOT_CONTRADICTED | CONTRADICTED_BY_RECORD
                               GAP and VOID never count either way
 
@@ -57,7 +58,7 @@ COMMANDS
       UNKNOWN_LAYER, BAD_TAG, BAD_RELATION, DUPLICATE_ID, SCOPE missing, DEFAULT_CLAIM, LOGISTICS,
       MEASURAND_UNPINNED, CORRECTION_NO_BASIS, CORRECTION (field missing), STOCK_NO_TURNOVER,
       STOCK_BAD_TURNOVER, STOCK_UNTAGGED, STOCK_NO_BASIS, SENSOR_INCOMPLETE, SENSOR_BAD_TAG,
-      SENSOR_NO_FILLER, SENSOR_NO_READING
+      SENSOR_NO_FILLER, SENSOR_NO_READING, SENSOR_NO_ORDER
   record_trace.py trace CASE.json [--json]
       the scaffold readout: deviation, status, default-claim correction, logistics, layers, chain, check
 
@@ -80,7 +81,8 @@ WORKED
                                           the outage; untreated stored diesel draws 1 to about 6 tank-volumes a
                                           year, plus refills after events that hit many sites at once; two
                                           reader errors and four figure checks kept as corrections; field
-                                          sensor: rack and delivery drivers (GAP, no direct reading yet)
+                                          sensors: rack and delivery drivers, then QC and fuel-testing labs
+                                          (both GAP, no direct reading yet)
 
 TESTS
   cd tools/tracetools && python3 -m unittest test_tracetools
