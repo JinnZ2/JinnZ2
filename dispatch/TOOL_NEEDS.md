@@ -197,8 +197,12 @@ and the Hwy 2 case, not field-used). Offline: local JSON and a cached FIRMS CSV;
 set by the owner (voice 2026-12-14 15:43): "the agencies of whatever is being reported, keep it ... similar to
 mine, my report, until at which time I can give direct feedback or evidence on that location." Built as: agency
 products (DOT notices, fire perimeters, FIRMS, gauges) rank level with her route knowledge (2), above navigation
-(4); an agency OPEN clears a hazard for the turnaround plan; level sources that disagree stay UNKNOWN for her; once
-her direct reading for a place is in (OWNER_SEEN, 1) it stands over the agency product, which stays shown beside it.
+(4); an agency OPEN clears a hazard for the turnaround plan; once her direct reading for a place is in
+(OWNER_SEEN, 1) it stands over the agency product, which stays shown beside it. Refined (voice 2026-12-14 15:46):
+"If I remember something about a hazard ... and then somebody calls up an agency and says that this says this,
+I'll override them ... if the agency says that it's been updated ... two days ago, I remember that it was closed.
+So double check, triple check." Built as: when her route knowledge and an agency report disagree and one says
+closed or hazard, the closure stands whichever is newer, and the hazard is flagged RECHECK_BEFORE_COMMITTING.
 Posted signs stay at 1 (her 12-07 source rule, unchanged). A navigation OPEN still clears nothing.
 No thresholds set by the tool: rig length, speed, hours left, near_miles, max_age_minutes, flood and road-overtop
 stages and lot fill windows all come from her or the record. Worked: examples/hwy2_road_hazard.json (bridge out at

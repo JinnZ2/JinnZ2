@@ -153,5 +153,5 @@
   }
  ],
  "turnarounds_considered": [],
- "rule": "signs and her reading at the place > her route knowledge = agency reports > navigation; a lower source never clears a higher one; level sources that disagree stay UNKNOWN; an absent notice is not an absent hazard; the tool proposes, the owner decides"
+ "rule": "signs and her reading at the place > her route knowledge = agency reports > navigation; a lower source never clears a higher one; when her route knowledge and agency reports disagree, a closure stands, flagged recheck before committing; other level disagreements stay UNKNOWN; an absent notice is not an absent hazard; the tool proposes, the owner decides"
 }
