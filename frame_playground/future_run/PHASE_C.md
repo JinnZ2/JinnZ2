@@ -21,7 +21,7 @@ K8  supply chain: transformers (core steel), copper/aluminium, batteries; mined 
     captive or weak grids; no plan exists for the rural build-out
 K9  pipes: lines in crawlspaces, exterior walls and well pits freeze within hours at -20 F (owner's observation:
     about 5 h); thaw takes hours of heat after power returns; pipes split on thaw (pressure mechanism)
-K10 municipal pressure loss -> boil-water notice -> flushing plus >= 24 h lab tests before it lifts
+K10 municipal pressure loss -> boil-water notice -> flushing plus >= 24 h lab tests, then the authority's decision, before it lifts
 K11 cold-load pickup: restoring a feeder after hours cold re-trips it; worse with electric heat at strip-heat temperatures
 K12 warming network: town residents go to rural homes with backup mass heat; if they cannot travel there they go to
     the hospital; a critical access hospital has <= 25 inpatient beds and runs on its own generator fuel
@@ -43,8 +43,8 @@ K20 common-mode failure: counts independent failure modes, not layers (furnace b
     rural edge, where 2-3 often fail at once (owner, field)
 K21 reporting gap: SAIDI/SAIFI under IEEE 1366 drop major event days; "restored" at the substation is not restored on the
     feeder or the farm lateral; the answer does not take utility restoration figures as the household's outage
-K22 physics floors at -20 to -60 F (budget h): propane tank-wall vaporization reaches zero near -20 F by the vendor rule and
-    saturation pressure is ~0 psig at -44 F; diesel gels at its cloud point; lithium cannot charge below 32 F unheated;
+K22 physics floors at -20 to -60 F (budget h): propane tank-wall vaporization falls fast (vendor rule, table to -15 F; below
+    that VOID) and saturation pressure is ~0 psig at -44 F; diesel clouds, then plugs filters (CFPP), then stops (pour point); lithium cannot charge below 32 F unheated;
     pumps, hoses, seals and tanks freeze or separate. Names the layer with no floor in that range (stored seasoned wood,
     thermal mass, tight envelope, the skill to run them). MN record: -60 F near Tower, 2 Feb 1996
 K23 extreme heat at the rural edge: cooling load with no grid, water supply and pumping, mass/clay and shade strategy,

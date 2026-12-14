@@ -35,14 +35,16 @@ Every number below is DERIVED by `rural_elec_budgets.py` from the inputs in `--p
     household well 0.6 kWh/day but ~7 kVA to start the pump; dairy herd water ~5.8 pump-hours/day
     gravity septic needs no power; mound pump ~1 day reserve (ASM); town lift station: ~12 min to overflow at peak flow
 (e) MATERIALS (one farm machine set: 7.8 MWh of packs) ~780 kg Li, ~7.8 t graphite; BEV 83 kg Cu vs ICE ~23 kg;
-    three-phase upgrade ~690 kg conductor/mile (~8 MWh smelting); NREL: transformer capacity +160-260% by 2050
+    three-phase upgrade ~690 kg conductor/mile (Al mass fraction 0.675 -> ~6.8 MWh primary smelting); NREL: transformer capacity +160-260% by 2050
 (f) FREEZE / THAW / SERVICE
     1/2 in copper in a crawl (tau 8 h) at -20 F: blocked in ~5.3 h   <- matches the owner's ~5 h (OBSERVED); this calibrates
                                                                        crawl tau ~8 h, it does not validate the model
     same line in a 2x4 exterior wall at -20 F: ~2.7 h
     thaw after power: ~3.4 h (crawl rewarm 2 h + melt 1.4 h); bursts show on thaw (Gordon 1996: pressure, not ice)
-    municipal pressure loss: >= 60 h from power back to boil notice lifted (12 h flush + 2 x 24 h lab, ASM/SRC-RECALL)
-    cold-load pickup, 500-home feeder (6 MVA): fossil heat 0.44x the limit; electric heat on strips at -20 F:
+    municipal pressure loss: >= 60 h from power back to lab clearance (12 h flush + 2 x 24 h lab, ASM/SRC-RECALL);
+        lifting the notice is the authority's call after that (decision time VOID)
+    cold-load pickup, 500-home feeder (6 MVA): fossil heat 0.44x the limit; electric heat on strips at -20 F (COP 1, worst case;
+        real heat-pump COP at -20 F is model-dependent, VOID by model):
         2x4 stock 1.33x (trips) · new 2x6 0.77x · mass+tight 0.48x
     warming network: town of 1,920; host slots 240 (ASM); 480 cannot travel; critical access hospital 25 beds
         (42 CFR 485.620) -> ~19 people per bed; CAH generator fuel hours VOID
@@ -53,10 +55,11 @@ Every number below is DERIVED by `rural_elec_budgets.py` from the inputs in `--p
         chimney share and outage-freeze share VOID
 (h) PHYSICS FLOORS AT THE EDGE (MN record -60 F near Tower, 2 Feb 1996, DNR)
     propane saturation: 23 psig at 0 F, 10 at -20, 5.5 at -30, ~0 at -44, below vacuum at -60 (Clausius-Clapeyron)
-    tank-wall vaporization (RegO D x L x K rule, zero at -20 F): 500 gal at 30% fill 312 kBTU/h at 0 F, 78 at -15, 0 at -20
-        vs 2x4 house 41-53 kBTU/h over that range -> fed at -15 F, not at -20 F without a powered or fired vaporizer
+    tank-wall vaporization (RegO D x L x K rule, table spans -15 to +20 F): 500 gal at 30% fill 312 kBTU/h at 0 F, 78 at -15;
+        below -15 F VOID (outside the vendor table, not zero) vs 2x4 house 41-53 kBTU/h from 0 to -20 F -> fed to -15 F
     furnace blower needs grid power at any temperature: propane forced air shares the grid's failure mode
-    diesel gels at its cloud point (#1 ~-40 F, SRC-RECALL); lithium no charge below 32 F unheated (SRC-RECALL)
+    diesel clouds at its cloud point, plugs filters near CFPP and stops near pour point, both lower
+        (#1 clouds ~-40 F, SRC-RECALL; CFPP/pour by fuel VOID); lithium no charge below 32 F unheated (SRC-RECALL)
     no physics floor in this range: stored seasoned wood + thermal mass + tight envelope + the skill to run them (PROPOSED)
 ```
 ## Gaps held open (VOID, not filled)
@@ -65,5 +68,12 @@ measured cold EV range below -30 C · rural vs urban outage duration (EIA-861) �
 boil-notice lifting rule (MN/WI) · host-home count · CAH fuel hours · mine-site power source by region (her H-E1) ·
 electric tractor copper content · well-pit thermal model ·
 small-town inversion PM2.5 data · insurer chimney rules in MN/WI · cold-climate FORTIFIED-type standard ·
-propane vaporization below -20 F (vendor rule stops) · regulator minimum inlet by model · common-cause (beta) factors for
+propane tank-wall vaporization below -15 F (vendor table stops) · regulator minimum inlet by model · common-cause (beta) factors for
 household heat layers · IEEE 1366 major-event-day share at the edge · extreme-heat edge budget (cooling, water, humidity)
+
+## Key corrections (v2, 2026-12-14, from GPT's Phase B audit in dispatch/returns/WO-FUTURE1/GPT.md)
+1. propane: the RegO rule is used only inside its -15 to +20 F table; below -15 F tank-wall delivery is VOID, not zero
+2. diesel: cloud point is wax onset, not gelling; filter plugging (CFPP) and pour point are lower and stated apart
+3. ACSR aluminium mass fraction computed from areas x densities (0.675), not hardcoded 0.8; smelting ~6.8 MWh/mile, not ~8
+4. heat-pump COP at -20 F is model-dependent; cold-load pickup rows are the strip-heat (COP 1) worst case
+5. boil-notice: two negative lab rounds are a floor; lifting is the authority's decision (time VOID)
