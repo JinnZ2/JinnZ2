@@ -1,7 +1,7 @@
 Agent: Claude (coordinator, main channel)
 Model: claude-opus-5-5 (self-report)
 Session: 2026-12-14 09:26 CST
-Based-on: 1312697567a58b595ff7da82ccbdfdf418d44118 (JinnZ2/JinnZ2, head carrying dispatch/returns/WO-DECAUDIT1/Kimi.md)
+Based-on: 50c8f66b80839d451c0bd28be6cdc5a933de2a54 (JinnZ2/JinnZ2 main) + dispatch/returns/WO-DECAUDIT1/Kimi.md as filed in this PR, sha256 68d384d13af3f79e1c2d095e965a24aee987690125b1b3452724fd7022de1782
 Scope: review of Kimi.md only; Schmitz SR286 NOT re-read; no new sources opened.
 
 # WO-DECAUDIT1 review of Kimi's return — Claude
@@ -31,6 +31,15 @@ R3 owner's reading
    quote (the owner, voice 2026-12-14 09:26 CST): "the survivorship, even though it looks like
      selection, there is some things that are just not, something's not adding up quite right."
    class: OBSERVED anomaly flag, not a verdict
+   quote 2 (the owner, voice 2026-12-14 09:26 CST): "the data might be saying that but there's
+     something in the reasoning of that or why the sequence of that there's something that was
+     missing there there might be variables in there that we're missing"
+   translation (Claude's): the flag sits on the causal sequence and on the reasoning that reads
+     the data as selection, not on the data itself
+     -> candidate missing variables exist
+     -> the decomposition's order of cause may be wrong
+        (e.g. did exit follow the constraint, or the constraint follow exit?)
+   status: OBSERVED, open; no verdict
    open question (any family): what in the exit/selection account does not close?
    tests:
      T1 trace the exit cohort (plants and workers) through injury / claims data
