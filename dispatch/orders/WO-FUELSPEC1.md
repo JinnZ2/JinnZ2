@@ -152,6 +152,10 @@ R16 Same boundary on both sides. Every comparator in S5, freight included, is co
     is a T2 row (R11), not a result. Where a source reports only the gate, the chain beyond it becomes register
     variables (R15). Freight that sits inside another chain (feed hauling, waste shipping) is counted once: shown in
     that chain and marked as also inside the freight total, so the two are never simply added.
+R17 Read NOTICE_FOR_AI_UNSPOKEN_VARIABLES.md (repo root) before S1. The owner's statements carry more variables than
+    are spoken: expand a claim that sounds off into its likely variable set, list the missing ones as named VOID
+    variables (R15), and put clarification questions for the owner in a QUESTIONS block in your return, one per
+    variable. Never file the compressed sentence as an error.
 ```
 
 ## Anchor values to verify (Claude's recall, SRC-RECALL, not checked against the text)
@@ -313,6 +317,7 @@ step S8:     <leg tables per supply chain, truck-only shares>
 step S9:     <ledger matrix + deciding axes>
 step S10:    <triage rows, or NONE>
 variables:   <register (R15): name · unit · value VOID/MISSING/BLOCKED/UNKNOWN · what fills it · where to look>
+questions:   <clarification questions for the owner (R17), one per variable they would settle, or NONE>
 new:         anything found outside the steps
 not checked: what this return did not look at
 ```
