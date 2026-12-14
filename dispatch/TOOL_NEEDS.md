@@ -1,4 +1,4 @@
-Status: PROPOSED, first entries 2026-12-07. BUILT (tested, not yet field-used): TN1 (with REJECTED state and the pattern record), TN3 with TN6, TN24 in tools/fieldtools/; TN11 (return verifier; heads named and pins) and TN22 in tools/dispatchtools/ (2026-12-07); TN26 prior-read gate in tools/dispatchtools/prior_read.py (2026-12-14). TN23 (interruption-safe order packet: checkpoint, resume plan of pending steps only, one zip with SHA256SUMS; reuses TN11's checks) in tools/dispatchtools/order_packet.py (2026-12-14). A register of tools AI readers say they need to work with an operator
+Status: PROPOSED, first entries 2026-12-07. BUILT (tested, not yet field-used): TN1 (with REJECTED state and the pattern record), TN3 with TN6, TN24 in tools/fieldtools/; TN11 (return verifier; heads named and pins) and TN22 in tools/dispatchtools/ (2026-12-07); TN26 prior-read gate in tools/dispatchtools/prior_read.py (2026-12-14). TN23 (interruption-safe order packet: checkpoint, resume plan of pending steps only, one zip with SHA256SUMS; reuses TN11's checks) in tools/dispatchtools/order_packet.py (2026-12-14). TN9 open-items ledger in tools/dispatchtools/open_items.py, output dispatch/OPEN_ITEMS.jsonl + OPEN_ITEMS.md (2026-12-14). A register of tools AI readers say they need to work with an operator
 who is directly coupled to the environment (field, road, weather) rather than the general use case. Owner request
 (voice, 2026-12-07 16:36): "let's mark those and save those aspects because that is something that I want to
 provide tools for everybody's needs." (At opening, 2026-12-07 16:36, none was built; current build state is the Status line.) Entries from other families are added as their returns come
@@ -70,6 +70,7 @@ TN8   read-depth / fetch ledger     Kimi          each claim: locator, opened th
                                                   SOURCED on a not-fetched source fails
 TN9   open-items ledger             Kimi, Indus   each UNKNOWN with its filler, the tries made, and its age in
                                                   orders; BLOCKED kept apart from NONE_FOUND
+                                                  BUILT 2026-12-14 (tested, not field-used): open_items.py
 TN10  element and coverage          Indus         per station: elements present, span, valid days, what a
       inventory                                   completeness filter would drop (with the extreme inside it)
 TN11  heads pin checker; return     Kimi, Indus   mechanical parts of every order: SHA match, zip, SHA256SUMS,
