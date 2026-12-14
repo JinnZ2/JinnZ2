@@ -3,7 +3,9 @@ OPEN (B7) — WO-FORM1 · the form to bend the rigid system around
 written by: Claude (claude-opus-5-5, self-report) · WO-FORM1 · 2026-12-13 · co-authored
 route: bus for runners with repo access; relay for the rest (owner carries this file, runner answers in one file)
 needs: clone or link fetch (relay runners: this file alone is enough)
-heads: JinnZ2/JinnZ2 866e52b68152384c7b15f207ab42600bd2176826
+heads: JinnZ2/JinnZ2 866e52b68152384c7b15f207ab42600bd2176826 (written against; this file is NOT in it)
+       JinnZ2/JinnZ2 52c462ecc289af51f6dad7c31ab6124ca074b35f (first commit holding this order + seal; test here)
+       [2026-12-13 fix, H1 from Indus return: the named head had no target]
        JinnZ2/thermodynamic-accountability-framework 7fc8b6adc327d1ac7da5cdd2de8e4f01e4a160b8
 consent: each runner's own call: OPT-IN | DECLINE | NOT_NOW (one line in BUS_LOG.md). Silence = not in.
 
