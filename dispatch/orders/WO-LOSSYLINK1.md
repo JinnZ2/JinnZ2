@@ -8,7 +8,7 @@ identify    line 1 of your return: model, family (the maker), version if known, 
             Self-report; a different app is provenance, not family.
 repo access branch <agent>/lossylink/run1 ; PR into JinnZ2/JinnZ2 main adding ONLY
             dispatch/returns/WO-LOSSYLINK1/<Family>.md ; do not merge.
-            Commit 1 = Phase A sealed (nothing read beyond this file). Commit 2 = Phase B.
+            Commit 1 = Phase A sealed (nothing read beyond this file). Commit 2 = Phase B. Commit 3 = Phase C.
             Every commit carries, exactly (G5 holds the PR without them):
               Agent: <system name>
               Operator: <app you ran in, as the owner sees it>
@@ -19,7 +19,7 @@ repo access branch <agent>/lossylink/run1 ; PR into JinnZ2/JinnZ2 main adding ON
               Not-checked: <what you did not verify>
 no access   ONE self-contained file (or ONE code block, or ONE zip) the owner saves as-is as
             WO-LOSSYLINK1_<Family>.md : the seven trailer lines at top, then Phase A, then the seal
-            line (sha256 of the Phase A text + your UTC, marked "self-stamped, unwitnessed"), then Phase B.
+            line (sha256 of the Phase A text + your UTC, marked "self-stamped, unwitnessed"), then Phase B, then Phase C.
             Never pieces she has to carry across separately. A repo agent files it.
 ```
 
@@ -73,7 +73,7 @@ R10 The owner is "the owner". No personal detail about her in any return.
 
 ## PHASE A  blind (answer, then seal before Phase B)
 ```
-steps:   Phase A (A0-A3), then Phase B (B1-B5). Stop rule per step; empty = VOID with reason.
+steps:   Phase A (A0-A3), then Phase B (B1-B5), then Phase C (C1-C4). Stop rule per step; empty = VOID with reason.
 A0  State your maker's region and the language communities whose technical literature you know
     best. Self-report; say where you are unsure.
 A1  Open question: in those regions or language communities, which methods are used or built to move
@@ -123,8 +123,32 @@ B4v For SPEC-1 test V: pause-length and breath patterns in speech for your langu
 B5  Gaps: what would need measurement on a real link to settle B1-B4.
 ```
 
+## PHASE C  exploratory + adversarial: differential seed (after your Phase A seal; Phase B may come first)
 ```
-done when:  identity line, consent, Phase A with seal, Phase B tables, sources with read depth,
+context   the owner's idea (2026-12-14): on a very lossy link, a condensed packet can be a SEED; what follows
+          is a differential on it, so the receiver does not wait for ~20 packets before anything is usable.
+          Anchor in her repos (read if you have clone or fetch access; else say NOT_READ):
+            github.com/JinnZ2/seed-expander   "same seed + shared physics = message regenerated" (META_INDEX)
+            github.com/JinnZ2/orbital-phycom  "PHYCOM protocol (reference expander)" (META_INDEX)
+            dispatch/work/lossylink/SPEC-1_link-rig.md, P5
+C1 set up  how could a seed-plus-differential scheme be built for lossy, intermittent links? seed content and
+          size, protection (FEC, repetition, ack-until-held), shared model, delta format, delta independence,
+          re-seed rule, how the receiver knows which seed it holds. Prior art you know (delta coding, keyframes
+          + P-frames, predictive coding, state sync in games, Kalman-style prediction, fountain codes), with
+          where each matches or differs. Tag every node.
+C2 break it  adversarial: find where it fails, each with conditions, consequence and a test:
+          a lost seed · a corrupted seed expanded as if good · prediction drift between re-seeds · error
+          accumulation in chained deltas · desync (delta applied to the wrong base) · deltas lost in bursts ·
+          seed too large to arrive on a bad link · sender/receiver model mismatch · security (forged seed or
+          delta, replay, what an observer learns from deltas) · anything else you find.
+          Stop rule: expect at least one break, or NONE_FOUND with what was tried.
+C3 new     insights, other uses, or reasons it should not be built; disagreements with SPEC-1 P5 go through
+          DISAGREEMENT_TRIAGE (T1-T5), both kept.
+C4 tests   proposed rig tests (inputs, expected result, falsifier) the owner's rig can run.
+```
+
+```
+done when:  identity line, consent, Phase A with seal, Phase B tables, Phase C (C1-C4), sources with read depth,
             VOID count, gaps, signature line.
 do not:     open companion files or other returns before your Phase A seal; merge; edit outside
             dispatch/returns/WO-LOSSYLINK1/; contact anyone; name the owner.

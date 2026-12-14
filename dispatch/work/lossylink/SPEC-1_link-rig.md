@@ -52,7 +52,21 @@ P4 chunked-resumable   message cut into content-addressed chunks (sha256); recei
                        after any break sender asks "missing?" and sends only those; per-chunk ACK;
                        chunk size knob (fixed or adaptive to observed outage spacing)
 ```
-Same workload, same seed, same LINK for all four → differences are the protocol's.
+P5 differential seed   (added 2026-12-14 on the owner's request; anchored to her existing work, see below)
+                       sender ships a compact SEED state, heavily protected (FEC / repetition / sent until
+                       acked); receiver EXPANDS the seed with a shared model and predicts forward; then small
+                       DELTAS (corrections to the prediction), each one useful alone, not waiting on the
+                       ones before it; a lost delta = receiver keeps its prediction; periodic re-seed
+                       knobs: seed size, seed protection level, delta size, delta independence (absolute vs
+                       chained), re-seed interval, model mismatch between sender and receiver
+Same workload, same seed, same LINK for all five → differences are the protocol's.
+
+Anchor (OBSERVED at META_INDEX depth only; repos not read in this session, out of its access scope):
+  JinnZ2 META_INDEX.md: "Seed-Expander Connective Layer | Pluggable expander: same seed + shared physics =
+  message regenerated" (github.com/JinnZ2/seed-expander) and "orbital-phycom | PHYCOM protocol (reference
+  expander)" (github.com/JinnZ2/orbital-phycom; audit lists tests/test_seed_expander.py,
+  tests/test_noise_and_recovery.py). A builder with clone access reads both READMEs and uses the
+  orbital-phycom expander as P5's reference model; anything P5 assumes beyond those lines is PROPOSED.
 
 ## Workload
 ```
@@ -71,6 +85,10 @@ radio_on_s        time with packets in flight or awaiting ack (battery proxy)
 cost              bytes_on_wire × cost_per_mb
 completed_by_deadline   fraction
 failed            messages never completed within run horizon (not dropped from tails: counted)
+useful_at_t       (P5, and P4 for partial files) fraction of the message the receiver can use at time t,
+                  vs waiting for all packets; time_to_first_useful
+pred_error        (P5) receiver's reconstructed state vs true state, over time; drift between re-seeds
+desync_events     (P5) receiver applying deltas to the wrong base; time to detect and recover
 ```
 Output: one JSON per run + one text table; header carries seed, profile values with their tags, SHA of rig.
 
@@ -93,7 +111,13 @@ C2 For uploads across outages longer than T_reset, resumability (P4) dominates c
    choice (P1 vs P2). falsifier: P2 migration alone closes most of the gap.
 C3 There is a chunk size optimum set by outage spacing, not bandwidth. falsifier: flat curve.
 ```
-not checked: no profile numbers; no real trace; Homa model simplified from recall, not from the paper's full text.
+C4 differential seed (P5): time_to_first_useful beats P1-P4 on burst-loss profiles while pred_error stays
+   bounded between re-seeds. falsifiers: a lost or corrupted seed costs more than P4's restart; pred_error
+   grows past usefulness before the next re-seed; chained deltas desync under bursts.
+T7 seed loss          P5 with the seed dropped: receiver must report NO_SEED, never expand a stale or wrong seed
+T8 model mismatch     P5 with sender/receiver models differing: pred_error reported, desync detected
+
+not checked: P5's expander not read from the anchor repos; no profile numbers; no real trace; Homa model simplified from recall, not from the paper's full text.
 
 ## Test V  voice turn-taking through the LINK  (added 2026-12-14, PROPOSED)
 ```
