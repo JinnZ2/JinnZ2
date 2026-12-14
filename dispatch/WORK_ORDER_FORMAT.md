@@ -54,6 +54,13 @@ the next model with one finger. Long chat text with breaks cannot be copied safe
 pulling over to copy is not an option worth the road risk. An app that cannot make files puts
 the whole return in ONE code block. Orders state this in their `return:` line.
 
+Addendum (owner, voice 2026-12-13 20:21 EST): "it doesn't have to name them directly ... but it does have to
+tell them to identify themselves. And then it does have to say to put it in a copy paste, whether that's a
+document or a zip something has to be copy paste. Otherwise, it it just comes back willy nilly."
+So every order's text carries two lines, whoever reads it: (1) identify yourself (model, family, version if
+known); (2) return everything as one copyable unit: one document, one .zip, or one code block. Observed
+2026-12-13: Kimi returns .zip unprompted; Grok and GPT return loose text unless the order says this.
+
 ## The return block (runner fills it in; done when every line is filled)
 
 ```text
