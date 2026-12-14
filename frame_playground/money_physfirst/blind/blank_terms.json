@@ -1,0 +1,169 @@
+{
+ "id": "FR-003-TERMS-RUNNER",
+ "runner": "VOID",
+ "model": "VOID",
+ "sealed_utc": "VOID",
+ "dims": {
+  "CUR": "currency stock (own unit of account)",
+  "CUR/T": "currency flow per time",
+  "1/T": "rate per time (dimension time^-1)",
+  "T": "time (s; quoted in days or years)",
+  "M": "mass (kg; by material)",
+  "M/unit": "mass per unit of account or per coin",
+  "E": "energy or exergy (J)",
+  "E/unit": "energy per unit of output",
+  "E/T": "energy flow (W)",
+  "H": "labor-hours",
+  "BL": "body load (kcal/day per person; injury, mortality, lifespan)",
+  "REG": "regeneration rate of a living or renewing stock (kg/yr or J/yr, bounded by carrying capacity)",
+  "DIMLESS": "ratio with no physical dimension (index, share)",
+  "ORD": "ordinal ranking only: no unit, cannot be summed",
+  "LAW": "legal or administrative status: no physical dimension"
+ },
+ "rule": "a part is physical only if its dim is in physical_dims. A term whose parts carry 2 or more dims with no stated conversion is WELDED-INCOMPATIBLE: an argument that slides between its parts changes units without saying so.",
+ "terms": [
+  {
+   "term": "inflation",
+   "conversion": "VOID",
+   "parts": [
+    {
+     "part": "VOID",
+     "dim": "VOID",
+     "unit": "VOID",
+     "welded_by": [],
+     "tag": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "liquidity",
+   "conversion": "VOID",
+   "parts": [
+    {
+     "part": "VOID",
+     "dim": "VOID",
+     "unit": "VOID",
+     "welded_by": [],
+     "tag": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "money",
+   "conversion": "VOID",
+   "parts": [
+    {
+     "part": "VOID",
+     "dim": "VOID",
+     "unit": "VOID",
+     "welded_by": [],
+     "tag": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "debt",
+   "conversion": "VOID",
+   "parts": [
+    {
+     "part": "VOID",
+     "dim": "VOID",
+     "unit": "VOID",
+     "welded_by": [],
+     "tag": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "interest",
+   "conversion": "VOID",
+   "parts": [
+    {
+     "part": "VOID",
+     "dim": "VOID",
+     "unit": "VOID",
+     "welded_by": [],
+     "tag": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "value",
+   "conversion": "VOID",
+   "parts": [
+    {
+     "part": "VOID",
+     "dim": "VOID",
+     "unit": "VOID",
+     "welded_by": [],
+     "tag": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "wealth",
+   "conversion": "VOID",
+   "parts": [
+    {
+     "part": "VOID",
+     "dim": "VOID",
+     "unit": "VOID",
+     "welded_by": [],
+     "tag": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "capital",
+   "conversion": "VOID",
+   "parts": [
+    {
+     "part": "VOID",
+     "dim": "VOID",
+     "unit": "VOID",
+     "welded_by": [],
+     "tag": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "growth",
+   "conversion": "VOID",
+   "parts": [
+    {
+     "part": "VOID",
+     "dim": "VOID",
+     "unit": "VOID",
+     "welded_by": [],
+     "tag": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "productivity",
+   "conversion": "VOID",
+   "parts": [
+    {
+     "part": "VOID",
+     "dim": "VOID",
+     "unit": "VOID",
+     "welded_by": [],
+     "tag": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "efficiency",
+   "conversion": "VOID",
+   "parts": [
+    {
+     "part": "VOID",
+     "dim": "VOID",
+     "unit": "VOID",
+     "welded_by": [],
+     "tag": "VOID"
+    }
+   ]
+  }
+ ]
+}

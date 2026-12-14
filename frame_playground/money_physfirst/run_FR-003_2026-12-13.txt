@@ -1,0 +1,164 @@
+SCENARIO  FR-003 · Money, debt and liquidity: 17 positions against physical denominators
+CLAIM     17 published positions on money, debt, liquidity and project funding (P1-P17), each with its own denominator; the account under test is how each position's claim side relates to the physical flow that must settle it  [CLAIM]
+          source: comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13); each row OBSERVED there on its linked page
+          reading A1: money-measured readings (P2, P4-P13): the claim side is measured in its own unit; the physical limit is either not addressed or addressed by proxy (P7: price index for real resources)  [DERIVED] comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13)
+          reading A2: physical-denominator readings (P1, P14, P15, P16): claims must map to energy and matter that degrade one way  [DERIVED] comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13)
+          reading A3: anchor-drift record (P3, P17): a physical anchor existed and drifted or was dropped while the unit's name stayed  [DERIVED] comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13)
+          reading A4: owner's points on the call: interest is rolled, not repaid; liquidity is needed because money is created as debt; the system is self-referential with no outside reference (regulatory capture); overruns follow funding disconnected from physics; complexity with falling returns degrades the base (life expectancy, infant mortality, home and land ownership, education, births); value should be grounded in physics  [OBSERVED] owner, on calls 2026-12-13, as relayed in the task brief; not privileged over A1-A3
+
+FRAMES    field                     writer                         | actor
+          standing_where            mostly inside the institutions | on the ground: farms, forests, mines, shops,
+          unit_counted              own currency, GDP share, firm  | kg, J, hours, seasons, bodies
+          what_counts_as_a_move     a change in a money ratio (deb | VOID
+          actor activities, writer position: sourced Y 1 · sourced N 3 · VOID 0 of 4
+            Y    energy and mass of the goods that settle the claims
+            N    labor-hours delivered to settle claims
+            N    regeneration of the living stocks drawn on
+            N    body load of the people doing the work
+
+ERA ASSUMPTIONS (writer frame)
+  E1   a quantity measured in the system's own unit is a sufficient sensor of the system's limit
+  E2   the horizon of the measure (30 days, a fiscal year, a project window) is long enough to see the stocks the claim draws on
+  E3   growth of the claim side can be matched by growth of the physical side without a stated ceiling
+  E4   a price index deflates money into a real quantity
+
+PHYSICS                                lo               hi  units / tag
+  r_claim                                  0.03             0.06  1/yr [ASM]
+  g_net_phys                                  0             0.02  1/yr [ASM]
+  T_years                                    30               30  yr [ASM]
+  claim_multiple                           2.43             5.74  x [DERIVED]
+  phys_multiple                               1             1.81  x [DERIVED]
+  lcr_days                                   30               30  days [SRC]
+  regen_years                              VOID             VOID  yr [VOID]
+  horizon_ratio                 VOID-PROPAGATED  VOID-PROPAGATED  x [DERIVED]
+  fineness_early                          0.935            0.935  g Ag / g coin [SRC]
+  fineness_late                            0.05             0.05  g Ag / g coin [SRC]
+  coin_mass_ratio                          VOID             VOID  g / g [VOID]
+  silver_ratio                           0.0535           0.0535  g/g per coin, equal mass assumed [DERIVED]
+  nominal_unit                                1                1  denarius [CONST]
+  payout_gross                             0.91             0.91  share of net income [SRC]
+  payout_net_rd                           0.415            0.415  share of R&D-adjusted net income [SRC]
+  capacity_built_kw                        VOID             VOID  kW installed or t equipment [VOID]
+  share_overrun                             0.9              0.9  share of projects [SRC]
+  money_overrun_ratio                      VOID             VOID  actual/estimate, real currency [VOID]
+  phys_overrun_ratio                       VOID             VOID  actual/estimate, t concrete+steel, h labor [VOID]
+  quantity VOIDs over 2 cases: declared 10 · propagated 2 · expr errors 0
+
+CASE SPREAD  hi/lo for inputs that differ between cases, and for residuals
+  input    r_claim                  2.00x
+  residual R1                       2.76x
+  residual R3                       1.00x
+  residual R4                       1.00x
+
+RESIDUAL  = account minus physics-favoured pattern, per reading of the actor frame
+  R1   x          lo: 1.43 | hi: 3.93
+       reading: Soddy identity: claim multiple minus physical-base multiple over T years; positive whenever r_claim > g_net_phys. This is arithmetic, not evidence; the evidence is the real values of r and g_net (VOID here)
+       feasibility: lo: exceeds threshold | hi: exceeds threshold
+  R2   days       lo: VOID-PROPAGATED | hi: VOID-PROPAGATED
+       reading: how many LCR windows fit inside one regrowth cycle: a 30-day sensor cannot register a stock that rebuilds on this clock
+  R3   denarius minus silver share lo: 0.947 | hi: 0.947
+       reading: the unit's name held at 1 while its silver fell to silver_ratio of the start (equal coin mass assumed); the Edict capped prices, which is the index part of 'inflation', while the anchor part moved
+       feasibility: lo: exceeds threshold | hi: exceeds threshold
+  R4   share      lo: 0.495 | hi: 0.495
+       reading: neither expression is physical: the residual measures divisor choice only (same firms, two denominators); capacity_built_kw, the physical term, is VOID
+  R5   ratio      lo: VOID-PROPAGATED | hi: VOID-PROPAGATED
+       reading: money overrun minus physical-quantity overrun per project: separates physics misestimate from money-side growth (finance, escalation, scope pricing). VOID until both are sourced
+
+SWEEP     S1 vary r_claim  (claim rate vs net physical growth (lo 0%, hi 2%))
+     r_claim                   lo R1       lo claim_multiple                   hi R1       hi claim_multiple
+           0                       0                       1                  -0.811                       1
+        0.01                   0.348                    1.35                  -0.464                    1.35
+        0.02                   0.811                    1.81                       0                    1.81
+        0.03                    1.43                    2.43                   0.616                    2.43
+        0.05                    3.32                    4.32                    2.51                    4.32
+        0.08                    9.06                    10.1                    8.25                    10.1
+
+SWEEP     S2 vary regen_years  (test values for regrowth time; not measurements)
+  regen_years                   lo R2                   hi R2
+           1             335 · 12.2%             335 · 12.2%
+          10          3,620 · 121.7%          3,620 · 121.7%
+          25          9,095 · 304.2%          9,095 · 304.2%
+          50         18,220 · 608.3%         18,220 · 608.3%
+         100        36,470 · 1216.7%        36,470 · 1216.7%
+         200        72,970 · 2433.3%        72,970 · 2433.3%
+
+INTEGRATION  welded variable -> split parts (direction under the stressor)
+  'inflation' (stressor: money created faster than physical throughput grows)  parts move opposite: YES
+     up    money-stock growth, currency/yr [DERIVED]  (ratio: lo VOID, hi VOID)
+     up    price-index rise, 1/yr [DERIVED]  (ratio: lo VOID, hi VOID)
+     down  silver per denarius late/early, g/g [SRC via doc]  (ratio: lo 0.0535, hi 0.0535)
+  'liquidity' (stressor: a 30-day sensor applied to stocks that rebuild over decades)  parts move opposite: NO
+     flat  funding liquidity, HQLA vs 30-day outflow, currency [OBSERVED P4]  (ratio: lo VOID, hi VOID)
+     up    horizon of a forest-regrowth stock / LCR horizon, days/days [DERIVED; sweep S2]  (ratio: lo VOID-PROPAGATED, hi VOID-PROPAGATED)
+     VOID  capacity to start building now (kg, J, h on hand) [owner's referent; unmeasured]  (ratio: lo VOID, hi VOID)
+  'interest' (stressor: claim rate above net physical growth)  parts move opposite: NO
+     up    claim multiple over T, (1+r)^T [DERIVED]  (ratio: lo 2.43, hi 5.74)
+     flat  physical base multiple over T, (1+g_net)^T [DERIVED]  (ratio: lo 1, hi 1.81)
+  'productivity' (stressor: fuel substituted for labor)  parts move opposite: YES
+     down  labor-hours per unit output [UNCHECKED]  (ratio: lo VOID, hi VOID)
+     up    exergy per unit output [UNCHECKED]  (ratio: lo VOID, hi VOID)
+
+PHYSICS-FIRST PHASE  build -> predict -> seal -> read account -> score both sides
+  1 build the physical system from constraints only: conservation of energy and mass, one-way entropy, regeneration with a carrying capacity, compound claim growth
+  2 predict, in physical units, with probability
+  3 seal each prediction (--seal ID --agent NAME) and commit the seal before opening the test data
+  4 read the data; record discrepancies {physics, account, missing_variable, side_that_moves}; neither side privileged; VOID where neither is shown to move
+  exposure  Claude (claude-opus-5-5): VOID  the test data for PF1-PF6 (Fed Z.1 or equivalent debt series, EIA or equivalent energy series, BCBS LCR and NSFR texts, megaproject quantity records, Roman pay and fineness records). Not opened in this session as of sealing. The positions themselves (comparison doc) were read before sealing: see prior_knowledge.
+
+PHYSICS-FIRST PREDICTIONS  (sealed before the account is read)
+  PF1  p=0.60 [E1,E4] megaprojects (P12, P13)
+       predicts: Among projects that report both estimated and actual physical quantities (t concrete, t steel, labor-hours), the physical-quantity overrun ratio (actual/estimate) is smaller than the real-terms money overrun ratio in at least 60% of them: most of the money overrun sits in terms that are not physical quantities (finance, escalation, scope pricing).
+       test: find >= 10 projects with both records (audit offices, project close-out reports); count projects where phys_overrun_ratio < money_overrun_ratio  result: VOID
+       seal: no source_exposure record for this agent
+  PF2  p=0.85 [E3] US debt vs energy, 1950-2019 (P1, P14)
+       predicts: US total nonfinancial debt per GJ of US primary energy consumption rose by a factor greater than 3 between 1950 and 2019, in constant dollars per GJ.
+       test: Fed Z.1 total nonfinancial debt (nominal), deflated by CPI-U (E4 weld noted), divided by EIA primary energy consumption (GJ); compare 1950 and 2019  result: VOID
+       seal: no source_exposure record for this agent
+  PF3  p=0.60 [E3] regime switch 1971 (P3)
+       predicts: Constant-dollar US nonfinancial debt per GJ grew at a higher average annual rate in 1972-2007 than in 1952-1971.
+       test: same series as PF2; compound annual growth rate of debt/GJ in the two windows  result: VOID
+       seal: no source_exposure record for this agent
+  PF4  p=0.90 [E2] Basel III liquidity standards (P4)
+       predicts: No Basel III liquidity standard (LCR, NSFR) uses a horizon longer than 365 days, and none references a physical stock, a regeneration time, or a physical unit.
+       test: read BCBS bcbs238 (LCR) and bcbs295 (NSFR) texts for horizon and units  result: VOID
+       seal: no source_exposure record for this agent
+  PF5  p=0.55 [E1] Rome, army pay in silver (P17)
+       predicts: A legionary's annual pay measured in grams of silver fell between Augustus and the reign of Gallienus, but by a smaller factor than the denarius silver ratio (about 0.05): nominal pay raises partly offset debasement.
+       test: nominal annual pay by reign (sources on Severan and later raises) x silver per denarius by reign (fineness x coin mass); compare the ratio with silver_ratio  result: VOID
+       seal: no source_exposure record for this agent
+  PF6  p=0.75 [E3] interest rolled vs repaid (P1, P7)
+       predicts: US total nonfinancial debt in nominal dollars per GJ of primary energy fell in fewer than 3 of the years 1952-2019.
+       test: year-on-year change of nominal Fed Z.1 total nonfinancial debt / EIA primary energy (GJ); count years with a fall  result: VOID
+       seal: no source_exposure record for this agent
+
+SCORE     predictions 6 · tested 0 · scored 0 · held 0 · failed 0 · untested 6 · Brier VOID
+          post-hoc excluded [] · tested but not scorable []
+VOID      28 declared fields open in the scenario file (kept, not dropped)
+          source_claim.value
+          source_claim.units
+          source_exposure[0].utc
+          actor_frame.goal
+          actor_frame.what_counts_as_a_move
+          welded_variables[0].split_into[0].ratio_ref
+          welded_variables[0].split_into[1].ratio_ref
+          welded_variables[1].split_into[0].ratio_ref
+          welded_variables[1].split_into[2].direction_under_stressor
+          welded_variables[1].split_into[2].ratio_ref
+          welded_variables[3].split_into[0].ratio_ref
+          welded_variables[3].split_into[1].ratio_ref
+          physics.quantities[6].value
+          physics.quantities[6].tag
+          physics.quantities[10].value
+          physics.quantities[10].tag
+          physics.quantities[15].value
+          physics.quantities[15].tag
+          physics.quantities[17].value
+          physics.quantities[17].tag
+          physics.quantities[18].value
+          physics.quantities[18].tag
+          predictions[0].result
+          predictions[1].result
+          predictions[2].result
+          predictions[3].result
+          predictions[4].result
+          predictions[5].result

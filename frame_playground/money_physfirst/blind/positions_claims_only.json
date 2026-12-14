@@ -1,0 +1,91 @@
+{
+ "id": "FR-003-POSITIONS",
+ "use": "phase B input: the 17 positions as published claims (one-line paraphrases from the comparison doc, which read each on its linked page). No analysis, no denominators, no verdicts.",
+ "positions": [
+  {
+   "id": "P1",
+   "position": "Soddy, Wealth, Virtual Wealth and Debt (1926)",
+   "claim": "Debt compounds by arithmetic; real wealth decays by entropy; the gap closes by default, inflation or repudiation"
+  },
+  {
+   "id": "P2",
+   "position": "McLeay, Radia, Thomas, BoE QB (2014)",
+   "claim": "Most money is created when banks lend; the money multiplier is rejected; the limit is central bank policy"
+  },
+  {
+   "id": "P3",
+   "position": "Fed History: gold convertibility ends (1971)",
+   "claim": "Gold window closed 15 Aug 1971; foreign dollars exceeded US gold"
+  },
+  {
+   "id": "P4",
+   "position": "Basel III LCR, BCBS (2013)",
+   "claim": "Banks hold high-quality liquid assets at or above 100% of 30-day stressed net outflows"
+  },
+  {
+   "id": "P5",
+   "position": "Reinhart and Sbrancia, NBER w16893 (2011)",
+   "claim": "Financial repression liquidated debt at 3-4% of GDP a year in the US and UK, 1945-1980"
+  },
+  {
+   "id": "P6",
+   "position": "Brookings: who's buying Treasury debt (2025)",
+   "claim": "Foreign holders about 40% of Treasuries at market value; the private base is price-sensitive"
+  },
+  {
+   "id": "P7",
+   "position": "Tymoigne and Wray, MMT 101, Levy WP 778 (2013)",
+   "claim": "A currency issuer cannot run out of its own unit; the binding limit is real resources and inflation"
+  },
+  {
+   "id": "P8",
+   "position": "Austrian business cycle theory, Mises Wire",
+   "claim": "Credit expansion pushes the loan rate below the savings rate; long projects start that savings can't carry; the bust liquidates them"
+  },
+  {
+   "id": "P9",
+   "position": "Credit theory: Mitchell-Innes 1913, Graeber 2011",
+   "claim": "Money is credit, first a unit of account for debts; the barter origin story is rejected"
+  },
+  {
+   "id": "P10",
+   "position": "Lazonick, Profits Without Prosperity (2014)",
+   "claim": "S&P 500 spent 54% of net income on buybacks plus 37% on dividends, 2003-2012"
+  },
+  {
+   "id": "P11",
+   "position": "Fried and Wang, HLS Forum (2018)",
+   "claim": "Net of share issuance, payouts fall to about 50% of net income; 41.5% of R&D-adjusted income"
+  },
+  {
+   "id": "P12",
+   "position": "Flyvbjerg, megaprojects, arXiv 1409.0003 (2014)",
+   "claim": "9 in 10 megaprojects overrun; about 1 in 1,000 hits budget, time and benefits; constant over 70 years"
+  },
+  {
+   "id": "P13",
+   "position": "Love, Ika, Ahiaga-Dagbui, TR-A 126 (2019)",
+   "claim": "Planning-fallacy evidence rests on methodological artifacts (the estimate baseline)"
+  },
+  {
+   "id": "P14",
+   "position": "Georgescu-Roegen, Entropy Law and the Economic Process (1971)",
+   "claim": "The economic process is one-way, low to high entropy; matter can't be fully recycled (contested)"
+  },
+  {
+   "id": "P15",
+   "position": "Daly, steady-state economy",
+   "claim": "Hold stocks of capital and people constant on minimum matter-energy throughput"
+  },
+  {
+   "id": "P16",
+   "position": "Technocracy Inc., The Energy Certificate (1938)",
+   "claim": "Equal share of net consumed energy per adult; non-transferable, non-cumulative, no interest, expires"
+  },
+  {
+   "id": "P17",
+   "position": "Rome: denarius fineness and the Edict on Maximum Prices (64-310s)",
+   "claim": "Denarius silver fell from 93.5% to about 5% (64 CE to Gallienus); Diocletian's edict capped prices and was mostly ignored"
+  }
+ ]
+}

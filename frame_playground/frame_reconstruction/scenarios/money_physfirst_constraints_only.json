@@ -1,0 +1,271 @@
+{
+ "id": "FR-003-PF",
+ "title": "Money and debt: CONSTRAINTS ONLY (physics-first run)",
+ "license": "CC0",
+ "provenance": "generated 2026-12-13 from FR-003 by Claude (claude-opus-5-5); claim readings, writer-frame verdicts, welded-variable splits, the owner's points, residual readings and all predictions removed, so a runner can build and seal before reading any account. Physics kept: the compound-claim vs net-physical-growth arithmetic only (math, no position's data). Add every other quantity yourself, sourced, or leave it VOID.",
+ "source_claim": {
+  "text": "VOID",
+  "value": "VOID",
+  "units": "VOID",
+  "tag": "VOID",
+  "source": "withheld until your predictions are sealed"
+ },
+ "source_exposure": [
+  {
+   "agent": "VOID",
+   "utc": "VOID",
+   "what": "first moment you open FR-003 (money_physfirst.json), the term or matrix files, the comparison doc, or any test data you predicted on"
+  }
+ ],
+ "prior_knowledge": "VOID",
+ "physics_first": {
+  "steps": [
+   "1 build the physical system from constraints only: conservation of energy and mass, one-way entropy, regeneration with a carrying capacity, compound claim growth",
+   "2 predict, in physical units, with probability",
+   "3 seal each prediction (--seal ID --agent NAME) and commit the seal before opening the test data",
+   "4 read the data; record discrepancies {physics, account, missing_variable, side_that_moves}; neither side privileged; VOID where neither is shown to move"
+  ],
+  "rule": "a physics_first prediction scores only if its seal hash matches and its seal time is earlier than that agent's first source_exposure"
+ },
+ "writer_frame": {
+  "who": "VOID",
+  "standing_where": "VOID",
+  "unit_counted": "VOID",
+  "what_counts_as_a_move": "VOID",
+  "era_assumptions": [],
+  "observable_from_writer_position": []
+ },
+ "actor_frame": {
+  "who": "VOID",
+  "standing_where": "VOID",
+  "goal": "VOID",
+  "constraints": "energy, mass, time, regeneration rate, body capacity",
+  "unit_counted": "VOID",
+  "what_counts_as_a_move": "VOID",
+  "source": "VOID"
+ },
+ "welded_variables": [
+  {
+   "term": "inflation",
+   "stressor": "VOID",
+   "split_into": [
+    {
+     "name": "VOID",
+     "direction_under_stressor": "VOID",
+     "ratio_ref": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "liquidity",
+   "stressor": "VOID",
+   "split_into": [
+    {
+     "name": "VOID",
+     "direction_under_stressor": "VOID",
+     "ratio_ref": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "money",
+   "stressor": "VOID",
+   "split_into": [
+    {
+     "name": "VOID",
+     "direction_under_stressor": "VOID",
+     "ratio_ref": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "debt",
+   "stressor": "VOID",
+   "split_into": [
+    {
+     "name": "VOID",
+     "direction_under_stressor": "VOID",
+     "ratio_ref": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "interest",
+   "stressor": "VOID",
+   "split_into": [
+    {
+     "name": "VOID",
+     "direction_under_stressor": "VOID",
+     "ratio_ref": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "value",
+   "stressor": "VOID",
+   "split_into": [
+    {
+     "name": "VOID",
+     "direction_under_stressor": "VOID",
+     "ratio_ref": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "wealth",
+   "stressor": "VOID",
+   "split_into": [
+    {
+     "name": "VOID",
+     "direction_under_stressor": "VOID",
+     "ratio_ref": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "capital",
+   "stressor": "VOID",
+   "split_into": [
+    {
+     "name": "VOID",
+     "direction_under_stressor": "VOID",
+     "ratio_ref": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "growth",
+   "stressor": "VOID",
+   "split_into": [
+    {
+     "name": "VOID",
+     "direction_under_stressor": "VOID",
+     "ratio_ref": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "productivity",
+   "stressor": "VOID",
+   "split_into": [
+    {
+     "name": "VOID",
+     "direction_under_stressor": "VOID",
+     "ratio_ref": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "efficiency",
+   "stressor": "VOID",
+   "split_into": [
+    {
+     "name": "VOID",
+     "direction_under_stressor": "VOID",
+     "ratio_ref": "VOID"
+    }
+   ]
+  }
+ ],
+ "physics": {
+  "cases": [
+   "lo",
+   "hi"
+  ],
+  "quantities": [
+   {
+    "id": "r_claim",
+    "value": {
+     "lo": 0.03,
+     "hi": 0.06
+    },
+    "units": "1/yr",
+    "tag": "ASM",
+    "source": "test points for the Soddy identity, not measurements; real series VOID until a runner sources them"
+   },
+   {
+    "id": "g_net_phys",
+    "value": {
+     "lo": 0.0,
+     "hi": 0.02
+    },
+    "units": "1/yr",
+    "tag": "ASM",
+    "source": "test points: net physical growth after entropy decay; real value VOID"
+   },
+   {
+    "id": "T_years",
+    "value": 30,
+    "units": "yr",
+    "tag": "ASM",
+    "source": "comparison horizon"
+   },
+   {
+    "id": "claim_multiple",
+    "expr": "(1 + r_claim) ** T_years",
+    "units": "x",
+    "tag": "DERIVED"
+   },
+   {
+    "id": "phys_multiple",
+    "expr": "(1 + g_net_phys) ** T_years",
+    "units": "x",
+    "tag": "DERIVED"
+   }
+  ],
+  "residuals": [
+   {
+    "id": "R1",
+    "account_expr": "claim_multiple",
+    "physics_expr": "phys_multiple",
+    "units": "x",
+    "reading": "VOID"
+   }
+  ],
+  "sweeps": [
+   {
+    "id": "S1",
+    "vary": "r_claim",
+    "values": [
+     0.0,
+     0.01,
+     0.02,
+     0.03,
+     0.05,
+     0.08
+    ],
+    "residuals": [
+     "R1"
+    ],
+    "quantities": [
+     "claim_multiple"
+    ],
+    "note": "claim rate vs net physical growth (lo 0%, hi 2%)"
+   }
+  ]
+ },
+ "markers": [],
+ "predictions": [
+  {
+   "id": "PF1",
+   "phase": "physics_first",
+   "domain": "VOID",
+   "era_assumptions": [],
+   "prediction": "VOID",
+   "probability": 0.5,
+   "test": "VOID",
+   "seal": "VOID",
+   "result": "VOID",
+   "post_hoc": false,
+   "discrepancies": []
+  }
+ ],
+ "comparison_cases": [],
+ "constraints": [
+  "energy and mass are conserved; every claim settled in goods is settled in energy, matter, time and labor",
+  "exergy degrades one way (second law): a stock of goods decays unless energy is spent to keep it",
+  "living stocks (soil, forest, fish, herds, people) regenerate logistically, bounded by a carrying capacity",
+  "a claim that compounds at rate r multiplies by (1+r)^T with no ceiling",
+  "any measured gain in one ratio must show where the displaced energy, labor, body load and waste went"
+ ]
+}
