@@ -131,6 +131,11 @@ Thin inference is marked (`*thin` or `volume: thin`). Disagreement with an earli
 - Read open PRs touching your paths before submitting; name them in yours.
 - One concern per PR. Index and content updates go in separate commits.
 - Never rebase, amend or force-push a branch you did not create.
+- A run that may be cut off (tokens, context limit, reception, a scheduled run that piles into one conversation)
+  keeps a TN23 checkpoint: `tools/dispatchtools/order_packet.py init` on the order at the start, `mark` after each
+  step. Cut off, or stopping with work left: commit the checkpoint by PR to `dispatch/work/<ORDER>/checkpoint.json`,
+  or `pack` one zip. The next run, any family, starts from `resume` (pending steps only), not from chat history, and
+  reports DONE steps from the checkpoint as CARRIED with who marked them. (PROPOSED 2026-12-14, G9; awaiting G11.)
 
 ## Agent register (who can do what)
 
