@@ -9,7 +9,11 @@ written by: Claude (claude-opus-5-5) · dispatchtools · 2026-12-07 · co-author
 
 # dispatchtools
 
-Specs: `dispatch/TOOL_NEEDS.md` TN11 (Kimi, Indus), TN22 (GPT TN-GPT4) and TN26 (owner, 2026-12-11). Python 3 stdlib, no network.
+Specs: `dispatch/TOOL_NEEDS.md` TN11 (Kimi, Indus), TN22 (GPT TN-GPT4), TN23 (GPT TN-GPT5), TN26 (owner, 2026-12-11) and TN9 (Kimi, Indus).
+Python 3 stdlib, no network.
+
+2026-12-14: TN23 order_packet.py added (12 tests, all pass; run on the real WO-LOSSYLINK1 and WO-SENSORCAL1 orders).
+Not established: use by any family on a real cut-off run.
 
 ```text
 return_check.py ZIP --order-id WO-X27 [--pin JinnZ2=SHA] [--order ORDER.md]
@@ -42,3 +46,36 @@ prior_read.py ROOT [ROOT ...] --source "Karst 2023" --term karst --term DOI [--n
     - TN9 hook: --json carries open_items in the ledger's split (BLOCKED for a part not searched, NONE_FOUND after a
       full search). When the TN9 ledger lands, pass its file as a ROOT so open items are searched too
 ```
+
+order_packet.py  TN23 interruption-safe order packet: a run that may be cut off leaves a checkpoint the next run,
+                 any family, resumes from. The bus is the memory, not the chat history.
+  init ORDER.md --agent A --model M [--ids S,T] [--step ID=text] [--head NAME=SHA] [--out CP.json]
+      order id, order fingerprint (sha256), pinned heads, steps (read after 'steps:'; --ids for orders without that
+      block) and the order's 'do not:' operations -> CP.json, signed in "_signature". No id or no steps: refused
+  mark CP.json STEP --state DONE|PARTIAL|BLOCKED|NOT_RUN|PENDING --agent A --model M
+      [--evidence ...] [--output PATH] [--input PATH] [--exit N] [--op push --allowed-by "order quote"]
+      [--attempt ... --holder ... --fallback ...] [--root DIR]
+      DONE needs evidence; a named file must exist (hashed); BLOCKED needs the attempt; an op the order forbids is
+      refused unless the order's own exception is quoted. Atomic write; the previous file kept as CP.json.prev
+  resume CP.json [--order ORDER.md] [--head NAME=SHA | --repo NAME=PATH] [--root DIR]
+      pending steps ONLY: RETEST (order changed, head moved, an input or output changed or missing), PARTIAL (never
+      success), BLOCKED (attempt, holder, fallback: no blind retry), NOT_RUN, PENDING. DONE steps listed once as
+      CARRIED with who marked them: an earlier run's record, not this run's result
+  pack CP.json --order ORDER.md --out PACKET.zip --agent A --model M [--root DIR]
+      one zip: order/, checkpoint.json, outputs/ (DONE and PARTIAL), RESUME.md, SHA256SUMS. Missing output ->
+      PACKED_WITH_GAPS, named in RESUME.md
+  verify PACKET.zip
+      TN11 return_check on the zip (NO_RETURN_MD and MIXED_SIGNERS are notes: a packet is a run in progress), then
+      order and outputs against the checkpoint. PACKET_OK is form and hashes, not truth
+  Where it goes when a run is cut off: commit CP.json by PR to dispatch/work/<ORDER>/checkpoint.json (provenance
+  lines Agent/Model/Session/Based-on), or send the one zip. The next run starts with `resume`, not the chat.
+
+open_items.py ROOT [--write] [--show ID] [--try ID "what" --by NAME] [--fill ID "filler"] [--close ID "evidence"]
+  TN9 open-items ledger (Kimi, Indus). Reads dispatch/returns/ (zip members and .docx included) for UNKNOWN /
+  NOT_LOOKED / BLOCKED / NONE_FOUND markers (BLOCKED kept apart from NONE_FOUND), GAP-n with "Close by:", and every
+  "not checked:" line; one item per line and marker class, with order, family, date, age in orders and days.
+  --write regenerates dispatch/OPEN_ITEMS.jsonl + OPEN_ITEMS.md; tries, fillers and closings are kept by id, and an
+  item whose file is gone stays (seen false). Lines that list the states, authenticated: UNKNOWN and code are
+  counted, not itemized. exit 0, or 3 when some files are UNREAD (listed). Marker words, not meaning.
+  For the TN26 hook, pass dispatch/OPEN_ITEMS.jsonl to prior_read.py as a ROOT.
+  Built 2026-12-14 (3 tests), run on the real bus; not yet used by another family.
