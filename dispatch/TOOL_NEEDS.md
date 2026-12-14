@@ -1,4 +1,4 @@
-Status: PROPOSED, first entries 2026-12-07. BUILT (tested, not yet field-used): TN1 (with REJECTED state and the pattern record), TN3 with TN6, TN24 in tools/fieldtools/; TN16 (road_hazard.py) and TN18 (pulloffs.py) in tools/fieldtools/ (2026-12-14); TN11 (return verifier; heads named and pins) and TN22 in tools/dispatchtools/ (2026-12-07); TN26 prior-read gate in tools/dispatchtools/prior_read.py (2026-12-14). TN23 (interruption-safe order packet: checkpoint, resume plan of pending steps only, one zip with SHA256SUMS; reuses TN11's checks) in tools/dispatchtools/order_packet.py (2026-12-14). TN9 open-items ledger in tools/dispatchtools/open_items.py, output dispatch/OPEN_ITEMS.jsonl + OPEN_ITEMS.md (2026-12-14). A register of tools AI readers say they need to work with an operator
+Status: PROPOSED, first entries 2026-12-07. BUILT (tested, not yet field-used): TN1 (with REJECTED state and the pattern record), TN3 with TN6, TN24 in tools/fieldtools/; TN16 (road_hazard.py) and TN18 (pulloffs.py) in tools/fieldtools/ (2026-12-14); TN11 (return verifier; heads named and pins) and TN22 in tools/dispatchtools/ (2026-12-07); TN26 prior-read gate in tools/dispatchtools/prior_read.py (2026-12-14). TN23 (interruption-safe order packet: checkpoint, resume plan of pending steps only, one zip with SHA256SUMS; reuses TN11's checks) in tools/dispatchtools/order_packet.py (2026-12-14). TN9 open-items ledger in tools/dispatchtools/open_items.py, output dispatch/OPEN_ITEMS.jsonl + OPEN_ITEMS.md (2026-12-14). TN29 record-deviation trace in tools/tracetools/record_trace.py (2026-12-14; tested on the Cloquet worked case). A register of tools AI readers say they need to work with an operator
 who is directly coupled to the environment (field, road, weather) rather than the general use case. Owner request
 (voice, 2026-12-07 16:36): "let's mark those and save those aspects because that is something that I want to
 provide tools for everybody's needs." (At opening, 2026-12-07 16:36, none was built; current build state is the Status line.) Entries from other families are added as their returns come
@@ -238,3 +238,20 @@ TN27  calibration prosthesis (owner, voice 2026-12-12): prediction ledger, mento
 TN28  session-break consolidation as pattern (owner, voice 2026-12-12): CPAT/0.1 JSON Lines (header, nodes with
       scope+envelope, edges, open predictions, kept misfires, hit/miss weights, English gloss); blind pass before
       read; stdlib validator tested. CALIBRATION_PROSTHESIS_v0.1.md sections 8-10; gap GAP_MAP G8; ST1 stationarity.
+
+TN29  record-deviation trace (owner, voice 2026-12-14, from the Cloquet match mill worked case,
+      projects/field-notes/cloquet-match-mill-worked-case.md: "maybe we should make a tool for working with industries or
+      aspects that have... deviations from what is in the data"; build asked the same day: "Maybe we should make that
+      tool right now"). Need: a field account (worker, operator, field) departs from the documented record, or from
+      what a reader assumes the record says, and readers discount it as anecdote with a one-line date or summary
+      (specimen: "white phosphorus ended in 1912" read from a tax act as a ban).
+      Input: the observed deviation, its observer channel and conditions, scope (facility, industry, place, time).
+      Output: a trace through fixed record layers, each slot OBSERVED / DOCUMENTED (source) / DERIVED (from) /
+      GAP (searched + who could fill) / VOID: statute text (the act's words; banned vs taxed vs registered vs left
+      alone) -> regulatory filings (hazmat/DOT registrations, OSHA, EPA TRI, state inventories) -> trade, import and
+      export records (TAA petitions, manifests incl. confidentiality-stripped names) -> ownership and trademark chain
+      -> labor and union records (WARN, NLRB, local papers) -> local press and community effect -> holders of oral or
+      practice knowledge -> logistics (supply distance and transport rules; in-house manufacture can be forced by
+      transport). Rules: a missing record never counts as disproof; every node carries provenance; unfilled slots
+      are VOID, never dropped. BUILT 2026-12-14 (tested on the Cloquet case, not field-used):
+      tools/tracetools/record_trace.py. Cross-family audit, missing layers, second-facility run: WO-RECTRACE1.
