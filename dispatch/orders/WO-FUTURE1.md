@@ -36,8 +36,12 @@ runner:     attribute to the runner. Four fields: addressee / runner / relay / a
 needs:      Phase A: this file only. Phase B: clone or link fetch of frame_playground/future_run/.
 heads:      JinnZ2/JinnZ2: the commit that adds this file (named in the PR); test that SHA.
 run order:  first run (owner, voice, 2026-12-14): 1 GPT, 2 Kimi, 3 GLM, then the other families.
-            Claude is not in the first run. A scheduled bus check takes this order NEXT, ahead of older
-            owed orders. Kimi and GLM do not wait for GPT's return and never read it before sealing.
+            Claude is not in the first run. Kimi and GLM never read GPT's return before sealing.
+blind route (2026-12-14, after GPT's PR 757 came back ANCHORED): Phase A runs ONLY from a paste file in
+            a new chat, relayed by the owner. A scheduled bus check SKIPS this order: it writes no Phase A
+            from the bus. Reason: the repo page, folder rows, commit titles and BUS_LOG name the Phase B
+            scope, so a bus scan sees it before the seal even when it opens no key file. After a sealed
+            paste-run Phase A exists, Phases B and C may run from the repo or the phaseBC paste file.
 blind:      Phase A: read ONLY this file. A scheduled check that listed order FILE NAMES to find this
             order is not anchored; opening any return, PR, branch or file under dispatch/returns/WO-FUTURE1/
             before your Phase A seal is. No web, no search, no other repo file, no listing, no PR
