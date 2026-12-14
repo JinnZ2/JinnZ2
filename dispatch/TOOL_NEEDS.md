@@ -268,6 +268,9 @@ TN30  tacit-knowledge elicitation (owner, voice 2026-12-14 19:19 UTC: add it to 
       "If there is something that seems not quite right, that is a great focal pattern because most of the time people
       that do not have to write or talk about these things, they just do them um, they they know more than what they
       can talk about, and they they sometimes need to be encouraged um, to talk. Because it's not natural for us."
+      Goal (owner, voice 2026-12-14 19:19 UTC): "How to definitely how to get how to get the entire concept out of
+      somebody that mostly uses like either oral traditions or their hands or their ears or their nose. or different
+      senses. Um, yeah, it's probably it's probably going to be useful for you."
       Companion to TN29 (record_trace finds where record and reality disagree; this draws out what practitioners know
       but do not say). Need: a practitioner's statement sounds off, overstated or incomplete, and a reader files it as
       an error, when it is a compressed set of variables the speaker lives rather than narrates.
@@ -275,10 +278,15 @@ TN30  tacit-knowledge elicitation (owner, voice 2026-12-14 19:19 UTC: add it to 
       Method: (1) expand the statement into its candidate variable set, each a named variable (name · unit · value
       VOID · what fills it · where to look); (2) ask concrete, physical questions about conditions, failures and the
       edge of the envelope (e.g. "what happens when you start it at 20 below?"), one at a time, open-ended, never
-      forced-choice; (3) record each answer raw as OBSERVED with its channel and conditions, the reader's translation
-      beside it, never in its place; (4) unfilled slots stay VOID, never dropped or guessed.
-      Output: the variable set with filled and VOID slots, the question log, and the raw answers with translations.
-      Worked case: WO-FUELSPEC1 S5 (dispatch/orders/WO-FUELSPEC1.md): "industrial animal farms increases more carbon
-      output" expanded by the owner into the full dependency chain (methane, CO2, waste shipping and containment, feed
-      machines, practices and freight, feed sulfur, additives, pharmaceuticals, vaccines, hormones). Reader rule it
+      forced-choice; (3) ask through the channel the person actually carries it in (elicitation-channel slot):
+      what it sounds like, smells like, feels like in the hand, what it looks like at the edge, what the oral account
+      says, not only "describe it in words"; (4) record each answer raw as OBSERVED with its channel (sound, smell,
+      touch/hand, sight, oral account, other named) and conditions, the reader's verbal translation beside it, never
+      in its place; (5) unfilled slots stay VOID, never dropped or guessed.
+      Output: the variable set with filled and VOID slots, the question log (each question with the channel it asked
+      through), and the raw answers with their channels and translations.
+      Worked case: WO-FUELSPEC1 S5 (dispatch/orders/WO-FUELSPEC1.md): "industrial industrial animal farms that
+      increases more carbon output than anything" expanded by the owner into the full dependency chain (methane,
+      CO2, waste shipping and containment, feed machines, practices and freight, feed sulfur, additives,
+      pharmaceuticals, vaccines, hormones). Reader rule it
       would serve: NOTICE_FOR_AI_UNSPOKEN_VARIABLES.md (U1-U5). Links TN26 (prior-read gate), TN29.
