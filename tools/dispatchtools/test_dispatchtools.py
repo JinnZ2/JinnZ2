@@ -1,4 +1,4 @@
-"""Tests for return_check (TN11) and stale_scan (TN22). stdlib unittest.
+"""Tests for return_check (TN11), stale_scan (TN22), order_packet (TN23) and prior_read (TN26). stdlib unittest.
 written by: Claude (claude-opus-5-5) · TN11/TN22 tests · 2026-12-07 · co-authored, CC0"""
 import hashlib
 import os
@@ -385,6 +385,96 @@ class OrderPacket(unittest.TestCase):
         open(os.path.join(g, "main"), "w").write("1" * 40 + "\n")
         self.assertEqual(op.git_head(os.path.join(self.d, "clone")), "1" * 40)
         self.assertIsNone(op.git_head(os.path.join(self.d, "nowhere")))
+
+
+class PriorRead(unittest.TestCase):
+    """TN26 prior-read gate (prior_read.py)."""
+
+    def setUp(self):
+        import prior_read
+        self.pr = prior_read
+        self.d = tempfile.mkdtemp()
+        w = lambda rel, body, mode="w": (os.makedirs(os.path.dirname(os.path.join(self.d, rel)), exist_ok=True),
+                                         open(os.path.join(self.d, rel), mode).write(body))
+        w("dispatch/BUS_LOG.md", "2026-12-11 05:52 BUS NOTE | Karst, Jones & Hoeksema 2023 mycorrhizal review\n")
+        w("dispatch/returns/WO-A/OWNER_READING_2026-12-11.md",
+          "Owner's audit of Karst: vote count, not effect size; no common denominator. OBSERVED field channel.\n"
+          "mycorrhizal networks, forest floor\n")
+        w("audit/repositories/forest-repo.json", '{"files": [\n  "docs/audits_2026_11/scope_audit_karst_2023.pdf"\n]}\n')
+        w("notes/caves.md", "karst voids under highways, cave survey\n")
+        self.roots = [self.d]
+
+    def g(self, **kw):
+        a = dict(roots=self.roots, source="Karst 2023", terms=["karst"], near=["mycorrhiz", "hoeksema", "audit"])
+        a.update(kw)
+        return self.pr.gate(**a)
+
+    def test_found_starts_at_audit_record_and_near_drops_cave_hit(self):
+        r = self.g(searched=["memory", "chats"])
+        self.assertEqual(r["state"], "FOUND")
+        self.assertTrue(r["line"].startswith("PRIOR-READ: FOUND audit/repositories/forest-repo.json"), r["line"])
+        self.assertIn("linked repo forest-repo", r["hits"][0]["text"])
+        self.assertEqual([h["class"] for h in r["hits"]], ["audit", "owner", "bus log"])
+        self.assertIn("OBSERVED", r["hits"][1]["tags"])
+        self.assertFalse(any("caves" in h["where"] for h in r["hits"]))
+        self.assertTrue(any("caves" in h["where"] for h in self.g(near=[])["hits"]))
+
+    def test_not_found_needs_every_part_declared(self):
+        r = self.g(terms=["simard"], near=[])
+        self.assertEqual(r["state"], "UNCHECKED")          # memory and chats not declared: never assume unread
+        self.assertIn("memory not declared", r["line"])
+        self.assertEqual({i["state"] for i in r["open_items"]}, {"BLOCKED"})
+        r = self.g(terms=["simard"], near=[], searched=["memory", "chats"])
+        self.assertEqual(r["state"], "NOT FOUND")
+        self.assertIn("terms simard", r["line"])
+        self.assertEqual(r["open_items"][-1]["state"], "NONE_FOUND")
+        r = self.g(terms=["simard"], near=[], searched=["memory"], unreachable=["chats=no chat tool"])
+        self.assertEqual(r["state"], "UNCHECKED")
+        self.assertIn("no chat tool", r["line"])
+        r = self.g(terms=["simard"], near=[], found=["memory=/areas/forest.md"], unreachable=["chats=x"])
+        self.assertEqual(r["state"], "FOUND")
+        self.assertIn("/areas/forest.md", r["line"])
+
+    def test_unread_file_and_missing_root_are_unchecked_not_clean(self):
+        with open(os.path.join(self.d, "notes", "bad.md"), "wb") as f:
+            f.write(b"\xff\xfe\x00\xd8 broken")              # utf-16 BOM then a lone surrogate
+        with open(os.path.join(self.d, "notes", "scan.png"), "wb") as f:
+            f.write(b"\x89PNG\x00\x00")
+        r = self.g(terms=["simard"], near=[], searched=["memory", "chats"])
+        self.assertEqual(r["state"], "UNCHECKED", r["line"])
+        self.assertIn("unread", r["line"])
+        r = self.g(roots=[self.d, os.path.join(self.d, "not-cloned")], terms=["simard"], near=[],
+                   searched=["memory", "chats"])
+        self.assertEqual(r["state"], "UNCHECKED")
+        self.assertIn("not present", r["line"])
+
+    def test_non_text_file_matched_by_name_only(self):
+        os.makedirs(os.path.join(self.d, "docs"))
+        with open(os.path.join(self.d, "docs", "karst_mycorrhizal_audit.pdf"), "wb") as f:
+            f.write(b"%PDF\x00 karst")
+        h = [h for h in self.g()["hits"] if h["where"].endswith(".pdf")]
+        self.assertEqual(len(h), 1)
+        self.assertIn("content not read", h[0]["text"])
+
+    def test_claims_on_record_partial_new(self):
+        r = self.g(searched=["memory", "chats"], claims=["vote count not effect size",
+                                                         "no common denominator in tracer sites",
+                                                         "fungal hyphae move nitrogen downhill"])
+        states = [c["state"] for c in r["claims"]]
+        self.assertEqual(states, ["ON RECORD", "PARTIAL", "NEW"])
+        self.assertIn("OWNER_READING", r["claims"][0]["where"])
+        self.assertIsNone(r["claims"][2]["where"])
+
+    def test_cli_exit_codes(self):
+        base = [self.d, "--source", "Karst 2023", "--term", "karst"]
+        import contextlib, io
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(self.pr.main(base + ["--near", "mycorrhiz"]), 0)
+            self.assertEqual(self.pr.main([self.d, "--source", "Simard", "--searched", "memory",
+                                           "--searched", "chats"]), 1)
+            self.assertEqual(self.pr.main([self.d, "--source", "Simard"]), 3)
+        self.assertIn("PRIOR-READ: FOUND", out.getvalue())
+        self.assertIn("G9:", out.getvalue())
 
 
 if __name__ == "__main__":
