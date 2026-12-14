@@ -1,0 +1,14 @@
+ROAD HAZARD AHEAD  US-2, Wisconsin, between Ashland and Iron River (owner, 21:12); miles from the first sign  at mile 0.0  as of UNKNOWN
+      9.0 mi  bridge-9mi: BRIDGE_OUT  on SIGN (sign-1)
+             disagrees (not used): NAV (nav-phone): OPEN
+             disagrees (not used): NAV (nav-tablet): OPEN
+  off line  bridge-2mi-second-road: BRIDGE_OUT  on SIGN (sign-2)
+  off line  wis27-sandy-run-creek: CLOSED  on RECORD (wisdot-2026-11-25)
+  first uncleared: bridge-9mi at 9.0 mi (BRIDGE_OUT, on SIGN (sign-1))
+  last turnaround before it: NONE_KNOWN (no fitting turnaround ahead of her in the inputs)
+  nearest fitting behind: NONE_KNOWN
+  to the hazard: 8.3 min at 65 (her input)
+  no turnarounds in the inputs: her known ones go in as ROUTE_KNOWLEDGE entries
+  nav tablet: turn left onto a side road -> REJECTED_BY_GEOMETRY
+  nav phone: route right, over to US 53 -> GEOMETRY_UNKNOWN
+  rule: signs / her reading > her route knowledge > records > navigation; absent notice != absent hazard

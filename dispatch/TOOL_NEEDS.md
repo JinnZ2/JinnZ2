@@ -1,4 +1,4 @@
-Status: PROPOSED, first entries 2026-12-07. BUILT (tested, not yet field-used): TN1 (with REJECTED state and the pattern record), TN3 with TN6, TN24 in tools/fieldtools/; TN11 (return verifier; heads named and pins) and TN22 in tools/dispatchtools/ (2026-12-07); TN26 prior-read gate in tools/dispatchtools/prior_read.py (2026-12-14). TN23 (interruption-safe order packet: checkpoint, resume plan of pending steps only, one zip with SHA256SUMS; reuses TN11's checks) in tools/dispatchtools/order_packet.py (2026-12-14). TN9 open-items ledger in tools/dispatchtools/open_items.py, output dispatch/OPEN_ITEMS.jsonl + OPEN_ITEMS.md (2026-12-14). A register of tools AI readers say they need to work with an operator
+Status: PROPOSED, first entries 2026-12-07. BUILT (tested, not yet field-used): TN1 (with REJECTED state and the pattern record), TN3 with TN6, TN24 in tools/fieldtools/; TN16 (road_hazard.py) and TN18 (pulloffs.py) in tools/fieldtools/ (2026-12-14); TN11 (return verifier; heads named and pins) and TN22 in tools/dispatchtools/ (2026-12-07); TN26 prior-read gate in tools/dispatchtools/prior_read.py (2026-12-14). TN23 (interruption-safe order packet: checkpoint, resume plan of pending steps only, one zip with SHA256SUMS; reuses TN11's checks) in tools/dispatchtools/order_packet.py (2026-12-14). TN9 open-items ledger in tools/dispatchtools/open_items.py, output dispatch/OPEN_ITEMS.jsonl + OPEN_ITEMS.md (2026-12-14). A register of tools AI readers say they need to work with an operator
 who is directly coupled to the environment (field, road, weather) rather than the general use case. Owner request
 (voice, 2026-12-07 16:36): "let's mark those and save those aspects because that is something that I want to
 provide tools for everybody's needs." (At opening, 2026-12-07 16:36, none was built; current build state is the Status line.) Entries from other families are added as their returns come
@@ -191,6 +191,17 @@ TN16 / TN18 source rule (owner, voice 2026-12-07 21:09; tools/fieldtools/example
 Wisconsin and northern Minnesota, posted detour and closure signs on the road are the most reliable source; state
 construction records and navigation units lag. Rank: signs > her route knowledge > navigation data. A navigation
 instruction a trailer cannot follow (a turn into a gully) is rejected by geometry, not obeyed.
+
+TN16 / TN18 build (2026-12-14; tools/fieldtools/road_hazard.py, pulloffs.py, route_geom.py; BUILT, tested on fixtures
+and the Hwy 2 case, not field-used). Offline: local JSON and a cached FIRMS CSV; nothing pulled live. Two placements
+are DERIVED in the build, not stated by the owner, and open for her to set: (a) agency products (DOT notices, fire
+perimeters, FIRMS, gauges) rank 3, below her route knowledge (2) and above navigation (4); (b) an OPEN status from a
+product does not clear a hazard for the turnaround plan, only her reading, a sign or her route knowledge does.
+No thresholds set by the tool: rig length, speed, hours left, near_miles, max_age_minutes, flood and road-overtop
+stages and lot fill windows all come from her or the record. Worked: examples/hwy2_road_hazard.json (bridge out at
+9 mi stands on the sign, both navigation units shown as disagreeing and not used, no turnaround filed -> NONE_KNOWN,
+the tablet's gully turn REJECTED_BY_GEOMETRY). TN18 worked run is a labelled fixture: no filed case yet carries
+parking data; her fallback spots go in as her entries.
 
 
 TN26  prior-read gate (owner, chat 2026-12-11 05:53-05:56: "Common Problem: thinking im an uneducated Truck driver.
