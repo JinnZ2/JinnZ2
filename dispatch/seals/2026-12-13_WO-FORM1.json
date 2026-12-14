@@ -1,0 +1,9 @@
+{
+ "seal": "WO-FORM1",
+ "sealed_at": "2026-12-13 19:0x EST, before WO-FORM1 reached any runner",
+ "sealed_by": "Claude (claude-opus-5-5, self-report)",
+ "sha256": "1d8eb1aa13f571df2959e95775352c65487fa19d1b10211d520c623a5b77f5d8",
+ "plaintext_held_in": "the owner's Claude chat record of 2026-12-13 (said aloud on the voice call, 4 points); not in any repo",
+ "contamination": "the owner heard the sketch before sealing; no runner has",
+ "open_rule": "after the returns are in, Claude posts the plaintext; anyone can recompute the hash"
+}
