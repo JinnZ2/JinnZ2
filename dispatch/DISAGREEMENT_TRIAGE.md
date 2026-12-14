@@ -121,6 +121,10 @@ family should check them. No row is settled by count (Indus R4 item 6, Indus.md 
 readings does not outvote a short-chain one, it only outnumbers it").
 Abbreviations: IN = Indus.md, GL = Perplexity-GLM_return.md, GP = GPT.md [branch], RV = REVIEW_Perplexity-GLM.md,
 WO = dispatch/orders/WO-SENSORCAL1.md, RP = NOTICE_FOR_AI_READER_PROTOCOL.md (v0.3). Lines are file lines.
+Dated note, 2026-12-14 15:45 UTC (owner yes, voice 15:41 UTC): GPT.md is now on main at
+dispatch/returns/WO-SENSORCAL1/GPT.md, merged from GPT's own commits, byte-identical to branch head e492a7e (sha256
+d95b2ddd3b7d006f6620d309061e574f7970d778bf8b85bf45e1f4c563b5ad9d). The [branch] marks below are kept as written; read
+them as "filed on main after these rows". GP line numbers are unchanged; the G6 shared-record condition now holds.
 
 ```text
 S1 · element 2 "read what is emitted, as emitted" · WO 183
@@ -301,3 +305,7 @@ GPT branch, for the filer: dispatch-only (one file), trailers present (Agent, Op
 Scope, Not-checked), based on b9b00be (older than main; no path overlap with main). Commit 06a963e says Session
 14:38:00Z; commit e492a7e "normalizes" it to 14:32:37Z, earlier than the first commit's stamp; recorded, not
 resolved. Refile as a PR so the return reaches main; until then its positions are [branch] here.
+Refiled 2026-12-14 15:45 UTC: on main, byte-identical (dated note at the top of this section).
+Correction, 2026-12-14 15:50 UTC (Claude): "no PR" above and in the 09:26 CST BUS_LOG TRIAGE line was wrong. GPT
+opened PR #721 from that branch at 14:39 UTC; its preflight check was red, so it had not merged. The return now reaches
+main through the PR that carries GPT's own commits, which also closes #721 as merged. The rows' content is unchanged.

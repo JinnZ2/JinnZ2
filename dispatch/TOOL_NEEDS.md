@@ -193,10 +193,13 @@ construction records and navigation units lag. Rank: signs > her route knowledge
 instruction a trailer cannot follow (a turn into a gully) is rejected by geometry, not obeyed.
 
 TN16 / TN18 build (2026-12-14; tools/fieldtools/road_hazard.py, pulloffs.py, route_geom.py; BUILT, tested on fixtures
-and the Hwy 2 case, not field-used). Offline: local JSON and a cached FIRMS CSV; nothing pulled live. Two placements
-are DERIVED in the build, not stated by the owner, and open for her to set: (a) agency products (DOT notices, fire
-perimeters, FIRMS, gauges) rank 3, below her route knowledge (2) and above navigation (4); (b) an OPEN status from a
-product does not clear a hazard for the turnaround plan, only her reading, a sign or her route knowledge does.
+and the Hwy 2 case, not field-used). Offline: local JSON and a cached FIRMS CSV; nothing pulled live. Agency rank
+set by the owner (voice 2026-12-14 15:43): "the agencies of whatever is being reported, keep it ... similar to
+mine, my report, until at which time I can give direct feedback or evidence on that location." Built as: agency
+products (DOT notices, fire perimeters, FIRMS, gauges) rank level with her route knowledge (2), above navigation
+(4); an agency OPEN clears a hazard for the turnaround plan; level sources that disagree stay UNKNOWN for her; once
+her direct reading for a place is in (OWNER_SEEN, 1) it stands over the agency product, which stays shown beside it.
+Posted signs stay at 1 (her 12-07 source rule, unchanged). A navigation OPEN still clears nothing.
 No thresholds set by the tool: rig length, speed, hours left, near_miles, max_age_minutes, flood and road-overtop
 stages and lot fill windows all come from her or the record. Worked: examples/hwy2_road_hazard.json (bridge out at
 9 mi stands on the sign, both navigation units shown as disagreeing and not used, no turnaround filed -> NONE_KNOWN,
