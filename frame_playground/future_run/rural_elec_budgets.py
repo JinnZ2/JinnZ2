@@ -131,6 +131,7 @@ P = {
  "li_kg_per_kwh": (0.10, "kg/kWh", "SRC-RECALL", "Li metal ~0.09-0.11 kg/kWh (LFP and NMC811 similar); UNCHECKED"),
  "graphite_kg_per_kwh": (1.0, "kg/kWh", "SRC-RECALL", "anode graphite ~0.9-1.2 kg/kWh; UNCHECKED"),
  "al_kg_per_m_1_0_acsr": (0.215, "kg/m", "DERIVED", "Al 53.5 mm2 x 2.70 + steel ~8.9 mm2 x 7.8 g/cm3"),
+ "acsr_al_mass_frac": (round(53.5 * 2.70 / (53.5 * 2.70 + 8.9 * 7.8), 3), "-", "DERIVED", "Al 53.5 mm2 x 2.70 over Al + steel 8.9 mm2 x 7.8 (1/0 ACSR 6/1); v1 hardcoded 0.8, corrected after GPT B2 audit"),
  "al_smelt_kwh_per_kg": (14.5, "kWh/kg", "SRC-RECALL", "primary aluminium smelting ~13-15 kWh/kg (IAI)"),
  "nrel_xfmr_growth": ("160-260%", "-", "SRC", "NREL 2024: distribution transformer capacity may need +160-260% by 2050 vs 2021. https://www.nrel.gov/news/program/2024/how-many-transformers-will-the-us-distribution-grid-need-by-2050"),
  # --- (f) freeze, thaw, water service, cold-load pickup, warming network
@@ -146,7 +147,7 @@ P = {
  "crawl_rewarm_h": (2.0, "h", "ASM", "time for crawl air to reach thaw_air after power returns"),
  "burst_mechanism": ("pressure", "-", "SRC", "Gordon 1996 (IIPLR / U. Illinois): most bursts come from liquid-water pressure trapped between the ice blockage and a closed fixture, not radial ice expansion at the break (GBA summary, paywalled body not read). https://www.greenbuildingadvisor.com/article/why-pipes-freeze-and-how-to-prevent-it"),
  "coliform_incubation_h": (24, "h", "SRC-RECALL", "total coliform tests (e.g. Colilert, membrane filtration) incubate ~18-24 h"),
- "bwn_sample_rounds": (2, "-", "SRC-RECALL", "many states require two consecutive negative sample rounds ~24 h apart before lifting: state rule text UNCHECKED"),
+ "bwn_sample_rounds": (2, "-", "SRC-RECALL", "two consecutive negative sample rounds ~24 h apart are a common MINIMUM; negatives do not lift a notice by themselves: the water system and state authority decide (rule text and decision time VOID)"),
  "flush_h": (12, "h", "ASM", "repressurize + flush mains after pressure loss"),
  "tx2021_bwn": ("~14 million people at peak; 8.7 million on 22 Feb 2021", "-", "SRC", "peak SRC-RECALL (TCEQ); 8.7 M: NPR live update 22 Feb 2021 (headline read only)"),
  "feeder_homes": (500, "homes", "ASM", "rural feeder section"),
@@ -179,9 +180,10 @@ P = {
  "lp_dhvap_j_mol": (19040, "J/mol", "SRC-RECALL", "propane enthalpy of vaporization at Tb ~19.0 kJ/mol; Clausius-Clapeyron check: 108 psig at 70 F vs ~110 handbook"),
  "lp_reg_min_psig": (5.0, "psig", "ASM", "inlet pressure a two-stage system needs to hold 11 in w.c. at the appliance: check against the regulator's data sheet"),
  "lp_dlk_k": ({60: 100, 50: 90, 40: 80, 30: 70, 20: 60, 10: 45}, "BTU/h per in^2", "SRC", "RegO Field Topic 2022-08: capacity at 0 F = D x L x K, K by % fill. https://www.regoproducts.com/content/dam/pes/field_topics/Field_Topic_2022-08_Determining_Propane_Vapor_Capacity.pdf"),
- "lp_dlk_mult_per_f": (0.05, "1/F", "SRC", "same: multiplier 1.00 at 0 F, 0.75 at -5, 0.50 at -10, 0.25 at -15, 2.00 at +20 (linear, zero at -20 F)"),
+ "lp_dlk_range_f": ((-15, 20), "F", "SRC", "RegO table range; outside it the linear fit is an extrapolation"),
+ "lp_dlk_mult_per_f": (0.05, "1/F", "SRC", "same: multiplier 1.00 at 0 F, 0.75 at -5, 0.50 at -10, 0.25 at -15, 2.00 at +20; the table spans -15 to +20 F only, so below -15 F the rule gives no value (VOID, not zero)"),
  "lp_tanks": ({"500 gal": (37.4, 119.0), "1000 gal": (41.0, 190.0)}, "in (D, L)", "SRC-RECALL", "common US ASME tank sizes: CHECK against the dealer's tank"),
- "diesel_cloud_f": ({"#2 summer": 15, "#2 winterized blend": -10, "#1 (kerosene-type)": -40}, "F", "SRC-RECALL", "typical cloud points; varies by supplier, additive and month: CHECK at the rack"),
+ "diesel_cloud_f": ({"#2 summer": 15, "#2 winterized blend": -10, "#1 (kerosene-type)": -40}, "F", "SRC-RECALL", "typical cloud points (wax crystals first appear); filters plug near the cold filter plugging point (CFPP) and the fuel stops flowing near the pour point, both below cloud; CFPP and pour by fuel VOID; varies by supplier, additive and month: CHECK at the rack"),
  "li_charge_floor_f": (32, "F", "SRC-RECALL", "most Li-ion makers forbid charging below 0 C without cell heating (plating)"),
 }
 
@@ -436,8 +438,9 @@ def budget_e():
                              "graphite_kg": round(packs * v("graphite_kg_per_kwh"))},
         "per_vehicle_copper_kg": {"BEV": v("cu_kg_bev"), "ICE": v("cu_kg_ice"), "200kW_charger": v("cu_kg_charger_200kw")},
         "three_phase_upgrade_per_mile": {"conductor_kg_two_added_phases": round(al_per_mile_kg),
-                                         "primary_Al_smelt_MWh": round(al_per_mile_kg * 0.8 * v("al_smelt_kwh_per_kg") / 1000, 1),
-                                         "note": "Al share ~0.8 of ACSR mass; poles, crossarms, insulators, regulators VOID"},
+                                         "primary_Al_smelt_MWh": round(al_per_mile_kg * v("acsr_al_mass_frac") * v("al_smelt_kwh_per_kg") / 1000, 1),
+                                         "Al_mass_fraction": v("acsr_al_mass_frac"),
+                                         "note": "Al share of 1/0 ACSR mass from areas x densities; poles, crossarms, insulators, regulators VOID"},
         "transformers": {"NREL_growth_needed_by_2050": v("nrel_xfmr_growth"),
                          "core_steel": "grain-oriented electrical steel: one US producer (Cleveland-Cliffs, SRC-RECALL); amorphous cores another route"},
         "where_mined_SRC_RECALL_UNCHECKED": [
@@ -503,24 +506,27 @@ def budget_f():
     out["municipal_pressure_loss"] = {
         "flush_h": v("flush_h"),
         "lab_h": v("coliform_incubation_h") * v("bwn_sample_rounds"),
-        "min_h_from_power_back_to_notice_lifted": v("flush_h") + v("coliform_incubation_h") * v("bwn_sample_rounds"),
+        "min_h_to_lab_clearance": v("flush_h") + v("coliform_incubation_h") * v("bwn_sample_rounds"),
+        "authority_decision_h": "VOID",
+        "notice_lifted_h": "min_h_to_lab_clearance + authority_decision_h (lower bound only)",
         "texas_2021": v("tx2021_bwn"),
-        "note": "sample transport to a certified lab needs roads, fuel and a powered lab",
+        "note": "sample transport to a certified lab needs roads, fuel and a powered lab; lab negatives are the floor, the authority's call sets the date",
     }
     fossil_kw = v("feeder_homes") * v("home_kw_diverse_fossil") * v("clpu_mult_fossil") / 1000
     rows = {}
     for key in ("case_L", "case_N", "case_M"):
         ua, _ = house_ua_wk(v(key))
         kw_m20 = ua * (f_to_c(v("t_in0_f")) - f_to_c(-20)) / 1000
-        mw = v("feeder_homes") * (kw_m20 + 0.5) / 1000   # +0.5 kW non-heat ASM; heat pump at COP~1 on strip heat at -20 F
+        mw = v("feeder_homes") * (kw_m20 + 0.5) / 1000   # +0.5 kW non-heat ASM; strip heat (COP 1) = worst case; real COP at -20 F is model-dependent
         rows[key] = {"per_home_kW_at_-20F_strip_heat": round(kw_m20, 1), "feeder_MW_on_pickup": round(mw, 1),
                      "x_feeder_limit": round(mw / v("feeder_mva") / v("pf"), 2)}
     out["cold_load_pickup"] = {"feeder_limit_MVA": v("feeder_mva"),
                                "fossil_heat_homes_MW": round(fossil_kw, 1),
                                "fossil_x_limit": round(fossil_kw / v("feeder_mva") / v("pf"), 2),
                                "electric_heat_after_long_outage": rows,
-                               "note": "after hours cold, every thermostat calls at once: diversity is gone; with electric heat at -20 F "
-                                       "heat pumps run on resistance strips, so pickup = full design load. Above x1 the feeder trips or is restored "
+                               "note": "after hours cold, every thermostat calls at once: diversity is gone. Rows assume strip heat (COP 1), the worst case; "
+                                       "a cold-climate heat pump's COP at -20 F depends on the model (some stay above 1, some lock out "
+                                       "to strips: VOID by model), and each unit's COP divides its row. Above x1 the feeder trips or is restored "
                                        "in sections: each section adds time while the pipes keep freezing"}
     people = v("town_households") * v("town_people_per_hh")
     host_cap = v("town_households") / 100 * v("host_hh_per_100") * v("host_slots")
@@ -590,7 +596,7 @@ def lp_psig(t_f):
 
 def budget_h():
     """Two independent limits on propane: (1) saturation pressure of the liquid (Clausius-Clapeyron);
-    (2) how fast the tank wall can carry ambient heat in to boil it (vendor D x L x K rule, linear in air T, zero at -20 F).
+    (2) how fast the tank wall can carry ambient heat in to boil it (vendor D x L x K rule, linear in air T inside its -15 to +20 F table; VOID outside it).
     House demand from budget (a) UA at 68 F indoor. Screening only."""
     temps = [20, 0, -10, -15, -20, -30, -40, v("mn_record_low_f")]
     press = {t: round(lp_psig(t), 1) for t in temps}
@@ -599,8 +605,11 @@ def budget_h():
         for fill in (60, 30, 20):
             row = {}
             for t in temps:
-                mult = max(0.0, 1.0 + v("lp_dlk_mult_per_f") * t)
-                row[f"{t}F"] = round(D * L * v("lp_dlk_k")[fill] * mult / 1000.0, 1)
+                lo, hi = v("lp_dlk_range_f")
+                if lo <= t <= hi:
+                    row[f"{t}F"] = round(D * L * v("lp_dlk_k")[fill] * (1.0 + v("lp_dlk_mult_per_f") * t) / 1000.0, 1)
+                else:
+                    row[f"{t}F"] = "VOID (outside vendor table)"
             cap[f"{name} at {fill}% fill"] = row
     need = {}
     for key in ("case_L", "case_N", "case_M"):
@@ -614,13 +623,14 @@ def budget_h():
         "house_gas_demand_kBTU_h_at_95pct_furnace": need,
         "diesel_cloud_point_F": v("diesel_cloud_f"),
         "li_charge_floor_F": v("li_charge_floor_f"),
-        "reading": "two floors stack on propane. The vendor rule puts tank-wall vaporization at zero by -20 F: a 500 gal tank at 30% fill "
-                   "gives ~312 kBTU/h at 0 F, ~78 at -15 F and 0 at -20 F, while the 2x4 house wants ~41-53 kBTU/h over that range; the "
-                   "house is fed at -15 F and not at -20 F without a vaporizer (which needs power or a flame). The rule is the vendor's "
-                   "linear fit and likely conservative near its zero; the measured curve below -15 F is VOID. A furnace blower needs grid "
+        "reading": "two floors stack on propane. By the vendor rule a 500 gal tank at 30% fill gives ~312 kBTU/h at 0 F and ~78 at -15 F, "
+                   "while the 2x4 house wants ~41-53 kBTU/h from 0 to -20 F: the house is fed down to -15 F with margin shrinking fast. "
+                   "The vendor table stops at -15 F, so tank-wall delivery at -20 F and below is VOID, not zero: carrying the linear fit "
+                   "on to zero at -20 F (as v1 of this key did) was an extrapolation, corrected after GPT's B2 audit (PR 757). A vaporizer "
+                   "needs power or a flame. A furnace blower needs grid "
                    "power at any temperature, so propane forced air shares the grid's failure mode. Saturation pressure alone falls under "
                    "the assumed 5 psig regulator minimum near -30 F and reaches 0 psig at -44 F. At the Tower record (-60 F) the tank delivers "
-                   "nothing on its own. Diesel gels at its cloud point; #1 holds to about -40 F only. Lithium packs cannot be charged below "
+                   "nothing on its own. Diesel starts to cloud (wax crystals) at its cloud point, plugs filters near its CFPP and stops flowing near its pour point, both lower than cloud; #1 clouds near -40 F. Lithium packs cannot be charged below "
                    "32 F without heating them, which takes energy from the same pack or the grid. A mass stove with stored seasoned wood has "
                    "no physics floor in this range: its limits are wood stock, draft at start-up and the skill to run it (PROPOSED)",
         "layer_count_vs_independence": "layers that share a cause (grid power for a furnace blower, a well pump and a heat-pump; or one "
@@ -628,7 +638,7 @@ def budget_h():
                    "5-6 layers at the rural edge, where 2-3 often fail at once (OBSERVED, her channel); a common-cause model (beta factor) "
                    "for these layers is VOID",
         "open": ["propane vapor rule's form below -20 F (vendor tables stop; ground-buried tanks run warmer: VOID)",
-                 "regulator minimum inlet pressure by model", "tank sizes at actual farms", "diesel cloud points at MN/WI racks by month",
+                 "regulator minimum inlet pressure by model", "tank sizes at actual farms", "diesel cloud points and CFPP at MN/WI racks by month",
                  "heat-side edge: cooling load, water, mass/clay and humidity zoning (budget VOID)",
                  "IEEE 1366 major event day exclusion: how much outage at the edge drops out of SAIDI/SAIFI (VOID)"],
     }
@@ -639,7 +649,7 @@ TITLES = {"a": "home heat loss and coast time without power", "b": "farm field w
           "e": "materials chain for the electrified rural version",
           "f": "pipe freeze, thaw, boil notice, cold-load pickup, warming network vs hospital",
           "g": "burn rules: smoke vs household density; insurance breadcrumb; skill layer",
-          "h": "physics floors at -20 to -60 F: propane vapor, diesel gel, lithium charge, wood; layers vs independent failures"}
+          "h": "physics floors at -20 to -60 F: propane vapor, diesel cloud/CFPP, lithium charge, wood; layers vs independent failures"}
 
 def show(d, ind=0):
     pad = "  " * ind
