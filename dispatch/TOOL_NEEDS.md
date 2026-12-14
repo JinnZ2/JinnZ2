@@ -290,3 +290,8 @@ TN30  tacit-knowledge elicitation (owner, voice 2026-12-14 19:19 UTC: add it to 
       CO2, waste shipping and containment, feed machines, practices and freight, feed sulfur, additives,
       pharmaceuticals, vaccines, hormones). Reader rule it
       would serve: NOTICE_FOR_AI_UNSPOKEN_VARIABLES.md (U1-U5). Links TN26 (prior-read gate), TN29.
+      Second worked case (owner, voice 2026-12-14 19:49 UTC): "vibration" on the road as a coupled, multi-channel
+      signal against a conditional baseline (road surface and shape: potholes, heaves, buckles; snow, ice, road
+      temperature; suspension air pressure, fifth-wheel pull, frame, tires, engine, speed; cross-checked by sound;
+      all at the same time). Reader rule: NOTICE_FOR_AI_UNSPOKEN_VARIABLES.md U6,
+      section "Sensory words".
