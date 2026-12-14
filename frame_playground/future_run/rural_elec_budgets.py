@@ -5,7 +5,7 @@ written by: Claude (claude-opus-5-5, self-report) · WO-FUTURE1 (phase B check k
 stdlib only; runs on a phone (Pydroid, a-Shell, Termux).
 
   python3 rural_elec_budgets.py            all five budgets, text
-  python3 rural_elec_budgets.py a          one budget (a..f)
+  python3 rural_elec_budgets.py a          one budget (a..g)
   python3 rural_elec_budgets.py --params   every input with value, unit, tag, source
   python3 rural_elec_budgets.py --json     all outputs as JSON
   python3 rural_elec_budgets.py --seal FILE   sha256 + UTC of a file (phase A seal)
@@ -160,6 +160,19 @@ P = {
  "share_cannot_travel": (0.25, "-", "ASM", "town people who cannot reach a host (no charge, no fuel, no vehicle, health): VOID data"),
  "cah_beds": (25, "beds", "SRC", "42 CFR 485.620: a critical access hospital keeps no more than 25 inpatient beds; annual mean acute stay <=96 h. https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-485/subpart-F/section-485.620"),
  "cah_fuel_h": (None, "h", "VOID", "generator fuel on hand: CMS 485.625 requires an emergency-power plan; hours of fuel at a given CAH not found"),
+ # --- (g) burn rules: smoke vs density; insurance breadcrumb
+ "stove_g_per_h_list": ([2.0, 7.5, 20.0], "g PM2.5/h", "SRC-RECALL", "2.0 = EPA 2020 NSPS certification limit (lab, crib wood); field use higher; uncertified stoves ~15-30: UNCHECKED"),
+ "share_burning": (0.5, "-", "ASM", "share of households burning at once during an outage night"),
+ "mix_h_m_list": ([50, 200], "m", "ASM", "mixing height: winter night inversion ~20-100 m; daytime ~200-1000 m"),
+ "wind_m_s": (1.0, "m/s", "ASM", "calm inversion night"),
+ "lot_m2_list": ([1000, 4000, 40000, 160000], "m2/hh", "ASM", "0.25 ac town lot, 1 ac, 10 ac, 40 ac farm spacing"),
+ "cluster_hh_list": ([20, 200, 2000], "hh", "ASM", "her threshold: ~200 houses clustered"),
+ "pm25_24h_naaqs": (35, "ug/m3", "SRC-RECALL", "US 24-h PM2.5 standard 35 ug/m3 (annual 9, 2024 revision)"),
+ "iii_fire_freq": (0.23, "per 100 house-yr", "SRC", "Triple-I, homeowners losses 2019-2023, fire and lightning. https://www.iii.org/table-chart/average-homeowners-losses-2019-2023-1"),
+ "iii_fire_sev": (88170, "USD/claim", "SRC", "same table"),
+ "iii_water_freq": (1.50, "per 100 house-yr", "SRC", "same table, water damage and freezing"),
+ "iii_water_sev": (15400, "USD/claim", "SRC", "same table"),
+ "chimney_fires_us_yr": (25000, "fires/yr", "SRC-RECALL", "CSIA/USFA figure ~25,000 chimney fires/yr: UNCHECKED"),
 }
 
 def v(k):
@@ -518,11 +531,54 @@ def budget_f():
                    "CAH generator fuel hours and resupply route"]
     return out
 
-BUDGETS = {"a": budget_a, "b": budget_b, "c": budget_c, "d": budget_d, "e": budget_e, "f": budget_f}
+# ---------------------------------------------------------------- (g) burn rules
+def budget_g():
+    """Box model: a cluster of N homes, square, side L = sqrt(N*lot); wind crosses it at u under a lid at H.
+    C_added = flux * L / (u * H), flux = share * g/h / 3600 / lot.  Steady state, well mixed under the lid,
+    no deposition, no terrain drainage (valleys pool smoke: makes it worse) -> DERIVED, screening only."""
+    rows = {}
+    for lot in v("lot_m2_list"):
+        for n in v("cluster_hh_list"):
+            L = math.sqrt(n * lot)
+            for H in v("mix_h_m_list"):
+                for e in v("stove_g_per_h_list"):
+                    flux = v("share_burning") * e / 3600.0 / lot
+                    c = flux * L / (v("wind_m_s") * H) * 1e6
+                    rows[f"lot{lot}_n{n}_H{H}_e{e}"] = round(c, 2)
+    # the threshold: household count at which a 50 m inversion and 7.5 g/h reaches the 24-h standard
+    thr = {}
+    for lot in v("lot_m2_list"):
+        flux = v("share_burning") * 7.5 / 3600.0 / lot
+        L_need = v("pm25_24h_naaqs") * 1e-6 * v("wind_m_s") * 50 / flux
+        thr[lot] = round(L_need ** 2 / lot)
+    exp_fire = v("iii_fire_freq") * v("iii_fire_sev")
+    exp_water = v("iii_water_freq") * v("iii_water_sev")
+    return {
+        "scope": "screening box model of added PM2.5 (ug/m3) over background; insurance figures are national all-cause",
+        "added_pm25_ug_m3": rows,
+        "homes_to_reach_35ug_at_50m_lid_7.5g_h": thr,
+        "reading": "added smoke scales with sqrt(N/lot) and 1/(mixing height). 200 homes on quarter-acre lots under a 50 m night lid: "
+                   "+2.5 (certified 2 g/h) to +25 ug/m3 (old 20 g/h stoves), i.e. 7-70% of the 24-h standard before background is added; "
+                   "the same 200 homes at 40-acre spacing: +0.2 to +2. Mid-range stoves reach 35 on their own at ~2,800 quarter-acre homes. "
+                   "Her ~200-home cluster line sits where old stoves + winter background + a shallow lid can cross; the line moves with "
+                   "lid height, stove mix and terrain. A rule keyed to density and inversion forecasts, not a blanket ban, follows (PROPOSED)",
+        "insurance_breadcrumb_USD_per_100_house_years": {"fire_and_lightning": round(exp_fire), "water_and_freezing": round(exp_water),
+            "note": "both all-cause; the chimney share of fire and the outage-freeze share of water are VOID; money is the trail, "
+                    "the physics is the anchor: freeze claims rise with outage length (budget f), chimney claims with maintenance skill"},
+        "skill_layer": "chimney and stove care (sweeping, creosote reading, draft, wood seasoning) is practiced knowledge: once no one in a "
+                       "place practices it, restarting needs a teacher from elsewhere; cost of re-acquisition VOID (PROPOSED: irreversible on a "
+                       "generation scale)",
+        "open": ["measured PM2.5 in small Upper Midwest towns on inversion nights", "valley pooling", "outage-exemption rules (which burn bans "
+                 "exempt outages; Montreal-type rules exempt only if a stove exists)", "insurer underwriting rules on chimneys in MN/WI (VOID)",
+                 "IBHS FORTIFIED has no cold-climate freeze/backup-heat standard found: OPEN"],
+    }
+
+BUDGETS = {"a": budget_a, "b": budget_b, "c": budget_c, "d": budget_d, "e": budget_e, "f": budget_f, "g": budget_g}
 TITLES = {"a": "home heat loss and coast time without power", "b": "farm field work: energy, pack, charge vs grid",
           "c": "commute and restoration crews on stranded charge", "d": "well, septic, lift station in an outage",
           "e": "materials chain for the electrified rural version",
-          "f": "pipe freeze, thaw, boil notice, cold-load pickup, warming network vs hospital"}
+          "f": "pipe freeze, thaw, boil notice, cold-load pickup, warming network vs hospital",
+          "g": "burn rules: smoke vs household density; insurance breadcrumb; skill layer"}
 
 def show(d, ind=0):
     pad = "  " * ind

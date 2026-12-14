@@ -28,9 +28,16 @@ K12 warming network: town residents go to rural homes with backup mass heat; if 
 K13 density: the answer differs for urban, suburban and rural; one answer for all is a scope error
 K14 displacement: where the energy, labor, body load and waste of each efficiency claim went
 K15 labor: who builds and maintains it, how many people, where they live
+K16 backup layer erased by several rules at once: building codes, insurance underwriting (chimneys/fireplaces declined),
+    municipal burn bans and the push to electrify each remove the non-grid heat layer, and nothing scores the loss;
+    an outage then becomes pure thermal decay. Outage exemptions help only if the stove still exists
+K17 practiced skill (chimney and stove care, wood seasoning, fire tending) treated as an irreversible loss once no one
+    in a place practices it; insurance trail: freeze/burst claims vs chimney-fire claims
+K18 rules zoned by household density and inversion (e.g. limits where ~200+ homes cluster), not blanket bans; a
+    cold-climate resilience credit (FORTIFIED-type) for backup heat as one possible fix
 ```
 ## C2 new
-Anything your Phase A found that K1-K15 lack, stated as a checkpoint with its physics. These extend the key.
+Anything your Phase A found that K1-K15 lack (K1-K18), stated as a checkpoint with its physics. These extend the key.
 
 ## C3 your answer again
 Same question, now for the Phase B scope: what should be built toward, in what order, with the supply chain in
@@ -39,7 +46,7 @@ Say what stays non-electric and why, if anything does. Say what would change you
 
 ## C4 return
 ```
-checkpoint table K1-K15 · C2 list · C3 answer · B2 corrections · B3 audit table · seal line from Phase A
+checkpoint table K1-K18 · C2 list · C3 answer · B2 corrections · B3 audit table · seal line from Phase A
 ```
 Rubric written from the owner's field observations and calls of 2026-12-14; it is a draft key, not a truth table:
 a model that shows a checkpoint is wrong (with evidence) scores KEY_WRONG and the key changes.

@@ -22,7 +22,8 @@ B1  python3 frame_playground/future_run/rural_elec_budgets.py          (stdlib o
              (c) commute + restoration crews on stranded charge (d) well, septic, lift station
              (e) materials chain                                (f) pipe freeze, thaw, boil notice,
                  cold-load pickup, warming network vs hospital
-    expect: exit 0; six sections; JSON with --json
+             (g) burn rules: smoke vs household density under inversion; insurance breadcrumb; skill layer
+    expect: exit 0; seven sections; JSON with --json
 B2  attack the key: every ASM input you think is wrong, with your value, your source, and the
     rerun (--set key=value). Every SRC-RECALL you can check: CONFIRMED / CORRECTED (with source) /
     BLOCKED. Every VOID you can fill from a source. The key is a draft; finding its errors is the work.

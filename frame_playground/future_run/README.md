@@ -46,9 +46,15 @@ Every number below is DERIVED by `rural_elec_budgets.py` from the inputs in `--p
         2x4 stock 1.33x (trips) · new 2x6 0.77x · mass+tight 0.48x
     warming network: town of 1,920; host slots 240 (ASM); 480 cannot travel; critical access hospital 25 beds
         (42 CFR 485.620) -> ~19 people per bed; CAH generator fuel hours VOID
+(g) BURN RULES
+    added PM2.5, 50 m night lid, 1 m/s: 200 homes on 1/4-acre lots +2.5 to +25 ug/m3 (2-20 g/h stoves) vs 35 standard;
+        same 200 homes at 40-acre spacing +0.2 to +2; mid-range stoves alone reach 35 at ~2,800 quarter-acre homes
+    insurance trail (Triple-I 2019-2023, all-cause): fire $20,279 vs water+freezing $23,100 per 100 house-years;
+        chimney share and outage-freeze share VOID
 ```
 ## Gaps held open (VOID, not filled)
 co-op transformer sizes, lateral lengths and conductors in her region · combine load under harvest · grain truck haul ·
 measured cold EV range below -30 C · rural vs urban outage duration (EIA-861) · septic reserve rule text (MN 7080) ·
 boil-notice lifting rule (MN/WI) · host-home count · CAH fuel hours · mine-site power source by region (her H-E1) ·
-electric tractor copper content · well-pit thermal model
+electric tractor copper content · well-pit thermal model ·
+small-town inversion PM2.5 data · insurer chimney rules in MN/WI · cold-climate FORTIFIED-type standard
