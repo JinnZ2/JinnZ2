@@ -1,4 +1,4 @@
-"""Tests for return_check (TN11), stale_scan (TN22) and prior_read (TN26). stdlib unittest.
+"""Tests for return_check (TN11), stale_scan (TN22), order_packet (TN23) and prior_read (TN26). stdlib unittest.
 written by: Claude (claude-opus-5-5) · TN11/TN22 tests · 2026-12-07 · co-authored, CC0"""
 import hashlib
 import os
@@ -6,6 +6,7 @@ import tempfile
 import unittest
 import zipfile
 
+import order_packet as op
 import return_check as rc
 import stale_scan as ss
 
@@ -205,6 +206,185 @@ class KimiWoX35(unittest.TestCase):
         r = rc.check(z("g.zip", {"return.md": kimi + "heads: JinnZ2 main aaa111bbb222\nnotes: JinnZ2 issue 72df7e6 closed, not a head\n"}),
                      "WO-X99", {"JinnZ2": full})
         self.assertEqual(r["state"], "PROBLEMS")
+
+
+ORDER = """written by: Claude (claude-opus-5-5) · WO-X99 · 2026-12-14
+WO-X99      packet test order
+heads:      JinnZ2/JinnZ2 1111111111111111111111111111111111111111
+            Mathematic-economics 2222222222222222222222222222222222222222
+rules:
+R1  tags on every claim
+steps:      numbered; stop rule per step
+S1  read the station file; expect 3 rows
+S2  count cold days; expect a count with its rule
+S3  write the table
+need:       WHAT the count
+do not:     post, push or commit,
+            or merge
+return:     one file
+"""
+
+
+class OrderPacket(unittest.TestCase):
+    """TN23 (GPT WO-X25 TN-GPT5). GPT's named tests: interrupted write, modified input before restart, wrong SHA,
+    partial output mistaken for success, forbidden operation, missing part, absent required id."""
+    def setUp(self):
+        self.d = tempfile.mkdtemp()
+        self.order = os.path.join(self.d, "WO-X99.md")
+        open(self.order, "w", encoding="utf-8").write(ORDER)
+        self.who = {"agent": "Kimi", "model": "kimi-k3", "operator": "Kimi Claw", "session": "none"}
+        self.grok = {"agent": "Grok", "model": "grok-5", "operator": "Grok app", "session": "none"}
+        self.cpf = os.path.join(self.d, "cp.json")
+        cp, probs = op.init(self.order, self.who)
+        self.assertEqual(probs, [])
+        op.save(self.cpf, cp, self.who)
+
+    def _out(self, name, body):
+        open(os.path.join(self.d, name), "w", encoding="utf-8").write(body)
+        return name
+
+    def _mark(self, *a, **k):
+        cp, _ = op.load(self.cpf)
+        probs = op.mark(cp, *a, root=self.d, **k)
+        if not probs:
+            op.save(self.cpf, cp, a[2])
+        return probs
+
+    def test_parse_order(self):
+        cp, _ = op.load(self.cpf)
+        self.assertEqual(cp["order_id"], "WO-X99")
+        self.assertEqual([s["id"] for s in cp["steps"]], ["S1", "S2", "S3"])       # R1 is a rule, not a step
+        self.assertEqual(cp["heads"], {"JinnZ2": "1" * 40, "Mathematic-economics": "2" * 40})
+        self.assertEqual(sorted(cp["forbidden_ops"]), ["commit", "merge", "post", "push"])
+        self.assertIn('"_signature": "written by: Kimi (kimi-k3) · WO-X99 ·', open(self.cpf, encoding="utf-8").read())
+
+    def test_absent_required_id_and_no_steps(self):
+        bare = os.path.join(self.d, "bare.md")
+        open(bare, "w").write("a note with no id\nheads: X 1111111111111111111111111111111111111111\n")
+        _, probs = op.init(bare, self.who)
+        kinds = {p.split()[0].rstrip(":") for p in probs}
+        self.assertIn("BAD_ORDER_ID", kinds)
+        self.assertIn("NO_STEPS", kinds)
+        self.assertEqual(op.main(["init", bare, "--agent", "K", "--model", "k", "--out",
+                                  os.path.join(self.d, "x.json")]), 1)
+        self.assertFalse(os.path.exists(os.path.join(self.d, "x.json")))          # refused, nothing written
+        self.assertTrue(self._mark("S9", "DONE", self.who, "x")[0].startswith("UNKNOWN_STEP"))
+
+    def test_done_needs_evidence_and_real_files(self):
+        self.assertTrue(self._mark("S1", "DONE", self.who)[0].startswith("NO_EVIDENCE"))
+        self.assertTrue(self._mark("S1", "DONE", self.who, "3 rows", outputs=["nope.csv"])[0].startswith("MISSING_FILE"))
+        self.assertTrue(self._mark("S1", "BLOCKED", self.who)[0].startswith("NO_ATTEMPT"))
+        self.assertTrue(self._mark("S1", "RETEST", self.who, "x")[0].startswith("BAD_STATE"))
+
+    def test_forbidden_operation(self):
+        self.assertTrue(self._mark("S3", "DONE", self.who, "table", ops=["push"])[0].startswith("FORBIDDEN_OP"))
+        self.assertEqual(self._mark("S3", "DONE", self.who, "table", ops=["push"],
+                                    allowed_by="your route already pushes bus returns (B3)"), [])
+
+    def test_resume_lists_pending_only_and_carries_done(self):
+        o = self._out("s1.csv", "written by: Kimi (kimi-k3) · WO-X99 · 2026-12-14\na,b\n")
+        self.assertEqual(self._mark("S1", "DONE", self.who, "3 rows", outputs=[o], exit_code=0), [])
+        self.assertEqual(self._mark("S2", "BLOCKED", self.who, attempt="HTTP 403 at the archive",
+                                    holder="the state DOT", fallback="GHCN daily"), [])
+        cp, _ = op.load(self.cpf)
+        p = op.plan(cp, self.order, {"JinnZ2": "1111111"}, self.d)
+        self.assertEqual(p["state"], "RESUME")
+        self.assertEqual([(s["id"], s["state"]) for s in p["pending"]], [("S2", "BLOCKED"), ("S3", "PENDING")])
+        self.assertEqual([s["id"] for s in p["carried"]], ["S1"])
+        text = op.render(cp, p)
+        self.assertIn("no blind retry", text)
+        self.assertIn("not this run's independent result", text)
+        self.assertNotIn("S1     ", text.split("PENDING ONLY")[1].split("CARRIED")[0])
+
+    def test_modified_input_or_output_before_restart_is_retest(self):
+        i = self._out("in.csv", "station,temp\n")
+        o = self._out("s1.csv", "written by: Kimi (kimi-k3) · WO-X99 · 2026-12-14\n3 rows\n")
+        self._mark("S1", "DONE", self.who, "3 rows", outputs=[o], inputs=[i])
+        self._out("in.csv", "station,temp\nedited,1\n")
+        cp, _ = op.load(self.cpf)
+        p = op.plan(cp, self.order, None, self.d)
+        s1 = [s for s in p["pending"] if s["id"] == "S1"][0]
+        self.assertEqual(s1["state"], "RETEST")
+        self.assertIn("input changed", s1["why"])
+        os.remove(os.path.join(self.d, o))
+        p = op.plan(op.load(self.cpf)[0], self.order, None, self.d)
+        self.assertIn("output missing", [s for s in p["pending"] if s["id"] == "S1"][0]["why"])
+
+    def test_partial_is_never_success(self):
+        o = self._out("half.csv", "written by: Kimi (kimi-k3) · WO-X99 · 2026-12-14\nrow 1 of 3\n")
+        self.assertEqual(self._mark("S1", "PARTIAL", self.who, outputs=[o]), [])
+        p = op.plan(op.load(self.cpf)[0], self.order, None, self.d)
+        self.assertEqual(p["carried"], [])
+        self.assertIn(("S1", "PARTIAL"), [(s["id"], s["state"]) for s in p["pending"]])
+        self.assertIn("partial output is not success", op.render(op.load(self.cpf)[0], p))
+
+    def test_wrong_sha_and_changed_order(self):
+        o = self._out("s1.csv", "written by: Kimi (kimi-k3) · WO-X99 · 2026-12-14\n")
+        self._mark("S1", "DONE", self.who, "3 rows", outputs=[o])
+        cp, _ = op.load(self.cpf)
+        p = op.plan(cp, self.order, {"JinnZ2": "abcdef1234"}, self.d)
+        self.assertTrue(any(x.startswith("HEAD_MOVED JinnZ2") for x in p["problems"]))
+        self.assertEqual([s for s in p["pending"] if s["id"] == "S1"][0]["state"], "RETEST")
+        self.assertEqual(op.plan(cp, self.order, {"JinnZ2": "1111"}, self.d)["problems"], [])  # too short to compare
+        open(self.order, "a").write("S4  a step added after the checkpoint\n")
+        p = op.plan(cp, self.order, None, self.d)
+        self.assertEqual(p["state"], "STOP")
+        self.assertTrue(p["problems"][0].startswith("ORDER_CHANGED"))
+
+    def test_interrupted_write_keeps_last_complete_checkpoint(self):
+        self.assertEqual(self._mark("S1", "NOT_RUN", self.who), [])
+        open(self.cpf + ".x.tmp", "w").write('{"schema": "TN23-CHE')               # a write cut off mid-file
+        cp, notes = op.load(self.cpf)
+        self.assertTrue(any(n.startswith("INTERRUPTED_WRITE_FOUND") for n in notes))
+        self.assertEqual(op._step(cp, "S1")["state"], "NOT_RUN")
+        open(self.cpf, "w").write('{"schema": "TN23-CHE')                          # the file itself damaged
+        cp, notes = op.load(self.cpf)
+        self.assertTrue(any(n.startswith("CHECKPOINT_DAMAGED_USED_PREV") for n in notes))
+        self.assertEqual(cp["order_id"], "WO-X99")
+
+    def test_pack_verify_and_tamper(self):
+        o = self._out("s1.csv", "written by: Kimi (kimi-k3) · WO-X99 · 2026-12-14\n3 rows\n")
+        self._mark("S1", "DONE", self.who, "3 rows", outputs=[o])
+        cp, _ = op.load(self.cpf)
+        z = os.path.join(self.d, "packet.zip")
+        r = op.pack(cp, self.order, z, self.grok, self.d)                         # another family resumes
+        self.assertEqual(r["state"], "PACKED", r["problems"])
+        v = op.verify(z)
+        self.assertEqual(v["state"], "PACKET_OK", v["problems"])
+        self.assertIn("Grok (grok-5)", v["runners"])
+        with zipfile.ZipFile(z) as zin:
+            self.assertEqual(sorted(zin.namelist()), ["RESUME.md", "SHA256SUMS", "checkpoint.json",
+                                                      "order/WO-X99.md", "outputs/s1.csv"])
+            items = {n: zin.read(n) for n in zin.namelist()}
+        bad = os.path.join(self.d, "bad.zip")
+        with zipfile.ZipFile(bad, "w") as zout:
+            for n, b in items.items():
+                zout.writestr(n, b.replace(b"3 rows", b"4 rows") if n == "outputs/s1.csv" else b)
+        kinds = {x.split()[0] if not x.startswith("TN11") else x.split()[1] for x in op.verify(bad)["problems"]}
+        self.assertTrue({"OUTPUT_CHANGED", "HASH_MISMATCH"} <= kinds)
+        miss = os.path.join(self.d, "miss.zip")
+        with zipfile.ZipFile(miss, "w") as zout:
+            for n, b in items.items():
+                if n != "checkpoint.json":
+                    zout.writestr(n, b)
+        self.assertIn("NO_CHECKPOINT", op.verify(miss)["problems"])
+
+    def test_pack_with_missing_output_says_so(self):
+        o = self._out("s1.csv", "written by: Kimi (kimi-k3) · WO-X99 · 2026-12-14\n")
+        self._mark("S1", "DONE", self.who, "3 rows", outputs=[o])
+        os.remove(os.path.join(self.d, o))
+        r = op.pack(op.load(self.cpf)[0], self.order, os.path.join(self.d, "p.zip"), self.who, self.d)
+        self.assertEqual(r["state"], "PACKED_WITH_GAPS")
+        with zipfile.ZipFile(os.path.join(self.d, "p.zip")) as z:
+            self.assertIn("output missing: s1.csv", z.read("RESUME.md").decode())
+
+    def test_git_head_from_files(self):
+        g = os.path.join(self.d, "clone", ".git", "refs", "heads")
+        os.makedirs(g)
+        open(os.path.join(self.d, "clone", ".git", "HEAD"), "w").write("ref: refs/heads/main\n")
+        open(os.path.join(g, "main"), "w").write("1" * 40 + "\n")
+        self.assertEqual(op.git_head(os.path.join(self.d, "clone")), "1" * 40)
+        self.assertIsNone(op.git_head(os.path.join(self.d, "nowhere")))
 
 
 class PriorRead(unittest.TestCase):
