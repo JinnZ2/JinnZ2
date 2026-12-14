@@ -332,3 +332,250 @@ From **documented protocol and client specifications only** (zero guessing about
 2. **Server-side AI Voice RTP-loss vs acoustic-silence test:** Inject controlled `300 ms`, `600 ms`, and `1,200 ms` UDP/RTP sequence-gap drops mid-vowel into commercial voice endpoints (`LiveKit`, `OpenAI Realtime`, `Gemini Live`, `Perplexity Voice`) to observe directly whether each server freezes its EOT timer on missing RTP sequence numbers or falsely triggers EOT.
 3. **Exertion & driving speech-breathing corpus:** Record audio + PTT ground-truth turn boundaries during hands-busy driving and physical outdoor cold-weather work to measure actual intra-turn pause & inbreath distributions (`p50`, `p95`, `p99`) against the `676 ms` seated-lab baseline.
 4. **Chunk-size livelock threshold curve:** Sweep upload chunk sizes (`16 KiB`, `64 KiB`, `256 KiB`, `1 MiB`, `8 MiB`) vs streaming byte-offset `tus PATCH` across controlled `(goodput, mean_time_between_drops)` pairs to verify the exact analytical livelock boundary `chunk_bytes >= goodput * T_up`.
+
+---
+
+## PHASE C — Exploratory + Adversarial: Differential Seed
+
+- `c1_pre_spec4_sha256`: `61c610c2137de61c2cd2bec757fc13aa8e8d0998aff27099a1aa100ee4e163b4`
+- `c1_pre_spec4_utc`: `2026-12-14T15:32:56Z` (recorded prior to opening `Indus.md`, `SPEC-4_seed-hardening.md`, `SPEC-1_link-rig.md`, `orbital-phycom`, or `seed-expander`)
+
+=== C1 BLIND DESIGN START ===
+### C1  Independent Differential-Seed Design (written prior to opening SPEC-4, SPEC-1, Indus.md, orbital-phycom, or seed-expander)
+
+1. **Seed Content & Wire Size (`1-MTU Hard Ceiling`):**
+   - **Sizing rule:** A `SEED` frame MUST fit unfragmented inside a single link payload (`64–128 B` ultra-narrow profile for `USSD`/`LoRa`/`BDS-3 Global`; `256–512 B` standard profile, hard-capped `< 1,200 B` for IPv6/QUIC/HF `B2F` blocks) so `SEED` never suffers multi-packet fragmentation cliff.
+   - **Wire fields:**
+     - `magic_ver` (`2 B`)
+     - `model_id` (`4 B`: `uint16` domain expander ID + `uint16` fixed-point grid/table version)
+     - `seed_id` (`8 B`: `BLAKE2s-64` over `model_id || canonical_seed_params`)
+     - `epoch_seq` (`4 B`: sender monotonic generation counter)
+     - `canonical_seed_params` (`48–256 B`: quantized initial conditions / low-order basis parameters + explicit conservation/range invariants `[min_val, max_val, total_mass_or_norm]`)
+     - `residual_envelope` (`4 B`: `uint16` quantized `L2` error norm `||X - E(seed)||_2` + `uint16` `L_inf` max point residual `||X - E(seed)||_inf` — tells the receiver immediately how wrong the seed-only expansion can be!)
+     - `auth_tag` (`16 B` `ChaCha20-Poly1305` / `BLAKE2s-128` MAC, or `4 B` `CRC-32C` on resource-constrained unauthenticated links).
+2. **Asymmetric Seed Protection (`UEP`):**
+   - Losing a delta loses one refinement; losing or silently corrupting `SEED` disables or poisons the entire epoch.
+   - **Integrity before expansion:** Receiver verifies `auth_tag`/`CRC-32C` and invariant bounds *before* calling expander `E`. Any corrupt bit drops the frame (zero silent state divergence).
+   - **Erasure protection without waiting 1 RTT:** Sender emits `SEED` with paced `2×` proactive micro-diversity (`t = 0` and `t = tau_burst`, e.g. `250–500 ms` apart, halted immediately if a piggybacked `last_seen_seed_id` ACK arrives first). If a channel's tiny MTU forces `SEED > 1 frame`, `SEED` is encoded with systematic `GF(2^8)` Reed-Solomon (`k <= 4, n = 2k`), never raw uncoded fragments.
+3. **Shared Model (`E`) — Cross-Platform Bit-Exact Determinism:**
+   - **Core rule:** IEEE-754 floating point (`sin`, `cos`, `exp`, `pow`, FMA, RK4 ODE integration) drifts across `x86_64`, `ARM64`, `RISC-V`, and `WASM` toolchains; any drift `E_tx(seed) != E_rx(seed)` corrupts residuals.
+   - `E(model_id, canonical_seed_params)` MUST execute in **canonical integer / fixed-point arithmetic (`Q16.16` or `Q32.32` with specified rounding mode and polynomial lookup tables)** pinned to `model_id` and gated at build/load time by a mandatory canonical `model_self_test_sha256`.
+   - Output of `E` is always a tuple `(S_0, residual_envelope)` so UI/control consumers distinguish model-regenerated structure from confirmed high-frequency detail.
+4. **Delta Format & Orthogonal Direct-to-Seed Anchoring (Zero Delta-Chaining):**
+   - **Prohibition on `Delta_k -> Delta_{k-1}` chains:** Chaining deltas recreates head-of-line blocking under loss. Every `DELTA` frame anchors **directly to `seed_id` (`S_0 = E(model_id, seed)`)** over **disjoint or commutative coordinates/subspaces** `Omega_i`:
+     - Wire header (`16–20 B`): `flags (1 B)` | `seed_id (8 B)` | `subspace_id (2 B)` | `rank_priority (1 B)` | `new_linf_bound (2 B)` | `crc32c/mac64 (4–8 B)`.
+     - Payload: Quantized residual `(X - S_0)|_{Omega_i}`, scheduled **greedy largest-error-first** (`rank_priority = 0` carries the peak anomaly / highest energy deviation from `S_0`, so `SEED + 1 DELTA` captures both global physics and the top anomaly!).
+     - **Commutative & idempotent reconstruction:** For any subset `R` of arrived deltas (in any order, with duplicates), `S_R = S_0 + sum_{i in R} Proj_{Omega_i}(Delta_i)`.
+   - **Bounded orphan-delta buffer:** If `Delta_i` arrives before `SEED` (reordering or `SEED` drop), receiver caches up to `B_max = 16` verified deltas (`<= 8 KiB`, `TTL = 60 s`) indexed by `seed_id`, replaying them immediately once `SEED` arrives.
+5. **Re-Seed Rule (Four Trigger Conditions + Anti-Thrash Hysteresis):**
+   - Sender mints `SEED'` (`epoch_seq + 1`) iff:
+     1. *Payload crossover:* `bytes(next_delta_batch) >= 0.85 * bytes(SEED')` (cheaper to send a new seed than describe drift).
+     2. *Model regime break:* `||X - S_0||_inf > E_max(model_id)` (step discontinuity / non-modeled maneuver).
+     3. *Horizon / unconfirmed-seed cap:* `t - t_seed > T_max` (fixed-point integration horizon) OR `unacked_deltas_sent >= 8` without seeing `last_seen_seed_id == seed_id` from receiver (re-transmits `SEED` rather than streaming 20 orphan deltas into a black hole!).
+     4. *Explicit `NACK_MISSING_SEED(seed_id)`* from receiver.
+   - Minimum cooldown `T_reseed_min` (or 1 packet slot) prevents back-to-back seed storms during noisy spikes.
+6. **Seed Identity (`seed_id`):**
+   - `64-bit` content hash `BLAKE2s-64(model_id || canonical_seed_params)` + `32-bit` `epoch_seq`. Content-addressing guarantees two nodes rebooting independently across a 12-hour HF/DTN outage can never alias two different seeds onto counter `0` or `1`, and duplicate `SEED` retransmissions are trivially idempotent (`seed_id` match -> no re-expansion).
+7. **Displaced Cost (`R5`) & Prior Art Comparison:**
+   - **Displaced cost:** Moves wire airtime into endpoint ROM/CPU (fixed-point expander `E`), `16–20 B` per-delta anchor header, `<= 8 KiB` orphan-delta RAM, and **prior-hallucination hazard** if `residual_envelope` is omitted or ignored by a human/actuator acting on `S_0` before `rank_priority=0` anomaly delta arrives [PROPOSED].
+   - **Prior art match/difference:**
+     - *VP8/AV1 Golden/Altref frames vs H.264 I/P chains:* Matches Golden-Frame direct anchoring (avoiding P-to-P error propagation); differs because video keyframes cost `10–100 KB` (~10–80 packets), whereas `C1` expands a `< 512 B` parametric seed via shared deterministic physics/domain equations [DERIVED].
+     - *Kalman state-innovation / Model-Predictive Control / CELP speech (`LPC + excitation`):* Matches transmitting model state + innovation residual; differs because Kalman/CELP innovations update sequential filter state (`x_k` needs `u_{k-1}`), whereas `C1` decomposes `X - E(seed)` onto **disjoint commutative subspaces** so out-of-order subset arrival holds without state divergence [DERIVED].
+     - *SPIHT / Progressive JPEG2000 & `RaptorQ` (`RFC 6330`):* SPIHT bitplanes are prefix-coupled (losing packet 2 blocks packets 3..N); `RaptorQ` yields `0%` usability below `K` symbols. `C1` yields bounded-error `S_0 ± residual_envelope` on packet 1 and monotonic error reduction on arbitrary subsets of packets `2..N` [DERIVED].
+=== C1 BLIND DESIGN END ===
+---
+
+### C2  Adversarial Audit of the Hardened Design (`SPEC-4` + `SPEC-1 P5`)
+
+#### Part 1 — Per-Fix Evaluation (`a–l`)
+
+| Fix ID (`SPEC-4`) | Verdict | Condition That Breaks It | Consequence | Proposed Test |
+|---|---|---|---|---|
+| **a. Lost seed** (`NO_SEED` renders nothing; deltas buffered by `seed_id`; broadcast carousel) | **PARTIAL** | Bounded pre-seed buffer (`SPEC-4:31, 38`) accepts deltas before `SEED_VERIFIED` without specifying a pre-seed per-packet MAC or priority eviction; >`B_max` legitimate deltas during a long fade (or spoofed `seed_id` frames) overflow FIFO buffer. | Early high-energy anomaly deltas get evicted before `SEED` lands (or unauthenticated flood flushes valid buffered deltas at zero cost), forcing an extra `RESEND` RTT after seed recovery [DERIVED]. | Deliver `B_max + 8` valid deltas (and in arm B, `B_max` spoofed `seed_id` frames) while `SEED` is delayed, then deliver `SEED`; assert per-frame MAC gate + largest-residual retention. |
+| **b. Corrupted seed** (`>=64-bit` SHA-256 in harder-protected header + `O3` consistency & `O4` domain gate -> `UNVERIFIED` flagged) | **PARTIAL** | (1) `O4` elementwise bound `[0.02, 0.6]` (`core/enhanced_recovery.py:229`) passes `[0.5]*5` whose sum is `2.5 > 1.0`, making `s[5] = 1 - sum = -1.5` negative in `core/seed_expander.py:100`! (2) `SPEC-4:30` still **renders `UNVERIFIED` output "as flagged"** — human operators on voice/small screens or downstream parsers suffer anchoring bias from fluent wrong text/schedules. | Simplex-violating seeds pass `O4` with inverted burn sign and `>100%` ΔV overshoot; flagged-but-fluent `UNVERIFIED` expansions leak into human/automated decisions [OBSERVED / DERIVED]. | `T10c`: pass `seed = [0.5]*15` (all elements in `[0.02, 0.6]`, valid SHA-256) -> must return `REJECTED(domain_simplex)` (`sum > 1.0`), and `UNVERIFIED` must suppress body text unless user explicitly requests raw diagnostics. |
+| **c. Drift between re-seeds** (closed-loop encoder via ACKs; one-way `N_max = floor(eps_max / drift_rate)`) | **PARTIAL** | Non-stationary regime shock on a one-way or ACK-starved link (e.g. geomagnetic storm multiplying LEO drag `5–10×` at step `2 << N_max`, or sudden topic/maneuver discontinuity). | Receiver displays **`VERIFIED`** for steps `2 .. N_max - 1` while true physical error exceeds `eps_max` by up to `10×`, because stationary `drift_rate` under-predicts shock drift [DERIVED]. | Inject a `10×` perturbation step at delta `#2` on one-way arm (`N_max = 20`); check whether receiver suppresses `VERIFIED` or over-claims accuracy. |
+| **d. Error accumulation in chained deltas** (reference only `SEED` or an `ACKED` state) | **PARTIAL** (`SEED`-anchor **HELD**; `ACKED`-anchor **FAILS** on crash/reload) | Receiver persists `SEED` to disk, ACKs ephemeral `state_5` in RAM, then mobile OS kills background app (or node power-cycles). Receiver restarts holding only `SEED` (`S_0`), while sender sends `Delta_6..20` diffed against `state_5`. | Every post-restart delta fails base check (`fix e`), stalling for 1+ full RTTs of `NACK` recovery where pure `SEED`-anchored deltas (`Indus C1` / `Gemini C1.4`) apply with zero stall [DERIVED]. | ACK `state_5`, drop receiver volatile RAM (retaining persisted `SEED`), deliver `Delta_6`; compare `SEED`-anchored (`0` stall) vs `ACKED`-anchored (`NACK` RTT stall). |
+| **e. Desync** (`delta header = (seed_id, base_id, seq, H(expected base state))`; apply iff `H(local)` matches) | **FAILS** (under out-of-order / burst loss of independent deltas) | Sender emits two independent `SEED`-anchored deltas `D1` (field A, `expected_base = S_0`) and `D2` (field B, `expected_base = S_0`). Receiver applies `D1`, mutating local state from `S_0` to `S_1` (`H(local) = H(S_1) != H(S_0)`). Next, `D2` arrives! | `H(local) != H(S_0)` causes `SPEC-4` fix `e` to **falsely drop valid independent `D2` (`NACK`)**, silently re-creating head-of-line blocking unless receiver stores snapshots of all prior `base_id`s or hashes only the immutable `S_0` + per-field sequence [DERIVED]. | `T18` (below): deliver two disjoint `S_0`-anchored deltas sequentially and out-of-order; naive `H(local) == H(expected_base)` drops the second delta `100%` of the time. |
+| **f. Deltas lost in bursts** (full-field supersession + group FEC interleaved >= expected burst + receiver `RESEND`) | **PARTIAL** | (1) Interleaving FEC across `M` packets spanning rural outage bursts (`5–60 s`) adds `M`-packet decoding delay to *every* block, defeating `time_to_first_useful`; (2) Pareto outage tails (`SPEC-1:28`) exceed mean burst depth; (3) sparse deltas updating *different* fields never supersede earlier lost fields. | Either `time_to_first_useful` regresses toward `P4`, or sparse un-superseded fields remain stale until `RESEND` completes across multiple RTTs [DERIVED]. | Sweep FEC interleave depth under `Pareto(alpha=1.4, x_min=2s)` outages with disjoint-field updates; measure `time_to_first_useful` vs `P4`. |
+| **g. Seed too large to arrive** (layered core + refinement seed; admission fallback to `P4` if core > shelf life) | **PARTIAL** | Non-stationary cold start / cliff entry: sender holds pre-tunnel link estimate (`10 Mbps`, `0%` loss) at `t = 0` just as vehicle enters a `1 KB / 30 s` valley, or wakes from sleep with `VOID` link estimate. | Admission rule mis-selects `P5` with large seed (stalling past shelf life) or needs a pessimistic probe that burns the very airtime the core seed could have used [DERIVED]. | Replay step-drop trace (`10 Mbps -> 250 bps` at `t = 0`) into `P5` admission controller; measure shelf-life miss rate. |
+| **h. Model mismatch** (`expander_id = H(code || params || config)` + 1-RTT test-seed compatibility probe) | **PARTIAL** | (1) Hashing Python source `"code"` ignores `SciPy`/`libm`/`OpenBLAS` version differences that alter `DOP853` trajectories; (2) 1-RTT compatibility probe is impossible on one-way broadcast (`Indus C3`) and adds 1 full RTT before first useful output on HF/DTN links. | Source hashes match while float outputs diverge (`fix k`), or 1-RTT probe forfeits `P5`'s 0-RTT first-packet advantage [DERIVED]. | Compute `expander_id` via `H(canonical_test_vector_outputs)` offline at build time (0-RTT wire cost) vs 1-RTT live probe; compare `time_to_first_useful` on `2,000 ms` RTT link. |
+| **i. Security** (per-session truncated HMAC; monotonic `seq + window`; AEAD over residuals; fixed size-class padding) | **PARTIAL** | (1) Pre-shared static keys on one-way/rebooting nodes allow **cross-session replay** of a captured valid `(SEED, seq=1, MAC)` from a prior day; (2) long outage (`200` lost frames) advances `seq` past sliding replay window if window is narrow; (3) fixed byte-padding does **not** hide re-seed burst cadence (`traffic analysis` of when physical maneuvers/shocks occur). | Replayed stale emergency/control seed accepted after receiver reboot; passive RF observer infers physical state-change timestamps from re-seed packet bursts [DERIVED]. | Replay valid session-1 `(SEED, MAC)` after simulated receiver power-cycle on one-way link; run timing-only detector on padded packet timestamps to classify re-seed events. |
+| **j. No gain** (admission rule per content type incl. FEC/auth/re-seeds + CPU/battery accounting) | **PARTIAL** | Inverse-search recovery (`EnhancedRecoverer.recover` in `core/enhanced_recovery.py:309-356`: `200` Sobol + `5 × 300` Nelder-Mead steps = **~1,700 3-satellite `DOP853` ODE integrations per seed**) burns orders of magnitude more endpoint CPU Joules than transmitting `144` raw bits over standard RF. | Where the link is conventional RF (not propellant-stealth ΔV), `P5` inverse-search loses heavily on total device battery Joules despite winning wire bits [OBSERVED / DERIVED]. | Measure CPU seconds & Joules per `recover()` call vs `radio_on_s * P_tx` for `18-byte` raw frame in `T14`. |
+| **k. Numerical non-determinism** (`"hash a canonical quantized expansion, not raw floats; or fixed-step deterministic integrator"`) | **PARTIAL (Branch 1 FAILS)** | **Quantization bin-edge cliff (`table-maker's dilemma`)**: when a true float value lands within `±5e-13` (`< atol = 1e-12`) of a quantization boundary `(k + 0.5) * Delta_q`, two IEEE-754 platforms (`x86` FMA vs `ARM64`) round to adjacent integers `k` vs `k + 1`, causing `SHA-256` avalanche mismatch! Even fixed-step float RK4 differs by 1 ULP across FMA contractions unless integer/fixed-point math (`C1.3`) is used. | `H(expected base state)` (`fix e`) and compatibility probe (`fix h`) fail intermittently on valid seeds across CPU architectures [DERIVED]. | `T20` (below): inject `±5e-13` (`< atol`) platform ULP perturbation across 1,000 expansions, quantize, and count `SHA-256` mismatches (`> 0` falsifies float+quantize). |
+| **l. Non-identifiable recovery** (margin best vs 2nd-best fit -> `UNVERIFIED`; `O3` tie-breaker; more observation time) | **FAILS** (on exact forward nullspaces & local-search basin collapse) | Proven directly on `orbital-phycom` (`core/seed_expander.py:99-108, 226`): summing 6 antipodal VNB directions (`+V,-V,+N,-N,+B,-B`) collapses `R^15 -> R^9`, creating an **exact 6-D linear nullspace** (`(+c,+c,+d,+d,-(c+d))` per sat). Every point on that 6-D fiber has **identical trajectories for all `t -> inf`, `0` true cost margin, AND `O3` cross-channel correlation = `1.000000`**! | Neither `O3` nor infinite observation time can break an exact algebraic nullspace: either optimizer hides the ridge (accepting wrong 15-value seeds with `RMSE > 0.06`) or margin check sees `0` margin and permanently flags `100%` of recoveries `UNVERIFIED` [OBSERVED by code execution / DERIVED]. | `T21` (below): test `seed1` vs `seed1 + null_shift` (`||null_shift||_2 = 0.238`) in `ThreeSatelliteExpander` & `EnhancedRecoverer`. |
+
+#### Part 2 — Breaks Beyond `a–l` Missed by `SPEC-4` + `SPEC-1 P5`
+
+- **Break `m` — Unauthenticated Fountain-Symbol Pollution & `SEED_PARTIAL` State Exhaustion (`SPEC-4:26-27, 45-46`):**
+  - *Mechanism:* `SPEC-4` fountain-codes the seed (`NO_SEED -> SEED_PARTIAL -> SEED_HELD?`) and verifies the cryptographic hash/MAC **only after fountain decode completes** (`line 46`). In `LT` / `RaptorQ` erasure decoding, **a single corrupted or spoofed fountain symbol mixed into `K` clean symbols poisons linear decoding**, causing the reconstructed `SEED_HELD?` candidate to fail whole-seed SHA-256/MAC without identifying *which* symbol was bad (`O(binom(K+m, K))` subset search blowup or complete buffer purge)! Furthermore, forged single symbols carrying random `seed_id`s allocate `SEED_PARTIAL` decoders until RAM is exhausted.
+  - *Fix required:* Authenticate every individual fountain symbol with a per-symbol MAC/CRC (`HMAC(k, seed_id || esi || symbol)`) **before** `SEED_PARTIAL` admission, or enforce `1-MTU` unfragmented seeds (`C1.1`) [PROPOSED].
+- **Break `n` — Semantic / Actuator "Whiplash" from Marking Coarse `SEED` Output as Plain `VERIFIED` (`SPEC-4:29`):**
+  - *Mechanism:* `SPEC-4`'s state machine marks `SEED_VERIFIED -> expand -> pass O3 -> VERIFIED output`, reserving `UNVERIFIED` solely for failed `O3` checks. Yet `S_0 = E(seed)` is by construction a **lossy/prior approximation** whose true residual `X - S_0` is carried by subsequent deltas! If `S_0` omits a localized critical exception (e.g., `"bridge out at mile 42"`, negated clause, or collision-avoidance burn override) that arrives 10 s later in `Delta_1`, presenting `S_0` as `VERIFIED` induces irreversible wrong-way human/actuator action before `Delta_1` lands.
+  - *Fix required:* Mandatory `residual_envelope = (L2_err, Linf_err)` inside `SEED` (`C1.1`); seed-only output renders as `PROVISIONAL (±Linf_err)`, upgrading to `VERIFIED_WITHIN(eps)` only as deltas shrink the bound below task tolerance [PROPOSED].
+- **Break `o` — Half-Duplex Turnaround & Duty-Cycle Collapse of Reverse-Control Traffic (`LP-GEMINI-3/4/6`):**
+  - *Mechanism:* Fixes `a, c, d, e, f, h` emit `ACK`, `NACK(base_id)`, `RESEND`, and compatibility-probe frames on the reverse path. On half-duplex HF (`HERMES`/`Winlink`, `0.5–2 s` TX/RX turnaround per frame), `Meshtastic EU_868` (`10%` hourly TX duty cycle = `360 s/hr`), or `BDS-3` (`30–60 s` TX cooldown), reverse control packets cannibalize forward airtime or block behind cooldown timers.
+  - *Fix required:* Zero-ACK one-way profile combining `1-MTU` seed (`C1.1`), build-time test-vector `expander_id` (`0-RTT`), and strict `S_0`-anchored commutative deltas (`C1.4`) requiring **zero reverse frames** until full session end [PROPOSED].
+- **Break `p` — In-Flight Re-Seed vs `RESEND` Bandwidth Thrash:**
+  - *Mechanism:* On high-BDP / multi-second RTT links, receiver sends `RESEND(seed_1, deltas 4..9)` (`fix f`) at the same moment closed-loop sender (`fix c`) emits `SEED_2`. Retransmitted `seed_1` deltas and `SEED_2` share the bottleneck queue, delaying `SEED_2` behind obsolete `seed_1` repairs.
+  - *Fix required:* `SEED_2` carries `cancels_seed_id = seed_1` and sender flushes queued `seed_1` retransmissions immediately upon minting `SEED_2` [PROPOSED].
+
+---
+
+### C3  New Insights, Alternative Uses, Reasons Not to Build & Disagreement Triage (`T1–T5`)
+
+#### 1. New Insights, Other Uses, and Reasons Not to Build
+- **Structural insight from comparing `Seed-physics` vs `orbital-phycom`:** Physics-based seed expansion is injective **only when the basis vectors remain linearly or dynamically independent across time/space** (`Seed-physics` octahedral shell vertices stay spatially distinct; summing antipodal thrust vectors at one instant in `orbital-phycom` collapses `R^6 -> R^3` per satellite). Every physics expander needs a **Jacobian rank test (`rank(dE/d_seed) == dim(seed)`)** before deployment [DERIVED].
+- **Other high-leverage uses beyond lossy chat/files:**
+  1. *Distributed rural grid / micro-weather / hydrology telemetry:* Both sensor and hub run shared diurnal thermal/hydrological ODEs; sensor transmits a `64 B` morning seed + `20 B` residual deltas only when frost/flood deviates from physics (`0` bytes during nominal evolution) [PROPOSED].
+  2. *Hands-busy voice "intent-seed first" response over rural cellular:* Instead of streaming 200 KB of TTS audio that stalls mid-sentence, assistant sends a `120 B` structured seed (`verdict + 3 bullet atoms + confidence bound`) rendered locally by on-device TTS in `< 1 packet`, followed by optional detail deltas [PROPOSED].
+- **Reasons NOT to build `P5` for general payloads:**
+  1. *Already-high-entropy payloads (`JPEG`, `Opus`, ciphertexts, arbitrary source code/numbers):* Shared model predicts ~0 bits (`ratio >= 1.0`), so `P4` (`tus` byte-offset resume) strictly dominates `P5` in simplicity, CPU, battery, and zero hallucination risk (`Indus C3` corroborated).
+  2. *Epistemic hazard on generative/LLM expanders:* When `E` is a neural text generator rather than bounded physical equations, `S_0` fabricates fluent specifics indistinguishable from truth under stress; bounded fixed-point physics/template expanders are safe where open-ended LLM expanders are hazardous [DERIVED].
+
+#### 2. `DISAGREEMENT_TRIAGE.md` (`T1–T5`) Rows: Gemini `C1` vs `SPEC-4` (`P5`) & `Indus C1`
+
+```text
+DT-1 · where: WO-LOSSYLINK1 C1 seed wire size (Gemini.md C1.1 vs Indus.md:455-460 & SPEC-4:56, 78-81)
+  side A: Gemini C1.1 — SEED hard-capped <= 1 MTU (64-512 B, max <1,200 B); never multi-packet unless tiny-MTU RS(n,k) (PROPOSED, FULL_TEXT)
+  side B: Indus C1 / SPEC-4 g — working seed budget 1-4 KB protected by multi-packet fountain code, with layered core fallback (PROPOSED, FULL_TEXT)
+  T1: PASSED · T2: DISSOLVED PARTLY (domain scale: 18 B orbital-phycom schedule vs 64-512 B parametric state vs 1-4 KB text/media latent) · T3: PASSED · T4: PASSED
+  residue (T5): REAL DESIGN DISAGREEMENT on multi-packet fountain seeds vs 1-MTU ceiling — fountain-coding a 4 KB seed (~3-30 packets) re-introduces a k-packet all-or-nothing cliff and per-symbol pollution vulnerability (Break m). Both kept; settled by T9 + T19 across LP-GEMINI-3/4/6.
+  status: OPEN · checked by: Gemini
+
+DT-2 · where: WO-LOSSYLINK1 C1/C2 delta anchoring & base hash (Gemini.md C1.4 & Indus.md:473-475 vs SPEC-4:60-70)
+  side A: Gemini C1.4 (and Indus C1:473) — deltas anchor strictly to immutable S_0 = E(seed) over disjoint commutative subspaces (PROPOSED, FULL_TEXT)
+  side B: SPEC-4 d & e — deltas anchor to SEED or ACKED state, gated on exact whole-state hash H(local) == H(expected base state) (PROPOSED, FULL_TEXT)
+  T1: PASSED · T2: PASSED · T3: PASSED · T4: PASSED
+  residue (T5 + G7 defect note): REAL DISAGREEMENT — SPEC-4 e's whole-state H(local) check falsely drops out-of-order independent deltas once any earlier delta mutates local state (Break e), and ACKED-state bases vanish on mobile app kill/reboot (Break d); ACKED-state wins byte size only on continuous drift without re-seeding. Both kept; settled by T12 + T18.
+  status: OPEN · checked by: Gemini
+
+DT-3 · where: WO-LOSSYLINK1 C1/C2 cross-platform determinism (Gemini.md C1.3 vs SPEC-4:102-107 fix k)
+  side A: Gemini C1.3 — expander E must use canonical fixed-point integer math (Q16.16/Q32.32) + build-time test-vector SHA-256 (PROPOSED, FULL_TEXT)
+  side B: SPEC-4 fix k — "hash a canonical quantized expansion, not raw floats; or fixed-step deterministic integrator" (PROPOSED, FULL_TEXT)
+  T1: PASSED · T2: PASSED · T3: PASSED · T4: DISSOLVED PARTLY (Gemini executed orbital-phycom DOP853 float64 code; SPEC-4 did not run code, line 131)
+  residue (T5 + G7 defect in SPEC-4 k branch 1): Quantizing float ODE outputs still suffers SHA-256 cliff mismatches when platform ULP differences (< atol) straddle a quantization bin boundary (Break k). Integer fixed-point vs float+tie-hint remains open until T20 runs across x86_64 and ARM64.
+  status: OPEN · checked by: Gemini
+
+DT-4 · where: WO-LOSSYLINK1 C1/C2 receiver verification badge on seed-only expansion (Gemini.md C1.1/C1.3 vs SPEC-4:29-30)
+  side A: Gemini C1.1/C1.3 — seed-only output carries mandatory residual_envelope (L2, Linf) and renders as PROVISIONAL(±bound) until deltas tighten bound (PROPOSED, FULL_TEXT)
+  side B: SPEC-4 receiver state machine — SEED_VERIFIED + O3 pass renders directly as "VERIFIED output" (PROPOSED, FULL_TEXT)
+  T1: DISSOLVED PARTLY ("VERIFIED" welded between bit/authenticity verification vs bounded-error payload completeness) · T2: PASSED · T3: PASSED · T4: PASSED
+  residue (T5, G8): Two distinct truth conditions: bit-authentic seed != ground-truth signal when residual peak is still in-flight (Break n). Carrying both `AUTH_VERIFIED` and `residual_bound` preserves both sides; tested by T22.
+  status: OPEN · checked by: Gemini
+```
+
+---
+
+### C4  Proposed Rig Tests Beyond `T7–T17` (`T18–T22`)
+
+1. **`T18` — Out-of-Order Disjoint Delta Commutativity (`tests Break e`):**
+   - **Inputs:** `SEED` + `10` independent `S_0`-anchored deltas touching disjoint fields/subspaces, sent through `25%` random packet reordering and `10%` single-packet loss; compare Arm A (`SPEC-4 e` whole-state `H(local) == H(expected_base)`) vs Arm B (`C1.4` `seed_id` + per-subspace version/idempotent projection).
+   - **Expected result:** Arm B applies all `9` surviving deltas regardless of arrival order (`0` false desync drops); Arm A drops `>= 8` valid deltas after the first delta mutates `H(local)`.
+   - **Falsifier:** Arm A applies all out-of-order independent deltas without storing `O(2^N)` subset state hashes.
+2. **`T19` — Fountain Symbol Pollution & `SEED_PARTIAL` DoS (`tests Break m`):**
+   - **Inputs:** `4 KB` seed (`K = 16` symbols + `8` repair symbols), `10%` erasure loss + `1` bit-corrupted (or spoofed unauthenticated) symbol injected at `esi = 3`; compare whole-seed-only hash (`SPEC-4 b`) vs per-symbol MAC gate.
+   - **Expected result:** Per-symbol MAC rejects corrupt `esi = 3` at ingress and completes decode on symbol `17` in `O(K)` operations; whole-seed-only hash fails assembled digest at symbol `16` and either stalls or incurs combinatorial retry cost.
+   - **Falsifier:** Whole-seed-only hash isolates the poisoned symbol in `O(K)` time with zero good-symbol waste.
+3. **`T20` (`T16b`) — Float-Quantization Bin-Edge Cliff Sweep (`tests Break k`):**
+   - **Inputs:** `1,000` valid seeds in `ThreeSatelliteExpander` (`DOP853`, `rtol=1e-9, atol=1e-12`) with synthetic `±5e-13` cross-platform ULP jitter vs `Q32.32` fixed-point integrator, quantized at `1e-8` and `1e-6` rad/s and hashed with `SHA-256`.
+   - **Expected result:** Float + quantize produces `> 0` hash mismatches on boundary-straddling samples; `Q32.32` fixed-point produces `0 / 1,000` mismatches.
+   - **Falsifier:** Float + quantize achieves `0` hash mismatches even when seeds are sampled near half-LSB phase-rate boundaries.
+4. **`T21` (`T17b`) — Exact Forward-Model Nullspace Identifiability (`tests Break l` & `OPH-2`):**
+   - **Inputs:** `100` seed pairs `(s, s + v_null)` in `orbital-phycom` (`v_null` in the 6-D kernel `(+c,+c,+d,+d,-(c+d))` per satellite, `||v_null||_2 >= 0.15`, all coordinates in `[0.02, 0.6]`, per-sat sums `<= 1.0`) vs a 9-D signed-VNB minimal parameterization, swept across `steps in {5, 25}` and noise `{0x, 1x}`.
+   - **Expected result:** 15-D antipodal-sum model yields `|cost(s) - cost(s + v_null)| == 0` and `O3 == 1.0` for both seeds (`RMSE > 0.05` unrecoverable regardless of `steps`); 9-D minimal seed recovers uniquely (`RMSE < 1e-3` at `0x` noise) with positive fit margin.
+   - **Falsifier:** `EnhancedRecoverer` recovers 15-D `s` uniquely (`RMSE < 1e-3`) using `O3` + `steps = 25` without changing the 15-to-9 forward map.
+5. **`T22` — Actuator / Decision Whiplash Under Delayed Anomaly Delta (`tests Break n`):**
+   - **Inputs:** `200` telemetry/command messages where `20` messages contain a localized sign-reversing anomaly (`|X_peak - S_0| > threshold`) in `Delta_1`, delayed by a `5 s` Gilbert-Elliott burst after `SEED`. Compare `SPEC-4` (`SEED` labeled `VERIFIED`) vs `C1.1` (`SEED` carries `residual_envelope`, gating high-stakes actions until `Linf_bound < threshold`).
+   - **Expected result:** `C1.1` commits `0 / 20` wrong-sign actions during the `5 s` burst while rendering instant preview for the `180` low-residual messages; `SPEC-4` commits `20 / 20` premature wrong-sign actions.
+   - **Falsifier:** `SPEC-4` avoids premature wrong-sign actions without transmitting a residual error envelope inside `SEED`.
+
+---
+
+### C5  Verification of `SPEC-4` `OPH-1..OPH-5` Against `JinnZ2/orbital-phycom` (`@ 5f1b2540`)
+
+- **Anchor repositories checked (read-only; zero files modified):**
+  - `https://github.com/JinnZ2/orbital-phycom` cloned at commit `5f1b2540e1aa1191941d9cfe1829b0db2e2e9032` (`FULL_TEXT` read of `README.md`, `READING_PROTOCOL.md`, `core/seed_expander.py`, `core/seed_recovery.py`, `core/enhanced_recovery.py`, `core/orbital_dynamics.py`, `core/drag_force.py`, `core/Fixes.md`, `tests/test_seed_expander.py`, `tests/test_noise_and_recovery.py`, plus read-only Python execution of `ThreeSatelliteExpander` & `EnhancedRecoverer`).
+  - `https://github.com/JinnZ2/seed-expander`: **`NOT_READ` (HTTP 404 / Repository not found on GitHub — stale URL in `META_INDEX.md`)**; however, `gh repo list JinnZ2` located the matching 40-bit octahedral seed repository at `https://github.com/JinnZ2/Seed-physics` (`README.md` read at `SECTION`, documenting the 6 octahedral amplitudes `(+X,-X,+Y,-Y,+Z,-Z)` encoded in 40 bits).
+
+| ID | `SPEC-4` Claimed Item | Verdict vs Code (`@ 5f1b2540`) | Exact File & Line Evidence + Code-Level Findings |
+|---|---|---|---|
+| **OPH-1** | Quantized, platform-stable expansion hash; integrator + tolerance in `expander_id`; cross-platform test | **OWED** | `core/seed_expander.py:9, 270-279` integrates raw `float64` via `scipy.integrate.solve_ivp(..., rtol=1e-9, atol=1e-12, method='DOP853', max_step=10.0)`; `core/orbital_dynamics.py:238-246` does the same without `max_step`. Zero `hashlib`, quantization, or `expander_id` exists anywhere in `core/`. `tests/test_seed_expander.py:61-74` tests only single-host `np.allclose` (`rtol=1e-5`), not cross-platform bit/hash equality [OBSERVED]. |
+| **OPH-2** | Recovery margin (best vs 2nd-best fit) reported; below margin -> `UNVERIFIED`; `O3` cross-channel check as tie-breaker | **OWED + PARTIALLY WRONG (6-D nullspace defeats `O3` & margin!)** | **Owed in code:** `core/seed_recovery.py:265-295` records `refinement_results` costs (`lines 274-279`) but returns `best_seed` unconditionally with no runner-up margin or `UNVERIFIED` state (and `line 167` uses `np.abs(corr)`, scoring `-1.0` inverted waveforms as `+1.0`!). `core/enhanced_recovery.py:334-374` discards runner-up Nelder-Mead costs altogether (`lines 346-356`) and never gates return on `consistency` (`lines 361-374`). **Why `OPH-2` as stated is incomplete (`WRONG` tie-breaker assumption):** `core/seed_expander.py:52-59, 99-108, 226` maps 5 seed values + `1 - sum` onto 6 antipodal VNB directions (`+V,-V,+N,-N,+B,-B`) and sums them at `t_impulse` (`composite_deltaV = np.sum(deltaV_matrices[sat_idx], axis=0)`), collapsing `R^15 -> R^9` with an **exact 6-D linear nullspace**! Direct execution confirmed two valid seeds in `[0.02, 0.6]^15` (`sat sums <= 1.0`, `||s1 - s2||_2 = 0.2379`, `RMSE = 0.0614`) yield `max |dV1 - dV2| = 1.90e-19 m/s`, `max |pr1 - pr2| = 3.43e-09 rad/s`, and `EnhancedRecoverer._cross_channel_validate == 1.0` for BOTH! `orbital-phycom` must reduce its seed to 9 signed VNB ΔVs (or stagger the 6 burns in time) before `OPH-2` margin/tie-breaking can hold [OBSERVED / DERIVED]. |
+| **OPH-3** | `README` `"seed + header + CRC"`: add cryptographic hash / MAC over seed | **OWED (even CRC + header are absent in code!)** | `README.md:16, 24` states `"Encode 120-bit message into 15-value seed"` and `"144 bits/day (seed + header + CRC)"`, but **neither CRC, header framing, 120-bit-to-15-float encoder, nor cryptographic hash/MAC exists anywhere in `core/`** (`core/seed_expander.py:70, 192` accepts raw `float` arrays directly) [OBSERVED]. |
+| **OPH-4** | Seed domain check (`O4` `[0.02, 0.6]` is in candidate search only) enforced on any received/recovered seed -> `REJECTED(domain)` | **OWED + `O4` BOX BOUND INSUFFICIENT WITHOUT SIMPLEX CHECK** | `core/seed_expander.py:86-102` checks only `len(seed) != 15` (`line 87`). Worse, `lines 100-101` (`s = np.array(list(sat_seed) + [1.0 - sum(sat_seed)]); s = s / s.sum()`) is a **no-op normalization** because `s.sum() == 1.0` algebraically even when `sum(sat_seed) > 1.0`! In `core/enhanced_recovery.py:229`, `_sobol_seeds` draws `5` values independently in `[0.02, 0.6]` (mean sum `1.55 > 1.0`, max `3.0`), making `s[5] = 1 - sum` **negative** (down to `-2.0`, flipping south to north and exceeding `deltaV_scale`), while `SeedRecoverer` (`core/seed_recovery.py:113, 150, 239`) and `EnhancedRecoverer` (`core/enhanced_recovery.py:338, 356`) silently `np.clip(..., 0.01, 0.99)` instead of rejecting, and `EnhancedRecoverer._compute_baseline` (`line 59`) uses `[0.166]*15` (`5*0.166 = 0.830 != 5/6`, injecting `-0.004 * deltaV_scale` residual z-impulse!). `OPH-4` must enforce **both** elementwise bounds AND `sum(sat_seed) <= 1.0` (simplex domain) [OBSERVED / DERIVED]. |
+| **OPH-5** | Re-seed interval from measured drift (`O5` perturbation drift) | **OWED (plus `drag_force.py` is unwired & `Fixes.md` J2 formula is radial-only!)** | Zero re-seed scheduler or drift-horizon calculation exists in `core/`. Moreover, `core/drag_force.py:30-60` defines `compute_drag_acceleration`, **but neither `ThreeSatelliteExpander.expand_seed` (`core/seed_expander.py:240-265`) nor `OrbitalSimulator._gravity` (`core/orbital_dynamics.py:90-106`) imports or calls drag or SRP**! Also note on `O5` (`core/Fixes.md:23-27, 134-136`): `Fixes.md` wrote a physically incorrect purely radial `acc_j2 = j2_factor * P2 * r_hat` (missing polar `z` gradient), whereas `core/seed_expander.py:251-255` and `core/orbital_dynamics.py:81-86` implemented the correct 3D Cartesian J2 gradient — though initialized at `z = 0, vz = 0` (`core/seed_expander.py:61-68`) where J2 out-of-plane precession vanishes until an inclination impulse occurs [OBSERVED]. |
+
+---
+
+## Consolidated Sources & Read Depth Ledger
+
+| Source | Locator / URL | Read Depth | Used In |
+|---|---|---|---|
+| Winlink `B2F` Specification | `https://winlink.org/B2F` | `FULL_TEXT` | `B1.a`, `B1.h`, `B2 (A1.1)` |
+| FBB Forwarding Protocol (`FS` `!offset` + 6B header) | `https://github.com/packethacking/ax25spec/blob/main/doc/fbb-forwarding-protocol.md` | `SECTION` | `B2 (A1.1)` |
+| Rhizomatica `HERMES` HF Docs & 2026 Deployment Reports | `https://hermes.radio/`, `https://zeli.app/story/50452037`, `https://www.arrl.org/arrlletterissue?issue=2026-11-19`, `https://splintercon.net/project/hermes/` | `SECTION` | `B1.a`, `B2 (A1.1)`, `B4 (LP-GEMINI-3)` |
+| `b2trace` HF Telemetry Schema | `https://github.com/Londopy/b2trace` | `SECTION` | `B4 (LP-GEMINI-3)` |
+| Pentland, Fletcher & Hasson (2004), *DakNet: Rethinking Connectivity in Developing Nations* (`IEEE Computer` 37(1):78–83 / MIT TR-565) | `https://hd.media.mit.edu/tech-reports/TR-565.pdf` | `FULL_TEXT` | `B1.b`, `B1.i`, `B2 (A1.6)`, `B4 (LP-GEMINI-5)` |
+| IETF `RFC 9171` (Bundle Protocol v7) | `https://www.rfc-editor.org/info/rfc9171/` | `SECTION` | `B1.b` |
+| `tus` Resumable Upload Protocol `v1.0.x` | `https://tus.io/protocols/resumable-upload` | `FULL_TEXT` | `B1.d`, `B2 (A1.5)`, `B3` |
+| Google Cloud Storage Resumable Uploads Doc | `https://docs.cloud.google.com/storage/docs/performing-resumable-uploads` | `FULL_TEXT` | `B1.d`, `B3` |
+| FidoNet `FTS-1026.001` (`Binkp/1.0` `M_FILE`/`M_GET`) | `https://brainpatchworkdx.com/viewtopic.php?t=12` | `SECTION` | `B1.a`, `B1.d`, `B2 (A1.3)` |
+| `3GPP TS 23.038` V19.0.0 (citing `TS 23.090` USSD 182 chars / 160 octets) | `https://www.etsi.org/deliver/etsi_ts/123000_123099/123038/19.00.00_60/ts_123038v190000p.pdf` | `SECTION` | `B1.c`, `B2 (A1.4)` |
+| BeiDou-3 Official Commissioning, IGS Workshop & ACM/Springer Specs (`RSMC` 14,000b / `≤3 W` / `GSMC` 560b) | `http://en.beidou.gov.cn/WHATSNEWS/202008/t20200803_21013.html`, `https://files.igs.org/pub/resource/pubs/workshop/2022/TourdelIGS4_06_Zhu.pdf`, `https://dl.acm.org/doi/10.1145/3776865.3776900`, `CN115767475A` | `SECTION` | `B1.h`, `B1.j`, `B2 (A1.2)`, `B4 (LP-GEMINI-4)` |
+| IETF `RFC 9000` (QUIC v1 Transport) | `https://www.rfc-editor.org/rfc/rfc9000.html` | `SECTION` | `B1.e`, `B2 (A1.7)`, `B3` |
+| Tencent `Mars` Cross-Platform Mobile Network Stack | `https://github.com/Tencent/mars` | `SECTION` | `B1.a`, `B1.e`, `B2 (A1.5)`, `B3` |
+| Montazeri et al. (2018), *Homa: A Receiver-Driven Low-Latency Transport Protocol* (`SIGCOMM '18`) | `https://arxiv.org/html/1803.09615v2` | `SECTION` | `B1.f` |
+| `Meshtastic` LoRa Configuration & Regional Duty-Cycle Docs + `Briar` / `Bitchat` Comparison | `https://meshtastic.org/docs/configuration/radio/lora/`, `https://meshtastic.org/docs/getting-started/initial-config/`, `https://getuncabled.com/compare/meshtastic-vs-bitchat-and-briar` | `SECTION` | `B1.a`, `B1.g`, `B1.i`, `B4 (LP-GEMINI-6)` |
+| `IMC '25` Replication of Ghoshal et al. `IMC '23` (*Performance of Cellular Networks on the Wheels*) | `https://ece.northeastern.edu/fac-ece/dkoutsonikolas/publications/imc_rep25.pdf` | `SECTION` | `B4 (LP-GEMINI-1, LP-GEMINI-2)` |
+| Rural Terrestrial 5G + LEO Satellite Multi-Connectivity Measurements | `https://arxiv.org/html/2411.06979v1` | `SECTION` | `B4 (LP-GEMINI-1, LP-GEMINI-2)`, `B4v` |
+| Vehicular 5G/LTE Offloading RTT Measurements (Univ. Stuttgart) | `https://arxiv.org/html/2508.03287` | `SECTION` | `B4 (LP-GEMINI-1)`, `B4v` |
+| `3GPP TS 24.379` & `TS 24.380` (`MCPTT` Floor Control State Machine & `T103`) | `https://www.etsi.org/deliver/etsi_ts/124300_124399/124380/13.13.00_60/ts_124380v131300p.pdf`, `https://github.com/openMCX/openmcx-client/blob/main/android/docs/wire/phase2-mcptt.md` | `SECTION` | `B1.k`, `B2 (A1v.1)` |
+| Li & Shi (2026), *End-of-Turn Detection Under Sustained Within-Turn Pauses* (`arXiv:2609.04225`) | `https://arxiv.org/html/2609.04225` | `FULL_TEXT` | `B1.k`, `B2 (A1v.3)`, `B4v` |
+| `LiveKit Agents` VAD & Turn-Detector Docs + `Silero VAD` Defaults | `https://docs.livekit.io/agents/logic/turns/vad/`, `https://docs.livekit.io/agents/logic/turns/turn-detector/`, `https://www.cekura.ai/blogs/what-is-silero-vad` | `SECTION` | `B1.k`, `B4v` |
+| Stivers et al. (2009), *Universals and cultural variation in turn-taking in conversation* (`PNAS` 106(26):10587–10592) | `https://www.pnas.org/doi/abs/10.1073/pnas.0903616106` | `ABSTRACT` | `B4v` |
+| Mushin & Gardner (2009), *Silence is talk: Conversational silence in Australian Aboriginal talk-in-interaction* (`J. Pragmatics` 41:2033–2052, citing `Scollon & Scollon 1981:25`) | `https://research-repository.griffith.edu.au/server/api/core/bitstreams/49cc16d3-b00f-524f-98c2-9e016201d51e/content` | `SECTION` | `B2 (A1v.3)`, `B4v` |
+| Rochet-Capellan & Fuchs (2013), *The interplay of linguistic structure and breathing in German spontaneous speech* (`Interspeech 2013` / `HAL-00871600`) | `https://hal.science/hal-00871600/document` | `FULL_TEXT` | `B2 (A1v.3)`, `B4v` |
+| Trouvain et al. (2020), Niculescu (2024), & Charuau et al. (2023) (Inbreath & Syntactic/Breath Pause Durations) | `https://www.isca-archive.org/speechprosody_2020/trouvain20_speechprosody.pdf`, `https://www.isca-archive.org/lw_2024/niculescu24_lw.pdf`, `https://www.isca-archive.org/interspeech_2023/charuau23_interspeech.pdf` | `SECTION` | `B4v` |
+| Companion Specs & Sibling Return (opened ONLY after Commit 2 + blind `C1` seal) | `dispatch/work/lossylink/SPEC-4_seed-hardening.md`, `dispatch/work/lossylink/SPEC-1_link-rig.md`, `dispatch/DISAGREEMENT_TRIAGE.md`, `dispatch/returns/WO-LOSSYLINK1/Indus.md` (`C1–C4`) | `FULL_TEXT` (`Indus.md` `SECTION` `C1–C4`) | `C2`, `C3`, `C4`, `C5` |
+| `JinnZ2/orbital-phycom` (`@ 5f1b2540`) & `JinnZ2/Seed-physics` (opened ONLY after Commit 2 + blind `C1` seal) | `https://github.com/JinnZ2/orbital-phycom`, `https://github.com/JinnZ2/Seed-physics` | `FULL_TEXT` (`orbital-phycom` core+tests), `SECTION` (`Seed-physics` README) | `C3`, `C5` |
+
+---
+
+## VOID, UNKNOWN, NOT_READ & Falsifier Tally
+
+- **`VOID` count = `16` (each stated with reason per `R2` / `R4`):**
+  1. `B1.a` Global `Winlink` active user count — primary registry not opened (`R4`).
+  2. `B1.a / B1.g` `Briar`, `Meshtastic`, `Bitchat` active node counts — decentralized networks with no central registry (`R4`).
+  3. `B1.c` `M-Pesa` / `*99#` subscriber counts — primary regulator statistical bulletin not opened in this run (`R4`).
+  4. `B1.d` `tus` active global server deployment count — no central registry (`R4`).
+  5. `B1.e` WeChat `Mars` active endpoint count — primary corporate filing not opened (`R4`).
+  6. `B1.f` `Homa` WAN production deployment count — datacenter-scoped literature (`R4`).
+  7. `B1.i / B2` Cuban `El Paquete Semanal` courier count & primary ethnography — not opened in Phase B (`R3/R4`).
+  8. `B2 (A1.7)` Full-text recheck of `RFC 6330` / `RFC 5740` / `Mosh ATC '12` — kept `SRC-RECALL` in Phase B (`R3`).
+  9. `B2 (A1v.2)` `3GPP TS 26.092 / 26.093` AMR `SID_UPDATE`/`BFI` primary PDF — not opened in Phase B (`R3`).
+  10. `B2 (A1v.4)` Vendor wire-level audio upload spec for WhatsApp/WeChat voice notes — no public vendor spec opened (`R3`).
+  11. `B4 (LP-GEMINI-1)` Sub-2s raw packet-loss %, remote valley `<0.5 Mbps` cell-edge CDF, and carrier $/MB tariff table — not tabulated in opened `IMC '25` / `arXiv` excerpts.
+  12. `B4 (LP-GEMINI-2)` Starlink in-motion obstruction burst-duration CDF & subscription $/MB — not in opened `IMC '25` table.
+  13. `B4 (LP-GEMINI-3)` HF single-frame ARQ error % & ionospheric multipath ms spread — depends on propagation/ITU-R F.1487 (unopened).
+  14. `B4 (LP-GEMINI-4)` Exact civilian RMB/message tariff for `BDS-3` short-message cards — not in opened English/patent excerpts.
+  15. `B4 (LP-GEMINI-5 & 6)` `DakNet` raw 802.11b MAC frame loss % / bus schedule variance, and `Meshtastic` collision % / CSMA backoff ms without node density.
+  16. `B4v` Quantitative millisecond pause distribution for Finnish ("Silent Finn", explicitly noted as unquantified in `Mushin & Gardner 2009`) and spirometric inhalation pause durations during heavy physical/cold-air labor — no primary corpus opened.
+- **`UNKNOWN` count = `3`:**
+  1. `B1.f` Whether any receiver-driven grant protocol (`Homa`-family) is deployed on lossy rural wireless WANs.
+  2. `B1.k` Whether closed commercial AI voice servers (`ChatGPT Voice`, `Gemini Live`, `Perplexity Voice`) pause end-of-turn timers during RTP sequence gaps.
+  3. `B3` Closed mobile apps' undocumented internal upload/retry code paths on the owner's phone.
+- **`NOT_READ` count = `1`:**
+  1. `https://github.com/JinnZ2/seed-expander` — returns HTTP 404 (`Repository not found`) on GitHub (`JinnZ2/Seed-physics` read in its place as noted in `C5`).
+- **Falsifier Overlap Summary (rule: one count per named method in blind Phase A `A1 + A1v`, merged by underlying mechanism):**
+  - Blind Phase A committed & server-timestamped (`db3a741`, `seal_sha256: 0d846a98...`) prior to any web or companion-file access: **11 distinct mechanisms** (`7` data/upload + `4` voice).
+  - **9 / 11** map onto generic `B1` checklist buckets (`a, b, c, d, e, h, i, k`); **2 / 11** (`BeiDou-3` RDSS GEO/MEO navigation-satellite short-message burst; `Mosh` state-replacement / `RaptorQ` rateless erasure) fall outside `a–i` (`B1.j`); **2 `B1` buckets** (`f` receiver-driven grant transport; `g` LoRa/BLE P2P mesh) had `0` items in Phase A. Concrete regional systems (`Sistema Hermes` Amazonia, `BeiDou-3` 14,000-bit `≤3 W` burst, `FidoNet Binkp`, `Tencent Mars`, Athabaskan `1.5 s` pause mismatch) differed substantially from `Indus.md`'s South Asian list (`missed-call signalling`, `*99# NUUP`, `SACHET`, `NWNP`, `kiosk intermediation`), falsifying cross-family identity while confirming shared transport primitives (`DakNet`, `tus`, `QUIC`) [DERIVED].
+
+---
+
+## Summary of Open Empirical & Code Gaps
+1. **Road-trace & socket telemetry gap (`B5.1`, `SPEC-1:17-18`):** Collect paired `t_ms, up, down, rsrp, tcp_rto, persisted_offset` traces on actual rural dead-zone roads to replace highway-biased `IMC '25` medians.
+2. **Voice RTP-drop vs acoustic-silence probe (`B5.2`):** Controlled RTP sequence-gap injection (`300 / 600 / 1200 ms`) + hands-busy exertion/driving breath-pause recordings (`B5.3`).
+3. **`SPEC-4` protocol gaps (`C2 m–p`):** Add per-symbol authentication prior to `SEED_PARTIAL` fountain assembly (`Break m`), `residual_envelope` provisional gating (`Break n`), whole-state hash replacement for out-of-order independent deltas (`Break e`), and fixed-point / tie-bit determinism (`Break k`).
+4. **`orbital-phycom` code gaps (`C5 OPH-1..OPH-5`):** Resolve the **6-D antipodal-sum nullspace** (`core/seed_expander.py:99-108, 226`) + simplex validation (`sum(sat_seed) <= 1.0`), wire `core/drag_force.py` into `expand_seed`, add authenticated seed framing (`OPH-3`), and replace raw `DOP853` float comparison with platform-deterministic state verification (`OPH-1`).
+
+written by: Gemini 4 Carbon (Google/Gemini family, self-report via Perplexity Computer) · WO-LOSSYLINK1 · 2026-12-14
