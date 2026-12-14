@@ -24,6 +24,13 @@ LOGISTICS  input white phosphorus (upstream of phosphorus sesquisulfide comp) ->
   forcing claim: OBSERVED (node 1): transport was judged unsafe, so comp was made in house. GAP: no refusal letter or carrier record found.
   DERIVED distances from DOCUMENTED producer sites; the tool sets no threshold and does not assert cause: whether transport forced in-house manufacture stays with the tagged entries
 
+FIELD SENSORS  (closest to the physical event; they see it before a report or a price does)
+  1. fs1   GAP       comp-room, QC and maintenance workforce (a role; no names)  at the comp room and the match line
+        closest to: the comp mix and the line, as made
+        sees: which phosphorus forms and mixes were used; how mixes were tuned to each splint wood; the year premade comp failed; the change-down of the line
+        no direct reading yet · fill by: direct questions to the comp-room and maintenance workforce
+        note: relayed workforce readings are already in the OBSERVED entries; no direct reading taken for this trace yet
+
 LAYERS
 - statute  (governing statute text (the act's own words, not a summary))  DOCUMENTED=1
     0a       DOCUMENTED White Phosphorus Match Act, 1912: a tax of 2 cents per 100 white-phosphorus matches; import ban from 1913-01-01; export ban from 1914-01-01. Manufacture taxed and registered.

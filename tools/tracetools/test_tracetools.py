@@ -13,6 +13,7 @@ import record_trace as rt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FIXTURE = os.path.join(HERE, "examples", "cloquet_match_mill_case.json")
+DIESEL = os.path.join(HERE, "examples", "midwest_diesel_2026_case.json")
 WORKED = os.path.join(HERE, "..", "..", "projects", "field-notes", "cloquet-match-mill-worked-case.md")
 TAG = r"(OBSERVED|DOCUMENTED|DERIVED|GAP|VOID)"
 
@@ -162,6 +163,160 @@ class Rules(unittest.TestCase):
         own = [L for L in t["layers"] if L["layer"] == "ownership"][0]
         self.assertEqual([s["tag"] for s in own["slots"]], ["VOID"])
         self.assertTrue(own["slots"][0]["fill_by"])
+
+
+def load_diesel():
+    with open(DIESEL, encoding="utf-8") as f:
+        return json.load(f)
+
+
+class Diesel(unittest.TestCase):
+    """Second worked case: Midwest diesel 2026, with the stored-stock-is-a-flow correction."""
+
+    def setUp(self):
+        self.case = load_diesel()
+        self.t = rt.trace(self.case)
+        self.by = {e["id"]: e for _, e in rt.entries(self.case)}
+
+    def test_checks_clean_and_every_layer_present(self):
+        self.assertEqual(rt.check(self.case), [])
+        self.assertEqual([L["layer"] for L in self.t["layers"]], list(rt.LAYER_IDS))
+
+    def test_derived_figures_follow_from_their_sources(self):
+        v = self.by["L1.1"]["values"]
+        self.assertEqual(v["2026-09-11"] - v["2026-09-18"], 1590)
+        self.assertEqual(v["2026-09-18"] - v["2026-09-25"], 1263)
+        self.assertAlmostEqual((v["2026-09-11"] - v["2026-09-25"]) / v["2026-09-11"] * 100, 9.9, places=1)
+        self.assertIn("1,590", self.by["L1.2"]["text"])
+        self.assertIn("1,263", self.by["L1.2"]["text"])
+        self.assertAlmostEqual(264 / 4283 * 100, 6.2, places=1)
+        self.assertAlmostEqual(23 / 264 * 100, 8.7, places=1)
+
+    def test_measurand_pinned_to_barrels_not_price(self):
+        m = self.t["measurand"]
+        self.assertIn("barrels", m["quantity"])
+        self.assertIn("retail or rack price", m["not"])
+
+    def test_stock_is_a_flow(self):
+        sf = self.t["stock_flow"]
+        un = [r for r in sf["rows"] if r["label"] == "untreated"][0]
+        self.assertEqual(un["draw_tank_volumes_per_year"][0], 1.0)   # at least one full tank-volume a year
+        self.assertGreater(un["draw_tank_volumes_per_year"][1], 5)
+        self.assertEqual(un["draw_tag"], "DERIVED")
+        self.assertTrue(str(un["draw_per_year"]).startswith("VOID"))  # volume not known: stated per tank-volume
+        tr = [r for r in sf["rows"] if r["label"] == "treated"][0]
+        self.assertEqual(tr["draw_tag"], "VOID")
+        self.assertEqual(tr["tag"], "GAP")
+
+    def test_reader_errors_kept_with_field_reading_as_source(self):
+        rd = [c for c in self.t["corrections"] if c["kind"] == "reader_default"]
+        self.assertEqual(len(rd), 2)
+        for c in rd:
+            b = self.by[c["basis"]]
+            self.assertEqual(b["tag"], "OBSERVED")
+            self.assertEqual(b["channel"], "field")
+            self.assertTrue(b["observer"].startswith("owner"))
+        self.assertIn("one-time fill", rd[1]["reader_claim"])
+
+    def test_nothing_counted_against_the_account(self):
+        self.assertEqual(self.t["account_status"], "CORROBORATED")
+        for n in self.t["nodes"]:
+            self.assertFalse(n["status"].startswith("CONTRADICTED"), n)
+
+
+class FlowRules(unittest.TestCase):
+    def setUp(self):
+        self.case = load_diesel()
+
+    def _kinds(self):
+        return {p.split()[0].rstrip(":") for p in rt.check(self.case)}
+
+    def test_known_volume_gives_barrels_per_year(self):
+        self.case["stock_flow"]["volume"]["value"] = 1000
+        un = rt.stock_flow(self.case)["rows"][0]
+        self.assertEqual(un["draw_per_year"], [1000, 5880])
+
+    def test_bad_turnover_and_unpinned_measurand(self):
+        self.case["stock_flow"]["turnover"][0]["min_years"] = 2.0   # min > max
+        self.case["measurand"]["quantity"] = ""
+        self.assertTrue({"STOCK_BAD_TURNOVER", "MEASURAND_UNPINNED"} <= self._kinds())
+
+    def test_reader_default_needs_evidence_not_a_gap(self):
+        self.case["corrections"][0]["basis"] = "L6.3"   # a GAP
+        self.assertIn("CORRECTION_NO_BASIS", self._kinds())
+        self.case["corrections"][0]["basis"] = "nope"
+        self.assertIn("CORRECTION_NO_BASIS", self._kinds())
+
+    def test_cloquet_unchanged_by_new_blocks(self):
+        t = rt.trace(load())
+        self.assertIsNone(t["stock_flow"])
+        self.assertEqual(t["corrections"], [])
+
+
+class Sensors(unittest.TestCase):
+    """Field sensors: who stands closest to the physical event (owner, voice 2026-12-14)."""
+
+    def test_diesel_sensors_listed_in_closeness_order(self):
+        case = load_diesel()
+        case["field_sensors"].reverse()
+        fs = rt.trace(case)["field_sensors"]
+        self.assertEqual([f["id"] for f in fs], ["fs1", "fs2"])
+        self.assertIn("rack", fs[0]["who"])
+        self.assertIn("quality-control", fs[1]["who"])
+        for m in ("off-spec batches", "rising water or microbial counts", "cloud point and cold-flow failures",
+                  "blend changes"):
+            self.assertIn(m, fs[1]["sees"])
+        self.assertTrue(all(f["tag"] == "GAP" for f in fs))
+        del case["field_sensors"][0]["closeness"]
+        self.assertIn("SENSOR_NO_ORDER:", {p.split()[0] for p in rt.check(case)})
+
+    def test_qc_sensor_reads_drift_against_its_own_past(self):
+        case = load_diesel()
+        fs2 = [f for f in case["field_sensors"] if f["id"] == "fs2"][0]
+        rows, verdict = rt.sensor_drift(fs2)
+        self.assertEqual([r["kind"] for r in rows], ["tolerance", "rate"])
+        self.assertTrue(all(r["tag"] == "GAP" and r["change"] == "VOID" for r in rows))
+        self.assertTrue(verdict.startswith("VOID"))
+        fs2["reads"][0]["baseline"]["value"], fs2["reads"][0]["now"]["value"] = 1.0, 1.5   # band widened
+        fs2["reads"][1]["baseline"]["value"], fs2["reads"][1]["now"]["value"] = 0.02, 0.07  # off-spec share rose
+        self.assertTrue(rt.sensor_drift(fs2)[1].startswith("DRIFT_HIDDEN_BY_TOLERANCE"))
+        fs2["reads"][1]["now"]["value"] = 0.02
+        self.assertTrue(rt.sensor_drift(fs2)[1].startswith("NO_HIDDEN_DRIFT"))
+        fs2["reads"][1]["tag"] = "OBSERVED"
+        fs2["reads"][1]["now"]["value"] = "VOID"
+        self.assertIn("SENSOR_READ_INCOMPLETE", {p.split()[0] for p in rt.check(case)})
+
+    def test_both_cases_name_a_sensor_tagged_gap(self):
+        for case, who in ((load_diesel(), "rack"), (load(), "comp-room")):
+            fs = rt.trace(case)["field_sensors"]
+            self.assertIn(who, fs[0]["who"])
+            self.assertEqual(fs[0]["tag"], "GAP")
+            self.assertTrue(fs[0]["fill_by"])
+
+    def test_diesel_premarkers_and_point_of_use(self):
+        case = load_diesel()
+        sees = case["field_sensors"][0]["sees"]
+        for m in ("a limit of one load per order", "a grade down to a single tank", "which products are out"):
+            self.assertIn(m, sees)
+        by = {e["id"]: e for _, e in rt.entries(case)}
+        self.assertEqual(by["L6.4"]["tag"], "GAP")
+        self.assertEqual(by["L6.6"]["tag"], "OBSERVED")
+        parts = [p["part"] for p in rt.stock_flow(case)["parts"]]
+        self.assertEqual(parts, ["one-time fill", "turnover draw", "refills after events"])
+
+    def test_sensor_rules(self):
+        case = load_diesel()
+        fs = case["field_sensors"][0]
+        fs["sees"] = []
+        del fs["fill_by"]
+        kinds = {p.split()[0] for p in rt.check(case)}
+        self.assertTrue({"SENSOR_INCOMPLETE", "SENSOR_NO_FILLER"} <= kinds)
+        fs["tag"] = "OBSERVED"
+        fs["reading"] = "L6.3"   # a GAP, not a reading
+        self.assertIn("SENSOR_NO_READING", {p.split()[0] for p in rt.check(case)})
+        fs["reading"] = "L1.6"
+        fs["sees"] = ["x"]
+        self.assertNotIn("SENSOR_NO_READING", {p.split()[0] for p in rt.check(case)})
 
 
 class Cli(unittest.TestCase):
