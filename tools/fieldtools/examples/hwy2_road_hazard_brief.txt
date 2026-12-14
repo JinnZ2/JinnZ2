@@ -11,4 +11,4 @@ ROAD HAZARD AHEAD  US-2, Wisconsin, between Ashland and Iron River (owner, 21:12
   no turnarounds in the inputs: her known ones go in as ROUTE_KNOWLEDGE entries
   nav tablet: turn left onto a side road -> REJECTED_BY_GEOMETRY
   nav phone: route right, over to US 53 -> GEOMETRY_UNKNOWN
-  rule: signs / her reading > her route knowledge > records > navigation; absent notice != absent hazard
+  rule: signs / her reading > route knowledge = agency reports > navigation; absent notice != absent hazard

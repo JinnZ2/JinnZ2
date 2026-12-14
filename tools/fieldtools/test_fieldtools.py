@@ -317,14 +317,36 @@ class RoadHazard(unittest.TestCase):
         self.assertNotIn("CLEAR", out["hazards_ahead"].split("(")[0])
         self.assertEqual(out["turnaround"]["first_uncleared_hazard_ahead"], "UNKNOWN")
 
-    def test_product_open_does_not_clear_but_her_reading_does(self):
-        prod = rh.assess(_hz(hazards=[{"id": "r", "kind": "closure", "source": "RECORD", "mile": 5, "status": "OPEN"}]))
-        self.assertFalse(prod["hazards_ahead"][0]["cleared"])
-        self.assertIn("first_uncleared_hazard_ahead", prod["turnaround"])
-        self.assertTrue(prod["turnaround"]["first_uncleared_hazard_ahead"].startswith("r at 5.0"))
+    def test_agency_open_clears_but_navigation_open_does_not(self):
+        # owner, voice 2026-12-14 15:43: agency reports rank level with her report until she reports at that place
+        rec = rh.assess(_hz(hazards=[{"id": "r", "kind": "closure", "source": "RECORD", "mile": 5, "status": "OPEN"}]))
+        self.assertTrue(rec["hazards_ahead"][0]["cleared"])
+        self.assertEqual(rec["turnaround"]["first_uncleared_hazard_ahead"], "UNKNOWN")
+        nav = rh.assess(_hz(hazards=[{"id": "n", "kind": "closure", "source": "NAV", "mile": 5, "status": "OPEN"}]))
+        self.assertFalse(nav["hazards_ahead"][0]["cleared"])
+        self.assertTrue(nav["turnaround"]["first_uncleared_hazard_ahead"].startswith("n at 5.0"))
         seen = rh.assess(_hz(hazards=[{"id": "o", "kind": "closure", "source": "OWNER_SEEN", "mile": 5,
                                        "status": "OPEN"}]))
         self.assertTrue(seen["hazards_ahead"][0]["cleared"])
+
+    def test_agency_level_with_her_route_knowledge(self):
+        out = rh.assess(_hz(hazards=[
+            {"id": "k", "key": "x", "kind": "closure", "source": "ROUTE_KNOWLEDGE", "mile": 7, "status": "CLOSED"},
+            {"id": "r", "key": "x", "kind": "closure", "source": "RECORD", "mile": 7, "status": "OPEN"}]))
+        r = out["hazards_ahead"][0]
+        self.assertTrue(r["status"].startswith("UNKNOWN"))
+        self.assertFalse(r["cleared"])
+        self.assertNotIn("note", r)
+
+    def test_her_reading_at_the_place_stands_over_agency_and_agency_stays_shown(self):
+        out = rh.assess(_hz(hazards=[
+            {"id": "r", "key": "x", "kind": "closure", "source": "RECORD", "mile": 7, "status": "OPEN"},
+            {"id": "o", "key": "x", "kind": "closure", "source": "OWNER_SEEN", "mile": 7, "status": "FLOODED"}]))
+        r = out["hazards_ahead"][0]
+        self.assertEqual(r["status"], "FLOODED")
+        self.assertTrue(r["stands_on"].startswith("OWNER_SEEN"))
+        self.assertEqual(r["data_disagrees"], ["RECORD (r): OPEN"])
+        self.assertFalse(r["cleared"])
 
     def test_same_rank_disagreement_stays_unknown(self):
         out = rh.assess(_hz(hazards=[
