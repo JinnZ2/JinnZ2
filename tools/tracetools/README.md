@@ -61,7 +61,10 @@ COMMANDS
       MEASURAND_UNPINNED, CORRECTION_NO_BASIS, CORRECTION (field missing), STOCK_NO_TURNOVER,
       STOCK_BAD_TURNOVER, STOCK_UNTAGGED, STOCK_NO_BASIS, SENSOR_INCOMPLETE, SENSOR_BAD_TAG,
       SENSOR_NO_FILLER, SENSOR_NO_READING, SENSOR_NO_ORDER,
-      SENSOR_READ_INCOMPLETE
+      SENSOR_READ_INCOMPLETE, DERIVED_CYCLE, DERIVED_FROM_ABSENCE, DEFAULT_CLAIM_KEY_UNREAD
+      a DERIVED entry that rests on itself or on a GAP/VOID slot (directly or through other DERIVED entries)
+      is flagged and never counted toward a status; a default-claim key not read in the statute is flagged,
+      with a near-match hint, instead of silently counting as NOT_IN_ACT (WO-RECTRACE1, Luna return B4 B5 B7)
   record_trace.py trace CASE.json [--json]
       the scaffold readout: deviation, status, default-claim correction, logistics, layers, chain, check
 
