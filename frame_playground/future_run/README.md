@@ -77,3 +77,7 @@ household heat layers · IEEE 1366 major-event-day share at the edge · extreme-
 3. ACSR aluminium mass fraction computed from areas x densities (0.675), not hardcoded 0.8; smelting ~6.8 MWh/mile, not ~8
 4. heat-pump COP at -20 F is model-dependent; cold-load pickup rows are the strip-heat (COP 1) worst case
 5. boil-notice: two negative lab rounds are a floor; lifting is the authority's decision (time VOID)
+
+## Key corrections (v3, 2026-12-14, from the families' Phase B audits)
+1. well water: gpcd_domestic 82 -> 77 gal/person/day, the USGS 2015 self-supplied average (82 was all domestic). Raised by GPT and GLM independently; sources USGS Circular 1441, OFR 2017-1131
+2. EV range at -22 F: range_frac_m22F 0.62 -> 0.53 (ASM, thin). 0.62 was a WLTP-basis fraction on an EPA rating and gave more range at -22 F (155 mi) than at +20 F (148 mi); 0.53 restores 148 > 132 > 125. Raised by Kimi (R1). Measured EPA-basis data below -30 C stays OPEN
