@@ -1,0 +1,201 @@
+"""Tests for record_trace (TN29). stdlib unittest; run from this folder: python3 -m unittest test_tracetools
+written by: Claude (claude-opus-5-5) · TN29 tests · 2026-12-14 · co-authored, CC0"""
+import copy
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import unittest
+
+import record_trace as rt
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+FIXTURE = os.path.join(HERE, "examples", "cloquet_match_mill_case.json")
+WORKED = os.path.join(HERE, "..", "..", "projects", "field-notes", "cloquet-match-mill-worked-case.md")
+TAG = r"(OBSERVED|DOCUMENTED|DERIVED|GAP|VOID)"
+
+# the worked case's tags, node by node (projects/field-notes/cloquet-match-mill-worked-case.md, v0.1)
+EXPECTED = {
+    "0": ["DOCUMENTED"] * 5 + ["OBSERVED"],
+    "1": ["OBSERVED", "DOCUMENTED", "GAP"],
+    "2": ["OBSERVED", "OBSERVED", "DOCUMENTED", "GAP"],
+    "3": ["DOCUMENTED", "GAP"],
+    "4": ["OBSERVED", "DOCUMENTED", "DOCUMENTED"],
+    "5": ["DOCUMENTED", "DOCUMENTED", "GAP"],
+    "6": ["OBSERVED", "DOCUMENTED", "DERIVED", "GAP"],
+    "7": ["OBSERVED", "GAP"],
+    "8": ["OBSERVED", "DOCUMENTED", "GAP"],
+}
+
+
+def load():
+    with open(FIXTURE, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def worked_case_tags(path):
+    """Tag sequence per node, read from the worked case's own code blocks."""
+    with open(path, encoding="utf-8") as f:
+        text = f.read()
+    node0 = text.split("## Node 0", 1)[1].split("## The chain", 1)[0]
+    tags = {"0": re.findall(r"^0[a-z]\s+" + TAG, node0, re.M)}
+    chain = text.split("## The chain", 1)[1].split("## What the case shows", 1)[0]
+    cur = None
+    for line in chain.splitlines():
+        m = re.match(r"^(\d+)\s+" + TAG + r"\s", line)
+        if m:
+            cur = m.group(1)
+            tags[cur] = [m.group(2)]
+            continue
+        m = re.match(r"^\s+" + TAG + r"\s", line)
+        if m and cur:
+            tags[cur].append(m.group(1))
+    return tags
+
+
+class Cloquet(unittest.TestCase):
+    def setUp(self):
+        self.case = load()
+        self.t = rt.trace(self.case)
+
+    def test_fixture_checks_clean(self):
+        self.assertEqual(rt.check(self.case), [])
+
+    def test_1912_claim_corrected(self):
+        dc = self.t["default_claim"]
+        self.assertEqual(dc["verdict"], "CLAIM_EXCEEDS_STATUTE")
+        self.assertEqual(dc["tag"], "DERIVED")
+        self.assertEqual(dc["statute_entry"], "0a")
+        said = {p["key"]: p["act_says"] for p in dc["per_item"]}
+        self.assertEqual(said, {"wp-match-manufacture": "TAXED", "wp-substance": "NOT_PROHIBITED",
+                                "wp-industrial-use": "NOT_PROHIBITED"})
+        self.assertEqual(dc["records_against_claim"], ["0b", "0d"])
+        st = [e for _, e in rt.entries(self.case) if e["id"] == "0a"][0]
+        self.assertEqual(st["source_kind"], "primary_text")
+        banned = {i["key"] for i in st["reading"]["banned"]}
+        self.assertEqual(banned, {"wp-match-import", "wp-match-export"})
+
+    def test_chain_tags_match_expected(self):
+        got = {n["node"]: n["tags"] for n in self.t["nodes"]}
+        self.assertEqual(got, EXPECTED)
+        self.assertEqual(len([k for k in got if k != "0"]), 8)
+
+    @unittest.skipUnless(os.path.exists(WORKED), "worked case not in this checkout")
+    def test_chain_tags_match_the_worked_case_file(self):
+        self.assertEqual(worked_case_tags(WORKED), EXPECTED)
+
+    def test_no_node_disproved_and_open_slots_counted(self):
+        for n in self.t["nodes"]:
+            self.assertFalse(n["status"].startswith("CONTRADICTED"), n)
+        self.assertEqual(self.t["open_slots"], 7)  # the 7 GAPs; none counted against the account
+        self.assertEqual(self.t["account_status"], "CONSISTENT")
+
+    def test_every_layer_present(self):
+        self.assertEqual([L["layer"] for L in self.t["layers"]], list(rt.LAYER_IDS))
+        self.assertTrue(all(L["slots"] for L in self.t["layers"]))
+
+    def test_logistics(self):
+        lg = self.t["logistics"]
+        self.assertEqual(lg["nearest"]["place"], "Columbia, TN")
+        self.assertTrue(1250 < lg["nearest"]["great_circle_km"] < 1400)
+        erco = [r for r in lg["producers"] if r["name"] == "ERCO"][0]
+        self.assertEqual(erco["great_circle_km"], "VOID")
+        self.assertTrue(lg["road_distance"].startswith("VOID"))
+
+    def test_observers_are_roles_not_names(self):
+        allowed = ("comp-room / QC / maintenance workforce", "plant workforce",
+                   "the owner or the plant workforce (the worked case does not split them)")
+        for _, e in rt.entries(self.case):
+            if e["tag"] == "OBSERVED":
+                self.assertIn(e["observer"], allowed)
+
+
+class Rules(unittest.TestCase):
+    def setUp(self):
+        self.case = load()
+
+    def _entry(self, eid):
+        return [e for _, e in rt.entries(self.case) if e["id"] == eid][0]
+
+    def _kinds(self):
+        return {p.split()[0] for p in rt.check(self.case)}
+
+    def test_absence_never_disproves(self):
+        self._entry("1.3")["relation"] = "contradicts"
+        self.assertIn("ABSENCE_AS_DISPROOF", self._kinds())
+        st, _ = rt.status_of([self._entry("1.3")])
+        self.assertEqual(st, "NOT_CONTRADICTED")
+
+    def test_documented_contradiction_shown_not_hidden(self):
+        self._entry("1.2")["relation"] = "contradicts"
+        st, _ = rt.status_of(self.case["nodes"][1]["entries"])
+        self.assertTrue(st.startswith("CONTRADICTED_BY_RECORD"))
+
+    def test_provenance_required(self):
+        del self._entry("0b")["source"]
+        del self._entry("1.1")["channel"]
+        self._entry("6.3")["from"] = []
+        del self._entry("2.4")["fill_by"]
+        del self._entry("3.2")["searched"]
+        self.assertTrue({"NO_SOURCE", "NO_CHANNEL", "NO_BASIS", "NO_FILLER", "NO_SEARCH"} <= self._kinds())
+
+    def test_statute_read_from_text_and_split(self):
+        st = self._entry("0a")
+        st["source_kind"] = "summary"
+        st["reading"] = {}
+        self.assertTrue({"STATUTE_SUMMARY", "STATUTE_UNSPLIT"} <= self._kinds())
+
+    def test_claim_matching_statute(self):
+        self.case["default_claim"]["asserts_ended"] = ["wp-match-import"]
+        self.assertEqual(rt.correct_default(self.case)["verdict"], "CLAIM_MATCHES_STATUTE")
+        self.case["default_claim"]["asserts_ended"] = ["something-else"]
+        dc = rt.correct_default(self.case)
+        self.assertEqual(dc["per_item"][0]["act_says"], "NOT_IN_ACT")
+
+    def test_dropped_layer_flagged_but_trace_keeps_it_void(self):
+        for n in self.case["nodes"]:
+            n["entries"] = [e for e in n["entries"] if e["layer"] != "ownership"]
+        self.assertIn("DROPPED_LAYER", self._kinds())
+        t = rt.trace(self.case)
+        own = [L for L in t["layers"] if L["layer"] == "ownership"][0]
+        self.assertEqual([s["tag"] for s in own["slots"]], ["VOID"])
+        self.assertTrue(own["slots"][0]["fill_by"])
+
+
+class Cli(unittest.TestCase):
+    def run_cli(self, *args):
+        return subprocess.run([sys.executable, os.path.join(HERE, "record_trace.py"), *args],
+                              capture_output=True, text=True)
+
+    def test_new_scaffold_is_all_void_and_checks_clean(self):
+        d = tempfile.mkdtemp()
+        out = os.path.join(d, "c.json")
+        r = self.run_cli("new", "--observed", "x was used after the record says it ended", "--channel", "operator",
+                         "--observer", "line operator", "--facility", "VOID", "--out", out)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        with open(out, encoding="utf-8") as f:
+            case = json.load(f)
+        self.assertEqual(rt.check(case), [])
+        t = rt.trace(case)
+        self.assertEqual(t["account_status"], "NOT_CONTRADICTED")
+        self.assertEqual(t["open_slots"], len(rt.LAYER_IDS))
+        self.assertEqual(self.run_cli("new", "--observed", "y", "--channel", "field", "--observer", "z",
+                                      "--out", out).returncode, 2)  # refuses to overwrite
+
+    def test_trace_and_check_exit_codes(self):
+        self.assertEqual(self.run_cli("check", FIXTURE).returncode, 0)
+        r = self.run_cli("trace", FIXTURE)
+        self.assertEqual(r.returncode, 0)
+        self.assertIn("CLAIM_EXCEEDS_STATUTE", r.stdout)
+        case = copy.deepcopy(load())
+        case["nodes"][1]["entries"][2]["relation"] = "contradicts"
+        p = os.path.join(tempfile.mkdtemp(), "bad.json")
+        with open(p, "w", encoding="utf-8") as f:
+            json.dump(case, f)
+        self.assertEqual(self.run_cli("check", p).returncode, 1)
+
+
+if __name__ == "__main__":
+    unittest.main()
