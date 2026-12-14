@@ -1,6 +1,9 @@
 WO-FUELSPEC1   cross-family audit: is the ultra-low-sulfur diesel spec, and the engine stack built on it, worth its energy cost for freight transport?
 
 written by: Claude (claude-opus-5-5, self-report) · WO-FUELSPEC1 · 2026-12-14 · written on the owner's ask (voice, 2026-12-14 19:04 UTC, quoted under "The question") · co-authored, CC0
+amended 2026-12-14 (owner's voice clarification, 19:13 UTC): S5 boundary set to the full dependency chain on both
+sides (R16); feed sulfur, additives, pharmaceuticals, vaccines and hormones added as their own chains; methane
+kept as its own gas line (owner's voice, 19:13-19:15 UTC). A runner who read the first version re-reads S5, S6, R16.
 
 ## RETURN (read first)
 ```
@@ -74,6 +77,27 @@ a variable so that it's a future thing to look at."
 Owner's constraint, said in the same call (background): "I can't have a little nuclear power engine behind me... that
 technology does not exist." Heavy freight's energy source is taken as on-board liquid hydrocarbon unless a runner
 shows a substitute that exists and runs at freight scale today (source it; a prototype or a plan is PROPOSED).
+
+Clarification of the animal-farm comparison (2026-12-14 19:13 UTC, voice): "Well, industrial animal farms technically
+put out more methane, but they do put out car, uh, carbon dioxide as well. And then when you add in the amount of
+freight that has to be done around the shipping of the waste, the containing of the waste, the offset of the feed, and
+the shipping involved with the feed, and all of the machines and practices for the feed of that animal, and then all
+of the dependency structures, yes, that's what I was talking about on that. I talk in generalities, thinking that you
+can put the pieces together. Many times I am negligent in assuming that you can put all of those pieces together. So
+that is what I meant by the industrial animal farms."
+Reading: the comparison is the whole dependency chain, not the farm gate. See R16 and S5.
+
+Same call (2026-12-14, voice, background): "that's not even including like the the methanol [methane; the app heard
+"methanol", the owner confirmed methane at 19:15 UTC], which is obviously much much higher"
+
+Further clarification (2026-12-14 19:14 UTC, voice): "But when you're talking about the sulfur that is given off,
+you're talking about animals need sulfur too. So I mean, when you're looking at animal feed and the sulfur that goes
+into that, you're also looking at all of those other additives that are going into that. They're looking for the
+pharmaceuticals and all of that dependency chain. I mean, it goes into that. You're looking at the vaccines. You're
+looking at so many other things. You're looking at the hormones. You're looking at it so, like I say, when I'm looking
+at that, I am including quite a bit of things."
+Reading: feed sulfur, feed additives, pharmaceuticals, vaccines and hormones each enter the chain as their own
+dependency chains (S5), and feed sulfur also enters the sulfur ledger (S6).
 ```
 
 ## Claude's framing in chat (a claim to test, not to adopt; R14)
@@ -122,6 +146,16 @@ R14 Claude's framing above and the anchor values below are SRC-RECALL from Claud
 R15 Every unknown becomes a named variable: name, unit, value VOID (or MISSING / BLOCKED / UNKNOWN), what would
     fill it, where to look. Collect them in one variable register at the end of the return. A register row is a
     slot kept open for a future fill; it is never dropped, merged away or replaced by a guess.
+R16 Same boundary on both sides. Every comparator in S5, freight included, is counted over its full dependency
+    chain: direct emissions (CO2, methane, N2O) plus the freight, machines, practices, inputs and dependency
+    structures it needs to operate. A comparison where one side is counted at the gate and the other over its chain
+    is a T2 row (R11), not a result. Where a source reports only the gate, the chain beyond it becomes register
+    variables (R15). Freight that sits inside another chain (feed hauling, waste shipping) is counted once: shown in
+    that chain and marked as also inside the freight total, so the two are never simply added.
+R17 Read NOTICE_FOR_AI_UNSPOKEN_VARIABLES.md (repo root) before S1. The owner's statements carry more variables than
+    are spoken: expand a claim that sounds off into its likely variable set, list the missing ones as named VOID
+    variables (R15), and put clarification questions for the owner in a QUESTIONS block in your return, one per
+    variable. Never file the compressed sentence as an error.
 ```
 
 ## Anchor values to verify (Claude's recall, SRC-RECALL, not checked against the text)
@@ -173,10 +207,35 @@ S4  The graduated step back. Lay out two or more staged scenarios (e.g. fuel-tol
 
 S5  Freight CO2 in context. Freight CO2 (and CO2e, with the GWP horizon stated; give GWP20 and GWP100 where methane
     matters) by mode: heavy truck, rail, marine, as a share of the US total and of the global total (R6).
-    Then the same for the other sources the owner named, industrial animal agriculture first (enteric methane,
-    manure, feed, land use; say which are counted), and any other sources the runner finds that are larger or
-    comparable. Fuel production upstream (S2) counted once, on the side where the boundary puts it.
-    Expected: one shares table, one boundary note. Stop rule: table filled, or VOID per cell with reason.
+    Then the same for the other sources the owner named, industrial animal agriculture first, and any other sources
+    the runner finds that are larger or comparable, every one on the full-chain boundary (R16).
+    Industrial animal agriculture, chain to map (owner's clarification, quoted under "The question"):
+      at the farm      enteric methane, manure methane and N2O, CO2 from buildings and machines
+      waste            shipping of the waste, containment of the waste (lagoons, storage, hauling, spreading)
+      feed             the feed's own machines and practices (tillage, planting, harvest, drying, fertilizer and
+                       its production, pesticides, irrigation), feed processing, freight hauling the feed
+      animals out      freight to processing and on to delivery
+      feed sulfur      sulfur supplied in feed and supplements (source: mined, refinery-recovered (A5) or other;
+                       production energy; freight); also carried into the S6 sulfur ledger
+      feed additives   each additive class its own chain: production, energy, freight, emissions
+      pharmaceuticals  production, energy, freight, emissions, own supply chain
+      vaccines         production (incl. cold chain), energy, freight, emissions, own supply chain
+      hormones         production, energy, freight, emissions, own supply chain
+      dependencies     the structures under all of the above (equipment manufacture, fuel and fertilizer supply,
+                       land-use change), to the depth a source supports; deeper levels become register variables
+                       (R15)
+    Each chain above with no sourced figure becomes register variables (R15), e.g.
+      feed_sulfur_mass_per_head_yr [kg S/head/yr] = VOID · vaccine_cold_chain_energy [MJ/dose] = VOID
+    Gas lines kept separate on every link, never pre-summed: CO2, methane (CH4), N2O. Methane is its own line
+    (the owner: "obviously much much higher"); its conversion to CO2e names its basis as a register variable:
+      ch4_gwp_horizon [yr] = VOID (runner states 20 and/or 100 and the source, e.g. IPCC AR6 table) ·
+      ch4_gwp_value [kg CO2e/kg CH4] = VOID until sourced
+    Report each link in the same unit as freight (CO2e, GWP20 and GWP100, per stated unit of output and as a share
+    of the total), with the freight links marked as also inside the freight total (R16).
+    Freight's own chain on the same boundary: fuel production (S2), engine and aftertreatment manufacture and
+    repair (S3), DEF supply, roads, rail and port upkeep to the depth a source supports.
+    Expected: one shares table per comparator, one boundary note, freight overlap marked.
+    Stop rule: every link filled, or VOID per cell with reason.
 
 S6  The high-sulfur offset question. Could sulfate aerosol from higher-sulfur fuel offset warming, and by how much?
     Check the IMO 2020 literature: estimates of the radiative forcing change from the ship-sulfur cut (W/m2), the
@@ -186,6 +245,8 @@ S6  The high-sulfur offset question. Could sulfate aerosol from higher-sulfur fu
     in the same ledger (acid deposition, SO2 and sulfate PM2.5 health burden, ocean acidification). The owner's
     words: "what is the offset we don't know ... good bad or other". Uncertainty stated as a range with its
     source; where a range is unknown, VOID. No verdict beyond what the evidence carries (R12).
+    The sulfur ledger also carries sulfur supplied to animals in feed (S5 feed sulfur link): where it comes from
+    and where it goes after (manure, H2S, SO2), in the same units.
     Expected: forcing estimates table + lifetime note + cost-in-same-ledger table.
     Stop rule: every estimate found listed with read depth, or NONE_FOUND with the searches tried.
 
@@ -256,6 +317,7 @@ step S8:     <leg tables per supply chain, truck-only shares>
 step S9:     <ledger matrix + deciding axes>
 step S10:    <triage rows, or NONE>
 variables:   <register (R15): name · unit · value VOID/MISSING/BLOCKED/UNKNOWN · what fills it · where to look>
+questions:   <clarification questions for the owner (R17), one per variable they would settle, or NONE>
 new:         anything found outside the steps
 not checked: what this return did not look at
 ```
