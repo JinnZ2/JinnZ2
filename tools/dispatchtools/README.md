@@ -9,7 +9,7 @@ written by: Claude (claude-opus-5-5) · dispatchtools · 2026-12-07 · co-author
 
 # dispatchtools
 
-Specs: `dispatch/TOOL_NEEDS.md` TN11 (Kimi, Indus), TN22 (GPT TN-GPT4), TN23 (GPT TN-GPT5) and TN26 (owner, 2026-12-11).
+Specs: `dispatch/TOOL_NEEDS.md` TN11 (Kimi, Indus), TN22 (GPT TN-GPT4), TN23 (GPT TN-GPT5), TN26 (owner, 2026-12-11) and TN9 (Kimi, Indus).
 Python 3 stdlib, no network.
 
 2026-12-14: TN23 order_packet.py added (12 tests, all pass; run on the real WO-LOSSYLINK1 and WO-SENSORCAL1 orders).
@@ -69,3 +69,13 @@ order_packet.py  TN23 interruption-safe order packet: a run that may be cut off 
       order and outputs against the checkpoint. PACKET_OK is form and hashes, not truth
   Where it goes when a run is cut off: commit CP.json by PR to dispatch/work/<ORDER>/checkpoint.json (provenance
   lines Agent/Model/Session/Based-on), or send the one zip. The next run starts with `resume`, not the chat.
+
+open_items.py ROOT [--write] [--show ID] [--try ID "what" --by NAME] [--fill ID "filler"] [--close ID "evidence"]
+  TN9 open-items ledger (Kimi, Indus). Reads dispatch/returns/ (zip members and .docx included) for UNKNOWN /
+  NOT_LOOKED / BLOCKED / NONE_FOUND markers (BLOCKED kept apart from NONE_FOUND), GAP-n with "Close by:", and every
+  "not checked:" line; one item per line and marker class, with order, family, date, age in orders and days.
+  --write regenerates dispatch/OPEN_ITEMS.jsonl + OPEN_ITEMS.md; tries, fillers and closings are kept by id, and an
+  item whose file is gone stays (seen false). Lines that list the states, authenticated: UNKNOWN and code are
+  counted, not itemized. exit 0, or 3 when some files are UNREAD (listed). Marker words, not meaning.
+  For the TN26 hook, pass dispatch/OPEN_ITEMS.jsonl to prior_read.py as a ROOT.
+  Built 2026-12-14 (3 tests), run on the real bus; not yet used by another family.

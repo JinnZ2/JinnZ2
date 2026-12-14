@@ -477,5 +477,79 @@ class PriorRead(unittest.TestCase):
         self.assertIn("G9:", out.getvalue())
 
 
+class OpenItemsTN9(unittest.TestCase):
+    """TN9 open-items ledger (open_items.py)."""
+    def test_classify(self):
+        import open_items as oi
+        self.assertEqual(oi.classify_line("Missing values: MISSING / BLOCKED / UNKNOWN / NOT_APPLICABLE"), "DEFINITION")
+        self.assertEqual(oi.classify_line("authenticated: UNKNOWN"), "HEADER")
+        self.assertEqual(oi.classify_line("step 2: expected rows or NONE_FOUND · got 8"), "DEFINITION")
+        self.assertEqual(oi.classify_line("USC00211840|1959|365|UNKNOWN|UNKNOWN|UNKNOWN"), [("UNKNOWN", "UNKNOWN")])
+        self.assertEqual(oi.classify_line("not checked: none"), [])
+        self.assertEqual(oi.classify_line("not checked: return bodies; NOT_READ sealed files"),
+                         [("NOT_LOOKED", "not checked:")])
+        self.assertEqual(oi.classify_line("F1 BLOCKED (fetch failed twice); E2 NONE_FOUND"),
+                         [("BLOCKED", "BLOCKED"), ("NONE_FOUND", "NONE_FOUND")])
+        self.assertEqual(oi.classify_line("state NOT_FOUND_INDEXED"), [("NONE_FOUND", "NOT_FOUND_INDEXED")])
+        self.assertEqual(oi.classify_line("cell KNOWING_UNSETTLED"), [])
+        self.assertEqual(oi.classify_line("closes GAP-3 too"), [])
+
+    def _tree(self):
+        d = tempfile.mkdtemp()
+        os.makedirs(os.path.join(d, "dispatch", "returns", "WO-T1"))
+        open(os.path.join(d, "dispatch", "BUS_LOG.md"), "w").write(
+            "2026-12-10 08:00 CST WO-T1 OPEN -> Kimi | x\n2026-12-11 09:00 CST WO-T1 RETURNED Kimi (kimi-k3) | y\n"
+            "2026-12-12 09:00 CST WO-T2 OPEN -> GPT | z\n2026-12-13 09:00 CST WO-T3 OPEN -> Grok | z\n")
+        body = ("written by: Kimi (kimi-k3) · WO-T1 · 2026-12-11\nE1 source BLOCKED (403)\n"
+                "GAP-1 the split has no triage row.\nClose by: file a retrospective row.\n"
+                "S1|2020|UNKNOWN|UNKNOWN\nS2|2021|UNKNOWN|UNKNOWN\nauthenticated: UNKNOWN\n")
+        open(os.path.join(d, "dispatch", "returns", "WO-T1", "Kimi.md"), "w").write(body)
+        with zipfile.ZipFile(os.path.join(d, "dispatch", "returns", "WO-T1", "Kimi.zip"), "w") as z:
+            z.writestr("Kimi.md", body)
+            z.writestr("tool.py", "state = 'UNKNOWN'\n")
+            z.writestr("map.png", b"\x89PNG")
+        return d
+
+    def test_scan_dedupe_table_age_coverage(self):
+        import open_items as oi
+        d = self._tree()
+        res = oi.scan(d, today="2026-12-14", git=False)
+        it = list(res["items"].values())
+        self.assertEqual(sorted(r["marker"] for r in it), ["BLOCKED", "GAP", "UNKNOWN"])
+        blocked = [r for r in it if r["marker"] == "BLOCKED"][0]
+        self.assertEqual(blocked["locator_count"], 2)                 # .md and the zip copy: one item
+        self.assertEqual((blocked["order"], blocked["family"], blocked["date"]), ("WO-T1", "Kimi", "2026-12-11"))
+        self.assertEqual((blocked["age_orders"], blocked["age_days"]), (2, 3))
+        gap = [r for r in it if r["marker"] == "GAP"][0]
+        self.assertEqual(gap["filler"], "file a retrospective row.")
+        table = [r for r in it if r["marker"] == "UNKNOWN"]
+        self.assertTrue(all(r["table"] for r in table))
+        self.assertEqual(sum(r["locator_count"] for r in table), 4)  # 2 rows x 2 copies, grouped per file
+        self.assertEqual(res["skipped"]["HEADER"], 2)
+        self.assertEqual(res["skipped"]["CODE"], 1)
+        self.assertEqual(len(res["unread"]), 1)
+
+    def test_ledger_keeps_notes_and_gone_items(self):
+        import open_items as oi
+        d = self._tree()
+        led = os.path.join(d, "dispatch", "OPEN_ITEMS.jsonl")
+        self.assertEqual(oi.main([d, "--write", "--today", "2026-12-14"]), 3)   # 3: one unread member (png)
+        gap = [i for i, r in oi.load_ledger(led).items() if r["marker"] == "GAP"][0]
+        bl = [i for i, r in oi.load_ledger(led).items() if r["marker"] == "BLOCKED"][0]
+        self.assertEqual(oi.main([d, "--try", bl, "refetched, 403 again", "--by", "Grok", "--today", "2026-12-15"]), 0)
+        self.assertEqual(oi.main([d, "--close", gap, "row filed, DISAGREEMENT_TRIAGE.md", "--by", "Kimi"]), 0)
+        os.remove(os.path.join(d, "dispatch", "returns", "WO-T1", "Kimi.zip"))
+        open(os.path.join(d, "dispatch", "returns", "WO-T1", "Kimi.md"), "w").write(
+            "written by: Kimi (kimi-k3) · WO-T1\nE1 source BLOCKED (403)\n")
+        self.assertEqual(oi.main([d, "--write", "--today", "2026-12-16"]), 0)
+        led2 = oi.load_ledger(led)
+        self.assertEqual(led2[bl]["tries"], [{"date": "2026-12-15", "by": "Grok", "what": "refetched, 403 again"}])
+        self.assertTrue(led2[bl]["seen"])
+        self.assertEqual((led2[gap]["state"], led2[gap]["seen"]), ("FILLED", False))   # file gone: kept, not dropped
+        self.assertEqual(oi.main([d, "--show", "OI-0000000000"]), 1)
+        md = open(os.path.join(d, "dispatch", "OPEN_ITEMS.md"), encoding="utf-8").read()
+        self.assertIn("by class", md)
+
+
 if __name__ == "__main__":
     unittest.main()
