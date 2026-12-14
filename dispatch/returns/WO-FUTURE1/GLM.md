@@ -111,3 +111,63 @@ Row 9. Claim (A2e): fission at ~9,000-11,000 GWe exhausts once-through identifie
 Row 10. Claim (A2d): December solar ~1/3 of June; firm winter capacity from fission + HVDC + overbuild + biomass. No solar rows in the key. Verdict: NOT_ADDRESSED. Triage row: none.
 
 No KEY_WRONG rows: I found no budget row contradicted by my Phase A evidence; the two key errors I found (gpcd level, chimney-fire count) are filed under B2 above, not here.
+
+## PHASE C (commit 3)
+
+C1 checkpoints, scored against my sealed Phase A only (FOUND = raised unprompted / PARTIAL / MISSED / CONTRADICTED).
+
+K1 coupling of heat, water, sanitation, transport on one network: MISSED - Phase A treated winter as a generation-coincidence problem (A2d, A5-1), not a service-coupling problem.
+K2 fossil heat that needs power fails with the grid: MISSED - not raised; my winter treatment never entered the furnace room.
+K3 envelope and thermal mass set coast time; mass heat runs with no grid; codes zoned by gradient: PARTIAL - sand-bed mass and retrofit-first are in A2d/A4, but no coast-time arithmetic and no code zoning.
+K4 rural lines restored after dense loads: MISSED.
+K5 commuting and crews on stranded charge in an outage: MISSED - my A3 covered commute distance and rotational patterns in normal operation, not outage stranding.
+K6 farm machines: energy, pack, charge vs farm transformers and single-phase laterals: PARTIAL - the A2f feeder-crossover line gestures at it; no machine arithmetic.
+K7 grain drying heat lands in the same weeks as harvest charging: MISSED.
+K8 supply chain (transformers, core steel, Cu/Al, batteries; mined at harsh-climate edges; no rural plan): PARTIAL - materials chokepoints are A2c/A5-2, but transformers/GOES are absent and the rural buildout plan is absent.
+K9 pipes freeze within hours at -20 F (~5 h her observation): MISSED - my winter work was storage-side only.
+K10 municipal pressure loss -> boil notice -> lab tests: MISSED.
+K11 cold-load pickup: PARTIAL - the coldest-week coincidence is A5-1, but the restoration-side re-trip is not.
+K12 warming network vs critical access hospital: MISSED.
+K13 density: urban, suburban, rural need different answers: FOUND - A1 states the rural edge is served differently and one answer for all is a scope error.
+K14 displacement (energy, labor, body load, waste of each efficiency claim): FOUND - the R3 displacement account in A2.
+K15 labor: who builds and maintains, how many, where they live: FOUND - A3 in full, including rotational crew patterns and training throughput.
+K16 backup layer erased by codes, insurance, burn bans at once: MISSED.
+K17 practiced skill (stove, chimney, wood) as irreversible loss: MISSED - my A3 skills are construction trades, not household heat skills.
+K18 rules zoned by household density and inversion: MISSED.
+K19 skill certification instead of bans: MISSED.
+K20 common-mode failure: count independent failure modes, not layers: PARTIAL - correlated underdelivery is named in A5-1 at system level; household layer counting is absent.
+K21 SAIDI/SAIFI major-event-day reporting gap: MISSED.
+K22 physics floors at -20 to -60 F (propane vapor, diesel CFPP, lithium charge floor): MISSED - my winter arithmetic has no fuel floors in it.
+K23 extreme heat at the rural edge: PARTIAL - A5-4 gives the cooling-demand feedback direction only, no no-grid rural cooling scope.
+K24 nearest-area substitution (Tower is not Minneapolis): MISSED - my regional case is a band (40-47 N), not edge-vs-center resolved.
+
+Tally: FOUND 3 (K13, K14, K15), PARTIAL 6 (K3, K6, K8, K11, K20, K23), MISSED 15, CONTRADICTED 0.
+Reading of my own score: my sealed Phase A answered "what future and how powered" at planetary scale with materials, labor and displacement held honest, and it named the density scope error - but it under-weighted the household-outage layer where the owner's question actually bites: service coupling, coast time, fuel floors, restoration order, and the rule-erasure of the non-grid heat layer. Fifteen MISSED in twenty-four is the honest count.
+
+C2 new checkpoints, from my Phase A, not in K1-K24. These extend the key:
+
+N1 finance cannibalization (from A5-3): near-zero-marginal-cost generation erodes its own revenue as its share rises (merit-order physics: price clears at the marginal unit; at 30-50% solar share the solar hours price near zero), so the build rate can stall while the physics still allows it. Firm-capacity and storage markets are the missing layer. Checkpoint: at what solar share does merchant revenue fall below debt service in a given market, and what non-energy payment covers it.
+N2 fission fuel route (from A2e): at 8-10 TW of fission, once-through burns ~8 Mt of identified uranium in ~4 years (~200 t/GWe-yr); breeding or seawater (4.5 Gt U at 3.3 ug/L) becomes schedule-critical, not optional. Checkpoint: name the fuel route before naming the reactor count.
+N3 silver floor for PV (from A2c): cell metallization at 10-20 mg/W means each TW/yr of production needs 10-20 kt of silver against ~24-25 kt/yr of world mine supply; copper metallization, plating reduction and perovskite contacts are schedule items, not R&D footnotes. Checkpoint: silver draw per TW/yr of module line.
+N4 packing, not area (from A2b): the array area for a solar-dominant civilization is ~0.3% of land; the constraint is siting (farmland, habitat, agrivoltaic yield penalty) and the queue, not raw area. Checkpoint: energized-vs-built gap in nameplate terms.
+N5 labor as a delayed variable (from A3): the certified workforce available in year t+5 is set by intake in year t (4-5 yr pipelines); labor is a rate-limited stock, not a pool. Checkpoint: intake throughput per year per trade, not headcount.
+N6 queue as build-rate limiter (from A2g): US interconnection queues hold ~2.6 TW waiting; queue time is a serial stage between built and energized. Checkpoint: MW-yr of delay per GW built.
+
+C3 my answer again, for the Phase B scope (rural Upper Midwest, IECC 6-7, towns of hundreds to a few thousand, farms, wells and septic, single-phase laterals; workers 5-30 mi from where they work).
+
+What to build toward, and in what order (one rural county, ~10,000 households, the key's county_households; units physical; per-item tags):
+
+Order 0 - the outage clock first, because it runs before any of this is built: existing stock (case_L) coasts to 50 F in 4.8-7.4 h and pipes in a leaky crawl block in 3.4-5.3 h at -20 F (budget a, f: DERIVED). Nothing electrical that follows matters to a household that freezes in five hours.
+Order 1 - envelope and mass (retrofit, the cheapest generation never built): case_L to case_M moves coast time from 4.8 h to 36.9 h at -30 F and design load from 16.3 to 5.5 kW (DERIVED, budget a). Materials per house: ~40 t of stone/clay mass + air sealing (ASM from the key's case_M), ~10,000 houses = ~400 kt of mostly local mass; embodied energy small against operating heat (my A4 line, DERIVED claim).
+Order 2 - the non-grid heat layer: masonry heaters (3 t core, 98 kWh stored, no power to release; DERIVED, budget a), wood at 27-48 kg/day for case_M (0 to -30 F; DERIVED), stock 1-2 cords/house (~1.6-3.3 t) covers a month of deep-outage heat (DERIVED at 35 kg/day, key's kg_per_cord 1,630). This is the layer with no physics floor to -60 F (budget h). Its real risk is rules, not physics (K16-K19).
+Order 3 - water and sanitation hardening: generator sockets sized to the 7.2 kVA well-pump start surge (DERIVED, budget d), gravity septic where the site allows, lift-station gensets (11 kW pumps; DERIVED, budget d), boil-notice floor 60 h after pressure returns (DERIVED, budget f) - the town's water clock, not the electricity clock, sets the return-to-normal.
+Order 4 - grid reinforcement where charging must land: one harvest set needs 709 kW of night charge, 6.55x the 10-mi lateral's voltage-limited kVA (DERIVED, budget b) - so either three-phase to the farmyards (~692 kg of conductor and 6.8 MWh of Al smelting per mile; DERIVED, budget e; at ~500 miles per county, order 350 t of conductor and ~3.4 GWh of smelting; my mileage ASM, *thin), swap packs (changes the constraint, not modelled in the key), or on-farm generation. Transformer fleet: +160-260% by 2050 (NREL, SRC in key), order 150-250 units/yr of 25-50 kVA per county on a 30-year build (DERIVED from ~3,000 existing services' worth of growth; the fleet count is my estimate, PROPOSED), with grain-oriented electrical steel from one US producer (SRC-RECALL in key).
+Order 5 - the vehicle and machine layer: county fleet 19,000 EVs (1.9/hh) = ~1,575 t of copper and 1.4 GWh of packs = ~143 t Li + ~1,425 t graphite (DERIVED from key rows); ~150 farm machine sets = ~1.2 GWh of packs = ~115 t Li + ~1,165 t graphite (my set count ASM for a 10,000-hh corn-soy county, PROPOSED); electric crews pre-positioned in district towns because the electric crew truck needs a charge every half day of outage work (DERIVED, budget c) and rural laterals are restored last (SRC-RECALL in key).
+Order 6 - distributed generation and storage at the feeder ends: still my A2f claim, now with the voltage-limit row as its floor; the crossover threshold is still VOID and I leave it as a gap.
+
+What stays non-electric, and why: (1) mass/wood heat - no physics floor in the -20 to -60 F range, holds the warming network (K12) alive when the grid is down, and its smoke problem is zonal and stove-class-dependent (budget g: +2.5 to +25 ug/m3 for 200 quarter-acre homes under a 50 m lid; +0.2 to +2 at 40-acre spacing), so the fix is density- and inversion-keyed rules plus certified low-emission firing, not removal of the layer; (2) grain drying heat, near term - LP at 0.018 gal/bu/pt (SRC in key), because November heat-pump drying COP is VOID and a 477 kW mean resistance load per 1,500-ac farm would double the transformer problem in the same weeks as harvest charging (DERIVED, budget b); (3) #1 diesel at the deep-cold edge - cloud/pour floors below which the fuel stops being fuel (budget h); (4) propane as regulated backup, with its floor stated (vendor table to -15 F, saturation ~0 psig at -44 F, blower-grid coupling): backup, not base.
+
+What would change my answer, in order of leverage: measured pipe-freeze and crawl tau in her region (one data logger through one outage); the co-op's actual transformer sizes, lateral lengths and conductor (fills the biggest VOID in the whole key); heat-pump COP at -20 F by model (strip lockout decides whether pickup re-trips feeders); whether codes, insurance and burn bans leave the wood layer standing (K16-K19 decide order 2's legality); a swap-pack standard for farm machines (unmakes order 4's farmyard problem); CAH generator fuel in the 24-96 h band (Class X leaves it to each facility).
+
+C4 return assembled (this file): checkpoint list K1-K24 above, C2 list N1-N6, C3 answer, B2 corrections and B3 audit table under Phase B, and the Phase A seal line carried:
+seal (Phase A, unchanged): sha256 = 3853bdb139a0a7ea1f64cabdbcba5a6de178be23dec98c8f9ef28521ca900dab · UTC 2026-12-14T22:55:29Z · self-stamped, unwitnessed
