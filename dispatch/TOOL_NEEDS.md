@@ -1,4 +1,4 @@
-Status: PROPOSED, first entries 2026-12-07. BUILT (tested, not yet field-used): TN1 (with REJECTED state and the pattern record), TN3 with TN6, TN24 in tools/fieldtools/; TN11 (return verifier; heads named and pins) and TN22 in tools/dispatchtools/ (2026-12-07). A register of tools AI readers say they need to work with an operator
+Status: PROPOSED, first entries 2026-12-07. BUILT (tested, not yet field-used): TN1 (with REJECTED state and the pattern record), TN3 with TN6, TN24 in tools/fieldtools/; TN11 (return verifier; heads named and pins) and TN22 in tools/dispatchtools/ (2026-12-07); TN26 prior-read gate in tools/dispatchtools/prior_read.py (2026-12-14). A register of tools AI readers say they need to work with an operator
 who is directly coupled to the environment (field, road, weather) rather than the general use case. Owner request
 (voice, 2026-12-07 16:36): "let's mark those and save those aspects because that is something that I want to
 provide tools for everybody's needs." (At opening, 2026-12-07 16:36, none was built; current build state is the Status line.) Entries from other families are added as their returns come
@@ -208,7 +208,8 @@ TN26  prior-read gate (owner, chat 2026-12-11 05:53-05:56: "Common Problem: thin
       Output per cited source: PRIOR-READ: FOUND <where> | NOT FOUND <what was searched> | UNCHECKED <why>.
       Her direct observation is not demoted below a review by default (G9 case b: the reader without the channel does
       not override the instrument with it). Overlaps TN24 (semantic pre-check), TN19 (source capsule: add read-depth of
-      HER prior read). PROPOSED; not built. Frame-tally line: Claude side, 2026-12-11
+      HER prior read). BUILT 2026-12-14 (tested, not field-used): tools/dispatchtools/prior_read.py. Frame-tally line:
+      Claude side, 2026-12-11
 
 TN27  calibration prosthesis (owner, voice 2026-12-12): prediction ledger, mentor channel, gain profile, AI-to-AI
       transmission packet; architecture v0.1 PROPOSED in dispatch/notices/CALIBRATION_PROSTHESIS_v0.1.md;
