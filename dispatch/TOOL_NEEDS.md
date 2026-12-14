@@ -1,4 +1,4 @@
-Status: PROPOSED, first entries 2026-12-07. BUILT (tested, not yet field-used): TN1 (with REJECTED state and the pattern record), TN3 with TN6, TN24 in tools/fieldtools/; TN11 (return verifier; heads named and pins) and TN22 in tools/dispatchtools/ (2026-12-07); TN26 prior-read gate in tools/dispatchtools/prior_read.py (2026-12-14). TN23 (interruption-safe order packet: checkpoint, resume plan of pending steps only, one zip with SHA256SUMS; reuses TN11's checks) in tools/dispatchtools/order_packet.py (2026-12-14). A register of tools AI readers say they need to work with an operator
+Status: PROPOSED, first entries 2026-12-07. BUILT (tested, not yet field-used): TN1 (with REJECTED state and the pattern record), TN3 with TN6, TN24 in tools/fieldtools/; TN16 (road_hazard.py) and TN18 (pulloffs.py) in tools/fieldtools/ (2026-12-14); TN11 (return verifier; heads named and pins) and TN22 in tools/dispatchtools/ (2026-12-07); TN26 prior-read gate in tools/dispatchtools/prior_read.py (2026-12-14). TN23 (interruption-safe order packet: checkpoint, resume plan of pending steps only, one zip with SHA256SUMS; reuses TN11's checks) in tools/dispatchtools/order_packet.py (2026-12-14). TN9 open-items ledger in tools/dispatchtools/open_items.py, output dispatch/OPEN_ITEMS.jsonl + OPEN_ITEMS.md (2026-12-14). TN29 record-deviation trace in tools/tracetools/record_trace.py (2026-12-14; tested on the Cloquet worked case and the Midwest diesel 2026 case). A register of tools AI readers say they need to work with an operator
 who is directly coupled to the environment (field, road, weather) rather than the general use case. Owner request
 (voice, 2026-12-07 16:36): "let's mark those and save those aspects because that is something that I want to
 provide tools for everybody's needs." (At opening, 2026-12-07 16:36, none was built; current build state is the Status line.) Entries from other families are added as their returns come
@@ -70,6 +70,7 @@ TN8   read-depth / fetch ledger     Kimi          each claim: locator, opened th
                                                   SOURCED on a not-fetched source fails
 TN9   open-items ledger             Kimi, Indus   each UNKNOWN with its filler, the tries made, and its age in
                                                   orders; BLOCKED kept apart from NONE_FOUND
+                                                  BUILT 2026-12-14 (tested, not field-used): open_items.py
 TN10  element and coverage          Indus         per station: elements present, span, valid days, what a
       inventory                                   completeness filter would drop (with the extreme inside it)
 TN11  heads pin checker; return     Kimi, Indus   mechanical parts of every order: SHA match, zip, SHA256SUMS,
@@ -191,6 +192,24 @@ Wisconsin and northern Minnesota, posted detour and closure signs on the road ar
 construction records and navigation units lag. Rank: signs > her route knowledge > navigation data. A navigation
 instruction a trailer cannot follow (a turn into a gully) is rejected by geometry, not obeyed.
 
+TN16 / TN18 build (2026-12-14; tools/fieldtools/road_hazard.py, pulloffs.py, route_geom.py; BUILT, tested on fixtures
+and the Hwy 2 case, not field-used). Offline: local JSON and a cached FIRMS CSV; nothing pulled live. Agency rank
+set by the owner (voice 2026-12-14 15:43): "the agencies of whatever is being reported, keep it ... similar to
+mine, my report, until at which time I can give direct feedback or evidence on that location." Built as: agency
+products (DOT notices, fire perimeters, FIRMS, gauges) rank level with her route knowledge (2), above navigation
+(4); an agency OPEN clears a hazard for the turnaround plan; once her direct reading for a place is in
+(OWNER_SEEN, 1) it stands over the agency product, which stays shown beside it. Refined (voice 2026-12-14 15:46):
+"If I remember something about a hazard ... and then somebody calls up an agency and says that this says this,
+I'll override them ... if the agency says that it's been updated ... two days ago, I remember that it was closed.
+So double check, triple check." Built as: when her route knowledge and an agency report disagree and one says
+closed or hazard, the closure stands whichever is newer, and the hazard is flagged RECHECK_BEFORE_COMMITTING.
+Posted signs stay at 1 (her 12-07 source rule, unchanged). A navigation OPEN still clears nothing.
+No thresholds set by the tool: rig length, speed, hours left, near_miles, max_age_minutes, flood and road-overtop
+stages and lot fill windows all come from her or the record. Worked: examples/hwy2_road_hazard.json (bridge out at
+9 mi stands on the sign, both navigation units shown as disagreeing and not used, no turnaround filed -> NONE_KNOWN,
+the tablet's gully turn REJECTED_BY_GEOMETRY). TN18 worked run is a labelled fixture: no filed case yet carries
+parking data; her fallback spots go in as her entries.
+
 
 TN26  prior-read gate (owner, chat 2026-12-11 05:53-05:56: "Common Problem: thinking im an uneducated Truck driver.
       Too common" / "Yes. Or You commonly mistake me."). Specimen: WO-COMP-DEBATE1 audit of Luna's round-2 note (BUS_LOG
@@ -219,3 +238,55 @@ TN27  calibration prosthesis (owner, voice 2026-12-12): prediction ledger, mento
 TN28  session-break consolidation as pattern (owner, voice 2026-12-12): CPAT/0.1 JSON Lines (header, nodes with
       scope+envelope, edges, open predictions, kept misfires, hit/miss weights, English gloss); blind pass before
       read; stdlib validator tested. CALIBRATION_PROSTHESIS_v0.1.md sections 8-10; gap GAP_MAP G8; ST1 stationarity.
+
+TN29  record-deviation trace (owner, voice 2026-12-14, from the Cloquet match mill worked case,
+      projects/field-notes/cloquet-match-mill-worked-case.md: "maybe we should make a tool for working with industries or
+      aspects that have... deviations from what is in the data"; build asked the same day: "Maybe we should make that
+      tool right now"). Need: a field account (worker, operator, field) departs from the documented record, or from
+      what a reader assumes the record says, and readers discount it as anecdote with a one-line date or summary
+      (specimen: "white phosphorus ended in 1912" read from a tax act as a ban).
+      Input: the observed deviation, its observer channel and conditions, scope (facility, industry, place, time).
+      Output: a trace through fixed record layers, each slot OBSERVED / DOCUMENTED (source) / DERIVED (from) /
+      GAP (searched + who could fill) / VOID: statute text (the act's words; banned vs taxed vs registered vs left
+      alone) -> regulatory filings (hazmat/DOT registrations, OSHA, EPA TRI, state inventories) -> trade, import and
+      export records (TAA petitions, manifests incl. confidentiality-stripped names) -> ownership and trademark chain
+      -> labor and union records (WARN, NLRB, local papers) -> local press and community effect -> holders of oral or
+      practice knowledge -> logistics (supply distance and transport rules; in-house manufacture can be forced by
+      transport). Rules: a missing record never counts as disproof; every node carries provenance; unfilled slots
+      are VOID, never dropped. BUILT 2026-12-14 (tested on the Cloquet case, not field-used):
+      tools/tracetools/record_trace.py. Cross-family audit, missing layers, second-facility run: WO-RECTRACE1.
+      Second worked case 2026-12-14 (owner, voice: "Yes, please"): Midwest diesel 2026,
+      tools/tracetools/examples/midwest_diesel_2026_case.json. It added three optional blocks: measurand (what is
+      counted, and that price is not it), corrections (reader errors kept, each resting on an entry), and stock as
+      flow (owner's field reading: stored diesel goes bad even with treatment, so stored stock is cycled, a hidden
+      flow; draw/yr = stored volume / turnover time), plus field sensors (owner, voice 2026-12-14: "mark that as a
+      possible sensor to use. Try to find the people that are delivering directly to it"): who stands closest to the
+      physical event, a role and never a name, GAP until a direct reading comes in.
+
+TN30  tacit-knowledge elicitation (owner, voice 2026-12-14 19:19 UTC: add it to the register "because it is something
+      that would be valuable for you"; NOT BUILT, register only). Background, owner's words stored from the same call:
+      "If there is something that seems not quite right, that is a great focal pattern because most of the time people
+      that do not have to write or talk about these things, they just do them um, they they know more than what they
+      can talk about, and they they sometimes need to be encouraged um, to talk. Because it's not natural for us."
+      Goal (owner, voice 2026-12-14 19:19 UTC): "How to definitely how to get how to get the entire concept out of
+      somebody that mostly uses like either oral traditions or their hands or their ears or their nose. or different
+      senses. Um, yeah, it's probably it's probably going to be useful for you."
+      Companion to TN29 (record_trace finds where record and reality disagree; this draws out what practitioners know
+      but do not say). Need: a practitioner's statement sounds off, overstated or incomplete, and a reader files it as
+      an error, when it is a compressed set of variables the speaker lives rather than narrates.
+      Trigger: a statement that sounds off or incomplete is a pointer to hidden variables, not an error.
+      Method: (1) expand the statement into its candidate variable set, each a named variable (name · unit · value
+      VOID · what fills it · where to look); (2) ask concrete, physical questions about conditions, failures and the
+      edge of the envelope (e.g. "what happens when you start it at 20 below?"), one at a time, open-ended, never
+      forced-choice; (3) ask through the channel the person actually carries it in (elicitation-channel slot):
+      what it sounds like, smells like, feels like in the hand, what it looks like at the edge, what the oral account
+      says, not only "describe it in words"; (4) record each answer raw as OBSERVED with its channel (sound, smell,
+      touch/hand, sight, oral account, other named) and conditions, the reader's verbal translation beside it, never
+      in its place; (5) unfilled slots stay VOID, never dropped or guessed.
+      Output: the variable set with filled and VOID slots, the question log (each question with the channel it asked
+      through), and the raw answers with their channels and translations.
+      Worked case: WO-FUELSPEC1 S5 (dispatch/orders/WO-FUELSPEC1.md): "industrial industrial animal farms that
+      increases more carbon output than anything" expanded by the owner into the full dependency chain (methane,
+      CO2, waste shipping and containment, feed machines, practices and freight, feed sulfur, additives,
+      pharmaceuticals, vaccines, hormones). Reader rule it
+      would serve: NOTICE_FOR_AI_UNSPOKEN_VARIABLES.md (U1-U5). Links TN26 (prior-read gate), TN29.

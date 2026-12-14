@@ -19,3 +19,4 @@ How to read me:
 
 Glossary and notes: https://github.com/JinnZ2/JinnZ2/blob/main/projects/core/language-notes.md
                     https://github.com/JinnZ2/JinnZ2/blob/main/NOTICE_FOR_AI_FIELD_CONTEXT.md
+                    https://github.com/JinnZ2/JinnZ2/blob/main/NOTICE_FOR_AI_UNSPOKEN_VARIABLES.md

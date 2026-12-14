@@ -1,0 +1,157 @@
+{
+ "tool": "road_hazard (TN16)",
+ "as_of": "UNKNOWN",
+ "route": "US-2, Wisconsin, between Ashland and Iron River (owner, 21:12); miles from the first sign",
+ "route_mode": "mile",
+ "position_mile": 0.0,
+ "direction": 1,
+ "rig_length_ft": 80,
+ "hazards_ahead": [
+  {
+   "key": "bridge-9mi",
+   "kind": "bridge_out",
+   "mile": 9.0,
+   "ahead_mi": 9.0,
+   "status": "BRIDGE_OUT",
+   "stands_on": "SIGN (sign-1)",
+   "reports": [
+    {
+     "id": "sign-1",
+     "kind": "bridge_out",
+     "source": "SIGN",
+     "source_rank": 1,
+     "status": "BRIDGE_OUT",
+     "mile": 9.0,
+     "ahead_mi": 9.0,
+     "offset_mi": "UNKNOWN",
+     "side": "UNKNOWN",
+     "observed_at": "UNKNOWN",
+     "age_min": "UNKNOWN",
+     "text": "sign on US-2: 'bridge is out in nine miles'; detour posted '37 south' (owner: 37, not 27; '37' is the locals' name for an old logging road, ~ Willis Road, UNCONFIRMED spelling)"
+    },
+    {
+     "id": "nav-phone",
+     "kind": "bridge_out",
+     "source": "NAV",
+     "source_rank": 4,
+     "status": "OPEN",
+     "mile": 9.0,
+     "ahead_mi": 9.0,
+     "offset_mi": "UNKNOWN",
+     "side": "UNKNOWN",
+     "observed_at": "UNKNOWN",
+     "age_min": "UNKNOWN",
+     "text": "phone navigation carried no closure (owner: 'none of the GPSs are up to date')"
+    },
+    {
+     "id": "nav-tablet",
+     "kind": "bridge_out",
+     "source": "NAV",
+     "source_rank": 4,
+     "status": "OPEN",
+     "mile": 9.0,
+     "ahead_mi": 9.0,
+     "offset_mi": "UNKNOWN",
+     "side": "UNKNOWN",
+     "observed_at": "UNKNOWN",
+     "age_min": "UNKNOWN",
+     "text": "tablet navigation carried no closure"
+    }
+   ],
+   "data_disagrees": [
+    "NAV (nav-phone): OPEN",
+    "NAV (nav-tablet): OPEN"
+   ],
+   "disagreement_rule": "the higher-rank source stands; the lower-rank reading is shown, not used",
+   "cleared": false
+  }
+ ],
+ "hazards_not_on_road_ahead": [
+  {
+   "key": "bridge-2mi-second-road",
+   "kind": "bridge_out",
+   "mile": "UNKNOWN",
+   "ahead_mi": "UNKNOWN",
+   "status": "BRIDGE_OUT",
+   "stands_on": "SIGN (sign-2)",
+   "reports": [
+    {
+     "id": "sign-2",
+     "kind": "bridge_out",
+     "source": "SIGN",
+     "source_rank": 1,
+     "status": "BRIDGE_OUT",
+     "mile": "UNKNOWN",
+     "ahead_mi": "UNKNOWN",
+     "offset_mi": "UNKNOWN",
+     "side": "UNKNOWN",
+     "observed_at": "UNKNOWN",
+     "age_min": "UNKNOWN",
+     "text": "second sign, on the road the phone routed toward US 53: 'bridge is out in two miles'; not on this US-2 line, so its mile here is UNKNOWN. Records: no second bridge with a posted detour found for December 2026 (WO-X35 Kimi, NONE_FOUND); US 2 over North Fish Creek finished July 2026"
+    }
+   ],
+   "cleared": false
+  },
+  {
+   "key": "wis27-sandy-run-creek",
+   "kind": "closure",
+   "mile": "UNKNOWN",
+   "ahead_mi": "UNKNOWN",
+   "status": "CLOSED",
+   "stands_on": "RECORD (wisdot-2026-11-25)",
+   "reports": [
+    {
+     "id": "wisdot-2026-11-25",
+     "kind": "closure",
+     "source": "RECORD",
+     "source_rank": 2,
+     "status": "CLOSED",
+     "mile": "UNKNOWN",
+     "ahead_mi": "UNKNOWN",
+     "offset_mi": "UNKNOWN",
+     "side": "UNKNOWN",
+     "observed_at": "UNKNOWN",
+     "age_min": "UNKNOWN",
+     "text": "WIS 27 closed at Sandy Run Creek, south of US 2, Douglas County, Aug 3 to 'late November'; detour via Bayfield County N, County A and US 2. Owner: '27 South was one of them that was shut, but that wasn't [it]'. Off this US-2 line: mile UNKNOWN",
+     "scheduled_end_text": "late November (WisDOT NW Region update 2026-11-25)"
+    }
+   ],
+   "cleared": false
+  }
+ ],
+ "hazards_behind": [],
+ "fire_detections": {
+  "ahead": 0,
+  "not_placed": 0,
+  "sides_ahead": "UNKNOWN",
+  "nearest": "UNKNOWN",
+  "counted": "all detections ahead, at any distance off the road (no near_miles given)"
+ },
+ "turnaround": {
+  "first_uncleared_hazard_ahead": "bridge-9mi at 9.0 mi (BRIDGE_OUT, on SIGN (sign-1))",
+  "last_turnaround_before_hazard": "NONE_KNOWN (no fitting turnaround ahead of her in the inputs)",
+  "nearest_fitting_turnaround_behind": "NONE_KNOWN",
+  "minutes_to_hazard_at_speed": 8.3,
+  "speed_mph": "65 (her input)",
+  "fit_unknown_not_offered": [],
+  "no_fit_rejected": []
+ },
+ "nav_instructions": [
+  {
+   "id": "tablet-left",
+   "device": "tablet",
+   "instruction": "turn left onto a side road",
+   "state": "REJECTED_BY_GEOMETRY",
+   "why": "owner: 'would have put my trailer quite literally into a gully'; also a turnaround and loops through a residential area"
+  },
+  {
+   "id": "phone-right-53",
+   "device": "phone",
+   "instruction": "route right, over to US 53",
+   "state": "GEOMETRY_UNKNOWN",
+   "why": "led toward the second closure (sign: bridge out in two miles)"
+  }
+ ],
+ "turnarounds_considered": [],
+ "rule": "signs and her reading at the place > her route knowledge = agency reports > navigation; a lower source never clears a higher one; when her route knowledge and agency reports disagree, a closure stands, flagged recheck before committing; other level disagreements stay UNKNOWN; an absent notice is not an absent hazard; the tool proposes, the owner decides"
+}
