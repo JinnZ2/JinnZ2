@@ -259,4 +259,6 @@ TN29  record-deviation trace (owner, voice 2026-12-14, from the Cloquet match mi
       tools/tracetools/examples/midwest_diesel_2026_case.json. It added three optional blocks: measurand (what is
       counted, and that price is not it), corrections (reader errors kept, each resting on an entry), and stock as
       flow (owner's field reading: stored diesel goes bad even with treatment, so stored stock is cycled, a hidden
-      flow; draw/yr = stored volume / turnover time).
+      flow; draw/yr = stored volume / turnover time), plus field sensors (owner, voice 2026-12-14: "mark that as a
+      possible sensor to use. Try to find the people that are delivering directly to it"): who stands closest to the
+      physical event, a role and never a name, GAP until a direct reading comes in.

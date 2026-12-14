@@ -1,6 +1,6 @@
-Status: TN29 record-deviation trace (record_trace.py) built and tested 2026-12-14 (26 tests, stdlib unittest; run on
+Status: TN29 record-deviation trace (record_trace.py) built and tested 2026-12-14 (29 tests, stdlib unittest; run on
 two worked cases: the Cloquet match mill, reproduced node for node, and the Midwest diesel 2026 trace, which added the
-measurand, corrections and stock-as-flow blocks). Not established: use by another family. PROPOSED until a second family has audited it and run it on a case of its own
+measurand, corrections, stock-as-flow and field-sensor blocks). Not established: use by another family. PROPOSED until a second family has audited it and run it on a case of its own
 (dispatch/orders/WO-RECTRACE1.md).
 written by: Claude (claude-opus-5-5) · tracetools · 2026-12-14 · co-authored, CC0
 
@@ -40,6 +40,10 @@ FLOW
                               volume VOID -> the draw stands in tank-volumes per year
   corrections (optional)      reader errors and figure checks kept beside the trace, each on an entry
                               (a reader default rests on an OBSERVED or DOCUMENTED entry, never on a GAP)
+  field sensors (optional)    who stands closest to the physical event and sees it before a report or a price
+                              does; a role, never a name; GAP until a direct reading comes in
+                              (diesel: drivers who load at the rack and deliver; Cloquet: comp-room, QC and
+                              maintenance workforce)
   account status              CORROBORATED | CONSISTENT | NOT_CONTRADICTED | CONTRADICTED_BY_RECORD
                               GAP and VOID never count either way
 
@@ -52,7 +56,8 @@ COMMANDS
       NO_BASIS, BASIS_NOT_FOUND, NO_FILLER, NO_SEARCH, STATUTE_SUMMARY, STATUTE_UNSPLIT, DROPPED_LAYER,
       UNKNOWN_LAYER, BAD_TAG, BAD_RELATION, DUPLICATE_ID, SCOPE missing, DEFAULT_CLAIM, LOGISTICS,
       MEASURAND_UNPINNED, CORRECTION_NO_BASIS, CORRECTION (field missing), STOCK_NO_TURNOVER,
-      STOCK_BAD_TURNOVER, STOCK_UNTAGGED, STOCK_NO_BASIS
+      STOCK_BAD_TURNOVER, STOCK_UNTAGGED, STOCK_NO_BASIS, SENSOR_INCOMPLETE, SENSOR_BAD_TAG,
+      SENSOR_NO_FILLER, SENSOR_NO_READING
   record_trace.py trace CASE.json [--json]
       the scaffold readout: deviation, status, default-claim correction, logistics, layers, chain, check
 
@@ -63,7 +68,8 @@ WORKED
                                           the worked case; nearest documented producer 1,315 km great-circle;
                                           7 GAPs, none counted against the account
   examples/midwest_diesel_2026_case.json  second case (owner, voice 2026-12-14): six nodes L1-L6
-                                          L1 measurand (physical barrels; price is not the measure)
+                                          L1 measurand (physical barrels; price is not the measure; a squeeze
+                                             shows first as allocation, lifting caps, truck waits)
                                           L2 the Sept 13 outage (6.2% of PADD 2 capacity) against June-July
                                              utilization above 100%
                                           L3 restart and spare-capacity limits (turnarounds deferred to 2027)
@@ -72,8 +78,9 @@ WORKED
                                           L6 stored stock is a hidden flow (owner field reading + shelf life)
   examples/midwest_diesel_2026_trace.txt  its trace: stocks drew 1,590 and 1,263 kbbl in the two weeks after
                                           the outage; untreated stored diesel draws 1 to about 6 tank-volumes a
-                                          year; two reader errors and four figure checks kept as corrections;
-                                          4 GAPs and 8 VOIDs open
+                                          year, plus refills after events that hit many sites at once; two
+                                          reader errors and four figure checks kept as corrections; field
+                                          sensor: rack and delivery drivers (GAP, no direct reading yet)
 
 TESTS
   cd tools/tracetools && python3 -m unittest test_tracetools

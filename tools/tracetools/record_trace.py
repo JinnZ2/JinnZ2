@@ -52,6 +52,13 @@ Optional blocks (added 2026-12-14 with the second worked case, the Midwest diese
   stock_flow   stored stock that perishes is a hidden flow, not a one-time fill: it has to be cycled.
                draw per year = stored volume / turnover time. With the volume VOID the draw is still stated, in
                stored volumes (tank-volumes) per year. turnover rows: label, min_years, max_years, tag, basis.
+               parts (optional): the pieces of the draw, e.g. one-time fill, turnover draw, refills after events.
+  field_sensors who stands closest to the physical event and sees it before any report or price does (owner,
+               voice 2026-12-14: "mark that as a possible sensor to use. Try to find the people that are delivering
+               directly to it and see what is really happening on the ground"). Each: who (a role, never a name),
+               stands_at, sees (the pre-markers), tag GAP (named, no direct reading yet; needs fill_by) or OBSERVED
+               (needs reading: an OBSERVED entry id). SENSOR_INCOMPLETE / SENSOR_BAD_TAG / SENSOR_NO_FILLER /
+               SENSOR_NO_READING.
 
 usage:
   python3 record_trace.py new --observed TEXT --channel worker|operator|field --observer ROLE --conditions TEXT
@@ -258,6 +265,21 @@ def _check_extras(case, ids, by_id):
         for b in sf.get("basis", []):
             if b not in ids:
                 probs.append(f"STOCK basis not found -> {b}")
+    for fs in case.get("field_sensors", []):
+        sid = fs.get("id", "?")
+        if any(_blank(fs.get(k)) for k in ("who", "stands_at", "sees")):
+            probs.append(f"SENSOR_INCOMPLETE {sid}: who, stands_at and sees (the pre-markers) are all needed")
+        tag = fs.get("tag")
+        if tag not in ("GAP", "OBSERVED"):
+            probs.append(f"SENSOR_BAD_TAG {sid}: GAP until a reading comes in, then OBSERVED")
+        if tag == "GAP" and _blank(fs.get("fill_by")):
+            probs.append(f"SENSOR_NO_FILLER {sid}: say how to reach them")
+        if tag == "OBSERVED":
+            r = by_id.get(fs.get("reading"))
+            if not r or r.get("tag") != "OBSERVED":
+                probs.append(f"SENSOR_NO_READING {sid}: an OBSERVED sensor points to its OBSERVED entry")
+        if fs.get("basis") and fs.get("basis") not in ids:
+            probs.append(f"SENSOR basis not found -> {fs.get('basis')}")
     return probs
 
 
@@ -287,7 +309,7 @@ def stock_flow(case):
     return {"item": sf.get("item", "VOID"),
             "volume": vol.get("value", "VOID") if v is None else v, "unit": vol.get("unit", "VOID"),
             "volume_tag": vol.get("tag", "VOID"), "volume_fill_by": vol.get("fill_by", []),
-            "rows": rows, "basis": sf.get("basis", []),
+            "rows": rows, "parts": sf.get("parts", []), "basis": sf.get("basis", []),
             "rule": "stored stock that perishes is a hidden flow: it is cycled, so it draws every year, not once"}
 
 
@@ -418,7 +440,7 @@ def trace(case):
             "account_status": st, "open_slots": open_n,
             "absence_rule": "GAP and VOID are open questions, never disproof and never support",
             "measurand": case.get("measurand"), "corrections": case.get("corrections", []),
-            "stock_flow": stock_flow(case),
+            "stock_flow": stock_flow(case), "field_sensors": case.get("field_sensors", []),
             "default_claim": correct_default(case), "logistics": logistics(case),
             "layers": layers, "nodes": nodes, "problems": check(case)}
 
@@ -477,7 +499,21 @@ def render(t):
         for r in sf["rows"]:
             w(f"  {str(r['label']):<10} turnover {str(r['turnover_years']):<14} [{r['tag']} {r['basis']}]  "
               f"draw {r['draw_tank_volumes_per_year']} tank-volumes/yr [{r['draw_tag']}] · {r['draw_per_year']}")
+        for pt in sf.get("parts", []):
+            w(f"  part [{pt.get('tag', 'VOID')}] {pt.get('part')}: {pt.get('text')}")
         w(f"  rule: {sf['rule']}")
+    if t.get("field_sensors"):
+        w("")
+        w("FIELD SENSORS  (closest to the physical event; they see it before a report or a price does)")
+        for fs in t["field_sensors"]:
+            w(f"  {fs.get('id', '?'):<5} {fs.get('tag'):<9} {fs.get('who')}  at {fs.get('stands_at')}")
+            w(f"        sees: {_src(fs.get('sees'))}")
+            if fs.get("tag") == "GAP":
+                w(f"        no direct reading yet · fill by: {_src(fs.get('fill_by'))}")
+            else:
+                w(f"        reading: {fs.get('reading')}")
+            if fs.get("note"):
+                w(f"        note: {fs.get('note')}")
     if t.get("corrections"):
         w("")
         w("CORRECTIONS  (kept, not erased)")

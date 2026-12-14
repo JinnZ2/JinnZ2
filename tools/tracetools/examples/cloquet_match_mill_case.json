@@ -38,6 +38,15 @@
   ],
   "forcing_claim": "OBSERVED (node 1): transport was judged unsafe, so comp was made in house. GAP: no refusal letter or carrier record found."
  },
+ "field_sensors": [
+  {"id": "fs1", "who": "comp-room, QC and maintenance workforce (a role; no names)",
+   "stands_at": "the comp room and the match line",
+   "sees": ["which phosphorus forms and mixes were used", "how mixes were tuned to each splint wood",
+            "the year premade comp failed", "the change-down of the line"],
+   "tag": "GAP", "basis": "1.1",
+   "fill_by": ["direct questions to the comp-room and maintenance workforce"],
+   "note": "relayed workforce readings are already in the OBSERVED entries; no direct reading taken for this trace yet"}
+ ],
  "nodes": [
   {"node": "0", "title": "correct the default: white phosphorus ended in 1912", "entries": [
    {"id": "0a", "layer": "statute", "tag": "DOCUMENTED", "relation": "context",

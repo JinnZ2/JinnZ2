@@ -253,6 +253,43 @@ class FlowRules(unittest.TestCase):
         self.assertEqual(t["corrections"], [])
 
 
+class Sensors(unittest.TestCase):
+    """Field sensors: who stands closest to the physical event (owner, voice 2026-12-14)."""
+
+    def test_both_cases_name_a_sensor_tagged_gap(self):
+        for case, who in ((load_diesel(), "rack"), (load(), "comp-room")):
+            fs = rt.trace(case)["field_sensors"]
+            self.assertEqual(len(fs), 1)
+            self.assertIn(who, fs[0]["who"])
+            self.assertEqual(fs[0]["tag"], "GAP")
+            self.assertTrue(fs[0]["fill_by"])
+
+    def test_diesel_premarkers_and_point_of_use(self):
+        case = load_diesel()
+        sees = case["field_sensors"][0]["sees"]
+        for m in ("a limit of one load per order", "a grade down to a single tank", "which products are out"):
+            self.assertIn(m, sees)
+        by = {e["id"]: e for _, e in rt.entries(case)}
+        self.assertEqual(by["L6.4"]["tag"], "GAP")
+        self.assertEqual(by["L6.6"]["tag"], "OBSERVED")
+        parts = [p["part"] for p in rt.stock_flow(case)["parts"]]
+        self.assertEqual(parts, ["one-time fill", "turnover draw", "refills after events"])
+
+    def test_sensor_rules(self):
+        case = load_diesel()
+        fs = case["field_sensors"][0]
+        fs["sees"] = []
+        del fs["fill_by"]
+        kinds = {p.split()[0] for p in rt.check(case)}
+        self.assertTrue({"SENSOR_INCOMPLETE", "SENSOR_NO_FILLER"} <= kinds)
+        fs["tag"] = "OBSERVED"
+        fs["reading"] = "L6.3"   # a GAP, not a reading
+        self.assertIn("SENSOR_NO_READING", {p.split()[0] for p in rt.check(case)})
+        fs["reading"] = "L1.6"
+        fs["sees"] = ["x"]
+        self.assertNotIn("SENSOR_NO_READING", {p.split()[0] for p in rt.check(case)})
+
+
 class Cli(unittest.TestCase):
     def run_cli(self, *args):
         return subprocess.run([sys.executable, os.path.join(HERE, "record_trace.py"), *args],

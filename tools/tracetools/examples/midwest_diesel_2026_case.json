@@ -23,7 +23,8 @@
   ],
   "basis": [
    "L1.1",
-   "L1.3"
+   "L1.3",
+   "L1.5"
   ]
  },
  "corrections": [
@@ -83,7 +84,7 @@
   "volume": {
    "value": "VOID",
    "unit": "bbl",
-   "tag": "VOID",
+   "tag": "GAP",
    "fill_by": [
     "state Tier II emergency inventories (diesel above reporting thresholds)",
     "hospital, utility and data-center emergency-power records",
@@ -108,7 +109,25 @@
   ],
   "basis": [
    "L6.1",
-   "L6.2"
+   "L6.2",
+   "L6.6"
+  ],
+  "parts": [
+   {
+    "part": "one-time fill",
+    "tag": "context",
+    "text": "the first fill of each tank; happens once"
+   },
+   {
+    "part": "turnover draw",
+    "tag": "DERIVED",
+    "text": "about tank volume / turnover (treatment) cycle, every year, for as long as the tank is kept full (rows above)"
+   },
+   {
+    "part": "refills after events",
+    "tag": "VOID",
+    "text": "after an outage or storm many sites refill at once, when roads and terminals are weakest; size VOID"
+   }
   ]
  },
  "nodes": [
@@ -158,6 +177,35 @@
      "text": "VOID: stocks as days of PADD 2 demand",
      "fill_by": [
       "EIA Petroleum Supply Monthly, product supplied by PADD"
+     ]
+    },
+    {
+     "id": "L1.5",
+     "layer": "practice_knowledge",
+     "tag": "OBSERVED",
+     "relation": "context",
+     "text": "Price hides a squeeze: in a squeeze, diesel is rationed by contract to priority buyers first and the posted price lags, so terminal allocation, lifting caps and longer truck waits come before price.",
+     "channel": "field",
+     "observer": "owner (field reading; drives Midwest routes)"
+    },
+    {
+     "id": "L1.6",
+     "layer": "practice_knowledge",
+     "tag": "OBSERVED",
+     "relation": "context",
+     "text": "Drivers at the rack see the pre-markers before any report: which products are out, a limit of one load per order, a grade down to a single tank. Each tells how much supply is really there.",
+     "channel": "field",
+     "observer": "owner (field reading; drives Midwest routes)"
+    },
+    {
+     "id": "L1.7",
+     "layer": "logistics",
+     "tag": "VOID",
+     "text": "VOID: terminal allocation, lifting-limit and outage notices across the Midwest, Sept to Oct 2026",
+     "fill_by": [
+      "rack and delivery drivers (field sensor fs1)",
+      "terminal allocation notices",
+      "fuel jobbers and distributors"
      ]
     }
    ]
@@ -417,11 +465,15 @@
     {
      "id": "L6.4",
      "layer": "regulatory",
-     "tag": "VOID",
-     "text": "VOID: total diesel held in backup-generator tanks across the Midwest",
+     "tag": "GAP",
+     "text": "Total diesel held in backup-generator tanks across the Midwest (no regional total found)",
      "fill_by": [
       "state Tier II emergency inventories",
-      "utilities, hospitals, data centers"
+      "utilities, hospitals, data centers",
+      "fuel distributors' delivery records"
+     ],
+     "searched": [
+      "web search 2026-12-14: backup-generator diesel storage, regional or Midwest totals (sizing guides and site worksheets only)"
      ]
     },
     {
@@ -433,6 +485,25 @@
      "from": [
       "L6.1",
       "L6.2"
+     ]
+    },
+    {
+     "id": "L6.6",
+     "layer": "practice_knowledge",
+     "tag": "OBSERVED",
+     "relation": "supports",
+     "text": "\"you go to start a diesel engine and the diesel's been sitting too long and you suffer those consequences immediately.\"",
+     "channel": "field",
+     "observer": "owner (field reading; drives Midwest routes)"
+    },
+    {
+     "id": "L6.7",
+     "layer": "practice_knowledge",
+     "tag": "VOID",
+     "text": "VOID: failures at the point of use from fuel that sat too long (no-starts at backup sites). The record follows fuel to the point of sale; at the point of use it is dark.",
+     "fill_by": [
+      "site maintenance and generator test logs",
+      "tank-service and fuel-polishing crews"
      ]
     }
    ]
@@ -462,6 +533,28 @@
      ]
     }
    ]
+  }
+ ],
+ "field_sensors": [
+  {
+   "id": "fs1",
+   "who": "drivers who load at the rack and deliver to sites (a role; no carriers named)",
+   "stands_at": "the terminal rack and the delivery sites",
+   "sees": [
+    "which products are out",
+    "a limit of one load per order",
+    "a grade down to a single tank",
+    "allocation to priority buyers",
+    "longer truck waits",
+    "stale fuel at the site"
+   ],
+   "tag": "GAP",
+   "basis": "L1.6",
+   "fill_by": [
+    "ask drivers who load at Midwest racks what they saw, Sept to Oct 2026",
+    "driver forums and trade groups (OBSERVED channel)"
+   ],
+   "note": "owner, voice 2026-12-14: \"mark that as a possible sensor to use. Try to find the people that are delivering directly to it and see what is really happening on the ground.\""
   }
  ]
 }
