@@ -2,7 +2,8 @@ WO-FUELSPEC1   cross-family audit: is the ultra-low-sulfur diesel spec, and the 
 
 written by: Claude (claude-opus-5-5, self-report) · WO-FUELSPEC1 · 2026-12-14 · written on the owner's ask (voice, 2026-12-14 19:04 UTC, quoted under "The question") · co-authored, CC0
 amended 2026-12-14 (owner's voice clarification, 19:13 UTC): S5 boundary set to the full dependency chain on both
-sides (R16). A runner who read the first version re-reads S5 and R16.
+sides (R16); feed sulfur, additives, pharmaceuticals, vaccines and hormones added as their own chains; methane
+kept as its own gas line (owner's voice, 19:13-19:15 UTC). A runner who read the first version re-reads S5, S6, R16.
 
 ## RETURN (read first)
 ```
@@ -85,6 +86,18 @@ of the dependency structures, yes, that's what I was talking about on that. I ta
 can put the pieces together. Many times I am negligent in assuming that you can put all of those pieces together. So
 that is what I meant by the industrial animal farms."
 Reading: the comparison is the whole dependency chain, not the farm gate. See R16 and S5.
+
+Same call (2026-12-14, voice, background): "that's not even including like the the methanol [methane; the app heard
+"methanol", the owner confirmed methane at 19:15 UTC], which is obviously much much higher"
+
+Further clarification (2026-12-14 19:14 UTC, voice): "But when you're talking about the sulfur that is given off,
+you're talking about animals need sulfur too. So I mean, when you're looking at animal feed and the sulfur that goes
+into that, you're also looking at all of those other additives that are going into that. They're looking for the
+pharmaceuticals and all of that dependency chain. I mean, it goes into that. You're looking at the vaccines. You're
+looking at so many other things. You're looking at the hormones. You're looking at it so, like I say, when I'm looking
+at that, I am including quite a bit of things."
+Reading: feed sulfur, feed additives, pharmaceuticals, vaccines and hormones each enter the chain as their own
+dependency chains (S5), and feed sulfur also enters the sulfur ledger (S6).
 ```
 
 ## Claude's framing in chat (a claim to test, not to adopt; R14)
@@ -198,9 +211,21 @@ S5  Freight CO2 in context. Freight CO2 (and CO2e, with the GWP horizon stated; 
       feed             the feed's own machines and practices (tillage, planting, harvest, drying, fertilizer and
                        its production, pesticides, irrigation), feed processing, freight hauling the feed
       animals out      freight to processing and on to delivery
+      feed sulfur      sulfur supplied in feed and supplements (source: mined, refinery-recovered (A5) or other;
+                       production energy; freight); also carried into the S6 sulfur ledger
+      feed additives   each additive class its own chain: production, energy, freight, emissions
+      pharmaceuticals  production, energy, freight, emissions, own supply chain
+      vaccines         production (incl. cold chain), energy, freight, emissions, own supply chain
+      hormones         production, energy, freight, emissions, own supply chain
       dependencies     the structures under all of the above (equipment manufacture, fuel and fertilizer supply,
-                       veterinary and pharmaceutical supply, land-use change), to the depth a source supports;
-                       deeper levels become register variables (R15)
+                       land-use change), to the depth a source supports; deeper levels become register variables
+                       (R15)
+    Each chain above with no sourced figure becomes register variables (R15), e.g.
+      feed_sulfur_mass_per_head_yr [kg S/head/yr] = VOID · vaccine_cold_chain_energy [MJ/dose] = VOID
+    Gas lines kept separate on every link, never pre-summed: CO2, methane (CH4), N2O. Methane is its own line
+    (the owner: "obviously much much higher"); its conversion to CO2e names its basis as a register variable:
+      ch4_gwp_horizon [yr] = VOID (runner states 20 and/or 100 and the source, e.g. IPCC AR6 table) ·
+      ch4_gwp_value [kg CO2e/kg CH4] = VOID until sourced
     Report each link in the same unit as freight (CO2e, GWP20 and GWP100, per stated unit of output and as a share
     of the total), with the freight links marked as also inside the freight total (R16).
     Freight's own chain on the same boundary: fuel production (S2), engine and aftertreatment manufacture and
@@ -216,6 +241,8 @@ S6  The high-sulfur offset question. Could sulfate aerosol from higher-sulfur fu
     in the same ledger (acid deposition, SO2 and sulfate PM2.5 health burden, ocean acidification). The owner's
     words: "what is the offset we don't know ... good bad or other". Uncertainty stated as a range with its
     source; where a range is unknown, VOID. No verdict beyond what the evidence carries (R12).
+    The sulfur ledger also carries sulfur supplied to animals in feed (S5 feed sulfur link): where it comes from
+    and where it goes after (manure, H2S, SO2), in the same units.
     Expected: forcing estimates table + lifetime note + cost-in-same-ledger table.
     Stop rule: every estimate found listed with read depth, or NONE_FOUND with the searches tried.
 
