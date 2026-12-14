@@ -4,8 +4,8 @@
 written by: Claude (claude-opus-5-5, self-report) · WO-FUTURE1 (phase B check key) · 2026-12-14 · co-authored with the owner · CC0
 stdlib only; runs on a phone (Pydroid, a-Shell, Termux).
 
-  python3 rural_elec_budgets.py            all five budgets, text
-  python3 rural_elec_budgets.py a          one budget (a..g)
+  python3 rural_elec_budgets.py            all budgets, text
+  python3 rural_elec_budgets.py a          one budget (a..h)
   python3 rural_elec_budgets.py --params   every input with value, unit, tag, source
   python3 rural_elec_budgets.py --json     all outputs as JSON
   python3 rural_elec_budgets.py --seal FILE   sha256 + UTC of a file (phase A seal)
@@ -173,6 +173,16 @@ P = {
  "iii_water_freq": (1.50, "per 100 house-yr", "SRC", "same table, water damage and freezing"),
  "iii_water_sev": (15400, "USD/claim", "SRC", "same table"),
  "chimney_fires_us_yr": (25000, "fires/yr", "SRC-RECALL", "CSIA/USFA figure ~25,000 chimney fires/yr: UNCHECKED"),
+ # --- (h) physics floors at the edge
+ "mn_record_low_f": (-60, "F", "SRC", "MN all-time low, 3 mi S of Tower, St. Louis Co., 2 Feb 1996. https://dnr.state.mn.us/climate/journal/960202_60_below.html"),
+ "lp_tb_k": (231.1, "K", "SRC-RECALL", "propane normal boiling point -42.1 C (-43.7 F)"),
+ "lp_dhvap_j_mol": (19040, "J/mol", "SRC-RECALL", "propane enthalpy of vaporization at Tb ~19.0 kJ/mol; Clausius-Clapeyron check: 108 psig at 70 F vs ~110 handbook"),
+ "lp_reg_min_psig": (5.0, "psig", "ASM", "inlet pressure a two-stage system needs to hold 11 in w.c. at the appliance: check against the regulator's data sheet"),
+ "lp_dlk_k": ({60: 100, 50: 90, 40: 80, 30: 70, 20: 60, 10: 45}, "BTU/h per in^2", "SRC", "RegO Field Topic 2022-08: capacity at 0 F = D x L x K, K by % fill. https://www.regoproducts.com/content/dam/pes/field_topics/Field_Topic_2022-08_Determining_Propane_Vapor_Capacity.pdf"),
+ "lp_dlk_mult_per_f": (0.05, "1/F", "SRC", "same: multiplier 1.00 at 0 F, 0.75 at -5, 0.50 at -10, 0.25 at -15, 2.00 at +20 (linear, zero at -20 F)"),
+ "lp_tanks": ({"500 gal": (37.4, 119.0), "1000 gal": (41.0, 190.0)}, "in (D, L)", "SRC-RECALL", "common US ASME tank sizes: CHECK against the dealer's tank"),
+ "diesel_cloud_f": ({"#2 summer": 15, "#2 winterized blend": -10, "#1 (kerosene-type)": -40}, "F", "SRC-RECALL", "typical cloud points; varies by supplier, additive and month: CHECK at the rack"),
+ "li_charge_floor_f": (32, "F", "SRC-RECALL", "most Li-ion makers forbid charging below 0 C without cell heating (plating)"),
 }
 
 def v(k):
@@ -573,12 +583,63 @@ def budget_g():
                  "IBHS FORTIFIED has no cold-climate freeze/backup-heat standard found: OPEN"],
     }
 
-BUDGETS = {"a": budget_a, "b": budget_b, "c": budget_c, "d": budget_d, "e": budget_e, "f": budget_f, "g": budget_g}
+def lp_psig(t_f):
+    t_k = f_to_c(t_f) + 273.15
+    p_atm = math.exp(v("lp_dhvap_j_mol") / 8.314 * (1.0 / v("lp_tb_k") - 1.0 / t_k))
+    return p_atm * 14.696 - 14.696
+
+def budget_h():
+    """Two independent limits on propane: (1) saturation pressure of the liquid (Clausius-Clapeyron);
+    (2) how fast the tank wall can carry ambient heat in to boil it (vendor D x L x K rule, linear in air T, zero at -20 F).
+    House demand from budget (a) UA at 68 F indoor. Screening only."""
+    temps = [20, 0, -10, -15, -20, -30, -40, v("mn_record_low_f")]
+    press = {t: round(lp_psig(t), 1) for t in temps}
+    cap = {}
+    for name, (D, L) in v("lp_tanks").items():
+        for fill in (60, 30, 20):
+            row = {}
+            for t in temps:
+                mult = max(0.0, 1.0 + v("lp_dlk_mult_per_f") * t)
+                row[f"{t}F"] = round(D * L * v("lp_dlk_k")[fill] * mult / 1000.0, 1)
+            cap[f"{name} at {fill}% fill"] = row
+    need = {}
+    for key in ("case_L", "case_N", "case_M"):
+        c = v(key); ua, _ = house_ua_wk(c)
+        need[c["label"]] = {f"{t}F": round(ua * (f_to_c(v("t_in0_f")) - f_to_c(t)) * 3.412 / 1000 / 0.95, 1) for t in temps}
+    return {
+        "scope": "propane tank vapor delivery vs house demand; diesel, lithium and wood floors as recalled limits; heat-side edge VOID",
+        "lp_saturation_psig": press,
+        "lp_below_regulator_min_F": [t for t in temps if lp_psig(t) < v("lp_reg_min_psig")],
+        "lp_tank_vaporization_kBTU_h": cap,
+        "house_gas_demand_kBTU_h_at_95pct_furnace": need,
+        "diesel_cloud_point_F": v("diesel_cloud_f"),
+        "li_charge_floor_F": v("li_charge_floor_f"),
+        "reading": "two floors stack on propane. The vendor rule puts tank-wall vaporization at zero by -20 F: a 500 gal tank at 30% fill "
+                   "gives ~312 kBTU/h at 0 F, ~78 at -15 F and 0 at -20 F, while the 2x4 house wants ~41-53 kBTU/h over that range; the "
+                   "house is fed at -15 F and not at -20 F without a vaporizer (which needs power or a flame). The rule is the vendor's "
+                   "linear fit and likely conservative near its zero; the measured curve below -15 F is VOID. A furnace blower needs grid "
+                   "power at any temperature, so propane forced air shares the grid's failure mode. Saturation pressure alone falls under "
+                   "the assumed 5 psig regulator minimum near -30 F and reaches 0 psig at -44 F. At the Tower record (-60 F) the tank delivers "
+                   "nothing on its own. Diesel gels at its cloud point; #1 holds to about -40 F only. Lithium packs cannot be charged below "
+                   "32 F without heating them, which takes energy from the same pack or the grid. A mass stove with stored seasoned wood has "
+                   "no physics floor in this range: its limits are wood stock, draft at start-up and the skill to run it (PROPOSED)",
+        "layer_count_vs_independence": "layers that share a cause (grid power for a furnace blower, a well pump and a heat-pump; or one "
+                   "fuel truck for propane and diesel) fail together; count independent failure modes, not layers. Her field figure: "
+                   "5-6 layers at the rural edge, where 2-3 often fail at once (OBSERVED, her channel); a common-cause model (beta factor) "
+                   "for these layers is VOID",
+        "open": ["propane vapor rule's form below -20 F (vendor tables stop; ground-buried tanks run warmer: VOID)",
+                 "regulator minimum inlet pressure by model", "tank sizes at actual farms", "diesel cloud points at MN/WI racks by month",
+                 "heat-side edge: cooling load, water, mass/clay and humidity zoning (budget VOID)",
+                 "IEEE 1366 major event day exclusion: how much outage at the edge drops out of SAIDI/SAIFI (VOID)"],
+    }
+
+BUDGETS = {"a": budget_a, "b": budget_b, "c": budget_c, "d": budget_d, "e": budget_e, "f": budget_f, "g": budget_g, "h": budget_h}
 TITLES = {"a": "home heat loss and coast time without power", "b": "farm field work: energy, pack, charge vs grid",
           "c": "commute and restoration crews on stranded charge", "d": "well, septic, lift station in an outage",
           "e": "materials chain for the electrified rural version",
           "f": "pipe freeze, thaw, boil notice, cold-load pickup, warming network vs hospital",
-          "g": "burn rules: smoke vs household density; insurance breadcrumb; skill layer"}
+          "g": "burn rules: smoke vs household density; insurance breadcrumb; skill layer",
+          "h": "physics floors at -20 to -60 F: propane vapor, diesel gel, lithium charge, wood; layers vs independent failures"}
 
 def show(d, ind=0):
     pad = "  " * ind
