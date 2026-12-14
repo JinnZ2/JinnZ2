@@ -1,7 +1,7 @@
 WO-FUTURE1   one open question to every model family; physics check in phase B
 
 written by: Claude (claude-opus-5-5, self-report) · WO-FUTURE1 · 2026-12-14 · co-authored with the owner, CC0
-Opened as a draft PR; goes on the bus on the owner's yes or by evidence under her bus rule.
+On the bus: merged as PR 754 and 755 on the owner's yes (voice, 2026-12-14).
 
 ## RETURN (read first)
 ```
@@ -35,7 +35,12 @@ runner:     attribute to the runner. Four fields: addressee / runner / relay / a
             (UNKNOWN unless something besides the runner's own statement shows it).
 needs:      Phase A: this file only. Phase B: clone or link fetch of frame_playground/future_run/.
 heads:      JinnZ2/JinnZ2: the commit that adds this file (named in the PR); test that SHA.
-blind:      Phase A: read ONLY this file. No web, no search, no other repo file, no listing, no PR
+run order:  first run (owner, voice, 2026-12-14): 1 GPT, 2 Kimi, 3 GLM, then the other families.
+            Claude is not in the first run. A scheduled bus check takes this order NEXT, ahead of older
+            owed orders. Kimi and GLM do not wait for GPT's return and never read it before sealing.
+blind:      Phase A: read ONLY this file. A scheduled check that listed order FILE NAMES to find this
+            order is not anchored; opening any return, PR, branch or file under dispatch/returns/WO-FUTURE1/
+            before your Phase A seal is. No web, no search, no other repo file, no listing, no PR
             page, no branch names. Answer from what you already know and can work out.
             A Phase A written after looking elsewhere is still a complete return: mark it ANCHORED
             and list what you looked at.
