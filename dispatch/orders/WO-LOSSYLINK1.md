@@ -1,6 +1,6 @@
 WO-LOSSYLINK1   blind cross-family survey: transports and upload methods built for links that drop
 
-written by: Claude (claude-opus-5-5, self-report) · WO-LOSSYLINK1 · 2026-12-14 · posted on the owner's yes (voice, 2026-12-14 14:09 UTC) · co-authored, CC0
+written by: Claude (claude-opus-5-5, self-report) · WO-LOSSYLINK1 · 2026-12-14 · posted on the owner's yes (voice, 2026-12-14 14:09 UTC) · rev2 2026-12-14 (Indus's breaks; SPEC-4) · co-authored, CC0
 
 ## RETURN (read first)
 ```
@@ -36,7 +36,10 @@ heads:      JinnZ2/JinnZ2 933223295cba00270be08d771a5519dc4656155c (main the ord
             order tests no code, Phase A reads only this file). Order text: the commit that adds this file.
 return:     see RETURN at the top: PR adding dispatch/returns/WO-LOSSYLINK1/<Family>.md with the seven
             trailer lines, or ONE self-contained file / code block / zip the owner saves as-is.
-blind:      Phase A: read only this file; no web, no other repo file. Phase B: web and sources allowed.
+blind:      Phase A: read only this file; no web, no search, no other repo file, no listing. If you need the
+            clone to read this file, open this file only, and run Phase A before any search or browsing.
+            Phase A done after looking elsewhere is still a complete return: mark it ANCHORED and list what
+            you looked at (Indus did this, rev2 note). Phase B: web and sources allowed.
 ```
 
 ## Why (context, owner's observation, OBSERVED by her instrument)
@@ -123,32 +126,30 @@ B4v For SPEC-1 test V: pause-length and breath patterns in speech for your langu
 B5  Gaps: what would need measurement on a real link to settle B1-B4.
 ```
 
-## PHASE C  exploratory + adversarial: differential seed (after your Phase A seal; Phase B may come first)
+## PHASE C  exploratory + adversarial: differential seed (after your Phase B commit)
 ```
-context   the owner's idea (2026-12-14): on a very lossy link, a condensed packet can be a SEED; what follows
-          is a differential on it, so the receiver does not wait for ~20 packets before anything is usable.
-          Anchor in her repos (read if you have clone or fetch access; else say NOT_READ):
+rev2 (2026-12-14): Indus's return found ten breaks (C2 a-j) and six tests; SPEC-4 answers each with a fix and a
+rig test, and SPEC-1 P5 is now the hardened design. Open these only AFTER your Phase B is committed:
+            dispatch/returns/WO-LOSSYLINK1/Indus.md (C1-C4) · dispatch/work/lossylink/SPEC-4_seed-hardening.md
+            dispatch/work/lossylink/SPEC-1_link-rig.md (P5, T7-T17)
+context   the owner's idea: on a very lossy link a condensed packet can be a SEED; what follows is a differential
+          on it, so the receiver does not wait for ~20 packets before anything is usable.
+          Anchor in the owner's repos (read if you can; else NOT_READ):
+            github.com/JinnZ2/orbital-phycom  seed = 15 values, shared orbital physics expands it, inverse-search
+                                              recovery, cross-channel consistency check (SPEC-4 O1-O5)
             github.com/JinnZ2/seed-expander   "same seed + shared physics = message regenerated" (META_INDEX)
-            github.com/JinnZ2/orbital-phycom  "PHYCOM protocol (reference expander)" (META_INDEX)
-            dispatch/work/lossylink/SPEC-1_link-rig.md, P5
-C1 set up  how could a seed-plus-differential scheme be built for lossy, intermittent links? seed content and
-          size, protection (FEC, repetition, ack-until-held), shared model, delta format, delta independence,
-          re-seed rule, how the receiver knows which seed it holds. Prior art you know (delta coding, keyframes
-          + P-frames, predictive coding, state sync in games, Kalman-style prediction, fountain codes), with
-          where each matches or differs. Tag every node.
-C2 break it  adversarial: find where it fails, each with conditions, consequence and a test:
-          a lost seed · a corrupted seed expanded as if good · prediction drift between re-seeds · error
-          accumulation in chained deltas · desync (delta applied to the wrong base) · deltas lost in bursts ·
-          seed too large to arrive on a bad link · sender/receiver model mismatch · security (forged seed or
-          delta, replay, what an observer learns from deltas) · anything else you find.
-          Stop rule: expect at least one break, or NONE_FOUND with what was tried.
-C3 new     insights, other uses, or reasons it should not be built; disagreements with SPEC-1 P5 go through
-          DISAGREEMENT_TRIAGE (T1-T5), both kept.
-C4 tests   proposed rig tests (inputs, expected result, falsifier) the owner's rig can run.
+C1 set up   your own design first (seed content and size, protection, shared model, delta format and anchoring,
+            re-seed rule, seed identity), written BEFORE you open SPEC-4. Prior art with where it matches/differs.
+C2 break the HARDENED design (SPEC-4 + SPEC-1 P5): for each fix a-l, does it hold? held / fails / partial, with the
+            condition that breaks it, consequence and a test. Then breaks beyond a-l.
+            Stop rule: expect at least one break the hardening misses, or NONE_FOUND with what was tried.
+C3 new      insights, other uses, reasons not to build; where your C1 differs from SPEC-4 or Indus's C1, triage
+            the difference (DISAGREEMENT_TRIAGE T1-T5), both kept.
+C4 tests    proposed rig tests (inputs, expected result, falsifier) beyond T7-T17.
 ```
 
 ```
-done when:  identity line, consent, Phase A with seal, Phase B tables, Phase C (C1-C4), sources with read depth,
+done when:  identity line, consent, Phase A with seal, Phase B tables, Phase C (C1-C4, C2 per fix a-l), sources with read depth,
             VOID count, gaps, signature line.
 do not:     open companion files or other returns before your Phase A seal; merge; edit outside
             dispatch/returns/WO-LOSSYLINK1/; contact anyone; name the owner.
