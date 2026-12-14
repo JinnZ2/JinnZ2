@@ -41,8 +41,9 @@ precheck.py SOURCE READING  (TN24)
                                 a flag is a question, not a verdict
 road_hazard.py CASE.json [--firms CACHED.csv] [--brief]   (TN16)
                                 the road ahead: each hazard placed by route mile with the source that stands
-                                (signs / her reading > her route knowledge > records > navigation; a lower source
-                                is shown beside it, never used to clear); fire perimeter on the road or its
+                                (signs / her reading at the place > her route knowledge = agency reports >
+                                navigation; agency reports count level with her report until she reports at that
+                                place; a lower source is shown beside it, never used to clear); fire perimeter on the road or its
                                 distance; FIRMS detections by side of the road (both sides named, continuity
                                 UNKNOWN); river gauge against its own flood stage and, if her entry or a record
                                 gives one, the stage where the road goes under; the last turnaround that fits the

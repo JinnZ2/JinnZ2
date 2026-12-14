@@ -12,12 +12,16 @@ can't get accuracy of whether it's jumped across the road or not." Output, per t
   3. the last place a rig of her length can turn around before it is committed, and the nearest one behind
 
 Rules carried from the register (TN15 / TN16 / the TN16 / TN18 source rule, hwy2_detour_case.json):
-  - source rank: her direct reading and posted signs (1) > her route knowledge (2) > navigation data (4). Agency
-    products (DOT notices, fire perimeters, FIRMS detections, gauges) are RECORD (3): the register says state
-    records lag (source rule) and that her reading ranks above a lagging product (TN16); their place relative to
-    her route knowledge is DERIVED here, not stated, and open for the owner to set
-  - a lower-rank source never clears what a higher-rank source reports; the disagreement is shown, not resolved
-  - an OPEN status from a product (RECORD, NAV) does not clear a hazard for the turnaround plan
+  - source rank: her direct reading and posted signs (1) > her route knowledge (2) = agency products (2) >
+    navigation data (4). Agency products (DOT notices, fire perimeters, FIRMS detections, gauges) are RECORD and
+    rank level with her own report for a place (owner, voice 2026-12-14 15:43: "the agencies of whatever is being
+    reported, keep it ... similar to mine, my report, until at which time I can give direct feedback or evidence on
+    that location"). Once she gives her direct reading for that place (OWNER_SEEN), it stands over the product; the
+    product stays shown beside it (data_disagrees)
+  - a lower-rank source never clears what a higher-rank source reports; the disagreement is shown, not resolved;
+    level sources that disagree leave the status UNKNOWN for the owner to decide
+  - an OPEN from her reading, a sign, her route knowledge or an agency product (RECORD) clears a hazard for the
+    turnaround plan; an OPEN from navigation data (NAV) does not
   - an absent notice is not an absent hazard: no hazard in the inputs is reported as exactly that, never "clear"
   - a navigation instruction a trailer cannot follow is rejected by geometry, not obeyed (nav_instructions)
   - no thresholds are invented: "near" exists only if near_miles is given; "stale" only if max_age_minutes is
@@ -35,11 +39,11 @@ from datetime import datetime
 
 from route_geom import UNKNOWN, Route, polygon_vs_route
 
-SOURCE_RANK = {"OWNER_SEEN": 1, "SIGN": 1, "ROUTE_KNOWLEDGE": 2, "RECORD": 3, "NAV": 4}
+SOURCE_RANK = {"OWNER_SEEN": 1, "SIGN": 1, "ROUTE_KNOWLEDGE": 2, "RECORD": 2, "NAV": 4}
 UNRANKED = 5
 CLOSING = {"CLOSED", "REACHED", "BRIDGE_OUT", "WASHED_OUT", "FLOODED", "ON_ROAD"}
 OPENING = {"OPEN", "CLEAR"}
-DIRECT = {"OWNER_SEEN", "SIGN", "ROUTE_KNOWLEDGE"}
+DIRECT = {"OWNER_SEEN", "SIGN", "ROUTE_KNOWLEDGE", "RECORD"}
 
 
 def rank_of(src):
@@ -193,8 +197,8 @@ def assess(case, firms_rows=None):
             else:
                 rep["disagreement_rule"] = "the higher-rank source stands; the lower-rank reading is shown, not used"
         rep["cleared"] = (not same_rank and top["status"] in OPENING and top["source"].upper() in DIRECT)
-        if top["status"] in OPENING and not rep["cleared"]:
-            rep["note"] = "OPEN per a product only: not cleared for the turnaround plan"
+        if top["status"] in OPENING and not rep["cleared"] and not same_rank:
+            rep["note"] = "OPEN per navigation data or an unranked source only: not cleared for the turnaround plan"
         reports.append(rep)
 
     ahead_reports = sorted([r for r in reports if r["ahead_mi"] != UNKNOWN and r["ahead_mi"] >= 0],
@@ -280,8 +284,9 @@ def assess(case, firms_rows=None):
            "hazards_ahead": ahead_reports, "hazards_not_on_road_ahead": off_route, "hazards_behind": behind,
            "fire_detections": det_summary, "turnaround": plan, "nav_instructions": navs,
            "turnarounds_considered": turns,
-           "rule": ("signs and her reading > her route knowledge > records > navigation; a lower source never clears "
-                    "a higher one; an absent notice is not an absent hazard; the tool proposes, the owner decides")}
+           "rule": ("signs and her reading at the place > her route knowledge = agency reports > navigation; a lower "
+                    "source never clears a higher one; level sources that disagree stay UNKNOWN; an absent notice "
+                    "is not an absent hazard; the tool proposes, the owner decides")}
     if not reports and not detections:
         out["hazards_ahead"] = "NO_HAZARD_IN_INPUTS (not 'clear': an absent notice is not an absent hazard)"
     return out
@@ -323,7 +328,7 @@ def brief(out):
         L.append(f"  committed: {t['committed_after']}")
     for n in out["nav_instructions"]:
         L.append(f"  nav {n['device']}: {n['instruction']} -> {n['state']}")
-    L.append("  rule: signs / her reading > her route knowledge > records > navigation; absent notice != absent hazard")
+    L.append("  rule: signs / her reading > route knowledge = agency reports > navigation; absent notice != absent hazard")
     return "\n".join(L)
 
 
