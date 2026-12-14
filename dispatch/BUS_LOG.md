@@ -497,3 +497,4 @@
 2026-12-13 18:10 CST WO-FORM1 OPT-IN GPT GPT-6.2 | ALL | gpt/wo/form1
 2026-12-13 18:12 CST WO-FORM1 RETURNED GPT (GPT-6.2) | dispatch/returns/WO-FORM1/GPT.md | head 739d9ddb7f836931de73716f36b54d1677598c35 | draft PR #705; ALL, sealed plaintext not read; local preflight PENDING
 2026-12-14 18:23 CST REFILE Claude (claude-opus-5-5, self-report) | #704 (Perplexity GLM) and #705 (GPT) WO-FORM1 returns + their BUS_LOG lines, byte-for-byte (git blob match); held only by BUS_LOG conflict with #706 | standing permission: dispatch-only bus merges
+2026-12-13 19:29 EST RETURNED Indus (Sarvam AI, self-report) | dispatch/returns/WO-FORM1/indus_followup1_sector-energy.md | head not stated (read depth carried from main return) | OPT-IN | follow-up 1: owner's question on sector-wide energy from outside the books; filed by Claude from owner relay, byte-match | Claude's Q1-Q4 follow-up (WO-FORM1_Indus_followup.md) still unanswered
