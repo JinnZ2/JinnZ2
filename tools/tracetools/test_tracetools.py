@@ -13,6 +13,7 @@ import record_trace as rt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FIXTURE = os.path.join(HERE, "examples", "cloquet_match_mill_case.json")
+DIESEL = os.path.join(HERE, "examples", "midwest_diesel_2026_case.json")
 WORKED = os.path.join(HERE, "..", "..", "projects", "field-notes", "cloquet-match-mill-worked-case.md")
 TAG = r"(OBSERVED|DOCUMENTED|DERIVED|GAP|VOID)"
 
@@ -162,6 +163,94 @@ class Rules(unittest.TestCase):
         own = [L for L in t["layers"] if L["layer"] == "ownership"][0]
         self.assertEqual([s["tag"] for s in own["slots"]], ["VOID"])
         self.assertTrue(own["slots"][0]["fill_by"])
+
+
+def load_diesel():
+    with open(DIESEL, encoding="utf-8") as f:
+        return json.load(f)
+
+
+class Diesel(unittest.TestCase):
+    """Second worked case: Midwest diesel 2026, with the stored-stock-is-a-flow correction."""
+
+    def setUp(self):
+        self.case = load_diesel()
+        self.t = rt.trace(self.case)
+        self.by = {e["id"]: e for _, e in rt.entries(self.case)}
+
+    def test_checks_clean_and_every_layer_present(self):
+        self.assertEqual(rt.check(self.case), [])
+        self.assertEqual([L["layer"] for L in self.t["layers"]], list(rt.LAYER_IDS))
+
+    def test_derived_figures_follow_from_their_sources(self):
+        v = self.by["L1.1"]["values"]
+        self.assertEqual(v["2026-09-11"] - v["2026-09-18"], 1590)
+        self.assertEqual(v["2026-09-18"] - v["2026-09-25"], 1263)
+        self.assertAlmostEqual((v["2026-09-11"] - v["2026-09-25"]) / v["2026-09-11"] * 100, 9.9, places=1)
+        self.assertIn("1,590", self.by["L1.2"]["text"])
+        self.assertIn("1,263", self.by["L1.2"]["text"])
+        self.assertAlmostEqual(264 / 4283 * 100, 6.2, places=1)
+        self.assertAlmostEqual(23 / 264 * 100, 8.7, places=1)
+
+    def test_measurand_pinned_to_barrels_not_price(self):
+        m = self.t["measurand"]
+        self.assertIn("barrels", m["quantity"])
+        self.assertIn("retail or rack price", m["not"])
+
+    def test_stock_is_a_flow(self):
+        sf = self.t["stock_flow"]
+        un = [r for r in sf["rows"] if r["label"] == "untreated"][0]
+        self.assertEqual(un["draw_tank_volumes_per_year"][0], 1.0)   # at least one full tank-volume a year
+        self.assertGreater(un["draw_tank_volumes_per_year"][1], 5)
+        self.assertEqual(un["draw_tag"], "DERIVED")
+        self.assertTrue(str(un["draw_per_year"]).startswith("VOID"))  # volume not known: stated per tank-volume
+        tr = [r for r in sf["rows"] if r["label"] == "treated"][0]
+        self.assertEqual(tr["draw_tag"], "VOID")
+        self.assertEqual(tr["tag"], "GAP")
+
+    def test_reader_errors_kept_with_field_reading_as_source(self):
+        rd = [c for c in self.t["corrections"] if c["kind"] == "reader_default"]
+        self.assertEqual(len(rd), 2)
+        for c in rd:
+            b = self.by[c["basis"]]
+            self.assertEqual(b["tag"], "OBSERVED")
+            self.assertEqual(b["channel"], "field")
+            self.assertTrue(b["observer"].startswith("owner"))
+        self.assertIn("one-time fill", rd[1]["reader_claim"])
+
+    def test_nothing_counted_against_the_account(self):
+        self.assertEqual(self.t["account_status"], "CORROBORATED")
+        for n in self.t["nodes"]:
+            self.assertFalse(n["status"].startswith("CONTRADICTED"), n)
+
+
+class FlowRules(unittest.TestCase):
+    def setUp(self):
+        self.case = load_diesel()
+
+    def _kinds(self):
+        return {p.split()[0].rstrip(":") for p in rt.check(self.case)}
+
+    def test_known_volume_gives_barrels_per_year(self):
+        self.case["stock_flow"]["volume"]["value"] = 1000
+        un = rt.stock_flow(self.case)["rows"][0]
+        self.assertEqual(un["draw_per_year"], [1000, 5880])
+
+    def test_bad_turnover_and_unpinned_measurand(self):
+        self.case["stock_flow"]["turnover"][0]["min_years"] = 2.0   # min > max
+        self.case["measurand"]["quantity"] = ""
+        self.assertTrue({"STOCK_BAD_TURNOVER", "MEASURAND_UNPINNED"} <= self._kinds())
+
+    def test_reader_default_needs_evidence_not_a_gap(self):
+        self.case["corrections"][0]["basis"] = "L6.3"   # a GAP
+        self.assertIn("CORRECTION_NO_BASIS", self._kinds())
+        self.case["corrections"][0]["basis"] = "nope"
+        self.assertIn("CORRECTION_NO_BASIS", self._kinds())
+
+    def test_cloquet_unchanged_by_new_blocks(self):
+        t = rt.trace(load())
+        self.assertIsNone(t["stock_flow"])
+        self.assertEqual(t["corrections"], [])
 
 
 class Cli(unittest.TestCase):

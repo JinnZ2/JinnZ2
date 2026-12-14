@@ -42,6 +42,17 @@ Default-claim correction (the 1912 pattern): a case may hold the record-side cla
 is classified BANNED | TAXED | REGISTERED | NOT_PROHIBITED | NOT_IN_ACT. If any asserted item is not BANNED, the
 verdict is CLAIM_EXCEEDS_STATUTE (DERIVED from the statute entry); all BANNED -> CLAIM_MATCHES_STATUTE.
 
+Optional blocks (added 2026-12-14 with the second worked case, the Midwest diesel trace):
+  measurand    pin the quantity the deviation is about before reading any number: quantity (what is counted),
+               not (what is NOT the measure, e.g. price, futures, crude), basis (entry ids). MEASURAND_UNPINNED
+               if the quantity is blank.
+  corrections  reader errors and figure checks, kept in the record instead of erased: reader_claim, correction,
+               by, kind (reader_default | figure), basis (entry id), rule (what a later reader should do).
+               A reader_default correction must rest on an OBSERVED or DOCUMENTED entry (CORRECTION_NO_BASIS).
+  stock_flow   stored stock that perishes is a hidden flow, not a one-time fill: it has to be cycled.
+               draw per year = stored volume / turnover time. With the volume VOID the draw is still stated, in
+               stored volumes (tank-volumes) per year. turnover rows: label, min_years, max_years, tag, basis.
+
 usage:
   python3 record_trace.py new --observed TEXT --channel worker|operator|field --observer ROLE --conditions TEXT
                               --facility F --industry I --place P --time T [--out CASE.json]
@@ -185,6 +196,7 @@ def check(case):
             probs.append("DEFAULT_CLAIM statute_entry not found")
         if not dc.get("asserts_ended"):
             probs.append("DEFAULT_CLAIM asserts_ended empty")
+    probs += _check_extras(case, ids, {e.get("id"): e for _, e in entries(case)})
     lg = case.get("logistics_check")
     if lg:
         if not _coords(lg.get("site")):
@@ -193,6 +205,90 @@ def check(case):
             if _blank(p.get("source")):
                 probs.append(f"LOGISTICS producer {p.get('name', '?')} has no source")
     return probs
+
+
+def _num(v):
+    try:
+        x = float(v)
+    except (TypeError, ValueError):
+        return None
+    return x if math.isfinite(x) else None
+
+
+def _check_extras(case, ids, by_id):
+    """measurand, corrections, stock_flow (all optional)."""
+    probs = []
+    m = case.get("measurand")
+    if m is not None:
+        if _blank(m.get("quantity")):
+            probs.append("MEASURAND_UNPINNED: say what is counted before reading any number")
+        for b in m.get("basis", []):
+            if b not in ids:
+                probs.append(f"MEASURAND basis not found -> {b}")
+    for c in case.get("corrections", []):
+        cid = c.get("id", "?")
+        for k in ("reader_claim", "correction", "by"):
+            if _blank(c.get(k)):
+                probs.append(f"CORRECTION {cid} missing {k}")
+        kind = c.get("kind", "reader_default")
+        if kind not in ("reader_default", "figure"):
+            probs.append(f"CORRECTION {cid} kind must be reader_default or figure")
+        b = by_id.get(c.get("basis"))
+        if not b:
+            probs.append(f"CORRECTION_NO_BASIS {cid}: basis entry not found")
+        elif kind == "reader_default" and b.get("tag") not in ("OBSERVED", "DOCUMENTED"):
+            probs.append(f"CORRECTION_NO_BASIS {cid}: a reader default is corrected by an OBSERVED or DOCUMENTED "
+                         f"entry, not {b.get('tag')}")
+    sf = case.get("stock_flow")
+    if sf is not None:
+        rows = sf.get("turnover", [])
+        if not rows:
+            probs.append("STOCK_NO_TURNOVER: a stored stock needs at least one turnover row (VOID if unknown)")
+        for r in rows:
+            lo, hi = _num(r.get("min_years")), _num(r.get("max_years"))
+            lab = r.get("label", "?")
+            if (lo is None) != (hi is None) or (lo is not None and (lo <= 0 or lo > hi)):
+                probs.append(f"STOCK_BAD_TURNOVER {lab}: min_years and max_years both > 0, min <= max, or both VOID")
+            if lo is not None and r.get("tag") not in ("DOCUMENTED", "OBSERVED", "DERIVED"):
+                probs.append(f"STOCK_UNTAGGED {lab}: a numeric turnover needs an evidence tag")
+            if r.get("basis") and r.get("basis") not in ids:
+                probs.append(f"STOCK basis not found -> {r.get('basis')}")
+            if lo is not None and not r.get("basis"):
+                probs.append(f"STOCK_NO_BASIS {lab}")
+        for b in sf.get("basis", []):
+            if b not in ids:
+                probs.append(f"STOCK basis not found -> {b}")
+    return probs
+
+
+def stock_flow(case):
+    """Perishable stored stock as a flow: draw per year = volume / turnover. VOID volume -> tank-volumes per year."""
+    sf = case.get("stock_flow")
+    if not sf:
+        return None
+    vol = sf.get("volume") or {}
+    v = _num(vol.get("value"))
+    rows = []
+    for r in sf.get("turnover", []):
+        lo, hi = _num(r.get("min_years")), _num(r.get("max_years"))
+        row = {"label": r.get("label"), "tag": r.get("tag", "VOID"), "basis": r.get("basis", "VOID"),
+               "turnover_years": [lo, hi] if lo is not None else "VOID"}
+        if lo is not None and lo > 0 and hi >= lo:
+            per = [round(1 / hi, 2), round(1 / lo, 2)]
+            row["draw_tank_volumes_per_year"] = per
+            row["draw_per_year"] = ([round(v * per[0]), round(v * per[1])] if v is not None else
+                                    "VOID (volume VOID: the draw stands in tank-volumes per year)")
+            row["draw_tag"] = "DERIVED"
+        else:
+            row["draw_tank_volumes_per_year"] = "VOID"
+            row["draw_per_year"] = "VOID"
+            row["draw_tag"] = "VOID"
+        rows.append(row)
+    return {"item": sf.get("item", "VOID"),
+            "volume": vol.get("value", "VOID") if v is None else v, "unit": vol.get("unit", "VOID"),
+            "volume_tag": vol.get("tag", "VOID"), "volume_fill_by": vol.get("fill_by", []),
+            "rows": rows, "basis": sf.get("basis", []),
+            "rule": "stored stock that perishes is a hidden flow: it is cycled, so it draws every year, not once"}
 
 
 # ---------------------------------------------------------------- default-claim correction
@@ -321,6 +417,8 @@ def trace(case):
     return {"schema": SCHEMA, "id": case.get("id"), "deviation": case.get("deviation"), "scope": case.get("scope"),
             "account_status": st, "open_slots": open_n,
             "absence_rule": "GAP and VOID are open questions, never disproof and never support",
+            "measurand": case.get("measurand"), "corrections": case.get("corrections", []),
+            "stock_flow": stock_flow(case),
             "default_claim": correct_default(case), "logistics": logistics(case),
             "layers": layers, "nodes": nodes, "problems": check(case)}
 
@@ -341,6 +439,10 @@ def render(t):
     w(f"scope      facility {sc.get('facility')} | industry {sc.get('industry')} | place {sc.get('place')} | "
       f"time {sc.get('time')}")
     w(f"status     {t['account_status']} · open slots {t['open_slots']} · {t['absence_rule']}")
+    m = t.get("measurand")
+    if m:
+        w(f"measurand  {m.get('quantity')}")
+        w(f"           not: {', '.join(m.get('not', [])) or 'VOID'}   (basis {', '.join(m.get('basis', [])) or 'VOID'})")
     dc = t["default_claim"]
     if dc:
         w("")
@@ -366,6 +468,25 @@ def render(t):
             w(f"  rule [{r.get('tag', 'VOID')}] {r.get('text')} ({_src(r.get('source', 'VOID'))})")
         w(f"  forcing claim: {lg['forcing_claim']}")
         w(f"  {lg['note']}")
+    sf = t.get("stock_flow")
+    if sf:
+        w("")
+        w(f"STOCK AS FLOW  {sf['item']}")
+        w(f"  stored volume {sf['volume']} {sf['unit']} [{sf['volume_tag']}]"
+          + (f" · fill by: {_src(sf['volume_fill_by'])}" if sf['volume_fill_by'] else ""))
+        for r in sf["rows"]:
+            w(f"  {str(r['label']):<10} turnover {str(r['turnover_years']):<14} [{r['tag']} {r['basis']}]  "
+              f"draw {r['draw_tank_volumes_per_year']} tank-volumes/yr [{r['draw_tag']}] · {r['draw_per_year']}")
+        w(f"  rule: {sf['rule']}")
+    if t.get("corrections"):
+        w("")
+        w("CORRECTIONS  (kept, not erased)")
+        for c in t["corrections"]:
+            w(f"  {c.get('id', '?'):<5} {c.get('kind', 'reader_default'):<15} by {c.get('by')}")
+            w(f"        was:  {c.get('reader_claim')}")
+            w(f"        now:  {c.get('correction')}  (basis {c.get('basis')})")
+            if c.get("rule"):
+                w(f"        rule: {c.get('rule')}")
     w("")
     w("LAYERS")
     for L in t["layers"]:
