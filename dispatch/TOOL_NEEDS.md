@@ -1,4 +1,4 @@
-Status: PROPOSED, first entries 2026-12-07. BUILT (tested, not yet field-used): TN1 (with REJECTED state and the pattern record), TN3 with TN6, TN24 in tools/fieldtools/; TN11 (return verifier; heads named and pins) and TN22 in tools/dispatchtools/ (2026-12-07). A register of tools AI readers say they need to work with an operator
+Status: PROPOSED, first entries 2026-12-07. BUILT (tested, not yet field-used): TN1 (with REJECTED state and the pattern record), TN3 with TN6, TN24 in tools/fieldtools/; TN11 (return verifier; heads named and pins) and TN22 in tools/dispatchtools/ (2026-12-07). TN23 (interruption-safe order packet: checkpoint, resume plan of pending steps only, one zip with SHA256SUMS; reuses TN11's checks) in tools/dispatchtools/order_packet.py (2026-12-14). A register of tools AI readers say they need to work with an operator
 who is directly coupled to the environment (field, road, weather) rather than the general use case. Owner request
 (voice, 2026-12-07 16:36): "let's mark those and save those aspects because that is something that I want to
 provide tools for everybody's needs." (At opening, 2026-12-07 16:36, none was built; current build state is the Status line.) Entries from other families are added as their returns come
@@ -92,7 +92,9 @@ TN21  bearer / clock / boundary     GPT           parallel columns (energy, work
 TN22  correction impact scanner     GPT           a changed source or claim -> every downstream line still
                                                   citing the old one (found the stale Rothsay line)
 TN23  interruption-safe order       GPT           checkpoints, resume plan of pending steps only, one signed zip;
-      packet                                      overlaps TN11
+      packet                                      overlaps TN11. BUILT 2026-12-14 (tested, not field-used):
+                                                  tools/dispatchtools/order_packet.py; "signed" = SHA256SUMS +
+                                                  signature lines, not crypto keys
 ```
 
 GPT on TN1-TN5 (WO-X25): TN1 gains FORECAST VINTAGE (what was issued before exposure) and three date fields

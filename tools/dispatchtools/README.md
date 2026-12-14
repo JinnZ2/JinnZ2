@@ -8,7 +8,11 @@ written by: Claude (claude-opus-5-5) · dispatchtools · 2026-12-07 · co-author
 
 # dispatchtools
 
-Specs: `dispatch/TOOL_NEEDS.md` TN11 (Kimi, Indus) and TN22 (GPT TN-GPT4). Python 3 stdlib, no network.
+Specs: `dispatch/TOOL_NEEDS.md` TN11 (Kimi, Indus), TN22 (GPT TN-GPT4) and TN23 (GPT TN-GPT5). Python 3 stdlib, no
+network.
+
+2026-12-14: TN23 order_packet.py added (12 tests, 24 in the file, all pass; run on the real WO-LOSSYLINK1 and
+WO-SENSORCAL1 orders). Not established: use by any family on a real cut-off run. Status of the two tools above unchanged.
 
 ```text
 return_check.py ZIP --order-id WO-X27 [--pin JinnZ2=SHA] [--order ORDER.md]
@@ -22,3 +26,26 @@ stale_scan.py ROOT --old "superseded text" [--corrections FILE.json]
   withdrawn ...) or CURRENT (read it). dispatch/returns/ skipped: returns are records, never edited.
   Text match, not meaning: a reworded copy is not found
 ```
+
+order_packet.py  TN23 interruption-safe order packet: a run that may be cut off leaves a checkpoint the next run,
+                 any family, resumes from. The bus is the memory, not the chat history.
+  init ORDER.md --agent A --model M [--ids S,T] [--step ID=text] [--head NAME=SHA] [--out CP.json]
+      order id, order fingerprint (sha256), pinned heads, steps (read after 'steps:'; --ids for orders without that
+      block) and the order's 'do not:' operations -> CP.json, signed in "_signature". No id or no steps: refused
+  mark CP.json STEP --state DONE|PARTIAL|BLOCKED|NOT_RUN|PENDING --agent A --model M
+      [--evidence ...] [--output PATH] [--input PATH] [--exit N] [--op push --allowed-by "order quote"]
+      [--attempt ... --holder ... --fallback ...] [--root DIR]
+      DONE needs evidence; a named file must exist (hashed); BLOCKED needs the attempt; an op the order forbids is
+      refused unless the order's own exception is quoted. Atomic write; the previous file kept as CP.json.prev
+  resume CP.json [--order ORDER.md] [--head NAME=SHA | --repo NAME=PATH] [--root DIR]
+      pending steps ONLY: RETEST (order changed, head moved, an input or output changed or missing), PARTIAL (never
+      success), BLOCKED (attempt, holder, fallback: no blind retry), NOT_RUN, PENDING. DONE steps listed once as
+      CARRIED with who marked them: an earlier run's record, not this run's result
+  pack CP.json --order ORDER.md --out PACKET.zip --agent A --model M [--root DIR]
+      one zip: order/, checkpoint.json, outputs/ (DONE and PARTIAL), RESUME.md, SHA256SUMS. Missing output ->
+      PACKED_WITH_GAPS, named in RESUME.md
+  verify PACKET.zip
+      TN11 return_check on the zip (NO_RETURN_MD and MIXED_SIGNERS are notes: a packet is a run in progress), then
+      order and outputs against the checkpoint. PACKET_OK is form and hashes, not truth
+  Where it goes when a run is cut off: commit CP.json by PR to dispatch/work/<ORDER>/checkpoint.json (provenance
+  lines Agent/Model/Session/Based-on), or send the one zip. The next run starts with `resume`, not the chat.
