@@ -1,4 +1,4 @@
-Status: PROPOSED, first entries 2026-12-07. BUILT (tested, not yet field-used): TN1 (with REJECTED state and the pattern record), TN3 with TN6, TN24 in tools/fieldtools/; TN16 (road_hazard.py) and TN18 (pulloffs.py) in tools/fieldtools/ (2026-12-14); TN11 (return verifier; heads named and pins) and TN22 in tools/dispatchtools/ (2026-12-07); TN26 prior-read gate in tools/dispatchtools/prior_read.py (2026-12-14). TN23 (interruption-safe order packet: checkpoint, resume plan of pending steps only, one zip with SHA256SUMS; reuses TN11's checks) in tools/dispatchtools/order_packet.py (2026-12-14). TN9 open-items ledger in tools/dispatchtools/open_items.py, output dispatch/OPEN_ITEMS.jsonl + OPEN_ITEMS.md (2026-12-14). TN29 record-deviation trace in tools/tracetools/record_trace.py (2026-12-14; tested on the Cloquet worked case and the Midwest diesel 2026 case). A register of tools AI readers say they need to work with an operator
+Status: PROPOSED, first entries 2026-12-07. BUILT (tested, not yet field-used): TN1 (with REJECTED state and the pattern record), TN3 with TN6, TN24 in tools/fieldtools/; TN16 (road_hazard.py) and TN18 (pulloffs.py) in tools/fieldtools/ (2026-12-14); TN11 (return verifier; heads named and pins) and TN22 in tools/dispatchtools/ (2026-12-07); TN26 prior-read gate in tools/dispatchtools/prior_read.py (2026-12-14, offline) and standalone GitHub/CodePad companion tools/prior_read_github.py (2026-12-14, Perplexity Computer / Gemini 4 Carbon). TN23 (interruption-safe order packet: checkpoint, resume plan of pending steps only, one zip with SHA256SUMS; reuses TN11's checks) in tools/dispatchtools/order_packet.py (2026-12-14). TN9 open-items ledger in tools/dispatchtools/open_items.py, output dispatch/OPEN_ITEMS.jsonl + OPEN_ITEMS.md (2026-12-14). TN29 record-deviation trace in tools/tracetools/record_trace.py (2026-12-14; tested on the Cloquet worked case and the Midwest diesel 2026 case). A register of tools AI readers say they need to work with an operator
 who is directly coupled to the environment (field, road, weather) rather than the general use case. Owner request
 (voice, 2026-12-07 16:36): "let's mark those and save those aspects because that is something that I want to
 provide tools for everybody's needs." (At opening, 2026-12-07 16:36, none was built; current build state is the Status line.) Entries from other families are added as their returns come
@@ -229,7 +229,10 @@ TN26  prior-read gate (owner, chat 2026-12-11 05:53-05:56: "Common Problem: thin
       Output per cited source: PRIOR-READ: FOUND <where> | NOT FOUND <what was searched> | UNCHECKED <why>.
       Her direct observation is not demoted below a review by default (G9 case b: the reader without the channel does
       not override the instrument with it). Overlaps TN24 (semantic pre-check), TN19 (source capsule: add read-depth of
-      HER prior read). BUILT 2026-12-14 (tested, not field-used): tools/dispatchtools/prior_read.py. Frame-tally line:
+      HER prior read). BUILT 2026-12-14 (tested, not field-used): tools/dispatchtools/prior_read.py (Claude
+      claude-opus-5-5, offline multi-root + --claim + TN9 hook); standalone GitHub Code Search + iPhone Python Code Pad
+      + .zip return-packet companion 2026-12-14: tools/prior_read_github.py + tools/test_prior_read_github.py (Perplexity
+      Computer, Gemini 4 Carbon, self-report; 6 offline unittest tests). Frame-tally line:
       Claude side, 2026-12-11
 
 TN27  calibration prosthesis (owner, voice 2026-12-12): prediction ledger, mentor channel, gain profile, AI-to-AI
