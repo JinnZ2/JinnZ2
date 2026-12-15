@@ -1,4 +1,4 @@
-WO-FUTURE1 · Phase B and C · for any family · key v2 (PR 764) · READ ONLY AFTER your Phase A seal line exists. If you have not sealed Phase A, stop and do not read further.
+WO-FUTURE1 · Phase B and C · for any family · key v3 (v2 PR 764 + water and -22 F range fixes) · READ ONLY AFTER your Phase A seal line exists. If you have not sealed Phase A, stop and do not read further.
 Return: add Phase B and C as new commits to your own return PR (dispatch/returns/WO-FUTURE1/<Family>.md, same branch, under your sealed Phase A, which stays unedited), or, with no repo access, append them under your sealed Phase A in ONE file WO-FUTURE1_<Family>.md. Do not paste pieces back to the owner.
 
 ===== PHASE_B.md =====
@@ -203,7 +203,7 @@ P = {
  "ev_rated_mi":  (250, "mi", "ASM", "EPA rated range"),
  "ev_pack_kwh":  (75, "kWh", "ASM", "usable"),
  "range_frac_20F_hvac": (0.59, "-", "SRC", "AAA 2019: -41% at 20 F with heat. https://newsroom.aaa.com/2019/02/cold-weather-reduces-electric-vehicle-range/"),
- "range_frac_m22F": (0.62, "-", "DERIVED", "NAF Norway winter test to -30 C (~-22 F): 12 listed models 29-46% short of WLTP, mean 38% (auto123 report). WLTP rated > EPA rated, so vs EPA the loss is smaller: baseline mismatch OPEN"),
+ "range_frac_m22F": (0.53, "-", "ASM", "v3 (Kimi B2 R1): EPA-basis interpolation between 0.59 at 20 F (AAA) and 0.50 at -30 F (ASM); thin. v2 used 0.62 from NAF Norway (-30 C, mean 38% short of WLTP), a WLTP-basis fraction applied to an EPA rating, which gave MORE range at -22 F than at +20 F. Measured EPA-basis data below -30 C: OPEN"),
  "range_frac_m30F": (0.50, "-", "ASM", "-30 F unplugged, cabin heat, cold-soaked pack; no test found below -30 C: VOID-adjacent, range 0.40-0.60"),
  "commute_rt_mi_list": ([10, 30, 60], "mi", "ASM", "her stated 5-30 mi one way"),
  "soc_at_outage": (0.60, "-", "ASM", "mean state of charge when the grid drops; spread 0.2-0.9"),
@@ -222,7 +222,7 @@ P = {
  "truck_mpg": (8, "mpg", "ASM", ""),
  # --- (d) water and sanitation
  "people_per_hh": (4, "p", "ASM", ""),
- "gpcd_domestic": (82, "gal/p/d", "SRC-RECALL", "USGS 2015 domestic self-supplied ~82 gal/person/day"),
+ "gpcd_domestic": (77, "gal/p/d", "SRC", "v3 (GPT and GLM B2): USGS 2015 self-supplied domestic 77 gal/person/day (82 was total domestic, 83 public-supply deliveries); USGS Circular 1441 and OFR 2017-1131. Actual rural winter well demand VOID"),
  "well_pump_kw_run": (1.15, "kW", "DERIVED", "1 hp submersible, ~0.65 wire-to-water"),
  "well_gpm": (10, "gpm", "ASM", ""),
  "lra_multiple": (5, "x", "SRC-RECALL", "locked-rotor start current ~4-6x running for PSC/CSCR submersibles"),
@@ -469,7 +469,7 @@ def budget_c():
     warm_kwh_mi = usable / v("ev_rated_mi")
     rows = {}
     for label, frac in (("20F_hvac_AAA", v("range_frac_20F_hvac")),
-                        ("-22F_NAF_vs_WLTP", v("range_frac_m22F")),
+                        ("-22F_ASM_EPA_interp", v("range_frac_m22F")),
                         ("-30F_ASM", v("range_frac_m30F"))):
         kwh_mi = warm_kwh_mi / frac
         r = {"range_mi_full": round(v("ev_rated_mi") * frac, 0), "kWh_per_mi": round(kwh_mi, 2), "days_on_stranded_charge": {}}
