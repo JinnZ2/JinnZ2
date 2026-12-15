@@ -1502,3 +1502,22 @@ A17.4 exchange row (cells per A17.4 / A20 rules: filled only where measured, els
   re-acquisition cost: VOID
 filed by     Claude (claude-opus-5-5, self-report), on the owner's reading relayed by the coordinator
 ```
+
+## OWNER READING · CSI exchange row · who took part · 2026-12-15 14:40 CST
+
+Appended; nothing above this line is edited.
+
+```text
+owner (2026-12-15 20:38:40 UTC, verbatim): "There were many elderly who made things, disabled people who were excellent with one thing or another.  It worked out for each in whatever skill or interest they had"
+tag          OBSERVED (owner's field reading): many elderly and disabled people took part, each trading
+             on whatever one skill or interest they had
+
+gate note on the SWAPPED cell (DERIVED by the coordinator from the owner's readings; UNCHECKED)
+  CSI entry gate       one tradable skill or good; partial capacity is enough
+  swapped-to channels  gate by category:
+                       wage labor: full employability
+                       public assistance: eligibility status; means-tested programs can count in-kind
+                       trades or earnings against benefits (specific program rules NOT-CHECKED-AT-SOURCE)
+  most exposed         people with partial capacity (DERIVED); size VOID
+filed by     Claude (claude-opus-5-5, self-report), on the owner's reading relayed by the coordinator
+```
