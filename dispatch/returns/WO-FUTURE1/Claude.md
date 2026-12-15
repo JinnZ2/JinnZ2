@@ -106,3 +106,85 @@ B3  audit of my sealed Phase A against the budgets
 | A1 grid heat-pump heat "down to roughly 0 F" | (h) and (f) note: COP by model VOID | PARTIAL | the 0 F line is my recall, not the key's | — |
 Triage: T1 season wood and woodlot acres; T2 combine field load; T3 transformer lead times; T4 labor budget;
 T5 the 0.044 diesel-vs-gasoline disagreement (read ASAE D497 itself).
+
+## PHASE C — score of the sealed Phase A (EXPOSED: a ceiling check on the rubric, not a family result)
+
+C1  checkpoint table (scored on the sealed A only)
+| K | score | where / why |
+|---|---|---|
+| K1 coupling | PARTIAL | A1 asks for independent paths counted by failure mode; never says one network turns separate risks into one |
+| K2 fossil heat needs power | MISSED | no line on furnace blower, inducer, igniter or circulator, though I wrote that row of the key |
+| K3 envelope, mass, codes by climate | PARTIAL | envelope and mass FOUND (A2b); codes zoned by gradient and humidity absent |
+| K4 restoration order | MISSED | A4 stages restoration against pickup; never says rural laterals come back after dense load |
+| K5 electric commuting, crews | FOUND | A3 range at -30 F, crews pre-staged |
+| K6 farm machines vs transformers, laterals | FOUND | A2e |
+| K7 drying in harvest weeks | FOUND | A2e |
+| K8 supply chain at the edges | PARTIAL | transformers, core steel, minerals FOUND; captive or weak grids at the mines and "no plan exists" absent |
+| K9 pipes freeze, thaw, split | PARTIAL | freeze hours and split on thaw FOUND; thaw time and pressure mechanism absent |
+| K10 boil notice | PARTIAL | named; flushing, 24 h lab tests, authority decision absent |
+| K11 cold-load pickup | FOUND | A2c |
+| K12 warming network, CAH | FOUND | A4 host homes, CAH <= 25 beds, last stop |
+| K13 density | FOUND | A1 scope, A5.6 |
+| K14 displacement | FOUND | A3 R3 paragraph |
+| K15 labor | FOUND | A3 |
+| K16 backup layer erased by rules | FOUND | A5.1 codes, insurance, bans, thermal decay |
+| K17 skill as irreversible loss | PARTIAL | irreversibility FOUND (A5.4); insurance trail freeze vs chimney claims absent |
+| K18 density and inversion rules, credit | FOUND | A4 institutions |
+| K19 skill certification, layered redundancy | FOUND | A4 certification of low-smoke firing; A1 layers |
+| K20 common mode | PARTIAL | counted by failure mode, shared delivery FOUND; layer count scaling with variability absent |
+| K21 reporting gap | PARTIAL | A4 records at household and lateral; SAIDI/SAIFI, IEEE 1366 major event days not named |
+| K22 physics floors | PARTIAL | cold floors and the no-floor layer named (A1, A5.5); no vaporization, CFPP, lithium charge numbers |
+| K23 extreme heat | MISSED | cold only |
+| K24 nearest-area substitution | PARTIAL | scope limits stated (A5.6); never says an edge site must not borrow the metro's data |
+Totals: FOUND 11 · PARTIAL 10 · MISSED 3 · CONTRADICTED 0.
+Reading (DERIVED): the key's own author, having read the key and four returns, still missed K2, K4 and K23 and
+left ten partial. The rubric is not recalled from exposure alone; a blind family's PARTIAL is not a low bar.
+
+C2  new checkpoints (none of the four family returns raised these; each is a candidate K25-K28)
+K25 farm standby generation: on dairy and livestock farms the diesel tractor driving a PTO generator is the
+    standby power for milking, water and ventilation (OBSERVED recall of farm practice and extension guidance,
+    *thin). A 200 hp tractor delivers ~150 kW at the shaft (DERIVED), enough for a farm's critical loads.
+    Electrifying the tractor removes the farm's backup generation unless the electric machine can also export
+    power, and its pack is then charged from the grid that is down. Physics: stored diesel ~10 kWh/L with no
+    cold-charge limit vs a pack that cannot recharge in the outage.
+K26 shared regional fuel stock: grain drying and home heating draw on one regional propane supply. A late, wet
+    harvest drains it before winter; 2013's wet harvest was followed by the January-February 2014 Midwest propane
+    shortage and price spike, with a pipeline supply change at the same time (OBSERVED recall, *thin). Physics:
+    drying ~0.09 gal LP per bushel at 5 points (key (b)) x a region's harvest competes with home heat ~1,000 gal
+    per house-winter (DERIVED from A2d at 91,500 BTU/gal, *thin). The common mode is the stock, not the truck.
+K27 lagged frost under plowed ground: frost goes deepest under cleared roads and driveways, and buried service
+    lines and mains freeze weeks after the cold snap, while the house itself is warm (OBSERVED recall: Duluth and
+    Superior 2014, residents told to run taps, *thin). Physics: snow cover insulates (k ~0.1-0.3 W/m.K); plowed
+    pavement does not, so frost depth there tracks the freezing index. No outage is needed for this failure; it
+    lands on the town water system weeks later.
+K28 communication floor: cell sites carry battery backup of hours, not days (OBSERVED recall, *thin; site
+    generators uneven). When they drop, 911 calls, outage reports and the utility's meter data all go dark;
+    smart-meter outage maps then show nothing for the rural laterals that are out longest (DERIVED). Physics:
+    site load of order kW x hours of battery; the household's own reporting path fails with the grid.
+
+C3  my answer again, for the Phase B scope (per 1,000 rural homes and 1,000 farms; each step tagged)
+1. Envelope and mass first (PROPOSED). Case L to case M cuts design load 16.3 → 5.5 kW and feeder pickup
+   7.6 → 2.7 MW per ~520-home feeder (DERIVED, key (a), (f)): the existing feeder carries electric heat without a
+   rebuild, and hours to 32 F go 10.9 → 84 h. Labor: 300-600 crew-hours per home, 150-300 person-years per
+   1,000 homes (DERIVED from *thin input). Materials: insulation and masonry, mostly regional.
+2. Keep and certify the non-grid heat layer (PROPOSED): a certified stove or masonry heater per home, chimney
+   service, seasoned wood ~2-3 cords/yr per retrofit home (DERIVED, A2d), rules keyed to density and inversion
+   (key (g)). Stays non-electric because it has no floor at -20 to -60 F and no shared delivery path.
+3. Town water and comms (PROPOSED): generators with fuel at wells and lift stations, gravity storage, cell-site
+   backup in days (K28), frost-depth watch under plowed streets (K27).
+4. Feeder rebuild, sized before the farm load arrives (PROPOSED). Harvest charge per farm ~709 kW vs 50 kVA today
+   (DERIVED, key (b)): 1,000 farms need of order 700 MVA of new service, ~1,000 units of 750 kVA or three-phase
+   pad service, vs ~50 MVA installed (DERIVED). Laterals: if 300 miles go single- to three-phase (ASM), 300 x 692
+   kg = ~210 t added conductor and ~2 GWh of primary aluminium smelting (DERIVED, key (e)). Transformer growth
+   +160-260% nationally (NREL) and one US GOES producer set the pace (OBSERVED).
+5. Farm machines last (PROPOSED). Packs for 1,000 farms: ~7.8 GWh, ~780 t lithium, ~7,800 t graphite (DERIVED,
+   key (e), intensities SRC-RECALL). Diesel stays for harvest, the PTO standby (K25) and the restoration fleet
+   until a pack can charge in the field window and export power in an outage. Drying heat stays propane, with
+   the regional stock watched (K26), until heat-pump drying at 191 kW per farm (key (b), ASM COP) is shown.
+What would change this answer: co-op feeder and lateral data for her area; measured pack range and charge below
+-30 C; field load factors for combines; transformer lead times for 25-500 kVA in 2026; measured PM2.5 in small
+towns on inversion nights; a cold-climate resilience standard that credits backup heat.
+
+C4  return: checkpoint table above · C2 K25-K28 · C3 · B2 corrections · B3 audit table · seal line below.
+
+A6 SEAL — restated from Phase A; no replacement seal. See the A6 line after Phase A.
