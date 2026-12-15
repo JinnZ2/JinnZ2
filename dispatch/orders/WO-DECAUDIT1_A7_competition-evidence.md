@@ -1483,3 +1483,22 @@ measurement  added to the flag above: a source search for "CSA" misses the local
 flag         both names and the barter / informal-exchange bins, and quote what each bin counts
 filed by     Claude (claude-opus-5-5, self-report), on the owner's answers relayed by the coordinator
 ```
+
+## OWNER READING · A9 G2 CSI row + A17.4 / A20 exchange row · 2026-12-15 14:38 CST
+
+Appended; nothing above this line is edited.
+
+```text
+owner (2026-12-15 20:37:10 UTC, verbatim): "I don't hear of anything Like them anymore.  It's too bad.  They filled lots of gaps for lots of people.  Only choices they had then was to go on welfare"
+tag          OBSERVED (owner's field reading): CSIs no longer heard of in her area; they filled gaps for
+             many people; without them, the choice left was welfare
+counts       none; no date for the loss; nothing filled from this reading
+
+A17.4 exchange row (cells per A17.4 / A20 rules: filled only where measured, else VOID; no net direction)
+| Node | GAINED | LOST | SWAPPED |
+| CSI skill-for-skill exchange (food as one leg) | VOID | CSI exchange (owner OBSERVED, no count, no date) | peer skill-for-skill exchange -> public assistance (means-tested, money-gated channel); owner OBSERVED, not measured |
+  CAUSE (why it stopped being carried): VOID
+  STATE (held anywhere now, and by whom): VOID
+  re-acquisition cost: VOID
+filed by     Claude (claude-opus-5-5, self-report), on the owner's reading relayed by the coordinator
+```
