@@ -1464,3 +1464,22 @@ flag         informal/household work, volunteering, unreported economy); which b
              no bin filled; a runner who finds it in a bin quotes the bin's definition at its read depth
 filed by     Claude (claude-opus-5-5, self-report), on the owner's note relayed by the coordinator
 ```
+
+## OWNER CORRECTION · A9 G2 "CSI" · 2026-12-15 14:36 CST
+
+Appended; corrects the 14:32 reading above ("CSIs" = CSAs). Nothing above this line is edited.
+
+```text
+owner (2026-12-15 20:34:04 UTC, verbatim): "Huh.  Strange, but makes sense I guess. CSI is what we called it"
+owner (2026-12-15 20:35:33 UTC, verbatim): "I is for interchangeable. If you make quilts, then Trade for What You dont do i guess"
+correction   "CSI" is the owner's local term, not a typo for CSA: community supported interchangeable
+             = any skill or good traded for what you don't do (her examples: quilts, oil changes,
+             building a garage), with food as one leg
+nearest      CSA (community supported agriculture) is the nearest national term; national CSA counts
+national     do not cover the interchangeable / barter part
+row renamed  barter / labor-for-food exchange  ->  CSI skill-for-skill exchange (food as one leg):
+             1980 VOID · now VOID · unit VOID · where to look VOID (renamed here, the row above is kept)
+measurement  added to the flag above: a source search for "CSA" misses the local name "CSI"; search
+flag         both names and the barter / informal-exchange bins, and quote what each bin counts
+filed by     Claude (claude-opus-5-5, self-report), on the owner's answers relayed by the coordinator
+```
