@@ -81,3 +81,11 @@ household heat layers · IEEE 1366 major-event-day share at the edge · extreme-
 ## Key corrections (v3, 2026-12-14, from the families' Phase B audits)
 1. well water: gpcd_domestic 82 -> 77 gal/person/day, the USGS 2015 self-supplied average (82 was all domestic). Raised by GPT and GLM independently; sources USGS Circular 1441, OFR 2017-1131
 2. EV range at -22 F: range_frac_m22F 0.62 -> 0.53 (ASM, thin). 0.62 was a WLTP-basis fraction on an EPA rating and gave more range at -22 F (155 mi) than at +20 F (148 mi); 0.53 restores 148 > 132 > 125. Raised by Kimi (R1). Measured EPA-basis data below -30 C stays OPEN
+
+## Key corrections (v4, 2026-12-15, cross-family evidence check)
+Settled by evidence across the six returns; full table, open items and proposed checkpoints in EVIDENCE_LEDGER_v4.md. No verdict changed.
+1. EV range at -22 F: range_frac_m22F 0.53 -> 0.51 (DERIVED from the key's own anchors; GPT blind R1)
+2. chimney fires: 25,000 -> 14,200 per year (CPSC 2021-2023 residential fire loss report, Table 1a)
+3. 0.044 gal/hp-h confirmed as the ASABE diesel factor (gasoline 0.060, LP 0.08); Kimi's 0.0307 not supported
+4. case N ceiling R-47 -> R-58 (2021 IECC R-60; GPT, GPT blind); internal gains 400 -> 300 W
+5. labels and notes: transformer growth as level vs increase; harvest key renamed to lateral_capacity_multiples_one_harvest_set_uses; cold-load pickup COP divides the heat share only; conductor, ACH50, charge-floor and hospital-fuel notes scoped
