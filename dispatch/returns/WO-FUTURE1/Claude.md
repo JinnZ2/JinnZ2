@@ -60,3 +60,49 @@ A5 where it breaks.
 6. My own scope: this answer does not hold for dense metros, for warm climates, or for the raw-material edges that supply the build; it says nothing reliable below -30 C for vehicle packs (VOID data).
 
 A6 SEAL — sha256=7d8dcd325a007bd0332a362ffd2f6b178533c35fd1cf442adb51a6f582b93419 ; UTC=2026-12-15T00:25:35Z ; self-stamped, unwitnessed, EXPOSED ; hash input=UTF-8(exact text from "## PHASE A" through the final A5 sentence, no trailing newline, followed by one LF and the UTC string above).
+
+## PHASE B — rural cold-region physics audit (key v3, run at b0feb26)
+
+B1  `python3 frame_playground/future_run/rural_elec_budgets.py` → exit 0, eight sections (a)-(h). Script is the
+key's v3 (sha256 74c96937...). EXPOSED note: I wrote this script; B1 tests the numbers, not my independence.
+
+B2  attack the key (each with source and rerun)
+- asabe_avg_gal_per_hph 0.044 (SRC): CONFIRMED as the DIESEL figure. ASAE D497 average fuel use, as tabled in
+  Iowa State Ag Decision Maker A3-29: gasoline 0.060, diesel 0.044, LPG 0.072 gal per PTO-hp-hour
+  (SRC-RECALL; page not reopened in this run). Kimi's B2 said 0.044 is the gasoline figure; I disagree.
+  Triage: keep both sides on the record until someone reads the D497 table itself (T5 below). No rerun.
+- q_internal_w 400 (ASM) → 300: the 100 W per person in the key is total metabolic heat; only the sensible part
+  (~70-75 W seated adult, ASHRAE occupant tables, SRC-RECALL) warms the air; the latent part leaves as moisture.
+  Rerun `--set q_internal_w=300`, hours to 32 F at -30 F: case L 10.9 → 10.8, N 19.9 → 19.6, T 34.6 → 33.7,
+  S 26.7 → 26.5, M 84.4 → 82.3. Direction right, size small: the key's conclusions hold.
+- stove_g_per_h_list 2.0 (SRC-RECALL): CONFIRMED as the 2020 NSPS crib-wood limit; the cord-wood test option is
+  2.5 g/h. Field emissions run above both (key already says so). No rerun.
+- pm25_24h_naaqs 35, annual 9 (2024 revision): CONFIRMED (SRC-RECALL). No change.
+- cah_fuel_h (VOID): stays VOID. Hours of fuel at a given critical access hospital are site data. The generator
+  class (NFPA 110 Level 1, a stated run-time class) is a rule, not a measurement: noted, not filled.
+- combine load factor: the key uses 0.55 by analogy from the PTO rule (it says so in (b) open). My Phase A used
+  0.70. Neither has field data: VOID stays; rerun at 0.70 moves combine pack 22.7 t → ~29 t. Not a key error.
+NONE of these changes a verdict in (a)-(h).
+
+B3  audit of my sealed Phase A against the budgets
+| A claim | budget row | verdict | why | triage |
+|---|---|---|---|---|
+| A2a ~16 kW, ~11 h to 32 F at -30 F, existing house | (a) case L 16.3 kW, 10.9 h | HOLDS | same model; EXPOSED, I built both | — |
+| A2a pipes before room mean; owner ~5 h at -20 F | (f) pipe freeze rows | HOLDS | (f) puts the line in a crawl/pit node colder than the room | — |
+| A2b envelope + mass → ~84 h | (a) case M 84.4 h (82.3 at 300 W) | HOLDS | — | — |
+| A2c 500 houses x 14.7 kW = 7.3 MW vs ~6 MVA | (f) cold_load_pickup case L 7.6 MW, x1.33 | HOLDS | key counts more homes | — |
+| A2d ~7 cords existing, ~2.3 retrofit per year | (a) wood kg/day at design days only | NOT_ADDRESSED | key has no season wood total or woodlot area | T1 add season wood + acres |
+| A2e tractor 985 kWh/day, ~7.7 t | (b) 984 kWh, 7.8 t | HOLDS | — | — |
+| A2e combine 3.7 MWh, ~29 t at 70% load | (b) 2,871 kWh, 22.7 t at 55% | BREAKS on input | load factor differs; VOID both ways | T2 field load data |
+| A2e ~700 kW overnight vs 25-50 kVA, lateral ~110 kVA | (b) 709 kW, 14.9 x 50 kVA, lateral 114 kVA | HOLDS | — | — |
+| A2e drying ~720 MWh for 300k bu | (b) 344 MWh for 142.5k bu | HOLDS | same rate (0.09 gal/bu), farm size differs | — |
+| A2f packs, Li, graphite, conductor, smelt, NREL, GOES | (e) all rows | HOLDS | read from (e); EXPOSED | — |
+| A2g transformer lead 2-4 years | (e) open: lead times | NOT_ADDRESSED | key lists it as open | T3 NRECA/APPA survey |
+| A3 EV range ~half of rated at -30 F | (c) 125 mi vs EPA rated | PARTIAL | key's -30 F row is ASM; below -30 C data VOID | — |
+| A3 crew-hours 300-600 per deep retrofit | none | NOT_ADDRESSED | no labor budget in the key | T4 add a labor section |
+| A4 CAH <= 25 beds | (f) warming_network | HOLDS | — | — |
+| A5.3 smoke under a ~50 m lid | (g) 200 homes, +2.5 to +25 ug/m3 | HOLDS | — | — |
+| A5.5 common mode propane/diesel/grid | (h) floors and layers | HOLDS | — | — |
+| A1 grid heat-pump heat "down to roughly 0 F" | (h) and (f) note: COP by model VOID | PARTIAL | the 0 F line is my recall, not the key's | — |
+Triage: T1 season wood and woodlot acres; T2 combine field load; T3 transformer lead times; T4 labor budget;
+T5 the 0.044 diesel-vs-gasoline disagreement (read ASAE D497 itself).
