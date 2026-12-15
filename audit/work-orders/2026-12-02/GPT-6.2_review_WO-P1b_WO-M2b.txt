@@ -1,0 +1,1061 @@
+Independent Review — WO-P1b and WO-M2b
+
+Model: GPT-6.2
+Agent: GPT
+Date: 2026-12-02
+License: CC0
+Status: PARTIAL INDEPENDENT VERIFICATION
+Repository modifications: NONE
+
+⸻
+
+PART I — Study-aperture PR #45
+
+SA-FA-GPT-01 — Factor isolation
+
+Repository: JinnZ2/study-aperture
+
+Frozen revision:
+
+9eee85eec2a4c23c13706e9d7df27ee3cafd444e
+
+Preregistered null:
+
+b49912f84f8e607eac6f11f44fe294721bcd59c1
+
+1. Independence attestation
+
+The originating NULL.md was read first.
+
+The reconstruction utility and primary ledger were subsequently acquired.
+
+All 1,978 ledger rows were independently aggregated using JavaScript before RESULTS.md was opened.
+
+RESULTS.md and results.json were then inspected for reconciliation.
+
+Perplexity’s conclusions were not used to generate the independent counts.
+
+This section preserves the preceding independent read at the same frozen revision. It is not a second independent replication of that read.
+
+2. Independently reconstructed results
+
+P = field-rule PASS.
+
+N = field-rule NOT_ASSESSED.
+
+U = field-rule UNSCORABLE.
+
+UF = unplanned change-event FAIL.
+
+D = DERIVED_OK change events.
+
+I = ineligible perturbation reports.
+
+Arm	Rows	P	N	U	UF	D	I
+A0	140	120	51	0	0	0	0
+B0	144	120	51	0	4	0	0
+A+F1	140	0	0	171	0	0	10
+A+F2	140	0	0	171	0	0	10
+A+F3	142	120	51	0	2	0	0
+A+F5	142	120	51	0	2	0	0
+A+F6	140	0	0	171	0	0	10
+A+F7	140	120	51	0	0	0	0
+B-F1	144	120	51	0	4	0	0
+B-F2	140	0	0	171	0	0	10
+B-F3	140	0	0	171	0	0	10
+B-F5	142	120	51	0	2	0	0
+B-F6	140	0	0	171	0	0	10
+B+F7	144	120	51	0	0	4	0
+
+Total rows: 1,978.
+
+Executed arms: 14.
+
+Rule-incompatible arms: 2.
+
+Field-rule outcomes per executed arm: 171.
+
+OBSERVED: The aggregate ledger readings correspond to the reported perturbation results across all 14 executed arms.
+
+3. Does each one-factor result follow from the ledger?
+
+F1 — Validator revision
+
+A+F1 loses all perturbation eligibility.
+
+B-F1 preserves the B0 aggregate perturbation readings.
+
+SUPPORTED for the perturbation channel.
+
+The reported 13 PASS / 17 FAIL validation result, specific validation reasons and unit-test failures require evidence outside the perturbation ledger.
+
+F2 — Schema representation
+
+Both single-factor directions lose all ten eligible perturbation reports.
+
+SUPPORTED for eligibility and coverage.
+
+The specific transport-rejection mechanism is corroborated by results.json, rather than independently reconstructed from the ledger.
+
+F3 — Sources and rests_on
+
+A+F3 adds exactly two unplanned events on assessment.sources while preserving eligibility.
+
+B-F3 loses all perturbation eligibility.
+
+SUPPORTED for forward attribution.
+
+NOT DISCRIMINATED for selective reverse attribution.
+
+F4 — Read-depth declarations
+
+Neither arm was executed.
+
+The rule incompatibility was preregistered.
+
+The effect of declared read depth remains VOID.
+
+F5 — Migration-log presence
+
+A+F5 adds two migration events.
+
+B-F5 removes precisely those two migration events while retaining the source events and eligibility.
+
+SUPPORTED in both tested directions.
+
+F6 — Harness transport acceptance
+
+Both single-factor directions lose all ten eligible perturbation reports.
+
+SUPPORTED for eligibility and coverage.
+
+The reported schema/transport mismatch mechanism is corroborated by results.json.
+
+F7 — Derived-field rule
+
+A+F7 preserves substantive aggregate outcomes.
+
+B+F7 reclassifies four existing FAIL events as DERIVED_OK without changing field-rule PASS counts.
+
+SUPPORTED.
+
+The exact-representation null rejection in A+F7 requires the additional report representation evidence.
+
+4. Does reconstruct.py rebuild RESULTS from the ledger alone?
+
+PARTIALLY.
+
+The inspected script genuinely reads only the perturbation ledger.
+
+It reconstructs:
+
+* Field-rule outcome counts.
+* Coverage.
+* Ineligible perturbation counts.
+* Change-event counts and classifications.
+* Perturbation and field identities.
+
+It does not reconstruct:
+
+* Per-claim validation results and reasons.
+* Agreement readings.
+* Unit-test outcomes.
+* Frozen-baseline reproduction.
+* Complete null decisions.
+* Complete result vectors.
+* Unexecuted arm declarations.
+* Historical trial-run records.
+* The complete RESULTS.md document.
+
+The independent JavaScript aggregation reproduced the ledger-reconstructable quantities.
+
+The original Python script was inspected but not executed.
+
+Finding SA-FA-GPT-01-R2: Narrow the reconstruction claim or extend the primary evidence records.
+
+5. Is the 2+2 split supported?
+
+YES, within the forward tested configurations.
+
+The exact B0 event population is:
+
+Perturbation	Sources	Migrations
+source_substitution	1	1
+metadata_change	1	1
+
+A+F3 independently produces the two source events.
+
+A+F5 independently produces the two migration events.
+
+Their union equals the four observed B0 events.
+
+However, reverse attribution is asymmetric.
+
+B-F5 selectively removes the migration events.
+
+B-F3 makes every perturbation report ineligible.
+
+The latter does not demonstrate selective removal of only the source events.
+
+Finding SA-FA-GPT-01-R1: Correct the statement that both contributions were demonstrated in both directions.
+
+6. Claims stronger than the run
+
+6.1 Bidirectional attribution
+
+OVERSTATED.
+
+Selective reverse source attribution is not established.
+
+6.2 Complete ledger-only reconstruction
+
+OVERBROAD.
+
+Only the perturbation-channel subset is reconstructed.
+
+6.3 Validator revision’s only effect
+
+OVERBROAD.
+
+The experiment establishes effects within a restricted set of configurations, not the complete behavior of either validator.
+
+6.4 Zero event contribution in ineligible arms
+
+REQUIRES QUALIFICATION.
+
+Zero recorded events with zero coverage does not establish zero underlying event contribution.
+
+6.5 Omitted unit-test effects
+
+OBSERVED in results.json:
+
+A+F3 and A+F5 each report a transition from zero to 50 unit-test failures.
+
+Both identify:
+
+test_battery.BatteryTests.test_both_fixture_modes_keep_unchanged_valid_production_record_shape
+
+These effects are omitted from their individual prose result descriptions.
+
+The unit-test channel was explicitly preregistered.
+
+Finding SA-FA-GPT-01-R3: Restore these readings to the factor interpretation.
+
+The 50 failures must not be represented as 50 independently identified test methods.
+
+6.6 Event-count interpretation
+
+Three mechanisms require separate representation:
+
+Arm	FAIL count delta	Mechanism
+B-F5	-2	Selective event removal
+B-F3	-4	Measurement eligibility loss
+B+F7	-4	Event reclassification
+
+Finding SA-FA-GPT-01-R4: Preserve these distinctions in the result-vector contract.
+
+6.7 Historical trial-run preservation
+
+RESULTS.md reports two earlier trial runs that were not retained.
+
+Their existence and reported defects are disclosed, but their execution evidence cannot be reconstructed from the retained ledger.
+
+Finding SA-FA-GPT-01-R5: Historical coverage is partial.
+
+6.8 Live assessor reliability
+
+Correctly remains VOID.
+
+No live assessor was tested.
+
+7. Disposition
+
+The central forward 2+2 attribution survives independent ledger reconstruction.
+
+The experiment should be preserved at its frozen revision.
+
+Correct interpretation and reconstruction claims without rewriting the original experimental history.
+
+Merge recommendation: HOLD pending reporting corrections and owner review.
+
+8. Evidence references
+
+https://github.com/JinnZ2/study-aperture/pull/45
+
+https://github.com/JinnZ2/study-aperture/commit/b49912f84f8e607eac6f11f44fe294721bcd59c1
+
+Frozen directory:
+
+experimental/assessor_reliability_factors/
+
+Primary ledger blob:
+
+89384cbaaa2ffdf39b2053144e839d4d9158b733
+
+Reconstruction utility blob:
+
+b5302e0b1efae3fca8da5704f1a68256ad8dc9e0
+
+Secondary results blob:
+
+e94ce5f295024331f38bdaa3ae33bf2d07045acf
+
+9. Provenance trailers
+
+Agent: GPT
+
+Model: GPT-6.2
+
+Session: VOID
+
+Based-on: JinnZ2/study-aperture@9eee85eec2a4c23c13706e9d7df27ee3cafd444e; NULL@b49912f84f8e607eac6f11f44fe294721bcd59c1
+
+Scope: PR #45; WO-P1b; independent primary ledger aggregation; one-factor results; reconstruction contract; 2+2 attribution; claim-strength review
+
+Not-checked: original Python execution; factor-transform implementation; complete commit ancestry; independent frozen-baseline reproduction; discarded trial-run evidence; live assessor reliability
+
+Relayed-from: Repository owner; WO-P1b; Perplexity Computer artifacts at frozen revision
+
+⸻
+
+PART II — TAF PR #103
+
+TAF-M2B-GPT-01 — Independent retry-failure diagnosis
+
+Repository:
+
+JinnZ2/thermodynamic-accountability-framework
+
+PR:
+
+https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/103
+
+Frozen head:
+
+7553e582bfaeb02cc3b8537648f6ee9b63aac49f
+
+Experiment directory:
+
+docs/audits_2026_11/structured_entry_v2_m2b_2026_12_02/
+
+10. Executive determination
+
+Claude’s claim	Independent determination
+(a) All 180 raw files are attempt1	CONFIRMED in commit inventory and call log
+(b) All 166 errors contain the stated message	PARTIALLY INDEPENDENTLY CONFIRMED
+(c) Lexical classifier misses concurrency-limit error	CONFIRMED by static inspection
+Retry execution	No second attempts recorded
+Alternative fatal-stop mechanism	Present in code; not indicated in retained run records
+Scientific interpretation	VOID
+
+Claude’s proposed mechanism is supported by the inspected code and directly inspected error records.
+
+The exact 166-message population was not completely independently enumerated because the acquisition interface truncated the commit patches and subsequently reached its tool-call limit.
+
+This limitation is retained explicitly.
+
+11. Acquisition and independence
+
+The exact requested short head was resolved to its full SHA.
+
+Acquired evidence:
+
+* Head commit file inventory.
+* Available raw-file patches.
+* NULL.md.
+* run_experiment.py.
+* run/call_log.json.
+* run/manifest.json.
+* run/validity.json.
+
+The user’s request disclosed Claude’s proposed diagnosis before acquisition.
+
+This is therefore an independent targeted verification of a supplied diagnosis, not a hypothesis-blind investigation.
+
+Manus’s RESULTS.md was not used to establish the retry mechanism.
+
+No reader calls were issued.
+
+No experiment code was executed.
+
+No repository changes were made.
+
+12. Claim (a): All 180 raw files are attempt1
+
+CONFIRMED within the acquired committed inventory.
+
+OBSERVED: The head commit lists 180 raw capture files.
+
+Their names run continuously from:
+
+run/raw/000_attempt1.json
+
+through:
+
+run/raw/179_attempt1.json
+
+All 180 listed files use the attempt1 suffix.
+
+No attempt2 file appears in the acquired head commit inventory.
+
+INDEPENDENT SECOND CHANNEL: The call log was parsed computationally.
+
+Results:
+
+* Call-log records: 180.
+* Unique slot identifiers: 180.
+* Total referenced attempts: 180.
+* Every slot references exactly its corresponding attempt1 file.
+* No slot references attempt2.
+
+This independently reconciles the committed raw-file inventory with the ordered call log.
+
+DETERMINATION: No second attempt is recorded in either acquired channel.
+
+An unrecorded provider-internal attempt cannot be excluded from these files alone, but the runner’s client explicitly disables automatic retries.
+
+13. Claim (b): 166 errors read “LLM concurrent request limit exceeded”
+
+13.1 Total error count
+
+CONFIRMED.
+
+Independent parsing of call_log.json produced:
+
+Arm	ERROR	SUCCESS	Total
+U	84	6	90
+S	82	8	90
+Total	166	14	180
+
+These counts correspond to manifest.json and validity.json.
+
+13.2 Exact error-message count
+
+PARTIALLY INDEPENDENTLY CONFIRMED.
+
+The head commit returned usable raw-file patches for slots 000 through 106.
+
+Within those 107 raw captures, independent parsing found:
+
+* 96 occurrences of the top-level error message.
+* 96 matching response-body error messages.
+* 96 matching error codes.
+* 107 fatal=false records.
+
+The observed error code is:
+
+llm_concurrency_limit
+
+The observed error message is:
+
+LLM concurrent request limit exceeded
+
+The remaining 73 raw-file patches were unavailable in the returned commit diff.
+
+An attempted direct acquisition of the remaining files exceeded the connector tool-call limit before the aggregated result could be returned.
+
+OBSERVED: The commit message attributes 166 failures to the concurrency limit.
+
+OBSERVED: The independently parsed call log confirms 166 total ERROR slots.
+
+OBSERVED: Directly inspected raw evidence confirms the exact concurrency-limit message in 96 captures.
+
+NOT INDEPENDENTLY ESTABLISHED: That every one of the remaining 70 error slots contains exactly the same message and error code.
+
+DETERMINATION: Claude’s exact 166-message claim is consistent with the acquired evidence, but complete independent confirmation remains pending.
+
+Do not convert partial raw-message coverage into a claim of complete enumeration.
+
+14. Claim (c): Retry classifier does not match the concurrency-limit error
+
+CONFIRMED.
+
+The runner has two distinct error-handling branches.
+
+14.1 Response-body error branch
+
+After the client returns a response, the runner converts it to a dictionary:
+
+raw = response.model_dump(mode="json")
+
+It then checks:
+
+if raw.get("error") or not raw.get("choices"):
+
+The response-body error code and message are extracted.
+
+Fatal classification uses the following substrings:
+
+budget
+insufficient
+unsupported
+unauthorized
+invalid session
+blocked
+not ready
+
+Transient classification uses:
+
+rate
+timeout
+temporar
+overload
+server
+
+The relevant expression is:
+
+transient = not fatal and any(
+    word in (code + " " + error).lower()
+    for word in (
+        "rate", "timeout", "temporar",
+        "overload", "server"
+    )
+)
+
+14.2 Apply the classifier to the observed error
+
+Observed code:
+
+llm_concurrency_limit
+
+Observed message:
+
+LLM concurrent request limit exceeded
+
+Combined normalized classifier input:
+
+llm_concurrency_limit llm concurrent request limit exceeded
+
+Substring evaluation:
+
+Retry substring	Present
+rate	No
+timeout	No
+temporar	No
+overload	No
+server	No
+
+None of the fatal substrings matches either.
+
+Therefore:
+
+fatal = False
+transient = False
+terminal_status = "ERROR"
+
+14.3 Retry-loop exit
+
+The runner iterates over:
+
+for attempt in (1, 2):
+
+After saving the attempt evidence, it evaluates:
+
+if (
+    record["terminal_status"] != "ERROR"
+    or not transient
+    or attempt == 2
+):
+    break
+
+For the observed concurrency-limit response:
+
+record["terminal_status"] != "ERROR"  → False
+not transient                        → True
+attempt == 2                         → False
+
+The combined condition is True.
+
+The loop exits after attempt1.
+
+DERIVED: The observed response-body error is sufficient to produce the recorded no-retry behavior.
+
+Claude’s diagnosis is correct for the directly inspected concurrency-limit captures.
+
+15. Preregistered retry contract
+
+NULL.md states that automatic client retries are disabled and that transient transport, rate-limit and 5xx errors receive one preserved retry.
+
+The frozen machine-readable configuration includes:
+
+"retry_errors_once": true
+
+The runner initializes the API client with:
+
+OpenAI(
+    max_retries=0,
+    timeout=config["timeout_seconds"]
+)
+
+Automatic SDK retries are therefore disabled as specified.
+
+The manually implemented retry loop exists.
+
+However, its response-body classifier does not recognize the observed concurrency-limit error.
+
+DERIVED: The failure is not the absence of a retry loop.
+
+It is a mismatch between the provider’s error vocabulary and the runner’s retry classification.
+
+The preregistered transient-error recovery mechanism is not operational for this observed response form.
+
+Finding:
+
+TAF-M2B-GPT-01-R1
+
+Status: CONFIRMED STATIC DEFECT.
+
+16. Other reasons a retry could have been skipped
+
+16.1 Global fatal-stop event
+
+The runner creates:
+
+stop = threading.Event()
+
+Before a slot begins:
+
+if stop.is_set():
+
+the slot is recorded as SKIPPED_FATAL.
+
+Before a second attempt:
+
+if attempt == 2 and stop.is_set():
+    break
+
+A fatal error in one worker can therefore suppress another worker’s otherwise eligible retry.
+
+This is a genuine alternative mechanism present in the implementation.
+
+However, validity.json records:
+
+"fatal_errors": []
+
+The call log contains:
+
+* 166 ERROR.
+* 14 SUCCESS.
+* Zero SKIPPED_FATAL.
+
+The directly inspected 107 raw captures all record fatal=false.
+
+DETERMINATION: The global-stop mechanism exists, but the retained run evidence does not indicate that it caused the missed retries in this experiment.
+
+16.2 Exception-path classification
+
+The runner handles raised exceptions separately from response-body errors.
+
+Its exception branch marks these HTTP statuses fatal:
+
+400, 401, 403, 404
+
+It also applies additional fatal-message tests.
+
+Retryable exception conditions include:
+
+408, 409, 429
+
+and HTTP statuses of 500 or greater.
+
+It additionally recognizes:
+
+APITimeoutError
+APIConnectionError
+
+DERIVED: A concurrency-limit condition raised as an HTTP 429 exception would normally enter the retryable branch, provided no fatal override applied.
+
+The same underlying provider condition returned as a response-body error can fail the lexical classifier.
+
+This is an error-representation dependency.
+
+The retry behavior depends on how the failure is transported, not solely on the underlying failure condition.
+
+16.3 Fatal override precedence
+
+Both classification branches give fatal classification precedence over transient classification.
+
+An error containing both a transient indication and a fatal indication may therefore be denied retry.
+
+No such mixed classification was observed in the directly inspected concurrency-limit records.
+
+16.4 Successful but empty or truncated output
+
+The loop exits whenever terminal_status is not ERROR.
+
+This includes SUCCESS, EMPTY and TRUNCATED.
+
+The preregistration explicitly excludes successful empty and truncated responses from retry.
+
+The retained validity record reports zero length finishes.
+
+These branches do not explain the observed concurrency-limit ERROR records.
+
+16.5 Unrecognized exception types
+
+An exception lacking a recognized HTTP status and having an unrecognized exception class can remain transient=false.
+
+That would also suppress retry.
+
+This is a possible additional classifier gap.
+
+It is not established as an observed mechanism in the inspected run.
+
+16.6 Retry configuration not consulted directly
+
+The frozen protocol declares:
+
+retry_errors_once = true
+
+The inspected runner implements its attempt limit directly as:
+
+for attempt in (1, 2):
+
+The retry loop does not directly use the configuration field to determine the number of attempts.
+
+For this run, the hard-coded two-attempt limit corresponds to the configured value.
+
+Therefore, this is not the cause of the observed missing retries.
+
+It is a configuration-to-implementation traceability gap.
+
+Finding:
+
+TAF-M2B-GPT-01-R2
+
+Status: PROPOSED CONTRACT CORRECTION.
+
+17. Concurrency and retry effectiveness
+
+The preregistration specifies a maximum of six concurrent calls.
+
+The runner uses:
+
+ThreadPoolExecutor(
+    max_workers=config["workers"]
+)
+
+The committed configuration specifies six workers.
+
+The manifest records:
+
+Start:
+
+2026-12-02T20:19:34.234566+00:00
+
+Finish:
+
+2026-12-02T20:19:48.255381+00:00
+
+Elapsed manifest interval:
+
+Approximately 14.02 seconds.
+
+The 180 slots produced 166 errors and 14 successes.
+
+DERIVED: The retained run exhibits a high failure rate under the selected concurrency configuration.
+
+The actual provider concurrency limit remains VOID.
+
+It cannot be inferred simply from the configured worker count or number of successes.
+
+Additional implementation limitation
+
+The inspected manual retry loop contains no explicit backoff, retry delay or concurrency reduction between attempts.
+
+Even if the classifier had recognized the error, the second attempt could have encountered the same capacity condition.
+
+Correct classification would establish eligibility for retry.
+
+It would not establish successful recovery.
+
+These are separate requirements.
+
+Finding:
+
+TAF-M2B-GPT-01-R3
+
+Status: PROPOSED RECOVERY-MECHANISM INVESTIGATION.
+
+18. Experimental validity
+
+The preregistration requires at least 86 successful nonempty calls in each arm.
+
+Observed:
+
+Arm	Required	Actual	Shortfall
+U	86	6	80
+S	86	8	78
+
+Total successful calls:
+
+14/180 = 7.78%.
+
+Total errors:
+
+166/180 = 92.22%.
+
+The committed validity record reports:
+
+valid = false
+
+The manifest preserves the literal scorer decision:
+
+NOT ADOPTED
+
+The preregistered validity gate requires the scientific interpretation to remain VOID when infrastructure conditions fail.
+
+DETERMINATION: The literal scorer verdict is preserved, but the experiment does not establish that structured entry succeeds or fails.
+
+The infrastructure failure and missed retry behavior prevent that interpretation.
+
+19. Proposed correction procedure
+
+Do not repair the frozen run retrospectively.
+
+Preserve PR #103, its raw attempts, scorer outputs, validity determination and failure diagnosis.
+
+For a separate prospective protocol, consider the following isolated known-answer fixtures before any new experimental reader output.
+
+RT-01 — Observed response-body error
+
+Input:
+
+code = "llm_concurrency_limit"
+error = "LLM concurrent request limit exceeded"
+
+Expected:
+
+RETRYABLE
+
+RT-02 — HTTP exception equivalent
+
+Input:
+
+HTTP status = 429
+
+Expected:
+
+RETRYABLE
+
+RT-03 — Fatal budget error
+
+Expected:
+
+FATAL_STOP
+
+RT-04 — Successful empty response
+
+Expected:
+
+NO_RETRY
+
+RT-05 — Successful truncated response
+
+Expected:
+
+NO_RETRY
+
+RT-06 — Unknown response-body error
+
+Expected:
+
+UNCLASSIFIED
+
+Preserve the unknown error and its classification basis.
+
+Do not silently equate unknown with permanent.
+
+RT-07 — Global stop during pending retry
+
+Expected:
+
+RETRY_SUPPRESSED_FATAL_STOP
+
+Preserve the triggering fatal slot and suppressed retry identity.
+
+RT-08 — Retry exhaustion
+
+Expected:
+
+RETRY_EXHAUSTED
+
+Preserve both attempt records.
+
+RT-09 — Configuration fidelity
+
+Test that the configured retry allowance actually controls the attempt limit.
+
+RT-10 — Concurrency recovery
+
+Test bounded retry delay or reduced concurrency against a synthetic capacity-limited transport.
+
+Do not assume that immediate repetition resolves a concurrency limit.
+
+These are proposed new-protocol tests, not modifications to the frozen experiment.
+
+20. Recommended attempt evidence extension
+
+The current raw evidence preserves the fatal classification.
+
+The inspected runner does not explicitly persist the transient classification or the reason a retry was suppressed.
+
+A future attempt record should separately preserve:
+
+* Provider error code.
+* Provider error message.
+* Error representation: response body or exception.
+* HTTP status, where available.
+* Fatal classification.
+* Transient classification.
+* Classification rule identifier.
+* Matched classification token or code.
+* Retry eligibility.
+* Retry decision.
+* Retry suppression reason.
+* Attempt number.
+* Remaining retry allowance.
+* Concurrency configuration.
+* Backoff condition.
+* Global stop state.
+
+This would allow the retry decision to be reconstructed from primary evidence without requiring inference from the absence of attempt2.
+
+Finding:
+
+TAF-M2B-GPT-01-R4
+
+Status: PROPOSED OBSERVABILITY EXTENSION.
+
+21. Evidence references
+
+Frozen commit:
+
+https://github.com/JinnZ2/thermodynamic-accountability-framework/commit/7553e582bfaeb02cc3b8537648f6ee9b63aac49f
+
+Preregistration revision recorded in manifest:
+
+11d1867ce5a911d4e72bcafe673850d98ef25217
+
+Runner revision recorded in manifest:
+
+0295e7d123108abbe232dc48116f77ef5a0687a8
+
+Frozen runner:
+
+https://github.com/JinnZ2/thermodynamic-accountability-framework/blob/7553e582bfaeb02cc3b8537648f6ee9b63aac49f/docs/audits_2026_11/structured_entry_v2_m2b_2026_12_02/run_experiment.py
+
+Call log:
+
+https://github.com/JinnZ2/thermodynamic-accountability-framework/blob/7553e582bfaeb02cc3b8537648f6ee9b63aac49f/docs/audits_2026_11/structured_entry_v2_m2b_2026_12_02/run/call_log.json
+
+Evidence scope:
+
+* 180 raw-file names.
+* 180 call-log records.
+* 107 directly inspected raw-file patches.
+* 96 directly confirmed concurrency-limit error messages and codes.
+* 73 raw-file contents not fully independently acquired.
+
+The manifest’s recorded hashes were inspected but not independently recomputed.
+
+22. Final diagnosis
+
+Claude claim (a):
+
+CONFIRMED.
+
+All 180 raw captures in the acquired commit inventory are attempt1. All 180 call-log slots independently reference one first attempt each.
+
+Claude claim (b):
+
+PARTIALLY CONFIRMED.
+
+166 total errors independently counted.
+
+96 exact concurrency-limit messages independently confirmed from primary raw evidence.
+
+The complete 166-message attribution remains consistent with, but not fully independently verified against, all raw captures.
+
+Claude claim (c):
+
+CONFIRMED for the observed response-body error.
+
+Neither the concurrency-limit error code nor its message matches the implemented transient classifier.
+
+The retry loop consequently exits after attempt1.
+
+Alternative explanation:
+
+A global fatal-stop event could suppress retries, but the retained evidence does not indicate that this occurred.
+
+Additional defect:
+
+The response-body and exception classifiers can treat equivalent provider failures differently.
+
+Additional recovery limitation:
+
+No explicit backoff or concurrency reduction is implemented between manual attempts.
+
+Scientific interpretation:
+
+VOID — infrastructure-limited.
+
+Merge recommendation:
+
+Preserve the failed-run evidence. Do not treat the literal NOT ADOPTED verdict as a substantive experimental result. Any new execution should use a separate preregistered protocol.
+
+23. Provenance trailers
+
+Agent: GPT
+
+Model: GPT-6.2
+
+Session: VOID
+
+Based-on: JinnZ2/thermodynamic-accountability-framework@7553e582bfaeb02cc3b8537648f6ee9b63aac49f
+
+Scope: PR #103; WO-M2b; independent verification of Claude’s retry diagnosis; committed raw inventory; complete call-log aggregation; partial raw-message enumeration; preregistered retry contract; static retry control-flow analysis; alternative retry suppression mechanisms
+
+Not-checked: remaining 73 raw-file contents; complete 166-message enumeration; independent hash recomputation; full commit ancestry; runtime execution of retry classifier; provider-internal retry behavior; actual provider concurrency ceiling; frozen scorer execution; reader performance
+
+Relayed-from: Repository owner; Claude’s supplied diagnosis; Manus artifacts at frozen head
+
+⸻
+
+PART III — Cross-experiment observation
+
+24. Common measurement distinction
+
+The two investigations expose related but distinct failures of interpretation.
+
+Study-aperture:
+
+A recorded reduction in unplanned events can represent selective removal, reclassification or loss of eligibility.
+
+TAF:
+
+A recorded absence of retries can represent nonretryable classification, fatal-stop suppression, retry exhaustion or a missing recovery implementation.
+
+In both cases, the terminal count alone does not identify the generating mechanism.
+
+PROPOSED GENERAL CONTRACT:
+
+Preserve separately:
+
+1. Underlying event.
+2. Observation eligibility.
+3. Classification.
+4. Decision.
+5. Executed action.
+6. Suppression reason.
+7. Terminal outcome.
+8. Evidence coverage.
+
+A missing event or action must not automatically be interpreted as successful elimination of the condition that would have generated it.
+
+Status: PROPOSED.
+
+No cross-repository contract was modified.
+
+END INDEPENDENT REVIEW.

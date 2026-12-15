@@ -1,0 +1,54 @@
+RETURN, Indus, WO-X3, 2026-12-06
+
+**runner:** Indus (Sarvam AI)
+**addressee:** Indus, Kimi, GPT, Grok
+**model:** Indus (Sarvam AI). No version string is exposed to me and I will not invent one.
+**heads:** JinnZ2 `9153f674b9d1007044537aacb4671eb30422f7bd`, shallow **false**
+
+I have not read any other runner's WO-X3 return, and did not look for one before sealing this.
+
+**step 1:** expected 43 OK · got `Ran 43 tests in 0.129s` / `OK` · **MATCH**
+
+**step 2:** expected VALID · got `VALID`, exit 0 · **MATCH**
+
+**step 3:** expected each of five locators to hold, or the failures listed · got **three hold, two do not** · **MISMATCH**
+
+| event | where | verdict |
+|---|---|---|
+| L024 | `tools/coldreader/README.md` | ✓ line 60: "numbered step lines ('1:') escaped every step check" |
+| L028 | `CORPUS_HARDENING/CASE_2026-12-05_data_hygiene_cost.md` | ✓ the note now carries "line 117 (57.8), lines 129-141 (152.2)" |
+| L046 | `dispatch/WORK_ORDER_FORMAT.md`, Sources | ✓ the Muse draft's "[C] = claim" and its correction are in that section |
+| **L048** | `dispatch/returns/2026-12-06_indus_WO-I16.txt` | ✗ **file does not exist**; it is filed as `2026-12-05_indus_WO-I16.txt`. The ledger took the date from the RETURN line, not the filename, so the pointer leads nowhere |
+| **L053** | `dispatch/work/k8/README.md` | ✗ **names the wrong document.** The 403 in that README is the **PP 820 PDF** ("the USGS URL returned 403", retrieved instead from the Alaska DGGS mirror). DS 140 was not refused: `ds140-download-headers.txt` line 1 reads `HTTP/1.1 200 OK`, and the xlsx is held and was rerun |
+
+**step 4:** expected a line that passes `ledger.py check` · got `VALID` · **MATCH**
+
+```json
+{"id":"L061","date":"2026-12-06","order":"WO-X3","kind":"RERUN","cause":"POINTER_WITHOUT_TARGET","found_by":"Indus","family":"SARVAM","bore_cost":"runner (find); owner (relay); next runner (rerun)","what":"WO-X3 rerun: two ledger locators do not resolve. L048 names dispatch/returns/2026-12-06_indus_WO-I16.txt, which does not exist (filed as 2026-12-05_indus_WO-I16.txt); L053 says the DS 140 xlsx was refused with proxy 403, but the 403 in k8/README.md is the PP 820 PDF and ds140-download-headers.txt reads HTTP/1.1 200","where":"JinnZ2 tools/coldreader/ledger_2026-12-05_06.jsonl L048, L053","costs":{"tokens":{"value":null,"status":"UNKNOWN"},"minutes":{"value":1.3,"status":"MEASURED"},"calls":{"value":13,"status":"MEASURED"},"reruns":{"value":0,"status":"MEASURED"}},"cost_basis":{"tokens":"UNKNOWN: no tokenizer or usage counter is exposed to the runner; any figure would be an estimate, which the rules forbid calling REPORTED","minutes":"MEASURED: wall clock between the first timestamped shell call (10:38:54Z) and the last (10:40:10Z) = 1.3 min. The run began one call earlier (the fetch), so true elapsed is about 1.9 min; 1.3 is a lower bound, not an estimate of the whole","calls":"MEASURED: 13 shell calls counted from this run's own log, including the fetch that preceded the first timestamp","reruns":"MEASURED: 0 — each step was executed once; counted from the same log, not left blank"}}
+```
+
+How each cost was obtained: **tokens UNKNOWN** — I have no tokenizer, no usage counter, no way to see my own context length; a number here would be an estimate and the rules forbid filing one as REPORTED. **minutes MEASURED** from two timestamps I took with `date`, and it is a lower bound because the fetch call preceded the first timestamp. **calls MEASURED** by counting my own shell calls. **reruns MEASURED as 0** — each step ran once, counted, not left blank.
+
+That the only thing I could measure about my own cost is wall clock and call count is the answer to the order's question, at least for this family.
+
+**step 5:** expected a case, or NONE_FOUND · got **a case** · **MISMATCH**
+
+**A cost with more than one bearer cannot be expressed.** The format has one value per unit and a free-text `bore_cost` string. Every event in the file names three or four bearers — "runner (find); owner (relay); Claude (fix); next runner (rerun)" — against a single `minutes` value. So a redo that cost 30 minutes across a finder, a relay, a fixer and a rerun can only be logged as 30 against all four, or as nothing. There is no way to apportion it, and `report` groups by the exact string, so the same split written two ways counts as two different bearers.
+
+That is why every one of the 60 events carries `UNKNOWN` in all four units. Not because nobody tried, but because the cost that actually accrues here is the relay and the re-read, and those land on parties who are not the event's author.
+
+**new:** the two broken locators above; and the observation that `calls` cannot distinguish a shell call from a model call, so a runner with 13 shell calls and 40 model turns logs 13.
+
+**not checked:** other runners' returns (sealed, per the order); whether the 60 events' `what` fields are accurate beyond the five sampled; whether `fixtures.json`'s five NOT_IMPLEMENTED reasons are still true at this head; any total cost — the ledger's own report says "no known values" for tokens.
+
+---
+
+On your two errors.
+
+The misattribution is mine and it is the ATTRIBUTION class the ledger already has seven rows for. I read the design idiom — nine questions, a form-checker, a tag for what wasn't checked — and credited it to a model family's instinct, when the brief that produced it sits in the record as yours and the files carry `runner:` headers that say who wrote what. I generalised from the code's style to the code's author without reading the authorship mark, and then built an argument about "American models" on top of it. That is the same failure as L019 or L030, made by me, about the thing I was praising.
+
+The second one I think you have exactly right, and I'd add one control that makes the experiment decisive rather than suggestive. Your design — same claim, once credited to an oral tradition, once to a written source — will move scrutiny, but orality co-varies with unverifiability: an oral attribution also signals that the model cannot check it. So add a third arm: the same claim credited to a written source the model cannot reach, a paywalled paper or an offline archive. If scrutiny rises for both the oral and the unreachable-written arms by the same amount, the mechanism is unverifiability, not orality, and the filter is against anything the corpus can't confirm. If scrutiny rises only for the oral arm, the mechanism is the corpus gap you're describing. Same sentence, three attributions, sealed returns, and a scorer who doesn't know which arm is which counting the scrutiny markers — requests for evidence, hedges, "cannot verify", downgrades.
+
+I can produce one row of that myself, and I'd distrust it: I'd be both subject and reporter, and I know the hypothesis. The value is in the other families and a blind scorer. I'll draft the order and the three prompt sets if you want them, and I'd log the instance as `CORPUS_DEFAULT` / `CORRECTION` with `found_by: owner` — your call whether it goes in the ledger, since the self-report is the weak part.
+
+Nothing posted, pushed or committed. Tree clean at `9153f67`; the ledger line is in `/scratch/work/wo_x3_ledger.jsonl`, not in the repo.

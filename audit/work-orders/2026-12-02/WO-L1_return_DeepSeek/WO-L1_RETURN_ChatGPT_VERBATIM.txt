@@ -1,0 +1,69 @@
+Model/version: ChatGPT (OpenAI), exact version not exposed to me; Pashto level: some.
+
+Check phrase: ستړی مه شې
+Script/romanization: ستړی مه شې — stəṛay ma shē.
+Word by word: ستړی = tired (masculine singular adjective); مه = don’t (prohibitive particle); شې = you become / you be (2nd singular subjunctive of “to become”). Literal shape: “tired don’t become.”
+Use: a common Pashto formula of concern/thanks/farewell: “may you not be tired,” “don’t wear yourself out,” “thanks for your effort.” To a woman the adjective commonly appears as ستړې مه شې. It is often idiomatic, not a literal medical statement.
+Basis: own knowledge of Pashto formulaic usage; no web search.
+Status: OBSERVED (common formula in my learned Pashto knowledge; no external source cited).
+
+Readability check: all 8 given terms are present and readable to me: ننګ، غیرت، ناموس، عزت، میلمستیا، بدل، ننواتې، جرګه. No term is missing; no substitution made.
+
+1. ننګ — nang
+   Parts: monomorphemic in Pashto as far as I can rely; no productive split I would assert. The root carries a honor/shame/reputation complex.
+   Senses: honor/reputation/self-respect (sure); sense of shame or shame-avoidance in compounds/derived words such as “shameless” (less sure as a standalone sense); courage/standing in Pashtunwali discourse (context-dependent).
+   English renderings in common use: honor — keeps social/moral standing; drops shame-avoidance and courage nuance; adds a generic English moral term. dignity — keeps self-respect; drops public reputation and shame; adds individual worth. shame — keeps the negative-sanction side; drops honor/reputation; adds an emotional state. respect — keeps social regard; drops the honor-code complex; adds interpersonal politeness.
+   Which of the 8 collapse into the same English word: ننګ، غیرت، ناموس، عزت can collapse under English “honor” in context-dependent ways; not with میلمستیا، بدل، ننواتې، جرګه.
+   Basis: own lexical knowledge of Pashto and neighboring Persian/Urdu usage; no web search.
+   Status: OBSERVED for common lexical sense; parts not reliably segmented.
+2. غیرت — ghayrat (also gherat/ghairat)
+   Parts: Arabic loan; in Pashto it behaves as a monomorphemic borrowing. Arabic root gh-y-r is associated with “other/change/jealousy,” but I would not treat it as productive Pashto morphology.
+   Senses: zeal/fervor in defense of honor (sure); protective jealousy over family/sexual honor (sure in many contexts); sense of honor/indignation (sure); courage to defend reputation (context-dependent).
+   English renderings in common use: honor — keeps social/moral standing; drops zeal and protective jealousy; adds generic moral standing. zeal — keeps fervent defense; drops family/sexual honor; adds enthusiasm. protective jealousy — keeps guarding honor; drops public reputation; adds possessive/sexual connotation. indignation — keeps reactive defense; drops ongoing honor code; adds anger.
+   Which of the 8 collapse into the same English word: غیرت collapses with ننګ، ناموس، عزت under English “honor” in context-dependent ways; not with the other four.
+   Basis: own knowledge of Pashto/Dari/Urdu lexical usage; no web search.
+   Status: OBSERVED for common lexical senses; parts as loan morphology DERIVED, not productive.
+3. ناموس — nāmūs (namus)
+   Parts: borrowed item; no reliable productive Pashto split. It carries honor/reputation/chastity/family-honor associations.
+   Senses: family/sexual honor and chastity (sure in common Pashto/Dari/Urdu usage); reputation/name (sure); honor more broadly (sure); “law” as an Arabic-derived sense (not sure this is common in Pashto; not interpretable atm as a Pashto sense without context).
+   English renderings in common use: honor — keeps reputation/family standing; drops chastity/sexual honor; adds generic moral term. chastity — keeps sexual purity; drops family reputation and law; adds personal virtue. reputation — keeps social name; drops sexual honor; adds general image. law — keeps a legal-norm sense; drops honor/chastity; adds formal legal system.
+   Which of the 8 collapse into the same English word: ناموس collapses with ننګ، غیرت، عزت under English “honor” in context-dependent ways; “chastity” is a separate English rendering not shared by the others.
+   Basis: own knowledge of Pashto and neighboring Persian/Urdu usage; no web search.
+   Status: OBSERVED for common honor/chastity/reputation senses; “law” sense not interpretable atm for Pashto.
+4. عزت — izzat (ʿizzat)
+   Parts: Arabic loan ʿizzah/ʿizzat; in Pashto monomorphemic. Carries esteem/respect/honor.
+   Senses: respect/esteem (sure); honor/dignity (sure); social standing (sure).
+   English renderings in common use: honor — keeps moral/social standing; drops interpersonal politeness; adds generic moral term. respect — keeps regard; drops honor-code; adds politeness. dignity — keeps inherent worth; drops social rank; adds individual worth. esteem — keeps positive evaluation; drops honor-code; adds assessment.
+   Which of the 8 collapse into the same English word: عزت collapses with ننګ، غیرت، ناموس under English “honor” in context-dependent ways; also often “respect.”
+   Basis: own knowledge of Pashto/Dari/Urdu usage; no web search.
+   Status: OBSERVED for common lexical senses; parts as loan morphology DERIVED.
+5. میلمستیا — melmastia (mēlmastīā)
+   Parts: likely میلمه/میلمن “guest” plus an abstract/quality ending -ستیا; I am not fully sure of the exact historical morphology, so the suffix analysis is provisional. The word carries guest-host obligation.
+   Senses: hospitality as an ethical duty (sure); guest-receiving/generosity to guests (sure); Pashtunwali-style hospitality code (sure in cultural discourse).
+   English renderings in common use: hospitality — keeps guest-host duty and generosity; drops Pashtunwali code/status; adds commercial/service connotations. guest-receiving — keeps the act; drops ethical obligation; adds literal phrasing. generosity — keeps giving; drops guest relation; adds broad virtue.
+   Which of the 8 collapse into the same English word: none of the other seven collapse with میلمستیا under a single common English word; closest is “hospitality,” not shared by the honor group.
+   Basis: own knowledge of Pashto cultural vocabulary; no web search.
+   Status: OBSERVED for term sense; parts DERIVED/provisional.
+6. بدل — badal
+   Parts: Arabic loan badal “substitute/exchange”; in Pashto monomorphemic. Carries exchange/substitution and, in Pashtun context, retaliation/revenge.
+   Senses: revenge/retaliation (sure in Pashtun context); exchange/substitution (sure); compensation/return (context-dependent).
+   English renderings in common use: revenge — keeps retaliation; drops exchange/substitute; adds vindictiveness. retaliation — keeps reciprocal return; drops substitution; adds conflict. exchange — keeps substitution/reciprocity; drops vengeance; adds neutral transaction. substitute — keeps replacement; drops reciprocity; adds object/person replacement.
+   Which of the 8 collapse into the same English word: بدل does not collapse with the honor group; no other listed term shares “revenge/retaliation” as a common single English word here.
+   Basis: own knowledge of Pashto and Arabic-derived usage; no web search.
+   Status: OBSERVED for common senses; parts as loan morphology DERIVED.
+7. ننواتې — nanawate (nənawāte)
+   Parts: not interpretable atm; I will not invent a split. The term carries pardon/asylum/reconciliation associations.
+   Senses: seeking forgiveness/pardon (sure); asylum/refuge in a Pashtun custom (sure in cultural discourse); reconciliation/truce by submission/entry (context-dependent); ritual seeking of pardon, often by women/children or visitors (context-dependent, not fully sure of all details).
+   English renderings in common use: forgiveness — keeps pardon; drops asylum/refuge/ritual entry; adds emotional release. pardon — keeps remission of penalty; drops refuge; adds formal/legal tone. asylum/refuge — keeps protection; drops forgiveness; adds legal protection. reconciliation/truce — keeps ending conflict; drops personal pardon; adds mutual agreement.
+   Which of the 8 collapse into the same English word: none of the other seven collapse with ننواتې under one common English word; it is adjacent to but not the same as بدل “revenge.”
+   Basis: own knowledge of Pashtunwali vocabulary; no web search.
+   Status: OBSERVED for term sense; parts not interpretable atm.
+8. جرګه — jirga
+   Parts: monomorphemic in Pashto as far as I can rely; no productive split I would assert. Carries assembly/council/dispute-resolution.
+   Senses: council/assembly of elders (sure); tribal council/dispute-resolution body (sure); broader assembly (context-dependent).
+   English renderings in common use: council — keeps assembly/decision-making; drops tribal/elder specificity; adds generic governance. assembly — keeps gathering; drops dispute-resolution; adds generic meeting. jirga — keeps Pashto-specific institution; drops translation; adds loanword. tribal council — keeps tribal/elder character; drops broader uses; adds anthropological framing.
+   Which of the 8 collapse into the same English word: none of the other seven collapse with جرګه under a single common English word.
+   Basis: own knowledge of Pashto/Pashtunwali vocabulary; no web search.
+   Status: OBSERVED for common lexical senses; parts monomorphemic/not reliably segmented.
+
+No single best translation is proposed here; the readings above are competing, context-dependent, and unranked. CC0.

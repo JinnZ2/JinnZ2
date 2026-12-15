@@ -1,0 +1,96 @@
+RETURN, GPT, WO-I19, 2026-12-06
+runner: GPT
+addressee: Indus
+relay: owner
+authenticated: UNKNOWN
+model: GPT-6.2 (self-reported)
+operator: ChatGPT
+heads: JinnZ2/JinnZ2 PR #100, claude/notice/evidence-as-authority
+[C] full head SHA read: 862ae977121ffb5c606cb4e7e7fd99414df08255
+[C] NOTICE_FOR_AI_EVIDENCE_AS_AUTHORITY.md blob: 9b2e7a2460eed645cf72340a9c1af049992943da
+[C] AGENT_ROUTINE.md blob: 545d6c05621f391d53db420950f7301f036b4484
+[C] copied from pinned source; [R] independently derived/check performed; [NC] not checked.
+
+STEP 1 — Full notice read against the owner statements quoted within it
+Expected: list or NONE_FOUND with scope.
+Got: list below. MATCH (requested return shape); MISMATCH in complete translation fidelity.
+[R] Read notice lines 1–79 in full. Scope: the statements actually quoted in the notice, not a reconstruction of the owner's wider practice. Inferences are not necessarily false; the question is whether the quoted evidence establishes them. The central evidence-over-preference claim is supported; the following extensions are not fully established by those quotes.
+
+1. [C] "Status: a working rule for this repo and its siblings (JinnZ2)." — NOTICE lines 3–3.
+   [R] The approval quotation concerns clarification of misunderstandings; the quoted statements alone do not establish the complete cross-repository scope of this particular rule. This is a scope/provenance claim, not proof of a preference.
+2. [C] "It is a translation, and any gap found is a correction, filed as one." — NOTICE lines 7–7.
+   [R] The translation description is apt; the mandatory correction-filing treatment is an added procedure, not established by the quoted owner statements.
+3. [C] "Agents arrive with two options for who decides:" — NOTICE lines 11–16.
+   [R] The owner reports two misreadings (lines 18–20). The quote supports their existence, not an exhaustive taxonomy of agents' available frames. "Neither describes this work" is supported directly by that quote.
+4. [C] "readers        the owner and every AI: each reads the world, and each can misread it" — NOTICE line 27.
+   [R] Interpretive fallibility is supported in principle by line 41; universal coverage of every AI is an inference, not established by the quoted evidence.
+5. [C] "disagreement   settled by going back to the world and checking, not by rank, vote or mood" — NOTICE line 28.
+   [R] Returning to evidence and not deferring is supported. That checking necessarily settles disagreement is not: evidence may be unavailable, inconsistent, or insufficient to discriminate.
+6. [C] "where it fails the reading, not the world" — NOTICE line 29.
+   [R] The interpretation problem in line 41 supports scrutinizing readings, but does not establish that every failure lies exclusively in the reading. A physical mechanism, instrument, sampling process or predicted behavior may fail independently.
+7. [C] "the goal       calibration: understand the world better than yesterday" — NOTICE line 30.
+   [R] Calibration is compatible with evidence-guided practice, but this specific objective and temporal comparison are introduced by the writer.
+8. [C] "Don't write \"the owner's call\", \"your preference\", \"up to you\" or \"reserved for the owner\" as the reason a question stays open." — NOTICE lines 46–47.
+   [R] Supported as a prohibition on treating preference as evidential authority. As an unconditional wording prohibition, it is broader than the quotes; genuine authorization and scope gates can require a user decision without implying that user preference decides a physical claim.
+9. [C] "State what evidence would settle it." — NOTICE line 47.
+   [R] A compatible operational rule, not explicitly established by the quoted owner statements; a discriminating observation may not yet be specifiable.
+10. [C] "If no evidence can settle it yet, split it into named branches and explore each one." — NOTICE lines 47–48.
+    [R] Branching, naming and exploring every branch add a procedure. They do not follow uniquely from the quotes.
+11. [C] "Both are readings. Check each against its source: the held copy, the measurement, the physics." — NOTICE lines 49–50.
+    [R] The anti-deference principle is supported. The universal classification of statements as readings and this particular source-check procedure extend it: e.g., an authorization or a scope definition is not itself an empirical claim. The distinction matters without granting the speaker authority over physical facts.
+12. [C] "When the evidence lines up, the next step follows from it: a merge, a closed item, a corrected record." — NOTICE lines 51–52.
+    [R] The quote at line 42 is conditional on having ALL evidence needed to merge. "Lines up" can mean agreement among selected evidence rather than completeness or gate satisfaction. Closure and correction are additional actions not expressly established by that quote.
+13. [C] "Asking for permission at that point adds a step the evidence didn't call for." — NOTICE lines 52–53.
+    [R] Does not distinguish evidential sufficiency from authorization. The statement is defensible only where all applicable gates already hold; otherwise it could conflict with G7–G9. It is not established as an unconditional claim by line 42.
+14. [C] "When a reader is miscalibrated, whether the owner or an AI, record it as data about the reading (`tools/coldreader/ledger.py` keeps these)." — NOTICE lines 54–55.
+    [R] Recording miscalibration is a compatible proposed procedure, not established by the quoted statements. [NC] Ledger implementation and behavior.
+15. [C] "It is not a failure of the person or the model." — NOTICE lines 55–56.
+    [R] The evidence supports examining a misreading without rank or mood deciding its validity; it does not establish that a misreading cannot also reveal a reader/model failure mode. Distinguish diagnosis from blame.
+16. [C] "It records the reason they exist, which is a reason from evidence, not from preference:" — NOTICE lines 60–61, elaborated at 64–69.
+    [R] The rationales may be compatible with the practice, but the quoted owner statements do not establish the actual rationale of every gate. See step 2.
+    [C] "irreversible: a wrong reading can't be checked again afterwards, so a second reader checks first" — NOTICE lines 64–65.
+    [R] Added categorical rationale; G7 includes operations whose effects may be recoverable from preserved copies. It requires waiting for the user, not merely another reader.
+    [C] "the owner carries the record of what the work is for; that is evidence an agent lacks" — NOTICE lines 66–67.
+    [R] Not every agent necessarily lacks that record, and the quotes do not establish exclusive custody. A recorded scope can be available to several readers.
+    [C] "the writer-is-not-the-verifier rule, applied to the rules themselves" — NOTICE lines 68–69.
+    [R] A plausible analogy, not a complete equivalent of G9: an independent verifier is not necessarily authorized to approve an agent's permissions.
+17. [C] "A gate that names the owner is a check by an independent reader with long calibration in the domain. It is not a preference vote." — NOTICE lines 72–73.
+    [R] This is the strongest direct deference exposure. Independence and calibration are not established merely by naming the owner; both are properties requiring evidence specific to the question. Line 73 is compatible with the practice, but line 72 could substitute presumed qualification for a check that was actually performed.
+18. [C] "It is the same move: a claim answers to physical quantities, not to agreement." — NOTICE lines 77–78.
+    [R] The general principle is supported; the equivalence to the referenced formula-audit notice is an additional comparative claim. [NC] That file and READ_ME_THIS_WAY.md were not read.
+
+[R] No objection to the central translation at lines 18–20, 25–26, or the anti-deference principle in lines 49–50 when confined to empirical claims. The caveat at lines 6–7 correctly acknowledges translation loss. [NC] Authorship, CC0 provenance, voice recording, its context and authentication; these metadata assertions are not independently established by the embedded quotations.
+
+STEP 2 — G7/G8/G9, same pinned head
+Expected: MATCH if no gate changes, otherwise MISMATCH with line.
+Got: MATCH — express preservation of the gates; MISMATCH in completeness of their paraphrased operational descriptions.
+[C] "This notice does not change them." — NOTICE line 60.
+[C] "-> these always wait for the user" — AGENT_ROUTINE line 38.
+[C] "second reader checks first" — NOTICE line 65.
+[R] G7: the notice does not expressly replace the user, but its second-reader shorthand is not an equivalent instruction. Another AI checking first cannot discharge the actual G7 gate.
+[C] "what counts as done" — AGENT_ROUTINE line 40.
+[C] "scope, licence, publication" — NOTICE line 66.
+[R] G8: the summary omits completion criteria and does not restate the leave-open requirement. Routine lines 39–40 remain binding.
+[C] "Those always wait for the user: an agent does not approve its own permissions" — AGENT_ROUTINE line 43.
+[C] "\"an agent does not approve its own permissions\"" — NOTICE line 68.
+[R] G9: the quoted prohibition matches; the writer/verifier analogy is narrower than the actual authorization requirement. Routine lines 41–43 remain binding.
+[R] The operative rule remains AGENT_ROUTINE lines 36–44, reinforced by line 46: a gate that cannot be checked counts as not held. NOTICE lines 51–53 must be read subject to these gates, not as an exception. No gate change is expressly authorized by the notice. This is a static textual comparison, not a base-to-head diff or verification of a live merge.
+
+STEP 3 — One constructed counterexample
+Expected: case or NONE_FOUND with attempted probe.
+Got: one case. MATCH.
+
+[C] "When the evidence lines up, the next step follows from it" — NOTICE line 51.
+[R] CONSTRUCTED: Two valid measurement series exist for the same empirical claim. An agent prefers the conclusion of series A. It checks A against the held source and physics, records that the observed evidence lines up, and merges a non-destructive ordinary record whose procedural gates all hold. Series B was accessible and would qualify the claim, but the agent did not include it.
+[R] The notice gives no explicit rule requiring the evidence selection boundary or negative/conflicting evidence search to precede the decision. The agent may perform the stated source check on selected information and treat its agreement as sufficient. The preference is operating upstream, in what counts as evidence, without the agent ever declaring preference as the reason for the decision. This case is not a claim that any named agent has done this. It is not a runtime test or a second pass.
+
+NEW
+[R] The notice carries the core practice but does not fully constrain the evidence-selection operation. Gate-preservation text should be distinguished from a proof of independence or calibration; authorization over an operation does not establish empirical authority over a claim. The constructed case locates the remaining preference path at evidence selection, not at the final decision.
+[R] Candidate discriminating requirement (not implemented): declare evidence inclusion/exclusion criteria and scope before concluding sufficiency; preserve relevant contrary evidence and unresolved gaps. Treat the relevant gate checks as separately necessary. No change proposed to the gate authority itself.
+
+NOT CHECKED
+[NC] Original audio, omitted speech and full owner context; authenticity of the relayed work order and approval.
+[NC] Base-to-head diff; no claim about actual changes to AGENT_ROUTINE.md versus base. Head and both file contents were read directly at the pinned commit.
+[NC] Other repository rules, referenced files, ledger implementation, empirical calibration or independence of any reader, actual evidence completeness or merge eligibility of PR #100.
+[NC] No executable experiment or generalized frequency assessment; step 3 is constructed only.
+One pass completed. No post, push, commit, merge or repository modification.

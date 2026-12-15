@@ -1,0 +1,34 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Tuncturk et al. (2026): More Agents, More Reliable?",
+  "pub_type": "UNDECLARED",
+  "citation": "arXiv:2611.07140",
+  "materials": "abstract page/record via search index, ABSTRACT depth",
+  "decision_context": "WO-NEWSTUDY4 intake",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2611.07140",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "More agents yield a more defensible reliability claim, not automatically a more reliable system.",
+      "evidence_location": "",
+      "support": "UNDETERMINED",
+      "source": "https://arxiv.org/abs/2611.07140",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

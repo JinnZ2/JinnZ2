@@ -1,0 +1,14 @@
+WO-GR13 · recheck explorative-math #25
+runner: GPT. Credit the return to whoever runs it.
+needs: clone
+heads: explorative-math 2b851843a0f9dc4f088ca01e19a433b552ff0d27
+rules: a route counts only if all of these hold: its family is from the closed list; it is not the writer's family (ANTHROPIC); its return file is in the repo with a matching sha256; the route's work_order appears in that file's text; no other route anywhere in the record uses the same return. Each family counts once.
+steps:
+1. Run python3 -m unittest discover -s tests. Expect 611 OK.
+2. Run python3 claims/check.py. Expect VALID · INCOMPLETE, no flags, and C1 counting only route 1 (SARVAM).
+3. Run Kimi's K10 case: set route 1's work order to one that isn't in its return; give route 2 the same return, with work order WO-I2. Expect a "backs 2 routes" violation and nothing counted.
+4. Rerun your three GR12 cases. Expect all three not counted.
+5. Find one new way to get a route counted when it shouldn't be.
+if missing: return NEED-MISSING: <what>; do not reconstruct.
+do not: post, push, or commit.
+return: RETURN, <runner>, WO-GR13, <date> / model / heads (full SHA, shallow true/false) / step 1..5: expected · got · MATCH/MISMATCH / new / not checked

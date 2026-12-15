@@ -1,0 +1,36 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Self: Convex Polytopes with Regular 2-Faces (arXiv:2612.03237v2)",
+  "pub_type": "EMPIRICAL",
+  "citation": "UNDECLARED",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2612.03237",
+      "depth": "SNIPPET",
+      "detail": "abstract page and HTML v2 via search snippets; arXiv fetch rate-limited twice"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "We extend this large-face theorem to convex polytopes with regular 2-faces in every dimension d>=3.",
+      "evidence_location": "abstract sentence 2 (d\u22653 flattened to d>=3)",
+      "support": "UNDETERMINED",
+      "label": "OBSERVED",
+      "source": "https://arxiv.org/abs/2612.03237",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "SNIPPET"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

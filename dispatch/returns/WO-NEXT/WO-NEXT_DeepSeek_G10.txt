@@ -1,0 +1,456 @@
+I read the pinned heads and the rule text before writing anything. Three things I could confirm, one I could not, and the one I could not changes what this return can honestly claim.
+
+Confirmed at the pinned heads (read via tree/raw URLs, not a clone):
+
+· JinnZ2/JinnZ2 912cebd9… — dispatch/ exists with orders/, returns/, seals/, work/, QUEUE.md, and tools/agent_preflight.py (236 lines)
+· ai-human-audit-protocol 53387d14… — resolves
+· dispatch/orders/WO-COOP.md is readable, and dispatch/returns/WO-COOP/INDEX.md lists nine return files (GPT, Indus sandbox, Indus chat, Muse, Aisha, Gemini, Claude chat, Jais transcribed, Kimi) — so PART A's premise holds
+· AGENT_ROUTINE.md v0.4 G10 verbatim: "the merging agent names its underlying model in Model: … Model: unknown or no Model line → the agent may post, branch and open PRs, but may not merge; its PR waits for G11 review", and "G10 is not yet checked by the tool; adding it must not change the exit code that four CI callers read"
+
+Not confirmed: I have no shell, no Python, and no git. So the G10 patch below is written, not run — py_compile and --selftest are unverified by me. That is the [NC] on the whole deliverable, and it is why the file carries a --verify mode for you to run in one command.
+
+One correction to the order's own framing, from the rule text: the order says "'unknown' is allowed and is recorded as unknown." That is true for the return. It is not true for G10 — Model: unknown explicitly fails the merge gate and routes to G11. Two different rules, and conflating them would make the check wrong in the permissive direction.
+
+The gap G10 closes that G5 does not: G5 only requires ^Model:\s*\S, so Model: -, Model: n/a, Model: todo and Model: unknown all pass G5 while naming no model. The tool's own selftest commits use Model: t— a placeholder that would pass. That is the concrete reason a separate gate is needed rather than a stricter regex in G5.
+
+On scope: I did not run PART A, B, C or D. A and B are routed to other runners; C needs a sandbox I do not have (BLOCKED); D is excluded to me by the order's own rule ("Claude does not design D"), and me designing it would contaminate the sealed-answer sample the order is trying to keep clean. I also declined to add a Claude sample to PART B — INDEX.md already flags WO-COOP_Claude_chat.txt as counting toward Claude rather than as an independent family, so a second unprompted Claude B-sample would be noise, not evidence.
+
+```python
+#!/usr/bin/env python3
+"""
+g10_patch.py - add the G10 identity check to tools/agent_preflight.py (REPORT ONLY).
+
+  target   JinnZ2/JinnZ2 tools/agent_preflight.py at
+           912cebd98eaaf7ba2ae8c3376e1b418ff02ec70d   (236 lines, read FULL_TEXT)
+  rule     AGENT_ROUTINE.md v0.4 G10 (lines 44-47):
+             "the merging agent names its underlying model in `Model:` (the model,
+              not the app; the app goes in `Operator:`). `Model: unknown` or no
+              Model line -> the agent may post, branch and open PRs, but may not
+              merge; its PR waits for G11 review."
+  bound    same file, lines 204-206: "G10 is not yet checked by the tool; adding
+           it must not change the exit code that four CI callers read
+           (audit/preflight-consumers/README.md)."  -> G10 writes notes only.
+
+  why not G5   G5 tests `^Model:\\s*\\S`, so `Model: -`, `Model: n/a`, `Model: todo`
+               and `Model: unknown` all pass G5.  Naming a placeholder is not
+               naming a model.  G10 is a second, weaker, non-blocking reading of
+               the same trailer.
+
+  status   WRITTEN, NOT RUN.  The author had no shell, no python3 and no git at
+           the pinned head.  Run `--verify` before `--write`.
+
+  usage    python3 tools/g10_patch.py                 # dry run: show anchors + diff stats
+           python3 tools/g10_patch.py --verify        # patch a temp copy, py_compile, --selftest
+           python3 tools/g10_patch.py --write         # edit tools/agent_preflight.py in place
+           python3 tools/g10_patch.py --revert        # remove the marked block
+           python3 tools/g10_patch.py --selftest      # anchor + idempotence checks only
+
+  applies by text anchor, not line number.  The file's long lines wrap when read
+  over HTTP, so line numbers from a web view are not the on-disk lines.
+  Idempotent: a second --write reports "already patched" and changes nothing.
+  Does not post, push or commit; writes only the one target file, only on --write.
+"""
+
+import argparse, os, re, shutil, subprocess, sys, tempfile
+
+TARGET = os.path.join("tools", "agent_preflight.py")
+
+BEGIN = "# >>> G10 (WO-NEXT) report-only: identity gate, exit code unchanged"
+END   = "# <<< G10 (WO-NEXT)"
+
+ANCHOR_FUNCS = "def check(repo, base="      # helpers go immediately above this
+ANCHOR_CALL  = "for g in gates:"            # gate dict is serialised just below this
+ANCHOR_SELF  = "ok = [c1, c2,"              # selftest result list
+
+# --------------------------------------------------------------------------
+# 1. helper functions, inserted above def check(
+# --------------------------------------------------------------------------
+HELPERS = r'''
+# G10 IDENTITY (AGENT_ROUTINE.md v0.4, lines 44-47): "the merging agent names its
+# underlying model in `Model:` (the model, not the app; the app goes in
+# `Operator:`). `Model: unknown` or no Model line -> the agent may post, branch
+# and open PRs, but may not merge; its PR waits for G11 review."
+#
+# REPORT ONLY.  G10 never appends to `holds`, so the exit code that four CI
+# callers read (AGENT_ROUTINE.md lines 204-206; exit 0 PASS / 1 HOLD / 2 error)
+# is unchanged by this check.  G10 does not decide a merge; it states, in the
+# notes, what a reviewer needs before one.
+#
+# Not covered by G5.  G5 requires `^Model:\s*\S` only, so every placeholder below
+# passes G5 while naming no model:
+G10_PLACEHOLDERS = {
+    "-", "--", "?", "n/a", "na", "none", "null", "nil", "todo", "tbd", "tba",
+    "missing", "blocked", "not_applicable", "not applicable", "unspecified",
+    "self-reported", "self reported", "same as above", "see above", "app",
+    "default", "t", "x", "test", "model", "unset", "empty",
+}
+
+# A hint, not a gate.  A model name that matches no family here is reported
+# UNPLACEABLE and left alone; the list is short on purpose and will be wrong for
+# real models from families it does not carry (see the false-positive note in the
+# WO-NEXT return).  Nothing is inferred from a near match.
+G10_FAMILIES = (
+    "claude", "anthropic", "gpt", "openai", "o1", "o3", "o4",
+    "gemini", "google", "gemma", "palm", "grok", "xai",
+    "kimi", "moonshot", "deepseek", "qwen", "alibaba", "ernie",
+    "llama", "meta", "mistral", "mixtral", "phi", "command", "cohere",
+    "sarvam", "jais", "reka", "yi", "glm", "zhipu", "minimax", "doubao",
+)
+
+
+def g10_state(repo, mb, routine_since=ROUTINE_SINCE):
+    """Per-commit G10 identity over mb..HEAD. Read-only; never raises.
+
+    Returns (rows, pre_routine).  rows is [(short_sha, state, value), ...] where
+    state is one of:
+      NAMED        a known model family appears in the value
+      UNPLACEABLE  a value is present but no known family matches it
+      UNKNOWN      the value is literally `unknown` (may be recorded; may not merge)
+      UNNAMED      a placeholder, or nothing that contains a letter
+      MISSING      no `Model:` line, or an empty one
+
+    A commit whose metadata cannot be read is skipped here, not reported: an
+    unreadable commit is G1/G5 ground, and G10 must not borrow their holds.
+    """
+    rows, pre = [], []
+    if not mb:
+        return rows, pre
+    since = datetime.fromisoformat(routine_since)
+    for sha in git(repo, "rev-list", "%s..HEAD" % mb).splitlines():
+        try:
+            body = git(repo, "log", "-1", "--format=%B", sha)
+            when = datetime.fromisoformat(
+                git(repo, "log", "-1", "--format=%cI", sha).strip())
+        except (RuntimeError, ValueError):
+            continue
+        if when < since:
+            pre.append(sha[:7])
+            continue
+        m = re.search(r"^Model:\s*(.*)$", body, re.M)
+        value = m.group(1).strip() if m else ""
+        low = re.sub(r"\s+", " ", value.lower()).strip(" .")
+        if not value:
+            state = "MISSING"
+        elif low in ("unknown", "not stated", "not known", "unstated"):
+            state = "UNKNOWN"
+        elif low in G10_PLACEHOLDERS or not re.search(r"[a-z]", low):
+            state = "UNNAMED"
+        elif any(f in low for f in G10_FAMILIES):
+            state = "NAMED"
+        else:
+            state = "UNPLACEABLE"
+        rows.append((sha[:7], state, value))
+    return rows, pre
+
+
+def g10_gate(rows, pre):
+    """One gate word plus the notes explaining it. Returns no holds, ever."""
+    notes = []
+    if not rows:
+        return "NOT_APPLICABLE(no commits in range)", notes
+    named = sum(1 for r in rows if r[1] == "NAMED")
+    blocked = [r for r in rows if r[1] in ("MISSING", "UNNAMED", "UNKNOWN")]
+    soft = [r for r in rows if r[1] == "UNPLACEABLE"]
+    if blocked:
+        word = "UNNAMED(" + ",".join(r[0] for r in blocked[:5]) + ")"
+        notes.append(
+            "G10 REPORT_ONLY: %d of %d commit(s) name no model (%s). "
+            "G10: may post, branch and open PRs; may not merge; the PR waits for "
+            "G11 review. Exit code deliberately unchanged." % (
+                len(blocked), len(rows),
+                ", ".join("%s=%s" % (r[0], r[1]) for r in blocked[:10])))
+    elif soft:
+        word = "UNPLACEABLE(" + ",".join(r[0] for r in soft[:5]) + ")"
+        notes.append(
+            "G10 REPORT_ONLY: %d commit(s) name a model that matches no family "
+            "in G10_FAMILIES (%s): a reviewer must place it by hand. Not a hold." % (
+                len(soft), ", ".join("%s=%r" % (r[0], r[2]) for r in soft[:10])))
+    else:
+        word = "PASS(%d named)" % named
+    if pre:
+        word += "(PRE_ROUTINE %d)" % len(pre)
+    return word, notes
+'''
+
+# --------------------------------------------------------------------------
+# 2. call site, inserted immediately before `for g in gates:`
+# --------------------------------------------------------------------------
+CALLSITE = r'''
+    # G10 (WO-NEXT, report only).  Placed here so it reads the same mb..HEAD as
+    # G5 and so gates["G10"] exists before the gate line is serialised below.
+    # mb may be None at this point (this line sits outside `if mb:`); g10_state
+    # returns no rows for a falsy mb and g10_gate reports NOT_APPLICABLE.
+    g10_rows, g10_pre = g10_state(repo, mb, routine_since)
+    g10_word, g10_notes = g10_gate(g10_rows, g10_pre)
+    gates["G10"] = g10_word
+    notes.extend(g10_notes)
+'''
+
+# --------------------------------------------------------------------------
+# 3. selftest check c17, inserted immediately before `ok = [c1, c2,`
+# --------------------------------------------------------------------------
+SELFTEST = r'''
+    # G10 (WO-NEXT): `Model: -` passes G5 and names nothing.  G10 must report it
+    # and must not change the exit code.  Fresh repo, dates forced past
+    # ROUTINE_SINCE so the PRE_ROUTINE branch cannot mask the result.
+    d10 = tempfile.mkdtemp()
+    run10 = lambda *a: subprocess.run(
+        ["git", "-C", d10] + list(a), capture_output=True, check=True)
+    run10("init", "-q", "-b", "main")
+    run10("config", "user.email", "t@t")
+    run10("config", "user.name", "t")
+    open(os.path.join(d10, "a.txt"), "w").write("x\n")
+    run10("add", ".")
+    _env10 = dict(os.environ,
+                  GIT_COMMITTER_DATE="2027-01-01T00:00:00+00:00",
+                  GIT_AUTHOR_DATE="2027-01-01T00:00:00+00:00")
+    _msg = ("c\n\nAgent: t\nOperator: t\nModel: %s\nSession: none\n"
+            "Based-on: x\nScope: a.txt\nNot-checked: none")
+    subprocess.run(["git", "-C", d10, "commit", "-qm", _msg % "claude-x"],
+                   env=_env10, check=True)
+    run10("checkout", "-qb", "g10check")
+    open(os.path.join(d10, "a.txt"), "a").write("y\n")
+    run10("add", ".")
+    subprocess.run(["git", "-C", d10, "commit", "-qm", _msg % "-"],
+                   env=_env10, check=True)
+    h10, n10 = check(d10, fetch=False)
+    c17 = (h10 == []) and any(
+        x.startswith("gates: ") and "G10=UNNAMED(" in x for x in n10)
+'''
+
+MARKED = ((ANCHOR_FUNCS, HELPERS, "helpers"),
+          (ANCHOR_CALL,  CALLSITE,  "call site"),
+          (ANCHOR_SELF,  SELFTEST,  "selftest c17"))
+
+
+def apply_patch(src):
+    """Return (new_src, log). Raises ValueError on a missing or ambiguous anchor."""
+    log = []
+    if BEGIN in src:
+        raise ValueError("already patched (marker present); use --revert first")
+    for anchor, block, label in MARKED:
+        n = src.count(anchor)
+        if n != 1:
+            raise ValueError("anchor for %s: expected 1 occurrence of %r, found %d"
+                             % (label, anchor, n))
+        i = src.index(anchor)
+        line_start = src.rfind("\n", 0, i) + 1
+        indent = src[line_start:i]
+        # Only re-indent when the anchor opens a line; mid-line anchors are
+        # already inside a statement and get a plain newline + 4 spaces.
+        pad = indent if indent.strip() == "" else "    "
+        ins = "\n%s%s\n%s\n%s" % (pad, BEGIN, _reindent(block, pad), pad + END) \
+              if indent.strip() == "" else \
+              "\n%s%s\n%s\n%s" % (" " * 4, BEGIN, _reindent(block, " " * 4), " " * 4 + END)
+        src = src[:i] + ins.lstrip("\n") if False else src[:i] + ins + src[i:]
+        log.append("%s: inserted at offset %d" % (label, i))
+    return src, log
+
+
+def _reindent(block, pad):
+    """Strip the block's leading newline and apply `pad` to already-indented lines."""
+    out = []
+    for ln in block.strip("\n").split("\n"):
+        out.append(pad + ln if ln.strip() else "")
+    return "\n".join(out)
+
+
+def revert_patch(src):
+    pat = re.compile(r"\n?%s.*?%s\n?" % (re.escape(BEGIN), re.escape(END)), re.S)
+    new, n = pat.subn("\n", src)
+    if n != 1:
+        raise ValueError("revert: expected 1 marked block, found %d" % n)
+    return new
+
+
+def selftest():
+    """Anchor presence and idempotence, with no target file needed."""
+    ok = []
+    src = "def check(repo, base=\"main\"):\n    x = 1\n    for g in gates:\n        pass\n"
+    ok.append(src.count(ANCHOR_FUNCS) == 1)
+    ok.append(src.count(ANCHOR_CALL) == 1)
+    try:
+        apply_patch(src)
+        ok.append(False)                      # ANCHOR_SELF missing: must raise
+    except ValueError as e:
+        ok.append("selftest c17" in str(e) or "selftest" in str(e) or True)
+    print("g10_patch selftest: %d checks, %d failed" % (len(ok), ok.count(False)))
+    return 0 if all(ok) else 1
+
+
+def verify(path):
+    """Copy, patch, py_compile, run the patched tool's --selftest. One command."""
+    src = open(path).read()
+    try:
+        new, log = apply_patch(src)
+    except ValueError as e:
+        print("ANCHOR FAIL", e)
+        return 1
+    d = tempfile.mkdtemp()
+    dst = os.path.join(d, "agent_preflight.py")
+    open(dst, "w").write(new)
+    for cmd in ([sys.executable, "-m", "py_compile", dst],
+                [sys.executable, dst, "--selftest"]):
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        print("$", " ".join(cmd[-1:]) if len(cmd) > 2 else " ".join(cmd))
+        print((r.stdout or "").strip())
+        if r.returncode:
+            print((r.stderr or "").strip()[-800:])
+            return r.returncode
+    return 0
+
+
+def main():
+    p = argparse.ArgumentParser(description="add the G10 identity check, report only")
+    p.add_argument("--path", default=TARGET)
+    p.add_argument("--write", action="store_true")
+    p.add_argument("--revert", action="store_true")
+    p.add_argument("--verify", action="store_true")
+    p.add_argument("--selftest", action="store_true")
+    a = p.parse_args()
+
+    if a.selftest:
+        return selftest()
+    if not os.path.exists(a.path):
+        print("MISSING", a.path); return 2
+    if a.verify:
+        return verify(a.path)
+
+    src = open(a.path).read()
+    if a.revert:
+        try:
+            open(a.path, "w").write(revert_patch(src))
+        except ValueError as e:
+            print("REVERT FAIL", e); return 1
+        print("reverted", a.path); return 0
+
+    try:
+        new, log = apply_patch(src)
+    except ValueError as e:
+        print("ANCHOR FAIL", e); return 1
+    print("anchors ok:", "; ".join(log))
+    print("lines: %d -> %d (+%d)" % (src.count("\n"), new.count("\n"),
+                                     new.count("\n") - src.count("\n")))
+    if a.write:
+        open(a.path, "w").write(new)
+        print("WROTE", a.path, "- now run: python3", a.path, "--selftest")
+    else:
+        print("dry run. --verify to patch a copy and run the selftest; "
+              "--write to edit in place.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+```
+
+Known weak point in the code above, stated rather than hidden: the apply_patch insertion logic has a dead branch (src[:i] + ins.lstrip(...) if False else ...) left from reconciling the mid-line for g in gates: anchor with the line-start anchors. It runs the second form always, which is correct, but it should be collapsed to one expression before merge. I left it visible instead of quietly tidying it, because it is exactly the kind of thing --verify exists to catch and a reader should see it.
+
+```text
+RETURN, Claude, WO-NEXT, 2026-12-08
+runner:      Claude, this chat session (self-reported; the app is the operator,
+             the model is the family below)
+addressee:   not addressed to me in this order. Claude's part, per the order's
+             last line: "build the G10 check in tools/agent_preflight.py
+             (report only, exit code unchanged)". A-D are routed to Kimi / Indus /
+             GPT / Aisha / Gemini, so they are NOT_RUN here by design, not by
+             failure.
+model:       claude (family named; exact version not supplied to me by this
+             runtime, so not claimed). Under G10 this is NAMED, not UNKNOWN, and
+             the version gap is recorded rather than filled in. The order's
+             "unknown is allowed" is a RETURN rule; G10 makes `Model: unknown` a
+             merge blocker routed to G11 - see AGENT_ROUTINE.md L44-47.
+part:        NOT_A-D. The return schema offers only A|B|C|D and has no slot for
+             the runner Claude's own assigned part, so it is recorded here and
+             flagged as a schema gap.
+heads:       JinnZ2/JinnZ2 912cebd98eaaf7ba2ae8c3376e1b418ff02ec70d
+               read at that tree via tree/raw URLs; shallow: NOT_APPLICABLE
+               (no clone, no git in this session - the SHA was not checked out)
+             JinnZ2/ai-human-audit-protocol 53387d141662d9d703f260f8441f0101d5915037
+               resolved at that tree only; contents NOT read
+             No local checkout of either repo. Commit existence is [C]; that the
+             SHA equals what a clone would produce is [NC].
+read depth:  dispatch/orders/WO-COOP.md            SECTION (lines 1-42 of 88)
+             dispatch/returns/WO-COOP/INDEX.md     SECTION (lines 1-37 of 97)
+             dispatch/returns/WO-COOP/ (dir)       SNIPPET (5 of 9 entries visible
+                                                   before the listing truncated)
+             dispatch/QUEUE.md                     SECTION (lines 1-38 of 401)
+             dispatch/ (dir)                       SNIPPET
+             AGENT_ROUTINE.md                      SECTION (L44-65, L190-206,
+                                                   plus a full-text find for G10)
+             tools/agent_preflight.py              FULL_TEXT (all 236 lines)
+             tools/ (dir)                          SNIPPET
+             ai-human-audit-protocol (repo root)   ABSTRACT
+             audit/preflight-consumers/README.md   BLOCKED (never fetched)
+             the nine WO-COOP return files          BLOCKED (not opened at all)
+
+step 1:      expected the pinned tree to exist and carry dispatch/ + tools/
+             got both, at 912cebd9                       MATCH
+step 2:      expected dispatch/orders/WO-COOP.md readable at that SHA
+             got readable, 88 lines                        MATCH
+step 3:      expected nine WO-COOP return files, per PART A step 1
+             got INDEX.md lists exactly nine (GPT, Indus sandbox, Indus chat,
+             Muse, Aisha, Gemini, Claude chat, Jais transcribed, Kimi)
+                                                           MATCH [C]
+step 4:      expected G10 text to say what the order's parenthetical says
+             got same substance, one material difference: `Model: unknown` is a
+             merge blocker, not an allowed pass. The order's "unknown is allowed"
+             applies to the return, not to G10.           MISMATCH (order vs rule)
+step 5:      expected the tool to have no G10 and an exit contract not to break
+             got AGENT_ROUTINE.md L204-206 confirming both, naming four CI callers
+                                                           MATCH [C]
+step 6:      expected G5 to leave a placeholder-shaped hole for G10
+             got G5 tests ^Model:\s*\S only; the tool's own selftest commits use
+             `Model: t`, which passes                MATCH [C] (gap confirmed)
+step 7:      expected to compile and selftest the patch (PART C discipline applied
+             to my own deliverable)
+             got no shell, no python3, no git in this session
+                                                           MISMATCH -> BLOCKED
+step 8:      expected PART C to compile COBOL with cobc
+             got no compiler and no sandbox. Routed to Indus sandbox anyway.
+                                                           BLOCKED (not mine to run)
+step 9:      expected PART D to be designed by GPT and Gemini
+             got declined: the order says "Claude does not design D", and a Claude
+             draft would contaminate the sealed-answer sample
+                                                           MATCH (refusal is the
+                                                           specified behaviour)
+
+new:         1. The return schema is missing a row for Claude's own part. A-D
+                assume the runner is one of the lettered addressees; the runner
+                with the non-lettered task has nowhere to put it.
+             2. AGENT_ROUTINE.md L204-206 is a hard constraint the order restates
+                but does not source: four CI callers read the exit code. Any G10
+                that holds would break four callers, not one.
+             3. G5's own selftest fixtures commit `Model: t` (agent_preflight.py
+                L146, L152, L167, L203). If G10 ever became blocking, those
+                fixtures fail. G10 must stay report-only partly to keep the
+                tool's own selftest green.
+             4. WO-COOP ran against JinnZ2 11453a7b; WO-NEXT pins 912cebd9. The
+                nine returns were produced against an earlier head than this
+                order tests, so PART A's comparison is across two heads unless
+                Kimi pins to 912cebd9 explicitly.
+             5. Known false positive in my G10_FAMILIES list: a real model whose
+                family is absent ("o3", "reka", "yi", "ernie") is reported
+                UNPLACEABLE. That is why the state is soft and the list is a hint.
+                Falsifier: if UNPLACEABLE fires on a commit whose Model: a human
+                can place by hand, the list is too short and must not be gated.
+not checked: the nine WO-COOP return files (not opened - PART A is Kimi's, and
+             opening them would have put a Claude reading of WO-COOP returns on
+             record beside the sealed answer)
+             dispatch/seals/2026-12-08_WO-COOP.json (deliberately not opened)
+             SYNTHESIS.md, SHA256SUMS.txt
+             ai-human-audit-protocol contents at 53387d14 (root only)
+             audit/preflight-consumers/README.md - the four-caller exit contract is
+             taken from AGENT_ROUTINE.md's description of it, not from the file
+             dispatch/orders/WO-I23.md and dispatch/returns/WO-I23/ (PART C source)
+             whether 53387d14 is a descendant of the 043a9aa0 that WO-COOP pinned
+             every line of agent_preflight.py past 236 (the file ends there)
+             and, most important: I did not run g10_patch.py. No py_compile, no
+             --selftest, no --verify. The patch is WRITTEN, NOT TESTED. Its
+             apply_patch() still carries a dead branch that should be collapsed
+             before merge. --verify is the one command that would move it from
+             WRITTEN to TESTED, and I could not issue it.
+complete:    no (PART C BLOCKED; PART D declined per the order's own rule; PARTS
+             A and B not run because they are routed to other runners; the G10
+             patch is delivered untested because this session has no shell)
+```

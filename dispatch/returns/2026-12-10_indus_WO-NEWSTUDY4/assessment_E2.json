@@ -1,0 +1,35 @@
+{
+  "schema": "study-aperture/2",
+  "title": "More Agents, More Reliable? System-Level Reliability of Multi-Agent LLMs under Operational-Profile Uncertainty",
+  "pub_type": "EMPIRICAL",
+  "citation": "arXiv:2611.07140v1 (submitted 2026-11-04; arXiv comment 'Submitted for IEEE Software Magazine')",
+  "materials": "arXiv abstract page metadata and abstract via export.arxiv.org API, 2026-12-11. Full text not read.",
+  "decision_context": "WO-NEWSTUDY4 intake: record one quoted claim per study at the depth the runner actually read, in the source language, for a cross-family check. Assessment only; no judgement of the study's validity.",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2611.07140",
+      "depth": "ABSTRACT",
+      "basis": "abstract read from the source page on 2026-12-11; language as published",
+      "abstract_text": "Teams increasingly build software from cooperating large language model (LLM) agents, often assuming more agents mean more reliability. Yet the usual evidence, average benchmark accuracy, ignores the input mix a deployed system meets and the rule merging the agents' answers. Building on HIP-LLM, a hierarchical imprecise-probability assessment of single LLMs, we propose a framework combining it with a Bayesian network of the system's failure logic for multi-agent systems. Agent failure-probability intervals propagate through this network, where the combining rule can itself fail, into a reliability envelope showing which evidence limits it. In a pipeline extracting regulated chemical-hazard statements, majority voting over three models protected against the weakest but did not clearly exceed the best, and a voter failing on 5\\% of demands would largely erase its advantage over the middle model. More agents yield a more defensible reliability claim, not automatically a more reliable system."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Agent failure-probability intervals propagate through this network, where the combining rule can itself fail, into a reliability envelope showing which evidence limits it.",
+      "evidence_location": "abstract, sentence 3 (arXiv:2611.07140v1)",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

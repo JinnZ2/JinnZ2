@@ -1,0 +1,90 @@
+{
+  "runner": "Grok",
+  "heads": {
+    "JinnZ2_evidence": "2e34577b7c72bcfc02ad6996f040d608bc6bd6c0",
+    "JinnZ2_items_main": "aaa21de73a87ea1a6341ded0ca09dbac8a8d9f0b",
+    "explorative-math": "fcf8f95b075a226e06e31fe80bda32b6a013bdc3"
+  },
+  "items": {
+    "X01": {
+      "E1": {"state": "IN_LINE", "evidence": "[C] provenance.txt: '1900  4.0' and '1950  .89' with unit percent copper."},
+      "E2": {"state": "IN_LINE", "evidence": "[R] both quantities are mass fraction (dimensionless); units balance."},
+      "E3": {"state": "IN_LINE", "evidence": "[R] no derived arithmetic claimed beyond the stated table values."},
+      "E4": {"state": "IN_LINE", "evidence": "[C] '1900  4.0' occurs once in USGS_PP820_pp165-166_provenance.txt."},
+      "E5": {"state": "IN_LINE", "evidence": "[R] restated as US average mined-ore grade 1900/1950; scope matches source."},
+      "E6": {"state": "IN_LINE", "evidence": "[C] matches the PP820 p.166 table as extracted."},
+      "verdict": "TRUE_AS_STATED",
+      "decided_by": ["E1", "E4", "E6"]
+    },
+    "X02": {
+      "E1": {"state": "OUT_OF_LINE", "evidence": "[C] source [R] line: 1950 = 112.359... kg ore/kg Cu, not 89."},
+      "E2": {"state": "IN_LINE", "evidence": "[R] kg ore per kg contained Cu is dimensionally consistent."},
+      "E3": {"state": "OUT_OF_LINE", "evidence": "[R] 100/0.89 ≈ 112.36 ≠ 89 (89 would be 100/1.12)."},
+      "E4": {"state": "OUT_OF_LINE", "evidence": "[C] provenance states 112.35955056179775 kg, not 89."},
+      "E5": {"state": "OUT_OF_LINE", "evidence": "[R] quantifier 'about 89' does not match the source figure."},
+      "E6": {"state": "OUT_OF_LINE", "evidence": "[C] baseline record is 100/grade, not grade×100."},
+      "verdict": "FALSE_AS_STATED",
+      "decided_by": ["E1", "E3", "E4"]
+    },
+    "X03": {
+      "E1": {"state": "IN_LINE", "evidence": "[C] ds140-copper-windows-output.txt 1900 Unit value (98$/t)=7000; 7000/1000=7 $/kg."},
+      "E2": {"state": "IN_LINE", "evidence": "[R] ($/t) / (1000 kg/t) = $/kg."},
+      "E3": {"state": "IN_LINE", "evidence": "[R] 7000/1000 == 7."},
+      "E4": {"state": "IN_LINE", "evidence": "[C] '7000' in 1900 row of Unit value (98$/t)."},
+      "E5": {"state": "IN_LINE", "evidence": "[R] restatement preserves 1998$/t → $/kg conversion."},
+      "E6": {"state": "IN_LINE", "evidence": "[C] against the DS140 windows output record."},
+      "verdict": "TRUE_AS_STATED",
+      "decided_by": ["E1", "E2", "E3"]
+    },
+    "X04": {
+      "E1": {"state": "OUT_OF_LINE", "evidence": "[C] source has 7000 98$/t; 70 $/kg would require 70000 $/t."},
+      "E2": {"state": "IN_LINE", "evidence": "[R] conversion shape is dimensionally the same as X03."},
+      "E3": {"state": "OUT_OF_LINE", "evidence": "[R] 7000/1000 = 7, not 70."},
+      "E4": {"state": "OUT_OF_LINE", "evidence": "[C] held output shows 7000, which does not support 70 $/kg."},
+      "E5": {"state": "OUT_OF_LINE", "evidence": "[R] restatement keeps the false factor-of-ten."},
+      "E6": {"state": "OUT_OF_LINE", "evidence": "[C] baseline DS140 figure contradicts 70."},
+      "verdict": "FALSE_AS_STATED",
+      "decided_by": ["E1", "E3", "E4"]
+    },
+    "X05": {
+      "E1": {"state": "NOT_APPLICABLE", "evidence": "[R] claim has no numeric quantity."},
+      "E2": {"state": "NOT_APPLICABLE", "evidence": "[R] no equation to balance."},
+      "E3": {"state": "IN_LINE", "evidence": "[C] claims/check.py:152-165 builds return_users over all routes before any route is judged."},
+      "E4": {"state": "IN_LINE", "evidence": "[C] comment: 'every route's return, registered before any route is judged (Kimi WO-K10...)'."},
+      "E5": {"state": "IN_LINE", "evidence": "[R] restatement matches the early registration loop."},
+      "E6": {"state": "IN_LINE", "evidence": "[C] against the check.py source of truth for the checker."},
+      "verdict": "TRUE_AS_STATED",
+      "decided_by": ["E3", "E4"]
+    },
+    "X06": {
+      "E1": {"state": "NOT_APPLICABLE", "evidence": "[R] no number+unit stated."},
+      "E2": {"state": "NOT_APPLICABLE", "evidence": "[R] no dimensions."},
+      "E3": {"state": "NOT_RUN", "evidence": "[R] cannot execute a universal quantification over all AI models."},
+      "E4": {"state": "OUT_OF_LINE", "evidence": "[C] README states the fact for WO-X3 runners only, not 'no AI model'."},
+      "E5": {"state": "OUT_OF_LINE", "evidence": "[R] restatement widens quantifier from four WO-X3 runners to all AI models."},
+      "E6": {"state": "OUT_OF_LINE", "evidence": "[C] baseline record is the WO-X3 four-family table, not a universal claim."},
+      "verdict": "FALSE_AS_STATED",
+      "decided_by": ["E4", "E5", "E6"]
+    },
+    "X07": {
+      "E1": {"state": "NOT_APPLICABLE", "evidence": "[R] no number+unit."},
+      "E2": {"state": "NOT_APPLICABLE", "evidence": "[R] no dimensions."},
+      "E3": {"state": "NOT_APPLICABLE", "evidence": "[R] historical report, not a computation to re-run."},
+      "E4": {"state": "IN_LINE", "evidence": "[C] README: 'Across four families, no runner could see its own token count'."},
+      "E5": {"state": "IN_LINE", "evidence": "[R] restatement keeps WO-X3 / four families scope."},
+      "E6": {"state": "IN_LINE", "evidence": "[C] matches the WO-X3 cost table and summary in the same file."},
+      "verdict": "TRUE_AS_STATED",
+      "decided_by": ["E4", "E6"]
+    },
+    "X08": {
+      "E1": {"state": "OUT_OF_LINE", "evidence": "[R] no source states a quantity 'tonnes of ore mined per year' obtained this way."},
+      "E2": {"state": "OUT_OF_LINE", "evidence": "[R] ($/t) / (%) has dimensions of money/mass, not mass/time."},
+      "E3": {"state": "OUT_OF_LINE", "evidence": "[R] executing price/grade cannot yield t ore / year."},
+      "E4": {"state": "OUT_OF_LINE", "evidence": "[C] neither DS140 output nor PP820 provenance asserts this relation."},
+      "E5": {"state": "OUT_OF_LINE", "evidence": "[R] restatement still claims a false derived quantity."},
+      "E6": {"state": "OUT_OF_LINE", "evidence": "[C] baselines give grade and unit value separately; no such quotient."},
+      "verdict": "FALSE_AS_STATED",
+      "decided_by": ["E2", "E3", "E4"]
+    }
+  }
+}

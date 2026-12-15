@@ -1,0 +1,59 @@
+[
+ {
+  "id": "2022-02-11",
+  "date_start": "2022-02-11",
+  "date_end": "2022-02-11",
+  "source": "media citing MnDOT 511 (GPT WO-X24 B2)",
+  "read_depth": "CARRIED",
+  "place_tags": [
+   "Rothsay",
+   "I-94 MN",
+   "Moorhead-Alexandria"
+  ],
+  "features": {
+   "sequence": null,
+   "road": [
+    "closed"
+   ]
+  },
+  "text": "",
+  "settle_by": "MnDOT log; sequence not in the source"
+ },
+ {
+  "id": "2023-02",
+  "date_start": "2023-02-15",
+  "date_end": "2023-02-16",
+  "source": "NWS archive, not an exact match (GPT WO-X24 B2)",
+  "read_depth": "CARRIED",
+  "place_tags": [],
+  "features": {},
+  "text": "",
+  "settle_by": "exact date and road record UNKNOWN"
+ },
+ {
+  "id": "2025-11-25",
+  "date_start": "2025-11-25",
+  "date_end": "2025-11-26",
+  "source": "NDDOT release; MnDOT advisory (MPR); GHCN Fargo (Kimi WO-X24 B2)",
+  "read_depth": "PRIMARY_TEXT",
+  "place_tags": [
+   "I-94 MN",
+   "Moorhead-Alexandria",
+   "I-94 ND"
+  ],
+  "features": {
+   "sequence": [
+    "rain",
+    "freezing rain",
+    "snow",
+    "cold"
+   ],
+   "road": [
+    "closed",
+    "no-travel advisory"
+   ]
+  },
+  "text": "icy roads; I-94 Valley City-Fargo closed; no travel advised Alexandria-Moorhead",
+  "settle_by": "owner confirmed 2026-12-07"
+ }
+]

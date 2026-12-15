@@ -1,0 +1,27 @@
+RETURN, GPT, WO-K8 ADDENDUM, 2026-12-05 (US Central; 2026-12-06 UTC)
+Model: GPT-6.2 (self-reported)
+Source: Cox, D.P., Schmidt, R.G., Vine, J.D., Kirkemo, H., Tourtelot, E.B., and Fleischer, M. (1973), Copper, in Brobst and Pratt (eds.), United States Mineral Resources, U.S. Geological Survey Professional Paper 820. DOI: 10.3133/pp820.
+USGS original URL: https://pubs.usgs.gov/pp/0820/report.pdf (HTTP 403 on direct download)
+Government archive catalog: https://dggs.alaska.gov/pubs/id/29417
+Actual successful download URL: https://dggs.alaska.gov/webpubs/usgs/p/text/p0820.pdf
+[R] Full downloaded PDF: p0820.pdf; HTTP 200; 101136706 bytes; 736 PDF pages.
+[R] Full downloaded PDF SHA-256: 18e701b00efbf5870e96b65e770762ef0c4f02ef02bcf0dba36c580f9562f1e5
+Returned file: USGS_PP820_pp165-166.pdf
+[R] Extract: source physical PDF pages 175-176 (printed pp. 165-166), with PyMuPDF insert_pdf; 294927 bytes.
+[R] Extract SHA-256: d8e13a9201777f5fac36c58c827ea2d21626bafc715f425d2eb59482f2a00af5
+[R] Both extracted pages exactly match the source's rendered pixels at 150 dpi and extracted text. PDF container is an extract, not byte-identical to complete original. Printed p.166 visually checked. Source p.165 supplies domestic scope and p.166 contains unnumbered table below Figure 21.
+[C] Average grade of ore mined (percent copper), United States:
+1900  4.0
+1910  1.88
+1920  1.63
+1930  1.43
+1940  1.20
+1950  .89
+1955  .83
+1960  .73
+1965  .70
+1970  .60
+All unlisted years VOID. No estimates or interpolation.
+[R] Ore mass per kg of contained Cu = 100/grade_percent: 1900 = 25 kg ore/kg contained Cu; 1950 = 112.35955056179775 kg ore/kg contained Cu. Ratio = 4.0/.89 = 4.49438202247191. This is not ore per kg of recovered or refined Cu unless metallurgical recovery and downstream losses are included. Not an energy measurement; no stripping ratio or recovery series established here.
+Not checked: original underlying annual mine records, recovery rates and physical energy, full-grade series beyond selected source years.
+No post, push or commit.

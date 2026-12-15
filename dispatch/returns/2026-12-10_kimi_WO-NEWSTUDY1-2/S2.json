@@ -1,0 +1,28 @@
+{
+  "schema": "study-aperture/2",
+  "title": "When a Real PMID Is Not Evidence: A Three-Level Evaluation of Biomedical LLM Citations",
+  "pub_type": "EMPIRICAL",
+  "citation": "arXiv:2612.11795",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "SRC1",
+      "location": "https://arxiv.org/abs/2612.11795",
+      "depth": "ABSTRACT",
+      "detail": "arXiv abstract page: title, authors, dateline, full abstract, comments field"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "We separate citation quality into three questions: whether the cited record exists (L0), whether it overlaps topically with the claim (L1), and whether it supports the claim (L2).",
+      "evidence_location": "arXiv abstract, verbatim quote",
+      "support": "UNDETERMINED"
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

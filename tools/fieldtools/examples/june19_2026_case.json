@@ -1,0 +1,205 @@
+{
+ "schema": "jinnz2/field_case/1",
+ "free_line": {
+  "value": "'No, but I have another one we can investigate around the same place' (owner, voice 2026-12-07 18:15), with a photo from the cab",
+  "source": "OWNER_VOICE",
+  "confirmed_by": "owner",
+  "settle_by": "UNKNOWN",
+  "recorded_at": "2026-12-07T18:15-06:00"
+ },
+ "slots": {
+  "place": {
+   "value": "I-94 (owner, voice 2026-12-07 18:19): 'The yellow line is on the left. There are patches of I-94 in that area ... all through Spring Valley to Madison that separate from each other.' One carriageway of a divided interstate where the two directions run apart (wide wooded median); which segment and direction: UNKNOWN",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "the owner's direction of travel and destination; then construction maps, topographic maps or satellite views of I-94 segments with separated carriageways (owner's leads)",
+   "recorded_at": "UNKNOWN",
+   "correction": "Claude first read the photo as 'a two-lane highway with a yellow centre line, not the interstate': WRONG. A yellow line on the left is the left edge line of one direction of a divided highway (owner)"
+  },
+  "exit_or_mile": {
+   "value": "westbound I-94 ('West again', owner, voice 2026-12-07 18:20); mile marker UNKNOWN",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "refuge": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "temperature": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "wind": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "precipitation_sequence": {
+   "value": "photo: low shelf-shaped cloud base with ragged lower cloud across the road ahead, dark base, pavement dry where the truck is [Claude reading of the photo, PROPOSED]",
+   "source": "DERIVED",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "owner",
+   "recorded_at": "UNKNOWN"
+  },
+  "road_state": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "load_state": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "duration": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "what_failed": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "what_i_did": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "who_helped_whom": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "what_would_have_followed_without_it": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "consequence_body": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "consequence_machine": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "consequence_others": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  }
+ },
+ "date": {
+  "owner_account": "photo from that drive",
+  "state": "CANDIDATE",
+  "value": "2026-06-19 18:58 (photo time, phone local = CDT; the Photos app shows no year, which it does for the current year: 2026 [DERIVED])",
+  "source": "RECORD (photo metadata, screenshot shown by the owner 2026-12-07 18:15)",
+  "confirmed_by": "UNKNOWN",
+  "warnings_that_evening": [
+   {
+    "product": "ARX SVR, WUUS53 KARX 192325",
+    "issued": "6:25 PM CDT 2026-06-19, until 7:15 PM",
+    "area": "NW Clark County",
+    "storm": "8 mi N of Augusta, 21 mi E of Eau Claire, moving EAST 40 mph (261 deg / 34 kt)",
+    "hazards": "60 mph gusts, 1.00 in hail, radar indicated",
+    "locator": "https://mesonet.agron.iastate.edu/api/1/nwstext/202606192325-KARX-WUUS53-SVRARX [IEM product id, via GPT WO-X28 B]",
+    "locator_superseded": "https://dd.meteo.gc.ca/today/bulletins/alphanumeric/20260619/WU/KARX/23/WUUS53_KARX_192325___41372 (404 by GPT WO-X28 B; dd.meteo 'today' copies expire)"
+   },
+   {
+    "product": "ARX SVR, WUUS53 KARX 200042",
+    "issued": "7:42 PM CDT, until 8:15 PM",
+    "area": "northern Trempealeau County",
+    "storm": "near Strum, moving ESE per code (from 301 deg = toward 121 deg; prose: southeast) at 26 kt / 30 mph",
+    "hazards": "60 mph gusts, quarter hail; I-94 mile markers 88 to 91",
+    "locator": "https://mesonet.agron.iastate.edu/api/1/nwstext/202606200042-KARX-WUUS53-SVRARX [IEM product id, via GPT WO-X28 B]",
+    "locator_superseded": "https://dd.meteo.gc.ca/today/bulletins/alphanumeric/20260620/WU/KARX/00/WUUS53_KARX_200042___63180 (404 by GPT WO-X28 B; dd.meteo 'today' copies expire)"
+   },
+   {
+    "product": "ARX SVR, WUUS53 KARX 200057",
+    "issued": "7:57 PM CDT, until 8:45 PM",
+    "area": "east central Buffalo and southern Trempealeau counties",
+    "storm": "9 mi NW of Arcadia, moving ESE per code (from 305 deg = toward 125 deg; prose: southeast) 33 kt / 38 mph; prose says 40 mph, code 33 kt = 38 mph (both kept)",
+    "hazards": "60 mph gusts, quarter hail, TORNADO POSSIBLE tag",
+    "locator": "https://mesonet.agron.iastate.edu/api/1/nwstext/202606200057-KARX-WUUS53-SVRARX [IEM product id, via GPT WO-X28 B]",
+    "locator_superseded": "https://dd.meteo.gc.ca/today/bulletins/alphanumeric/20260620/WU/KARX/00/WUUS53_KARX_200057___53766 (404 by GPT WO-X28 B; dd.meteo 'today' copies expire)"
+   }
+  ],
+  "found_by": "Claude, web search 2026-12-07; ARX products before 6:25 PM and the warning covering the photo's place: UNKNOWN | SUPERSEDED in part (GPT WO-X30 D): within the 16:00-21:00 CDT listing there are five initial ARX SVRs (#120-#124); earlier than 6:25 PM: none listed from 16:00 to 18:25 (scoped, not a global absence); missed before: #121 and #122",
+  "note": "ARX's 2026 event-summary page lists June 17, not June 19 (Kimi WO-X26 'new'); the two dates are different events or a page gap: UNKNOWN | GPT WO-X30 A: the June 17 ARX page and the June 19 MPX page / PNS are different events and places",
+  "settle_by": "the road and nearest town from the owner; ARX warnings 2026-06-19 16:00-21:00 CDT in full; radar rows near the photo's place at 23:58Z",
+  "candidate_warning_on_I94": "7:42 PM ARX SVR names I-94 mile markers 88 to 91 (Osseo); the photo is 44 minutes earlier. Whether the 6:58 PM view is that storm approaching: UNKNOWN [PROPOSED]",
+  "direction_check": "SUPERSEDED (GPT WO-X28 B: SAYS MORE): with her position, view bearing and the cells' paths unknown, which storm was ahead of her at 6:58 PM is UNKNOWN; an east-moving storm can still approach a westbound observer depending on start points. Earlier text: [DERIVED, NC] facing west / northwest at 6:58 PM: the 7:42 PM storm near Strum moving SE onto I-94 MM 88-91 would be ahead of a westbound truck and coming toward it; the 6:25 PM Clark County storm moved east, north of I-94, away from the view. Radar rows at 23:58Z near I-94 between Black River Falls and Eau Claire would settle which cell is in the photo",
+  "surveyed_tornadoes_that_evening": [
+   {
+    "rating": "EF0",
+    "place": "western Osseo, Trempealeau County",
+    "start": "44.5817 N, 91.2436 W",
+    "time": "23:48-23:50 UTC = 6:48-6:50 PM CDT 2026-06-19",
+    "path": "0.92 mi, 30 yd",
+    "summary": "weak, brief; destroyed a storage garage, damaged sheds, trees, a power pole",
+    "source": "https://en.wikipedia.org/wiki/List_of_United_States_tornadoes_from_May_to_June_2026 (read by Claude 2026-12-07; first surfaced by Kimi WO-X27 D)"
+   },
+   {
+    "rating": "EFU",
+    "place": "ESE of Merrillan, Jackson County",
+    "start": "44.4403 N, 90.8072 W",
+    "time": "00:45-00:47 UTC June 20 = 7:45-7:47 PM CDT 2026-06-19, before sunset (about 8:50 PM)",
+    "path": "0.24 mi, 30 yd",
+    "summary": "a photo showed faint dust lofting with surface circulation; location from radar and photo triangulation; no damage, so no rating",
+    "source": "https://en.wikipedia.org/wiki/List_of_United_States_tornadoes_from_May_to_June_2026"
+   }
+  ],
+  "timeline": "6:25 PM SVR Clark Co (E) | 6:48-6:50 PM EF0 western Osseo (at I-94 exit 88) | 6:58 PM owner's photo, westbound I-94 | 7:42 PM SVR Strum, I-94 MM 88-91 | 7:45-7:47 PM EFU ESE of Merrillan | 7:57 PM SVR Arcadia, tornado possible | sunset about 8:50 PM",
+  "link_to_tornado_case": "POSSIBLY_SAME, not merged: the Merrillan EFU sits about 5 mi E / NE of Alma Center, the owner's 'just north ... maybe northeast of almeda' touchdown, before sunset. The tornado case's live record (Claude chat last updated 2026-05-19; tool commits 2026-05-18) holds the May drive. Owner decides whether the touchdown she remembers belongs to this evening",
+  "pattern": {
+   "owner": "'It could be ... we store information in what is likely to cause death, compression events and patterns ... if things are regular occurrences then the pattern gets stored, consequences and physics, and environments, not specific dates or names or places' (voice 2026-12-07 18:39)",
+   "state": "PATTERN at one place (I-94 Black River Falls - Osseo, Alma Center / Merrillan): events kept as separate dated candidates, linked POSSIBLY_SAME with examples/tornado_spring2026_case.json; not merged, no single date forced"
+  },
+  "warning_121": "ARX SVR #121, 23:44Z = 6:44 PM CDT, near Price, prose east 40 mph, code from 291 deg 33 kt = 38 mph toward 111 deg; I-94 MM 88-98; its polygon held the Osseo tornado start at 6:48 PM; Trempealeau cancelled 23:59Z (GPT WO-X30 A). Before the photo (6:58 PM); whether she was inside it: UNKNOWN (position unknown)",
+  "radar_WO-X30": "GPT, full ARX pull 23:00-02:00Z: no TVS; at 23:58Z the only corridor row is T4 (MESO 1) 4.9 mi EAST of the straight BRF-Eau Claire line, moving toward 101 deg at 20 mph; no cell west / NW within 15 mi at that scan. T4 is the nearest cell to both tornado starts (3.1 mi at 23:43Z to Osseo; 4.6 mi at 00:43Z to Merrillan): an association, not proof of one vortex. Centroids are not cloud edges: what the photo shows is not settled by these rows"
+ },
+ "readback": {
+  "marked_by": "UNKNOWN",
+  "marks": {}
+ },
+ "written_by": "Claude (claude-opus-5-5) \u00b7 TN3 case \u00b7 2026-12-07 \u00b7 co-authored, CC0",
+ "photo": {
+  "held_by": "owner",
+  "in_repo": "no (metadata only; the image stays with the owner)",
+  "time": "2026-06-19 18:58",
+  "location": "UNKNOWN: the info panel shows only 'June 19 18:58', no map (owner, voice 2026-12-07 18:16); location was not recorded with the photo"
+ }
+}

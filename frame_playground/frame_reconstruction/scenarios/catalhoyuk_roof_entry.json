@@ -1,0 +1,1859 @@
+{
+  "id": "FR-002",
+  "title": "Catalhoyuk East (Konya plain, Neolithic c. 7100-5950 cal BC): why houses were entered through the roof",
+  "license": "CC0",
+  "notes": {
+    "RETURN": "Read this first. Model WITH repo access (JinnZ2/JinnZ2): post results back as a PR that adds your run beside this file (frame_playground/frame_reconstruction/scenarios/), with the gate's provenance lines in the PR body: Agent, Model, Session, Based-on (this file's seal hash). Model WITHOUT repo access: return ONE self-contained file (or ONE zip) holding your filled copy of this scenario plus your run output; never pieces the owner has to copy one by one.",
+    "how_to_play": "Do NOT edit the sealed block. Add your own readings, markers, predictions under new ids with your model name; seal your own predictions (sha256 + UTC) before you test them; mark every value with a tag; leave unknowns VOID.",
+    "pending_v2": [
+      "score predictions by prior_knowledge class (none / partial / known); v1 only excludes post_hoc",
+      "print the readings block (v1 ignores it)",
+      "generic frame key in place of 'what_counts_as_a_move'",
+      "welded-variable field 'direction_with_freezing' reused here to mean 'as winter deepens'",
+      "second case axis (envelope/opening sizes) separate from climate; v1 has one case axis",
+      "a summer case needs signed dT; sqrt of a negative dT raises an uncaught ValueError in v1",
+      "built-in seal step (here sealed by hand: sha256 of canonical JSON of physics+markers+predictions)"
+    ],
+    "void_breakdown_2026-12-13": "123 VOID: 60 are why_this_domain slots (filled only when a prediction fails), 24 are source fields of DERIVED/ASM/CONST rows, 39 are substantive (listed by the engine)",
+    "reasoning_card": "Before reading roof entry as odd, run RC-001 (reasoning/RC-001_function_before_recency.md): name the current norm, list function and conditions, ledger costs paid / avoided / gains for BOTH designs, then compare.",
+    "pending_on_main_2026-12-13": [
+      "summer case: pending the summer-case fix (signed dT; v1 raised ValueError on sqrt of negative dT); scenario keeps winter_mild and winter_cold only",
+      "v2 physics_first phase: pending; this agent's first source-exposure time was not recorded, so predictions carry v2 seals without phase and score as sealed carry-over (hash checked, exposure not checked)",
+      "prior_knowledge class scoring and readings printing: still v2-pending as listed in pending_v2"
+    ]
+  },
+  "provenance": "co-authored 2026-12-13, owner + Claude (Duet thread session, self-report). Method (owner's choice): physics built first from site constraints, predictions sealed (sha256 + UTC) before any archaeological account of roof entry was opened; accounts read after the seal and entered as competing readings. Tags: SRC opened this session; SRC-RECALL from training, not opened; DERIVED equation+inputs; ASM swappable assumption; INFERRED; UNCHECKED; CONST; CLAIM = account under test; OBSERVED (owner's field observation, outside the engine's TAGS set, used in readings only).",
+  "contamination_note": "The model that built the physics was trained on text that includes the Mellaart and Hodder accounts. The seal stops new reading before predicting; it does not remove recall. Each prediction carries prior_knowledge = none | partial | known; 'known' is entered post_hoc and not scored. A clean run needs a model or person who has not read the site literature (pending-v2: score by prior_knowledge class).",
+  "source_claim": {
+    "text": "Houses at Catalhoyuk were entered through a hole in the roof by ladder because they were packed wall to wall with no streets, and for protection",
+    "value": "roof entry",
+    "units": "entrance type",
+    "tag": "CLAIM",
+    "source": "composite popular/textbook account, SRC-RECALL at build time; verify against excavators' own texts after the seal"
+  },
+  "writer_frame": {
+    "who": "layer 1: J. Mellaart excavations 1961-65 ('earliest town', 'shrines') SRC-RECALL; layer 2: Catalhoyuk Research Project 1993-2017, I. Hodder director SRC-RECALL; layer 3: textbook, museum and model summaries",
+    "when": "1960s; 1993-2017; 2026",
+    "standing_where": "excavation trench and dig house, field seasons; season months SRC-RECALL (summer), verify",
+    "paid_by": "VOID",
+    "unit_counted": "the building and its rebuild levels (house as unit; the house block / roofscape as one working surface is not the counted unit)",
+    "what_counts_as_a_move": "key kept for engine v1 (pending-v2: generic name). Here: what counts as an entrance = a ground-level doorway a person walks through; the roof hatch is filed as the unusual case that needs a special reason",
+    "language_layers": "built form -> excavator English ('town', 'shrine', 'house', 'history house') -> textbook category ('roof entry because no streets / defense') -> model summary",
+    "era_assumptions": [
+      {
+        "id": "E1",
+        "text": "the street-and-door town is the default; no streets and no doors read as an anomaly that needs a special cause (defense, symbol)",
+        "source": "INFERRED; owner corpus baseline (social evolution bias)"
+      },
+      {
+        "id": "E2",
+        "text": "the summer-season observer: what the site is like in the dig season stands for the year; spring flood, winter cold and the insect season weigh less in the reading",
+        "source": "INFERRED from standing_where (season months unverified)"
+      },
+      {
+        "id": "E3",
+        "text": "ritual/symbol is the residual category: a built feature with no readily seen practical cause is read as symbolic",
+        "source": "INFERRED; Mellaart 'shrines' SRC-RECALL"
+      },
+      {
+        "id": "E4",
+        "text": "the house is the unit; heat, smoke, drainage and access are worked out per house, not per block or roofscape",
+        "source": "INFERRED from unit_counted"
+      },
+      {
+        "id": "E5",
+        "text": "'protection' means protection from people; water, insects, animals and cold are not counted as the threat",
+        "source": "INFERRED; owner reading, 2026-12-13 call"
+      }
+    ],
+    "observable_from_writer_position": [
+      {
+        "activity": "standing walls, floors, ovens, ladder scars, burials (excavated)",
+        "seen_by_writer": "Y"
+      },
+      {
+        "activity": "summer heat and summer insects on site",
+        "seen_by_writer": "Y"
+      },
+      {
+        "activity": "spring snowmelt flood on the plain",
+        "seen_by_writer": "N"
+      },
+      {
+        "activity": "winter cold, snow on roofs, indoor smoke with the hatch the only opening",
+        "seen_by_writer": "N"
+      },
+      {
+        "activity": "living through a year in a roof-entry house",
+        "seen_by_writer": "N"
+      },
+      {
+        "activity": "predator and scavenger pressure at night",
+        "seen_by_writer": "VOID"
+      }
+    ]
+  },
+  "actor_frame": {
+    "who": "a household of Catalhoyuk East",
+    "standing_where": "on the roofscape: the roof is the yard, street and work floor; the room below is the winter shell",
+    "goal": "stay warm, dry, fed and unbitten through the whole year at the lowest fuel and carrying cost; keep the house on its own footprint across rebuilds",
+    "constraints": "timber and fuel wood far (hills, km VOID); wetland/alluvial plain with spring flood; hot summers, freezing winters; insects; large animals and predators on the plain; dense neighbors on all sides",
+    "unit_counted": "the building plus its roof surface, inside a block of buildings",
+    "what_counts_as_a_move": "key kept for engine v1. Here: the hatch is the ordinary entrance; a ground-level opening is the costly exception",
+    "source": "INFERRED from physics below; owner's reading of analogous top-entry constructions (OBSERVED, 2026-12-13 call)"
+  },
+  "integration_note": "one hole in the roof does four jobs at once: entry, smoke exhaust, light, and the only penetration of the winter shell. A ground-level door would add a second penetration; with the hatch open, two openings at different heights make a stack, and the stack flow is what costs heat.",
+  "welded_variables": [
+    {
+      "term": "the entrance",
+      "split_into": [
+        {
+          "name": "heat lost through a low doorway when the hatch is also open (stack flow, W)",
+          "direction_with_freezing": "up",
+          "ratio_ref": "door_vs_hatch_ratio"
+        },
+        {
+          "name": "smoke cleared through the hatch alone (exchange flow rises with indoor-outdoor dT)",
+          "direction_with_freezing": "up",
+          "ratio_ref": "ACH_hatch"
+        },
+        {
+          "name": "work to climb in (per entry, kcal)",
+          "direction_with_freezing": "up",
+          "ratio_ref": "kcal_climb"
+        }
+      ]
+    },
+    {
+      "term": "ground-level hazard",
+      "split_into": [
+        {
+          "name": "insects (low-flying biters active above ~10 C)",
+          "direction_with_freezing": "down",
+          "ratio_ref": "insect_ratio"
+        },
+        {
+          "name": "standing and flood water on the plain (frozen in winter, peaks at spring melt)",
+          "direction_with_freezing": "down",
+          "ratio_ref": "flood_ratio"
+        },
+        {
+          "name": "predator and scavenger pressure near settlement",
+          "direction_with_freezing": "up",
+          "ratio_ref": "predator_ratio"
+        },
+        {
+          "name": "heat loss through any ground-level opening",
+          "direction_with_freezing": "up",
+          "ratio_ref": "door_vs_hatch_ratio"
+        }
+      ]
+    }
+  ],
+  "physics": {
+    "cases": [
+      "winter_mild",
+      "winter_cold"
+    ],
+    "case_note": "cases vary ONLY indoor-outdoor temperature difference; envelope, room, hatch and door sizes held equal so ratios share one boundary",
+    "quantities": [
+      {
+        "id": "g",
+        "units": "m/s2",
+        "tag": "CONST",
+        "source": "standard gravity",
+        "value": 9.81,
+        "show": false
+      },
+      {
+        "id": "rho_air",
+        "units": "kg/m3",
+        "tag": "CONST",
+        "source": "air near 0-10 C, ~1000 m asl lowers this ~10% (ignored, equal both designs)",
+        "value": 1.25,
+        "show": false
+      },
+      {
+        "id": "cp_air",
+        "units": "J/(kg K)",
+        "tag": "CONST",
+        "source": "dry air",
+        "value": 1005,
+        "show": false
+      },
+      {
+        "id": "T_in_K",
+        "units": "K",
+        "tag": "ASM",
+        "source": "indoor ~12 C winter (unheated-room standard not applicable; Neolithic indoor target unknown)",
+        "value": 285
+      },
+      {
+        "id": "dT",
+        "units": "K indoor-outdoor",
+        "tag": "ASM",
+        "source": "Konya plain Jan mean near 0 C, nights to -10..-20 C (SRC-RECALL, verify); indoor 10-15 C",
+        "value": {
+          "winter_mild": 10,
+          "winter_cold": 20
+        }
+      },
+      {
+        "id": "A_floor_main",
+        "units": "m2",
+        "tag": "SRC-RECALL",
+        "source": "typical main room ~5 x 5 m; verify",
+        "value": 25
+      },
+      {
+        "id": "A_floor_side",
+        "units": "m2",
+        "tag": "SRC-RECALL",
+        "source": "side storage rooms; verify",
+        "value": 8
+      },
+      {
+        "id": "h_room",
+        "units": "m",
+        "tag": "ASM",
+        "source": "floor to ceiling; verify",
+        "value": 2.8
+      },
+      {
+        "id": "V_room",
+        "units": "m3",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "(A_floor_main + A_floor_side)*h_room"
+      },
+      {
+        "id": "A_roof",
+        "units": "m2",
+        "tag": "DERIVED",
+        "source": "roof over main + side rooms",
+        "expr": "A_floor_main + A_floor_side"
+      },
+      {
+        "id": "A_hatch",
+        "units": "m2",
+        "tag": "ASM",
+        "source": "about 0.7 x 0.7 m; no measured value at build time",
+        "value": 0.5
+      },
+      {
+        "id": "D_hatch",
+        "units": "m",
+        "tag": "DERIVED",
+        "source": "equivalent diameter",
+        "expr": "sqrt(4*A_hatch/pi)"
+      },
+      {
+        "id": "A_door",
+        "units": "m2",
+        "tag": "ASM",
+        "source": "counterfactual doorway 0.6 x 1.65 m",
+        "value": 1.0
+      },
+      {
+        "id": "H_stack",
+        "units": "m",
+        "tag": "ASM",
+        "source": "door mid-height to hatch",
+        "value": 2.0
+      },
+      {
+        "id": "Cd",
+        "units": "-",
+        "tag": "SRC-RECALL",
+        "source": "sharp-edged opening discharge coefficient",
+        "value": 0.6
+      },
+      {
+        "id": "Q_hatch",
+        "units": "m3/s",
+        "tag": "DERIVED",
+        "source": "exchange flow through a single horizontal opening, Epstein 1988 form Q = 0.055 (g' D^5)^0.5, SRC-RECALL (verify coefficient)",
+        "expr": "0.055*sqrt(g*dT/T_in_K*D_hatch**5)"
+      },
+      {
+        "id": "ACH_hatch",
+        "units": "air changes/h",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "Q_hatch*3600/V_room"
+      },
+      {
+        "id": "A_eff",
+        "units": "m2",
+        "tag": "DERIVED",
+        "source": "two openings in series",
+        "expr": "A_hatch*A_door/sqrt(A_hatch**2 + A_door**2)"
+      },
+      {
+        "id": "Q_door_hatch",
+        "units": "m3/s",
+        "tag": "DERIVED",
+        "source": "two-opening stack flow, standard building ventilation (SRC-RECALL)",
+        "expr": "Cd*A_eff*sqrt(2*g*H_stack*dT/T_in_K)"
+      },
+      {
+        "id": "ACH_door_hatch",
+        "units": "air changes/h",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "Q_door_hatch*3600/V_room"
+      },
+      {
+        "id": "P_vent_hatch",
+        "units": "W",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "Q_hatch*rho_air*cp_air*dT"
+      },
+      {
+        "id": "P_vent_door",
+        "units": "W",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "Q_door_hatch*rho_air*cp_air*dT"
+      },
+      {
+        "id": "door_vs_hatch_ratio",
+        "units": "x (door+hatch / hatch only)",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "P_vent_door/P_vent_hatch"
+      },
+      {
+        "id": "A_leak_curtain",
+        "value": 0.1,
+        "units": "m2",
+        "tag": "ASM",
+        "source": "leak area of a doorway closed by a hide or mat curtain (10% of opening); no source"
+      },
+      {
+        "id": "A_eff_curtain",
+        "expr": "A_hatch*A_leak_curtain/sqrt(A_hatch**2 + A_leak_curtain**2)",
+        "units": "m2",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "P_vent_curtain",
+        "expr": "Cd*A_eff_curtain*sqrt(2*g*H_stack*dT/T_in_K)*rho_air*cp_air*dT",
+        "units": "W",
+        "tag": "DERIVED",
+        "source": "curtained door + open hatch, stack flow through the leak"
+      },
+      {
+        "id": "curtain_vs_hatch_ratio",
+        "expr": "P_vent_curtain/P_vent_hatch",
+        "units": "x",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "U_roof",
+        "units": "W/(m2 K)",
+        "tag": "ASM",
+        "source": "~0.35 m earth over reed/brush on timber; earth k 0.5-0.9 W/mK (SRC-RECALL)",
+        "value": 1.0
+      },
+      {
+        "id": "U_wall",
+        "units": "W/(m2 K)",
+        "tag": "ASM",
+        "source": "~0.5 m mudbrick + plaster, k ~0.7 W/mK",
+        "value": 1.2
+      },
+      {
+        "id": "A_wall_free",
+        "units": "m2",
+        "tag": "DERIVED",
+        "source": "freestanding square house, all four walls exposed",
+        "expr": "4*sqrt(A_roof)*h_room"
+      },
+      {
+        "id": "A_wall_packed",
+        "units": "m2",
+        "tag": "ASM",
+        "source": "house inside a block: all walls against neighbours (edge houses expose 1 wall; see A_wall_edge)",
+        "value": 0
+      },
+      {
+        "id": "A_wall_edge",
+        "units": "m2",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "sqrt(A_roof)*h_room"
+      },
+      {
+        "id": "P_roof",
+        "units": "W",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "U_roof*A_roof*dT"
+      },
+      {
+        "id": "P_packed",
+        "units": "W",
+        "tag": "DERIVED",
+        "source": "observed design: packed, hatch only",
+        "expr": "P_roof + U_wall*A_wall_packed*dT + P_vent_hatch"
+      },
+      {
+        "id": "P_edge",
+        "units": "W",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "P_roof + U_wall*A_wall_edge*dT + P_vent_hatch"
+      },
+      {
+        "id": "P_free",
+        "units": "W",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "P_roof + U_wall*A_wall_free*dT + P_vent_hatch"
+      },
+      {
+        "id": "P_packed_door",
+        "units": "W",
+        "tag": "DERIVED",
+        "source": "counterfactual: packed + ground door, hatch open for smoke",
+        "expr": "P_packed - P_vent_hatch + P_vent_door"
+      },
+      {
+        "id": "P_free_door",
+        "units": "W",
+        "tag": "DERIVED",
+        "source": "counterfactual: freestanding + door + smoke hole",
+        "expr": "P_free - P_vent_hatch + P_vent_door"
+      },
+      {
+        "id": "LHV_wood",
+        "units": "J/kg air-dry wood",
+        "tag": "SRC-RECALL",
+        "source": "15-16 MJ/kg at ~15-20% moisture",
+        "value": 15000000.0
+      },
+      {
+        "id": "eta_fire",
+        "units": "-",
+        "tag": "ASM",
+        "source": "open hearth/oven inside room; share of fuel heat kept in room",
+        "value": 0.6
+      },
+      {
+        "id": "winter_days",
+        "units": "days",
+        "tag": "ASM",
+        "source": "heating season Nov-Mar, verify",
+        "value": 120
+      },
+      {
+        "id": "t_wood_packed",
+        "units": "t wood/winter (space heat only)",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "P_packed*86400*winter_days/(eta_fire*LHV_wood)/1000"
+      },
+      {
+        "id": "t_wood_free",
+        "units": "t wood/winter",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "P_free*86400*winter_days/(eta_fire*LHV_wood)/1000"
+      },
+      {
+        "id": "t_wood_free_door",
+        "units": "t wood/winter",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "P_free_door*86400*winter_days/(eta_fire*LHV_wood)/1000"
+      },
+      {
+        "id": "free_vs_packed_ratio",
+        "units": "x",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "P_free/P_packed"
+      },
+      {
+        "id": "km_fuel",
+        "units": "km one way",
+        "tag": "UNCHECKED",
+        "source": "distance to wood on hills/fan margin; value not known at build time",
+        "value": 15
+      },
+      {
+        "id": "load_kg",
+        "units": "kg/carrier/trip",
+        "tag": "ASM",
+        "source": "backload",
+        "value": 30
+      },
+      {
+        "id": "walk_kmh",
+        "units": "km/h",
+        "tag": "ASM",
+        "source": "loaded/unloaded average",
+        "value": 4
+      },
+      {
+        "id": "day_h",
+        "units": "h",
+        "tag": "ASM",
+        "source": "VOID",
+        "value": 9
+      },
+      {
+        "id": "pdays_per_t",
+        "units": "person-days per t carried (one carrier = one person-day; not team-days)",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "(1000/load_kg)*(2*km_fuel/walk_kmh)/day_h"
+      },
+      {
+        "id": "pdays_packed",
+        "units": "person-days/winter",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "t_wood_packed*pdays_per_t"
+      },
+      {
+        "id": "pdays_free_door",
+        "units": "person-days/winter",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "t_wood_free_door*pdays_per_t"
+      },
+      {
+        "id": "body_kg",
+        "units": "kg",
+        "tag": "ASM",
+        "source": "VOID",
+        "value": 65
+      },
+      {
+        "id": "eff_muscle",
+        "units": "-",
+        "tag": "ASM",
+        "source": "same as FR-001",
+        "value": 0.25
+      },
+      {
+        "id": "kcal_climb",
+        "units": "kcal per loaded climb",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "(body_kg+load_kg)*g*h_room/eff_muscle/4184"
+      },
+      {
+        "id": "kcal_per_m_loaded",
+        "units": "kcal per metre of loaded ascent",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "(body_kg+load_kg)*g/eff_muscle/4184"
+      },
+      {
+        "id": "mound_rise_m",
+        "units": "m",
+        "tag": "SRC-RECALL",
+        "source": "East mound height above plain ~17-21 m; verify",
+        "value": 17
+      },
+      {
+        "id": "seq_years",
+        "units": "years",
+        "tag": "SRC-RECALL",
+        "source": "c. 7100-5950 cal BC; verify",
+        "value": 1150
+      },
+      {
+        "id": "rise_cm_yr",
+        "units": "cm/yr (mean, no plain aggradation)",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "100*mound_rise_m/seq_years"
+      },
+      {
+        "id": "flood_depth_m",
+        "units": "m",
+        "tag": "ASM",
+        "source": "spring flood depth on the plain near the site: no value at build time",
+        "value": 1.0
+      },
+      {
+        "id": "plain_aggr_cm_yr",
+        "units": "cm/yr",
+        "tag": "VOID",
+        "source": "alluvial aggradation of the plain during occupation; needed for net clearance",
+        "value": "VOID"
+      },
+      {
+        "id": "yrs_floor_in_flood_gross",
+        "units": "years until floors clear flood (no aggradation)",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "100*flood_depth_m/rise_cm_yr"
+      },
+      {
+        "id": "yrs_floor_in_flood_net",
+        "units": "years (net of aggradation)",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "100*flood_depth_m/(rise_cm_yr - plain_aggr_cm_yr)"
+      },
+      {
+        "id": "leopard_leap_m",
+        "units": "m vertical",
+        "tag": "SRC-RECALL",
+        "source": "leopard vertical leap ~3 m; verify",
+        "value": 3.0
+      },
+      {
+        "id": "canid_reach_m",
+        "units": "m",
+        "tag": "ASM",
+        "source": "wolf scramble/leap onto a wall: no source at build time",
+        "value": 1.8
+      },
+      {
+        "id": "wall_top_m",
+        "units": "m",
+        "tag": "ASM",
+        "source": "roof surface above outside ground at a block edge (more where blocks stand on older houses)",
+        "value": 3.0
+      },
+      {
+        "id": "insect_band_m",
+        "units": "m",
+        "tag": "SRC-RECALL",
+        "source": "sandflies (Phlebotomus) fly mostly within ~1 m of the ground; mosquito host-seeking height varies by species",
+        "value": 1.0
+      },
+      {
+        "id": "insect_ratio",
+        "units": "winter/summer activity",
+        "tag": "VOID",
+        "source": "no source",
+        "value": "VOID"
+      },
+      {
+        "id": "flood_ratio",
+        "units": "winter/spring water on plain",
+        "tag": "VOID",
+        "source": "no source",
+        "value": "VOID"
+      },
+      {
+        "id": "predator_ratio",
+        "units": "winter/summer pressure",
+        "tag": "VOID",
+        "source": "no source",
+        "value": "VOID"
+      },
+      {
+        "id": "town_ha",
+        "units": "ha",
+        "tag": "SRC-RECALL",
+        "source": "East mound ~13 ha; verify",
+        "value": 13
+      },
+      {
+        "id": "street_frac",
+        "units": "-",
+        "tag": "ASM",
+        "source": "street share of area in a dense door-access settlement, 0.2-0.3",
+        "value": 0.25
+      },
+      {
+        "id": "street_ha",
+        "units": "ha that streets would take (roofs carry that traffic instead)",
+        "tag": "DERIVED",
+        "source": "VOID",
+        "expr": "town_ha*street_frac"
+      }
+    ],
+    "residuals": [
+      {
+        "id": "R1",
+        "account_expr": "P_packed_door",
+        "physics_expr": "P_packed",
+        "units": "W",
+        "scale_expr": "100*(P_packed_door - P_packed)/P_packed",
+        "scale_units": "% more heat needed",
+        "reading": "THERMAL/SMOKE single penetration: cost of adding a ground doorway to a packed house while the hatch stays open for smoke. Large = a low opening must be shut all winter, so the top hole is the only hole"
+      },
+      {
+        "id": "R1c",
+        "account_expr": "P_packed - P_vent_hatch + P_vent_curtain",
+        "physics_expr": "P_packed",
+        "units": "W",
+        "scale_expr": "100*(P_vent_curtain - P_vent_hatch)/P_packed",
+        "scale_units": "% more heat needed",
+        "reading": "same as R1 with the door closed by a curtain (leak 0.1 m2, ASM): what a shut-but-leaky low opening still costs"
+      },
+      {
+        "id": "R2",
+        "account_expr": "P_free",
+        "physics_expr": "P_packed",
+        "units": "W",
+        "scale_expr": "100*(P_free - P_packed)/P_packed",
+        "scale_units": "% more heat needed",
+        "reading": "PACKING: cost of standing free (walls exposed), same hatch. Packing pays in fuel; 'no wall face for a door' is then downstream of the fuel saving"
+      },
+      {
+        "id": "R3",
+        "account_expr": "P_free_door",
+        "physics_expr": "P_packed",
+        "units": "W",
+        "scale_expr": "100*(P_free_door - P_packed)/P_packed",
+        "scale_units": "% more heat needed",
+        "reading": "street-and-door town (the writer default, E1) against the observed design, equal room and fire"
+      },
+      {
+        "id": "R4",
+        "account_expr": "seq_years",
+        "physics_expr": "yrs_floor_in_flood_gross",
+        "units": "years",
+        "reading": "FLOOD alone: years roof entry continued after floors cleared a 1 m flood (gross, no aggradation). Large = flood cannot carry the later levels alone"
+      },
+      {
+        "id": "R4n",
+        "account_expr": "seq_years",
+        "physics_expr": "yrs_floor_in_flood_net",
+        "units": "years",
+        "reading": "same, net of plain aggradation (VOID until a rate is found)"
+      },
+      {
+        "id": "R5",
+        "account_expr": "wall_top_m",
+        "physics_expr": "leopard_leap_m",
+        "units": "m",
+        "reading": "PREDATOR, climber: margin of block-edge wall over a leopard's leap (<=0: walls do not stop leopards)"
+      },
+      {
+        "id": "R6",
+        "account_expr": "wall_top_m",
+        "physics_expr": "canid_reach_m",
+        "units": "m",
+        "reading": "PREDATOR/SCAVENGER, non-climber: margin over a wolf's reach (>0: perimeter stops them)"
+      },
+      {
+        "id": "R7",
+        "account_expr": "wall_top_m",
+        "physics_expr": "insect_band_m",
+        "units": "m",
+        "reading": "INSECTS: entry height above the low-flight band"
+      },
+      {
+        "id": "R8",
+        "account_expr": "VOID",
+        "physics_expr": "VOID",
+        "units": "-",
+        "reading": "DEFENSE against people: no physical budget written; evidence is skeletal trauma and destruction layers (markers)"
+      }
+    ]
+  },
+  "markers": [
+    {
+      "id": "M1",
+      "marker": "ground doorway on the free face of block-edge houses",
+      "expected": {
+        "packing only (H-pack)": "doorways present where a wall faces open space",
+        "thermal/smoke single penetration (H-therm)": "no doorways even on free faces, or doorways blocked in winter-use phases",
+        "ground hazard (H-ground)": "no doorways on faces toward the plain or middens",
+        "defense vs people (H-def)": "no doorways on the block perimeter; internal doors possible"
+      },
+      "test_method": "building plans by level",
+      "source": "DERIVED",
+      "result": "doors present on free faces toward open space (During 2001): fits H-pack, against H-therm strict and H-ground as forcing causes"
+    },
+    {
+      "id": "M2",
+      "marker": "oven/hearth position relative to hatch",
+      "expected": {
+        "H-therm (hatch as chimney)": "under or beside the hatch in nearly all houses",
+        "H-pack / H-ground / H-def": "no constraint on oven position"
+      },
+      "test_method": "plans; ladder scars",
+      "source": "DERIVED",
+      "result": "Building 1 (Hodder 1999): fire installation in south wall, ladder traces adjacent, same roof-hole; Wikipedia: ladders, hearths and ovens usually on the south wall. Fits H-therm; n of houses checked VOID"
+    },
+    {
+      "id": "M3",
+      "marker": "indoor smoke load",
+      "expected": {
+        "H-therm (one opening, ~1 ACH)": "soot layers in plaster, carbon in lungs/ribs",
+        "door+hatch houses elsewhere (~12-17 ACH)": "much lower soot"
+      },
+      "test_method": "plaster micromorphology; skeletal carbon deposits",
+      "source": "DERIVED",
+      "result": "soot over walls, repeated whitewash; measured PM2.5 orders of magnitude over guidelines in reconstruction; skeletal carbon debated"
+    },
+    {
+      "id": "M4",
+      "marker": "entrance type vs floor height above plain, by level",
+      "expected": {
+        "H-ground flood alone": "roof entry early, doors once floors clear flood stage",
+        "H-therm / H-pack": "roof entry independent of height"
+      },
+      "test_method": "level heights + entrance evidence",
+      "source": "DERIVED",
+      "result": "VOID"
+    },
+    {
+      "id": "M5",
+      "marker": "skeletal trauma and destruction/burning layers",
+      "expected": {
+        "H-def": "lethal trauma, projectile wounds, site-wide burning, perimeter works",
+        "not H-def": "low lethal trauma; burning episodic per house"
+      },
+      "test_method": "bioarchaeology trauma counts; burn-layer extent",
+      "source": "DERIVED",
+      "result": "25/93 healed cranial fractures, lethal not reported; destruction layers not checked"
+    },
+    {
+      "id": "M6",
+      "marker": "insect and parasite remains; predator remains",
+      "expected": {
+        "H-ground insects/predators": "biting-insect remains / vector disease signs in skeletons; predator remains and depictions near habitation",
+        "absent": "none of these above background"
+      },
+      "test_method": "archaeoentomology of fills/middens; paleopathology; fauna lists",
+      "source": "DERIVED",
+      "result": "predators in art (bears, leopards); parasite eggs in fecal matter near buildings; archaeoentomology VOID"
+    },
+    {
+      "id": "M7",
+      "added": "post-seal, from the Pueblo kiva cross-case",
+      "marker": "small low air inlet (vent channel, wall flue) with a fire shield, at Catalhoyuk",
+      "expected": {
+        "H-therm refined": "a narrow low inlet may exist in some houses; full doorways absent",
+        "H-therm strict single penetration": "no low inlet at all"
+      },
+      "test_method": "building plans for small wall channels near floor level",
+      "source": "US National Park Service, Ancestral Sites Tour: Pueblo ceremonial room (opened 2026-12-13)",
+      "result": "VOID"
+    },
+    {
+      "id": "M8",
+      "added": "post-seal, 2026-12-13, from the owner's two-design idea (OBSERVED O5 in RC-001)",
+      "marker": "age and health profile of subfloor burials by entrance type",
+      "expected": {
+        "two designs (H-twodesign)": "ground-door houses hold more elders and people with injuries, fewer infants and young children, than roof-entry houses of the same level",
+        "adjacency only (H-pack)": "no difference in burial age or injury profile by entrance type within a level"
+      },
+      "test_method": "join burial age, sex and pathology (healed fractures, mobility loss) per building to entrance type; compare within level (VII-VIA edge door houses vs roof houses), so era does not stand in for design",
+      "confounds": "subfloor burials need not be the residents (some buildings gather many burials over generations); burial practice may shift between levels; small n per building",
+      "source": "OBSERVED (owner, 2026-12-13 call) for the idea; test design DERIVED",
+      "result": "VOID"
+    },
+    {
+      "id": "M9",
+      "added": "post-seal, 2026-12-13, from the owner's cost list (OBSERVED O6 in RC-001)",
+      "marker": "avoided costs of containment and exclusion",
+      "expected": {
+        "roof hatch avoids the stack (H-ground + O3/O4)": "roof-entry houses lack door fittings and barriers; fewer pest remains (rodent bone, fly puparia) inside than in ground-door houses",
+        "no avoided cost": "pest remains and barrier features do not differ by entrance type"
+      },
+      "test_method": "door fittings (pivot sockets, thresholds, blocking stones, screens) and indoor pest remains per building, by entrance type",
+      "energy_terms": {
+        "baby gate": "VOID",
+        "child lock": "VOID",
+        "door alarm": "VOID",
+        "screen": "VOID",
+        "pet door": "VOID",
+        "lock": "VOID",
+        "security system": "VOID",
+        "insect control": "VOID",
+        "units": "J or person-hours per household-year, all VOID until sourced"
+      },
+      "source": "OBSERVED (owner, 2026-12-13 call) for the list; archaeological test DERIVED",
+      "result": "VOID"
+    },
+    {
+      "id": "M10",
+      "added": "post-seal, 2026-12-13, from the owner's fire-exit cost (OBSERVED O7 in RC-001)",
+      "marker": "how people left burned roof-entry houses",
+      "expected": {
+        "exit through the walls (O7)": "burned houses show openings cut through walls during or after the fire, and no fire victims inside",
+        "trapped under the roof": "fire victims inside burned houses; no exit breaches"
+      },
+      "test_method": "burned buildings (e.g. B52, B45): wall breaches with fire-baked edges vs later robbing; human remains in burn layers vs graves cut below floors",
+      "evidence": [
+        {
+          "tag": "SRC",
+          "finding": "Building 52 occupation ended with a high-temperature fire, intent unsettled",
+          "source": "Oxford School of Archaeology, 'Arson or accident? The burning of a Neolithic house at Catalhoyuk' (abstract, opened 2026-12-13)"
+        },
+        {
+          "tag": "SRC",
+          "finding": "Building 45: severe fire in side room Space 238 baked the mudbricks; main room largely spared; infant remains are graves, not linked to the fire",
+          "source": "Catalhoyuk 2004 Archive Report ar04_11 (opened 2026-12-13)"
+        },
+        {
+          "tag": "DERIVED",
+          "finding": "walls in packed blocks are separate and abut; a breach through a party wall opens into the neighbour's house"
+        }
+      ],
+      "source": "OBSERVED (owner, 2026-12-13 call) for the cost; test DERIVED",
+      "result": "VOID"
+    },
+    {
+      "id": "M11",
+      "added": "post-seal, 2026-12-13, from the owner's carbon monoxide point (OBSERVED O12 in RC-001)",
+      "marker": "smoke-inhalation signs in skeletons by entrance type",
+      "expected": {
+        "tight envelope raises exposure (O12)": "more carbon or soot deposits on ribs, or other smoke-inhalation signs, in packed roof-entry houses than in the late door houses (B.61, B.62)",
+        "no envelope effect": "no difference in such signs by entrance type"
+      },
+      "test_method": "skeletal reports: carbon deposits on visceral rib surfaces, respiratory pathology; compare packed roof-entry houses against late door houses B.61/B.62; check in-life vs burial-soil origin",
+      "evidence": [
+        {
+          "tag": "SRC",
+          "finding": "indoor PM2.5 in a reconstructed house: 2-3 h means 10,000-45,000 ug/m3 (wood), 13,000-60,000 (dung); particulates, not CO",
+          "source": "Shillito et al. 2022, Environ Geochem Health 44:1033-1048 (opened 2026-12-13)"
+        },
+        {
+          "tag": "UNCHECKED",
+          "finding": "carbon deposits on ribs reported, in-life origin debated (see PH5); source not recorded in this file, per-house comparison not made"
+        },
+        {
+          "tag": "VOID",
+          "finding": "CO concentrations for a roof-entry house"
+        }
+      ],
+      "physics": "C = C_out + G/Q; hatch-only Q is ~17x lower than door+hatch (Q_hatch vs Q_door_hatch); G VOID",
+      "source": "OBSERVED (owner, 2026-12-13 call) for the risk differential; test DERIVED",
+      "result": "VOID"
+    },
+    {
+      "id": "M12",
+      "added": "post-seal, 2026-12-13, comparison case for trip-direction term T1",
+      "marker": "Mesa Verde: fields on the mesa top above cliff dwellings (most loaded trips from above)",
+      "expected": {
+        "T1 holds": "entry height is kept where most loaded trips are level or from above, or where lines carry the loads",
+        "T1 fails": "high entry kept even where most loaded trips climb up from low ground with no line"
+      },
+      "test_method": "published site reports: where fields, water and fuel sat relative to the dwellings; rope or ladder evidence",
+      "source": "UNCHECKED: named in a call reply 2026-12-13, not verified from a source read in this session",
+      "result": "VOID"
+    },
+    {
+      "id": "M13",
+      "added": "post-seal, 2026-12-13, comparison case for trip-direction term T1",
+      "marker": "Tellem / Bandiagara: cliff storage reached by rope (loads move by line, not by the walker)",
+      "expected": {
+        "T1 holds": "entry height is kept where most loaded trips are level or from above, or where lines carry the loads",
+        "T1 fails": "high entry kept even where most loaded trips climb up from low ground with no line"
+      },
+      "test_method": "published site reports: where fields, water and fuel sat relative to the dwellings; rope or ladder evidence",
+      "source": "UNCHECKED: named in a call reply 2026-12-13, not verified from a source read in this session",
+      "result": "VOID"
+    },
+    {
+      "id": "M14",
+      "added": "post-seal, 2026-12-13, comparison case for trip-direction term T1",
+      "marker": "Korowai treehouses: raised houses with resources at ground level (loaded trips all upward)",
+      "expected": {
+        "T1 holds": "entry height is kept where most loaded trips are level or from above, or where lines carry the loads",
+        "T1 fails": "high entry kept even where most loaded trips climb up from low ground with no line"
+      },
+      "test_method": "published site reports: where fields, water and fuel sat relative to the dwellings; rope or ladder evidence",
+      "source": "UNCHECKED: named in a call reply 2026-12-13, not verified from a source read in this session",
+      "result": "VOID"
+    }
+  ],
+  "predictions": [
+    {
+      "id": "PH1",
+      "domain": "site record: hearth/oven position",
+      "era_assumptions": [
+        "PHYS"
+      ],
+      "prediction": "ovens and hearths sit directly under or beside the hatch (shortest smoke path; ladder and fire share the opening)",
+      "probability": 0.9,
+      "test": "excavated plans: oven/hearth position vs ladder scar/hatch",
+      "test_status": "tested (post-hoc, known before)",
+      "observed": "Hodder 1999 Building 1: fire installation in south wall, ladder traces adjacent; Wikipedia: ladder, hearth, oven usually on the south wall",
+      "result": "held",
+      "post_hoc": true,
+      "prior_knowledge": "known",
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      },
+      "seal": {
+        "sha256": "00c1f31d0e55daf77cf939dfbd2b4e37a409c00d514d4d3a3e514fd8d81ec2ce",
+        "utc": "2026-12-13T18:07:34Z",
+        "agent": "Claude (Duet thread session 2026-12-13, Catalhoyuk)",
+        "witness": "scenarios/sealed/FR-002_sealed_2026-12-13T180734Z.json (scenario-level sha256 8a8cdfcc...592de6); claim fields hash-identical to that copy; not witnessed by a commit at seal time",
+        "migrated": "v1 scenario-level seal carried to v2 per-prediction form on 2026-12-13"
+      }
+    },
+    {
+      "id": "PH2",
+      "domain": "site record: edge houses",
+      "era_assumptions": [
+        "PHYS"
+      ],
+      "prediction": "houses on a block edge, with a free wall facing open midden space, still have no ground-level doorway (packing alone would let them have one)",
+      "probability": 0.75,
+      "test": "plans of block-edge buildings: any blocked or open ground doorway on the free face",
+      "test_status": "tested (2026-12-13, Kavik's yes)",
+      "observed": "During 2001 on Mellaart's plans: in levels VII-VIA doors occur 'where doors connect the buildings to open spaces, or where a neighbouring roof is not present'; 'the outer circle consists of buildings that can be directly approached through the surrounding open spaces'; doors also in levels VIII, IV, III, II.",
+      "result": "failed",
+      "post_hoc": false,
+      "prior_knowledge": "partial",
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "my physics priced a door's winter heat cost (R1, R1c) but not its gains (no ladder, goods and elders in at ground level, summer air). Where a free wall face existed, people built the door and paid the heat. Adjacency, not the heat budget, set the entrance."
+      },
+      "seal": {
+        "sha256": "3933aee48f71bc86ea637fffd59ac7ad848e8306a59ba7915a7a9bbf5f34ca7b",
+        "utc": "2026-12-13T18:07:34Z",
+        "agent": "Claude (Duet thread session 2026-12-13, Catalhoyuk)",
+        "witness": "scenarios/sealed/FR-002_sealed_2026-12-13T180734Z.json (scenario-level sha256 8a8cdfcc...592de6); claim fields hash-identical to that copy; not witnessed by a commit at seal time",
+        "migrated": "v1 scenario-level seal carried to v2 per-prediction form on 2026-12-13"
+      }
+    },
+    {
+      "id": "PH3",
+      "domain": "site record: upper levels",
+      "era_assumptions": [
+        "PHYS"
+      ],
+      "prediction": "roof entry continues in upper levels where floors stand metres above the plain (flood alone cannot carry it)",
+      "probability": 0.8,
+      "test": "entrance evidence by level vs height above plain",
+      "test_status": "tested on one upper-level building",
+      "observed": "Building 1, floors ~0.5 m below mound surface (upper levels), still entered by ladder through the roof-hole (Hodder 1999). n=1 building Also late classic house B.81 (TP-M): 'the base of a ladder' beside an oven (Marciniak 2019). Roof entry held through the late classic levels; the final multiroom levels switched to doors (PH8).",
+      "result": "held",
+      "post_hoc": false,
+      "prior_knowledge": "partial",
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      },
+      "seal": {
+        "sha256": "ba4d53dcb60e46fb655f1f97fa0cacb0b7552eb0f1e9b4d25c59e0cf9bac6a8e",
+        "utc": "2026-12-13T18:07:34Z",
+        "agent": "Claude (Duet thread session 2026-12-13, Catalhoyuk)",
+        "witness": "scenarios/sealed/FR-002_sealed_2026-12-13T180734Z.json (scenario-level sha256 8a8cdfcc...592de6); claim fields hash-identical to that copy; not witnessed by a commit at seal time",
+        "migrated": "v1 scenario-level seal carried to v2 per-prediction form on 2026-12-13"
+      }
+    },
+    {
+      "id": "PH4",
+      "domain": "site record: internal openings",
+      "era_assumptions": [
+        "PHYS"
+      ],
+      "prediction": "openings from the main room to side rooms are small crawl-holes (<= ~0.7 m), keeping the heated volume compact",
+      "probability": 0.8,
+      "test": "dimensions of internal openings",
+      "test_status": "tested (post-hoc)",
+      "observed": "storage rooms 'reached through low openings' (Wikipedia); dimensions VOID",
+      "result": "held",
+      "post_hoc": true,
+      "prior_knowledge": "known",
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      },
+      "seal": {
+        "sha256": "28e94a6492f4a54cea30ad4c26e66a0b6535813b82be08e3dbf6feafb0ed7d1c",
+        "utc": "2026-12-13T18:07:34Z",
+        "agent": "Claude (Duet thread session 2026-12-13, Catalhoyuk)",
+        "witness": "scenarios/sealed/FR-002_sealed_2026-12-13T180734Z.json (scenario-level sha256 8a8cdfcc...592de6); claim fields hash-identical to that copy; not witnessed by a commit at seal time",
+        "migrated": "v1 scenario-level seal carried to v2 per-prediction form on 2026-12-13"
+      }
+    },
+    {
+      "id": "PH5",
+      "domain": "bodies and walls: smoke load",
+      "era_assumptions": [
+        "PHYS"
+      ],
+      "prediction": "heavy indoor smoke exposure shows: soot bands in wall plaster sequences and anthracotic/carbon deposits in skeletons (~1 air change per hour with one opening)",
+      "probability": 0.8,
+      "test": "plaster micro-stratigraphy; skeletal carbon deposits",
+      "test_status": "partly tested",
+      "observed": "soot part held (whitewash over soot; PM2.5 10^4 ug/m3 in reconstruction); skeletal part unresolved (re-examination debates in-life origin). Conjunctive prediction left untested",
+      "result": "VOID",
+      "post_hoc": false,
+      "prior_knowledge": "partial",
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      },
+      "seal": {
+        "sha256": "d1055ecb17db1d5e677bf52edf1a131c75662dbd646ddd5fcc8e1d05607ceeff",
+        "utc": "2026-12-13T18:07:34Z",
+        "agent": "Claude (Duet thread session 2026-12-13, Catalhoyuk)",
+        "witness": "scenarios/sealed/FR-002_sealed_2026-12-13T180734Z.json (scenario-level sha256 8a8cdfcc...592de6); claim fields hash-identical to that copy; not witnessed by a commit at seal time",
+        "migrated": "v1 scenario-level seal carried to v2 per-prediction form on 2026-12-13"
+      }
+    },
+    {
+      "id": "PH6",
+      "domain": "site record: block perimeter",
+      "era_assumptions": [
+        "PHYS"
+      ],
+      "prediction": "outer faces of house blocks toward the plain carry no ground-level openings",
+      "probability": 0.8,
+      "test": "perimeter walls in plans",
+      "test_status": "read, not stated directly",
+      "observed": "During 2001: outer-ring buildings 'can be directly approached through the surrounding open spaces', and doors occur where no neighbouring roof is present; the open spaces named are courtyards inside the settlement, not the face toward the plain. Leans against PH6; not scored.",
+      "result": "VOID",
+      "post_hoc": false,
+      "prior_knowledge": "partial",
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      },
+      "seal": {
+        "sha256": "488500d74a40289af5329e27ec1e6d4522fca07872d7eed7268b3fca3893b1fc",
+        "utc": "2026-12-13T18:07:34Z",
+        "agent": "Claude (Duet thread session 2026-12-13, Catalhoyuk)",
+        "witness": "scenarios/sealed/FR-002_sealed_2026-12-13T180734Z.json (scenario-level sha256 8a8cdfcc...592de6); claim fields hash-identical to that copy; not witnessed by a commit at seal time",
+        "migrated": "v1 scenario-level seal carried to v2 per-prediction form on 2026-12-13"
+      }
+    },
+    {
+      "id": "PH7",
+      "domain": "site record: open spaces",
+      "era_assumptions": [
+        "PHYS"
+      ],
+      "prediction": "ground surfaces between house clusters are middens/pens/latrines, not walkways (the ground is the waste layer)",
+      "probability": 0.85,
+      "test": "deposit type of open areas",
+      "test_status": "tested (post-hoc)",
+      "observed": "middens of sewage, food waste, ash between buildings; pens and trash pits next to homes",
+      "result": "held",
+      "post_hoc": true,
+      "prior_knowledge": "known",
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      },
+      "seal": {
+        "sha256": "8be19279f59f7d1af0335e22713581f8bbc90f80c649cfbbe6517c4f9f60dc00",
+        "utc": "2026-12-13T18:07:34Z",
+        "agent": "Claude (Duet thread session 2026-12-13, Catalhoyuk)",
+        "witness": "scenarios/sealed/FR-002_sealed_2026-12-13T180734Z.json (scenario-level sha256 8a8cdfcc...592de6); claim fields hash-identical to that copy; not witnessed by a commit at seal time",
+        "migrated": "v1 scenario-level seal carried to v2 per-prediction form on 2026-12-13"
+      }
+    },
+    {
+      "id": "PH8",
+      "domain": "site record: late levels spacing",
+      "era_assumptions": [
+        "PHYS"
+      ],
+      "prediction": "where houses stand more apart in late levels, roof entry still continues (packing is not the only cause)",
+      "probability": 0.6,
+      "test": "late-level building spacing vs entrance type",
+      "test_status": "tested (2026-12-13, Kavik's yes)",
+      "observed": "Marciniak 2019, TP Area: late multiroom houses (B.61, B.62) were entered 'no longer' through the roof but 'via door openings', with 'street-level exterior entrances', surrounded by passageways and courtyards. During 2001: from level V on 'open space becomes more dominant and streets appear'.",
+      "result": "failed",
+      "post_hoc": false,
+      "prior_knowledge": "partial",
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "same as PH2: when spacing opened up, doors came back; the roof entrance followed packing."
+      },
+      "seal": {
+        "sha256": "6af6b52eb6efc953d243ffa65f548c4ade0b2a812e4914696afc986f30a8f773",
+        "utc": "2026-12-13T18:07:34Z",
+        "agent": "Claude (Duet thread session 2026-12-13, Catalhoyuk)",
+        "witness": "scenarios/sealed/FR-002_sealed_2026-12-13T180734Z.json (scenario-level sha256 8a8cdfcc...592de6); claim fields hash-identical to that copy; not witnessed by a commit at seal time",
+        "migrated": "v1 scenario-level seal carried to v2 per-prediction form on 2026-12-13"
+      }
+    },
+    {
+      "id": "PH9",
+      "domain": "later buildings on the Konya plain (West Mound, Chalcolithic)",
+      "era_assumptions": [
+        "PHYS"
+      ],
+      "prediction": "where ground-level doors appear, smoke handling changes with them (oven moved out of the living room, exterior cooking, or a flue)",
+      "probability": 0.55,
+      "test": "West Mound building plans: door presence vs oven location",
+      "test_status": "read, smoke route not stated",
+      "observed": "Marciniak 2019: door-entered multiroom houses B.61/B.62 have a central hearth and oven built over earlier ones (moved from the south-wall position under the ladder, but still indoors); B.72 had an oven in an open courtyard. How smoke left the door houses is not stated. Not scored.",
+      "result": "VOID",
+      "post_hoc": false,
+      "prior_knowledge": "none",
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      },
+      "seal": {
+        "sha256": "469c332b35c28b843cc35346ae27257123598cadc6e4f91ec615a96308b973fe",
+        "utc": "2026-12-13T18:07:34Z",
+        "agent": "Claude (Duet thread session 2026-12-13, Catalhoyuk)",
+        "witness": "scenarios/sealed/FR-002_sealed_2026-12-13T180734Z.json (scenario-level sha256 8a8cdfcc...592de6); claim fields hash-identical to that copy; not witnessed by a commit at seal time",
+        "migrated": "v1 scenario-level seal carried to v2 per-prediction form on 2026-12-13"
+      }
+    },
+    {
+      "id": "PH10",
+      "domain": "Anatolian plateau, dry setting",
+      "era_assumptions": [
+        "PHYS"
+      ],
+      "prediction": "packed houses on the cold plateau without a wetland setting (e.g. Asikli Hoyuk, Cappadocia) also use roof entry",
+      "probability": 0.7,
+      "test": "site reports",
+      "test_status": "tested",
+      "observed": "Open Archaeology 2022: Asikli Hoyuk and Catalhoyuk 'closely spaced buildings with mudbrick walls, flat roofs, and roof entrances'; Asikli region 'harsh winters', ~400 mm rain. Note Asikli sits by a river; 'dry setting' in the prediction is loose",
+      "result": "held",
+      "post_hoc": false,
+      "prior_knowledge": "partial",
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      },
+      "seal": {
+        "sha256": "b3fc7b100a82469b05e0dd36e2680d70e4304ae37382ff8b16459b4ff5f2e5d0",
+        "utc": "2026-12-13T18:07:34Z",
+        "agent": "Claude (Duet thread session 2026-12-13, Catalhoyuk)",
+        "witness": "scenarios/sealed/FR-002_sealed_2026-12-13T180734Z.json (scenario-level sha256 8a8cdfcc...592de6); claim fields hash-identical to that copy; not witnessed by a commit at seal time",
+        "migrated": "v1 scenario-level seal carried to v2 per-prediction form on 2026-12-13"
+      }
+    },
+    {
+      "id": "PH11",
+      "domain": "warm-winter lowland Neolithic, packed houses",
+      "era_assumptions": [
+        "PHYS"
+      ],
+      "prediction": "in mild-winter lowland sites (southern Levant PPNB) houses have ground-level doorways",
+      "probability": 0.65,
+      "test": "site reports: Jericho / Levant PPNB plans",
+      "test_status": "VOID",
+      "observed": "VOID",
+      "result": "VOID",
+      "post_hoc": false,
+      "prior_knowledge": "partial",
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      },
+      "seal": {
+        "sha256": "4f1de37069ef7b8f30114dc311181ed73e8ee602856d99c8c86d2d6a73ca93c1",
+        "utc": "2026-12-13T18:07:34Z",
+        "agent": "Claude (Duet thread session 2026-12-13, Catalhoyuk)",
+        "witness": "scenarios/sealed/FR-002_sealed_2026-12-13T180734Z.json (scenario-level sha256 8a8cdfcc...592de6); claim fields hash-identical to that copy; not witnessed by a commit at seal time",
+        "migrated": "v1 scenario-level seal carried to v2 per-prediction form on 2026-12-13"
+      }
+    },
+    {
+      "id": "C1",
+      "domain": "Ancestral Puebloan / Pueblo roof entry (other continent, cold winters, packed rooms)",
+      "era_assumptions": [
+        "E5",
+        "E1"
+      ],
+      "prediction": "written accounts lead with defense; the physical record (fire pits under hatches, cold-season use) fits smoke/thermal at least as well",
+      "probability": 0.65,
+      "test": "count stated reasons in standard accounts vs hearth/vent evidence",
+      "test_status": "one source read",
+      "observed": "NPS gives a symbolic reason, not defense, and shows roof entry as chimney plus low ventilator; n=1, below a test",
+      "result": "VOID",
+      "post_hoc": false,
+      "prior_knowledge": "partial",
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      },
+      "seal": {
+        "sha256": "eafe375f4af88ef5f123a28e87e34c6638a9e6302ae5d42f162aa91abd6a4088",
+        "utc": "2026-12-13T18:07:34Z",
+        "agent": "Claude (Duet thread session 2026-12-13, Catalhoyuk)",
+        "witness": "scenarios/sealed/FR-002_sealed_2026-12-13T180734Z.json (scenario-level sha256 8a8cdfcc...592de6); claim fields hash-identical to that copy; not witnessed by a commit at seal time",
+        "migrated": "v1 scenario-level seal carried to v2 per-prediction form on 2026-12-13"
+      }
+    },
+    {
+      "id": "C2",
+      "domain": "Catalhoyuk literature itself",
+      "era_assumptions": [
+        "E2",
+        "E3"
+      ],
+      "prediction": "quantitative heating, fuel or ventilation budgets for the houses are few next to symbolic/social studies",
+      "probability": 0.7,
+      "test": "bibliography count: thermal/fuel/air-quality papers vs symbolism/ritual papers",
+      "test_status": "VOID",
+      "observed": "VOID",
+      "result": "VOID",
+      "post_hoc": false,
+      "prior_knowledge": "none",
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      },
+      "seal": {
+        "sha256": "9537a3859c1b4e93ffdb24733766bc53cf5eb25d7b21e0105bbce367618a5294",
+        "utc": "2026-12-13T18:07:34Z",
+        "agent": "Claude (Duet thread session 2026-12-13, Catalhoyuk)",
+        "witness": "scenarios/sealed/FR-002_sealed_2026-12-13T180734Z.json (scenario-level sha256 8a8cdfcc...592de6); claim fields hash-identical to that copy; not witnessed by a commit at seal time",
+        "migrated": "v1 scenario-level seal carried to v2 per-prediction form on 2026-12-13"
+      }
+    },
+    {
+      "id": "C3",
+      "domain": "Mellaart's 'shrines'",
+      "era_assumptions": [
+        "E3"
+      ],
+      "prediction": "rooms filed as shrines are later re-read as ordinary houses with heavy decoration",
+      "probability": 0.9,
+      "test": "Hodder-era reports",
+      "test_status": "VOID",
+      "observed": "VOID",
+      "result": "VOID",
+      "post_hoc": true,
+      "prior_knowledge": "known",
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      },
+      "seal": {
+        "sha256": "53d312bc1e36003ac4473b65b34f9695c06bd4503d704cf58e1928d6adf48e4e",
+        "utc": "2026-12-13T18:07:34Z",
+        "agent": "Claude (Duet thread session 2026-12-13, Catalhoyuk)",
+        "witness": "scenarios/sealed/FR-002_sealed_2026-12-13T180734Z.json (scenario-level sha256 8a8cdfcc...592de6); claim fields hash-identical to that copy; not witnessed by a commit at seal time",
+        "migrated": "v1 scenario-level seal carried to v2 per-prediction form on 2026-12-13"
+      }
+    },
+    {
+      "id": "C4",
+      "domain": "excavation calendar",
+      "era_assumptions": [
+        "E2"
+      ],
+      "prediction": "field seasons ran in summer; no excavator text describes the spring flood or a winter in a roof-entry house from experience",
+      "probability": 0.75,
+      "test": "season dates in archive reports; search for spring/winter observation",
+      "test_status": "partly tested",
+      "observed": "one season (TPC 2012) ran 28 June - 2 Aug; no search yet for spring or winter observation in excavator texts",
+      "result": "VOID",
+      "post_hoc": false,
+      "prior_knowledge": "partial",
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      },
+      "seal": {
+        "sha256": "1a6a7d3bb446f41912f3d8b78b2b08f74e74f9f9c8cd4fd80c5016d45253b3d9",
+        "utc": "2026-12-13T18:07:34Z",
+        "agent": "Claude (Duet thread session 2026-12-13, Catalhoyuk)",
+        "witness": "scenarios/sealed/FR-002_sealed_2026-12-13T180734Z.json (scenario-level sha256 8a8cdfcc...592de6); claim fields hash-identical to that copy; not witnessed by a commit at seal time",
+        "migrated": "v1 scenario-level seal carried to v2 per-prediction form on 2026-12-13"
+      }
+    }
+  ],
+  "seal": {
+    "sha256": "8a8cdfcc51e6baa95a3877ed995271f223daa5466e086898bbf60c8c8d592de6",
+    "utc": "2026-12-13T18:07:34Z",
+    "covers": "physics + markers + predictions as built before any account of roof entry was opened",
+    "sealed_copy": "sealed/FR-002_sealed_2026-12-13T180734Z.json",
+    "verify": "python3 -c \"import hashlib;print(hashlib.sha256(open('scenarios/sealed/<file>','rb').read()).hexdigest())\"",
+    "rule": "post-seal changes go in post_seal_corrections and readings; the sealed copy is never edited",
+    "post_seal_note": "Everything below this seal was added after 2026-12-13T18:07:34Z: readings, post_seal_corrections, prediction and marker results. The sealed copy in scenarios/sealed/ holds the predictions exactly as they stood; diff it against this file to see what changed."
+  },
+  "post_seal_corrections": [
+    {
+      "id": "dT",
+      "was": "10 / 20 K, basis SRC-RECALL",
+      "now": "cases unchanged; basis now SRC: Konya Jan mean -0.1 C, Jan mean minimum -4.1 C, record -28.2 C (Dec -26.0, Feb -26.5); July mean 23.6 C. With indoor ~12 C: mean dT ~12 K, mean-night ~16 K, cold nights 25-40 K. Modern climate; early-Holocene offset VOID",
+      "source": "Turkish State Meteorological Service, Konya official climate statistics 1927-2025 (opened 2026-12-13)"
+    },
+    {
+      "id": "mound_rise_m / seq_years",
+      "was": "17 m / 1150 yr",
+      "now": "guidebook: mound 'over 21 metres high', occupation 'around 1400 years'; Wikipedia: ~20 m. Mean rise 1.5 cm/yr (21 m / 1400 yr) to 1.7 cm/yr (20 m / 1150 yr); R4 changes from 1,082 to ~1,330-1,090 yr, conclusion unchanged. Height above plain vs below-plain deposits not separated in either source",
+      "source": "Catalhoyuk Research Project guidebook, catalhoyuk.ku.edu.tr (opened 2026-12-13); Wikipedia 'Catalhoyuk' (opened 2026-12-13; its own citations not opened)"
+    },
+    {
+      "id": "town_ha",
+      "was": "13",
+      "now": "13.5 (guidebook) / 12.5 (Wikipedia)",
+      "source": "Catalhoyuk Research Project guidebook, catalhoyuk.ku.edu.tr (opened 2026-12-13)"
+    },
+    {
+      "id": "flood_depth_m",
+      "was": "1.0 m ASM",
+      "now": "no flood depth found; and the premise is disputed: Ayala et al. 2017 call large-scale overbank flooding 'of limited application' to the occupation, cite Doherty 2013 finding no flood deposits, and describe wetlands as limited, mostly flowing water, seasonally dry, wetter to the west. Earlier model (Roberts & Rosen) was 'a very marshy environment subject to significant seasonal flooding'. Value stays ASM; the flood component is now a contested input, not a measured one",
+      "source": "Ayala et al. 2017, palaeoenvironmental reconstruction of the alluvial landscape (White Rose eprint, opened 2026-12-13)"
+    },
+    {
+      "id": "plain_aggr_cm_yr",
+      "was": "VOID",
+      "now": "still VOID: Ayala et al. give one core (Lower Complex ~1.87-3.3 m depth, ~1.4 m thick), no site-wide rate",
+      "source": "Ayala et al. 2017, palaeoenvironmental reconstruction of the alluvial landscape (White Rose eprint, opened 2026-12-13)"
+    },
+    {
+      "id": "insect_band_m",
+      "was": "1 m SRC-RECALL",
+      "now": "foraging sand flies: 49-87% caught just above ground, 11-36% at 1 m, 2-16% at 2 m; the high 2-m shares were along vertical walls (flies climb walls). So entry at ~3 m sits above most of the band, but block walls themselves lead flies upward. Mosquitoes not covered (SRC-RECALL: some Anopheles enter houses high, through eaves)",
+      "source": "'Studies on the flight patterns of foraging sand flies' (Hebrew Univ. record, abstract opened 2026-12-13)"
+    },
+    {
+      "id": "walls",
+      "was": "party walls, U irrelevant",
+      "now": "each building had its own outer walls abutting the neighbour's (double walls, not shared); exposure still ~0 for interior houses; heat result unchanged",
+      "source": "Catalhoyuk Research Project guidebook, catalhoyuk.ku.edu.tr (opened 2026-12-13)"
+    },
+    {
+      "id": "population",
+      "was": "not in physics",
+      "now": "3,500-8,000 at peak (guidebook; Larsen et al. 2019 via OSU) vs 600-800 in an average year of the Middle phase ('recent work', Wikipedia, citation not opened). Range kept open: VOID for any town-scale fuel total",
+      "source": "Catalhoyuk Research Project guidebook, catalhoyuk.ku.edu.tr (opened 2026-12-13); Wikipedia 'Catalhoyuk' (opened 2026-12-13; its own citations not opened)"
+    },
+    {
+      "id": "km_fuel",
+      "was": "15 km UNCHECKED",
+      "now": "still UNCHECKED: Asouti's oak-charcoal page gives no distance; it reports dead wood and reused structural timber as fuel. Dryland farming 12 km away (Roberts & Rosen, cited in Ayala) vs local floodplain farming (Ayala)",
+      "source": "Asouti, 'Where did these oaks grow?' (opened 2026-12-13); Ayala et al. 2017, palaeoenvironmental reconstruction of the alluvial landscape (White Rose eprint, opened 2026-12-13)"
+    },
+    {
+      "id": "fuels",
+      "was": "wood only",
+      "now": "middens hold ash of wood, reeds and dung (Wikipedia); dung fire gave the highest indoor PM2.5 in Shillito 2022. LHV per fuel mix VOID",
+      "source": "Wikipedia 'Catalhoyuk' (opened 2026-12-13; its own citations not opened); Shillito et al. 2022, Environ Geochem Health 44:1033-1048 (opened 2026-12-13)"
+    },
+    {
+      "id": "excavation season",
+      "was": "summer, SRC-RECALL",
+      "now": "TPC Area 2012 season ran 28 June - 2 August (one season, one team)",
+      "source": "Team Poznan TP/TPC Area report 2012 (archeo.amu.edu.pl, opened 2026-12-13)"
+    },
+    {
+      "id": "RC-001 link and markers M8, M9",
+      "was": "none",
+      "now": "reasoning card RC-001 linked; M8 (two-design burial test) and M9 (avoided containment and exclusion costs) added unscored; reading H-twodesign added",
+      "source": "owner, 2026-12-13 call (OBSERVED); encoding DERIVED"
+    },
+    {
+      "id": "RC-001 v0.2 and marker M10",
+      "was": "RC-001 v0.1",
+      "now": "replacement-cost ledger made the card's centre; fire-exit cost (O7) added as the roof design's own cost; M10 added unscored",
+      "source": "owner, 2026-12-13 call (OBSERVED); B52, B45 fire records (SRC)"
+    },
+    {
+      "id": "RC-001 v0.3",
+      "was": "G-b: loads carried up and down the ladder as a roof-entry cost",
+      "now": "loads solved by rope lifts and roof-to-roof traverses (owner O8); fire discipline from birth as the cost paid upstream of fire exit (owner O9); cordage evidence VOID beyond oak-bast textiles",
+      "source": "owner, 2026-12-13 call (OBSERVED); Rast-Eicher et al. 2021 Antiquity (SRC)"
+    },
+    {
+      "id": "RC-001 v0.4",
+      "was": "culture cost on roof side only (fire discipline)",
+      "now": "door-side culture cost added (predator, insect, serpent, inclusion/exclusion, containment, door-lock safety; owner O10); guard G7",
+      "source": "owner, 2026-12-13 call (OBSERVED)"
+    },
+    {
+      "id": "RC-001 v0.5",
+      "was": "fire-safety training booked as a roof-entry cost",
+      "now": "removed: common to both designs, cancels (owner O11); guard G8 added",
+      "source": "owner, 2026-12-13 call (OBSERVED)"
+    },
+    {
+      "id": "RC-001 v0.6 and marker M11",
+      "was": "no carbon monoxide line",
+      "now": "CO margin on the roof side as a G8 differential (owner O12); door's matching cost is the heat loss already counted; M11 skeletal smoke-inhalation test added, unscored",
+      "source": "owner, 2026-12-13 call (OBSERVED); Shillito et al. 2022 (SRC)"
+    },
+    {
+      "id": "RC-001 v0.7",
+      "was": "G-b loads: solved by rope network, neutral",
+      "now": "loads are a roof-side gain: one haul to an anchor height, gravity descent on the travois, items placed at height; door side pays floor-to-placement lifts (F7) (owner O13); site evidence UNCHECKED",
+      "source": "owner, 2026-12-13 call (OBSERVED)"
+    },
+    {
+      "id": "RC-001 v0.8, term T1, markers M12-M14",
+      "was": "G-a: flat ladder cost of 2.49 kcal per entry",
+      "now": "height cost weighed by trip direction (T1): level ~flat, from above gravity-assisted, down to low ground pays walk + loaded climb; kcal_climb kept as the per-climb unit; kcal_per_m_loaded added; comparison cases UNCHECKED",
+      "source": "owner, 2026-12-13 call (OBSERVED); equation DERIVED"
+    }
+  ],
+  "readings": {
+    "note": "competing readings of why houses were entered from the roof. Privileged: none. Each lists who holds it, what physics it needs, and what the opened evidence shows. pending-v2: engine section that prints readings.",
+    "items": [
+      {
+        "id": "H-ground",
+        "reading": "the ground is the hazard layer: flood and standing water, insects, predators and large animals live at ground level; a roof entrance puts the living space above it",
+        "held_by": [
+          {
+            "tag": "OBSERVED",
+            "who": "owner (Kavik)",
+            "where": "2026-12-13 call",
+            "what": "constructions in her tradition are entered from the top because of predators, the environment and insects below; analogous constructions, read from the field"
+          },
+          {
+            "tag": "SRC",
+            "who": "popular account",
+            "what": "river floods seasonally, ground paths would be 'muddy, water-filled messes'",
+            "source": "TheCollector, 'Why Did Catalhoyuk Have No Streets?' (opened 2026-12-13)"
+          },
+          {
+            "tag": "SRC",
+            "who": "Mellaart and Todd, as reported by During 2001",
+            "what": "defensive measure against floods (same sentence as H-def)",
+            "source": "During 2001, 'Social dimensions in the architecture of Neolithic Catalhoyuk', Anatolian Studies 51:1-18 (re-analysis of Mellaart's plans, levels VIII-II; opened 2026-12-13 via ResearchGate)"
+          }
+        ],
+        "physics": "R4 (flood vs mound rise), R5/R6 (climber vs non-climber), R7 (insect band); ground among houses = midden/pen layer",
+        "evidence": [
+          {
+            "component": "flood",
+            "tag": "SRC",
+            "finding": "contested at this site: coring rejects large seasonal overbank floods (Ayala 2017); and floors clear a 1 m flood within ~60-90 years of mound growth (R4), so flood alone cannot carry the upper levels",
+            "source": "Ayala et al. 2017, palaeoenvironmental reconstruction of the alluvial landscape (White Rose eprint, opened 2026-12-13)"
+          },
+          {
+            "component": "insects",
+            "tag": "SRC",
+            "finding": "sand-fly flight height supports the direction (2-16% at 2 m); fecal matter with parasite eggs in and near buildings (OSU on Larsen 2019); vector disease at the site VOID",
+            "source": "'Studies on the flight patterns of foraging sand flies' (Hebrew Univ. record, abstract opened 2026-12-13); Larsen et al. 2019 PNAS, via Ohio State news release (opened 2026-12-13); paper itself not opened"
+          },
+          {
+            "component": "predators / large animals",
+            "tag": "SRC",
+            "finding": "bears, leopards, bulls, vultures in wall art; wild cattle and boar in the wetland (guidebook). Predator remains and pressure on the settlement VOID. Physics: walls ~3 m stop non-climbers (R6 +1.2 m) but not leopards (R5 0 m)",
+            "source": "Catalhoyuk Research Project guidebook, catalhoyuk.ku.edu.tr (opened 2026-12-13)"
+          },
+          {
+            "component": "ground as waste layer",
+            "tag": "SRC",
+            "finding": "open areas between houses were middens (sewage, food waste, ash) and animal pens; trash pits and pens right next to homes",
+            "source": "Wikipedia 'Catalhoyuk' (opened 2026-12-13; its own citations not opened); Larsen et al. 2019 PNAS, via Ohio State news release (opened 2026-12-13); paper itself not opened"
+          },
+          {
+            "component": "same plain, same hazards, other answer",
+            "tag": "SRC",
+            "finding": "Boncuklu Hoyuk, ~9 km away, 8300-7800 cal BC, wetland-steppe setting, ~65% of excavated area empty of buildings: entrances at ground level (Baird: 'the doorway into B6 was flanked by an aurochs horn'; secondary: 'their entrances opened at ground level, unlike the entrances at Catalhoyuk'). Ground hazards alone did not force roof entry there",
+            "source": "Baird et al., 'The animate house' (UCL eprint, opened 2026-12-13); ancient-history-sites.com, Boncuklu Hoyuk page (opened 2026-12-13; secondary)"
+          }
+        ]
+      },
+      {
+        "id": "H-pack",
+        "reading": "houses were built wall against wall with no streets, so there was no free wall face for a door; the roofscape is the street",
+        "held_by": [
+          {
+            "tag": "SRC",
+            "who": "popular account; OSU on Larsen 2019",
+            "what": "at peak population houses were built with no space between them, entered by ladders from the roof",
+            "source": "TheCollector, 'Why Did Catalhoyuk Have No Streets?' (opened 2026-12-13); Larsen et al. 2019 PNAS, via Ohio State news release (opened 2026-12-13); paper itself not opened"
+          }
+        ],
+        "physics": "R2: standing free costs 2.2-2.4x the heat of a packed house (+0.9-1.8 t wood/winter, +25-50 person-days carrying at 15 km); street_ha 3.25 ha the roofs carry instead",
+        "evidence": [
+          {
+            "tag": "SRC",
+            "finding": "spaced houses at Boncuklu had ground doors (see H-ground)",
+            "source": "Baird et al., 'The animate house' (UCL eprint, opened 2026-12-13)"
+          },
+          {
+            "tag": "SRC",
+            "finding": "late levels (I-III): 'open areas and streets', 'less densely packed clusters ... increasing amounts of open space'; entrance type in those levels not stated",
+            "source": "Team Poznan TP/TPC Area report 2012 (archeo.amu.edu.pl, opened 2026-12-13)"
+          },
+          {
+            "tag": "SRC",
+            "finding": "Wikipedia: 'side doors also present' (no level, no citation opened)",
+            "source": "Wikipedia 'Catalhoyuk' (opened 2026-12-13; its own citations not opened)"
+          },
+          {
+            "tag": "SRC",
+            "finding": "doors where a building faces open space or has no neighbouring roof (levels VII-VIA); doors in levels VIII, IV, III, II",
+            "source": "During 2001, 'Social dimensions in the architecture of Neolithic Catalhoyuk', Anatolian Studies 51:1-18 (re-analysis of Mellaart's plans, levels VIII-II; opened 2026-12-13 via ResearchGate)"
+          },
+          {
+            "tag": "SRC",
+            "finding": "late multiroom houses entered by street-level doors, with passageways and courtyards",
+            "source": "Marciniak 2019, 'A History of the House at Late Neolithic Catalhoyuk' (TP Area; catalhoyuk.pl PDF, opened 2026-12-13)"
+          },
+          {
+            "tag": "SRC",
+            "finding": "inside packed blocks, rooms joined by crawl-holes through party walls; some openings too small for people (hatches)",
+            "source": "Catalhoyuk 1999 Archive Report, Mellaart-area buildings (catalhoyuk.com, opened 2026-12-13, first 100k chars)"
+          },
+          {
+            "tag": "OBSERVED",
+            "finding": "owner: in packed roofscapes loads move by rope lifts and roof-to-roof traverses, so the roofscape works as the street",
+            "source": "owner (Kavik), 2026-12-13 call"
+          },
+          {
+            "tag": "OBSERVED",
+            "finding": "owner: loads come in from above on a travois or inclined line, hauled once to an anchor height and lowered by gravity, each item set at its height; a ground door still needs every item lifted off the floor",
+            "source": "owner (Kavik), 2026-12-13 call"
+          },
+          {
+            "tag": "UNCHECKED",
+            "finding": "travois, inclined lines or rope at Catalhoyuk: no site source read (cordage chapter, Bender Jorgensen, Rast-Eicher & Wendrich 2021, not opened)"
+          }
+        ]
+      },
+      {
+        "id": "H-therm",
+        "reading": "the hatch is the chimney: oven and hearth below it; one opening does entry, smoke, light and is the only hole in the winter shell",
+        "held_by": [
+          {
+            "tag": "SRC",
+            "who": "Hodder 1999",
+            "what": "fire installation in the south wall of Space 71, 'adjacent to this were the traces of a ladder ... presumably through the same roof-hole'",
+            "source": "Hodder, British Academy lecture 1999, pp.177-188, Building 1 (opened 2026-12-13)"
+          },
+          {
+            "tag": "SRC",
+            "who": "Shillito et al. 2022",
+            "what": "no windows, doors or chimney; smoke escaped mainly through the roof opening",
+            "source": "Shillito et al. 2022, Environ Geochem Health 44:1033-1048 (opened 2026-12-13)"
+          },
+          {
+            "tag": "SRC",
+            "who": "popular account",
+            "what": "thick walls warm in winter, cool in summer",
+            "source": "TheCollector, 'Why Did Catalhoyuk Have No Streets?' (opened 2026-12-13)"
+          },
+          {
+            "tag": "SRC",
+            "who": "During 2001",
+            "what": "'The ladder entrance would simultaneously act as a chimney', kitchen area beneath it, often in the south; ladder entrance probably sheltered by a construction",
+            "source": "During 2001, 'Social dimensions in the architecture of Neolithic Catalhoyuk', Anatolian Studies 51:1-18 (re-analysis of Mellaart's plans, levels VIII-II; opened 2026-12-13 via ResearchGate)"
+          }
+        ],
+        "physics": "R1: an open low door with the hatch open costs +665-803% heat (17x the hatch's own exchange); R1c: even curtained (0.1 m2 leak) +114-137%. Hatch alone ~0.7-1.0 air changes/h",
+        "evidence": [
+          {
+            "tag": "SRC",
+            "finding": "indoor PM2.5 in a reconstructed house: 2-3 h means 10,000-45,000 ug/m3 (wood) and 13,000-60,000 (dung), peaks >150,000; walls whitewashed over soot",
+            "source": "Shillito et al. 2022, Environ Geochem Health 44:1033-1048 (opened 2026-12-13); Catalhoyuk Research Project guidebook, catalhoyuk.ku.edu.tr (opened 2026-12-13)"
+          },
+          {
+            "tag": "SRC",
+            "finding": "rib carbon deposits (Andrews 2005; Birch 2005) re-examined: may not have formed in life (debated)",
+            "source": "Shillito et al. 2022, Environ Geochem Health 44:1033-1048 (opened 2026-12-13)"
+          },
+          {
+            "tag": "SRC",
+            "finding": "cross-case: Pueblo kiva roof entry 'also served as a chimney', WITH a narrow ventilator shaft as a low air inlet and a deflector shielding the fire. A small engineered low inlet is compatible with the physics; a full doorway is what costs (R1 vs R1c)",
+            "source": "US National Park Service, Ancestral Sites Tour: Pueblo ceremonial room (opened 2026-12-13)"
+          }
+        ]
+      },
+      {
+        "id": "H-def",
+        "reading": "defense against people: blocks present a doorless outer wall; ladders can be pulled up",
+        "held_by": [
+          {
+            "tag": "SRC",
+            "who": "popular account",
+            "what": "packed houses formed a solid outer wall; 'little evidence of large-scale conflicts'",
+            "source": "TheCollector, 'Why Did Catalhoyuk Have No Streets?' (opened 2026-12-13)"
+          },
+          {
+            "tag": "SRC",
+            "who": "Mellaart and Todd, as reported by During 2001",
+            "what": "the dense layout was 'a defensive measure against either people or floods'. During's critique: 'a single blank wall of buildings would have sufficed', defense sits at a settlement's edge, and Mellaart's area may not have been the edge",
+            "source": "During 2001, 'Social dimensions in the architecture of Neolithic Catalhoyuk', Anatolian Studies 51:1-18 (re-analysis of Mellaart's plans, levels VIII-II; opened 2026-12-13 via ResearchGate)"
+          }
+        ],
+        "physics": "R8 VOID: no physical budget",
+        "evidence": [
+          {
+            "tag": "SRC",
+            "finding": "93 crania: 25 healed depressed fractures (13 F, 10 M, 2 not given), 12 injured 2-5 times, mostly top/back of head, linked to clay balls; peak in the Middle period; lethal injuries not reported. Reads as repeated non-lethal violence inside the community, not raids",
+            "source": "Larsen et al. 2019 PNAS, via Ohio State news release (opened 2026-12-13); paper itself not opened"
+          },
+          {
+            "tag": "VOID",
+            "finding": "site-wide destruction layers or perimeter works: not checked"
+          }
+        ]
+      },
+      {
+        "id": "H-symb",
+        "reading": "vertical movement through the roof as meaning (transition, cosmos)",
+        "held_by": [
+          {
+            "tag": "SRC",
+            "who": "popular account",
+            "what": "rooftop paths may have had spiritual meaning; 'inconclusive'",
+            "source": "TheCollector, 'Why Did Catalhoyuk Have No Streets?' (opened 2026-12-13)"
+          },
+          {
+            "tag": "SRC",
+            "who": "NPS (Pueblo, cross-case)",
+            "what": "'the roof entry representing what is above'",
+            "source": "US National Park Service, Ancestral Sites Tour: Pueblo ceremonial room (opened 2026-12-13)"
+          },
+          {
+            "tag": "VOID",
+            "who": "Hodder's own reason for roof entry",
+            "what": "the 1999 text read gives none"
+          }
+        ],
+        "physics": "none required; does not compete with physical readings, can sit on top of any of them",
+        "evidence": []
+      },
+      {
+        "id": "H-social",
+        "reading": "shared roofs as shared space in an egalitarian community",
+        "held_by": [
+          {
+            "tag": "SRC",
+            "who": "popular account",
+            "source": "TheCollector, 'Why Did Catalhoyuk Have No Streets?' (opened 2026-12-13)"
+          }
+        ],
+        "physics": "none",
+        "evidence": []
+      },
+      {
+        "id": "H-twodesign",
+        "reading": "two house designs in use together: ground door for people who need assistance (elders, injured), paying more energy in guarding; roof entry for the rest, including households raising young children",
+        "held_by": [
+          {
+            "tag": "OBSERVED",
+            "who": "owner (Kavik)",
+            "where": "2026-12-13 call",
+            "what": "two designs likely; young children not raised in the ground-door house; with the ladder raised, toddlers cannot get out or wander at night; fire is the one hazard left and children learn fast; no wild animal or insect wants to come in where there is fire or smoke"
+          }
+        ],
+        "physics": "RC-001 D2 (exits = 0 for a non-climber with the ladder raised), D3 (hazard at the exit), climb cost 2.49 kcal per entry (kcal_climb)",
+        "evidence": [
+          {
+            "component": "door houses exist beside roof houses in the same level",
+            "tag": "SRC",
+            "finding": "doors on free faces in VII-VIA (During 2001): two entrance types did coexist; whether they sorted by occupant is untested",
+            "source": "During 2001, Anatolian Studies 51"
+          },
+          {
+            "component": "occupant sorting",
+            "tag": "VOID",
+            "finding": "see M8"
+          }
+        ]
+      }
+    ],
+    "coupling_note": "DERIVED: the readings are not exclusive. Packing is itself paid for by heat (R2) and land (street_ha); once packed, the only free face is the roof, the roof hole must exist anyway for smoke, and a low door would be shut most of the winter (R1, R1c). Ground hazards add weight toward the roof but did not on their own produce roof entry 9 km away at Boncuklu, where houses stood apart. The discriminating observations are spacing-vs-entrance: PH2 (edge houses) and PH8 (late levels with open areas). UPDATE: the spacing tests failed the hazard-forcing and heat-forcing forms; see update_2026-12-13T18:20Z.",
+    "update_2026-12-13T18:20Z": "PH2 and PH8 both FAILED against During 2001 and Marciniak 2019. Entrance type tracks adjacency: roof entry where neighbours' roofs surround a building; ground doors where a wall faces open space, and in late levels with streets. This supports packing as the proximate cause of roof entry and counts against any reading where ground hazard or winter heat alone forces it, at this site. The heat cost of a door (R1c +114-137%) was paid where a free face existed. The popular claim that houses had no doors is an over-generalization from the packed core."
+  },
+  "reasoning_cards": [
+    {
+      "id": "RC-001",
+      "name": "function before recency",
+      "path": "../reasoning/RC-001_function_before_recency.md",
+      "applies_to": "why the roof entrance looks abnormal against today's ground-door norm; centre = replacement-cost ledger (section 2); worked case section 6; markers M8-M14; trip-direction term T1"
+    }
+  ],
+  "trip_direction_term": {
+    "id": "T1",
+    "added": "2026-12-13, owner's yes (call 18:48:59Z); RC-001 v0.8 section 2.3",
+    "rule": "the cost of height depends on where each resource trip goes, not on the height itself",
+    "owner": {
+      "tag": "OBSERVED",
+      "where": "2026-12-13 call",
+      "what": "going down to the marshy ground for something, you pay the walk through it and the walk back up with the load; if most trips are up above you or along the sides, that is a cost you'd be willing to pay"
+    },
+    "equation": {
+      "tag": "DERIVED",
+      "E_height": "sum over trip classes c of n_c * [ max(0, h_entry - h_resource_c) * kcal_per_m_loaded  +  W_soft_c ]  (loaded return leg; an empty descent or level leg ~0 positive work)",
+      "W_soft_c": "n_c * L_soft_c * (body_kg+load_kg) * g * C_soft / eff_muscle / 4184  (soft-ground walking; C_soft VOID)",
+      "per_entry_unit": "kcal_climb (one loaded climb of h_room) is the unit for climbs into the roof-entry house; it is counted per trip class under T1, not as a flat cost"
+    },
+    "trip_classes": [
+      {
+        "class": "level / sideways (roof to roof, along the slope)",
+        "signed_dh": "~0",
+        "cost": "~flat",
+        "trips": "VOID",
+        "tag": "DERIVED"
+      },
+      {
+        "class": "from above (fields, cliff top, canopy)",
+        "signed_dh": "negative on the loaded leg",
+        "cost": "gravity-assisted travois descent; braking/friction VOID",
+        "trips": "VOID",
+        "tag": "DERIVED"
+      },
+      {
+        "class": "down to low ground (marsh)",
+        "signed_dh": "positive on the loaded leg",
+        "cost": "walk through soft ground + climb back with the load",
+        "trips": "VOID",
+        "tag": "OBSERVED (owner) + DERIVED"
+      }
+    ],
+    "catalhoyuk_resources": {
+      "fuel": {
+        "what": "wood and dung burned in houses",
+        "tag": "SRC",
+        "source": "Shillito et al. 2022 (opened 2026-12-13)",
+        "position_relative_to_entry": "VOID"
+      },
+      "fields, marsh, clay, water": {
+        "position_relative_to_entry": "VOID",
+        "tag": "VOID",
+        "note": "no source read this session gives positions or distances"
+      },
+      "trip_counts": "VOID"
+    },
+    "comparison_cases_UNCHECKED": [
+      {
+        "id": "T1-K1",
+        "case": "Mesa Verde: fields on the mesa top above cliff dwellings",
+        "status": "UNCHECKED (named in a call reply, not verified from a source read here)"
+      },
+      {
+        "id": "T1-K2",
+        "case": "Tellem / Bandiagara: cliff storage reached by rope",
+        "status": "UNCHECKED"
+      },
+      {
+        "id": "T1-K3",
+        "case": "Korowai treehouses",
+        "status": "UNCHECKED"
+      }
+    ]
+  }
+}

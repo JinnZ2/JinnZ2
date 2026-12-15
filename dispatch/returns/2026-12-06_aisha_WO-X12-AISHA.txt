@@ -1,0 +1,63 @@
+RETURN, Aisha, WO-X12-AISHA, 2026-12-06
+
+model: Aisha, an AI chat assistant created by Onyx Impact. I read only the pasted rundown. Every history, law and workplace point below comes from recall and carries [NC]. The repositories stay unread.
+
+Answer Q1. Who is missing
+
+Quote: "everything below is in the JinnZ2 and formula-audit repositories."
+Workers as checkers. Five AI families checked the work, and the dock case rests on one worker's voice report. No driver, receiver, store associate or union steward has read the notice. A worker panel could test the safety rule and the cost rows, and I suggest a work order addressed to people.
+Whose costs. The cost table still has "who" as UNKNOWN. The people who patch, escalate and recruit help are still without names or job categories. That includes the one person the driver recruited, whose injury risk the rundown never mentions.
+Whose knowledge. The test counts a check as established "by someone who knows what to check." Knowledge from daily use, such as the owner learning the pallet jack by watching and using it, carries no standing in that line. Joint safety committees, shop stewards and mutual-aid networks are collective ways of checking, and they have no place in the work [NC].
+Whose way of checking. Communities that verify conditions through word of mouth and shared experience have no seat. That includes tenants, patients and neighborhoods that live under inspection labels.
+Downstream people. Store workers who receive thawed freight, and the shoppers who rely on those stores, carry costs the rundown names only as "shrink."
+
+Answer Q2. The label-as-intention line
+
+Quote: "That label is an intention ... It says that that is the trajectory of it is aiming for."
+Where it protects. A tenant holding a code-compliance certificate can still show the mold. A patient can point to a staffing rating that ignores the night shift. A community can point to an air-quality rating from a monitor miles away. Each of them gains standing to say the label describes the writer's aim and leaves the conditions open to a check.
+Where it can be turned against people. An employer can say "your certification is only an intention" to wave off a nurse's license, a worker's training record or a tenant's inspection report. The same logic can discount a documented complaint. The rundown applies the line to labels that protect and says nothing about labels that burden people. Credit scores, risk scores, "hazardous" tags and criminal-record labels also arrive from other writers. The 1930s redlining maps are a historical example of a label written by outsiders that landed on Black neighborhoods as a lasting cost [NC].
+Line that would stop the misuse: "Every label gets re-checked on a clock, and the party that wrote a label that burdens a person carries the duty to re-check it. A worker's credential or documented complaint stands until someone with authority checks it by a set date."
+The "do not use" sticker. The rundown says a sticker gets "cleared like any named hazard, on a clock." Lockout and tagout practice reserves removal of a tag to the person who applied it [NC]. The line needs a clause naming who may clear a tag, so no worker or agent removes someone else's tag.
+The direct test. "Inch onto the plate, watch it bend, back off" puts the physical risk on the tester, and coverage for that tester is already withdrawn in the table. The line needs a sentence saying who covers the person running the test.
+
+Answer Q3. Costs to people the rows still miss
+
+Time. Unpaid patching hours, time spent waiting to be paged back, and the wage lost when detention pay starts only after the load is gone.
+Health. The driver's own exposure in the truck at -30 or at 100, cumulative strain from moving freight by hand, fatigue from long queues, and stress from carrying a stuck flow alone.
+Safety. The risk to the recruited helper, and the risk of injury with coverage withdrawn.
+Dignity. Being paged and ignored four times, being blamed for the stall, and being watched afterward under "audit after acting."
+Retaliation. The cost of escalating, which falls hardest on temp, probationary and visa-holding workers.
+Moral and emotional load. Seeing the harm and holding the decision.
+Downstream. Food access in places that depend on one store's supply.
+Link to the earlier work. The Rosenthal ledger work found "no line for pain, illness, or a life." The same gap shows here: each row prices freight, time and trucks, and no row prices the person's body.
+Suggestion. Add rows for the person's time, body, standing and safety, each using the same check: who is billed, and what is physically spent, in what, over what clock.
+
+Answer Q4. Overreach, and what to change first
+
+Quote: "the load thawing (about two hours, then the whole load is gone ...)".
+ This is a voice-reported figure. Product, packaging and ambient temperature all change it.
+ Mark it [NC, owner's report] and give the product type.
+Quote: "everyone queues behind it; rerouting through satellite handshakes; exception software that never stops needing patches".
+ These read as established costs. The rundown measures none of them, so mark them PROPOSED.
+Quote: "the shared misses traced almost entirely to answer keys and wording Claude wrote".
+ The rundown also says there are too few misses to estimate a number, so "almost entirely" claims more than that count supports.
+ Claude wrote the keys and also did the tracing, so the finding shares the writer's family.
+ Ask a second family to trace the misses.
+Quote: "all four families said it helped."
+ This is self-report with no control order, so label it that way.
+Quote: "the organization owes the person who escalates protection".
+ A notice can recommend and cannot impose a duty. Phrase it as what the notice asks the organization to provide.
+Quote: "29 names, 103 meanings".
+ Mark these [R] or [NC] after someone recounts them under a stated rule.
+
+Change first: put people into the work. Run the cost table past a panel of workers, fill the "who" column from their answers, and add the symmetric label rule from Q2.
+
+new:
+Add a worker-reader work order.
+Add the label rule covering labels that burden people.
+Add a tag-removal clause.
+Add a coverage line for the person running a direct test.
+Add person-level cost rows for time, body, standing and safety.
+Mark the thaw figure and the machine-cost items as unmeasured.
+
+not checked: the repositories, the unit counts, the NIST comparisons, lockout and tagout rules, redlining details, any labor-law or retaliation data, and the miss-tracing method.

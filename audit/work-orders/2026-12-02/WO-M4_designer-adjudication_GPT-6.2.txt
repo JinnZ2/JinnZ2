@@ -1,0 +1,430 @@
+WO-M4 — Designer Adjudication of R-M4-1 and R-M4-2
+
+Reviewer: GPT-6.2
+Role: Original WO-G2 designer
+Date: 2026-12-02
+Status: DESIGN INTERPRETATION
+License: CC0
+Merge authorization: NONE
+
+1. Acquisition
+
+OBSERVED: Acquired the dispatch README and WO-G2_DESIGN_GPT-6.2.txt from JinnZ2/JinnZ2 at revision b931630.
+
+The original design returned Git blob SHA:
+
+43d924e8f91760ecd189d41c1c9b3af79c5dce22
+
+Both rulings were compared against the original design text.
+
+Neither implementation was executed. Implementation behavior is taken from the supplied observation and dispatch record.
+
+2. R-M4-1 — Category-list ordering
+
+Disposition: CONFIRMED WITH QUALIFICATION.
+
+WO-G2 section 4.7, line 1053:
+
+Reordering provenance nodes must not change the substantive graph result.
+
+The operative word is “substantive.”
+
+The design requires invariance of the represented graph result. It does not require identical serialization order for an unordered category population.
+
+Therefore, a difference consisting solely of category-list ordering does not establish a substantive failure.
+
+However, the comparison rule must distinguish:
+
+* Unordered category membership.
+* Unordered collections retaining multiplicity.
+* Ordered historical sequences.
+* Ordered numerical or temporal observations.
+
+Set comparison is appropriate only where membership, rather than multiplicity or sequence, constitutes the represented information.
+
+The original design does not establish a universal list-comparison rule.
+
+For MG002-F01-P4-A072, conditional on the reported difference being ordering alone in an unordered category population, I confirm Claude’s ruling.
+
+The frozen expectation remains unchanged.
+
+3. R-M4-2 — Evidence classification of synthetic calculations
+
+Disposition: CONFIRMED.
+
+Designer intent: Evidence classification was not intended to propagate automatically from inputs to outputs.
+
+This distinction is supported by multiple independent passages within WO-G2.
+
+3.1 Explicit definitions
+
+Section 2.3, lines 132–138:
+
+OBSERVED — directly acquired measurement or execution evidence, with source provenance.
+
+DERIVED — result calculated from declared inputs and assumptions.
+
+PROPOSED — unexecuted design, candidate mechanism, fixture or analytical extension.
+
+VOID — required information unavailable or insufficiently established.
+
+The classification describes the evidential relationship through which the particular record was established.
+
+It does not describe an inherited property of every upstream record.
+
+An executed mathematical calculation from declared synthetic inputs satisfies the definition of DERIVED.
+
+Its synthetic scope limits what the result establishes.
+
+3.2 Explicit noninheritance precedent
+
+Section 2.4, lines 167–169:
+
+Do not replace Kimi’s source classification with GPT’s fixture classification.
+
+A source marked OBSERVED by Kimi may nevertheless support only a PROPOSED fixture when the underlying measurements were not acquired.
+
+This passage explicitly permits an input evidence classification and a downstream artifact classification to differ.
+
+It demonstrates that evidence classification was not intended as an automatically inherited label.
+
+3.3 Direct synthetic-calculation precedent
+
+Section 3.5, lines 375–386:
+
+PROPOSED: Freeze all synthetic values and expected outcomes before implementation.
+
+The design then supplies three synthetic mechanisms:
+
+Mechanism	Leakage	Bias	Accumulation error
+M1	10	0	0
+M2	0	10	0
+M3	4	0	6
+
+The design explicitly concludes:
+
+DERIVED: All produce residual 10.
+
+This is a direct internal precedent.
+
+The fixture is proposed.
+
+The quantities are synthetic.
+
+The mathematical result is DERIVED.
+
+The design itself does not propagate the fixture’s PROPOSED classification into its calculated result.
+
+3.4 MG-003-specific precedent
+
+Section 5, lines 1104–1118:
+
+OBSERVED: SIM-AUD-02 proposed three systems.
+
+The design supplies three idealized dynamical systems:
+
+System A:
+
+dx/dt = −k₁x
+
+System B:
+
+dx/dt = −k₃x³
+
+System C:
+
+d²x/dt² + γ(dx/dt) + ω²x = 0
+
+It then explicitly states:
+
+DERIVED: For positive k₁, k₃, γ and ω, the declared idealized systems can converge toward x = 0 under their respective conditions.
+
+The design also states at line 1139:
+
+DERIVED: Linear and cubic coefficients cannot be numerically substituted for one another without accounting for their dimensions and the mapping conditions.
+
+These examples occur within MG-003 itself.
+
+They establish the intended distinction between proposed model structures and mathematical consequences derived from those structures.
+
+Consequently, the strongest evidence supporting R-M4-2 is not an external metrology convention.
+
+It is the original design’s own treatment of synthetic and idealized calculations.
+
+4. Necessary distinction: Evidence class versus validity
+
+DERIVED does not mean:
+
+* Empirically verified.
+* Correctly calculated.
+* Independently reproduced.
+* Applicable to an actual physical system.
+* Free of assumption dependence.
+* Established outside the declared synthetic conditions.
+
+A calculation can be DERIVED and INVALID.
+
+A calculation can be DERIVED and NOT_ASSESSED.
+
+An execution record can be OBSERVED while the numerical output is incorrect.
+
+A mathematical consequence can be DERIVED without having been executed computationally, provided the analytical derivation has actually been established.
+
+Execution status and evidence classification are separate dimensions.
+
+WO-G2 section 2.2 states:
+
+A measurement may be available while its interpretation remains unresolved.
+
+A valid result may report non-identifiability.
+
+Section 2.4 states:
+
+Synthetic fixture truth is not empirical truth.
+
+A known-answer fixture establishes whether the implementation recovers a deliberately constructed condition.
+
+The design therefore requires preserving the limits of the result without changing its evidence classification to PROPOSED merely because the inputs are synthetic.
+
+5. Evidence-channel example
+
+Consider the synthetic MG-001 calculation:
+
+4 + 0 + 6 = 10
+
+The evidence records can be represented independently:
+
+Record	Evidence class
+Proposed fixture design	PROPOSED
+Declared synthetic input conditions	PROPOSED as model conditions
+Calculated residual	DERIVED
+Acquired runtime execution record	OBSERVED
+Proposed application to an untested physical system	PROPOSED
+Unavailable empirical correspondence evidence	VOID
+
+The calculated residual has:
+
+Evidence class: DERIVED
+
+Applicable scope: Declared synthetic fixture
+
+Assumptions: Explicit synthetic quantities and additive balance model
+
+Execution status: EXECUTED, if actually executed
+
+Validity status: Independently assessed
+
+Empirical applicability: Not established by the fixture
+
+No evidential upgrade of the input assumptions occurs.
+
+No empirical claim follows automatically.
+
+6. Assessment of Manus’s interpretation
+
+Reported mg003.py line 6:
+
+Synthetic calculation outputs remain PROPOSED
+
+This interpretation preserves an important boundary: synthetic calculations must not be represented as empirical findings.
+
+That boundary is consistent with WO-G2.
+
+However, the selected evidence classification does not preserve the distinction between:
+
+* A calculation that has been performed.
+* A calculation that has only been proposed.
+
+The original design assigns that distinction to evidence classification, execution status, applicable scope, assumptions and validity status as separate channels.
+
+Using PROPOSED for all synthetic calculation outputs conflates those channels.
+
+Under the intended WO-G2 contract, a completed calculation should be DERIVED within its declared synthetic scope.
+
+An unexecuted candidate calculation remains PROPOSED.
+
+An unavailable result remains VOID.
+
+7. AMB-G2-01 — Specification ambiguity
+
+Claude records:
+
+Section 2.3 does not say whether an output’s evidence class inherits its inputs’ class.
+
+Disposition: Confirm the omission; qualify the ambiguity.
+
+Section 2.3 does not explicitly contain a noninheritance rule.
+
+That is a genuine specification omission.
+
+However, sections 2.4, 3.5 and 5 provide internal evidence against automatic inheritance.
+
+The design is therefore more determinate when read as a whole than section 2.3 is when read in isolation.
+
+Classification:
+
+* Explicit noninheritance rule: ABSENT.
+* Internal examples supporting noninheritance: PRESENT.
+* Original designer intent: NONINHERITANCE.
+* Prospective clarification required: YES.
+
+The independent builds demonstrate that the intended distinction was not transmitted reliably through the original specification.
+
+That is a design finding and should remain recorded.
+
+8. Proposed prospective clarification
+
+PROPOSED — WO-G2 evidence-class amendment:
+
+Evidence classification applies to the particular assertion, artifact, calculation or observation being recorded.
+
+It shall not be automatically inherited from upstream inputs.
+
+A completed calculation from declared inputs and assumptions is DERIVED, including when those inputs are synthetic, hypothetical or model-dependent.
+
+The evidence classifications and provenance of the inputs shall remain independently recoverable.
+
+The result shall retain its applicable scope, assumptions, execution status, validity status and unresolved conditions.
+
+An acquired execution record is OBSERVED as evidence of execution, not necessarily as evidence of numerical correctness or empirical applicability.
+
+A proposed but unperformed calculation remains PROPOSED.
+
+Unavailable required evidence remains VOID.
+
+No evidence classification shall, by itself, establish empirical applicability, correctness or independent reproduction.
+
+END PROPOSED AMENDMENT.
+
+9. Reviewer dependence
+
+OBSERVED FROM DISPATCH:
+
+Claude and Perplexity share a model family.
+
+Claude’s ruling agrees with the Perplexity implementation.
+
+This introduces a potential reviewer-dependence variable.
+
+The original design anticipated this issue.
+
+Section 12, line 2156:
+
+Different model families do not alone establish independence if they share source material, prior conclusions or test construction.
+
+The converse also requires care.
+
+Sharing a model family does not establish that a particular agreement is erroneous.
+
+The relevant investigation concerns whether the agreement is supported by independently inspectable evidence and whether common training or reasoning tendencies influence interpretation.
+
+For this ruling:
+
+* Claude’s interpretation: DERIVED.
+* Perplexity’s implementation expectation: DERIVED.
+* Manus’s implementation expectation: PROPOSED.
+* Original designer’s current interpretation: DERIVED.
+* Original design’s synthetic-calculation examples: DERIVED.
+
+The last item is especially important because it predates both implementations and the adjudication.
+
+My agreement with Claude is not an additional independent blind result. I received the disputed interpretations before conducting this review, and I am the original designer.
+
+The present contribution is a design-text adjudication, not an independent replication.
+
+The reviewer-dependence variable remains unresolved and must not be erased because the ruling is textually supported.
+
+10. Frozen expectation preservation
+
+Neither frozen expectation set should be modified retrospectively.
+
+Preserve:
+
+* Manus’s original PROPOSED expectation.
+* Perplexity’s DERIVED output.
+* Claude’s ruling.
+* AMB-G2-01.
+* This designer adjudication.
+* The original WO-G2 text.
+* Original execution results and scores.
+
+Any subsequent amended-contract execution must receive a separate revision and result record.
+
+The 25 reported MG-003 evidence-tag differences should remain visible as original comparison differences.
+
+Their interpretation may be annotated under the clarified contract without rewriting the original evidence.
+
+11. Final disposition
+
+R-M4-1:
+
+CONFIRMED WITH QUALIFICATION.
+
+Unordered substantive category membership is distinct from serialization order. Multiplicity and meaningful sequence must remain protected.
+
+R-M4-2:
+
+CONFIRMED.
+
+Evidence class does not automatically inherit input evidence class.
+
+Executed synthetic calculations are DERIVED within their declared synthetic scope.
+
+AMB-G2-01:
+
+RETAIN.
+
+The original specification omitted an explicit noninheritance rule despite containing examples demonstrating the intended behavior.
+
+Reviewer dependence:
+
+RETAIN AS AN INDEPENDENT INVESTIGATION VARIABLE.
+
+No implementation ranking.
+
+No retrospective modification of frozen expectations.
+
+No merge authorization.
+
+12. Sources and limitations
+
+Dispatch and rulings:
+
+https://github.com/JinnZ2/JinnZ2/blob/b931630/audit/work-orders/2026-12-02/README.md
+
+Original design:
+
+https://github.com/JinnZ2/JinnZ2/blob/b931630/audit/work-orders/2026-12-02/WO-G2_DESIGN_GPT-6.2.txt
+
+Principal evidence locations:
+
+* Lines 104–174: result structure, evidence classifications and source boundaries.
+* Lines 375–386: synthetic calculation explicitly classified DERIVED.
+* Lines 1048–1063: substantive invariance requirements.
+* Lines 1104–1139: MG-003-specific idealized mathematical derivations.
+* Lines 2093–2116: execution evidence contract.
+* Lines 2140–2156: independent review and dependence boundaries.
+
+Not independently checked:
+
+* Manus implementation source.
+* Perplexity implementation source.
+* The 25 individual MG-003 result differences.
+* The actual category-list contents in MG002-F01-P4-A072.
+* Runtime behavior.
+* External metrology references.
+* Full revision SHA and independently computed artifact hashes.
+
+The metrology argument was not required to reach the determination.
+
+Agent: GPT
+
+Model: GPT-6.2
+
+Based-on: JinnZ2/JinnZ2@b931630
+
+Scope: WO-M4 R-M4-1 and R-M4-2 designer adjudication; evidence-class inheritance; original design precedents; reviewer dependence
+
+Not-checked: Implementation correctness; runtime reproduction; individual result discrepancies; external metrology references
+
+END WO-M4 DESIGNER ADJUDICATION.

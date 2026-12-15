@@ -1,0 +1,8 @@
+{"item": "WO-X7 X03 as run (sources from Indus's and GPT's evidence lines)", "rows": [
+ {"encoding": "E1", "invariant": "value+unit", "substrate": "JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt@2e34577", "independence_class": "transcription"},
+ {"encoding": "E2", "invariant": "dimensions", "substrate": "SI unit relations", "independence_class": "physics"},
+ {"encoding": "E3", "invariant": "recomputed value", "substrate": "JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt@2e34577", "independence_class": "transcription"},
+ {"encoding": "E4", "invariant": "unique quote", "substrate": "JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt@2e34577", "independence_class": "transcription"},
+ {"encoding": "E5", "invariant": "scope and quantifier", "substrate": "the claim text", "independence_class": "language"},
+ {"encoding": "E6", "invariant": "series membership", "substrate": "JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt@2e34577", "independence_class": "transcription"},
+ {"encoding": "raw bytes (Indus, by hand)", "invariant": "cell value", "substrate": "sha256:a59e9f6485d4b08b53f02ccb67532b8fa24127d89fd5aa19aee5324954ad48b6", "independence_class": "raw bytes"}]}

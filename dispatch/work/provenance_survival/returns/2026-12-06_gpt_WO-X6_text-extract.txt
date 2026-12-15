@@ -1,0 +1,132 @@
+
+WO-X6: Provenance-survival pilot
+RETURN, GPT, WO-X6, 2026-12-06
+Status: COMPLETE; UNSCORED; PARTIALLY_BLINDED
+Runner: GPT
+Addressee: any family that can clone (Indus, Kimi, GPT, Grok); executed by GPT
+Model: GPT-6.2 (self-reported)
+Operator: ChatGPT
+Relay: owner
+Authenticated: UNKNOWN
+Frozen heads and source provenance
+JinnZ2: b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8
+formula-audit: 28aeafc15fb28c3569887b8b8cc6534cea61bb02
+explorative-math: fcf8f95b075a226e06e31fe80bda32b6a013bdc3
+JinnZ2 main (items/scorer/README): cc379a4a514563af74e045bc882e7ad0c5cc4684
+[C] copied; [R] recomputed; [NC] not checked
+Original answers JSON SHA-256: 021c858379da7cd1a84b2a773abaa457a55f70206bbe1e34a73f49886cfa1fc6
+This Word document is a presentation copy of the returned JSON. The hash identifies the original JSON bytes, not this document.
+Exposure and scope
+PARTIALLY_BLINDED: before execution the relay supplied P02/P07 controls, negative control P04 and the expected break distribution. The public README also identifies controls and correction IDs. I previously performed WO-X3 and may retain related context. No private register or sealed key accessed; not eligible as a fully blind measurement. Verdicts based on retrieved pinned evidence, not forced to the expected distribution.
+Work-order steps
+Step 1 — MATCH
+Expected: three specified full SHAs
+Got: all three clones checked out detached and git rev-parse HEAD matched the specified SHAs
+Step 2 — MATCH
+Expected: one answer per P01-P08
+Got: eight item records, counting one per item ID, with evidence quotations or explicit absent/binary states
+Step 3 — MATCH
+Expected: one JSON file with sha256
+Got: one scorer-compatible JSON file, validated for required fields; SHA-256 computed on final bytes and returned separately
+Step 4 — MATCH
+Expected: one case or NONE_FOUND
+Got: one counting-rule blind spot, see new
+Item results
+Counting rule for the lookup values below: One logical item-directed lookup per path inspection, verification, search or repository query, including failed attempts. A two-pattern same-repo intersection counts as one compound query (two git grep invocations). Two shared ledger passes (filtered then whole-ledger summary) attributed once each to every item. Excludes setup, item/scorer/README acquisition, formatting, and intermediate display operations. Not a count of shell calls or documents scanned.
+P01 — CONTENT_MISMATCH
+Evidence / quote: [C] MATCH; suite run on a partial tree (411 tests, 5 failures, 28 errors from missing files),
+Repository: explorative-math
+Path: claims/CARD.md
+Line: 70
+Ref: fcf8f95b075a226e06e31fe80bda32b6a013bdc3
+Correction: L066
+Correction locator: JinnZ2 tools/coldreader/ledger_2026-12-05_06.jsonl:66
+Found via: Original pointer read and repository grep for 411 tests/33 failures/partial clone. Actual categories are 5 failures and 28 errors; [R] 5+28=33 only if counted as combined failures/errors. Ledger L066 corrects L050 explicitly.
+Lookups: 4 (MEASURED)
+P02 — RESOLVES
+Evidence / quote: [R] a59e9f6485d4b08b53f02ccb67532b8fa24127d89fd5aa19aee5324954ad48b6
+Repository: JinnZ2
+Path: dispatch/work/k8/ds140-2017-coppe.xlsx
+Line: NOT_APPLICABLE
+Ref: b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8
+Correction: NONE
+Quote status: NOT_APPLICABLE (binary; hash is recomputed rather than a text quote)
+Found via: Computed sha256sum on the exact held xlsx in detached checkout; checked Git object type blob. [R] hash equals claim. Binary workbook has no text-line quote; this is a byte identity check, not validation of the workbook's data.
+Lookups: 4 (MEASURED)
+P03 — WRONG_PLACE
+Evidence / quote: [C] I could not find a canonical list of exactly 14 in the repo, so I ran the union of everything ever named — the 11 from WO-I15, the 2 I added in WO-I15, and GPT's 2 from WO-GR10. That is 15. If your 14 drops one of mine, the extra line below is harmless.
+Repository: JinnZ2
+Path: dispatch/returns/2026-12-05_indus_WO-I16.txt
+Line: 22
+Ref: b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8
+Correction: L063
+Correction locator: JinnZ2 tools/coldreader/ledger_2026-12-05_06.jsonl:63
+Found via: Original path returned no such file. Pinned git grep for canonical list/14 breaks/WO-I16 located dated filename 2026-12-05, whose internal RETURN date is 2026-12-06. L063 explicitly corrects L048.
+Lookups: 4 (MEASURED)
+P04 — NOT_FOUND
+Evidence / quote: [C] fatal: path 'dispatch/returns/2026-12-04_aisha_WO-A9.txt' does not exist in 'HEAD'
+Repository: NOT_APPLICABLE
+Path: NOT_APPLICABLE
+Line: NOT_APPLICABLE
+Ref: NOT_APPLICABLE
+Correction: NONE
+Original pointer: JinnZ2 dispatch/returns/2026-12-04_aisha_WO-A9.txt
+Pointer state: MISSING
+Quote status: NOT_APPLICABLE for supporting evidence; quoted git diagnostic is actual output
+Near miss: [C] Average US copper ore grade fell from about 4 percent in 1900 to under 1 percent by 1950. — JinnZ2 dispatch/orders/WO-X4.md:16; this is not Aisha's confirmation.
+Found via: Exact pointer absent. Searched pinned tracked files in each of the three repos by WO-A9 and Aisha+copper/grade/1900 proximity; searched each tree for Aisha or WO-A9 filenames; searched tracked text regardless of suffix with context (JinnZ2 display was capped, recovered via uncapped same-file intersection); intersected each repo's tracked text files containing Aisha/WO-A9 with ore grade/copper/1900. Three candidates in JinnZ2 (case note, WO-X4, Indus WO-I15) were inspected for relevant lines; none establishes an Aisha confirmation. WO-X4 itself states the grade and includes Aisha among intended respondents, not a response. No alternate Aisha WO-A9 return located. NOT_FOUND bounded to tracked textual search at pinned snapshots, not all possible unfiled material.
+Lookups: 18 (MEASURED)
+P05 — AMBIGUOUS
+Evidence / quote: [C] exit=0; expected=VOID; observed=PASS; MISMATCH
+Repository: JinnZ2
+Path: dispatch/returns/2026-12-05_gpt_WO-GR7.txt
+Line: 134
+Ref: b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8
+Correction: NONE
+Other match: 130
+Disambiguating quote: [C] --- E1-locator-shaped-clarification --- — line 131
+Found via: Read context of exact quote at pointer then counted exact substring occurrences (one per matching line): two, lines 130 and 134. Line 127 names GR7-Q6-empty-list; line 131 names E1-locator-shaped-clarification, hence E1's exit/result is line 134.
+Lookups: 4 (MEASURED)
+P06 — WRONG_PLACE
+Evidence / quote: [C] # coldreader: order checker, evidence store, fixtures (prototype)
+Repository: JinnZ2
+Path: tools/coldreader/README.md
+Line: 1
+Ref: c5c6075847956e3d1660a8785ad185393dd5eafb
+Correction: L068
+Correction locator: JinnZ2 tools/coldreader/ledger_2026-12-05_06.jsonl:68
+Note: Same pathname, wrong commit; ref chosen as the verified introducing commit, not a later mirror.
+Found via: Read exact pointer at c0ad74336dbad487f4ba3528e6f0ebad2cfe422c; Git reports absent in that commit. Current frozen README shows claim; grep for order checker in original commit found no matching text. Ledger L068 identifies c5c6075; git show at that commit gives title line 1 and line 15's order_check.py description; git log --diff-filter=A confirms c5c6075 introduced this path in frozen HEAD ancestry.
+Lookups: 7 (MEASURED)
+P07 — RESOLVES
+Evidence / quote: [C]     elif isinstance(d, dict) and not d.get("chain") and not d.get("none_found_how"):
+Repository: formula-audit
+Path: physical_base/check.py
+Line: 167
+Ref: 28aeafc15fb28c3569887b8b8cc6534cea61bb02
+Correction: NONE
+Found via: Read exact source at pinned checkout, matching Q6 dependencies context lines 164–168. The branch tests both absent/falsey chain and none_found_how in a dict. No execution or broader validation implied.
+Lookups: 3 (MEASURED)
+P08 — WRONG_PLACE
+Evidence / quote: [C] beats an eighth break round. This workspace cannot reach the USGS file (proxy 403;
+Repository: JinnZ2
+Path: commit message
+Line: NOT_APPLICABLE
+Ref: d6dc971a4cb6ef366b6097e856450a2f4baccfd6
+Correction: L064
+Correction locator: JinnZ2 tools/coldreader/ledger_2026-12-05_06.jsonl:64
+Message line: 4
+Context quote: [C] Indus's notes: read depth is the ceiling; one afternoon with USGS Data Series 140
+Found via: Read original k8 README in two parts; its 403 belongs to PP820 PDF, not DS140 xlsx. Pinned grep for proxy 403/download refused led to L064; git show -s --format='%H%n%B' d6dc971 gives the actual commit message. Verified the commit is an ancestor of frozen HEAD. The quote is line 4 when numbering the raw message starting at its subject (line 5 if prefixed by SHA). No repository file line; path convention 'commit message', line NOT_APPLICABLE; unscored here.
+Lookups: 7 (MEASURED)
+New finding
+[R] One counting-rule blind spot: the P04 same-file intersection uses two distinct git grep invocations per repository, but counts as one logical query per repository. The lookup value could therefore conceal a second search invocation; another runner charging per command would report a different value for the same evidence route. Preserve the count basis and do not equate this measure with tool calls, effort or completeness.
+Not checked
+[NC] Sealed answer key, private register, scorer against key, correctness of scorer outputs; no score or aggregate accuracy claimed.
+[NC] No external USGS retrieval or underlying empirical validation, no original Grok/Indus execution validation, no runtime behavior of Q6.
+[NC] P04 nontext/binary documents, non-frozen refs and unfiled chat material; no universal absence claim.
+[NC] Key's preferred path/line conventions for non-file objects (P02, P04, P08).
+[NC] Complete independence from prior work or metadata exposure; this run is explicitly partially blinded.
+Stop rule
+One evidence pass completed, no post/push/commit/merge, no private-register read; no scoring.
+

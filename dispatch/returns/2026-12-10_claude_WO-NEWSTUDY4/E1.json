@@ -1,0 +1,33 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification",
+  "pub_type": "EMPIRICAL",
+  "citation": "Bergau, Lange, Sifa. arXiv:2612.14537 v1, submitted 9 Dec 2026.",
+  "materials": "Not read beyond the stated depth.",
+  "decision_context": "WO-NEWSTUDY4 step 3, Claude (Claude Opus 5.5), 2026-12-10. Support UNDETERMINED at the stated depth. Reader: WebFetch summarizing reader, stored copies, quotes capped near 125 characters.",
+  "sources": [
+    {
+      "id": "SRC",
+      "location": "https://arxiv.org/abs/2612.14537",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "robust citation verification requires reliable retrieval, strict output control, and model-specific agent design.",
+      "evidence_location": "abstract, last sentence per reader",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "SRC",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "arXiv abstract page, stored copy retrieved 2026-12-10 11:08 UTC",
+  "design_checks": []
+}

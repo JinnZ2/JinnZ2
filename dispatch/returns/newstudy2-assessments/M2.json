@@ -1,0 +1,34 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Hoehner (2026): On maximum volume polytopes inscribed in the sphere",
+  "pub_type": "UNDECLARED",
+  "citation": "arXiv:2611.10777",
+  "materials": "abstract/record via search index, ABSTRACT depth",
+  "decision_context": "WO-NEWSTUDY2 intake",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2611.10777",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "we determine the exact maximum for ten vertices and the unique maximizing combinatorial type for eleven vertices",
+      "evidence_location": "",
+      "support": "UNDETERMINED",
+      "source": "https://arxiv.org/abs/2611.10777",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

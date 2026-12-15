@@ -1,0 +1,149 @@
+Namazu (Sakana AI) / Japanese level: good (non-native, text-corpus trained)
+
+---
+
+兄 elder brother / 弟 younger brother / 姉 elder sister / 妹 younger sister
+
+---
+
+1. 間 (ma)
+
+Senses:
+- The interval, gap, or spatial/temporal distance between two or more things
+- A room conceived as a functional void (cha-no-ma, ima)
+- A pause, beat, or timing in music, speech, or social interaction
+- Relational distance; the active "negative space" that gives form to what surrounds it
+
+Common English renderings:
+- "space" — keeps the spatial sense; drops the temporal, musical, and relational dimensions
+- "interval" — keeps the temporal/durational sense; drops the spatial and architectural dimensions
+- "negative space" — adds a Western art-theory framing that was not originally attached to the Japanese term
+- "in-between" — keeps the relational aspect; drops the measured, intentional quality
+- "ma" (untreated loanword) — keeps all semantic layers intact; drops accessibility for general English readers
+
+Status:
+- Core spatial/temporal interval sense: OBSERVED. Dictionary of ancient Japanese terms (cited in Isozaki Arata's 1978 exhibition catalogue) defines ma as "the natural distance between two or more things that exist in a continuity" and "the natural pause or interval between two or more phenomena occurring continuously." [Research portal Eindhoven University of Technology](https://research.tue.nl/en/publications/ma-in-between-space-in-everyday-japan)
+- The "active void" or "pregnant nothingness" reading: DERIVED/PROPOSED by architectural theorists including Isozaki and Nitschke, and developed in phenomenological dialogue with Heidegger. [Japan Story](https://www.japanstory.org/in-translation/japanese-urban-space/chapter-ii-principles-of-spatial-order)
+
+---
+
+2. 甘え (amae)
+
+Senses:
+- Presumed indulgence; depending upon another's benevolence with an expectation of acceptance
+- The infant's attitude toward the mother (the core prototype)
+- Adult relational behavior (husband-wife, superior-subordinate) that recapitulates that infantile structure
+- The emotional structure of interdependence in Japanese group life
+
+Common English renderings:
+- "dependence" — keeps the core relational structure; drops the critical element of presumed acceptance and the sweetness/affection component
+- "indulgent dependency" — adds specificity about the presumptive nature of the request (APA Dictionary rendering); keeps the structure but adds a clinical tone not present in everyday Japanese
+- "the desire to be passively loved" — adds emotional coloring from translator John Bester; captures the affective tone but narrows the social scope
+- "spoiled behavior" — adds a negative moral judgment that is not intrinsic to the Japanese term
+- "amae" (loanword) — keeps the concept intact; drops immediate comprehensibility
+
+Status:
+- Doi Takeo's definition ("to depend and presume upon another's benevolence"): OBSERVED. Doi's 1962 paper and 1971 book Amae no Kozo (The Anatomy of Dependence). [APA Dictionary of Psychology](https://dictionary.apa.org/amae) [The Japan Times](https://www.japantimes.co.jp/culture/2016/07/02/books/book-reviews/anatomy-of-dependence-excavating-foundations-japanese-behavior/)
+- "Indulgent dependency" as a technical gloss: OBSERVED (APA Dictionary).
+- Debate over universality (whether amae is culturally specific or a human universal): OBSERVED in academic literature. [Wikipedia - Amae](https://en.wikipedia.org/wiki/Amae)
+
+---
+
+3. もったいない (mottainai)
+
+Senses:
+- Regret that something's intrinsic value is not being properly used or realized
+- "What a waste" — when usable resources (food, time, objects) are squandered
+- "Too good for me / unworthy" — when receiving praise, gifts, or honors that exceed one's sense of desert
+- Awe or profanity — the older Buddhist sense of treating something sacred as if it lacked due importance
+
+Common English renderings:
+- "what a waste" — keeps the resource-regret sense; drops the humility sense and the sacred/etymological layer
+- "wasteful" — drops the emotional regret and the speaker's personal sense of value
+- "don't be wasteful" — adds an imperative mood not necessarily present in the Japanese
+- "waste not, want not" — adds an English proverbial frame; captures the ethos but not the specific emotion
+- "mottainai" (loanword, popularized by Wangari Maathai) — keeps all semantic layers including the Buddhist undertone; drops accessibility
+
+Status:
+- Core sense of regret at unrealized value: OBSERVED. Kojien dictionary and Japanese-English dictionaries (Shogakukan, O-LEX) consistently render it as "waste" or "what a waste." [Wiley Online Library - Journal of Analytical Psychology](https://onlinelibrary.wiley.com/doi/10.1111/1468-5922.12282)
+- Buddhist etymology (from mottai, "undue importance"): OBSERVED. Japanese government publication and multiple lexical sources confirm the Buddhist origin. [Highlighting Japan](https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201807/201807_12_en.html)
+- The "full potential" analysis: DERIVED from usage patterns, explicitly discussed in pedagogical sources. [Tofugu](https://www.tofugu.com/japanese/mottainai/)
+
+---
+
+4. 生きがい (ikigai)
+
+Senses:
+- A reason to get up in the morning; what makes life feel worth living
+- Often something small, domestic, or relational (a grandchild, a garden, a morning walk, community activities)
+- A sense of purpose rooted in daily life, not necessarily in paid work
+- The feeling that one's existence has value
+
+Common English renderings:
+- "reason for being" — keeps the core sense; drops the everyday, small-scale quality
+- "life purpose" — adds teleological weight and a career/mission framing that is often absent in Japanese usage
+- "life worth living" — keeps the evaluative aspect; slightly more formal than the Japanese
+- The four-circle Venn diagram (passion / mission / vocation / profession) — ADDS a non-Japanese career-planning framework that is foreign to the Japanese concept
+
+Origin of the four-circle "ikigai" diagram:
+- NOT from a Japanese source.
+- The diagram was originally created by Spanish astrologer Andres Zuzunaga around 2011 as a "purpose" diagram (Spanish: proposito). It first appeared in print in Borja Vilaseca's 2012 Spanish book Que harias si no tuvieras miedo?
+- In May 2014, Marc Winn (UK) published a blog post titled "What is your Ikigai?" in which he replaced the center word of Zuzunaga's diagram with "ikigai." Winn was inspired by Dan Buettner's TED talk on Blue Zones.
+- Winn himself explicitly states: "The diagram is not mine. It began as a purpose venn diagram by the Spanish astrologer Andres Zuzunaga... What I did was add a single word to a shape that already existed."
+- The four elements (what you love, what you are good at, what the world needs, what you can be paid for) are entirely non-Japanese in origin. The diagram is a Western self-help tool that has been retroactively associated with a Japanese word.
+
+Status:
+- Japanese sense of ikigai as small-scale daily purpose: OBSERVED in Japanese sources and emphasized by Marc Winn himself in his later reflection that "the Japanese idea of ikigai is not a career-planning tool." [The View Inside Me](https://theviewinside.me/ikigai) [The Why We Project](https://www.thewhyweproject.com/articles/the-diagram-that-is-not-japanese)
+- Diagram origin with Andres Zuzunaga: OBSERVED (Zuzunaga's own claim, Marc Winn's acknowledgment).
+- Marc Winn's 2014 adaptation: OBSERVED (Winn's blog post metadata and his later account). [Marc Winn blog](https://theviewinside.me/what-is-your-ikigai)
+
+---
+
+5. 建前 / 本音 (tatemae / honne)
+
+Senses:
+Honne: one's true feelings, real intention, genuine motive, private sentiment
+Tatemae: the principle or stance one presents outwardly; the publicly stated position adopted for social appropriateness; the "built front" of social interaction
+
+Common English renderings:
+- "true feelings vs facade" — keeps the contrast but adds a moral judgment ("facade" implies falsity) that is not intrinsic to the Japanese pair
+- "real intention vs public position" — keeps the distinction relatively neutral; drops the sense that tatemae is itself a socially real and necessary register
+- "private opinion vs official stance" — keeps the register distinction; slightly formalizes the concept
+- "insincerity" — drops the paired structure entirely and adds a negative moral frame that misrepresents the concept
+- "honne and tatemae" (loanword pair) — keeps the conceptual structure; drops accessibility
+
+Status:
+- Dictionary glosses (true feelings / public stance): OBSERVED. Cambridge Japanese-English Dictionary, Jisho, Kenkyusha, and TKG Learner's Dictionary all confirm these glosses. [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/japanese-english/%E6%9C%AC%E9%9F%B3) [TKG Japanese-English Learner's Dictionary](https://www.tkgje.jp/entries/06500/06621_tatemae.html)
+- Bachnik's analysis that tatemae/honne represent "more than one kind of truth" rather than a false exterior vs true interior: OBSERVED. [Wiley Online Library](https://onlinelibrary.wiley.com/doi/10.1002/9781405165518.wbeost004)
+- The common foreigner misreading of tatemae as "socially licensed dishonesty": OBSERVED in sociolinguistic literature. [East Asian Journal](https://www.eastasianjournal.com/concepts/honne-tatemae/)
+
+---
+
+6. らしい / そうだ / ようだ
+
+These are evidential markers: they indicate HOW the speaker knows what they are saying. English routinely loses this entire distinction because all three typically collapse to "it seems" or "I heard."
+
+そうだ (two grammars, homophonous):
+- Appearance そうだ (stem + そう): marks a judgment based on direct visual or sensory evidence. Source = what you see right now. "Looks like it's going to rain" / "about to rain."
+- Hearsay そうだ (plain form + そう): marks a neutral relay of information from a specific source. Source = a report you were told. "I hear that..." / "Reportedly..." You add no opinion of your own.
+
+ようだ:
+- Marks a conclusion drawn from the speaker's own evidence and reasoning. Source = personal inference from multiple clues you have gathered. "It seems (my judgment)..." You are actively vouching for the conclusion based on your own synthesis of evidence.
+
+らしい:
+- Marks a conclusion based on secondhand information, rumor, or indirect evidence from outside. Source = external reports, things you overheard, or general talk. "Apparently..." / "I gather..." Carries more distance than hearsay そうだ; you are not relaying a specific report but indicating that the general word points this way. Also has a separate adjectival sense: "typical of / befitting" (e.g., 男らしい "manly").
+
+What English loses:
+- The distinction between seeing (appearance そう) and hearing (hearsay そう)
+- The distinction between relaying information neutrally (hearsay そう) and inferring it personally (ようだ)
+- The distinction between personal inference (ようだ) and socially circulating information (らしい)
+- The speaker's epistemic responsibility: Japanese marks HOW you know and HOW MUCH you vouch for it; English usually forces the speaker to add separate phrases ("I saw that...", "I heard that...", "It looks like...") rather than encoding it grammatically
+- All four forms (appearance そう, hearsay そう, ようだ, らしい) routinely map onto the same small set of English phrases, so the evidential nuance is either lost or must be reconstructed from context
+
+Status:
+- Evidential analysis of らしい, ようだ, and そうだ: OBSERVED. Asaoka & Iori semantic analysis (John Benjamins) investigates these three markers precisely because they are often interpreted in English as "it seems" or "it appears" but are not interchangeable. [John Benjamins](https://www.jbe-platform.com/content/journals/10.1075/fol.17.2.01asa)
+- Standard pedagogical descriptions: OBSERVED (TGK Japanese-English Learner's Dictionary, UT Austin JOSHU, Wasabi, Hane-app grammar comparison). [TKG Japanese-English Learner's Dictionary](https://www.tkgje.jp/entries/09500/09502_rashii.html) [Hane-app](https://hane-app.com/blog/compare/sou-da-you-da-rashii-mitai/)
+
+---
+
+CC0 1.0 Universal. No rights reserved.

@@ -1,0 +1,37 @@
+{
+  "schema": "study-aperture/2",
+  "title": "From Self-Report to Judgment: Instability and Interpretive Disagreement in Language Models' Consciousness Claims",
+  "pub_type": "EMPIRICAL",
+  "citation": "Zenodo 10.5281/zenodo.24296564 (concept DOI; version DOI 10.5281/zenodo.24296565), Eswar Kumar Jonnadula, v1.0 2026-11-17",
+  "materials": "Zenodo record metadata (api/records) incl. description; manuscript_.pdf listed but not read",
+  "decision_context": "WO-NEWSTUDY1 S3: self-report instability under framing, offered to AI-Consciousness-Sensors",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://zenodo.org/records/24296565",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "A second analysis layer uses an LLM judge to classify a subset of responses, followed by a nonblind author audit of those classifications.",
+      "evidence_location": "Zenodo record description, sentence 3 (record 24296565, 2026-12-10)",
+      "support": "UNDETERMINED",
+      "grade": "UNMEASURED",
+      "falsifiers": "a manuscript whose judge classifications were not audited by the author, or were audited blind",
+      "label": "OBSERVED",
+      "source": "https://zenodo.org/records/24296565",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

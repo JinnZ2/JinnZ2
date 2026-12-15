@@ -1,0 +1,35 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Evaluating and Improving LLM Self-Modeling",
+  "pub_type": "EMPIRICAL",
+  "citation": "ACL Anthology 2026.emnlp-main.522, Proceedings of EMNLP 2026",
+  "materials": "Abstract and author list read from the ACL Anthology landing page, 2026-12-11 (aclanthology.org is outside this sandbox's egress allowlist; the page text was read through a page-text extraction). PDF not read. The anthology landing page as read carries no publication date.",
+  "decision_context": "WO-NEWSTUDY4 intake: record one quoted claim per study at the depth the runner actually read, in the source language, for a cross-family check. Assessment only; no judgement of the study's validity.",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://aclanthology.org/2026.emnlp-main.522/",
+      "depth": "ABSTRACT",
+      "basis": "abstract read from the source page on 2026-12-11; language as published",
+      "abstract_text": "We study self-modeling: an LLM\u2019s ability to answer questions about its own behavior. We focus on verifiable behavioral questions, such as whether a prompt edit would change the model\u2019s final answer. To measure this capability, we introduce a benchmark that tests diverse types of self-modeling questions. Current models show non-trivial but limited self-modeling skill, and make systematic mistakes on simple counterfactual questions about their own behavior. To improve self-modeling skill, we develop a scalable synthetic-data pipeline that produces self-modeling training data, and show that reinforcement-learning can improve aggregate self-modeling skill across three open-source model families with some transfer to held-out tasks. These gains, however, do not seem to constitute introspection consistently: improved self-modeling may not arise from privileged access to the model\u2019s internal decision process. We release our evaluation and training code on GitHub."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "We focus on verifiable behavioral questions, such as whether a prompt edit would change the model\u2019s final answer.",
+      "evidence_location": "abstract, sentence 2 (ACL Anthology 2026.emnlp-main.522)",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

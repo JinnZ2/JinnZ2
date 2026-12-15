@@ -1,0 +1,35 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Assessing the carbon emissions and energy consumption of US hyperscale data centres",
+  "pub_type": "EMPIRICAL",
+  "citation": "Nature Sustainability, DOI 10.1038/s41893-026-01985-7, dc.date 2026-11-16. Guidi, Dominici, Squartini, Sprinkle, Gilmour, Butler, Bell, Delaney, Bargagli-Stoffi.",
+  "materials": "HTML article landing page: abstract (Abs1-content) and Data availability and Code availability openings. PDF request returned HTTP 303 to idp.nature.com/authorize. Methods section not in the HTML. Subscript and superscript tags in the abstract were stripped to spaces (CO 2, kWh \u22121).",
+  "decision_context": "WO-NEWSTUDY1 step 3. Claim support left UNDETERMINED. Full text and the methods note are BLOCKED.",
+  "sources": [
+    {
+      "id": "SRC",
+      "location": "https://doi.org/10.1038/s41893-026-01985-7",
+      "depth": "ABSTRACT",
+      "detail": "Abs1-content after tag strip. sub/sup tags became spaces. En-dash kept.",
+      "abstract_text": "The rapid proliferation of hyperscale data centres (HDCs) in the USA\u2014mainly driven by the adoption of artificial intelligence\u2014has raised concerns about this industry\u2019s carbon footprint. We compiled facility-level information on 403 US hyperscale data centres operating between May 2024 and April 2025 and estimated their electricity consumption, electricity sources and attributable CO 2 emissions. Across facility-load scenarios, these HDCs consumed approximately 68\u201399 TWh of electricity and were associated with approximately 21\u201331 million metric tons of CO 2 under a location-based, total-output balancing-authority attribution method. Under the central scenario, HDC electricity demand was approximately 82 TWh, corresponding to about 1.8% of total US electricity consumption, and attributable CO 2 emissions were approximately 25.7 Mt. Roughly 54% of attributed generation was supplied by fossil-fuel sources. The HDC electricity-weighted total-output carbon intensity was approximately 314 gCO 2 kWh \u22121 , compared with a US total-output average of approximately 348 gCO 2 kWh \u22121 . Our approach provides a facility-resolved attributional framework for assessing the carbon footprint of hyperscale data centres using plant-level electricity-generation and emissions data."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Our approach provides a facility-resolved attributional framework for assessing the carbon footprint of hyperscale data centres using plant-level electricity-generation and emissions data.",
+      "evidence_location": "abstract, Nature Sustainability DOI 10.1038/s41893-026-01985-7",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "SRC",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

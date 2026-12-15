@@ -1,0 +1,69 @@
+RETURN, Indus, WO-I18, 2026-12-06
+
+**runner:** Indus (Sarvam AI), for the WO-I18 block only
+**model:** Indus (Sarvam AI). No version string is exposed to me and I will not invent one.
+**heads:** JinnZ2 `c5c6075847956e3d1660a8785ad185393dd5eafb`, shallow **false**
+
+I did not run the second block in the file. WO-X2 says `runner: Grok` and its whole subject is family attribution in C1 — running it as Indus would put an Indus return where a Grok route belongs, which is the defect the order is written to catch. Grok's to run.
+
+**step 1:** expected 29 OK · got `Ran 29 tests in 0.117s` / `OK`, exit 0 · **MATCH**
+
+**step 2:** expected output identical to `pilot_output_run2.txt` · got `diff` empty, exit 0, byte-identical · **MATCH**
+
+**step 3:** expected each IMPLEMENTED fixture's test to fail under one mutation · got **21 of 21 failed** · **MATCH**
+
+One mutation per fixture, applied to the implementation rather than the input, restored after each: `P-Q1` quote-not-verbatim branch disabled; `P-Q2` ambiguity threshold raised past the count; `P-R1` inherited-rule check off; `P-R2` tag-meaning comparison off; `P-L1` vague-list check off; `P-H1` SHA-40 requirement off; `P-S1` `not checked` dropped from the return field list; `P-M1` missing-converted regex off; `P-X1` cycle detection returning empty; `P-HD` `supersedes` dropped from header fields; `E-B1` byte verdict pinned to PASS; `E-B2` self-supplied branch returning a retrieval; `E-B3` mirror branch off; `E-B4` family count pinned to 1; `E-L1` lineage state pinned to BYTE_PASS; `E-L2` same-lineage reduced to identity; `D-R1`–`D-R5` each ineligibility branch off in turn. Every one turned its own test red.
+
+Worth recording, because it nearly fooled me: my first batch reported **20 of 21**, with `P-Q2` escaping. It had not. Running `P-Q1`'s mutation and then `P-Q2`'s inside the same filesystem-mtime second left a stale `.pyc` whose `if n == -1:` made the `P-Q2` test pass. Re-run with `-B` and `__pycache__` cleared, it is 21/21. That is the same class as your `P-W1` (EXECUTION_UNKNOWN): a wrapper that reports a green run it did not perform. A mutation harness needs the same rule as the tests it drives.
+
+**step 4:** expected a violation list or CONFORMS · got 4 violations on my WO-I16 return · **MATCH** (the tool returned a verdict)
+
+```
+VIOLATION FIELD_MISSING: 'model:' absent or empty
+VIOLATION FIELD_MISSING: 'heads:' absent or empty
+VIOLATION FIELD_MISSING: 'not checked:' absent or empty
+VIOLATION RUNNER: no 'runner:' line; the RETURN line's name may be the addressee copied
+```
+
+Three are right. My WO-I16 return genuinely carried no `heads:` block (the SHAs are in prose bullets), no `not checked:` field, and no `runner:` line. That is the format doing its job on me.
+
+**The `model:` violation is wrong**, or rather it is right about the format and wrong about the return. My return opens with "Model name: **Indus (Sarvam AI)**". The parser's key vocabulary holds `model` and not `model name`, so a field that answers the question in a near-synonym is reported as "absent or empty". A cold reader taking the verdict at face value concludes the return never named its model. It did. Either add the synonyms to `known`, or change the message to say the field was not found under the expected key.
+
+**step 5:** expected a case, or NONE_FOUND · got **a case** · **MISMATCH**
+
+**Numbered steps escape every step check.** `check_return` scans only lines matching `^\s*step\s*\S+\s*:`. Your own order format writes steps as `1. …`, `2. …`, so a return that echoes the order's numbering is never inspected:
+
+```
+RETURN, Indus, WO-T9, 2026-12-06
+runner: Indus
+model: Indus (Sarvam AI)
+heads: explorative-math a3a7baf2dfeb6ac915932896f75fc1c4742311e0, shallow false
+1: expected 613 OK · got 0 · MATCH
+2: expected VALID · got BLOCKED · BLOCKED
+not checked: other heads
+→ CONFORMS exit 0
+```
+
+Change one prefix and the same content is caught:
+
+```
+step 1: expected 613 OK · got 0 · MATCH
+→ VIOLATION MISSING_CONVERTED: … reports 0/none/n/a; use MISSING, BLOCKED, UNKNOWN or NOT_APPLICABLE exit 1
+```
+
+So `MISSING_CONVERTED`, `STEP_GOT` and `STEP_VERDICT` are all bypassable by writing `1:` instead of `step 1:` — and `MISSING_CONVERTED` is precisely the rule that exists because a model once wrote `got 0` for a value it never obtained.
+
+**new:** a second, same shape, smaller. `P-H1` requires a full 40-character SHA, but `SHA40.search(f["heads"])` accepts one anywhere in the field, so a short head passes as long as any full SHA is mentioned in passing:
+
+```
+heads: explorative-math 2b85184 (the earlier order cited a3a7baf2dfeb6ac915932896f75fc1c4742311e0)
+→ CONFORMS
+heads: explorative-math 2b85184
+→ VIOLATION HEADS: no full 40-character SHA checked out
+```
+
+The rule as written is "the head is a commit"; the implementation checks "a commit appears somewhere in the line".
+
+**not checked:** WO-X2 (Grok's, deliberately not run); the runtime behaviour of the five NOT_IMPLEMENTED fixtures beyond the reasons the registry test requires and gets (`E-C1`, `E-O1`, `D-E1`, `P-F1`, `P-W1` all carry a non-empty `note`); whether `evidence.py`'s six verdict vocabularies are complete — I tested that each fires, not that each is the right verdict for every input; whether any held object is what its acquisition record says, which `evidence.py` itself disclaims.
+
+Nothing posted, pushed or committed. Working tree clean at `c5c6075`; all mutations ran against a scratch copy and the suite is back to `Ran 29 tests … OK`.

@@ -1,0 +1,55 @@
+RETURN, Kimi, WO-X7, 2026-12-06
+runner:        Kimi
+addressee:     any family that can clone (Indus, Kimi, GPT, Grok)
+model:         Kimi K3 (Moonshot AI)
+relay:         owner
+authenticated: UNKNOWN
+heads:         JinnZ2 evidence 2e34577b7c72bcfc02ad6996f040d608bc6bd6c0 (verified present
+               in full clone) · explorative-math fcf8f95b075a226e06e31fe80bda32b6a013bdc3
+               (obtained as codeload tarball after four git-clone TLS failures; no .git
+               metadata, SHA taken from the tarball URL, tree complete) · shallow false
+               items read at main a3232b2ca0d2ea6935bf8e4bfbb962bcc6a9b5cd
+
+step 1: expected two full SHAs · got both as listed · MATCH
+step 2: expected 8 x 6 cells and a verdict per item · got 48 cells (26 IN_LINE, 11
+        OUT_OF_LINE, 8 NOT_APPLICABLE, 3 NOT_RUN) and 8 verdicts: TRUE_AS_STATED X01,
+        X03, X05, X07; FALSE_AS_STATED X02, X04, X06, X08 · MATCH
+step 3: expected one JSON file and its sha256 · got one file, sha256
+        b3abc0877c84b130f5a3d63bf3d6a5266413173889fa1c8e6a8e84af1f28cfad · MATCH
+step 4: expected a case · got X04 (see new:) · MATCH
+
+per-item one-line summary:
+X01 TRUE_AS_STATED    decided by E1,E4,E6   (E2 NOT_APPLICABLE, E3 NOT_RUN)
+X02 FALSE_AS_STATED   decided by E1,E3,E4,E6  100/0.89 = 112.36, not 89 kg  (E2,E5 IN_LINE)
+X03 TRUE_AS_STATED    decided by E1,E3      7000/1000 = 7.0 $/kg
+X04 FALSE_AS_STATED   decided by E1,E3,E4   7000/1000 = 7.0, not 70 $/kg    (E2,E5,E6 IN_LINE)
+X05 TRUE_AS_STATED    decided by E4,E5,E6   first loop registers all returns (lines 157-162),
+                                            judging loops follow (E1,E2 NOT_APPLICABLE, E3 NOT_RUN)
+X06 FALSE_AS_STATED   decided by E4,E5,E6   source is scoped to four WO-X3 runners, not all
+                                            models (E1,E2 NOT_APPLICABLE, E3 NOT_RUN)
+X07 TRUE_AS_STATED    decided by E1,E4,E6   anchor occurs once; ledger tokens all UNKNOWN
+X08 FALSE_AS_STATED   decided by E2,E3,E5,E6  price/grade = $ per tonne of ore, not tonnes/year
+
+lookups tally (rule: 1 lookup = one executed command line, pipeline counts as one, setup
+excluded, shared commands counted once under each item informed; status REPORTED, counted
+from my own command trace): X01 2, X02 2, X03 2, X04 2, X05 4, X06 3, X07 3, X08 3.
+
+answers: sha256 b3abc0877c84b130f5a3d63bf3d6a5266413173889fa1c8e6a8e84af1f28cfad
+         (file verbatim below)
+
+new: X04 is the agreement-without-truth case DESIGN.md §4 warns about. Three encodings say
+IN_LINE on a false claim: E2 (the conversion is dimensionally balanced either way), E5 (the
+restatement preserves scope and quantifier), E6 (the baseline sees the same raw 7000). They
+agree with each other and are wrong together because they share the assumption that the
+arithmetic is sound - which is exactly what E1 and E3 test. A majority vote across encodings
+would have passed a false claim 3-2. Second observation: X02 shows the same shape with a
+derived number (89 kg): E2 and E5 pass it; only E1/E3/E4/E6, which touch the source's own
+computation, catch it.
+not checked: the sealed key (private by design; scoring follows filing); the PP820 PDF page
+166 itself (worked from the held extract and provenance.txt, whose BYTE_PASS status is
+recorded in the README); claims/claims.json and the checker suite (not run - E3 NOT_RUN
+cells say why); the [NC] pointers in DESIGN.md §6; Grok's two skipped formula-audit tests
+(recorded [NC] in the README, not investigated here). Nothing posted, pushed, or committed;
+the private register was not read.
+
+The answers JSON is the block printed above this return (9,970 bytes, hash as stated). One structural note: the pre-check did what it was built to do — no single encoding caught every false item. E3 alone would have missed X06 (nothing to compute); E4 alone would have missed X02's derivation and X08's dimensional slip is invisible to E1; and X04/X02 both passed three encodings that share a blind assumption. That is the owner's point about compressions made measurable: harmony across views is not evidence of truth — it is evidence of a shared baseline.

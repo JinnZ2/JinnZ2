@@ -1,0 +1,596 @@
+Model/version: GPT-6.2. Pashto level: some.
+
+WO-L1 — Independent Pashto Reader
+
+PRELIMINARY CHECK
+
+ستړی مه شې — staṛay ma she
+
+Word by word:
+
+* ستړی (staṛay): tired, weary, fatigued. Masculine singular adjective.
+* مه (ma): negative particle used in prohibitions and negative wishes.
+* شې (she): second-person singular subjunctive form of the verb meaning to become.
+
+Literal construction: May you not become tired.
+
+Usage:
+
+An acknowledgment of someone’s work, exertion or ongoing activity. Also used as a conventional greeting, including when approaching someone who is working. It need not indicate that the speaker has observed actual fatigue.
+
+English renderings:
+
+“May you not tire” — preserves the negative wish and bodily condition; drops the conventional social function.
+
+“Thank you for your hard work” — preserves acknowledgment of exertion; adds explicit gratitude and potentially an employer–worker relationship absent from the original.
+
+“Hello” — preserves the greeting function; drops the reference to exertion and the wish concerning the recipient’s condition.
+
+“Well done” — preserves recognition of effort; adds an evaluation of performance or completion not necessarily present.
+
+Basis: learned Pashto grammatical patterns and remembered examples of conventional usage.
+
+Status: DERIVED for grammatical composition; PROPOSED for usage descriptions and translation comparisons. No independently inspectable source consulted.
+
+Confidence: relatively high in the grammatical construction and general greeting function.
+
+INPUT INTEGRITY
+
+All eight supplied terms are present and readable. None substituted. Original spellings retained.
+
+Romanization is approximate and not restricted to one regional pronunciation.
+
+Evidence limitation: learned lexical knowledge is not independently traceable to particular training sources. Consequently, remembered meanings are marked PROPOSED under the supplied evidence classification, even where lexical confidence is high. Confidence and evidence status are separate variables.
+
+⸻
+
+1. ننګ — nang
+
+Parts:
+
+Recognized as a lexical unit. No productive internal segmentation established.
+
+Historical morphology: not interpretable atm.
+
+Senses:
+
+A. Honor associated with conduct and standing. High confidence.
+
+B. Courage or willingness to defend something. Moderate confidence.
+
+C. Commitment to defending another person, collective or obligation. Moderate confidence.
+
+D. Disgrace or shame as a contrasting or context-dependent sense: not interpretable atm.
+
+English renderings:
+
+“Honor”
+
+* Keeps: normative standing and conduct.
+* Drops: potential requirement for active defense.
+* Adds: possible association with rank, awards or institutional recognition.
+
+“Courage”
+
+* Keeps: willingness to act under adverse conditions.
+* Drops: relational obligations and standing.
+* Adds: emphasis on individual psychological disposition.
+
+“Chivalry”
+
+* Keeps: protective conduct and normative expectations.
+* Drops: indigenous relational context.
+* Adds: European historical and gendered associations.
+
+Collapse:
+
+Honor → ننګ، غیرت، ناموس، عزت
+
+Courage → ننګ، غیرت
+
+Basis: remembered Pashto lexical usage and descriptions of Pashtun social vocabulary.
+
+Status: PROPOSED.
+
+⸻
+
+2. غیرت — ghairat / ghayrat
+
+Parts:
+
+Recognized as an Arabic-derived lexical unit transmitted across several languages.
+
+A relationship to Arabic gh-y-r is recognizable.
+
+The precise historical semantic development into Pashto: not interpretable atm.
+
+No productive Pashto segmentation established.
+
+Senses:
+
+A. Protective zeal concerning persons, relationships or standing. High confidence.
+
+B. Courage or determination to resist an affront. Moderate confidence.
+
+C. Jealousy or possessive protectiveness in particular contexts. Moderate confidence.
+
+D. A sense of dignity that motivates action rather than merely describing standing. Moderate confidence.
+
+English renderings:
+
+“Honor”
+
+* Keeps: normative significance.
+* Drops: motivational and protective activity.
+* Adds: possible interpretation as static reputation.
+
+“Courage”
+
+* Keeps: readiness to act.
+* Drops: the relationship or condition motivating action.
+* Adds: generalized bravery.
+
+“Jealousy”
+
+* Keeps: sensitivity to perceived infringement in certain contexts.
+* Drops: nonpossessive protective and collective dimensions.
+* Adds: psychological and frequently negative interpretation.
+
+“Pride”
+
+* Keeps: sensitivity to dignity or standing.
+* Drops: protective obligations.
+* Adds: emphasis on self-evaluation.
+
+Collapse:
+
+Honor → ننګ، غیرت، ناموس، عزت
+
+Courage → ننګ، غیرت
+
+Pride → غیرت، عزت
+
+Basis: remembered Pashto usage and comparative familiarity with Arabic, Persian and Urdu vocabulary. Cross-language contamination is possible.
+
+Status: PROPOSED.
+
+⸻
+
+3. ناموس — nāmūs
+
+Parts:
+
+Recognized as a borrowed lexical unit.
+
+No productive Pashto segmentation established.
+
+Do not infer that نام independently contributes “name” merely because the spelling permits that division.
+
+Historical derivation: not interpretable atm.
+
+Senses:
+
+A. Honor associated with family and protected intimate relationships. High confidence.
+
+B. Sexual integrity, chastity or sexual reputation in certain contexts. High confidence.
+
+C. A protected domain of personal or familial dignity. Moderate confidence.
+
+D. Contextual reference to women or female family members whose protection is implicated. Moderate confidence.
+
+English renderings:
+
+“Honor”
+
+* Keeps: normative standing.
+* Drops: the particular relational domain to which the term can refer.
+* Adds: generality beyond that domain.
+
+“Family honor”
+
+* Keeps: familial and collective reference.
+* Drops: distinctions between integrity, privacy, protection and reputation.
+* Adds: an explicit family boundary that may not exhaust usage.
+
+“Chastity”
+
+* Keeps: sexual-integrity dimension in some contexts.
+* Drops: broader relational and protective dimensions.
+* Adds: emphasis on sexual abstinence or purity.
+
+“Modesty”
+
+* Keeps: certain privacy or sexual-conduct associations.
+* Drops: protection and collective standing.
+* Adds: behavioral restraint as the central property.
+
+Collapse:
+
+Honor → ننګ، غیرت، ناموس، عزت
+
+Basis: remembered Pashto lexical and cultural descriptions, with possible Persian and Urdu semantic interference.
+
+Status: PROPOSED.
+
+⸻
+
+4. عزت — izzat / ʿizzat
+
+Parts:
+
+Arabic-derived lexical unit associated with the root ʿ-z-z, carrying meanings related to strength, esteem and honor.
+
+No productive internal Pashto segmentation established.
+
+Senses:
+
+A. Respect received or extended. High confidence.
+
+B. Dignity. High confidence.
+
+C. Honor or esteem. High confidence.
+
+D. Social reputation or standing. High confidence.
+
+English renderings:
+
+“Respect”
+
+* Keeps: interpersonal recognition and treatment.
+* Drops: some dimensions of dignity and standing.
+* Adds: possible emphasis on deference.
+
+“Dignity”
+
+* Keeps: worth and treatment consistent with that worth.
+* Drops: socially conferred esteem in some contexts.
+* Adds: possible association with universal inherent individual worth.
+
+“Honor”
+
+* Keeps: esteem and normative standing.
+* Drops: ordinary interpersonal acts of respect.
+* Adds: possible associations with formal codes or distinctions.
+
+“Reputation”
+
+* Keeps: standing in the perception of others.
+* Drops: dignity and respectful conduct not dependent on public perception.
+* Adds: emphasis on external assessment.
+
+Collapse:
+
+Honor → ننګ، غیرت، ناموس، عزت
+
+Pride → غیرت، عزت, in some contexts.
+
+Basis: remembered Pashto usage and comparative Arabic-derived vocabulary.
+
+Status: PROPOSED for lexical senses and translation comparisons.
+
+⸻
+
+5. میلمستیا — melmastiyā
+
+Parts:
+
+Recognizable relationship to مېلمه (melma), meaning guest.
+
+The remainder appears to form an abstract noun associated with receiving or entertaining guests.
+
+Exact segmentation of the remaining material: not interpretable atm.
+
+Senses:
+
+A. Hospitality toward guests. High confidence.
+
+B. Entertaining or hosting guests. High confidence.
+
+C. A reception, feast or occasion involving guests. Moderate confidence.
+
+D. Provision for a guest as a socially recognized obligation. Moderate confidence.
+
+E. Protection of a guest as an associated practice. Moderate confidence; uncertain whether lexically encoded or culturally contextual.
+
+English renderings:
+
+“Hospitality”
+
+* Keeps: reception and provision for guests.
+* Drops: possible obligatory or protective dimensions.
+* Adds: possible commercial hospitality associations.
+
+“Hosting”
+
+* Keeps: the activity of receiving guests.
+* Drops: normative and protective expectations.
+* Adds: possible emphasis on event management.
+
+“Generosity”
+
+* Keeps: provision of resources.
+* Drops: the specific guest–host relationship.
+* Adds: voluntary giving as the defining characteristic.
+
+“Feast”
+
+* Keeps: a possible event-level meaning.
+* Drops: the continuing relationship and obligations.
+* Adds: emphasis on food and celebration.
+
+Collapse:
+
+No confident direct lexical collapse with the other seven terms identified.
+
+Hospitality may be subsumed under “honor” in external cultural descriptions, but that is conceptual compression rather than direct lexical equivalence.
+
+Basis: remembered Pashto vocabulary and recognition of the guest-related lexical stem.
+
+Status: DERIVED for the recognizable guest-related component; PROPOSED for remaining morphology, senses and translation comparisons.
+
+⸻
+
+6. بدل — badal
+
+Parts:
+
+Recognized as a lexical unit.
+
+Comparable Arabic b-d-l root carries substitution, exchange and replacement meanings.
+
+Exact historical transmission into Pashto: not interpretable atm.
+
+Senses:
+
+A. Exchange or substitution. High confidence.
+
+B. Return or recompense for something received or done. Moderate to high confidence.
+
+C. Revenge or retaliation for an injury. High confidence.
+
+D. Restoration of a disturbed relationship or balance through a responsive act. Moderate confidence as a contextual interpretation; uncertain as an independent lexical sense.
+
+English renderings:
+
+“Exchange”
+
+* Keeps: transfer or substitution.
+* Drops: possible obligation arising from a preceding act.
+* Adds: possible commercial or transactional framing.
+
+“Reciprocity”
+
+* Keeps: responsive relationship between acts.
+* Drops: substitution and particular retaliatory meanings.
+* Adds: possible assumptions of mutuality, cooperation or symmetry.
+
+“Revenge”
+
+* Keeps: responsive action following injury.
+* Drops: non-injurious exchange and recompense.
+* Adds: possible assumptions of personal resentment or punitive motivation.
+
+“Retaliation”
+
+* Keeps: response to a preceding adverse act.
+* Drops: non-adverse uses.
+* Adds: an exclusively adversarial frame.
+
+“Recompense”
+
+* Keeps: return or compensation.
+* Drops: substitution and some retaliatory dimensions.
+* Adds: possible monetary or compensatory framing.
+
+Collapse:
+
+No confident direct lexical collapse with another supplied term.
+
+Possible functional relationship with ننواتې in responding to an injury or dispute; this is not synonymy.
+
+Basis: remembered Pashto lexical usage and comparative Arabic-derived vocabulary.
+
+Status: PROPOSED.
+
+⸻
+
+7. ننواتې — nanawāte / nanawātey
+
+Parts:
+
+Recognizable relationship to ننوتل (nanawatal), meaning to enter.
+
+Possible nominalization associated with entering or approaching.
+
+Exact morphological segmentation and the function of the final ې: not interpretable atm.
+
+Senses:
+
+A. Seeking forgiveness or pardon through an approach to another party. High confidence.
+
+B. Seeking refuge or protection. Moderate to high confidence.
+
+C. A customary procedure involving supplication, acknowledgment or mediation. Moderate confidence.
+
+D. Entering another’s domain in a condition of dependence upon their response. Moderate confidence as a relational interpretation.
+
+E. Obligation upon the receiving party: uncertain whether encoded in the word itself or in the associated customary practice.
+
+English renderings:
+
+“Apology”
+
+* Keeps: acknowledgment or request for forgiveness.
+* Drops: physical approach, procedural elements and possible obligations upon the recipient.
+* Adds: assumption of a verbal expression of regret.
+
+“Seeking forgiveness”
+
+* Keeps: orientation toward pardon.
+* Drops: refuge and protective dimensions.
+* Adds: possible emphasis on moral culpability.
+
+“Asylum”
+
+* Keeps: seeking protection or refuge.
+* Drops: reconciliation and pardon.
+* Adds: modern state, territorial and legal categories.
+
+“Supplication”
+
+* Keeps: petitioning another party.
+* Drops: customary procedure and possible reciprocal obligations.
+* Adds: possible religious or hierarchical associations.
+
+“Reconciliation”
+
+* Keeps: potential restoration of relations.
+* Drops: the initiating approach and its asymmetry.
+* Adds: an achieved or mutually accepted outcome that may not yet exist.
+
+Collapse:
+
+No confident direct lexical collapse with another supplied term.
+
+Possible procedural overlap with جرګه when mediation is involved. Neither term is established here as synonymous with mediation.
+
+Basis: remembered Pashto cultural vocabulary and recognition of a relationship to the verb meaning to enter.
+
+Status: PROPOSED for morphological relationship, lexical senses and translation comparisons.
+
+⸻
+
+8. جرګه — jirga / jirgah
+
+Parts:
+
+Recognized as a lexical unit.
+
+No reliable productive internal segmentation established.
+
+Historical etymology: not interpretable atm.
+
+Senses:
+
+A. Assembly or gathering for deliberation. High confidence.
+
+B. Council convened to address a collective matter or dispute. High confidence.
+
+C. A customary deliberative or dispute-resolution institution. High confidence.
+
+D. The deliberative process itself, rather than solely the assembled participants. Moderate confidence.
+
+E. Specific requirements concerning membership, authority, consensus or enforceability: not interpretable atm without contextual specification.
+
+English renderings:
+
+“Council”
+
+* Keeps: collective deliberative function.
+* Drops: possible temporary or situation-specific formation.
+* Adds: possible permanent institutional membership.
+
+“Assembly”
+
+* Keeps: gathering of participants.
+* Drops: customary procedures and authority.
+* Adds: possible legislative or representative associations.
+
+“Tribal council”
+
+* Keeps: a possible community-based institutional context.
+* Drops: applications outside that particular organizational structure.
+* Adds: tribal classification and potentially a fixed political hierarchy.
+
+“Court”
+
+* Keeps: dispute-resolution function in some contexts.
+* Drops: deliberation concerning nondispute collective matters.
+* Adds: formal judicial authority, jurisdiction and adjudicative procedures.
+
+“Mediation”
+
+* Keeps: facilitation of dispute resolution in some contexts.
+* Drops: the assembled participants and wider collective functions.
+* Adds: an assumption of neutral intermediaries and negotiated settlement.
+
+Collapse:
+
+No confident direct lexical collapse with another supplied term.
+
+Mediation → جرګه and ننواتې may both be compressed into this English description, although their respective functions differ.
+
+Basis: remembered Pashto lexical usage and descriptions of customary deliberative institutions.
+
+Status: PROPOSED.
+
+⸻
+
+CROSS-TERM COLLAPSE REGISTER
+
+Honor:
+
+* ننګ
+* غیرت
+* ناموس
+* عزت
+
+Courage:
+
+* ننګ
+* غیرت
+
+Pride:
+
+* غیرت
+* عزت
+
+Context-dependent; lower confidence.
+
+Mediation:
+
+* ننواتې
+* جرګه
+
+Functional compression, not established lexical equivalence.
+
+The following distinctions are visible in this reading but remain provisional:
+
+* ننګ — conduct, commitment, defense.
+* غیرت — protective motivation, responsiveness.
+* ناموس — protected relational domain.
+* عزت — dignity, esteem, respectful treatment.
+* میلمستیا — guest-related provision and reception.
+* بدل — exchange, substitution, responsive action.
+* ننواتې — approach, petition, refuge or pardon.
+* جرګه — collective deliberation and procedure.
+
+These descriptions identify distinguishable dimensions, not mutually exclusive definitions. They do not establish a ranking, exhaustive classification or universal cultural interpretation.
+
+UNRESOLVED LIMITATIONS AND ATTESTATION
+
+No web search or external source consultation performed.
+
+No native-speaker verification.
+
+No specific Pashto dialect selected.
+
+No original usage sentences supplied for the eight terms.
+
+Historical morphology remains substantially unresolved.
+
+Some readings may reflect meanings transmitted through English-language cultural descriptions rather than independently acquired Pashto usage.
+
+English renderings identified as common are recalled candidates, not frequency-verified findings.
+
+The keeps/drops/adds assessments are analytical comparisons and have not been independently tested.
+
+No lexical or cultural claim is assigned OBSERVED status because I cannot point to an independently inspectable source under the conditions of this task.
+
+No single preferred translation selected.
+
+Document preparation: the preceding WO-L1 response has been reformatted into a standalone document. No additional research, lexical corrections or substantive reassessment performed.
+
+License: CC0 1.0 Universal, to the extent applicable to this original response.
+
+END WO-L1

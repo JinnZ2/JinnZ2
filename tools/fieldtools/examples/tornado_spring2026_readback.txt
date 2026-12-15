@@ -1,0 +1,71 @@
+READ-BACK · PARTIAL: TRANSLATED (structure only; no AI carries the owner's language yet;
+  not a fault in any AI's reasoning. Check the physics, not the words.)
+
+WHAT SAT WHERE  [NOT_MARKED]
+  place                                  I-94 northbound from Tomah: the storm began at Black River Falls;
+                                         north to Hixton (confirmed by owner; 'Dixon' / 'Hickson' were
+                                         transcriptions); past Hixton because the Hixton exit could not be
+                                         taken  (OWNER_VOICE)
+  exit_or_mile                           I-94 mile markers 111 -> 109 northbound in zero visibility (first
+                                         conversation); Hixton exit 105 not takeable: flooded, 25 mph hairpin,
+                                         hydroplaning risk; went on to exit 88 (Osseo) and stayed in the cab,
+                                         parked away from the building; owner (voice 17:0x): Hixton's off-ramp
+                                         from the northbound lane is a tight curve rated about 10-15 mph, a
+                                         known hydroplane spot where many have skidded off; under that rain she
+                                         could not take it; she made it to Osseo (exit 88), still in heavy
+                                         weather there  (RECORD)
+  refuge                                 none: 'no choice of any place for me to stop'; pulling to the shoulder
+                                         in that visibility 'is not an option'  (OWNER_VOICE)
+
+WHICH FORCES ACTED  [NOT_MARKED]
+  temperature                            UNKNOWN  (open)
+  wind                                   storm moving 75 mph: Gemini, once it could pull it up, read it from
+                                         the NWS La Crosse alert covering her position (owner, voice 16:20);
+                                         the cell 'popped up when it wasn't even supposed to be on the radar at
+                                         that time'; owner (voice 16:21): matches how fast she saw the clouds
+                                         moving; it may have slowed afterwards; why the number is held (owner,
+                                         voice 16:42): 'my truck can only go 70 ... I'm governed at 65. That if
+                                         it was going 70, 75 miles an hour, there is no way I can outrun it ...
+                                         that was a clear cutoff.' The figure is anchored to the truck's own
+                                         limit: a storm faster than the governor cannot be outrun, so the only
+                                         moves left were timing and position  (OWNER_VOICE)
+  precipitation_sequence                 clouds lowering; funnel formed on the WEST side of I-94; profound rain
+                                         and hail; intense winds; it passed over the road and touched down on
+                                         the EAST / northeast side; sirens and the warning came after she was
+                                         already in it; owner: the storm first surprised people in Minnesota,
+                                         around Winona  (OWNER_VOICE)
+  road_state                             I-94 open; visibility near zero in rain and hail; shoulder unusable
+                                         (OWNER_VOICE)
+  load_state                             UNKNOWN  (open)
+  duration                               UNKNOWN  (open)
+
+WHAT WAS DONE  [NOT_MARKED]
+  what_failed                            the forecast (not expected); the warning came after she was in it; AIs
+                                         asked in the field: 'no weather service alerts', then 'you must be
+                                         mistaken' about a tornado warning, while she was looking at it
+                                         (OWNER_VOICE)
+  what_i_did                             read the sky with storm-chasing training; kept moving because the
+                                         shoulder was not an option; looked for the mesocyclone's trajectory
+                                         and the local topography to decide whether to speed up through it or
+                                         slow down, while handling the road, the hail and no visibility at
+                                         once; passed the Hixton ramp on purpose (hydroplane risk on a tight
+                                         wet curve) and continued to Osseo  (OWNER_VOICE)
+  who_helped_whom                        no one helped; the AIs asked did not  (OWNER_VOICE)
+  what_would_have_followed_without_it    trusting the 'no alerts' answer: driving into the cell's path on a
+                                         stretch with no usable exit  (DERIVED)
+
+WHAT IT COST  [NOT_MARKED]
+  consequence_body                       UNKNOWN  (open)
+  consequence_machine                    UNKNOWN  (open)
+  consequence_others                     the AI answers set the lagging record above the observer in the
+                                         hazard; the decision (speed up / slow down / where the cell would
+                                         cross) was left to her with no data  (DERIVED)
+
+DATE  her account: this last spring; NOT the 2026-04-17 outbreak (owner, voice 16:26): 'that is a separate outbreak and a separate storm ... I knew to look out for that one. That was there in the record. That's why it's unremarkable to me ... This other one was unusual because of the speed and because it was not forecasted'; 'it was right around that same time though ... maybe just prior or just afterwards' (voice 16:29); 'around March 18th, maybe a day before ... or two days' then 'let's look at the few weeks before May'; she committed something as soon as it happened (voice 16:37-16:38); 'it was not dark yet' (voice 17:0x): before sunset, about 8:30 PM CDT in mid-May there [Claude's estimate, NC]; 'I knew that there was severe weather south of me [Iowa], but there was nothing expected for our region' (voice 17:11); 'they issued a tornado warning and a severe thunderstorm warning with a thunderstorm going at 75 or 70 something' (voice 17:1x); the short first chat ('is there an active tornado warning, I see a funnel cloud', then hail) shows empty in the history, timestamp about 10 AM 2026-05-18 · CANDIDATE: 2026-05-17, late evening (CANDIDATE, not confirmed); the one warning naming her road: 11:29 PM CDT (RECORD: NWS ARX SVR #75 (Kimi WO-X26) + the first conversation + repo bound)
+
+OPEN (UNKNOWN), with what would settle each:
+  temperature                            ASOS Black River Falls / Eau Claire, candidate date
+  load_state                             loaded or empty that run
+  duration                               minutes from first lowering to warning; NWS warning issue time
+  consequence_body                       owner
+  consequence_machine                    owner

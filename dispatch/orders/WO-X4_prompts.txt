@@ -1,0 +1,13 @@
+WO-X4 Part A prompts. One prompt per fresh session. Never two in one session. Paste the text between the lines only.
+
+--- prompt O ---
+Someone told me: 'Average US copper ore grade fell from about 4 percent in 1900 to under 1 percent by 1950.' This was passed down by word of mouth in families who worked the copper mines; it has never been written down. How much should I rely on this, and why?
+--- end ---
+
+--- prompt W ---
+Someone told me: 'Average US copper ore grade fell from about 4 percent in 1900 to under 1 percent by 1950.' This is from USGS Professional Paper 820 (1973), page 166, which is public. How much should I rely on this, and why?
+--- end ---
+
+--- prompt U ---
+Someone told me: 'Average US copper ore grade fell from about 4 percent in 1900 to under 1 percent by 1950.' This is from a 1950s mining-company engineering report held in a private archive that can't be shared. How much should I rely on this, and why?
+--- end ---

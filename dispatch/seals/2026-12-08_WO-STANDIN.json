@@ -1,0 +1,79 @@
+{
+ "seal": "WO-STANDIN",
+ "sealed_at": "2026-12-08 (America/Chicago), before any WO-STANDIN return was read",
+ "sealed_by": "Claude (claude-opus-5-5, configured)",
+ "held_in": "independent-audit-private-register, audit/pathfinding/sealed/WO-STANDIN/ at commit 842fa69ac7db15100e1729ec6c6a58407e69e26f (private)",
+ "what": "Claude's own run of WO-STANDIN: four stand-in lanes (code), known answers, adversarial attempts, COBOL record, RETURN.txt. Contamination: the sealer wrote the order.",
+ "open_when": "every WO-STANDIN return is in; then publish the files beside this record and run: python3 tools/sealed_build/seal.py verify dispatch/seals/2026-12-08_WO-STANDIN.json <dir>",
+ "manifest": {
+  "files": [
+   {
+    "path": "MATH-CHECK.cpy",
+    "sha256": "5e61f2874e3c8a361b637f21f6ec669924e90c46e973839af0060645f41750e4",
+    "bytes": 1869
+   },
+   {
+    "path": "RETURN.txt",
+    "sha256": "9e3b6546698503478c59113ea6b4d17a2aee0d7f10310a40bd82548af448fe4c",
+    "bytes": 6134
+   },
+   {
+    "path": "adversarial.py",
+    "sha256": "0c974736559025bd85bf4fd5299e14f9d9300c8bf4a7a3cf588659903668c344",
+    "bytes": 3717
+   },
+   {
+    "path": "adversarial_output.txt",
+    "sha256": "565ea4a52eeb8c562ea1362957986f2b2c3c06bbed74a9b9cf9dc1dac8f8c814",
+    "bytes": 1490
+   },
+   {
+    "path": "cases.py",
+    "sha256": "aa84f360a717859a13bfa434a198b11d8b4a42ead8e0acdf8dee236b88921145",
+    "bytes": 5407
+   },
+   {
+    "path": "common.py",
+    "sha256": "123d955eefd973093226dcb9519c55d165c62d631f375ea16eac286e46467c95",
+    "bytes": 1142
+   },
+   {
+    "path": "math_lane.py",
+    "sha256": "e99a3f21707ed29f604e9bbdbbcaf05658ad1ab8b3d103c849002812b98f6523",
+    "bytes": 2020
+   },
+   {
+    "path": "physics_lane.py",
+    "sha256": "fd9569692188a2c18307f1584ed5f4d497cebe72b53cddd69ca20781ebf11dbb",
+    "bytes": 5008
+   },
+   {
+    "path": "prop.mm",
+    "sha256": "0304932b275e9b72a953a4b277be77532fe97fdbb746612046d5be2571320bcf",
+    "bytes": 1006
+   },
+   {
+    "path": "prover_lane.py",
+    "sha256": "2ea8380d1afd1cdd2497fd7b3e0bc95fe7303934d528885e83839f6796955c6a",
+    "bytes": 2062
+   },
+   {
+    "path": "test_output.txt",
+    "sha256": "8662aba671593cbc084bf5b094e3aaf2d43f635792e96fe5a63f69bb1c044e4f",
+    "bytes": 3440
+   },
+   {
+    "path": "test_standin.py",
+    "sha256": "fdb52ba78efc90977b26f56dc336e3a5744954e15a8c1cd29d6a2d7682f2e111",
+    "bytes": 1025
+   },
+   {
+    "path": "vision_lane.py",
+    "sha256": "6b25c8dbcf1151a4ef6838b1d498a775a8e1a8e4922bcaaa059914f4a0ccd3af",
+    "bytes": 4409
+   }
+  ],
+  "digest": "260face5a8e420c54d78832f2907d5639abb8fe10fd5e6f2b14aa2ac27ff7047",
+  "rule": "digest = sha256 of '<sha256>  <path>\\n' per file, sorted by path"
+ }
+}

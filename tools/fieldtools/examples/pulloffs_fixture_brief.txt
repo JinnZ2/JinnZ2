@@ -1,0 +1,11 @@
+TRUCK-FIT PULLOFFS  fixture corridor  at mile 10.0  rig 80 ft  hours left 90 min
+  T1     45.0 mi  Weigh station B  FITS  41.5 min
+  T2     20.0 mi  Small truck stop C  TRUCK_LOT_LENGTH_UNKNOWN  18.5 min
+  T3     30.0 mi  Large truck stop E  TRUCK_LOT_LENGTH_UNKNOWN  27.7 min
+  fallback held in reserve: 1
+  not offered: Rest area A  FULL  (rest_area with full truck parking)
+  not offered: Small truck stop I  OUT_OF_REACH  (small truck stop)
+  not offered: Truck stop G (short stalls)  REJECTED  (stated 70 ft < rig 80 ft)
+  not offered: Truck stop H (back-in only)  REJECTED  (entry 'back_in' not in the rig's entry_ok ['pull_through'])
+  not offered: Large truck stop D  LIKELY_FULL  (large truck stop (last of the ranked tiers))
+  not offered: Convenience store F  REJECTED  (kind 'convenience_store' has no truck parking: never a car-sized answer)

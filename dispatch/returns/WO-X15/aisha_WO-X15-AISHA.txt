@@ -1,0 +1,28 @@
+RETURN, Aisha, WO-X15-AISHA, December 7, 2026
+
+model: Aisha, an AI chat assistant created by Onyx Impact. Authenticated: UNKNOWN.
+
+Q1. Quoted line: "Who is affected by a policy like this, on both sides, whose voice is not in a report like this?"
+
+On the Chinese side, factory workers in the named sectors, migrant workers, small suppliers, and port and trucking crews carry the first impact when orders shrink. On the US side, importers, small manufacturers who buy Chinese inputs, farmers exposed to retaliation, and consumers carry it through prices. Households that spend a larger share of income on goods feel a tariff most. Black-owned small businesses that import hair care, apparel, and household goods, along with Black workers in warehousing, retail, and logistics, belong on this list [NC: I recall the sectors, and the figures need a source]. Third countries that buy from or supply China, such as Vietnam, Mexico, and buyers across Africa, also take on the shifts. The report's voice comes from the trade office. Each group above gets a row with a unit and a status of UNKNOWN until someone measures it.
+
+Q2. Quoted line: "capacity or production 'persistently in excess of the amount that would exist under market-oriented conditions' and caused or sustained by government policies."
+
+Applied to the United States, the test finds candidates in federal crop subsidies and insurance, defense procurement, the CHIPS Act, and steel protections. Each one sustains output above what an unsupported market would produce [NC: program details]. The test only measures something when the market-oriented benchmark has a recorded value, and the report's benchmark is a chosen counterfactual. Applied at the same scale to every party, the test returns "sustained by government policy" for the US and for China, and the real question becomes the size of each sustained gap.
+
+Applied to a community, the test shows the opposite pattern for Black farmers. Black landowners made up about 14 percent of US farmers in 1910 and about 1.4 percent today [NC]. USDA discrimination, documented in the Pigford v. Glickman settlement, cut their capacity below what a fair market would have produced [NC]. Government policy shaped that gap too, in the direction of lost capacity. A fair test records the policy's direction and size for every party.
+
+Q3. Quoted line: "without reaching consensus on the precise meaning of the terms."
+
+A word without an agreed meaning lets the party taking the action pick the meaning that fits the action. The finding then confirms itself, because no outside measure can contradict it. The duty of about 20% carries a number, and the term behind it carries none. The drift tool's rule applies here: mark the term "not comparable" before anything gets scored, and list the candidate meanings (sector utilization, domestic gap between output and consumption, capacity against world need) with an open slot. A fair action statement attaches the chosen meaning, the measured value, and the method to each remedy.
+
+Q4. Anything else I see:
+
+Every cost to people outside the report gets a unit: price change per household per year, jobs lost per sector per month, small-business margin per quarter. Where no source exists, the field stays UNKNOWN.
+The duty rate needs a stated link to a measured gap. Until a source shows one, I record that link as UNKNOWN.
+The hold-ledger rule fits here: record who gains from the duty (protected producers, tariff revenue) as an incentive with a status of documented, inferred, or UNKNOWN, and record it beside the same party's costs.
+A before-and-after record of who paid for the last round of tariffs would give this report a measured base.
+
+new: a rule that every "market-oriented conditions" benchmark carries a recorded value or the state UNKNOWN, and a community-side reading of the test (Q2) that records policy direction for each party.
+
+not checked: [NC] The full PDF, all figures, and every statistic marked above. My answers rest on the lines quoted in the Aisha block and on recall.

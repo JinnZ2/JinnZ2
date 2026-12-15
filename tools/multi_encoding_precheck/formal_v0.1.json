@@ -1,0 +1,21 @@
+{"note": "E9 pilot: numeric items from WO-X7 (X) and WO-X8 (Y), whose truth is published. Formalized by Claude, who also wrote both keys: the setup shares its author with the answers. Tolerance rule, declared once: 'about' = 0.10 relative; otherwise 0. Non-numeric items (scope, cause) are NOT_APPLICABLE to E9 and are not listed.",
+ "records": [
+  {"id": "X02", "inputs": {"grade": {"value": "0.0089", "unit": "kgCu/kgore", "anchor": "k8/USGS_PP820_pp165-166_provenance.txt: '1950  .89' (percent)"}, "one": {"value": "1", "unit": "1"}},
+   "expr": ["div", "one", "grade"], "claimed": {"value": "89", "unit": "kgore/kgCu"}, "tolerance": "0.10"},
+  {"id": "X03", "inputs": {"p": {"value": "7000", "unit": "USD/t", "anchor": "k8/ds140 output 1900 row, Unit value (98$/t)"}, "k": {"value": "1000", "unit": "kg/t"}},
+   "expr": ["div", "p", "k"], "claimed": {"value": "7", "unit": "USD/kg"}, "tolerance": "0"},
+  {"id": "X04", "inputs": {"p": {"value": "7000", "unit": "USD/t", "anchor": "k8/ds140 output 1900 row"}, "k": {"value": "1000", "unit": "kg/t"}},
+   "expr": ["div", "p", "k"], "claimed": {"value": "70", "unit": "USD/kg"}, "tolerance": "0"},
+  {"id": "X08", "inputs": {"p": {"value": "7000", "unit": "USD/t", "anchor": "k8/ds140 output 1900 row"}, "g": {"value": "0.04", "unit": "1", "anchor": "PP820 1900 4.0 percent"}},
+   "expr": ["div", "p", "g"], "claimed": {"value": "291000", "unit": "t/yr"}, "tolerance": "0.10"},
+  {"id": "Y01", "inputs": {"y22": {"value": "1230", "unit": "kt", "anchor": "mcs2024 Mine, recoverable 2022"}, "y23": {"value": "1100", "unit": "kt", "anchor": "mcs2024 2023e"}},
+   "expr": ["div", ["sub", "y22", "y23"], "y22"], "claimed": {"value": "0.11", "unit": "1"}, "tolerance": "0.10"},
+  {"id": "Y02", "inputs": {"c": {"value": "390", "unit": "cent/lb", "anchor": "mcs2024 COMEX 2023"}, "usd": {"value": "1/100", "unit": "USD/cent"}, "lbt": {"value": "2204.62262", "unit": "lb/t"}},
+   "expr": ["mul", ["mul", "c", "usd"], "lbt"], "claimed": {"value": "860", "unit": "USD/t"}, "tolerance": "0.10"},
+  {"id": "Y03", "inputs": {"prod": {"value": "1040000", "unit": "t", "anchor": "ds140 xlsx 2017 Primary production"}},
+   "expr": ["mul", "prod", "1"], "claimed": {"value": "1040000", "unit": "t"}, "tolerance": "0"},
+  {"id": "Y05", "inputs": {"v50": {"value": "3210", "unit": "USD/t", "anchor": "ds140 1950 98$/t"}, "v00": {"value": "7000", "unit": "USD/t", "anchor": "ds140 1900 98$/t"}},
+   "expr": ["div", "v50", "v00"], "claimed": {"value": "0.5", "unit": "1"}, "tolerance": "0.10"},
+  {"id": "Y06", "inputs": {"w50": {"value": "2380000", "unit": "t", "anchor": "ds140 1950 World production"}, "w00": {"value": "495000", "unit": "t", "anchor": "ds140 1900 World production"}},
+   "expr": ["div", "w50", "w00"], "claimed": {"value": "48", "unit": "1"}, "tolerance": "0.10"}
+ ]}

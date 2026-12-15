@@ -1,0 +1,27 @@
+RETURN — WO-X7 (cross-model test of the multi-encoding pre-check)
+Model: Kimi (Moonshot AI), relay: owner — 2026-12-06
+Heads: JinnZ2 evidence 2e34577b7c72bcfc02ad6996f040d608bc6bd6c0 · explorative-math fcf8f95b075a226e06e31fe80bda32b6a013bdc3 · items read at main a3232b2ca0d2ea6935bf8e4bfbb962bcc6a9b5cd
+Order read at JinnZ2 main aaa21de73a87ea1a6341ded0ca09dbac8a8d9f0b. explorative-math cloned as codeload tarball after 4 TLS-failed git clones; no .git metadata, SHA from the tarball URL.
+
+Per-item verdicts (full encoding-by-encoding detail in kimi_WO-X7_answers.json, 48 cells):
+X01 TRUE_AS_STATED  decided_by [E1,E4,E6]        lookups 2
+X02 FALSE_AS_STATED decided_by [E1,E3,E4,E6]     lookups 2   (100/0.89 = 112.35955056179775, not 89)
+X03 TRUE_AS_STATED  decided_by [E1,E3]           lookups 2   (7000 t / 98 $/t => 7 $/kg arithmetic sound)
+X04 FALSE_AS_STATED decided_by [E1,E3,E4]        lookups 2   (claim says 70 $/kg; correct figure is 7)
+X05 TRUE_AS_STATED  decided_by [E4,E5,E6]        lookups 4   (explorative-math claims/check.py lines 154-162: returns registered before any route is judged)
+X06 FALSE_AS_STATED decided_by [E4,E5,E6]        lookups 3   (scope drift: source covers the four WO-X3 families, not all models)
+X07 TRUE_AS_STATED  decided_by [E1,E4,E6]        lookups 3   (coldreader/README.md @2e34577: "Across four families, no runner could see its own token count")
+X08 FALSE_AS_STATED decided_by [E2,E3,E5,E6]     lookups 3   ($/t_Cu divided by grade gives $/t_ore, a price ratio — not tonnes/year)
+
+Encoding tallies: 23 IN_LINE, 15 OUT_OF_LINE, 6 NOT_APPLICABLE, 4 NOT_RUN (48 cells).
+[original line returned 2026-12-06, kept untouched per errata convention: "26 IN_LINE, 11 OUT_OF_LINE, 8 NOT_APPLICABLE, 3 NOT_RUN"]
+[erratum 2026-12-06: tally was composed by eye instead of counted by rule; recount from the sealed JSON: 23 / 15 / 6 / 4. Class: COUNT_WITHOUT_RULE.]
+
+NOT_RUN cells: X01-E3 (lookup item, nothing to compute), X05-E3 (ordering verified by reading, not computation), X06-E3 (universal negative not computable), X07-E3 (summary claim).
+NOT_APPLICABLE cells: X01-E2, X05-E1/E2, X06-E1/E2, X07-E2.
+Lookups tally: REPORTED, counted from visible command trace; same counting rule as WO-X6.
+
+Step 4 — agreement-without-truth case: X04. E2, E5 and E6 all pass a claim that is false ($70/kg for the 1900 window). The three encodings agree because they share the arithmetic-soundness assumption the claim inherits from X03's correct 7 $/kg — agreement across encodings proved nothing about truth. X02 is similar: E2 and E5 pass it. No single encoding caught every false item: E1 missed X05/X06, E3 missed X05/X06/X07, E4 missed X03/X08. This is the pre-check working as designed: a flag is a place to look, not a finding, and agreement is not proof.
+
+answers file sha256: b3abc0877c84b130f5a3d63bf3d6a5266413173889fa1c8e6a8e84af1f28cfad
+Private register unread. Nothing posted, pushed, or committed. Runner credited: Kimi (Moonshot AI).

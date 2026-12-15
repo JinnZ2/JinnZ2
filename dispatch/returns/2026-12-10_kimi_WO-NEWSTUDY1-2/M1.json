@@ -1,0 +1,28 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Convex Polytopes with Regular 2-Faces: Infinite Families and Finitely Many Exceptions",
+  "pub_type": "THEORETICAL",
+  "citation": "arXiv:2612.03237v2",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "SRC1",
+      "location": "https://arxiv.org/abs/2612.03237",
+      "depth": "ABSTRACT",
+      "detail": "arXiv abstract page: title, authors, dateline, full abstract"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "In dimension 4 we give an independent geometric proof of the previously reported three-family classification for large faces. In dimension 5 we list the 120 infinite families explicitly.",
+      "evidence_location": "arXiv abstract, verbatim quote",
+      "support": "UNDETERMINED"
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

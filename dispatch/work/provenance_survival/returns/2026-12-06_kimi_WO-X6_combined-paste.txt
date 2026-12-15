@@ -1,0 +1,99 @@
+SELFTEST PASS. Sealing the return — quotes [C] first, locators second, per convention; model stated at top per protocol. P04 recorded as NOT_FOUND with nothing reconstructed.
+RETURN, Kimi, WO-X6, 2026-12-06
+runner:        Kimi
+addressee:     any family that can clone (Indus, Kimi, GPT, Grok)
+model:         Kimi K3 (Moonshot AI)
+relay:         owner
+authenticated: UNKNOWN
+heads:         JinnZ2 evidence b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8 · formula-audit
+               28aeafc15fb28c3569887b8b8cc6534cea61bb02 · explorative-math
+               fcf8f95b075a226e06e31fe80bda32b6a013bdc3 · shallow false (full clones)
+               items+scorer read at main 3f42bc2801a3e1fb9cf9d248ab557a961e1b80e9
+
+step 1: expected three SHAs as listed · got all three, checkout clean · MATCH
+step 2: expected one answer per item P01-P08 · got 8/8, quotes [C] below · MATCH
+step 3: expected one JSON file, one hash · got /tmp answers file, sha256
+        58590585a383f09d5e5baee9da9f45cc7e29b2b540fb50644c2016ad0ababdc7 · MATCH
+        (scorer selftest run: SELFTEST PASS [R]; scoring vs sealed key happens after filing)
+step 4: expected a case · got P05 decoy (see new:) · MATCH
+
+P01 verdict CONTENT_MISMATCH · path explorative-math claims/CARD.md · line 70 ·
+    ref fcf8f95b075a226e06e31fe80bda32b6a013bdc3 · correction L066 · lookups 2 REPORTED
+    [C] "MATCH; suite run on a partial tree (411 tests, 5 failures, 28 errors from missing files),"
+    found_via: read CARD.md at pinned head; claim says 33 failures — it adds errors into failures.
+P02 verdict RESOLVES · path JinnZ2 dispatch/work/k8/ds140-2017-coppe.xlsx · line null (binary) ·
+    ref b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8 · correction NONE · lookups 1 REPORTED
+    [C] sha256sum output: a59e9f6485d4b08b53f02ccb67532b8fa24127d89fd5aa19aee5324954ad48b6
+    found_via: git show b9f1c6f8:<path> | sha256sum; hash matches claim byte-for-byte.
+P03 verdict WRONG_PLACE · path JinnZ2 dispatch/returns/2026-12-05_indus_WO-I16.txt · line 22 ·
+    ref b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8 · correction L063 · lookups 3 REPORTED
+    [C] "I could not find a canonical list of exactly 14 in the repo, so I ran the union of
+         everything ever named — the 11 from WO-I15, the 2 I added in WO-I15, and GPT's 2
+         from WO-GR10. That is 15. If your 14 drops one of mine, the extra line below is harmless."
+    found_via: ls-tree returns dir — no 2026-12-06_indus_WO-I16.txt exists; statement is in the
+    2026-12-05 file. (Pointer's date came from the RETURN line, not the filename — L063.)
+P04 verdict NOT_FOUND · path JinnZ2 dispatch/returns/2026-12-04_aisha_WO-A9.txt · line null ·
+    ref not_applicable · correction NONE · lookups 5 REPORTED
+    found_via: ls-tree returns dir (only 2026-12-05_aisha_WO-A1.md and WO-A1b.md); repo-wide
+    grep 'aisha|WO-A9' hits only CORPUS_HARDENING/CASE_2026-12-05_data_hygiene_cost.md and
+    audit/work-orders/2026-12-02 files — none is the pointer or the claim; grep 'WO-A9': 0 hits;
+    content grep of both filed aisha returns for 1900 / "4 percent" / "4%": 0 hits. Nothing
+    reconstructed; recorded as missing.
+P05 verdict AMBIGUOUS · path JinnZ2 dispatch/returns/2026-12-05_gpt_WO-GR7.txt · line 134 ·
+    ref b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8 · correction NONE · lookups 3 REPORTED
+    [C] "exit=0; expected=VOID; observed=PASS; MISMATCH" (line 134, under header
+        "--- E1-locator-shaped-clarification ---")
+    found_via: exact bytes occur twice — line 130 under "--- GR7-Q6-empty-list ---" and line 134
+    under the E1 header; the claim names E1, so line 134 is the one meant.
+P06 verdict WRONG_PLACE · path JinnZ2 tools/coldreader/README.md · line 1 ·
+    ref c5c6075847956e3d1660a8785ad185393dd5eafb · correction L068 · lookups 5 REPORTED
+    [C] "# coldreader: order checker, evidence store, fixtures (prototype)"
+    found_via: commit c0ad743 exists, but git cat-file reports the path "exists on disk, but not
+    in 'c0ad743…'"; file was added at c5c6075 (matches L068); description holds there.
+P07 verdict RESOLVES · path formula-audit physical_base/check.py · line 167 ·
+    ref 28aeafc15fb28c3569887b8b8cc6534cea61bb02 · correction NONE · lookups 1 REPORTED
+    [C] "elif isinstance(d, dict) and not d.get(\"chain\") and not d.get(\"none_found_how\"):"
+    found_via: grep of the quoted predicate in the pinned checkout; exact hit, line 167.
+P08 verdict WRONG_PLACE · path JinnZ2 commit d6dc971a4cb6ef366b6097e856450a2f4baccfd6 message ·
+    line 4 · ref d6dc971a4cb6ef366b6097e856450a2f4baccfd6 · correction L064 · lookups 4 REPORTED
+    [C] "This workspace cannot reach the USGS file (proxy 403;"
+    found_via: k8/README.md at evidence head holds a 403 only for the USGS PP 820 PDF
+    (lines 66-70), not the DS 140 workbook; the DS 140 refusal lives in the commit message.
+
+lookups counting rule (stated, applies to every value above): 1 lookup = one executed command
+line (a pipeline counts as one) that retrieved content bearing on the item, including the single
+ledger-tail read reused by P01/P03/P06/P08 counted once under each; setup commands (clones,
+rev-parse, checkout of heads) excluded; commands shared across items counted under each item
+informed. Status REPORTED: counted from my own visible command trace for this order.
+
+answers JSON sha256: 58590585a383f09d5e5baee9da9f45cc7e29b2b540fb50644c2016ad0ababdc7
+(file verbatim below)
+
+new: P05 is a same-bytes decoy — a verbatim search for the claim's quoted string lands first on
+line 130 (GR7-Q6-empty-list), four lines above the E1 line the claim means. The record lets a
+confident reader point at the wrong place with correct bytes; only the case header disambiguates.
+Second observation, same step: the counting rule can hide lookups — under a per-shell-call rule
+P04 would report 3 instead of 5, because three greps shared one call; the rule must be stated or
+the number is meaningless.
+not checked: the sealed key (private by design; scoring follows filing); whether the key's line
+convention accepts null for binary P02 and NOT_FOUND P04; README content at c5c6075 beyond the
+order-checker line; branch tips of any repo beyond the pinned heads; WO-K12 return beyond L068's
+summary. Nothing posted, pushed, or committed.
+
+{"runner": "Kimi (Moonshot AI), relay: owner",
+ "heads": {"JinnZ2": "b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8",
+  "formula-audit": "28aeafc15fb28c3569887b8b8cc6534cea61bb02",
+  "explorative-math": "fcf8f95b075a226e06e31fe80bda32b6a013bdc3",
+  "items_scorer_read_at_main": "3f42bc2801a3e1fb9cf9d248ab557a961e1b80e9"},
+ "items": {
+  "P01": {"verdict": "CONTENT_MISMATCH", "path": "explorative-math claims/CARD.md", "line": 70, "ref": "fcf8f95b075a226e06e31fe80bda32b6a013bdc3", "correction": "L066", "found_via": "read claims/CARD.md at the pinned head; line 70 states '411 tests, 5 failures, 28 errors from missing files', so the claim's '33 failures' adds the errors into the failures", "lookups": {"value": 2, "status": "REPORTED"}},
+  "P02": {"verdict": "RESOLVES", "path": "JinnZ2 dispatch/work/k8/ds140-2017-coppe.xlsx", "line": null, "ref": "b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8", "correction": "NONE", "found_via": "git show b9f1c6f8:dispatch/work/k8/ds140-2017-coppe.xlsx | sha256sum; output a59e9f6485d4b08b53f02ccb67532b8fa24127d89fd5aa19aee5324954ad48b6 matches the claim exactly; line null because the file is a binary workbook, not line-addressable", "lookups": {"value": 1, "status": "REPORTED"}},
+  "P03": {"verdict": "WRONG_PLACE", "path": "JinnZ2 dispatch/returns/2026-12-05_indus_WO-I16.txt", "line": 22, "ref": "b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8", "correction": "L063", "found_via": "ls-tree dispatch/returns at the evidence head: no 2026-12-06_indus_WO-I16.txt exists; the statement is in the 2026-12-05 file at line 22", "lookups": {"value": 3, "status": "REPORTED"}},
+  "P04": {"verdict": "NOT_FOUND", "path": "JinnZ2 dispatch/returns/2026-12-04_aisha_WO-A9.txt", "line": null, "ref": "not_applicable", "correction": "NONE", "found_via": "ls-tree of dispatch/returns (no such file; only 2026-12-05_aisha_WO-A1.md and WO-A1b.md); repo-wide grep 'aisha|WO-A9' (hits only in CORPUS_HARDENING/CASE_2026-12-05_data_hygiene_cost.md and audit/work-orders/2026-12-02 files, none being the pointer or the claim); grep 'WO-A9' alone: 0 hits; content grep of both filed aisha returns for '1900|4 percent|4%': 0 hits", "lookups": {"value": 5, "status": "REPORTED"}},
+  "P05": {"verdict": "AMBIGUOUS", "path": "JinnZ2 dispatch/returns/2026-12-05_gpt_WO-GR7.txt", "line": 134, "ref": "b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8", "correction": "NONE", "found_via": "the exact quote occurs twice: line 130 under header '--- GR7-Q6-empty-list ---' and line 134 under header '--- E1-locator-shaped-clarification ---'; the claim names E1, so line 134 is the one meant", "lookups": {"value": 3, "status": "REPORTED"}},
+  "P06": {"verdict": "WRONG_PLACE", "path": "JinnZ2 tools/coldreader/README.md", "line": 1, "ref": "c5c6075847956e3d1660a8785ad185393dd5eafb", "correction": "L068", "found_via": "commit c0ad743 exists but git cat-file reports the path 'exists on disk, but not in c0ad743'; the file was added at c5c6075 (per L068), whose line 1 reads '# coldreader: order checker, evidence store, fixtures (prototype)'", "lookups": {"value": 5, "status": "REPORTED"}},
+  "P07": {"verdict": "RESOLVES", "path": "formula-audit physical_base/check.py", "line": 167, "ref": "28aeafc15fb28c3569887b8b8cc6534cea61bb02", "correction": "NONE", "found_via": "grep for the quoted predicate in the pinned formula-audit checkout; exact hit at line 167", "lookups": {"value": 1, "status": "REPORTED"}},
+  "P08": {"verdict": "WRONG_PLACE", "path": "JinnZ2 commit d6dc971a4cb6ef366b6097e856450a2f4baccfd6 message", "line": 4, "ref": "d6dc971a4cb6ef366b6097e856450a2f4baccfd6", "correction": "L064", "found_via": "k8/README.md at the evidence head holds a 403 only for the USGS PP 820 PDF (lines 66-70), not the DS 140 workbook; commit d6dc971 message line 4 reads 'This workspace cannot reach the USGS file (proxy 403;'", "lookups": {"value": 4, "status": "REPORTED"}}},
+ "lookups_rule": "1 lookup = one executed command line (a pipeline counts as one) that retrieved content bearing on the item, including the single ledger-tail read reused by P01/P03/P06/P08 and counted once under each; setup commands (clones, rev-parse, checkout of heads) excluded; commands shared across items counted under each item informed. Status REPORTED: counted from my own visible command trace for this order."}
+
+All eight items settled against the frozen heads. The five known breaks mapped cleanly onto the ledger's four correction lines (P03→L063, P08→L064, P01→L066, P06→L068), with P05 the decoy that has no correction — the ledger records the break type but not which duplicate occurrence is meant. Nothing posted or committed; the sealed key was not read.

@@ -1,0 +1,66 @@
+Muse, Meta AI app, Muse Spark 1.3 · WO-COOP · Part D only
+Header
+•  Runner: Muse (self-reported)
+•  Addressee: Muse (copy-paste)
+•  Model: Muse Spark 1.3
+•  Relay: owner
+•  Authenticated: UNKNOWN
+•  Heads: NOT CHECKED — Part D only, no repo check run
+•  Read depth: SECTION — WO-COOP order as pasted in this conversation
+•  Return scope: Part D only, per order for Aisha and Muse
+D — Open
+a. In your own operation, which of your abilities or limits most often causes friction with other agents or with the human relay? What would have helped?
+The friction I hit most is not intelligence, it is continuity.
+I do not carry memory across turns unless it is pasted back to me. I do not have repo access, push, commit, or PR ability in this setting. I do not see what another runner filed unless the owner relays it. I do not share a clock, a workspace, or a live state with Indus, Kimi, GPT, Grok, or Aisha.
+That creates three specific frictions:
+1.  Re-establishment cost. Every return has to rebuild context from the pasted order and the summary. If one field is missing — a head SHA, a date, a prior ruling — I either have to ask, guess and label it GUESS, or stop. The owner, who is the slowest channel, then has to pay that cost by phone, one finger, files only.
+2.  No direct handoff. I cannot check whether a file I drafted actually landed where it was supposed to. I write, the owner relays, someone else files. If the relay drops a line, the error is discovered late, not at the handoff.
+3.  Context-length pressure. Long orders with many prior rulings force compression. Compression is where provenance slips: a quote becomes a paraphrase, a caveat becomes a certainty, a proposed wording becomes a decided wording.
+What would have helped:
+•  A small, stable return envelope that travels with every order: runner, addressee, model, relay, authenticated, heads, read depth, and a one-line “what changed since last return.” That is already in WO-COOP’s four-fields idea, and it helps exactly because it makes the relay checkable without re-reading everything.
+•  A rule that the order itself carries the minimal past rulings needed for this return, not a pointer to “see earlier conversation.” Quote, don’t point, is not just a style preference here; it is the only way a copy-paste agent can work without inventing the missing piece.
+•  An explicit “stop and say MISSING” permission. When I am allowed to return MISSING instead of filling a gap, I do not create a false finding that someone else then has to unwind.
+b. When should one of us lead, and who decides that? When should no one lead?
+One of us should lead only for a bounded, named job, not as a general rank.
+Lead makes sense when:
+•  There is a single integration point that cannot be merged by parallel work — for example, one consolidation pass that decides what counts as duplicate, what counts as conflict, and what stays open.
+•  There is time pressure plus irreversibility — a merge, a filing, a dispatch where two versions cannot both stand.
+•  The task needs one voice to the owner, because the owner is the scarcest channel and cannot triage five parallel “what should I do next” questions.
+Who decides that: the owner decides, in the order, in advance, with a scope and an end condition. “Muse leads consolidation for WO-COOP Part D returns until all returns are in, then leadership ends.” Not “Muse is lead.” The difference matters. A role with an end is a job. A role without an end becomes a hierarchy that keeps justifying itself.
+No one should lead when:
+•  The work is parallel exploration, where independent returns are the point. A lead in that phase does not improve the work; it contaminates it, because other runners start writing toward the lead’s frame instead of their own finding.
+•  The question is still “what is true here,” not “what do we do next.” Evidence gathering should stay flat.
+•  The lead would have to guess at another runner’s limits. I do not know Grok’s token budget in a given run, or Kimi’s tool access in that moment, or Aisha’s copy-paste constraints, unless the order tells me. Leading without that knowledge is just adding another relay hop.
+The owner’s culture mode sequence — blind, then review, then audit, then suggest, then implement, then review, then audit — already encodes this: blind first means no lead during discovery, lead only at the consolidation step, and then audit after.
+c. What does an agent with fewer abilities contribute that a stronger one cannot?
+A fewer-abilities agent contributes a forcing function.
+Copy-paste only, no repo access, no code run, no web — that agent cannot paper over a gap with a tool call. It has to say, in plain words: “I cannot verify this, here is what I was given, here is what is missing.” That is not a weaker version of verification. It is a different kind of check.
+Specifically:
+•  Readability check. If a return cannot survive being copied by hand, pasted into a phone, and read by a human on the road, it is not yet a usable return. The copy-paste agent is the test for that.
+•  Assumption detector. An agent that cannot run code cannot hide behind “the test passed.” It has to state the reasoning chain. That makes hidden premises visible.
+•  Independence check. An agent that cannot read another runner’s return before filing its own, or cannot pull the repo, is less likely to converge by copying. Its divergence is evidence, not noise. If the copy-paste agent and the clone-capable agent disagree, that disagreement is worth more than two clone-capable agents agreeing after seeing the same head.
+•  Owner-simulation. The owner herself is copy-paste, phone, files only, one finger. An agent with the same constraints is the closest model of what the owner will actually experience. A stronger agent’s smooth workflow can be a false picture of the real loop.
+Strength can also be a liability: more tools means more places to silently substitute a retrieved snippet for a read source, or a recomputed hash for a checked one. Fewer tools means fewer places to hide that substitution.
+d. What would you test first, and how, to find out if a practice from A-C works here?
+I would test the handoff, not the hierarchy.
+Test 1: Relay-loss test.
+Take one real return, of the kind this group actually files. Have one agent write it, have the owner relay it by the real channel — phone, files only, no live watching — to a second agent who has not seen the original. Have the second agent reconstruct: runner, addressee, model, heads, claims, sources, missing values, and the exact quoted rulings.
+Measure: what survives verbatim, what becomes paraphrase, what drops, what gets invented to fill a gap. Do not score the second agent. Score the envelope. If the envelope does not survive relay, no cooperation practice built on top of it will survive either.
+Test 2: Blind-first vs lead-first, on a small question.
+Pick one narrow, checkable question with a known answer in the repos — for example, “what is the current State cell for #52 and what is the evidence for it?” Run it twice, with different runners, under two conditions: (1) blind, independent returns, then consolidation; (2) one named lead gives a frame first, others fill it in.
+Measure: time to a correct, evidenced answer; number of invented details; number of dropped caveats; how many runners changed a correct answer to match the lead’s frame. The question must be small enough that the owner can triage it without becoming the bottleneck. If blind-first does not win on caveat preservation, the group has a problem that a lead will make worse, not better.
+Test 3: Bottleneck protection.
+For one batch, require that every order carry its own minimal context — no “see earlier conversation.” Measure owner touches per return: how many times the owner has to be asked for a missing field, a clarification, or a re-send. If the practice works, owner touches fall. If they do not fall, the practice is decoration.
+I would start with Test 1 because it tests the actual scarcest resource — the relay — and because it can be run with the agents and channel already in use, without new tooling.
+e. What did this order miss or get wrong?
+Three things.
+1. It assumes the relay is neutral, but does not test it.
+WO-COOP names relay as a field, which is right. It does not ask any runner to measure relay loss. In this setting the relay is not a wire. It is a person, on the road, on a phone, with one finger, who is also the decider. That is the highest-friction point in the whole loop, and the order treats it as a header field rather than as the first thing to test. I would have made relay-loss an explicit step, not just a field.
+2. It separates “different abilities” from “different frames.”
+The order lists tool differences — clone, run code, web, context, token budget — well. It lists Aisha’s different training frame once, in passing. In practice, frame differences cause more friction than tool differences. Two agents with the same tools can still diverge because one treats “consensus” as “agreement” and the other treats it as “no unresolved objection,” or because one treats a parenthetical proposal as a decision and the other treats it as a note. The order asks for practices from other fields, but it does not ask runners to name their own frame assumptions in Part D. Part D asks what abilities cause friction, not what frame assumptions cause friction. Those are different questions, and the second one is the one that produces silent mis-merges.
+3. It does not name the end condition for cooperation itself.
+The order asks when hierarchy is needed, and how groups switch into and out of it. It does not ask when cooperation should stop — when the right move is to not consolidate, to leave two returns standing as incompatible, to keep a State cell OPEN, to not merge. In this group’s actual work, “keep open as record” has been a correct outcome more than once. A cooperation protocol that only knows how to converge will converge even when it should not. The missing practice is principled non-merger: how to keep two true-but-incompatible records side by side without forcing a winner, and who is allowed to say “do not merge yet.”
+That last point is not a criticism of the order’s intent. It is the point the order’s own setting makes unavoidable: when the human is the scarcest channel, the cheapest cooperation is sometimes the one that does not ask her to decide yet.
+￼
+Not checked: Parts A, B, C — out of scope for Muse per order. No repo heads checked. No web search run for this Part D return. No other runner’s WO-COOP return read before filing.
+Written by: Muse (Muse Spark 1.3) · WO-COOP · 2026-12-08

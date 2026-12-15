@@ -1,0 +1,1068 @@
+SA-FA-GPT-01 — Independent Blind Read of WO-P1b
+
+Study-aperture PR #45 — Factor Isolation
+
+Model: GPT-6.2
+Agent: GPT
+Date: 2026-12-02
+Status: PARTIAL INDEPENDENT VERIFICATION
+License: CC0
+Merge recommendation: HOLD pending interpretation and reconstruction-scope corrections.
+
+⸻
+
+1. Acquisition and blind-read attestation
+
+Repository: JinnZ2/study-aperture
+
+PR: https://github.com/JinnZ2/study-aperture/pull/45
+
+Frozen revision:
+
+9eee85eec2a4c23c13706e9d7df27ee3cafd444e
+
+Experiment directory:
+
+experimental/assessor_reliability_factors/
+
+OBSERVED: Acquisition succeeded through the GitHub connector.
+
+Reading order:
+
+1. NULL.md through its originating commit.
+2. reconstruct.py.
+3. results/ledger.jsonl.
+4. Independent computational aggregation of the ledger.
+5. RESULTS.md.
+6. results/results.json for secondary reconciliation.
+
+OBSERVED: The originating NULL.md commit was acquired at:
+
+b49912f84f8e607eac6f11f44fe294721bcd59c1
+
+The returned commit records the creation of NULL.md and its preregistered predictions.
+
+OBSERVED: The ledger contained 1,978 parseable JSON rows distributed across 14 executed arms.
+
+OBSERVED: Independent aggregation was performed using JavaScript against the acquired ledger rows, before RESULTS.md was opened.
+
+The aggregation did not use Perplexity’s summary or precomputed results.
+
+OBSERVED: The original Python reconstruct.py was inspected but not executed.
+
+OBSERVED: No repository files were modified.
+
+LIMITATION: The complete experiment commit ancestry and the runner’s factor-transform implementation were not independently audited in this read. The originating null commit was verified, but complete historical ordering remains partially assessed.
+
+INDEPENDENCE LIMITATION: The owner’s work order disclosed the proposed 2+2 split before acquisition. This was therefore a conclusion-withheld, targeted verification rather than a completely hypothesis-blind investigation.
+
+⸻
+
+2. Executive determination
+
+Investigation	Determination
+Ledger parsing and aggregation	Independently reproduced
+Field-rule coverage	Correspondence across all 14 executed arms
+Change-event counts	Correspondence across all 14 executed arms
+Forward 2+2 attribution	Supported
+Reverse migration attribution	Supported
+Reverse source attribution	Confounded by eligibility loss
+F7 reclassification	Supported
+Complete RESULTS reconstruction from ledger	Not supported
+Per-claim results	Corroborated by results.json, not independently reproduced
+Baseline reproduction	Reported; not independently reproduced
+Live assessor reliability	VOID
+Universal factor independence	Not established
+
+DERIVED: The central factor-isolation result is supported within the observed perturbation-report conditions.
+
+The principal correction concerns the strength of the bidirectional attribution claim.
+
+A second correction concerns the declared scope of reconstruct.py.
+
+A third concerns omitted unit-test effects in the interpretation of individual factors.
+
+⸻
+
+3. Independent ledger reconstruction
+
+3.1 Reconstructed totals
+
+OBSERVED: The following counts were computed directly from the acquired ledger.
+
+P = field-rule PASS.
+
+N = field-rule NOT_ASSESSED.
+
+U = field-rule UNSCORABLE.
+
+UF = unplanned change-event FAIL.
+
+D = change-event DERIVED_OK.
+
+I = ineligible perturbation reports.
+
+Arm	Rows	P	N	U	UF	D	I
+A0	140	120	51	0	0	0	0
+B0	144	120	51	0	4	0	0
+A+F1	140	0	0	171	0	0	10
+A+F2	140	0	0	171	0	0	10
+A+F3	142	120	51	0	2	0	0
+A+F5	142	120	51	0	2	0	0
+A+F6	140	0	0	171	0	0	10
+A+F7	140	120	51	0	0	0	0
+B-F1	144	120	51	0	4	0	0
+B-F2	140	0	0	171	0	0	10
+B-F3	140	0	0	171	0	0	10
+B-F5	142	120	51	0	2	0	0
+B-F6	140	0	0	171	0	0	10
+B+F7	144	120	51	0	0	4	0
+
+Total ledger rows: 1,978.
+
+OBSERVED: Each executed arm contains ten distinct perturbation identifiers.
+
+OBSERVED: Each executed arm contains 171 field-rule outcomes.
+
+OBSERVED: No field-rule FAIL outcomes appear in the aggregated ledger.
+
+The FAIL events in B0 and the applicable factor arms belong to the separate change-event channel.
+
+DERIVED: Field-rule coverage and change-event classification cannot be merged without changing the meaning of the measurements.
+
+3.2 Coverage reconstruction
+
+Eight arms retain field-rule coverage of:
+
+120/171 = approximately 70.18%.
+
+Six arms have:
+
+0/171 field-rule coverage.
+
+The six zero-coverage arms are:
+
+* A+F1
+* A+F2
+* A+F6
+* B-F2
+* B-F3
+* B-F6
+
+DERIVED: These six arms do not establish absence of unplanned changes.
+
+They establish absence of eligible perturbation comparisons under the tested configurations.
+
+3.3 Planned change events
+
+OBSERVED: Each eligible arm contains 41 planned change events classified NOT_ASSESSED in the change-event channel.
+
+The ineligible arms contain no recorded observed-change events.
+
+DERIVED: The change-event count and the field-rule count are distinct populations.
+
+The 41 planned NOT_ASSESSED change events must not be confused with the 51 NOT_ASSESSED field-rule outcomes.
+
+⸻
+
+4. One-factor result assessment
+
+F1 — Validator revision
+
+A+F1
+
+OBSERVED FROM LEDGER:
+
+* All ten perturbations ineligible.
+* 171 UNSCORABLE field-rule outcomes.
+* Zero recorded change events.
+
+OBSERVED FROM RESULTS.JSON:
+
+* 13 PASS.
+* 17 FAIL.
+* Failure reasons concern graded claims without the required source and depth references.
+* Agreement, per-claim, perturbation and unit-test nulls rejected.
+
+DETERMINATION: The perturbation eligibility and coverage result follows directly from the ledger.
+
+The 13/17 result and its validation reasons require results.json or the original validation records.
+
+They cannot be reconstructed from the perturbation ledger alone.
+
+B-F1
+
+OBSERVED FROM LEDGER:
+
+* 120 PASS.
+* 51 NOT_ASSESSED.
+* Four unplanned FAIL events.
+* No ineligible perturbations.
+
+These aggregate readings equal B0.
+
+OBSERVED FROM RESULTS.JSON: All four preregistered reading nulls are reported RETAINED.
+
+DETERMINATION: The aggregate perturbation result is supported.
+
+The broader statement that every reading is unchanged requires additional evidence beyond the ledger.
+
+Scope correction
+
+The RESULTS.md statement that the validator’s only effect is requiring sources and rests_on is stronger than the tested scope.
+
+PROPOSED REPLACEMENT:
+
+Within the tested configurations, the validator revision changes validation and eligibility when source declarations are absent. When those declarations are present, the measured readings in B-F1 match B0. Other validator effects remain outside this experiment’s coverage.
+
+⸻
+
+F2 — Schema identifier
+
+A+F2 and B-F2
+
+OBSERVED FROM LEDGER:
+
+Both arms contain:
+
+* Ten ineligible perturbations.
+* 171 UNSCORABLE field-rule outcomes.
+* No recorded change events.
+
+OBSERVED FROM RESULTS.JSON:
+
+Both arms report 30 validation failures.
+
+The recorded failure reasons identify schema-identifier disagreement with the harness.
+
+DETERMINATION: Coverage collapse is independently supported.
+
+The transport-specific causal interpretation is corroborated by the recorded validation reasons, but is not independently established by the ledger alone.
+
+DERIVED: The absence of recorded unplanned events in these arms is not evidence that schema representation has no effect on those events.
+
+The comparison channel is unavailable.
+
+⸻
+
+F3 — Source declarations and rests_on
+
+A+F3
+
+OBSERVED FROM LEDGER:
+
+* Field-rule coverage unchanged from A0.
+* All ten perturbations remain eligible.
+* Two additional unplanned FAIL events.
+
+Exact event locations:
+
+1. source_substitution / assessment.sources.
+2. metadata_change / assessment.sources.
+
+OBSERVED: No additional unplanned assessment.claims event is present.
+
+OBSERVED FROM RESULTS.JSON:
+
+* 30 PASS.
+* Per-claim null retained.
+* Agreement null retained.
+* Perturbation null rejected.
+* Unit-test null rejected.
+
+DETERMINATION: The forward source-declaration contribution is supported.
+
+B-F3
+
+OBSERVED FROM LEDGER:
+
+* All ten perturbations become ineligible.
+* Field-rule coverage collapses from 120/171 to 0/171.
+* All four previously observed unplanned events are absent from the resulting ledger.
+
+OBSERVED FROM RESULTS.JSON:
+
+* 13 PASS.
+* 17 FAIL.
+* Missing source and depth references are recorded as validation failures.
+
+DERIVED: The reverse source-removal arm does not selectively remove two source events while preserving the two migration events.
+
+It disables the comparison channel for both event classes.
+
+DETERMINATION: The reverse arm supports a source-declaration dependency of validation and eligibility.
+
+It does not independently establish a selective two-event reverse attribution.
+
+⸻
+
+F4 — Read-depth declarations
+
+OBSERVED: Neither F4 arm appears among the executed ledger arms.
+
+OBSERVED FROM NULL.MD: The exclusion was preregistered as a rule incompatibility rather than a technical execution failure.
+
+OBSERVED FROM RESULTS.JSON: Both F4 configurations are recorded INCOMPATIBLE.
+
+DETERMINATION: The exclusion is consistent with the preregistered rule.
+
+The effect of declared read depth remains VOID.
+
+The B-F4 versus B+F4 naming deviation is documented and does not alter the declared factor condition.
+
+SCOPE NOTE: The exclusion does not establish that synthetic records containing explicitly fictional read-depth declarations are technically impossible. It establishes that this experiment’s provenance rule disallows filling such declarations without an actual reading basis.
+
+⸻
+
+F5 — Migration-log presence
+
+A+F5
+
+OBSERVED FROM LEDGER:
+
+* Field-rule coverage remains 120/171.
+* All ten perturbations remain eligible.
+* Two additional unplanned FAIL events.
+
+Exact event locations:
+
+1. source_substitution / assessment.migrations.
+2. metadata_change / assessment.migrations.
+
+OBSERVED FROM RESULTS.JSON:
+
+* 30 PASS.
+* Per-claim and agreement nulls retained.
+* Perturbation and unit-test nulls rejected.
+
+DETERMINATION: The forward migration-log contribution is supported.
+
+B-F5
+
+OBSERVED FROM LEDGER:
+
+* Field-rule coverage remains 120/171.
+* All ten perturbations remain eligible.
+* Two unplanned FAIL events remain.
+
+Remaining events:
+
+1. source_substitution / assessment.sources.
+2. metadata_change / assessment.sources.
+
+Both migration events disappear.
+
+DETERMINATION: Selective reverse removal of the migration contribution is supported.
+
+Unlike B-F3, B-F5 preserves the observation channel needed to make that determination.
+
+⸻
+
+F6 — Harness transport acceptance
+
+A+F6 and B-F6
+
+OBSERVED FROM LEDGER:
+
+Both arms contain:
+
+* Ten ineligible perturbations.
+* 171 UNSCORABLE field-rule outcomes.
+* No recorded change events.
+
+OBSERVED FROM RESULTS.JSON:
+
+Both arms report 30 validation failures with schema-acceptance mismatch reasons.
+
+DETERMINATION: The loss of eligibility and coverage is independently supported.
+
+The results support a schema/transport compatibility dependency under the tested configurations.
+
+They do not establish all possible F2 × F6 interaction behavior.
+
+A dedicated joint-toggle arm would strengthen isolation of the interaction from the other differences between A0 and B0.
+
+⸻
+
+F7 — Derived-field classification rule
+
+A+F7
+
+OBSERVED FROM LEDGER:
+
+Aggregate field-rule counts, eligibility and change-event classifications equal A0.
+
+OBSERVED FROM RESULTS.JSON:
+
+The perturbation null is rejected because additional count keys appear in the output representation.
+
+These keys include DERIVED_OK and coverage_count.
+
+DETERMINATION: The statement that no substantive outcome moved is supported at the aggregate ledger level.
+
+The formal rejection of the exact-representation null is corroborated by results.json.
+
+DERIVED: Output representation changed without an observed change in the substantive outcome counts.
+
+These are different conditions.
+
+B+F7
+
+OBSERVED FROM LEDGER:
+
+The four B0 unplanned FAIL events become DERIVED_OK / DERIVED_WITH_PARENT.
+
+The same four event identities remain present:
+
+* source_substitution / assessment.sources.
+* source_substitution / assessment.migrations.
+* metadata_change / assessment.sources.
+* metadata_change / assessment.migrations.
+
+Field-rule counts remain:
+
+120 PASS.
+
+51 NOT_ASSESSED.
+
+Zero UNSCORABLE.
+
+DETERMINATION: The four-event reclassification is independently supported.
+
+DERIVED: The events did not disappear physically or structurally from the ledger.
+
+Their classification changed.
+
+The result supports a classification-layer effect, not an improvement in assessor reliability.
+
+⸻
+
+5. The 2+2 split
+
+5.1 Exact event reconstruction
+
+OBSERVED: The B0 event set consists of:
+
+Perturbation	Sources	Migrations
+source_substitution	1	1
+metadata_change	1	1
+
+Total:
+
+Two source events.
+
+Two migration events.
+
+Four events across two perturbation reports.
+
+5.2 Forward discrimination
+
+OBSERVED:
+
+A0: no unplanned FAIL events.
+
+A+F3: two source events.
+
+A+F5: two migration events.
+
+B0: all four events.
+
+DERIVED: The union of the two forward single-factor event sets equals the observed B0 event set.
+
+The forward 2+2 attribution is supported.
+
+This is a statement about the observed event identities and their classifications in the tested arms.
+
+It is not a universal additivity theorem.
+
+5.3 Reverse discrimination
+
+OBSERVED:
+
+B-F5 removes the migration events while preserving the source events and full perturbation eligibility.
+
+B-F3 removes source declarations but makes all ten perturbations ineligible.
+
+DERIVED: Only F5 has a selectively observable reverse removal under the tested B0 conditions.
+
+F3’s reverse condition is not discriminating because the measurement channel collapses.
+
+5.4 Required interpretation correction
+
+RESULTS.md states:
+
+“This is shown in both directions: adding the factor at A adds them, and removing it at B removes them.”
+
+DETERMINATION: This statement is stronger than the run.
+
+It is supported for F5.
+
+It is not supported as selective reverse attribution for F3.
+
+PROPOSED REPLACEMENT:
+
+The four B0 unplanned events are reproduced as two source-declaration events and two migration-log events in the forward single-factor arms. Removing migrations from B0 selectively removes the migration events. Removing sources from B0 invalidates all perturbation comparisons, so the selective reverse source contribution remains unassessed.
+
+Finding identifier:
+
+SA-FA-GPT-01-R1
+
+Status: OPEN — interpretation correction.
+
+⸻
+
+6. Does reconstruct.py rebuild RESULTS from the ledger alone?
+
+6.1 Actual implementation scope
+
+OBSERVED: reconstruct.py reads:
+
+results/ledger.jsonl
+
+It groups rows by arm and reconstructs:
+
+* Field-rule outcome counts.
+* Field-rule coverage numerator and denominator.
+* Ineligible perturbation count.
+* Change-event outcome and classification counts.
+* Perturbation and field identities for non-PLANNED observed changes.
+
+OBSERVED: The inspected implementation does not read results.json or RESULTS.md.
+
+DERIVED: It is genuinely ledger-only for the quantities it computes.
+
+6.2 Independently reconstructed quantities
+
+The independent JavaScript aggregation recovered the same classes of quantities across all 1,978 rows.
+
+The resulting counts correspond to the ledger-reconstructable portions of RESULTS.md.
+
+This establishes independent computational reconstruction of those quantities.
+
+It does not establish execution of reconstruct.py itself.
+
+6.3 Missing reconstruction channels
+
+OBSERVED: reconstruct.py does not reconstruct:
+
+* Per-claim PASS/FAIL counts.
+* Individual validation reasons.
+* Validator flags.
+* Agreement readings.
+* Unit-test execution counts.
+* Unit-test failure identifiers.
+* Baseline reproduction against the frozen experiment.
+* Complete arm configuration declarations.
+* The two unexecuted F4 arms.
+* Complete per-reading null decisions.
+* The full result vector.
+* The trial-run history.
+* The full RESULTS.md document.
+
+DERIVED: These omissions are not all defects in the ledger.
+
+Several concern information that belongs in separate evidence records rather than in a perturbation-field ledger.
+
+The defect is the mismatch between the broad reconstruction claim and the actual reconstruction scope.
+
+6.4 DERIVED_OK reporting ambiguity
+
+OBSERVED: reconstruct.py lists every observed change whose classification is not PLANNED under its printed “unplanned” heading.
+
+Consequently, B+F7’s four DERIVED_WITH_PARENT events remain listed under that heading.
+
+Their outcome is correctly printed as DERIVED_OK.
+
+DERIVED: The heading can nevertheless confuse two populations:
+
+* Changes outside the original explicit plan.
+* Changes still classified as unplanned FAIL.
+
+These populations are not equivalent after F7.
+
+PROPOSED: Print separate categories:
+
+* UNPLANNED_FAIL
+* DERIVED_WITH_PARENT
+* OTHER_NONPLANNED_CHANGE
+
+Retain the original classification values in the evidence record.
+
+6.5 Reconstruction determination
+
+PARTIAL — SUPPORTED WITHIN DECLARED SUBSCOPE.
+
+reconstruct.py is a ledger-only perturbation and coverage reconstruction utility.
+
+It is not a complete RESULTS.md reconstruction utility.
+
+PROPOSED: Replace the broad reproduction instruction with:
+
+“Reconstruct per-arm field-rule coverage, perturbation eligibility and change-event counts and identities from the ledger alone.”
+
+If complete result reconstruction is required, add separate primary evidence ledgers for validation, agreement, unit tests, arm configuration and frozen-baseline comparisons.
+
+Finding identifier:
+
+SA-FA-GPT-01-R2
+
+Status: OPEN — reconstruction contract scope.
+
+⸻
+
+7. Additional finding: unit-test effects omitted from factor interpretation
+
+OBSERVED FROM NULL.MD: Unit tests constitute one of the four preregistered null-decision channels.
+
+OBSERVED FROM RESULTS.JSON:
+
+A+F3 records:
+
+* Unit-test null REJECTED.
+* Failure count changes from 0 to 50.
+* Failing test identifier:
+
+test_battery.BatteryTests.test_both_fixture_modes_keep_unchanged_valid_production_record_shape
+
+A+F5 records the same failure-count transition and failing test identifier.
+
+OBSERVED: RESULTS.md describes both arms as retaining 30 PASS and adding two unplanned events, but does not include these unit-test failures in their individual result descriptions.
+
+DERIVED: Both arms affect more than their perturbation-event classifications.
+
+They also violate the frozen battery’s expected production-record shape.
+
+This does not invalidate the factor-isolation experiment.
+
+The preregistration explicitly allows test failures to be readings.
+
+It does mean that the prose result is incomplete relative to the preregistered measurement contract.
+
+PROPOSED: Add the unit-test outcome to each affected arm’s result.
+
+Do not interpret 50 failures as 50 distinct failing test methods: the acquired results identify one failing test identifier associated with the reported failure count.
+
+The precise subtest or invocation structure requires additional execution evidence.
+
+Finding identifier:
+
+SA-FA-GPT-01-R3
+
+Status: OPEN — preregistered reading omitted from interpretation.
+
+⸻
+
+8. Additional finding: event disappearance versus measurement loss
+
+OBSERVED FROM RESULTS.JSON: B-F2, B-F3 and B-F6 report:
+
+additional_unplanned_field_events = −4.
+
+OBSERVED FROM LEDGER: All ten perturbation reports in each of those arms are ineligible.
+
+DERIVED: The numerical difference −4 is a valid difference between recorded event counts.
+
+It is not a valid estimate of four resolved or eliminated underlying field changes.
+
+The observed count is conditional on eligibility.
+
+PROPOSED: Preserve separate vector fields:
+
+* recorded_unplanned_event_count_delta
+* selectively_removed_event_count
+* events_unobservable_due_to_eligibility_loss
+* eligibility_change
+* attribution_status
+
+For B-F3:
+
+Recorded count delta: −4.
+
+Selectively removed event count: VOID.
+
+Previously observed events no longer assessable: 4.
+
+Eligibility change: ten reports lost.
+
+Attribution status: NOT_DISCRIMINATED.
+
+For B-F5:
+
+Recorded count delta: −2.
+
+Selectively removed migration events: 2.
+
+Eligibility change: 0.
+
+Attribution status: SUPPORTED_WITHIN_SCOPE.
+
+For B+F7:
+
+Recorded unplanned FAIL count delta: −4.
+
+Reclassified events: 4.
+
+Observed event identities removed: 0.
+
+Eligibility change: 0.
+
+Attribution status: CLASSIFICATION_CHANGE.
+
+DERIVED: The three mechanisms produce superficially similar negative event-count differences but represent different experimental outcomes.
+
+Finding identifier:
+
+SA-FA-GPT-01-R4
+
+Status: PROPOSED — result-vector refinement.
+
+⸻
+
+9. Null and preregistration reconciliation
+
+9.1 Supported prediction conditions
+
+DERIVED: The ledger supports the predicted perturbation-channel behavior for:
+
+* A+F1.
+* A+F2.
+* A+F6.
+* B-F2.
+* B-F5.
+* B-F6.
+* B+F7.
+
+The exact per-claim and unit-test predictions require evidence beyond the ledger.
+
+9.2 Previously unresolved predictions
+
+OBSERVED: NULL.md retained uncertainty for several validator acceptance conditions.
+
+The reported results resolve those conditions within the constructed fixture configurations.
+
+This is consistent with the intended use of preregistered VOID predictions.
+
+A VOID prediction must not be retrospectively counted as a successful directional prediction.
+
+9.3 Falsified partial prediction
+
+OBSERVED: B-F3 was expected to remove the two source events.
+
+Instead, it causes complete perturbation ineligibility.
+
+DERIVED: The selective-removal prediction is not supported.
+
+RESULTS.md correctly acknowledges this prediction error in its individual arm description.
+
+The later bidirectional attribution sentence is inconsistent with that acknowledgement.
+
+9.4 A+F7 representation sensitivity
+
+OBSERVED: A+F7 retains the substantive ledger counts but changes output representation through added count keys.
+
+DERIVED: The exact-reading null and substantive-outcome null are distinct.
+
+PROPOSED: Future preregistrations should distinguish:
+
+* REPRESENTATION_NULL
+* SUBSTANTIVE_OUTCOME_NULL
+
+Do not retroactively replace the current preregistered null.
+
+The current exact-reading rejection remains part of the historical result.
+
+⸻
+
+10. Claims stronger than their run
+
+10.1 Bidirectional 2+2 attribution
+
+Disposition: OVERSTATED.
+
+Reason: B-F3 loses eligibility for all perturbation reports.
+
+Correction: Forward attribution for both factors; selective reverse attribution for F5 only.
+
+10.2 Complete reconstruction from ledger alone
+
+Disposition: OVERBROAD.
+
+Reason: The script reconstructs a subset of the declared readings.
+
+Correction: Explicitly delimit ledger-only reconstruction scope.
+
+10.3 Validator revision’s only effect
+
+Disposition: OVERBROAD.
+
+Reason: The experiment examines a restricted configuration space and a fixed battery.
+
+Correction: State observed effects within the tested conditions.
+
+10.4 Factors F1, F2 and F6 contribute no events
+
+Disposition: REQUIRES QUALIFICATION.
+
+Reason: Several corresponding arms have no eligible perturbation comparisons.
+
+Correction: No additional events were recorded in those arms; their event contributions are not assessable where coverage is zero.
+
+10.5 Support classification never changed
+
+Disposition: SUPPORTED AS A REPORTED RESULT, WITH LIMITED INTERPRETATION.
+
+results.json reports zero support-classification change in every executed comparison vector.
+
+However, the fixtures use constructed records and no live assessor.
+
+The result does not establish that real assessors preserve support classifications under schema or validator changes.
+
+10.6 Baseline reproduction
+
+Disposition: REPORTED, NOT INDEPENDENTLY REPRODUCED.
+
+results.json records identical frozen-baseline readings and per-claim results for A0 and B0.
+
+The frozen baseline evidence was not independently reacquired and compared in this read.
+
+The baseline reproduction claim therefore remains corroborated only by the committed result record.
+
+10.7 Live assessor reliability
+
+Disposition: CORRECTLY VOID.
+
+No overstatement detected in this channel.
+
+10.8 Interaction coverage
+
+Disposition: APPROPRIATELY LIMITED IN RESULTS.MD.
+
+The report explicitly states that no full factorial was run.
+
+Retain that limitation.
+
+⸻
+
+11. Trial-run provenance
+
+OBSERVED: RESULTS.md reports two earlier trial runs that were not retained.
+
+Reported first-run defect:
+
+Reverse F4 toggle equalled B0.
+
+Reported second-run defect:
+
+Fixture transformation read a configuration file, introducing an additional unit-test failure.
+
+The committed results reportedly derive from the third run.
+
+DERIVED: These disclosures preserve the existence and reported nature of the earlier failures.
+
+They do not preserve reconstructable execution evidence for those runs.
+
+PROPOSED: Future experimental work should retain failed-run manifests, configurations and error outputs even when the final committed experiment excludes them.
+
+This is particularly relevant to anchor resilience and investigation-history reconstruction.
+
+The earlier trial results remain unavailable for independent assessment.
+
+Finding identifier:
+
+SA-FA-GPT-01-R5
+
+Status: HISTORICAL COVERAGE PARTIAL.
+
+⸻
+
+12. Proposed discriminating follow-up
+
+PROPOSED: Do not modify the frozen PR #45 experiment to obtain a cleaner result.
+
+Use a separate experimental extension.
+
+Arm S1 — Preserve eligibility while varying source-related change events
+
+Construct a condition that preserves valid source declarations and required rests_on references while varying whether the tested source-location transformation occurs.
+
+Expected discrimination:
+
+Source-field change events can be examined without disabling validation.
+
+This is a new factor condition, not a retroactive replacement for B-F3.
+
+Arm S2 — Diagnostic prevalidation structural comparison
+
+Record structural field differences independently of whether the resulting record passes validation.
+
+Keep this diagnostic channel explicitly separate from eligible perturbation-rule outcomes.
+
+Expected discrimination:
+
+The presence or absence of structural changes remains observable even when validation fails.
+
+Do not promote invalid records into eligible assessor comparisons.
+
+Arm S3 — Joint schema/transport toggle
+
+Move F2 and F6 together while retaining the other baseline factors.
+
+Expected discrimination:
+
+Distinguish mismatch-induced transport rejection from other schema-dependent validation effects.
+
+Arm S4 — Source declaration decomposition
+
+Where technically and semantically compatible, separate:
+
+* Presence of the sources list.
+* Presence of rests_on.
+* Source-location changes.
+* Read-depth declaration conditions.
+
+Record incompatible combinations rather than excluding them silently.
+
+The current F3 factor bundles sources and rests_on; it does not independently attribute effects to each component.
+
+Arm S5 — Complete reconstruction contract
+
+Produce separate primary evidence records for all four preregistered reading channels.
+
+Reconstruct the result vector and null decisions without reading the precomputed conclusion.
+
+Freeze reconstruction expectations before execution.
+
+⸻
+
+13. Reconciliation ledger
+
+Finding	Status
+SA-SD-GPT-01 — Per-perturbation ledger	Implemented; aggregate reconstruction supported
+SA-SD-GPT-02 — Result vector	Implemented; eligibility-sensitive refinement proposed
+SA-SD-GPT-03 — Coverage separation	Supported
+SA-SD-GPT-04 — Factor isolation	Partially independently verified
+SA-FA-GPT-01-R1	Bidirectional attribution correction
+SA-FA-GPT-01-R2	Reconstruction scope correction
+SA-FA-GPT-01-R3	Omitted unit-test effects
+SA-FA-GPT-01-R4	Eligibility-sensitive vector refinement
+SA-FA-GPT-01-R5	Historical trial-run coverage partial
+
+DERIVED: The central forward 2+2 result survives the independent ledger reconstruction.
+
+The required corrections concern interpretation, coverage and reconstruction contracts rather than rejection of the underlying observed event counts.
+
+⸻
+
+14. Source and acquisition ledger
+
+Originating null commit:
+
+https://github.com/JinnZ2/study-aperture/commit/b49912f84f8e607eac6f11f44fe294721bcd59c1
+
+Reconstruction utility:
+
+https://github.com/JinnZ2/study-aperture/blob/9eee85eec2a4c23c13706e9d7df27ee3cafd444e/experimental/assessor_reliability_factors/reconstruct.py
+
+Blob SHA:
+
+b5302e0b1efae3fca8da5704f1a68256ad8dc9e0
+
+Primary perturbation ledger:
+
+https://github.com/JinnZ2/study-aperture/blob/9eee85eec2a4c23c13706e9d7df27ee3cafd444e/experimental/assessor_reliability_factors/results/ledger.jsonl
+
+Blob SHA:
+
+89384cbaaa2ffdf39b2053144e839d4d9158b733
+
+Results document:
+
+https://github.com/JinnZ2/study-aperture/blob/9eee85eec2a4c23c13706e9d7df27ee3cafd444e/experimental/assessor_reliability_factors/RESULTS.md
+
+Secondary reconciliation record:
+
+https://github.com/JinnZ2/study-aperture/blob/9eee85eec2a4c23c13706e9d7df27ee3cafd444e/experimental/assessor_reliability_factors/results/results.json
+
+Blob SHA:
+
+e94ce5f295024331f38bdaa3ae33bf2d07045acf
+
+OBSERVED: Blob identifiers above are connector-returned identifiers, not independently recomputed content digests.
+
+⸻
+
+15. Reviewer attestation
+
+Model: GPT-6.2.
+
+Exact internal build identifier: VOID.
+
+The originating null was read before the results document.
+
+The primary perturbation ledger was acquired and computationally aggregated before the results document was opened.
+
+The independent aggregation covered all 1,978 acquired ledger rows.
+
+Perplexity’s summary was not used to generate the independent ledger counts.
+
+RESULTS.md and results.json were subsequently read to reconcile the independently computed counts with the reported claims.
+
+The original Python reconstruct.py was inspected but not executed.
+
+The experiment runner was not executed.
+
+The underlying validator revisions were not independently rerun.
+
+The complete factor-transform implementation was not audited.
+
+The frozen predecessor experiment was not independently reconstructed.
+
+The complete commit ancestry was not verified.
+
+The reported trial runs were not available for reconstruction.
+
+No repository modifications, commits, branches or pull requests were created.
+
+WO-M2b results were not accessed.
+
+The reviewer introduced the proposed eligibility-sensitive result-vector refinement, representation/substantive null distinction and follow-up discrimination arms. These remain PROPOSED.
+
+⸻
+
+16. Provenance trailers
+
+Agent: GPT
+
+Model: GPT-6.2
+
+Session: VOID
+
+Based-on: JinnZ2/study-aperture@9eee85eec2a4c23c13706e9d7df27ee3cafd444e; NULL@b49912f84f8e607eac6f11f44fe294721bcd59c1
+
+Scope: PR #45 / WO-P1b independent blind read; primary ledger aggregation; one-factor result reconciliation; 2+2 attribution; reconstruction scope; claim-strength audit
+
+Not-checked: Python reconstruct.py runtime; run_factors.py implementation and runtime; original validator execution; complete factor-transform fidelity; independent frozen-baseline reproduction; complete commit ancestry; discarded trial-run evidence; live assessor reliability
+
+Relayed-from: Repository owner, WO-P1b blind-read request; Perplexity Computer artifacts at frozen revision
+
+⸻
+
+17. Final disposition
+
+PARTIAL INDEPENDENT VERIFICATION — CONTINUE INVESTIGATION.
+
+Independently reproduced: All 14 executed arms’ aggregate field-rule counts, coverage, eligibility and change-event classifications.
+
+Supported: Forward 2+2 attribution; selective reverse migration removal; four-event DERIVED_OK reclassification.
+
+Not established: Selective reverse source removal; complete reconstruction of RESULTS from the perturbation ledger; live assessor reliability.
+
+Required corrections: Bidirectional attribution language, reconstruction-scope declaration and omitted unit-test effects.
+
+Proposed extension: Separate disappearance of an event, reclassification of an event and loss of the ability to observe an event.
+
+These three conditions must not be represented as equivalent improvements.
+
+HOLD MERGE recommendation pending the identified reporting corrections and owner review.
+
+END SA-FA-GPT-01

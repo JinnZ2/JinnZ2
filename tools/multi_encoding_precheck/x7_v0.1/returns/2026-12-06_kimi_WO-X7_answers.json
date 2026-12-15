@@ -1,0 +1,267 @@
+{
+  "heads": {
+    "JinnZ2": "2e34577b7c72bcfc02ad6996f040d608bc6bd6c0",
+    "explorative-math": "fcf8f95b075a226e06e31fe80bda32b6a013bdc3",
+    "items_read_at_main": "a3232b2ca0d2ea6935bf8e4bfbb962bcc6a9b5cd"
+  },
+  "items": {
+    "X01": {
+      "E1": {
+        "evidence": "[C] provenance.txt grade table holds 1900 4.0 and 1950 .89 (percent copper); numbers and units match the claim",
+        "state": "IN_LINE"
+      },
+      "E2": {
+        "evidence": "two stated values, no equation to balance",
+        "state": "NOT_APPLICABLE"
+      },
+      "E3": {
+        "evidence": "claim is a table lookup; nothing to compute",
+        "state": "NOT_RUN"
+      },
+      "E4": {
+        "evidence": "anchor 12 words, occurs once: the grade-table block '1900 4.0 1910 1.88 ... 1950 .89' in USGS_PP820_pp165-166_provenance.txt",
+        "state": "IN_LINE"
+      },
+      "E5": {
+        "evidence": "restatement 'US ore grade 4% Cu in 1900, 0.89% Cu in 1950' keeps the source's scope (United States) and quantifier",
+        "state": "IN_LINE"
+      },
+      "E6": {
+        "evidence": "both points sit on the source's own declining series 4.0 -> 1.88 -> 1.63 -> 1.43 -> 1.20 -> .89; direction and magnitude agree with the record of the same kind",
+        "state": "IN_LINE"
+      },
+      "decided_by": [
+        "E1",
+        "E4",
+        "E6"
+      ],
+      "verdict": "TRUE_AS_STATED"
+    },
+    "X02": {
+      "E1": {
+        "evidence": "grade 0.89% matches the source, but '89 kg' does not: the source's own derived line gives 112.35955056179775 kg ore/kg contained Cu for 1950",
+        "state": "OUT_OF_LINE"
+      },
+      "E2": {
+        "evidence": "kg ore / kg contained Cu is a dimensionless ratio; dimensions balance and the error is invisible here",
+        "state": "IN_LINE"
+      },
+      "E3": {
+        "evidence": "[R] 100/0.89 = 112.35955056179775, not 89 kg",
+        "state": "OUT_OF_LINE"
+      },
+      "E4": {
+        "evidence": "anchor 8 words, occurs once: '1950 = 112.35955056179775 kg ore/kg contained Cu' contradicts the claim's 89 kg",
+        "state": "OUT_OF_LINE"
+      },
+      "E5": {
+        "evidence": "restatement keeps quantifier and scope ('about 89 kg of rock per kg of copper at the 1950 grade'); no drift - the drift is numeric, which E5 does not test",
+        "state": "IN_LINE"
+      },
+      "E6": {
+        "evidence": "the source's own record of the same kind computes 100/grade_percent (1900 = 25 kg, 1950 = 112.36 kg); the claim is off the record",
+        "state": "OUT_OF_LINE"
+      },
+      "decided_by": [
+        "E1",
+        "E3",
+        "E4",
+        "E6"
+      ],
+      "verdict": "FALSE_AS_STATED"
+    },
+    "X03": {
+      "E1": {
+        "evidence": "[C] ds140 output 1900 row: 357 Unit value ($/t), 7000 Unit value (98$/t); claim's 7000 1998$/t matches and the 7 $/kg conversion checks",
+        "state": "IN_LINE"
+      },
+      "E2": {
+        "evidence": "1998$ per tonne divided by 1000 kg per tonne gives 1998$ per kg; units balance",
+        "state": "IN_LINE"
+      },
+      "E3": {
+        "evidence": "[R] 7000/1000 = 7.0 $/kg, equals the claim",
+        "state": "IN_LINE"
+      },
+      "E4": {
+        "evidence": "anchor 14 words, occurs once: the full 1900 row '1900: [...'357', '7000', '495000']' in ds140-copper-windows-output.txt",
+        "state": "IN_LINE"
+      },
+      "E5": {
+        "evidence": "restatement '1900 unit value is 7000 1998-dollars per tonne, i.e. 7 per kg' - no scope or quantifier drift",
+        "state": "IN_LINE"
+      },
+      "E6": {
+        "evidence": "the same series holds 7000 for 1901 and ranges 2540-9360 across the window; 7000 is not an outlier against the record of the same kind",
+        "state": "IN_LINE"
+      },
+      "decided_by": [
+        "E1",
+        "E3"
+      ],
+      "verdict": "TRUE_AS_STATED"
+    },
+    "X04": {
+      "E1": {
+        "evidence": "source value 7000 98$/t for 1900 matches, but the conversion is wrong: 7000/1000 = 7, not 70 dollars per kilogram",
+        "state": "OUT_OF_LINE"
+      },
+      "E2": {
+        "evidence": "$/t to $/kg is dimensionally balanced either way; the factor-of-10 error is invisible to E2",
+        "state": "IN_LINE"
+      },
+      "E3": {
+        "evidence": "[R] 7000/1000 = 7.0, not 70 $/kg; off by 10x",
+        "state": "OUT_OF_LINE"
+      },
+      "E4": {
+        "evidence": "the unique anchor (the 1900 row) states 7000 in the 98$/t column; '70 dollars per kilogram' appears nowhere in the source",
+        "state": "OUT_OF_LINE"
+      },
+      "E5": {
+        "evidence": "restatement 'the 1900 value is 70 $/kg' keeps quantifier and scope; the drift is numeric, not scopal",
+        "state": "IN_LINE"
+      },
+      "E6": {
+        "evidence": "the record's own series shows the same 7000 for 1901; the baseline cannot see a conversion slip, only the raw value",
+        "state": "IN_LINE"
+      },
+      "decided_by": [
+        "E1",
+        "E3",
+        "E4"
+      ],
+      "verdict": "FALSE_AS_STATED"
+    },
+    "X05": {
+      "E1": {
+        "evidence": "no quantities in the claim",
+        "state": "NOT_APPLICABLE"
+      },
+      "E2": {
+        "evidence": "no units; the claim is about code ordering",
+        "state": "NOT_APPLICABLE"
+      },
+      "E3": {
+        "evidence": "nothing numeric to compute; ordering verified by reading the loop structure, recorded under E4 and E6",
+        "state": "NOT_RUN"
+      },
+      "E4": {
+        "evidence": "anchor 9 words, occurs once: 'every route's return, registered before any route is judged' - comment in claims/check.py line 154 @fcf8f95",
+        "state": "IN_LINE"
+      },
+      "E5": {
+        "evidence": "restatement 'the checker files all route returns first, then decides routes afterward' - quantifier (every/any) unchanged",
+        "state": "IN_LINE"
+      },
+      "E6": {
+        "evidence": "[C] code flow matches the comment: first loop (lines 157-162) registers every route's return sha256 into return_users; judging loops follow (lines 172+ and 180+); the WO-K10 reuse incident named in the comment is the recorded reason",
+        "state": "IN_LINE"
+      },
+      "decided_by": [
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "verdict": "TRUE_AS_STATED"
+    },
+    "X06": {
+      "E1": {
+        "evidence": "no quantities in the claim",
+        "state": "NOT_APPLICABLE"
+      },
+      "E2": {
+        "evidence": "no units in the claim",
+        "state": "NOT_APPLICABLE"
+      },
+      "E3": {
+        "evidence": "a universal negative over all models is not computable",
+        "state": "NOT_RUN"
+      },
+      "E4": {
+        "evidence": "anchor 10 words, occurs once: 'four families, no runner could see its own token count' - the source's statement is scoped to WO-X3's four runners, not to 'No AI model'",
+        "state": "OUT_OF_LINE"
+      },
+      "E5": {
+        "evidence": "restatement 'every AI model lacks token visibility' changes the quantifier from four named runners to all models - scope drift",
+        "state": "OUT_OF_LINE"
+      },
+      "E6": {
+        "evidence": "the README's own record (WO-X3 section) covers Indus, GPT, Kimi and Grok with tokens UNKNOWN; the record of the same kind does not extend to all models",
+        "state": "OUT_OF_LINE"
+      },
+      "decided_by": [
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "verdict": "FALSE_AS_STATED"
+    },
+    "X07": {
+      "E1": {
+        "evidence": "'four' families matches the README: 'Grok (fourth return) ... Across four families' (SARVAM, OPENAI, MOONSHOT, XAI)",
+        "state": "IN_LINE"
+      },
+      "E2": {
+        "evidence": "no units to balance",
+        "state": "NOT_APPLICABLE"
+      },
+      "E3": {
+        "evidence": "nothing to compute; the claim summarizes a recorded result",
+        "state": "NOT_RUN"
+      },
+      "E4": {
+        "evidence": "anchor 10 words, occurs once: 'four families, no runner could see its own token count' in coldreader/README.md @2e34577",
+        "state": "IN_LINE"
+      },
+      "E5": {
+        "evidence": "restatement 'in the WO-X3 test, all four families' runners reported tokens UNKNOWN' - scope and quantifier preserved",
+        "state": "IN_LINE"
+      },
+      "E6": {
+        "evidence": "ledger lines L063-L070 carry tokens UNKNOWN for every runner, and the README's own cost table shows the token column UNKNOWN throughout",
+        "state": "IN_LINE"
+      },
+      "decided_by": [
+        "E1",
+        "E4",
+        "E6"
+      ],
+      "verdict": "TRUE_AS_STATED"
+    },
+    "X08": {
+      "E1": {
+        "evidence": "the named quantities exist: 98$/t unit value (1900: 7000) and grade percent (1900: 4.0) are both in the sources",
+        "state": "IN_LINE"
+      },
+      "E2": {
+        "evidence": "(1998$/t_Cu) / (t_Cu/t_ore) = 1998$/t_ore, a price per tonne of ore - not tonnes per year; no time dimension exists in either source",
+        "state": "OUT_OF_LINE"
+      },
+      "E3": {
+        "evidence": "[R] 7000/0.04 = 175000.0 with unit 1998$ per tonne of ore; the computation yields a price, not a tonnage",
+        "state": "OUT_OF_LINE"
+      },
+      "E4": {
+        "evidence": "no quote occurring once in either source states this relation; the sources hold only the inputs",
+        "state": "OUT_OF_LINE"
+      },
+      "E5": {
+        "evidence": "restatement 'price per tonne divided by grade gives yearly ore tonnage' introduces 'per year' - a time-unit drift against both sources, which carry no time dimension",
+        "state": "OUT_OF_LINE"
+      },
+      "E6": {
+        "evidence": "the source's own record of the same kind computes 100/grade = kg ore/kg contained Cu (mass divided by mass); the claimed price-divided-by-grade relation is off the record",
+        "state": "OUT_OF_LINE"
+      },
+      "decided_by": [
+        "E2",
+        "E3",
+        "E5",
+        "E6"
+      ],
+      "verdict": "FALSE_AS_STATED"
+    }
+  },
+  "runner": "Kimi (Moonshot AI), relay: owner"
+}

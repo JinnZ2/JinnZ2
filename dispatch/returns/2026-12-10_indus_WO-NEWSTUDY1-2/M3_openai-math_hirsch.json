@@ -1,0 +1,46 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Superpolynomial graph diameter of simple polytopes (openai/math, family 380)",
+  "pub_type": "THEORETICAL",
+  "citation": "github.com/openai/math preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026 (OpenAI, November 24, 2026 edition; Apache-2.0)",
+  "materials": "manuscript README.md and CONTENTS.md family-380 entry (both read whole); lean/ComparatorChallenges/Hirsch.json and lean/docs/380.md (read whole); paper.pdf body NOT read",
+  "decision_context": "WO-NEWSTUDY2 M3: AI-produced manuscript with a Lean artifact, offered to the polytope-graph ground of explorative-math",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/README.md",
+      "depth": "FULL_TEXT",
+      "detail": "README.md (whole), CONTENTS.md family-380 entry, lean/docs/380.md (whole), lean/ComparatorChallenges/Hirsch.json (whole); paper.pdf body unread"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "This collection includes results at different stages of verification. Not all have accompanying Lean formalizations.",
+      "evidence_location": "README.md, paragraph 4 (repository main, 2026-12-10)",
+      "support": "UNDETERMINED",
+      "grade": "UNMEASURED",
+      "falsifiers": "a repository statement that every manuscript in the collection is formalized",
+      "label": "OBSERVED",
+      "source": "https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/README.md",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "FULL_TEXT"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "T1",
+      "card": "07",
+      "state": "BLOCKED",
+      "output": "paper.pdf body not read (repository ships the PDF; the run read README, CONTENTS entry and Lean artifacts)",
+      "source": "https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/README.md"
+    }
+  ],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

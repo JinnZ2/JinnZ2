@@ -1,0 +1,32 @@
+WO-X2 (Perplexity). State in the report and every commit trailer which model you run as (self-report) and that the
+operator is Perplexity Computer. Read-only on all existing files. CC0.
+
+PART 1 — Pashto, Raverty 1867 (Digital Dictionaries of South Asia, dsal.uchicago.edu/dictionaries/raverty).
+Look up each word; give the entry text verbatim (or a screenshot), the page/entry id, and the URL:
+  ننګ   غیرت   ناموس   عزت   میلمستیا   بدل   ننواتې   جرګه   (also ننوتل, "to enter")
+Questions the entries should answer if they can: does ننواتې show forgiveness-seeking, sanctuary, or both, and in
+what order? Does Raverty give an origin for ننواتې and for جرګه? Does ننګ carry a "disgrace/shame" sense?
+Per word: FOUND / NOT_FOUND / COULD_NOT_READ. Do not use any AI reader's text as a source.
+
+PART 2 — Hindi (DSAL hosts Platts, McGregor and others; use whichever you can open, name it):
+  कल : is there a sense of indefinite past or future ("some day", "the other day") beyond yesterday/tomorrow?
+       Any listed homonyms (rest/ease; machine; soft sound)?
+  पदार्थ : senses listed; is "matter/substance" given; any classical/category sense.
+  भावना : is it given as a contrast or pair with पदार्थ anywhere (e.g. in school usage)? If not found, say so.
+Entry text verbatim, dictionary name, URL. FOUND / NOT_FOUND / COULD_NOT_READ.
+
+PART 3 — citation checks (find each primary source; confirm or correct the claim as stated; give URL):
+  a Bertrand & Mullainathan 2004: resume audit, callback gap by name.
+  b Buolamwini & Gebru 2018 "Gender Shades": highest error on darker-skinned women.
+  c Pulse oximetry less accurate on darker skin (e.g. Sjoding et al. 2020, NEJM): what was measured.
+  d McCluney et al. 2019: costs of code-switching (which outlet; study or essay).
+  e Sherman James, John Henryism: original paper and claim.
+  f Labov: copula deletion occurs where Standard English can contract; "am" retained; past "was" retained.
+  g Lisa Green 2002, African American English: habitual "be" = recurring; stressed BIN = remote past.
+  h Rickford & King 2016 (Language): the Jeantel testimony, what they found about transcription and credibility.
+  i Kerner Commission 1968: structural framing of causes.
+Per claim: CONFIRMED / PARTLY (say what differs) / NOT_FOUND.
+
+Filing: one new dated file in JinnZ2 branch claude/work-orders/2026-12-02-dispatch, folder
+audit/work-orders/2026-12-02/, named WO-X2_RETURN_Perplexity_<model>.txt, via a draft PR targeting that branch.
+Trailers per AGENT_ROUTINE v0.3 (Agent, Operator, Model, Session, Based-on, Scope, Not-checked). No merge.

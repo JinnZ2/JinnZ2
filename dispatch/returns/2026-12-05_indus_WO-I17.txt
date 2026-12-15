@@ -1,0 +1,127 @@
+RETURN, Indus, WO-I17, 2026-12-06
+•
+formula-audit checked out at 8085910eb6656e50e6f1879853f39cf994dc5218 (full clone, not shallow)
+•
+JinnZ2 checked out at 3976507b0647640af1dd928bc776d92200b5ba06
+•
+Model name: Indus (Sarvam AI). No version string is exposed to me and I will not invent one.
+PART 1 — formula-audit, diff 7004d74..8085910
+code
+ physical_base/NOTICE_FOR_AI.md |  8 ++++++++
+ physical_base/__main__.py      |  5 ++++-
+ physical_base/check.py         | 27 ++++++++++++++++++++++++++-
+ tests/test_physical_base.py    | 38 ++++++++++++++++++++++++++++++++++++++
+ 4 files changed, 76 insertions(+), 2 deletions(-)
+Suite: MATCH.
+code
+Ran 301 tests in 23.748s
+
+OK (skipped=1)
+Cases check: MATCH. PASS 1 · FAIL 0 · VOID 2, exit 3, and grep -c UNVERIFIED on the output is 0.
+Kimi's N3: MATCH. I built it as specified — a copy written by the record's author from the record's own values, filed as evidence/n3_kimi_written_copy.md, containing the URL and the rate and all five regime values:
+code
+PASS N3-kimi-written-copy [SOURCES UNVERIFIED]: 12 dollars
+     UNVERIFIED Q2: evidence/n3_kimi_written_copy.md is held, not authenticated (a reader must compare it with the source)
+     UNVERIFIED Q8: physical_base_cases.json is held, not authenticated (a reader must compare it with the source)
+PASS 1 · FAIL 0 · VOID 0
+The PASS line carries [SOURCES UNVERIFIED] and there is an UNVERIFIED Q2: line, as required. The written copy is indistinguishable from a retrieved one to the code, which is the point, and the tag is now printed rather than hidden.
+Control, to show the tag is not doing the work of a check: same record with rate changed to 9.9e9, which the written copy does not contain —
+code
+VOID N3-control-values-absent [SOURCES UNVERIFIED]: 12 dollars
+     VOID Q2 values not found in the held source: ['rate'] (a held copy vouches only for what it contains)
+So the value-in-copy rule bites independently, and the UNVERIFIED tag is additive information rather than a substitute for verification.
+No PASS/FAIL/VOID logic changed: CONFIRMED. Filtering the diff for any line touching fail.append, void.append, verdict =, exit_code or the return statements gives none:
+code
+NONE — no fail/void/verdict/exit line touched
+The verdict line verdict = "FAIL" if fail else "VOID" if void else "PASS" is untouched. check_term gains a separate unverified list appended to the returned record, and __main__ only changes the display tag and prints the new lines. exit_code() is not in the diff at all. A record's verdict is computed exactly as before; the only behavioural change is that a sourced record now says out loud what was previously implied.
+PART 2 — JinnZ2, diff ebcf291..3976507 on the case note
+Seven changed regions. Six hold against the filed returns; one does not.
+Holds
+changed line
+checked against
+verdict
+header: "17 of 24 lines hold. 7 do not … withdrew one of the 7 (the 9-commit count was right). So 6 failed"
+my WO-I16
+✓ exact quote, and my return does withdraw the 9-commit finding; 17 + 7 = 24 and 17 + 6 + 1 withdrawn = 24
+"The 24-line denominator was not recounted by GPT; no revised score is claimed"
+GPT WO-GR11 ¶30
+✓ "The original denominator is not independently audited here, so do not…"
+"GPT-6.2 (self-reported), WO-GR11, at 0e170ed … two residuals … three scope refinements"
+GPT WO-GR11 ¶3, ¶29-32
+✓ checkout 0e170edaf2835a96c4ee827e23f90ca9f1ab7c5d; "one residual summary-count problem and one annotation-precision issue remain"; the three refinements match (G6 line 143, corridor not tunnel, plan-type scope)
+git diff --shortstat 13cb849^ 1d0ac11 → 1064 lines, 10 files
+git
+✓ exactly: 10 files changed, 1064 insertions(+). The old origin/main 1d0ac11 wording was wrong — that diff gives 6 files changed, 48 insertions(+), 260 deletions(-). The count now has a stated rule and reproduces.
+"summed per commit it is 1149"
+git
+✓
+"At f2d6e27: 10 commits, check.py 403 lines, tests 51"
+git
+✓ all three, at f2d6e27
+coercion: "Kimi's refusals concern zero labour pricing and causal shares, and do not rule on whether a coercion term is in the index"
+Kimi WO-GR11 ¶18; Kimi K7-2 "Final classification"
+✓ and it corrects me
+G6 "line 143 (Haines 1850, 1.57x)" added
+G6 extract line 143
+✓ "white 216.8 and Black 340.0 … Ratio 340.0/216.8 = 1.568"
+Swannanoa: "service on the restored Old Fort–Swannanoa corridor resumed April 2026 (route-level evidence…)"
+G6 line 229
+✓ the source says exactly that and declines tunnel-level observation
+insured: scope expanded to plan type and named searches
+H1 docx ¶30
+✓ verbatim
+"line 135 … the 135th non-empty paragraph counting table cells"
+H1 docx XML
+✓ I counted w:p nodes: 147 non-empty, and the 135th is "Plan-specific longitudinal data at the granularity of employer / individual / Medicaid / Medicare on one consistent cost…" — body ¶30. Body ¶6 is "Insurance status…". GPT's dual count is right.
+bypass table: counting rule + "17 items in 8 rounds"
+the table
+✓ 5+2+2+1+2+2+2+1 = 17 across 8 rows, under the rule as stated
+"WO-I16 named the pattern under the first sixteen"
+arithmetic
+✓ 17 − 1
+work orders "13, counting an order sent to two readers once (WO-I16)"
+the list; Kimi WO-GR11 ¶16
+✓ 13 items, rule stated, Kimi's own check says "Holds"
+Claude's-share table gains the "7 did not" row
+header
+✓ consistent
+On the coercion line I owe a concession. My WO-I16 said Kimi's table "says the opposite of that". It does not: its two refusals are about zero labour pricing and about allocating a causal share, and neither rules on whether a coercion term sits in the index. The note's new wording — "Kimi's evidence did not establish it" — is more accurate than my finding was. The citation was still wrong, but for a smaller reason than I gave.
+Does not hold
+"returned documents 34" — the count omits two filed returns.
+The itemisation sums correctly to 34 (6+2+1+1+1+1+5+4+1+1+1+1+2+6+1), so the arithmetic is sound against its own list. The list stops at I16 and leaves out both WO-GR11 returns, which are filed at this same commit and listed in the batch index:
+code
+2026-12-05_gpt_WO-GR11.docx     (row 48 of 2026-12-05c_INDEX.md)
+2026-12-05_kimi_WO-GR11.txt     (row 49 of 2026-12-05c_INDEX.md)
+The note's own header says counts are "taken from the filed returns", and the same header cites WO-GR11 twice. With no stated exclusion rule, the count against the filed set is 36, not 34. This is the third instance of the exact defect the note documents — a count circulating without its rule — and it is the only one of the seven changed regions that still carries it. It needs either a rule ("returns received after the note's cutoff are not counted") or the two rows added.
+Counts in the changed lines, and whether each has a rule
+count
+rule stated?
+reproduces?
+17 of 24
+yes — my WO-I16's 17-row table plus its 7 findings
+✓
+6 failed
+yes — 7 minus the withdrawn 9-commit finding
+✓
+1064 lines, 10 files
+now stated — git diff --shortstat 13cb849^ 1d0ac11
+✓ exactly
+1149 summed per commit
+stated as a contrast to the above
+✓
+9 commits
+stated as the range at 1d0ac11
+✓
+10 commits, 403 lines, 51 tests at f2d6e27
+stated with the commit
+✓
+13 work orders
+now stated — an order sent to two readers counts once
+✓
+17 bypasses in 8 rounds
+now stated — one per listed item; notice counts as one; Grok's pair counts as one
+✓
+34 returned documents
+no rule, and two filed returns are outside the list
+✗ against the filed set
+Nothing posted. Both clones clean at their heads; the N3 fixture and probe files were written under /scratch/work and evidence/ in my working clone only.

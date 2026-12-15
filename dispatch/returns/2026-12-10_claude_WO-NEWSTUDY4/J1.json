@@ -1,0 +1,33 @@
+{
+  "schema": "study-aperture/2",
+  "title": "大規模言語モデルの数学・安全性チューニングコンペティションの設計と分析",
+  "pub_type": "EMPIRICAL",
+  "citation": "大北 剛 ほか10名. 自然言語処理 33(2), pp. 658-690, 2026. DOI 10.5715/jnlp.33.658. 受付日 2025/10/01, 受理日 2026/02/04, J-STAGE公開日 2026/06/15, 一般論文（査読有）.",
+  "materials": "Not read beyond the stated depth.",
+  "decision_context": "WO-NEWSTUDY4 step 3, Claude (Claude Opus 5.5), 2026-12-10. Support UNDETERMINED at the stated depth. Reader: WebFetch summarizing reader, stored copies, quotes capped near 125 characters.",
+  "sources": [
+    {
+      "id": "SRC",
+      "location": "https://www.jstage.jst.go.jp/article/jnlp/33/2/33_658/_article/-char/ja",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "一方で，既存の日本語 LLM の数学的基盤知識の不足により，軽量なファインチューニングや強化学習のみでは十分な改善が得られないことも明らかとなった．",
+      "evidence_location": "抄録, fourth sentence",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "SRC",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "J-STAGE article page (reader, stored copy 2026-09-20) plus the full Japanese abstract carried in a search-result snippet",
+  "design_checks": []
+}

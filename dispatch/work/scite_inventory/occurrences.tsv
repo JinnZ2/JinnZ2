@@ -1,0 +1,679 @@
+repo	file	line	kind	status	status_line	cite
+AI-Consciousness-Sensors	healing/tail_watch.py	44	etal	CARRIED	45	Dakos et al. 2012
+AI-Consciousness-Sensors	healing/tail_watch.py	48	etal	CARRIED	45	Theiler et al. 1992)
+AI-Consciousness-Sensors	healing/TAIL_WATCH_SENSOR.md	98	etal	CARRIED	98	Dakos et al. 2012
+AI-Consciousness-Sensors	healing/TAIL_WATCH_SENSOR.md	98	etal	CARRIED	98	Theiler et al. 1992
+AI-Consciousness-Sensors	healing/examples/twinija-round-01/transcript.txt	1117	etal	CARRIED	1119	Couvillon et al. 2007
+AI-Consciousness-Sensors	healing/examples/twinija-round-01/transcript.txt	1117	etal	CARRIED	1119	Vernier et al. 2019
+AI-Consciousness-Sensors	healing/examples/twinija-round-01/README.md	1522	etal	CARRIED	1524	Couvillon et al. 2007
+AI-Consciousness-Sensors	healing/examples/twinija-round-01/README.md	1522	etal	CARRIED	1524	Vernier et al. 2019
+AI-Consciousness-Sensors	healing/hedge_gradient/DESIGN.md	11	arxiv	CARRIED	11	arXiv 2404.13076
+AI-Consciousness-Sensors	data/extracted/docs/psychology/hallucinations.json	1425	etal	UNVERIFIED	1426	Smith et al. (2023)
+Component-failure-repurposing-database	QUANTITY_TAXONOMY.md	349	arxiv	EGRESS	352	arXiv:2211.02065
+Component-failure-repurposing-database	QUANTITY_TAXONOMY.md	349	arxiv	EGRESS	352	arxiv.org/abs/2211.02065
+Component-failure-repurposing-database	QUANTITY_TAXONOMY.md	350	journal	EGRESS	352	J. Res. Dev.* **5**(3), 183–191 (1961
+Component-failure-repurposing-database	data/README_ims_bearings.md	21	author_year	NOT VERIFIED	24	Services (2007)
+Component-failure-repurposing-database	data/README_ims_bearings.md	21	journal	NOT VERIFIED	24	J. Lin, and Rexnord Technical Services (2007
+Geometric-manifold-	data/findings_log.jsonl	55	arxiv	CARRIED	58	arxiv.org/abs/2608.12290
+Geometric-manifold-	data/findings_log.jsonl	56	doi	CARRIED	58	10.48550/arXiv.2412.13341
+Geometric-manifold-	data/findings_log.jsonl	57	doi	CARRIED	58	10.48550/arXiv.2407.07662
+Geometric-manifold-	data/findings_log.jsonl	58	doi	CARRIED	58	10.37899/journallamedihealtico.v5i5.1596
+Geometric-manifold-	data/findings_log.jsonl	59	doi	CARRIED	58	10.3390/pharmaceutics17111405
+Geometric-manifold-	data/findings_log.jsonl	60	doi	CARRIED	58	10.1109/SANER64311.2025.00040
+Geometric-manifold-	data/findings_log.jsonl	61	doi	CARRIED	58	10.48550/arXiv.2404.05090
+Geometric-manifold-	data/findings_log.jsonl	61	etal	CARRIED	58	Shumailov et al., 2023)
+Geometric-manifold-	data/findings_log.jsonl	222	arxiv	CARRIED	225	arxiv.org/abs/2608.26070
+Geometric-manifold-	data/findings_log.jsonl	223	arxiv	CARRIED	225	arxiv.org/abs/2608.26088
+Geometric-manifold-	data/findings_log.jsonl	224	arxiv	CARRIED	225	arxiv.org/abs/2608.26099
+Geometric-manifold-	data/findings_log.jsonl	225	arxiv	CARRIED	225	arxiv.org/abs/2608.26100
+Geometric-manifold-	data/findings_log.jsonl	226	arxiv	CARRIED	225	arxiv.org/abs/2608.26035
+Geometric-manifold-	data/findings_log.jsonl	227	arxiv	CARRIED	225	arxiv.org/abs/2608.26064
+Geometric-manifold-	data/findings_log.jsonl	228	arxiv	CARRIED	225	arxiv.org/abs/2608.26091
+Geometric-manifold-	data/findings_log.jsonl	241	arxiv	UNREACHABLE	244	arxiv.org/abs/2608.28580
+Geometric-manifold-	data/findings_log.jsonl	242	arxiv	UNREACHABLE	244	arxiv.org/abs/2608.28578
+Geometric-manifold-	data/findings_log.jsonl	243	arxiv	UNREACHABLE	244	arxiv.org/abs/2608.28557
+Geometric-manifold-	data/findings_log.jsonl	244	arxiv	UNREACHABLE	244	arxiv.org/abs/2608.28541
+Geometric-manifold-	data/findings_log.jsonl	245	arxiv	UNREACHABLE	244	arxiv.org/abs/2608.28583
+Geometric-manifold-	data/findings_log.jsonl	246	arxiv	UNREACHABLE	244	arxiv.org/abs/2608.28458
+Geometric-manifold-	data/findings_log.jsonl	247	arxiv	UNREACHABLE	244	arxiv.org/abs/2608.28571
+Geometric-manifold-	data/findings_log.jsonl	261	arxiv	CARRIED	264	arxiv.org/abs/2608.28476
+Geometric-manifold-	data/findings_log.jsonl	262	arxiv	CARRIED	264	arxiv.org/abs/2608.28442
+Geometric-manifold-	data/findings_log.jsonl	263	arxiv	CARRIED	264	arxiv.org/abs/2608.28574
+Geometric-manifold-	data/findings_log.jsonl	264	arxiv	CARRIED	264	arxiv.org/abs/2608.28569
+Geometric-manifold-	data/findings_log.jsonl	264	author_year	CARRIED	264	Beals (1997)
+Geometric-manifold-	data/findings_log.jsonl	264	author_year	CARRIED	264	Kawano and Sekigawa (2016)
+Geometric-manifold-	data/findings_log.jsonl	265	arxiv	CARRIED	264	arxiv.org/abs/2608.28563
+Geometric-manifold-	data/findings_log.jsonl	266	arxiv	CARRIED	264	arxiv.org/abs/2608.28406
+Geometric-manifold-	data/findings_log.jsonl	267	arxiv	CARRIED	264	arxiv.org/abs/2608.28393
+Geometric-manifold-	data/findings_log.jsonl	352	arxiv	UNCONFIRMED	355	arxiv.org/abs/2609.05314
+Geometric-manifold-	data/findings_log.jsonl	353	arxiv	UNCONFIRMED	355	arxiv.org/abs/2609.05396
+Geometric-manifold-	data/findings_log.jsonl	354	arxiv	UNCONFIRMED	355	arxiv.org/abs/2609.10534
+Geometric-manifold-	data/findings_log.jsonl	355	arxiv	UNCONFIRMED	355	arxiv.org/abs/2609.10525
+Geometric-manifold-	data/findings_log.jsonl	356	arxiv	UNCONFIRMED	355	arxiv.org/abs/2609.10505
+Geometric-manifold-	data/findings_log.jsonl	357	arxiv	UNCONFIRMED	355	arxiv.org/abs/2609.10494
+Geometric-manifold-	data/findings_log.jsonl	358	arxiv	UNCONFIRMED	355	arxiv.org/abs/2609.10487
+Geometric-manifold-	data/findings_log.jsonl	389	arxiv	UNVERIFIED	392	arxiv.org/abs/2609.10518
+Geometric-manifold-	data/findings_log.jsonl	390	arxiv	UNVERIFIED	392	arxiv.org/abs/2609.10517
+Geometric-manifold-	data/findings_log.jsonl	391	arxiv	UNVERIFIED	392	arxiv.org/abs/2609.10515
+Geometric-manifold-	data/findings_log.jsonl	392	doi	UNVERIFIED	392	10.70267/aitia.2026473481
+Geometric-manifold-	data/findings_log.jsonl	393	doi	UNVERIFIED	392	10.48550/arXiv.2607.10810
+Geometric-manifold-	data/findings_log.jsonl	394	doi	UNVERIFIED	392	10.1016/j.neunet.2025.108458
+Geometric-manifold-	data/findings_log.jsonl	395	doi	UNVERIFIED	392	10.1109/TASE.2023.3302794
+Geometric-manifold-	data/findings_log.jsonl	627	arxiv	CARRIED	630	arxiv.org/abs/2610.30105
+Geometric-manifold-	data/findings_log.jsonl	628	arxiv	CARRIED	630	arxiv.org/abs/2610.30097
+Geometric-manifold-	data/findings_log.jsonl	629	arxiv	CARRIED	630	arxiv.org/abs/2610.30102
+Geometric-manifold-	data/findings_log.jsonl	630	arxiv	CARRIED	630	arxiv.org/abs/2610.32955
+Geometric-manifold-	data/findings_log.jsonl	631	arxiv	CARRIED	630	arxiv.org/abs/2610.32943
+Geometric-manifold-	data/findings_log.jsonl	632	arxiv	CARRIED	630	arxiv.org/abs/2610.32941
+Geometric-manifold-	data/findings_log.jsonl	633	arxiv	CARRIED	630	arxiv.org/abs/2610.32940
+Geometric-manifold-	data/findings_log.jsonl	751	arxiv	CARRIED	754	arxiv.org/abs/2611.06759
+Geometric-manifold-	data/findings_log.jsonl	752	arxiv	CARRIED	754	arxiv.org/abs/2611.06892
+Geometric-manifold-	data/findings_log.jsonl	753	arxiv	CARRIED	754	arxiv.org/abs/2611.06887
+Geometric-manifold-	data/findings_log.jsonl	754	arxiv	CARRIED	754	arxiv.org/abs/2611.09892
+Geometric-manifold-	data/findings_log.jsonl	755	arxiv	CARRIED	754	arxiv.org/abs/2611.09882
+Geometric-manifold-	data/findings_log.jsonl	756	arxiv	CARRIED	754	arxiv.org/abs/2611.09863
+Geometric-manifold-	data/findings_log.jsonl	757	arxiv	CARRIED	754	arxiv.org/abs/2611.09847
+Geometric-manifold-	data/findings_log.jsonl	831	arxiv	CARRIED	834	arxiv.org/abs/2611.18530
+Geometric-manifold-	data/findings_log.jsonl	832	arxiv	CARRIED	834	arxiv.org/abs/2611.18561
+Geometric-manifold-	data/findings_log.jsonl	833	arxiv	CARRIED	834	arxiv.org/abs/2611.18558
+Geometric-manifold-	data/findings_log.jsonl	834	arxiv	CARRIED	834	arxiv.org/abs/2611.18554
+Geometric-manifold-	data/findings_log.jsonl	835	arxiv	CARRIED	834	arxiv.org/abs/2611.18553
+Geometric-manifold-	data/findings_log.jsonl	836	arxiv	CARRIED	834	arxiv.org/abs/2611.24932
+Geometric-manifold-	data/findings_log.jsonl	837	arxiv	CARRIED	834	arxiv.org/abs/2611.24908
+Geometric-manifold-	data/findings_log.jsonl	1050	arxiv	CARRIED	1053	arxiv.org/abs/2612.07979
+Geometric-manifold-	data/findings_log.jsonl	1051	arxiv	CARRIED	1053	arxiv.org/abs/2612.07973
+Geometric-manifold-	data/findings_log.jsonl	1052	arxiv	CARRIED	1053	arxiv.org/abs/2612.07869
+Geometric-manifold-	data/findings_log.jsonl	1053	arxiv	CARRIED	1053	arxiv.org/abs/2612.07792
+Geometric-manifold-	data/findings_log.jsonl	1054	arxiv	CARRIED	1053	arxiv.org/abs/2612.07756
+Geometric-manifold-	data/findings_log.jsonl	1055	arxiv	CARRIED	1053	arxiv.org/abs/2612.07744
+Geometric-manifold-	data/findings_log.jsonl	1056	arxiv	CARRIED	1053	arxiv.org/abs/2612.07703
+Geometric-manifold-	data/cross_domain.jsonl	57	arxiv	CARRIED	60	arxiv.org/abs/2608.26095
+Geometric-manifold-	data/cross_domain.jsonl	58	arxiv	CARRIED	60	arxiv.org/abs/2608.26076
+Geometric-manifold-	data/cross_domain.jsonl	59	arxiv	CARRIED	60	arxiv.org/abs/2608.26099
+Geometric-manifold-	data/cross_domain.jsonl	60	arxiv	CARRIED	60	arxiv.org/abs/2608.26100
+Geometric-manifold-	data/cross_domain.jsonl	61	arxiv	CARRIED	60	arxiv.org/abs/2608.26064
+Geometric-manifold-	data/cross_domain.jsonl	62	arxiv	CARRIED	60	arxiv.org/abs/2608.26058
+Geometric-manifold-	data/cross_domain.jsonl	63	arxiv	CARRIED	60	arxiv.org/abs/2608.28588
+Geometric-manifold-	data/cross_domain.jsonl	75	arxiv	CARRIED	78	arxiv.org/abs/2608.28577
+Geometric-manifold-	data/cross_domain.jsonl	76	arxiv	CARRIED	78	arxiv.org/abs/2608.28542
+Geometric-manifold-	data/cross_domain.jsonl	77	arxiv	CARRIED	78	arxiv.org/abs/2608.28574
+Geometric-manifold-	data/cross_domain.jsonl	78	arxiv	CARRIED	78	arxiv.org/abs/2608.28569
+Geometric-manifold-	data/cross_domain.jsonl	78	author_year	CARRIED	78	Beals (1997)
+Geometric-manifold-	data/cross_domain.jsonl	78	author_year	CARRIED	78	Kawano and Sekigawa (2016)
+Geometric-manifold-	data/cross_domain.jsonl	79	arxiv	CARRIED	78	arxiv.org/abs/2608.28563
+Geometric-manifold-	data/cross_domain.jsonl	80	arxiv	CARRIED	78	arxiv.org/abs/2608.28568
+Geometric-manifold-	data/cross_domain.jsonl	81	arxiv	CARRIED	78	arxiv.org/abs/2608.28582
+Geometric-manifold-	data/cross_domain.jsonl	304	arxiv	CARRIED	307	arxiv.org/abs/2611.18530
+Geometric-manifold-	data/cross_domain.jsonl	305	arxiv	CARRIED	307	arxiv.org/abs/2611.18561
+Geometric-manifold-	data/cross_domain.jsonl	306	arxiv	CARRIED	307	arxiv.org/abs/2611.18558
+Geometric-manifold-	data/cross_domain.jsonl	307	arxiv	CARRIED	307	arxiv.org/abs/2611.18554
+Geometric-manifold-	data/cross_domain.jsonl	308	arxiv	CARRIED	307	arxiv.org/abs/2611.24941
+Geometric-manifold-	data/cross_domain.jsonl	309	arxiv	CARRIED	307	arxiv.org/abs/2611.24940
+Geometric-manifold-	data/cross_domain.jsonl	310	arxiv	CARRIED	307	arxiv.org/abs/2611.24939
+Geometric-manifold-	docs/research/residual-audit/CHANNEL_SCOPE.md	4	arxiv	CARRIED	5	arXiv 2606.22019
+Geometric-manifold-	docs/research/residual-audit/CHANNEL_SCOPE.md	4	arxiv	CARRIED	5	arxiv.org/abs/2606.22019
+Geometric-manifold-	docs/research/residual-audit/INTERIM_HOME.md	15	arxiv	UNVERIFIED	15	arXiv 2606.22019
+Geometric-manifold-	docs/research/residual-audit/tooling-report/Tooling_the_Residual_Check_Survey_and_Build_Plan.md	35	arxiv	CARRIED	37	arxiv.org/abs/2507.14805
+Geometric-manifold-	docs/research/residual-audit/tooling-report/Tooling_the_Residual_Check_Survey_and_Build_Plan.md	35	arxiv	CARRIED	37	arxiv.org/abs/2509.23886
+Geometric-manifold-	docs/research/residual-audit/tooling-report/Tooling_the_Residual_Check_Survey_and_Build_Plan.md	35	arxiv	CARRIED	37	arxiv.org/abs/2606.22019
+Geometric-manifold-	docs/research/residual-audit/tooling-report/Tooling_the_Residual_Check_Survey_and_Build_Plan.md	37	arxiv	CARRIED	37	arXiv 2606.22019
+Geometric-manifold-	docs/research/residual-audit/tooling-report/Tooling_the_Residual_Check_Survey_and_Build_Plan.md	138	arxiv	CARRIED	138	arXiv 2511.07659
+Geometric-manifold-	docs/research/residual-audit/tooling-report/Tooling_the_Residual_Check_Survey_and_Build_Plan.md	138	arxiv	CARRIED	138	arxiv.org/abs/2511.07659
+Geometric-manifold-	docs/research/residual-audit/tooling-report/Tooling_the_Residual_Check_Survey_and_Build_Plan.md	138	arxiv	CARRIED	138	arxiv.org/abs/2410.21819
+Geometric-to-Binary-Computational-Bridge	Silicon/topological_switch_bounds.py	22	arxiv	CARRIED	21	arXiv:2604.07315
+Geometric-to-Binary-Computational-Bridge	Negentropic/oral-record/oral_record_case_01.md	62	etal	CARRIED	62	Dacke et al. 2003
+Geometric-to-Binary-Computational-Bridge	Negentropic/oral-record/oral_record_case_01.json	153	etal	CARRIED	155	Dacke et al. 2003
+GlyphAI	coupling_cues.json	32	etal	CARRIED	32	Streby et al. 2015
+JinnZ2	audit/work-orders/2026-12-02/README.md	141	etal	NOT CONFIRMED	144	Mauder et al. (2006)
+JinnZ2	audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt	19	doi	UNVERIFIED	22	10.1126/science.1114615
+JinnZ2	audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt	19	etal	UNVERIFIED	22	Dunn et al. (2005)
+JinnZ2	audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt	19	journal	UNVERIFIED	22	Science 309:2072–2075
+JinnZ2	audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt	20	author_year	UNVERIFIED	22	Treadway & McCloskey (1987)
+JinnZ2	audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt	21	etal	UNVERIFIED	22	Roediger et al. (2014)
+JinnZ2	audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt	22	author_year	UNVERIFIED	22	Tehrani (2013)
+JinnZ2	audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt	32	etal	UNVERIFIED	32	Bender et al. 1984
+JinnZ2	audit/work-orders/2026-12-02/K1b_GAP_LEADS_Kimi-K3.txt	32	etal	UNVERIFIED	32	Roediger et al. 2014
+JinnZ2	audit/work-orders/2026-12-02/K1_RETURN_Kimi-K3.txt	23	author_year	NOT VERIFIED	25	Allport & Postman (1947)
+JinnZ2	audit/work-orders/2026-12-02/K1_RETURN_Kimi-K3.txt	25	etal	NOT VERIFIED	25	Roediger et al. (2014)
+JinnZ2	audit/work-orders/2026-12-02/K1_RETURN_Kimi-K3.txt	27	author_year	NOT VERIFIED	25	Maas (1958)
+JinnZ2	audit/work-orders/2026-12-02/K1c_FULLTEXT_Kimi-K3.txt	36	etal	UNVERIFIED	36	Roediger et al. 2014
+JinnZ2	audit/work-orders/2026-12-02/K1c_FULLTEXT_Kimi-K3.txt	37	etal	UNVERIFIED	36	Mauder et al. (2006)
+JinnZ2	audit/work-orders/2026-12-02/K2_RETURN_Kimi-K3.md	420	etal	CARRIED	422	Sanchez et al. 2010
+JinnZ2	dispatch/returns/2026-12-03_gpt_WO-GB2_toolkit-run.md	37	doi	CARRIED	37	10.1073/pnas.2422633122
+JinnZ2	dispatch/returns/2026-12-03_gpt_WO-GB2_toolkit-run.md	39	doi	UNVERIFIED	39	10.1073/pnas.2422633122/suppl_file/pnas.2422633122.sapp.pdf
+JinnZ2	dispatch/returns/2026-12-05_gpt_WO-G6.extracted.md	167	author_year	NOT VERIFIED	169	Slavery (1945)
+JinnZ2	dispatch/returns/2026-12-05_gpt_WO-G6.extracted.md	169	author_year	NOT VERIFIED	169	Narratives (1979)
+JinnZ2	dispatch/returns/2026-12-05_gpt_WO-G6.extracted.md	253	author_year	UNVERIFIED	253	Name (2008)
+JinnZ2	dispatch/returns/2026-12-03_indus_WO-I3/report.md	10	doi	CARRIED	10	10.1073/pnas.2422633122
+JinnZ2	dispatch/returns/2026-12-03_indus_WO-I3/report.md	12	doi	CARRIED	13	10.1073/pnas.2422633122/suppl_file/pnas.2422633122.sapp.pdf
+JinnZ2	dispatch/returns/2026-12-03_indus_WO-I3/assessment.json	11	doi	CARRIED	13	10.1073/pnas.2422633122
+JinnZ2	dispatch/returns/WO-X16/RESULTS.md	25	etal	CARRIED	25	Brilliant et al. 1990
+JinnZ2	dispatch/returns/WO-X16/RESULTS.md	72	arxiv	CARRIED	71	arXiv 2606.20158
+JinnZ2	dispatch/returns/WO-X34-AISHA/return.txt	9	author_year	CARRIED	8	Tower (2009)
+JinnZ2	dispatch/returns/WO-TRUST3/WO-TRUST3_GPT.md	83	doi	CARRIED	82	10.1038/355250a0
+JinnZ2	dispatch/returns/WO-TRUST3/WO-TRUST3_GPT.md	83	author_year	CARRIED	82	Nowak and Sigmund (1992)
+JinnZ2	dispatch/returns/WO-TRUST3/WO-TRUST3_GPT.md	84	doi	CARRIED	85	10.1177/0022002795039001008
+JinnZ2	dispatch/returns/WO-TRUST3/WO-TRUST3_GPT.md	84	author_year	CARRIED	85	Axelrod (1995)
+JinnZ2	dispatch/returns/WO-COOP/WO-COOP_Gemini.txt	27	author_year	UNVERIFIED	30	Bshary & Grutter (2002)
+JinnZ2	dispatch/returns/WO-COOP/WO-COOP_Claude_chat.txt	30	journal	CARRIED	31	Nature 439:153 (2006
+JinnZ2	dispatch/returns/WO-COOP/WO-COOP_Indus_chat.md	82	etal	CARRIED	80	Pratt et al. 2002
+JinnZ2	tools/family_dependence/README.md	10	arxiv	CARRIED	10	arXiv 2609.22512
+JinnZ2	tools/family_dependence/measure.py	6	arxiv	CARRIED	6	arXiv 2609.22512
+Living-Intelligence-Database	conflict-review/pr-25-2026-12-02/snapshots/original-head/audit/2026-11-24/reference/reference_trace_BE_hex_v0.5.json	50	author_year	UNREACHABLE	50	Hales (2001)
+Living-Intelligence-Database	conflict-review/pr-25-2026-12-02/snapshots/original-head/audit/2026-11-24/reference/build_reference_v06.py	10	author_year	CARRIED	13	Hales (2001)
+Living-Intelligence-Database	conflict-review/pr-25-2026-12-02/snapshots/original-head/audit/2026-11-24/reference/reference_trace_BE_hex_v0.6.json	53	author_year	UNREACHABLE	53	Hales (2001)
+Living-Intelligence-Database	conflict-review/pr-25-2026-12-02/snapshots/original-head/registry/DECLARED.json	328	author_year	UNVERIFIED	330	Dorigo & Gambardella (1997)
+Living-Intelligence-Database	conflict-review/pr-25-2026-12-02/snapshots/base/registry/DECLARED.json	328	author_year	UNVERIFIED	330	Dorigo & Gambardella (1997)
+Living-Intelligence-Database	conflict-review/pr-25-2026-12-02/snapshots/main/registry/DECLARED.json	328	author_year	UNVERIFIED	330	Dorigo & Gambardella (1997)
+Living-Intelligence-Database	audit/2026-11-24/reference/reference_trace_BE_hex_v0.5.json	50	author_year	UNREACHABLE	50	Hales (2001)
+Living-Intelligence-Database	audit/2026-11-24/reference/build_reference_v06.py	10	author_year	CARRIED	13	Hales (2001)
+Living-Intelligence-Database	audit/2026-11-24/reference/reference_trace_BE_hex_v0.6.json	53	author_year	UNREACHABLE	53	Hales (2001)
+Living-Intelligence-Database	registry/DECLARED.json	328	author_year	UNVERIFIED	330	Dorigo & Gambardella (1997)
+Living-Intelligence-Database	docs/existence_check.md	63	author_year	UNVERIFIED	66	Dorigo & Gambardella (1997)
+Living-Intelligence-Database	docs/existence_check.md	112	author_year	UNVERIFIED	115	Hales (1999)
+Living-Intelligence-Database	docs/existence_check.md	113	author_year	UNVERIFIED	115	Thompson (1917)
+Living-Intelligence-Database	docs/existence_check.md	114	author_year	UNVERIFIED	115	Frisch (1967)
+Living-Intelligence-Database	docs/existence_check.md	115	author_year	UNVERIFIED	115	Seeley & Visscher (2004)
+Living-Intelligence-Database	docs/existence_check.md	116	author_year	UNVERIFIED	115	Seeley (2010)
+Living-Intelligence-Database	docs/existence_check.md	117	etal	UNVERIFIED	115	Fahrenholz et al. (1989)
+Living-Intelligence-Database	docs/existence_check.md	118	etal	UNVERIFIED	115	Stabentheiner et al. (2010)
+Living-Intelligence-Database	docs/existence_check.md	125	author_year	UNVERIFIED	128	Packard & Sanders (1971)
+Living-Intelligence-Database	docs/existence_check.md	126	author_year	UNVERIFIED	128	Langridge (2009)
+Living-Intelligence-Database	docs/existence_check.md	127	author_year	UNVERIFIED	128	Hanlon & Messenger (2018)
+Living-Intelligence-Database	docs/existence_check.md	128	etal	UNVERIFIED	128	Sumbre et al. (2001)
+Living-Intelligence-Database	docs/existence_check.md	129	author_year	UNVERIFIED	128	Hochner (2012)
+Living-Intelligence-Database	docs/existence_check.md	130	etal	UNVERIFIED	128	Hanlon et al. (2009)
+Living-Intelligence-Database	docs/existence_check.md	131	etal	UNVERIFIED	133	Fossati et al. (2011)
+Living-Intelligence-Database	docs/existence_check.md	132	author_year	UNVERIFIED	133	Rohrbach & Schmidtberg (2006)
+Living-Intelligence-Database	docs/existence_check.md	133	author_year	UNVERIFIED	133	Alexander & Vernon (1975)
+Living-Intelligence-Database	docs/existence_check.md	134	etal	UNVERIFIED	133	Baudinette et al. (1992)
+Living-Intelligence-Database	docs/existence_check.md	135	author_year	UNVERIFIED	133	Dawson & Taylor (1973)
+Living-Intelligence-Database	docs/existence_check.md	136	etal	UNVERIFIED	133	Vaswani et al. (2017)
+Living-Intelligence-Database	docs/existence_check.md	152	etal	UNVERIFIED	155	Luschi et al. (1998)
+Living-Intelligence-Database	docs/existence_check.md	153	author_year	UNVERIFIED	155	Bolten (2003)
+Living-Intelligence-Database	docs/existence_check.md	154	etal	UNVERIFIED	155	Gaspar et al. (2006)
+Living-Intelligence-Database	docs/existence_check.md	155	etal	UNVERIFIED	155	Goss et al. (1989)
+Living-Intelligence-Database	docs/existence_check.md	156	author_year	UNVERIFIED	155	Tschinkel (2003)
+Living-Intelligence-Database	docs/existence_check.md	157	author_year	UNVERIFIED	155	Gordon (2010)
+Living-Intelligence-Database	docs/failure_mode_label_lock.md	105	doi	NOT CONFIRMED	108	10.1016/j.isci.2026.116511
+Living-Intelligence-Database	docs/failure_mode_label_lock.md	107	author_year	NOT CONFIRMED	108	Segundo-Ortin (2026)
+Living-Intelligence-Database	ontology/plant/venus_flytrap.json	153	doi	NOT CONFIRMED	153	10.1016/j.isci.2026.116511
+Living-Intelligence-Database	ontology/plant/venus_flytrap.json	153	author_year	NOT CONFIRMED	153	Segundo-Ortin (2026)
+Living-Intelligence-Database	ontology/plant/mimosa.json	49	doi	NOT CONFIRMED	49	10.1016/j.isci.2026.116511
+Living-Intelligence-Database	ontology/plant/mimosa.json	49	author_year	NOT CONFIRMED	49	Segundo-Ortin (2026)
+Non-equilibrium-atmospheric-forcing	SPECIES.md	238	doi	UNVERIFIED	241	10.1029/2021EF002612
+Non-equilibrium-atmospheric-forcing	Coupling-Physics.md	482	doi	UNVERIFIED	485	10.1029/2021EF002612
+Non-equilibrium-atmospheric-forcing	DEEP_TIME.md	207	doi	UNVERIFIED	210	10.1126/sciadv.adq7275
+Non-equilibrium-atmospheric-forcing	DEEP_TIME.md	208	doi	UNVERIFIED	210	10.1126/science.abb8677
+Non-equilibrium-atmospheric-forcing	DEEP_TIME.md	208	journal	UNVERIFIED	210	Science* (2021
+Rosetta-Shape-Core	data/rosetta/entries.lid.jsonl	180	etal	CARRIED	183	Brady et al. (1999)
+Rosetta-Shape-Core	data/rosetta/entries.lid.jsonl	180	author_year	CARRIED	183	Banfield & Nealson (1997)
+Rosetta-Shape-Core	data/rosetta/entries.lid.jsonl	181	etal	CARRIED	183	Donato et al. (2011)
+Rosetta-Shape-Core	data/rosetta/entries.lid.jsonl	181	etal	CARRIED	183	McLeod et al. (2011)
+Rosetta-Shape-Core	data/rosetta/entries.lid.jsonl	181	journal	CARRIED	183	Nature Geoscience 4:293-297; McLeod et al. (2011
+Rosetta-Shape-Core	data/rosetta/entries.lid.jsonl	182	author_year	CARRIED	183	Proctor (2008)
+Rosetta-Shape-Core	data/rosetta/entries.lid.jsonl	182	author_year	CARRIED	183	Bewley (1979)
+Rosetta-Shape-Core	data/rosetta/entries.lid.jsonl	183	etal	CARRIED	183	Simard et al. (1997)
+Rosetta-Shape-Core	data/rosetta/entries.lid.jsonl	183	author_year	CARRIED	183	Simard (2018)
+Rosetta-Shape-Core	data/rosetta/entries.lid.jsonl	183	journal	CARRIED	183	Nature 388:579-582; Simard (2018
+Rosetta-Shape-Core	data/rosetta/entries.lid.jsonl	184	etal	CARRIED	183	Read et al. (2004)
+Rosetta-Shape-Core	data/rosetta/entries.lid.jsonl	185	etal	CARRIED	183	Boddy et al. (2010)
+Rosetta-Shape-Core	data/rosetta/entries.lid.jsonl	185	etal	CARRIED	183	Tlalka et al. (2008)
+Rosetta-Shape-Core	data/rosetta/entries.lid.jsonl	185	etal	CARRIED	183	Fricker et al. (2017)
+Rosetta-Shape-Core	data/rosetta/entries.lid.jsonl	186	etal	CARRIED	183	Harmon et al. (1990)
+Rosetta-Shape-Core	data/rosetta/entries.lid.jsonl	186	etal	CARRIED	183	Keith et al. (2009)
+Rosetta-Shape-Core	data/rosetta/entries.lid.jsonl	186	journal	CARRIED	183	Science 247:699-702; Keith et al. (2009
+Simulators	threshold-states-in-animal-escape.md	223	etal	CARRIED	223	Samia et al. 2013
+Simulators	threshold-states-in-animal-escape.md	410	doi	CARRIED	411	10.1093/beheco/arq030
+Simulators	CLAUDE.md	7473	etal	UNVERIFIED	7473	Lamantia et al. 2026
+Simulators	CLAUDE.md	9419	arxiv	CARRIED	9420	arXiv 2602.21369
+Simulators	CLAUDE.md	14127	etal	NOT_FOUND	14128	Moffett et al. 2026
+Simulators	CLAUDE.md	14128	etal	NOT_FOUND	14128	Khalid et al. 2026)
+Simulators	CLAUDE.md	14337	arxiv	CARRIED	14338	arXiv 2509.21224
+Simulators	thwaites-risk-audit/SOURCE_DROP.md	464	arxiv	UNVERIFIED	461	arXiv:1509.01696
+Simulators	thwaites-risk-audit/SOURCE_DROP_V2.md	485	arxiv	UNVERIFIED	482	arXiv:1509.01696
+Simulators	reg-uncertainty-registry/tools/curation_cases.py	237	etal	UNCONFIRMED	238	Travis et al. 2016
+Simulators	orientation-chamber/README.md	82	arxiv	CARRIED	83	arXiv 2509.21224
+Simulators	orientation-chamber/tests/test_chamber.py	302	arxiv	CARRIED	303	arXiv 2509.21224
+Simulators	automation-gap/driver_hours_evidence_register.py	152	author_year	UNCONFIRMED	155	Ouellet (1994)
+Simulators	automation-gap/driver_hours_evidence_register.py	153	author_year	UNCONFIRMED	155	Thomas (1979)
+Simulators	habitat-lag-dependency/CLAIM_TABLE.md	12	author_year	UNVERIFIED	11	Turner & Soar (2008)
+Simulators	habitat-lag-dependency/CLAIM_TABLE.md	14	doi	UNVERIFIED	16	10.1038/s41559-026-03200-4
+Simulators	habitat-lag-dependency/SOURCE_DROP.md	48	etal	CARRIED	46	Mora et al. (2011)
+Simulators	habitat-lag-dependency/README.md	67	author_year	CARRIED	70	Turner & Soar (2008)
+Simulators	habitat-lag-dependency/SOURCES.md	7	etal	UNVERIFIED	9	Moffett et al. 2026
+Simulators	corn-stunt-forensics/external/OKC_REPORT.md	9	doi	CARRIED	11	10.1111/afe.12118
+Simulators	corn-stunt-forensics/external/OKC_REPORT.md	9	doi	CARRIED	11	10.1111/j.1570-7458.1993.tb01657.x
+Simulators	corn-stunt-forensics/external/OKC_REPORT.md	9	etal	CARRIED	11	Nieuwenhove et al. 2016
+Simulators	corn-stunt-forensics/external/OKC_REPORT.md	9	etal	CARRIED	11	Larsen et al. 1993
+Simulators	corn-stunt-forensics/external/OKC_REPORT.md	13	etal	CARRIED	11	Jr et al. 2019
+Simulators	corn-stunt-forensics/external/OKC_REPORT.md	282	doi	CARRIED	284	10.1007/s13744-025-01303-4
+Simulators	corn-stunt-forensics/external/OKC_REPORT.md	282	etal	CARRIED	284	Pozebon et al. 2025
+Simulators	railcar-containment/README.md	18	doi	EGRESS	21	10.60752/102376.32136697
+Simulators	notes/FINDINGS_MEMORY_EXPORT.md	259	arxiv	NOT VERIFIED	259	arXiv 2505.23836
+Simulators	notes/FINDINGS_MEMORY_EXPORT.md	746	arxiv	EGRESS	747	arXiv 2602.21369
+Simulators	notes/memory-export/files/agreement-mode.md	164	arxiv	CARRIED	166	arXiv 2605.21778
+Simulators	notes/memory-export/files/agreement-mode.md	165	etal	CARRIED	166	Vennemeyer et al. 2026
+Simulators	notes/memory-export/files/agreement-mode.md	169	arxiv	CARRIED	166	arXiv 2604.19768
+Simulators	simulation-hypothesis-budget/CLAIM_TABLE.md	64	author_year	UNREACHABLE	61	Landauer (1961)
+Simulators	simulation-hypothesis-budget/CLAIM_TABLE.md	64	author_year	UNREACHABLE	61	Bennett (1982)
+Simulators	TOOL_FINDER/REPORT_WO_FINDER.md	643	arxiv	CARRIED	643	arXiv 2509.21224
+Simulators	floor-resilience/research/Dyslexia-Spatial-Measurement-Gaps-Handoff-v4.1.md	64	etal	NOT VERIFIED	63	Giovagnoli et al. 2016
+Simulators	floor-resilience/research/Dyslexia-Spatial-Measurement-Gaps-Handoff-v4.1.md	65	etal	NOT VERIFIED	63	Winner et al. 2001)
+Simulators	route-independence/dependency_chain_audit.py	258	doi	EGRESS	260	10.1038/s41586-026-10549-w
+Simulators	route-independence/dependency_chain_audit.py	258	journal	EGRESS	260	Nature 653:1047-1051 (2026
+Simulators	route-independence/CLAIM_TABLE.md	71	journal	CARRIED	71	Nature 653, 2026
+Simulators	route-independence/CLAIM_TABLE.md	191	doi	CARRIED	191	10.2307/743812:
+Simulators	route-independence/CLAIM_TABLE.md	355	etal	CARRIED	355	Henrich et al. 2005
+Simulators	route-independence/README.md	265	journal	CARRIED	265	Nature 653, 2026
+Simulators	route-independence/gate_state.py	769	doi	CARRIED	769	10.2307/743812
+Simulators	route-independence/repo_span_store.json	30	doi	NOT VERIFIED	30	10.2307/743812
+Simulators	route-independence/SOURCES.md	77	journal	CARRIED	75	Nature 653, 2026
+Simulators	route-independence/samples/dependency_chain.sample.txt	25	doi	CARRIED	25	10.1038/s41586-026-10549-w
+Simulators	route-independence/samples/dependency_chain.sample.txt	25	journal	CARRIED	25	Nature 653:1047-1051 (2026
+Simulators	route-independence/samples/gate_state.sample.txt	7	doi	CARRIED	7	10.2307/743812
+Simulators	mining-increment/CLAIM_TABLE.md	62	etal	UNCONFIRMED	61	Padhy et al. 2026
+Simulators	mining-increment/CLAIM_TABLE.md	62	etal	UNCONFIRMED	61	Piao et al. 2024
+Simulators	external-audit/DEEP_RESEARCH_2026_09_14.md	148	doi	UNVERIFIED	150	10.1007/s00799-025-00431-x
+Simulators	failure-mode-register/WORK_ORDER_V4.md	54	arxiv	UNVERIFIED	54	arXiv 1911.11034
+Simulators	failure-mode-register/WORK_ORDER_V4.md	61	arxiv	UNVERIFIED	61	arXiv 2511.19933
+Simulators	failure-mode-register/WORK_ORDER_V4.md	70	arxiv	UNVERIFIED	70	arXiv 2410.21680
+Simulators	failure-mode-register/samples/register_v3.sample.txt	17	arxiv	CARRIED	19	arXiv 2511.19933
+Simulators	human-sensing-prior/PREDICTIONS.md	630	author_year	CARRIED	627	Felsenstein (1985)
+Simulators	reasoning-dial/CLAIM_TABLE.md	220	etal	UNVERIFIED	222	Golimblevskaia et al. 2026)
+Simulators	reasoning-dial/CLAIM_TABLE.md	224	etal	UNVERIFIED	222	Snell et al. 2024
+Simulators	seam-gaps/SOURCES.md	37	journal	CARRIED	37	Science, 27 Aug 2026
+Simulators	seam-gaps/SOURCES.md	46	journal	CARRIED	46	Nature 2023
+Simulators	seam-gaps/SOURCES.md	52	journal	CARRIED	52	Science, Jan 2026
+Simulators	seam-gaps/SOURCES.md	70	journal	CARRIED	70	Nature Communications 2015
+Simulators	seam-gaps/SOURCES.md	90	journal	CARRIED	90	PNAS 2022
+Simulators	report-typing/CLAIM_TABLE.md	288	arxiv	CARRIED	290	arXiv 2602.21369
+Simulators	law-measurement-correction/VERIFICATION_2026-10-04.md	33	arxiv	NOT_FOUND	33	arXiv 2405.20947
+Simulators	law-measurement-correction/RECONCILIATION.md	28	arxiv	NOT_FOUND	28	arxiv 2405.20947
+Simulators	law-measurement-correction/RECONCILIATION.md	28	arxiv	NOT_FOUND	28	arXiv 2405.20947
+Simulators	law-measurement-correction/CC3b_PRIMARY_RERUN_2026-10-04.md	47	arxiv	NOT_FOUND	47	arxiv.org/abs/2405.20947
+Simulators	cooperative-substrate/CLAIM_TABLE.md	67	doi	CARRIED	67	10.1111/1758-2229.70175
+Simulators	cooperative-substrate/CLAIM_TABLE.md	67	etal	CARRIED	67	Luo et al. 2025
+Simulators	cooperative-substrate/CLAIM_TABLE.md	67	etal	CARRIED	67	Ye et al. 2025
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	17	doi	UNVERIFIED	17	10.1002/ecy.70465
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	19	doi	UNVERIFIED	19	10.1371/journal.pcbi.1007169
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	20	doi	UNVERIFIED	20	10.1038/s41467-024-52532-x
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	21	doi	UNVERIFIED	21	10.3389/fmicb.2023.1276438
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	22	doi	UNVERIFIED	21	10.1007/s00442-019-04404-1
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	47	arxiv	UNVERIFIED	47	arXiv 2502.17424
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	48	arxiv	UNVERIFIED	48	arXiv 2602.07852
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	59	arxiv	UNVERIFIED	59	arXiv 2510.11557
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	60	arxiv	UNVERIFIED	60	arXiv 2608.26123
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	62	journal	UNVERIFIED	62	Nature Communications* 2020
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	76	doi	CARRIED	73	10.1038/s41467-021-27630-9
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	92	doi	UNVERIFIED	92	10.1111/1758-2229.70175
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	92	etal	UNVERIFIED	92	Luo et al. 2025
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	94	doi	UNVERIFIED	94	10.1371/journal.pcbi.1006213
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	95	doi	UNVERIFIED	95	10.1038/s41467-024-51702-1
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	96	doi	UNVERIFIED	96	10.1093/ismeco/ycaf011
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	110	doi	UNVERIFIED	110	10.3389/fmicb.2021.774839
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	111	doi	UNVERIFIED	111	10.1007/s13199-018-0572-1
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	112	etal	UNVERIFIED	112	Rolshausen et al. 2018
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	113	doi	UNVERIFIED	113	10.1111/mec.16814
+Simulators	cooperative-substrate/EVIDENCE_PACK.md	114	doi	UNVERIFIED	114	10.1073/pnas.2001913117
+Simulators	ch4-four-box/CLAIM_TABLE.md	82	etal	UNVERIFIED	80	Lamantia et al. 2026
+Simulators	tools/experiment_fruitfulness_triage.md	50	journal	CARRIED	47	PNAS/UIUC (July 2026
+Simulators	tools/experiment_fruitfulness_triage.md	623	etal	CARRIED	623	Berut et al. 2012
+Simulators	tools/experiment_fruitfulness_triage.md	625	etal	CARRIED	623	Still et al. 2012
+Simulators	tools/experiment_fruitfulness_triage.md	626	arxiv	CARRIED	623	arXiv 1905.05669
+Simulators	tools/experiment_fruitfulness_triage.md	705	etal	CARRIED	708	Dinh et al. 2014)
+Simulators	tools/experiment_fruitfulness_triage.md	705	author_year	CARRIED	708	RealNVP (2017)
+Simulators	tools/experiment_fruitfulness_triage.md	709	arxiv	CARRIED	708	arXiv 1808.04730
+Simulators	tools/experiment_fruitfulness_triage.md	709	etal	CARRIED	708	Ardizzone et al. 2019
+Simulators	tools/experiment_fruitfulness_triage.md	715	etal	CARRIED	716	Dayan et al. 1995)
+Simulators	tools/external_report_audit_okcomputer.md	374	arxiv	UNREACHABLE	377	arXiv 2609.13478
+Simulators	tools/external_report_audit_okcomputer.md	378	arxiv	UNREACHABLE	377	arXiv 2609.13478v2
+Simulators	tools/external_report_audit_okcomputer.md	384	arxiv	UNREACHABLE	387	arXiv 2601.07372
+Simulators	tools/external_report_audit_okcomputer.md	392	arxiv	UNREACHABLE	390	arXiv 2609.06986
+Simulators	tools/external_report_audit_okcomputer.md	403	arxiv	UNREACHABLE	405	arXiv 2610.07207
+Simulators	tools/external_report_audit_okcomputer.md	407	arxiv	UNREACHABLE	406	arXiv 2607.26455
+Simulators	tools/external_report_audit_okcomputer.md	413	arxiv	UNREACHABLE	412	arXiv 2605.25002
+Simulators	tools/external_report_audit_okcomputer.md	415	arxiv	UNREACHABLE	412	arXiv 2606.21345
+Simulators	tools/external_report_audit_okcomputer.md	419	arxiv	UNREACHABLE	418	arXiv 2606.08705
+Simulators	tools/external_report_audit_okcomputer.md	421	arxiv	UNREACHABLE	418	arXiv 2609.03825
+Simulators	tools/external_report_audit_okcomputer.md	425	arxiv	UNREACHABLE	427	arXiv 2006.03242
+Simulators	tools/external_report_audit_okcomputer.md	431	arxiv	UNREACHABLE	432	arXiv 2506.10876
+Simulators	tools/external_report_audit_okcomputer.md	444	arxiv	UNREACHABLE	446	arXiv 2602.11506
+Simulators	tools/external_report_audit_okcomputer.md	452	arxiv	UNREACHABLE	451	arXiv 2603.06626
+Simulators	tools/external_report_audit_okcomputer.md	456	arxiv	UNREACHABLE	453	arXiv 2401.04088
+Simulators	tools/external_report_audit_okcomputer.md	464	arxiv	UNREACHABLE	466	arXiv 2501.00663
+Simulators	tools/external_report_audit_okcomputer.md	465	doi	UNREACHABLE	466	10.1073/pnas.2508144123
+Simulators	tools/external_report_audit_okcomputer.md	470	arxiv	UNREACHABLE	470	arXiv 2202.04643
+Simulators	tools/clean_run_wo3/last_answer.txt	1	etal	CARRIED	4	Ali et al. 2022
+Simulators	tools/blind_run_wo3/scores_S.txt	93	etal	NOT VERIFIED	96	Berut et al. 2012
+Simulators	tools/blind_run_wo3/scores_S.txt	93	etal	NOT VERIFIED	96	Proesmans et al. 2020
+Simulators	extraction-chain-join/SOURCES.md	11	doi	CARRIED	12	10.1038/s41558-020-0895-9
+Simulators	extraction-chain-join/SOURCES.md	11	journal	CARRIED	12	Nature Climate Change* 10, 1096-1101 (2020
+Simulators	extraction-chain-join/SOURCES.md	12	doi	CARRIED	12	10.1073/pnas.0906974107
+Simulators	extraction-chain-join/SOURCES.md	12	journal	CARRIED	12	PNAS* 107, 5687-5692 (2010
+Simulators	clustering-axes/CLAIM_TABLE.md	245	etal	CARRIED	243	He et al. 2023
+Simulators	clustering-axes/CLAIM_TABLE.md	245	etal	CARRIED	243	Zhu et al. 2025
+Simulators	clustering-axes/CLAIM_TABLE.md	246	etal	CARRIED	243	Fadaei et al. 2026
+Simulators	clustering-axes/CLAIM_TABLE.md	247	etal	EGRESS	250	Hashemi et al. 2026
+Simulators	scope-audit-lab/check.py	171	arxiv	CARRIED	168	arXiv 2610.08144
+Simulators	scope-audit-lab/samples/check.sample.txt	43	arxiv	CARRIED	41	arXiv 2610.08144
+Simulators	falsifier-survey/survey/raw_hits.jsonl	1562	arxiv	CARRIED	1562	arXiv 2507.01786
+Simulators	falsifier-survey/survey/raw_hits.jsonl	1562	arxiv	CARRIED	1562	arXiv 2603.19426
+Simulators	falsifier-survey/survey/batches/batch_7_hits.jsonl	190	author_year	UNVERIFIED	189	Nature (2024)
+Simulators	falsifier-survey/survey/batches/batch_7_hits.jsonl	190	journal	UNVERIFIED	189	Nature (2024
+Simulators	falsifier-survey/survey/batches/batch_7_hits.jsonl	191	author_year	UNVERIFIED	189	Nature (2025)
+Simulators	falsifier-survey/survey/batches/batch_7_hits.jsonl	191	journal	UNVERIFIED	189	Nature (2025
+Simulators	falsifier-survey/survey/batches/batch_0_hits.jsonl	144	arxiv	CARRIED	144	arXiv 2507.01786
+Simulators	falsifier-survey/survey/batches/batch_0_hits.jsonl	144	arxiv	CARRIED	144	arXiv 2603.19426
+Simulators	potential/CLAIM_TABLE.md	18	etal	CARRIED	19	Ritov et al. 2024
+Simulators	potential/CLAIM_TABLE.md	19	etal	CARRIED	19	Buldyrev et al. 2010
+Simulators	potential/CLAIM_TABLE.md	19	etal	CARRIED	19	Brummitt et al. 2012)
+Simulators	potential/README.md	134	etal	CARRIED	133	Mani et al. 2013
+Simulators	potential/README.md	134	etal	CARRIED	133	Bloom et al. 2020
+Simulators	potential/README.md	135	etal	CARRIED	136	Fort et al. 2025
+Simulators	potential/README.md	135	etal	CARRIED	136	Egger et al. 2022
+Simulators	uninstrumented/CLAIM_TABLE.md	419	author_year	NOT CONFIRMED	419	Pobiner (2016)
+Simulators	uninstrumented/CLAIM_TABLE.md	547	journal	CARRIED	549	Nature, Oct 2024
+Simulators	uninstrumented/CLAIM_TABLE.md	564	arxiv	CARRIED	564	arXiv 2507.01786
+Simulators	uninstrumented/CLAIM_TABLE.md	564	arxiv	CARRIED	564	arXiv 2603.19426
+Simulators	uninstrumented/case_022_audit.py	473	arxiv	CARRIED	470	arXiv 2603.19426
+Simulators	uninstrumented/AUDIT_NOTES.md	3403	arxiv	CARRIED	3401	arXiv 2603.19426
+Simulators	uninstrumented/cases/016agreementasmode.md	121	etal	CARRIED	124	Vennemeyer et al. (2026)
+Simulators	uninstrumented/cases/011rebuildabandonmentcycles.md	17	doi	CARRIED	19	10.1038/s41586-026-10888-8
+Simulators	uninstrumented/samples/case_022_audit.sample.txt	340	arxiv	CARRIED	337	arXiv 2603.19426
+Simulators	publication-loop-work-orders/README.md	91	doi	CARRIED	93	10.1038/s41586-026-10549-w
+Simulators	publication-loop-work-orders/README.md	91	journal	CARRIED	93	Nature* 653:1047-1051 (2026
+Simulators	publication-loop-work-orders/README.md	93	etal	CARRIED	93	Baird et al. 2014
+Simulators	deep-research-correction/CLAIM_TABLE.md	25	journal	UNVERIFIED	25	Nature* 2026
+Simulators	deep-research-correction/Simulators_Last_5_Folders_Deep_Research.md	147	arxiv	CARRIED	150	arxiv.org/abs/2207.05221
+Simulators	deep-research-correction/Simulators_Last_5_Folders_Deep_Research.md	149	journal	CARRIED	150	Nature 2026
+Simulators	move-set/CLAIM_TABLE.md	278	doi	CARRIED	276	10.1139/z99-099
+Simulators	columbia-chain-cascade/UNDERGRADUATE_RESEARCH_GAPS_V2.md	241	author_year	CARRIED	238	Froehlich (2008)
+Simulators	columbia-chain-cascade/UNDERGRADUATE_RESEARCH_GAPS_V2.md	241	author_year	CARRIED	238	Zhang (2009)
+Simulators	columbia-chain-cascade/AUDIT_NOTES.md	305	etal	UNCONFIRMED	307	Padhy et al. 2026
+Simulators	optical-switching-constraint-chain/check.py	166	doi	NOT_LOCATED	167	10.1038/s41467-026-77572-3
+Simulators	optical-switching-constraint-chain/check.py	167	arxiv	NOT_LOCATED	167	arXiv:1312.7301
+Simulators	optical-switching-constraint-chain/CLAIM_TABLE.md	19	arxiv	NOT_FOUND	19	arXiv:1312.7301
+Simulators	optical-switching-constraint-chain/CLAIM_TABLE.md	19	etal	NOT_FOUND	19	Yun et al. 2014)
+Simulators	optical-switching-constraint-chain/CLAIM_TABLE.md	20	etal	UNVERIFIED	20	Li et al. 2023
+Simulators	optical-switching-constraint-chain/CLAIM_TABLE.md	20	etal	UNVERIFIED	20	Cheng et al. 2023
+Simulators	optical-switching-constraint-chain/SOURCE_DROP.md	108	arxiv	CARRIED	108	arxiv.org/abs/2104.11820
+Simulators	optical-switching-constraint-chain/SOURCE_DROP.md	108	etal	CARRIED	108	Cheng et al. 2023
+Simulators	optical-switching-constraint-chain/SOURCE_DROP.md	108	etal	CARRIED	108	Kohlmann et al. 2024
+Simulators	optical-switching-constraint-chain/SOURCE_DROP.md	108	etal	CARRIED	108	Ellis et al. 2016
+Simulators	optical-switching-constraint-chain/SOURCE_DROP.md	108	etal	CARRIED	108	Dannegger et al. 2021
+Simulators	optical-switching-constraint-chain/SOURCE_DROP.md	110	doi	CARRIED	108	10.3389/fnano.2022.765848/full
+Simulators	optical-switching-constraint-chain/SOURCE_DROP.md	110	etal	CARRIED	108	Yamada et al. 2022
+Simulators	optical-switching-constraint-chain/WORKORDER_ASSESSMENT.md	11	arxiv	EGRESS	11	arXiv:1312.7301
+Simulators	optical-switching-constraint-chain/samples/check.sample.txt	56	doi	CARRIED	55	10.1038/s41467-026-77572-3
+Simulators	optical-switching-constraint-chain/samples/check.sample.txt	57	arxiv	NOT_LOCATED	57	arXiv:1312.7301
+Simulators	optical-switching-constraint-chain/samples/citations.sample.txt	6	etal	NOT_FOUND	9	Khalid et al. 2026
+Simulators	optical-switching-constraint-chain/samples/citations.sample.txt	7	doi	NOT_FOUND	9	10.1038/s41467-026-77572-3
+Simulators	optical-switching-constraint-chain/samples/citations.sample.txt	9	arxiv	NOT_FOUND	9	arXiv:1312.7301
+Simulators	optical-switching-constraint-chain/samples/citations.sample.txt	11	etal	NOT_FOUND	9	Yun et al. 2014
+Simulators	optical-switching-constraint-chain/samples/citations.sample.txt	12	arxiv	NOT_FOUND	9	arXiv:1710.10341
+Simulators	optical-switching-constraint-chain/samples/citations.sample.txt	12	etal	NOT_FOUND	9	Vomir et al. 2017
+Simulators	optical-switching-constraint-chain/samples/citations.sample.txt	17	arxiv	UNREACHABLE	15	arXiv 2508.05460
+Simulators	optical-switching-constraint-chain/samples/citations.sample.txt	24	etal	UNREACHABLE	24	Zhang et al. 2011
+Simulators	optical-switching-constraint-chain/samples/citations.sample.txt	27	etal	UNREACHABLE	24	Takahashi et al. 2016
+Simulators	optical-switching-constraint-chain/samples/citations.sample.txt	33	etal	UNREACHABLE	33	Cheng et al. 2023
+Simulators	optical-switching-constraint-chain/samples/citations.sample.txt	35	etal	UNREACHABLE	36	Li et al. 2023
+Simulators	optical-switching-constraint-chain/samples/citations.sample.txt	36	etal	UNREACHABLE	36	Gonzalez-Alcalde et al. 2024
+Simulators	optical-switching-constraint-chain/samples/citations.sample.txt	39	etal	UNREACHABLE	36	Wang et al. 2021
+Sovereign-Octahedral-Mandala-Substrate-SOMS-	experiments/substrate_pilot_v0/fixtures/katrina_locus.jsonl	1	author_year	CARRIED	1	Initiative' (2006)
+Sovereign-Octahedral-Mandala-Substrate-SOMS-	experiments/substrate_pilot_v0/fixtures/katrina_locus.jsonl	1	author_year	CARRIED	1	Learned' (2006)
+Sovereign-Octahedral-Mandala-Substrate-SOMS-	experiments/substrate_pilot_v0/fixtures/katrina_locus.jsonl	1	author_year	CARRIED	1	Katrina' (2006)
+Sovereign-Octahedral-Mandala-Substrate-SOMS-	experiments/substrate_pilot_v0/fixtures/katrina_locus.jsonl	2	author_year	CARRIED	1	Committee (2006)
+Sovereign-Octahedral-Mandala-Substrate-SOMS-	experiments/substrate_pilot_v0/fixtures/katrina_locus.jsonl	4	author_year	CARRIED	1	House (2006)
+Sovereign-Octahedral-Mandala-Substrate-SOMS-	experiments/durability_register/register.jsonl	6	etal	CARRIED	9	Bouthillier et al. 2021
+Sovereign-Octahedral-Mandala-Substrate-SOMS-	experiments/durability_register/register.jsonl	7	arxiv	CARRIED	9	arXiv 2605.13275
+Sovereign-Octahedral-Mandala-Substrate-SOMS-	experiments/durability_register/register.jsonl	7	arxiv	CARRIED	9	arxiv.org/abs/2605.13275
+Sovereign-Octahedral-Mandala-Substrate-SOMS-	experiments/durability_register/register.jsonl	8	etal	CARRIED	9	Mitchell et al. 2019)
+Sovereign-Octahedral-Mandala-Substrate-SOMS-	experiments/durability_register/register.jsonl	8	etal	CARRIED	9	Arnold et al. 2019)
+Sovereign-Octahedral-Mandala-Substrate-SOMS-	experiments/durability_register/register.jsonl	11	arxiv	CARRIED	12	arXiv 2502.14425
+Sovereign-Octahedral-Mandala-Substrate-SOMS-	experiments/durability_register/register.jsonl	11	arxiv	CARRIED	12	arXiv 2311.04850
+Sovereign-Octahedral-Mandala-Substrate-SOMS-	experiments/durability_register/register.jsonl	12	etal	CARRIED	12	Henderson et al. 2018
+Sovereign-Octahedral-Mandala-Substrate-SOMS-	experiments/durability_register/register.jsonl	12	etal	CARRIED	12	Dodge et al. 2019
+Sovereign-Octahedral-Mandala-Substrate-SOMS-	experiments/durability_register/REGISTER.md	215	etal	UNVERIFIED	215	Bouthillier et al. 2021
+Sovereign-Octahedral-Mandala-Substrate-SOMS-	experiments/durability_register/REGISTER.md	215	etal	UNVERIFIED	215	Henderson et al. 2018
+Sovereign-Octahedral-Mandala-Substrate-SOMS-	experiments/durability_register/REGISTER.md	215	etal	UNVERIFIED	215	Dodge et al. 2019
+Sovereign-Octahedral-Mandala-Substrate-SOMS-	experiments/t3_decision_anchor/cases.jsonl	2	etal	EGRESS	2	Carroll et al. 2020
+YouTube-Wisdom-Lens	coupling_cues.json	32	etal	CARRIED	32	Streby et al. 2015
+chain-position-detectability	research/wo-5/discovery-inventory.md	21	doi	NOT VERIFIED	21	10.1038/s41559-020-01322-x
+chain-position-detectability	research/wo-5/discovery-inventory.md	21	doi	NOT VERIFIED	21	10.5061/dryad.wpzgmsbjn
+chain-position-detectability	research/wo-5/discovery-inventory.md	22	doi	UNVERIFIED	22	10.1111/ele.12913
+chain-position-detectability	research/wo-5/discovery-inventory.md	22	doi	UNVERIFIED	22	10.6084/m9.figshare.5702812.v1
+chain-position-detectability	research/wo-5/discovery-inventory.md	22	doi	UNVERIFIED	22	10.1007/s00442-017-4011-3`
+chain-position-detectability	research/wo-5/discovery-inventory.md	23	doi	UNVERIFIED	22	10.1111/ele.14364
+chain-position-detectability	research/wo-5/discovery-inventory.md	23	doi	UNVERIFIED	22	10.5061/dryad.n2z34tn35
+chain-position-detectability	research/wo-5/discovery-inventory.md	24	doi	UNVERIFIED	22	10.1111/oik.08366
+chain-position-detectability	research/wo-5/discovery-inventory.md	24	doi	UNVERIFIED	22	10.5061/dryad.hx3ffbgfb
+chain-position-detectability	research/wo-5/discovery-inventory.md	25	doi	CARRIED	27	10.1086/706199
+chain-position-detectability	research/wo-5/discovery-inventory.md	25	doi	CARRIED	27	10.5061/dryad.sn02v6x0q
+chain-position-detectability	research/wo-5/candidate-corpora/02-warming-top-down-control.md	103	doi	UNVERIFIED	105	10.1007/s00442-017-4011-3`
+chain-position-detectability	research/wo-5/candidate-corpora/02-warming-top-down-control.md	103	doi	UNVERIFIED	105	10.1111/ele.12913`
+chain-position-detectability	okcomputer-regulatory-cost-bearer/rpf01/TEST_PROTOCOL.md	18	etal	UNREACHABLE	15	Nezhurina et al. 2024
+curly-octo-happiness	data/findings_log.jsonl	22	arxiv	EGRESS	25	arxiv.org/abs/2602.04518
+curly-octo-happiness	data/findings_log.jsonl	23	arxiv	EGRESS	25	arxiv.org/abs/2305.09349
+curly-octo-happiness	data/findings_log.jsonl	24	arxiv	EGRESS	25	arxiv.org/abs/2602.15006
+curly-octo-happiness	data/findings_log.jsonl	25	arxiv	EGRESS	25	arxiv.org/abs/2603.17419
+curly-octo-happiness	data/findings_log.jsonl	26	arxiv	EGRESS	25	arxiv.org/abs/2504.00727
+curly-octo-happiness	data/findings_log.jsonl	27	arxiv	EGRESS	25	arxiv.org/abs/2111.06318
+curly-octo-happiness	data/findings_log.jsonl	28	arxiv	EGRESS	25	arxiv.org/abs/1709.08071
+curly-octo-happiness	data/findings_log.jsonl	203	doi	CARRIED	203	10.20944/preprints202609.1967.v1
+curly-octo-happiness	data/findings_log.jsonl	204	arxiv	CARRIED	203	arxiv.org/abs/2608.05850
+curly-octo-happiness	data/findings_log.jsonl	205	arxiv	CARRIED	203	arxiv.org/abs/2607.21325
+curly-octo-happiness	data/findings_log.jsonl	206	arxiv	CARRIED	203	arxiv.org/abs/2112.13398
+dyed-fuel-diff	REVIEW_NOTE.md	11	doi	UNVERIFIED	12	10.1016/j.renene.2018.04.048
+earth-systems-physics	CLAUDE.md	324	doi	CARRIED	327	10.1038/s41559-024-02448-y
+earth-systems-physics	CLAUDE.md	324	doi	CARRIED	327	10.1002/lno.70434
+earth-systems-physics	CLAUDE.md	324	etal	CARRIED	327	Rose et al. 2024
+earth-systems-physics	CLAUDE.md	324	etal	CARRIED	327	Ferrer et al. 2026
+earth-systems-physics	CLAUDE.md	324	etal	CARRIED	327	Deutsch et al. 2015)
+earth-systems-physics	CLAUDE.md	324	author_year	CARRIED	327	Garcia & Gordon (1992)
+earth-systems-physics	CLAUDE.md	325	etal	CARRIED	327	Myhre et al. (1998)
+earth-systems-physics	CLAUDE.md	328	doi	CARRIED	328	10.1017/jog.2024.64
+earth-systems-physics	CLAUDE.md	328	etal	CARRIED	328	Wild et al. 2024
+earth-systems-physics	CLAUDE.md	328	etal	CARRIED	328	Pettit et al. 2021
+earth-systems-physics	CLAUDE.md	328	journal	CARRIED	328	J. Glaciology, doi:10.1017/jog.2024.64; Sentinel-1 2014
+earth-systems-physics	CLAUDE.md	330	journal	CARRIED	330	J. Glaciology Sentinel-1 2014-2024
+earth-systems-physics	research.md	485	arxiv	UNVERIFIED	482	arXiv:1509.01696
+earth-systems-physics	research.md	848	doi	CARRIED	851	10.1038/s41586-026-11017-1
+earth-systems-physics	research.md	853	doi	CARRIED	851	10.1029/2025GL118885
+explorative-math	REFERENCES/wave_piloting.md	25	doi	CARRIED	28	10.5670/oceanog.2009.52
+explorative-math	REFERENCES/related_studies.md	23	doi	CARRIED	26	10.1126/science.adt2495
+explorative-math	REFERENCES/related_studies.md	23	journal	CARRIED	26	Science, 2025
+explorative-math	REFERENCES/related_studies.md	55	arxiv	UNVERIFIED	57	arXiv:2408.15316
+explorative-math	REFERENCES/related_studies.md	56	doi	UNVERIFIED	57	10.1103/PhysRevD.111.046001
+explorative-math	REFERENCES/related_studies.md	56	journal	UNVERIFIED	57	Phys. Rev. D 111, 046001 (2025
+explorative-math	REFERENCES/related_studies.md	98	doi	CARRIED	99	10.4153/CMB-1985-045-5
+explorative-math	docs/outside/2026-11-30_kimi-okcomputer/as_received/The-Generative-Residual-Deep-Research-Report.md	11	arxiv	CARRIED	9	arxiv.org/abs/1504.01550
+explorative-math	docs/outside/2026-11-30_kimi-okcomputer/as_received/The-Generative-Residual-Deep-Research-Report.md	11	etal	CARRIED	9	Bloem et al. 2015
+formula-audit	README.md	514	arxiv	CARRIED	512	arXiv 2408.01253
+hands-lie-detector	REFERENCES/related_fields.md	23	etal	UNVERIFIED	20	Karakostis et al. 2017
+simulation	research/briefs/cosmology_regime_transitions_brief.md	19	etal	UNCONFIRMED	20	Borsanyi et al. 2020)
+simulation	research/briefs/cosmology_regime_transitions_brief.md	19	journal	UNCONFIRMED	20	Nature* 443 (2006
+simulation	research/briefs/cosmology_regime_transitions_brief.md	20	journal	UNCONFIRMED	20	Phys. Rev. Lett.* 81 (1998
+simulation	research/briefs/cosmology_regime_transitions_brief.md	147	etal	UNCONFIRMED	149	Kajantie et al. 1996
+simulation	research/briefs/cosmology_regime_transitions_brief.md	147	etal	UNCONFIRMED	149	Csikor et al. 1999
+simulation	research/briefs/cosmology_regime_transitions_brief.md	147	etal	UNCONFIRMED	149	Aoki et al. 2006
+simulation	research/briefs/cosmology_regime_transitions_brief.md	147	etal	UNCONFIRMED	149	Zlatev et al. 1999
+simulation	research/briefs/cosmology_regime_transitions_brief.md	147	journal	UNCONFIRMED	149	Nature (QCD crossover); Weinberg 1989
+simulation	research/briefs/cosmology_regime_transitions_brief.md	148	etal	UNCONFIRMED	149	Hidding et al. 2014
+simulation	research/briefs/cosmology_regime_transitions_brief.md	148	etal	UNCONFIRMED	149	Bond et al. 1991
+simulation	hypothesis-engine/data/findings_log.jsonl	21	doi	CARRIED	24	10.1109/smc54092.2024.10831438
+simulation	hypothesis-engine/data/findings_log.jsonl	22	doi	CARRIED	24	10.2139/ssrn.4880892
+simulation	hypothesis-engine/data/findings_log.jsonl	23	doi	CARRIED	24	10.18653/v1/2026.acl-long.1069
+simulation	hypothesis-engine/data/findings_log.jsonl	24	doi	CARRIED	24	10.5194/egusphere-egu26-20967
+simulation	hypothesis-engine/data/findings_log.jsonl	25	doi	CARRIED	24	10.1109/ichi64645.2025.00080
+simulation	hypothesis-engine/data/findings_log.jsonl	26	arxiv	CARRIED	24	arxiv.org/abs/2608.14538
+simulation	hypothesis-engine/data/findings_log.jsonl	27	arxiv	CARRIED	24	arxiv.org/abs/2608.14537
+simulation	hypothesis-engine/data/findings_log.jsonl	164	arxiv	CARRIED	167	arxiv.org/abs/2608.26105
+simulation	hypothesis-engine/data/findings_log.jsonl	165	arxiv	CARRIED	167	arxiv.org/abs/2608.26103
+simulation	hypothesis-engine/data/findings_log.jsonl	166	arxiv	CARRIED	167	arxiv.org/abs/2608.26101
+simulation	hypothesis-engine/data/findings_log.jsonl	167	arxiv	CARRIED	167	arxiv.org/abs/2608.26100
+simulation	hypothesis-engine/data/findings_log.jsonl	168	arxiv	CARRIED	167	arxiv.org/abs/2608.26099
+simulation	hypothesis-engine/data/findings_log.jsonl	169	arxiv	CARRIED	167	arxiv.org/abs/2608.26095
+simulation	hypothesis-engine/data/findings_log.jsonl	170	arxiv	CARRIED	167	arxiv.org/abs/2608.26094
+simulation	hypothesis-engine/data/findings_log.jsonl	191	doi	CARRIED	194	10.1016/j.compstruct.2025.119550
+simulation	hypothesis-engine/data/findings_log.jsonl	192	doi	CARRIED	194	10.1109/ICBDSC.2016.7460360
+simulation	hypothesis-engine/data/findings_log.jsonl	193	doi	CARRIED	194	10.1109/TIP.2014.2383324
+simulation	hypothesis-engine/data/findings_log.jsonl	194	doi	CARRIED	194	10.1016/J.COMPSTRUCT.2021.113597
+simulation	hypothesis-engine/data/findings_log.jsonl	195	doi	CARRIED	194	10.1007/s10443-025-10337-1
+simulation	hypothesis-engine/data/findings_log.jsonl	196	doi	CARRIED	194	10.1109/jcc72984.2026.00034
+simulation	hypothesis-engine/data/findings_log.jsonl	197	arxiv	CARRIED	194	arxiv.org/abs/2608.26092
+simulation	hypothesis-engine/data/findings_log.jsonl	202	arxiv	UNREACHABLE	205	arxiv.org/abs/2608.28577
+simulation	hypothesis-engine/data/findings_log.jsonl	203	arxiv	UNREACHABLE	205	arxiv.org/abs/2608.28547
+simulation	hypothesis-engine/data/findings_log.jsonl	203	etal	UNREACHABLE	205	Yang et al., 2024
+simulation	hypothesis-engine/data/findings_log.jsonl	204	arxiv	UNREACHABLE	205	arxiv.org/abs/2608.28546
+simulation	hypothesis-engine/data/findings_log.jsonl	205	arxiv	UNREACHABLE	205	arxiv.org/abs/2608.28541
+simulation	hypothesis-engine/data/findings_log.jsonl	206	arxiv	UNREACHABLE	205	arxiv.org/abs/2608.28532
+simulation	hypothesis-engine/data/findings_log.jsonl	207	arxiv	UNREACHABLE	205	arxiv.org/abs/2608.28521
+simulation	hypothesis-engine/data/findings_log.jsonl	208	arxiv	UNREACHABLE	205	arxiv.org/abs/2608.28588
+simulation	hypothesis-engine/data/findings_log.jsonl	220	arxiv	CARRIED	223	arxiv.org/abs/2608.28586
+simulation	hypothesis-engine/data/findings_log.jsonl	220	arxiv	CARRIED	223	arXiv:2506.15333
+simulation	hypothesis-engine/data/findings_log.jsonl	221	arxiv	CARRIED	223	arxiv.org/abs/2608.28576
+simulation	hypothesis-engine/data/findings_log.jsonl	222	arxiv	CARRIED	223	arxiv.org/abs/2608.28563
+simulation	hypothesis-engine/data/findings_log.jsonl	223	arxiv	CARRIED	223	arxiv.org/abs/2608.28553
+simulation	hypothesis-engine/data/findings_log.jsonl	224	arxiv	CARRIED	223	arxiv.org/abs/2608.28570
+simulation	hypothesis-engine/data/findings_log.jsonl	225	arxiv	CARRIED	223	arxiv.org/abs/2608.28568
+simulation	hypothesis-engine/data/findings_log.jsonl	226	arxiv	CARRIED	228	arxiv.org/abs/2608.28566
+simulation	hypothesis-engine/data/findings_log.jsonl	227	arxiv	CARRIED	228	arxiv.org/abs/2608.28573
+simulation	hypothesis-engine/data/findings_log.jsonl	228	arxiv	CARRIED	228	arxiv.org/abs/2608.28569
+simulation	hypothesis-engine/data/findings_log.jsonl	228	author_year	CARRIED	228	Beals (1997)
+simulation	hypothesis-engine/data/findings_log.jsonl	228	author_year	CARRIED	228	Kawano and Sekigawa (2016)
+simulation	hypothesis-engine/data/findings_log.jsonl	229	arxiv	CARRIED	228	arxiv.org/abs/2608.28557
+simulation	hypothesis-engine/data/findings_log.jsonl	230	arxiv	CARRIED	228	arxiv.org/abs/2608.28543
+simulation	hypothesis-engine/data/findings_log.jsonl	231	arxiv	CARRIED	228	arxiv.org/abs/2608.28516
+simulation	hypothesis-engine/data/findings_log.jsonl	357	doi	UNCONFIRMED	360	10.48550/arXiv.2302.10825
+simulation	hypothesis-engine/data/findings_log.jsonl	359	doi	UNCONFIRMED	360	10.1016/j.ijtb.2025.10.010
+simulation	hypothesis-engine/data/findings_log.jsonl	360	arxiv	UNCONFIRMED	360	arxiv.org/abs/2609.10525
+simulation	hypothesis-engine/data/findings_log.jsonl	361	arxiv	UNCONFIRMED	360	arxiv.org/abs/2609.10520
+simulation	hypothesis-engine/data/findings_log.jsonl	362	doi	UNCONFIRMED	360	10.1145/3714983.3714987
+simulation	hypothesis-engine/data/findings_log.jsonl	363	doi	UNCONFIRMED	360	10.48550/arXiv.2306.00978
+simulation	hypothesis-engine/data/findings_log.jsonl	433	arxiv	CARRIED	436	arxiv.org/abs/2609.40354
+simulation	hypothesis-engine/data/findings_log.jsonl	434	arxiv	CARRIED	436	arxiv.org/abs/2609.40347
+simulation	hypothesis-engine/data/findings_log.jsonl	435	arxiv	CARRIED	436	arxiv.org/abs/2609.40344
+simulation	hypothesis-engine/data/findings_log.jsonl	436	arxiv	CARRIED	436	arxiv.org/abs/2609.40337
+simulation	hypothesis-engine/data/findings_log.jsonl	437	arxiv	CARRIED	436	arxiv.org/abs/2609.40335
+simulation	hypothesis-engine/data/findings_log.jsonl	438	arxiv	CARRIED	436	arxiv.org/abs/2609.40342
+simulation	hypothesis-engine/data/findings_log.jsonl	439	arxiv	CARRIED	436	arxiv.org/abs/2609.40338
+simulation	hypothesis-engine/data/findings_log.jsonl	650	arxiv	CARRIED	653	arxiv.org/abs/2610.30087
+simulation	hypothesis-engine/data/findings_log.jsonl	651	arxiv	CARRIED	653	arxiv.org/abs/2610.30064
+simulation	hypothesis-engine/data/findings_log.jsonl	651	etal	CARRIED	653	Damour et al. (2004)
+simulation	hypothesis-engine/data/findings_log.jsonl	651	etal	CARRIED	653	Lynch et al. (2026)
+simulation	hypothesis-engine/data/findings_log.jsonl	652	arxiv	CARRIED	653	arxiv.org/abs/2610.30054
+simulation	hypothesis-engine/data/findings_log.jsonl	653	arxiv	CARRIED	653	arxiv.org/abs/2610.30030
+simulation	hypothesis-engine/data/findings_log.jsonl	655	arxiv	CARRIED	653	arxiv.org/abs/2610.30083
+simulation	hypothesis-engine/data/findings_log.jsonl	787	arxiv	CARRIED	790	arxiv.org/abs/2611.06902
+simulation	hypothesis-engine/data/findings_log.jsonl	788	arxiv	CARRIED	790	arxiv.org/abs/2611.09894
+simulation	hypothesis-engine/data/findings_log.jsonl	789	arxiv	CARRIED	790	arxiv.org/abs/2611.09893
+simulation	hypothesis-engine/data/findings_log.jsonl	790	arxiv	CARRIED	790	arxiv.org/abs/2611.09892
+simulation	hypothesis-engine/data/findings_log.jsonl	791	arxiv	CARRIED	790	arxiv.org/abs/2611.09891
+simulation	hypothesis-engine/data/findings_log.jsonl	792	arxiv	CARRIED	790	arxiv.org/abs/2611.09890
+simulation	hypothesis-engine/data/findings_log.jsonl	793	arxiv	CARRIED	790	arxiv.org/abs/2611.09881
+simulation	hypothesis-engine/data/findings_log.jsonl	885	arxiv	CARRIED	888	arxiv.org/abs/2611.18556
+simulation	hypothesis-engine/data/findings_log.jsonl	886	arxiv	CARRIED	888	arxiv.org/abs/2611.18542
+simulation	hypothesis-engine/data/findings_log.jsonl	887	arxiv	CARRIED	888	arxiv.org/abs/2611.18560
+simulation	hypothesis-engine/data/findings_log.jsonl	888	arxiv	CARRIED	888	arxiv.org/abs/2611.18554
+simulation	hypothesis-engine/data/findings_log.jsonl	889	arxiv	CARRIED	888	arxiv.org/abs/2611.18551
+simulation	hypothesis-engine/data/findings_log.jsonl	890	arxiv	CARRIED	888	arxiv.org/abs/2611.24941
+simulation	hypothesis-engine/data/findings_log.jsonl	891	arxiv	CARRIED	888	arxiv.org/abs/2611.24940
+study-aperture	examples/arase-may2024/report.md	41	etal	CARRIED	41	Baker et al. 2014
+study-aperture	examples/arxiv-2611.16833-grok-specimen/README.md	1	arxiv	CARRIED	4	arXiv 2611.16833
+study-aperture	examples/arxiv-2611.16833-grok-specimen/report.md	10	arxiv	CARRIED	12	arXiv:2611.16833
+study-aperture	examples/arxiv-2611.16833-grok-specimen/report.md	10	arxiv	CARRIED	12	arxiv.org/abs/2611.16833
+study-aperture	examples/arxiv-2611.16833-grok-specimen/report.md	21	arxiv	CARRIED	20	arXiv 2611.16833
+study-aperture	examples/arxiv-2611.16833-grok-specimen/assessment.json	3	arxiv	CARRIED	6	arXiv 2611.16833
+study-aperture	examples/arxiv-2611.16833-grok-specimen/assessment.json	5	arxiv	CARRIED	6	arXiv:2611.16833
+study-aperture	examples/arxiv-2611.16833-grok-specimen/assessment.json	5	arxiv	CARRIED	6	arxiv.org/abs/2611.16833
+study-aperture	examples/reproducibility-model/FINDINGS.md	5	arxiv	EGRESS	5	arXiv:2602.15697v1
+study-aperture	examples/reproducibility-model/report.md	4	arxiv	EGRESS	6	arXiv:2602.15697v1
+study-aperture	examples/reproducibility-model/report.md	7	etal	EGRESS	6	Nosek et al. 2015)
+study-aperture	examples/reproducibility-model/report.md	36	etal	CARRIED	36	Klein et al. 2014)
+study-aperture	examples/reproducibility-model/assessment.json	3	author_year	EGRESS	6	Almudevar & Almudevar (2026)
+study-aperture	examples/reproducibility-model/assessment.json	5	arxiv	EGRESS	6	arXiv:2602.15697v1
+study-aperture	examples/reproducibility-model/assessment.json	7	etal	EGRESS	6	Nosek et al. 2015)
+study-aperture	examples/power-pose/FINDINGS.md	31	doi	NOT VERIFIED	31	10.1177/0956797617746749
+study-aperture	examples/power-pose/FINDINGS.md	33	etal	NOT VERIFIED	31	Cuddy et al. 2018
+study-aperture	examples/power-pose/FINDINGS.md	35	doi	NOT VERIFIED	37	10.1080/23743603.2016.1248081
+study-aperture	examples/power-pose/FINDINGS.md	35	etal	NOT VERIFIED	37	Carney et al. 2010
+study-aperture	examples/power-pose/FINDINGS.md	35	etal	NOT VERIFIED	37	Ronay et al. (2016)
+study-aperture	examples/power-pose/FINDINGS.md	35	etal	NOT VERIFIED	37	Ranehill et al. (2015)
+study-aperture	examples/power-pose/FINDINGS.md	35	etal	NOT VERIFIED	37	Garrison et al. (2016)
+study-aperture	examples/power-pose/FINDINGS.md	37	etal	NOT VERIFIED	37	Ceunen et al. (2014)
+study-aperture	examples/power-pose/report.md	111	etal	NOT VERIFIED	114	Cuddy et al. 2018)
+study-aperture	examples/power-pose/report.md	114	etal	NOT VERIFIED	114	Gronau et al. 2017
+study-aperture	examples/power-pose/report.md	114	etal	NOT VERIFIED	114	Ceunen et al. 2014
+study-aperture	examples/power-pose/report.md	114	etal	NOT VERIFIED	114	Garrison et al. 2016)
+study-aperture	examples/power-pose/report.md	115	etal	NOT VERIFIED	114	Cuddy et al. 2018
+study-aperture	examples/power-pose/assessment.json	110	etal	NOT VERIFIED	110	Gronau et al. 2017
+study-aperture	examples/power-pose/assessment.json	110	etal	NOT VERIFIED	110	Ceunen et al. 2014
+study-aperture	examples/power-pose/assessment.json	110	etal	NOT VERIFIED	110	Garrison et al. 2016)
+study-aperture	examples/power-pose/assessment.json	111	etal	NOT VERIFIED	110	Cuddy et al. 2018
+study-aperture	examples/aaiw-reversal-2026/report.md	61	etal	NOT_CHECKED	64	Spira et al. 2026
+study-aperture	audits/gemini-assessment-records-2026-11-11/data/attempt-01.txt	1	arxiv	NOT_CHECKED	2	arXiv:2611.00496
+study-aperture	audits/gemini-assessment-records-2026-11-11/data/attempt-01.txt	15	arxiv	NOT_CHECKED	16	arXiv:2611.12122
+study-aperture	audits/gemini-assessment-records-2026-11-11/data/attempt-01.txt	29	arxiv	UNVERIFIED	27	arXiv:2611.12865
+study-aperture	audits/gemini-assessment-records-2026-11-11/data/attempt-02.txt	1	arxiv	NOT_CHECKED	2	arXiv:2611.00166
+study-aperture	audits/arxiv-2609.22512-2612.05742-error-dependence-2026-12-06/report_2609.22512.md	4	arxiv	CARRIED	6	arXiv:2609.22512v1
+study-aperture	audits/arxiv-2609.22512-2612.05742-error-dependence-2026-12-06/README.md	3	arxiv	CARRIED	1	arXiv 2609.22512
+study-aperture	audits/arxiv-2609.22512-2612.05742-error-dependence-2026-12-06/assessment_2612.05742.json	3	arxiv	CARRIED	6	arXiv 2612.05742v1
+study-aperture	audits/arxiv-2609.22512-2612.05742-error-dependence-2026-12-06/assessment_2612.05742.json	5	arxiv	CARRIED	6	arXiv:2612.05742v1
+study-aperture	audits/arxiv-2609.22512-2612.05742-error-dependence-2026-12-06/assessment_2609.22512.json	3	arxiv	CARRIED	6	arXiv 2609.22512v1
+study-aperture	audits/arxiv-2609.22512-2612.05742-error-dependence-2026-12-06/assessment_2609.22512.json	5	arxiv	CARRIED	6	arXiv:2609.22512v1
+study-aperture	audits/arxiv-2609.22512-2612.05742-error-dependence-2026-12-06/report_2612.05742.md	4	arxiv	CARRIED	6	arXiv:2612.05742v1
+study-aperture	audits/knight-leveson-nversion-2026-12-07/report.md	63	arxiv	CARRIED	63	arXiv 2606.20158
+study-aperture	audits/knight-leveson-nversion-2026-12-07/assessment_knight_leveson_1986.json	149	arxiv	CARRIED	149	arXiv 2606.20158
+study-aperture	audits/maguire-taxi-hippocampus-2026-11-14/README.md	3	etal	CARRIED	1	Maguire et al. 2000
+study-aperture	audits/maguire-taxi-hippocampus-2026-11-14/README.md	3	etal	CARRIED	1	Maguire et al. 2006
+study-aperture	audits/maguire-taxi-hippocampus-2026-11-14/manifest.json	78	etal	CARRIED	77	Maguire et al. 2003
+study-aperture	audits/maguire-taxi-hippocampus-2026-11-14/manifest.json	78	etal	CARRIED	77	Woollett et al. 2009
+study-aperture	audits/c1-candidates/2026-12-03_gpt_WO-GB2_bastani.md	37	doi	CARRIED	37	10.1073/pnas.2422633122
+study-aperture	audits/c1-candidates/2026-12-03_gpt_WO-GB2_bastani.md	39	doi	UNVERIFIED	39	10.1073/pnas.2422633122/suppl_file/pnas.2422633122.sapp.pdf
+study-aperture	audits/c1-candidates/2026-12-04_c1_rebuild_T08_RUN/run_output.txt	62	doi	CARRIED	62	10.1073/pnas.2422633122
+study-aperture	audits/c1-candidates/2026-12-04_c1_rebuild_T08_RUN/run_output.txt	64	doi	CARRIED	65	10.1073/pnas.2422633122/suppl_file/pnas.2422633122.sapp.pdf
+study-aperture	audits/c1-candidates/2026-12-04_c1_rebuild_T08_RUN/report.md	10	doi	CARRIED	10	10.1073/pnas.2422633122
+study-aperture	audits/c1-candidates/2026-12-04_c1_rebuild_T08_RUN/report.md	12	doi	CARRIED	13	10.1073/pnas.2422633122/suppl_file/pnas.2422633122.sapp.pdf
+study-aperture	audits/c1-candidates/2026-12-04_c1_rebuild_T08_RUN/assessment.json	11	doi	CARRIED	13	10.1073/pnas.2422633122
+study-aperture	audits/c1-candidates/2026-12-03_indus_WO-I3_cli/report.md	10	doi	CARRIED	10	10.1073/pnas.2422633122
+study-aperture	audits/c1-candidates/2026-12-03_indus_WO-I3_cli/report.md	12	doi	CARRIED	13	10.1073/pnas.2422633122/suppl_file/pnas.2422633122.sapp.pdf
+study-aperture	audits/c1-candidates/2026-12-03_indus_WO-I3_cli/assessment.json	11	doi	CARRIED	13	10.1073/pnas.2422633122
+study-aperture	audits/arxiv-2611.05459-llm-review-benchmark-2026-11-14/CHECKS.md	75	author_year	CARRIED	74	Gray and Marshall (1998)
+thermodynamic-accountability-framework	CLAUDE.md	3309	arxiv	UNVERIFIED	3310	arXiv 2609.35591v1
+thermodynamic-accountability-framework	CLAUDE.md	3327	arxiv	UNVERIFIED	3327	arXiv 2611.02153v1
+thermodynamic-accountability-framework	labor_thermodynamics/driver_hours_evidence_register.py	152	author_year	UNCONFIRMED	155	Ouellet (1994)
+thermodynamic-accountability-framework	labor_thermodynamics/driver_hours_evidence_register.py	153	author_year	UNCONFIRMED	155	Thomas (1979)
+thermodynamic-accountability-framework	judgment_registry/records/README.md	163	arxiv	UNVERIFIED	165	arXiv 2609.24967
+thermodynamic-accountability-framework	judgment_registry/records/README.md	387	arxiv	UNVERIFIED	388	arXiv 2611.02153v1
+thermodynamic-accountability-framework	judgment_registry/records/README.md	413	arxiv	UNVERIFIED	415	arXiv 2609.35591v1
+thermodynamic-accountability-framework	judgment_registry/records/J10b.json	37	journal	NOT_CHECKED	38	Nature 2024
+thermodynamic-accountability-framework	judgment_registry/records/J15/J15-A3.json	11	arxiv	UNVERIFIED	11	arXiv 2611.02153v1
+thermodynamic-accountability-framework	judgment_registry/records/J15/J15-A2.json	11	arxiv	UNVERIFIED	11	arXiv 2611.02153v1
+thermodynamic-accountability-framework	judgment_registry/records/J15/J15-A1.json	11	arxiv	UNVERIFIED	11	arXiv 2611.02153v1
+thermodynamic-accountability-framework	judgment_registry/records/J15/experiment.json	4	arxiv	UNVERIFIED	7	arXiv 2611.02153
+thermodynamic-accountability-framework	judgment_registry/records/J15/experiment.json	7	arxiv	UNVERIFIED	7	arXiv 2611.02153v1
+thermodynamic-accountability-framework	judgment_registry/records/J15/L1.json	21	arxiv	UNVERIFIED	21	arXiv 2611.02153v1
+thermodynamic-accountability-framework	judgment_registry/records/J15/J15-A4.json	11	arxiv	UNVERIFIED	11	arXiv 2611.02153v1
+thermodynamic-accountability-framework	judgment_registry/records/J15/L2.json	20	arxiv	UNVERIFIED	20	arXiv 2611.02153v1
+thermodynamic-accountability-framework	judgment_registry/records/J16/J16-A4.json	11	arxiv	UNVERIFIED	11	arXiv 2609.35591v1
+thermodynamic-accountability-framework	judgment_registry/records/J16/J16-J1b.json	33	arxiv	UNVERIFIED	33	arXiv 2609.35591v1
+thermodynamic-accountability-framework	judgment_registry/records/J16/J16-J1a.json	33	arxiv	UNVERIFIED	33	arXiv 2609.35591v1
+thermodynamic-accountability-framework	judgment_registry/records/J16/J16-A3.json	11	arxiv	UNVERIFIED	11	arXiv 2609.35591v1
+thermodynamic-accountability-framework	judgment_registry/records/J16/J16-A1.json	11	arxiv	UNVERIFIED	11	arXiv 2609.35591v1
+thermodynamic-accountability-framework	judgment_registry/records/J16/experiment.json	4	arxiv	UNVERIFIED	7	arXiv 2609.35591
+thermodynamic-accountability-framework	judgment_registry/records/J16/experiment.json	7	arxiv	UNVERIFIED	7	arXiv 2609.35591v1
+thermodynamic-accountability-framework	judgment_registry/records/J16/L1.json	20	arxiv	UNVERIFIED	20	arXiv 2609.35591v1
+thermodynamic-accountability-framework	judgment_registry/records/J16/J16-A2.json	11	arxiv	UNVERIFIED	11	arXiv 2609.35591v1
+thermodynamic-accountability-framework	judgment_registry/records/J13/J13-A6.json	11	journal	UNVERIFIED	11	Science Blog, \"Agentic Misalignment in Summer 2026
+thermodynamic-accountability-framework	judgment_registry/records/J13/J13-A3.json	11	journal	UNVERIFIED	11	Science Blog, \"Agentic Misalignment in Summer 2026
+thermodynamic-accountability-framework	judgment_registry/records/J13/J13-A1.json	11	journal	UNVERIFIED	11	Science Blog, \"Agentic Misalignment in Summer 2026
+thermodynamic-accountability-framework	judgment_registry/records/J13/J13-A7.json	11	journal	UNVERIFIED	11	Science Blog, \"Agentic Misalignment in Summer 2026
+thermodynamic-accountability-framework	judgment_registry/records/J13/experiment.json	7	journal	UNVERIFIED	7	Science Blog, \"Agentic Misalignment in Summer 2026
+thermodynamic-accountability-framework	judgment_registry/records/J13/L1.json	24	journal	UNVERIFIED	24	Science Blog, \"Agentic Misalignment in Summer 2026
+thermodynamic-accountability-framework	judgment_registry/records/J13/J13-A2.json	11	journal	UNVERIFIED	11	Science Blog, \"Agentic Misalignment in Summer 2026
+thermodynamic-accountability-framework	judgment_registry/records/J13/J13-A5.json	11	journal	UNVERIFIED	11	Science Blog, \"Agentic Misalignment in Summer 2026
+thermodynamic-accountability-framework	judgment_registry/records/J13/L2.json	23	journal	UNVERIFIED	23	Science Blog, \"Agentic Misalignment in Summer 2026
+thermodynamic-accountability-framework	judgment_registry/records/J13/J13-A4.json	11	journal	UNVERIFIED	11	Science Blog, \"Agentic Misalignment in Summer 2026
+thermodynamic-accountability-framework	judgment_registry/tests/test_records_j16.py	3	arxiv	UNVERIFIED	4	arXiv 2609.35591v1
+thermodynamic-accountability-framework	judgment_registry/tests/test_records_j15.py	3	arxiv	UNVERIFIED	4	arXiv 2611.02153v1

@@ -1,0 +1,42 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Guidi et al.: Assessing the carbon emissions and energy consumption of US hyperscale data centres (Nat. Sustain., 10.1038/s41893-026-01985-7)",
+  "pub_type": "EMPIRICAL",
+  "citation": "UNDECLARED",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://www.natureasia.com/en/info/press-releases/detail/9482",
+      "depth": "PRESS_RELEASE",
+      "detail": "Nature page fetch failed (client error) = BLOCKED for the published abstract; read: Nature Asia press release 17 Nov 2026, Harvard Chan news 16 Nov 2026, arXiv preprint 2606.05420 via search snippets"
+    },
+    {
+      "id": "S2",
+      "location": "https://arxiv.org/abs/2606.05420",
+      "depth": "SNIPPET",
+      "detail": "preprint v1 3 Jun 2026; reports 545 gCO2/kWh and 37-54 Mt, vs published 314 g and 21-31 Mt"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Hyperscale data centres ... were associated with 1.8% of national electricity consumption",
+      "evidence_location": "press release, sentence 1",
+      "support": "UNDETERMINED",
+      "label": "OBSERVED",
+      "source": "https://www.natureasia.com/en/info/press-releases/detail/9482",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "PRESS_RELEASE"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

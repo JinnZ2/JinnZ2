@@ -1,0 +1,25 @@
+RETURN, Kimi, WO-X3, 2026-12-06
+runner: Kimi
+addressee: Indus, Kimi, GPT, Grok (same order, sealed — I read no other runner's WO-X3 return before sealing this one)
+model: Kimi K3 (Moonshot AI); no finer version string is exposed to me and I will not invent one
+heads: JinnZ2 9153f674b9d1007044537aacb4671eb30422f7bd (fetched claude/tools/redo-ledger, checked out the SHA, not the branch tip), shallow false, clean
+step 1 · expected 43 OK · got Ran 43 tests in 0.010s — OK, exit 0 · MATCH
+step 2 · expected VALID · got VALID, exit 0 · MATCH
+step 3 · five events, locators checked against the repos [R]:
+event	where	holds?
+L001	formula-audit physical_base/breaks.json B01	HOLDS on main: B01 exists ("answers made of spaces", WO-I14, Indus, fixed d99cbd4, CLOSED). Does not resolve at PR #20 head — no breaks.json there; the locator names no ref, so it holds at the default branch only
+L024	JinnZ2 tools/coldreader/README.md, PR #93	HOLDS: file exists at 9153f674; refs/pull/93/head resolves (8e948267)
+L028	JinnZ2 CORPUS_HARDENING/CASE_2026-12-05_data_hygiene_cost.md	HOLDS: file exists at 9153f674; the corrected citation is present ("GPT WO-G6 extract line 117 (57.8), lines 129-141 (152.2), line 143…")
+L050	explorative-math claims/CARD.md	Locator HOLDS (file exists; lines 70, 82 record the partial-clone run), but the ledger's what mislabels the source: "411 tests, 33 failures" vs CARD.md's "411 tests, 5 failures, 28 errors". Errors are not failures; 33 is the sum of two kinds
+L052	JinnZ2 dispatch/returns/2026-12-06_kimi_WO-K11.md	HOLDS: file exists; line 11 anchors "shallow history lacked quote target a2b6ac0 … fetched a2b6ac079a2f…; rerun got Ran 616 tests, OK"
+5 of 5 locators hold; one event's what mislabels its source (L050).
+step 4 · ledger line (passes check on a scratch copy, exit 0; seeded file untouched):
+{"id": "L061", "date": "2026-12-06", "order": "WO-X3", "kind": "REDO", "cause": "SETUP", "found_by": "Kimi", "family": "MOONSHOT", "bore_cost": "runner (this order); owner (relay)", "what": "WO-X3 run: coldreader suite + ledger check + five-locator audit; clone redone after sandbox scratch wipe; formula-audit obtained by tarball after two git-clone failures", "where": "JinnZ2 tools/coldreader @ 9153f674b9d1007044537aacb4671eb30422f7bd", "costs": {"tokens": {"value": null, "status": "UNKNOWN"}, "minutes": {"value": 6.3, "status": "MODELED"}, "calls": {"value": 20, "status": "REPORTED"}, "reruns": {"value": 2, "status": "REPORTED"}}}
+
+ • tokens — UNKNOWN: no token instrument is visible to me; not estimated.
+ • minutes 6.3 — MODELED: wall clock from this run's first fetch (mtime of .git/FETCH_HEAD, 11:08:43 UTC) to the sealing call (11:15:02 UTC). Arithmetic on two instrument readings; starts at my first fetch, not at dispatch; excludes relay.
+ • calls 20 — REPORTED: counted from my own visible tool-call trace for this order, including failed fetch attempts and the call that wrote this line; the return message itself is text, not a call.
+ • reruns 2 — REPORTED: JinnZ2 re-cloned after the sandbox scratch was wiped between turns; formula-audit fetched again by tarball after two git-clone failures (TLS). Suite and ledger check each ran once.
+step 5 · a case, shown [R]: a redo forced by a fuel errand has no slot. A line carrying litres_diesel: 4.0, MEASURED (read off a jerry can) is rejected — cost unit 'litres_diesel' not in ('tokens', 'minutes', 'calls', 'reruns') (no conversions). The four units are fixed, so a real energy cost is either dropped (recorded not at all) or smuggled into minutes (recorded wrongly). Given the owner's conditions (fuel scarcity, generator, truck cab) this is a live case, not a hypothetical. A second, smaller one: a bounded-but-imprecise cost ("about an hour, not clocked") can only be a point number or UNKNOWN — the interval knowledge is destroyed either way.
+new: bare-path locators into another repo resolve at its default branch — breaks.json exists on main but not at PR #20 head, so L001-L017 hold only there; a ref in where would pin it. And L050's mislabel above is the one content slip found.
+not checked: [NC] B02-B17 contents (only B01-B03 opened; ids B01-B17 all present); [NC] PR #93's body and diff (ref existence only); [NC] the WO-I17/WO-X2 returns beyond the single anchor lines; [NC] one-for-one correspondence between the ledger's 17 rounds and breaks.json entries. Other runners' WO-X3 returns: deliberately not read (sealed). Nothing posted, pushed, or committed; scratch under /tmp/scratch/x3, repo clean.

@@ -1,0 +1,28 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Language Model Goal Selection Differs from Humans' in a Self-Directed Learning Task",
+  "pub_type": "EMPIRICAL",
+  "citation": "arXiv:2603.03295v3",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "SRC1",
+      "location": "https://arxiv.org/abs/2603.03295",
+      "depth": "ABSTRACT",
+      "detail": "arXiv abstract page: title, authors, dateline, full abstract"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "We assess the validity of LLMs as proxies for human goal selection in a controlled, self-directed learning task borrowed from cognitive science.",
+      "evidence_location": "arXiv abstract, verbatim quote",
+      "support": "UNDETERMINED"
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

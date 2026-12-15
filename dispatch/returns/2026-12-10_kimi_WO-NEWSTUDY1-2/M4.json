@@ -1,0 +1,28 @@
+{
+  "schema": "study-aperture/2",
+  "title": "What Makes a Question Curious? Measuring Model Curiosity in Human-LLM Interactions",
+  "pub_type": "EMPIRICAL",
+  "citation": "arXiv:2610.33950v2",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "SRC1",
+      "location": "https://arxiv.org/abs/2610.33950",
+      "depth": "ABSTRACT",
+      "detail": "arXiv abstract page: title, authors, dateline, full abstract"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "curiosity-oriented questions remain rare (17-28% of all questions), but are associated with more exploratory and epistemically rich subsequent user responses, with varying patterns across datasets.",
+      "evidence_location": "arXiv abstract, verbatim quote",
+      "support": "UNDETERMINED"
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

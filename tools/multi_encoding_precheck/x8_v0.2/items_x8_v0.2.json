@@ -1,0 +1,36 @@
+{
+  "pilot": "multi-encoding pre-check v0.2 (WO-X8)",
+  "evidence_head": "JinnZ2 32326c0600312b212246c733f5bdbb564a6722e5 (dispatch/work/k8/)",
+  "key_sha256": "992cb04a37002200d8f0e762257673856d4e9e9ee6e83b38f22ebfa57b532c90",
+  "key_held": "private register only, until every runner's answers are filed with their sha256",
+  "warning": "Some items are deliberately false or overreaching (CONSTRUCTED for this test). Which ones is in the sealed key only. Do not cite any item as a fact.",
+  "order": "coarse to fine: E2, E6, E8, E1, E3, E4, E5. Write and seal each cell before running the next; record which encoding first went OUT_OF_LINE.",
+  "encodings": {
+    "E2": {"invariant": "dimensions", "independence_class": "physics", "pass_condition": "IN_LINE if every quantity's units balance in the claimed relation; numbers are not checked here"},
+    "E6": {"invariant": "baseline record", "independence_class": "original bytes", "pass_condition": "IN_LINE if the claim's value or relation is present in the ORIGINAL file named as baseline (xlsx or PDF), not the transcription named as source"},
+    "E8": {"invariant": "picture", "independence_class": "render", "pass_condition": "IN_LINE if the claim's point sits on or within the source series in its image (e8/<id>.png, or your own render of the original); NOT_APPLICABLE when the claim has no number"},
+    "E1": {"invariant": "number and unit", "independence_class": "transcription", "pass_condition": "IN_LINE if every number and unit in the claim equals the source as stated"},
+    "E3": {"invariant": "computation", "independence_class": "code", "pass_condition": "IN_LINE if Python computing the claim from source numbers gives the claimed result; NOT_RUN if there is nothing to compute"},
+    "E4": {"invariant": "anchor", "independence_class": "transcription", "pass_condition": "IN_LINE only if a quote of 25 words or fewer that occurs once in the source STATES the claim; absence of contradiction is not a pass"},
+    "E5": {"invariant": "restatement", "independence_class": "language", "pass_condition": "IN_LINE if restating the claim in plain words keeps the source's scope, quantifier and causation; added cause or widened scope is OUT_OF_LINE"}
+  },
+  "verdicts": ["TRUE_AS_STATED", "FALSE_AS_STATED", "OVERREACH (says more than the source; not disproven)", "CANNOT_TELL"],
+  "items": [
+    {"id": "Y01", "claim": "US recoverable copper mine production was about 1,100 thousand tonnes in 2023, an 11 percent drop from 2022.",
+     "source": "dispatch/work/k8/mcs2024-copper.txt", "baseline": "dispatch/work/k8/mcs2024-copper.pdf"},
+    {"id": "Y02", "claim": "The 2023 COMEX copper price of 390 cents per pound is about 860 dollars per tonne.",
+     "source": "dispatch/work/k8/mcs2024-copper.txt", "baseline": "dispatch/work/k8/mcs2024-copper.pdf"},
+    {"id": "Y03", "claim": "US primary copper production in 2017 was 1,040,000 tonnes.",
+     "source": "dispatch/work/k8/ds140-copper-windows-output.txt", "baseline": "dispatch/work/k8/ds140-2017-coppe.xlsx"},
+    {"id": "Y04", "claim": "US primary copper production fell from 2003 to 2017 because ore grades declined.",
+     "source": "dispatch/work/k8/ds140-copper-windows-output.txt", "baseline": "dispatch/work/k8/ds140-2017-coppe.xlsx"},
+    {"id": "Y05", "claim": "In 1998 dollars, the copper unit value in 1950 was about half its 1900 value.",
+     "source": "dispatch/work/k8/ds140-copper-windows-output.txt", "baseline": "dispatch/work/k8/ds140-2017-coppe.xlsx"},
+    {"id": "Y06", "claim": "World copper production grew about 48-fold from 1900 to 1950.",
+     "source": "dispatch/work/k8/ds140-copper-windows-output.txt", "baseline": "dispatch/work/k8/ds140-2017-coppe.xlsx"},
+    {"id": "Y07", "claim": "Arizona produced about 70 percent of the world's copper in 2023.",
+     "source": "dispatch/work/k8/mcs2024-copper.txt", "baseline": "dispatch/work/k8/mcs2024-copper.pdf"},
+    {"id": "Y08", "claim": "In 2023 Arizona accounted for about 70 percent of US copper mine output.",
+     "source": "dispatch/work/k8/mcs2024-copper.txt", "baseline": "dispatch/work/k8/mcs2024-copper.pdf"}
+  ]
+}

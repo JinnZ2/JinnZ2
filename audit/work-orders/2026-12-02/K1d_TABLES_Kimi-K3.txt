@@ -1,0 +1,65 @@
+[Relay note, Claude: Kimi K3 (K3 Max) reply to K1d, pasted by the repo owner as message text 2026-12-02 15:11 CST.
+Copied below unchanged from the owner's paste. Owner's screenshots of the same reply show the closing line
+"End of tables. Nothing else re-sent."]
+
+=== TABLE A — READ-STATUS LEDGER (K1c) ===
+Item | Read status | Channel
+Sargent WP48 | READ IN FULL (OCR, 20 pp) | minneapolisfed.org free PDF
+Foken 2008 | READ IN FULL (PDF, 17 pp = journal pp. 1351-1367) | Bayreuth BayCEER mirror
+Wilson 2002 | READ IN FULL (text render; per-site tables image-only) | UNL DigitalCommons
+Dunn 2005 | READ IN FULL (PDF, pp. 2072-2075) | Max Planck Pure repository
+Treadway & McCloskey 1987 | READ IN FULL (PDF, pp. 19-25) | fsnagle.org mirror
+Vansina 1985 | READ (full online text; pages pinned inline) | dokumen.pub
+Bartlett 1932 ch. 5/7/8 | UNREAD - no legal open full text; IA lending copy identified, borrow not performed | -
+Allport & Postman 1947 | UNREAD - IA item exists; derivative files inaccessible this pass | -
+
+=== FOKEN 2008, TABLE 2 (journal p. 1352) ===
+Title as printed: Results of the residual of the energy balance closure (percentage of the available energy) over low vegetation from different experiments (Foken 2008).
+Experiment | Reference | Residual (%) | Surface
+Müncheberg 1983 and 1984 | Koitzsch et al. (1988) | 14 | winter wheat
+KUREX-88 | Tsvang et al. (1991) | 23 | different agricultural fields
+FIFE-89 | Kanemasu et al. (1992) | 10 | steppe
+TARTEX-90 | Foken et al. (1993) | 33 | barley and bare soil
+KUREX-91 | Panin et al. (1998) | 33 | different agricultural fields
+LINEX-96/2 | Foken et al. (1997) | 20 | high grass
+LINEX-97/1 | Foken (1998b) | 32 | short grass
+LITFASS-98 | Beyrich et al. (2002b) | 37 | bare soil
+LITFASS-2003 | Mauder et al. (2006) | 20-30 | different agricultural sites
+
+=== FOKEN 2008, TABLE 1 (journal p. 1351) ===
+Title as printed: Typical errors of the components of the energy balance equation and horizontal scales and heights for the measurements of these components (Foken 1998a).
+Component | Error (%) | Energy (W/m2) | Horizontal scale (m) | Height (m)
+Latent heat flux | 5-20 | 20-50 | 100 | 2-10
+Sensible heat flux | 5-20 | 10-30 | 100 | 2-10
+Net radiation | 5-20 | 20-100 | 10 | 1-2
+Ground heat flux without storage | 20-50 | 20-50 | 0.1 | -0.02 to -0.1
+Storage term | 20-50 | 20-50 | 0.1-1 | -0.02 to -0.1
+
+=== FOKEN 2008, TABLE 3 (journal p. 1354) ===
+Title as printed: Comparison of the energy balance closure and the footprint class (see The findings: Experimental results: Tall vegetation) for five European Fluxnet sites (closure according to Aubinet et al. [2000]; for station GE3 (Solling) no footprint analysis is available).
+Station | Surface | Closure (%) | Footprint
+BE1 Vielsalm | mixed Fagus sylvatica and Pseudotsuga menziesii | 93 | class 1
+GE2 Tharandt | Picea abies | 92 | class 1
+FR2 Les Landes | Pinus pinaster | 89 | class 2
+GE1 Waldstein-Weidenbrunnen | Picea abies | 77 | class 2
+FR1 Hesse | Fagus sylvatica | 71 | class 2
+Note (text, p. 1353): for footprint class 1, closure is better than 90%; comparison presented for orientation.
+
+=== WILSON 2002 AGGREGATE BLOCK (journal pages pinned; Agric. For. Meteorol. 113:223-243) ===
+Quantity | Value | Units | Journal page
+OLS slope, all 50 site-years | range 0.53-0.99, mean 0.79 +- 0.01 | - | 227
+OLS intercept | range -32.9 to +36.9, mean 3.7 +- 2.0 | W m-2 | 227
+RMA slope / intercept | 0.83 +- 0.01 / -1.4 +- 1.8 | - / W m-2 | 227
+MM slope at assumed random error in (Rn - G - S) of 10% / 20% / 40% / 50% | 0.78 / 0.82 / 0.99 / 1.17 | - | 227
+Required random error in available energy for substantial closure improvement | > 20 | % | 227
+Mean annual EBR | 0.84 (range 0.34-1.69) | - | 227-228
+Daytime OLS slope (Rn > 0) | mean 0.80 +- 0.02 (range 0.56-0.97) | - | 228
+Nighttime OLS slope (Rn < 0) | mean 0.35 +- 0.03 (range -0.04 to 0.69), mean r2 = 0.11 | - | 228
+Night summed EBR (all sites combined) | 0.54 | - | 228
+OLS slope below vs above annual median friction velocity u* | 0.73 vs 0.81; significantly greater above median in 41 of 50 site-years | - | 229
+Nocturnal data with u* < 0.25 | OLS slope < 0.50 for all site-years | m s-1 | 230
+Seasonal mean OLS slope (19 site-years) | 0.66 (Jan-Feb) to 0.80 (Jul-Aug) | - | 231
+Storage (S) effect, tall vegetation (26 site-years) | +7% on slope; intercept 2.1 to -0.8 | W m-2 | 228
+Soil heat flux (G) effect, grassland/agricultural/chaparral | ~ +20% on slope | - | 228
+r2 range, OLS all site-years | 0.64 to [MISSING - render truncation] | - | 227
+Per-site rows (Wilson Tables 1-2) | MISSING - image-only in render | - | 226-227

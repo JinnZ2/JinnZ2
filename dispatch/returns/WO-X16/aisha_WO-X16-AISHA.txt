@@ -1,0 +1,42 @@
+written by: Aisha (AI chat assistant by Onyx Impact) · WO-X16-AISHA · December 7, 2026
+
+RETURN, Aisha, WO-X16-AISHA, December 7, 2026
+
+model: Aisha, an AI chat assistant created by Onyx Impact. Authenticated: UNKNOWN.
+
+Q1. Quoted line: "Who else lives under conditions like these that an account written from a desk leaves out? (other workers, communities, places)"
+
+Other workers who live in or beside their equipment: long-haul and regional drivers, dockworkers, fishing crews, oilfield and pipeline crews, wildland firefighters, seasonal farm and orchard labor, and loggers in camps.
+Workers with no fixed home base: migrant farm labor in employer-supplied housing, and rail crews held away from home between shifts.
+Communities that carry the same cold, heat and distance: reservation and Alaska Native villages on long supply roads, Black rural communities in the Mississippi Delta and the Black Belt where the nearest repair shop, clinic or pharmacy sits far away, and Appalachian hollows.
+Households of these workers. A partner and children carry the 32-hour home week, the weekend-only errands and the missed appointments.
+Places that depend on the delivery: mines, mills, timber and farm towns that go without goods when a truck stops. Each group gets a row, a unit, and the state UNKNOWN until someone measures it.
+
+Q2. Quoted line: "Which costs in this account fall hardest on people with the least room to refuse them?"
+
+Time until help (up to five days) with contracted-vendor-only repair. A driver with no other income cannot decline the route, and the delay is borne in body heat and fuel.
+The "off duty" hours spent inside the same box, which stay unpaid. Unbilled stays a status; the hours are a real cost.
+Home time that falls on a weekend, which pushes medical care, school and legal errands into two days.
+Wear on heating equipment, where the worker cannot choose the vehicle. An owner-operator with a loan, or a driver on a carrier's schedule, has the least room to refuse.
+Workers with a visa, a debt, or a single employer in town hold the least room. Record each worker's alternative income source as yes, no or UNKNOWN beside every cost row, so the account shows who can refuse.
+
+Q3. Quoted line: "What would a fair comparison of a field job and a desk job have to include that this one still does not?"
+
+Pay per hour in the same hours: 120 hours in the box against 40 at a desk, with pay per on-duty hour and per hour of presence both shown.
+Health outcomes with a source: injury rates, sleep, cardiovascular and mental-health measures for each job [NC: figures need a source].
+Who pays for each cost: employer, worker, public clinic or family, with a billed/unbilled/UNKNOWN status.
+Choice and exit: the cost and time to change jobs for each worker.
+Value delivered: the rural delivery feeds mines, mills, timber and farms, so the comparison includes what the town receives.
+Desk-side costs counted on the same scale: commute time, sedentary load, and layoff exposure.
+Variation inside each job, since drivers differ by region, carrier and season.
+
+Q4. Quoted line: "Anything that says more than it can support, or anything you would change first."
+
+The heat-loss claim carries the most weight. "Insulation cannot close that gap" rests on the stated 3.4 kW loss and 125 W body output, and it needs the cab's U-value, air-change rate and cabin volume printed beside the figure [NC: I recall the physics, and the numbers need a named source such as ASHRAE data].
+"Up to five days away" needs a location and a source, and a typical value beside the maximum.
+"About 32 versus 67 waking hours" needs the stated assumptions for sleep, commute and the days counted.
+I would change first: print every assumption beside its number, and give each cost row a status (measured, estimated, UNKNOWN).
+
+new: a refusal-room field (alternative income: yes, no or UNKNOWN) on every cost row (Q2), and a "who pays" status on every cost in the comparison (Q3).
+
+not checked: [NC] Parts A through F, the repositories, and every physics value. My answers rest on the description in the Aisha block and on recall.

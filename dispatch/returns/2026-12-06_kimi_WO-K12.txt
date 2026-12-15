@@ -1,0 +1,421 @@
+RETURN, Kimi, WO-K12, 2026-12-06
+runner: Kimi
+addressee: Kimi
+model: Kimi K3.1
+relay: UNKNOWN
+authenticated: UNKNOWN
+supersedes: NOT_APPLICABLE
+
+heads:
+  JinnZ2 c0ad74336dbad487f4ba3528e6f0ebad2cfe422c — required head, checked out; shallow: true; git status --porcelain empty. [R]
+  JinnZ2 3976507b0647640af1dd928bc776d92200b5ba06 — historical evidence head for the WO-I17 index target; fetched read-only and read with git show. [R]
+  formula-audit 28aeafc15fb28c3569887b8b8cc6534cea61bb02 — evidence head for the WO-GR7 checker target; fetched read-only and read with git show. [R]
+  Web-only sources: NOT_APPLICABLE.
+  Security constraint: no post, push, or commit was performed. [R]
+
+Evidence-state convention:
+  [C] copied from the named source at the stated read depth.
+  [R] recomputed or rerun by Kimi from the stated inputs.
+  [NC] not checked, or sources conflict.
+  MISSING, BLOCKED, UNKNOWN and NOT_APPLICABLE are states, not zero, none, or silent absence.
+
+read depth: per source
+  Counting rule for this list: one entry per source or access route actually relied on; a blocked primary and a secondary quotation are separate entries.
+
+  S01 | WO-K12 uploaded order | FULL_TEXT | /mnt/agents/upload/user_pasted_clipboard_long_content_as_file_WO-K12_·_research_anchor_records_so_age1.txt
+  S02 | JinnZ2 dispatch/WORK_ORDER_FORMAT.md @ c0ad74336dbad487f4ba3528e6f0ebad2cfe422c | FULL_TEXT | repository file
+  S03 | JinnZ2 READ_ME_THIS_WAY.md @ c0ad74336dbad487f4ba3528e6f0ebad2cfe422c | FULL_TEXT | repository file
+  S04 | JinnZ2 tools/coldreader/README.md @ c0ad74336dbad487f4ba3528e6f0ebad2cfe422c | BLOCKED; state MISSING | exact-path git cat-file exited 128: path does not exist at that commit; not reconstructed
+  S05 | Coldreader README mirror @ 0a2929d2f187e53e7327dd8be44dcd90549c49b5, blob 4715b3109420bba6f2667ae810724c0deb842a67 | FULL_TEXT | separate WO-K11 JinnZ2 clone, clean at that head; SHA-256 3b6832bad7ff70b7dd047fa79c0fb632486ab10c2a9b8d38503726459f38ed71; PROPOSED status retained; byte identity is not authentication
+  S06 | Cold-Reader Research Package, reports 11 and 13 | SECTION | dispatch/returns/2026-12-06_kimi_cold-reader-research-package.zip; package SHA-256 1c9ff0ee1259305e2305e828cc2bd62851c232f96b30e55bbce40ddfeec3d649
+  S07 | dispatch/returns/2026-12-05_gpt_WO-GR7.txt @ c0ad74336dbad487f4ba3528e6f0ebad2cfe422c | FULL_TEXT | filed return; SHA-256 5f9b3fbf9c9d47b4dacafea836ecc55ffba854c766ae48533a4f2136481c5182
+  S08 | dispatch/returns/2026-12-05_indus_WO-I17.txt @ c0ad74336dbad487f4ba3528e6f0ebad2cfe422c | FULL_TEXT | filed return; SHA-256 063e0102e3956766efe9822a8b67fd9959aae80419c4202bee1ff4d7367e2ac9
+  S09 | formula-audit physical_base/check.py @ 28aeafc15fb28c3569887b8b8cc6534cea61bb02 | SECTION | Q6 branch and surrounding checker code; complete held bytes hashed
+  S10 | JinnZ2 dispatch/returns/2026-12-05c_INDEX.md @ 3976507b0647640af1dd928bc776d92200b5ba06 | SECTION | index rows 48–49 and surrounding index; complete held bytes hashed
+  S11 | Pro Git, Git Internals — Git Objects, Object Storage | SECTION | https://git-scm.com/book/en/v2/Git-Internals-Git-Objects
+  S12 | Git hash-function transition, Object names | SECTION | https://git-scm.com/docs/hash-function-transition
+  S13 | IPFS Docs, Content addressing | SECTION | https://docs.ipfs.tech/concepts/content-addressing/
+  S14 | multiformats/cid specification repository | SECTION | https://github.com/multiformats/cid; page identifies itself as historical and points to the maintained specification
+  S15 | SWHID specification v1.2, Core identifiers | SECTION | https://www.swhid.org/specification/v1.2/5.Core_identifiers/
+  S16 | SWHID specification v1.2, Qualified identifiers | SECTION | https://www.swhid.org/specification/v1.2/6.Qualified_identifiers/
+  S17 | SLSA v1.2 Provenance | SECTION | https://slsa.dev/spec/v1.2/provenance
+  S18 | in-toto Attestation Framework specification | SECTION | https://github.com/in-toto/attestation/blob/main/spec/README.md
+  S19 | Sigstore bundle format | SECTION | https://docs.sigstore.dev/about/bundle/
+  S20 | RFC 8032, Edwards-Curve Digital Signature Algorithm | SECTION | https://www.rfc-editor.org/rfc/rfc8032.txt; Section 6 implementation and warning; embedded tests executed
+  S21 | RFC 8032 additional Section 7 input vectors | BLOCKED | three download attempts, counted by command invocations, failed with TLS errors; not reconstructed
+  S22 | RTCA DO-178 page and store route | SECTION | https://www.rtca.org/do-178/
+  S23 | Purchased RTCA DO-178C normative text | BLOCKED | priced publication; no purchase or full-standard read; official RTCA route tried
+  S24 | EASA, Concepts of Design Assurance for Neural Networks (CoDANN) | SECTION | PDF p. 50 quoting DO-178C §6.2; https://www.easa.europa.eu/sites/default/files/dfu/EASA-DDLN-Concepts-of-Design-Assurance-for-Neural-Networks-CoDANN.pdf
+  S25 | FAA TC-17/67, DO-178C assurance-case research | SECTION | PDF p. 48 (printed p. 38), PDF p. 172 (Appendix C-18); https://www.faa.gov/sites/faa.gov/files/aircraft/air_cert/design_approvals/air_software/TC-17-67.pdf
+  S26 | IEC Functional Safety FAQ | SECTION | “Do I have to use third party certified components…” and following independence answer; https://www.iec.ch/functional-safety/faq
+  S27 | Purchased IEC 61508:2010 normative text | BLOCKED | IEC FAQ states it is a priced publication; IEC/store route identified; ANSI commented-PDF route returned HTTP 403 or timed out
+  S28 | Public IEC 61508-1:1998 copy | SECTION | historical edition inspected for context only; never presented as current 2010 normative text
+  S29 | CASS guide material bearing on independence | SNIPPET [NC] | search excerpts only; mixed-edition references; not used for a settled current-standard claim
+  S30 | JCGM 100:2008, Evaluation of measurement data — GUM | SECTION | §§7.1.4, 7.2.1, 7.2.7; PDF pp. 37 and 39 (printed pp. 25 and 27); https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf
+  S31 | JCGM 100:2008/Amd.1:2026, Nonlinearity in measurement models | SNIPPET | official BIPM record/search extract; https://www.bipm.org/en/doi/10.59161/jcgm100-amd-2026; no full-text read claimed
+  S32 | ISO/IEC 17025:2017 | SECTION | §6.5.1–6.5.2, PDF p. 14; public mirror https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.17025.2017.pdf; this mirror is not an ISO official download
+  S33 | Klein & Roodman, Blind Analysis in Nuclear and Particle Physics, DOI 10.1146/annurev.nucl.55.090704.151521 | SECTION | §3.3.1, PDF/printed pp. 21–22; SNO example
+  S34 | Scheel, Schijen & Lakens, An Excess of Positive Results | ABSTRACT | https://www.psychologicalscience.org/journals/ampps/25152459211007467/
+  S35 | Klein et al., Many Labs 2, DOI 10.1177/2515245918810225 | ABSTRACT | https://researchonline.lse.ac.uk/id/eprint/91159/
+
+step 1:
+expected: One plain-text anchor record, supplied as JSON and as a COBOL fixed-width layout; every required field, PIC and width; one layout both languages can read without translation; widths justified.
+got: MATCH — proposed K12A0001 canonical byte record, JSON fixtures, fixed fixtures, standard-library Python validator/resolver, and a proposed COBOL reader. Python execution passed; COBOL execution is UNKNOWN / NOT EXECUTED. [R]
+
+  Proposal status: K12A0001 is a proposed schema, not a ratified repository standard. The fixed record is the fixed point; JSON is a field-level interchange form and Python/COBOL are readers over the same fixed bytes.
+
+  JSON example, copied byte-for-byte in example.json [R]:
+  {
+    "schema": "K12A0001",
+    "id": "wo-k12-gr7-q6-branch-v1",
+    "repo": "github.com/JinnZ2/formula-audit",
+    "path": "physical_base/check.py",
+    "commit": "28aeafc15fb28c3569887b8b8cc6534cea61bb02",
+    "sha256": "6124b04b6a502c3f87db7b0594c5d9aa77320947bf4a7f1f67b75732687c499d",
+    "quote": "elif isinstance(d, dict) and not d.get(\"chain\") and not d.get(\"none_found_how\"):",
+    "read_depth": "SECTION",
+    "runner": "Kimi",
+    "addressee": "Kimi",
+    "relay": "UNKNOWN",
+    "authenticated": "UNKNOWN",
+    "supersedes": "NOT_APPLICABLE",
+    "record_end": "END"
+  }
+
+  COBOL fixed-width layout; offsets are 1-based raw UTF-8 byte positions [R]:
+  field         | PIC       | width | body bytes | justification
+  schema        | X(8)      | 8     | 1–8        | exact K12A0001 schema token
+  id            | X(64)     | 64    | 9–72       | proposed protocol cap for a stable anchor ID
+  repo          | X(128)    | 128   | 73–200     | host plus owner/repository; proposed operational cap
+  path          | X(512)    | 512   | 201–712    | proposed path cap; not a claim every possible path fits
+  commit        | X(40)     | 40    | 713–752    | v1 accepts exactly a Git SHA-1-era 40-lowercase-hex commit
+  sha256        | X(64)     | 64    | 753–816    | exactly 64 lowercase hexadecimal characters
+  quote         | X(512)    | 512   | 817–1328   | explicit byte cap in addition to the 25-word cap
+  read_depth    | X(9)      | 9     | 1329–1337  | longest permitted token is FULL_TEXT, nine bytes
+  runner        | X(64)     | 64    | 1338–1401  | proposed identity-field cap
+  addressee     | X(64)     | 64    | 1402–1465  | proposed identity-field cap; never merged with runner
+  relay         | X(64)     | 64    | 1466–1529  | proposed identity-field cap; UNKNOWN remains explicit
+  authenticated | X(14)     | 14    | 1530–1543  | accommodates NOT_APPLICABLE; UNKNOWN absent outside evidence
+  supersedes    | X(64)     | 64    | 1544–1607  | prior anchor ID or NOT_APPLICABLE; append-only policy
+  record_end    | X(3)      | 3     | 1608–1610  | terminal END sentinel exposes truncation
+
+  Width arithmetic [R]: 8+64+128+512+40+64+512+9+64+64+64+14+64+3 = 1,610 UTF-8 bytes. Counting rule: sum of the 14 declared field widths, excluding any file terminator. A canonical file is the 1,610-byte body plus exactly one LF, 1,611 bytes total.
+
+  Canonical rules [R]:
+  - Fixed widths are UTF-8 byte counts, not Unicode character counts. Values are left-justified and space-padded; Python slices raw bytes. No Unicode normalization and no silent truncation.
+  - The quote is at most 25 whitespace-delimited words, counted with Python quote.split(), and at most 512 UTF-8 bytes. It must occur exactly once in the hash-verified target bytes.
+  - Occurrences are counted with overlap: after a match at byte i, search resumes at i+1. Thus aa in aaa occurs at offsets 0 and 1.
+  - commit is exactly 40 lowercase hex characters in v1; sha256 is exactly 64 lowercase hex characters. A Git SHA-256 64-hex commit needs a later schema rather than being squeezed into v1.
+  - Paths are repository-relative and slash-separated. Absolute paths, backslashes, colons, empty segments, dot and dot-dot are rejected.
+  - Overflow, missing/extra fields, invalid UTF-8, noncanonical padding, duplicate JSON keys, unsafe paths, malformed hashes, non-printing characters, CR/CRLF, truncation, and a bad END are hard failures.
+  - Supersession is append-only by anchor ID; the original record remains available. The validator checks the supersedes token, but the append-only ledger policy itself is not enforced by this single-file program.
+  - Under the intended byte-oriented GnuCOBOL runtime, PIC X(n) maps to the declared storage positions. Cross-runtime Unicode behavior was not tested; Android/GnuCOBOL execution remains UNKNOWN.
+
+  Executed fixture results [R]:
+  - example.json is 557 bytes; its quote is 80 UTF-8 bytes and nine whitespace-delimited words. Counting rule: raw file length for bytes; quote.split() for words.
+  - The code target is 10,180 bytes. SHA-256 and unique-quote verification resolve the quote to byte offset 7,837, line 167. Offset rule: zero-based bytes; line rule: preceding LF bytes plus one.
+  - example-index.json is 513 bytes; its one-word quote is 27 UTF-8 bytes. It resolves the historical index target to byte offset 3,686, line 48 under the same rules.
+  - Both fixed files round-trip and are 1,611 bytes including LF. phone_verify.out ends PHONE_FIXTURE_PASS: 2 anchors; byte hash and unique quote only. The count two means the two JSON fixture anchors, not two independent authentication witnesses.
+  - test_anchor.out ends 16 tests OK. Counting rule: 16 named groups counted by calls to ok(), not 16 individual assertions; the real ambiguity defect prints inside one named group.
+  - Current anchor_v1.py SHA-256 is a9e81fb6b0400e61065815585a37714becdb41913ef0af69c51babb5f7e978b2.
+
+  Verification boundary [R]: raw SHA-256 plus a unique quote establishes identity of the held target bytes and a unique evidence location within them. It does not establish Git commit membership, repository history, attribution authenticity, claim support, measurement traceability, or scientific independence. Successful output therefore says commit_membership: NOT_CHECKED and claim_support: NOT_CHECKED; the example authenticated value stays UNKNOWN.
+
+  COBOL boundary [R]: anchor_v1.cob is explicitly NOT EXECUTED. It uses ORGANIZATION IS LINE SEQUENTIAL and checks schema/sentinel plus basic nonempty hash fields. It does not claim SHA-256, quote-uniqueness, or Git verification; Python performs those checks. apt-get download gnucobol failed with E: Unable to locate package gnucobol.
+
+step 2:
+expected: Research how Git, IPFS/CID and Software Heritage SWHIDs name content by hash; recommend which a phone can compute with hashlib alone; give each scheme’s [C] specification location or BLOCKED.
+got: MATCH — raw SHA-256 is the required portable identity; Git blob IDs and SWHID v1 content IDs are phone-computable compatibility additions; only a restricted raw single-block CIDv1 is claimed computable here, not a general UnixFS/IPFS CID. [C][R]
+
+  Git [C]: Pro Git, “Object Storage” specifies a blob header containing blob, a space, the decimal content length and a NUL before the content (S11). The recomputation is:
+    SHA1(b"blob " + decimal_byte_length + b"\0" + content)
+  Git’s hash-transition document, “Object names,” describes 40-hex SHA-1 and 64-hex SHA-256 object names (S12) [C]. K12A0001 deliberately pins commit to 40 hex; it does not pretend a 64-hex commit is valid v1.
+
+  SWHID [C]: SWHID v1.2 core content identifiers have the form swh:1:cnt:<40-hex-hash>; for content, the hash uses the Git-style blob serialization (S15). Qualified identifiers can add contextual qualifiers, including path and line information (S16), but those qualifiers do not replace target-byte verification. Compatibility with Git is practical for the defined content object, not a promise that every future SWHID version or every object type will always share Git’s encoding.
+
+  IPFS/CID [C]: IPFS content addressing uses CIDs; CIDv1 carries a version, content codec and multihash (S13, S14). A raw single-block CIDv1 with a SHA-256 multihash can be constructed with hashlib plus byte operations. Hexadecimal multibase avoids a base32 dependency. A normal chunked UnixFS file CID generally identifies a DAG root block rather than hashing the entire original file as one raw block; this fixture does not implement UnixFS chunking or DAG construction.
+
+  Recommendation [R]: retain sha256 of the exact raw file bytes as mandatory because hashlib.sha256 verifies it without understanding Git, IPFS or Software Heritage. Add a Git blob ID / SWHID v1 content ID only when that interoperability is needed. Do not make a general IPFS UnixFS CID the v1 phone requirement. None of these hashes alone proves commit membership or provenance.
+
+  Recomputed fixtures [R], using the exact target bytes named in step 1:
+  - physical_base-check.py raw SHA-256: 6124b04b6a502c3f87db7b0594c5d9aa77320947bf4a7f1f67b75732687c499d
+  - its Git blob SHA-1: a14a671390156fc3e0b1850052fb5e0fe74fa8ae
+  - its corresponding SWHID: swh:1:cnt:a14a671390156fc3e0b1850052fb5e0fe74fa8ae
+  - historical index raw SHA-256: 207709d3d949c7cc06f36098261fee3999c7ad01537518a3664523ff57017c76
+  - its Git blob SHA-1: 9610679ef4355d0b5733d9be3a7ea0ab77a1c2bc
+  - its corresponding SWHID: swh:1:cnt:9610679ef4355d0b5733d9be3a7ea0ab77a1c2bc
+  - Git Hello-world-newline fixture: 802992c4220de19a90767f3000a79a31b98d0df7
+  - raw single-block CIDv1 for the five bytes hello: f015512202cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824
+  content_ids.out ends CONTENT_ID_FIXTURES_PASS; commit membership and general UnixFS CID NOT_CHECKED.
+
+step 3:
+expected: Research SLSA provenance, in-toto attestations and Sigstore; answer whether pure-standard-library Ed25519 verification is feasible on Termux with off-phone signing; cite a specification/reference implementation, give its line size, and give phone timing or UNKNOWN.
+got: MATCH — YES for a detached Ed25519 signature with a supplied public key, using a small pure-Python verifier and hashlib.sha512; NO claim that this small verifier validates a complete SLSA/in-toto/Sigstore trust chain. Phone timing: UNKNOWN. [C][R]
+
+  Framework boundary [C]:
+  - SLSA v1.2 identifies its build-provenance predicate type as https://slsa.dev/provenance/v1 (S17). Provenance fields describe a build; their presence is not itself signature verification or policy acceptance.
+  - The in-toto Attestation Framework separates Predicate, Statement, Envelope and Bundle layers (S18). A detached-signature check covers neither every layer nor every payload/canonicalization rule by itself.
+  - Sigstore bundles may carry certificate or public-key-hint material, transparency-log entries, inclusion proofs, signed entry timestamps and RFC 3161 timestamps (S19). Verifying only an Ed25519 signature does not validate X.509 identity, transparency inclusion, timestamp validity, SLSA policy, repository membership, or claim truth.
+
+  Reference implementation and limitation [C]: RFC 8032 Section 6 supplies an executable Python illustration (S20). Its warning is:
+  “Note that this code is not intended for production as it is not
+  proven to be correct for all inputs, nor does it protect against
+  side-channel attacks. The purpose is to illustrate the algorithm to
+  help implementers with their own implementation.”
+  Locator: RFC 8032, Section 6, immediately before the Python code. The implementation uses hashlib and Python integer arithmetic; no pip package is needed for this narrow operation.
+
+  Size and execution [R]:
+  - Mirrored Section-6.py is 223 physical lines, counted by len(data.splitlines()), including docstring, implementation, self-test, blank lines and final print. It is 5,536 bytes; SHA-256 1b9c03ee4e70466cbe8abef75db4a70144ab809e60e41d59a7bfdd8cac72dca4.
+  - Its verify function occupies physical lines 147–164 inclusive: 18 lines, counted as 164−147+1. That is a function-size count, not a claim that the function is independently usable without its supporting code.
+  - python3 -B Section-6.py printed All tests passed. This means the embedded illustration self-test passed; it is not an external conformance audit.
+  - timing_check.py imported the unchanged module, reused its exact m.pk, m.msg and m.sig, passed the valid embedded case and rejected a one-bit signature mutation before timing.
+
+  Container timing, not phone timing [R]:
+  - Valid median: 0.003838043999621732 seconds (about 3.838 ms).
+  - Invalid median: 0.0038619130000370205 seconds (about 3.862 ms).
+  - Environment: container-not-phone; Python 3.12.12.
+  - Counting rule: five verification calls per case; median is value three after sorting the five timings. These are container measurements only. PHONE_TIMING = UNKNOWN because no Android/Termux run occurred.
+
+  Decision [R]: off-phone signing and on-phone verification are feasible in principle for a detached Ed25519 signature with standard-library Python. Production use still needs a reviewed implementation or vetted library, explicit canonical payload rules, protection against malicious inputs, and an authenticated public-key identity binding. A key merely supplied beside a record does not authenticate the record; authenticated remains UNKNOWN without evidence beyond the runner’s own statement. Full Sigstore/SLSA/in-toto verification is NOT_CHECKED.
+
+step 4:
+expected: Quote DO-178C and IEC 61508 definitions of verification independence and severity scaling, or document exact access barriers for paywalled text.
+got: MATCH under the order’s explicit BLOCKED alternative — primary purchased texts remain BLOCKED; official secondary/regulatory sources supply the DO-178C quotations and scaling evidence, and IEC’s official FAQ supplies the SIL scaling quotation. [C][R][NC]
+
+  DO-178C definition, quoted by EASA from DO-178C §6.2 [C]:
+  “Verification independence is achieved when the verification activity is performed
+  by a person(s) other than the developer of the item being verified.”
+  and:
+  “The person who created a set of low-level requirements-based test cases should
+  not be the same person who developed the associated Source Code from those
+  low-level requirements.”
+  Locator: EASA CoDANN, PDF p. 50, the passage expressly citing DO-178C §6.2 (S24). Read depth: SECTION of the official EASA secondary report; purchased DO-178C itself is BLOCKED (S23), so these are not represented as a full primary-standard read.
+
+  DO-178C severity scaling, FAA Level B [C]:
+  “For Level B verification of verification results, DO-178C requirements independent achievement
+  of statement ... and coupling coverage ... It also adds
+  a requirement for decision coverage, which must be achieved with independence...”
+  Locator: FAA TC-17/67, PDF p. 48, printed p. 38, §3.4 vicinity and Figure 25 (S25). Ellipses omit the report’s internal objective identifiers, not words needed for the scaling finding.
+
+  FAA Level A [C]:
+  “Verification of verification process results for Level A differs from Level B
+  only in having additional requirements for independence ... and two new objectives: verifying
+  untraceable code ... and achieving modified condition / decision coverage ..., which must be done with independence.”
+  Locator: FAA TC-17/67, PDF p. 172, Appendix C-18 (S25). This is regulatory research evidence about the standard, not the purchased normative standard itself. Level A therefore adds independence obligations and independent MC/DC relative to the cited Level B argument; no broader severity table is inferred.
+
+  IEC 61508 assessor independence scaling, official IEC FAQ [C]:
+  “The level of independence required of the assessor ranges from an independent person in the same organization for safety integrity level 1 to an independent organization for safety integrity level 4. The required level of independence for safety integrity levels 2 and 3 is affected by additional factors including system complexity, novelty of design and previous experience of the developers.”
+  Locator: IEC Functional Safety FAQ, answer to “Do I have to use third party certified components in order to comply with IEC 61508?” (S26). Read depth: SECTION of the official FAQ; current purchased IEC 61508:2010 text is BLOCKED (S27).
+
+  IEC also states [C]:
+  “The level of independence required should be distinguished from the concept of third-party certification which is not a requirement in IEC 61508.”
+  Locator: the immediately following IEC FAQ answer, “Is there any correlation between the level of independence required for functional safety assessment and the need for third party certification?” (S26).
+
+  Access barriers retained [R]:
+  - RTCA’s official DO-178 route and store were identified; the priced DO-178C text was not purchased or read. State: BLOCKED.
+  - IEC’s FAQ says IEC 61508 is a priced publication. The ANSI commented-PDF route returned HTTP 403 or timed out. State: BLOCKED.
+  - A public IEC 61508-1:1998 copy was inspected only as historical context. It is not quoted as the current 2010 edition.
+  - Direct curl attempts for the IEC FAQ yielded zero-byte local files; those empty files are not evidence. The quotations above come from the opened official FAQ page.
+
+  Unresolved/conflicting material [NC]: public summaries gave conflicting DO-178C independence-objective counts. No settled count is reported. CASS snippets had mixed-edition references and were not promoted to current normative evidence.
+
+  Anchor consequence [R]: authenticated, independent verification and third-party certification are different properties. K12A0001’s authenticated field must not be treated as proof of DO-178C or IEC independence; a conformity record would need separate developer/verifier identities, organizational relationship, severity level, assessor competence and the evidence supporting each.
+
+step 5:
+expected: Quote GUM/JCGM 100 on the uncertainty budget and ISO/IEC 17025 on metrological traceability; derive minimum fields for a money-to-physical conversion record.
+got: MATCH — the relevant GUM reporting clauses and ISO/IEC 17025 §6.5.1 are quoted, followed by a derived minimum record. The literal phrase “uncertainty budget” was not found in the extracted reporting passage [NC]; the clauses’ actual requirements are used instead of inventing a quotation. [C][R][NC]
+
+  GUM §7.1.4 [C]:
+  “Although in practice the amount of information necessary to document a measurement result depends
+  on its intended use, the basic principle of what is required remains unchanged: when reporting the result of a
+  measurement and its uncertainty, it is preferable to err on the side of providing too much information rather
+  than too little. For example, one should
+
+  a) describe clearly the methods used to calculate the measurement result and its uncertainty from the
+     experimental observations and input data;
+  b) list all uncertainty components and document fully how they were evaluated;
+  c) present the data analysis in such a way that each of its important steps can be readily followed and the
+     calculation of the reported result can be independently repeated if necessary;
+  d) give all corrections and constants used in the analysis and their sources.”
+  Locator: JCGM 100:2008, §7.1.4, PDF p. 37, printed p. 25 (S30). SECTION.
+
+  GUM §7.2.1 [C]:
+  “When reporting the result of a measurement, and when the measure of uncertainty is the combined
+  standard uncertainty uc( y), one should
+
+  a) give a full description of how the measurand Y is defined;
+  b) give the estimate y of the measurand Y and its combined standard uncertainty uc( y); the units of y and
+     uc( y) should always be given;
+  c) include the relative combined standard uncertainty uc( y) /│y│, │y│ ≠ 0, when appropriate;
+  d) give the information outlined in 7.2.7 or refer to a published document that contains it.”
+  Locator: JCGM 100:2008, §7.2.1, PDF p. 37, printed p. 25 (S30). SECTION.
+
+  GUM §7.2.7 adds the detailed uncertainty record [C]:
+  “a) give the value of each input estimate xi and its standard uncertainty u(xi) together with a description of
+       how they were obtained;
+   b) give the estimated covariances or estimated correlation coefficients (preferably both) associated with all
+       input estimates that are correlated, and the methods used to obtain them;
+   c) give the degrees of freedom for the standard uncertainty of each input estimate and how it was obtained;
+   d) give the functional relationship Y = f (X1, X2, ..., XN) and, when they are deemed useful, the partial
+       derivatives or sensitivity coefficients ∂f /∂xi. However, any such coefficients determined experimentally
+       should be given.”
+  Locator: JCGM 100:2008, §7.2.7, PDF p. 39, printed p. 27 (S30). SECTION. The clause also permits a general description or an appropriate program reference when f is complex or not explicit, provided it remains clear how y and uc(y) were obtained.
+
+  Amendment boundary [C][NC]: BIPM lists JCGM 100:2008/Amd.1:2026, “Nonlinearity in measurement models” (S31). Its official search extract describes changes concerning significant nonlinearity, higher-order Taylor terms or a Monte Carlo method. Read depth is SNIPPET, not FULL_TEXT. The quotations above are expressly from the 2008 base PDF; no unamended-current-text claim is made.
+
+  ISO/IEC 17025 §6.5.1 [C]:
+  “The laboratory shall establish and maintain metrological traceability of its measurement results
+  by means of a documented unbroken chain of calibrations, each contributing to the measurement
+  uncertainty, linking them to an appropriate reference.”
+  Locator: ISO/IEC 17025:2017, §6.5.1, PDF p. 14 of the identified public mirror (S32). SECTION. §6.5.2 then addresses traceability to the International System of Units (SI), including calibration by a competent laboratory or certified values of certified reference materials with stated metrological traceability. Mirror provenance is disclosed; this was not an ISO official download.
+
+  Derived minimum money-to-physical conversion record [R]:
+  Scope condition: these fields apply when the conversion is presented as a measurement result with evaluated uncertainty and metrological traceability. A purely contractual currency conversion is not made into a physical measurement merely by adding this schema; conversely, amount × rate alone is insufficient for the claimed traceable-measurement interpretation.
+
+  A. Record identity and monetary input
+  1. conversion_record_id and append-only supersedes link.
+  2. Exact monetary input as a decimal string or scaled integer, currency, applicable place, applicable date/time, and a source anchor for the input.
+  3. Explicit MISSING, BLOCKED or UNKNOWN for unavailable inputs; never a silently invented zero-uncertainty value.
+
+  B. Physical measurand and model
+  4. Full physical measurand definition: object/substance/specification, quantity, unit, system boundary, and measurement conditions.
+  5. Conversion equation/model Y = f(X1, …, XN) and model version, including every input that can contribute significantly to the result.
+  6. Rate as an exact decimal string or scaled rational/integer representation, explicit compound unit, applicability date/place, and source anchor.
+  7. Rounding rule and implementation/environment identifier sufficient for independent repetition.
+
+  C. Uncertainty budget, expressed without requiring that literal phrase in GUM
+  8. For every input: estimate, unit, standard uncertainty, evaluation method, source, distribution/assumptions, and degrees of freedom where applicable.
+  9. Covariances or correlation coefficients for correlated inputs and their derivation; otherwise an explicitly justified independence/uncorrelatedness assumption.
+  10. Sensitivity coefficients or another stated propagation method. If nonlinearity is significant, record the higher-order or Monte Carlo treatment rather than silently using a first-order approximation.
+  11. Corrections and constants, including calibration corrections or recognized bias, with their sources and uncertainty treatment.
+  12. Output physical estimate y and unit; combined standard uncertainty uc(y) and the same unit; relative combined standard uncertainty where appropriate.
+  13. If expanded uncertainty is reported: U, coverage factor k, intended coverage probability/basis, and the relation U = k·uc(y).
+  14. If a contractual rate is treated as exact, record the legal/contractual basis and applicability; do not silently assign zero measurement uncertainty.
+
+  D. Metrological traceability
+  15. Documented unbroken calibration/reference chain, with each link’s instrument or reference ID, certificate ID, calibration date/status, measured result and uncertainty, and the connection to the next link.
+  16. Appropriate final reference and SI route, or the appropriate non-SI reference plus the technical reason SI traceability cannot be established; competence evidence and accreditation/scope where relevant.
+  17. Source anchors for certificates, rate evidence, observations and calculation code, with read depth and authenticated status kept separate.
+
+  Decision [R]: K12A0001 can locate the source bytes for each input, but it is not itself an uncertainty budget, calibration chain or ISO/IEC 17025 quality system. A conversion record needs the fields above in addition to evidence anchors. Schema presence alone does not make a laboratory compliant or a result traceable.
+
+step 6:
+expected: For particle-physics blind analysis, Registered Reports and Many Labs, provide one published result on whether the method worked, [C] with read depth.
+got: MATCH — one published result for each, with the outcome and causal limits kept distinct. These selected cases do not estimate prevalence. [C]
+
+  Particle-physics blind analysis — SNO [C]:
+  “The goal of the blind analysis in the
+  second phase of the experiment was to ensure that the measurement would be independent
+  of the previously published ﬁrst phase measurement.”
+  The published review’s outcome statement ends: “the result
+  of the blind analysis in the second phase yielded ... in excellent agreement.”
+  Locator: Klein & Roodman, §3.3.1, printed/PDF pp. 21–22 (S33). SECTION. The ellipsis omits the typeset numerical flux and uncertainties rather than risk corrupting their subscript/superscript layout through plain-text extraction. The review describes SNO adding an unknown number of tagged neutrons and removing them after analysis. Outcome: the second-phase blind result was in excellent agreement with the first-phase measurement. This is a published example of a blind procedure reaching a consistent result, not randomized causal proof that blinding eliminates bias.
+
+  Registered Reports [C]:
+  “Analyzing the first hypothesis of each article, we found 96% positive results in standard reports but only 44% positive results in RRs. We discuss possible explanations for this large difference and suggest that a plausible factor is the reduction of publication bias and/or Type I error inflation in the RR literature.”
+  Locator: Scheel, Schijen & Lakens, abstract (S34). ABSTRACT. Counting rule: first hypothesis of each article; Registered Reports N = 71 as of November 2018 and standard-literature random sample N = 152. Outcome: far fewer first hypotheses were positive in this RR sample. The authors call reduced publication bias and/or Type I error inflation a plausible factor; this observational comparison does not itself establish that RR format caused the whole difference.
+
+  Many Labs 2 [C]:
+  “Using conventional statistical significance (p < .05), fifteen (54%) of the replications provided evidence in the same direction and statistically significant as the original finding. With a strict significance criterion (p < .0001), fourteen (50%) provide such evidence reflecting the extremely high powered design.”
+  The abstract also reports 21 (75%) effect sizes smaller than the originals and median comparable Cohen’s d of 0.60 for original findings versus 0.15 for replications.
+  Locator: Klein et al., Many Labs 2, abstract, DOI 10.1177/2515245918810225 (S35). ABSTRACT. Counting rule: denominator is the 28 preregistered, advance-peer-reviewed replication protocols/findings in the abstract; 15/28 and 14/28 are same-direction statistically significant replications at their respective thresholds; 21/28 had smaller effect sizes. Outcome: large-scale preregistration and advance review did not make every original result replicate, and replication effects were commonly smaller. This is a result about these 28 selected findings, not a universal replication rate.
+
+  Method consequence [R]: anchoring makes evidence easier to relocate; it does not remove motivated reasoning. Blind analysis hides the answer while decisions are made, Registered Reports move review before results, and Many Labs uses preregistered independent replication. They address different failure routes and should be recorded as distinct safeguards rather than collapsed into an authenticated = VERIFIED flag.
+
+step 7:
+expected: Using two filed returns from dispatch/returns/, estimate cold-agent evidence-location reads/lookups with and without the anchor; counts must state their rule and be [R], or UNKNOWN.
+got: MATCH — a deterministic two-return model shows a saving only under stated starting conditions; it also shows zero saving when coordinates or the anchor already have to be read/discovered. Token count remains UNKNOWN. [R]
+
+  Selected returns [C][R]; counting rule: exactly two filed filenames, selected because both identify exact evidence and have held targets:
+  1. 2026-12-05_gpt_WO-GR7.txt, 9,815 bytes, SHA-256 5f9b3fbf9c9d47b4dacafea836ecc55ffba854c766ae48533a4f2136481c5182. Claim: a bare [] Q6 dependency value produces PASS [CONSTRUCTED] instead of VOID. The return already names physical_base/check.py, lines 164–168, at formula-audit 28aeafc15fb28c3569887b8b8cc6534cea61bb02. Anchor target: 10,180 bytes.
+  2. 2026-12-05_indus_WO-I17.txt, 7,655 bytes, SHA-256 063e0102e3956766efe9822a8b67fd9959aae80419c4202bee1ff4d7367e2ac9. Claim: “34 returned documents” omits the two filed WO-GR11 returns. It identifies rows 48 and 49 of 2026-12-05c_INDEX.md at JinnZ2 3976507b0647640af1dd928bc776d92200b5ba06. Anchor target: 4,423 bytes. The deterministic route assumes the index’s sibling directory is known from the return’s filed location; otherwise the unanchored route needs one additional path-resolution lookup.
+
+  Counting rules [R]:
+  - One lookup is one corpus search or one exact evidence-content fetch/resolution.
+  - One read is one whole document consumed into the agent’s context.
+  - A coordinate source already supplied in the starting context is not charged as a new read.
+  - Hash verification is computation, not an additional lookup.
+  - Counts locate evidence for one claim; they do not measure semantic verification of that claim.
+  - Token count is UNKNOWN because tokenizer, model and context handling were not measured. Bytes are not tokens.
+
+  Scenario A — claim plus its relevant filed return already in context [R]:
+  route / starting state                                      | lookups | reads
+  WO-GR7, no anchor                                            | 1       | 1
+  WO-GR7, anchor also already in context                       | 1       | 1
+  WO-I17, no anchor; index sibling directory known             | 1       | 1
+  WO-I17, anchor also already in context                       | 1       | 1
+  Net saving when both return and anchor are already in context: zero lookups and zero reads. If the anchor itself must additionally be read into context, add one read. If WO-I17’s index directory is not known, the unanchored route adds one path-resolution lookup.
+
+  Scenario B — claim only; relevant return is discoverable in dispatch/returns/ [R]:
+  route / starting state                                      | lookups | reads
+  No anchor: corpus search; read return; fetch target; read target | 2   | 2
+  Anchor supplied with claim and already in context: fetch/read target | 1 | 1
+  Anchor supplied but reading it costs a context read         | 1       | 2
+  Anchor itself must first be discovered and read             | 2       | 2
+
+  These Scenario B counts apply to each selected return under the stated deterministic route. Counting rule for the no-anchor sequence: one corpus-search lookup + one exact target lookup; one full-return read + one target read. If the anchor must be discovered, add one corpus-search lookup and one anchor read to the supplied-anchor route, eliminating its net mechanical saving.
+
+  Recomputed size context [R], counting raw bytes rather than tokens:
+  item                                      | bytes
+  GR7 JSON anchor                           | 557
+  index JSON anchor                         | 513
+  either fixed record, including one LF     | 1,611
+  GR7 filed return                          | 9,815
+  WO-I17 filed return                       | 7,655
+  checker evidence target                   | 10,180
+  historical index evidence target          | 4,423
+
+  Decision [R]: a supplied anchor can bypass the full-return search/read in Scenario B, reducing the model from two lookups/two whole-document reads to one lookup/one target read. It provides no universal saving: Scenario A has unusually good filed coordinates already, and anchor discovery can erase Scenario B’s advantage. Fixed-width padding is not token compression. Agents should parse field values and pass the compact JSON/coordinates into model context rather than paste raw fixed-record padding. Token savings remain UNKNOWN; no prevalence or universal performance claim is inferred from these two cases.
+
+step 8:
+expected: Find one way the anchor record would let an agent point confidently at the wrong thing, or NONE_FOUND with attempts.
+got: MATCH — a real repeated-quote case in the filed WO-GR7 return lets a valid whole-file hash coexist with the wrong evidence line. K12A0001 now rejects it as AMBIGUOUS_QUOTE. [R]
+
+  Quote first [C]:
+  “exit=0; expected=VOID; observed=PASS; MISMATCH”
+
+  Locator second [C][R]:
+  - Target: dispatch/returns/2026-12-05_gpt_WO-GR7.txt at JinnZ2 c0ad74336dbad487f4ba3528e6f0ebad2cfe422c.
+  - Whole-target SHA-256: 5f9b3fbf9c9d47b4dacafea836ecc55ffba854c766ae48533a4f2136481c5182.
+  - The quote occurs exactly twice. Counting rule: overlapping byte-substring occurrences, advancing one byte after each match.
+  - First occurrence: zero-based byte offset 6,646, line 130, the GR7-Q6-empty-list result.
+  - Second occurrence: zero-based byte offset 6,830, line 134, the E1-locator-shaped-clarification result.
+  - Line rule: preceding LF bytes plus one.
+
+  Failure mechanism [R]: an anchor intending the E1 clarification at line 134 but carrying only that repeated quote still has a valid whole-file SHA-256. A resolver that accepts the first match selects line 130 and confidently attributes the Q6 empty-list result to the E1 case. Hash validity proves the file bytes, not which repeated passage was intended.
+
+  Executed loud failure [R]:
+  AMBIGUOUS_QUOTE: wo-k12-gr7-ambiguous-exit-v1 has 2 occurrences at byte offsets 6646,6830
+  The two-occurrence count uses the overlapping rule above. This case is retained in test_anchor.py and test_anchor.out; it is not converted into a successful first-match result.
+
+  Residual risk [R]: requiring one occurrence prevents this specific ambiguity, not every wrong-anchor mode. A unique quotation can still be attached to a claim it does not support, a valid mirror can be paired with the wrong commit field, and a signer can authenticate a misleading record. Therefore claim_support and commit_membership remain NOT_CHECKED in phone_verify output, and authenticated remains UNKNOWN without separate evidence.
+
+run notes — failures and access limits retained, not smoothed away:
+  - The first complete anchor test run exited 1 after six named groups, counted by completed ok() calls. The implementation rejected a 64-character commit as FIELD_OVERFLOW because the field cap is 40; the test incorrectly expected COMMIT. The implementation failed safely. The test expectation was corrected to FIELD_OVERFLOW, and the final rerun passed all 16 named groups under the counting rule in step 1. [R]
+  - An early Ed25519 timing wrapper used a manually copied public key with an extra character and failed with ValueError: non-hexadecimal number found in fromhex() arg at position 65. It was corrected by using the unchanged RFC module’s exact m.pk, m.msg and m.sig. [R]
+  - A later packaging wrapper called m.Ed25519.verify(...) and failed with AttributeError: module 'rfc8032_section6' has no attribute 'Ed25519'. Section 6 exposes module-level verify; all calls were corrected to m.verify(...). The unchanged self-test and corrected timing run then passed. [R]
+  - Additional RFC Section 7 vectors remained unavailable after three TLS download attempts, counted by command invocations. Only the embedded positive/negative tests were executed; additional-vector conformance is NOT_CHECKED. [R]
+  - Raw GitHub downloads initially encountered SSL UNEXPECTED_EOF_WHILE_READING. Exact evidence was obtained through read-only Git fetches and git show. The historical JinnZ2 fetch also encountered a GnuTLS handshake failure before a retry succeeded. Required heads were not changed to make the work easier. [R]
+  - A final mirror lookup first used the WO-K12 shallow clone, which does not contain the WO-K11 mirror object. Repeating the lookup in the actual WO-K11 clone confirmed clean HEAD 0a2929d2f187e53e7327dd8be44dcd90549c49b5 and README blob 4715b3109420bba6f2667ae810724c0deb842a67. The first failure was a wrong lookup location, not evidence that the mirror was absent. [R]
+  - One final Ed25519 validation command had a shell-quoting error after its self-test. Direct Python validation then passed. The included timing_check.out remains the recorded container run quoted in step 3; later rerun timings were not silently substituted. [R]
+  - An older anchor/SHA256SUMS became stale after Unicode hardening and fixture additions. It is not reused as the delivery manifest; the package manifest is recomputed from the actual delivered bytes. [R]
+
+new:
+  - The record now enforces quote uniqueness rather than accepting any occurrence after a locator. The repeated WO-GR7 result line is a concrete wrong-evidence case, not a hypothetical attack. [R]
+  - The two filed returns demonstrate the boundary of the owner’s compression goal: exact anchors can eliminate corpus discovery when supplied, but they cannot save a search that has already been avoided by good filed coordinates, and their own discovery has a cost. [R]
+  - Fixed-width storage is a cross-language parsing device, not evidence that 1,611 padded bytes are token-efficient. Compact parsed values and raw fixed storage serve different layers. [R]
+  - tools/coldreader/README.md is MISSING at required head c0ad74336dbad487f4ba3528e6f0ebad2cfe422c. The allowed mirror route was used at 0a2929d2f187e53e7327dd8be44dcd90549c49b5, blob 4715b3109420bba6f2667ae810724c0deb842a67; no file was reconstructed. [R]
+  - Delivery includes the return, Python validator, two JSON anchors, two canonical fixed records, proposed COBOL reader, exact evidence targets, the WO-GR7 ambiguity target, content-ID fixtures, RFC Section 6 mirror, timing wrapper, captured outputs and a newly computed SHA-256 manifest. The package is local only. [R]
+
+not checked:
+  - Android/Termux execution: NOT_CHECKED. Phone timing: UNKNOWN. iPhone was not used except as the order’s read/relay constraint.
+  - GnuCOBOL compilation or execution: NOT_CHECKED; the COBOL reader is NOT EXECUTED. Cross-runtime COBOL UTF-8 behavior is UNKNOWN.
+  - Full purchased DO-178C and current IEC 61508 normative texts: BLOCKED. Secondary quotations are not represented as a full primary-standard review.
+  - JCGM 100:2008/Amd.1:2026 full text: NOT_CHECKED beyond the official SNIPPET; no consolidated-current-edition claim. ISO/IEC 17025 was read from the disclosed public mirror, not an ISO official download.
+  - Full Sigstore bundle verification, X.509 path/identity validation, transparency inclusion proofs, signed entry timestamps, RFC 3161 timestamps, SLSA policy evaluation and complete in-toto bundle semantics: NOT_CHECKED.
+  - Additional external RFC 8032 Section 7 vectors: BLOCKED after the recorded TLS failures.
+  - Git commit membership and repository history inside the phone verifier: NOT_CHECKED. Exact evidence heads were established separately through Git; hashlib alone does not establish them.
+  - Claim truth, scientific independence, author attribution and authentication of the example records: NOT_CHECKED / UNKNOWN as applicable. A matching hash and quote do not change those states.
+  - Token counts and generalized token savings: UNKNOWN. Mechanical read/lookup counts apply only to the stated routes and two selected returns.
+  - Prevalence of blinding, Registered Report, Many Labs or wrong-anchor outcomes: NOT_CHECKED; no prevalence is inferred from the selected cases.
+  - No post, push or commit occurred. No repository file was modified; the required JinnZ2 checkout remained clean at the last check.

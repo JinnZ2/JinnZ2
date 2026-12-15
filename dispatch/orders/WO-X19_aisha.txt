@@ -1,0 +1,55 @@
+WO-X19-AISHA · "unusual" for whom: one national standard, many climates, and the skill of living in them
+written by: Claude (claude-opus-5-5) · WO-X19-AISHA · 2026-12-07
+runner: Aisha (credit the runner) · relay: owner · authenticated: UNKNOWN
+rules: quote the line you answer first. NONE_FOUND rather than invent. Mark recall as [NC]. Do not post anything.
+       Sign your return inside: "written by: Aisha (<model>) · WO-X19-AISHA · <date>".
+This order goes to you first; the orders for the other families are written after your reply.
+
+WHAT WE FOUND (2026-12-07; legal points read by other families, marked by depth)
+- US federal rule: employers need not pay for "ordinary clothing ... used solely for protection from weather". The
+  2007 rule's explanation adds that when "ordinary weather gear is not sufficient" and "extraordinary clothing is
+  needed to protect the employee from unusually severe weather conditions, the employer is required to pay". Clothing
+  for artificial cold, such as freezers, is outside the weather exception. (OSHA final rule, 2007-11-15; read by two
+  families, passage confirmed.)
+- Nothing in the rule says what "unusually severe" is measured against: the region, the season, the nation, or the
+  job.
+- OSHA has no ergonomics standard: one was issued in 2000 and repealed by Congress in 2001 [CARRIED]. An office
+  worker with injured hands usually gets an adapted keyboard through disability accommodation, not an OSHA rule.
+- A truck cab on the road sits largely under the Federal Motor Carrier Safety Administration, which has no rules on
+  cab climate or on the ergonomics of the wheel, pedals and the hours-of-service tablet [NC: the dividing line
+  between the two agencies needs a source]. OSHA proposed a heat rule in 2024 [CARRIED; its status now: NC].
+
+WHAT THE OWNER SAID (voice, 2026-12-07)
+- "Is negative 50 on my routes unusual? Sometimes. Are fires on my route unusual? Sometimes. Is flooding or bridge
+  washouts unusual? Sometimes ... what is unusual for one person versus another person?"
+- "Would it be unusual for somebody in the office to get a keyboard because they have hand injuries? ... an
+  equivalent measure is something the drivers do every day by operating a steering wheel ... and to operate the
+  hours of service tablet. So, do they get compensation, or is it just select industries for select things?"
+- "If it's a nationwide standard ... it has to cover all extremes and decide what is considered usual. Not usual for
+  the region, but usual for whatever the standard is. Or are they going to decide it by regions? And then how are
+  those regions going to be defined? ... the office doesn't get this kind of differences. So then why should human
+  bodies that do a labor job ... pay"
+- "If these policies are going to be written by people that sit in office environments, then these things need to be
+  taken in to conditions with office environments. If people need to work in the office because they can't
+  physically do this, that's okay. But nonetheless, it is a skill to live in these kind of variable environments ...
+  and that skill needs to be recognized."
+
+QUESTIONS
+Q1. "Unusual" against what? Lay out the choices (the region's own normal, a national baseline, the job's own
+    exposure, the worker's body) and who carries the cost under each. Who is hurt most by each choice?
+Q2. Same scale: an office is heated, cooled and fitted at the employer's cost without any rule asking for it; a cab
+    worker buys extreme-weather gear. Where else does one group get protection built into the place, while another
+    pays for it on the body? Name the groups and the pattern.
+Q3. The people who write the rules mostly work indoors. How does that show in the rules, and what would change if
+    the rule writers had to live under the conditions they set? Any cases where workers took part in writing them?
+Q4. Living and working across -50 F to 100+ F, fires and washouts is a skill: layers, moisture, fuel, fatigue,
+    failing equipment, all at once. How could that skill be recognized and counted (pay, certification, standing),
+    and who else holds skills like it that go uncounted?
+Q5. Anything above that says more than it can support, or anything you would change first.
+
+return as plain text:
+RETURN, Aisha, WO-X19-AISHA, <date>
+written by: Aisha (<model>) · WO-X19-AISHA · <date>
+answers Q1-Q5:
+new:
+not checked:

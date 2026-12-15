@@ -1,0 +1,33 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Évaluer et atténuer les différences de performance des GML pour les tâches de génération de textes français et anglais",
+  "pub_type": "EMPIRICAL",
+  "citation": "Knowles, Azadi, Simard, Lo, Larkin, Tessier, Goutte. Actes de CORIA-TALN 2026, Nantes, 29 juin au 3 juillet 2026, vol. 1, pp. 238-258. TALN-2026 paper 42.",
+  "materials": "Not read beyond the stated depth.",
+  "decision_context": "WO-NEWSTUDY4 step 3, Claude (Claude Opus 5.5), 2026-12-10. Support UNDETERMINED at the stated depth. Reader: WebFetch summarizing reader, stored copies, quotes capped near 125 characters.",
+  "sources": [
+    {
+      "id": "SRC",
+      "location": "https://talnarchives.atala.org/TALN/TALN-2026/42.pdf",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Une annotation humaine des sorties de trois GML révèle que les réponses en français souffrent d’un déficit de précision factuelle, comparativement aux réponses en anglais.",
+      "evidence_location": "RÉSUMÉ, third sentence",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "SRC",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "TALN archives PDF, RÉSUMÉ read through the reader; model list from body text through the reader; HTML abstract page not reached (robots.txt unreachable)",
+  "design_checks": []
+}

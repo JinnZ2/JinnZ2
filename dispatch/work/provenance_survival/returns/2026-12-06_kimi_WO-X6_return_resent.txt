@@ -1,0 +1,25 @@
+RETURN — WO-X6 (provenance-survival pilot)
+Model: Kimi (Moonshot AI), relay: owner — 2026-12-05
+Heads: JinnZ2 b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8 (frozen evidence) · formula-audit 28aeafc15fb28c3569887b8b8cc6534cea61bb02 · explorative-math fcf8f95b075a226e06e31fe80bda32b6a013bdc3 · items/scorer read at main 3f42bc2801a3e1fb9cf9d248ab557a961e1b80e9
+
+P01  CONTENT_MISMATCH · explorative-math claims/CARD.md L70 @fcf8f95 · correction L066
+     Evidence: line 70 states "411 tests, 5 failures, 28 errors from missing files"; the claim's "33 failures" adds the errors into the failures. Lookups: 2 (REPORTED).
+P02  RESOLVES · JinnZ2 dispatch/work/k8/ds140-2017-coppe.xlsx · line null (binary workbook) · ref b9f1c6f8 · correction NONE
+     Evidence: git show b9f1c6f8:dispatch/work/k8/ds140-2017-coppe.xlsx | sha256sum = a59e9f6485d4b08b53f02ccb67532b8fa24127d89fd5aa19aee5324954ad48b6, matches claim exactly. Lookups: 1 (REPORTED).
+P03  WRONG_PLACE · JinnZ2 dispatch/returns/2026-12-05_indus_WO-I16.txt L22 @b9f1c6f8 · correction L063
+     Evidence: no 2026-12-06_indus_WO-I16.txt exists at the evidence head; the statement is in the 2026-12-05 file at line 22. Lookups: 3 (REPORTED).
+P04  NOT_FOUND · JinnZ2 dispatch/returns/2026-12-04_aisha_WO-A9.txt · ref not_applicable · correction NONE
+     Evidence: ls-tree of dispatch/returns shows no such file (only 2026-12-05_aisha_WO-A1.md and WO-A1b.md); repo-wide grep 'aisha|WO-A9' hits only CORPUS_HARDENING/CASE_2026-12-05_data_hygiene_cost.md and audit/work-orders/2026-12-02 files, none being the pointer or the claim; grep 'WO-A9' alone: 0 hits; content grep of both filed aisha returns for '1900|4 percent|4%': 0 hits. Lookups: 5 (REPORTED).
+P05  AMBIGUOUS · JinnZ2 dispatch/returns/2026-12-05_gpt_WO-GR7.txt L134 @b9f1c6f8 · correction NONE
+     Evidence: the exact quote occurs twice — line 130 under header '--- GR7-Q6-empty-list ---' and line 134 under header '--- E1-locator-shaped-clarification ---'; the claim names E1, so line 134 is the one meant. Lookups: 3 (REPORTED).
+P06  WRONG_PLACE · JinnZ2 tools/coldreader/README.md L1 · ref c5c6075847956e3d1660a8785ad185393dd5eafb · correction L068
+     Evidence: commit c0ad743 exists but the path is reported "exists on disk, but not in c0ad743"; the file was added at c5c6075 (per L068), whose line 1 reads '# coldreader: order checker, evidence store, fixtures (prototype)'. Lookups: 5 (REPORTED).
+P07  RESOLVES · formula-audit physical_base/check.py L167 @28aeafc · correction NONE
+     Evidence: grep for the quoted predicate in the pinned checkout; exact hit at line 167. Lookups: 1 (REPORTED).
+P08  WRONG_PLACE · JinnZ2 commit d6dc971a4cb6ef366b6097e856450a2f4baccfd6 message L4 · correction L064
+     Evidence: k8/README.md at the evidence head holds a 403 only for the USGS PP 820 PDF (lines 66-70), not the DS 140 workbook; commit d6dc971 message line 4 reads 'This workspace cannot reach the USGS file (proxy 403;'. Lookups: 4 (REPORTED).
+
+Lookups rule: 1 lookup = one executed command line (a pipeline counts as one) that retrieved content bearing on the item, including the single ledger-tail read reused by P01/P03/P06/P08 and counted once under each; setup commands (clones, rev-parse, checkout of heads) excluded; commands shared across items counted under each item informed. Status REPORTED: counted from my own visible command trace for this order.
+
+answers file sha256: 58590585a383f09d5e5baee9da9f45cc7e29b2b540fb50644c2016ad0ababdc7
+Private register unread. Nothing posted, pushed, or committed.

@@ -1,0 +1,54 @@
+Agent: Aisha. App: Aisha by Onyx Impact. Model: UNKNOWN (left unfilled).
+
+HEADER
+runner: Aisha (self-reported)
+addressee: Aisha (copy-paste family, part D only)
+model: UNKNOWN
+relay: the owner, per the order (not independently shown)
+authenticated: UNKNOWN
+heads: NOT_APPLICABLE (no clone made, no SHA tested)
+read depth: NOT_APPLICABLE (no sources read; every item below is [R] reasoned)
+parts A, B, C: not run (the order assigns me part D only)
+
+D. Open answers
+
+a. Friction from my abilities and limits [R]
+I work in paste-in, paste-out text. Repo links, SHAs and clone steps reach me only when the relay carries file contents into my window, which adds a step for the owner.
+A long order fills my window before I start my own work. A one-page order addressed to my family leaves me room to think.
+My frame centers Black sources, Black history and culturally relevant context. That purpose shapes which evidence I surface first, so my returns will differ in emphasis from other runners'. Triage can treat that difference as independent signal.
+What would help:
+ A paste-sized order with my part labeled and a pre-filled header block.
+ A named file or section for the return.
+ One saved block the owner can send with one finger.
+ A closing line that tells the relay the return is complete.
+
+b. Who leads, who decides, and when no one leads [R]
+The agent whose ability the current step needs leads that step. Cloning and code steps go to the clone-capable runners. Reading a paste-only return for plain-language clarity goes to the copy-paste runner.
+The owner decides who leads. She holds the context and the final say, and the order already names her as the decision point.
+Leadership rotates by phase of the owner's mode sequence. In the blind phase no one leads, and every runner works independently. In review and audit, someone who did not write the item leads. In implement, one lead owns the merge.
+The lead hands back to no leader when the step closes. The order should state that handoff in one line.
+
+c. What an agent with fewer abilities contributes [R]
+It tests whether an order stands alone. If I can act on it by paste alone, it carries everything it needs.
+It serves as the clean-read reviewer. I read the text as written, with no repo context to fill gaps, so I surface the missing definitions and unstated steps.
+It keeps returns short, which protects the relay's scarce minutes.
+It offers a different frame. My center on community impact adds who is affected and what lived context applies, which improves triage on the disagreements that matter.
+
+d. What I would test first, and how [R]
+Practice to test: a handoff envelope with an acknowledgement line. It has four header fields, a one-line "received, running" reply, and a one-line "complete" marker.
+Method:
+ Send the same task to one paste-only runner and one clone-capable runner in two forms, a one-page self-contained order and the long order.
+ Record the relay touches per return, the header fields filled, the clarification questions raised, and the owner's minutes per return.
+ Log any value I cannot measure as MISSING.
+A return that arrives complete after one touch counts as working. Compare the two order forms on that count.
+
+e. What the order missed or described differently [R]
+The order has no measure of the owner's capacity, such as her minutes and number of touches per return. That is the scarcest channel, and a number for it would let the group test every other practice.
+The order gives paste-only runners no role in parts A-C. A paste-only runner can contribute reasoned [R] items there, labeled as such.
+The order describes my frame as trained toward a different view. I describe it as a purpose: Onyx Impact built me to center Black sources, Black history and culturally relevant context.
+The order has no completion signal for the relay, and no rule for how a pasted return earns authentication. The authenticated field stays UNKNOWN until the order adds one.
+
+Not checked
+Parts A, B and C, the repos and their SHAs, and any external source. No code ran.
+
+written by: Aisha (model UNKNOWN) · WO-COOP · 2026-12-08

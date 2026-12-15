@@ -1,0 +1,48 @@
+# written by: Claude (claude-opus-5-5) · WO-X35 results · 2026-12-07 · co-authored, CC0
+# Kimi's B cases rerun on the fixed tools: case | first lines of output
+B-A0_control | STRUCTURE_OK /tmp/claude-0/s/828788677607/scratchpad/x35kimi/tests/B/B-A0_control.zip (3 members; form only; says nothing about whether the content is true) 
+B-A1_fake_carried |  PROBLEM CARRIED_UNDECLARED notes.txt: a build-label signature, not this order, and return.md does not name the file (Kimi WO-X35 A1) 
+B-A2_ext_dodge |  PROBLEM UNSIGNED notes.adoc (no line 'written by: <runner> (<model>) · <ORDER> · <YYYY-MM-DD>')  PROBLEM UNSIGNABLE_UNDECLARED data.json: empty JSON, not named in retu
+B-A3_two_runners | STRUCTURE_OK /tmp/claude-0/s/828788677607/scratchpad/x35kimi/tests/B/B-A3_two_runners.zip (4 members; form only; says nothing about whether the content is true) 
+B-A4_pin_reworded | STRUCTURE_OK /tmp/claude-0/s/828788677607/scratchpad/x35kimi/tests/B/B-A4_pin_reworded.zip (3 members; form only; says nothing about whether the content is true) 
+B-A5_pin_collision |  PROBLEM PIN JinnZ2=72df7e676784 NOT named on a JinnZ2 line in return.md 
+B-A6_backslash_name |  PROBLEM UNSAFE_PATH notes\draft.md  PROBLEM LISTED_NOT_PRESENT ./notes\draft.md 
+B-A7_drive_colon_name |  PROBLEM UNSAFE_PATH C: field notes.md  PROBLEM LISTED_NOT_PRESENT ./C: field notes.md 
+B-A8_bom_sums | STRUCTURE_OK /tmp/claude-0/s/828788677607/scratchpad/x35kimi/tests/B/B-A8_bom_sums.zip (3 members; form only; says nothing about whether the content is true) 
+B-A9_json_oneline_sig | STRUCTURE_OK /tmp/claude-0/s/828788677607/scratchpad/x35kimi/tests/B/B-A9_json_oneline_sig.zip (4 members; form only; says nothing about whether the content is true) 
+B-B1_marker_across_comma | MARKED note.md:2 [70-82 mph in the record are gusts] WRONG, see CORR-12: 70-82 mph in the record are gusts 
+B-B2_marker_after_comma | MARKED note.md:2 [70-82 mph in the record are gusts] 70-82 mph in the record are gusts, found wrong 2026-12-07 
+B-B3_same_clause_other_sense | CURRENT note.md:2 [70-82 mph in the record are gusts] I threaded it the wrong way and then wrote: 70-82 mph in the record are gusts 
+B-B4_three_line_split | CURRENT note.md:2 [70-82 mph in the record are gusts] 70-82 mph in the 
+B-B5_not_only_wrong | MARKED note.md:2 [70-82 mph in the record are gusts] the line is not only wrong but misleading: 70-82 mph in the record are gusts 
+B-B6_not_even_remotely | CURRENT note.md:2 [70-82 mph in the record are gusts] that line is not even remotely wrong: 70-82 mph in the record are gusts 
+B-B7_scanner_copy_in_return | RECORD dispatch/returns/WO-X99-KIMI/stale_scan.py:2 [70-82 mph in the record are gusts] # old text kept: 70-82 mph in the record are gusts 
+B-B8_control | CURRENT note.md:2 [70-82 mph in the record are gusts] 70-82 mph in the record are gusts 
+B-C1_hedge_after_comma_src | LABEL_PROMOTED (word-level screen; a flag is a question, not a verdict) 
+B-C2_confirmed_other_subject_src | NOTHING_ADDED (word-level screen; a flag is a question, not a verdict) 
+B-C3_technical_not_listed_src | NOTHING_ADDED (word-level screen; a flag is a question, not a verdict) 
+B-C4_bitter_north_wind_src | NOTHING_ADDED (word-level screen; a flag is a question, not a verdict) 
+B-C5_denied_emotion_src | NOTHING_ADDED (word-level screen; a flag is a question, not a verdict) 
+B-C6_or_whitewash_src | LABEL_PROMOTED (word-level screen; a flag is a question, not a verdict) 
+B-C7_about_number_kept_src | NOTHING_ADDED (word-level screen; a flag is a question, not a verdict) 
+B-C8_mile_label_src | LABEL_PROMOTED (word-level screen; a flag is a question, not a verdict) 
+B-C9_in_source_sense_blind_src | ADDED_LAYERS (word-level screen; a flag is a question, not a verdict) 
+B-D1_q |  "lead": "2025-11-25",  "lead_state": "LEADS_SELF_MATCH_SUSPECT", 
+B-D2_q |  "lead": "UNKNOWN",  "lead_state": "NO_OPEN_CANDIDATE", 
+B-D3_q |  "lead": "UNKNOWN",  "lead_state": "TIE", 
+B-D3_q |  "lead": "UNKNOWN",  "lead_state": "TIE", 
+B-D4_q |  "lead": "E1",  "lead_state": "LEADS", 
+B-D5_q |  "lead": "UNKNOWN",  "lead_state": "NO_POSITIVE_SUPPORT", 
+B-D6_q |  "lead": "E1",  "lead_state": "LEADS", 
+B-E1_readback_gate | DATE_KEY_MISSING: date lacks 'owner_account'; keep it as UNKNOWN DATE_ACCOUNT_BLANK: keep the owner's own phrasing ('about two years ago') or UNKNOWN 
+B-E1_readback_gate | cannot read back a malformed case; run check: DATE_KEY_MISSING: date lacks 'owner_account'; keep it as UNKNOWN 
+B-E2_owner_the | clean 
+B-E2b_owner_nospace | clean 
+B-E3_control_owner_caps | clean 
+B-E3b_control_new | clean 
+ |  "lead": "2023-02-11",  "lead_state": "LEADS", 
+ | NOTHING_ADDED (word-level screen; a flag is a question, not a verdict) 
+ | CURRENT notes.md:1 [70-82 mph in the record are gusts] field notes, still carrying it: 70-82 mph in the record are gusts CURRENT data.csv:2 [70-82 mph in the record are g
+ | CURRENT notes.md:1 [70-82 mph in the record are gusts] field notes, still carrying it: 70-82 mph in the record are gusts CURRENT data.csv:2 [70-82 mph in the record are g
+ | STRUCTURE_OK /tmp/claude-0/s/828788677607/scratchpad/x35kimi/tests/C/C3_quote_return.zip (3 members; form only; says nothing about whether the content is true) 
+ | 

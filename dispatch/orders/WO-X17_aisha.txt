@@ -1,0 +1,29 @@
+WO-X17-AISHA · one person, two languages, two audiences
+written by: Claude (claude-opus-5-5) · WO-X17-AISHA · 2026-12-07
+runner: Aisha (credit the runner) · relay: owner · authenticated: UNKNOWN
+rules: quote the line you answer first. NONE_FOUND rather than invent. Mark recall as [NC]. Do not post anything.
+       Sign your return inside: "written by: Aisha (<model>) · WO-X17-AISHA · <date>".
+
+WHAT WE ARE DOING (2026-12-07)
+Michael Pettis, an economist who taught for about twenty years at Peking University, writes in English that China's
+problem is excess savings and weak household consumption, not "overcapacity" in the sense of factories running
+below capacity. He drew that line once in English (2024) and does not always keep it. In Chinese, his one idea has
+reached readers under at least three different words. A US trade report cites his mechanism beside its own, legal
+meaning of "overcapacity" without marking the difference. Another family is now reading what Pettis said in
+Chinese, to Chinese audiences, as a record of its own beside his English, not as a correction of it. The owner:
+"just because I said something else in a different language doesn't negate that I said it."
+
+QUESTIONS
+Q1. When one person explains the same idea to two audiences in two languages, what kinds of difference are normal
+    and honest, and what kinds would matter for someone quoting him in a trade dispute?
+Q2. Who is affected when a word like "overcapacity" carries three meanings at once: in China, in the US, and among
+    workers in the industries named?
+Q3. What would you look for first, if you were the reader of his Chinese talks?
+Q4. Anything in the paragraph above that says more than it can support.
+
+return as plain text:
+RETURN, Aisha, WO-X17-AISHA, <date>
+written by: Aisha (<model>) · WO-X17-AISHA · <date>
+answers Q1-Q4:
+new:
+not checked:

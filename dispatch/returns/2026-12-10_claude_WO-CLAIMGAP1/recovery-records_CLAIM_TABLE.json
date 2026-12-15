@@ -1,0 +1,42 @@
+{
+ "ids": [
+  "R1",
+  "R2",
+  "R3",
+  "R4"
+ ],
+ "rates": [
+  "MISSING"
+ ],
+ "bounds": [
+  "official_systems,stated_period,one_operation",
+  "recovery_sample,stated_frame,peak_load",
+  "recovery_sample,stated_frame,recoverer_account",
+  "cascade_scenarios,paired_eval,base_model"
+ ],
+ "cond": [
+  "independent_record_of_same_operation",
+  "sample_frame_stated",
+  "transmission_from_recoverer_account",
+  "matched_training_size",
+  "same_base_model"
+ ],
+ "rel": [],
+ "fail": [
+  "recoveries_per_failure_official_ge_independent",
+  "shared_resource_share_ge_50pct",
+  "transmission_text_most_frequent",
+  "recovery_arm_no_better_at_interruption_point"
+ ],
+ "meas": [
+  "failures_count",
+  "recoveries_count",
+  "recorded_in_official_system",
+  "tools_or_skills_used",
+  "resources_withheld_from_shared_systems",
+  "transmission_counts",
+  "void_count",
+  "interruption_point_named_rate_recovery_arm",
+  "interruption_point_named_rate_failure_arm"
+ ]
+}

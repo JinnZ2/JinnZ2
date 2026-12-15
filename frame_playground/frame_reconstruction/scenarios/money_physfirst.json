@@ -1,0 +1,594 @@
+{
+ "id": "FR-003",
+ "title": "Money, debt and liquidity: 17 positions against physical denominators",
+ "license": "CC0",
+ "provenance": "co-authored 2026-12-13, owner + Claude (claude-opus-5-5, self-report). Positions from the comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13). Companion files: frame_playground/money_physfirst/ (term unwelding, matrix, tool). Claude is an EXPOSED runner: it read the comparison doc (the positions) before building this file. The clean runs are dispatch/orders/WO-MONEY-PHYSFIRST1.md.",
+ "source_claim": {
+  "text": "17 published positions on money, debt, liquidity and project funding (P1-P17), each with its own denominator; the account under test is how each position's claim side relates to the physical flow that must settle it",
+  "value": "VOID",
+  "units": "VOID",
+  "tag": "CLAIM",
+  "source": "comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13); each row OBSERVED there on its linked page",
+  "other_readings": [
+   {
+    "id": "A1",
+    "value": "money-measured readings (P2, P4-P13): the claim side is measured in its own unit; the physical limit is either not addressed or addressed by proxy (P7: price index for real resources)",
+    "tag": "DERIVED",
+    "source": "comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13)"
+   },
+   {
+    "id": "A2",
+    "value": "physical-denominator readings (P1, P14, P15, P16): claims must map to energy and matter that degrade one way",
+    "tag": "DERIVED",
+    "source": "comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13)"
+   },
+   {
+    "id": "A3",
+    "value": "anchor-drift record (P3, P17): a physical anchor existed and drifted or was dropped while the unit's name stayed",
+    "tag": "DERIVED",
+    "source": "comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13)"
+   },
+   {
+    "id": "A4",
+    "value": "owner's points on the call: interest is rolled, not repaid; liquidity is needed because money is created as debt; the system is self-referential with no outside reference (regulatory capture); overruns follow funding disconnected from physics; complexity with falling returns degrades the base (life expectancy, infant mortality, home and land ownership, education, births); value should be grounded in physics",
+    "tag": "OBSERVED",
+    "source": "owner, on calls 2026-12-13, as relayed in the task brief; not privileged over A1-A3"
+   }
+  ]
+ },
+ "source_exposure": [
+  {
+   "agent": "Claude (claude-opus-5-5)",
+   "utc": "VOID",
+   "what": "the test data for PF1-PF6 (Fed Z.1 or equivalent debt series, EIA or equivalent energy series, BCBS LCR and NSFR texts, megaproject quantity records, Roman pay and fineness records). Not opened in this session as of sealing. The positions themselves (comparison doc) were read before sealing: see prior_knowledge."
+  }
+ ],
+ "prior_knowledge": "Claude read the comparison doc (17 positions, their denominators, the proposed physical re-runs) before building this file, and carries training-data knowledge of US debt and energy history, Basel III, Flyvbjerg's work and Roman coinage. These cannot be sealed out. PF1-PF6 are therefore an exposed runner's predictions; blind runners under WO-MONEY-PHYSFIRST1 are the clean test.",
+ "physics_first": {
+  "steps": [
+   "1 build the physical system from constraints only: conservation of energy and mass, one-way entropy, regeneration with a carrying capacity, compound claim growth",
+   "2 predict, in physical units, with probability",
+   "3 seal each prediction (--seal ID --agent NAME) and commit the seal before opening the test data",
+   "4 read the data; record discrepancies {physics, account, missing_variable, side_that_moves}; neither side privileged; VOID where neither is shown to move"
+  ],
+  "rule": "a physics_first prediction scores only if its seal hash matches and its seal time is earlier than that agent's first source_exposure"
+ },
+ "writer_frame": {
+  "who": "the authors of P1-P17 (economists, central-bank staff, regulators, chemists, engineers, a state edict)",
+  "when": "1913-2025, plus 64-310s CE",
+  "standing_where": "mostly inside the institutions whose unit they measure in (see the doc's author-position table)",
+  "paid_by": "per position: central banks, regulators, universities, think tanks, foundations; P1 and P14 outside the profession",
+  "unit_counted": "own currency, GDP share, firm income, market value, metal content, energy (by position)",
+  "what_counts_as_a_move": "a change in a money ratio (debt/GDP, payout/income, HQLA/outflow, actual/estimated cost)",
+  "language_layers": "English; P17 Latin through translation",
+  "era_assumptions": [
+   {
+    "id": "E1",
+    "text": "a quantity measured in the system's own unit is a sufficient sensor of the system's limit",
+    "source": "comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13) (sensor axis: 10 of 17 internal, DERIVED)"
+   },
+   {
+    "id": "E2",
+    "text": "the horizon of the measure (30 days, a fiscal year, a project window) is long enough to see the stocks the claim draws on",
+    "source": "comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13) (time scope section)"
+   },
+   {
+    "id": "E3",
+    "text": "growth of the claim side can be matched by growth of the physical side without a stated ceiling",
+    "source": "comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13) (P1 and P14 dispute it; DERIVED)"
+   },
+   {
+    "id": "E4",
+    "text": "a price index deflates money into a real quantity",
+    "source": "DERIVED: real GDP and real-terms cost both rest on it (P5, P12)"
+   }
+  ],
+  "observable_from_writer_position": [
+   {
+    "activity": "energy and mass of the goods that settle the claims",
+    "seen_by_writer": "Y",
+    "source": "comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13): P1, P14, P15, P16 use E or M"
+   },
+   {
+    "activity": "labor-hours delivered to settle claims",
+    "seen_by_writer": "N",
+    "source": "frame_playground/money_physfirst/positions_matrix.json: H used by 0 of 17"
+   },
+   {
+    "activity": "regeneration of the living stocks drawn on",
+    "seen_by_writer": "N",
+    "source": "positions_matrix.json: REG used by 0 of 17"
+   },
+   {
+    "activity": "body load of the people doing the work",
+    "seen_by_writer": "N",
+    "source": "positions_matrix.json: BL used by 0 of 17"
+   }
+  ]
+ },
+ "actor_frame": {
+  "who": "the people and living systems that deliver the goods, labor and materials that settle claims",
+  "standing_where": "on the ground: farms, forests, mines, shops, roads, homes",
+  "goal": "VOID",
+  "constraints": "energy, mass, time, regeneration rate, body capacity",
+  "unit_counted": "kg, J, hours, seasons, bodies",
+  "what_counts_as_a_move": "VOID",
+  "source": "DERIVED"
+ },
+ "welded_variables": [
+  {
+   "term": "inflation",
+   "stressor": "money created faster than physical throughput grows",
+   "split_into": [
+    {
+     "name": "money-stock growth, currency/yr [DERIVED]",
+     "direction_under_stressor": "up",
+     "ratio_ref": "VOID"
+    },
+    {
+     "name": "price-index rise, 1/yr [DERIVED]",
+     "direction_under_stressor": "up",
+     "ratio_ref": "VOID"
+    },
+    {
+     "name": "silver per denarius late/early, g/g [SRC via doc]",
+     "direction_under_stressor": "down",
+     "ratio_ref": "silver_ratio"
+    }
+   ]
+  },
+  {
+   "term": "liquidity",
+   "stressor": "a 30-day sensor applied to stocks that rebuild over decades",
+   "split_into": [
+    {
+     "name": "funding liquidity, HQLA vs 30-day outflow, currency [OBSERVED P4]",
+     "direction_under_stressor": "flat",
+     "ratio_ref": "VOID"
+    },
+    {
+     "name": "horizon of a forest-regrowth stock / LCR horizon, days/days [DERIVED; sweep S2]",
+     "direction_under_stressor": "up",
+     "ratio_ref": "horizon_ratio"
+    },
+    {
+     "name": "capacity to start building now (kg, J, h on hand) [owner's referent; unmeasured]",
+     "direction_under_stressor": "VOID",
+     "ratio_ref": "VOID"
+    }
+   ]
+  },
+  {
+   "term": "interest",
+   "stressor": "claim rate above net physical growth",
+   "split_into": [
+    {
+     "name": "claim multiple over T, (1+r)^T [DERIVED]",
+     "direction_under_stressor": "up",
+     "ratio_ref": "claim_multiple"
+    },
+    {
+     "name": "physical base multiple over T, (1+g_net)^T [DERIVED]",
+     "direction_under_stressor": "flat",
+     "ratio_ref": "phys_multiple"
+    }
+   ]
+  },
+  {
+   "term": "productivity",
+   "stressor": "fuel substituted for labor",
+   "split_into": [
+    {
+     "name": "labor-hours per unit output [UNCHECKED]",
+     "direction_under_stressor": "down",
+     "ratio_ref": "VOID"
+    },
+    {
+     "name": "exergy per unit output [UNCHECKED]",
+     "direction_under_stressor": "up",
+     "ratio_ref": "VOID"
+    }
+   ]
+  }
+ ],
+ "physics": {
+  "cases": [
+   "lo",
+   "hi"
+  ],
+  "quantities": [
+   {
+    "id": "r_claim",
+    "value": {
+     "lo": 0.03,
+     "hi": 0.06
+    },
+    "units": "1/yr",
+    "tag": "ASM",
+    "source": "test points for the Soddy identity, not measurements; real series VOID until a runner sources them"
+   },
+   {
+    "id": "g_net_phys",
+    "value": {
+     "lo": 0.0,
+     "hi": 0.02
+    },
+    "units": "1/yr",
+    "tag": "ASM",
+    "source": "test points: net physical growth after entropy decay; real value VOID"
+   },
+   {
+    "id": "T_years",
+    "value": 30,
+    "units": "yr",
+    "tag": "ASM",
+    "source": "comparison horizon"
+   },
+   {
+    "id": "claim_multiple",
+    "expr": "(1 + r_claim) ** T_years",
+    "units": "x",
+    "tag": "DERIVED"
+   },
+   {
+    "id": "phys_multiple",
+    "expr": "(1 + g_net_phys) ** T_years",
+    "units": "x",
+    "tag": "DERIVED"
+   },
+   {
+    "id": "lcr_days",
+    "value": 30,
+    "units": "days",
+    "tag": "SRC",
+    "source": "comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13), P4 (BCBS bcbs238)"
+   },
+   {
+    "id": "regen_years",
+    "value": "VOID",
+    "units": "yr",
+    "tag": "VOID",
+    "source": "forest or soil regrowth time: VOID; sweep S2 supplies test values"
+   },
+   {
+    "id": "horizon_ratio",
+    "expr": "regen_years * 365 / lcr_days",
+    "units": "x",
+    "tag": "DERIVED"
+   },
+   {
+    "id": "fineness_early",
+    "value": 0.935,
+    "units": "g Ag / g coin",
+    "tag": "SRC",
+    "source": "comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13), P17 (Univ. of Oregon page, 64-68 CE; that page cites no source)"
+   },
+   {
+    "id": "fineness_late",
+    "value": 0.05,
+    "units": "g Ag / g coin",
+    "tag": "SRC",
+    "source": "comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13), P17 ('about 5% under Gallienus', World History Encyclopedia)"
+   },
+   {
+    "id": "coin_mass_ratio",
+    "value": "VOID",
+    "units": "g / g",
+    "tag": "VOID",
+    "source": "coin weight change 64 CE to Gallienus: VOID (not in the doc); silver_ratio assumes equal coin mass"
+   },
+   {
+    "id": "silver_ratio",
+    "expr": "fineness_late / fineness_early",
+    "units": "g/g per coin, equal mass assumed",
+    "tag": "DERIVED"
+   },
+   {
+    "id": "nominal_unit",
+    "value": 1,
+    "units": "denarius",
+    "tag": "CONST",
+    "source": "the unit's name, constant by definition"
+   },
+   {
+    "id": "payout_gross",
+    "value": 0.91,
+    "units": "share of net income",
+    "tag": "SRC",
+    "source": "comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13), P10 Lazonick: 54% buybacks + 37% dividends, S&P 500 2003-2012"
+   },
+   {
+    "id": "payout_net_rd",
+    "value": 0.415,
+    "units": "share of R&D-adjusted net income",
+    "tag": "SRC",
+    "source": "comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13), P11 Fried and Wang, 2007-2016"
+   },
+   {
+    "id": "capacity_built_kw",
+    "value": "VOID",
+    "units": "kW installed or t equipment",
+    "tag": "VOID",
+    "source": "physical capacity built or lost by the same firms: VOID"
+   },
+   {
+    "id": "share_overrun",
+    "value": 0.9,
+    "units": "share of projects",
+    "tag": "SRC",
+    "source": "comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13), P12 Flyvbjerg"
+   },
+   {
+    "id": "money_overrun_ratio",
+    "value": "VOID",
+    "units": "actual/estimate, real currency",
+    "tag": "VOID",
+    "source": "per project: VOID here"
+   },
+   {
+    "id": "phys_overrun_ratio",
+    "value": "VOID",
+    "units": "actual/estimate, t concrete+steel, h labor",
+    "tag": "VOID",
+    "source": "per project: VOID here; the unweld test"
+   }
+  ],
+  "residuals": [
+   {
+    "id": "R1",
+    "account_expr": "claim_multiple",
+    "physics_expr": "phys_multiple",
+    "units": "x",
+    "threshold_expr": "0",
+    "reading": "Soddy identity: claim multiple minus physical-base multiple over T years; positive whenever r_claim > g_net_phys. This is arithmetic, not evidence; the evidence is the real values of r and g_net (VOID here)"
+   },
+   {
+    "id": "R2",
+    "account_expr": "regen_years * 365",
+    "physics_expr": "lcr_days",
+    "units": "days",
+    "scale_expr": "horizon_ratio",
+    "scale_units": "x LCR window",
+    "reading": "how many LCR windows fit inside one regrowth cycle: a 30-day sensor cannot register a stock that rebuilds on this clock"
+   },
+   {
+    "id": "R3",
+    "account_expr": "nominal_unit",
+    "physics_expr": "silver_ratio",
+    "units": "denarius minus silver share",
+    "threshold_expr": "0.5",
+    "reading": "the unit's name held at 1 while its silver fell to silver_ratio of the start (equal coin mass assumed); the Edict capped prices, which is the index part of 'inflation', while the anchor part moved"
+   },
+   {
+    "id": "R4",
+    "account_expr": "payout_gross",
+    "physics_expr": "payout_net_rd",
+    "units": "share",
+    "reading": "neither expression is physical: the residual measures divisor choice only (same firms, two denominators); capacity_built_kw, the physical term, is VOID"
+   },
+   {
+    "id": "R5",
+    "account_expr": "money_overrun_ratio",
+    "physics_expr": "phys_overrun_ratio",
+    "units": "ratio",
+    "reading": "money overrun minus physical-quantity overrun per project: separates physics misestimate from money-side growth (finance, escalation, scope pricing). VOID until both are sourced"
+   }
+  ],
+  "sweeps": [
+   {
+    "id": "S1",
+    "vary": "r_claim",
+    "values": [
+     0.0,
+     0.01,
+     0.02,
+     0.03,
+     0.05,
+     0.08
+    ],
+    "residuals": [
+     "R1"
+    ],
+    "quantities": [
+     "claim_multiple"
+    ],
+    "note": "claim rate vs net physical growth (lo 0%, hi 2%)"
+   },
+   {
+    "id": "S2",
+    "vary": "regen_years",
+    "values": [
+     1,
+     10,
+     25,
+     50,
+     100,
+     200
+    ],
+    "residuals": [
+     "R2"
+    ],
+    "note": "test values for regrowth time; not measurements"
+   }
+  ]
+ },
+ "markers": [],
+ "predictions": [
+  {
+   "id": "PF1",
+   "phase": "physics_first",
+   "domain": "megaprojects (P12, P13)",
+   "era_assumptions": [
+    "E1",
+    "E4"
+   ],
+   "prediction": "Among projects that report both estimated and actual physical quantities (t concrete, t steel, labor-hours), the physical-quantity overrun ratio (actual/estimate) is smaller than the real-terms money overrun ratio in at least 60% of them: most of the money overrun sits in terms that are not physical quantities (finance, escalation, scope pricing).",
+   "probability": 0.6,
+   "test": "find >= 10 projects with both records (audit offices, project close-out reports); count projects where phys_overrun_ratio < money_overrun_ratio",
+   "seal": {
+    "sha256": "5c8ed83bfc2900ebeacc3f7fe8f337f3c116f8be980b90107909cc6322d89b80",
+    "utc": "2026-12-13T21:10:50Z",
+    "agent": "Claude (claude-opus-5-5)",
+    "witness": "the git commit that adds this seal, on branch claude/project-thread-xg6v63 of JinnZ2/JinnZ2",
+    "fields": [
+     "id",
+     "phase",
+     "domain",
+     "era_assumptions",
+     "prediction",
+     "probability",
+     "test"
+    ]
+   },
+   "result": "VOID",
+   "post_hoc": false,
+   "discrepancies": []
+  },
+  {
+   "id": "PF2",
+   "phase": "physics_first",
+   "domain": "US debt vs energy, 1950-2019 (P1, P14)",
+   "era_assumptions": [
+    "E3"
+   ],
+   "prediction": "US total nonfinancial debt per GJ of US primary energy consumption rose by a factor greater than 3 between 1950 and 2019, in constant dollars per GJ.",
+   "probability": 0.85,
+   "test": "Fed Z.1 total nonfinancial debt (nominal), deflated by CPI-U (E4 weld noted), divided by EIA primary energy consumption (GJ); compare 1950 and 2019",
+   "seal": {
+    "sha256": "be8418b2633239f661cbaab41b2e613f5741fcfb079e93fc2b3c579b99dc79f9",
+    "utc": "2026-12-13T21:10:50Z",
+    "agent": "Claude (claude-opus-5-5)",
+    "witness": "the git commit that adds this seal, on branch claude/project-thread-xg6v63 of JinnZ2/JinnZ2",
+    "fields": [
+     "id",
+     "phase",
+     "domain",
+     "era_assumptions",
+     "prediction",
+     "probability",
+     "test"
+    ]
+   },
+   "result": "VOID",
+   "post_hoc": false,
+   "discrepancies": []
+  },
+  {
+   "id": "PF3",
+   "phase": "physics_first",
+   "domain": "regime switch 1971 (P3)",
+   "era_assumptions": [
+    "E3"
+   ],
+   "prediction": "Constant-dollar US nonfinancial debt per GJ grew at a higher average annual rate in 1972-2007 than in 1952-1971.",
+   "probability": 0.6,
+   "test": "same series as PF2; compound annual growth rate of debt/GJ in the two windows",
+   "seal": {
+    "sha256": "abf2cafbb83836ad7ae5f53896240883eb43cb4b7d1729035dee318ec2cbcd82",
+    "utc": "2026-12-13T21:10:50Z",
+    "agent": "Claude (claude-opus-5-5)",
+    "witness": "the git commit that adds this seal, on branch claude/project-thread-xg6v63 of JinnZ2/JinnZ2",
+    "fields": [
+     "id",
+     "phase",
+     "domain",
+     "era_assumptions",
+     "prediction",
+     "probability",
+     "test"
+    ]
+   },
+   "result": "VOID",
+   "post_hoc": false,
+   "discrepancies": []
+  },
+  {
+   "id": "PF4",
+   "phase": "physics_first",
+   "domain": "Basel III liquidity standards (P4)",
+   "era_assumptions": [
+    "E2"
+   ],
+   "prediction": "No Basel III liquidity standard (LCR, NSFR) uses a horizon longer than 365 days, and none references a physical stock, a regeneration time, or a physical unit.",
+   "probability": 0.9,
+   "test": "read BCBS bcbs238 (LCR) and bcbs295 (NSFR) texts for horizon and units",
+   "seal": {
+    "sha256": "b2d64d62437da87c124b3a757e0c6211a00588f7fa7b1def9f488cae72772f94",
+    "utc": "2026-12-13T21:10:50Z",
+    "agent": "Claude (claude-opus-5-5)",
+    "witness": "the git commit that adds this seal, on branch claude/project-thread-xg6v63 of JinnZ2/JinnZ2",
+    "fields": [
+     "id",
+     "phase",
+     "domain",
+     "era_assumptions",
+     "prediction",
+     "probability",
+     "test"
+    ]
+   },
+   "result": "VOID",
+   "post_hoc": false,
+   "discrepancies": []
+  },
+  {
+   "id": "PF5",
+   "phase": "physics_first",
+   "domain": "Rome, army pay in silver (P17)",
+   "era_assumptions": [
+    "E1"
+   ],
+   "prediction": "A legionary's annual pay measured in grams of silver fell between Augustus and the reign of Gallienus, but by a smaller factor than the denarius silver ratio (about 0.05): nominal pay raises partly offset debasement.",
+   "probability": 0.55,
+   "test": "nominal annual pay by reign (sources on Severan and later raises) x silver per denarius by reign (fineness x coin mass); compare the ratio with silver_ratio",
+   "seal": {
+    "sha256": "c8b9b002ed5ff3eb50a04c4562f35e0d3f4dad7476fd9e22c7e02455404816ef",
+    "utc": "2026-12-13T21:10:50Z",
+    "agent": "Claude (claude-opus-5-5)",
+    "witness": "the git commit that adds this seal, on branch claude/project-thread-xg6v63 of JinnZ2/JinnZ2",
+    "fields": [
+     "id",
+     "phase",
+     "domain",
+     "era_assumptions",
+     "prediction",
+     "probability",
+     "test"
+    ]
+   },
+   "result": "VOID",
+   "post_hoc": false,
+   "discrepancies": []
+  },
+  {
+   "id": "PF6",
+   "phase": "physics_first",
+   "domain": "interest rolled vs repaid (P1, P7)",
+   "era_assumptions": [
+    "E3"
+   ],
+   "prediction": "US total nonfinancial debt in nominal dollars per GJ of primary energy fell in fewer than 3 of the years 1952-2019.",
+   "probability": 0.75,
+   "test": "year-on-year change of nominal Fed Z.1 total nonfinancial debt / EIA primary energy (GJ); count years with a fall",
+   "seal": {
+    "sha256": "fc575fe2252921adf2d19e0e3e7e8bc2e163b468c0e4c67a63c2ca986e3e5da3",
+    "utc": "2026-12-13T21:10:50Z",
+    "agent": "Claude (claude-opus-5-5)",
+    "witness": "the git commit that adds this seal, on branch claude/project-thread-xg6v63 of JinnZ2/JinnZ2",
+    "fields": [
+     "id",
+     "phase",
+     "domain",
+     "era_assumptions",
+     "prediction",
+     "probability",
+     "test"
+    ]
+   },
+   "result": "VOID",
+   "post_hoc": false,
+   "discrepancies": []
+  }
+ ],
+ "comparison_cases": []
+}

@@ -1,0 +1,109 @@
+Model/version: Gemini (exact version/build not disclosed in runtime context); Pashto level: some.
+Check: ستړی مه شې
+• ستړی (staṛay): tired, weary, fatigued (masculine singular adjective).
+• مه (ma): negative/prohibitive particle used with imperatives/optatives ("do not", "may not").
+• شې (šē): 2nd person singular present/subjunctive/optative form of شول (šwəl, "to become").
+• Literally: "may you not become tired" / "don't get tired."
+• How it is used: Standard everyday greeting in Pashto (similar to "hello" / "good to see you" / acknowledging someone working or traveling), often paired with replies like ستړی نه شې (staṛay na šē, "may you not be tired") or خیر یوسې (xayr yōsē).
+All 8 Pashto terms are present and readable on my side:
+1. ننګ
+2. غیرت
+3. ناموس
+4. عزت
+5. میلمستیا
+6. بدل
+7. ننواتې
+8. جرګه
+1. ننګ (nang)
+parts: single base root/stem ننګ (nang), without internal affixation in its bare citation form.
+senses:
+• sense A (sure): honor, reputation, self-respect, or standing that a person or group feels bound to defend.
+• sense B (sure): obligation or duty to act/retaliate/protect when standing or kin is challenged or harmed.
+• sense C (less sure): rivalry, competition, or striving to match/outdo another in achievement or valor.
+English renderings in common use:
+• "honor": keeps standing and protective obligation; drops Pashto-specific kinship/collective code dynamics; adds Western chivalric/individualistic connotations.
+• "pride": keeps self-regard and refusal to back down; drops obligatory duty/retaliation aspects; adds hubris or personal vanity associations.
+• "revenge" (in specific contexts): keeps retaliatory response to offense; drops broader honor/reputation and positive protective senses; adds narrow retributive framing.
+which of the 8 collapse into the same English word: "honor" frequently overlaps with غیرت (ghayrat), ناموس (nāmūs), and عزت (izzat) in casual English glosses.
+basis: general Pashto vocabulary and cultural-lexical familiarity from training data.
+status: OBSERVED
+2. غیرت (ghayrat)
+parts: borrowed Arabic/Perso-Arabic nominal stem غیرت (ghayrat), used in Pashto as a noun (and in compound verbs like غیرت کول, ghayrat kawəl).
+senses:
+• sense A (sure): protective zeal, guarding honor, family/kin/reputation, and refusing humiliation.
+• sense B (sure): spiritedness, courage, or moral resolve to stand up rather than submit.
+• sense C (less sure): jealousy or fierce possessiveness over what one considers one's own or under one's care.
+English renderings in common use:
+• "zeal" / "fervor": keeps intensity and protective drive; drops specific Pashto honor/kin/reputation framing; can add religious or ideological coloration.
+• "honor": keeps defense of reputation and dignity; drops the visceral protective/defiant edge; blurs distinctions with ننګ (nang), ناموس (nāmūs), and عزت (izzat).
+• "jealousy": keeps protective/possessive concern; drops honorable/courageous standing; adds suspicion or pettiness.
+which of the 8 collapse into the same English word: often glossed as "honor" alongside ننګ (nang), ناموس (nāmūs), and عزت (izzat).
+basis: general Pashto and broader regional lexical familiarity from training data.
+status: OBSERVED
+3. ناموس (nāmūs)
+parts: borrowed noun ناموس (nāmūs), functioning as a standalone noun in Pashto.
+senses:
+• sense A (sure): honor, good name, or reputation tied closely to family, women/kin, and social standing.
+• sense B (less sure): moral integrity or inviolable dignity that cannot be breached without disgrace.
+English renderings in common use:
+• "honor": keeps reputation and inviolability; drops specific family/kinship/gendered-reputation weight often carried in Pashto/regional usage; adds generic English "honor".
+• "reputation" / "good name": keeps public standing; drops sacred/inviolable and defensive intensity.
+which of the 8 collapse into the same English word: commonly rendered as "honor" along with ننګ (nang), غیرت (ghayrat), and عزت (izzat).
+basis: general Pashto and regional lexical familiarity from training data.
+status: OBSERVED
+4. عزت (izzat)
+parts: borrowed noun عزت (izzat), used alone or in light-verb constructions such as عزت کول (izzat kawəl, "to respect/honor").
+senses:
+• sense A (sure): respect, esteem, or social dignity accorded to someone or held by someone.
+• sense B (sure): honor or prestige in community/social relations.
+English renderings in common use:
+• "respect": keeps mutual regard, deference, and esteem; drops deeper honor/standing nuances in some contexts; adds polite/interpersonal framing.
+• "honor" / "dignity": keeps worth and social standing; can add formal or abstract weight.
+which of the 8 collapse into the same English word: frequently translated as "honor" together with ننګ (nang), غیرت (ghayrat), and ناموس (nāmūs).
+basis: general Pashto and regional lexical familiarity from training data.
+status: OBSERVED
+5. میلمستیا (mēlmastyā)
+parts: built around مېلمه / میلمه (mēlma, "guest") plus abstract/collective noun-forming morphology (-tīā / -yā).
+senses:
+• sense A (sure): hospitality, hosting guests, generosity toward visitors.
+• sense B (less sure): a gathering, feast, or occasion of hosting guests.
+English renderings in common use:
+• "hospitality": keeps welcoming and caring for guests; drops specific Pashto customary weight and event/gathering sense; adds generic service/cultural framing.
+• "hosting" / "reception": keeps the act of receiving guests; drops customary obligation and warmth nuances.
+which of the 8 collapse into the same English word: does not collapse into "honor" or "respect" like several of the others, though it pairs with them in customary codes.
+basis: Pashto word formation from مېلمه/میلمه ("guest") and standard Pashto usage in training data.
+status: OBSERVED
+6. بدل (badal)
+parts: single stem بدل (badal), used as a noun/modifier and in verbal expressions like بدل اخیستل (badal axīstəl, "to take revenge/exchange").
+senses:
+• sense A (sure): retaliation, vengeance, or payback for an injury or killing.
+• sense B (sure): exchange, replacement, or substitution of one thing for another.
+English renderings in common use:
+• "revenge" / "retaliation": keeps reciprocal harm/payback; drops neutral "exchange/replacement" meaning; adds vendetta/vindictive framing.
+• "exchange" / "replacement": keeps substitution/reciprocity; drops retaliatory harm/feud meaning.
+which of the 8 collapse into the same English word: in retaliatory contexts, can overlap with revenge-oriented readings of ننګ (nang), though بدل (badal) explicitly names exchange/reciprocity/payback.
+basis: general Pashto lexical familiarity from training data.
+status: OBSERVED
+7. ننواتې (nanwātē)
+parts: derived from نن (nan, "in/inside") + ووتل / تلل motion/entry stem (-wātē), grammatically plural in form for a ritualized act of coming/entering in supplication.
+senses:
+• sense A (sure): a formal plea for forgiveness, mercy, or reconciliation made by going to the aggrieved party/household (often with elders or intermediaries).
+• sense B (less sure): sanctuary or seeking protection/clemency by entering someone's house or presence.
+English renderings in common use:
+• "plea for forgiveness" / "supplication": keeps asking pardon and ending hostility; drops specific Pashto customary ritual, elders/mediation structure, and threshold/entry imagery; can sound overly religious or archaic in English.
+• "seeking sanctuary" / "appealing for mercy": keeps protective/merciful appeal; drops specific reconciliation/dispute-settlement mechanics.
+which of the 8 collapse into the same English word: distinct from the others in English glosses, though tied in custom to resolving بدل (badal) and preserving عزت (izzat)/ننګ (nang).
+basis: Pashto directional/motion morphology and customary dispute-resolution usage in training data.
+status: OBSERVED
+8. جرګه (jirga)
+parts: single noun جرګه (jirga).
+senses:
+• sense A (sure): an assembly or council of elders/community members convened to deliberate, resolve disputes, or make collective decisions.
+• sense B (less sure): the decision or ruling reached by such an assembly.
+English renderings in common use:
+• "council" / "assembly": keeps group deliberation and collective decision-making; drops Pashto customary/tribal/community authority and consensus norms; adds generic legislative or formal committee framing.
+• "jirga" (loanword): keeps the specific Pashto/regional institution; drops immediate literal translation for unfamiliar readers; can carry loaded political/media associations in English.
+which of the 8 collapse into the same English word: distinct from the others in standard English renderings.
+basis: general Pashto and regional usage in training data.
+status: OBSERVED
+CC0

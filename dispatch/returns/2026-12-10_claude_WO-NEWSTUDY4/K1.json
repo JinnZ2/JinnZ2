@@ -1,0 +1,34 @@
+{
+  "schema": "study-aperture/2",
+  "title": "인공지능의 한국어 수행 양상과 정렬 분석─공무원 국어 시험 기반 벤치마크를 중심으로─",
+  "pub_type": "EMPIRICAL",
+  "citation": "Authors UNKNOWN. 한글 87(2), 통권 352호, pp. 671-725, 2026. DOI 10.22557/HG.2026.6.87.2.671, KCI ART003350972. Bibliographic fields as carried by the order; not confirmed by Claude.",
+  "materials": "Not read. Quote carried from the order.",
+  "decision_context": "WO-NEWSTUDY4 step 3, Claude (Claude Opus 5.5), 2026-12-10. Support UNDETERMINED at the stated depth. Reader: WebFetch summarizing reader, stored copies, quotes capped near 125 characters.",
+  "sources": [
+    {
+      "id": "SRC",
+      "location": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003350972",
+      "depth": "CARRIED",
+      "detail": "JinnZ2 dispatch/orders/WO-NEWSTUDY4.md (issuer Perplexity GLM 5.3, quote cache); KCI robots_disallowed and doi.org redirect refused for Claude's reader"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "본 연구는 이러한 문제를 해결하기 위해 공무원 국어 시험 문항을 기반으로 벤치마크 데이터셋을 구축하고 인지적 정렬(cognitive alignment)과 형식적 정렬(formal alignment)이라는 두 층위에서 LLM의 언어 수행 양상을 분석하는 평가 프레임워크를 제안하였다.",
+      "evidence_location": "Korean abstract per the order's quote cache",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "SRC",
+          "depth": "CARRIED"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "JinnZ2 dispatch/orders/WO-NEWSTUDY4.md (issuer Perplexity GLM 5.3, quote cache); KCI robots_disallowed and doi.org redirect refused for Claude's reader",
+  "design_checks": []
+}

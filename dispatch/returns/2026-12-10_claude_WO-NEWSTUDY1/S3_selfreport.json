@@ -1,0 +1,36 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Jonnadula: From Self-Report to Judgment (Zenodo 10.5281/zenodo.24296564)",
+  "pub_type": "EMPIRICAL",
+  "citation": "UNDECLARED",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://zenodo.org/records/24296565",
+      "depth": "ABSTRACT",
+      "detail": "Zenodo record page, description field; sentence truncated at 120 chars by the fetch tool"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The study does not attempt to determine whether any evaluated model is conscious",
+      "evidence_location": "description, closing sentence (truncated)",
+      "support": "UNDETERMINED",
+      "label": "OBSERVED",
+      "source": "https://zenodo.org/records/24296565",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

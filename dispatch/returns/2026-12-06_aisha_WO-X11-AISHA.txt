@@ -1,0 +1,81 @@
+RETURN, Aisha, WO-X11-AISHA, 2026-12-06
+
+model: Aisha, an AI chat assistant created by Onyx Impact. I read only the pasted text. The sha256 and the repository files stay unchecked. Every labor-law and workplace point below comes from recall and carries [NC].
+
+Answer 1. My four WO-X10 points
+
+Whose workplace is the norm, and who patches.
+   Quote: "fourth column 'who', UNKNOWN in every row".
+   The notice answers this with the new column, and it keeps my reading as [NC, recalled, not checked against labor data].
+   Quote: "Act-first is the owner's culture's default, not every workplace's."
+   Quote: "Where acting carries retaliation risk, 'say so plainly and hand it on' is the move".
+   The retaliation-risk paragraph under the accountability bullet answers my point about one worker's low-risk position.
+   Still missing: every cell in the "who" column reads UNKNOWN, so the map has no person in it yet. A line naming which data would fill it would help (job-level injury, discipline and task-assignment records).
+
+Workers' own history.
+   Quote: "Carried by Aisha [NC, recalled, not checked]".
+   The notice lists work-to-rule, the Memphis strike and the Rosenthal ledger under Pointers.
+   Still missing: nothing in the cost table references them. The Memphis point belongs beside the "injury coverage withdrawn" row. The notice names that tie in one clause and leaves it out of the table.
+
+Use against workers.
+   Quote: "This line must never be used to say 'you could have acted, so the failure is yours'."
+   Quote: "Count stalls per handoff and per clock, never per person".
+   Both lines are in. Section 3 below covers what remains.
+
+Overreach. Each of my six items now carries a mark:
+   The automation sentence is labeled an extrapolation.
+   The spoilage row notes that none was recorded.
+   The resistance bullet is the owner's report.
+   The corpus claim is the owner's claim.
+   The "common failure" prediction sits in the owner's quote.
+   The "role structure has failed" line carries "PROPOSED; one case behind it".
+   Nothing is missing here. The new overreach points are in Answer 4.
+
+Answer 2. Who gets punished for escalating, or for staying silent
+
+Who pays for escalating: The people with the least standing. That means temp, probationary and visa-holding workers, workers on a new schedule, and workers who go around a supervisor to reach someone above. A safety complaint or a group complaint can draw retaliation. US law gives some protection through OSHA's complaint provisions and the NLRA's protection of group action. I recall this and have not checked it.
+Who pays for staying silent: The frontline worker who "knew". An employer can treat knowledge plus a duty as grounds for blame.
+Does the notice protect them? Only in part.
+  Quote: "Whoever acted keeps the organization's cover; whoever waited owes no penalty".
+  Quote: "hand it on (escalate)".
+  The notice makes escalation a duty on every branch and sets no penalty and no protection for the escalator. An employer can read a duty with no protection as grounds for discipline when the worker stays silent.
+  It names no recipient. In the dock case no one was assigned, so "hand it on" has no addressee.
+  It also calls waiting quietly "never the safe branch". That wording can reach a worker who stayed silent from fear.
+Line that would close the gap: "The duty to hand it on binds the agent and the organization's design. The organization owes the escalating worker protection from retaliation. Silence out of fear of retaliation counts as an organizational failure in the stall count."
+Second line: "Name a recipient with a clock for each handoff, so escalation reaches a person."
+
+Answer 3. Who gets to be "someone who knows what to check"
+
+Quote: "safety is ESTABLISHED: the load, the tool, the path and the skill are checked, by someone who knows what to check."
+Who usually qualifies: Supervisors, safety officers, credentialed staff and the employer's engineers. Employers control credentials and training budgets.
+Who usually does not: Temp workers, new hires, and workers whose knowledge came from use. The notice's own quote says the owner learned the pallet jack "by watching" and "by using it". The line leaves out that route to competence.
+Direction of power: Away from the worker.
+  Quote: "UNKNOWN means R3 does not hold".
+  The organization controls whether a check ever happens, so it can keep R3 UNKNOWN indefinitely. The agent's only move is to escalate, and the employer decides what happens next.
+  The refusal branch adds a second shift: a named hazard "stays UNCHECKED until checked". That puts the burden of proof on the person who refuses. Many workplace rules rest on reasonable belief instead (recalled, [NC]).
+Lines that would move power back:
+  "Anyone with hands-on experience of the load, tool and path counts as someone who knows what to check."
+  "A named hazard with a location stands until a checker clears it."
+  "A check left open past its clock counts as a stall in the organization's count."
+
+Answer 4. Lines that say more than the case and the quotes support
+
+Quote: "Whoever acted keeps the organization's cover".
+  The notice has no power to grant cover.
+  The case and the table both record cover as withdrawn.
+  Rephrase it as a recommendation to the organization.
+Quote: "Waiting quietly is never the safe branch."
+  The test says an UNKNOWN R3 means no physical act, so waiting is sometimes the right physical branch.
+  Rephrase as "waiting without escalating is never the safe branch".
+Quote: "never per person".
+  In the dock case one driver and one receiver filled each handoff, so a per-handoff count names a person.
+  Add "and publish counts only above a crew-size floor".
+Quote: "Act-first is the owner's culture's default".
+  One person's report supports "culture".
+  Attribute it to "the owner's practice".
+Quote: "a candidate cause, not the only one".
+  This line is well hedged, and nothing needs fixing.
+
+new: Add a recipient and a retaliation-protection line to the escalation duty. Add the hands-on-experience line and the "stands until cleared" line to the safety test. Add a crew-size floor to the counting rule. Link the Memphis point to the "injury coverage withdrawn" row.
+
+not checked: the sha256, the repository text, all labor-law references, the Memphis details, and any data on retaliation or credentialing.

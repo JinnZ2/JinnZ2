@@ -1,0 +1,35 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Bergau, Lange, Sifa: Beyond Hallucinated References (arXiv:2612.14537)",
+  "pub_type": "EMPIRICAL",
+  "citation": "arXiv:2612.14537",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2612.14537",
+      "depth": "ABSTRACT",
+      "detail": "arXiv abstract page, direct fetch"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Overall, robust citation verification requires reliable retrieval, strict output control, and model-specific agent design.",
+      "evidence_location": "abstract, final sentence",
+      "support": "UNDETERMINED",
+      "label": "OBSERVED",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

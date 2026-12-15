@@ -1,0 +1,35 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Park et al.: \uc778\uacf5\uc9c0\ub2a5\uc758 \ud55c\uad6d\uc5b4 \uc218\ud589 \uc591\uc0c1\uacfc \uc815\ub82c \ubd84\uc11d (DOI 10.22557/HG.2026.6.87.2.671)",
+  "pub_type": "EMPIRICAL",
+  "citation": "DOI 10.22557/HG.2026.6.87.2.671",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://doi.org/10.22557/HG.2026.6.87.2.671",
+      "depth": "ABSTRACT",
+      "detail": "DOI resolves to DBpia record; KCI direct fetch robots-blocked (recorded); Korean \ucd08\ub85d read via snippet reader and DBpia record; authors from DBpia"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "\uc5b8\uc5b4 \uc601\uc5ed\ubcc4\ub85c\ub294 \ub300\ubd80\ubd84\uc758 LLM\ub4e4\uc774 \ub3c5\uc11c\u00b7\ubb38\ud559\uc5d0\uc11c \uac15\uc138\ub97c, \ubb38\ubc95\u00b7\uc5b4\ud718\uc5d0\uc11c \uc77c\uad00\ub41c \uc800\uc131\ub2a5\uc744 \ub098\ud0c0\ub0c8\uc73c\uba70 \uc774\ud574 \uc218\uc900\ubcc4\ub85c\ub294 \uc9c0\uc2dd\uc801 \uc774\ud574 \ubb38\ud56d\uc5d0\uc11c \uac00\uc7a5 \ub0ae\uc740 \uc815\ub2f5\ub960\uc744 \uae30\ub85d\ud558\uc600\ub2e4.",
+      "evidence_location": "\ucd08\ub85d (abstract), results sentence",
+      "support": "UNDETERMINED",
+      "label": "OBSERVED",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

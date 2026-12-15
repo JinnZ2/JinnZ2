@@ -7,5 +7,6 @@
 - DESIGN LIFE. This comes from an engineering practice that builds for the lifespan of the need, not for permanence. A structure for one season is built to return to and feed the environment for the next use. Read the repos the same way: built for what's needed now, revisable, not monuments.
 
 An earlier reading guide in this repo, kept unchanged: [READ_ME_THIS_WAY.md](READ_ME_THIS_WAY.md).
+Before working with the practitioner: [NOTICE_FOR_AI_READER_PROTOCOL.md](NOTICE_FOR_AI_READER_PROTOCOL.md).
 
 CC0.

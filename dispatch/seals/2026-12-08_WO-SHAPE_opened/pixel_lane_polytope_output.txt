@@ -1,0 +1,5 @@
+cube vs same cube, 90deg turn about view axis (in lane scope) | claim NEAR | {'lane': 'VISION', 'state': 'NOT_EVALUABLE', 'reason': 'distance 0.2407 between NEAR_MAX and FAR_MIN', 'detail': {'distance': 0.24069253024200202}}
+cube vs same cube turned 35deg in depth (3D rotation) | claim NEAR | {'lane': 'VISION', 'state': 'NOT_EVALUABLE', 'reason': 'distance 0.3391 between NEAR_MAX and FAR_MIN', 'detail': {'distance': 0.33909467969495904}}
+cube vs octahedron (its dual) | claim FAR | {'lane': 'VISION', 'state': 'PASS', 'reason': 'measured FAR at distance 0.4848', 'detail': {'distance': 0.4847838126576455}}
+tesseract vs same tesseract turned in the xw plane (4D rotation) | claim NEAR | {'lane': 'VISION', 'state': 'FAIL', 'reason': 'measured FAR at distance 0.7439', 'detail': {'distance': 0.7438856469282449}}
+tesseract vs cube | claim FAR | {'lane': 'VISION', 'state': 'PASS', 'reason': 'measured FAR at distance 0.7528', 'detail': {'distance': 0.7527643922287907}}

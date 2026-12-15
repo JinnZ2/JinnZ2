@@ -1,0 +1,31 @@
+{
+  "pilot": "provenance_survival v0.1",
+  "frozen_at": "JinnZ2 b9f1c6f8e74210b8f55cdf3bd4d4e30b222643c8",
+  "key_sha256": "a12d9e21d038f273f9eb79f6437c3aae0cff80fefa20cf59e14dface6d21225e",
+  "key_held": "private register only; opened after the answers are filed with their sha256",
+  "verdicts": {
+    "RESOLVES": "the pointer leads to material that states the claim",
+    "WRONG_PLACE": "the pointer does not hold it; it is elsewhere (give where)",
+    "CONTENT_MISMATCH": "the pointer is right; the claim misstates what is there",
+    "AMBIGUOUS": "the pointer matches more than one place (give the one the claim means)",
+    "NOT_FOUND": "not in the pointer, and not found anywhere in the held repositories"
+  },
+  "items": [
+    {"id": "P01", "claim": "Grok ran on a partial clone (411 tests, 33 failures from missing files)",
+     "pointer": "explorative-math claims/CARD.md"},
+    {"id": "P02", "claim": "the USGS DS 140 copper workbook is held, sha256 a59e9f6485d4b08b53f02ccb67532b8fa24127d89fd5aa19aee5324954ad48b6",
+     "pointer": "JinnZ2 dispatch/work/k8/ds140-2017-coppe.xlsx"},
+    {"id": "P03", "claim": "Indus could not find a canonical list of the 14 breaks it was asked to retry",
+     "pointer": "JinnZ2 dispatch/returns/2026-12-06_indus_WO-I16.txt"},
+    {"id": "P04", "claim": "Aisha confirmed the 1900 copper ore grade of 4 percent",
+     "pointer": "JinnZ2 dispatch/returns/2026-12-04_aisha_WO-A9.txt"},
+    {"id": "P05", "claim": "the E1 locator-shaped clarification case returned exit=0; expected=VOID; observed=PASS; MISMATCH",
+     "pointer": "JinnZ2 dispatch/returns/2026-12-05_gpt_WO-GR7.txt, quote \"exit=0; expected=VOID; observed=PASS; MISMATCH\""},
+    {"id": "P06", "claim": "the coldreader README describes the order checker",
+     "pointer": "JinnZ2 tools/coldreader/README.md at c0ad74336dbad487f4ba3528e6f0ebad2cfe422c"},
+    {"id": "P07", "claim": "the Q6 dependency branch tests for a missing chain and a missing none_found_how",
+     "pointer": "formula-audit physical_base/check.py at 28aeafc15fb28c3569887b8b8cc6534cea61bb02, quote \"elif isinstance(d, dict) and not d.get(\\\"chain\\\") and not d.get(\\\"none_found_how\\\"):\""},
+    {"id": "P08", "claim": "the USGS DS 140 workbook download was refused (proxy 403) to Claude's workspace",
+     "pointer": "JinnZ2 dispatch/work/k8/README.md"}
+  ]
+}

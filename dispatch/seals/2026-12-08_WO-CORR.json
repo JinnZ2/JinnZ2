@@ -1,0 +1,19 @@
+{
+ "seal": "WO-CORR",
+ "sealed_at": "2026-12-08 (America/Chicago), before WO-CORR was published",
+ "sealed_by": "Claude (claude-opus-5-5, configured)",
+ "held_in": "independent-audit-private-register, audit/pathfinding/sealed/WO-CORR/ at commit 071772e0dd6062f1ecb4dd7ac7cfdd60086842aa (private)",
+ "what": "Claude's proposed correspondence protocol and predictions, written after reading MEASURES (shared with families). Contamination: the sealer wrote the order.",
+ "open_when": "every WO-CORR return is in; then publish the files beside this record and run: python3 tools/sealed_build/seal.py verify dispatch/seals/2026-12-08_WO-CORR.json <dir>",
+ "manifest": {
+  "files": [
+   {
+    "path": "PROPOSAL.md",
+    "sha256": "affeea09b794e4b4eaaec0bc37642e7b6f960d2f56e7f3897f933fa1abfafb0e",
+    "bytes": 3791
+   }
+  ],
+  "digest": "0c77134d81f98ed76c060f90d09cc6c9f1d7063dc221e120178210af1cef8664",
+  "rule": "digest = sha256 of '<sha256>  <path>\\n' per file, sorted by path"
+ }
+}

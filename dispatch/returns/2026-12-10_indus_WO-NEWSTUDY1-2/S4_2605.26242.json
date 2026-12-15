@@ -1,0 +1,37 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Can LLMs Introspect? A Reality Check",
+  "pub_type": "REVIEW",
+  "citation": "arXiv:2605.26242v2 (Shashwat Singh, Tal Linzen, Shauli Ravfogel; v1 2026-05-25, v2 2026-08-21; comment: COLM 2026)",
+  "materials": "arXiv abstract page via the arXiv API; no PDF, no full text",
+  "decision_context": "WO-NEWSTUDY1 S4: two named conditions for an introspection instrument, offered to AI-Consciousness-Sensors",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2605.26242",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "This condition cannot be satisfied by task performance alone: it requires designs under which second-order and first-order accounts make divergent predictions.",
+      "evidence_location": "Abstract, sentences 5-6 (arXiv API abstract text, 2026-12-10)",
+      "support": "UNDETERMINED",
+      "grade": "UNMEASURED",
+      "falsifiers": "a task-performance design that the authors concede does separate second-order from first-order accounts",
+      "label": "OBSERVED",
+      "source": "https://arxiv.org/abs/2605.26242",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

@@ -1,0 +1,47 @@
+{
+  "schema": "study-aperture/2",
+  "title": "OpenAI internal model (2026): Superpolynomial graph diameter of simple polytopes",
+  "pub_type": "UNDECLARED",
+  "citation": "github.com/openai/math preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026",
+  "materials": "abstract/record via search index, ABSTRACT depth",
+  "decision_context": "WO-NEWSTUDY2 intake",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://github.com/openai/math",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "We disprove the polynomial Hirsch conjecture.",
+      "evidence_location": "",
+      "support": "UNDETERMINED",
+      "source": "https://github.com/openai/math",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "In our view, these manuscripts are best understood as a form of raw research data, rather than polished academic papers.",
+      "evidence_location": "",
+      "support": "UNDETERMINED",
+      "source": "https://github.com/openai/math",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

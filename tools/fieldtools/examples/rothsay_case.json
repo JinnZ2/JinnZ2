@@ -1,0 +1,135 @@
+{
+ "schema": "jinnz2/field_case/1",
+ "free_line": {
+  "value": "the truck stop at Rothsay had shut: pipes and doors frozen; I helped the staff get out so they could go home",
+  "source": "OWNER_VOICE",
+  "confirmed_by": "owner",
+  "settle_by": "UNKNOWN",
+  "recorded_at": "2026-12-07"
+ },
+ "slots": {
+  "place": {
+   "value": "I-94 west-central Minnesota; refuge Rothsay truck stop",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "exit_or_mile": {
+   "value": "left I-94 at exit 37 (incident between 37 and 38 made the road look shut); truck stop at exit 38 by local road",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "refuge": {
+   "value": "truck stop shut: pipes frozen, doors frozen",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "temperature": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "GHCN / ASOS at Fergus Falls or Fargo for 2025-11-25..26",
+   "recorded_at": "UNKNOWN"
+  },
+  "wind": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "ASOS gusts, Fargo or Fergus Falls (GHCN has no wind)",
+   "recorded_at": "UNKNOWN"
+  },
+  "precipitation_sequence": {
+   "value": "freezing rain, then snow on top, then the temperature dropped way down",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "road_state": {
+   "value": "I-94 shut while she was on it",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "load_state": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "duration": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "MnDOT closure log I-94 Moorhead-Alexandria",
+   "recorded_at": "UNKNOWN"
+  },
+  "what_failed": {
+   "value": "the refuge itself: building pipes and doors frozen",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "what_i_did": {
+   "value": "found the first safe exit; reached the truck stop; chipped the staff out the door",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "who_helped_whom": {
+   "value": "driver helped the truck-stop staff get out so they could go home",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "what_would_have_followed_without_it": {
+   "value": "staff shut inside a frozen building; a call-out into the same storm",
+   "source": "DERIVED",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "owner confirms",
+   "recorded_at": "2026-12-07"
+  },
+  "consequence_body": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "consequence_machine": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "consequence_others": {
+   "value": "staff could leave; without help they stayed shut in a frozen building (counterfactual below)",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  }
+ },
+ "date": {
+  "owner_account": "about two years ago; then 'it could have been a year ago'; 'the year previous ... would have been the 2025'",
+  "state": "CONFIRMED",
+  "value": "2025-11-25",
+  "source": "RECORD",
+  "confirmed_by": "owner"
+ },
+ "readback": {
+  "marked_by": "UNKNOWN",
+  "marks": {}
+ }
+}

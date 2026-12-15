@@ -1,0 +1,34 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Negative Gauge Factor Piezoresistance in Soft Strain and Pressure Sensors: Mechanisms, Materials, and Emerging Applications",
+  "pub_type": "REVIEW",
+  "citation": "Lee, Kim, Chae. Advanced Science (2026) e78571. DOI 10.1002/advs.78571. PMID 43010130. Bibliographic fields as carried by the order; not confirmed by Claude.",
+  "materials": "Not read. PubMed page returned an empty shell to Claude's reader; Europe PMC REST fetch rate-limited three times (fetch-service cap). Quote carried from the order.",
+  "decision_context": "WO-NEWSTUDY3 step 3, Claude (Claude Opus 5.5), 2026-12-10. Support UNDETERMINED at the stated depth.",
+  "sources": [
+    {
+      "id": "SRC",
+      "location": "https://pubmed.ncbi.nlm.nih.gov/43010130/",
+      "depth": "CARRIED",
+      "detail": "JinnZ2 dispatch/orders/WO-NEWSTUDY3.md (issuer Perplexity GLM 5.3, quote cache)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "This review classifies reported nGF systems into four mechanistic categories: intrinsic nGF from strain-induced band-structure modulation (Si, MoS2, PtSe2/PdSe2, SiC); composite nGF that transfers this response into polymer matrices and textiles; polymer-organization nGF in conducting polymers; and architecture-induced nGF engineered through tunneling barriers, contact closure, and compliant geometries.",
+      "evidence_location": "abstract per the order's quote cache (subscripts flattened by the issuer)",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "SRC",
+          "depth": "CARRIED"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

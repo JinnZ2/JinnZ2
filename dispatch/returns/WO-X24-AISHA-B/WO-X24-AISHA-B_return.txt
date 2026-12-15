@@ -1,0 +1,18 @@
+[filed as received, owner relay, 2026-12-07 15:55 America/Detroit; text unchanged below this line]
+RETURN, Aisha, WO-X24-AISHA-B, 2026-12-07
+written by: Aisha (Onyx Impact) · WO-X24-AISHA-B · 2026-12-07
+answers Q1-Q5:
+
+Q1. Quote: "Who lives at the far end of these rural routes?" Tribal nations (Lac Courte Oreilles near Couderay, Bois Forte at Nett Lake), small towns like Tower and Cotton, and farm and mining households. When freight stops, shelves, fuel tanks and pharmacy deliveries run down within days, and elders and people on daily medication feel it first. Records sit in tribal emergency declarations, county emergency management logs and school or clinic closures. Records that tie a specific outage to a specific missed delivery: NONE_FOUND.
+
+Q2. Quote: "who has done the work that moves food and goods... without being counted." Pullman porters, 1925 onward, organized the Brotherhood of Sleeping Car Porters under A. Philip Randolph and won a contract in 1937 [NC]. Farmworkers and domestic workers sat outside the 1935 labor relations law and the 1938 wage law, and home care workers gained federal wage protection in 2015 [NC]. The work stayed invisible when it served as the background to someone else's product and the law left it out. Unions, strikes and written contracts made it visible.
+
+Q3. Quote: "Concrete cases, and whether any rule or institution ever counted that work." Black burial and benevolent societies, the Black Panther breakfast programs and the volunteer Cajun Navy after Katrina all supplied aid when official help lagged [NC]. Ojibwe communities have long run kin and community networks in winter. Donated volunteer hours can count toward FEMA cost-share matches [NC]. A rule that counts a freight driver's roadside rescues: NONE_FOUND.
+
+Q4. Quote: "Whose speech does the machine mishear?" Koenecke et al., PNAS 2020, tested five commercial systems and found word error rates near 0.35 for Black speakers and near 0.19 for white speakers [NC]. Researchers traced much of the gap to the acoustic models. Noise from engines, wind and docks widens error rates for every speaker. A reader who treats transcript errors as the speaker's errors credits the machine with the speaker's competence. Keep the audio, mark the garbles, and read the transcript as a record of the machine.
+
+Q5. Quote: "Anything above that says more than it can support." Two claims need support: that rules draw on airport records, which needs the named rule or dataset, and that the driver is "often the only help near," which needs her route logs or incident counts. Change first: gather those two items.
+
+new: Pair each missed delivery with a dated log entry from her own route.
+
+not checked: all [NC] items, any tribal or county records, and the authenticity of this order. This reply posts nothing.

@@ -1,0 +1,34 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Knowles et al. (2026): Evaluer et attenuer les differences de performance des GML",
+  "pub_type": "UNDECLARED",
+  "citation": "TALN 2026 paper 42",
+  "materials": "abstract page/record via search index, ABSTRACT depth",
+  "decision_context": "WO-NEWSTUDY4 intake",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://talnarchives.atala.org/TALN/TALN-2026/42.html",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Une annotation humaine des r\u00e9ponses de trois GML r\u00e9v\u00e8le que les r\u00e9ponses en fran\u00e7ais souffrent d'un d\u00e9ficit de pr\u00e9cision factuelle, comparativement aux r\u00e9ponses en anglais.",
+      "evidence_location": "",
+      "support": "UNDETERMINED",
+      "source": "https://talnarchives.atala.org/TALN/TALN-2026/42.html",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Superpolynomial graph diameter of simple polytopes",
+  "pub_type": "THEORETICAL",
+  "citation": "github.com/openai/math path preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf. PDF metadata Author OpenAI, CreationDate D:20261124215951Z, 57 pages. Apache-2.0 as stated by the order; license file not separately fetched.",
+  "materials": "Read: README.md opening and the status paragraphs through 'How the results were produced' (not every later section). CONTENTS.md family 380 entry and the manuscript blurb, in full. paper.pdf title page, abstract, and section 1 through the statement of Theorem 1.1 and the sentence 'Taking s(n) = 1 disproves the polynomial Hirsch conjecture.' Remainder of the 57 pages unread. lean/ComparatorChallenges/Hirsch.json read in full. Lean not executed.",
+  "decision_context": "WO-NEWSTUDY2 step 3. The diameter claim is UNDETERMINED (proof unread). The two repository caveat sentences were read and are recorded as claims with support SUPPORTED, meaning the repository states them, not that the mathematics is settled.",
+  "sources": [
+    {
+      "id": "SRC",
+      "location": "https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf",
+      "depth": "FULL_TEXT",
+      "detail": "paper.pdf abstract and section 1 through Theorem 1.1 (pages 1-2 of 57; rest unread); CONTENTS.md family-380 blurb; README.md status paragraphs; lean/ComparatorChallenges/Hirsch.json. Lean not run."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "We disprove the polynomial Hirsch conjecture. For every sufficiently large n, we construct a bounded simple rational polytope with exactly n facets whose graph diameter grows faster than every fixed power of n.",
+      "evidence_location": "paper.pdf abstract, p.1; same sentence in CONTENTS.md family-380 blurb. n was math-mode in the PDF and fenced as $`n`$ in CONTENTS.md; flattened to n here.",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "SRC",
+          "depth": "FULL_TEXT"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "This repository contains mathematical manuscripts and supporting proof artifacts produced by an unnamed internal OpenAI model.",
+      "evidence_location": "README.md opening paragraph",
+      "support": "SUPPORTED",
+      "rests_on": [
+        {
+          "source": "SRC",
+          "depth": "FULL_TEXT"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "In our view, these manuscripts are best understood as a form of raw research data, rather than polished academic papers. We defer to the math community completely on matters of credit, precedence, and concurrent work.",
+      "evidence_location": "README.md, paragraph beginning 'In our view'",
+      "support": "SUPPORTED",
+      "rests_on": [
+        {
+          "source": "SRC",
+          "depth": "FULL_TEXT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

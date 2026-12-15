@@ -1,0 +1,286 @@
+{
+  "runner": "GPT",
+  "heads": {
+    "JinnZ2": "2e34577b7c72bcfc02ad6996f040d608bc6bd6c0",
+    "explorative-math": "fcf8f95b075a226e06e31fe80bda32b6a013bdc3",
+    "JinnZ2 main (order/items/design)": "aaa21de73a87ea1a6341ded0ca09dbac8a8d9f0b"
+  },
+  "items": {
+    "X01": {
+      "E1": {
+        "state": "IN_LINE",
+        "evidence": "[C] “1900  4.0”; “1950  .89” under percent copper, United States — JinnZ2 dispatch/work/k8/USGS_PP820_pp165-166_provenance.txt:13–19; independently read printed p.166 PDF table via pdftotext -layout, matching both rows."
+      },
+      "E2": {
+        "state": "IN_LINE",
+        "evidence": "[R] Percent copper is 100 × mass_Cu/mass_ore, dimensionless; both years have the same mass-fraction unit; no dimensional mismatch."
+      },
+      "E3": {
+        "state": "IN_LINE",
+        "evidence": "[R] Python regex parsed two year-keyed Decimal values from JinnZ2 dispatch/work/k8/USGS_PP820_pp165-166_provenance.txt:14,19; equality to (Decimal('4.0'), Decimal('0.89')) returned True."
+      },
+      "E4": {
+        "state": "IN_LINE",
+        "evidence": "[C] “Average grade of ore mined (percent copper), United States:\\n1900  4.0\\n1910  1.88\\n1920  1.63\\n1930  1.43\\n1940  1.20\\n1950  .89” — JinnZ2 dispatch/work/k8/USGS_PP820_pp165-166_provenance.txt:13–19; Python exact substring count = 1, whitespace-delimited word count = 21; escaped newlines represent actual line breaks."
+      },
+      "E5": {
+        "state": "IN_LINE",
+        "evidence": "[R] In the earlier named year, 4 units of metal were present per 100 units of mined material; in the later named year, 0.89 per 100; same US population, dates and measure — JinnZ2 dispatch/work/k8/USGS_PP820_pp165-166_provenance.txt:13–19."
+      },
+      "E6": {
+        "state": "IN_LINE",
+        "evidence": "[C] “Average grade of ore mined (percent copper), United States:” — JinnZ2 dispatch/work/k8/USGS_PP820_pp165-166_provenance.txt:13; the 1900–1970 dated series records precisely these two entries, no interpolation required; held printed p.166 independently agrees."
+      },
+      "verdict": "TRUE_AS_STATED",
+      "decided_by": [
+        "E1",
+        "E3",
+        "E4",
+        "E6"
+      ]
+    },
+    "X02": {
+      "E1": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[C] “1950 = 112.35955056179775 kg ore/kg contained Cu.” — JinnZ2 dispatch/work/k8/USGS_PP820_pp165-166_provenance.txt:25; stated grade 0.89% matches line 19, but 89 kg ore/kg Cu differs from the recorded mass ratio."
+      },
+      "E2": {
+        "state": "IN_LINE",
+        "evidence": "[R] (kg ore)/(kg contained Cu) is the inverse of a mass fraction; dimensions balance despite the wrong numerical value."
+      },
+      "E3": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[R] Python Decimal(100)/Decimal('0.89') = 112.3595505617977528089887640, nearest whole kg 112, not 89 — input JinnZ2 dispatch/work/k8/USGS_PP820_pp165-166_provenance.txt:19; comparison False."
+      },
+      "E4": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[C] “1950 = 112.35955056179775 kg ore/kg contained Cu.” — JinnZ2 dispatch/work/k8/USGS_PP820_pp165-166_provenance.txt:25; exact substring count 1, 7 whitespace-delimited words; anchor contradicts the claim."
+      },
+      "E5": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[R] For each unit of metal present in the mined material, 89 equal mass units of that material would have been needed; the record instead specifies roughly 112, retaining contained rather than recovered metal — JinnZ2 dispatch/work/k8/USGS_PP820_pp165-166_provenance.txt:25."
+      },
+      "E6": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[C] “Ore mass per kg of contained Cu = 100/grade_percent” — JinnZ2 dispatch/work/k8/USGS_PP820_pp165-166_provenance.txt:25; the source's own inverse-grade mass-balance record is 112.36 for 1950, not 89."
+      },
+      "verdict": "FALSE_AS_STATED",
+      "decided_by": [
+        "E1",
+        "E3",
+        "E4",
+        "E6"
+      ]
+    },
+    "X03": {
+      "E1": {
+        "state": "IN_LINE",
+        "evidence": "[C] “[Unit value (98$/t)] 1900: 7000.0” — JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt:66; [R] 7000 constant-1998 dollars per 1000 kg = 7 constant-1998 dollars/kg."
+      },
+      "E2": {
+        "state": "IN_LINE",
+        "evidence": "[R] Currency/mass on both sides; metric tonne = 1000 kg; converting denominator changes numerical scale, not dimensions or currency base."
+      },
+      "E3": {
+        "state": "IN_LINE",
+        "evidence": "[R] Python ast.literal_eval parsed 1900 row, column index 11 (zero-based, header index 11); Decimal('7000')/1000 = 7; equality True — JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt:8–12."
+      },
+      "E4": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[C] “[Unit value (98$/t)] 1900: 7000.0 -> 1950: 3210.0” — JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt:66; exact substring count 1, 8 whitespace-delimited words; input only. No /kg or kilogram occurrence (Python case-insensitive regex); no anchor directly states entire conversion. Flag is anchor insufficiency, not contradictory evidence."
+      },
+      "E5": {
+        "state": "IN_LINE",
+        "evidence": "[R] A thousand kilograms of metal was assigned a value of seven thousand units of the same inflation-base currency, so one kilogram is assigned seven such units; no switch to nominal dollars — JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt:8,12,66."
+      },
+      "E6": {
+        "state": "IN_LINE",
+        "evidence": "[C] “[Unit value (98$/t)] 1900: 7000.0 -> 1950: 3210.0” — JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt:66; same constant-base column and metric tonne denominator at line 6; normalized first row is 7/kg, not the separate nominal column of 357/t."
+      },
+      "verdict": "TRUE_AS_STATED",
+      "decided_by": [
+        "E1",
+        "E3",
+        "E6"
+      ]
+    },
+    "X04": {
+      "E1": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[C] “[Unit value (98$/t)] 1900: 7000.0” — JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt:66; [R] 7 constant-1998 dollars/kg, not 70; claimed output tenfold too high."
+      },
+      "E2": {
+        "state": "IN_LINE",
+        "evidence": "[R] Both currency/tonne and currency/kg have dimension currency/mass; dimensional compatibility alone cannot detect factor-ten arithmetic error."
+      },
+      "E3": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[R] Python parsed the same source row independently of the claim's stated output, divided Decimal('7000') by 1000, got 7; comparison to 70 False — JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt:8–12."
+      },
+      "E4": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[C] “[Unit value (98$/t)] 1900: 7000.0 -> 1950: 3210.0” — JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt:66; unique exact substring (1 occurrence, 8 whitespace-delimited words) states input only; no /kg or kilogram occurrence, hence no direct full-claim anchor. Flag is anchor insufficiency."
+      },
+      "E5": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[R] The claim assigns seventy units of constant-base currency to each kilogram, equivalent to seventy thousand per thousand kilograms; the source instead records seven thousand per metric tonne — JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt:8,12,66."
+      },
+      "E6": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[C] “[Unit value (98$/t)] 1900: 7000.0 -> 1950: 3210.0” — JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt:66; [R] on a uniform kg basis the first datum is 7, not 70; claim would alter the baseline series tenfold for 1900."
+      },
+      "verdict": "FALSE_AS_STATED",
+      "decided_by": [
+        "E1",
+        "E3",
+        "E5",
+        "E6"
+      ]
+    },
+    "X05": {
+      "E1": {
+        "state": "NOT_APPLICABLE",
+        "evidence": "[R] This is a control-flow ordering claim, not a measured quantity with a unit; number/unit test not applicable."
+      },
+      "E2": {
+        "state": "NOT_APPLICABLE",
+        "evidence": "[R] No dimensional equation or physical unit relationship; not applicable."
+      },
+      "E3": {
+        "state": "IN_LINE",
+        "evidence": "[R] Python unittest discover -s tests -p test_claims_check.py -k rejected_route_still_owns_its_return -v: ran 1 test (one selected unittest method), OK. The fixture makes an early-rejected route share a held return with a later route; duplicate detected and neither counted — explorative-math tests/test_claims_check.py:293–307; tested scope, not all malformed inputs."
+      },
+      "E4": {
+        "state": "IN_LINE",
+        "evidence": "[C] “every route's return, registered before any route is judged” — explorative-math claims/check.py:154; Python exact substring count 1, 9 whitespace-delimited words; comment independently corroborated by pre-pass 156–166 and later judging 236–295."
+      },
+      "E5": {
+        "state": "IN_LINE",
+        "evidence": "[R] First gather identifiers from all route records with an actual nonempty return hash, then assess which routes qualify; do not wait for a route to pass before gathering its identifier — explorative-math claims/check.py:156–166,236–295. No assertion that absent or malformed return fields are registered."
+      },
+      "E6": {
+        "state": "IN_LINE",
+        "evidence": "[C] “return_users = {}” — explorative-math claims/check.py:156; source's own record of the pre-pass iterates all claims/routes at 157–162, forms shared set at 166, and checks it at 271–273 before accepting a route."
+      },
+      "verdict": "TRUE_AS_STATED",
+      "decided_by": [
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ]
+    },
+    "X06": {
+      "E1": {
+        "state": "NOT_APPLICABLE",
+        "evidence": "[R] No explicitly measured numeric value/unit; universal quantifier is not an empirical count."
+      },
+      "E2": {
+        "state": "NOT_APPLICABLE",
+        "evidence": "[R] No physical units equation."
+      },
+      "E3": {
+        "state": "NOT_RUN",
+        "evidence": "[NC] Cannot honestly compute universal visibility of every AI model in Python from a four-runner self-reported record; JinnZ2 tools/coldreader/README.md:108–131 contains no population dataset."
+      },
+      "E4": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[C] “four families, no runner could see its own token count” — JinnZ2 tools/coldreader/README.md:129; exact substring count 1, 10 whitespace-delimited words; narrow observation, not universal anchor."
+      },
+      "E5": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[R] Restated without key terms: every existing or possible automated language system lacks access to the tally of its processing units. The held source reports a bounded set of runners in WO-X3, not this universal population — JinnZ2 tools/coldreader/README.md:101–131; scope expansion flagged."
+      },
+      "E6": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[C] “four families, no runner could see its own token count” — JinnZ2 tools/coldreader/README.md:129; baseline is the four WO-X3 families, counting one per named runner, not every model. No independent universal evidence."
+      },
+      "verdict": "CANNOT_TELL",
+      "decided_by": [
+        "E4",
+        "E5",
+        "E6"
+      ]
+    },
+    "X07": {
+      "E1": {
+        "state": "IN_LINE",
+        "evidence": "[C] “four families, no runner could see its own token count” — JinnZ2 tools/coldreader/README.md:129; one per named runner in table 112–118 (Indus, GPT, Kimi, Grok), all token values UNKNOWN, not zero."
+      },
+      "E2": {
+        "state": "NOT_APPLICABLE",
+        "evidence": "[R] Count of families is not a dimensional equation; tokens UNKNOWN, not zero."
+      },
+      "E3": {
+        "state": "NOT_RUN",
+        "evidence": "[R] Python regex counted 4 rows with UNKNOWN token field (one per named matching row: Indus, GPT, Kimi, Grok) — JinnZ2 tools/coldreader/README.md:111–118. [NC] This computes missing measurement counts, not access/visibility itself; full claim cannot be computed honestly from the table alone."
+      },
+      "E4": {
+        "state": "IN_LINE",
+        "evidence": "[C] “four families, no runner could see its own token count” — JinnZ2 tools/coldreader/README.md:129; Python exact substring count 1, 10 whitespace-delimited words; heading line 101 and paragraphs place it within WO-X3."
+      },
+      "E5": {
+        "state": "IN_LINE",
+        "evidence": "[R] In the single named exercise, each of the four participating systems lacked the ability to observe its own processing-unit tally; no extension beyond that exercise — JinnZ2 tools/coldreader/README.md:101–131."
+      },
+      "E6": {
+        "state": "IN_LINE",
+        "evidence": "[C] “Grok       UNKNOWN   UNKNOWN                 UNKNOWN                        UNKNOWN” — JinnZ2 tools/coldreader/README.md:118; table rows 112–118 plus summary 128–130 give the same four-runner baseline and no observed token measurement; RECORD-level fidelity, not independent authentication."
+      },
+      "verdict": "TRUE_AS_STATED",
+      "decided_by": [
+        "E1",
+        "E4",
+        "E5",
+        "E6"
+      ]
+    },
+    "X08": {
+      "E1": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[C] “Unit value (98$/t)” — JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt:8; “Average grade of ore mined (percent copper), United States:” — JinnZ2 dispatch/work/k8/USGS_PP820_pp165-166_provenance.txt:13; numerical expression has no quantity with time denominator and no ore production-rate unit; no specific year/value pair claimed."
+      },
+      "E2": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[R] [currency mass^-1]/[mass_Cu/mass_ore] = currency/mass (ore if material labels preserved), not mass/time. Dimensions cannot match tonnes/year; no conversion factor for currency to mass/time is provided."
+      },
+      "E3": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[R] Python exponent-vector subtraction, axes currency/mass/time: (1,-1,0) − (0,0,0) = (1,-1,0), target (0,1,-1); equality False. No numerical year or grade supplied, so no invented numeric production."
+      },
+      "E4": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[C] “Ore mass per kg of contained Cu = 100/grade_percent” — JinnZ2 dispatch/work/k8/USGS_PP820_pp165-166_provenance.txt:25; source states mass ratio, not annual production. JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt:8,66 labels price per tonne, not tonnes/year. Neither held record states the claimed equation; no supporting cross-source anchor."
+      },
+      "E5": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[R] Dividing the money assigned to a unit of metal by the fraction of metal in rock yields the mass of rock extracted in a year; the inputs have no annual flow term, so the restatement exposes a missing variable and a change of physical quantity — JinnZ2 dispatch/work/k8/USGS_PP820_pp165-166_provenance.txt:25; JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt:8."
+      },
+      "E6": {
+        "state": "OUT_OF_LINE",
+        "evidence": "[C] “Primary production” — JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt:8; the annual copper-content series is separate from unit value; JinnZ2 dispatch/work/k8/USGS_PP820_pp165-166_provenance.txt:25 explicitly records ore per kg contained metal, not annual ore output. Grade plus price cannot reproduce annual flow; a contained-copper mass flow and matched system boundary would be needed."
+      },
+      "verdict": "FALSE_AS_STATED",
+      "decided_by": [
+        "E1",
+        "E2",
+        "E3",
+        "E5",
+        "E6"
+      ]
+    }
+  },
+  "method": {
+    "source_tags": "[C] copied; [R] recomputed; [NC] not checked",
+    "scope": "Each encoding evaluated against the specified held source and its own criterion; OUT_OF_LINE is a flag, not necessarily false. TRUE_AS_STATED means fidelity within the stated record/boundary, not authentication or universal empirical proof. A numerical conversion absent verbatim can flag E4 while E3 supports it. X06 universal unsupported: CANNOT_TELL rather than treating missing evidence as disproof.",
+    "counting_rule": "48 cells = one state/evidence record for each of 8 item IDs × each of 6 encoding IDs. Exact substring counts are non-overlapping Python str.count; word counts split on whitespace. No aggregate score.",
+    "prior_exposure": "GPT previously ran WO-X6 and WO-X3, and wrote the PP820 provenance extract; related evidence is familiar. No X7 key read. Independence of source/reader not established."
+  },
+  "new": "[R] X06 E3 could not honestly run: a universal claim about every model's access cannot be computed from four self-reported observations. Coding a check that all four token fields are UNKNOWN only proves the recorded field states; it cannot establish even their causal reason, much less universal incapacity. Mark NOT_RUN, not zero or a passing numerical test. Stop after this single case.",
+  "not_checked": [
+    "[NC] Private register, sealed key, scoring, any other runner's X7 answers.",
+    "[NC] Original annual mine records, original full PP820 PDF beyond held extract, DS140 workbook underlying values (only specified output read in this order), recovery and energy series.",
+    "[NC] Identity/authentication of prior runner reports, universal AI visibility, exhaustive checker behavior beyond the selected test, and independence of encodings sharing sources.",
+    "[NC] No post, push, commit or merge; one pass."
+  ]
+}
