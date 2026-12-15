@@ -34,6 +34,10 @@ Rules the tool enforces (check):
   - a statute entry is read for banned vs taxed vs registered vs not_prohibited (STATUTE_UNSPLIT otherwise) and from
     the act's text (STATUTE_SUMMARY if source_kind is summary)
   - every entry carries its provenance (NO_SOURCE, NO_CHANNEL, NO_OBSERVER, NO_BASIS, NO_FILLER, NO_SEARCH)
+  - a DERIVED entry must rest on a record or an account: DERIVED_CYCLE if it rests on itself, DERIVED_FROM_ABSENCE
+    if it rests on a GAP or VOID slot; either way it is not counted toward any status (WO-RECTRACE1 B4, B5)
+  - every key a default claim asserts ended must be read in the statute (DEFAULT_CLAIM_KEY_UNREAD otherwise, with a
+    near-match hint), so a typo cannot silently become NOT_IN_ACT and strengthen the verdict (WO-RECTRACE1 B7)
   - unfilled slots are VOID, never dropped (DROPPED_LAYER when a case holds no entry at all for a layer)
   - no thresholds are set by the tool; distances are reported, not judged
 
@@ -75,6 +79,7 @@ usage:
 exit: 0 OK · 1 problems found · 2 usage error
 """
 import argparse
+import difflib
 import json
 import math
 import os
@@ -134,6 +139,46 @@ def entries(case):
     for node in case.get("nodes", []):
         for e in node.get("entries", []):
             yield node.get("node"), e
+
+
+# ---------------------------------------------------------------- derivation grounding
+
+def derivation_faults(case):
+    """{DERIVED entry id: fault} for every DERIVED entry that does not rest on a record or an account.
+    CYCLE: it rests on itself, directly or through other DERIVED entries.
+    ABSENCE: it rests on a GAP or VOID slot, directly or through other DERIVED entries (absence laundered).
+    MISSING: a basis id is not in the case. Grounded entries (all bases DOCUMENTED / OBSERVED, or DERIVED from
+    those) are not listed. A faulted entry never counts toward a status."""
+    by_id = {e.get("id"): e for _, e in entries(case)}
+    memo = {}
+
+    def walk(eid, path):
+        if eid in memo:
+            return memo[eid]
+        e = by_id.get(eid)
+        if e is None:
+            return "MISSING"
+        tag = e.get("tag")
+        if tag in ("GAP", "VOID"):
+            return "ABSENCE"
+        if tag != "DERIVED":
+            return None
+        if eid in path:
+            return "CYCLE"
+        frm = e.get("from") or []
+        faults = [walk(f, path | {eid}) for f in frm]
+        out = next((k for k in ("CYCLE", "ABSENCE", "MISSING") if k in faults), None)
+        memo[eid] = out
+        return out
+
+    found = {}
+    for eid, e in by_id.items():
+        if e.get("tag") == "DERIVED" and e.get("from"):
+            memo.clear()
+            f = walk(eid, frozenset())
+            if f:
+                found[eid] = f
+    return found
 
 
 # ---------------------------------------------------------------- check
@@ -210,6 +255,22 @@ def check(case):
             probs.append("DEFAULT_CLAIM statute_entry not found")
         if not dc.get("asserts_ended"):
             probs.append("DEFAULT_CLAIM asserts_ended empty")
+        read_keys = {_norm(it.get("key")): it.get("key") for b in BUCKETS
+                     for it in ((st or {}).get("reading") or {}).get(b, [])}
+        for key in dc.get("asserts_ended", []):
+            if _norm(key) not in read_keys:
+                near = difflib.get_close_matches(_norm(key), list(read_keys), n=1, cutoff=0.8)
+                hint = f" (near {read_keys[near[0]]}: a typo?)" if near else ""
+                probs.append(f"DEFAULT_CLAIM_KEY_UNREAD {key}: not in the statute reading{hint}; it would count as "
+                             "NOT_IN_ACT and strengthen the verdict. List it in a bucket (not_prohibited, from "
+                             "'not covered', if the act does not speak to it)")
+    for eid, fault in derivation_faults(case).items():
+        if fault == "CYCLE":
+            probs.append(f"DERIVED_CYCLE {eid}: derived from itself (directly or through other DERIVED entries); "
+                         "not counted toward any status")
+        elif fault == "ABSENCE":
+            probs.append(f"DERIVED_FROM_ABSENCE {eid}: rests on a GAP or VOID slot; absence laundered through "
+                         "DERIVED, not counted toward any status")
     probs += _check_extras(case, ids, {e.get("id"): e for _, e in entries(case)})
     lg = case.get("logistics_check")
     if lg:
@@ -393,9 +454,10 @@ def correct_default(case):
 
 # ---------------------------------------------------------------- status
 
-def status_of(ents):
-    """Account status from the entries that carry evidence. GAP / VOID never count either way."""
-    ev = [e for e in ents if e.get("tag") in ("DOCUMENTED", "OBSERVED", "DERIVED")]
+def status_of(ents, faulted=()):
+    """Account status from the entries that carry evidence. GAP / VOID never count either way, and neither does a
+    DERIVED entry listed in faulted (see derivation_faults: cycle, absence or missing basis)."""
+    ev = [e for e in ents if e.get("tag") in ("DOCUMENTED", "OBSERVED", "DERIVED") and e.get("id") not in faulted]
     rec = [e.get("relation") for e in ev if e.get("tag") != "OBSERVED"]   # an account does not corroborate itself
     open_n = sum(1 for e in ents if e.get("tag") in ("GAP", "VOID"))
     if any(e.get("relation") == "contradicts" for e in ev):
@@ -472,13 +534,14 @@ def trace(case):
                     s["fill_by"] = fill
         layers.append({"layer": lid, "title": title, "slots": slots,
                        "counts": {t: sum(1 for s in slots if s.get("tag") == t) for t in TAGS}})
+    faulted = derivation_faults(case)
     nodes = []
     for node in case.get("nodes", []):
         es = node.get("entries", [])
-        st, open_n = status_of(es)
+        st, open_n = status_of(es, faulted)
         nodes.append({"node": node.get("node"), "title": node.get("title", ""),
                       "tags": [e.get("tag") for e in es], "status": st, "open_slots": open_n})
-    st, open_n = status_of(ents)
+    st, open_n = status_of(ents, faulted)
     return {"schema": SCHEMA, "id": case.get("id"), "deviation": case.get("deviation"), "scope": case.get("scope"),
             "account_status": st, "open_slots": open_n,
             "absence_rule": "GAP and VOID are open questions, never disproof and never support",

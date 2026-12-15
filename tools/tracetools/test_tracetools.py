@@ -165,6 +165,65 @@ class Rules(unittest.TestCase):
         self.assertTrue(own["slots"][0]["fill_by"])
 
 
+
+class DerivationAndClaimKeys(unittest.TestCase):
+    """Breaks reported in the WO-RECTRACE1 Luna return (B4, B5, B7), each a minimal mutation of the Cloquet fixture."""
+    def setUp(self):
+        self.case = load()
+
+    def _entry(self, eid):
+        return [e for _, e in rt.entries(self.case) if e["id"] == eid][0]
+
+    def _kinds(self):
+        return {p.split()[0] for p in rt.check(self.case)}
+
+    def _node1_status(self):
+        return [n for n in rt.trace(self.case)["nodes"] if n["node"] == "1"][0]["status"]
+
+    def test_b4_self_derivation_flagged_and_no_status_flip(self):
+        e = self._entry("1.1")
+        e.update(tag="DERIVED", relation="contradicts", **{"from": ["1.1"]})
+        self.assertIn("DERIVED_CYCLE", self._kinds())
+        self.assertFalse(self._node1_status().startswith("CONTRADICTED"))
+        self.assertFalse(rt.trace(self.case)["account_status"].startswith("CONTRADICTED"))
+
+    def test_b4_cycle_through_two_entries(self):
+        self._entry("1.1").update(tag="DERIVED", relation="contradicts", **{"from": ["6.3"]})
+        self._entry("6.3")["from"] = ["1.1"]
+        kinds = [p for p in rt.check(self.case) if p.startswith("DERIVED_CYCLE")]
+        self.assertEqual(len(kinds), 2)
+        self.assertFalse(self._node1_status().startswith("CONTRADICTED"))
+
+    def test_b5_derived_from_gap_flagged_and_no_status_flip(self):
+        self._entry("1.1").update(tag="DERIVED", relation="contradicts", **{"from": ["1.3"]})
+        self.assertIn("DERIVED_FROM_ABSENCE", self._kinds())
+        self.assertFalse(self._node1_status().startswith("CONTRADICTED"))
+
+    def test_b5_absence_through_a_derived_chain(self):
+        self._entry("6.3")["from"] = ["6.4"]          # 6.4 is the node's GAP
+        self._entry("1.1").update(tag="DERIVED", relation="contradicts", **{"from": ["6.3"]})
+        bad = {p.split()[1].rstrip(":") for p in rt.check(self.case) if p.startswith("DERIVED_FROM_ABSENCE")}
+        self.assertEqual(bad, {"6.3", "1.1"})
+        self.assertFalse(self._node1_status().startswith("CONTRADICTED"))
+
+    def test_grounded_derivation_still_counts(self):
+        self._entry("6.3")["relation"] = "contradicts"
+        self.assertEqual(rt.check(self.case), [])
+        n6 = [n for n in rt.trace(self.case)["nodes"] if n["node"] == "6"][0]
+        self.assertTrue(n6["status"].startswith("CONTRADICTED_BY_RECORD"))
+
+    def test_b7_misspelled_claim_key_flagged_with_hint(self):
+        self.case["default_claim"]["asserts_ended"] = ["wp-match-manufactur"]
+        probs = [p for p in rt.check(self.case) if p.startswith("DEFAULT_CLAIM_KEY_UNREAD")]
+        self.assertEqual(len(probs), 1)
+        self.assertIn("near wp-match-manufacture", probs[0])
+
+    def test_b7_unread_key_without_near_match_still_flagged(self):
+        self.case["default_claim"]["asserts_ended"] = ["something-else"]
+        probs = [p for p in rt.check(self.case) if p.startswith("DEFAULT_CLAIM_KEY_UNREAD")]
+        self.assertEqual(len(probs), 1)
+        self.assertNotIn("near", probs[0])
+
 def load_diesel():
     with open(DIESEL, encoding="utf-8") as f:
         return json.load(f)
