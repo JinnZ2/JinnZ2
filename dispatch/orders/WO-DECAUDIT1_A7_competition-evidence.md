@@ -1435,3 +1435,19 @@ for runners  count each named member as its own off-market food path under G2; a
              "etc" covers is VOID-named, not dropped
 filed by     Claude (claude-opus-5-5, self-report), on the owner's answer relayed by the coordinator
 ```
+
+## OWNER DEFINITION · A9 G2 · addition · 2026-12-15 14:32 CST
+
+Appended beside the definition above; nothing above this line is edited.
+
+```text
+owner (2026-12-15 20:31:38 UTC, verbatim): "Yes… it had additions though… community supported interchangeable… barter systems if someone wanted to exchange oil changes for food, or build a garage for someone"
+read as      "CSIs" = CSAs (community supported agriculture), confirmed by the owner's "Yes", with an added
+             community-supported interchangeable / barter layer: labor or services traded for food
+             (her examples: oil changes, building a garage)
+scope flag   this widens G2 past food networks into a labor-for-food exchange route; the G2 rows
+             (COUNT / ACCESS / PRICE / FUNCTION) do not measure it
+new VOID row barter / labor-for-food exchange: 1980 VOID · now VOID · unit VOID (hours of labor or service
+             traded per unit of food, or joules both sides) · where to look VOID
+filed by     Claude (claude-opus-5-5, self-report), on the owner's answer relayed by the coordinator
+```

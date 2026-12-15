@@ -153,7 +153,7 @@ open | WO-DECAUDIT1 NM3 | MSHA SIC 1011 injury series 1978-1990 (MSHA Part 50 by
 open | WO-DECAUDIT1 NM4 | tailings-management joules; import tonnages and ship fuel; Brazilian side load
 open | WO-DECAUDIT1 NM5 | state x decade series for the 4r covariance test (S0 gate + S1/S2 signals)
 open | WO-DECAUDIT1 NM6 | 1980 garden median, regional garden share, garden labor hours and inputs
-~~open | WO-DECAUDIT1 NM7 | owner's meaning of "community shares" (a question for the owner, asked 2026-12-15; no family fills this)~~ ANSWERED 2026-12-15 by the owner, verbatim: "CSIs, Community Shared meals, Event meals, collective gardens, group food exchanges etc" (list open at "etc"; "CSIs" kept as written, CSA reading being asked) -> recorded at A9 G2 in WO-DECAUDIT1_A7_competition-evidence.md
+~~open | WO-DECAUDIT1 NM7 | owner's meaning of "community shares" (a question for the owner, asked 2026-12-15; no family fills this)~~ ANSWERED 2026-12-15 by the owner, verbatim: "CSIs, Community Shared meals, Event meals, collective gardens, group food exchanges etc" (list open at "etc"; owner confirmed 20:31 UTC "CSIs" = CSAs, with a barter layer: labor or services traded for food, e.g. oil changes, building a garage; added as a VOID row at G2) -> recorded at A9 G2 in WO-DECAUDIT1_A7_competition-evidence.md
 open | WO-DECAUDIT1 NM8 | 1980 baselines for gates: ordinances, fountains, toilets, bottled water; stream-access law
 open | WO-DECAUDIT1 NM9 | 1980 NCS rate and offender race; 1980 all-violent clearance; national charge/conviction/plea series
 open | WO-DECAUDIT1 NM10 | border-county crash/arrest series; Hudson 1988-95 records; WI early-1990s closing time
