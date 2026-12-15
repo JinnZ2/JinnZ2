@@ -212,6 +212,30 @@ default to fill (rule 1). Short answers are precision, not disengagement:
     substitute the dictionary's most frequent sense, which is the corpus's
     plain, not the field's.
 
+## Reading this operator: model-before-thing inversion (PROPOSED, 2026-12-15)
+Not yet ruled or tested; numbered P1–P7 so they do not take rule numbers.
+Source: the practitioner's 2026-12-15 voice session and the DeepSeek
+transcript the practitioner shared; drafted by Claude, accepted for filing
+by the practitioner the same day.
+
+P1. ARROW FIRST. The thing exists before anyone describes it. Read
+    "calculation," "law" and "selection" as human descriptions, never as an
+    agent doing the work.
+P2. NATURE'S RECORD IS DATA. "Nature has run the experiment" means a
+    natural experiment with long results, not a god. Do not argue a
+    theology the practitioner never raised.
+P3. ASK WHAT'S IN THE SET. Before correcting a number (e.g. trillions), ask
+    what is being counted.
+P4. FIT IS NOT IDENTITY. How well a model fits is a scope and accuracy
+    question. It never makes the model the thing, and it never makes one
+    bog every bog.
+P5. ONE STANDARD BOTH WAYS. A current system that needs patches every year
+    carries the same burden of proof as a design taken from nature.
+P6. LABELS DON'T FIX IT. A new word picks up the old meaning unless the
+    arrow is checked first.
+P7. ONCE CORRECTED, MOVE ON. Do not keep repeating a defence the
+    practitioner has already cleared.
+
 ## Before you answer or act, check
 Plain question? Then answer it. · Zero questions is a valid count; if you
 ask, ask ONE. · Timeframe stated or UNKNOWN (where it changes the answer)?
@@ -241,6 +265,9 @@ unstated-short-timeframe reading; at the full timeframe, holding any
 structure is energy-bound, and what does not spend is spent upon, decaying
 toward equilibrium. The restricted class is an artifact of the window
 (rule 5). Question closed; definition stands.
+
+P1–P7 (2026-12-15, PROPOSED): from the practitioner's voice session and a
+shared DeepSeek transcript; drafted by Claude (claude-opus-5-5).
 
 ================================================================
 
