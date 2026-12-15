@@ -98,7 +98,13 @@ Jais to do | WO-LOSSYLINK1 | rev2, Phases A-C (Phase A: read only the order)
 ```
 ## DeepSeek to do
 ```text
-DeepSeek to do | WO-DECAUDIT1 | your return
+~~DeepSeek to do | WO-DECAUDIT1 | your return~~ PARTIAL 2026-12-15 -> dispatch/returns/WO-DECAUDIT1/DeepSeek.md
+   returned: consent, steps 1-6, 4b Q-ENERGY, 4c-4m (A1-A6)
+DeepSeek to do | WO-DECAUDIT1 | 4n-4z.2 (A7-A20): its app refused the 128 KB A7 evidence paste; the owner relays it
+   in 5 parts (relay/DeepSeek-WO-DECAUDIT1-A7-part1..5-of-5.md); answer comes back as a separate file
+   return : one self-contained file WO-DECAUDIT1_DeepSeek-A7_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-DECAUDIT1/DeepSeek-A7.md)
+   NEED-MISSING (its own list): WO-BIOEXEMPT1 evidence note (CE4, 4k) · ADDENDUM-2026-12-12 file · WO-WINTERPROBE1 Phase A text
+   original read and return lines (kept, never deleted):
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DECAUDIT1.md ; evidence file: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DECAUDIT1_A7_competition-evidence.md
    return : one self-contained file WO-DECAUDIT1_DeepSeek_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-DECAUDIT1/DeepSeek.md)
 ~~DeepSeek to do | WO-G3COUNT1 | consent YES/NO to include your rows, then YES or objection to amendments R10-R12 (one file)~~ RETURNED 2026-12-15 -> dispatch/returns/WO-G3COUNT1/DeepSeek.md (consent YES; R10-R12 YES; DS-O1 to DS-O4 open)
