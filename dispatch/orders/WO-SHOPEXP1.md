@@ -7,10 +7,10 @@ CC0 for newly authored text. Source excerpts attributed to their speakers.
 ## Attribution
 - Claude (with 2 sub-agents): domains + self-funding routes options ledger, 2026-12-15 — domain account state, renewal costs, mail routes, hard gates, donations, print, grants, compute credits, audit work, ranked routes, and §9 maker-made merch setups A–D, CC0/trademark split, name-off analysis, open gaps. Claude's work, credited to Claude.
 - Luna: name-display verification (Etsy/Fourthwall, 2026-12-15, snippet depth, primary policy/help pages), experiment design below, this order.
-- Kavik: maker may be herself; Fourthwall for one, Etsy for the other, run a science experiment across them.
+- Kavik + Luna (ours, owner correction 2026-12-15 17:21 CST): Fourthwall for one, Etsy for the other, run a science experiment across them. Maker: husband's friend if not Kavik herself. Kavik: "I like creating and building things anyway."
 
 ## Setup (PROPOSED, owner picks final)
-- Fourthwall on jinnz2.shop: handmade by Kavik, 0% handmade fee (ledger §9, OBSERVED), Fourthwall merchant of record, custom domain, shop title free-text display name (Luna verified: shown homepage/checkout/emails/search; "JinnZ2" suffices).
+- Fourthwall on jinnz2.shop: handmade by the maker (husband's friend, or Kavik), 0% handmade fee (ledger §9, OBSERVED), Fourthwall merchant of record, custom domain, shop title free-text display name (Luna verified: shown homepage/checkout/emails/search; "JinnZ2" suffices).
 - Etsy via jinnz2.store forward: matched items, marketplace discovery, 6.5% transaction + $0.20 listing/4mo (ledger §9). Etsy public names are chosen (username, shop name, optional preferred name); legal/tax name private; catch: "certain Sellers" business name/shop location may display (Luna verified, snippet) — business name set to project name before listing.
 - Production: home-day rhythm, made-to-order lead times stated. Labor minutes per order logged.
 
