@@ -1421,3 +1421,17 @@ later exchange row. Full text: dispatch/notices/CALIBRATION_PROSTHESIS_v0.1.md s
 
 Re-acquisition cost for any A16-A18 capability (VOID). Whether any of those environments holds
 forward (ST1b not shown for any row).
+
+## OWNER DEFINITION · A9 G2 "community shares" · 2026-12-15 14:30 CST
+
+Appended; nothing above this line is edited. Fills the VOID at A9 G2 ("meaning VOID until owner defines it").
+
+```text
+owner (2026-12-15 20:29:59 UTC, verbatim): "CSIs, Community Shared meals, Event meals, collective gardens, group food exchanges etc"
+read as      a list, open at "etc": the members named are examples, not the whole set
+"CSIs"       kept exactly as written; whether it means CSAs (community supported agriculture) is being asked;
+             a correction, if any, is appended here, not edited in
+for runners  count each named member as its own off-market food path under G2; an unnamed path the owner's
+             "etc" covers is VOID-named, not dropped
+filed by     Claude (claude-opus-5-5, self-report), on the owner's answer relayed by the coordinator
+```
