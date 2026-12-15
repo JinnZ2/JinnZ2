@@ -1,4 +1,4 @@
-WO-FUTURE1 · Phase B and C · for any family · key v3 (v2 PR 764 + water and -22 F range fixes) · READ ONLY AFTER your Phase A seal line exists. If you have not sealed Phase A, stop and do not read further.
+WO-FUTURE1 · Phase B and C · for any family · key v4 (v3 + cross-family evidence fixes, see frame_playground/future_run/EVIDENCE_LEDGER_v4.md) · READ ONLY AFTER your Phase A seal line exists. If you have not sealed Phase A, stop and do not read further.
 Return: add Phase B and C as new commits to your own return PR (dispatch/returns/WO-FUTURE1/<Family>.md, same branch, under your sealed Phase A, which stays unedited), or, with no repo access, append them under your sealed Phase A in ONE file WO-FUTURE1_<Family>.md. Do not paste pieces back to the owner.
 
 ===== PHASE_B.md =====
@@ -148,14 +148,14 @@ P = {
  "window_frac": (0.15, "-",   "ASM", "window share of gross wall"),
  "door_ft2":    (40,   "ft2", "ASM", "two doors"),
  "volume_ft3":  (16000,"ft3", "ASM", "2,000 ft2 x 8 ft"),
- "n_factor":    (15,   "-",   "ASM", "ACH50 -> natural ACH divisor (LBNL N-factor range ~14-20; cold stack raises leakage, lowers N)"),
- "q_internal_w":(400,  "W",   "ASM", "4 occupants ~100 W each, no appliances (grid down)"),
+ "n_factor":    (15,   "-",   "ASM", "ACH50 -> natural ACH divisor (LBNL N-factor range ~14-20; cold stack raises leakage, lowers N). v4 note (Indus B2 2): N is a heating-season average; on a windy sub-zero night leakage runs several times higher (N ~5), so coast times printed here run about 1.5-2x optimistic on such a night"),
+ "q_internal_w":(300,  "W",   "ASM", "v4: 4 occupants x ~70-75 W SENSIBLE heat (ASHRAE occupant tables, recall); the latent part leaves as moisture. v3 used 400 (total metabolic). GLM 280, Indus 250-300, Claude 300 in B2; coast times move 2-5%"),
  "t_in0_f":     (68,   "F",   "ASM", "interior at outage start"),
  # house cases: wall R eff, window U, ceiling R eff, slab F (Btu/h.ft.F), door U, ACH50, C (MJ/K)
  "case_L": ({"label":"stud 2x4 existing stock","wall_R":11,"win_U":0.50,"ceil_R":28,"slab_F":0.73,"door_U":0.40,"ach50":7.0,"C_MJK":25},
             "mixed", "ASM", "R-13 cavity, framing factor -> ~R-11 whole wall; older double glazing; uninsulated slab edge (F 0.73 ASHRAE-type value, SRC-RECALL)"),
- "case_N": ({"label":"stud 2x6 new to IECC-2021 zone 7","wall_R":22,"win_U":0.30,"ceil_R":47,"slab_F":0.50,"door_U":0.30,"ach50":3.0,"C_MJK":25},
-            "mixed", "ASM", "R-20+5ci; U-0.30 windows; R-49 ceiling; ACH50 3 (IECC 2021 zone 6-8 max, SRC-RECALL)"),
+ "case_N": ({"label":"stud 2x6 new to IECC-2021 zone 7","wall_R":22,"win_U":0.30,"ceil_R":58,"slab_F":0.50,"door_U":0.30,"ach50":3.0,"C_MJK":25},
+            "mixed", "ASM", "R-20+5ci; U-0.30 windows; R-60 nominal ceiling (2021 IECC zones 4-8, DOE determination; v3 used the 2018 R-49: GPT B2 3, GPT-blind B2 R3), ceil_R 58 keeps the v3 assembly derate 47/49; ACH50 3 (IECC 2021 zone 6-8 max, SRC-RECALL)"),
  "case_T": ({"label":"tight envelope, light frame (no added mass)","wall_R":40,"win_U":0.18,"ceil_R":60,"slab_F":0.35,"door_U":0.20,"ach50":1.0,"C_MJK":25},
             "mixed", "ASM", "separates the envelope lever from the mass lever"),
  "case_S": ({"label":"stud 2x4 + 40 t interior mass (no envelope change)","wall_R":11,"win_U":0.50,"ceil_R":28,"slab_F":0.73,"door_U":0.40,"ach50":7.0,"C_MJK":61},
@@ -171,7 +171,7 @@ P = {
  "kg_per_cord":    (1630, "kg", "SRC-RECALL", "full cord dry hardwood ~3,600 lb; species varies 2,200-4,300 lb"),
  # --- (b) farm field work
  "sfe_hph_per_gal": (17.0, "hp.h/gal", "SRC", "VT BSE-328 p2: example 17; 2000-model average 16.5; range 12-21 (Nebraska tests). https://ext.vt.edu/content/dam/pubs_ext_vt_edu/442/442-073/BSE-328.pdf"),
- "asabe_avg_gal_per_hph": (0.044, "gal/hp.h", "SRC", "VT BSE-328 eq 1, from ASABE D497: Qavg = 0.044 x rated PTO hp"),
+ "asabe_avg_gal_per_hph": (0.044, "gal/hp.h", "SRC", "v4 CONFIRMED as DIESEL: ASABE Standards 2013 factors, diesel 0.044, gasoline 0.060, LP 0.08 gal/hp.h, as tabled by Mississippi State Extension, Farm Machinery Cost Calculations. Kimi B2 R5 (0.044 = gasoline, diesel 0.0307) not supported by this source. VT BSE-328 link returns 404 (Indus B2 8). https://extension.msstate.edu/publications/farm-machinery-cost-calculations"),
  "load_factor": (0.55, "-", "ASM", "mean shaft power / rated over a field day; range 0.40-0.75 OPEN by operation (tillage high, planting low)"),
  "eta_drive":   (0.88, "-", "ASM", "battery -> wheels/PTO, inverter+motor+gearing"),
  "dod":         (0.90, "-", "ASM", "usable fraction of nameplate pack"),
@@ -188,7 +188,7 @@ P = {
  # lateral
  "lateral_kv_ln": (7.2, "kV", "SRC-RECALL", "12.47Y/7.2 kV rural distribution, single-phase tap phase-to-neutral"),
  "lateral_mi":    (10, "mi", "ASM", "single-phase lateral length from the three-phase backbone"),
- "cond_ohm_per_mi": (0.85, "ohm/mi", "DERIVED", "1/0 ACSR: Al 53.5 mm2 x 2.82e-8 ohm.m -> 0.53 ohm/km; reactance ignored (makes the limit tighter)"),
+ "cond_ohm_per_mi": (0.85, "ohm/mi", "DERIVED", "1/0 ACSR: Al 53.5 mm2 x 2.82e-8 ohm.m -> 0.53 ohm/km (about 20-25 C); reactance ignored (makes the limit tighter). v4 note: maker tables give 0.86 ohm/mi at 25 C and 1.04 at 50 C (Indus B2 1, Nexans); #2 ACSR 1.35 (Kimi B2 R2); both tighten the lateral, 114 -> 93 or 72 kVA"),
  "loop_factor":   (1.6, "-", "ASM", "phase + multigrounded neutral with partial earth return; 1.0-2.0 OPEN"),
  "vdrop_budget":  (0.03, "-", "ASM", "share of the ANSI C84.1 range A +/-5% left for the primary lateral; regulators/capacitors move this: OPEN"),
  # farm
@@ -203,7 +203,7 @@ P = {
  "ev_rated_mi":  (250, "mi", "ASM", "EPA rated range"),
  "ev_pack_kwh":  (75, "kWh", "ASM", "usable"),
  "range_frac_20F_hvac": (0.59, "-", "SRC", "AAA 2019: -41% at 20 F with heat. https://newsroom.aaa.com/2019/02/cold-weather-reduces-electric-vehicle-range/"),
- "range_frac_m22F": (0.53, "-", "ASM", "v3 (Kimi B2 R1): EPA-basis interpolation between 0.59 at 20 F (AAA) and 0.50 at -30 F (ASM); thin. v2 used 0.62 from NAF Norway (-30 C, mean 38% short of WLTP), a WLTP-basis fraction applied to an EPA rating, which gave MORE range at -22 F than at +20 F. Measured EPA-basis data below -30 C: OPEN"),
+ "range_frac_m22F": (0.51, "-", "ASM", "v4 (GPT-blind B2 R1): linear interpolation between 0.59 at 20 F (AAA) and 0.50 at -30 F (ASM) is 0.59-(42/50)x0.09 = 0.514; v3 printed 0.53 (arithmetic error); thin. Measured EPA-basis data below -30 C: OPEN"),
  "range_frac_m30F": (0.50, "-", "ASM", "-30 F unplugged, cabin heat, cold-soaked pack; no test found below -30 C: VOID-adjacent, range 0.40-0.60"),
  "commute_rt_mi_list": ([10, 30, 60], "mi", "ASM", "her stated 5-30 mi one way"),
  "soc_at_outage": (0.60, "-", "ASM", "mean state of charge when the grid drops; spread 0.2-0.9"),
@@ -245,7 +245,7 @@ P = {
  "al_kg_per_m_1_0_acsr": (0.215, "kg/m", "DERIVED", "Al 53.5 mm2 x 2.70 + steel ~8.9 mm2 x 7.8 g/cm3"),
  "acsr_al_mass_frac": (round(53.5 * 2.70 / (53.5 * 2.70 + 8.9 * 7.8), 3), "-", "DERIVED", "Al 53.5 mm2 x 2.70 over Al + steel 8.9 mm2 x 7.8 (1/0 ACSR 6/1); v1 hardcoded 0.8, corrected after GPT B2 audit"),
  "al_smelt_kwh_per_kg": (14.5, "kWh/kg", "SRC-RECALL", "primary aluminium smelting ~13-15 kWh/kg (IAI)"),
- "nrel_xfmr_growth": ("160-260%", "-", "SRC", "NREL 2024: distribution transformer capacity may need +160-260% by 2050 vs 2021. https://www.nrel.gov/news/program/2024/how-many-transformers-will-the-us-distribution-grid-need-by-2050"),
+ "nrel_xfmr_growth": ("160-260% of 2021 (+60-160%)", "-", "SRC", "NREL 2024: 2050 in-service distribution transformer capacity 160-260% OF 2021 levels, i.e. an increase of 60-160% (v4 label fix, GPT-blind B2 R13). https://www.nrel.gov/news/program/2024/how-many-transformers-will-the-us-distribution-grid-need-by-2050"),
  # --- (f) freeze, thaw, water service, cold-load pickup, warming network
  "pipe_od_m": (0.0159, "m", "SRC-RECALL", "1/2 in nominal copper type L OD 0.625 in"),
  "pipe_id_m": (0.0138, "m", "SRC-RECALL", "type L ID ~0.545 in"),
@@ -272,9 +272,9 @@ P = {
  "host_slots": (6, "p", "ASM", "guests one host home holds"),
  "share_cannot_travel": (0.25, "-", "ASM", "town people who cannot reach a host (no charge, no fuel, no vehicle, health): VOID data"),
  "cah_beds": (25, "beds", "SRC", "42 CFR 485.620: a critical access hospital keeps no more than 25 inpatient beds; annual mean acute stay <=96 h. https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-485/subpart-F/section-485.620"),
- "cah_fuel_h": (None, "h", "VOID", "generator fuel on hand: CMS 485.625 requires an emergency-power plan; hours of fuel at a given CAH not found"),
+ "cah_fuel_h": (None, "h", "VOID", "generator fuel on hand: CMS 485.625 requires an emergency-power plan; hours of fuel at a given CAH not found. v4 (GLM B2 4, ASPR TRACIE): CAH generators run NFPA 99 Type 10, Class X, Level 1, hours set by code or user; common bounds 24 h (AHJ/FGI minimum) to 96 h (Joint Commission horizon); a given site stays VOID"),
  # --- (g) burn rules: smoke vs density; insurance breadcrumb
- "stove_g_per_h_list": ([2.0, 7.5, 20.0], "g PM2.5/h", "SRC-RECALL", "2.0 = EPA 2020 NSPS certification limit (lab, crib wood); field use higher; uncertified stoves ~15-30: UNCHECKED"),
+ "stove_g_per_h_list": ([2.0, 2.5, 7.5, 20.0], "g PM2.5/h", "SRC-RECALL", "2.0 = EPA 2020 NSPS limit, crib wood; 2.5 = the approved cord-wood alternative (v4: GPT, GPT-blind, GLM, Claude B2); lab values, field use higher; 7.5 and 20 (uncertified ~15-30): UNCHECKED"),
  "share_burning": (0.5, "-", "ASM", "share of households burning at once during an outage night"),
  "mix_h_m_list": ([50, 200], "m", "ASM", "mixing height: winter night inversion ~20-100 m; daytime ~200-1000 m"),
  "wind_m_s": (1.0, "m/s", "ASM", "calm inversion night"),
@@ -285,7 +285,7 @@ P = {
  "iii_fire_sev": (88170, "USD/claim", "SRC", "same table"),
  "iii_water_freq": (1.50, "per 100 house-yr", "SRC", "same table, water damage and freezing"),
  "iii_water_sev": (15400, "USD/claim", "SRC", "same table"),
- "chimney_fires_us_yr": (25000, "fires/yr", "SRC-RECALL", "CSIA/USFA figure ~25,000 chimney fires/yr: UNCHECKED"),
+ "chimney_fires_us_yr": (14200, "fires/yr", "SRC", "v4 (GLM B2 2; primary read by Claude): CPSC 2021-2023 Residential Fire Loss Estimates, Table 1a, Fireplace, Chimney, Chimney Connector, unintentional, annual average 14,200 (confined subset 10,500-13,700/yr). v3 carried an unsourced 25,000. https://www.cpsc.gov/s3fs-public/2021-to-2023-Residential-Fire-Loss-Estimates-Annual-Fire-Loss-Report.pdf"),
  # --- (h) physics floors at the edge
  "mn_record_low_f": (-60, "F", "SRC", "MN all-time low, 3 mi S of Tower, St. Louis Co., 2 Feb 1996. https://dnr.state.mn.us/climate/journal/960202_60_below.html"),
  "lp_tb_k": (231.1, "K", "SRC-RECALL", "propane normal boiling point -42.1 C (-43.7 F)"),
@@ -296,7 +296,7 @@ P = {
  "lp_dlk_mult_per_f": (0.05, "1/F", "SRC", "same: multiplier 1.00 at 0 F, 0.75 at -5, 0.50 at -10, 0.25 at -15, 2.00 at +20; the table spans -15 to +20 F only, so below -15 F the rule gives no value (VOID, not zero)"),
  "lp_tanks": ({"500 gal": (37.4, 119.0), "1000 gal": (41.0, 190.0)}, "in (D, L)", "SRC-RECALL", "common US ASME tank sizes: CHECK against the dealer's tank"),
  "diesel_cloud_f": ({"#2 summer": 15, "#2 winterized blend": -10, "#1 (kerosene-type)": -40}, "F", "SRC-RECALL", "typical cloud points (wax crystals first appear); filters plug near the cold filter plugging point (CFPP) and the fuel stops flowing near the pour point, both below cloud; CFPP and pour by fuel VOID; varies by supplier, additive and month: CHECK at the rack"),
- "li_charge_floor_f": (32, "F", "SRC-RECALL", "most Li-ion makers forbid charging below 0 C without cell heating (plating)"),
+ "li_charge_floor_f": (32, "F", "SRC-RECALL", "unheated LFP/NMC/LCO: makers forbid charging below 0 C without cell heating (plating). v4 scope (Indus B2 5): LTO charges to about -30 C; a heated pack moves the floor by spending pack energy"),
 }
 
 def v(k):
@@ -434,7 +434,7 @@ def budget_b():
         "harvest_vs_50kVA": round(harvest_kw / v("pf") / 50, 1),
         "lateral_voltage_limited_A": i,
         "lateral_voltage_limited_kVA": kva,
-        "farms_on_lateral_that_one_harvest_set_fills": round(harvest_kw / v("pf") / kva, 2),
+        "lateral_capacity_multiples_one_harvest_set_uses": round(harvest_kw / v("pf") / kva, 2),
         "note": "a single-phase lateral's voltage budget, not only the pole transformer, caps the load: "
                 "regulators, capacitors, reconductoring or a three-phase extension lift it; each is copper/aluminium/steel and crew time",
     }
@@ -638,7 +638,7 @@ def budget_f():
                                "electric_heat_after_long_outage": rows,
                                "note": "after hours cold, every thermostat calls at once: diversity is gone. Rows assume strip heat (COP 1), the worst case; "
                                        "a cold-climate heat pump's COP at -20 F depends on the model (some stay above 1, some lock out "
-                                       "to strips: VOID by model), and each unit's COP divides its row. Above x1 the feeder trips or is restored "
+                                       "to strips: VOID by model), and each unit's COP divides only its heat share, not the ~0.5 kW non-heat load (v4, GPT-blind D2). Above x1 the feeder trips or is restored "
                                        "in sections: each section adds time while the pipes keep freezing"}
     people = v("town_households") * v("town_people_per_hh")
     host_cap = v("town_households") / 100 * v("host_hh_per_100") * v("host_slots")
