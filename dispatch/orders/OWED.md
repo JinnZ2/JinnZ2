@@ -100,7 +100,7 @@ Jais to do | WO-LOSSYLINK1 | rev2, Phases A-C (Phase A: read only the order)
 ```text
 ~~DeepSeek to do | WO-DECAUDIT1 | your return~~ PARTIAL 2026-12-15 -> dispatch/returns/WO-DECAUDIT1/DeepSeek.md
    returned: consent, steps 1-6, 4b Q-ENERGY, 4c-4m (A1-A6)
-DeepSeek to do | WO-DECAUDIT1 | 4n-4z.2 (A7-A20): its app refused the 128 KB A7 evidence paste; the owner relays it
+~~DeepSeek to do | WO-DECAUDIT1 | 4n-4z.2 (A7-A20): its app refused the 128 KB A7 evidence paste; the owner relays it~~ RETURNED 2026-12-15 -> dispatch/returns/WO-DECAUDIT1/DeepSeek_addendum.md (A7 file read in 5 parts, nothing cut off); DECAUDIT1 now fully returned
    in 5 parts (relay/DeepSeek-WO-DECAUDIT1-A7-part1..5-of-5.md); answer comes back as a separate file
    return : one self-contained file WO-DECAUDIT1_DeepSeek-A7_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-DECAUDIT1/DeepSeek-A7.md)
    NEED-MISSING (its own list): WO-BIOEXEMPT1 evidence note (CE4, 4k) · ADDENDUM-2026-12-12 file · WO-WINTERPROBE1 Phase A text
@@ -140,6 +140,25 @@ Jais look | G11 review of JinnZ2 PRs 791 795 796 (Manus, model not named) and 75
 DeepSeek look | G11 review of JinnZ2 PRs 791 795 796 (Manus, model not named) and 75 (preflight change, Claude author)
    read   : https://github.com/JinnZ2/JinnZ2/pull/791.diff https://github.com/JinnZ2/JinnZ2/pull/795.diff https://github.com/JinnZ2/JinnZ2/pull/796.diff https://github.com/JinnZ2/JinnZ2/pull/75.diff
    return : one file G11-PR<n>_DeepSeek_<YYYY-MM-DD>.md naming your model; PASS / HOLD with the line that decides it
+```
+
+## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
+```text
+why      DeepSeek reads by link only and could not open sources; these are the data it names as missing.
+         Any family with source access may fill one; return as dispatch/returns/WO-DECAUDIT1/<Family>-NM<n>.md
+         with Agent / Model / Session / Based-on lines and the source quoted at its read depth.
+open | WO-DECAUDIT1 NM1 | A7 V1: a study with a no-competition counterfactual in J/kWh per unit output
+open | WO-DECAUDIT1 NM2 | N1 per-ton energy 1980/1988 (Census of Mineral Industries quantities)
+open | WO-DECAUDIT1 NM3 | MSHA SIC 1011 injury series 1978-1990 (MSHA Part 50 by SIC)
+open | WO-DECAUDIT1 NM4 | tailings-management joules; import tonnages and ship fuel; Brazilian side load
+open | WO-DECAUDIT1 NM5 | state x decade series for the 4r covariance test (S0 gate + S1/S2 signals)
+open | WO-DECAUDIT1 NM6 | 1980 garden median, regional garden share, garden labor hours and inputs
+open | WO-DECAUDIT1 NM7 | owner's meaning of "community shares" (a question for the owner, asked 2026-12-15; no family fills this)
+open | WO-DECAUDIT1 NM8 | 1980 baselines for gates: ordinances, fountains, toilets, bottled water; stream-access law
+open | WO-DECAUDIT1 NM9 | 1980 NCS rate and offender race; 1980 all-violent clearance; national charge/conviction/plea series
+open | WO-DECAUDIT1 NM10 | border-county crash/arrest series; Hudson 1988-95 records; WI early-1990s closing time
+open | WO-DECAUDIT1 NM11 | ST1b: whether any A16-A18 environment holds forward; re-acquisition cost series
+open | WO-DECAUDIT1 NM12 | Ogburn 1922 own text; Federal Register 1980 pages; MN 1982 farms; dairy output; GAO HRD-88-64; rural WI nuisance ordinances; child mobility by cohort
 ```
 
 ## Not labeled here
