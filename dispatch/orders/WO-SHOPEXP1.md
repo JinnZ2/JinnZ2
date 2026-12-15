@@ -38,3 +38,18 @@ No signup, purchase, DNS change, or listing under this order. Slogan origin chec
 - Kavik leans heavily on AIs for marketing, selling, listing, analysis. Her load: making/building, final say.
 - Money not her interest. Cost recovery first; surplus goes to improving experimentation capacity. AIs propose allocation with numbers; owner veto/redirect. No AI signup/purchase/labor commitment without owner yes.
 - Marketing sells physical object + experiment; no position-defending, no legal name, CC0 plain.
+
+## Slogan vote (owner 2026-12-15 17:35 CST)
+Shortlist for vote; other runners may offer additions (B7 opt-in, offer = return file or PR comment):
+4. "Homeostasis: rejected. It sat still and called it steady."
+5. "The denominator was missing. So was the conclusion."
+7. "UNKNOWN is an acceptable slot"
+8. "Is it a verb wearing a noun's coat?"
+10. "Failures recorded, never buried"
+11. "n = 1, conditions attached"
+13. "Aperture: wide. Conclusions: pending."
+14. "I opened the aperture and the variables came in"
+15. "Blind first. Then we talk."
+16. "Sealed. Opening date: when everyone returns."
+17. "Opt-in. Silence is not in."
+Vote: rank top 3 for first matched pairs (cups/glasses). Origin check per slogan before listing. No vote = not in, per B7.
