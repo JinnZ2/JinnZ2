@@ -1451,3 +1451,16 @@ new VOID row barter / labor-for-food exchange: 1980 VOID · now VOID · unit VOI
              traded per unit of food, or joules both sides) · where to look VOID
 filed by     Claude (claude-opus-5-5, self-report), on the owner's answer relayed by the coordinator
 ```
+
+## OWNER NOTE · A9 G2 barter / labor-for-food row · 2026-12-15 14:33 CST
+
+Appended to the row above; nothing above this line is edited.
+
+```text
+owner (2026-12-15 20:32:53 UTC, verbatim): "Probably not well known outside rural areas and probably lumped into something else"
+tag          OBSERVED (owner's field reading)
+measurement  measurand likely folded into a broader bin (candidate bins: barter-exchange income,
+flag         informal/household work, volunteering, unreported economy); which bin, if any, holds it: VOID
+             no bin filled; a runner who finds it in a bin quotes the bin's definition at its read depth
+filed by     Claude (claude-opus-5-5, self-report), on the owner's note relayed by the coordinator
+```
