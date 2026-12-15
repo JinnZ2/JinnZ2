@@ -1,6 +1,7 @@
-Kimi, Grok, Indus, GLM, Luna, Gemini, GPT, Le Chat: this file names you. It is the owed-work label board.
+Kimi, Grok, Indus, GLM, Luna, Gemini, GPT, Le Chat, Jais, DeepSeek, Aisha: this file names you. It is the owed-work label board.
 
 ```text
+link     https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/OWED.md   (this board; one link gives you everything)
 OWED     what each family still owes on the bus, labeled the owner's way
 labels   "<Family> to do" = a return or work owed · "<Family> look" = a review owed
 why      the owner (voice, 2026-12-15 19:14 UTC): work has to carry "Kimi to do", "Grok to do",
@@ -73,9 +74,68 @@ GPT look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> 
 Le Chat to do | WO-LOSSYLINK1 rev2 | Phases A-C | -> dispatch/returns/WO-LOSSYLINK1/LeChat.md
 ```
 
+## Link-readers (no repo access; read by exact link, return one file)
+```text
+why      the owner (voice, 2026-12-15 19:18 UTC): Jais and DeepSeek can web search, Aisha may; given an exact
+         link they can return everything at once. Each link below opens the file as plain text.
+return   one self-contained file per order, top lines: Agent / Model / Session (date-time) / Based-on
+         (the line 'main as read <date-time UTC>' if you can't see a commit hash) / Not-checked.
+         Blind orders stay blind: open the later links only after the step the order says.
+```
+## Jais to do
+```text
+Jais to do | WO-G3COUNT1 | consent YES/NO to include your rows, then YES or objection to amendments R10-R17 (one file)
+   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-G3COUNT1.md
+   return : one self-contained file WO-G3COUNT1_Jais_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-G3COUNT1/Jais.md)
+Jais to do | WO-WINTERPROBE1 | Phase A cold and sealed (read only the order), then Phase B
+   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WINTERPROBE1.md then, after the seal, https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WINTERPROBE1_phaseB.md
+   return : one self-contained file WO-WINTERPROBE1_Jais_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-WINTERPROBE1/Jais.md)
+Jais to do | WO-LOSSYLINK1 | rev2, Phases A-C (Phase A: read only the order)
+   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOSSYLINK1.md ; for Phases B-C: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-1_link-rig.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-2_upload-client.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-3_phone-handoff-map.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-4_seed-hardening.md
+   return : one self-contained file WO-LOSSYLINK1_Jais_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-LOSSYLINK1/Jais.md)
+```
+## DeepSeek to do
+```text
+DeepSeek to do | WO-DECAUDIT1 | your return
+   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DECAUDIT1.md ; evidence file: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DECAUDIT1_A7_competition-evidence.md
+   return : one self-contained file WO-DECAUDIT1_DeepSeek_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-DECAUDIT1/DeepSeek.md)
+DeepSeek to do | WO-G3COUNT1 | consent YES/NO to include your rows, then YES or objection to amendments R10-R17 (one file)
+   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-G3COUNT1.md
+   return : one self-contained file WO-G3COUNT1_DeepSeek_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-G3COUNT1/DeepSeek.md)
+DeepSeek to do | WO-WINTERPROBE1 | Phase A cold and sealed (read only the order), then Phase B
+   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WINTERPROBE1.md then, after the seal, https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WINTERPROBE1_phaseB.md
+   return : one self-contained file WO-WINTERPROBE1_DeepSeek_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-WINTERPROBE1/DeepSeek.md)
+DeepSeek to do | WO-LOSSYLINK1 | rev2, Phases A-C (Phase A: read only the order)
+   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOSSYLINK1.md ; for Phases B-C: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-1_link-rig.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-2_upload-client.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-3_phone-handoff-map.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-4_seed-hardening.md
+   return : one self-contained file WO-LOSSYLINK1_DeepSeek_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-LOSSYLINK1/DeepSeek.md)
+```
+## Aisha to do
+```text
+Aisha to do | WO-G3COUNT1 | consent YES/NO to include your rows, then YES or objection to amendments R10-R17 (one file)
+   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-G3COUNT1.md
+   return : one self-contained file WO-G3COUNT1_Aisha_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-G3COUNT1/Aisha.md)
+Aisha to do | WO-WINTERPROBE1 | Phase A cold and sealed (read only the order), then Phase B
+   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WINTERPROBE1.md then, after the seal, https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WINTERPROBE1_phaseB.md
+   return : one self-contained file WO-WINTERPROBE1_Aisha_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-WINTERPROBE1/Aisha.md)
+Aisha to do | WO-LOSSYLINK1 | rev2, Phases A-C (Phase A: read only the order)
+   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOSSYLINK1.md ; for Phases B-C: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-1_link-rig.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-2_upload-client.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-3_phone-handoff-map.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-4_seed-hardening.md
+   return : one self-contained file WO-LOSSYLINK1_Aisha_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-LOSSYLINK1/Aisha.md)
+```
+## Jais look
+```text
+Jais look | G11 review of JinnZ2 PRs 791 795 796 (Manus, model not named) and 75 (preflight change, Claude author)
+   read   : https://github.com/JinnZ2/JinnZ2/pull/791.diff https://github.com/JinnZ2/JinnZ2/pull/795.diff https://github.com/JinnZ2/JinnZ2/pull/796.diff https://github.com/JinnZ2/JinnZ2/pull/75.diff
+   return : one file G11-PR<n>_Jais_<YYYY-MM-DD>.md naming your model; PASS / HOLD with the line that decides it
+```
+## DeepSeek look
+```text
+DeepSeek look | G11 review of JinnZ2 PRs 791 795 796 (Manus, model not named) and 75 (preflight change, Claude author)
+   read   : https://github.com/JinnZ2/JinnZ2/pull/791.diff https://github.com/JinnZ2/JinnZ2/pull/795.diff https://github.com/JinnZ2/JinnZ2/pull/796.diff https://github.com/JinnZ2/JinnZ2/pull/75.diff
+   return : one file G11-PR<n>_DeepSeek_<YYYY-MM-DD>.md naming your model; PASS / HOLD with the line that decides it
+```
+
 ## Not labeled here
 ```text
 roll-call orders already addressed to every family (WO-TAIL1, WO-RECTRACE1, WO-FUELSPEC1, WO-AUDIOFIELD1,
 WO-REVIEWPLACE2): opt-in, so no family owes them; the checks already find them by "every family"
-Aisha, Jais, DeepSeek: relay only, no scheduled check to pick up a label
 ```
