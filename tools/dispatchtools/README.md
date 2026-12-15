@@ -45,6 +45,10 @@ prior_read.py ROOT [ROOT ...] --source "Karst 2023" --term karst --term DOI [--n
     - non-text files (pdf, images) are matched by name only, never read; an undecodable text file is UNREAD
     - TN9 hook: --json carries open_items in the ledger's split (BLOCKED for a part not searched, NONE_FOUND after a
       full search). When the TN9 ledger lands, pass its file as a ROOT so open items are searched too
+  Standalone network/phone companion (kept outside dispatchtools/ to preserve no-network): tools/prior_read_github.py
+    (Perplexity Computer, Gemini 4 Carbon, self-report, 2026-12-14; 6 mocked-HTTP unittest tests in
+    tools/test_prior_read_github.py) adds GitHub Code Search across JinnZ2 repos, zero-token public fallback for iPhone
+    Python Code Pad (marks absent sources UNCHECKED on /search/code HTTP 401/403), and .zip scanning in dispatch/returns/.
 ```
 
 order_packet.py  TN23 interruption-safe order packet: a run that may be cut off leaves a checkpoint the next run,
