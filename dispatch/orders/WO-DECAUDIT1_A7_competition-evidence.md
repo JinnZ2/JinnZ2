@@ -1521,3 +1521,19 @@ gate note on the SWAPPED cell (DERIVED by the coordinator from the owner's readi
   most exposed         people with partial capacity (DERIVED); size VOID
 filed by     Claude (claude-opus-5-5, self-report), on the owner's reading relayed by the coordinator
 ```
+
+## OWNER READING · CSI row · records · 2026-12-15 14:42 CST
+
+Appended; nothing above this line is edited.
+
+```text
+owner (2026-12-15 20:40:34 UTC, verbatim): "Well Not much written down im sure. No formal registry needed.  Maybe in old Folk Books, Fox Fire, or other such records"
+tag          OBSERVED (owner's field reading): little was written down; no formal registry existed
+measurand    off-registry by design: no registry existed to count it; a missing count is not a zero
+source leads PROPOSED, UNCHECKED, none opened:
+               owner's leads: old folk books; the Foxfire series ("Fox Fire" in her words); other such records
+               candidate local records: county extension newsletters; local newspaper swap or trade
+               columns; church or lodge bulletins; state historical society oral-history collections
+             search both names, "CSI" and "CSA", plus barter / trade / swap (see the search flag above)
+filed by     Claude (claude-opus-5-5, self-report), on the owner's reading relayed by the coordinator
+```
