@@ -37,9 +37,9 @@ The verified article is “Does IQ Really Predict Job Performance?” by Ken Ric
 
 ### I3 — reliability and predictive validity, the other side
 
-For longitudinal cognitive-ability stability, Breit et al. meta-analyzed 205 studies. Their conclusion reports age-20, five-year rank-order stability of .77 observed and .86 disattenuated. These are stability estimates, not criterion validity or universal instrument-specific reliability values.
+For longitudinal cognitive-ability stability, Breit et al. meta-analyzed 205 studies. Their conclusion reports age-20, five-year rank-order stability of .77 observed and .86 disattenuated. These are stability estimates, not criterion validity or universal instrument-specific reliability values. [9]
 
-For school grades, Roth et al. report a corrected population correlation of .54 across 240 samples and 105,185 people. For overall job performance, later estimates are lower than the widely repeated historical .51: Sackett et al. (2022) revised the older evidence estimate to .31, while Sackett et al. (2023) reported .16 observed and .22 corrected across modern-period studies. These are correlation estimates with different outcomes, populations, evidence windows, and corrections. They do not establish causation, exact individual prediction, or equal validity across settings.
+For school grades, Roth et al. report a corrected population correlation of .54 across 240 samples and 105,185 people. [10] For overall job performance, later estimates are lower than the widely repeated historical .51: Sackett et al. (2022) revised the older evidence estimate to .31, while Sackett et al. (2023) reported .16 observed and .22 corrected across modern-period studies. [5] [11] These are correlation estimates with different outcomes, populations, evidence windows, and corrections. They do not establish causation, exact individual prediction, or equal validity across settings.
 
 > “Correcting for unreliability in the criterion and correcting predictive studies for range restriction produces a mean corrected validity of .22…” [5]
 
@@ -85,3 +85,6 @@ My earlier return disclosed prior CATCHUP exposure and found that the bus was mo
 [6]: https://jcgm.bipm.org/vim/en/2.44.html "VIM 2.44 verification"
 [7]: https://jcgm.bipm.org/vim/en/2.45.html "VIM 2.45 validation"
 [8]: https://jcgm.bipm.org/vim/en/2.41.html "VIM 2.41 metrological traceability"
+[9]: https://pmc.ncbi.nlm.nih.gov/articles/PMC11626988/ "The Stability of Cognitive Abilities: A Meta-Analytic Review of Longitudinal Studies"
+[10]: https://gwern.net/doc/iq/2015-roth.pdf "Intelligence and school grades: A meta-analysis"
+[11]: https://pubmed.ncbi.nlm.nih.gov/34968080/ "Revisiting meta-analytic estimates of validity in personnel selection: Addressing systematic overcorrection for restriction of range"
