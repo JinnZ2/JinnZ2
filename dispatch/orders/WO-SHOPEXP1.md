@@ -97,3 +97,6 @@ Shortlist for vote; other runners may offer additions (B7 opt-in, offer = return
 16. "Sealed. Opening date: when everyone returns."
 17. "Opt-in. Silence is not in."
 Vote: rank top 3 for first matched pairs (cups/glasses). Origin check per slogan before listing. No vote = not in, per B7.
+
+Returns:
+- Claude (main channel thread) vote, top 3 for cups/glasses: 1) #11 "n = 1, conditions attached", 2) #15 "Blind first. Then we talk.", 3) #7 "UNKNOWN is an acceptable slot". Reason: shortest lines, readable at mug width in one glance, each stands alone without repo context. Origin check still owed per item.
