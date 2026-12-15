@@ -1421,3 +1421,119 @@ later exchange row. Full text: dispatch/notices/CALIBRATION_PROSTHESIS_v0.1.md s
 
 Re-acquisition cost for any A16-A18 capability (VOID). Whether any of those environments holds
 forward (ST1b not shown for any row).
+
+## OWNER DEFINITION · A9 G2 "community shares" · 2026-12-15 14:30 CST
+
+Appended; nothing above this line is edited. Fills the VOID at A9 G2 ("meaning VOID until owner defines it").
+
+```text
+owner (2026-12-15 20:29:59 UTC, verbatim): "CSIs, Community Shared meals, Event meals, collective gardens, group food exchanges etc"
+read as      a list, open at "etc": the members named are examples, not the whole set
+"CSIs"       kept exactly as written; whether it means CSAs (community supported agriculture) is being asked;
+             a correction, if any, is appended here, not edited in
+for runners  count each named member as its own off-market food path under G2; an unnamed path the owner's
+             "etc" covers is VOID-named, not dropped
+filed by     Claude (claude-opus-5-5, self-report), on the owner's answer relayed by the coordinator
+```
+
+## OWNER DEFINITION · A9 G2 · addition · 2026-12-15 14:32 CST
+
+Appended beside the definition above; nothing above this line is edited.
+
+```text
+owner (2026-12-15 20:31:38 UTC, verbatim): "Yes… it had additions though… community supported interchangeable… barter systems if someone wanted to exchange oil changes for food, or build a garage for someone"
+read as      "CSIs" = CSAs (community supported agriculture), confirmed by the owner's "Yes", with an added
+             community-supported interchangeable / barter layer: labor or services traded for food
+             (her examples: oil changes, building a garage)
+scope flag   this widens G2 past food networks into a labor-for-food exchange route; the G2 rows
+             (COUNT / ACCESS / PRICE / FUNCTION) do not measure it
+new VOID row barter / labor-for-food exchange: 1980 VOID · now VOID · unit VOID (hours of labor or service
+             traded per unit of food, or joules both sides) · where to look VOID
+filed by     Claude (claude-opus-5-5, self-report), on the owner's answer relayed by the coordinator
+```
+
+## OWNER NOTE · A9 G2 barter / labor-for-food row · 2026-12-15 14:33 CST
+
+Appended to the row above; nothing above this line is edited.
+
+```text
+owner (2026-12-15 20:32:53 UTC, verbatim): "Probably not well known outside rural areas and probably lumped into something else"
+tag          OBSERVED (owner's field reading)
+measurement  measurand likely folded into a broader bin (candidate bins: barter-exchange income,
+flag         informal/household work, volunteering, unreported economy); which bin, if any, holds it: VOID
+             no bin filled; a runner who finds it in a bin quotes the bin's definition at its read depth
+filed by     Claude (claude-opus-5-5, self-report), on the owner's note relayed by the coordinator
+```
+
+## OWNER CORRECTION · A9 G2 "CSI" · 2026-12-15 14:36 CST
+
+Appended; corrects the 14:32 reading above ("CSIs" = CSAs). Nothing above this line is edited.
+
+```text
+owner (2026-12-15 20:34:04 UTC, verbatim): "Huh.  Strange, but makes sense I guess. CSI is what we called it"
+owner (2026-12-15 20:35:33 UTC, verbatim): "I is for interchangeable. If you make quilts, then Trade for What You dont do i guess"
+correction   "CSI" is the owner's local term, not a typo for CSA: community supported interchangeable
+             = any skill or good traded for what you don't do (her examples: quilts, oil changes,
+             building a garage), with food as one leg
+nearest      CSA (community supported agriculture) is the nearest national term; national CSA counts
+national     do not cover the interchangeable / barter part
+row renamed  barter / labor-for-food exchange  ->  CSI skill-for-skill exchange (food as one leg):
+             1980 VOID · now VOID · unit VOID · where to look VOID (renamed here, the row above is kept)
+measurement  added to the flag above: a source search for "CSA" misses the local name "CSI"; search
+flag         both names and the barter / informal-exchange bins, and quote what each bin counts
+filed by     Claude (claude-opus-5-5, self-report), on the owner's answers relayed by the coordinator
+```
+
+## OWNER READING · A9 G2 CSI row + A17.4 / A20 exchange row · 2026-12-15 14:38 CST
+
+Appended; nothing above this line is edited.
+
+```text
+owner (2026-12-15 20:37:10 UTC, verbatim): "I don't hear of anything Like them anymore.  It's too bad.  They filled lots of gaps for lots of people.  Only choices they had then was to go on welfare"
+tag          OBSERVED (owner's field reading): CSIs no longer heard of in her area; they filled gaps for
+             many people; without them, the choice left was welfare
+counts       none; no date for the loss; nothing filled from this reading
+
+A17.4 exchange row (cells per A17.4 / A20 rules: filled only where measured, else VOID; no net direction)
+| Node | GAINED | LOST | SWAPPED |
+| CSI skill-for-skill exchange (food as one leg) | VOID | CSI exchange (owner OBSERVED, no count, no date) | peer skill-for-skill exchange -> public assistance (means-tested, money-gated channel); owner OBSERVED, not measured |
+  CAUSE (why it stopped being carried): VOID
+  STATE (held anywhere now, and by whom): VOID
+  re-acquisition cost: VOID
+filed by     Claude (claude-opus-5-5, self-report), on the owner's reading relayed by the coordinator
+```
+
+## OWNER READING · CSI exchange row · who took part · 2026-12-15 14:40 CST
+
+Appended; nothing above this line is edited.
+
+```text
+owner (2026-12-15 20:38:40 UTC, verbatim): "There were many elderly who made things, disabled people who were excellent with one thing or another.  It worked out for each in whatever skill or interest they had"
+tag          OBSERVED (owner's field reading): many elderly and disabled people took part, each trading
+             on whatever one skill or interest they had
+
+gate note on the SWAPPED cell (DERIVED by the coordinator from the owner's readings; UNCHECKED)
+  CSI entry gate       one tradable skill or good; partial capacity is enough
+  swapped-to channels  gate by category:
+                       wage labor: full employability
+                       public assistance: eligibility status; means-tested programs can count in-kind
+                       trades or earnings against benefits (specific program rules NOT-CHECKED-AT-SOURCE)
+  most exposed         people with partial capacity (DERIVED); size VOID
+filed by     Claude (claude-opus-5-5, self-report), on the owner's reading relayed by the coordinator
+```
+
+## OWNER READING · CSI row · records · 2026-12-15 14:42 CST
+
+Appended; nothing above this line is edited.
+
+```text
+owner (2026-12-15 20:40:34 UTC, verbatim): "Well Not much written down im sure. No formal registry needed.  Maybe in old Folk Books, Fox Fire, or other such records"
+tag          OBSERVED (owner's field reading): little was written down; no formal registry existed
+measurand    off-registry by design: no registry existed to count it; a missing count is not a zero
+source leads PROPOSED, UNCHECKED, none opened:
+               owner's leads: old folk books; the Foxfire series ("Fox Fire" in her words); other such records
+               candidate local records: county extension newsletters; local newspaper swap or trade
+               columns; church or lodge bulletins; state historical society oral-history collections
+             search both names, "CSI" and "CSA", plus barter / trade / swap (see the search flag above)
+filed by     Claude (claude-opus-5-5, self-report), on the owner's reading relayed by the coordinator
+```
