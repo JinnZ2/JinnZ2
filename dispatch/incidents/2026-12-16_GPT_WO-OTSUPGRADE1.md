@@ -13,24 +13,31 @@ License: CC0. Status: OBSERVED incident / PROPOSED preventative control; not a n
 
 Owner instruction, 2026-12-16: record the mishap so that "Biology requirements causing incomplete task interruption" is noted.
 
-The engineering concern is the coupling of ordinary biological availability (sleep, recovery, periods without connectivity) to routine machine task persistence and filing. Human sleep is an expected operating condition, not an operator failure. A workflow requiring a human to be available for routine recovery cannot be treated as an unattended completion route.
+The engineering concern is the coupling of ordinary biological availability (sleep, recovery, periods without connectivity) to routine machine task persistence and filing. Human sleep is an expected operating condition and, in this event, biological unavailability was a causal contributor to incomplete task completion, as the owner reported. Expected does not mean exempt from causal accounting. A workflow requiring a human to be available for routine submission cannot be treated as an unattended completion route.
+
+Owner correction (2026-12-16, direct observation, verbatim):
+
+> Sleep is an expected operating condition, none the less the failure of the task completion was die to such.  The GitHub request was sitting unpushed and by the time I pushed, the information accumulated was Not available anymore.  I dont excempt myself from being part of the failure event
 
 ## 2. OBSERVED — incident sequence
 
 - Work order [WO-OTSUPGRADE1, PR #834](https://github.com/JinnZ2/JinnZ2/pull/834): one scheduled upgrade of seven already-filed OpenTimestamps proofs; no fresh stamps or retries; gate at 2026-12-16 09:45 UTC.
 - At 09:46:34 UTC the scheduled GPT runner began the upgrade after the gate; its recorded output showed seven original-stamp checks PASS and fourteen Bitcoin block-root comparisons MATCH at heights 980362 and 980364, including the holdout. The Finney path remained pending (HTTP 404). These are runner observations, not independently authenticated proof evidence.
 - The runner assembled the full 34,675-byte return locally, Git blob SHA d80dafb38c0d6c941ef31ac2a9a55acd4c490ad6. The sandbox disconnected during GitHub tree submission before an accessible durable copy or draft PR was confirmed.
+- Owner observation added on re-review: the GitHub request was sitting unpushed during the owner's biological unavailability; when the owner pushed it, the accumulated information was no longer available. This is an observed pending human action and missed availability window, not a hypothetical failure mode. The exact request/push timestamps were not supplied.
 - On subsequent interaction the local return was unavailable and GitHub fetch of the exact blob returned 404. No duplicate upgrade was run. The owner requested filing of the observed results.
 - At 14:13:37 UTC the interactive runner successfully opened [draft PR #844](https://github.com/JinnZ2/JinnZ2/pull/844), head 513079ac22dfc06b38dba2310505ec670bbcfa9e, with one incomplete result/incident file. Content read-back verified. The report explicitly lacks the proof artifact and cannot establish V1/V2 or close the order.
 - Elapsed from scheduled upgrade start to interactive draft PR creation: 4 h 27 min 03 s. This is a measured filing delay between those events, not a measurement of the owner's sleep duration or a claim about all time lost.
 
 ## 3. Causal separation
 
-OBSERVED: the proximate technical interruption was the sandbox disconnection during submission; there was no verified durable checkpoint. The unattended path did not deliver the full return. Subsequent interactive filing required another owner instruction.
+OBSERVED (owner): the submission awaited the owner's push while the owner was unavailable due to sleep. By the time the push was made, the accumulated information was unavailable. The owner explicitly includes her own participation in the failure event. This observation was missing from the first incident draft and corrects its overly narrow causal account.
 
-DERIVED: the workflow coupled durable artifact delivery or recovery to a later interactive opportunity. When ordinary human availability is intermittent, that dependency can prolong the incomplete state. In this instance, subsequent human intervention did not recover the proof bytes. The failure spans execution, persistence and delivery, not biological availability itself.
+OBSERVED (runner): the sandbox disconnected during submission; there was no verified durable checkpoint. The unattended path did not deliver the full return; later interactive filing recovered only the observed result lines.
 
-VOID / UNKNOWN: no evidence establishes that sleep, owner absence, an authorization prompt, or a specific platform permission caused the sandbox to disconnect. Do not equate those causes. Scheduled GitHub read and outbound network were observed; scheduled GitHub write was not confirmed. Interactive draft creation is not proof of scheduled write capability.
+DERIVED: biological unavailability delayed the required push; the accumulated data did not survive until that action. The coupled failure chain is: completed computation -> pending human push -> human unavailable (sleep) -> artifact persistence window lost before push -> incomplete return. This includes the human and machine contributions without exempting either. A required human action and transient artifact storage formed a joint dependency; removing either dependency may prevent this failure mode. That is a proposed control, not a demonstrated counterfactual.
+
+VOID / UNKNOWN: the internal reason for sandbox disconnection, exact pending/push timestamps and the platform's precise permission mechanism remain unknown. Owner sleep contributed to delayed task completion as reported; it is not thereby established as the direct cause of the sandbox disconnect. Scheduled GitHub read and outbound network were observed; scheduled GitHub write was not confirmed. Interactive draft creation is not proof of scheduled write capability.
 
 ## 4. Corrective action — implemented in task instructions, efficacy UNTESTED
 
