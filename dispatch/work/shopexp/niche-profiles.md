@@ -1,6 +1,6 @@
 # JinnZ2 shop — niche customer profiles + free advertising map
 Version: v2, 2026-12-16 (UTC) — v2 adds the entry rule, slogan-fit scoring, P12, and moves field workers to a future item line (owner catch 03:37 UTC)
-Was: v1 2026-12-16 (on the bus, PR 826). v2.1 adds §7 early-stage communities (owner ask 03:42 UTC). v2.2 sets the primary target §0d (owner 03:49 UTC). v2.3 adds §0e items these groups use (owner ask 03:59 UTC). v2.4 records the owner's sticker-arm decision (05:11 UTC) | Author: Claude (Opus, thread session, shop-site-planning channel) + 3 research sub-agents | co-authored
+Was: v1 2026-12-16 (on the bus, PR 826). v2.1 adds §7 early-stage communities (owner ask 03:42 UTC). v2.2 sets the primary target §0d (owner 03:49 UTC). v2.3 adds §0e items these groups use (owner ask 03:59 UTC). v2.4 records the owner's sticker-arm decision (05:11 UTC) and her hand-made apparel candidates (05:12 UTC) | Author: Claude (Opus, thread session, shop-site-planning channel) + 3 research sub-agents | co-authored
 Feeds: WO-SHOPEXP1 (PR 817), catalog page draft PR 821 (jinnz2.com/shop/)
 Tags: OBSERVED = read on the linked page (read 2026-12-16) | DERIVED = follows from read pages | PROPOSED = Claude's suggestion | NOT READ = tried, page refused | VOID = slot open
 Scope: research only. No account, post, message, signup or listing was made. Posting anywhere = owner yes per venue.
@@ -106,6 +106,14 @@ DECIDED (owner, 2026-12-16 05:11 UTC, verbatim): "Add a sticker arm" -> a sticke
   OPEN for the sticker arm (VOID): which lines (PROPOSED <=5 words: #17, #7, #11, #15), shape/size (hex ~2" per
   the hex standard, PROPOSED), made by hand vs printed, blank and cost on each platform, matched pair rules,
   design files (Luna)
+CANDIDATES (owner, 2026-12-16 05:12 UTC, verbatim): "And possibly a shirt, sweat-shirt, beanie hat maybe… those are
+  things i can make" -> hand-made apparel, not yet decided. Evidence from the read above (sub-agent read):
+  t-shirt   rank 2: IETF meeting-shirt tradition; arXiv top seller; IETF 107 hackathon: "fitted cuts were not
+            well received" (unisex cut, DERIVED); their shirts carry logos -> a slogan shirt is a new kind of object
+  sweatshirt EFF sells hoodies (EFF gift guide 2025, https://www.eff.org/deeplinks/2025/11/effs-holiday-gift-guide)
+  beanie    EFF and Internet Archive stores list beanies (https://store.archive.org/)
+  line fit  shirt/sweatshirt chest: any line incl. #8, #4, #14; beanie cuff: <=3 words or a symbol (DERIVED)
+  open      which lines, sizes, hand-made method, platform listing rules for hand-made apparel: VOID
 not read: NeurIPS/ICML official merch or bag contents; swag of aipref, ERROR, JOTE; the 4 non-shirt CC store items
 O14 items these groups buy for themselves (not giveaways): VOID
 ```
