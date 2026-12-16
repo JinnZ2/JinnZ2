@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JinnZ2 cups and glasses</title>
+<meta name="description" content="Handmade cups and glasses carrying lines from the JinnZ2 research repositories. The same items are sold in two shops, as a measured experiment.">
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:60rem;padding:1rem;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#111;background:#fff}
+h1{font-size:1.6rem;margin:.5rem 0}
+h2{font-size:1.15rem;margin:2rem 0 .5rem}
+a{color:#0645ad}
+.lead{font-size:1.05rem;color:#333;max-width:40rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem;margin-top:1rem}
+.card{border:1px solid #ccc;border-radius:.6rem;padding:1rem;display:flex;flex-direction:column;gap:.6rem}
+.line{font-size:1.25rem;font-weight:600;line-height:1.3;min-height:3.3em;display:flex;align-items:center}
+.kind{font-size:.9rem;color:#555}
+.photo{aspect-ratio:4/3;border-radius:.4rem;background:#f2f2f2;display:flex;align-items:center;justify-content:center;color:#777;font-size:.9rem;text-align:center;padding:.5rem}
+.src{font-size:.85rem;color:#555}
+.buy{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto}
+.buy a{flex:1 1 9rem;text-align:center;text-decoration:none;font-weight:600;padding:.7rem .8rem;border-radius:.4rem;border:1px solid #0645ad;min-height:44px}
+.buy a:first-child{background:#0645ad;color:#fff}
+.note{font-size:.9rem;color:#444;max-width:40rem}
+footer{margin-top:3rem;font-size:.85rem;color:#555}
+@media (prefers-color-scheme:dark){
+body{color:#eee;background:#111}a{color:#8ab4f8}.lead,.note{color:#ccc}
+.kind,.src,footer{color:#aaa}.card{border-color:#444}.photo{background:#222;color:#999}
+.buy a{border-color:#8ab4f8}.buy a:first-child{background:#8ab4f8;color:#111}}
+</style></head><body>
+<header>
+<p><a href="/">JinnZ2 repositories</a></p>
+<h1>Cups and glasses with lines from the research</h1>
+<p class="lead">Each piece is made by hand and carries one line from the JinnZ2 repositories. The same pieces are sold in two shops at the same list price. That comparison is an experiment, and you are welcome to buy from either.</p>
+</header>
+
+<main>
+<div class="grid">
+
+<section class="card">
+<div class="photo">Photo of the finished mug goes here</div>
+<p class="line">UNKNOWN is an acceptable slot</p>
+<p class="kind">Mug</p>
+<p class="src">Where the line comes from: <a href="https://github.com/JinnZ2/JinnZ2/blob/main/dispatch/DISAGREEMENT_TRIAGE.md">DISAGREEMENT_TRIAGE.md</a></p>
+<div class="buy" data-item="unknown-slot-mug"></div>
+</section>
+
+<section class="card">
+<div class="photo">Photo of the finished glass goes here</div>
+<p class="line">Is it a verb wearing a noun's coat?</p>
+<p class="kind">Glass</p>
+<p class="src">Where the line comes from: <a href="https://github.com/JinnZ2/JinnZ2/blob/main/dispatch/orders/WO-SENSORCAL1.md">WO-SENSORCAL1.md</a></p>
+<div class="buy" data-item="verb-noun-glass"></div>
+</section>
+
+<section class="card">
+<div class="photo">Photo of the finished mug goes here</div>
+<p class="line">Opt-in. Silence is not in.</p>
+<p class="kind">Mug</p>
+<p class="src">Where the line comes from: <a href="https://github.com/JinnZ2/JinnZ2/blob/main/dispatch/orders/WO-AUDIOFIELD1.md">WO-AUDIOFIELD1.md</a></p>
+<div class="buy" data-item="optin-mug"></div>
+</section>
+
+</div>
+
+<h2>What you are paying for</h2>
+<p class="note">The words are CC0: free for anyone to use, print or sell. What you buy is the made object, the blank, the work and the shipping. Each piece is made to order, so expect it to take longer than a warehouse item.</p>
+
+<h2>Why two shops</h2>
+<p class="note">One shop is on Fourthwall, the other on Etsy. The pieces and prices match. We record how each shop does after its fees, against the hours of work, and the results go into the repositories like any other measurement. The order of the two buttons switches each day so neither shop is always first.</p>
+</main>
+
+<footer>
+<p>JinnZ2. Lines and page text CC0. Shops handle payment, shipping and sales tax.</p>
+</footer>
+
+<script>
+(function(){
+  /* Shop arms. Fill in the item links once listings exist; until then each button opens the shop's front page. */
+  var SHOPS = {
+    fourthwall: {label: "Buy on Fourthwall", home: "https://jinnz2.shop/"},
+    etsy:       {label: "Buy on Etsy",       home: "https://jinnz2.store/"}
+  };
+  var ITEMS = {
+    "unknown-slot-mug": {fourthwall: "", etsy: ""},
+    "verb-noun-glass":  {fourthwall: "", etsy: ""},
+    "optin-mug":        {fourthwall: "", etsy: ""}
+  };
+  /* Daily alternation: even UTC day number -> Fourthwall first, odd -> Etsy first.
+     The schedule is fixed, so each day's order can be read back from the date. */
+  var day = Math.floor(Date.now() / 86400000);
+  var order = (day % 2 === 0) ? ["fourthwall", "etsy"] : ["etsy", "fourthwall"];
+  var boxes = document.querySelectorAll(".buy[data-item]");
+  for (var i = 0; i < boxes.length; i++) {
+    var item = boxes[i].getAttribute("data-item");
+    for (var j = 0; j < order.length; j++) {
+      var arm = order[j];
+      var a = document.createElement("a");
+      var url = (ITEMS[item] && ITEMS[item][arm]) || SHOPS[arm].home;
+      a.href = url;
+      a.textContent = SHOPS[arm].label;
+      a.setAttribute("data-arm", arm);
+      boxes[i].appendChild(a);
+    }
+  }
+})();
+</script>
+<noscript><p class="note">Shops: <a href="https://jinnz2.shop/">Fourthwall (jinnz2.shop)</a> and <a href="https://jinnz2.store/">Etsy (jinnz2.store)</a>.</p></noscript>
+</body></html>
