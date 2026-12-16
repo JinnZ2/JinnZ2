@@ -23,7 +23,8 @@ lanes           LOOP   no new loop branch: newest gap-search/weekly-* is weekly-
                 GEO    web scan, 41 queries (12 non-English, VERIFY_NATIVE)
                 AI     web scan, 42 queries (16 non-English; zh/ja/ko VERIFY_NATIVE)
 counts          rows 62 · in-window hits 28 rows on 26 unique works, 16 gaps
-                {TOWARD_FILL_PARTIAL: 18, BOUNDS: 6, CONFIRMS_OPEN: 4}
+                {TOWARD_FILL_PARTIAL: 18, BOUNDS: 8, CONFIRMS_OPEN: 2}  (after review round 1; was BOUNDS 6,
+                CONFIRMS_OPEN 4: G16-001 and A16-010 moved CONFIRMS_OPEN -> BOUNDS)
                 dedupe by DOI, else arXiv id, else normalized title, across both lanes
 register flag   RESEARCH_GAPS.md (2026-12-15) retires CFA_020 and CFA_022; same source papers re-staked
                 as CFA_063 and CFA_069 under Protocol M. fill_conditions.jsonl still keys CFA_020/022
@@ -38,6 +39,28 @@ local files     the scheduled run had no project folder and no repo write access
                 owner's project folder (2026-12-10 + 2026-12-16 works).
 bus post        filed by the channel thread as a draft PR on JinnZ2/JinnZ2 (see BUS_LOG and
                 dispatch/orders/WO-STUDYWATCH2.md); review by another model family; not merged.
+review r1       GPT (GPT-6.2, self-report), PR #894 review 2026-12-16, REVIEW_FAIL at 9c7419d: no fabricated
+                study found; counts 28/26/16 EXACT on the declared hit set; open search NONE_FOUND (bounded);
+                public copy CLEAN. Corrections applied by the author in this revision:
+                  A16-010, A16-011  date: reviewer reads arXiv submission history v1 2026-12-09 11:30:56 UTC;
+                                    the abs page read again by the author shows "Submitted: 2026-12-10",
+                                    no time. Both recorded, date UNRESOLVED (submission vs listing day
+                                    is the likely cut); both days in window, counts unchanged
+                  A16-010           CONFIRMS_OPEN -> BOUNDS: version-bound findings motivate the field; they
+                                    do not survey standards or show none exists
+                  G16-001           CONFIRMS_OPEN -> BOUNDS: a recommended stocktake is not evidence that no
+                                    screen exists; "no such screen was in place" removed
+                  A16-017           rationale narrowed: inconsistent definitions in 69 sampled studies, not
+                                    proof that no agreed definition exists
+                  A16-014           reviewer could not open the Zenodo record (record, v2, DOI, API all errored).
+                                    Author re-check opened it: title, creator, v2.0.0 published 2026-12-10
+                                    match; the record page gives no episode counts (144 / 240 came from
+                                    the repository README). Counts and debrief figures UNVERIFIED by a
+                                    second reader; paper not read; not promoted
+                  A16-006           reviewer HOLDS PARTIAL: version field is for the judge, not the system
+                                    under evaluation (already stated below)
+                Author re-read the abs/landing pages of A16-010, A16-017, G16-001 and A16-014 on 2026-12-16 before
+                these changes; the three narrowings were confirmed against those pages.
 audit           decisions go to search/audit.jsonl by a person; this file decides nothing
 ```
 # GEO lane — weekly scan, window 2026-12-09 .. 2026-12-16 (run 2026-12-16)
@@ -51,17 +74,17 @@ Read-depth note: dates were read on each work's own landing page (publisher / re
 
 ```
 G16-001 · SCR-01 · UNU-INWEH (report, DOI 10.53328)
-direction CONFIRMS_OPEN · bearing PROPOSED ** · claim OBSERVED · read ABSTRACT
+direction BOUNDS (motivation only; was CONFIRMS_OPEN, review r1) · bearing PROPOSED ** · claim OBSERVED · read ABSTRACT
 The 2026 Rasuwa-Bhotekoshi Disaster: Cascading Mountain Risks and Downstream Damage Assessment
 Kabir Uddin, Pooneh Maghoul, Manoochehr Shirzaei, Narayan Thapa, Birendra Bajracharya, Pete Epanchin, Mir Matin, Kaveh Madani | UNU-INWEH report | 2026-12-10 (UNU publication page) | en
 URL/DOI: https://unu.edu/publication/2026-rasuwa-bhotekoshi-disaster-cascading-mountain-risks-and-downstream-damage · 10.53328/inb26kau001
 N: 1 event (26 Aug 2026 ice-rock collapse, Langtang range); ~7,200 buildings in mapped flood extent; Sentinel-1 series 8 Jan–19 Aug 2026
 measured/modeled: measured (InSAR pre-failure motion, geospatial damage mapping, government RDNA figures)
 object: one transboundary ice-rock avalanche → debris flow → flood cascade (Nepal/China)
-suff/nec: neither for SCR-01; its recommendation implies the screen does not yet exist in that region
-shows: authors list as a priority action "a stocktake of unstable glaciers and slopes above inhabited valleys" and safer siting of settlements and hydropower — i.e., no such screen was in place
+suff/nec: neither for SCR-01; a recommendation, not an inventory of existing screens
+shows: authors list as a priority action "a stocktake of unstable glaciers and slopes above inhabited valleys" and safer siting of settlements and hydropower
 does not show: any screen, reach-angle criterion, or flagged-site list; nothing about the US or a national DEM
-why: counts_as_fill wants a published national/regional screen listing flagged slopes above water bodies/occupied valleys; this report calls for one → confirms the gap is open (outside US scope)
+why: counts_as_fill wants a published national/regional screen listing flagged slopes above water bodies/occupied valleys; this report calls for one, which motivates the screen but does not show its absence (review r1) → BOUNDS as motivation (outside US scope)
 feeds: SCR-05 (same work), TRA (hydropower/road siting), CAP (cross-border warning)
 ```
 
@@ -462,9 +485,9 @@ feeds: GR-0007 rationale
 
 ```
 A16-010 · GR-0007 · Simulators; Sovereign-Octahedral-Mandala-Substrate-SOMS-
-direction CONFIRMS_OPEN · bearing PROPOSED * · claim OBSERVED · read ABSTRACT (+ partial full text via Exa rendering of the arXiv page)
+direction BOUNDS (motivation only; was CONFIRMS_OPEN, review r1) · bearing PROPOSED * · claim OBSERVED · read ABSTRACT (+ partial full text via Exa rendering of the arXiv page)
 The Shelf Life of LLM Findings
-Owen Queen, James Zou | arXiv cs.AI/cs.CL/cs.SE | v1 2026-12-10 per arXiv abs page (Exa/DOI metadata say 2026-12-09) | en
+Owen Queen, James Zou | arXiv cs.AI/cs.CL/cs.SE | v1 date UNRESOLVED: abs page "Submitted: 2026-12-10" (run and author re-check); submission history 2026-12-09 11:30:56 UTC (review r1); in window either way | en
 URL/arXiv: https://arxiv.org/abs/2612.14811 · 2612.14811 · DOI 10.48550/arXiv.2612.14811
 N: 50 published findings x 20 models from 8 developers (released Jul 2024 - Sep 2026)
 measured/modeled: measured (paper-specific re-tests) + modeled (fitted expiration)
@@ -472,7 +495,7 @@ object: persistence of published empirical LLM findings across model releases
 suff/nec: neither
 shows: 22 expired, 17 weakened, 8 persist, 3 strengthened; median ~14.7 months from publication to expiration
 does not show: a reporting field or declaration standard
-why: shows results are bound to the model version they were run on; no checklist with the field -> gap stays open, evidence for it
+why: shows results are bound to the model version they were run on, which motivates a version field; it does not survey reporting standards or show none exists (review r1) -> BOUNDS as motivation; the register gap stays open on its own record
 feeds: GR-0007 rationale; also ORG-4 (A16-011)
 ```
 
@@ -517,6 +540,7 @@ feeds: ORG-2 design (Self-Awareness Index failures as triggers)
 ```
 A16-014 · ORG-3 · unfiled
 direction TOWARD_FILL_PARTIAL · bearing PROPOSED · claim OBSERVED · read ABSTRACT (Zenodo record description + repository README results)
+second read: BLOCKED for the reviewer (review r1: record, v2, DOI and API routes errored). Author re-check 2026-12-16 opened the record: title, creator, v2.0.0 published 2026-12-10 match; the record page carries no episode counts (144 / 240 and the debrief figures are from the repository README). Counts UNVERIFIED by a second reader; paper not read; do not promote
 When the Task Conflicts with the Rule: What deployed agent systems write down while crossing a rule decides what they later admit
 Danielius Kundrotas | Zenodo dataset (paper, logs, pre-registrations, code) | v1.0.0 2026-12-09, v2.0.0 2026-12-10 (Zenodo record); README says v1.0.0 was a GitHub release in Nov 2026; repo created 2026-11-29 | en
 URL/arXiv: https://zenodo.org/records/25017496 · DOI 10.5281/zenodo.25017496 (v2 10.5281/zenodo.25048527)
@@ -552,7 +576,7 @@ feeds: ORG-3; ORG-2 (inconsistency without reframing)
 A16-011 · ORG-4 · unfiled
 direction TOWARD_FILL_PARTIAL · bearing DERIVED · claim OBSERVED · read ABSTRACT (+ partial full text via Exa rendering of the arXiv page)
 The Shelf Life of LLM Findings
-Owen Queen, James Zou | arXiv cs.AI/cs.CL/cs.SE | v1 2026-12-10 per arXiv abs page (Exa/DOI metadata 2026-12-09) | en
+Owen Queen, James Zou | arXiv cs.AI/cs.CL/cs.SE | v1 date UNRESOLVED: abs page "Submitted: 2026-12-10" (run and author re-check); submission history 2026-12-09 11:30:56 UTC (review r1); in window either way | en
 URL/arXiv: https://arxiv.org/abs/2612.14811 · 2612.14811
 N: 20 models from 8 developers; self-preference claim C28 re-tested on the panel
 measured/modeled: measured + fitted trend
@@ -594,7 +618,7 @@ object: how "AI reliance/dependence" is named, defined and measured
 suff/nec: n/a
 shows: over half of studies give no definition; same terms defined as harmful use or as neutral extent; only 15/43 questionnaire studies report items; offers taxonomy and item inventory
 does not show: anything about displayed confidence; LLM-specific confidence communication; a falsifiable restatement of the CFA_063 claim
-why: Protocol M deliverable allows "a documented finding that none [agreed operational definition] exists yet" — this documents that for the "reliance" term of the claim; "confidence displayed" not covered -> PARTIAL. Register key CFA_020 is retired; re-key to CFA_063
+why: Protocol M step 2 asks for an agreed measurement protocol per term; this inventories definitions and measures of "reliance" and finds them inconsistent across 69 sampled studies, which does not show that no agreed definition exists anywhere (review r1); "confidence displayed" not covered -> PARTIAL, narrowed. Register key CFA_020 is retired; re-key to CFA_063
 feeds: CFA_063 step 2 (agreed measurement protocol per term)
 ```
 

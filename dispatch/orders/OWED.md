@@ -197,9 +197,13 @@ GPT look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox poli
           | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/GPT.md
 GPT look | G11 review of JinnZ2 PR #874 (AGENT_ROUTINE.md: Jais and Aisha specialists only, Claude author)
           | read: https://github.com/JinnZ2/JinnZ2/pull/874 | -> dispatch/returns/G11-PR874/GPT.md
-GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)
+~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
+~~          | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md~~
+~~          | PR COMMENT review, line 1 REVIEW_PASS | REVIEW_FAIL | HOLD; or -> dispatch/returns/2026-12-16_GPT_WO-STUDYWATCH2.md~~ RETURNED 2026-12-16 (PR #894 review: REVIEW_FAIL at 9c7419d, corrections; no fabricated study)
+GPT look | WO-STUDYWATCH2 r2 | re-read of JinnZ2 PR #894 after the author's corrections (review r1 block in the file header);
+          | GPT or any other non-Anthropic family; also settle the A16-010/011 v1 date
           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md
-          | PR COMMENT review, line 1 REVIEW_PASS | REVIEW_FAIL | HOLD; or -> dispatch/returns/2026-12-16_GPT_WO-STUDYWATCH2.md
+          | PR COMMENT review, line 1 REVIEW_PASS | REVIEW_FAIL | HOLD, pinned to the new head
 ```
 ## Le Chat to do
 ```text

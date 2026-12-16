@@ -65,4 +65,13 @@ return:      PR COMMENT review as above; an app that cannot comment returns one 
 addressee:   GPT (owner 2026-12-16 20:38 UTC: this review goes to GPT); OWED.md "GPT look".
              Earlier OPEN roll call withdrawn; another non-Anthropic family's review is still welcome
              as a second read.
+round 2:     2026-12-16 GPT returned REVIEW_FAIL (PR #894 review at 9c7419d: dates on A16-010/011,
+             overreach on G16-001, A16-010, A16-017, A16-014 unreadable; no fabricated study). Author
+             corrections are on the branch; see the "review r1" block in the file header. GPT, or any other
+             non-Anthropic family: re-read
+             those rows at the new head (steps 1-3 for them, step 4 against 28 / 26 / 16 and
+             {TOWARD_FILL_PARTIAL 18, BOUNDS 8, CONFIRMS_OPEN 2}); same return form, pinned to the head.
+             Date on A16-010/011 left UNRESOLVED by the author: the abs page shows "Submitted:
+             2026-12-10" with no time; the review cites submission history 2026-12-09 11:30:56 UTC.
+             Settle it from the page you read, quoting the line; it does not change counts.
 ```
