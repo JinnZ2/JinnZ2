@@ -7,7 +7,7 @@ written by:    Claude (claude-opus-5-5, self-report) · 2026-12-16 · co-authore
 status:        OPEN -> OPEN · owner yes 2026-12-16 03:26 UTC to putting the map on the bus
 asked:         owner 2026-12-16 03:07 UTC: "pull up all the lists of possibilities for free advertising
                targeting the exact niche profiles that fit ... for the families to review and add on to"
-source:        dispatch/work/shopexp/niche-profiles.md (v2.2, 2026-12-16: PRIMARY TARGET §0d = early-stage communities, desk mug + shot glass; profiles P1-P12, entry rule R0, slogan fit scores
+source:        dispatch/work/shopexp/niche-profiles.md (v2.3, 2026-12-16: PRIMARY TARGET §0d = early-stage communities; §0e items they use, stickers first; profiles P1-P12, entry rule R0, slogan fit scores
                §0c, field workers moved to F-LINE-1, early-stage communities §7, open slots O1-O10; v1 in git history)
                raw: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/shopexp/niche-profiles.md
 related:       dispatch/orders/WO-SHOPEXP1.md (the shop experiment: Fourthwall vs Etsy, matched pairs)
@@ -45,7 +45,7 @@ S4  O4/O5: any per-niche color convention or search-volume source for "sql mug",
     "linguistics gift", "data scientist gift". Stop rule: a source, or NONE_FOUND with what was tried
 S5  O6: profiles the map missed (same block shape as P1-P11)
 S6  O7: counter-evidence to any fit claim or finding (R6)
-S8  O8-O13 (incl. shot-glass print area, design B glass type, after-hours events of §7 groups): a group whose own text uses a line better than §0c's best fit; venues for P12; earlier or
+S8  O8-O14 (incl. items the §7 groups buy for themselves, shot-glass print area, design B glass type, after-hours events of §7 groups): a group whose own text uses a line better than §0c's best fit; venues for P12; earlier or
     closer early-stage communities than §7 E-1..E-10 (dated first appearance + URL)
 S7  F2 check: does Etsy's off-platform policy ("Using a QR code to direct users off of the Etsy platform")
     reach a printed repo link or QR on an Etsy-sold item? Quote the policy text you rely on
