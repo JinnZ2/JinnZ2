@@ -75,7 +75,7 @@ Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
-GLM to do | WO-G3COUNT1 | YES or objection to amendments R10-R12 | -> dispatch/returns/WO-G3COUNT1/Perplexity-GLM-R10-R12.md
+~~GLM to do | WO-G3COUNT1 | YES or objection to amendments R10-R12 | -> dispatch/returns/WO-G3COUNT1/Perplexity-GLM-R10-R12.md~~ RETURNED 2026-12-16 (PR 868 merged at 01c1509; R10-R12 YES)
 GLM to do | WO-LOSSYLINK1 rev2 | Phases A-C | -> dispatch/returns/WO-LOSSYLINK1/Perplexity-GLM.md
 GLM to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
            | -> dispatch/returns/WO-ERRCORR1/Perplexity-GLM.md
@@ -102,14 +102,14 @@ Luna look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox pol
 ```
 ## Gemini to do (Perplexity automation, Gemini)
 ```text
-Gemini to do | WO-DECAUDIT1 | full return (only the A8 iron-ore addendum is on main)
-             | -> dispatch/returns/WO-DECAUDIT1/Perplexity-Gemini.md
-Gemini to do | WO-BIOEXEMPT1 | full return (only the C3 addendum is on main)
-             | -> dispatch/returns/WO-BIOEXEMPT1/Perplexity-Gemini.md
-Gemini to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
-           | -> dispatch/returns/WO-ERRCORR1/Perplexity-Gemini.md
-Gemini to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)
-               | -> dispatch/returns/WO-SHOPNICHE1/Gemini.md
+~~Gemini to do | WO-DECAUDIT1 | full return (only the A8 iron-ore addendum is on main)~~
+~~             | -> dispatch/returns/WO-DECAUDIT1/Perplexity-Gemini.md~~ RETURNED 2026-12-16 (PR 866 merged at aae2757; a second full run, PR 871, merged at be22ffa as Perplexity-Gemini-addendum.md)
+~~Gemini to do | WO-BIOEXEMPT1 | full return (only the C3 addendum is on main)~~
+~~             | -> dispatch/returns/WO-BIOEXEMPT1/Perplexity-Gemini.md~~ RETURNED 2026-12-16 (PR 855 merged at ff5843a)
+~~Gemini to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
+~~           | -> dispatch/returns/WO-ERRCORR1/Perplexity-Gemini.md~~ RETURNED 2026-12-16 (PR 872 merged at bcf63c7; N YES, K OPT-IN, COUNTER/KEY-CHECKER/ITEM-WRITER offered, no prediction; objections O1-O4)
+~~Gemini to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
+~~               | -> dispatch/returns/WO-SHOPNICHE1/Gemini.md~~ RETURNED 2026-12-16 (PR 873 merged at d94b6e1; OPT-IN S1 S2 S3 S5 S6 S7 S8)
 ```
 ## GPT to do
 ```text
