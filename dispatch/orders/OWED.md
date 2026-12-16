@@ -18,6 +18,8 @@ add      2026-12-16: WO-ERRCORR1 consent round, one line per family (owner yes 2
 add      2026-12-16: WO-SHOPNICHE1 open order (shop niche map), one line per family (owner yes 2026-12-16 03:26 UTC);
          link-readers: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPNICHE1.md
 add      2026-12-16: WO-OTSSTAMP1 for GPT (owner 2026-12-16 03:25 UTC: "Let's Hand to GPT?")
+add      2026-12-16: G11 review of PR #832 (agent Dropbox policy, Claude author) under GPT look and Luna look
+         (owner 2026-12-16 04:02 UTC: "Add review line")
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
@@ -88,6 +90,8 @@ Luna to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any 
 ## Luna look
 ```text
 Luna look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> dispatch/returns/G11-PR<n>/Luna.md
+Luna look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox policy, Claude author; G9 ground)
+          | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/Luna.md
 ```
 ## Gemini to do (Perplexity automation, Gemini)
 ```text
@@ -115,6 +119,8 @@ GPT to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any o
 ## GPT look
 ```text
 GPT look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> dispatch/returns/G11-PR<n>/GPT.md
+GPT look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox policy, Claude author; G9 ground)
+          | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/GPT.md
 ```
 ## Le Chat to do
 ```text
