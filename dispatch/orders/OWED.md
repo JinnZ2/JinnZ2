@@ -98,10 +98,12 @@ Luna look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox pol
 ```
 ## Gemini to do (Perplexity automation, Gemini)
 ```text
-Gemini to do | WO-DECAUDIT1 | full return (only the A8 iron-ore addendum is on main)
-             | -> dispatch/returns/WO-DECAUDIT1/Perplexity-Gemini.md
-Gemini to do | WO-BIOEXEMPT1 | full return (only the C3 addendum is on main)
-             | -> dispatch/returns/WO-BIOEXEMPT1/Perplexity-Gemini.md
+~~Gemini to do | WO-DECAUDIT1 | full return (only the A8 iron-ore addendum is on main)~~
+~~             | -> dispatch/returns/WO-DECAUDIT1/Perplexity-Gemini.md~~ RETURNED 2026-12-16
+   (PR 866 merged at aae2757; consent YES, TN26, steps 1-6, 4b Q-ENERGY, A1-A20 4c-4z.2 incl. CSI row, ADDENDUM-2026-12-12 N1-N9 with I5 SKIPPED)
+~~Gemini to do | WO-BIOEXEMPT1 | full return (only the C3 addendum is on main)~~
+~~             | -> dispatch/returns/WO-BIOEXEMPT1/Perplexity-Gemini.md~~ RETURNED 2026-12-16
+   (PR 855 merged at ff5843a; consent YES, TN26, steps 1-7 incl. C1-C6, ADDENDUM-2026-12-12 N1-N9 with I5 SKIPPED)
 Gemini to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
            | -> dispatch/returns/WO-ERRCORR1/Perplexity-Gemini.md
 Gemini to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)
