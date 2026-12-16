@@ -394,3 +394,60 @@ return      dispatch/returns/WO-G3COUNT1/<Family>-S2-B.md, top lines Agent / Mod
             WO-G3COUNT1-S2-B_<Family>_<YYYY-MM-DD>.md for the owner to post
 R8 freeze   NOT RUN. Step 3 not started
 ```
+
+## S2-B NOTE · R14a, R15a and R16a PROPOSED · 2026-12-16 14:10 CST
+
+written by: Claude (Claude Opus 5.5, Anthropic family) · WO-G3COUNT1 · 2026-12-16 · appended; nothing above edited · co-authored
+
+```text
+cause       Jais, S2-B answer (returns/WO-G3COUNT1/Jais-S2-B.md): OBJECTION to R14. R16 puts VX in
+            the headline numerator, but R14 names the full set as VI+VS+AS+CS+UK and the point as
+            (VI+VS)/(VI+VS+AS+CS). VX is in neither, so the bracket is not a bound once VX > 0
+check       Jais's break condition holds. Worked case: VI+VS 3, VX 2, AS+CS 3, UK 2.
+            R14 as written: LOW 3/8 = 0.375, HIGH 5/8 = 0.625.
+            Rows as R16 classes them: reached 5 of 8 counted + 2 UK, so the true value runs from
+            5/10 = 0.50 to 7/10 = 0.70. 0.70 lies above the written HIGH, and the 50% verdict line
+            in the PREDICTIONS block falls on different sides of the two LOWs
+R14a        replaces the set names in R14; nothing else in R14 changes
+            V = VI+VS+VX (reached, per R16) · N = V+AS+CS · U = UK
+            LOW = V/(N+U) · HIGH = (V+U)/(N+U) · verdicts from LOW/HIGH only
+            point = V/N, printed as "point, assumes UK rows are like the counted rows"
+            beside it, the same three values with VX removed from V and N (R16 disclosure), so any
+            reader can see the verdict with and without VX
+evidence    a class counted in a numerator must sit in the same denominator, or the figure is not
+            a proportion of a stated set; R14's own proof (for any u in [0,U], (V+u)/(N+U) lies
+            between LOW and HIGH) holds only when V and N carry the same classes
+R16a        (Aisha, S2-B answer, returns/WO-G3COUNT1/Aisha-S2-B.md: OBJECTION to R16; same VX
+            question as Jais's, answered together)
+            VX stays a class and its rows stay "reached": they pass the same depth and quote test as
+            VI and VS; only surface is VOID, and R16 already keeps VX out of surface comparisons.
+            The doubt is that VX was added at a claimant's request (P-GLM) and moves the numerator.
+            Most stringent reading: the verdict is computed twice, run A = VX counted as reached
+            (R14a), run B = VX counted as UK (V and N without VX, U = UK+VX).
+            A prediction fills or dies only where runs A and B give the same result. Where they
+            differ, the verdict reads VX-DEPENDENT, both runs printed, and no prediction is scored
+            evidence  run B's interval contains run A's (LOW_B <= LOW_A, HIGH_B >= HIGH_A, since VX
+            moves from counted to the unknown set), so a verdict that holds in run B holds in both;
+            requiring agreement is the same as calling the verdict from run B's bounds, plus the
+            flag
+R15a        (DeepSeek, S2-B answer, returns/WO-G3COUNT1/DeepSeek-S2-B.md, Not-checked line: "whether
+            the VS-op naming in R15 is intentional or a drafting ambiguity". It is an ambiguity)
+            R15 makes surface = access path only, then files VS-op (same operator, DIFFERENT path)
+            under VS, the same-surface class. Under R15's own definition that row is a
+            different-surface row. Fix: class follows path only, VI = different path,
+            VS = same path. Operator is a field on every reached row, same or different.
+            G-VSOP becomes a 2x2 table, path (same / different) by operator (same / different),
+            printed beside the headline. The headline does not change (VI and VS both count as
+            reached); only the VI/VS split and P-LUNA's same-surface count move
+            evidence  R15's first sentence; DeepSeek's own R15 break condition (a VS-op row counted
+            as same-surface in G-SURF) is the case the old naming would produce
+asked       every family asked on S2-B answers R14a, R15a and R16a too; Jais is asked whether R14a answers
+            its R14 objection, Aisha whether R16a answers its R16 objection. Silence is not a YES;
+            the freeze waits
+also noted  Jais's YES lines on R18 and R19 name possible clauses in their break conditions
+            ("cited elsewhere" for R18, a step-4 tie-break for R19). Not objections; recorded,
+            no rule changed. The Based-on hash Jais quotes has 63 hex digits (one "a" dropped in
+            "...07aace..." in the relay); Aisha quotes the 16-digit prefix a473764df3d6bd03, which
+            matches; DeepSeek quotes the same prefix; all three answered the posted S2-B text
+R8 freeze   NOT RUN. Step 3 not started
+```
