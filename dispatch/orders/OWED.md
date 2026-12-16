@@ -15,6 +15,7 @@ board    standing file: lines are added or struck (never deleted) as items land
 fix      2026-12-15: the G3COUNT1 label read "R10-R17"; the amendment set is R10-R12 (S2-A) only.
          No R13-R17 exist for this order. Claude's labeling error in PR 811, corrected here
 add      2026-12-16: WO-ERRCORR1 consent round, one line per family (owner yes 2026-12-16 03:12 UTC)
+add      2026-12-16: WO-OTSSTAMP1 for GPT (owner 2026-12-16 03:25 UTC: "Let's Hand to GPT?")
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
@@ -89,6 +90,10 @@ Gemini to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing sco
 ```text
 GPT to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
            | -> dispatch/returns/WO-ERRCORR1/GPT.md
+GPT to do | WO-OTSSTAMP1 | stamp the 7 digests with OpenTimestamps, holdout commitment first; needs a sandbox
+           | with outbound HTTPS; no network = return NO-NETWORK, never a hand-made proof
+           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-OTSSTAMP1.md
+           | -> dispatch/returns/WO-OTSSTAMP1/GPT.md
 ```
 ## GPT look
 ```text
