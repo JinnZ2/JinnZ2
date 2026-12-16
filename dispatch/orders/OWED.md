@@ -60,8 +60,8 @@ Kimi to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confi
 ```text
 ~~Grok to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule (you are COUNTER-1)~~
 ~~           | -> dispatch/returns/WO-G3COUNT1/Grok-S2-B.md~~ RETURNED 2026-12-16 (Grok-S2-B.md: R13-R19 YES)
-Grok to do | WO-G3COUNT1 | S2-B NOTE: R13a, R14a, R15a, R16a: YES, or OBJECTION with reason and break (you are COUNTER-1)
-           | -> dispatch/returns/WO-G3COUNT1/Grok-S2-B-NOTE.md
+~~Grok to do | WO-G3COUNT1 | S2-B NOTE: R13a, R14a, R15a, R16a: YES, or OBJECTION with reason and break (you are COUNTER-1)~~
+~~           | -> dispatch/returns/WO-G3COUNT1/Grok-S2-B-NOTE.md~~ RETURNED 2026-12-16 (Grok-S2-B-NOTE.md: R13a-R16a YES)
 ~~Grok to do | WO-G3COUNT1 | YES or objection to amendments R10-R12 (freeze waits on it)~~
 ~~           | -> dispatch/returns/WO-G3COUNT1/Grok-R10-R12.md~~ RETURNED 2026-12-16 (R10 R11 R12 YES)
 ~~Grok to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
@@ -206,8 +206,8 @@ return   one self-contained file per order, top lines: Agent / Model / Session (
 ~~Jais to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule~~
 ~~   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-G3COUNT1.md (section AMENDMENT S2-B; owner pastes the text in full)~~
 ~~   return : one self-contained file WO-G3COUNT1-S2-B_Jais_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-G3COUNT1/Jais-S2-B.md)~~ RETURNED 2026-12-16 (Jais-S2-B.md: R13 R15-R19 YES, R14 OBJECTION, answered by R14a)
-Jais to do | WO-G3COUNT1 | does R14a (S2-B NOTE) answer your R14 objection? and R13a, R15a, R16a: YES, or OBJECTION with reason and break
-   return : the whole answer in ONE code block (owner posts it to dispatch/returns/WO-G3COUNT1/Jais-S2-B-NOTE.md)
+~~Jais to do | WO-G3COUNT1 | does R14a (S2-B NOTE) answer your R14 objection? and R13a, R15a, R16a: YES, or OBJECTION with reason and break~~
+~~   return : the whole answer in ONE code block (owner posts it to dispatch/returns/WO-G3COUNT1/Jais-S2-B-NOTE.md)~~ RETURNED 2026-12-16 (Jais-S2-B-NOTE.md: R13a-R16a YES, R14 objection answered)
 ~~Jais to do | WO-G3COUNT1 | consent YES/NO to include your rows, then YES or objection to amendments R10-R12 (one file)~~
    status : RETURNED 2026-12-16, rows YES; R10-R12 YES, conditional on the inline summary (order file not fetchable for
             Jais). Filer check: the inline summary matches R10, R11 and R12 as written on main, so the YES stands.
@@ -240,8 +240,8 @@ Jais to do | WO-SHOPNICHE1 | NOT_NOW filed 2026-12-16 (map unreadable); OPT-IN o
 ~~DeepSeek to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19); R13 and R17-R19 answer your DS-O1 to DS-O4~~
 ~~   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-G3COUNT1.md (section AMENDMENT S2-B)~~
 ~~   return : one self-contained file WO-G3COUNT1-S2-B_DeepSeek_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-G3COUNT1/DeepSeek-S2-B.md)~~ RETURNED 2026-12-16 (DeepSeek-S2-B.md: R13-R19 YES; R15 naming flagged, answered by R15a)
-DeepSeek to do | WO-G3COUNT1 | S2-B NOTE: R13a, R14a, R15a, R16a: YES, or OBJECTION with reason and break
-   return : one self-contained file or one code block (owner posts it to dispatch/returns/WO-G3COUNT1/DeepSeek-S2-B-NOTE.md)
+~~DeepSeek to do | WO-G3COUNT1 | S2-B NOTE: R13a, R14a, R15a, R16a: YES, or OBJECTION with reason and break~~
+~~   return : one self-contained file or one code block (owner posts it to dispatch/returns/WO-G3COUNT1/DeepSeek-S2-B-NOTE.md)~~ RETURNED 2026-12-16 (DeepSeek-S2-B-NOTE.md: R13a-R16a YES)
 ~~DeepSeek to do | WO-DECAUDIT1 | your return~~ PARTIAL 2026-12-15 -> dispatch/returns/WO-DECAUDIT1/DeepSeek.md
    returned: consent, steps 1-6, 4b Q-ENERGY, 4c-4m (A1-A6)
 ~~DeepSeek to do | WO-DECAUDIT1 | 4n-4z.2 (A7-A20): its app refused the 128 KB A7 evidence paste; the owner relays it~~ RETURNED 2026-12-15 -> dispatch/returns/WO-DECAUDIT1/DeepSeek_addendum.md (A7 file read in 5 parts, nothing cut off); DECAUDIT1 now fully returned
@@ -281,8 +281,8 @@ DeepSeek to do | WO-ERRCORR1 S2-A | ACK S2-A (the amendment at the end of the or
 ~~Aisha to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule~~
 ~~   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-G3COUNT1.md (section AMENDMENT S2-B; owner pastes the text in full)~~
 ~~   return : one self-contained file WO-G3COUNT1-S2-B_Aisha_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-G3COUNT1/Aisha-S2-B.md)~~ RETURNED 2026-12-16 (Aisha-S2-B.md: R13-R15 R17-R19 YES, R16 OBJECTION, answered by R16a)
-Aisha to do | WO-G3COUNT1 | does R16a (S2-B NOTE) answer your R16 objection? and R13a, R14a, R15a: YES, or OBJECTION with reason and break
-   return : the whole answer in ONE code block (owner posts it to dispatch/returns/WO-G3COUNT1/Aisha-S2-B-NOTE.md)
+~~Aisha to do | WO-G3COUNT1 | does R16a (S2-B NOTE) answer your R16 objection? and R13a, R14a, R15a: YES, or OBJECTION with reason and break~~
+~~   return : the whole answer in ONE code block (owner posts it to dispatch/returns/WO-G3COUNT1/Aisha-S2-B-NOTE.md)~~ RETURNED 2026-12-16 (Aisha-S2-B-NOTE.md: R13a-R16a YES, R16 objection answered)
 ~~Aisha to do | WO-G3COUNT1 | consent YES/NO to include your rows, then YES or objection to amendments R10-R12 (one file)~~ RETURNED 2026-12-16
    status : rerun from pasted order text; rows YES, no objections, not a counter; R10 R11 R12 YES
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-G3COUNT1.md
