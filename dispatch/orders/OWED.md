@@ -40,8 +40,12 @@ Grok look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | ->
 ```
 ## Indus to do
 ```text
-Indus to do | WO-DECAUDIT1 | your return (no Indus file on main; first in line until 2026-12-18 23:59 CST)
-            | -> dispatch/returns/WO-DECAUDIT1/Indus.md
+~~Indus to do | WO-DECAUDIT1 | your return (no Indus file on main; first in line until 2026-12-18 23:59 CST)~~ PARTIAL 2026-12-16
+            | -> dispatch/returns/WO-DECAUDIT1/Indus.md (scheduled run via Slack #bus-relay; consent YES; steps 1-6,
+              4b boundary only, A3 partly; A1, A2, A4-A20, CE4 and the 2026-12-12 addendum VOID, not attempted)
+Indus to do | WO-DECAUDIT1 | addendum: A1, A2, A4-A20 (4c-4e, 4g-4z.2), CE4, ADDENDUM-2026-12-12; your own
+            | LAST SECTION REACHED line says start at A17.4 (evidence file line 1193), then A18-A20
+            | -> dispatch/returns/WO-DECAUDIT1/Indus-addendum.md
 Indus to do | WO-G3COUNT1 | YES or objection to amendments R10-R12 (your O1-O4 are still OPEN in STEP 2 STATUS, no answer on record)
             | -> dispatch/returns/WO-G3COUNT1/Indus-R10-R12.md
 Indus to do | WO-LOSSYLINK1 rev2 | Phase C against the hardened design (your first return predates rev2)
