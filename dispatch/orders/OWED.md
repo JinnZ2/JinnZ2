@@ -44,16 +44,16 @@ Kimi look | G11 review of JinnZ2 PR #791 #795 #796 (Manus, model not named) and 
 ```
 ## Grok to do
 ```text
-Grok to do | WO-G3COUNT1 | YES or objection to amendments R10-R12 (freeze waits on it)
-           | -> dispatch/returns/WO-G3COUNT1/Grok-R10-R12.md
-Grok to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
-           | -> dispatch/returns/WO-ERRCORR1/Grok.md
-Grok to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)
-             | -> dispatch/returns/WO-SHOPNICHE1/Grok.md
+~~Grok to do | WO-G3COUNT1 | YES or objection to amendments R10-R12 (freeze waits on it)~~
+~~           | -> dispatch/returns/WO-G3COUNT1/Grok-R10-R12.md~~ RETURNED 2026-12-16 (R10 R11 R12 YES)
+~~Grok to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
+~~           | -> dispatch/returns/WO-ERRCORR1/Grok.md~~ RETURNED 2026-12-16 (N YES, K OPT-IN, no roles, no prediction)
+Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S7 (read only) still open
+             | -> dispatch/returns/WO-SHOPNICHE1/Grok.md (add steps as a new file or follow-up)
 ```
 ## Grok look
 ```text
-Grok look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> dispatch/returns/G11-PR<n>/Grok.md
+~~Grok look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> dispatch/returns/G11-PR<n>/Grok.md~~ RETURNED 2026-12-16 (four PASS)
 ```
 ## Indus to do
 ```text
