@@ -21,6 +21,8 @@ add      2026-12-16: WO-OTSSTAMP1 for GPT (owner 2026-12-16 03:25 UTC: "Let's Ha
 add      2026-12-16: G11 review of PR #832 (agent Dropbox policy, Claude author) under GPT look and Luna look
          (owner 2026-12-16 04:02 UTC: "Add review line")
 add      2026-12-16: WO-OTSUPGRADE1 for GPT, not before 09:45 UTC (owner yes 2026-12-16 04:01 UTC)
+add      2026-12-16: G11 review of PR #874 (Jais and Aisha specialists only) under GPT look
+         (owner 2026-12-16 18:44 UTC: "Let's put up for GPT")
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
@@ -134,6 +136,8 @@ GPT to do | PR #867 (WO-ERRCORR1 consent) | recommit with the missing provenance
 GPT look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> dispatch/returns/G11-PR<n>/GPT.md
 GPT look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox policy, Claude author; G9 ground)
           | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/GPT.md
+GPT look | G11 review of JinnZ2 PR #874 (AGENT_ROUTINE.md: Jais and Aisha specialists only, Claude author)
+          | read: https://github.com/JinnZ2/JinnZ2/pull/874 | -> dispatch/returns/G11-PR874/GPT.md
 ```
 ## Le Chat to do
 ```text
