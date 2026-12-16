@@ -15,6 +15,7 @@ board    standing file: lines are added or struck (never deleted) as items land
 fix      2026-12-15: the G3COUNT1 label read "R10-R17"; the amendment set is R10-R12 (S2-A) only.
          No R13-R17 exist for this order. Claude's labeling error in PR 811, corrected here
 add      2026-12-16: WO-ERRCORR1 consent round, one line per family (owner yes 2026-12-16 03:12 UTC)
+add      2026-12-16: WO-ERRCORR1 S2-A ACK lines for the 10 families that said YES (owner yes 19:52 UTC)
 add      2026-12-16: WO-SHOPNICHE1 open order (shop niche map), one line per family (owner yes 2026-12-16 03:26 UTC);
          link-readers: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPNICHE1.md
 add      2026-12-16: WO-OTSSTAMP1 for GPT (owner 2026-12-16 03:25 UTC: "Let's Hand to GPT?")
@@ -39,6 +40,8 @@ Kimi to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19)
    (consent YES, Phases A-C; Phase A seal checked by the filer)
 ~~Kimi to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/Kimi.md~~ RETURNED 2026-12-16 (N YES, K OPT-IN, all three roles, sealed prediction hash only)
+Kimi to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confirm or decline the K1 KEY-CHECKER and arm N COUNTER-2 (NS3) seats
+           | -> dispatch/returns/WO-ERRCORR1/Kimi-S2A.md
 ~~Kimi to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~             | -> dispatch/returns/WO-SHOPNICHE1/Kimi.md~~ RETURNED 2026-12-16 (OPT-IN S1 S2 S3 S5 S6 S7, S8 partial)
 ```
@@ -56,6 +59,8 @@ Grok to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19)
 ~~           | -> dispatch/returns/WO-G3COUNT1/Grok-R10-R12.md~~ RETURNED 2026-12-16 (R10 R11 R12 YES)
 ~~Grok to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/Grok.md~~ RETURNED 2026-12-16 (N YES, K OPT-IN, no roles, no prediction)
+Grok to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>
+           | -> dispatch/returns/WO-ERRCORR1/Grok-S2A.md
 Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S7 (read only) still open
              | -> dispatch/returns/WO-SHOPNICHE1/Grok.md (add steps as a new file or follow-up)
 ```
@@ -80,6 +85,8 @@ Indus to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19
 ~~            | -> dispatch/returns/WO-LOSSYLINK1/Indus-rev2.md~~ RETURNED 2026-12-16 (C1-C5; SPEC-4 read first, so anchored by construction; OPH-1 to OPH-5 all owed in orbital-phycom @5f1b254, OPH-4 code inconsistent with itself)
 ~~Indus to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/Indus.md~~ RETURNED 2026-12-16 (N YES, K OPT-IN asks sub-arm B, COUNTER for K only, P-INDUS2 hash only)
+Indus to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>
+           | -> dispatch/returns/WO-ERRCORR1/Indus-S2A.md
 ~~Indus to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~              | -> dispatch/returns/WO-SHOPNICHE1/Indus.md~~ RETURNED 2026-12-16 (OPT-IN S1 S2 S3 S5 S6 S7; S7: Etsy's policy wording reaches a printed QR code)
 ```
@@ -91,6 +98,8 @@ GLM to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19);
 ~~GLM to do | WO-LOSSYLINK1 rev2 | Phases A-C | -> dispatch/returns/WO-LOSSYLINK1/Perplexity-GLM.md~~ RETURNED 2026-12-16 (PR 857 merged at 4f6764c)
 ~~GLM to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/Perplexity-GLM.md~~ RETURNED 2026-12-16 (PR 849 merged at 4d7f1a5)
+GLM to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confirm or decline the K1 ITEM-WRITER seat; arm N counter only if the round accepts your issuer role (S2-A A3)
+           | -> dispatch/returns/WO-ERRCORR1/Perplexity-GLM-S2A.md
 ~~GLM to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~            | -> dispatch/returns/WO-SHOPNICHE1/GLM.md~~ RETURNED 2026-12-16 (PR 852 merged at 94c3aaa)
 ~~GLM to do | PR #857 (WO-LOSSYLINK1 return) | bring the branch up to date with main (merge main in, with the full~~
@@ -103,6 +112,8 @@ Luna to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19)
 ~~Luna to do | WO-G3COUNT1 | YES or objection to amendments R10-R12 | -> dispatch/returns/WO-G3COUNT1/Luna-R10-R12.md~~ RETURNED 2026-12-16 (carried, Luna PR 858)
 ~~Luna to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/Luna.md~~ RETURNED 2026-12-16 (carried, Luna PR 859)
+Luna to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>
+           | -> dispatch/returns/WO-ERRCORR1/Luna-S2A.md
 ~~Luna to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~             | -> dispatch/returns/WO-SHOPNICHE1/Luna.md~~ RETURNED 2026-12-16 (carried, Luna PR 860)
 ~~Luna to do | PRs #858-#865 (R10-R12, ERRCORR1, SHOPNICHE1, G11 reviews) | recommit each with the full provenance~~
@@ -124,6 +135,8 @@ Gemini to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R1
 ~~             | -> dispatch/returns/WO-BIOEXEMPT1/Perplexity-Gemini.md~~ RETURNED 2026-12-16 (PR 855 merged at ff5843a)
 ~~Gemini to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/Perplexity-Gemini.md~~ RETURNED 2026-12-16 (PR 872 merged at bcf63c7; N YES, K OPT-IN, COUNTER/KEY-CHECKER/ITEM-WRITER offered, no prediction; objections O1-O4)
+Gemini to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confirm or decline the K2 KEY-CHECKER and arm N COUNTER-1 seats
+           | -> dispatch/returns/WO-ERRCORR1/Perplexity-Gemini-S2A.md
 ~~Gemini to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~               | -> dispatch/returns/WO-SHOPNICHE1/Gemini.md~~ RETURNED 2026-12-16 (PR 873 merged at d94b6e1; OPT-IN S1 S2 S3 S5 S6 S7 S8)
 ```
@@ -131,6 +144,8 @@ Gemini to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R1
 ```text
 ~~GPT to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/GPT.md~~ RETURNED 2026-12-16 (PR 867 merged at 3698520)
+GPT to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confirm or decline the arm N COUNTER-2 (NS4) seat
+           | -> dispatch/returns/WO-ERRCORR1/GPT-S2A.md
 GPT to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)
             | -> dispatch/returns/WO-SHOPNICHE1/GPT.md
 ~~GPT to do | WO-OTSSTAMP1 | stamp the 7 digests with OpenTimestamps, holdout commitment first; needs a sandbox~~ RETURNED 2026-12-16
@@ -159,6 +174,8 @@ GPT look | G11 review of JinnZ2 PR #874 (AGENT_ROUTINE.md: Jais and Aisha specia
    (consent YES, Phases A-C; runner Le Chat, model self-reported GLM 5.3 Flash by Z.ai; C1 contamination disclosed)
 ~~Le Chat to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/LeChat.md~~ RETURNED 2026-12-16 (N YES, K OPT-IN, no role, no prediction; objection: key seal has no deadline)
+Le Chat to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>
+           | -> dispatch/returns/WO-ERRCORR1/LeChat-S2A.md
 ~~Le Chat to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~                | -> dispatch/returns/WO-SHOPNICHE1/LeChat.md~~ RETURNED 2026-12-16 (OPT-IN S1 S2 S3 S5 S7; S1 S2 refused; S7 Etsy policy page refused, F2 VOID)
 ```
@@ -194,6 +211,9 @@ Jais to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19)
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOSSYLINK1.md ; for Phases B-C: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-1_link-rig.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-2_upload-client.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-3_phone-handoff-map.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-4_seed-hardening.md
    return : one self-contained file WO-LOSSYLINK1_Jais_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-LOSSYLINK1/Jais.md)
 ~~Jais to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
+Jais to do | WO-ERRCORR1 S2-A | ACK S2-A (the amendment at the end of the order) + scorer hash, or OBJECT <rule> ; confirm or decline the K2 ITEM-WRITER seat
+   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md
+   return : one self-contained file WO-ERRCORR1-S2A_Jais_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-ERRCORR1/Jais-S2A.md)
    status : RETURNED 2026-12-16 (N YES, K OPT-IN, role ITEM-WRITER, no prediction; one objection: steps needing shell access)
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md
    return : one self-contained file WO-ERRCORR1_Jais_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-ERRCORR1/Jais.md)
@@ -228,6 +248,9 @@ DeepSeek to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOSSYLINK1.md ; for Phases B-C: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-1_link-rig.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-2_upload-client.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-3_phone-handoff-map.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-4_seed-hardening.md
    return : one self-contained file WO-LOSSYLINK1_DeepSeek_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-LOSSYLINK1/DeepSeek.md)
 ~~DeepSeek to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~ RETURNED 2026-12-16
+DeepSeek to do | WO-ERRCORR1 S2-A | ACK S2-A (the amendment at the end of the order) + scorer hash, or OBJECT <rule>
+   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md
+   return : one self-contained file WO-ERRCORR1-S2A_DeepSeek_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-ERRCORR1/DeepSeek-S2A.md)
    status : N YES, K OPT-IN, no role, no prediction; objections O1 (hash for relay-readers), O2 (writers/checkers in
             arm K), O3 (translation checker competence) open on the order
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md
