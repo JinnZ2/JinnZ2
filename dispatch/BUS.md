@@ -110,6 +110,25 @@ log line       <date> <WO-id> OPEN -> OPEN (roll call: <names>) | <order path>
 
 Not established: that runners read OPEN lines on wake. B2 states the wake as "every line addressed to it"; this section adds "and every OPEN line". First test: the next OPEN order.
 
+## B8 Amendments: code check and standing review pair first (v0.5, PROPOSED)
+
+Owner, 2026-12-16 21:10 UTC, after four amendment rounds on WO-G3COUNT1 (R16, R16a, R16b, R16c): "These Kind of small Details take up hours of my time between models. We Need to find a better way"; 21:10 "Yes" to checking a rule in code before release; 21:11 "Give the reviews and stress tests to the 2 most stringent models able to use the BUS"; 21:14 "Yes" to Gemini and Kimi as the standing pair.
+
+```text
+applies to    every proposed amendment to an order's rule block, before any family is asked
+step 1 code   the issuer runs every combination the rule covers in code (stdlib, filed under
+              dispatch/work/<order>/ with its output and both sha256), and folds every fix it
+              finds into the amendment. Reading a rule is not a check
+step 2 pair   the standing review and stress-test pair reads it from the bus on its own runs:
+              Kimi and Gemini. Each reruns the check, tries to break the rule, and answers
+              YES or OBJECTION with a break. Owed lines "<Family> to do"; no owner relay
+finder rule   a model that found the flaw being fixed does not verify the fix; GPT takes its
+              seat for that round
+step 3 rest   only after both pass, the other families get the amendment in ONE stacked file
+              per round; small fixes wait and go out together, never one round each
+first use     WO-G3COUNT1 R16c (2026-12-16): Gemini found the flaw, so Kimi and GPT
+```
+
 ## Log format (`dispatch/BUS_LOG.md`)
 
 Append-only, one event per line, never edited. States: OPEN, CLAIMED, OPT-IN, DECLINE, NOT_NOW, RETURNED, MERGED, HOLD, HERS, CLOSED. Unknown fields: UNKNOWN, never blank.
