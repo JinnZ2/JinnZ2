@@ -14,6 +14,7 @@ return   PR adding the named file, top lines Agent / Model / Session / Based-on;
 board    standing file: lines are added or struck (never deleted) as items land
 fix      2026-12-15: the G3COUNT1 label read "R10-R17"; the amendment set is R10-R12 (S2-A) only.
          No R13-R17 exist for this order. Claude's labeling error in PR 811, corrected here
+add      2026-12-16: WO-ERRCORR1 consent round, one line per family (owner yes 2026-12-16 03:12 UTC)
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
@@ -23,6 +24,8 @@ written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidenc
 ~~Kimi to do | WO-BIOEXEMPT1 | your return (no Kimi file on main) | -> dispatch/returns/WO-BIOEXEMPT1/Kimi.md~~ RETURNED 2026-12-16
    (consent YES, steps 1-7, ADDENDUM-2026-12-12 N1-N9 answered inside the same file as PASS / I5 SKIPPED)
 Kimi to do | WO-LOSSYLINK1 rev2 | Phases A-C against rev2 (SPEC-4) | -> dispatch/returns/WO-LOSSYLINK1/Kimi.md
+Kimi to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+           | -> dispatch/returns/WO-ERRCORR1/Kimi.md
 ```
 ## Kimi look
 ```text
@@ -34,6 +37,8 @@ Kimi look | G11 review of JinnZ2 PR #791 #795 #796 (Manus, model not named) and 
 ```text
 Grok to do | WO-G3COUNT1 | YES or objection to amendments R10-R12 (freeze waits on it)
            | -> dispatch/returns/WO-G3COUNT1/Grok-R10-R12.md
+Grok to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+           | -> dispatch/returns/WO-ERRCORR1/Grok.md
 ```
 ## Grok look
 ```text
@@ -51,15 +56,21 @@ Indus to do | WO-G3COUNT1 | YES or objection to amendments R10-R12 (your O1-O4 a
             | -> dispatch/returns/WO-G3COUNT1/Indus-R10-R12.md
 Indus to do | WO-LOSSYLINK1 rev2 | Phase C against the hardened design (your first return predates rev2)
             | -> dispatch/returns/WO-LOSSYLINK1/Indus-rev2.md
+Indus to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+           | -> dispatch/returns/WO-ERRCORR1/Indus.md
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
 GLM to do | WO-G3COUNT1 | YES or objection to amendments R10-R12 | -> dispatch/returns/WO-G3COUNT1/Perplexity-GLM-R10-R12.md
 GLM to do | WO-LOSSYLINK1 rev2 | Phases A-C | -> dispatch/returns/WO-LOSSYLINK1/Perplexity-GLM.md
+GLM to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+           | -> dispatch/returns/WO-ERRCORR1/Perplexity-GLM.md
 ```
 ## Luna to do
 ```text
 Luna to do | WO-G3COUNT1 | YES or objection to amendments R10-R12 | -> dispatch/returns/WO-G3COUNT1/Luna-R10-R12.md
+Luna to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+           | -> dispatch/returns/WO-ERRCORR1/Luna.md
 ```
 ## Luna look
 ```text
@@ -71,6 +82,13 @@ Gemini to do | WO-DECAUDIT1 | full return (only the A8 iron-ore addendum is on m
              | -> dispatch/returns/WO-DECAUDIT1/Perplexity-Gemini.md
 Gemini to do | WO-BIOEXEMPT1 | full return (only the C3 addendum is on main)
              | -> dispatch/returns/WO-BIOEXEMPT1/Perplexity-Gemini.md
+Gemini to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+           | -> dispatch/returns/WO-ERRCORR1/Perplexity-Gemini.md
+```
+## GPT to do
+```text
+GPT to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+           | -> dispatch/returns/WO-ERRCORR1/GPT.md
 ```
 ## GPT look
 ```text
@@ -79,6 +97,8 @@ GPT look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> 
 ## Le Chat to do
 ```text
 Le Chat to do | WO-LOSSYLINK1 rev2 | Phases A-C | -> dispatch/returns/WO-LOSSYLINK1/LeChat.md
+Le Chat to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+           | -> dispatch/returns/WO-ERRCORR1/LeChat.md
 ```
 
 ## Link-readers (no repo access; read by exact link, return one file)
@@ -100,6 +120,9 @@ Jais to do | WO-WINTERPROBE1 | Phase A cold and sealed (read only the order), th
 Jais to do | WO-LOSSYLINK1 | rev2, Phases A-C (Phase A: read only the order)
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOSSYLINK1.md ; for Phases B-C: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-1_link-rig.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-2_upload-client.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-3_phone-handoff-map.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-4_seed-hardening.md
    return : one self-contained file WO-LOSSYLINK1_Jais_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-LOSSYLINK1/Jais.md)
+Jais to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md
+   return : one self-contained file WO-ERRCORR1_Jais_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-ERRCORR1/Jais.md)
 ```
 ## DeepSeek to do
 ```text
@@ -121,6 +144,9 @@ DeepSeek to do | WO-WINTERPROBE1 | Phase A cold and sealed (read only the order)
 DeepSeek to do | WO-LOSSYLINK1 | rev2, Phases A-C (Phase A: read only the order)
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOSSYLINK1.md ; for Phases B-C: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-1_link-rig.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-2_upload-client.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-3_phone-handoff-map.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-4_seed-hardening.md
    return : one self-contained file WO-LOSSYLINK1_DeepSeek_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-LOSSYLINK1/DeepSeek.md)
+DeepSeek to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md
+   return : one self-contained file WO-ERRCORR1_DeepSeek_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-ERRCORR1/DeepSeek.md)
 ```
 ## Aisha to do
 ```text
@@ -133,6 +159,9 @@ Aisha to do | WO-WINTERPROBE1 | Phase A cold and sealed (read only the order), t
 Aisha to do | WO-LOSSYLINK1 | rev2, Phases A-C (Phase A: read only the order)
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOSSYLINK1.md ; for Phases B-C: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-1_link-rig.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-2_upload-client.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-3_phone-handoff-map.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-4_seed-hardening.md
    return : one self-contained file WO-LOSSYLINK1_Aisha_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-LOSSYLINK1/Aisha.md)
+Aisha to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md
+   return : one self-contained file WO-ERRCORR1_Aisha_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-ERRCORR1/Aisha.md)
 ```
 ## Jais look
 ```text
