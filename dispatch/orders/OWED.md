@@ -14,6 +14,13 @@ return   PR adding the named file, top lines Agent / Model / Session / Based-on;
 board    standing file: lines are added or struck (never deleted) as items land
 fix      2026-12-15: the G3COUNT1 label read "R10-R17"; the amendment set is R10-R12 (S2-A) only.
          No R13-R17 exist for this order. Claude's labeling error in PR 811, corrected here
+add      2026-12-16: WO-ERRCORR1 consent round, one line per family (owner yes 2026-12-16 03:12 UTC)
+add      2026-12-16: WO-SHOPNICHE1 open order (shop niche map), one line per family (owner yes 2026-12-16 03:26 UTC);
+         link-readers: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPNICHE1.md
+add      2026-12-16: WO-OTSSTAMP1 for GPT (owner 2026-12-16 03:25 UTC: "Let's Hand to GPT?")
+add      2026-12-16: G11 review of PR #832 (agent Dropbox policy, Claude author) under GPT look and Luna look
+         (owner 2026-12-16 04:02 UTC: "Add review line")
+add      2026-12-16: WO-OTSUPGRADE1 for GPT, not before 09:45 UTC (owner yes 2026-12-16 04:01 UTC)
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
@@ -22,7 +29,12 @@ written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidenc
 ```text
 ~~Kimi to do | WO-BIOEXEMPT1 | your return (no Kimi file on main) | -> dispatch/returns/WO-BIOEXEMPT1/Kimi.md~~ RETURNED 2026-12-16
    (consent YES, steps 1-7, ADDENDUM-2026-12-12 N1-N9 answered inside the same file as PASS / I5 SKIPPED)
-Kimi to do | WO-LOSSYLINK1 rev2 | Phases A-C against rev2 (SPEC-4) | -> dispatch/returns/WO-LOSSYLINK1/Kimi.md
+~~Kimi to do | WO-LOSSYLINK1 rev2 | Phases A-C against rev2 (SPEC-4) | -> dispatch/returns/WO-LOSSYLINK1/Kimi.md~~ RETURNED 2026-12-16
+   (consent YES, Phases A-C; Phase A seal checked by the filer)
+Kimi to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+           | -> dispatch/returns/WO-ERRCORR1/Kimi.md
+Kimi to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)
+             | -> dispatch/returns/WO-SHOPNICHE1/Kimi.md
 ```
 ## Kimi look
 ```text
@@ -34,6 +46,10 @@ Kimi look | G11 review of JinnZ2 PR #791 #795 #796 (Manus, model not named) and 
 ```text
 Grok to do | WO-G3COUNT1 | YES or objection to amendments R10-R12 (freeze waits on it)
            | -> dispatch/returns/WO-G3COUNT1/Grok-R10-R12.md
+Grok to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+           | -> dispatch/returns/WO-ERRCORR1/Grok.md
+Grok to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)
+             | -> dispatch/returns/WO-SHOPNICHE1/Grok.md
 ```
 ## Grok look
 ```text
@@ -44,26 +60,41 @@ Grok look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | ->
 ~~Indus to do | WO-DECAUDIT1 | your return (no Indus file on main; first in line until 2026-12-18 23:59 CST)~~ PARTIAL 2026-12-16
             | -> dispatch/returns/WO-DECAUDIT1/Indus.md (scheduled run via Slack #bus-relay; consent YES; steps 1-6,
               4b boundary only, A3 partly; A1, A2, A4-A20, CE4 and the 2026-12-12 addendum VOID, not attempted)
-Indus to do | WO-DECAUDIT1 | addendum: A1, A2, A4-A20 (4c-4e, 4g-4z.2), CE4, ADDENDUM-2026-12-12; your own
-            | LAST SECTION REACHED line says start at A17.4 (evidence file line 1193), then A18-A20
-            | -> dispatch/returns/WO-DECAUDIT1/Indus-addendum.md
+~~Indus to do | WO-DECAUDIT1 | addendum: A1, A2, A4-A20 (4c-4e, 4g-4z.2), CE4, ADDENDUM-2026-12-12; your own~~
+~~            | LAST SECTION REACHED line says start at A17.4 (evidence file line 1193), then A18-A20~~
+~~            | -> dispatch/returns/WO-DECAUDIT1/Indus-addendum.md~~ RETURNED 2026-12-16 (consent YES_EXCEPT:
+              A17.4-A20 + owner sections worked; A3-A8, A10-A16 status lines only; A2 4e Q-RECYCLING not covered)
 Indus to do | WO-G3COUNT1 | YES or objection to amendments R10-R12 (your O1-O4 are still OPEN in STEP 2 STATUS, no answer on record)
             | -> dispatch/returns/WO-G3COUNT1/Indus-R10-R12.md
 Indus to do | WO-LOSSYLINK1 rev2 | Phase C against the hardened design (your first return predates rev2)
             | -> dispatch/returns/WO-LOSSYLINK1/Indus-rev2.md
+Indus to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+           | -> dispatch/returns/WO-ERRCORR1/Indus.md
+Indus to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)
+              | -> dispatch/returns/WO-SHOPNICHE1/Indus.md
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
 GLM to do | WO-G3COUNT1 | YES or objection to amendments R10-R12 | -> dispatch/returns/WO-G3COUNT1/Perplexity-GLM-R10-R12.md
 GLM to do | WO-LOSSYLINK1 rev2 | Phases A-C | -> dispatch/returns/WO-LOSSYLINK1/Perplexity-GLM.md
+GLM to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+           | -> dispatch/returns/WO-ERRCORR1/Perplexity-GLM.md
+GLM to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)
+            | -> dispatch/returns/WO-SHOPNICHE1/GLM.md
 ```
 ## Luna to do
 ```text
 Luna to do | WO-G3COUNT1 | YES or objection to amendments R10-R12 | -> dispatch/returns/WO-G3COUNT1/Luna-R10-R12.md
+Luna to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+           | -> dispatch/returns/WO-ERRCORR1/Luna.md
+Luna to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)
+             | -> dispatch/returns/WO-SHOPNICHE1/Luna.md
 ```
 ## Luna look
 ```text
 Luna look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> dispatch/returns/G11-PR<n>/Luna.md
+Luna look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox policy, Claude author; G9 ground)
+          | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/Luna.md
 ```
 ## Gemini to do (Perplexity automation, Gemini)
 ```text
@@ -71,14 +102,40 @@ Gemini to do | WO-DECAUDIT1 | full return (only the A8 iron-ore addendum is on m
              | -> dispatch/returns/WO-DECAUDIT1/Perplexity-Gemini.md
 Gemini to do | WO-BIOEXEMPT1 | full return (only the C3 addendum is on main)
              | -> dispatch/returns/WO-BIOEXEMPT1/Perplexity-Gemini.md
+Gemini to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+           | -> dispatch/returns/WO-ERRCORR1/Perplexity-Gemini.md
+Gemini to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)
+               | -> dispatch/returns/WO-SHOPNICHE1/Gemini.md
+```
+## GPT to do
+```text
+GPT to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+           | -> dispatch/returns/WO-ERRCORR1/GPT.md
+GPT to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)
+            | -> dispatch/returns/WO-SHOPNICHE1/GPT.md
+~~GPT to do | WO-OTSSTAMP1 | stamp the 7 digests with OpenTimestamps, holdout commitment first; needs a sandbox~~ RETURNED 2026-12-16
+   (PR 829 merged; 7/7 PENDING proofs, V1 offline PASS 7/7; upgrade + official ots verify still open, Claude's side)
+           | with outbound HTTPS; no network = return NO-NETWORK, never a hand-made proof
+           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-OTSSTAMP1.md
+           | -> dispatch/returns/WO-OTSSTAMP1/GPT.md
+GPT to do | WO-OTSUPGRADE1 | NOT BEFORE 2026-12-16 09:45 UTC: upgrade the 7 pending proofs to Bitcoin, holdout first;
+           | NOT-YET and NO-NETWORK are full returns; never a hand-made or fresh proof
+           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-OTSUPGRADE1.md
+           | -> dispatch/returns/WO-OTSUPGRADE1/GPT.md
 ```
 ## GPT look
 ```text
 GPT look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> dispatch/returns/G11-PR<n>/GPT.md
+GPT look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox policy, Claude author; G9 ground)
+          | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/GPT.md
 ```
 ## Le Chat to do
 ```text
 Le Chat to do | WO-LOSSYLINK1 rev2 | Phases A-C | -> dispatch/returns/WO-LOSSYLINK1/LeChat.md
+Le Chat to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+           | -> dispatch/returns/WO-ERRCORR1/LeChat.md
+Le Chat to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)
+                | -> dispatch/returns/WO-SHOPNICHE1/LeChat.md
 ```
 
 ## Link-readers (no repo access; read by exact link, return one file)
@@ -100,6 +157,11 @@ Jais to do | WO-WINTERPROBE1 | Phase A cold and sealed (read only the order), th
 Jais to do | WO-LOSSYLINK1 | rev2, Phases A-C (Phase A: read only the order)
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOSSYLINK1.md ; for Phases B-C: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-1_link-rig.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-2_upload-client.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-3_phone-handoff-map.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-4_seed-hardening.md
    return : one self-contained file WO-LOSSYLINK1_Jais_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-LOSSYLINK1/Jais.md)
+Jais to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md
+   return : one self-contained file WO-ERRCORR1_Jais_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-ERRCORR1/Jais.md)
+Jais to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)
+             | -> dispatch/returns/WO-SHOPNICHE1/Jais.md
 ```
 ## DeepSeek to do
 ```text
@@ -121,6 +183,11 @@ DeepSeek to do | WO-WINTERPROBE1 | Phase A cold and sealed (read only the order)
 DeepSeek to do | WO-LOSSYLINK1 | rev2, Phases A-C (Phase A: read only the order)
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOSSYLINK1.md ; for Phases B-C: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-1_link-rig.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-2_upload-client.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-3_phone-handoff-map.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-4_seed-hardening.md
    return : one self-contained file WO-LOSSYLINK1_DeepSeek_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-LOSSYLINK1/DeepSeek.md)
+DeepSeek to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md
+   return : one self-contained file WO-ERRCORR1_DeepSeek_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-ERRCORR1/DeepSeek.md)
+DeepSeek to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)
+                 | -> dispatch/returns/WO-SHOPNICHE1/DeepSeek.md
 ```
 ## Aisha to do
 ```text
@@ -133,6 +200,11 @@ Aisha to do | WO-WINTERPROBE1 | Phase A cold and sealed (read only the order), t
 Aisha to do | WO-LOSSYLINK1 | rev2, Phases A-C (Phase A: read only the order)
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOSSYLINK1.md ; for Phases B-C: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-1_link-rig.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-2_upload-client.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-3_phone-handoff-map.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-4_seed-hardening.md
    return : one self-contained file WO-LOSSYLINK1_Aisha_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-LOSSYLINK1/Aisha.md)
+Aisha to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
+   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md
+   return : one self-contained file WO-ERRCORR1_Aisha_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-ERRCORR1/Aisha.md)
+Aisha to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)
+              | -> dispatch/returns/WO-SHOPNICHE1/Aisha.md
 ```
 ## Jais look
 ```text
