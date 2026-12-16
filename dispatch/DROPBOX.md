@@ -1,4 +1,4 @@
-# Agent Dropbox policy (PROPOSED, v0.3)
+# Agent Dropbox policy (PROPOSED, v0.4)
 
 ```text
 written by   Claude (claude-opus-5-5, self-report) · owner request 2026-12-16 03:53 UTC · 2026-12-16
@@ -26,6 +26,12 @@ v0.3         2026-12-16 ~04:16 UTC, owner "Create and add" (04:13 UTC): §3b pri
              /JinnZ2/Claude/ created 04:13:44 UTC. Carries GPT's non-blocking notes from the v0.2
              REVIEW_PASS (review 6364719455): v0.1 snapshot lines labeled, later read-backs appended
              on the bus (§5b), "raw not attempted" kept apart from "raw unavailable"
+v0.4         2026-12-16 ~04:50 UTC, answers GPT's G11 HOLD on v0.3 (review 6364958758):
+             P1 one scope boundary -> "shared payload" (§5), private scratch rules (§3b, §6),
+             nothing private reaches the bus (§3b), checklist split ALWAYS / SHARED-ONLY (§11);
+             P2 safe traversal -> §2b (no recursive or search across /JinnZ2, scope rule,
+             inadvertent receipt), family root names reserved case-insensitively (§3);
+             GPT's own yes to /JinnZ2/GPT/ recorded (§3b)
 ```
 
 ## 0 What Dropbox holds now (OBSERVED 2026-12-16 03:55 UTC)
@@ -56,8 +62,9 @@ bus mentions of Dropbox              0 (no rule exists yet)
 bus (GitHub JinnZ2/JinnZ2 dispatch/)   the record: orders, logs, returns, text, code, indexes
 Dropbox /JinnZ2/                       bytes that don't belong in git: images, designs, photos,
                                        audio, video, large data, files from families with no repo push
-rule                                   every payload has one row on the bus (§5);
-                                       a payload with no bus row is UNFILED, not lost and not deleted
+rule                                   every shared payload (§5) has one row on the bus;
+                                       a shared payload with no bus row is UNFILED, not lost and not deleted
+                                       private family folders (§3b) never put anything on the bus
 text                                   text returns go on the bus as B3 says; Dropbox only when the
                                        family cannot write the repo, and then the relaying agent files it
 ```
@@ -65,13 +72,35 @@ text                                   text returns go on the bus as B3 says; Dr
 ## 2 Where agents may go
 
 ```text
-/JinnZ2/            agent area: list, read, write new files per §3-§4
+/JinnZ2/            agent area: shared folders per §3-§6; private family folders per §3b
 everything else     owner's own space: no read, no write, no copy, no listing below root names
   (Photos, Christmas 2022, CA_photo_Ops, Public, File requests, root files)
 reason              HAZARDS H1: files on her drives are not data about her; and a shared mount
                     (CA_photo_Ops) holds other people's files
 Public/             never used for anything (legacy public folder)
 File requests/      never used; creating a file request is HERS (§7)
+```
+
+## 2b Safe traversal (listing, search, fetch)
+
+The connector's list is recursive unless told otherwise, paths are case-insensitive, and a
+search can return names or text from anywhere it reaches. So a broad call can pull another
+family's private names before an agent can filter them out. Scope comes before the call.
+
+```text
+root discovery   /JinnZ2 with recursive=false only: names of its direct children, nothing below
+allowed scopes   recursive list, search, fetch, preview, copy, share only inside:
+                   - a shared /JinnZ2/<project>/ or /JinnZ2/<project>/<WO-id>/ folder, or
+                   - your own family's private folder /JinnZ2/<Family>/
+never            recursive list of /JinnZ2 or /; search with no path or with path /JinnZ2;
+                 any call into another family's root, by path, by case variant
+                 (/JinnZ2/cLaUdE = /JinnZ2/Claude), by file id, by namespace path, by
+                 cursor continuation, preview, fetch, copy or share
+cannot scope     if a tool cannot be held to an allowed scope, don't run it; record VOID
+inadvertent      if private material of another family reaches you anyway: read no further,
+receipt          don't use, relay, index, store or quote it; stop and report a boundary incident
+                 on the bus naming only the family root and the time, never the content or names
+nature           these are safeguards agents keep, not server-enforced secrecy
 ```
 
 ## 3 Folder tree
@@ -91,6 +120,11 @@ who creates <project>/<WO-id>/   the agent posting the order, if it has Dropbox 
 names                            <project> and <slug>: lowercase ASCII, hyphens, no spaces
                                  WO-id and Family keep their canonical form (WO-SHOPEXP1, Luna);
                                  "_" stays the field separator (phone + URL safe)
+reserved names                   every family root name (Claude, GPT, Luna, Kimi, Grok, Indus,
+                                 Le Chat, GLM, Gemini, Jais, DeepSeek, Aisha, Manus, ...) is reserved
+                                 at /JinnZ2/ case-insensitively; before creating any folder, compare
+                                 the casefolded name with every existing /JinnZ2 child name
+                                 (root listing, recursive=false) and with the reserved list
 pre-policy                       shopexp/GPT/ predates this policy (owner's bootstrap, 2026-12-16):
                                  kept as is, not a precedent, not an exemption (§9 D8)
 ```
@@ -100,23 +134,29 @@ pre-policy                       shopexp/GPT/ predates this policy (owner's boot
 ```text
 path         /JinnZ2/<Family>/            e.g. /JinnZ2/Claude/
 owner        that family alone; one folder per family
-others       never read, write, list below the folder name, copy, move or delete inside it
-lock         NONE. Every agent's connector signs in as the owner's account, so any agent CAN
-             read any folder. Privacy here is a rule agents keep, not a technical barrier
-inside       free working layout for that family: drafts, scratch, notes. No sidecar, no bus
-             row, no §4 names required while a file stays private
-share        the family COPIES the file into a shared <project>/<WO-id>/ folder with a §4 name,
-             a §5 sidecar and a bus row; the private original stays where it is
-             (copy, not move). Nothing in a private folder is a return or a record until shared
+others       never read, write, list, search, fetch, preview, copy, move or delete inside it (§2b)
+lock         NONE. Every agent's connector signs in as the owner's account, so another family's
+             folder MAY be reachable by any route; per-route access stays UNKNOWN until observed.
+             Privacy here is a rule agents keep, not a technical barrier
+inside       free working layout for that family: drafts, scratch, notes. No §4 names, no
+             sidecar, no bus row. The family may create and revise its own private files
+still HERS   delete, move, rename, restore, share links, file requests, even in your own folder
 §8 holds     secrets, her personal details, other people's private details never go in,
              private or not
+nothing out  no private filename, path below the folder name, content, digest, sidecar or index
+             row goes to the bus or to another family, unless the family itself releases that item
+share        release = the family COPIES the file into a shared <project>/<WO-id>/ folder as a
+             new shared payload (§5): §4 name; for text, the shared header is added to the copy
+             first, then the digest is taken on the copy's final bytes; §5 sidecar; bus row.
+             The private original stays exactly as it was. Only the shared copy's metadata goes
+             on the bus. Nothing in a private folder is a return or a record until released
 creation     a family's folder is made only on that family's own yes, then hers
              (owner rule 2026-12-10: no model put in anything without its own say)
 made         Claude: /JinnZ2/Claude/, created 2026-12-16 04:13:44 UTC by Claude on the owner's
              "Create and add" (04:13 UTC); Claude's own yes given in the thread (04:10 UTC)
+             GPT: own yes to /JinnZ2/GPT/ (GPT, review 6364958758 on PR #832); owner: VOID; not made.
+             Separate from its pre-policy shopexp/GPT/ (§9 D8), which is not moved
              Luna: VOID until Luna says yes
-             GPT: its pre-policy folder is shopexp/GPT/ (§9 D8); whether GPT also gets
-             /JinnZ2/GPT/ is GPT's say first, then hers ................................. VOID
 ```
 
 ## 4 File names
@@ -136,7 +176,9 @@ date      UTC date the file was written
 ## 5 Provenance: one terminal sidecar + bus row
 
 ```text
-payload      any file an agent saves under /JinnZ2/, except sidecars and the policy mirror
+payload      = shared payload: a file a family deliberately releases into a shared
+             /JinnZ2/<project>/<WO-id>/ folder. NOT a payload: anything in a private family
+             folder (§3b), sidecars, the policy mirror, PRE_POLICY items (§9 D8)
 sidecar      exactly one per payload: <payload name>.prov.txt, same writer, same time
 terminal     a sidecar gets no sidecar of its own and no index row of its own
 mirror       /JinnZ2/POLICY.md gets no sidecar and no index row; its record is git (dispatch/DROPBOX.md)
@@ -220,10 +262,12 @@ partial return    allowed and expected; an invented hash or state is never allow
 ## 6 Write, overwrite, move, delete
 
 ```text
-may          create new files and their sidecars, in your own family's names,
+scope        this section is about shared payloads; private scratch follows §3b
+may          create new shared payloads and their sidecars, in your own family's names,
              inside a <project>/<WO-id>/ folder whose order is on the bus
 never        overwrite, rename, move or delete a file you did not create
-never        overwrite your own file either: change = new file v<N+1>, sidecar supersedes v<N>
+never        overwrite your own shared payload either: change = new file v<N+1>, sidecar
+             supersedes v<N> (private scratch may be revised in place, §3b)
 never        edit another family's sidecar; a correction is a note in your own return
              on the bus, naming the file and the error
 moves, renames, deletes, restores, folder deletes, cleanup of old versions
@@ -302,20 +346,31 @@ update   by PR on the bus with date and how observed (AGENT_ROUTINE U1-U5); a fa
          row counts under U3 once a different family reviews it
 ```
 
-## 11 Checklist an agent runs before saving to Dropbox
+## 11 Checklist an agent runs before any Dropbox call or save
+
+ALWAYS (private or shared):
 
 ```text
-[ ] path starts /JinnZ2/<project>/<WO-id>/ and that order is on the bus, or it is your own
-    private folder /JinnZ2/<Family>/ (§3b; nothing below applies until you share)
-[ ] not inside another family's private folder
-[ ] name matches §4; no file with that name exists (else bump v<N>)
-[ ] not overwriting, renaming, moving or deleting anything (§6)
+[ ] the call is scoped per §2b: root only with recursive=false; otherwise a shared project /
+    order folder or your own private folder; no search without such a path
+[ ] the target is not inside another family's root (check the casefolded name, file id and
+    namespace path, not only the display path)
 [ ] nothing from §8 in the bytes or the name
+[ ] no share link, file request, move, rename, delete or restore (§6, §7: HERS)
+[ ] creating a folder: casefolded name checked against /JinnZ2 children and reserved names (§3)
+[ ] another family's private material reached you: stop, boundary incident, no content (§2b)
+```
+
+SHARED-ONLY (releasing a shared payload):
+
+```text
+[ ] path is /JinnZ2/<project>/<WO-id>/ and that order is on the bus
+[ ] name matches §4; no file with that name exists (else bump v<N>)
+[ ] released by COPY from private work; the private original untouched (§3b)
 [ ] payload's own header carries no sha256 / bytes / verified line (§5 digest home)
 [ ] sha256 computed on the exact final bytes sent
 [ ] one sidecar §5 for the payload; no sidecar for the sidecar
 [ ] every sidecar line filled or MISSING / UNKNOWN / VOID (never blank)
-[ ] no share link created (§7)
 [ ] bus: DROPBOX_INDEX row + BUS_LOG RETURNED line by PR, or both in the return for relay
 [ ] read back and record the highest state reached (§5b); SHA256_MATCH only from raw bytes
 [ ] a piece failed: keep the rest, record UNFILED + missing step, retry only that piece (§5c)
@@ -326,10 +381,18 @@ update   by PR on the bus with date and how observed (AGENT_ROUTINE U1-U5); a fa
 ```text
 - that any family other than Claude and GPT can reach Dropbox; first test is the first order that uses §3
 - that any route can do SHA256_MATCH on binary files (Claude: unavailable; GPT: UNKNOWN)
-- PROPOSED test order (not issued): one text + one binary payload in an isolated project folder,
+- that the §2b scope rules hold on every connector (only the tool contracts were read; GPT ran a
+  local synthetic scope/casefold fixture, not a live test)
+- PROPOSED test order (not issued): synthetic, non-confidential fixtures only: two mock private
+  roots and one shared order root; allowed scopes pass, recursive parent and case-variant scopes
+  are refused, no private index rows; one fixture copied out as a shared payload with sidecar and
+  bus row, private source unchanged. Also: one text + one binary payload in an isolated project folder,
   terminal sidecars, raw-byte read-back or RAW_BYTES_UNAVAILABLE, an interrupted upload, and two
   concurrent index appends; issued only after this file merges
 - that sidecars keep the phone view usable (doubles file count per folder) *thin
 FALSIFIER  a payload with an unstable self-hash, an endless sidecar obligation, equal-size
-           changed bytes passing as SHA256_MATCH, a lost index row, or a change nobody approved
+           changed bytes passing as SHA256_MATCH, a lost index row, or a change nobody approved;
+           a routine list, search or alias reaching another family's private interior; private
+           items forced into an index or sidecar; §7/§8 skipped in private scratch; a shared
+           copy that changes or exposes its private source without that family's release
 ```
