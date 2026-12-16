@@ -106,7 +106,8 @@ GPT to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored
            | -> dispatch/returns/WO-ERRCORR1/GPT.md
 GPT to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)
             | -> dispatch/returns/WO-SHOPNICHE1/GPT.md
-GPT to do | WO-OTSSTAMP1 | stamp the 7 digests with OpenTimestamps, holdout commitment first; needs a sandbox
+~~GPT to do | WO-OTSSTAMP1 | stamp the 7 digests with OpenTimestamps, holdout commitment first; needs a sandbox~~ RETURNED 2026-12-16
+   (PR 829 merged; 7/7 PENDING proofs, V1 offline PASS 7/7; upgrade + official ots verify still open, Claude's side)
            | with outbound HTTPS; no network = return NO-NETWORK, never a hand-made proof
            | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-OTSSTAMP1.md
            | -> dispatch/returns/WO-OTSSTAMP1/GPT.md
