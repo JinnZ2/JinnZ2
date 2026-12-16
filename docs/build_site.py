@@ -12,6 +12,7 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "META_INDEX.md")
+LIC = os.path.join(ROOT, "docs", "licences.tsv")
 OUT = os.path.join(ROOT, "docs", "index.html")
 REPO = "https://github.com/JinnZ2/JinnZ2/blob/main/"
 
@@ -32,6 +33,35 @@ def inline(text):
     out.append(html.escape(text[pos:]))
     s = "".join(out)
     return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
+
+
+REPO_URL = re.compile(r"https://github\.com/JinnZ2/([^/)#\s]+)")
+
+
+def load_licences():
+    """Return {repo name, lower case: licence} from docs/licences.tsv.
+
+    The file records each repo's own root LICENSE file as read on the date
+    in its header. Missing file -> empty map (the page then shows VOID)."""
+    out = {}
+    if not os.path.exists(LIC):
+        return out
+    with open(LIC, encoding="utf-8") as f:
+        for line in f:
+            if line.startswith("#") or not line.strip():
+                continue
+            cells = line.rstrip("\n").split("\t")
+            if len(cells) >= 2:
+                out[cells[0].lower()] = cells[1]
+    return out
+
+
+def licence_for(cell, licences):
+    """Licence of the repo a row links to (a folder inherits its repo's)."""
+    m = REPO_URL.search(cell)
+    if not m:
+        return "VOID"
+    return licences.get(m.group(1).lower(), "VOID")
 
 
 def parse_domains(md):
@@ -79,6 +109,7 @@ a{color:#8ab4f8}td,th{border-color:#444}.sum{color:#aaa}}
 def build():
     with open(SRC, encoding="utf-8") as f:
         domains = parse_domains(f.read())
+    licences = load_licences()
     p = []
     w = p.append
     w("<!DOCTYPE html>")
@@ -112,12 +143,15 @@ def build():
       "how it fits.</i> It is not a thesis under defense.</p>")
     w("<p>Correct response to any entry: <b>test fit / extend / report "
       "where it breaks.</b></p>")
-    w("<p>Licence: CC0. Not yet uniformly so; META_INDEX.md carries the "
-      "per-repo column, copied below.</p>")
+    w('<p class="sum">Summary: the licence column is read from each '
+      "repo's own LICENSE file (2026-12-16), recorded in "
+      '<a href="%sdocs/licences.tsv">docs/licences.tsv</a>. '
+      '"none" = the repo has no LICENSE file. A folder row shows its '
+      "repo's licence.</p>" % REPO)
 
     w("<h2>Repository index</h2>")
     w('<p class="sum">Summary: grouped as in META_INDEX.md. '
-      "One-liners and licences are copied from it.</p>")
+      "One-liners are copied from it; licences are not (see above).</p>")
     for name, motto, rows in domains:
         w("<h3>%s</h3>" % html.escape(name))
         if motto:
@@ -126,7 +160,8 @@ def build():
           "<th>Licence</th></tr>")
         for cell, one, lic in rows:
             w('<tr><td>%s</td><td>%s</td><td class="lic">%s</td></tr>'
-              % (inline(cell), inline(one), html.escape(lic)))
+              % (inline(cell), inline(one),
+                 html.escape(licence_for(cell, licences))))
         w("</table>")
 
     w("<h2>How work comes back</h2>")
