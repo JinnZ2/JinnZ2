@@ -18,6 +18,7 @@ add      2026-12-16: WO-ERRCORR1 consent round, one line per family (owner yes 2
 add      2026-12-16: WO-SHOPNICHE1 open order (shop niche map), one line per family (owner yes 2026-12-16 03:26 UTC);
          link-readers: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPNICHE1.md
 add      2026-12-16: WO-OTSSTAMP1 for GPT (owner 2026-12-16 03:25 UTC: "Let's Hand to GPT?")
+add      2026-12-16: WO-OTSUPGRADE1 for GPT, not before 09:45 UTC (owner yes 2026-12-16 04:01 UTC)
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
@@ -111,6 +112,10 @@ GPT to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any o
            | with outbound HTTPS; no network = return NO-NETWORK, never a hand-made proof
            | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-OTSSTAMP1.md
            | -> dispatch/returns/WO-OTSSTAMP1/GPT.md
+GPT to do | WO-OTSUPGRADE1 | NOT BEFORE 2026-12-16 09:45 UTC: upgrade the 7 pending proofs to Bitcoin, holdout first;
+           | NOT-YET and NO-NETWORK are full returns; never a hand-made or fresh proof
+           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-OTSUPGRADE1.md
+           | -> dispatch/returns/WO-OTSUPGRADE1/GPT.md
 ```
 ## GPT look
 ```text
