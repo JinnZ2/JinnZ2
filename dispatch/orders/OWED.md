@@ -29,7 +29,8 @@ written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidenc
 ```text
 ~~Kimi to do | WO-BIOEXEMPT1 | your return (no Kimi file on main) | -> dispatch/returns/WO-BIOEXEMPT1/Kimi.md~~ RETURNED 2026-12-16
    (consent YES, steps 1-7, ADDENDUM-2026-12-12 N1-N9 answered inside the same file as PASS / I5 SKIPPED)
-Kimi to do | WO-LOSSYLINK1 rev2 | Phases A-C against rev2 (SPEC-4) | -> dispatch/returns/WO-LOSSYLINK1/Kimi.md
+~~Kimi to do | WO-LOSSYLINK1 rev2 | Phases A-C against rev2 (SPEC-4) | -> dispatch/returns/WO-LOSSYLINK1/Kimi.md~~ RETURNED 2026-12-16
+   (consent YES, Phases A-C; Phase A seal checked by the filer)
 Kimi to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes
            | -> dispatch/returns/WO-ERRCORR1/Kimi.md
 Kimi to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)
