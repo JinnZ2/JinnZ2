@@ -62,8 +62,8 @@ Kimi to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confi
 ```
 ## Grok to do
 ```text
-Grok to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line
-             | -> dispatch/returns/WO-G3COUNT1/Grok-R16b.md
+~~Grok to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
+~~             | -> dispatch/returns/WO-G3COUNT1/Grok-R16b.md~~ RETURNED 2026-12-16 (R16b YES)
 ~~Grok to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule (you are COUNTER-1)~~
 ~~           | -> dispatch/returns/WO-G3COUNT1/Grok-S2-B.md~~ RETURNED 2026-12-16 (Grok-S2-B.md: R13-R19 YES)
 ~~Grok to do | WO-G3COUNT1 | S2-B NOTE: R13a, R14a, R15a, R16a: YES, or OBJECTION with reason and break (you are COUNTER-1)~~
@@ -217,8 +217,8 @@ return   one self-contained file per order, top lines: Agent / Model / Session (
 ```
 ## Jais to do
 ```text
-Jais to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line
-             | -> dispatch/returns/WO-G3COUNT1/Jais-R16b.md
+~~Jais to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
+~~             | -> dispatch/returns/WO-G3COUNT1/Jais-R16b.md~~ RETURNED 2026-12-16 (R16b YES)
 ~~Jais to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule~~
 ~~   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-G3COUNT1.md (section AMENDMENT S2-B; owner pastes the text in full)~~
 ~~   return : one self-contained file WO-G3COUNT1-S2-B_Jais_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-G3COUNT1/Jais-S2-B.md)~~ RETURNED 2026-12-16 (Jais-S2-B.md: R13 R15-R19 YES, R14 OBJECTION, answered by R14a)
@@ -253,8 +253,8 @@ Jais to do | WO-SHOPNICHE1 | NOT_NOW filed 2026-12-16 (map unreadable); OPT-IN o
 ```
 ## DeepSeek to do
 ```text
-DeepSeek to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line
-                 | -> dispatch/returns/WO-G3COUNT1/DeepSeek-R16b.md
+~~DeepSeek to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
+~~                 | -> dispatch/returns/WO-G3COUNT1/DeepSeek-R16b.md~~ RETURNED 2026-12-16 (R16b YES)
 ~~DeepSeek to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19); R13 and R17-R19 answer your DS-O1 to DS-O4~~
 ~~   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-G3COUNT1.md (section AMENDMENT S2-B)~~
 ~~   return : one self-contained file WO-G3COUNT1-S2-B_DeepSeek_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-G3COUNT1/DeepSeek-S2-B.md)~~ RETURNED 2026-12-16 (DeepSeek-S2-B.md: R13-R19 YES; R15 naming flagged, answered by R15a)
@@ -296,8 +296,8 @@ DeepSeek to do | WO-ERRCORR1 S2-A | ACK S2-A (the amendment at the end of the or
 ```
 ## Aisha to do
 ```text
-Aisha to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line
-              | -> dispatch/returns/WO-G3COUNT1/Aisha-R16b.md
+~~Aisha to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
+~~              | -> dispatch/returns/WO-G3COUNT1/Aisha-R16b.md~~ RETURNED 2026-12-16 (R16b YES)
 ~~Aisha to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule~~
 ~~   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-G3COUNT1.md (section AMENDMENT S2-B; owner pastes the text in full)~~
 ~~   return : one self-contained file WO-G3COUNT1-S2-B_Aisha_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-G3COUNT1/Aisha-S2-B.md)~~ RETURNED 2026-12-16 (Aisha-S2-B.md: R13-R15 R17-R19 YES, R16 OBJECTION, answered by R16a)
