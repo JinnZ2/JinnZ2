@@ -14,6 +14,11 @@ machine, per calendar: one 32-byte value sha256(DIGEST || 16 random bytes). The 
                                with --out, write D/<label>.ots for every proof that passed
     info FILE.ots              the digest the proof covers and every attestation in it
     upgrade FILE.ots           ask each pending calendar for the finished path (hours after stamping)
+    upgrade-return RETURN.md   (WO-OTSUPGRADE1) upgrade every PROOF block in a return; prints new PROOF blocks
+                               and a STATE line per label (BITCOIN <height> or still PENDING)
+    same-stamp OLD.md NEW.md   NEW's proofs are upgrades of OLD's: same digest, same blinding nonces, verify PASS
+    bitcoin-check RETURN.md    each BITCOIN attestation's merkle root vs the block at that height
+                               (blockstream.info esplora API); MATCH / MISMATCH / UNREACHABLE
     selftest                   offline tests, no network
 
 What verify can show offline: the proof parses, covers the expected digest, every path is blinded
@@ -245,6 +250,8 @@ WHERE = {
 
 # ---------------------------------------------------------------- commands
 import base64
+import io
+import contextlib
 
 
 def cmd_stamp(labels, outdir="proofs", stamp=stamp_digest):
@@ -376,6 +383,83 @@ def cmd_upgrade(path):
     return 0
 
 
+def proofs_of(path):
+    """label -> (digest, node) for every PROOF block in a return file, in file order."""
+    out = {}
+    for label, b64 in parse_return(open(path, encoding="utf-8", errors="replace").read()):
+        out[label] = read_file(base64.b64decode(b64, validate=True))
+    return out
+
+
+def state_line(label, digest, node):
+    atts = list(attestations(node, digest))
+    btc = sorted({d for k, d, _ in atts if k == "BITCOIN"}, key=int)
+    pend = sum(1 for k, _, _ in atts if k == "PENDING")
+    if btc:
+        return f"STATE {label}: BITCOIN {' '.join(btc)} (pending left: {pend})"
+    return f"STATE {label}: NOT-YET, still PENDING ({pend})"
+
+
+def cmd_upgrade_return(path, fetch=get):
+    for label, (digest, node) in proofs_of(path).items():
+        if label not in EXPECTED:
+            print(f"UNKNOWN-LABEL {label}")
+            continue
+        node, n = upgrade_node(node, digest, fetch=fetch)
+        print(f"PROOF {label}")
+        print(base64.b64encode(write_file(digest, node)).decode())
+        print(state_line(label, digest, node) + f" (paths upgraded this run: {n})")
+    return 0
+
+
+def nonces(node):
+    return sorted(it[2] for it in node if it[0] == "op" and it[1] == APPEND)
+
+
+def cmd_same_stamp(old, new):
+    a, bad = proofs_of(old), 0
+    for label, b64 in parse_return(open(new, encoding="utf-8", errors="replace").read()):
+        ok, notes, _ = check_proof(label, b64)
+        digest, node = read_file(base64.b64decode(b64))
+        if label not in a:
+            ok, notes = False, notes + ["label not in the old return"]
+        elif a[label][0] != digest or nonces(a[label][1]) != nonces(node):
+            ok, notes = False, notes + ["not an upgrade of the filed stamp (digest or nonces differ)"]
+        print(("PASS  " if ok else "FAIL  ") + label + "".join("\n      " + n for n in notes if not n.startswith("BITCOIN")))
+        print("      " + state_line(label, digest, node))
+        bad += 0 if ok else 1
+    return 1 if bad else 0
+
+
+ESPLORA = "https://blockstream.info/api"
+
+
+def fetch_text(url, timeout=20):
+    req = urllib.request.Request(url, headers={"User-Agent": "ots_digest.py-stdlib"})
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read(65536).decode()
+
+
+def cmd_bitcoin_check(path, fetch=fetch_text):
+    import json
+    bad = 0
+    for label, (digest, node) in proofs_of(path).items():
+        for kind, height, msg in attestations(node, digest):
+            if kind != "BITCOIN":
+                continue
+            try:
+                bhash = fetch(f"{ESPLORA}/block-height/{height}").strip()
+                root = json.loads(fetch(f"{ESPLORA}/block/{bhash}"))["merkle_root"]
+            except (urllib.error.URLError, OSError, ValueError, KeyError) as e:
+                print(f"UNREACHABLE {label} height {height}: {e}")
+                bad += 1
+                continue
+            ok = root == msg[::-1].hex()
+            print(f"{'MATCH' if ok else 'MISMATCH'}  {label} height {height} block {bhash}")
+            bad += 0 if ok else 1
+    return 1 if bad else 0
+
+
 # ---------------------------------------------------------------- selftest (offline)
 def selftest():
     import tempfile
@@ -427,6 +511,53 @@ def selftest():
         assert not ok and any("not blinded" in n for n in notes), notes
         # garbage fails
         assert not check_proof("2026-12-08_WO-CORR.json", "AAAA")[0]
+        # upgrade: calendar returns a path to a Bitcoin attestation
+        h = put_varuint(900000)
+        btc_att = bytes([ATTESTATION]) + BITCOIN_TAG + put_varuint(len(h)) + h
+
+        def cal(url, timeout):
+            return bytes([PREPEND]) + put_varuint(2) + b"\xaa\xbb" + bytes([SHA256]) + btc_att
+
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            cmd_upgrade_return(ret, fetch=cal)
+        up = buf.getvalue()
+        assert up.count("STATE ") == 7 and "BITCOIN 900000" in up, up
+        new = os.path.join(tmp, "GPT-upgrade.md")
+        with open(new, "w") as fh:
+            fh.write("```text\n" + up + "```\n")
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc = cmd_same_stamp(ret, new)
+        assert rc == 0 and buf.getvalue().count("PASS  ") == 7, buf.getvalue()
+        # a fresh stamp passed off as an upgrade fails same-stamp
+        fresh = os.path.join(tmp, "fresh.md")
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            cmd_stamp(["holdout_commitment.json"], os.path.join(tmp, "p2"), stamp=fake_stamp)
+        with open(fresh, "w") as fh:
+            fh.write(buf.getvalue())
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            assert cmd_same_stamp(ret, fresh) == 1
+        # bitcoin-check: block whose merkle root is the attested message
+        digest, node = proofs_of(new)["holdout_commitment.json"]
+        node = node[:1]  # one calendar branch: one attested message
+        msg = [m for k, _, m in attestations(node, digest) if k == "BITCOIN"][0]
+        import json as _j
+
+        def chain(url, timeout=20):
+            return "00aa" if "block-height" in url else _j.dumps({"merkle_root": msg[::-1].hex()})
+
+        one = os.path.join(tmp, "one.md")
+        with open(one, "w") as fh:
+            fh.write("PROOF holdout_commitment.json\n" + base64.b64encode(write_file(digest, node)).decode() + "\n")
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            assert cmd_bitcoin_check(one, fetch=chain) == 0
+        assert buf.getvalue().count("MATCH  ") == 1, buf.getvalue()
+        with contextlib.redirect_stdout(io.StringIO()):
+            assert cmd_bitcoin_check(one, fetch=lambda u, timeout=20: "00aa" if "height" in u else '{"merkle_root":"00"}') == 1
     print("selftest PASS")
     return 0
 
@@ -439,6 +570,12 @@ def main(argv):
         return cmd_verify(argv[2], out)
     if len(argv) == 3 and argv[1] in ("info", "upgrade"):
         return {"info": cmd_info, "upgrade": cmd_upgrade}[argv[1]](argv[2])
+    if len(argv) == 3 and argv[1] == "upgrade-return":
+        return cmd_upgrade_return(argv[2])
+    if len(argv) == 4 and argv[1] == "same-stamp":
+        return cmd_same_stamp(argv[2], argv[3])
+    if len(argv) == 3 and argv[1] == "bitcoin-check":
+        return cmd_bitcoin_check(argv[2])
     if len(argv) == 2 and argv[1] == "selftest":
         return selftest()
     print(__doc__)
