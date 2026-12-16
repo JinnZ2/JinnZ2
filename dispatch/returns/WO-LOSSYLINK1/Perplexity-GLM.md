@@ -571,3 +571,329 @@ row named. Report this count with its rule: one per method name, merged by mecha
 VOID count this phase: A1-3, A1-5, A1-7, A1-8 (as opened source), A1-11, A1v-2, A1v-3 in B2;
 B1-h/i deployments; B4 rows R4, R5, burst length, outage distribution, jitter numbers; B4v
 Mandarin breath, Mandarin voice assistants. Reason is given at each.
+## PHASE C  exploratory + adversarial: differential seed
+written 2026-12-16T18:05Z, BEFORE SPEC-4, SPEC-1 or Indus's return was opened (order's C1 rule;
+Phase B commit f6e6bb8 was pushed first, per the Phase C header)
+
+C1  my own design: progressive seed differential (PSD)
+goal: the owner's observation behind the order - on a very lossy link the receiver should not
+wait for ~20 packets before anything is usable. Make one early, small, heavily protected unit a
+SEED that already yields usable coarse content; everything after it is a differential that
+refines regions of the seed's expansion.
+
+seed content and size
+- The seed is a self-contained coarse descriptor of the message: for speech, a low-bitrate
+  parameterization (2-4 kb/s) of the whole clip; for text, a compressed gist; for images, a
+  thumbnail; for files, size + sparse index + thumbnail of structure.
+- Size target: seed fits ONE transport unit (<= ~1.4 KB payload) or at most two. If it cannot,
+  the message is too big to seed and PSD degrades to plain chunked transfer.
+
+protection (seed only, strongest)
+- The seed is expanded 1.5-2x with erasure coding (systematic RS-style), and copies are spaced
+  through the send window (interleaving) so a single burst cannot kill all copies.
+- The seed is the shortest message in the queue, so it is always granted first under a
+  shortest-remaining-first scheduler; it is re-sent on ack timeout ahead of any delta.
+- The seed carries its own CRC and version, and is authenticated (HMAC) - an unauthenticated
+  seed can misdirect the whole expansion.
+
+shared model (the expansion function E)
+- Both endpoints pre-share a deterministic expansion E: seed -> coarse message. Two classes:
+  (a) signal models (downsample/interp codecs, thumbnail scaling) - no per-message knowledge;
+  (b) generative models (a shared prior that regenerates a plausible message from gist
+  parameters). (b) is the generalization of the owner's orbital-phycom idea: 15 values plus
+  shared physics regenerates an ephemeris; here, gist parameters plus a shared prior regenerate
+  a plausible text or speech message.
+- E is pinned by model_version; endpoints compare model_version before trusting any expansion;
+  mismatch downgrades the transfer to raw chunks. Expansion is a GUESS, never a verdict: the
+  coarse output is rendered as coarse, and correctness is only ever established by the deltas.
+
+delta format and anchoring
+- Deltas refine REGIONS of E(seed), not the original message: delta_i = (seed_id, region_index,
+  anchor_hash, payload, delta_crc). anchor_hash covers the seed expansion region it refines, so
+  the receiver proves it is refining the right base without holding the original.
+- Deltas are idempotent and content-addressed (delta_id = hash of content + anchor): re-sent
+  deltas cost zero; delivered regions are acked per region.
+- Ordering by usefulness first: the sender sends deltas for the highest-uncertainty regions
+  first (named entities in text, onset/formant detail in speech), so refinement buys the most
+  intelligibility per byte.
+
+re-seed rule
+- Triggers: measured loss above threshold; receiver residual report (which regions are still
+  coarse); window rollover; sender-sidegranularity upgrade when the link improves.
+- A new seed re-anchors only the regions whose expansion changed; already-delivered deltas for
+  unchanged regions stay valid. Re-seed never discards delivered work.
+- If the seed is unrecoverable within T_seed despite erasure coding and repeats, PSD declares
+  the link below design floor: fall back to plain chunked transfer and log the event.
+
+seed identity
+- seed_id = H(seed_content || message_id || model_version || granularity). message_id = H(full
+  message). The four-part binding makes a seed verifiable, versioned, and granularity-aware.
+
+receiver behavior
+- On seed arrival: expand immediately, render coarse content with a coarse marker, ack seed.
+- On delta arrival: refine the region, verify region hash, ack region.
+- Residual report: after the window, the receiver reports which regions remain coarse; the
+  sender re-seeds or re-sends those deltas.
+
+what this does NOT establish
+- A generative E produces plausibility, not truth. Coarse output is usable early, never
+  correct early; correctness is a property of the delta-verified whole (message_id at the end).
+- PSD adds sender and receiver compute (expansion, per-region hashing) and a state machine on
+  top of any transport; on good links it is pure overhead (measured, not assumed away).
+
+prior art, where it matches / differs
+- Scalable/layered media coding (progressive JPEG; Opus in-band FEC at lower bitrate): matches
+  coarse-then-refine exactly for media; differs: PSD extends the property to non-media
+  (text, forms) via a model-based E, and anchors deltas to the seed's expansion rather than to
+  a fixed bit layout.
+- Fountain codes (Raptor/LT, RFC 5052-era): closest in "any subset suffices" spirit; differs
+  fundamentally: fountain decoding is all-or-nothing after k symbols - the exact wait the owner
+  wants removed. PSD deliberately breaks that property with a usable seed before k.
+- FEC with interleaving (RFC 3453-style, WebRTC RED/FEC): matches seed protection; differs: no
+  progressive-usable early result and no refinement anchoring.
+- rsync/LBFS delta sync: matches content-addressed chunks; differs: rsync's receiver holds a
+  similar OLD FILE, not a model-generated base, and has no coarse-first result.
+- Zmodem ZRPOS / tus / HTTP range: receiver-driven resume at an offset; differs: resume vs
+  progressive usability.
+- HTTP/2-3 stream priority + Homa grants: shortest-first scheduling of the seed; matches the
+  scheduling insight, not the seeding one.
+
+C2  break the HARDENED design (SPEC-4 fixes a-l + SPEC-1 P5). Each: verdict, the condition
+that breaks it, consequence, test. Stop rule met: several breaks the hardening misses.
+All PROPOSED until the named rig test runs.
+
+a LOST SEED (seed_id, NO_SEED, buffered deltas, carousel) - PARTIAL
+held: the state machine and delta buffering are sound (T7 covers them).
+breaks: (1) the delta buffer is "bounded" with no overflow policy stated - VOID in SPEC-4;
+overflow silently discards exactly the deltas the late seed needs. (2) the carousel runs on the
+uplink, the owner's scarce direction; a lost seed-ack keeps the sender carouselling after the
+receiver already holds the seed. consequence: uplink spent on repeats, deltas starved.
+test T18: drop seed acks at 50%; assert seed bytes sent after the receiver holds the seed = 0.
+
+b CORRUPTED SEED (crypto hash + physics/semantic + domain gates) - PARTIAL
+held: defeats random bit errors and forged seeds (T10, T15).
+break: a sender-side error (wrong file, stale state, wrong config) produces a seed that is
+hash-valid, MAC-valid, in-domain - and wrong. Both gates share the assumption "the sender is
+correct"; the message-level check (whole-file hash) happens only at commit. consequence:
+fluent-wrong output rendered as VERIFIED between seed arrival and commit.
+test T19: inject a valid-auth in-domain wrong seed (simulated sender bug); measure user-visible
+VERIFIED time before commit-time detection; falsifier: detection precedes any render.
+
+c DRIFT (closed-loop mirror, re-seed before ε_max) - PARTIAL
+held: closed loop is the right shape when the mirror is exact.
+break: the sender's residual is computed on its own raw floats; fix k gives bit-equal quantized
+hashes but not bit-equal residuals. Under cross-platform library drift the sender's re-seed
+timing diverges from the receiver's actual error. consequence: re-seeds arrive late; UNVERIFIED
+states the sender did not predict.
+test T20a: inject library-version drift between the two expander mirrors; measure re-seed lead
+time vs the receiver's actual threshold crossing.
+
+d CHAINED-DELTA ERROR (reference acked state only) - PARTIAL
+held: correctness - anchoring to acked state prevents poisoning.
+break: it converts loss into bandwidth. When acks are the lossy direction the sender can only
+reference stale acked state; residuals grow; re-seeds multiply; fix j then voids P5. The failure
+moves from correctness to cost, which the hardening does not price.
+test T20c: ack-loss sweep 0-50%; bytes_P5 vs bytes_P4; falsifier of the hardening: P5 loses to
+P4 at moderate ack loss.
+
+e DESYNC (delta header H(expected base)) - PARTIAL, one real hole
+held: catches wrong-base application when hashes are exact.
+break: bit-exact base hashing requires the quantization of fix k; a quantization cell wider
+than a meaningful state difference makes two distinct bases hash equal; the delta then applies
+to the wrong base and PASSES the gate. T16 tests hash equality across platforms; nothing tests
+inequality across states.
+test T20b: construct two bases within one quantization cell differing in a payload-relevant
+way; count silent misapplications; expected > 0 (the break), falsifier 0.
+
+f BURSTS (supersession + FEC interleave + RESEND) - PARTIAL
+held: supersession and receiver-driven RESEND are sound.
+breaks: (1) interleave depth >= burst length needs the link's burst parameter p_bg - exactly
+the VOID row of my B4; the knob is set from a number nobody has yet. (2) supersession means a
+delta carries full field values, so delta size scales with state size; for large states a
+superseding delta approaches the whole message, feeding j.
+tests: interleave-depth vs actual-burst-length mismatch sweep; delta-size vs state-size scaling.
+
+g SEED TOO LARGE (layered seed + admission + P4 fallback) - PARTIAL
+held: layered core seed + admission rule + fallback.
+break: admission uses point estimates of goodput and shelf life; on a heavy-tailed link the
+estimate is stale at the wrong moment, and mid-transfer degradation pays both schemes: seed
+bytes already sent are not P4 chunks, so fallback cost = P5-so-far + P4-from-zero.
+test T21: degrade the link mid-run after admission; total bytes vs a pure-P4 run; falsifier:
+fallback costs nothing extra.
+
+h MODEL MISMATCH (expander_id + probe) - PARTIAL
+held: version hash + probe beats nothing.
+break: the probe verifies agreement on the probe seed only; nonlinear expanders can agree on a
+benign probe and diverge on corner-case seeds. Probe representativeness is untested anywhere in
+T7-T17.
+test T22: two expanders agreeing on the probe seed, diverging on a corner-case seed; assert
+detection fails (the break) or succeeds.
+
+i SECURITY (MAC, seq+window, AEAD, padding) - PARTIAL
+held: forged seeds and delta replay are covered (T15).
+breaks: (1) the monotonic seq + window rule is stated for deltas; seeds carry no sequence
+number. With a long-lived session key, a captured valid seed replays into a later session and
+passes MAC. (2) what happens when the MAC handshake itself fails repeatedly on the outage-heavy
+link is unspecified (VOID); if any unsigned fallback exists, an attacker forces it by jamming
+the handshake (downgrade).
+tests T23 (replay last session's seed under a new session with the same key; assert rejection)
+and T24 (jam handshakes; assert no silent unsigned mode - VOID until the spec answers).
+
+j NO GAIN (admission rule, count where savings went) - PARTIAL
+held: per-type admission with overhead counting is the right gate.
+break: the rule uses expectations; under Pareto-heavy-tailed outages the expectation is
+dominated by the tail, so the rule admits P5 for the median user and fails the tail user - the
+owner lives in the tail. An expectation-based admission misclassifies exactly the condition
+that matters.
+test T25: admission decisions vs actual outcomes across a Pareto alpha sweep; report the
+misclassification rate.
+
+k DETERMINISM (quantized canonical hash / fixed-step integrator) - PARTIAL
+held: canonical quantized hashing is the right direction for T16.
+breaks: quantization trades determinism for collision (feeds e, T20b); a fixed-step integrator
+changes the physics the shared model claims to share, and with tolerance loose enough it degrades
+recovery discrimination (feeds l). The fix is a tradeoff knob, not a free repair.
+test T20b + an integrator-tolerance vs recovery-margin sweep.
+
+l IDENTIFIABILITY (margin, tie-break, more observation time) - PARTIAL, the deepest
+held: margin reporting and the consistency tie-break are right.
+break: "more observation time before commit" spends the exact currency P5 exists to save -
+time_to_first_useful. At low margin the design must either output UNVERIFIED (nothing usable
+early: goal defeated) or accept a low margin (fluent-wrong returns). This is a built-in tradeoff,
+not a bug: hardening adds verification latency that eats the early-usable advantage.
+test: observation-time vs margin vs time_to_first_useful frontier; falsifier: margin rises
+sharply with negligible extra time (the frontier is flat and the tension is cheap to resolve).
+
+Breaks beyond a-l (the stop rule's expected miss):
+m1 symmetric loss. Fixes d and f assume the return path (acks, RESEND) is healthier than the
+data path. The owner's link class degrades both directions (my B4: rural loss and latency worse
+both ways vs urban, CalSPEED). Then grant/resend-based recovery collapses to timeout-driven
+re-send storms. test T26: bidirectional-loss profile; P3/P5 recovery vs P4 blind retry.
+m2 flagged-wrong still anchors a human. "UNVERIFIED... shown only as flagged" still renders a
+fluent guess, and a human reading a plausible flagged expansion acts on it. The never-fluent-
+wrong goal fails at the human layer, not the protocol layer. Outside the rig; a human test
+(present flagged wrong expansions, measure acted-upon rate) - PROPOSED, not simulated.
+m3 carousel cost on metered links. Repetition multiplies cost_per_mb; the metrics have a money
+column but no carousel cap is specified anywhere. test: repetition cap vs seed arrival
+probability sweep, cost column reported.
+
+C3  insights, other uses, reasons not to build; triage of my C1 vs SPEC-4 and Indus's C1
+(triage levels applied from the order's gloss of DISAGREEMENT_TRIAGE T1-T5; that file itself
+NOT_READ by me - both kept everywhere, per R7).
+- General principle both layers share: SPEC-3's D1 (missing = UNKNOWN, not silence) and
+  SPEC-4's state machine (unverified expansion = flagged, never plain) are the same rule at two
+  layers: never convert absence into a positive claim. PROPOSED as the order's central finding.
+- Voice gist seeding: P5 applied to turn-taking - the first-arriving low-bitrate gist of a voice
+  turn holds the turn while full audio refines; ties my B1-j (hold-to-talk clip = turn as
+  message) to P5's useful_at_t metric. PROPOSED, new.
+- One-to-many broadcast of one seed (Indus C3) and SPEC-4's carousel converge; my C1 missed it.
+- Compatibility probe (Indus C3) = my "compatibility gate before trusting any expansion" =
+  SPEC-4 h's probe: three-way convergence, independent. Kept as agreement.
+- My C1 vs SPEC-4: region-indexed deltas with usefulness-first ordering vs field supersession:
+  T1 (welded terms: "region" vs "field", same role). My seed budget (one transport unit) vs
+  layered 1-4 KB: T2 (unit difference); SPEC-4's layering is better for the orbital case, mine
+  is the stricter admission rule. My C1 omitted fountain coding of the seed (Indus and SPEC-4
+  have it): not a disagreement, a gap on my side, recorded.
+- My C1 vs Indus's C1: his delta independence from the seed alone (keyframe-style) is the
+  central choice; my region refinement gives that independence per region - compatible, T1
+  term difference. Seed budgets differ (T2). Prior-art anchors differ (his game-state sync;
+  my progressive JPEG and fountain-code contrast) - both kept, complementary.
+- Reasons not to build, mine beyond Indus's: the l-tension (verification latency vs early
+  usability) is unmeasured and could erase the whole gain; heavy-tail admission misclassifies
+  the tail user; plus his: compute on weak phones, trust and audit trail.
+
+C4  proposed rig tests beyond T7-T17 (each names input, expected result, falsifier)
+T18 carousel overrun (break a): drop seed acks at 50%; seed bytes sent after receiver holds
+seed. expected 0. falsifier: any measurable post-hold seed bytes.
+T19 sender-side wrong seed (break b): valid-auth in-domain wrong seed; measure VERIFIED render
+time before commit detection. expected 0. falsifier: any render.
+T20a drift under library mismatch (break c): injected version drift; re-seed lead time vs
+receiver threshold. expected: sender re-seeds no later than receiver crosses. falsifier: late.
+T20b quantization collision (breaks e+k): two in-cell distinct bases; silent misapplications.
+expected > 0 demonstrates the break; falsifier 0 (fix holds).
+T20c ack-loss cost (break d): ack-loss sweep; P5 vs P4 bytes. expected: P5 degrades first.
+falsifier: parity at 50% ack loss.
+T21 fallback double-pay (break g): mid-run degradation; total bytes vs pure P4. expected: P5 +
+fallback > P4. falsifier: no extra cost.
+T22 probe blind spot (break h): expanders agreeing on probe, diverging on corner case. expected:
+mismatch undetected (the break). falsifier: detection.
+T23 seed replay across sessions (break i): old valid seed, new session, same key. expected:
+rejection. falsifier: acceptance.
+T24 handshake jamming (break i): repeated MAC handshake failure. expected: no silent unsigned
+mode. VOID until the spec states the fallback.
+T25 heavy-tail admission (break j): Pareto alpha sweep; misclassification rate of the admission
+rule vs outcomes. expected: misclassification grows as alpha falls. falsifier: flat.
+T26 symmetric loss (break m1): bidirectional-loss profile; P3/P5 resend-driven recovery vs P4
+blind retry. expected: resend-driven collapses at moderate symmetric loss. falsifier: parity.
+Test V addition: E6 async-voice arm (break-with-measure for the voice side): the turn is
+recorded whole and sent as a clip (my B1-j). false_eot_rate = 0 by construction; reply_latency
+becomes human response time plus delivery. It is the control arm that bounds every other
+endpointer. falsifier: none - it is a bound, not a contender.
+
+C5  orbital-phycom checked against SPEC-4 OPH-1..OPH-5 (read at 5f1b2540e1aa1191941d9cfe1829b
+0db2e2e9032, 2026-12-08; files read at SECTION depth: README.md, core/seed_expander.py,
+core/enhanced_recovery.py, core/Fixes.md, plus a text search over core/; report only, nothing
+edited; no code run, so every "repo's own claim" below stays the repo's claim)
+OPH-1 quantized platform-stable expansion hash; integrator + tolerance in an expander_id:
+OWED - SPEC-4's characterization holds. core/seed_expander.py lines 270-277 call
+solve_ivp(..., rtol=1e-9, atol=1e-12, method='DOP853') - an adaptive integrator; the same
+pattern is in core/orbital_dynamics.py lines 238-245. No hash of the expansion and no
+expander_id or version string exists anywhere in core/ (text search for hash/sha/hmac/mac over
+core/*.py: no hits).
+OPH-2 recovery margin (best vs second-best fit): OWED - holds. enhanced_recovery.py
+recover() refines the top refine_top_k=5 candidates (refinement loop around lines 346-356)
+but keeps only the single best cost; the diagnostics dict (around lines 358-367) reports
+top_coarse_score, final_cost, consistency and per-channel correlation, and no best-vs-second
+margin. The runner-up's cost is discarded, so no margin can be computed downstream either.
+OPH-3 cryptographic hash / MAC over the seed: OWED - holds. README.md line 24: "PHYCOM:
+144 bits/day (seed + header + CRC)"; no cryptographic hash or MAC exists anywhere in core/.
+OPH-4 domain check on any received or recovered seed: OWED - holds, with one new finding
+beyond SPEC-4. The [0.02, 0.6] domain lives only in candidate generation: _sobol_seeds
+(enhanced_recovery.py lines 206-228) scales Sobol candidates into [0.02, 0.6] ("avoids
+extremes that produce degenerate orbits"). But refinement clips to [0.01, 0.99]: the residual
+helper clips candidates at 0.01-0.99 (around line 337) and the final best_seed is clipped to
+[0.01, 0.99] (around line 354). So the recovery pipeline can itself emit seeds outside the
+generating domain, and a later domain check on recovered seeds would reject some of the
+pipeline's own outputs. Before OPH-4 is implemented, the two ranges must be reconciled - a T2
+(level/range) disagreement inside the repo, both facts kept. No domain check on received seeds
+exists anywhere.
+OPH-5 re-seed interval from measured drift: OWED - holds. core/Fixes.md line 20: "real orbits
+drift ~10x faster from perturbations"; core/Fixes.md line 152: J2 adds "~0.1-1 mm/s secular
+drift per orbit in LEO". No re-seed interval logic exists in any core/ file (text search for
+re-seed/reseed/re-seed interval: no implementation hits). The drift numbers are the repo's own
+claims; I did not run the physics to verify them.
+seed-expander repository: NOT_READ by me (out of this run's budget; SPEC-4 itself could not
+reach it either). Noted, not papered over.
+
+VOID count Phase C: T24's spec answer (unsigned fallback unspecified); delta-buffer overflow
+policy (a); burst parameter p_bg behind fix f; m2 outside the rig. Reasons at each point.
+
+## Sources (Phase B/C, with read depth)
+- Tencent Mars README, github.com/Tencent/mars - SECTION
+- tus resumable upload protocol 1.0.0, tus.io/protocols/resumable-upload - SECTION
+- RFC 9171 Bundle Protocol v7, datatracker.ietf.org/doc/rfc9171/ - ABSTRACT
+- Stivers et al. 2009, "Universals and cultural variation in turn-taking", PNAS 106(26) - ABSTRACT
+- OpenAI Realtime VAD guide + API reference, developers.openai.com - SNIPPET (official, consistent)
+- WebRTC NetEq doc, webrtc.googlesource.com .../neteq/g3doc/index.md - SECTION
+- NYT (Yardley) 2005 Super Girl; Wikipedia Super Girl; Variety 2005 - SNIPPET
+- CNN / Guardian / NPR / NYT Sinosphere 2014 FireChat Hong Kong - SNIPPET
+- Apple: URLSession background docs, iOS 17 release notes, "Pausing and resuming uploads", WWDC23 session 10006 - SNIPPET/SECTION (official)
+- M-Pesa: Wikipedia; ITU "The Mobile Money Revolution" - SNIPPET
+- RFC 9000 section 9 and RFC 9308 - SECTION/SNIPPET
+- AWS S3 multipart upload docs - SECTION
+- WeChat help center "Hold to Talk" (60 s max) - SECTION; CNBC 2014 - SNIPPET
+- Dhungel, Ross et al., "Xunlei: Peer-Assisted Download Acceleration on a Massive Scale", PAM 2012 - ABSTRACT
+- Homa: arXiv 1803.09615; draft-ousterhout-tsvwg-homa - SNIPPET
+- ZMODEM protocol description (Forsberg), b0b.com/ZMODEM.TXT - SNIPPET
+- FidoNet: Wikipedia; Bush history (landley.net) - SNIPPET
+- Rochet-Capellan & Fuchs 2014, Phil Trans B / PMC4240966 - ABSTRACT
+- Wlodarczak, "Breathing in Conversation", PMC7591594 - ABSTRACT
+- Cieslik et al., German dialogue corpus inhalation study - SNIPPET
+- Robinson 2023, "Audible Inhalation...", ROLSI - SNIPPET
+- Mandarin gaps: "The time course of the rate of speaker transitions", Proc Ling Soc Amer 2024 (CallHome zho mean 94 ms) - SNIPPET; LREC-COLING 2024 VAP multilingual paper - SNIPPET; Mandarin rush-through/latching, Proceedings of Meetings on Acoustics - SNIPPET
+- Rural measurements: Mangla et al. ICCCN 2021 (coverage_icccn21.pdf) - SNIPPET; CalSPEED CPUC reports Fall 2016 / Spring 2017 - SNIPPET; UAV cellular platform, arXiv 2509.03818 - SNIPPET
+- Indus return, dispatch/returns/WO-LOSSYLINK1/Indus.md - FULL_TEXT (after Phase B commit, per order)
+- SPEC-4, SPEC-1, SPEC-2, SPEC-3 - FULL_TEXT (SPEC-2/3 after seal, SPEC-4/1 after Phase B commit)
+- orbital-phycom @ 5f1b2540 - SECTION (README.md, core/seed_expander.py, core/enhanced_recovery.py, core/Fixes.md)
+
+signature: written by: GLM (via Perplexity Computer; self-reported, environment states GLM 5.3, version not visible to me) · WO-LOSSYLINK1 · 2026-12-16
