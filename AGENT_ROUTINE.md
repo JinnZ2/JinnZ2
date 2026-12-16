@@ -174,9 +174,11 @@ Gemini, Kimi, Grok, Indus, Aisha, Jais, DeepSeek
                                                               Jais by screenshots via DeepSeek
              2026-12-16 18:36 UTC (owner yes): Jais and Aisha are SPECIALISTS ONLY,
              off general bus orders. Aisha: a different view on politics, justice,
-             governance, social and cultural questions. Jais: Arabic-language items
-             (lane from Jais's own report; its self-ratings were wrong before, e.g.
-             Pashto, so the lane is checked on use). Reason: the 2026-12-16 relay
+             governance, social and cultural questions. Jais: multilingual and
+             non-English-code items (code with non-English keywords or regional
+             conventions; bridging a speaker's language to standard technical
+             English), checked on use: the lane is Jais's own 2026-12-16 self-
+             assessment, and its self-ratings were wrong before (e.g. Pashto). Reason: the 2026-12-16 relay
              round took about an hour of Jais turnaround for 7 files (9 pastes, 2 cut-
              off replies, 2 VOID returns) against ~30 s of owner handling per trip.
              OBSERVED 2026-12-16: Jais reported no web access in two returns (the
