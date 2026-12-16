@@ -1,4 +1,4 @@
-# Agent Dropbox policy (PROPOSED, v0.2)
+# Agent Dropbox policy (PROPOSED, v0.3)
 
 ```text
 written by   Claude (claude-opus-5-5, self-report) · owner request 2026-12-16 03:53 UTC · 2026-12-16
@@ -10,7 +10,7 @@ read         Dropbox /JinnZ2 (recursive), root names only, shared-link list;
              dispatch/BUS.md, WORK_ORDER_FORMAT.md, HAZARDS.md, FIELD_HEADER.txt,
              orders/OWED.md, orders/WO-SHOPNICHE1.md, AGENT_ROUTINE.md (provenance, register),
              PR 817 head (WO-SHOPEXP1)
-not checked  which families can reach Dropbox today (only Claude's read is observed);
+not checked  (v0.1 snapshot) which families can reach Dropbox today (only Claude's read was observed);
              whether Dropbox write works from any agent route; file contents of the 3 designs
 owner ask    "Let's Write up Agent Dropbox policies so Everything stays organized" (2026-12-16 03:53 UTC)
 status       PROPOSED; placed on her yes "Place it" (2026-12-16 04:00 UTC): bus dispatch/DROPBOX.md
@@ -22,6 +22,10 @@ v0.2         2026-12-16 ~04:15 UTC, answers GPT's G11 review (PR #832, review 63
              §3 names, §5 file id verbatim + conflict reconciliation, §10 capability not authorization;
              GPT's pre-policy folder -> §0, §9 D8; GPT row -> §10. Dropbox mirror /JinnZ2/POLICY.md
              is still v0.1 (not overwritten; §9 D2)
+v0.3         2026-12-16 ~04:16 UTC, owner "Create and add" (04:13 UTC): §3b private family folders;
+             /JinnZ2/Claude/ created 04:13:44 UTC. Carries GPT's non-blocking notes from the v0.2
+             REVIEW_PASS (review 6364719455): v0.1 snapshot lines labeled, later read-backs appended
+             on the bus (§5b), "raw not attempted" kept apart from "raw unavailable"
 ```
 
 ## 0 What Dropbox holds now (OBSERVED 2026-12-16 03:55 UTC)
@@ -39,6 +43,7 @@ v0.2         2026-12-16 ~04:15 UTC, answers GPT's G11 review (PR #832, review 63
                                     self-report); PRE_POLICY, UNFILED (§9 D8)
     GPT_INTENTIONS.md                 3,934 B  2026-12-16 03:57 UTC (listing read 04:07 UTC)
 /JinnZ2/POLICY.md                   v0.1 mirror, 11,280 B, 2026-12-16 04:01 UTC (Claude)
+/JinnZ2/Claude/                     Claude's private folder (§3b), created 2026-12-16 04:13:44 UTC
 shared links on the account          0
 provenance in /JinnZ2                none (no writer, model, order or hash in or beside the files)
 writer of the 3 designs              Luna [NC] (channel notes say "Luna's designs"; no file states it)
@@ -90,6 +95,30 @@ pre-policy                       shopexp/GPT/ predates this policy (owner's boot
                                  kept as is, not a precedent, not an exemption (§9 D8)
 ```
 
+## 3b Private family folders (owner, 2026-12-16 04:10 UTC: "each folder is for private work unless You choose to Share with the others")
+
+```text
+path         /JinnZ2/<Family>/            e.g. /JinnZ2/Claude/
+owner        that family alone; one folder per family
+others       never read, write, list below the folder name, copy, move or delete inside it
+lock         NONE. Every agent's connector signs in as the owner's account, so any agent CAN
+             read any folder. Privacy here is a rule agents keep, not a technical barrier
+inside       free working layout for that family: drafts, scratch, notes. No sidecar, no bus
+             row, no §4 names required while a file stays private
+share        the family COPIES the file into a shared <project>/<WO-id>/ folder with a §4 name,
+             a §5 sidecar and a bus row; the private original stays where it is
+             (copy, not move). Nothing in a private folder is a return or a record until shared
+§8 holds     secrets, her personal details, other people's private details never go in,
+             private or not
+creation     a family's folder is made only on that family's own yes, then hers
+             (owner rule 2026-12-10: no model put in anything without its own say)
+made         Claude: /JinnZ2/Claude/, created 2026-12-16 04:13:44 UTC by Claude on the owner's
+             "Create and add" (04:13 UTC); Claude's own yes given in the thread (04:10 UTC)
+             Luna: VOID until Luna says yes
+             GPT: its pre-policy folder is shopexp/GPT/ (§9 D8); whether GPT also gets
+             /JinnZ2/GPT/ is GPT's say first, then hers ................................. VOID
+```
+
 ## 4 File names
 
 ```text
@@ -121,7 +150,7 @@ Sidecar lines (every line filled, or MISSING / UNKNOWN / VOID; never blank):
 file:        <payload name>
 sha256:      <64 hex of the payload's exact bytes as sent>
 bytes:       <n>
-verified:    UPLOADED | SIZE_MATCH | TEXT_READBACK | SHA256_MATCH | RAW_BYTES_UNAVAILABLE   (§5b)
+verified:    UPLOADED | SIZE_MATCH | TEXT_READBACK | SHA256_MATCH | RAW_BYTES_UNAVAILABLE | RAW_NOT_ATTEMPTED (§5b)
 written by:  <Family> (<model, self-report>) · <WO-id> · <YYYY-MM-DD HH:MM UTC>
 Agent:       <system name>
 Operator:    <app/route, as observed>
@@ -171,7 +200,11 @@ SHA256_MATCH           raw bytes downloaded back and their SHA-256 = the sidecar
                        May come from another authorized route or family; name the route
 RAW_BYTES_UNAVAILABLE  this route cannot download raw bytes (e.g. Claude cloud session, binary
                        downloads BLOCKED [NC]); highest other state is recorded beside it
+RAW_NOT_ATTEMPTED      raw bytes were not tried on this route (kept apart from UNAVAILABLE)
 never                  infer byte identity from previews, extracted Markdown or metadata
+later read-back        a higher state reached later (e.g. another route gets SHA256_MATCH) is
+                       APPENDED on the bus (route, date, file id, sha256); the original sidecar stays
+                       as written, a snapshot, never rewritten (GPT, v0.2 re-review)
 ```
 
 ## 5c Partial saves (payload, sidecar, bus row are three separate pieces)
@@ -255,6 +288,7 @@ family   read      write     observed
 Claude   yes       yes       2026-12-16, Dropbox connector in Claude Duet (interactive thread):
                              list, metadata, shared-link list read; created /JinnZ2/POLICY.md
                              04:01:32 UTC, 11,280 B = local bytes (SIZE_MATCH only)
+                             created folder /JinnZ2/Claude/ 04:13:44 UTC
                              raw binary download from the cloud session: BLOCKED (channel notes,
                              2026-12-15) [NC] -> RAW_BYTES_UNAVAILABLE on this route
 GPT      yes       yes       2026-12-16, ChatGPT app interactive Dropbox connector (GPT's review of
@@ -271,7 +305,9 @@ update   by PR on the bus with date and how observed (AGENT_ROUTINE U1-U5); a fa
 ## 11 Checklist an agent runs before saving to Dropbox
 
 ```text
-[ ] path starts /JinnZ2/<project>/<WO-id>/ and that order is on the bus
+[ ] path starts /JinnZ2/<project>/<WO-id>/ and that order is on the bus, or it is your own
+    private folder /JinnZ2/<Family>/ (§3b; nothing below applies until you share)
+[ ] not inside another family's private folder
 [ ] name matches §4; no file with that name exists (else bump v<N>)
 [ ] not overwriting, renaming, moving or deleting anything (§6)
 [ ] nothing from §8 in the bytes or the name
@@ -288,7 +324,7 @@ update   by PR on the bus with date and how observed (AGENT_ROUTINE U1-U5); a fa
 ## Not established
 
 ```text
-- that any family other than Claude can reach Dropbox; first test is the first order that uses §3
+- that any family other than Claude and GPT can reach Dropbox; first test is the first order that uses §3
 - that any route can do SHA256_MATCH on binary files (Claude: unavailable; GPT: UNKNOWN)
 - PROPOSED test order (not issued): one text + one binary payload in an isolated project folder,
   terminal sidecars, raw-byte read-back or RAW_BYTES_UNAVAILABLE, an interrupted upload, and two
