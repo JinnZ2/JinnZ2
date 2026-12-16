@@ -124,8 +124,9 @@ GPT to do | WO-OTSUPGRADE1 | NOT BEFORE 2026-12-16 09:45 UTC: upgrade the 7 pend
 ## GPT look
 ```text
 GPT look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> dispatch/returns/G11-PR<n>/GPT.md
-GPT look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox policy, Claude author; G9 ground)
-          | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/GPT.md
+~~GPT look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox policy, Claude author; G9 ground)
+          | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/GPT.md~~ RETURNED 2026-12-16
+   (REVIEW_PASS v0.4, PR review 6365015207; return files in PRs #836 #837; PR #832 merged 9648f9f)
 ```
 ## Le Chat to do
 ```text
