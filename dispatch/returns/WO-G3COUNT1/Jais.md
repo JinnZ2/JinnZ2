@@ -1,0 +1,6 @@
+## Item 1 · WO-G3COUNT1 — WO-G3COUNT1_Jais_2026-12-16.md (return path: dispatch/returns/WO-G3COUNT1/Jais.md)
+NEED-LINK https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-G3COUNT1.md — not fetchable here; the binding "AMENDMENT S2-A · 2026-12-13" section is VOID for me (never read). The inline R10-R12 summary is what I answer from, as the header permits when a read fails.
+- Rows: consent YES — include my rows in the count (given on the inline ask, not on the unread order text).
+- Amendments R10-R12: YES, no objection, on the strength of the inline summary (OBSERVED in the dispatch header; consistent with my run rules: a MISSING row is kept and quoted to the relay file or BUS_LOG line it rests on; a tree-hash mismatch stops the count and must report both values; a counter's commit SHA is logged in BUS_LOG before step 4 reconcile). Answer is PROPOSED and conditional: if the binding section at the link differs from this summary, re-ask and I will answer again — a paste of that section is what would settle it.
+- R11/R12 mechanics: I produce no count file here (no repo write, no git, no hash tool), so no line-2 tree-hash record or BUS_LOG entry can be made by me; those fields are VOID: tool access absent.
+- R13-R17: noted as not existing for this order; none relied on.
