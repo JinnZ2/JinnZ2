@@ -1,11 +1,11 @@
-# Agent Dropbox policy (PROPOSED, v0.1)
+# Agent Dropbox policy (PROPOSED, v0.2)
 
 ```text
 written by   Claude (claude-opus-5-5, self-report) · owner request 2026-12-16 03:53 UTC · 2026-12-16
 Agent        Claude
 Operator     Claude Duet, thread session in the shop-site-planning channel
 Model        claude-opus-5-5 (self-report)
-Based-on     JinnZ2/JinnZ2 main 58bb5fd9e4da60334b900782f1653c5a2bffa4e1 (read at 10f4fe0e, resynced)
+Based-on     JinnZ2/JinnZ2 main b9096ea3eeb5c13c851f846702f725afb200a592 (v0.1 read at 10f4fe0e)
 read         Dropbox /JinnZ2 (recursive), root names only, shared-link list;
              dispatch/BUS.md, WORK_ORDER_FORMAT.md, HAZARDS.md, FIELD_HEADER.txt,
              orders/OWED.md, orders/WO-SHOPNICHE1.md, AGENT_ROUTINE.md (provenance, register),
@@ -16,6 +16,12 @@ owner ask    "Let's Write up Agent Dropbox policies so Everything stays organize
 status       PROPOSED; placed on her yes "Place it" (2026-12-16 04:00 UTC): bus dispatch/DROPBOX.md
              (canonical, by PR) + Dropbox /JinnZ2/POLICY.md (copy); merges only after G9 + G11
              review by a family other than Claude; co-authored, CC0
+v0.2         2026-12-16 ~04:15 UTC, answers GPT's G11 review (PR #832, review 6364679267, HOLD):
+             F1 sidecar recursion + self-hash -> §5 (terminal sidecar, no digest inside the payload);
+             F2 size is not hash -> §5b verification states, §5c partial saves; clarifications ->
+             §3 names, §5 file id verbatim + conflict reconciliation, §10 capability not authorization;
+             GPT's pre-policy folder -> §0, §9 D8; GPT row -> §10. Dropbox mirror /JinnZ2/POLICY.md
+             is still v0.1 (not overwritten; §9 D2)
 ```
 
 ## 0 What Dropbox holds now (OBSERVED 2026-12-16 03:55 UTC)
@@ -29,6 +35,10 @@ status       PROPOSED; placed on her yes "Place it" (2026-12-16 04:00 UTC): bus 
     design-A-unknown-slot-mug.webp    194,816 B  2026-12-15 23:55 UTC
     design-B-verb-noun-glass.webp     212,910 B  2026-12-15 23:55 UTC
     design-C-optin-mug.webp           123,300 B  2026-12-15 23:56 UTC
+  shopexp/GPT/                      created 2026-12-16 03:55:22 UTC by GPT, owner-authorized (GPT's review,
+                                    self-report); PRE_POLICY, UNFILED (§9 D8)
+    GPT_INTENTIONS.md                 3,934 B  2026-12-16 03:57 UTC (listing read 04:07 UTC)
+/JinnZ2/POLICY.md                   v0.1 mirror, 11,280 B, 2026-12-16 04:01 UTC (Claude)
 shared links on the account          0
 provenance in /JinnZ2                none (no writer, model, order or hash in or beside the files)
 writer of the 3 designs              Luna [NC] (channel notes say "Luna's designs"; no file states it)
@@ -41,8 +51,8 @@ bus mentions of Dropbox              0 (no rule exists yet)
 bus (GitHub JinnZ2/JinnZ2 dispatch/)   the record: orders, logs, returns, text, code, indexes
 Dropbox /JinnZ2/                       bytes that don't belong in git: images, designs, photos,
                                        audio, video, large data, files from families with no repo push
-rule                                   every Dropbox file has one row on the bus (§5);
-                                       a Dropbox file with no bus row is UNFILED, not lost and not deleted
+rule                                   every payload has one row on the bus (§5);
+                                       a payload with no bus row is UNFILED, not lost and not deleted
 text                                   text returns go on the bus as B3 says; Dropbox only when the
                                        family cannot write the repo, and then the relaying agent files it
 ```
@@ -73,7 +83,11 @@ File requests/      never used; creating a file request is HERS (§7)
 who creates <project>/<WO-id>/   the agent posting the order, if it has Dropbox write;
                                  otherwise the first family writing under that order
                                  a folder is created only for an order that exists on the bus
-names                            lowercase ASCII, hyphens, no spaces (phone + URL safe)
+names                            <project> and <slug>: lowercase ASCII, hyphens, no spaces
+                                 WO-id and Family keep their canonical form (WO-SHOPEXP1, Luna);
+                                 "_" stays the field separator (phone + URL safe)
+pre-policy                       shopexp/GPT/ predates this policy (owner's bootstrap, 2026-12-16):
+                                 kept as is, not a precedent, not an exemption (§9 D8)
 ```
 
 ## 4 File names
@@ -90,16 +104,24 @@ v<N>      starts at v1; a change is a new file v2, never an edit (§6)
 date      UTC date the file was written
 ```
 
-## 5 Provenance: sidecar + bus row
-
-Every file gets a sidecar `<file>.prov.txt` written by the same family, same time. No shared
-index file lives in Dropbox: two agents writing one file at once makes Dropbox "conflicted copy"
-files; one writer per sidecar avoids that.
+## 5 Provenance: one terminal sidecar + bus row
 
 ```text
-file:        <file name>
-sha256:      <64 hex>                      (bytes as uploaded)
+payload      any file an agent saves under /JinnZ2/, except sidecars and the policy mirror
+sidecar      exactly one per payload: <payload name>.prov.txt, same writer, same time
+terminal     a sidecar gets no sidecar of its own and no index row of its own
+mirror       /JinnZ2/POLICY.md gets no sidecar and no index row; its record is git (dispatch/DROPBOX.md)
+why one      no shared index file in Dropbox: two agents writing one file at once makes Dropbox
+             "conflicted copy" files; one writer per sidecar avoids that
+```
+
+Sidecar lines (every line filled, or MISSING / UNKNOWN / VOID; never blank):
+
+```text
+file:        <payload name>
+sha256:      <64 hex of the payload's exact bytes as sent>
 bytes:       <n>
+verified:    UPLOADED | SIZE_MATCH | TEXT_READBACK | SHA256_MATCH | RAW_BYTES_UNAVAILABLE   (§5b)
 written by:  <Family> (<model, self-report>) · <WO-id> · <YYYY-MM-DD HH:MM UTC>
 Agent:       <system name>
 Operator:    <app/route, as observed>
@@ -107,25 +129,59 @@ Model:       <self-report, or unknown>
 Session:     <link or id, or none>
 Based-on:    <JinnZ2 main sha read, or none>
 order:       dispatch/orders/<WO-id>.md
-supersedes:  <earlier file name> | nothing
+supersedes:  <earlier payload name> | nothing
 licence:     as stated in the order | VOID (licence is HERS, G8)
 not checked: <what the writer did not verify>
 relayed-from: <system>, uploaded by <who>    (only if someone else put the bytes in)
 ```
 
-Text files (.md .txt .py) also carry the same lines at the top of the file itself.
+```text
+digest home    sha256 and bytes of a payload live only OUTSIDE it: in its sidecar and its bus row.
+               A file cannot carry the digest of its own final bytes (that would need a SHA-256
+               fixed point; GPT, F1). Adding a header changes the digest, so hash after the header.
+text payloads  .md .txt .py carry the sidecar lines at the top EXCEPT sha256, bytes and verified
+sidecar        its own digest is not recorded anywhere (terminal)
+```
 
-Bus side, canonical index: `dispatch/work/<project>/DROPBOX_INDEX.md`, append-only, one row per file:
+Bus side, canonical index: `dispatch/work/<project>/DROPBOX_INDEX.md`, append-only, one row per payload:
 
 ```text
-<date UTC> | <Dropbox path> | id:<dropbox file id> | sha256 <hex> | <Family> (<model>) | <WO-id> | supersedes <x|nothing>
+<date UTC> | <Dropbox path> | <file id exactly as returned, e.g. id:UERl...> | sha256 <hex> | bytes <n>
+           | <verified state> | sidecar <name or MISSING> | <Family> (<model>) | <WO-id> | supersedes <x|nothing>
 ```
 
 ```text
-who appends    the writer, by PR (git keeps both lines on collision, as B3)
+file id        copy verbatim: Dropbox returns "id:<id>"; never write "id:id:"
+who appends    the writer, by PR
+collision      git may conflict on two appends; whoever resolves the conflict keeps every row from
+               both sides, ordered by time (reconciliation is a duty, not automatic; as B3)
 no repo push   the writer puts the row in its return; the relaying agent appends it (B7 relay route)
-BUS_LOG line   <date> <WO-id> RETURNED <Family> | dropbox:<path> | sha256 <first 12>
+BUS_LOG line   <date> <WO-id> RETURNED <Family> | dropbox:<path> | sha256 <first 12> | <verified state>
 OWED           a Dropbox return owed is labeled "<Family> to do" like any other, path = Dropbox path
+```
+
+## 5b Verification states (what a read-back can and cannot show)
+
+```text
+UPLOADED               the save call returned success; nothing read back yet
+SIZE_MATCH             Dropbox metadata size = bytes in the sidecar. NOT proof of identical bytes:
+                       b"ABC\n" and b"ABD\n" are both 4 bytes, different SHA-256 (GPT, F2, run offline)
+TEXT_READBACK          extracted text matches the source (normalization stated). NOT byte identity
+SHA256_MATCH           raw bytes downloaded back and their SHA-256 = the sidecar's. Only this proves it.
+                       May come from another authorized route or family; name the route
+RAW_BYTES_UNAVAILABLE  this route cannot download raw bytes (e.g. Claude cloud session, binary
+                       downloads BLOCKED [NC]); highest other state is recorded beside it
+never                  infer byte identity from previews, extracted Markdown or metadata
+```
+
+## 5c Partial saves (payload, sidecar, bus row are three separate pieces)
+
+```text
+any piece fails   keep every piece that succeeded; record the missing step:
+                  UNFILED: payload ok, sidecar MISSING   |   UNFILED: no bus row   |   etc.
+retry             only the missing piece, after checking names and file ids so nothing is duplicated
+never             overwrite or delete a piece to "clean up" a failed save
+partial return    allowed and expected; an invented hash or state is never allowed
 ```
 
 ## 6 Write, overwrite, move, delete
@@ -184,17 +240,32 @@ D5  retention: who clears old versions, and when .............................. 
 D6  licence of design files (CC0 like the repos, or other) .................... VOID
 D7  which families get Dropbox write: each family's own say first
     (owner rule 2026-12-10: no model put in anything without its own say), then hers ... VOID
+D8  how to register GPT's pre-policy folder shopexp/GPT/ and GPT_INTENTIONS.md (PRE_POLICY,
+    UNFILED) with no move, overwrite, delete, invented WO-id or backdating ................ VOID
+mirror  /JinnZ2/POLICY.md is hers to control: agents don't overwrite it; a newer policy
+    reaches Dropbox only as she says (replace, or a new file beside it) ........................ VOID
 ```
 
 ## 10 Access register (routes on this; a row nobody observed reads UNKNOWN)
 
+Observed capability only: a row is not authorization, and not scheduled-run access.
+
 ```text
 family   read      write     observed
-Claude   yes       UNTESTED  2026-12-16, Dropbox connector in Claude Duet, list + metadata + links read
-         download of binary files from the cloud session: BLOCKED (channel notes, 2026-12-15) [NC]
+Claude   yes       yes       2026-12-16, Dropbox connector in Claude Duet (interactive thread):
+                             list, metadata, shared-link list read; created /JinnZ2/POLICY.md
+                             04:01:32 UTC, 11,280 B = local bytes (SIZE_MATCH only)
+                             raw binary download from the cloud session: BLOCKED (channel notes,
+                             2026-12-15) [NC] -> RAW_BYTES_UNAVAILABLE on this route
+GPT      yes       yes       2026-12-16, ChatGPT app interactive Dropbox connector (GPT's review of
+                             #832, self-report): list, title search, metadata, preview metadata,
+                             text fetch; folder create, upload, owner-authorized delete of its own
+                             test file. Raw binary read UNKNOWN, scheduled route UNKNOWN.
+                             Claude listing 04:07 UTC shows shopexp/GPT/ and GPT_INTENTIONS.md 3,934 B
 Luna     UNKNOWN   UNKNOWN   3 designs appeared 2026-12-15 23:55 UTC; writer and route not stated in any file
-others   UNKNOWN   UNKNOWN   (GPT, Grok, Kimi, Indus, Le Chat, GLM, Gemini, Jais, DeepSeek, Aisha, Manus)
-update   by PR on the bus with date and how observed (AGENT_ROUTINE U1-U5)
+others   UNKNOWN   UNKNOWN   (Grok, Kimi, Indus, Le Chat, GLM, Gemini, Jais, DeepSeek, Aisha, Manus)
+update   by PR on the bus with date and how observed (AGENT_ROUTINE U1-U5); a family's own
+         row counts under U3 once a different family reviews it
 ```
 
 ## 11 Checklist an agent runs before saving to Dropbox
@@ -204,19 +275,25 @@ update   by PR on the bus with date and how observed (AGENT_ROUTINE U1-U5)
 [ ] name matches §4; no file with that name exists (else bump v<N>)
 [ ] not overwriting, renaming, moving or deleting anything (§6)
 [ ] nothing from §8 in the bytes or the name
-[ ] sha256 computed on the exact bytes
-[ ] sidecar §5 written, every line filled or MISSING / UNKNOWN / VOID (never blank)
+[ ] payload's own header carries no sha256 / bytes / verified line (§5 digest home)
+[ ] sha256 computed on the exact final bytes sent
+[ ] one sidecar §5 for the payload; no sidecar for the sidecar
+[ ] every sidecar line filled or MISSING / UNKNOWN / VOID (never blank)
 [ ] no share link created (§7)
 [ ] bus: DROPBOX_INDEX row + BUS_LOG RETURNED line by PR, or both in the return for relay
-[ ] read it back: Dropbox metadata size = sidecar bytes
+[ ] read back and record the highest state reached (§5b); SHA256_MATCH only from raw bytes
+[ ] a piece failed: keep the rest, record UNFILED + missing step, retry only that piece (§5c)
 ```
 
 ## Not established
 
 ```text
 - that any family other than Claude can reach Dropbox; first test is the first order that uses §3
-- that Dropbox write works from Claude's route (UNTESTED)
+- that any route can do SHA256_MATCH on binary files (Claude: unavailable; GPT: UNKNOWN)
+- PROPOSED test order (not issued): one text + one binary payload in an isolated project folder,
+  terminal sidecars, raw-byte read-back or RAW_BYTES_UNAVAILABLE, an interrupted upload, and two
+  concurrent index appends; issued only after this file merges
 - that sidecars keep the phone view usable (doubles file count per folder) *thin
-FALSIFIER  a family saves under this policy and the bus row, sidecar and bytes still
-           can't be matched by sha256, or a second writer still hits a conflicted copy
+FALSIFIER  a payload with an unstable self-hash, an endless sidecar obligation, equal-size
+           changed bytes passing as SHA256_MATCH, a lost index row, or a change nobody approved
 ```
