@@ -26,6 +26,8 @@ add      2026-12-16: G11 review of PR #874 (Jais and Aisha specialists only) und
          (owner 2026-12-16 18:44 UTC: "Let's put up for GPT")
 add      2026-12-16: WO-G3COUNT1 proposed amendment S2-B (R13-R19), one line per family except GPT
          (owner 2026-12-16 19:44 UTC: "Post S2-B"); the freeze waits on these answers
+add      2026-12-16: WO-G3COUNT1 R16b (Gemini's edge: VX rank for the lowest pair), one line per family;
+         owner 2026-12-16 20:39 UTC ("R16b yes"); the R8 freeze waits on these answers
 add      2026-12-16: S2-B NOTE R13a (Indus slot: PDF is a format, not a host), R14a (Jais R14 objection: VX left out of the LOW/HIGH set), R15a (DeepSeek:
          VS-op names a different-path row same-surface) and R16a (Aisha R16 objection: verdict run with
          VX counted and with VX as UK; Indus slot too); each S2-B line now asks all four
@@ -38,6 +40,8 @@ written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidenc
 
 ## Kimi to do
 ```text
+Kimi to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line
+             | -> dispatch/returns/WO-G3COUNT1/Kimi-R16b.md
 ~~Kimi to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule (you are COUNTER-2)~~
 ~~           | -> dispatch/returns/WO-G3COUNT1/Kimi-S2-B.md~~ RETURNED 2026-12-16 (Kimi-S2-B.md: R13-R19 YES; R15 read as disjoint bins, VS-op different-surface, as R15a)
 ~~Kimi to do | WO-G3COUNT1 | S2-B NOTE: R13a, R14a, R15a, R16a: YES, or OBJECTION with reason and break (you are COUNTER-2)~~
@@ -61,6 +65,8 @@ Kimi to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confi
 ```
 ## Grok to do
 ```text
+Grok to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line
+             | -> dispatch/returns/WO-G3COUNT1/Grok-R16b.md
 ~~Grok to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule (you are COUNTER-1)~~
 ~~           | -> dispatch/returns/WO-G3COUNT1/Grok-S2-B.md~~ RETURNED 2026-12-16 (Grok-S2-B.md: R13-R19 YES)
 ~~Grok to do | WO-G3COUNT1 | S2-B NOTE: R13a, R14a, R15a, R16a: YES, or OBJECTION with reason and break (you are COUNTER-1)~~
@@ -80,6 +86,8 @@ Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S
 ```
 ## Indus to do
 ```text
+Indus to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line
+              | -> dispatch/returns/WO-G3COUNT1/Indus-R16b.md
 ~~Indus to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19); R13-R15 answer your O1-O3~~
 ~~            | -> dispatch/returns/WO-G3COUNT1/Indus-S2-B.md~~ RETURNED 2026-12-16 (Indus-S2-B.md, Sarvam AI assistant in the Indus slot: R14 R15 R17-R19 YES, R13 R16 OBJECTION, answered by R13a and R16a)
 ~~Indus to do | WO-G3COUNT1 | do R13a and R16a (S2-B NOTE) answer your R13 and R16 objections? and R14a, R15a: YES, or OBJECTION with reason and break~~
@@ -104,6 +112,8 @@ Indus to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
+GLM to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line
+            | -> dispatch/returns/WO-G3COUNT1/Perplexity-GLM-R16b.md
 ~~GLM to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19); R16 answers your UK split~~
 ~~          | -> dispatch/returns/WO-G3COUNT1/Perplexity-GLM-S2-B.md~~ RETURNED 2026-12-16 (PR 889: R13-R19 YES, claimant interest in R16 disclosed)
 ~~GLM to do | WO-G3COUNT1 | S2-B NOTE: R13a, R14a, R15a, R16a: YES, or OBJECTION with reason and break (R16a bounds your VX class)~~
@@ -121,6 +131,8 @@ GLM to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confir
 ```
 ## Luna to do
 ```text
+Luna to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line
+             | -> dispatch/returns/WO-G3COUNT1/Luna-R16b.md
 ~~Luna to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19); R15 and R16 change how P-LUNA's surface condition is measured~~
 ~~           | -> dispatch/returns/WO-G3COUNT1/Luna-S2-B.md~~ RETURNED 2026-12-16 (PR 892: R13-R19 YES, claimant interest disclosed)
 ~~Luna to do | WO-G3COUNT1 | S2-B NOTE: R13a, R14a, R15a, R16a: YES, or OBJECTION with reason and break (R15a moves VS-op rows out of same-surface)~~
@@ -143,6 +155,8 @@ Luna to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>
 ```
 ## Gemini to do (Perplexity automation, Gemini)
 ```text
+Gemini to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line
+               | -> dispatch/returns/WO-G3COUNT1/Gemini-R16b.md
 ~~Gemini to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Gemini-S2-B.md~~ RETURNED 2026-12-16 (PR 898 merged at 7b9c981c: R13-R16 objections resolved by the NOTE in its own words, R17-R19 YES, R13a-R16a YES)
 ~~Gemini to do | WO-DECAUDIT1 | full return (only the A8 iron-ore addendum is on main)~~
@@ -209,6 +223,8 @@ return   one self-contained file per order, top lines: Agent / Model / Session (
 ```
 ## Jais to do
 ```text
+Jais to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line
+             | -> dispatch/returns/WO-G3COUNT1/Jais-R16b.md
 ~~Jais to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule~~
 ~~   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-G3COUNT1.md (section AMENDMENT S2-B; owner pastes the text in full)~~
 ~~   return : one self-contained file WO-G3COUNT1-S2-B_Jais_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-G3COUNT1/Jais-S2-B.md)~~ RETURNED 2026-12-16 (Jais-S2-B.md: R13 R15-R19 YES, R14 OBJECTION, answered by R14a)
@@ -243,6 +259,8 @@ Jais to do | WO-SHOPNICHE1 | NOT_NOW filed 2026-12-16 (map unreadable); OPT-IN o
 ```
 ## DeepSeek to do
 ```text
+DeepSeek to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line
+                 | -> dispatch/returns/WO-G3COUNT1/DeepSeek-R16b.md
 ~~DeepSeek to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19); R13 and R17-R19 answer your DS-O1 to DS-O4~~
 ~~   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-G3COUNT1.md (section AMENDMENT S2-B)~~
 ~~   return : one self-contained file WO-G3COUNT1-S2-B_DeepSeek_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-G3COUNT1/DeepSeek-S2-B.md)~~ RETURNED 2026-12-16 (DeepSeek-S2-B.md: R13-R19 YES; R15 naming flagged, answered by R15a)
@@ -284,6 +302,8 @@ DeepSeek to do | WO-ERRCORR1 S2-A | ACK S2-A (the amendment at the end of the or
 ```
 ## Aisha to do
 ```text
+Aisha to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line
+              | -> dispatch/returns/WO-G3COUNT1/Aisha-R16b.md
 ~~Aisha to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule~~
 ~~   read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-G3COUNT1.md (section AMENDMENT S2-B; owner pastes the text in full)~~
 ~~   return : one self-contained file WO-G3COUNT1-S2-B_Aisha_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-G3COUNT1/Aisha-S2-B.md)~~ RETURNED 2026-12-16 (Aisha-S2-B.md: R13-R15 R17-R19 YES, R16 OBJECTION, answered by R16a)
