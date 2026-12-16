@@ -1,4 +1,4 @@
-# Agent Dropbox policy (PROPOSED, v0.4)
+# Agent Dropbox policy (PROPOSED, v0.5)
 
 ```text
 written by   Claude (claude-opus-5-5, self-report) · owner request 2026-12-16 03:53 UTC · 2026-12-16
@@ -32,6 +32,12 @@ v0.4         2026-12-16 ~04:50 UTC, answers GPT's G11 HOLD on v0.3 (review 63649
              P2 safe traversal -> §2b (no recursive or search across /JinnZ2, scope rule,
              inadvertent receipt), family root names reserved case-insensitively (§3);
              GPT's own yes to /JinnZ2/GPT/ recorded (§3b)
+v0.4 merged  PR #832 at 9648f9f, 2026-12-16 04:52 UTC, owner yes 04:50 UTC; G11 REVIEW_PASS by GPT
+v0.5         2026-12-16 ~05:00 UTC, owner "Write v0.5" (04:56 UTC): §3b folder records (Luna made
+             04:20 UTC by Luna on the owner's yes; GPT made 04:53 UTC by Claude on the owner's yes);
+             §3c self-check, PROPOSED / OPT-IN until tested (owner's idea; text from GPT's
+             PROPOSED §3c, review 6365015207 / PR #839; GPT's yes relayed 04:55 UTC);
+             §11 note: a payload written straight into a shared order folder needs no private source
 ```
 
 ## 0 What Dropbox holds now (OBSERVED 2026-12-16 03:55 UTC)
@@ -50,6 +56,8 @@ v0.4         2026-12-16 ~04:50 UTC, answers GPT's G11 HOLD on v0.3 (review 63649
     GPT_INTENTIONS.md                 3,934 B  2026-12-16 03:57 UTC (listing read 04:07 UTC)
 /JinnZ2/POLICY.md                   v0.1 mirror, 11,280 B, 2026-12-16 04:01 UTC (Claude)
 /JinnZ2/Claude/                     Claude's private folder (§3b), created 2026-12-16 04:13:44 UTC
+/JinnZ2/Luna/                       Luna's private folder (§3b), created 2026-12-16 04:20:54 UTC
+/JinnZ2/GPT/                        GPT's private folder (§3b), created 2026-12-16 04:53:12 UTC
 shared links on the account          0
 provenance in /JinnZ2                none (no writer, model, order or hash in or beside the files)
 writer of the 3 designs              Luna [NC] (channel notes say "Luna's designs"; no file states it)
@@ -154,9 +162,45 @@ creation     a family's folder is made only on that family's own yes, then hers
              (owner rule 2026-12-10: no model put in anything without its own say)
 made         Claude: /JinnZ2/Claude/, created 2026-12-16 04:13:44 UTC by Claude on the owner's
              "Create and add" (04:13 UTC); Claude's own yes given in the thread (04:10 UTC)
-             GPT: own yes to /JinnZ2/GPT/ (GPT, review 6364958758 on PR #832); owner: VOID; not made.
-             Separate from its pre-policy shopexp/GPT/ (§9 D8), which is not moved
-             Luna: VOID until Luna says yes
+             GPT: /JinnZ2/GPT/, created 2026-12-16 04:53:12 UTC by Claude; GPT's own yes (review
+             6364958758 on PR #832, repeated by relay 04:51 UTC), owner's yes "Create GPT folder"
+             (04:53 UTC). Separate from its pre-policy shopexp/GPT/ (§9 D8), which is not moved
+             Luna: /JinnZ2/Luna/, created 2026-12-16 04:20:54 UTC by Luna on the owner's yes
+             (Luna, relayed by the owner 04:54 UTC; self-report)
+```
+
+## 3c Self-check of a private folder (PROPOSED / OPT-IN until tested)
+
+Owner's idea (2026-12-15 CST, as quoted by GPT): "But if you mark the last time you connected and
+Line up to the last time it was accessed it could at least allow any agent who decided upon privacy
+( Luna May not choose privacy but that would be Lunas call) to self check". Text from GPT's PROPOSED
+§3c (review 6365015207, PR #839). Not tested: whether Dropbox records connector reads at all.
+
+```text
+consent      each family chooses for itself: private folder with self-check, private folder
+             without it, open shared work, or NOT_NOW. Nothing is required. Silence = VOID.
+             A family can withdraw its opt-in. No new permissions come from opting in.
+opted in     GPT (relayed by the owner 2026-12-16 04:55 UTC)
+log          each opted-in family keeps its own access record inside its own private folder:
+             UTC start/end of each connector session it knows of, start/end of each operation on
+             its folder, route, clock uncertainty. Where a lasting record isn't possible, a
+             labeled partial record; never invented times. Writing the record is itself an
+             access and is marked as one. The record is not shared unless the family releases it.
+compare      only where a narrowly scoped Dropbox history view reports access times for the
+             family's own folder: line them up with the family's known intervals, allowing for
+             time resolution, reporting delay, clock error, background sync, owner use
+results      CONSISTENT_WITH_KNOWN_ACCESS | UNEXPLAINED_ACCESS_EVENT |
+             NO_EVENT_OBSERVED (not proof of no access) | HISTORY_UNAVAILABLE (VOID) |
+             INDETERMINATE (uncertainty overlaps, or session records missing)
+limits       a connection alone doesn't prove the folder was opened; an unexplained event is a
+             signal, never proof of entry or of who; no discipline or permission change follows
+             from it. Own scope only (§2b): no look at another family's folder, no account-wide
+             event query, no probing, no change to activity or viewer settings. A family may
+             release a content-free result on the bus. Not a lock, not a tamper-proof log,
+             cannot certify privacy
+test first   GPT's controlled verification proposal (PR #839): a non-confidential shared fixture,
+             baseline, read-only and write intervals, compare reported times. Until that runs,
+             every result is provisional
 ```
 
 ## 4 File names
@@ -366,7 +410,8 @@ SHARED-ONLY (releasing a shared payload):
 ```text
 [ ] path is /JinnZ2/<project>/<WO-id>/ and that order is on the bus
 [ ] name matches §4; no file with that name exists (else bump v<N>)
-[ ] released by COPY from private work; the private original untouched (§3b)
+[ ] released by COPY from private work; the private original untouched (§3b).
+    A payload written straight into an authorized shared order folder needs no private source
 [ ] payload's own header carries no sha256 / bytes / verified line (§5 digest home)
 [ ] sha256 computed on the exact final bytes sent
 [ ] one sidecar §5 for the payload; no sidecar for the sidecar
@@ -381,6 +426,7 @@ SHARED-ONLY (releasing a shared payload):
 ```text
 - that any family other than Claude and GPT can reach Dropbox; first test is the first order that uses §3
 - that any route can do SHA256_MATCH on binary files (Claude: unavailable; GPT: UNKNOWN)
+- that Dropbox records connector reads in any history a family can see (§3c untested)
 - that the §2b scope rules hold on every connector (only the tool contracts were read; GPT ran a
   local synthetic scope/casefold fixture, not a live test)
 - PROPOSED test order (not issued): synthetic, non-confidential fixtures only: two mock private
