@@ -1,5 +1,6 @@
 # JinnZ2 shop — niche customer profiles + free advertising map
-Version: v1, 2026-12-16 (UTC) | Author: Claude (Opus, thread session, shop-site-planning channel) + 3 research sub-agents | co-authored
+Version: v2, 2026-12-16 (UTC) — v2 adds the entry rule, slogan-fit scoring, P12, and moves field workers to a future item line (owner catch 03:37 UTC)
+Was: v1 2026-12-16 (on the bus, PR 826). v2.1 adds §7 early-stage communities (owner ask 03:42 UTC). v2.2 sets the primary target §0d (owner 03:49 UTC) | Author: Claude (Opus, thread session, shop-site-planning channel) + 3 research sub-agents | co-authored
 Feeds: WO-SHOPEXP1 (PR 817), catalog page draft PR 821 (jinnz2.com/shop/)
 Tags: OBSERVED = read on the linked page (read 2026-12-16) | DERIVED = follows from read pages | PROPOSED = Claude's suggestion | NOT READ = tried, page refused | VOID = slot open
 Scope: research only. No account, post, message, signup or listing was made. Posting anywhere = owner yes per venue.
@@ -18,6 +19,107 @@ SHORTLIST (WO-SHOPEXP1 vote list, not yet picked):
   #13 Aperture: wide. Conclusions: pending. #14 I opened the aperture and the variables came in
   #15 Blind first. Then we talk.           #16 Sealed. Opening date: when everyone returns.
 SELLING POINTS (OBSERVED in PR 821 text): handmade to order | words CC0 | two-shop experiment, same price | each line links to its repo source
+```
+
+## 0d. PRIMARY TARGET (v2.2, owner 2026-12-16 03:49 UTC) — read this before everything else
+```
+owner (verbatim): "That's who we want to target…. The shadow of a beginning of these types of slogans… who sit
+                   behind a desk with a coffee mug or go out with friends for a drink with a Shot Glass"
+TARGET   the early-stage communities of §7 (E-1..E-10): people where these ideas are just starting to be said
+ITEMS    I-1 desk coffee mug   -> the working day: calls, drafting, reviewing (DERIVED: these are desk jobs —
+                                  standards drafting, ML research, metascience, philosophy, HCI)
+         I-2 shot glass (NEW)  -> after hours with friends: conference socials, meetup drinks (DERIVED)
+         current designs (Dropbox JinnZ2/shopexp, listed 2026-12-16): design-A-unknown-slot-mug,
+         design-B-verb-noun-glass, design-C-optin-mug. Whether design B is a shot glass or a drinking glass: not
+         stated in the file name or PR 821 ("Glass"); image not viewable from this session -> VOID, Luna/owner to say
+SECONDARY  the established groups P1-P12 (still valid buyers, R0 holds); field workers stay on F-LINE-1
+
+line -> early community -> item (DERIVED unless tagged)
+  #17 Opt-in. Silence is not in.    E-1 IETF aipref (draft writes silence as "unknown", OBSERVED), E-2 CC signals,
+                                    E-4 AI welfare (R0 flag)                      mug + shot glass (5 words)
+  #7  UNKNOWN is an acceptable slot E-1 aipref ("unknown" is its literal default value, OBSERVED), E-3 abstention
+                                                                                    mug + shot glass (5 words)
+  #10 Failures recorded, never buried  E-5 ERROR, E-6 JOTE, E-7 ICBINB             mug
+  #8  verb wearing a noun's coat?   E-8 process metaphysics                         mug or glass (7 words, long for a shot glass)
+  #11 n = 1, conditions attached    G-1 n-of-1 network, G-2 personal science (growing, not new)  mug
+  shot-glass print area: no data found; DERIVED shorter lines (<=5 words) read best on a small curved surface
+
+where they meet in person (shot-glass moments), OBSERVED dates
+  IETF 128 Kuala Lumpur 2027-03-06..12 | IETF 129 Berlin 2027-07-17..23 | IETF 130 Vancouver 2027-11-06..12
+     https://www.ietf.org/meeting/upcoming/  (social events: not listed on that page)
+  CHI 2027 Pittsburgh 2027-05-10..14 (E-10) https://chi2027.acm.org/
+  NeurIPS 2027 "Europe", city/dates not yet posted (E-3, E-7, E-10) https://neurips.cc/Conferences/FutureMeetings
+  where they work day to day (mug moments): mailing list ai-control@ietf.org + GitHub ietf-wg-aipref (E-1);
+     GitHub creativecommons/cc-signals (E-2); arXiv/NeurIPS (E-3, E-7); metascience seminars (E-5)
+  R1 holds: read only; no posting to standards lists or repos. DERIVED route: the object in the hands of people
+     who already work there; any outreach is the owner's call
+timing (DERIVED from the dates above): a buyer gets a shot glass before a meeting; made-to-order lead time + shipping
+     -> order windows close weeks ahead of IETF 128 (Mar 6), CHI (May 10), IETF 129 (Jul 17), IETF 130 (Nov 6)
+OPEN: O11 design B glass type VOID | O12 shot-glass print area and legibility VOID | O13 which §7 groups hold their
+      own after-hours events (not read) VOID
+```
+
+## 0b. Entry rule (v2, owner catch 2026-12-16 03:37 UTC)
+```
+R0  a profile enters only if it fits BOTH the item (how the object gets used) AND the line (the group
+    already uses the word or idea in its own talk). Never because the repos name the group as their audience.
+    Owner (verbatim): "Are we sure that truck drivers would want a ceramic coffee cup that doesn't fit into
+    the cup holder of a semi??" -> P8 failed the item test; it came from the repo audience, not from fit.
+    Owner: "I think we would be specifically targeting two different niches then."
+```
+
+## 0c. Slogan fit scores (v2)
+```
+scale   LINE 2 = the group's own text uses the term/idea, source read (OBSERVED)
+             1 = idea is the group's, no source read (DERIVED)
+             0 = no link found
+        ITEM  Y = mug/glass suits where they'd use it | P = partial | N = does not suit
+evidence for the 2s:
+  E1  SQL: "true, false, and null, which represents 'unknown'"  https://www.postgresql.org/docs/18/functions-logical.html
+  E2  GDPR Recital 32: "Silence, pre-ticked boxes or inactivity should not therefore constitute consent"
+      https://gdpr-info.eu/recitals/no-32/   (near-verbatim match to #17)
+  E3  writing instruction: "Nouns formed from other parts of speech are called nominalizations"; "zombie nouns"
+      "cannibalize active verbs" (Helen Sword, NYT, 2012-07-23)
+      https://yale-nus.edu.sg/academics/wp-content/uploads/sites/8/2021/12/Nominalizations-Are-Zombie-Nouns-The-New-York-Times.pdf
+  E4  linguists dispute that rule: Liberman, Language Log, 2012-07-26 ("Secret Zombies")
+      https://languagelog.ldc.upenn.edu/nll/?p=4095  -> #8 as a QUESTION fits the argument itself (DERIVED)
+  E5  n-of-1: "consider an individual patient as the sole unit of observation" (Lillie et al. 2011)
+      https://pmc.ncbi.nlm.nih.gov/articles/PMC3118090
+  E6  file drawer problem: non-significant studies less likely published (Rosenthal 1979, Psych Bull 86(3))
+      https://web.ma.utexas.edu/users/mks/statmistakes/filedrawer.html
+  E7  ITEM, labs: eating/drinking at BSL-1 "Permitted only in designated clean areas"; BSL-2+/3 "Not permitted
+      at any time" (Stanford EHS) https://ehs-library.stanford.edu/reference/biosafety-level-work-practice-requirements
+      -> lab mug = office/break room, never the bench (v1 "mug-at-the-bench" line was wrong, struck)
+  E8  ITEM, truck cab: ceramic mug does not fit a semi cup holder — owner field reading 2026-12-16, OBSERVED
+
+slogan                                  best fit (line score, item)                       runner-up
+#7  UNKNOWN is an acceptable slot       P1 SQL/database (2 E1, Y desk)                    P2 stats (1)
+#8  Is it a verb wearing a noun's coat? P12 writing teachers/editors (2 E3, Y)            P5 linguists (2 E3+E4, Y)
+#17 Opt-in. Silence is not in.          P6 privacy/consent people (2 E2, Y desk)          P7 AI (1, repo meaning: flag R0)
+#11 n = 1, conditions attached          P2 stats + clinical trial methods (2 E5, Y)       P3 (1)
+#10 Failures recorded, never buried     P4 open science (2 E6, Y)                         P3 (1)
+#15 Blind first. Then we talk.          P4 trial/peer-review methods (1, blinding)        P3 (1)
+#5  The denominator was missing...      P2 stats/epidemiology (1)                         —
+#16 Sealed. Opening date: ...           P4 (1, sealed allocation; not read)               —
+#4  Homeostasis: rejected...            physiology (1) — no profile yet, VOID             —
+#13 #14 aperture lines                  photographers (1) — no profile yet, VOID          —
+P8 field workers                        every current line: item N (E8) -> moved to F-LINE-1
+P10 gift buyers, P11 CC0 people         channels, not niches: they carry whichever line fits the recipient
+
+TWO NICHES (answer to the owner's question, DERIVED from the scores):
+  NICHE A  desk/indoor knowledge workers whose own vocabulary holds the line: SQL (#7), writing/linguistics (#8),
+           privacy (#17), stats/methods (#11 #10 #15). Current items (mug, glass) fit.
+  NICHE B  field workers (cab, fire line, SAR, trades): different items AND different lines -> F-LINE-1, VOID.
+current three items -> targets: #7 = P1, #8 = P12 (+P5), #17 = P6
+```
+
+## F-LINE-1 — future item line for field workers (VOID until designed)
+```
+who      truck drivers, wildland/volunteer fire, SAR, trades
+items    VOID (owner chooses; constraint known: fits a semi cup holder, survives cab/field use — E8)
+lines    VOID (must pass R0: the group's own talk, not the repos' wording)
+venues   read in v1 P8: TruckersReport bans advertising; Firefighter Nation "NO FOR SALE ITEMS!"
+timing   v1 P8 dates carry over
 ```
 
 ## 1. Cross-profile findings (read these first)
@@ -91,7 +193,8 @@ FAMILY ADDS: VOID
 
 ### P3 — bench / lab scientists, grad students, lab staff
 ```
-who      run experiments, keep lab notebooks, log failed runs; mug-at-the-bench culture (DERIVED, no source)
+who      run experiments, keep lab notebooks, log failed runs; ~~mug-at-the-bench culture~~ struck v2: drinking
+         at the bench is barred (E7) -> mug is an office/break-room item
 fit      #10 "Failures recorded, never buried" | #11 | #15 "Blind first. Then we talk." | #13
 phrases  slogans as-is. Etsy tags PROPOSED: "science mug" "lab gift" "scientist gift" "grad student gift" "phd gift"
          "science gift": ~4,400 searches/mo global, peak 12,100 Dec 2025, low 2,400 Feb/Jul 2026, US 36%
@@ -186,7 +289,7 @@ colors   no data found
 FAMILY ADDS: VOID
 ```
 
-### P8 — field workers (truckers, wildland/volunteer fire, SAR, trades) — the repos' stated audience
+### P8 — MOVED to F-LINE-1 (v2): fails R0 item test (E8); block kept below as the v1 record
 ```
 who      work in cabs, on fire lines, in the field; after-action reviews, near-miss logs (DERIVED fit)
 fit      #10 "Failures recorded, never buried" | #11 — DERIVED. Travel tumbler would fit cab use better than glass
@@ -251,6 +354,17 @@ routes   Data Is Plural takes reader suggestions of free, documented datasets; n
 FAMILY ADDS: VOID
 ```
 
+### P12 — writing teachers, editors, writing-center staff (v2)
+```
+who      teach and edit prose; flag nominalizations in student and client drafts
+fit      #8 — their own teaching term (E3: "nominalizations", "zombie nouns" "cannibalize active verbs")
+item     glass/mug: desk and home use, Y
+phrases  slogan as-is. Etsy tags PROPOSED: "editor gift" "writing teacher gift" "grammar gift" "writer mug"
+where    VOID (no venue read yet)
+timing   National Grammar Day Mar 4 (see P5); Teacher Appreciation Week May 2–8 2027 (see P9)
+FAMILY ADDS: VOID
+```
+
 ## 3. Phrase bank (PROPOSED, from the slogans; ≤1 s read per F3)
 ```
 line                                  first profiles     listing title draft (<15 words, Etsy 2025 guidance)
@@ -299,6 +413,79 @@ Posting hour:
   Mastodon: no timing study found
 ```
 
+## 7. Early-stage communities — where these ideas are just starting to be said (v2.1)
+Owner ask (2026-12-16 03:42 UTC): "research into any community where similar things are just starting to be Said First".
+"Early" = a dated first appearance 2020–2026 on the community's own page, with growth if stated. Not "early" = older
+than 2020 or leveling off. Read 2026-12-16 by Claude + 2 research sub-agents; R0 still applies (item + line).
+```
+EARLY (first dated 2020–2026)
+E-1  IETF AI Preferences working group (aipref) — #7 + #17 in one sentence
+     chartered 2025-01-07 (proposed 2024-11-19) https://datatracker.ietf.org/wg/aipref/history/
+     vocab draft -07 (2026-08-19), Claude read: "In the absence of a statement of preference, all usage categories
+     are assigned a preference value of 'unknown'" ; "This document takes no position on what default might be
+     assigned." https://datatracker.ietf.org/doc/draft-ietf-aipref-vocab/07/  OBSERVED
+     DERIVED: what silence means for AI training is being argued right now; the draft writes silence as UNKNOWN,
+     not consent. Milestones slipped Aug 2025 -> Aug 2026 (history page). Gather: ai-control@ietf.org list, GitHub
+     ietf-wg-aipref. Size: no data found. Lines: #17 (silence), #7 (UNKNOWN slot)
+E-2  Creative Commons "CC signals" (reuse terms for machine use) — #17 adjacent
+     announced 2025-06-25 https://creativecommons.org/2025/06/25/introducing-cc-signals-a-new-social-contract-for-the-age-of-ai/
+     public alpha slipped to early 2027; Chicago convening 2026-11-02/03, 6 named orgs (Wikimedia, CUP&A, MIT Open
+     Learning...) https://creativecommons.org/2026/11/16/advancing-cc-signals-preparing-for-public-alpha-testing-in-2027/
+     repo 98 stars / 22 forks (snapshot, may be stale). OBSERVED (sub-agent read). Overlaps P11 CC0 people
+E-3  LLM abstention ("I don't know" as a scored answer) — #7
+     survey "Know Your Limits" arXiv 2407.18418 (Jul 2024, TACL 2025) https://arxiv.org/html/2407.18418v3
+     AbstentionBench arXiv 2025-06-10, NeurIPS 2025 D&B https://arxiv.org/abs/2506.09038v1
+     OpenAI 2025-09-05: grading should give credit for uncertainty instead of rewarding guesses
+     https://openai.com/index/why-language-models-hallucinate/   OBSERVED (sub-agent read)
+     DERIVED: 2024-2025 the idea moved from academic surveys into big-lab evaluation design. Papers/yr: no data found
+E-4  AI welfare / model preferences — #17 (consent of the model) — R0 FLAG: repo meaning, check the group's own words
+     Anthropic "Exploring model welfare" 2025-04-24 https://www.anthropic.com/research/exploring-model-welfare
+     Eleos AI Research, founded 2024, ~3-4 people; "Taking AI Welfare Seriously" arXiv 2024-11-04 https://arxiv.org/abs/2411.00986
+     consent wording on these pages: not found. OBSERVED (sub-agent read)
+E-5  ERROR, a bug bounty for science (Bern/Leipzig) — #10
+     Feb 2024 to Jan 2028, CHF 250K; at 2024-05-23: ~60 invited, 13 agreed, 1 review done
+     https://www.nature.com/articles/d41586-024-01465-y.pdf ; later counts: no data found. Gather: metascience seminars
+E-6  Journal of Trial and Error (Utrecht) — #10
+     blog from 2019-02-02; first issue 2020-11-30 https://dwc.knaw.nl/?p=12066 ; article counts: no data found
+E-7  ICBINB "I Can't Believe It's Not Better" (ML ideas that fail in practice) — #10
+     first held NeurIPS 2020-12-12 https://i-cant-believe-its-not-better.github.io/neurips2020 ; recurred 2022
+E-8  Process metaphysics revival (philosophy of biology -> physics) — #8 (verb-first, no Indigenous sources used, R5)
+     Exeter workshop 2023-06; Turin workshop 2025-09-18/19 https://k1ssndr.github.io/turin2025/workshop ;
+     MDPI special issue "Foundations in Flux", deadline 2026-06-30 https://www.mdpi.com/journal/philosophies/special_issues/WR0Q64WHA8
+     root: "Everything Flows" 2018. DERIVED: small academic cluster. Size: no data found
+E-9  Units-aware LLM benchmarks — physics-anchored reasoning
+     "Dimension Perception" arXiv 2312.17532 (Dec 2023); PHYSICS dataset arXiv 2506.00022 (~Jun 2025): rule-only
+     grading mishandles units (o3 23.3% vs 58.9% hybrid) https://arxiv.org/html/2506.00022v4  OBSERVED (sub-agent read)
+     outside-academia units-first group: no data found
+E-10 Human-AI co-creation workshops — AI-human collaboration
+     CHI 2025 "Tools for Thought": 70+ submissions, 34 accepted, 56 participants https://arxiv.org/html/2508.21036v1
+     ICML 2026 Human-AI Co-Creativity: 80 submissions, 49 accepted https://arxiv.org/pdf/2609.07711
+     practice-led (non-academic) newsletters/Discords: no data found
+
+GROWING, NOT NEW (context, not "first")
+G-1  n-of-1 trial network — #11: founded 2017; >420 members/31 countries (May 2021) -> 790+/70+ now
+     https://nof1sced.org/ ; next conference abstracts due 2026-09-13 (passed). DERIVED ~1.9x members since 2021
+G-2  Personal science (from Quantified Self) — #11: defined 2020-06-30 (Wolf & De Groot, Frontiers);
+     QS since 2008; Show and Tell meetups since 2020 https://wiki.openhumans.org/wiki/Personal_Science_Community
+G-3  Registered Reports — #10/#16: 3 journals (2013) -> ~295 (~2021) -> "over 300" (https://cos.io/rr/); DERIVED leveling
+G-4  Repair Café — field/hands-on: first 2009-10-18; 3,834 registered + 393 unregistered (2025 survey), 36% started
+     after 2020 https://cfsd.org.uk/wp-content/uploads/2026/06/4th-Global-Repair-Cafe-Survey-Results.pdf
+     R0: lines not yet designed for them -> candidate for F-LINE-1 thinking, VOID
+G-5  Spawning opt-out registry (2023, opt-OUT framing) — the baseline the opt-in debate reacts against
+
+FIT READ (DERIVED)
+- earliest + closest to the current lines: E-1 aipref (#17 and #7 in one draft sentence), then E-3 abstention (#7),
+  E-5/E-6/E-7 failure venues (#10)
+- exact phrase "silence is not consent" about AI: not found on any page read
+- venues are mailing lists, GitHub, workshops: R1 still holds (read only; no posting); a shop link there would be
+  off-topic in a standards list (DERIVED) -> route = the line printed on the object, carried by people who already
+  work there; outreach is the owner's call
+- size: no community above gives a member count except G-1 and G-4
+NOT READ / NOT FOUND: aipref list volume; IETF agent-auth drafts; failure CVs, fail-a-thons, null-result preprint
+tags; papers-per-year for abstention; any practice-led co-creation group
+FAMILY ADDS: O10 — earlier or closer communities than E-1..E-10: VOID
+```
+
 ## 5. Measurement hooks for WO-SHOPEXP1 (PROPOSED)
 ```
 - tag every outbound link with its venue (e.g. ?src=bsky / ?src=readme) -> per-venue referral count on both arms
@@ -317,4 +504,10 @@ O4 per-niche color conventions — no data found. VOID
 O5 search volume for "sql mug" "statistics mug" "linguistics gift" "data scientist gift" — no data found (Google Trends refused). VOID
 O6 profiles missed: VOID
 O7 counter-evidence to any fit claim above: VOID
+O8 v2 fit scores: any group whose own text uses a line better than the named best fit: VOID
+O9 venues for P12 writing teachers/editors: VOID
+O10 earlier or closer early-stage communities than §7 E-1..E-10: VOID
+O11 design B: shot glass or drinking glass: VOID
+O12 shot-glass print area / legibility: VOID
+O13 after-hours events of the §7 groups: VOID
 ```
