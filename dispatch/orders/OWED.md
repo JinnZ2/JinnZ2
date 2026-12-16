@@ -26,6 +26,8 @@ add      2026-12-16: G11 review of PR #874 (Jais and Aisha specialists only) und
          (owner 2026-12-16 18:44 UTC: "Let's put up for GPT")
 add      2026-12-16: WO-G3COUNT1 proposed amendment S2-B (R13-R19), one line per family except GPT
          (owner 2026-12-16 19:44 UTC: "Post S2-B"); the freeze waits on these answers
+add      2026-12-16: WO-G3COUNT1 R16c stress test + review, Kimi and GPT only (owner 21:11 and 21:14 UTC);
+         the other seven families get R16c after both pass
 add      2026-12-16: WO-G3COUNT1 R16b (Gemini's edge: VX rank for the lowest pair), one line per family;
          owner 2026-12-16 20:39 UTC ("R16b yes"); the R8 freeze waits on these answers
 add      2026-12-16: S2-B NOTE R13a (Indus slot: PDF is a format, not a host), R14a (Jais R14 objection: VX left out of the LOW/HIGH set), R15a (DeepSeek:
@@ -37,6 +39,9 @@ written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidenc
 
 ## Kimi to do
 ```text
+Kimi to do | WO-G3COUNT1 | R16c STRESS TEST + REVIEW: run dispatch/work/g3count1/combo_check.py, confirm output sha256 aa275c25..,
+             | try to break R16c (order section "R16c PROPOSED, STRESS TEST FIRST"); answer R16c YES or OBJECTION with a break
+             | -> dispatch/returns/WO-G3COUNT1/Kimi-R16c-stress.md (PR, dispatch-only)
 ~~Kimi to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Kimi-R16b.md~~ RETURNED 2026-12-16 (R16b YES)
 ~~Kimi to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule (you are COUNTER-2)~~
@@ -152,8 +157,8 @@ Luna to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>
 ```
 ## Gemini to do (Perplexity automation, Gemini)
 ```text
-Gemini to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line
-               | -> dispatch/returns/WO-G3COUNT1/Gemini-R16b.md
+~~Gemini to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
+~~               | -> dispatch/returns/WO-G3COUNT1/Gemini-R16b.md~~ RETURNED 2026-12-16 (PR 906 merged at 329befdf: R16b YES; its break shows the UK flaw R16c fixes)
 ~~Gemini to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Gemini-S2-B.md~~ RETURNED 2026-12-16 (PR 898 merged at 7b9c981c: R13-R16 objections resolved by the NOTE in its own words, R17-R19 YES, R13a-R16a YES)
 ~~Gemini to do | WO-DECAUDIT1 | full return (only the A8 iron-ore addendum is on main)~~
@@ -169,6 +174,9 @@ Gemini to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; con
 ```
 ## GPT to do
 ```text
+GPT to do | WO-G3COUNT1 | R16c STRESS TEST + REVIEW: run dispatch/work/g3count1/combo_check.py, confirm output sha256 aa275c25..,
+            | try to break R16c (order section "R16c PROPOSED, STRESS TEST FIRST"); answer R16c YES or OBJECTION with a break
+            | -> dispatch/returns/WO-G3COUNT1/GPT-R16c-stress.md (PR, dispatch-only)
 ~~GPT to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/GPT.md~~ RETURNED 2026-12-16 (PR 867 merged at 3698520)
 GPT to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confirm or decline the arm N COUNTER-2 (NS4) seat
