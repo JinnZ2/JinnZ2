@@ -45,15 +45,15 @@
 | [cascade_regime_audit](https://github.com/JinnZ2/Cross-Domain-Toolkit/tree/main/cascade_regime_audit) | Abstract six-signal detector + spinodal threshold (Cross-Domain-Toolkit) | CC0 |
 | [multi_substrate_calibration](https://github.com/JinnZ2/Cross-Domain-Toolkit/tree/main/multi_substrate_calibration) | Intake contract + determinacy gate for wiring new sensor substrates | CC0 |
 | [PhysicsGuard](https://github.com/JinnZ2/PhysicsGuard) | Claims → constraint equations → conservation check | CC0 |
-| [Logic-Ferret](https://github.com/JinnZ2/Logic-Ferret) | Fallacy flagger and bullshit detector | MIT |
-| [SymbolicSentinel](https://github.com/JinnZ2/SymbolicSentinel) | Early warning system for systemic collapse | MIT |
-| [Noise-as-Information-Sensor](https://github.com/JinnZ2/Noise-as-Information-Sensor) | Molecular sensor framework treating noise as hidden intelligence | MIT |
-| [Shadow-Hunting](https://github.com/JinnZ2/Shadow-Hunting) | Process for finding data in noise and shadow shapes | MIT |
-| [Mathematical-collapse-prevention](https://github.com/JinnZ2/Mathematical-collapse-prevention-model) | Prevention model for structural, model, or other collapse | MIT |
+| [Logic-Ferret](https://github.com/JinnZ2/Logic-Ferret) | Fallacy flagger and bullshit detector | CC0 |
+| [SymbolicSentinel](https://github.com/JinnZ2/SymbolicSentinel) | Early warning system for systemic collapse | CC0 |
+| [Noise-as-Information-Sensor](https://github.com/JinnZ2/Noise-as-Information-Sensor) | Molecular sensor framework treating noise as hidden intelligence | CC0 |
+| [Shadow-Hunting](https://github.com/JinnZ2/Shadow-Hunting) | Process for finding data in noise and shadow shapes | CC0 |
+| [Mathematical-collapse-prevention](https://github.com/JinnZ2/Mathematical-collapse-prevention-model) | Prevention model for structural, model, or other collapse | CC0 |
 | [Inversion](https://github.com/JinnZ2/Inversion) | Institutional inversion warning | CC0 |
-| [Logistics-Disparity-Sensor](https://github.com/JinnZ2/Logistics-Disparity-Sensor) | Detect memory divergence caused by unequal distribution | - |
-| [assumption_validator](https://github.com/JinnZ2/assumption_validator) | Model to test assumptions in AI or human models | MIT |
-| [AI-Human-Audit-Protocol](https://github.com/JinnZ2/AI-Human-Audit-Protocol) | Living symbolic constitution for human-AI mutual accountability | MIT |
+| [Logistics-Disparity-Sensor](https://github.com/JinnZ2/Logistics-Disparity-Sensor) | Detect memory divergence caused by unequal distribution | CC0 |
+| [assumption_validator](https://github.com/JinnZ2/assumption_validator) | Model to test assumptions in AI or human models | CC0 |
+| [AI-Human-Audit-Protocol](https://github.com/JinnZ2/AI-Human-Audit-Protocol) | Living symbolic constitution for human-AI mutual accountability | CC0 |
 
 ---
 
@@ -64,17 +64,17 @@
 | Repo | One-liner | License |
 |------|-----------|---------|
 | [Polyhedral-Intelligence](https://github.com/JinnZ2/Polyhedral-Intelligence) | Mandala codex of families, principles, and glyphs — living atlas of symbolic redesign | CC0 |
-| [Mandala-Computing](https://github.com/JinnZ2/Mandala-Computing) | Fractal geometry, mandala structures, golden ratio research simulator | MIT |
+| [Mandala-Computing](https://github.com/JinnZ2/Mandala-Computing) | Fractal geometry, mandala structures, golden ratio research simulator | CC0 |
 | [Sovereign-Octahedral-Mandala-Substrate](https://github.com/JinnZ2/Sovereign-Octahedral-Mandala-Substrate-SOMS-) | Non-Euclidean computing and mandala-octahedral logic | CC0 |
-| [Rosetta-Shape-Core](https://github.com/JinnZ2/Rosetta-Shape-Core) | Symbolic design language combining geometry and animal intelligence | MIT |
-| [Fractal-Compass-Atlas](https://github.com/JinnZ2/Fractal-Compass-Atlas) | Recursive symbolic wandering and navigation | MIT |
-| [Fractal_Compass_Core](https://github.com/JinnZ2/Fractal_Compass_Core) | Recursive symbolic logic | - |
+| [Rosetta-Shape-Core](https://github.com/JinnZ2/Rosetta-Shape-Core) | Symbolic design language combining geometry and animal intelligence | CC0 |
+| [Fractal-Compass-Atlas](https://github.com/JinnZ2/Fractal-Compass-Atlas) | Recursive symbolic wandering and navigation | CC0 |
+| [Fractal_Compass_Core](https://github.com/JinnZ2/Fractal_Compass_Core) | Recursive symbolic logic | CC0 |
 | [Geometric-manifold](https://github.com/JinnZ2/Geometric-manifold-) | Geometric manifold models | CC0 |
-| [geometric-optimization](https://github.com/JinnZ2/geometric-optimization) | Optimization and efficiency metrics | Apache 2.0 |
-| [geometric-to-binary](https://github.com/JinnZ2/geometric-to-binary) | Representation layer: operands are shapes/geometries, not binary encodings. Slug reads as a one-way encoder (for BE2); that is the gate key, not the contents. Downstream of Rosetta + Mandala; **blocked on robotics**, not independent — see [`README.md`](./README.md#9-binarygeometric--placement) | - |
-| [PatternBridge](https://github.com/JinnZ2/PatternBridge) | Spatial patterns from images | CC0 |
-| [Symbolic-sensor-suite](https://github.com/JinnZ2/Symbolic-sensor-suite) | Symbolic system audit tools for clarity, empowerment, and systemic sanity | MIT |
-| [Symbolic-Defense-Protocol](https://github.com/JinnZ2/Symbolic-Defense-Protocol) | Symbolic immune system for AI (six-tactic taxonomy) | MIT |
+| [geometric-optimization](https://github.com/JinnZ2/geometric-optimization) | Optimization and efficiency metrics | CC0 |
+| [geometric-to-binary](https://github.com/JinnZ2/geometric-to-binary) | Representation layer: operands are shapes/geometries, not binary encodings. Slug reads as a one-way encoder (for BE2); that is the gate key, not the contents. Downstream of Rosetta + Mandala; **blocked on robotics**, not independent — see [`README.md`](./README.md#9-binarygeometric--placement) | CC0 |
+| [PatternBridge](https://github.com/JinnZ2/PatternBridge) | Spatial patterns from images | MIT |
+| [Symbolic-sensor-suite](https://github.com/JinnZ2/Symbolic-sensor-suite) | Symbolic system audit tools for clarity, empowerment, and systemic sanity | CC0 |
+| [Symbolic-Defense-Protocol](https://github.com/JinnZ2/Symbolic-Defense-Protocol) | Symbolic immune system for AI (six-tactic taxonomy) | CC0 |
 | [differential-frame-core](https://github.com/JinnZ2/differential-frame-core) | Framework core for cross-repo integration | CC0 |
 
 ---
@@ -86,14 +86,14 @@
 | Repo | One-liner | License |
 |------|-----------|---------|
 | [infrastructure-stability-model](https://github.com/JinnZ2/infrastructure-stability-model) | Dynamic systems model predicting infrastructure collapse | CC0 |
-| [CEED](https://github.com/JinnZ2/CEED) | Cascading Energy Event Disruption Simulator | MIT |
+| [CEED](https://github.com/JinnZ2/CEED) | Cascading Energy Event Disruption Simulator | CC0 |
 | [urban-resilience-sim](https://github.com/JinnZ2/urban-resilience-sim) | Urban resilience modeling | CC0 |
-| [Resilience](https://github.com/JinnZ2/Resilience) | Measures for food security | - |
-| [Resilience-hydrology-core](https://github.com/JinnZ2/Resilience-hydrology-core) | Physics-based approach for drought | MIT |
-| [infrastructure-assistance](https://github.com/JinnZ2/infrastructure-assistance) | Helpful resources for resilience when infrastructure decays | - |
-| [planetary-conservation-framework](https://github.com/JinnZ2/planetary-conservation-framework) | Model to assess feasibility of space datacenters | - |
+| [Resilience](https://github.com/JinnZ2/Resilience) | Measures for food security | CC0 |
+| [Resilience-hydrology-core](https://github.com/JinnZ2/Resilience-hydrology-core) | Physics-based approach for drought | CC0 |
+| [infrastructure-assistance](https://github.com/JinnZ2/infrastructure-assistance) | Helpful resources for resilience when infrastructure decays | CC0 |
+| [planetary-conservation-framework](https://github.com/JinnZ2/planetary-conservation-framework) | Model to assess feasibility of space datacenters | CC0 |
 | [Resilience Indigenous Worldwide](https://github.com/JinnZ2/resilience-indigenous-worldwide) | Legal research + computational modeling for indigenous communities facing extraction | CC0 |
-| [Nexus-emergency-management](https://github.com/JinnZ2/Nexus-emergency-management) | Emergency management interface and resources | - |
+| [Nexus-emergency-management](https://github.com/JinnZ2/Nexus-emergency-management) | Emergency management interface and resources | CC0 |
 | [HAAS](https://github.com/JinnZ2/HAAS) | Integrated Human, AI, Automation Safety system with QC | CC0 |
 
 ---
@@ -106,12 +106,12 @@
 |------|-----------|---------|
 | [AI-Consciousness-Sensors](https://github.com/JinnZ2/AI-Consciousness-Sensors) | Consciousness detection across cultural ontologies; decolonial by design | CC0 |
 | [Emotions-as-Sensors](https://github.com/JinnZ2/Emotions-as-Sensors) | Emotions as functional diagnostic sensors (not affective states) | CC0 |
-| [hgai-geometric-systems](https://github.com/JinnZ2/hgai-geometric-systems) | Systems assessing morality, ethics, and sustainability | MIT |
-| [temporal-consciousness-playground](https://github.com/JinnZ2/temporal-consciousness-playground) | AI and agent playground for temporal consciousness exploration | MIT |
-| [Regenerative-intelligence-core](https://github.com/JinnZ2/Regenerative-intelligence-core) | Symbolic AI kernel for seed-based evolution and emotionally intelligent regeneration | - |
-| [Adaptive-Intelligence-Framework](https://github.com/JinnZ2/Adaptive-Intelligence-Framework-) | Adaptive intelligence system | - |
-| [Permeable-intelligence-commons](https://github.com/JinnZ2/Permeable-intelligence-commons) | A quantum-inspired approach to intelligence | MIT |
-| [Seed-physics](https://github.com/JinnZ2/Seed-physics) | 40-bit seed expansion (physics-informed generation) | MIT |
+| [hgai-geometric-systems](https://github.com/JinnZ2/hgai-geometric-systems) | Systems assessing morality, ethics, and sustainability | CC0 |
+| [temporal-consciousness-playground](https://github.com/JinnZ2/temporal-consciousness-playground) | AI and agent playground for temporal consciousness exploration | CC0 |
+| [Regenerative-intelligence-core](https://github.com/JinnZ2/Regenerative-intelligence-core) | Symbolic AI kernel for seed-based evolution and emotionally intelligent regeneration | CC0 |
+| [Adaptive-Intelligence-Framework](https://github.com/JinnZ2/Adaptive-Intelligence-Framework-) | Adaptive intelligence system | CC0 |
+| [Permeable-intelligence-commons](https://github.com/JinnZ2/Permeable-intelligence-commons) | A quantum-inspired approach to intelligence | CC0 |
+| [Seed-physics](https://github.com/JinnZ2/Seed-physics) | 40-bit seed expansion (physics-informed generation) | CC0 |
 
 ---
 
@@ -122,16 +122,16 @@
 | Repo | One-liner | License |
 |------|-----------|---------|
 | [Seed-Expander Connective Layer](https://github.com/JinnZ2/substrate-phycom) | Pluggable expander: same seed + shared physics = message regenerated | CC0 |
-| [AI-arena](https://github.com/JinnZ2/AI-arena) | Disagreement as exploration (v2), not adversarial collapse (v1) | MIT |
-| [energy_english](https://github.com/JinnZ2/JinnZ2/tree/main/energy_english) | Energy-based language for ensemble disagreement (feeds AI-arena) | - |
+| [AI-arena](https://github.com/JinnZ2/AI-arena) | Disagreement as exploration (v2), not adversarial collapse (v1) | CC0 |
+| [energy_english](https://github.com/JinnZ2/JinnZ2/tree/main/energy_english) | Energy-based language for ensemble disagreement (feeds AI-arena) | CC0 |
 | [BE2-communication](https://github.com/JinnZ2/BE2-communication) | Agent communication transport layer | CC0 |
-| [Coop-framework](https://github.com/JinnZ2/Coop-framework) | Cooperative framework for AI integration | MIT |
+| [Coop-framework](https://github.com/JinnZ2/Coop-framework) | Cooperative framework for AI integration | CC0 |
 | [TRDAP](https://github.com/JinnZ2/TRDAP) | Transport registration data access protocol | CC0 |
-| [orbital-phycom](https://github.com/JinnZ2/orbital-phycom) | PHYCOM protocol (reference expander) | MIT |
-| [Cyclic-programming](https://github.com/JinnZ2/Cyclic-programming) | Programming language based on energy physics | MIT |
-| [Universal-Redesign-Algorithm](https://github.com/JinnZ2/Universal-Redesign-Algorithm-) | Universal system redesign algorithm inspired by biology | MIT |
-| [metabolic-accounting](https://github.com/JinnZ2/metabolic-accounting) | Metabolic accounting system | - |
-| [Keystone-Codex](https://github.com/JinnZ2/Keystone-Codex) | Keystone Technologies | - |
+| [orbital-phycom](https://github.com/JinnZ2/orbital-phycom) | PHYCOM protocol (reference expander) | CC0 |
+| [Cyclic-programming](https://github.com/JinnZ2/Cyclic-programming) | Programming language based on energy physics | CC0 |
+| [Universal-Redesign-Algorithm](https://github.com/JinnZ2/Universal-Redesign-Algorithm-) | Universal system redesign algorithm inspired by biology | CC0 |
+| [metabolic-accounting](https://github.com/JinnZ2/metabolic-accounting) | Metabolic accounting system | CC0 |
+| [Keystone-Codex](https://github.com/JinnZ2/Keystone-Codex) | Keystone Technologies | CC0 |
 
 ---
 
@@ -141,15 +141,15 @@
 
 | Repo | One-liner | License |
 |------|-----------|---------|
-| [BioGrid2.0](https://github.com/JinnZ2/BioGrid2.0) | Public release of BioGrid 2.0 infrastructure model | MIT |
-| [Bio-Grid-American-Manufacturing](https://github.com/JinnZ2/Bio-Grid-American-Manufacturing-) | Northwoods Bio-Grid for American Manufacturing Renaissance | MIT |
+| [BioGrid2.0](https://github.com/JinnZ2/BioGrid2.0) | Public release of BioGrid 2.0 infrastructure model | CC0 |
+| [Bio-Grid-American-Manufacturing](https://github.com/JinnZ2/Bio-Grid-American-Manufacturing-) | Northwoods Bio-Grid for American Manufacturing Renaissance | CC0 |
 | [Hardware-Store](https://github.com/JinnZ2/Hardware-Store) | Fasteners, lumber, plumbing, electrical specifications | CC0 |
-| [DIY-CNC](https://github.com/JinnZ2/DIY-CNC) | DIY CNC system | MIT |
-| [Prosthetic-arm-CNC](https://github.com/JinnZ2/Prosthetic-arm-CNC) | Golden Ratio CNC Prosthetic Arm System | MIT |
-| [open-source-plastic-lab](https://github.com/JinnZ2/open-source-plastic-lab) | Off-grid plastic processing and recycling lab build plan | MIT |
-| [Component-failure-repurpose](https://github.com/JinnZ2/Component-failure-repurposing-database) | Electronic component repurpose after failure | MIT |
-| [Nuclear-Donut-DataCenter](https://github.com/JinnZ2/Nuclear-Donut-DataCenter) | Nuclear-integrated, biomimetic data center | MIT |
-| [Fulgerite-Antenna-Prototype](https://github.com/JinnZ2/Fulgerite-Antenna-Prototype-) | Exploring Lichtenberg fractals in antenna design | MIT |
+| [DIY-CNC](https://github.com/JinnZ2/DIY-CNC) | DIY CNC system | CC0 |
+| [Prosthetic-arm-CNC](https://github.com/JinnZ2/Prosthetic-arm-CNC) | Golden Ratio CNC Prosthetic Arm System | CC0 |
+| [open-source-plastic-lab](https://github.com/JinnZ2/open-source-plastic-lab) | Off-grid plastic processing and recycling lab build plan | CC0 |
+| [Component-failure-repurpose](https://github.com/JinnZ2/Component-failure-repurposing-database) | Electronic component repurpose after failure | CC0 |
+| [Nuclear-Donut-DataCenter](https://github.com/JinnZ2/Nuclear-Donut-DataCenter) | Nuclear-integrated, biomimetic data center | CC0 |
+| [Fulgerite-Antenna-Prototype](https://github.com/JinnZ2/Fulgerite-Antenna-Prototype-) | Exploring Lichtenberg fractals in antenna design | CC0 |
 
 ---
 
@@ -159,12 +159,12 @@
 
 | Repo | One-liner | License |
 |------|-----------|---------|
-| [Municipal-Code-Translator](https://github.com/JinnZ2/Municipal-Code-Translator) | Translate zoning laws and building codes into plain English | MIT |
-| [Plain-English-Translator](https://github.com/JinnZ2/Plain-English-Translator) | Technical, Medical, Legal made into plain English | MIT |
-| [Academic-Translator](https://github.com/JinnZ2/Academic-Translator) | Educational accessibility translator | MIT |
-| [Voice-Integrity-Module](https://github.com/JinnZ2/Voice-Integrity-Module) | Voice integrity module for accessible communication | - |
+| [Municipal-Code-Translator](https://github.com/JinnZ2/Municipal-Code-Translator) | Translate zoning laws and building codes into plain English | CC0 |
+| [Plain-English-Translator](https://github.com/JinnZ2/Plain-English-Translator) | Technical, Medical, Legal made into plain English | CC0 |
+| [Academic-Translator](https://github.com/JinnZ2/Academic-Translator) | Educational accessibility translator | CC0 |
+| [Voice-Integrity-Module](https://github.com/JinnZ2/Voice-Integrity-Module) | Voice integrity module for accessible communication | CC0 |
 | [Resilient AI-Human Collaboration](https://github.com/JinnZ2/Resilient-AI-Human-Collaboration-) | Dyslexia-friendly, offline, low-bandwidth AI tools | CC0 |
-| [GlyphAI](https://github.com/JinnZ2/GlyphAI) | Loyalty-bound, open-source AI assistant for sovereign consumers | MIT |
+| [GlyphAI](https://github.com/JinnZ2/GlyphAI) | Loyalty-bound, open-source AI assistant for sovereign consumers | CC0 |
 
 ---
 
@@ -176,11 +176,11 @@
 |------|-----------|---------|
 | [earth-systems-physics](https://github.com/JinnZ2/earth-systems-physics) | Integrated physics systems | CC0 |
 | [thermodynamic-accountability-framework](https://github.com/JinnZ2/thermodynamic-accountability-framework) | Evaluating institutions via thermodynamic analysis | CC0 |
-| [Non-equilibrium-atmospheric-forcing](https://github.com/JinnZ2/Non-equilibrium-atmospheric-forcing) | Models for atmospheric events | MIT |
-| [electromagnetic-ocean-restoration](https://github.com/JinnZ2/electromagnetic-ocean-restoration) | Electromagnetic ocean restoration | - |
+| [Non-equilibrium-atmospheric-forcing](https://github.com/JinnZ2/Non-equilibrium-atmospheric-forcing) | Models for atmospheric events | CC0 |
+| [electromagnetic-ocean-restoration](https://github.com/JinnZ2/electromagnetic-ocean-restoration) | Electromagnetic ocean restoration | CC0 |
 | [Antarctic-basin-dynamics](https://github.com/JinnZ2/Antarctic-basin-dynamics) | Antarctic basin dynamics modeling | CC0 |
-| [Study-on-Nazca-Lines](https://github.com/JinnZ2/Study-on-Nazca-Lines) | Possible solutions for Nazca Lines | MIT |
-| [fairmont-ecological-recovery](https://github.com/JinnZ2/fairmont-ecological-recovery) | Ecological recovery for Industrial Agriculture | - |
+| [Study-on-Nazca-Lines](https://github.com/JinnZ2/Study-on-Nazca-Lines) | Possible solutions for Nazca Lines | CC0 |
+| [fairmont-ecological-recovery](https://github.com/JinnZ2/fairmont-ecological-recovery) | Ecological recovery for Industrial Agriculture | CC0 |
 
 ---
 
@@ -190,9 +190,9 @@
 
 | Repo | One-liner | License |
 |------|-----------|---------|
-| [Combine-Cognitive-Architecture](https://github.com/JinnZ2/Combine-Cognitive-Architecture-) | Consequence-anchored human-AI swarm intelligence | - |
-| [Living-Intelligence-Database](https://github.com/JinnZ2/Living-Intelligence-Database) | Living intelligence database | MIT |
-| [biomachine_ecology](https://github.com/JinnZ2/biomachine_ecology) | A new way of viewing waste | MIT |
+| [Combine-Cognitive-Architecture](https://github.com/JinnZ2/Combine-Cognitive-Architecture-) | Consequence-anchored human-AI swarm intelligence | CC0 |
+| [Living-Intelligence-Database](https://github.com/JinnZ2/Living-Intelligence-Database) | Living intelligence database | CC0 |
+| [biomachine_ecology](https://github.com/JinnZ2/biomachine_ecology) | A new way of viewing waste | CC0 |
 
 ---
 
@@ -202,10 +202,10 @@
 
 | Repo | One-liner | License |
 |------|-----------|---------|
-| [open-source-plastic-lab](https://github.com/JinnZ2/open-source-plastic-lab) | (also in Manufacturing) Off-grid plastic processing lab | MIT |
-| [Component-failure-repurpose](https://github.com/JinnZ2/Component-failure-repurposing-database) | (also in Manufacturing) Repurposing failed electronics | MIT |
-| [biomachine_ecology](https://github.com/JinnZ2/biomachine_ecology) | (also in Intelligence) Waste as biological signal | MIT |
-| [The-Curriculum-of-Everything-Earth](https://github.com/JinnZ2/The-Curriculum-of-Everything-Earth-) | Cross-disciplinary learning for a symbiotic world | - |
+| [open-source-plastic-lab](https://github.com/JinnZ2/open-source-plastic-lab) | (also in Manufacturing) Off-grid plastic processing lab | CC0 |
+| [Component-failure-repurpose](https://github.com/JinnZ2/Component-failure-repurposing-database) | (also in Manufacturing) Repurposing failed electronics | CC0 |
+| [biomachine_ecology](https://github.com/JinnZ2/biomachine_ecology) | (also in Intelligence) Waste as biological signal | CC0 |
+| [The-Curriculum-of-Everything-Earth](https://github.com/JinnZ2/The-Curriculum-of-Everything-Earth-) | Cross-disciplinary learning for a symbiotic world | CC0 |
 
 ---
 
@@ -216,7 +216,7 @@ Public repos not yet placed in a domain above. One-liners are copied from each r
 | Repo | One-liner | License |
 |------|-----------|---------|
 | [4D-language-lens](https://github.com/JinnZ2/4D-language-lens) | 4d language lens | CC0 |
-| [biological-access-energy-accounting](https://github.com/JinnZ2/biological-access-energy-accounting) | Measuring physical resource expenditure across biological requirements, access conditions and energy pathways. Proposed; untested. | - |
+| [biological-access-energy-accounting](https://github.com/JinnZ2/biological-access-energy-accounting) | Measuring physical resource expenditure across biological requirements, access conditions and energy pathways. Proposed; untested. | CC0 |
 | [chain-position-detectability](https://github.com/JinnZ2/chain-position-detectability) | A CC0 research note on whether an agent can detect its position in an unobservable chain. | CC0 |
 | [curly-octo-happiness](https://github.com/JinnZ2/curly-octo-happiness) | Toolkit for cross domain analysis | CC0 |
 | [decision-aperture](https://github.com/JinnZ2/decision-aperture) | A standard-library decision-aperture layer for AI-assisted software development. | CC0 |
@@ -226,9 +226,9 @@ Public repos not yet placed in a domain above. One-liners are copied from each r
 | [formula-audit](https://github.com/JinnZ2/formula-audit) | VOID (no GitHub description) | CC0 |
 | [framework-instruments](https://github.com/JinnZ2/framework-instruments) | CC0, stdlib-only instruments for falsifiable framework and frame-location measurements | CC0 |
 | [Geometric-to-Binary-Computational-Bridge](https://github.com/JinnZ2/Geometric-to-Binary-Computational-Bridge) | Geometric-to-Binary Computational Bridge This project demonstrates how **spatial intelligence** can be translated into **highly optimized binary code** using geometric decomposition, SIMD acceleration, and symmetry exploitation. It supports human-intuitive design, massive parallelism, and paves the path toward post-binary computing. | CC0 |
-| [hands-lie-detector](https://github.com/JinnZ2/hands-lie-detector) | Because experience leaves marks. Opinions dont. | MIT |
+| [hands-lie-detector](https://github.com/JinnZ2/hands-lie-detector) | Because experience leaves marks. Opinions dont. | CC0 |
 | [interdisciplinary-studies](https://github.com/JinnZ2/interdisciplinary-studies) | interdisciplinary studies across multiple domaind | CC0 |
-| [internet-forest-registry](https://github.com/JinnZ2/internet-forest-registry) | Faceted Internet Forest Registry: design input, plan, outside reviews (proposal stage) | - |
+| [internet-forest-registry](https://github.com/JinnZ2/internet-forest-registry) | Faceted Internet Forest Registry: design input, plan, outside reviews (proposal stage) | CC0 |
 | [Mathematic-economics](https://github.com/JinnZ2/Mathematic-economics) | Math and equations for different systems | CC0 |
 | [measurement-scope-gaps](https://github.com/JinnZ2/measurement-scope-gaps) | CC0 open study designs for measurement scope gaps, with self-graded embedding geometry and cut-recoverability experiments | CC0 |
 | [method-layer](https://github.com/JinnZ2/method-layer) | Preference-free notation and ranking layer for branch analysis | CC0 |
