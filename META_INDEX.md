@@ -29,6 +29,7 @@
 | [Earth Systems & Physics](#8-earth-systems--physics) | How do we model the planet and its energy flows? |
 | [Intelligence Architectures](#9-intelligence-architectures) | How do we build AI that doesn't collapse into domination? |
 | [Waste, Ecology & Biomimetics](#10-waste-ecology--biomimetics) | How do we redesign industrial systems with nature? |
+| [Not yet grouped](#11-not-yet-grouped) | Public repos not yet placed in a domain |
 
 ---
 
@@ -205,6 +206,40 @@
 | [Component-failure-repurpose](https://github.com/JinnZ2/Component-failure-repurposing-database) | (also in Manufacturing) Repurposing failed electronics | MIT |
 | [biomachine_ecology](https://github.com/JinnZ2/biomachine_ecology) | (also in Intelligence) Waste as biological signal | MIT |
 | [The-Curriculum-of-Everything-Earth](https://github.com/JinnZ2/The-Curriculum-of-Everything-Earth-) | Cross-disciplinary learning for a symbiotic world | - |
+
+---
+
+## 11. Not yet grouped
+
+Public repos not yet placed in a domain above. One-liners are copied from each repo's GitHub description; licences are read from each repo's own LICENSE file (2026-12-16). Placement into domains is open.
+
+| Repo | One-liner | License |
+|------|-----------|---------|
+| [4D-language-lens](https://github.com/JinnZ2/4D-language-lens) | 4d language lens | CC0 |
+| [biological-access-energy-accounting](https://github.com/JinnZ2/biological-access-energy-accounting) | Measuring physical resource expenditure across biological requirements, access conditions and energy pathways. Proposed; untested. | - |
+| [chain-position-detectability](https://github.com/JinnZ2/chain-position-detectability) | A CC0 research note on whether an agent can detect its position in an unobservable chain. | CC0 |
+| [curly-octo-happiness](https://github.com/JinnZ2/curly-octo-happiness) | Toolkit for cross domain analysis | CC0 |
+| [decision-aperture](https://github.com/JinnZ2/decision-aperture) | A standard-library decision-aperture layer for AI-assisted software development. | CC0 |
+| [drift-archive-audit](https://github.com/JinnZ2/drift-archive-audit) | archive drift across repos | CC0 |
+| [dyed-fuel-diff](https://github.com/JinnZ2/dyed-fuel-diff) | CC0 draft differential for dyed diesel, fuel sensors, and automation failure modes; causal link unrun | CC0 |
+| [explorative-math](https://github.com/JinnZ2/explorative-math) | Map whose curiosity lands where: geometry-first exploration, complete outputs, blank observer slots, and human–AI divergence. CC0; Python stdlib only. | CC0 |
+| [formula-audit](https://github.com/JinnZ2/formula-audit) | VOID (no GitHub description) | CC0 |
+| [framework-instruments](https://github.com/JinnZ2/framework-instruments) | CC0, stdlib-only instruments for falsifiable framework and frame-location measurements | CC0 |
+| [Geometric-to-Binary-Computational-Bridge](https://github.com/JinnZ2/Geometric-to-Binary-Computational-Bridge) | Geometric-to-Binary Computational Bridge This project demonstrates how **spatial intelligence** can be translated into **highly optimized binary code** using geometric decomposition, SIMD acceleration, and symmetry exploitation. It supports human-intuitive design, massive parallelism, and paves the path toward post-binary computing. | CC0 |
+| [hands-lie-detector](https://github.com/JinnZ2/hands-lie-detector) | Because experience leaves marks. Opinions dont. | MIT |
+| [interdisciplinary-studies](https://github.com/JinnZ2/interdisciplinary-studies) | interdisciplinary studies across multiple domaind | CC0 |
+| [internet-forest-registry](https://github.com/JinnZ2/internet-forest-registry) | Faceted Internet Forest Registry: design input, plan, outside reviews (proposal stage) | - |
+| [Mathematic-economics](https://github.com/JinnZ2/Mathematic-economics) | Math and equations for different systems | CC0 |
+| [measurement-scope-gaps](https://github.com/JinnZ2/measurement-scope-gaps) | CC0 open study designs for measurement scope gaps, with self-graded embedding geometry and cut-recoverability experiments | CC0 |
+| [method-layer](https://github.com/JinnZ2/method-layer) | Preference-free notation and ranking layer for branch analysis | CC0 |
+| [shape-index](https://github.com/JinnZ2/shape-index) | VOID (no GitHub description) | CC0 |
+| [simulation](https://github.com/JinnZ2/simulation) | different simulations | CC0 |
+| [stability-trigger-envelope](https://github.com/JinnZ2/stability-trigger-envelope) | CC0 ESP-1 stability-trigger-envelope research packet, regression fixtures and transparent first-run claim checks | CC0 |
+| [study-aperture](https://github.com/JinnZ2/study-aperture) | AI-assisted publication assessment: reasoning cards, evidence records, provenance checks, and a stdlib Python CLI. | CC0 |
+| [tool-off-metrology](https://github.com/JinnZ2/tool-off-metrology) | exploration of missing measurement tools | CC0 |
+| [trust-exit-model](https://github.com/JinnZ2/trust-exit-model) | Behavioral segmentation framework for identifying zero-tolerance-manipulation customer segments and predicting permanent churn from trust violations | CC0 |
+| [vibe-code-audit](https://github.com/JinnZ2/vibe-code-audit) | A standard-library audit harness for inspecting the durable crosslinks in vibe-coded codebases. | CC0 |
+| [YouTube-Wisdom-Lens](https://github.com/JinnZ2/YouTube-Wisdom-Lens) | Built to inspire pluralistic, culturally respectful AI systems. | CC0 |
 
 ---
 
