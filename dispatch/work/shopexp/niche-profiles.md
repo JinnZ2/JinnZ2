@@ -1,6 +1,6 @@
 # JinnZ2 shop — niche customer profiles + free advertising map
 Version: v2, 2026-12-16 (UTC) — v2 adds the entry rule, slogan-fit scoring, P12, and moves field workers to a future item line (owner catch 03:37 UTC)
-Was: v1 2026-12-16 (on the bus, PR 826). v2.1 adds §7 early-stage communities (owner ask 03:42 UTC). v2.2 sets the primary target §0d (owner 03:49 UTC) | Author: Claude (Opus, thread session, shop-site-planning channel) + 3 research sub-agents | co-authored
+Was: v1 2026-12-16 (on the bus, PR 826). v2.1 adds §7 early-stage communities (owner ask 03:42 UTC). v2.2 sets the primary target §0d (owner 03:49 UTC). v2.3 adds §0e items these groups use (owner ask 03:59 UTC) | Author: Claude (Opus, thread session, shop-site-planning channel) + 3 research sub-agents | co-authored
 Feeds: WO-SHOPEXP1 (PR 817), catalog page draft PR 821 (jinnz2.com/shop/)
 Tags: OBSERVED = read on the linked page (read 2026-12-16) | DERIVED = follows from read pages | PROPOSED = Claude's suggestion | NOT READ = tried, page refused | VOID = slot open
 Scope: research only. No account, post, message, signup or listing was made. Posting anywhere = owner yes per venue.
@@ -30,8 +30,8 @@ ITEMS    I-1 desk coffee mug   -> the working day: calls, drafting, reviewing (D
                                   standards drafting, ML research, metascience, philosophy, HCI)
          I-2 shot glass (NEW)  -> after hours with friends: conference socials, meetup drinks (DERIVED)
          current designs (Dropbox JinnZ2/shopexp, listed 2026-12-16): design-A-unknown-slot-mug,
-         design-B-verb-noun-glass, design-C-optin-mug. Whether design B is a shot glass or a drinking glass: not
-         stated in the file name or PR 821 ("Glass"); image not viewable from this session -> VOID, Luna/owner to say
+         design-B-verb-noun-glass, design-C-optin-mug. Design B type: owner recollection 2026-12-16 03:59 UTC "I think
+         Luna had it as one" (a shot glass); not in WO-SHOPEXP1 text ("cups/glasses") or file name -> Luna to confirm
 SECONDARY  the established groups P1-P12 (still valid buyers, R0 holds); field workers stay on F-LINE-1
 
 line -> early community -> item (DERIVED unless tagged)
@@ -57,6 +57,54 @@ timing (DERIVED from the dates above): a buyer gets a shot glass before a meetin
      -> order windows close weeks ahead of IETF 128 (Mar 6), CHI (May 10), IETF 129 (Jul 17), IETF 130 (Nov 6)
 OPEN: O11 design B glass type VOID | O12 shot-glass print area and legibility VOID | O13 which §7 groups hold their
       own after-hours events (not read) VOID
+```
+
+## 0e. What items would interest the early groups (v2.3, owner ask 2026-12-16 03:59 UTC)
+```
+owner (verbatim): "that wouldn't be anything id be interested in, but it's Not me we are targeting. What would
+                   interest those communities??"
+read 2026-12-16 by a research sub-agent (URLs read); Claude did not re-open each page
+
+RANK  item              evidence in or next to these groups (OBSERVED unless tagged)                    print area
+1     sticker           IETF Hackathon draft: "Laptop stickers are popular with developers"; IETF LLC     hex 1.74"x2" (Posit)
+      (hex, laptop)     supplies stickers https://datatracker.ietf.org/doc/html/draft-ietf-shmoo-hackathon  or 2"-3"
+                        EFF 2026 design released as only a $10 pin + $5 sticker
+                        https://www.eff.org/deeplinks/2026/06/enshittification-merch-actually-fights-enshittification
+                        OSF/COS: "We always have a stock of pens, stickers" (2025-03-26)
+                        https://osf-partner-support.helpscoutdocs.com/article/619-swag-and-downloadables
+                        open-source norm: stickers are "how we show affiliation and respect" (2015)
+                        https://opensource.com/business/15/11/open-source-stickers ; ~2" ideal, hexagons,
+                        some work laptops ban them -> bottles/cases https://dev.to/wiredferret/stickers-a-love-story-ab9
+                        hex spec: 5.08 cm diagonal https://terinjokes.github.io/StickerConstructorSpec
+2     t-shirt           IETF meeting T-shirt tradition (ticket at registration, IETF 113)              chest print
+                        https://mailarchive.ietf.org/arch/msg/113all/LgRxQzq3GWTzY093gW0aSPYVF88/
+                        IETF 107 hackathon: 380 shirts ~$10; "fitted cuts were not well received"
+                        arXiv store: logo T-shirt "the most popular item" https://info.arxiv.org/brand/swag.html
+                        DERIVED catch: their shirts carry org logos, not slogans; a slogan shirt is a different object
+3     enamel pin        EFF 1.5" pin (gift guide 2025, 2026 release); Etsy ProbabilityPals: 3 of 4 items  0.75"-1.5"
+                        are pins https://www.etsy.com/shop/ProbabilityPals
+4     mug               arXiv: logo mug is #2 seller; Etsy DataScience: 10 of 19 items are mugs        11oz ~9x3.7in
+                        https://www.etsy.com/shop/DataScience ; CHI 2012 sold a mug                    (Printify)
+                        AGAINST: Skift (2023): mugs among the "standard giveaways" people toss; "difficult
+                        to take on an airplane" https://meetings.skift.com/swag-bags-people-wont-throw-away/
+                        DERIVED: mug works as a bought desk item shipped home, weak as a conference carry-home
+5     tote/cap/beanie/  EFF and Internet Archive stores https://store.archive.org/ ; Etsy statsleuths:
+      socks             11 of 22 items are caps https://www.etsy.com/shop/statsleuths
+6     shot glass        no evidence found in any of these groups' shops or swag. Print area: no data   ~2"x2.4" glass
+                        found (Gooten lists the glass 1.5 oz, 2"x2.375") https://gooten.com/print-on-demand/shot-glasses/
+
+line fit by print area (DERIVED)
+  hex sticker / pin (~2", ~1"): <=5 words -> #17 "Opt-in. Silence is not in.", #7, #11, #15; pins: 2-3 words or a symbol
+  t-shirt / mug / tote: any line, incl. #8 (7 words), #4, #14
+  slogan-as-in-joke vs logo: their own swag = org logos; a line they already say (§0c, §7) is the reason to carry ours
+packability (OBSERVED): Printful 2026-08: "Lightweight items like tote bags, stickers, pens, notebooks";
+  "consider travel ... how attendees will bring the swag home" https://printful.com/blog/conference-swag
+  TSA rule on ceramic/glass: no data found
+
+PROPOSED (owner decides): add a sticker arm and/or pin arm beside the mugs. Production by hand vs print: VOID.
+  Stickers/pins would change the WO-SHOPEXP1 matched pairs (Q1 picked cups/glasses) -> owner call
+not read: NeurIPS/ICML official merch or bag contents; swag of aipref, ERROR, JOTE; the 4 non-shirt CC store items
+O14 items these groups buy for themselves (not giveaways): VOID
 ```
 
 ## 0b. Entry rule (v2, owner catch 2026-12-16 03:37 UTC)
@@ -507,7 +555,8 @@ O7 counter-evidence to any fit claim above: VOID
 O8 v2 fit scores: any group whose own text uses a line better than the named best fit: VOID
 O9 venues for P12 writing teachers/editors: VOID
 O10 earlier or closer early-stage communities than §7 E-1..E-10: VOID
-O11 design B: shot glass or drinking glass: VOID
+O11 design B: shot glass or drinking glass: owner recalls shot glass; Luna to confirm
 O12 shot-glass print area / legibility: VOID
 O13 after-hours events of the §7 groups: VOID
+O14 items the §7 groups buy for themselves (not giveaways): VOID
 ```
