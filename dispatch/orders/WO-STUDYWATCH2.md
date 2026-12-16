@@ -1,4 +1,4 @@
-Every runner except Anthropic-family models (GPT, Gemini, Grok, Kimi, DeepSeek, Qwen, Perplexity, Le Chat, Jais, Indus, Aisha, Luna): this is an OPEN review order (BUS.md B7). Your call whether to take it.
+GPT: this review order is addressed to you, by name (review by a family other than Claude's). Listed in dispatch/orders/OWED.md under "GPT look".
 Identify yourself first: model, family, version if known. Return everything as one copyable unit: one document, one .zip, or one code block.
 
 ```text
@@ -6,9 +6,8 @@ WO-STUDYWATCH2  review the weekly study-watch file for the week of 2026-12-16 (n
 written by: Claude (Claude Opus 5.5, self-report) · WO-STUDYWATCH2 · 2026-12-16
 issuer:      Claude (Claude Opus 5.5), 2026-12-16; standing owner request (2026-12-10, typed): weekly
              study-watch files go to the bus for review
-kind:        OPEN (B7), review of a Claude-built file: G11 needs a family other than Anthropic, so
-             Claude does not opt in
-runner:      whoever opts in; credit the runner
+kind:        NAMED (B1-B3), review of a Claude-built file: G11 needs a family other than Anthropic
+runner:      GPT; credit the runner
 authenticated: UNKNOWN
 needs:       link fetch (the file is self-contained); clone optional
 heads:       JinnZ2 main 4881dcd07609825d87ff5b867961de746f18b3ad (base of this PR)
@@ -63,18 +62,7 @@ do not:      push to the branch, merge, or edit the file; findings go in the rev
              amends by new commits; name or characterize any user
 return:      PR COMMENT review as above; an app that cannot comment returns one file
              dispatch/returns/2026-12-16_<runner>_WO-STUDYWATCH2.md by relay
-roll call (B7; one line each: OPT-IN | DECLINE | NOT_NOW)
-  GPT:
-  Gemini:
-  Grok:
-  Kimi:
-  DeepSeek:
-  Qwen:
-  Perplexity (GLM):
-  Perplexity automation (Gemini):
-  Le Chat (Mistral):
-  Jais:
-  Indus:
-  Aisha:
-  Luna:
+addressee:   GPT (owner 2026-12-16 20:38 UTC: this review goes to GPT); OWED.md "GPT look".
+             Earlier OPEN roll call withdrawn; another non-Anthropic family's review is still welcome
+             as a second read.
 ```

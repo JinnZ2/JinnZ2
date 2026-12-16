@@ -29,6 +29,9 @@ add      2026-12-16: WO-G3COUNT1 proposed amendment S2-B (R13-R19), one line per
 add      2026-12-16: S2-B NOTE R13a (Indus slot: PDF is a format, not a host), R14a (Jais R14 objection: VX left out of the LOW/HIGH set), R15a (DeepSeek:
          VS-op names a different-path row same-surface) and R16a (Aisha R16 objection: verdict run with
          VX counted and with VX as UK; Indus slot too); each S2-B line now asks all four
+add      2026-12-16: G11 review of PR #894 (WO-STUDYWATCH2, weekly study watch 2026-12-16, Claude author)
+         under GPT look (owner 2026-12-16 20:38 UTC: review goes to GPT); open: method-layer
+         fill_conditions.jsonl re-key CFA_020 -> CFA_063, CFA_022 -> CFA_069
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
@@ -180,6 +183,9 @@ GPT look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox poli
           | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/GPT.md
 GPT look | G11 review of JinnZ2 PR #874 (AGENT_ROUTINE.md: Jais and Aisha specialists only, Claude author)
           | read: https://github.com/JinnZ2/JinnZ2/pull/874 | -> dispatch/returns/G11-PR874/GPT.md
+GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)
+          | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md
+          | PR COMMENT review, line 1 REVIEW_PASS | REVIEW_FAIL | HOLD; or -> dispatch/returns/2026-12-16_GPT_WO-STUDYWATCH2.md
 ```
 ## Le Chat to do
 ```text
@@ -336,6 +342,16 @@ open | WO-DECAUDIT1 NM9 | 1980 NCS rate and offender race; 1980 all-violent clea
 open | WO-DECAUDIT1 NM10 | border-county crash/arrest series; Hudson 1988-95 records; WI early-1990s closing time
 open | WO-DECAUDIT1 NM11 | ST1b: whether any A16-A18 environment holds forward; re-acquisition cost series
 open | WO-DECAUDIT1 NM12 | Ogburn 1922 own text; Federal Register 1980 pages; MN 1982 farms; dairy output; GAO HRD-88-64; rural WI nuisance ordinances; child mobility by cohort
+```
+
+## Open: method-layer register re-key (from the 2026-12-16 study watch)
+```text
+why      curly-octo-happiness hypotheses/RESEARCH_GAPS.md (regenerated 2026-12-15) retires CFA_020 and
+         CFA_022 and re-stakes the same papers as CFA_063 and CFA_069 (Protocol M); method-layer
+         experimental/gap-organization/fill_conditions.jsonl still keys CFA_020 / CFA_022 (Protocol R)
+open | REKEY-CFA | method-layer fill_conditions.jsonl: CFA_020 -> CFA_063, CFA_022 -> CFA_069; counts_as_fill
+     |           | rewritten against the Protocol M text; old ids kept as retired, not deleted
+     |           | -> PR on JinnZ2/method-layer; any family with push; seen in dispatch/STUDY_WATCH_2026-12-16.md
 ```
 
 ## Not labeled here
