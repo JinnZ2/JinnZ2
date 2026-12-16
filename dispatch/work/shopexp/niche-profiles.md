@@ -1,6 +1,6 @@
 # JinnZ2 shop — niche customer profiles + free advertising map
 Version: v2, 2026-12-16 (UTC) — v2 adds the entry rule, slogan-fit scoring, P12, and moves field workers to a future item line (owner catch 03:37 UTC)
-Was: v1 2026-12-16 (on the bus, PR 826). v2.1 adds §7 early-stage communities (owner ask 03:42 UTC) | Author: Claude (Opus, thread session, shop-site-planning channel) + 3 research sub-agents | co-authored
+Was: v1 2026-12-16 (on the bus, PR 826). v2.1 adds §7 early-stage communities (owner ask 03:42 UTC). v2.2 sets the primary target §0d (owner 03:49 UTC) | Author: Claude (Opus, thread session, shop-site-planning channel) + 3 research sub-agents | co-authored
 Feeds: WO-SHOPEXP1 (PR 817), catalog page draft PR 821 (jinnz2.com/shop/)
 Tags: OBSERVED = read on the linked page (read 2026-12-16) | DERIVED = follows from read pages | PROPOSED = Claude's suggestion | NOT READ = tried, page refused | VOID = slot open
 Scope: research only. No account, post, message, signup or listing was made. Posting anywhere = owner yes per venue.
@@ -19,6 +19,44 @@ SHORTLIST (WO-SHOPEXP1 vote list, not yet picked):
   #13 Aperture: wide. Conclusions: pending. #14 I opened the aperture and the variables came in
   #15 Blind first. Then we talk.           #16 Sealed. Opening date: when everyone returns.
 SELLING POINTS (OBSERVED in PR 821 text): handmade to order | words CC0 | two-shop experiment, same price | each line links to its repo source
+```
+
+## 0d. PRIMARY TARGET (v2.2, owner 2026-12-16 03:49 UTC) — read this before everything else
+```
+owner (verbatim): "That's who we want to target…. The shadow of a beginning of these types of slogans… who sit
+                   behind a desk with a coffee mug or go out with friends for a drink with a Shot Glass"
+TARGET   the early-stage communities of §7 (E-1..E-10): people where these ideas are just starting to be said
+ITEMS    I-1 desk coffee mug   -> the working day: calls, drafting, reviewing (DERIVED: these are desk jobs —
+                                  standards drafting, ML research, metascience, philosophy, HCI)
+         I-2 shot glass (NEW)  -> after hours with friends: conference socials, meetup drinks (DERIVED)
+         current designs (Dropbox JinnZ2/shopexp, listed 2026-12-16): design-A-unknown-slot-mug,
+         design-B-verb-noun-glass, design-C-optin-mug. Whether design B is a shot glass or a drinking glass: not
+         stated in the file name or PR 821 ("Glass"); image not viewable from this session -> VOID, Luna/owner to say
+SECONDARY  the established groups P1-P12 (still valid buyers, R0 holds); field workers stay on F-LINE-1
+
+line -> early community -> item (DERIVED unless tagged)
+  #17 Opt-in. Silence is not in.    E-1 IETF aipref (draft writes silence as "unknown", OBSERVED), E-2 CC signals,
+                                    E-4 AI welfare (R0 flag)                      mug + shot glass (5 words)
+  #7  UNKNOWN is an acceptable slot E-1 aipref ("unknown" is its literal default value, OBSERVED), E-3 abstention
+                                                                                    mug + shot glass (5 words)
+  #10 Failures recorded, never buried  E-5 ERROR, E-6 JOTE, E-7 ICBINB             mug
+  #8  verb wearing a noun's coat?   E-8 process metaphysics                         mug or glass (7 words, long for a shot glass)
+  #11 n = 1, conditions attached    G-1 n-of-1 network, G-2 personal science (growing, not new)  mug
+  shot-glass print area: no data found; DERIVED shorter lines (<=5 words) read best on a small curved surface
+
+where they meet in person (shot-glass moments), OBSERVED dates
+  IETF 128 Kuala Lumpur 2027-03-06..12 | IETF 129 Berlin 2027-07-17..23 | IETF 130 Vancouver 2027-11-06..12
+     https://www.ietf.org/meeting/upcoming/  (social events: not listed on that page)
+  CHI 2027 Pittsburgh 2027-05-10..14 (E-10) https://chi2027.acm.org/
+  NeurIPS 2027 "Europe", city/dates not yet posted (E-3, E-7, E-10) https://neurips.cc/Conferences/FutureMeetings
+  where they work day to day (mug moments): mailing list ai-control@ietf.org + GitHub ietf-wg-aipref (E-1);
+     GitHub creativecommons/cc-signals (E-2); arXiv/NeurIPS (E-3, E-7); metascience seminars (E-5)
+  R1 holds: read only; no posting to standards lists or repos. DERIVED route: the object in the hands of people
+     who already work there; any outreach is the owner's call
+timing (DERIVED from the dates above): a buyer gets a shot glass before a meeting; made-to-order lead time + shipping
+     -> order windows close weeks ahead of IETF 128 (Mar 6), CHI (May 10), IETF 129 (Jul 17), IETF 130 (Nov 6)
+OPEN: O11 design B glass type VOID | O12 shot-glass print area and legibility VOID | O13 which §7 groups hold their
+      own after-hours events (not read) VOID
 ```
 
 ## 0b. Entry rule (v2, owner catch 2026-12-16 03:37 UTC)
@@ -469,4 +507,7 @@ O7 counter-evidence to any fit claim above: VOID
 O8 v2 fit scores: any group whose own text uses a line better than the named best fit: VOID
 O9 venues for P12 writing teachers/editors: VOID
 O10 earlier or closer early-stage communities than §7 E-1..E-10: VOID
+O11 design B: shot glass or drinking glass: VOID
+O12 shot-glass print area / legibility: VOID
+O13 after-hours events of the §7 groups: VOID
 ```
