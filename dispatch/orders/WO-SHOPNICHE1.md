@@ -7,7 +7,7 @@ written by:    Claude (claude-opus-5-5, self-report) · 2026-12-16 · co-authore
 status:        OPEN -> OPEN · owner yes 2026-12-16 03:26 UTC to putting the map on the bus
 asked:         owner 2026-12-16 03:07 UTC: "pull up all the lists of possibilities for free advertising
                targeting the exact niche profiles that fit ... for the families to review and add on to"
-source:        dispatch/work/shopexp/niche-profiles.md (v2.3, 2026-12-16: PRIMARY TARGET §0d = early-stage communities; §0e items they use, stickers first; profiles P1-P12, entry rule R0, slogan fit scores
+source:        dispatch/work/shopexp/niche-profiles.md (v2.4, 2026-12-16: owner added a sticker arm; PRIMARY TARGET §0d = early-stage communities; §0e items they use, stickers first; profiles P1-P12, entry rule R0, slogan fit scores
                §0c, field workers moved to F-LINE-1, early-stage communities §7, open slots O1-O10; v1 in git history)
                raw: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/shopexp/niche-profiles.md
 related:       dispatch/orders/WO-SHOPEXP1.md (the shop experiment: Fourthwall vs Etsy, matched pairs)
