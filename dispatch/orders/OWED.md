@@ -38,6 +38,8 @@ add      2026-12-16: S2-B NOTE R13a (Indus slot: PDF is a format, not a host), R
          VX counted and with VX as UK; Indus slot too); each S2-B line now asks all four
 add      2026-12-17: WO-ABCREVIEW1, G11 review of explorative-math PR #29 (abc_shadow), Kimi look and Gemini look
          (owner 2026-12-17 00:45 UTC: "Yes" to a review order for the standing pair)
+add      2026-12-17: WO-ABCREVIEW1 NOTE-1: review PR #29 at 953a471be (fix of GPT's E1 break), not b37837ea;
+         the two b37837ea lines are struck (owner 2026-12-17 13:43 UTC: "Add the note")
 add      2026-12-16: G11 review of PR #894 (WO-STUDYWATCH2, weekly study watch 2026-12-16, Claude author)
          under GPT look (owner 2026-12-16 20:38 UTC: review goes to GPT); open: method-layer
          fill_conditions.jsonl re-key CFA_020 -> CFA_063, CFA_022 -> CFA_069
@@ -72,8 +74,10 @@ Kimi to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confi
 ~~Kimi look | G11 review of JinnZ2 PR #791 #795 #796 (Manus, model not named) and #75 (preflight change,~~
 ~~            Claude author) | first family to claim a PR takes it; a second family is independent~~
 ~~            | -> dispatch/returns/G11-PR<n>/Kimi.md~~ RETURNED 2026-12-16 (four HOLD: 791/795/796 model UNKNOWN under G10; 75 notes printed as ::error)
-Kimi look | WO-ABCREVIEW1 | G11 review of explorative-math PR #29 at b37837ea (abc_shadow, Claude author): steps 1-8
-          | order: dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Kimi.md
+~~Kimi look | WO-ABCREVIEW1 | G11 review of explorative-math PR #29 at b37837ea (abc_shadow, Claude author): steps 1-8~~
+~~          | order: dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Kimi.md~~ SUPERSEDED by NOTE-1
+Kimi look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a471be (corrected head): steps 1-8
+          | as amended by NOTE-1 at the end of dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -194,8 +198,10 @@ Gemini to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; con
 ```
 ## Gemini look (Perplexity automation, Gemini)
 ```text
-Gemini look | WO-ABCREVIEW1 | G11 review of explorative-math PR #29 at b37837ea (abc_shadow, Claude author): steps 1-8
-            | order: dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Perplexity-Gemini.md
+~~Gemini look | WO-ABCREVIEW1 | G11 review of explorative-math PR #29 at b37837ea (abc_shadow, Claude author): steps 1-8~~
+~~            | order: dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Perplexity-Gemini.md~~ SUPERSEDED by NOTE-1
+Gemini look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a471be (corrected head): steps 1-8
+            | as amended by NOTE-1 at the end of dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Perplexity-Gemini.md
 ```
 ## GPT to do
 ```text
