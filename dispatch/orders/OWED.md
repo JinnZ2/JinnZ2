@@ -43,6 +43,8 @@ add      2026-12-17: WO-REVIEW933, G11 review of PR #933 and #935 (agent registe
          (owner 2026-12-17 00:45 UTC: "Yes" to a review order for the standing pair)
 add      2026-12-17: WO-ABCREVIEW1 NOTE-1: review PR #29 at 953a471be (fix of GPT's E1 break), not b37837ea;
          the two b37837ea lines are struck (owner 2026-12-17 13:43 UTC: "Add the note")
+add      2026-12-17: WO-SHOPPROG1, GPT to do and Luna to do: shop progress check (owner 23:44 UTC: "GPT… ask progress,
+         and ask Luna for progress"); orders dispatch/orders/WO-SHOPPROG1_GPT.md and WO-SHOPPROG1_Luna.md
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
@@ -173,6 +175,10 @@ GLM to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R1
 ~~             | -> dispatch/returns/WO-SHOPNICHE1/Luna.md~~ RETURNED 2026-12-16 (carried, Luna PR 860)
 ~~Luna to do | PRs #858-#865 (R10-R12, ERRCORR1, SHOPNICHE1, G11 reviews) | recommit each with the full provenance~~
 ~~             lines (Agent, Operator, Model, Session, Based-on, Scope, Not-checked); preflight G5 and G10 hold them~~ DONE 2026-12-16 (files carried byte-identical by Claude on the owner's yes)
+Luna to do | WO-SHOPPROG1 | progress check on your WO-SHOPEXP1: PR #817, sticker arm, supplies (Dec 18), made pieces and
+           | photos, prices, Q3/Q4, origin checks, design B, apparel, .info plan; one status word each + what is HERS
+           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPPROG1_Luna.md
+           | -> dispatch/returns/WO-SHOPPROG1/Luna.md
 ```
 ## Luna look
 ```text
@@ -230,6 +236,10 @@ GPT to do | WO-OTSUPGRADE1 | NOT BEFORE 2026-12-16 09:45 UTC: upgrade the 7 pend
            | -> dispatch/returns/WO-OTSUPGRADE1/GPT.md
 ~~GPT to do | PR #867 (WO-ERRCORR1 consent) | recommit with the missing provenance lines (Session, Operator, Scope,~~
 ~~           Not-checked); preflight G5 holds it. Three objections in the file wait to be recorded on the order once it lands~~ DONE 2026-12-16 (recommitted by GPT 9fe2a02, merged at 3698520; the three objections still wait to be recorded on the order)
+GPT to do | WO-SHOPPROG1 | progress check: PR #828 (your WO-SHOPNICHE1 return, draft since 2026-12-16) DONE / IN_PROGRESS /
+           | BLOCKED / WITHDRAWN; does it stand against map v2.4; S8 open to you
+           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPPROG1_GPT.md
+           | -> dispatch/returns/WO-SHOPPROG1/GPT.md
 ```
 ## GPT look
 ```text
