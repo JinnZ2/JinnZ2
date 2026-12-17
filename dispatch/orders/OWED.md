@@ -64,8 +64,8 @@ written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidenc
    (consent YES, Phases A-C; Phase A seal checked by the filer)
 ~~Kimi to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/Kimi.md~~ RETURNED 2026-12-16 (N YES, K OPT-IN, all three roles, sealed prediction hash only)
-Kimi to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confirm or decline the K1 KEY-CHECKER and arm N COUNTER-2 (NS3) seats
-           | -> dispatch/returns/WO-ERRCORR1/Kimi-S2A.md
+~~Kimi to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confirm or decline the K1 KEY-CHECKER and arm N COUNTER-2 (NS3) seats~~
+~~           | -> dispatch/returns/WO-ERRCORR1/Kimi-S2A.md~~ RETURNED 2026-12-17 (ACK S2-A, hash match, both seats CONFIRM; owner paste)
 ~~Kimi to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~             | -> dispatch/returns/WO-SHOPNICHE1/Kimi.md~~ RETURNED 2026-12-16 (OPT-IN S1 S2 S3 S5 S6 S7, S8 partial)
 ```
