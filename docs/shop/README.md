@@ -17,9 +17,9 @@ CC0.
 ## Item status (checked 2026-12-17)
 | id | line | Fourthwall link | photo | price | line origin |
 |---|---|---|---|---|---|
-| mug-7 | UNKNOWN is an acceptable slot | PENDING | PENDING | PENDING | DISAGREEMENT_TRIAGE.md (reworded from "UNKNOWN a valid slot") |
+| mug-7 | UNKNOWN is an acceptable slot | PENDING | MOCKUP (img/mug-7.jpg) | PENDING | DISAGREEMENT_TRIAGE.md (reworded from "UNKNOWN a valid slot") |
 | glass-8 | Is it a verb wearing a noun's coat? | PENDING | PENDING | PENDING | WO-SENSORCAL1.md, open questions |
-| mug-17 | Opt-in. Silence is not in. | PENDING | PENDING | PENDING | WO-AUDIOFIELD1.md, consent line |
+| mug-17 | Opt-in. Silence is not in. | PENDING | MOCKUP (img/mug-17.jpg) | PENDING | WO-AUDIOFIELD1.md, consent line |
 | sticker-17 | Opt-in. Silence is not in. | PENDING | PENDING | PENDING | as mug-17 |
 | sticker-7 | UNKNOWN is an acceptable slot | PENDING | PENDING | PENDING | as mug-7 |
 | sticker-11 | n = 1, conditions attached | PENDING | PENDING | PENDING | NOT FOUND as an exact line in this repo; origin check owed |
@@ -27,6 +27,7 @@ CC0.
 
 Evidence for PENDING: no Fourthwall mail in the owner's inbox (search "fourthwall", 0 threads); Dropbox JinnZ2/shopexp holds designs and print-ready files only; Luna's print-ready README (2026-12-16) says supplies arrive Fri Dec 18 and "nothing here authorizes a listing"; WO-SHOPEXP1 Q2 price amount still open.
 Photos: Luna's design mockups in Dropbox are not copied here. Dropbox policy (PR 841) leaves decisions on "the 3 designs" with the owner, and they are mockups, not photos of made pieces.
+Mug photos (2026-12-17): the owner uploaded one two-mug mockup image and said yes (23:30 UTC) to using it for the two mugs. Cropped into img/mug-7.jpg (left mug, owl, "UNKNOWN is an acceptable slot") and img/mug-17.jpg (right mug, aperture icon, "Opt-in. Silence is not in."), 800x775 JPEG each. Both lines match the item lines exactly. The page captions them "Design mockup. The finished piece may differ." Replace with photos of made pieces when those exist.
 
 ## Hosting
 - GitHub Pages limits page bars sites "primarily directed at either facilitating commercial transactions". A separate shop-only Pages site for jinnz2.xyz was set aside for that reason; this page sits inside the jinnz2.com research site, the weaker case (DERIVED, not confirmed with GitHub). Other options weighed (2026-12-17): Pages for .xyz anyway, Cloudflare Pages (account + nameserver move; commercial terms NOT READ), .xyz to the Fourthwall shop itself.
