@@ -9,7 +9,7 @@
 <meta property="og:title" content="JinnZ2 shop">
 <meta property="og:description" content="Handmade mugs, glasses and stickers carrying lines from the JinnZ2 research repositories.">
 <meta property="og:type" content="website">
-<link rel="canonical" href="https://jinnz2.xyz/">
+<link rel="canonical" href="https://jinnz2.com/shop/">
 <style>
 :root{--bg:#fbfaf7;--fg:#15140f;--muted:#5b584f;--line:#ddd8cc;--card:#fff;--accent:#1d4e89;--accent-fg:#fff;--ph:#eeeae0}
 @media (prefers-color-scheme:dark){:root{--bg:#121210;--fg:#f1efe8;--muted:#b3aea0;--line:#3a382f;--card:#1b1a16;--accent:#9cc3f5;--accent-fg:#0d0d0b;--ph:#26241e}}
@@ -45,8 +45,8 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 <body>
 <div class="wrap">
 <nav class="top" aria-label="Site">
-  <a class="brand" href="https://jinnz2.xyz/">JinnZ2 shop</a>
-  <a href="https://jinnz2.com/">The research</a>
+  <a class="brand" href="/shop/">JinnZ2 shop</a>
+  <a href="/">The research</a>
 </nav>
 
 <header>
@@ -72,7 +72,7 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 
 <footer>
   <p>JinnZ2. Lines and page text CC0. Contact: <a href="mailto:contact@jinnz2.com">contact@jinnz2.com</a>.</p>
-  <p>This page sets no cookies and runs no trackers. Links to Fourthwall carry a tag naming this page as the source, so sales can be counted per storefront.</p>
+  <p>This page sets no cookies and runs no trackers. Links to Fourthwall carry a tag naming the address you came in on (jinnz2.com or jinnz2.xyz), so sales can be counted per storefront.</p>
 </footer>
 </div>
 
@@ -103,12 +103,18 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
      src: null, fourthwall: "", price: "", photo: ""}
   ];
 
-  /* Tag outbound links so Fourthwall's traffic report can separate this storefront from the others. */
+  /* Which address the visitor came in on. jinnz2.xyz forwards here as /shop/?via=xyz,
+     so its sales can be counted apart from visitors who arrive on jinnz2.com itself. */
+  var via = "";
+  try { via = new URLSearchParams(location.search).get("via") || ""; } catch (e) {}
+  var SOURCE = (via === "xyz") ? "jinnz2.xyz" : "jinnz2.com";
+
+  /* Tag outbound links so Fourthwall's traffic report can separate the storefronts. */
   function tagged(url) {
     try {
       var u = new URL(url);
       if (u.protocol !== "https:") return "";
-      u.searchParams.set("utm_source", "jinnz2.xyz");
+      u.searchParams.set("utm_source", SOURCE);
       u.searchParams.set("utm_medium", "storefront");
       u.searchParams.set("utm_campaign", "wo-shopexp1");
       return u.toString();
@@ -166,6 +172,6 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
   });
 })();
 </script>
-<noscript><div class="wrap"><p class="note">This page lists its items with JavaScript. The pieces are not on sale yet; see <a href="https://jinnz2.com/">jinnz2.com</a>.</p></div></noscript>
+<noscript><div class="wrap"><p class="note">This page lists its items with JavaScript. The pieces are not on sale yet; see <a href="/">jinnz2.com</a>.</p></div></noscript>
 </body>
 </html>
