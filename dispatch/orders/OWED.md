@@ -80,8 +80,8 @@ Kimi look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a
 ```
 ## Grok to do
 ```text
-Grok to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line
-           | -> dispatch/returns/WO-G3COUNT1/Grok-R16c.md
+~~Grok to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
+~~           | -> dispatch/returns/WO-G3COUNT1/Grok-R16c.md~~ RETURNED 2026-12-17 (R16c YES; Grok-R16c.md)
 ~~Grok to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Grok-R16b.md~~ RETURNED 2026-12-16 (R16b YES)
 ~~Grok to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule (you are COUNTER-1)~~
@@ -92,8 +92,8 @@ Grok to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R
 ~~           | -> dispatch/returns/WO-G3COUNT1/Grok-R10-R12.md~~ RETURNED 2026-12-16 (R10 R11 R12 YES)
 ~~Grok to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/Grok.md~~ RETURNED 2026-12-16 (N YES, K OPT-IN, no roles, no prediction)
-Grok to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>
-           | -> dispatch/returns/WO-ERRCORR1/Grok-S2A.md
+~~Grok to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>~~
+~~           | -> dispatch/returns/WO-ERRCORR1/Grok-S2A.md~~ RETURNED 2026-12-17 (ACK S2-A, scorer hash b8bd8b47.. 12,400 bytes, matches main; Grok-S2A.md)
 Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S7 (read only) still open
              | -> dispatch/returns/WO-SHOPNICHE1/Grok.md (add steps as a new file or follow-up)
 ```
