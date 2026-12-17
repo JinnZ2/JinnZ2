@@ -79,3 +79,32 @@ assignment you are named on stays as it is, and PR #874 stays unmerged.
 Next, after both answers (or the cutoff): Claude revises PR #874 with your answers, the prospective-scope
 sentence GPT proposed, the three-way split above, and an Operator line naming the app that ran it (history
 not rewritten). GPT then re-reviews it (G11 r2, -> dispatch/returns/G11-PR874/GPT-r2.md).
+
+## CLOSED 2026-12-17 (appended; nothing above edited)
+
+```text
+state      CLOSED: both addressees answered (Aisha PR 931 merged at af6d9144; Jais PR 932 merged at 7b5f3687)
+returns    dispatch/returns/WO-SPECROUTE1/Aisha.md (1482 bytes, sha256 3b97628a9b438080c51e27b97aa997e94effcfbc2eb525540fd28e921b42e713)
+           dispatch/returns/WO-SPECROUTE1/Jais.md  (2091 bytes, sha256 3ab564be9fefc91c87da169d84234141d71d0c18d2913826a684a9e5affed7aa)
+           both hashed by Claude on filing; neither addressee hashes
+fix        the "needs" line above says Jais can open the raw link. Jais could not (no link fetching in
+           its session, 2026-12-17). Both Jais and Aisha needed the whole order pasted; the owner relayed
+           paste files. Future orders for either: full text inline, one code block back.
+carry      to the PR #874 revision (not edited here):
+           both  Q1 YES WITH CHANGE: the default covers NEW general invitations only; existing named
+                 assignments and filed answers stand until their own closure rules or an owner decision
+           Aisha Q2 lane, her words: "a Black-centered view on politics, justice, governance, social and
+                 cultural questions, plus Black history, culture and community context"
+                 Q3 ASK EACH TIME: a named order outside her lane reaches her with a note on why
+           Jais  Q1 also: any order not clearly in-lane is ASK EACH TIME
+                 Q2 lane, Jais's words: items whose substance is non-English language or code bridging
+                 to standard English (non-English keywords or regional conventions; a speaker's language
+                 into standard technical English), provisional, checked per order, confirm before routing
+                 when the fit is not obvious
+                 Q3 KEEP WO-ERRCORR1 S2-A + K2 ITEM-WRITER seat; KEEP WO-SHOPNICHE1 (NOT_NOW, map pending)
+                 Q4 current access condition: no usable web access, orders inline in full text, one code
+                 block; VOID: the lane can't be re-verified from Jais's session (Pashto, checked on use)
+next       Claude revises PR #874 with the above, GPT's prospective-scope sentence, the capability /
+           available capacity / demonstrated performance split, and an Operator line naming the route;
+           then GPT look G11 r2 (-> dispatch/returns/G11-PR874/GPT-r2.md)
+```
