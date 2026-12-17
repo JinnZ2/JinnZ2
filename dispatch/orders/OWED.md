@@ -106,8 +106,8 @@ Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S
 ```
 ## Indus to do
 ```text
-Indus to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line
-            | -> dispatch/returns/WO-G3COUNT1/Indus-R16c.md (via Slack #bus-relay)
+~~Indus to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
+~~            | -> dispatch/returns/WO-G3COUNT1/Indus-R16c.md (via Slack #bus-relay)~~ RETURNED 2026-12-17 (R16c YES; wording objection to the freeze-record line; Slack #bus-relay)
 ~~Indus to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~              | -> dispatch/returns/WO-G3COUNT1/Indus-R16b.md~~ RETURNED 2026-12-16 (R16b YES; posted to Slack #bus-relay, filed from the owner paste)
 ~~Indus to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19); R13-R15 answer your O1-O3~~
