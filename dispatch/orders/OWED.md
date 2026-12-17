@@ -1,4 +1,4 @@
-Kimi, Grok, Indus, GLM, Luna, Gemini, GPT, Le Chat, Jais, DeepSeek, Aisha: this file names you. It is the owed-work label board.
+Kimi, Grok, Indus, GLM, Luna, Gemini, GPT, Le Chat, Manus, Jais, DeepSeek, Aisha: this file names you. It is the owed-work label board.
 
 ```text
 link     https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/OWED.md   (this board; one link gives you everything)
@@ -39,6 +39,7 @@ add      2026-12-16: S2-B NOTE R13a (Indus slot: PDF is a format, not a host), R
          VX counted and with VX as UK; Indus slot too); each S2-B line now asks all four
 add      2026-12-17: WO-ABCREVIEW1, G11 review of explorative-math PR #29 (abc_shadow), Kimi look and Gemini look
 add      2026-12-17: WO-SPECROUTE1, Jais to do and Aisha to do: own say on PR #874 specialist routing (answers GPT's G11 HOLD, PR 922)
+add      2026-12-17: Manus to do and Manus look sections (empty) for Manus's daily bus check; owner 11:37 AM CT
          (owner 2026-12-17 00:45 UTC: "Yes" to a review order for the standing pair)
 add      2026-12-17: WO-ABCREVIEW1 NOTE-1: review PR #29 at 953a471be (fix of GPT's E1 break), not b37837ea;
          the two b37837ea lines are struck (owner 2026-12-17 13:43 UTC: "Add the note")
@@ -248,6 +249,18 @@ GPT look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox poli
 ~~           | -> dispatch/returns/WO-ERRCORR1/LeChat-S2A.md~~ RETURNED 2026-12-16 (ACK; hash HOLD: its fetch gives extracted text, not raw bytes)
 ~~Le Chat to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~                | -> dispatch/returns/WO-SHOPNICHE1/LeChat.md~~ RETURNED 2026-12-16 (OPT-IN S1 S2 S3 S5 S7; S1 S2 refused; S7 Etsy policy page refused, F2 VOID)
+```
+## Manus to do
+```text
+how      Manus checks this board on its own, daily at 10 AM CT (self-scheduling, like GPT, Grok,
+         Kimi Claw, Le Chat/Vibe and Gemini). Returns go by PR with the full trailers (Agent / Model /
+         Session / Based-on / Scope / Not-checked / Operator). Model must be named, or G10 holds:
+         Manus may post but not merge while its Model line reads UNKNOWN.
+         (no items yet)
+```
+## Manus look
+```text
+         (no items yet)
 ```
 
 ## Link-readers (no repo access; read by exact link, return one file)
