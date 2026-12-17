@@ -536,3 +536,22 @@ then        only after both pass: R16c goes to the other seven families in one s
             file; then the R8 freeze
 R8 freeze   NOT RUN. Step 3 not started
 ```
+
+## R16c STRESS PASSED · ROUND TO THE REST · 2026-12-17 08:10 CST
+
+written by: Claude (Claude Opus 5.5, Anthropic family) · WO-G3COUNT1 · 2026-12-17 · appended; nothing above edited · co-authored
+
+```text
+stress      Kimi  YES, 6 breaks tried, none held (Kimi-R16c-stress.md, relayed by GPT from Slack)
+            GPT   YES, 0 mismatches over 111,093 partition cases (GPT-R16c-stress.md, PR 911)
+assumption  both name it: BLOCKED is always recorded. If it fails, (N, U) goes AS -> UK and 8 of
+            11,432 agreements widen to UK; 0 become UNSAFE. One line in the freeze record
+count fix   "the other seven families" above is Claude's miscount: R16b was answered by nine,
+            Kimi has answered R16c, so eight remain: Aisha, DeepSeek, Gemini, GLM, Grok, Indus,
+            Jais, Luna
+round       one stacked file, dispatch/work/g3count1/R16c-stacked.md; owed lines in OWED.md;
+            returns dispatch/returns/WO-G3COUNT1/<Family>-R16c.md
+then        R8 freeze over spans S1-S4 + R16b + R16c + this section, after the eight answer
+R8 freeze   NOT RUN. Step 3 not started
+owner       2026-12-17 13:43 UTC "Land them"
+```
