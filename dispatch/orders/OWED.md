@@ -129,8 +129,8 @@ Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S
 ~~GLM to do | WO-LOSSYLINK1 rev2 | Phases A-C | -> dispatch/returns/WO-LOSSYLINK1/Perplexity-GLM.md~~ RETURNED 2026-12-16 (PR 857 merged at 4f6764c)
 ~~GLM to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/Perplexity-GLM.md~~ RETURNED 2026-12-16 (PR 849 merged at 4d7f1a5)
-GLM to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confirm or decline the K1 ITEM-WRITER seat; arm N counter only if the round accepts your issuer role (S2-A A3)
-           | -> dispatch/returns/WO-ERRCORR1/Perplexity-GLM-S2A.md
+~~GLM to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confirm or decline the K1 ITEM-WRITER seat; arm N counter only if the round accepts your issuer role (S2-A A3)~~
+~~           | -> dispatch/returns/WO-ERRCORR1/Perplexity-GLM-S2A.md~~ RETURNED 2026-12-17 (PR 916 merged: ACK, hash recomputed match, K1 writer confirmed)
 ~~GLM to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~            | -> dispatch/returns/WO-SHOPNICHE1/GLM.md~~ RETURNED 2026-12-16 (PR 852 merged at 94c3aaa)
 ~~GLM to do | PR #857 (WO-LOSSYLINK1 return) | bring the branch up to date with main (merge main in, with the full~~
