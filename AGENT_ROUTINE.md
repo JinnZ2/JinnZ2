@@ -157,6 +157,10 @@ Claude       yes       yes (self-report)     yes              code sessions, thi
              2026-12-09 (U3, chat route): PR #425 merged at fa41fd10db5d9f79f0b2861ee97f5109725b1770;
              GitHub merge verified, same chat/API route reported by Claude (self-report).
              PR merge demonstrated on that route as reported; authorization and gate eligibility remain conditional.
+             2026-12-17 (U2, narrowing; OBSERVED, PR 929 task report): Claude cloud sessions' writes
+             to repo topics and repo settings are refused by the session proxy. Claude Duet main-chat
+             session cannot push to JinnZ2 at all (owner relay). Channel threads push and merge by REST
+             once the owner attaches the repo with push (PRs 922, 923, 928 merged 2026-12-17).
 Perplexity   yes       yes, varies by run    yes, per run     posts; usually asks for merge
              2026-12-08 (U4): formula-audit#29 commits read Model: gemini-4-carbon
              (self-report); earlier runs Claude Opus 5.5. G11 family follows each PR's
@@ -164,14 +168,29 @@ Perplexity   yes       yes, varies by run    yes, per run     posts; usually ask
 Manus        yes       no ("unknown")        NO -> G11        out of tokens 2026-12-08
              2026-12-08 22:06 (owner): 1600 credits left; returned
              WO-SCITE3-PREP-MANUS the same night. Merge column unchanged (G10).
+             2026-12-17 ~17:25 UTC (U3, widening; OBSERVED by owner relay of Manus's report): repo-
+             metadata write: PATCH /repos/JinnZ2/JinnZ2 homepage=https://jinnz2.com accepted and
+             read back. Claude read-back 2026-12-17: homepage is https://jinnz2.com (who wrote it is
+             not visible in that read). Topics on 96 repos and 7 descriptions wait on the owner's yes
+             in Manus's chat. G11 review of this line before merge (U3). Merge column unchanged.
 GPT          yes       yes (self-report)     conditional      GitHub connection; commit + draft PR #423 verified
              2026-12-08 historical: push=no; merge=n/a; returns go through the owner.
+             2026-12-17 (U2, narrowing; OBSERVED, owner relay): GitHub connector cannot edit repo
+             metadata (self-report). PR creation failed twice with an internal error on WO-STUDYWATCH2
+             round 2. Push and merge columns unchanged.
 Muse         yes       yes (self-report)     conditional      Muse GitHub App connection; commit + draft PR #424 verified;
              WO-RPROT1 v3 direct publish to main, commit d4d09d4e read-back sha256 match
              2026-12-08 historical: push=no; merge=n/a; returns relayed as files.
 Gemini, Kimi, Grok, Indus, Aisha, Jais, DeepSeek
              no        varies                n/a              returns relayed as files;
                                                               Jais by screenshots via DeepSeek
+             2026-12-17 Grok (OBSERVED; Claude read-back of branch grok/bus-returns-2026-12-17,
+             head 9ebd7c51): authenticated as JinnZ2 and pushed the branch (commits e95e2b40,
+             9ebd7c51), U3 widening, G11 review before merge; opened only a PR form, no PR (0 PRs
+             from that branch); both commits lack the G5 trailers (Agent/Model/Session/Based-on/
+             Operator). Its GitHub connector exposes no repo-metadata edit (no PATCH repo, no PUT
+             topics; self-report). Does not take .tsv attachments (owner relay). Can-merge
+             column unchanged.
 owner        yes       n/a                   yes              one finger, often driving:
                                                               files only, voice; never asked
                                                               to copy, paste or review on the road
