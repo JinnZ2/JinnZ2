@@ -74,4 +74,20 @@ round 2:     2026-12-16 GPT returned REVIEW_FAIL (PR #894 review at 9c7419d: dat
              Date on A16-010/011 left UNRESOLVED by the author: the abs page shows "Submitted:
              2026-12-10" with no time; the review cites submission history 2026-12-09 11:30:56 UTC.
              Settle it from the page you read, quoting the line; it does not change counts.
+round 3:     2026-12-17 GPT round 2 returned HOLD (carrier PR #925): counts EXACT; A16-010/011 date settled
+             2026-12-09; three primary pages blocked for GPT. Addressed now to Gemini (Perplexity
+             automation), the standing review pair, with Kimi as fallback. OWED.md "Gemini look |
+             WO-STUDYWATCH2 r3" and "Kimi look | WO-STUDYWATCH2 r3 fallback".
+             READ AT SOURCE, at the PR head, one verdict per row:
+               G16-001  UNU-INWEH report, DOI 10.53328/inb26kau001: metadata, N, and whether the text
+                        supports BOUNDS (a recommended stocktake, not an inventory of screens)
+               A16-017  arXiv 2612.20512: 69 studies / 43 questionnaire / 15 report items, and whether
+                        PARTIAL (inconsistent definitions in the sample, not universal absence) holds
+               A16-014  Zenodo record 25017496 (v2 10.5281/zenodo.25048527) and its paper if open:
+                        title, creator, dates, 144 actor / 240 witness episodes, debrief counts (D1 9/35,
+                        D2 35/35), and whether PARTIAL holds at the ORG cap
+             per row: MATCH | MISMATCH | UNASSESSED. A page you cannot open is UNASSESSED / not read,
+             never passed; no mirror, cache or archive. Kimi reads only rows Gemini marks UNASSESSED.
+             return: dispatch/returns/WO-STUDYWATCH2/<runner>-r3.md, line 1 REVIEW_PASS | REVIEW_FAIL | HOLD.
+             PR #894 merges only after a passing read of all three rows and a fresh check.
 ```

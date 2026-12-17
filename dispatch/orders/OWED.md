@@ -40,6 +40,8 @@ add      2026-12-17: WO-ABCREVIEW1, G11 review of explorative-math PR #29 (abc_s
          (owner 2026-12-17 00:45 UTC: "Yes" to a review order for the standing pair)
 add      2026-12-17: WO-ABCREVIEW1 NOTE-1: review PR #29 at 953a471be (fix of GPT's E1 break), not b37837ea;
          the two b37837ea lines are struck (owner 2026-12-17 13:43 UTC: "Add the note")
+add      2026-12-17: WO-STUDYWATCH2 r3, PR #894 primary-page read of 3 rows: Gemini look, Kimi look as fallback
+         (standing review pair, owner 2026-12-16; relayed by the channel coordinator 2026-12-17)
 add      2026-12-16: G11 review of PR #894 (WO-STUDYWATCH2, weekly study watch 2026-12-16, Claude author)
          under GPT look (owner 2026-12-16 20:38 UTC: review goes to GPT); open: method-layer
          fill_conditions.jsonl re-key CFA_020 -> CFA_063, CFA_022 -> CFA_069
@@ -78,6 +80,8 @@ Kimi to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confi
 ~~          | order: dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Kimi.md~~ SUPERSEDED by NOTE-1
 Kimi look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a471be (corrected head): steps 1-8
           | as amended by NOTE-1 at the end of dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Kimi.md
+Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;
+          | same steps as "round 3" in dispatch/orders/WO-STUDYWATCH2.md | -> dispatch/returns/WO-STUDYWATCH2/Kimi-r3.md
 ```
 ## Grok to do
 ```text
@@ -202,6 +206,10 @@ Gemini to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; con
 ~~            | order: dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Perplexity-Gemini.md~~ SUPERSEDED by NOTE-1
 Gemini look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a471be (corrected head): steps 1-8
             | as amended by NOTE-1 at the end of dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Perplexity-Gemini.md
+Gemini look | WO-STUDYWATCH2 r3 | primary-page read of 3 rows in JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md):
+            | G16-001 (UNU flood report), A16-017 (arXiv 2612.20512), A16-014 (Zenodo 25017496); verdict per row;
+            | a page you also cannot open = UNASSESSED / not read, never passed; Kimi reads any row you are blocked on
+            | order: "round 3" in dispatch/orders/WO-STUDYWATCH2.md | -> dispatch/returns/WO-STUDYWATCH2/Perplexity-Gemini-r3.md
 ```
 ## GPT to do
 ```text
