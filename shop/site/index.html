@@ -9,7 +9,7 @@
 <meta property="og:title" content="JinnZ2 shop">
 <meta property="og:description" content="Handmade mugs, glasses and stickers carrying lines from the JinnZ2 research repositories.">
 <meta property="og:type" content="website">
-<link rel="canonical" href="https://jinnz2.com/shop/">
+<link rel="canonical" href="https://jinnz2-shop.pages.dev/">
 <style>
 :root{--bg:#fbfaf7;--fg:#15140f;--muted:#5b584f;--line:#ddd8cc;--card:#fff;--accent:#1d4e89;--accent-fg:#fff;--ph:#eeeae0}
 @media (prefers-color-scheme:dark){:root{--bg:#121210;--fg:#f1efe8;--muted:#b3aea0;--line:#3a382f;--card:#1b1a16;--accent:#9cc3f5;--accent-fg:#0d0d0b;--ph:#26241e}}
@@ -47,8 +47,8 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 <body>
 <div class="wrap">
 <nav class="top" aria-label="Site">
-  <a class="brand" href="/shop/">JinnZ2 shop</a>
-  <a href="/">The research</a>
+  <a class="brand" href="/">JinnZ2 shop</a>
+  <a href="https://jinnz2.com/">The research</a>
 </nav>
 
 <header>
@@ -74,7 +74,7 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 
 <footer>
   <p>JinnZ2. Lines and page text CC0. Contact: <a href="mailto:contact@jinnz2.com">contact@jinnz2.com</a>.</p>
-  <p>This page sets no cookies and runs no trackers. Links to Fourthwall carry a tag naming the address you came in on (jinnz2.com or jinnz2.xyz), so sales can be counted per storefront.</p>
+  <p>This page sets no cookies and runs no trackers. Links to Fourthwall carry a tag naming the address you came in on (for example jinnz2.xyz), so sales can be counted per storefront.</p>
 </footer>
 </div>
 
@@ -87,13 +87,13 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
   var ITEMS = [
     {id: "mug-7",      group: "drinkware", kind: "Mug",     line: "UNKNOWN is an acceptable slot",
      src: {label: "DISAGREEMENT_TRIAGE.md", href: "https://github.com/JinnZ2/JinnZ2/blob/main/dispatch/DISAGREEMENT_TRIAGE.md"},
-     fourthwall: "", price: "", photo: "img/mug-7.jpg", mockup: true},
+     fourthwall: "", price: "", photo: "img/mug-7.webp", mockup: true},
     {id: "glass-8",    group: "drinkware", kind: "Glass",   line: "Is it a verb wearing a noun\u2019s coat?",
      src: {label: "WO-SENSORCAL1.md", href: "https://github.com/JinnZ2/JinnZ2/blob/main/dispatch/orders/WO-SENSORCAL1.md"},
      fourthwall: "", price: "", photo: ""},
     {id: "mug-17",     group: "drinkware", kind: "Mug",     line: "Opt-in. Silence is not in.",
      src: {label: "WO-AUDIOFIELD1.md", href: "https://github.com/JinnZ2/JinnZ2/blob/main/dispatch/orders/WO-AUDIOFIELD1.md"},
-     fourthwall: "", price: "", photo: "img/mug-17.jpg", mockup: true},
+     fourthwall: "", price: "", photo: "img/mug-17.webp", mockup: true},
     {id: "sticker-17", group: "stickers",  kind: "Sticker", line: "Opt-in. Silence is not in.",
      src: {label: "WO-AUDIOFIELD1.md", href: "https://github.com/JinnZ2/JinnZ2/blob/main/dispatch/orders/WO-AUDIOFIELD1.md"},
      fourthwall: "", price: "", photo: ""},
@@ -106,11 +106,11 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
      src: null, fourthwall: "", price: "", photo: ""}
   ];
 
-  /* Which address the visitor came in on. jinnz2.xyz forwards here as /shop/?via=xyz,
-     so its sales can be counted apart from visitors who arrive on jinnz2.com itself. */
+  /* Which address the visitor came in on. jinnz2.xyz forwards here as /?via=xyz,
+     so its sales can be counted apart from visitors who open this address directly. */
   var via = "";
   try { via = new URLSearchParams(location.search).get("via") || ""; } catch (e) {}
-  var SOURCE = (via === "xyz") ? "jinnz2.xyz" : "jinnz2.com";
+  var SOURCE = (via === "xyz") ? "jinnz2.xyz" : (location.hostname || "jinnz2-shop.pages.dev");
 
   /* Tag outbound links so Fourthwall's traffic report can separate the storefronts. */
   function tagged(url) {
@@ -142,7 +142,7 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
       var img = document.createElement("img");
       img.src = it.photo; img.loading = "lazy";
       img.alt = (it.mockup ? "Design mockup of the " + it.kind.toLowerCase() : it.kind) + " with the line: " + it.line;
-      img.width = 800; img.height = 775;
+      img.width = 520; img.height = 504;
       ph.className = "photo has-img";
       ph.appendChild(img);
     } else {
@@ -179,6 +179,6 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
   });
 })();
 </script>
-<noscript><div class="wrap"><p class="note">This page lists its items with JavaScript. The pieces are not on sale yet; see <a href="/">jinnz2.com</a>.</p></div></noscript>
+<noscript><div class="wrap"><p class="note">This page lists its items with JavaScript. The pieces are not on sale yet; see <a href="https://jinnz2.com/">jinnz2.com</a>.</p></div></noscript>
 </body>
 </html>
