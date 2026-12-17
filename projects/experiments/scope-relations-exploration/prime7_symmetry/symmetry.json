@@ -1,0 +1,1115 @@
+{
+  "params": {
+    "p": 7,
+    "domain": "complete mod-7 residue cell; no global primitive claim",
+    "rotation": "(a,b)->(-b,a+b) mod7, real +60-degree rotation before quotient",
+    "reflection": "(a,b)->(a+b,-b) mod7"
+  },
+  "rows": [
+    {
+      "a": 0,
+      "b": 0,
+      "c": 0,
+      "P_abc": 0,
+      "Q_norm": 0,
+      "H_cubic": 0,
+      "P_mod7": 0,
+      "Q_mod7": 0,
+      "H_mod7": 0,
+      "class": "origin",
+      "projective": null,
+      "rotated_residue": [
+        0,
+        0
+      ],
+      "reflected_residue": [
+        0,
+        0
+      ]
+    },
+    {
+      "a": 0,
+      "b": 1,
+      "c": 1,
+      "P_abc": 0,
+      "Q_norm": 1,
+      "H_cubic": -2,
+      "P_mod7": 0,
+      "Q_mod7": 1,
+      "H_mod7": 5,
+      "class": "P",
+      "projective": "0",
+      "rotated_residue": [
+        6,
+        1
+      ],
+      "reflected_residue": [
+        1,
+        6
+      ]
+    },
+    {
+      "a": 0,
+      "b": 2,
+      "c": 2,
+      "P_abc": 0,
+      "Q_norm": 4,
+      "H_cubic": -16,
+      "P_mod7": 0,
+      "Q_mod7": 4,
+      "H_mod7": 5,
+      "class": "P",
+      "projective": "0",
+      "rotated_residue": [
+        5,
+        2
+      ],
+      "reflected_residue": [
+        2,
+        5
+      ]
+    },
+    {
+      "a": 0,
+      "b": 3,
+      "c": 3,
+      "P_abc": 0,
+      "Q_norm": 9,
+      "H_cubic": -54,
+      "P_mod7": 0,
+      "Q_mod7": 2,
+      "H_mod7": 2,
+      "class": "P",
+      "projective": "0",
+      "rotated_residue": [
+        4,
+        3
+      ],
+      "reflected_residue": [
+        3,
+        4
+      ]
+    },
+    {
+      "a": 0,
+      "b": 4,
+      "c": 4,
+      "P_abc": 0,
+      "Q_norm": 16,
+      "H_cubic": -128,
+      "P_mod7": 0,
+      "Q_mod7": 2,
+      "H_mod7": 5,
+      "class": "P",
+      "projective": "0",
+      "rotated_residue": [
+        3,
+        4
+      ],
+      "reflected_residue": [
+        4,
+        3
+      ]
+    },
+    {
+      "a": 0,
+      "b": 5,
+      "c": 5,
+      "P_abc": 0,
+      "Q_norm": 25,
+      "H_cubic": -250,
+      "P_mod7": 0,
+      "Q_mod7": 4,
+      "H_mod7": 2,
+      "class": "P",
+      "projective": "0",
+      "rotated_residue": [
+        2,
+        5
+      ],
+      "reflected_residue": [
+        5,
+        2
+      ]
+    },
+    {
+      "a": 0,
+      "b": 6,
+      "c": 6,
+      "P_abc": 0,
+      "Q_norm": 36,
+      "H_cubic": -432,
+      "P_mod7": 0,
+      "Q_mod7": 1,
+      "H_mod7": 2,
+      "class": "P",
+      "projective": "0",
+      "rotated_residue": [
+        1,
+        6
+      ],
+      "reflected_residue": [
+        6,
+        1
+      ]
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "c": 1,
+      "P_abc": 0,
+      "Q_norm": 1,
+      "H_cubic": 2,
+      "P_mod7": 0,
+      "Q_mod7": 1,
+      "H_mod7": 2,
+      "class": "P",
+      "projective": "inf",
+      "rotated_residue": [
+        0,
+        1
+      ],
+      "reflected_residue": [
+        1,
+        0
+      ]
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "c": 2,
+      "P_abc": 2,
+      "Q_norm": 3,
+      "H_cubic": 0,
+      "P_mod7": 2,
+      "Q_mod7": 3,
+      "H_mod7": 0,
+      "class": "H",
+      "projective": "1",
+      "rotated_residue": [
+        6,
+        2
+      ],
+      "reflected_residue": [
+        2,
+        6
+      ]
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "c": 3,
+      "P_abc": 6,
+      "Q_norm": 7,
+      "H_cubic": -20,
+      "P_mod7": 6,
+      "Q_mod7": 0,
+      "H_mod7": 1,
+      "class": "Q",
+      "projective": "4",
+      "rotated_residue": [
+        5,
+        3
+      ],
+      "reflected_residue": [
+        3,
+        5
+      ]
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "c": 4,
+      "P_abc": 12,
+      "Q_norm": 13,
+      "H_cubic": -70,
+      "P_mod7": 5,
+      "Q_mod7": 6,
+      "H_mod7": 0,
+      "class": "H",
+      "projective": "5",
+      "rotated_residue": [
+        4,
+        4
+      ],
+      "reflected_residue": [
+        4,
+        4
+      ]
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "c": 5,
+      "P_abc": 20,
+      "Q_norm": 21,
+      "H_cubic": -162,
+      "P_mod7": 6,
+      "Q_mod7": 0,
+      "H_mod7": 6,
+      "class": "Q",
+      "projective": "2",
+      "rotated_residue": [
+        3,
+        5
+      ],
+      "reflected_residue": [
+        5,
+        3
+      ]
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "c": 6,
+      "P_abc": 30,
+      "Q_norm": 31,
+      "H_cubic": -308,
+      "P_mod7": 2,
+      "Q_mod7": 3,
+      "H_mod7": 0,
+      "class": "H",
+      "projective": "3",
+      "rotated_residue": [
+        2,
+        6
+      ],
+      "reflected_residue": [
+        6,
+        2
+      ]
+    },
+    {
+      "a": 1,
+      "b": 6,
+      "c": 7,
+      "P_abc": 42,
+      "Q_norm": 43,
+      "H_cubic": -520,
+      "P_mod7": 0,
+      "Q_mod7": 1,
+      "H_mod7": 5,
+      "class": "P",
+      "projective": "6",
+      "rotated_residue": [
+        1,
+        0
+      ],
+      "reflected_residue": [
+        0,
+        1
+      ]
+    },
+    {
+      "a": 2,
+      "b": 0,
+      "c": 2,
+      "P_abc": 0,
+      "Q_norm": 4,
+      "H_cubic": 16,
+      "P_mod7": 0,
+      "Q_mod7": 4,
+      "H_mod7": 2,
+      "class": "P",
+      "projective": "inf",
+      "rotated_residue": [
+        0,
+        2
+      ],
+      "reflected_residue": [
+        2,
+        0
+      ]
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "c": 3,
+      "P_abc": 6,
+      "Q_norm": 7,
+      "H_cubic": 20,
+      "P_mod7": 6,
+      "Q_mod7": 0,
+      "H_mod7": 6,
+      "class": "Q",
+      "projective": "2",
+      "rotated_residue": [
+        6,
+        3
+      ],
+      "reflected_residue": [
+        3,
+        6
+      ]
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "c": 4,
+      "P_abc": 16,
+      "Q_norm": 12,
+      "H_cubic": 0,
+      "P_mod7": 2,
+      "Q_mod7": 5,
+      "H_mod7": 0,
+      "class": "H",
+      "projective": "1",
+      "rotated_residue": [
+        5,
+        4
+      ],
+      "reflected_residue": [
+        4,
+        5
+      ]
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "c": 5,
+      "P_abc": 30,
+      "Q_norm": 19,
+      "H_cubic": -56,
+      "P_mod7": 2,
+      "Q_mod7": 5,
+      "H_mod7": 0,
+      "class": "H",
+      "projective": "3",
+      "rotated_residue": [
+        4,
+        5
+      ],
+      "reflected_residue": [
+        5,
+        4
+      ]
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "c": 6,
+      "P_abc": 48,
+      "Q_norm": 28,
+      "H_cubic": -160,
+      "P_mod7": 6,
+      "Q_mod7": 0,
+      "H_mod7": 1,
+      "class": "Q",
+      "projective": "4",
+      "rotated_residue": [
+        3,
+        6
+      ],
+      "reflected_residue": [
+        6,
+        3
+      ]
+    },
+    {
+      "a": 2,
+      "b": 5,
+      "c": 7,
+      "P_abc": 70,
+      "Q_norm": 39,
+      "H_cubic": -324,
+      "P_mod7": 0,
+      "Q_mod7": 4,
+      "H_mod7": 5,
+      "class": "P",
+      "projective": "6",
+      "rotated_residue": [
+        2,
+        0
+      ],
+      "reflected_residue": [
+        0,
+        2
+      ]
+    },
+    {
+      "a": 2,
+      "b": 6,
+      "c": 8,
+      "P_abc": 96,
+      "Q_norm": 52,
+      "H_cubic": -560,
+      "P_mod7": 5,
+      "Q_mod7": 3,
+      "H_mod7": 0,
+      "class": "H",
+      "projective": "5",
+      "rotated_residue": [
+        1,
+        1
+      ],
+      "reflected_residue": [
+        1,
+        1
+      ]
+    },
+    {
+      "a": 3,
+      "b": 0,
+      "c": 3,
+      "P_abc": 0,
+      "Q_norm": 9,
+      "H_cubic": 54,
+      "P_mod7": 0,
+      "Q_mod7": 2,
+      "H_mod7": 5,
+      "class": "P",
+      "projective": "inf",
+      "rotated_residue": [
+        0,
+        3
+      ],
+      "reflected_residue": [
+        3,
+        0
+      ]
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "c": 4,
+      "P_abc": 12,
+      "Q_norm": 13,
+      "H_cubic": 70,
+      "P_mod7": 5,
+      "Q_mod7": 6,
+      "H_mod7": 0,
+      "class": "H",
+      "projective": "3",
+      "rotated_residue": [
+        6,
+        4
+      ],
+      "reflected_residue": [
+        4,
+        6
+      ]
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "c": 5,
+      "P_abc": 30,
+      "Q_norm": 19,
+      "H_cubic": 56,
+      "P_mod7": 2,
+      "Q_mod7": 5,
+      "H_mod7": 0,
+      "class": "H",
+      "projective": "5",
+      "rotated_residue": [
+        5,
+        5
+      ],
+      "reflected_residue": [
+        5,
+        5
+      ]
+    },
+    {
+      "a": 3,
+      "b": 3,
+      "c": 6,
+      "P_abc": 54,
+      "Q_norm": 27,
+      "H_cubic": 0,
+      "P_mod7": 5,
+      "Q_mod7": 6,
+      "H_mod7": 0,
+      "class": "H",
+      "projective": "1",
+      "rotated_residue": [
+        4,
+        6
+      ],
+      "reflected_residue": [
+        6,
+        4
+      ]
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "c": 7,
+      "P_abc": 84,
+      "Q_norm": 37,
+      "H_cubic": -110,
+      "P_mod7": 0,
+      "Q_mod7": 2,
+      "H_mod7": 2,
+      "class": "P",
+      "projective": "6",
+      "rotated_residue": [
+        3,
+        0
+      ],
+      "reflected_residue": [
+        0,
+        3
+      ]
+    },
+    {
+      "a": 3,
+      "b": 5,
+      "c": 8,
+      "P_abc": 120,
+      "Q_norm": 49,
+      "H_cubic": -286,
+      "P_mod7": 1,
+      "Q_mod7": 0,
+      "H_mod7": 1,
+      "class": "Q",
+      "projective": "2",
+      "rotated_residue": [
+        2,
+        1
+      ],
+      "reflected_residue": [
+        1,
+        2
+      ]
+    },
+    {
+      "a": 3,
+      "b": 6,
+      "c": 9,
+      "P_abc": 162,
+      "Q_norm": 63,
+      "H_cubic": -540,
+      "P_mod7": 1,
+      "Q_mod7": 0,
+      "H_mod7": 6,
+      "class": "Q",
+      "projective": "4",
+      "rotated_residue": [
+        1,
+        2
+      ],
+      "reflected_residue": [
+        2,
+        1
+      ]
+    },
+    {
+      "a": 4,
+      "b": 0,
+      "c": 4,
+      "P_abc": 0,
+      "Q_norm": 16,
+      "H_cubic": 128,
+      "P_mod7": 0,
+      "Q_mod7": 2,
+      "H_mod7": 2,
+      "class": "P",
+      "projective": "inf",
+      "rotated_residue": [
+        0,
+        4
+      ],
+      "reflected_residue": [
+        4,
+        0
+      ]
+    },
+    {
+      "a": 4,
+      "b": 1,
+      "c": 5,
+      "P_abc": 20,
+      "Q_norm": 21,
+      "H_cubic": 162,
+      "P_mod7": 6,
+      "Q_mod7": 0,
+      "H_mod7": 1,
+      "class": "Q",
+      "projective": "4",
+      "rotated_residue": [
+        6,
+        5
+      ],
+      "reflected_residue": [
+        5,
+        6
+      ]
+    },
+    {
+      "a": 4,
+      "b": 2,
+      "c": 6,
+      "P_abc": 48,
+      "Q_norm": 28,
+      "H_cubic": 160,
+      "P_mod7": 6,
+      "Q_mod7": 0,
+      "H_mod7": 6,
+      "class": "Q",
+      "projective": "2",
+      "rotated_residue": [
+        5,
+        6
+      ],
+      "reflected_residue": [
+        6,
+        5
+      ]
+    },
+    {
+      "a": 4,
+      "b": 3,
+      "c": 7,
+      "P_abc": 84,
+      "Q_norm": 37,
+      "H_cubic": 110,
+      "P_mod7": 0,
+      "Q_mod7": 2,
+      "H_mod7": 5,
+      "class": "P",
+      "projective": "6",
+      "rotated_residue": [
+        4,
+        0
+      ],
+      "reflected_residue": [
+        0,
+        4
+      ]
+    },
+    {
+      "a": 4,
+      "b": 4,
+      "c": 8,
+      "P_abc": 128,
+      "Q_norm": 48,
+      "H_cubic": 0,
+      "P_mod7": 2,
+      "Q_mod7": 6,
+      "H_mod7": 0,
+      "class": "H",
+      "projective": "1",
+      "rotated_residue": [
+        3,
+        1
+      ],
+      "reflected_residue": [
+        1,
+        3
+      ]
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "c": 9,
+      "P_abc": 180,
+      "Q_norm": 61,
+      "H_cubic": -182,
+      "P_mod7": 5,
+      "Q_mod7": 5,
+      "H_mod7": 0,
+      "class": "H",
+      "projective": "5",
+      "rotated_residue": [
+        2,
+        2
+      ],
+      "reflected_residue": [
+        2,
+        2
+      ]
+    },
+    {
+      "a": 4,
+      "b": 6,
+      "c": 10,
+      "P_abc": 240,
+      "Q_norm": 76,
+      "H_cubic": -448,
+      "P_mod7": 2,
+      "Q_mod7": 6,
+      "H_mod7": 0,
+      "class": "H",
+      "projective": "3",
+      "rotated_residue": [
+        1,
+        3
+      ],
+      "reflected_residue": [
+        3,
+        1
+      ]
+    },
+    {
+      "a": 5,
+      "b": 0,
+      "c": 5,
+      "P_abc": 0,
+      "Q_norm": 25,
+      "H_cubic": 250,
+      "P_mod7": 0,
+      "Q_mod7": 4,
+      "H_mod7": 5,
+      "class": "P",
+      "projective": "inf",
+      "rotated_residue": [
+        0,
+        5
+      ],
+      "reflected_residue": [
+        5,
+        0
+      ]
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "c": 6,
+      "P_abc": 30,
+      "Q_norm": 31,
+      "H_cubic": 308,
+      "P_mod7": 2,
+      "Q_mod7": 3,
+      "H_mod7": 0,
+      "class": "H",
+      "projective": "5",
+      "rotated_residue": [
+        6,
+        6
+      ],
+      "reflected_residue": [
+        6,
+        6
+      ]
+    },
+    {
+      "a": 5,
+      "b": 2,
+      "c": 7,
+      "P_abc": 70,
+      "Q_norm": 39,
+      "H_cubic": 324,
+      "P_mod7": 0,
+      "Q_mod7": 4,
+      "H_mod7": 2,
+      "class": "P",
+      "projective": "6",
+      "rotated_residue": [
+        5,
+        0
+      ],
+      "reflected_residue": [
+        0,
+        5
+      ]
+    },
+    {
+      "a": 5,
+      "b": 3,
+      "c": 8,
+      "P_abc": 120,
+      "Q_norm": 49,
+      "H_cubic": 286,
+      "P_mod7": 1,
+      "Q_mod7": 0,
+      "H_mod7": 6,
+      "class": "Q",
+      "projective": "4",
+      "rotated_residue": [
+        4,
+        1
+      ],
+      "reflected_residue": [
+        1,
+        4
+      ]
+    },
+    {
+      "a": 5,
+      "b": 4,
+      "c": 9,
+      "P_abc": 180,
+      "Q_norm": 61,
+      "H_cubic": 182,
+      "P_mod7": 5,
+      "Q_mod7": 5,
+      "H_mod7": 0,
+      "class": "H",
+      "projective": "3",
+      "rotated_residue": [
+        3,
+        2
+      ],
+      "reflected_residue": [
+        2,
+        3
+      ]
+    },
+    {
+      "a": 5,
+      "b": 5,
+      "c": 10,
+      "P_abc": 250,
+      "Q_norm": 75,
+      "H_cubic": 0,
+      "P_mod7": 5,
+      "Q_mod7": 5,
+      "H_mod7": 0,
+      "class": "H",
+      "projective": "1",
+      "rotated_residue": [
+        2,
+        3
+      ],
+      "reflected_residue": [
+        3,
+        2
+      ]
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "c": 11,
+      "P_abc": 330,
+      "Q_norm": 91,
+      "H_cubic": -272,
+      "P_mod7": 1,
+      "Q_mod7": 0,
+      "H_mod7": 1,
+      "class": "Q",
+      "projective": "2",
+      "rotated_residue": [
+        1,
+        4
+      ],
+      "reflected_residue": [
+        4,
+        1
+      ]
+    },
+    {
+      "a": 6,
+      "b": 0,
+      "c": 6,
+      "P_abc": 0,
+      "Q_norm": 36,
+      "H_cubic": 432,
+      "P_mod7": 0,
+      "Q_mod7": 1,
+      "H_mod7": 5,
+      "class": "P",
+      "projective": "inf",
+      "rotated_residue": [
+        0,
+        6
+      ],
+      "reflected_residue": [
+        6,
+        0
+      ]
+    },
+    {
+      "a": 6,
+      "b": 1,
+      "c": 7,
+      "P_abc": 42,
+      "Q_norm": 43,
+      "H_cubic": 520,
+      "P_mod7": 0,
+      "Q_mod7": 1,
+      "H_mod7": 2,
+      "class": "P",
+      "projective": "6",
+      "rotated_residue": [
+        6,
+        0
+      ],
+      "reflected_residue": [
+        0,
+        6
+      ]
+    },
+    {
+      "a": 6,
+      "b": 2,
+      "c": 8,
+      "P_abc": 96,
+      "Q_norm": 52,
+      "H_cubic": 560,
+      "P_mod7": 5,
+      "Q_mod7": 3,
+      "H_mod7": 0,
+      "class": "H",
+      "projective": "3",
+      "rotated_residue": [
+        5,
+        1
+      ],
+      "reflected_residue": [
+        1,
+        5
+      ]
+    },
+    {
+      "a": 6,
+      "b": 3,
+      "c": 9,
+      "P_abc": 162,
+      "Q_norm": 63,
+      "H_cubic": 540,
+      "P_mod7": 1,
+      "Q_mod7": 0,
+      "H_mod7": 1,
+      "class": "Q",
+      "projective": "2",
+      "rotated_residue": [
+        4,
+        2
+      ],
+      "reflected_residue": [
+        2,
+        4
+      ]
+    },
+    {
+      "a": 6,
+      "b": 4,
+      "c": 10,
+      "P_abc": 240,
+      "Q_norm": 76,
+      "H_cubic": 448,
+      "P_mod7": 2,
+      "Q_mod7": 6,
+      "H_mod7": 0,
+      "class": "H",
+      "projective": "5",
+      "rotated_residue": [
+        3,
+        3
+      ],
+      "reflected_residue": [
+        3,
+        3
+      ]
+    },
+    {
+      "a": 6,
+      "b": 5,
+      "c": 11,
+      "P_abc": 330,
+      "Q_norm": 91,
+      "H_cubic": 272,
+      "P_mod7": 1,
+      "Q_mod7": 0,
+      "H_mod7": 6,
+      "class": "Q",
+      "projective": "4",
+      "rotated_residue": [
+        2,
+        4
+      ],
+      "reflected_residue": [
+        4,
+        2
+      ]
+    },
+    {
+      "a": 6,
+      "b": 6,
+      "c": 12,
+      "P_abc": 432,
+      "Q_norm": 108,
+      "H_cubic": 0,
+      "P_mod7": 5,
+      "Q_mod7": 3,
+      "H_mod7": 0,
+      "class": "H",
+      "projective": "1",
+      "rotated_residue": [
+        1,
+        5
+      ],
+      "reflected_residue": [
+        5,
+        1
+      ]
+    }
+  ],
+  "directions": {
+    "0": {
+      "class": "P",
+      "count": 6,
+      "rotation": "6",
+      "reflection": "6"
+    },
+    "inf": {
+      "class": "P",
+      "count": 6,
+      "rotation": "0",
+      "reflection": "inf"
+    },
+    "1": {
+      "class": "H",
+      "count": 6,
+      "rotation": "3",
+      "reflection": "5"
+    },
+    "4": {
+      "class": "Q",
+      "count": 6,
+      "rotation": "4",
+      "reflection": "2"
+    },
+    "5": {
+      "class": "H",
+      "count": 6,
+      "rotation": "1",
+      "reflection": "1"
+    },
+    "2": {
+      "class": "Q",
+      "count": 6,
+      "rotation": "2",
+      "reflection": "4"
+    },
+    "3": {
+      "class": "H",
+      "count": 6,
+      "rotation": "5",
+      "reflection": "3"
+    },
+    "6": {
+      "class": "P",
+      "count": 6,
+      "rotation": "inf",
+      "reflection": "0"
+    }
+  },
+  "rotation_orbits": [
+    [
+      "0",
+      "6",
+      "inf"
+    ],
+    [
+      "1",
+      "3",
+      "5"
+    ],
+    [
+      "2"
+    ],
+    [
+      "4"
+    ]
+  ],
+  "counts": {
+    "origin": 1,
+    "P": 18,
+    "Q": 12,
+    "H": 18
+  },
+  "human_interest": null,
+  "ai_interest": null
+}
