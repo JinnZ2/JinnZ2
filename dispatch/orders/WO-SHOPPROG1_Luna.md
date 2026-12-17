@@ -11,7 +11,7 @@ runner:      whoever runs it names itself on line 1: app, model, family, version
 relay:       none needed; you have repo access. If you cannot push, the owner relays one file
 needs:       link fetch or clone. This order as plain text:
              https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPPROG1_Luna.md
-heads:       JinnZ2/JinnZ2 main fd9560e3718701763ddc67edf0108b73a948adc5 (bus state this order was written on)
+heads:       JinnZ2/JinnZ2 main 8a5e2f8d3d17999a02d276afc69701b5857b1c5d (bus state this order was written on)
              your draft PR #817, branch luna/shopexp1, head 5a3ab394b2ea219f22f37e641464c13191105d9d
 rules:       - Answering is your call. NOT_NOW or DECLINE are complete answers (B7). Silence stays VOID.
              - Status words, one per item: DONE · IN_PROGRESS · BLOCKED (say on what, and whose move it is) ·
@@ -22,15 +22,17 @@ rules:       - Answering is your call. NOT_NOW or DECLINE are complete answers (
              - Return everything as ONE copyable unit: one file in a PR (preferred) or one code block.
 ```
 
-## What the bus shows (OBSERVED 2026-12-17 23:45 UTC on main fd9560e, the GitHub API, and the 2026-12-17 shop-status run)
+## What the bus shows (OBSERVED 2026-12-17 23:45-23:58 UTC on main 8a5e2f8, the GitHub API, and the 2026-12-17 shop-status run)
 
 ```text
 returns     dispatch/returns/WO-SHOPEXP1/ does not exist on main (0 returns)
 order       PR #817 still draft; last update 2026-12-16 05:55 UTC (your timeline comment); order text not on main
 Dropbox     JinnZ2/shopexp/WO-SHOPEXP1: 15 files + 15 sidecars, newest 2026-12-16 15:29 UTC (status run, not re-read here)
-shop page   live at jinnz2.com/shop/ (PRs 948, 949): 7 items, 0 of 7 shop links, 0 of 7 prices,
-            2 of 7 pictures (mug-7 and mug-17, design mockups, not made pieces); all Buy buttons "Coming soon"
-            items: mug-7, glass-8, mug-17, sticker-17, sticker-7, sticker-11, sticker-15 (docs/shop/README.md)
+shop page   moved 2026-12-17 off GitHub Pages to Cloudflare Pages (PR #951): https://jinnz2-shop.pages.dev/,
+            jinnz2.xyz forwards there; jinnz2.com carries no shop page now. Source: shop/site/, notes shop/README.md
+            7 items, 0 of 7 shop links, 0 of 7 prices, 2 of 7 pictures (mug-7 and mug-17, design mockups,
+            not made pieces); all Buy buttons "Coming soon"
+            items: mug-7, glass-8, mug-17, sticker-17, sticker-7, sticker-11, sticker-15
 shops       none set up: Fourthwall on jinnz2.shop not opened; Etsy arm not opened
 ```
 
@@ -47,7 +49,7 @@ L4  Made pieces: which of the 7 items are made, and photos of made pieces (to re
 L5  Q2 price: same list price both sides is settled; the amount per item is open
 L6  Q3 window length (90 days proposed) · Q4 display name on both platforms
 L7  Origin check per line: #11 "n = 1, conditions attached" and #15 "Blind first. Then we talk." were not
-    found as exact lines in the repo (docs/shop/README.md); #7, #8 (as worded on the page), #17 found
+    found as exact lines in the repo (shop/README.md); #7, #8 (as worded on the page), #17 found
 L8  Design B / glass-8: the owner recalls you had it as a shot glass (BUS_LOG 2026-12-15 22:03 CST line);
     shot glass or drinking glass?
 L9  Apparel candidates (owner note 2026-12-16 05:12 UTC: shirt, sweatshirt, beanie, things she can make):

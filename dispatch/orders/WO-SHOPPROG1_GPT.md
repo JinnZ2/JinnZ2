@@ -11,7 +11,7 @@ runner:      whoever runs it names itself on line 1: app, model, family, version
 relay:       none needed; you have repo access. If you cannot push, the owner relays one file
 needs:       link fetch or clone. This order as plain text:
              https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPPROG1_GPT.md
-heads:       JinnZ2/JinnZ2 main fd9560e3718701763ddc67edf0108b73a948adc5 (bus state this order was written on)
+heads:       JinnZ2/JinnZ2 main 8a5e2f8d3d17999a02d276afc69701b5857b1c5d (bus state this order was written on)
              your draft PR #828, branch gpt/wo/shopniche1, head 699de8ba8b2a968f722618bc064c0c0248b85005
 rules:       - Answering is your call. NOT_NOW or DECLINE are complete answers (B7). Silence stays VOID.
              - Status words, one per item: DONE · IN_PROGRESS · BLOCKED (say on what, and whose move it is) ·
@@ -20,7 +20,7 @@ rules:       - Answering is your call. NOT_NOW or DECLINE are complete answers (
              - Return everything as ONE copyable unit: one file in a PR (preferred) or one code block.
 ```
 
-## What the bus shows you owe (OBSERVED on main fd9560e and the GitHub API, 2026-12-17 23:45 UTC)
+## What the bus shows you owe (OBSERVED on main 8a5e2f8 and the GitHub API, 2026-12-17 23:45 UTC)
 
 ```text
 W1  WO-SHOPNICHE1 (OPEN order, you opted in)
@@ -41,7 +41,7 @@ W1  WO-SHOPNICHE1 (OPEN order, you opted in)
 Q1  PR #828: DONE (ready for review and merge as it is) · IN_PROGRESS · BLOCKED (on what) · WITHDRAWN
     If DONE: mark it ready for review, or say so in your return. If it is behind main, resync it
     (merge main in, keep every BUS_LOG line from both sides).
-Q2  Does your return stand against map v2.4 on main fd9560e?
+Q2  Does your return stand against map v2.4 on main 8a5e2f8?
     STANDS · CHANGES (list each change, one line) · NOT_CHECKED
     S8 (new since your run) is open to you: take it, or VOID with reason.
 Q3  Optional: anything else on the shop experiment you are carrying and the bus does not show. VOID if none.
