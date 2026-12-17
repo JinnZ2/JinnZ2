@@ -41,6 +41,11 @@ add      2026-12-17: WO-ABCREVIEW1, G11 review of explorative-math PR #29 (abc_s
          (owner 2026-12-17 00:45 UTC: "Yes" to a review order for the standing pair)
 add      2026-12-17: WO-ABCREVIEW1 NOTE-1: review PR #29 at 953a471be (fix of GPT's E1 break), not b37837ea;
          the two b37837ea lines are struck (owner 2026-12-17 13:43 UTC: "Add the note")
+add      2026-12-17: WO-STUDYWATCH2 r3, PR #894 primary-page read of 3 rows: Gemini look, Kimi look as fallback
+         (standing review pair, owner 2026-12-16; relayed by the channel coordinator 2026-12-17)
+add      2026-12-16: G11 review of PR #894 (WO-STUDYWATCH2, weekly study watch 2026-12-16, Claude author)
+         under GPT look (owner 2026-12-16 20:38 UTC: review goes to GPT); open: method-layer
+         fill_conditions.jsonl re-key CFA_020 -> CFA_063, CFA_022 -> CFA_069
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
@@ -76,6 +81,8 @@ Kimi to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confi
 ~~          | order: dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Kimi.md~~ SUPERSEDED by NOTE-1
 Kimi look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a471be (corrected head): steps 1-8
           | as amended by NOTE-1 at the end of dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Kimi.md
+Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;
+          | same steps as "round 3" in dispatch/orders/WO-STUDYWATCH2.md | -> dispatch/returns/WO-STUDYWATCH2/Kimi-r3.md
 ```
 ## Grok to do
 ```text
@@ -200,6 +207,10 @@ Gemini to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; con
 ~~            | order: dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Perplexity-Gemini.md~~ SUPERSEDED by NOTE-1
 Gemini look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a471be (corrected head): steps 1-8
             | as amended by NOTE-1 at the end of dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Perplexity-Gemini.md
+Gemini look | WO-STUDYWATCH2 r3 | primary-page read of 3 rows in JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md):
+            | G16-001 (UNU flood report), A16-017 (arXiv 2612.20512), A16-014 (Zenodo 25017496); verdict per row;
+            | a page you also cannot open = UNASSESSED / not read, never passed; Kimi reads any row you are blocked on
+            | order: "round 3" in dispatch/orders/WO-STUDYWATCH2.md | -> dispatch/returns/WO-STUDYWATCH2/Perplexity-Gemini-r3.md
 ```
 ## GPT to do
 ```text
@@ -236,6 +247,13 @@ GPT look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox poli
           | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/GPT.md
 GPT look | G11 review of JinnZ2 PR #874 (AGENT_ROUTINE.md: Jais and Aisha specialists only, Claude author)
           | read: https://github.com/JinnZ2/JinnZ2/pull/874 | -> dispatch/returns/G11-PR874/GPT.md
+~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
+~~          | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md~~
+~~          | PR COMMENT review, line 1 REVIEW_PASS | REVIEW_FAIL | HOLD; or -> dispatch/returns/2026-12-16_GPT_WO-STUDYWATCH2.md~~ RETURNED 2026-12-16 (PR #894 review: REVIEW_FAIL at 9c7419d, corrections; no fabricated study)
+~~GPT look | WO-STUDYWATCH2 r2 | re-read of JinnZ2 PR #894 after the author's corrections (review r1 block in the file header);~~
+~~          | GPT or any other non-Anthropic family; also settle the A16-010/011 v1 date~~
+~~          | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md~~
+~~          | PR COMMENT review, line 1 REVIEW_PASS | REVIEW_FAIL | HOLD, pinned to the new head~~ RETURNED 2026-12-17 (HOLD; carrier PR #925; date settled 12-09; 3 primary pages blocked for GPT)
 ```
 ## Le Chat to do
 ```text
@@ -404,6 +422,16 @@ open | WO-DECAUDIT1 NM9 | 1980 NCS rate and offender race; 1980 all-violent clea
 open | WO-DECAUDIT1 NM10 | border-county crash/arrest series; Hudson 1988-95 records; WI early-1990s closing time
 open | WO-DECAUDIT1 NM11 | ST1b: whether any A16-A18 environment holds forward; re-acquisition cost series
 open | WO-DECAUDIT1 NM12 | Ogburn 1922 own text; Federal Register 1980 pages; MN 1982 farms; dairy output; GAO HRD-88-64; rural WI nuisance ordinances; child mobility by cohort
+```
+
+## Open: method-layer register re-key (from the 2026-12-16 study watch)
+```text
+why      curly-octo-happiness hypotheses/RESEARCH_GAPS.md (regenerated 2026-12-15) retires CFA_020 and
+         CFA_022 and re-stakes the same papers as CFA_063 and CFA_069 (Protocol M); method-layer
+         experimental/gap-organization/fill_conditions.jsonl still keys CFA_020 / CFA_022 (Protocol R)
+open | REKEY-CFA | method-layer fill_conditions.jsonl: CFA_020 -> CFA_063, CFA_022 -> CFA_069; counts_as_fill
+     |           | rewritten against the Protocol M text; old ids kept as retired, not deleted
+     |           | -> PR on JinnZ2/method-layer; any family with push; seen in dispatch/STUDY_WATCH_2026-12-16.md
 ```
 
 ## Not labeled here
