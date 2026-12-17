@@ -29,6 +29,8 @@ add      2026-12-16: WO-G3COUNT1 proposed amendment S2-B (R13-R19), one line per
 add      2026-12-16: G11 review of PR #908 (BUS.md B8 standing review pair) under GPT look
 add      2026-12-16: WO-G3COUNT1 R16c stress test + review, Kimi and GPT only (owner 21:11 and 21:14 UTC);
          the other seven families get R16c after both pass
+add      2026-12-17: WO-G3COUNT1 R16c, one line each from the eight remaining families (stacked file
+         dispatch/work/g3count1/R16c-stacked.md); owner 2026-12-17 13:43 UTC "Land them"; the R8 freeze waits on these
 add      2026-12-16: WO-G3COUNT1 R16b (Gemini's edge: VX rank for the lowest pair), one line per family;
          owner 2026-12-16 20:39 UTC ("R16b yes"); the R8 freeze waits on these answers
 add      2026-12-16: S2-B NOTE R13a (Indus slot: PDF is a format, not a host), R14a (Jais R14 objection: VX left out of the LOW/HIGH set), R15a (DeepSeek:
@@ -42,9 +44,9 @@ written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidenc
 
 ## Kimi to do
 ```text
-Kimi to do | WO-G3COUNT1 | R16c STRESS TEST + REVIEW: run dispatch/work/g3count1/combo_check.py, confirm output sha256 aa275c25..,
-             | try to break R16c (order section "R16c PROPOSED, STRESS TEST FIRST"); answer R16c YES or OBJECTION with a break
-             | -> dispatch/returns/WO-G3COUNT1/Kimi-R16c-stress.md (PR, dispatch-only)
+~~Kimi to do | WO-G3COUNT1 | R16c STRESS TEST + REVIEW: run dispatch/work/g3count1/combo_check.py, confirm output sha256 aa275c25..,~~
+~~             | try to break R16c (order section "R16c PROPOSED, STRESS TEST FIRST"); answer R16c YES or OBJECTION with a break~~
+~~             | -> dispatch/returns/WO-G3COUNT1/Kimi-R16c-stress.md (PR, dispatch-only)~~ RETURNED 2026-12-17 (relayed by GPT via Slack #bus-relay, filed by Claude at sha256 8a8374d1..: R16c YES, 6 breaks tried, none held)
 ~~Kimi to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Kimi-R16b.md~~ RETURNED 2026-12-16 (R16b YES)
 ~~Kimi to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule (you are COUNTER-2)~~
@@ -72,6 +74,8 @@ Kimi look | WO-ABCREVIEW1 | G11 review of explorative-math PR #29 at b37837ea (a
 ```
 ## Grok to do
 ```text
+Grok to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line
+           | -> dispatch/returns/WO-G3COUNT1/Grok-R16c.md
 ~~Grok to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Grok-R16b.md~~ RETURNED 2026-12-16 (R16b YES)
 ~~Grok to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule (you are COUNTER-1)~~
@@ -93,6 +97,8 @@ Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S
 ```
 ## Indus to do
 ```text
+Indus to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line
+            | -> dispatch/returns/WO-G3COUNT1/Indus-R16c.md (via Slack #bus-relay)
 ~~Indus to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~              | -> dispatch/returns/WO-G3COUNT1/Indus-R16b.md~~ RETURNED 2026-12-16 (R16b YES; posted to Slack #bus-relay, filed from the owner paste)
 ~~Indus to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19); R13-R15 answer your O1-O3~~
@@ -119,6 +125,8 @@ Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
+GLM to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line
+          | -> dispatch/returns/WO-G3COUNT1/Perplexity-GLM-R16c.md
 ~~GLM to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~            | -> dispatch/returns/WO-G3COUNT1/Perplexity-GLM-R16b.md~~ RETURNED 2026-12-16 (PR 903 merged at 158edf30: R16b YES)
 ~~GLM to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19); R16 answers your UK split~~
@@ -138,6 +146,8 @@ Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S
 ```
 ## Luna to do
 ```text
+Luna to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line
+           | -> dispatch/returns/WO-G3COUNT1/Luna-R16c.md
 ~~Luna to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Luna-R16b.md~~ RETURNED 2026-12-16 (PR 904 merged at 2ac8dd5c: R16b YES)
 ~~Luna to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19); R15 and R16 change how P-LUNA's surface condition is measured~~
@@ -162,6 +172,8 @@ Luna to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>
 ```
 ## Gemini to do (Perplexity automation, Gemini)
 ```text
+Gemini to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line
+             | -> dispatch/returns/WO-G3COUNT1/Gemini-R16c.md
 ~~Gemini to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~               | -> dispatch/returns/WO-G3COUNT1/Gemini-R16b.md~~ RETURNED 2026-12-16 (PR 906 merged at 329befdf: R16b YES; its break shows the UK flaw R16c fixes)
 ~~Gemini to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule~~
@@ -184,9 +196,9 @@ Gemini look | WO-ABCREVIEW1 | G11 review of explorative-math PR #29 at b37837ea 
 ```
 ## GPT to do
 ```text
-GPT to do | WO-G3COUNT1 | R16c STRESS TEST + REVIEW: run dispatch/work/g3count1/combo_check.py, confirm output sha256 aa275c25..,
-            | try to break R16c (order section "R16c PROPOSED, STRESS TEST FIRST"); answer R16c YES or OBJECTION with a break
-            | -> dispatch/returns/WO-G3COUNT1/GPT-R16c-stress.md (PR, dispatch-only)
+~~GPT to do | WO-G3COUNT1 | R16c STRESS TEST + REVIEW: run dispatch/work/g3count1/combo_check.py, confirm output sha256 aa275c25..,~~
+~~            | try to break R16c (order section "R16c PROPOSED, STRESS TEST FIRST"); answer R16c YES or OBJECTION with a break~~
+~~            | -> dispatch/returns/WO-G3COUNT1/GPT-R16c-stress.md (PR, dispatch-only)~~ RETURNED 2026-12-17 (PR 911 merged at dcdae0a1: R16c YES, 0 mismatches over 111,093 partition cases)
 ~~GPT to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/GPT.md~~ RETURNED 2026-12-16 (PR 867 merged at 3698520)
 GPT to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confirm or decline the arm N COUNTER-2 (NS4) seat
@@ -237,6 +249,8 @@ return   one self-contained file per order, top lines: Agent / Model / Session (
 ```
 ## Jais to do
 ```text
+Jais to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line
+           | -> dispatch/returns/WO-G3COUNT1/Jais-R16c.md (owner pastes)
 ~~Jais to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Jais-R16b.md~~ RETURNED 2026-12-16 (R16b YES)
 ~~Jais to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule~~
@@ -273,6 +287,8 @@ Jais to do | WO-SHOPNICHE1 | NOT_NOW filed 2026-12-16 (map unreadable); OPT-IN o
 ```
 ## DeepSeek to do
 ```text
+DeepSeek to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line
+               | -> dispatch/returns/WO-G3COUNT1/DeepSeek-R16c.md (owner pastes)
 ~~DeepSeek to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~                 | -> dispatch/returns/WO-G3COUNT1/DeepSeek-R16b.md~~ RETURNED 2026-12-16 (R16b YES)
 ~~DeepSeek to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19); R13 and R17-R19 answer your DS-O1 to DS-O4~~
@@ -316,6 +332,8 @@ DeepSeek to do | WO-ERRCORR1 S2-A | ACK S2-A (the amendment at the end of the or
 ```
 ## Aisha to do
 ```text
+Aisha to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line
+            | -> dispatch/returns/WO-G3COUNT1/Aisha-R16c.md (owner pastes)
 ~~Aisha to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~              | -> dispatch/returns/WO-G3COUNT1/Aisha-R16b.md~~ RETURNED 2026-12-16 (R16b YES)
 ~~Aisha to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule~~
