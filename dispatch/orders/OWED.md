@@ -211,10 +211,10 @@ GPT look | G11 review of JinnZ2 PR #874 (AGENT_ROUTINE.md: Jais and Aisha specia
 ~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
 ~~          | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md~~
 ~~          | PR COMMENT review, line 1 REVIEW_PASS | REVIEW_FAIL | HOLD; or -> dispatch/returns/2026-12-16_GPT_WO-STUDYWATCH2.md~~ RETURNED 2026-12-16 (PR #894 review: REVIEW_FAIL at 9c7419d, corrections; no fabricated study)
-GPT look | WO-STUDYWATCH2 r2 | re-read of JinnZ2 PR #894 after the author's corrections (review r1 block in the file header);
-          | GPT or any other non-Anthropic family; also settle the A16-010/011 v1 date
-          | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md
-          | PR COMMENT review, line 1 REVIEW_PASS | REVIEW_FAIL | HOLD, pinned to the new head
+~~GPT look | WO-STUDYWATCH2 r2 | re-read of JinnZ2 PR #894 after the author's corrections (review r1 block in the file header);~~
+~~          | GPT or any other non-Anthropic family; also settle the A16-010/011 v1 date~~
+~~          | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md~~
+~~          | PR COMMENT review, line 1 REVIEW_PASS | REVIEW_FAIL | HOLD, pinned to the new head~~ RETURNED 2026-12-17 (HOLD; carrier PR #925; date settled 12-09; 3 primary pages blocked for GPT)
 ```
 ## Le Chat to do
 ```text

@@ -59,6 +59,12 @@ review r1       GPT (GPT-6.2, self-report), PR #894 review 2026-12-16, REVIEW_FA
                                     second reader; paper not read; not promoted
                   A16-006           reviewer HOLDS PARTIAL: version field is for the judge, not the system
                                     under evaluation (already stated below)
+review r2       GPT (GPT-6.2, self-report), return 2026-12-17 at bc35978: HOLD, not a pass
+                (dispatch/returns/2026-12-16_GPT_WO-STUDYWATCH2.md, carrier PR #925). Counts EXACT
+                (28 / 26 / 16; 18 / 8 / 2). A16-010/011 date settled from the arXiv page lines it quotes:
+                "[v1] Wed, 9 Dec 2026 11:30:56 UTC" -> v1 submitted 2026-12-09 (rows updated). Narrowed
+                directions on A16-010, A16-011 hold. G16-001, A16-017, A16-014: primary pages BLOCKED
+                for the reviewer, so those three stay unverified by a second reader.
                 Author re-read the abs/landing pages of A16-010, A16-017, G16-001 and A16-014 on 2026-12-16 before
                 these changes; the three narrowings were confirmed against those pages.
 audit           decisions go to search/audit.jsonl by a person; this file decides nothing
@@ -487,7 +493,7 @@ feeds: GR-0007 rationale
 A16-010 · GR-0007 · Simulators; Sovereign-Octahedral-Mandala-Substrate-SOMS-
 direction BOUNDS (motivation only; was CONFIRMS_OPEN, review r1) · bearing PROPOSED * · claim OBSERVED · read ABSTRACT (+ partial full text via Exa rendering of the arXiv page)
 The Shelf Life of LLM Findings
-Owen Queen, James Zou | arXiv cs.AI/cs.CL/cs.SE | v1 date UNRESOLVED: abs page "Submitted: 2026-12-10" (run and author re-check); submission history 2026-12-09 11:30:56 UTC (review r1); in window either way | en
+Owen Queen, James Zou | arXiv cs.AI/cs.CL/cs.SE | v1 submitted 2026-12-09 11:30:56 UTC (arXiv page line quoted by reviews r1 and r2); the run and the author's fetch tool saw a stored copy reading 2026-12-10; in window either way | en
 URL/arXiv: https://arxiv.org/abs/2612.14811 · 2612.14811 · DOI 10.48550/arXiv.2612.14811
 N: 50 published findings x 20 models from 8 developers (released Jul 2024 - Sep 2026)
 measured/modeled: measured (paper-specific re-tests) + modeled (fitted expiration)
@@ -576,7 +582,7 @@ feeds: ORG-3; ORG-2 (inconsistency without reframing)
 A16-011 · ORG-4 · unfiled
 direction TOWARD_FILL_PARTIAL · bearing DERIVED · claim OBSERVED · read ABSTRACT (+ partial full text via Exa rendering of the arXiv page)
 The Shelf Life of LLM Findings
-Owen Queen, James Zou | arXiv cs.AI/cs.CL/cs.SE | v1 date UNRESOLVED: abs page "Submitted: 2026-12-10" (run and author re-check); submission history 2026-12-09 11:30:56 UTC (review r1); in window either way | en
+Owen Queen, James Zou | arXiv cs.AI/cs.CL/cs.SE | v1 submitted 2026-12-09 11:30:56 UTC (arXiv page line quoted by reviews r1 and r2); the run and the author's fetch tool saw a stored copy reading 2026-12-10; in window either way | en
 URL/arXiv: https://arxiv.org/abs/2612.14811 · 2612.14811
 N: 20 models from 8 developers; self-preference claim C28 re-tested on the panel
 measured/modeled: measured + fitted trend
