@@ -16,6 +16,9 @@ checked by Claude (claude-opus-5-5, self-report)
   VOID      PatternBridge and urban-resilience-sim: in Manus's "topics set" list, not read by Claude (no API
             reach to those repos from this session; the web fetch service was rate-limited on github.com)
   VOID      the other 56 repos in the "set" list and all 37 "skipped" repos: not read
+relayed     GPT independently verified the repo metadata against live GitHub: 96/96 topic sets and 7/7
+            descriptions match (owner relay, 2026-12-17 1:22 PM CT; GPT's own text is not on the bus, so this
+            is RELAYED, not observed by Claude). Claude's remaining topic spot-checks are dropped on that basis.
 recorded, not changed
             Manus's GET-back shows Fractal-Compass-Atlas's description still holding pasted README text
             ("---  ## Author Note ..."). Descriptions are GPT's work (owner 2026-12-17 11:33 AM CT); nothing
