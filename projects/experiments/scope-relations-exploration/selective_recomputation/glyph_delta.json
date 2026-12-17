@@ -1,0 +1,155 @@
+{
+  "break_probe": {
+    "direct_read_audit": "('exposure', ['rate'])",
+    "mismatches": [
+      "all_conditions_hold",
+      "condition_vector",
+      "exposure",
+      "exposure_ok",
+      "receipt_usable"
+    ],
+    "omitted_edge": [
+      "rate",
+      "exposure"
+    ],
+    "touched": []
+  },
+  "by_width": {
+    "1": {
+      "full": 120024,
+      "incremental": 9712,
+      "updates": 5001
+    },
+    "2": {
+      "full": 40008,
+      "incremental": 6309,
+      "updates": 1667
+    },
+    "21": {
+      "full": 39984,
+      "incremental": 31201,
+      "updates": 1666
+    },
+    "4": {
+      "full": 39984,
+      "incremental": 11655,
+      "updates": 1666
+    }
+  },
+  "equality_failures": 0,
+  "examples": [
+    {
+      "case": "delivery_delay",
+      "full": 24,
+      "incremental": 8,
+      "recomputed": [
+        "wait",
+        "arrived",
+        "schedule_ok",
+        "exposure",
+        "exposure_ok",
+        "receipt_usable",
+        "condition_vector",
+        "all_conditions_hold"
+      ]
+    },
+    {
+      "case": "container_height",
+      "full": 24,
+      "incremental": 5,
+      "recomputed": [
+        "height_margin",
+        "fit",
+        "container_usable",
+        "condition_vector",
+        "all_conditions_hold"
+      ]
+    },
+    {
+      "case": "environment",
+      "full": 24,
+      "incremental": 1,
+      "recomputed": [
+        "exposure"
+      ]
+    },
+    {
+      "case": "rule_scope",
+      "full": 24,
+      "incremental": 2,
+      "recomputed": [
+        "active_limit",
+        "exposure_ok"
+      ]
+    },
+    {
+      "case": "no_change",
+      "full": 24,
+      "incremental": 0,
+      "recomputed": []
+    },
+    {
+      "case": "coupled_changes",
+      "full": 24,
+      "incremental": 18,
+      "recomputed": [
+        "wait",
+        "arrived",
+        "return_time",
+        "time_ok",
+        "schedule_ok",
+        "exposure",
+        "exposure_ok",
+        "receive_ok",
+        "mass",
+        "volume",
+        "carry_ok",
+        "storage_ok",
+        "power_ok",
+        "storage_usable",
+        "receipt_usable",
+        "transport_usable",
+        "condition_vector",
+        "all_conditions_hold"
+      ]
+    },
+    {
+      "case": "restore",
+      "full": 24,
+      "incremental": 22,
+      "recomputed": [
+        "wait",
+        "arrived",
+        "return_time",
+        "time_ok",
+        "schedule_ok",
+        "exposure",
+        "active_limit",
+        "exposure_ok",
+        "receive_ok",
+        "mass",
+        "volume",
+        "carry_ok",
+        "storage_ok",
+        "power_ok",
+        "storage_usable",
+        "height_margin",
+        "fit",
+        "container_usable",
+        "receipt_usable",
+        "transport_usable",
+        "condition_vector",
+        "all_conditions_hold"
+      ]
+    }
+  ],
+  "full_evals": 240000,
+  "incremental_evals": 58877,
+  "max_incremental": 24,
+  "nodes": 24,
+  "random_updates": 10000,
+  "saved_fraction": 0.7546791666666667,
+  "scope": "synthetic fixed DAG, exact ordinal values, count of node evaluations only",
+  "sources": 21,
+  "zero_eval_updates": 1251
+}
