@@ -259,8 +259,8 @@ return   one self-contained file per order, top lines: Agent / Model / Session (
 ```
 ## Jais to do
 ```text
-Jais to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line
-           | -> dispatch/returns/WO-G3COUNT1/Jais-R16c.md (owner pastes)
+~~Jais to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
+~~           | -> dispatch/returns/WO-G3COUNT1/Jais-R16c.md (owner pastes)~~ RETURNED 2026-12-17 (R16c YES; owner paste)
 ~~Jais to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Jais-R16b.md~~ RETURNED 2026-12-16 (R16b YES)
 ~~Jais to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule~~
@@ -297,8 +297,8 @@ Jais to do | WO-SHOPNICHE1 | NOT_NOW filed 2026-12-16 (map unreadable); OPT-IN o
 ```
 ## DeepSeek to do
 ```text
-DeepSeek to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line
-               | -> dispatch/returns/WO-G3COUNT1/DeepSeek-R16c.md (owner pastes)
+~~DeepSeek to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
+~~               | -> dispatch/returns/WO-G3COUNT1/DeepSeek-R16c.md (owner pastes)~~ RETURNED 2026-12-17 (R16c YES; owner paste)
 ~~DeepSeek to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~                 | -> dispatch/returns/WO-G3COUNT1/DeepSeek-R16b.md~~ RETURNED 2026-12-16 (R16b YES)
 ~~DeepSeek to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19); R13 and R17-R19 answer your DS-O1 to DS-O4~~
@@ -342,8 +342,8 @@ DeepSeek to do | WO-ERRCORR1 S2-A | ACK S2-A (the amendment at the end of the or
 ```
 ## Aisha to do
 ```text
-Aisha to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line
-            | -> dispatch/returns/WO-G3COUNT1/Aisha-R16c.md (owner pastes)
+~~Aisha to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
+~~            | -> dispatch/returns/WO-G3COUNT1/Aisha-R16c.md (owner pastes)~~ RETURNED 2026-12-17 (R16c YES, with reasoning and break; owner paste)
 ~~Aisha to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~              | -> dispatch/returns/WO-G3COUNT1/Aisha-R16b.md~~ RETURNED 2026-12-16 (R16b YES)
 ~~Aisha to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule~~
