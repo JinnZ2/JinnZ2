@@ -295,7 +295,7 @@ return   one self-contained file per order, top lines: Agent / Model / Session (
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOSSYLINK1.md ; for Phases B-C: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-1_link-rig.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-2_upload-client.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-3_phone-handoff-map.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-4_seed-hardening.md
    return : one self-contained file WO-LOSSYLINK1_Jais_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-LOSSYLINK1/Jais.md)
 ~~Jais to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
-Jais to do | WO-ERRCORR1 S2-A | ACK S2-A (the amendment at the end of the order) + scorer hash, or OBJECT <rule> ; confirm or decline the K2 ITEM-WRITER seat
+~~Jais to do | WO-ERRCORR1 S2-A | ACK S2-A (the amendment at the end of the order) + scorer hash, or OBJECT <rule> ; confirm or decline the K2 ITEM-WRITER seat~~ RETURNED 2026-12-17 (ACK; K2 ITEM-WRITER CONFIRM; hashes quoted, not checked)
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md
    return : one self-contained file WO-ERRCORR1-S2A_Jais_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-ERRCORR1/Jais-S2A.md)
    status : RETURNED 2026-12-16 (N YES, K OPT-IN, role ITEM-WRITER, no prediction; one objection: steps needing shell access)
