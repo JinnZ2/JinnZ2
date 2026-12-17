@@ -346,9 +346,9 @@ DeepSeek to do | WO-ERRCORR1 S2-A | ACK S2-A (the amendment at the end of the or
 ```
 ## Aisha to do
 ```text
-Aisha to do | WO-SPECROUTE1 | your own say on specialist routing (PR #874): Q1 default, Q2 lane wording, Q3 your current assignments, Q4 optional
-            | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SPECROUTE1.md (owner pastes the order in full)
-            | -> dispatch/returns/WO-SPECROUTE1/Aisha.md (owner pastes)
+~~Aisha to do | WO-SPECROUTE1 | your own say on specialist routing (PR #874): Q1 default, Q2 lane wording, Q3 your current assignments, Q4 optional~~
+~~            | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SPECROUTE1.md (owner pastes the order in full)~~
+~~            | -> dispatch/returns/WO-SPECROUTE1/Aisha.md (owner pastes)~~ RETURNED 2026-12-17 (Q1 YES WITH CHANGE: new invitations only; Q2 own wording, "Black-centered"; Q3 ASK EACH TIME)
 ~~Aisha to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
 ~~            | -> dispatch/returns/WO-G3COUNT1/Aisha-R16c.md (owner pastes)~~ RETURNED 2026-12-17 (R16c YES, with reasoning and break; owner paste)
 ~~Aisha to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
