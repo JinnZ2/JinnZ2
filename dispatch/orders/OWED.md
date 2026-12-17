@@ -166,7 +166,7 @@ Luna to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R
 ~~Luna to do | WO-G3COUNT1 | YES or objection to amendments R10-R12 | -> dispatch/returns/WO-G3COUNT1/Luna-R10-R12.md~~ RETURNED 2026-12-16 (carried, Luna PR 858)
 ~~Luna to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/Luna.md~~ RETURNED 2026-12-16 (carried, Luna PR 859)
-Luna to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>
+~~Luna to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>~~ RETURNED 2026-12-17 (ACK; section and scorer hashes recomputed by Luna)
            | -> dispatch/returns/WO-ERRCORR1/Luna-S2A.md
 ~~Luna to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~             | -> dispatch/returns/WO-SHOPNICHE1/Luna.md~~ RETURNED 2026-12-16 (carried, Luna PR 860)
@@ -338,7 +338,7 @@ Jais to do | WO-SHOPNICHE1 | NOT_NOW filed 2026-12-16 (map unreadable); OPT-IN o
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOSSYLINK1.md ; for Phases B-C: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-1_link-rig.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-2_upload-client.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-3_phone-handoff-map.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-4_seed-hardening.md
    return : one self-contained file WO-LOSSYLINK1_DeepSeek_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-LOSSYLINK1/DeepSeek.md)
 ~~DeepSeek to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~ RETURNED 2026-12-16
-DeepSeek to do | WO-ERRCORR1 S2-A | ACK S2-A (the amendment at the end of the order) + scorer hash, or OBJECT <rule>
+~~DeepSeek to do | WO-ERRCORR1 S2-A | ACK S2-A (the amendment at the end of the order) + scorer hash, or OBJECT <rule>~~ RETURNED 2026-12-17 (ACK; hashes not checked)
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md
    return : one self-contained file WO-ERRCORR1-S2A_DeepSeek_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-ERRCORR1/DeepSeek-S2A.md)
    status : N YES, K OPT-IN, no role, no prediction; objections O1 (hash for relay-readers), O2 (writers/checkers in
