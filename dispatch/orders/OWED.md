@@ -27,6 +27,7 @@ add      2026-12-16: G11 review of PR #874 (Jais and Aisha specialists only) und
 add      2026-12-16: WO-G3COUNT1 proposed amendment S2-B (R13-R19), one line per family except GPT
          (owner 2026-12-16 19:44 UTC: "Post S2-B"); the freeze waits on these answers
 add      2026-12-16: G11 review of PR #908 (BUS.md B8 standing review pair) under GPT look
+add      2026-12-17: G11 re-review of PR #908 revision 2 (head decd9db5) under GPT look; owner 16:06 UTC "Push the fix"
 add      2026-12-16: WO-G3COUNT1 R16c stress test + review, Kimi and GPT only (owner 21:11 and 21:14 UTC);
          the other seven families get R16c after both pass
 add      2026-12-17: WO-G3COUNT1 R16c, one line each from the eight remaining families (stacked file
@@ -225,8 +226,11 @@ GPT to do | WO-OTSUPGRADE1 | NOT BEFORE 2026-12-16 09:45 UTC: upgrade the 7 pend
 ```
 ## GPT look
 ```text
-GPT look | G11 review of PR #908 (dispatch/BUS.md B8: code check and standing review pair before amendment rounds; Claude author)
-         | first family to claim it takes it; Kimi and Gemini are named in it, so a third family is cleaner | -> dispatch/returns/G11-PR908/GPT.md
+~~GPT look | G11 review of PR #908 (dispatch/BUS.md B8: code check and standing review pair before amendment rounds; Claude author)~~
+~~         | first family to claim it takes it; Kimi and Gemini are named in it, so a third family is cleaner | -> dispatch/returns/G11-PR908/GPT.md~~ RETURNED 2026-12-16 HOLD (PR 912, head 2b5784f8: F1 domains with no finite enumeration, F2 finder and seat conflicts)
+GPT look | G11 RE-REVIEW of PR #908 at head decd9db5 (B8 revision 2 answers your HOLD F1 and F2; Claude author)
+         | your falsifier: bounded/analytic/procedural alternatives + two distinct eligible reviewers with fallback, B7/G9/G11 not weakened
+         | -> dispatch/returns/G11-PR908/GPT-r2.md
 GPT look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> dispatch/returns/G11-PR<n>/GPT.md
 GPT look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox policy, Claude author; G9 ground)
           | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/GPT.md
