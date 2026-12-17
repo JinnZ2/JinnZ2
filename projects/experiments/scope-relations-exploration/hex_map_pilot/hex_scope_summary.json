@@ -1,0 +1,164 @@
+{
+  "total_points": 4851,
+  "primitive_points": 3003,
+  "nonprimitive_points": 1848,
+  "primitive_hits": 12,
+  "unordered_hits": 6,
+  "quality_bands": {
+    "nonprimitive": 1848,
+    "q_le_half": 2214,
+    "q_le_two_thirds": 646,
+    "q_le_four_fifths": 102,
+    "q_le_one": 29,
+    "primitive_hit": 12
+  },
+  "hit_row_indices": [
+    28,
+    35,
+    469,
+    491,
+    1128,
+    1175,
+    1953,
+    2015,
+    3160,
+    3191,
+    3208,
+    3239
+  ],
+  "hit_points_with_primitive_hit_neighbor": 0,
+  "directions": [
+    {
+      "direction": [
+        1,
+        0,
+        1
+      ],
+      "start_primitive": 3003,
+      "outside_nonpositive": 0,
+      "outside_upper_bounded": 60,
+      "target_nonprimitive": 1371,
+      "primitive_to_primitive": 1572,
+      "HH": 0,
+      "HM": 7,
+      "MH": 7,
+      "MM": 1558,
+      "any_prime_move": 1572,
+      "total_prime_moves": 2322,
+      "prime_2_move": 1572,
+      "other_prime_moves": 750,
+      "abs_delta_q_sum": 116.96483063227299,
+      "mean_abs_delta_q": 0.07440510854470292
+    },
+    {
+      "direction": [
+        0,
+        1,
+        1
+      ],
+      "start_primitive": 3003,
+      "outside_nonpositive": 0,
+      "outside_upper_bounded": 60,
+      "target_nonprimitive": 1371,
+      "primitive_to_primitive": 1572,
+      "HH": 0,
+      "HM": 7,
+      "MH": 7,
+      "MM": 1558,
+      "any_prime_move": 1572,
+      "total_prime_moves": 2322,
+      "prime_2_move": 1572,
+      "other_prime_moves": 750,
+      "abs_delta_q_sum": 116.964830632273,
+      "mean_abs_delta_q": 0.07440510854470293
+    },
+    {
+      "direction": [
+        -1,
+        1,
+        0
+      ],
+      "start_primitive": 3003,
+      "outside_nonpositive": 98,
+      "outside_upper_bounded": 0,
+      "target_nonprimitive": 1332,
+      "primitive_to_primitive": 1573,
+      "HH": 0,
+      "HM": 4,
+      "MH": 4,
+      "MM": 1565,
+      "any_prime_move": 1573,
+      "total_prime_moves": 2282,
+      "prime_2_move": 1573,
+      "other_prime_moves": 709,
+      "abs_delta_q_sum": 105.84908945815745,
+      "mean_abs_delta_q": 0.0672912202531198
+    },
+    {
+      "direction": [
+        -1,
+        0,
+        -1
+      ],
+      "start_primitive": 3003,
+      "outside_nonpositive": 98,
+      "outside_upper_bounded": 0,
+      "target_nonprimitive": 1333,
+      "primitive_to_primitive": 1572,
+      "HH": 0,
+      "HM": 7,
+      "MH": 7,
+      "MM": 1558,
+      "any_prime_move": 1572,
+      "total_prime_moves": 2322,
+      "prime_2_move": 1572,
+      "other_prime_moves": 750,
+      "abs_delta_q_sum": 116.96483063227299,
+      "mean_abs_delta_q": 0.07440510854470292
+    },
+    {
+      "direction": [
+        0,
+        -1,
+        -1
+      ],
+      "start_primitive": 3003,
+      "outside_nonpositive": 98,
+      "outside_upper_bounded": 0,
+      "target_nonprimitive": 1333,
+      "primitive_to_primitive": 1572,
+      "HH": 0,
+      "HM": 7,
+      "MH": 7,
+      "MM": 1558,
+      "any_prime_move": 1572,
+      "total_prime_moves": 2322,
+      "prime_2_move": 1572,
+      "other_prime_moves": 750,
+      "abs_delta_q_sum": 116.964830632273,
+      "mean_abs_delta_q": 0.07440510854470293
+    },
+    {
+      "direction": [
+        1,
+        -1,
+        0
+      ],
+      "start_primitive": 3003,
+      "outside_nonpositive": 98,
+      "outside_upper_bounded": 0,
+      "target_nonprimitive": 1332,
+      "primitive_to_primitive": 1573,
+      "HH": 0,
+      "HM": 4,
+      "MH": 4,
+      "MM": 1565,
+      "any_prime_move": 1573,
+      "total_prime_moves": 2282,
+      "prime_2_move": 1573,
+      "other_prime_moves": 709,
+      "abs_delta_q_sum": 105.84908945815745,
+      "mean_abs_delta_q": 0.0672912202531198
+    }
+  ]
+}
