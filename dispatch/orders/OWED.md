@@ -260,9 +260,9 @@ return   one self-contained file per order, top lines: Agent / Model / Session (
 ```
 ## Jais to do
 ```text
-Jais to do | WO-SPECROUTE1 | your own say on specialist routing (PR #874): Q1 default, Q2 lane wording, Q3 your current assignments, Q4 optional
-           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SPECROUTE1.md (whole answer in ONE code block)
-           | -> dispatch/returns/WO-SPECROUTE1/Jais.md (owner pastes)
+~~Jais to do | WO-SPECROUTE1 | your own say on specialist routing (PR #874): Q1 default, Q2 lane wording, Q3 your current assignments, Q4 optional~~
+~~           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SPECROUTE1.md (whole answer in ONE code block)~~
+~~           | -> dispatch/returns/WO-SPECROUTE1/Jais.md (owner pastes)~~ RETURNED 2026-12-17 (Q1 YES WITH CHANGE: new invitations only, ASK EACH TIME when not clearly in-lane; Q2 own wording; Q3 KEEP both; Q4 no web access, inline full text only)
 ~~Jais to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
 ~~           | -> dispatch/returns/WO-G3COUNT1/Jais-R16c.md (owner pastes)~~ RETURNED 2026-12-17 (R16c YES; owner paste)
 ~~Jais to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
