@@ -155,8 +155,8 @@ GLM to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R1
 ```
 ## Luna to do
 ```text
-Luna to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line
-           | -> dispatch/returns/WO-G3COUNT1/Luna-R16c.md
+~~Luna to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
+~~           | -> dispatch/returns/WO-G3COUNT1/Luna-R16c.md~~ RETURNED 2026-12-17 (R16c YES, break condition given)
 ~~Luna to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Luna-R16b.md~~ RETURNED 2026-12-16 (PR 904 merged at 2ac8dd5c: R16b YES)
 ~~Luna to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19); R15 and R16 change how P-LUNA's surface condition is measured~~
