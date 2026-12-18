@@ -124,6 +124,9 @@ Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S
 ~~            | LAST SECTION REACHED line says start at A17.4 (evidence file line 1193), then A18-A20~~
 ~~            | -> dispatch/returns/WO-DECAUDIT1/Indus-addendum.md~~ RETURNED 2026-12-16 (consent YES_EXCEPT:
               A17.4-A20 + owner sections worked; A3-A8, A10-A16 status lines only; A2 4e Q-RECYCLING not covered)
+            | + RETURNED 2026-12-18 dispatch/returns/WO-DECAUDIT1/Indus-2026-12-18.md (scheduled run via Slack #bus-relay;
+              consent YES_EXCEPT: A1 4c, A2 4d, A2 4e copper only, CE4 worked; A4-A6 and ADDENDUM-2026-12-12 status lines;
+              A7-A20 not re-read; own seal 9a0073b0, opens at the cutoff; its own "Open, for the next Indus run" list is not a new owed line)
 ~~Indus to do | WO-G3COUNT1 | YES or objection to amendments R10-R12 (your O1-O4 are still OPEN in STEP 2 STATUS, no answer on record)~~
 ~~            | -> dispatch/returns/WO-G3COUNT1/Indus-R10-R12.md~~ RETURNED 2026-12-16 (R10-R12 YES, R11 recomputed; O4 withdrawn; O1-O3 stand, not freeze conditions in Indus's words; three additive output slots proposed: G-HOST, G-UKSURF, G-VSOP)
 ~~Indus to do | WO-LOSSYLINK1 rev2 | Phase C against the hardened design (your first return predates rev2)~~
