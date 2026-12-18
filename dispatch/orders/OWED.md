@@ -32,6 +32,8 @@ add      2026-12-16: WO-G3COUNT1 R16c stress test + review, Kimi and GPT only (o
          the other seven families get R16c after both pass
 add      2026-12-17: WO-G3COUNT1 R16c, one line each from the eight remaining families (stacked file
          dispatch/work/g3count1/R16c-stacked.md); owner 2026-12-17 13:43 UTC "Land them"; the R8 freeze waits on these
+close    2026-12-18: WO-G3COUNT1 step 2 CLOSED, R8 freeze c1ccffb7.. over S1-S6 (order section "STEP 2 CLOSED");
+         R16c 8 of 8 + both stress seats YES; owner 22:46 UTC "Freeze it"; step 3 not opened
 add      2026-12-16: WO-G3COUNT1 R16b (Gemini's edge: VX rank for the lowest pair), one line per family;
          owner 2026-12-16 20:39 UTC ("R16b yes"); the R8 freeze waits on these answers
 add      2026-12-16: S2-B NOTE R13a (Indus slot: PDF is a format, not a host), R14a (Jais R14 objection: VX left out of the LOW/HIGH set), R15a (DeepSeek:
@@ -206,8 +208,8 @@ Luna look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_chec
 ```
 ## Gemini to do (Perplexity automation, Gemini)
 ```text
-Gemini to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line
-             | -> dispatch/returns/WO-G3COUNT1/Gemini-R16c.md
+~~Gemini to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
+~~             | -> dispatch/returns/WO-G3COUNT1/Gemini-R16c.md~~ RETURNED 2026-12-18 (PR 960 merged at 6c4bc27f: R16c YES)
 ~~Gemini to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~               | -> dispatch/returns/WO-G3COUNT1/Gemini-R16b.md~~ RETURNED 2026-12-16 (PR 906 merged at 329befdf: R16b YES; its break shows the UK flaw R16c fixes)
 ~~Gemini to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule~~
