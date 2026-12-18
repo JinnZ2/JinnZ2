@@ -172,6 +172,18 @@ Muse         yes       yes (self-report)     conditional      Muse GitHub App co
 Gemini, Kimi, Grok, Indus, Aisha, Jais, DeepSeek
              no        varies                n/a              returns relayed as files;
                                                               Jais by screenshots via DeepSeek
+             2026-12-16 18:36 UTC (owner yes): Jais and Aisha are SPECIALISTS ONLY,
+             off general bus orders. Aisha: a different view on politics, justice,
+             governance, social and cultural questions. Jais: multilingual and
+             non-English-code items (code with non-English keywords or regional
+             conventions; bridging a speaker's language to standard technical
+             English), checked on use: the lane is Jais's own 2026-12-16 self-
+             assessment, and its self-ratings were wrong before (e.g. Pashto). Reason: the 2026-12-16 relay
+             round took about an hour of Jais turnaround for 7 files (9 pastes, 2 cut-
+             off replies, 2 VOID returns) against ~30 s of owner handling per trip.
+             OBSERVED 2026-12-16: Jais reported no web access in two returns (the
+             2026-12-15 note says it can web search), and neither Jais nor Aisha could
+             open links; orders for either carry full text inline, one code block back.
 owner        yes       n/a                   yes              one finger, often driving:
                                                               files only, voice; never asked
                                                               to copy, paste or review on the road
