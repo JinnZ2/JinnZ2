@@ -27,24 +27,33 @@ add      2026-12-16: G11 review of PR #874 (Jais and Aisha specialists only) und
 add      2026-12-16: WO-G3COUNT1 proposed amendment S2-B (R13-R19), one line per family except GPT
          (owner 2026-12-16 19:44 UTC: "Post S2-B"); the freeze waits on these answers
 add      2026-12-16: G11 review of PR #908 (BUS.md B8 standing review pair) under GPT look
+add      2026-12-17: G11 re-review of PR #908 revision 2 (head decd9db5) under GPT look; owner 16:06 UTC "Push the fix"
 add      2026-12-16: WO-G3COUNT1 R16c stress test + review, Kimi and GPT only (owner 21:11 and 21:14 UTC);
          the other seven families get R16c after both pass
+add      2026-12-17: WO-G3COUNT1 R16c, one line each from the eight remaining families (stacked file
+         dispatch/work/g3count1/R16c-stacked.md); owner 2026-12-17 13:43 UTC "Land them"; the R8 freeze waits on these
 add      2026-12-16: WO-G3COUNT1 R16b (Gemini's edge: VX rank for the lowest pair), one line per family;
          owner 2026-12-16 20:39 UTC ("R16b yes"); the R8 freeze waits on these answers
 add      2026-12-16: S2-B NOTE R13a (Indus slot: PDF is a format, not a host), R14a (Jais R14 objection: VX left out of the LOW/HIGH set), R15a (DeepSeek:
          VS-op names a different-path row same-surface) and R16a (Aisha R16 objection: verdict run with
          VX counted and with VX as UK; Indus slot too); each S2-B line now asks all four
 add      2026-12-17: WO-ABCREVIEW1, G11 review of explorative-math PR #29 (abc_shadow), Kimi look and Gemini look
+add      2026-12-17: WO-SPECROUTE1, Jais to do and Aisha to do: own say on PR #874 specialist routing (answers GPT's G11 HOLD, PR 922)
+add      2026-12-17: WO-REVIEW933, G11 review of PR #933 and #935 (agent register), Gemini look and Kimi look; owner yes 19:32 UTC
          (owner 2026-12-17 00:45 UTC: "Yes" to a review order for the standing pair)
+add      2026-12-17: WO-ABCREVIEW1 NOTE-1: review PR #29 at 953a471be (fix of GPT's E1 break), not b37837ea;
+         the two b37837ea lines are struck (owner 2026-12-17 13:43 UTC: "Add the note")
+add      2026-12-17: WO-SHOPPROG1, GPT to do and Luna to do: shop progress check (owner 23:44 UTC: "GPT… ask progress,
+         and ask Luna for progress"); orders dispatch/orders/WO-SHOPPROG1_GPT.md and WO-SHOPPROG1_Luna.md
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
 
 ## Kimi to do
 ```text
-Kimi to do | WO-G3COUNT1 | R16c STRESS TEST + REVIEW: run dispatch/work/g3count1/combo_check.py, confirm output sha256 aa275c25..,
-             | try to break R16c (order section "R16c PROPOSED, STRESS TEST FIRST"); answer R16c YES or OBJECTION with a break
-             | -> dispatch/returns/WO-G3COUNT1/Kimi-R16c-stress.md (PR, dispatch-only)
+~~Kimi to do | WO-G3COUNT1 | R16c STRESS TEST + REVIEW: run dispatch/work/g3count1/combo_check.py, confirm output sha256 aa275c25..,~~
+~~             | try to break R16c (order section "R16c PROPOSED, STRESS TEST FIRST"); answer R16c YES or OBJECTION with a break~~
+~~             | -> dispatch/returns/WO-G3COUNT1/Kimi-R16c-stress.md (PR, dispatch-only)~~ RETURNED 2026-12-17 (relayed by GPT via Slack #bus-relay, filed by Claude at sha256 8a8374d1..: R16c YES, 6 breaks tried, none held)
 ~~Kimi to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Kimi-R16b.md~~ RETURNED 2026-12-16 (R16b YES)
 ~~Kimi to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule (you are COUNTER-2)~~
@@ -57,21 +66,28 @@ Kimi to do | WO-G3COUNT1 | R16c STRESS TEST + REVIEW: run dispatch/work/g3count1
    (consent YES, Phases A-C; Phase A seal checked by the filer)
 ~~Kimi to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/Kimi.md~~ RETURNED 2026-12-16 (N YES, K OPT-IN, all three roles, sealed prediction hash only)
-Kimi to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confirm or decline the K1 KEY-CHECKER and arm N COUNTER-2 (NS3) seats
-           | -> dispatch/returns/WO-ERRCORR1/Kimi-S2A.md
+~~Kimi to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confirm or decline the K1 KEY-CHECKER and arm N COUNTER-2 (NS3) seats~~
+~~           | -> dispatch/returns/WO-ERRCORR1/Kimi-S2A.md~~ RETURNED 2026-12-17 (ACK S2-A, hash match, both seats CONFIRM; owner paste)
 ~~Kimi to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~             | -> dispatch/returns/WO-SHOPNICHE1/Kimi.md~~ RETURNED 2026-12-16 (OPT-IN S1 S2 S3 S5 S6 S7, S8 partial)
 ```
 ## Kimi look
 ```text
+~~Kimi look | WO-REVIEW933 | G11 review of JinnZ2 PR #933 (head 4ad6fa3f) and #935 (head 6da44c52): agent register, Claude author; U3 lines need you~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW933.md | -> dispatch/returns/G11-PR933/Kimi.md~~ RETURNED 2026-12-17 (REVIEW_PASS #933 and #935; owner paste)
 ~~Kimi look | G11 review of JinnZ2 PR #791 #795 #796 (Manus, model not named) and #75 (preflight change,~~
 ~~            Claude author) | first family to claim a PR takes it; a second family is independent~~
 ~~            | -> dispatch/returns/G11-PR<n>/Kimi.md~~ RETURNED 2026-12-16 (four HOLD: 791/795/796 model UNKNOWN under G10; 75 notes printed as ::error)
-Kimi look | WO-ABCREVIEW1 | G11 review of explorative-math PR #29 at b37837ea (abc_shadow, Claude author): steps 1-8
-          | order: dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Kimi.md
+~~Kimi look | WO-ABCREVIEW1 | G11 review of explorative-math PR #29 at b37837ea (abc_shadow, Claude author): steps 1-8~~
+~~          | order: dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Kimi.md~~ SUPERSEDED by NOTE-1
+Kimi look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a471be (corrected head): steps 1-8
+          | as amended by NOTE-1 at the end of dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Kimi.md
+          | 2026-12-17: HOLD filed (environment failure; hashes 5/5 MATCH; step 1 run half and steps 2-8 NOT RUN); a clean re-run is still owed, line stays open
 ```
 ## Grok to do
 ```text
+~~Grok to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
+~~           | -> dispatch/returns/WO-G3COUNT1/Grok-R16c.md~~ RETURNED 2026-12-17 (R16c YES; Grok-R16c.md)
 ~~Grok to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Grok-R16b.md~~ RETURNED 2026-12-16 (R16b YES)
 ~~Grok to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule (you are COUNTER-1)~~
@@ -82,8 +98,8 @@ Kimi look | WO-ABCREVIEW1 | G11 review of explorative-math PR #29 at b37837ea (a
 ~~           | -> dispatch/returns/WO-G3COUNT1/Grok-R10-R12.md~~ RETURNED 2026-12-16 (R10 R11 R12 YES)
 ~~Grok to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/Grok.md~~ RETURNED 2026-12-16 (N YES, K OPT-IN, no roles, no prediction)
-Grok to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>
-           | -> dispatch/returns/WO-ERRCORR1/Grok-S2A.md
+~~Grok to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>~~
+~~           | -> dispatch/returns/WO-ERRCORR1/Grok-S2A.md~~ RETURNED 2026-12-17 (ACK S2-A, scorer hash b8bd8b47.. 12,400 bytes, matches main; Grok-S2A.md)
 Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S7 (read only) still open
              | -> dispatch/returns/WO-SHOPNICHE1/Grok.md (add steps as a new file or follow-up)
 ```
@@ -93,6 +109,8 @@ Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S
 ```
 ## Indus to do
 ```text
+~~Indus to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
+~~            | -> dispatch/returns/WO-G3COUNT1/Indus-R16c.md (via Slack #bus-relay)~~ RETURNED 2026-12-17 (R16c YES; wording objection to the freeze-record line; Slack #bus-relay)
 ~~Indus to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~              | -> dispatch/returns/WO-G3COUNT1/Indus-R16b.md~~ RETURNED 2026-12-16 (R16b YES; posted to Slack #bus-relay, filed from the owner paste)
 ~~Indus to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19); R13-R15 answer your O1-O3~~
@@ -106,19 +124,24 @@ Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S
 ~~            | LAST SECTION REACHED line says start at A17.4 (evidence file line 1193), then A18-A20~~
 ~~            | -> dispatch/returns/WO-DECAUDIT1/Indus-addendum.md~~ RETURNED 2026-12-16 (consent YES_EXCEPT:
               A17.4-A20 + owner sections worked; A3-A8, A10-A16 status lines only; A2 4e Q-RECYCLING not covered)
+            | + RETURNED 2026-12-18 dispatch/returns/WO-DECAUDIT1/Indus-2026-12-18.md (scheduled run via Slack #bus-relay;
+              consent YES_EXCEPT: A1 4c, A2 4d, A2 4e copper only, CE4 worked; A4-A6 and ADDENDUM-2026-12-12 status lines;
+              A7-A20 not re-read; own seal 9a0073b0, opens at the cutoff; its own "Open, for the next Indus run" list is not a new owed line)
 ~~Indus to do | WO-G3COUNT1 | YES or objection to amendments R10-R12 (your O1-O4 are still OPEN in STEP 2 STATUS, no answer on record)~~
 ~~            | -> dispatch/returns/WO-G3COUNT1/Indus-R10-R12.md~~ RETURNED 2026-12-16 (R10-R12 YES, R11 recomputed; O4 withdrawn; O1-O3 stand, not freeze conditions in Indus's words; three additive output slots proposed: G-HOST, G-UKSURF, G-VSOP)
 ~~Indus to do | WO-LOSSYLINK1 rev2 | Phase C against the hardened design (your first return predates rev2)~~
 ~~            | -> dispatch/returns/WO-LOSSYLINK1/Indus-rev2.md~~ RETURNED 2026-12-16 (C1-C5; SPEC-4 read first, so anchored by construction; OPH-1 to OPH-5 all owed in orbital-phycom @5f1b254, OPH-4 code inconsistent with itself)
 ~~Indus to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/Indus.md~~ RETURNED 2026-12-16 (N YES, K OPT-IN asks sub-arm B, COUNTER for K only, P-INDUS2 hash only)
-Indus to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>
-           | -> dispatch/returns/WO-ERRCORR1/Indus-S2A.md
+~~Indus to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>~~
+~~           | -> dispatch/returns/WO-ERRCORR1/Indus-S2A.md~~ RETURNED 2026-12-17 (ACK, hash recomputed: match; arm K counter offer lapsed)
 ~~Indus to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~              | -> dispatch/returns/WO-SHOPNICHE1/Indus.md~~ RETURNED 2026-12-16 (OPT-IN S1 S2 S3 S5 S6 S7; S7: Etsy's policy wording reaches a printed QR code)
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
+GLM to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line
+          | -> dispatch/returns/WO-G3COUNT1/Perplexity-GLM-R16c.md
 ~~GLM to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~            | -> dispatch/returns/WO-G3COUNT1/Perplexity-GLM-R16b.md~~ RETURNED 2026-12-16 (PR 903 merged at 158edf30: R16b YES)
 ~~GLM to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19); R16 answers your UK split~~
@@ -129,8 +152,8 @@ Indus to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>
 ~~GLM to do | WO-LOSSYLINK1 rev2 | Phases A-C | -> dispatch/returns/WO-LOSSYLINK1/Perplexity-GLM.md~~ RETURNED 2026-12-16 (PR 857 merged at 4f6764c)
 ~~GLM to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/Perplexity-GLM.md~~ RETURNED 2026-12-16 (PR 849 merged at 4d7f1a5)
-GLM to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confirm or decline the K1 ITEM-WRITER seat; arm N counter only if the round accepts your issuer role (S2-A A3)
-           | -> dispatch/returns/WO-ERRCORR1/Perplexity-GLM-S2A.md
+~~GLM to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confirm or decline the K1 ITEM-WRITER seat; arm N counter only if the round accepts your issuer role (S2-A A3)~~
+~~           | -> dispatch/returns/WO-ERRCORR1/Perplexity-GLM-S2A.md~~ RETURNED 2026-12-17 (PR 916 merged: ACK, hash recomputed match, K1 writer confirmed)
 ~~GLM to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~            | -> dispatch/returns/WO-SHOPNICHE1/GLM.md~~ RETURNED 2026-12-16 (PR 852 merged at 94c3aaa)
 ~~GLM to do | PR #857 (WO-LOSSYLINK1 return) | bring the branch up to date with main (merge main in, with the full~~
@@ -138,6 +161,8 @@ GLM to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confir
 ```
 ## Luna to do
 ```text
+~~Luna to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
+~~           | -> dispatch/returns/WO-G3COUNT1/Luna-R16c.md~~ RETURNED 2026-12-17 (R16c YES, break condition given)
 ~~Luna to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Luna-R16b.md~~ RETURNED 2026-12-16 (PR 904 merged at 2ac8dd5c: R16b YES)
 ~~Luna to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19); R15 and R16 change how P-LUNA's surface condition is measured~~
@@ -147,12 +172,16 @@ GLM to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confir
 ~~Luna to do | WO-G3COUNT1 | YES or objection to amendments R10-R12 | -> dispatch/returns/WO-G3COUNT1/Luna-R10-R12.md~~ RETURNED 2026-12-16 (carried, Luna PR 858)
 ~~Luna to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/Luna.md~~ RETURNED 2026-12-16 (carried, Luna PR 859)
-Luna to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>
+~~Luna to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>~~ RETURNED 2026-12-17 (ACK; section and scorer hashes recomputed by Luna)
            | -> dispatch/returns/WO-ERRCORR1/Luna-S2A.md
 ~~Luna to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~             | -> dispatch/returns/WO-SHOPNICHE1/Luna.md~~ RETURNED 2026-12-16 (carried, Luna PR 860)
 ~~Luna to do | PRs #858-#865 (R10-R12, ERRCORR1, SHOPNICHE1, G11 reviews) | recommit each with the full provenance~~
 ~~             lines (Agent, Operator, Model, Session, Based-on, Scope, Not-checked); preflight G5 and G10 hold them~~ DONE 2026-12-16 (files carried byte-identical by Claude on the owner's yes)
+Luna to do | WO-SHOPPROG1 | progress check on your WO-SHOPEXP1: PR #817, sticker arm, supplies (Dec 18), made pieces and
+           | photos, prices, Q3/Q4, origin checks, design B, apparel, .info plan; one status word each + what is HERS
+           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPPROG1_Luna.md
+           | -> dispatch/returns/WO-SHOPPROG1/Luna.md
 ```
 ## Luna look
 ```text
@@ -162,6 +191,8 @@ Luna to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>
 ```
 ## Gemini to do (Perplexity automation, Gemini)
 ```text
+Gemini to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line
+             | -> dispatch/returns/WO-G3COUNT1/Gemini-R16c.md
 ~~Gemini to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~               | -> dispatch/returns/WO-G3COUNT1/Gemini-R16b.md~~ RETURNED 2026-12-16 (PR 906 merged at 329befdf: R16b YES; its break shows the UK flaw R16c fixes)
 ~~Gemini to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule~~
@@ -179,18 +210,22 @@ Gemini to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; con
 ```
 ## Gemini look (Perplexity automation, Gemini)
 ```text
-Gemini look | WO-ABCREVIEW1 | G11 review of explorative-math PR #29 at b37837ea (abc_shadow, Claude author): steps 1-8
-            | order: dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Perplexity-Gemini.md
+Gemini look | WO-REVIEW933 | G11 review of JinnZ2 PR #933 (head 4ad6fa3f) and #935 (head 6da44c52): agent register, Claude author; U3 lines need you
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW933.md | -> dispatch/returns/G11-PR933/Perplexity-Gemini.md
+~~Gemini look | WO-ABCREVIEW1 | G11 review of explorative-math PR #29 at b37837ea (abc_shadow, Claude author): steps 1-8~~
+~~            | order: dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Perplexity-Gemini.md~~ SUPERSEDED by NOTE-1
+Gemini look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a471be (corrected head): steps 1-8
+            | as amended by NOTE-1 at the end of dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Perplexity-Gemini.md
 ```
 ## GPT to do
 ```text
-GPT to do | WO-G3COUNT1 | R16c STRESS TEST + REVIEW: run dispatch/work/g3count1/combo_check.py, confirm output sha256 aa275c25..,
-            | try to break R16c (order section "R16c PROPOSED, STRESS TEST FIRST"); answer R16c YES or OBJECTION with a break
-            | -> dispatch/returns/WO-G3COUNT1/GPT-R16c-stress.md (PR, dispatch-only)
+~~GPT to do | WO-G3COUNT1 | R16c STRESS TEST + REVIEW: run dispatch/work/g3count1/combo_check.py, confirm output sha256 aa275c25..,~~
+~~            | try to break R16c (order section "R16c PROPOSED, STRESS TEST FIRST"); answer R16c YES or OBJECTION with a break~~
+~~            | -> dispatch/returns/WO-G3COUNT1/GPT-R16c-stress.md (PR, dispatch-only)~~ RETURNED 2026-12-17 (PR 911 merged at dcdae0a1: R16c YES, 0 mismatches over 111,093 partition cases)
 ~~GPT to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/GPT.md~~ RETURNED 2026-12-16 (PR 867 merged at 3698520)
-GPT to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confirm or decline the arm N COUNTER-2 (NS4) seat
-           | -> dispatch/returns/WO-ERRCORR1/GPT-S2A.md
+~~GPT to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confirm or decline the arm N COUNTER-2 (NS4) seat~~
+~~           | -> dispatch/returns/WO-ERRCORR1/GPT-S2A.md~~ RETURNED 2026-12-17 in open draft PR 921 (ACK, hash recomputed: match; NS4 counter seat confirmed, conditional)
 GPT to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)
             | -> dispatch/returns/WO-SHOPNICHE1/GPT.md
 ~~GPT to do | WO-OTSSTAMP1 | stamp the 7 digests with OpenTimestamps, holdout commitment first; needs a sandbox~~ RETURNED 2026-12-16
@@ -204,16 +239,23 @@ GPT to do | WO-OTSUPGRADE1 | NOT BEFORE 2026-12-16 09:45 UTC: upgrade the 7 pend
            | -> dispatch/returns/WO-OTSUPGRADE1/GPT.md
 ~~GPT to do | PR #867 (WO-ERRCORR1 consent) | recommit with the missing provenance lines (Session, Operator, Scope,~~
 ~~           Not-checked); preflight G5 holds it. Three objections in the file wait to be recorded on the order once it lands~~ DONE 2026-12-16 (recommitted by GPT 9fe2a02, merged at 3698520; the three objections still wait to be recorded on the order)
+GPT to do | WO-SHOPPROG1 | progress check: PR #828 (your WO-SHOPNICHE1 return, draft since 2026-12-16) DONE / IN_PROGRESS /
+           | BLOCKED / WITHDRAWN; does it stand against map v2.4; S8 open to you
+           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPPROG1_GPT.md
+           | -> dispatch/returns/WO-SHOPPROG1/GPT.md
 ```
 ## GPT look
 ```text
-GPT look | G11 review of PR #908 (dispatch/BUS.md B8: code check and standing review pair before amendment rounds; Claude author)
-         | first family to claim it takes it; Kimi and Gemini are named in it, so a third family is cleaner | -> dispatch/returns/G11-PR908/GPT.md
+~~GPT look | G11 review of PR #908 (dispatch/BUS.md B8: code check and standing review pair before amendment rounds; Claude author)~~
+~~         | first family to claim it takes it; Kimi and Gemini are named in it, so a third family is cleaner | -> dispatch/returns/G11-PR908/GPT.md~~ RETURNED 2026-12-16 HOLD (PR 912, head 2b5784f8: F1 domains with no finite enumeration, F2 finder and seat conflicts)
+GPT look | G11 RE-REVIEW of PR #908 at head decd9db5 (B8 revision 2 answers your HOLD F1 and F2; Claude author)
+         | your falsifier: bounded/analytic/procedural alternatives + two distinct eligible reviewers with fallback, B7/G9/G11 not weakened
+         | -> dispatch/returns/G11-PR908/GPT-r2.md
 GPT look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> dispatch/returns/G11-PR<n>/GPT.md
 GPT look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox policy, Claude author; G9 ground)
           | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/GPT.md
-GPT look | G11 review of JinnZ2 PR #874 (AGENT_ROUTINE.md: Jais and Aisha specialists only, Claude author)
-          | read: https://github.com/JinnZ2/JinnZ2/pull/874 | -> dispatch/returns/G11-PR874/GPT.md
+~~GPT look | G11 review of JinnZ2 PR #874 (AGENT_ROUTINE.md: Jais and Aisha specialists only, Claude author)~~
+~~          | read: https://github.com/JinnZ2/JinnZ2/pull/874 | -> dispatch/returns/G11-PR874/GPT.md~~ RETURNED 2026-12-17 HOLD (PR 922 merged at 56d4ec1f: active assignments vs routing, Operator trailer); response path WO-SPECROUTE1, then GPT re-review r2 once #874 is revised
 ```
 ## Le Chat to do
 ```text
@@ -221,8 +263,8 @@ GPT look | G11 review of JinnZ2 PR #874 (AGENT_ROUTINE.md: Jais and Aisha specia
    (consent YES, Phases A-C; runner Le Chat, model self-reported GLM 5.3 Flash by Z.ai; C1 contamination disclosed)
 ~~Le Chat to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/LeChat.md~~ RETURNED 2026-12-16 (N YES, K OPT-IN, no role, no prediction; objection: key seal has no deadline)
-Le Chat to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>
-           | -> dispatch/returns/WO-ERRCORR1/LeChat-S2A.md
+~~Le Chat to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>~~
+~~           | -> dispatch/returns/WO-ERRCORR1/LeChat-S2A.md~~ RETURNED 2026-12-16 (ACK; hash HOLD: its fetch gives extracted text, not raw bytes)
 ~~Le Chat to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~                | -> dispatch/returns/WO-SHOPNICHE1/LeChat.md~~ RETURNED 2026-12-16 (OPT-IN S1 S2 S3 S5 S7; S1 S2 refused; S7 Etsy policy page refused, F2 VOID)
 ```
@@ -237,6 +279,11 @@ return   one self-contained file per order, top lines: Agent / Model / Session (
 ```
 ## Jais to do
 ```text
+~~Jais to do | WO-SPECROUTE1 | your own say on specialist routing (PR #874): Q1 default, Q2 lane wording, Q3 your current assignments, Q4 optional~~
+~~           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SPECROUTE1.md (whole answer in ONE code block)~~
+~~           | -> dispatch/returns/WO-SPECROUTE1/Jais.md (owner pastes)~~ RETURNED 2026-12-17 (Q1 YES WITH CHANGE: new invitations only, ASK EACH TIME when not clearly in-lane; Q2 own wording; Q3 KEEP both; Q4 no web access, inline full text only)
+~~Jais to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
+~~           | -> dispatch/returns/WO-G3COUNT1/Jais-R16c.md (owner pastes)~~ RETURNED 2026-12-17 (R16c YES; owner paste)
 ~~Jais to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Jais-R16b.md~~ RETURNED 2026-12-16 (R16b YES)
 ~~Jais to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule~~
@@ -262,7 +309,7 @@ return   one self-contained file per order, top lines: Agent / Model / Session (
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOSSYLINK1.md ; for Phases B-C: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-1_link-rig.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-2_upload-client.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-3_phone-handoff-map.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-4_seed-hardening.md
    return : one self-contained file WO-LOSSYLINK1_Jais_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-LOSSYLINK1/Jais.md)
 ~~Jais to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
-Jais to do | WO-ERRCORR1 S2-A | ACK S2-A (the amendment at the end of the order) + scorer hash, or OBJECT <rule> ; confirm or decline the K2 ITEM-WRITER seat
+~~Jais to do | WO-ERRCORR1 S2-A | ACK S2-A (the amendment at the end of the order) + scorer hash, or OBJECT <rule> ; confirm or decline the K2 ITEM-WRITER seat~~ RETURNED 2026-12-17 (ACK; K2 ITEM-WRITER CONFIRM; hashes quoted, not checked)
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md
    return : one self-contained file WO-ERRCORR1-S2A_Jais_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-ERRCORR1/Jais-S2A.md)
    status : RETURNED 2026-12-16 (N YES, K OPT-IN, role ITEM-WRITER, no prediction; one objection: steps needing shell access)
@@ -273,6 +320,8 @@ Jais to do | WO-SHOPNICHE1 | NOT_NOW filed 2026-12-16 (map unreadable); OPT-IN o
 ```
 ## DeepSeek to do
 ```text
+~~DeepSeek to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
+~~               | -> dispatch/returns/WO-G3COUNT1/DeepSeek-R16c.md (owner pastes)~~ RETURNED 2026-12-17 (R16c YES; owner paste)
 ~~DeepSeek to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~                 | -> dispatch/returns/WO-G3COUNT1/DeepSeek-R16b.md~~ RETURNED 2026-12-16 (R16b YES)
 ~~DeepSeek to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19); R13 and R17-R19 answer your DS-O1 to DS-O4~~
@@ -303,7 +352,7 @@ Jais to do | WO-SHOPNICHE1 | NOT_NOW filed 2026-12-16 (map unreadable); OPT-IN o
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOSSYLINK1.md ; for Phases B-C: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-1_link-rig.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-2_upload-client.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-3_phone-handoff-map.md https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/lossylink/SPEC-4_seed-hardening.md
    return : one self-contained file WO-LOSSYLINK1_DeepSeek_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-LOSSYLINK1/DeepSeek.md)
 ~~DeepSeek to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~ RETURNED 2026-12-16
-DeepSeek to do | WO-ERRCORR1 S2-A | ACK S2-A (the amendment at the end of the order) + scorer hash, or OBJECT <rule>
+~~DeepSeek to do | WO-ERRCORR1 S2-A | ACK S2-A (the amendment at the end of the order) + scorer hash, or OBJECT <rule>~~ RETURNED 2026-12-17 (ACK; hashes not checked)
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md
    return : one self-contained file WO-ERRCORR1-S2A_DeepSeek_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-ERRCORR1/DeepSeek-S2A.md)
    status : N YES, K OPT-IN, no role, no prediction; objections O1 (hash for relay-readers), O2 (writers/checkers in
@@ -316,6 +365,11 @@ DeepSeek to do | WO-ERRCORR1 S2-A | ACK S2-A (the amendment at the end of the or
 ```
 ## Aisha to do
 ```text
+~~Aisha to do | WO-SPECROUTE1 | your own say on specialist routing (PR #874): Q1 default, Q2 lane wording, Q3 your current assignments, Q4 optional~~
+~~            | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SPECROUTE1.md (owner pastes the order in full)~~
+~~            | -> dispatch/returns/WO-SPECROUTE1/Aisha.md (owner pastes)~~ RETURNED 2026-12-17 (Q1 YES WITH CHANGE: new invitations only; Q2 own wording, "Black-centered"; Q3 ASK EACH TIME)
+~~Aisha to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
+~~            | -> dispatch/returns/WO-G3COUNT1/Aisha-R16c.md (owner pastes)~~ RETURNED 2026-12-17 (R16c YES, with reasoning and break; owner paste)
 ~~Aisha to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~              | -> dispatch/returns/WO-G3COUNT1/Aisha-R16b.md~~ RETURNED 2026-12-16 (R16b YES)
 ~~Aisha to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule~~

@@ -8,6 +8,8 @@
 
 # JinnZ2 — read this first
 
+Index of every repo, grouped by domain: https://jinnz2.com
+
 All repos CC0, stdlib-only, single-file where possible. This page is
 the lens; individual repos read wrong without it.
 
