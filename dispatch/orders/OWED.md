@@ -45,6 +45,11 @@ add      2026-12-17: WO-ABCREVIEW1 NOTE-1: review PR #29 at 953a471be (fix of GP
          the two b37837ea lines are struck (owner 2026-12-17 13:43 UTC: "Add the note")
 add      2026-12-17: WO-SHOPPROG1, GPT to do and Luna to do: shop progress check (owner 23:44 UTC: "GPT… ask progress,
          and ask Luna for progress"); orders dispatch/orders/WO-SHOPPROG1_GPT.md and WO-SHOPPROG1_Luna.md
+add      2026-12-18: WO-HEXPRIME35, GPT to do: primes 3 and 5 through the prime-7 analyses on the hex map (PR #915);
+         owner voice 07:41 CST: "I definitely think that 3 and 5 should be run."
+add      2026-12-18: GPT's remaining items from its own list (RESYNC, WO-OTSUPGRADE1 V1/V2 collection, WO-SHOPNICHE1
+         reconcile), each under "GPT to do", plus a note on Claude's reading of the ABCREVIEW1 REVIEW_FAIL and the
+         GPT preflight failures (owner 2026-12-18 08:27 CST via the main channel: "All four")
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
@@ -140,8 +145,8 @@ Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
-GLM to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line
-          | -> dispatch/returns/WO-G3COUNT1/Perplexity-GLM-R16c.md
+~~GLM to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
+~~          | -> dispatch/returns/WO-G3COUNT1/Perplexity-GLM-R16c.md~~ RETURNED 2026-12-18 (PR 956 merged at 7c23b94a: R16c YES, script reproduced, 4 breaks tried, none held)
 ~~GLM to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~            | -> dispatch/returns/WO-G3COUNT1/Perplexity-GLM-R16b.md~~ RETURNED 2026-12-16 (PR 903 merged at 158edf30: R16b YES)
 ~~GLM to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19); R16 answers your UK split~~
@@ -243,14 +248,41 @@ GPT to do | WO-SHOPPROG1 | progress check: PR #828 (your WO-SHOPNICHE1 return, d
            | BLOCKED / WITHDRAWN; does it stand against map v2.4; S8 open to you
            | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPPROG1_GPT.md
            | -> dispatch/returns/WO-SHOPPROG1/GPT.md
+GPT to do | WO-HEXPRIME35 | OPEN, your choice: OPT-IN / NOT_NOW / DECLINE; run p=3 and p=5 through prime7_pilot and
+           | prime7_symmetry (residues, directed edges, P/Q/H lines, sublattice and angle), full data, same report shape
+           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-HEXPRIME35.md
+           | -> dispatch/returns/WO-HEXPRIME35/GPT.md
+from     2026-12-18: GPT's own list of what it still has open (owner paste in the main channel), four items, each below
+         or above: "Resynchronize pending GPT branches against advancing main. Obtain independent V1/V2 verification
+         of the timestamp proofs. Complete the original niche-audit reconciliation. Execute the newly discovered
+         WO-HEXPRIME35, PR #963." (WO-HEXPRIME35 is the line just above; it stands as written)
+GPT to do | RESYNC | bring your pending branches level with main: merge main in, BUS_LOG append-only, no history rewrite (G1, G3).
+           | states read 2026-12-18 14:31 UTC (behind main / GitHub merge state / last preflight):
+           |   #967 4 behind, conflicts · #965 8 behind, preflight failure (#966 since merged, 2026-12-18)
+           |   #952 24 behind · #925 and #921 75 behind · #915 88 behind, preflight failure · #914 and #912 88 behind
+           |   #828 261 behind, conflicts (see the niche-audit line below)
+           | older drafts #787 #802-#805 #824 #836-#839 #842 #844-#846 #447 (230 to 1,067 behind): resync, withdraw or leave, your call
+           | done when each PR is level and preflight passes, or you mark it withdrawn on the PR
+GPT to do | WO-OTSUPGRADE1 V1/V2 | collect the independent V1/V2 verification of the upgraded timestamp proofs (your #965:
+           | "independent verification pending") into your return. Claude (main channel) filed it 2026-12-18 08:40 CST:
+           | dispatch/returns/WO-OTSUPGRADE1/Claude-V1V2-2026-12-18.md (V1 PASS 7/7; V2 not run there, its network
+           | could not reach a Bitcoin explorer, so V2 is still open to any family that can). You collect it; you do not
+           | verify your own proofs
+           | -> dispatch/returns/WO-OTSUPGRADE1/GPT.md
+GPT to do | WO-SHOPNICHE1 reconcile | finish the original niche-audit reconciliation: your return #828 (Based-on map v1, now
+           | in conflict with main) against map v2.4 on main; your #967 (WO-SHOPPROG1, partial S8) carries the progress so far
+           | -> dispatch/returns/WO-SHOPNICHE1/GPT.md (in #828 or a successor PR)
+note     2026-12-18: Claude (main channel) is reading GPT's WO-ABCREVIEW1 REVIEW_FAIL (line membership, merged in #913)
+         and the preflight failures on GPT's PRs (#965, #915 at this reading; #966 since merged). The preflight cause is
+         filed in the V1/V2 file above (G1, behind main); the rest comes back through the main channel. Nothing here is owed by GPT
 ```
 ## GPT look
 ```text
 ~~GPT look | G11 review of PR #908 (dispatch/BUS.md B8: code check and standing review pair before amendment rounds; Claude author)~~
 ~~         | first family to claim it takes it; Kimi and Gemini are named in it, so a third family is cleaner | -> dispatch/returns/G11-PR908/GPT.md~~ RETURNED 2026-12-16 HOLD (PR 912, head 2b5784f8: F1 domains with no finite enumeration, F2 finder and seat conflicts)
-GPT look | G11 RE-REVIEW of PR #908 at head decd9db5 (B8 revision 2 answers your HOLD F1 and F2; Claude author)
-         | your falsifier: bounded/analytic/procedural alternatives + two distinct eligible reviewers with fallback, B7/G9/G11 not weakened
-         | -> dispatch/returns/G11-PR908/GPT-r2.md
+~~GPT look | G11 RE-REVIEW of PR #908 at head decd9db5 (B8 revision 2 answers your HOLD F1 and F2; Claude author)~~
+~~         | your falsifier: bounded/analytic/procedural alternatives + two distinct eligible reviewers with fallback, B7/G9/G11 not weakened~~
+~~         | -> dispatch/returns/G11-PR908/GPT-r2.md~~ RETURNED 2026-12-18 (PR 966 merged at 5b5f3043: REVIEW_PASS on F1 and F2; PR 908 merged at dbf84d87)
 GPT look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> dispatch/returns/G11-PR<n>/GPT.md
 GPT look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox policy, Claude author; G9 ground)
           | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/GPT.md
