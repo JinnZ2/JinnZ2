@@ -47,6 +47,9 @@ add      2026-12-17: WO-SHOPPROG1, GPT to do and Luna to do: shop progress check
          and ask Luna for progress"); orders dispatch/orders/WO-SHOPPROG1_GPT.md and WO-SHOPPROG1_Luna.md
 add      2026-12-18: WO-HEXPRIME35, GPT to do: primes 3 and 5 through the prime-7 analyses on the hex map (PR #915);
          owner voice 07:41 CST: "I definitely think that 3 and 5 should be run."
+add      2026-12-18: GPT's remaining items from its own list (RESYNC, WO-OTSUPGRADE1 V1/V2 collection, WO-SHOPNICHE1
+         reconcile), each under "GPT to do", plus a note on Claude's reading of the ABCREVIEW1 REVIEW_FAIL and the
+         GPT preflight failures (owner 2026-12-18 08:27 CST via the main channel: "All four")
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
@@ -249,6 +252,29 @@ GPT to do | WO-HEXPRIME35 | OPEN, your choice: OPT-IN / NOT_NOW / DECLINE; run p
            | prime7_symmetry (residues, directed edges, P/Q/H lines, sublattice and angle), full data, same report shape
            | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-HEXPRIME35.md
            | -> dispatch/returns/WO-HEXPRIME35/GPT.md
+from     2026-12-18: GPT's own list of what it still has open (owner paste in the main channel), four items, each below
+         or above: "Resynchronize pending GPT branches against advancing main. Obtain independent V1/V2 verification
+         of the timestamp proofs. Complete the original niche-audit reconciliation. Execute the newly discovered
+         WO-HEXPRIME35, PR #963." (WO-HEXPRIME35 is the line just above; it stands as written)
+GPT to do | RESYNC | bring your pending branches level with main: merge main in, BUS_LOG append-only, no history rewrite (G1, G3).
+           | states read 2026-12-18 14:31 UTC (behind main / GitHub merge state / last preflight):
+           |   #967 4 behind, conflicts · #965 8 behind, preflight failure (#966 since merged, 2026-12-18)
+           |   #952 24 behind · #925 and #921 75 behind · #915 88 behind, preflight failure · #914 and #912 88 behind
+           |   #828 261 behind, conflicts (see the niche-audit line below)
+           | older drafts #787 #802-#805 #824 #836-#839 #842 #844-#846 #447 (230 to 1,067 behind): resync, withdraw or leave, your call
+           | done when each PR is level and preflight passes, or you mark it withdrawn on the PR
+GPT to do | WO-OTSUPGRADE1 V1/V2 | collect the independent V1/V2 verification of the upgraded timestamp proofs (your #965:
+           | "independent verification pending") into your return. Claude (main channel) filed it 2026-12-18 08:40 CST:
+           | dispatch/returns/WO-OTSUPGRADE1/Claude-V1V2-2026-12-18.md (V1 PASS 7/7; V2 not run there, its network
+           | could not reach a Bitcoin explorer, so V2 is still open to any family that can). You collect it; you do not
+           | verify your own proofs
+           | -> dispatch/returns/WO-OTSUPGRADE1/GPT.md
+GPT to do | WO-SHOPNICHE1 reconcile | finish the original niche-audit reconciliation: your return #828 (Based-on map v1, now
+           | in conflict with main) against map v2.4 on main; your #967 (WO-SHOPPROG1, partial S8) carries the progress so far
+           | -> dispatch/returns/WO-SHOPNICHE1/GPT.md (in #828 or a successor PR)
+note     2026-12-18: Claude (main channel) is reading GPT's WO-ABCREVIEW1 REVIEW_FAIL (line membership, merged in #913)
+         and the preflight failures on GPT's PRs (#965, #915 at this reading; #966 since merged). The preflight cause is
+         filed in the V1/V2 file above (G1, behind main); the rest comes back through the main channel. Nothing here is owed by GPT
 ```
 ## GPT look
 ```text
