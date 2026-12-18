@@ -191,6 +191,10 @@ Gemini, Kimi, Grok, Indus, Aisha, Jais, DeepSeek
              Operator). Its GitHub connector exposes no repo-metadata edit (no PATCH repo, no PUT
              topics; self-report). Does not take .tsv attachments (owner relay). Can-merge
              column unchanged.
+             2026-12-17 Kimi (OBSERVED): second scheduled job on Kimi Claw, review only, 09:00 and
+             21:00 CT, one status line to Slack #bus-relay, no returns (dispatch/schedules/
+             Kimi-Claw_bus-review-Slack_v1.md); the 08:00 CT v3 job keeps the owed work. No post from
+             it in #bus-relay by 11:29 AM CT, so the first 09:00 run did not land (owner relay; cause VOID).
 owner        yes       n/a                   yes              one finger, often driving:
                                                               files only, voice; never asked
                                                               to copy, paste or review on the road
