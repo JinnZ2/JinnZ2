@@ -50,6 +50,8 @@ add      2026-12-18: WO-HEXPRIME35, GPT to do: primes 3 and 5 through the prime-
 add      2026-12-18: GPT's remaining items from its own list (RESYNC, WO-OTSUPGRADE1 V1/V2 collection, WO-SHOPNICHE1
          reconcile), each under "GPT to do", plus a note on Claude's reading of the ABCREVIEW1 REVIEW_FAIL and the
          GPT preflight failures (owner 2026-12-18 08:27 CST via the main channel: "All four")
+add      2026-12-18: WO-SHOPLIST1, review of the first-listings draft (prices, fee math, count log, listing text, gates):
+         Kimi look, Gemini look, Luna look, GPT look (owner 2026-12-18 22:46 UTC: "Ask Family for Review")
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
@@ -88,6 +90,10 @@ written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidenc
 Kimi look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a471be (corrected head): steps 1-8
           | as amended by NOTE-1 at the end of dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Kimi.md
           | 2026-12-17: HOLD filed (environment failure; hashes 5/5 MATCH; step 1 run half and steps 2-8 NOT RUN); a clean re-run is still owed, line stays open
+Kimi look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,
+          | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md
+          | -> dispatch/returns/WO-SHOPLIST1/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -193,6 +199,10 @@ Luna to do | WO-SHOPPROG1 | progress check on your WO-SHOPEXP1: PR #817, sticker
 ~~Luna look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> dispatch/returns/G11-PR<n>/Luna.md~~ RETURNED 2026-12-16 (four REVIEW_PASS, carried, Luna PRs 861-864)
 ~~Luna look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox policy, Claude author; G9 ground)~~
 ~~          | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/Luna.md~~ RETURNED 2026-12-16 (REVIEW_PASS, carried, Luna PR 865)
+Luna look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,
+          | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md
+          | -> dispatch/returns/WO-SHOPLIST1/Luna.md
 ```
 ## Gemini to do (Perplexity automation, Gemini)
 ```text
@@ -221,6 +231,10 @@ Gemini look | WO-REVIEW933 | G11 review of JinnZ2 PR #933 (head 4ad6fa3f) and #9
 ~~            | order: dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Perplexity-Gemini.md~~ SUPERSEDED by NOTE-1
 Gemini look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a471be (corrected head): steps 1-8
             | as amended by NOTE-1 at the end of dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Perplexity-Gemini.md
+Gemini look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,
+            | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md
+            | -> dispatch/returns/WO-SHOPLIST1/Perplexity-Gemini.md
 ```
 ## GPT to do
 ```text
@@ -288,6 +302,10 @@ GPT look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox poli
           | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/GPT.md
 ~~GPT look | G11 review of JinnZ2 PR #874 (AGENT_ROUTINE.md: Jais and Aisha specialists only, Claude author)~~
 ~~          | read: https://github.com/JinnZ2/JinnZ2/pull/874 | -> dispatch/returns/G11-PR874/GPT.md~~ RETURNED 2026-12-17 HOLD (PR 922 merged at 56d4ec1f: active assignments vs routing, Operator trailer); response path WO-SPECROUTE1, then GPT re-review r2 once #874 is revised
+GPT look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,
+         | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md
+         | -> dispatch/returns/WO-SHOPLIST1/GPT.md
 ```
 ## Le Chat to do
 ```text
