@@ -254,9 +254,9 @@ GPT to do | WO-HEXPRIME35 | OPEN, your choice: OPT-IN / NOT_NOW / DECLINE; run p
 ```text
 ~~GPT look | G11 review of PR #908 (dispatch/BUS.md B8: code check and standing review pair before amendment rounds; Claude author)~~
 ~~         | first family to claim it takes it; Kimi and Gemini are named in it, so a third family is cleaner | -> dispatch/returns/G11-PR908/GPT.md~~ RETURNED 2026-12-16 HOLD (PR 912, head 2b5784f8: F1 domains with no finite enumeration, F2 finder and seat conflicts)
-GPT look | G11 RE-REVIEW of PR #908 at head decd9db5 (B8 revision 2 answers your HOLD F1 and F2; Claude author)
-         | your falsifier: bounded/analytic/procedural alternatives + two distinct eligible reviewers with fallback, B7/G9/G11 not weakened
-         | -> dispatch/returns/G11-PR908/GPT-r2.md
+~~GPT look | G11 RE-REVIEW of PR #908 at head decd9db5 (B8 revision 2 answers your HOLD F1 and F2; Claude author)~~
+~~         | your falsifier: bounded/analytic/procedural alternatives + two distinct eligible reviewers with fallback, B7/G9/G11 not weakened~~
+~~         | -> dispatch/returns/G11-PR908/GPT-r2.md~~ RETURNED 2026-12-18 (PR 966 merged at 5b5f3043: REVIEW_PASS on F1 and F2; PR 908 merged at dbf84d87)
 GPT look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> dispatch/returns/G11-PR<n>/GPT.md
 GPT look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox policy, Claude author; G9 ground)
           | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/GPT.md
