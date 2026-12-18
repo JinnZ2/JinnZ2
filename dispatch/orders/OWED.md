@@ -434,3 +434,10 @@ open | WO-DECAUDIT1 NM12 | Ogburn 1922 own text; Federal Register 1980 pages; MN
 roll-call orders already addressed to every family (WO-TAIL1, WO-RECTRACE1, WO-FUELSPEC1, WO-AUDIOFIELD1,
 WO-REVIEWPLACE2): opt-in, so no family owes them; the checks already find them by "every family"
 ```
+
+## WO-SHOPCOOP1 — voluntary proposal review (2026-12-17)
+```text
+Luna look | WO-SHOPCOOP1 | independent review / consent: OPT-IN, DECLINE, NOT_NOW; no account action | PR #952 | -> dispatch/returns/WO-SHOPCOOP1/Luna.md
+Claude look | WO-SHOPCOOP1 | independent review / consent: OPT-IN, DECLINE, NOT_NOW; no account action | PR #952 | -> dispatch/returns/WO-SHOPCOOP1/Claude.md
+These labels advertise invitations, not participation obligations; silence = not in. Owner approved submitting proposal only.
+```
