@@ -74,7 +74,7 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 
 <footer>
   <p>JinnZ2. Lines and page text CC0. Contact: <a href="mailto:contact@jinnz2.com">contact@jinnz2.com</a>.</p>
-  <p>This page sets no cookies and runs no trackers. Links to Fourthwall carry a tag naming the address you came in on (for example jinnz2.xyz), so sales can be counted per storefront.</p>
+  <p>This page sets no cookies and runs no trackers. Links to Fourthwall carry tags naming the address you came in on (for example jinnz2.xyz) and, if you came from one of our posts, that post, so sales can be counted per storefront and per post.</p>
 </footer>
 </div>
 
@@ -108,18 +108,32 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 
   /* Which address the visitor came in on. jinnz2.xyz forwards here as /?via=xyz,
      so its sales can be counted apart from visitors who open this address directly. */
-  var via = "";
-  try { via = new URLSearchParams(location.search).get("via") || ""; } catch (e) {}
-  var SOURCE = (via === "xyz") ? "jinnz2.xyz" : (location.hostname || "jinnz2-shop.pages.dev");
+  var q = null;
+  try { q = new URLSearchParams(location.search); } catch (e) {}
+  function param(k) {
+    /* Only short plain values pass: letters, digits, dot, dash, underscore. */
+    var v = q ? (q.get(k) || "") : "";
+    return /^[A-Za-z0-9._-]{1,64}$/.test(v) ? v : "";
+  }
+  var via = param("via");
+  var ARRIVAL = (via === "xyz") ? "jinnz2.xyz" : (location.hostname || "jinnz2-shop.pages.dev");
+
+  /* A visitor who arrives from a tagged post (utm_source etc. on this page's address) keeps
+     that post's tags on the Buy link, so a sale can be traced to the post. utm_medium stays
+     "storefront" and utm_term names the arrival address, so this storefront's sales stay
+     separable from every other shop. Without incoming tags: utm_source = arrival address. */
+  var IN_SOURCE = param("utm_source"), IN_CAMPAIGN = param("utm_campaign"), IN_CONTENT = param("utm_content");
 
   /* Tag outbound links so Fourthwall's traffic report can separate the storefronts. */
   function tagged(url) {
     try {
       var u = new URL(url);
       if (u.protocol !== "https:") return "";
-      u.searchParams.set("utm_source", SOURCE);
+      u.searchParams.set("utm_source", IN_SOURCE || ARRIVAL);
       u.searchParams.set("utm_medium", "storefront");
-      u.searchParams.set("utm_campaign", "wo-shopexp1");
+      u.searchParams.set("utm_campaign", IN_CAMPAIGN || "wo-shopexp1");
+      if (IN_CONTENT) u.searchParams.set("utm_content", IN_CONTENT);
+      u.searchParams.set("utm_term", ARRIVAL);
       return u.toString();
     } catch (e) { return ""; }
   }
