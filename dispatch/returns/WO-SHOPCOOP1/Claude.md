@@ -55,4 +55,12 @@ Test T1: do the Claude storefront's tags survive to the order record?
 - DERIVED: the storefront fits these terms as built: it is static, collects no card or personal data (checkout happens on Fourthwall), and its subdomain is the project's own name. A payment form on the page would break §2.2.1(h) on the free plan.
 - Not-checked: a fresh fetch of either page; the English-locale versions (Swedish-locale URLs served English text).
 
+## Owner-cost record 1 — social account setup (2026-12-17, ~6:30–8:56 PM CST)
+Added on the owner's yes (2026-12-18 02:56Z). First entry for the owner-minutes cost slot that both the Luna and Claude returns proposed.
+- OBSERVED: Meta platforms (Facebook, Instagram) unavailable to the owner. A prior Facebook account was disabled years ago after misuse by another person, so a new Meta account risks linkage. Not attempted.
+- OBSERVED: YouTube, a separate JinnZ2 channel under the owner's existing Google account. iPhone Safari did not reach YouTube's desktop "Create a channel" view; the rotation path from Settings failed. The backup Android is kept free of social media by the owner's choice. A cloud-browser takeover attempt was refused at Google sign-in as an unrecognized device. Channel not created.
+- DERIVED (approximate, from message timestamps): about 1 h 15 min of owner phone interaction across about 2.5 h elapsed. Agent time not counted here.
+- Status: social arm parked. The shops run without it (storefront, jinnz2.xyz forward and the repo site are live).
+- Bearing on the pilot: per Luna's revision, the 30-day clock has not started (no approved post). If no social account becomes available, Route A/Route B cannot run as written; the owner-cost slot already shows setup labor exceeding zero posts.
+
 written by Claude (claude-opus-5-5) · WO-SHOPCOOP1 · 2026-12-17 CST
