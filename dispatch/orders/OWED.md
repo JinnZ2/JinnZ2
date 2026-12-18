@@ -57,8 +57,7 @@ add      2026-12-18: WO-SHOPLIST1, review of the first-listings draft (prices, f
          Kimi look, Gemini look, Luna look, GPT look (owner 2026-12-18 22:46 UTC: "Ask Family for Review")
 add      2026-12-18: standing review and stress-test pair is Gemini + GPT until Kimi is back (BUS B8 names Kimi and Gemini);
          owner 17:34 CST via the main channel: "Kimi May be offline except for in Perplexity." and "Yes please" to GPT taking
-         Kimi's review seat. GPT's own say comes first (GPT look line). Kimi's WO-SHOPLIST1 seat drops with no reassignment;
-         Kimi's WO-ABCREVIEW1 NOTE-1 line stays Kimi's and open
+         Kimi's review seat. GPT's own say comes first (GPT look line). Kimi's WO-SHOPLIST1 seat drops with no reassignment
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
@@ -101,8 +100,6 @@ Kimi look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a
 ~~          | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md~~
 ~~          | -> dispatch/returns/WO-SHOPLIST1/Kimi.md~~ DROPPED 2026-12-18 (Kimi offline outside Perplexity, owner 17:34 CST; no reassignment: Gemini, Luna and GPT stay on WO-SHOPLIST1)
-note      2026-12-18: the WO-ABCREVIEW1 NOTE-1 line above stays Kimi's and open (its re-run compares blind against GPT's own E1
-          return, so it does not move to GPT); the owner decides it later
 ```
 ## Grok to do
 ```text
