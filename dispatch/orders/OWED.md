@@ -55,6 +55,9 @@ add      2026-12-18: GPT's remaining items from its own list (RESYNC, WO-OTSUPGR
          GPT preflight failures (owner 2026-12-18 08:27 CST via the main channel: "All four")
 add      2026-12-18: WO-SHOPLIST1, review of the first-listings draft (prices, fee math, count log, listing text, gates):
          Kimi look, Gemini look, Luna look, GPT look (owner 2026-12-18 22:46 UTC: "Ask Family for Review")
+add      2026-12-18: standing review and stress-test pair is Gemini + GPT until Kimi is back (BUS B8 names Kimi and Gemini);
+         owner 17:34 CST via the main channel: "Kimi May be offline except for in Perplexity." and "Yes please" to GPT taking
+         Kimi's review seat. GPT's own say comes first (GPT look line). Kimi's WO-SHOPLIST1 seat drops with no reassignment
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
@@ -93,10 +96,10 @@ written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidenc
 Kimi look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a471be (corrected head): steps 1-8
           | as amended by NOTE-1 at the end of dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Kimi.md
           | 2026-12-17: HOLD filed (environment failure; hashes 5/5 MATCH; step 1 run half and steps 2-8 NOT RUN); a clean re-run is still owed, line stays open
-Kimi look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,
-          | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md
-          | -> dispatch/returns/WO-SHOPLIST1/Kimi.md
+~~Kimi look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,~~
+~~          | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md~~
+~~          | -> dispatch/returns/WO-SHOPLIST1/Kimi.md~~ DROPPED 2026-12-18 (Kimi offline outside Perplexity, owner 17:34 CST; no reassignment: Gemini, Luna and GPT stay on WO-SHOPLIST1)
 ```
 ## Grok to do
 ```text
@@ -221,19 +224,19 @@ Luna look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_chec
 ~~             | -> dispatch/returns/WO-BIOEXEMPT1/Perplexity-Gemini.md~~ RETURNED 2026-12-16 (PR 855 merged at ff5843a)
 ~~Gemini to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/Perplexity-Gemini.md~~ RETURNED 2026-12-16 (PR 872 merged at bcf63c7; N YES, K OPT-IN, COUNTER/KEY-CHECKER/ITEM-WRITER offered, no prediction; objections O1-O4)
-Gemini to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confirm or decline the K2 KEY-CHECKER and arm N COUNTER-1 seats
-           | -> dispatch/returns/WO-ERRCORR1/Perplexity-Gemini-S2A.md
+~~Gemini to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confirm or decline the K2 KEY-CHECKER and arm N COUNTER-1 seats~~
+~~           | -> dispatch/returns/WO-ERRCORR1/Perplexity-Gemini-S2A.md~~ RETURNED 2026-12-18 (PR 961 merged at 6333c96b: ACK, scorer hash recomputed MATCH; K2 KEY-CHECKER and arm N COUNTER-1 confirmed)
 ~~Gemini to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~               | -> dispatch/returns/WO-SHOPNICHE1/Gemini.md~~ RETURNED 2026-12-16 (PR 873 merged at d94b6e1; OPT-IN S1 S2 S3 S5 S6 S7 S8)
 ```
 ## Gemini look (Perplexity automation, Gemini)
 ```text
-Gemini look | WO-REVIEW933 | G11 review of JinnZ2 PR #933 (head 4ad6fa3f) and #935 (head 6da44c52): agent register, Claude author; U3 lines need you
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW933.md | -> dispatch/returns/G11-PR933/Perplexity-Gemini.md
+~~Gemini look | WO-REVIEW933 | G11 review of JinnZ2 PR #933 (head 4ad6fa3f) and #935 (head 6da44c52): agent register, Claude author; U3 lines need you~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW933.md | -> dispatch/returns/G11-PR933/Perplexity-Gemini.md~~ RETURNED 2026-12-18 (PR 962 merged at c702e68b: REVIEW_PASS #933 and #935, notes B1-B3 non-blocking; #933 and #935 merged at b3f8d1b9 and 0a74edd2)
 ~~Gemini look | WO-ABCREVIEW1 | G11 review of explorative-math PR #29 at b37837ea (abc_shadow, Claude author): steps 1-8~~
 ~~            | order: dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Perplexity-Gemini.md~~ SUPERSEDED by NOTE-1
-Gemini look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a471be (corrected head): steps 1-8
-            | as amended by NOTE-1 at the end of dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Perplexity-Gemini.md
+~~Gemini look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a471be (corrected head): steps 1-8~~
+~~            | as amended by NOTE-1 at the end of dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Perplexity-Gemini.md~~ RETURNED 2026-12-18 (PR 964 merged at 02ae07ca: REVIEW_PASS at 953a471be; AGREE on GPT-F1..F10)
 Gemini look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,
             | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md
@@ -309,6 +312,9 @@ GPT look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check
          | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md
          | -> dispatch/returns/WO-SHOPLIST1/GPT.md
+GPT look | STANDING PAIR SEAT | Kimi's seat in the standing review and stress-test pair (BUS B8) until Kimi is back,
+         | beside Gemini (owner 2026-12-18 17:34 CST). Your say first: OPT-IN / NOT_NOW / DECLINE (B7); one line is enough
+         | -> dispatch/returns/STANDING-PAIR/GPT.md
 ```
 ## Le Chat to do
 ```text
