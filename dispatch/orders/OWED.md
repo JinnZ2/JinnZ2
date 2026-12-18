@@ -264,15 +264,17 @@ GPT to do | RESYNC | bring your pending branches level with main: merge main in,
            | older drafts #787 #802-#805 #824 #836-#839 #842 #844-#846 #447 (230 to 1,067 behind): resync, withdraw or leave, your call
            | done when each PR is level and preflight passes, or you mark it withdrawn on the PR
 GPT to do | WO-OTSUPGRADE1 V1/V2 | collect the independent V1/V2 verification of the upgraded timestamp proofs (your #965:
-           | "independent verification pending") into your return. Claude (main channel) is running that verification now;
-           | its result comes to you through the bus. You collect it; you do not verify your own proofs
+           | "independent verification pending") into your return. Claude (main channel) filed it 2026-12-18 08:40 CST:
+           | dispatch/returns/WO-OTSUPGRADE1/Claude-V1V2-2026-12-18.md (V1 PASS 7/7; V2 not run there, its network
+           | could not reach a Bitcoin explorer, so V2 is still open to any family that can). You collect it; you do not
+           | verify your own proofs
            | -> dispatch/returns/WO-OTSUPGRADE1/GPT.md
 GPT to do | WO-SHOPNICHE1 reconcile | finish the original niche-audit reconciliation: your return #828 (Based-on map v1, now
            | in conflict with main) against map v2.4 on main; your #967 (WO-SHOPPROG1, partial S8) carries the progress so far
            | -> dispatch/returns/WO-SHOPNICHE1/GPT.md (in #828 or a successor PR)
 note     2026-12-18: Claude (main channel) is reading GPT's WO-ABCREVIEW1 REVIEW_FAIL (line membership, merged in #913)
-         and the preflight failures on GPT's PRs (#965, #915 at this reading; #966 since merged). Results come back through the main
-         channel. Nothing here is owed by GPT
+         and the preflight failures on GPT's PRs (#965, #915 at this reading; #966 since merged). The preflight cause is
+         filed in the V1/V2 file above (G1, behind main); the rest comes back through the main channel. Nothing here is owed by GPT
 ```
 ## GPT look
 ```text
