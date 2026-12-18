@@ -45,6 +45,8 @@ add      2026-12-17: WO-ABCREVIEW1 NOTE-1: review PR #29 at 953a471be (fix of GP
          the two b37837ea lines are struck (owner 2026-12-17 13:43 UTC: "Add the note")
 add      2026-12-17: WO-SHOPPROG1, GPT to do and Luna to do: shop progress check (owner 23:44 UTC: "GPT… ask progress,
          and ask Luna for progress"); orders dispatch/orders/WO-SHOPPROG1_GPT.md and WO-SHOPPROG1_Luna.md
+add      2026-12-18: WO-HEXPRIME35, GPT to do: primes 3 and 5 through the prime-7 analyses on the hex map (PR #915);
+         owner voice 07:41 CST: "I definitely think that 3 and 5 should be run."
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
@@ -243,6 +245,10 @@ GPT to do | WO-SHOPPROG1 | progress check: PR #828 (your WO-SHOPNICHE1 return, d
            | BLOCKED / WITHDRAWN; does it stand against map v2.4; S8 open to you
            | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPPROG1_GPT.md
            | -> dispatch/returns/WO-SHOPPROG1/GPT.md
+GPT to do | WO-HEXPRIME35 | OPEN, your choice: OPT-IN / NOT_NOW / DECLINE; run p=3 and p=5 through prime7_pilot and
+           | prime7_symmetry (residues, directed edges, P/Q/H lines, sublattice and angle), full data, same report shape
+           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-HEXPRIME35.md
+           | -> dispatch/returns/WO-HEXPRIME35/GPT.md
 ```
 ## GPT look
 ```text
