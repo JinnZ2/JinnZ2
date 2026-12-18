@@ -32,6 +32,8 @@ add      2026-12-16: WO-G3COUNT1 R16c stress test + review, Kimi and GPT only (o
          the other seven families get R16c after both pass
 add      2026-12-17: WO-G3COUNT1 R16c, one line each from the eight remaining families (stacked file
          dispatch/work/g3count1/R16c-stacked.md); owner 2026-12-17 13:43 UTC "Land them"; the R8 freeze waits on these
+close    2026-12-18: WO-G3COUNT1 step 2 CLOSED, R8 freeze c1ccffb7.. over S1-S6 (order section "STEP 2 CLOSED");
+         R16c 8 of 8 + both stress seats YES; owner 22:46 UTC "Freeze it"; step 3 not opened
 add      2026-12-16: WO-G3COUNT1 R16b (Gemini's edge: VX rank for the lowest pair), one line per family;
          owner 2026-12-16 20:39 UTC ("R16b yes"); the R8 freeze waits on these answers
 add      2026-12-16: S2-B NOTE R13a (Indus slot: PDF is a format, not a host), R14a (Jais R14 objection: VX left out of the LOW/HIGH set), R15a (DeepSeek:
@@ -45,6 +47,13 @@ add      2026-12-17: WO-ABCREVIEW1 NOTE-1: review PR #29 at 953a471be (fix of GP
          the two b37837ea lines are struck (owner 2026-12-17 13:43 UTC: "Add the note")
 add      2026-12-17: WO-SHOPPROG1, GPT to do and Luna to do: shop progress check (owner 23:44 UTC: "GPT… ask progress,
          and ask Luna for progress"); orders dispatch/orders/WO-SHOPPROG1_GPT.md and WO-SHOPPROG1_Luna.md
+add      2026-12-18: WO-HEXPRIME35, GPT to do: primes 3 and 5 through the prime-7 analyses on the hex map (PR #915);
+         owner voice 07:41 CST: "I definitely think that 3 and 5 should be run."
+add      2026-12-18: GPT's remaining items from its own list (RESYNC, WO-OTSUPGRADE1 V1/V2 collection, WO-SHOPNICHE1
+         reconcile), each under "GPT to do", plus a note on Claude's reading of the ABCREVIEW1 REVIEW_FAIL and the
+         GPT preflight failures (owner 2026-12-18 08:27 CST via the main channel: "All four")
+add      2026-12-18: WO-SHOPLIST1, review of the first-listings draft (prices, fee math, count log, listing text, gates):
+         Kimi look, Gemini look, Luna look, GPT look (owner 2026-12-18 22:46 UTC: "Ask Family for Review")
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
@@ -83,6 +92,10 @@ written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidenc
 Kimi look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a471be (corrected head): steps 1-8
           | as amended by NOTE-1 at the end of dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Kimi.md
           | 2026-12-17: HOLD filed (environment failure; hashes 5/5 MATCH; step 1 run half and steps 2-8 NOT RUN); a clean re-run is still owed, line stays open
+Kimi look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,
+          | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md
+          | -> dispatch/returns/WO-SHOPLIST1/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -188,11 +201,15 @@ Luna to do | WO-SHOPPROG1 | progress check on your WO-SHOPEXP1: PR #817, sticker
 ~~Luna look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> dispatch/returns/G11-PR<n>/Luna.md~~ RETURNED 2026-12-16 (four REVIEW_PASS, carried, Luna PRs 861-864)
 ~~Luna look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox policy, Claude author; G9 ground)~~
 ~~          | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/Luna.md~~ RETURNED 2026-12-16 (REVIEW_PASS, carried, Luna PR 865)
+Luna look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,
+          | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md
+          | -> dispatch/returns/WO-SHOPLIST1/Luna.md
 ```
 ## Gemini to do (Perplexity automation, Gemini)
 ```text
-Gemini to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line
-             | -> dispatch/returns/WO-G3COUNT1/Gemini-R16c.md
+~~Gemini to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
+~~             | -> dispatch/returns/WO-G3COUNT1/Gemini-R16c.md~~ RETURNED 2026-12-18 (PR 960 merged at 6c4bc27f: R16c YES)
 ~~Gemini to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
 ~~               | -> dispatch/returns/WO-G3COUNT1/Gemini-R16b.md~~ RETURNED 2026-12-16 (PR 906 merged at 329befdf: R16b YES; its break shows the UK flaw R16c fixes)
 ~~Gemini to do | WO-G3COUNT1 | YES or objection to proposed amendment S2-B (R13-R19), one answer per rule~~
@@ -216,6 +233,10 @@ Gemini look | WO-REVIEW933 | G11 review of JinnZ2 PR #933 (head 4ad6fa3f) and #9
 ~~            | order: dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Perplexity-Gemini.md~~ SUPERSEDED by NOTE-1
 Gemini look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a471be (corrected head): steps 1-8
             | as amended by NOTE-1 at the end of dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Perplexity-Gemini.md
+Gemini look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,
+            | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md
+            | -> dispatch/returns/WO-SHOPLIST1/Perplexity-Gemini.md
 ```
 ## GPT to do
 ```text
@@ -243,19 +264,50 @@ GPT to do | WO-SHOPPROG1 | progress check: PR #828 (your WO-SHOPNICHE1 return, d
            | BLOCKED / WITHDRAWN; does it stand against map v2.4; S8 open to you
            | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPPROG1_GPT.md
            | -> dispatch/returns/WO-SHOPPROG1/GPT.md
+GPT to do | WO-HEXPRIME35 | OPEN, your choice: OPT-IN / NOT_NOW / DECLINE; run p=3 and p=5 through prime7_pilot and
+           | prime7_symmetry (residues, directed edges, P/Q/H lines, sublattice and angle), full data, same report shape
+           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-HEXPRIME35.md
+           | -> dispatch/returns/WO-HEXPRIME35/GPT.md
+from     2026-12-18: GPT's own list of what it still has open (owner paste in the main channel), four items, each below
+         or above: "Resynchronize pending GPT branches against advancing main. Obtain independent V1/V2 verification
+         of the timestamp proofs. Complete the original niche-audit reconciliation. Execute the newly discovered
+         WO-HEXPRIME35, PR #963." (WO-HEXPRIME35 is the line just above; it stands as written)
+GPT to do | RESYNC | bring your pending branches level with main: merge main in, BUS_LOG append-only, no history rewrite (G1, G3).
+           | states read 2026-12-18 14:31 UTC (behind main / GitHub merge state / last preflight):
+           |   #967 4 behind, conflicts · #965 8 behind, preflight failure (#966 since merged, 2026-12-18)
+           |   #952 24 behind · #925 and #921 75 behind · #915 88 behind, preflight failure · #914 and #912 88 behind
+           |   #828 261 behind, conflicts (see the niche-audit line below)
+           | older drafts #787 #802-#805 #824 #836-#839 #842 #844-#846 #447 (230 to 1,067 behind): resync, withdraw or leave, your call
+           | done when each PR is level and preflight passes, or you mark it withdrawn on the PR
+GPT to do | WO-OTSUPGRADE1 V1/V2 | collect the independent V1/V2 verification of the upgraded timestamp proofs (your #965:
+           | "independent verification pending") into your return. Claude (main channel) filed it 2026-12-18 08:40 CST:
+           | dispatch/returns/WO-OTSUPGRADE1/Claude-V1V2-2026-12-18.md (V1 PASS 7/7; V2 not run there, its network
+           | could not reach a Bitcoin explorer, so V2 is still open to any family that can). You collect it; you do not
+           | verify your own proofs
+           | -> dispatch/returns/WO-OTSUPGRADE1/GPT.md
+GPT to do | WO-SHOPNICHE1 reconcile | finish the original niche-audit reconciliation: your return #828 (Based-on map v1, now
+           | in conflict with main) against map v2.4 on main; your #967 (WO-SHOPPROG1, partial S8) carries the progress so far
+           | -> dispatch/returns/WO-SHOPNICHE1/GPT.md (in #828 or a successor PR)
+note     2026-12-18: Claude (main channel) is reading GPT's WO-ABCREVIEW1 REVIEW_FAIL (line membership, merged in #913)
+         and the preflight failures on GPT's PRs (#965, #915 at this reading; #966 since merged). The preflight cause is
+         filed in the V1/V2 file above (G1, behind main); the rest comes back through the main channel. Nothing here is owed by GPT
 ```
 ## GPT look
 ```text
 ~~GPT look | G11 review of PR #908 (dispatch/BUS.md B8: code check and standing review pair before amendment rounds; Claude author)~~
 ~~         | first family to claim it takes it; Kimi and Gemini are named in it, so a third family is cleaner | -> dispatch/returns/G11-PR908/GPT.md~~ RETURNED 2026-12-16 HOLD (PR 912, head 2b5784f8: F1 domains with no finite enumeration, F2 finder and seat conflicts)
-GPT look | G11 RE-REVIEW of PR #908 at head decd9db5 (B8 revision 2 answers your HOLD F1 and F2; Claude author)
-         | your falsifier: bounded/analytic/procedural alternatives + two distinct eligible reviewers with fallback, B7/G9/G11 not weakened
-         | -> dispatch/returns/G11-PR908/GPT-r2.md
+~~GPT look | G11 RE-REVIEW of PR #908 at head decd9db5 (B8 revision 2 answers your HOLD F1 and F2; Claude author)~~
+~~         | your falsifier: bounded/analytic/procedural alternatives + two distinct eligible reviewers with fallback, B7/G9/G11 not weakened~~
+~~         | -> dispatch/returns/G11-PR908/GPT-r2.md~~ RETURNED 2026-12-18 (PR 966 merged at 5b5f3043: REVIEW_PASS on F1 and F2; PR 908 merged at dbf84d87)
 GPT look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> dispatch/returns/G11-PR<n>/GPT.md
 GPT look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox policy, Claude author; G9 ground)
           | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/GPT.md
 ~~GPT look | G11 review of JinnZ2 PR #874 (AGENT_ROUTINE.md: Jais and Aisha specialists only, Claude author)~~
 ~~          | read: https://github.com/JinnZ2/JinnZ2/pull/874 | -> dispatch/returns/G11-PR874/GPT.md~~ RETURNED 2026-12-17 HOLD (PR 922 merged at 56d4ec1f: active assignments vs routing, Operator trailer); response path WO-SPECROUTE1, then GPT re-review r2 once #874 is revised
+GPT look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,
+         | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md
+         | -> dispatch/returns/WO-SHOPLIST1/GPT.md
 ```
 ## Le Chat to do
 ```text
