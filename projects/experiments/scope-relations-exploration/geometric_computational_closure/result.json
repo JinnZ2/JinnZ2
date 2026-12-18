@@ -1,0 +1,294 @@
+{
+  "examples": {
+    "square_all_toggles": {
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          0,
+          3,
+          1
+        ]
+      ],
+      "endpoint_only": true,
+      "lift_crosses": false,
+      "n": 4,
+      "nonclosing_computational_walk": null,
+      "potential": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reachable_lift_states": 4
+    },
+    "square_one_toggle": {
+      "edges": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          1
+        ]
+      ],
+      "endpoint_only": false,
+      "lift_crosses": true,
+      "n": 4,
+      "nonclosing_computational_walk": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "potential": null,
+      "reachable_lift_states": 8
+    },
+    "tree_all_toggles": {
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "endpoint_only": true,
+      "lift_crosses": false,
+      "n": 3,
+      "nonclosing_computational_walk": null,
+      "potential": [
+        0,
+        1,
+        0
+      ],
+      "reachable_lift_states": 3
+    },
+    "triangle_all_toggles": {
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "endpoint_only": false,
+      "lift_crosses": true,
+      "n": 3,
+      "nonclosing_computational_walk": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "potential": null,
+      "reachable_lift_states": 6
+    },
+    "triangle_two_toggles": {
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "endpoint_only": true,
+      "lift_crosses": false,
+      "n": 3,
+      "nonclosing_computational_walk": null,
+      "potential": [
+        0,
+        1,
+        0
+      ],
+      "reachable_lift_states": 3
+    }
+  },
+  "frontier": [
+    "noncommuting reversible operators",
+    "projection plus measurement uncertainty",
+    "test actual physical implementation separately"
+  ],
+  "scope": {
+    "cost": "UNKNOWN; no physical or energy implication",
+    "finite_bounds": [
+      3,
+      4,
+      5
+    ],
+    "graph": "connected simple undirected labeled-vertex graphs; every possible edge absent, XOR0 or XOR1",
+    "operator": "each traversal applies h <- h XOR w(edge); reverse uses same involution",
+    "state": "(v,h), h in {0,1}; project to v"
+  },
+  "sweeps": [
+    {
+      "by_edge_count": {
+        "2": {
+          "endpoint_only": 12,
+          "path_dependent": 0
+        },
+        "3": {
+          "endpoint_only": 4,
+          "path_dependent": 4
+        }
+      },
+      "counts": {
+        "configurations": 27,
+        "connected": 20,
+        "criterion_failures": 0,
+        "endpoint_only": 16,
+        "path_dependent": 4
+      },
+      "edge_strata_checked": 2,
+      "n": 3
+    },
+    {
+      "by_edge_count": {
+        "3": {
+          "endpoint_only": 128,
+          "path_dependent": 0
+        },
+        "4": {
+          "endpoint_only": 120,
+          "path_dependent": 120
+        },
+        "5": {
+          "endpoint_only": 48,
+          "path_dependent": 144
+        },
+        "6": {
+          "endpoint_only": 8,
+          "path_dependent": 56
+        }
+      },
+      "counts": {
+        "configurations": 729,
+        "connected": 624,
+        "criterion_failures": 0,
+        "endpoint_only": 304,
+        "path_dependent": 320
+      },
+      "edge_strata_checked": 4,
+      "n": 4
+    },
+    {
+      "by_edge_count": {
+        "4": {
+          "endpoint_only": 2000,
+          "path_dependent": 0
+        },
+        "5": {
+          "endpoint_only": 3552,
+          "path_dependent": 3552
+        },
+        "6": {
+          "endpoint_only": 3280,
+          "path_dependent": 9840
+        },
+        "7": {
+          "endpoint_only": 1920,
+          "path_dependent": 13440
+        },
+        "8": {
+          "endpoint_only": 720,
+          "path_dependent": 10800
+        },
+        "9": {
+          "endpoint_only": 160,
+          "path_dependent": 4960
+        },
+        "10": {
+          "endpoint_only": 16,
+          "path_dependent": 1008
+        }
+      },
+      "counts": {
+        "configurations": 59049,
+        "connected": 55248,
+        "criterion_failures": 0,
+        "endpoint_only": 11648,
+        "path_dependent": 43600
+      },
+      "edge_strata_checked": 7,
+      "n": 5
+    }
+  ]
+}
