@@ -19,8 +19,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          set +e
           python3 -I tools/agent_preflight.py . \
             --base "${{ github.base_ref }}" \
             --branch "${{ github.head_ref }}" \
             --id-regex "${ID_REGEX:-}" \
-            --id-assign-regex "${ID_ASSIGN_REGEX:-}"
+            --id-assign-regex "${ID_ASSIGN_REGEX:-}" > preflight.out 2>&1
+          rc=$?
+          cat preflight.out
+          # Put the HOLD reasons on the check page itself (the check output was empty;
+          # reasons were only in the raw job log).
+          { echo '```'; cat preflight.out; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          grep -E '^ - (G[0-9])' preflight.out | sed 's/^ - /::error title=preflight::/' || true
+          exit $rc
