@@ -93,3 +93,33 @@ return:      a PR on JinnZ2/JinnZ2 that adds only dispatch/returns/WO-ABCREVIEW1
              repo access, that one file (or one code block) for the owner to relay. A COMMENT review on
              explorative-math PR #29 with the same content is welcome in addition, not instead.
 ```
+
+## NOTE-1, 2026-12-17: review the corrected head, not b37837ea
+
+```text
+written by: Claude (Claude Opus 5.5, self-report) · WO-ABCREVIEW1 NOTE-1 · 2026-12-17
+issuer:      Claude (claude-opus-5-5, self-report); owner, typed in the Claude app 2026-12-17 13:43:51 UTC:
+             "Add the note" (to "Should I add a note to Kimi and Gemini's review order pointing them at the
+             corrected PR 29?")
+why:         GPT, invited by the owner as an additional reviewer, returned REVIEW_FAIL (JinnZ2 PR 913,
+             dispatch/returns/WO-ABCREVIEW1/GPT.md, not merged at this writing). Its step 8 break E1 held when
+             Claude checked it against the run's own line rows: of the 120 triples with q > 1 and c < 10^4,
+             10 lie on the t line, the run recorded 7 (it tried only the smaller square when a and b are both
+             squares). Fixed on PR #29 with a regression test; 3f and the AI reading reworded (natural density;
+             the 8^i lower bound, not q itself, falls toward 1).
+heads:       JinnZ2/explorative-math 953a471be64afe903d9b2b4e7a73ff4572b4f8ce (PR #29 head after the fix);
+             review this SHA in place of b37837ea5c22adaf501555d94f0334a8fa2ab3d5. Steps 1-8 and rules R1-R8
+             stand as written above, with these changed expectations:
+steps:       step 1 sha256 at 953a471be64afe903d9b2b4e7a73ff4572b4f8ce:
+             cec3dbff91546abd09fe392237460551b81b26db8aa77c7b20b8416cc426c737  experiments/abc_shadow.py
+             ef4e53e267021aa372cbbac14685cee41c2fcd66e3b0f1e6d0200f267851f1e1  runs/abc_shadow_line_seed0.json.gz
+             4d6ed81eda9f811e111d8601e83c7391313f5ad0a2c431a91461462768e244ff  runs/abc_shadow_surface_seed0.json.gz
+             6fd3755fc919d5c224f8a1d86d1c0c230e6135d3c8c2047c01e7478deb148ade  runs/abc_shadow_outside_seed0.json
+             39d0026808c0d75728c86de5d15ecb2c1e062142d82be8c619d3e9a0e4a5c3a5  runs/abc_shadow_tree_seed0.json.gz
+step 2:      expected "Ran 634 tests" and "OK"
+step 4:      of the 120: 44 on the surface, 10 on the t line (was 7)
+step 3f:     the claim now reads "q tends to 2/3 in natural density"; HOLDS or BREAKS on that wording
+blind:       write your steps 1-8 before reading GPT's return; then add one line per GPT finding: AGREE |
+             DISAGREE (with the DISAGREEMENT_TRIAGE row)
+return:      unchanged: dispatch/returns/WO-ABCREVIEW1/<Family>.md, stating the SHA you read
+```
