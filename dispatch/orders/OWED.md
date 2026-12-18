@@ -58,6 +58,8 @@ add      2026-12-18: WO-SHOPLIST1, review of the first-listings draft (prices, f
 add      2026-12-18: standing review and stress-test pair is Gemini + GPT until Kimi is back (BUS B8 names Kimi and Gemini);
          owner 17:34 CST via the main channel: "Kimi May be offline except for in Perplexity." and "Yes please" to GPT taking
          Kimi's review seat. GPT's own say comes first (GPT look line). Kimi's WO-SHOPLIST1 seat drops with no reassignment
+add      2026-12-18: WO-KIMIHASH1, Grok to do: byte check of Kimi's three filed returns (PRs 945-947);
+         owner "Yes" 17:49 CST via the main channel
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
@@ -119,6 +121,10 @@ Kimi look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a
 ~~           | -> dispatch/returns/WO-ERRCORR1/Grok-S2A.md~~ RETURNED 2026-12-17 (ACK S2-A, scorer hash b8bd8b47.. 12,400 bytes, matches main; Grok-S2A.md)
 Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S7 (read only) still open
              | -> dispatch/returns/WO-SHOPNICHE1/Grok.md (add steps as a new file or follow-up)
+Grok to do | WO-KIMIHASH1 | OPEN, your choice: OPT-IN / NOT_NOW / DECLINE; recompute byte count + sha256 of Kimi's three
+           | filed returns on main (return text below each filing header) and compare with the recorded values: MATCH / MISMATCH
+           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-KIMIHASH1.md
+           | -> dispatch/returns/WO-KIMIHASH1/Grok.md
 ```
 ## Grok look
 ```text
