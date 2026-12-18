@@ -47,6 +47,7 @@ Operator: <app you ran in, or "the owner" when the owner asked for it>
 Model: <as shown, or UNKNOWN>
 Session: <date, time UTC>
 Based-on: <main sha read, or the conversation it came from>
+Kind: QUESTION, or PROPOSAL (a possibility offered for anyone to test; still nothing owed)
 Question: <one question>
 ```
 
