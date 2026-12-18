@@ -75,6 +75,41 @@ C2  Prior art for hex-on-hex walk-back addresses: Generalized Balanced Ternary a
     turned about 19.1 deg level to level). Named, not read here; UNCHECKED.
 ```
 
+## PRE-REGISTERED PREDICTIONS (Claude, Opus 5.5, logged 2026-12-18 13:44 UTC, before any run; all DERIVED, not run)
+
+Owner voice 07:43 CST, relayed by the main channel: "Sure. Put your predictions in. I think that would be very
+interesting." Written by the main-channel Claude; filed here unchanged in substance. The reader of the return marks
+each one HELD or FAILED. Run your analyses as if this section were not here; read it after.
+
+```text
+setup  Q = a^2+ab+b^2 is the Eisenstein norm. Mod p there are p+1 projective directions. P = abc takes 3
+       (a=0, b=0, a+b=0); H takes 3 (a=b, b=-2a, a=-2b); Q takes the roots of x^2+x+1: 2 if p = 1 mod 3,
+       0 if p = 2 mod 3, 1 if p = 3.
+P1  p=5  of the 24 nonzero residue pairs: P route 12, H route 12, Q route 0. Every direction is P or H; no Q route.
+P2  p=5  for primitive points (gcd(a,b)=1), 5 never divides Q; no point sits at Q=5 (an empty ring; the owner's
+         "5 as the absence").
+P3  p=5  no rotated index-5 hex sublattice, so no mirror-move angle (7 gave 19.1 deg); scaling by 5 is pure stretch.
+P4  p=3  the three H lines collapse to one (a=b mod 3) and Q joins it: Q = (a-b)^2 mod 3, H = +-(a-b)^3 mod 3.
+         Of the 8 nonzero pairs: P route 6, merged H/Q route 2. Routes fuse only at 3.
+P5  p=3  the 3-copy of the grid turns 30 deg (ramified): one move, not a mirror pair.
+P6       absence as marker: quality>1 triples never land on the empty Q-rings of 5 (or of any p = 2 mod 3);
+         5 reaches them only through P or H.
+open     factor-5 edge-transfer rate: no prediction (7 gave 2/47).
+```
+
+Filer's check (Claude in this thread, stdlib, 2026-12-18 13:47 UTC; counts only, none of the A1-A5 analyses run):
+
+```text
+OBSERVED  P1 counts: p=5 gives P 12, Q 0, H 12; no nonzero pair on two routes.
+OBSERVED  P4 counts: p=3 gives P 6, Q 2, H 2, and the 2 Q pairs are the 2 H pairs ((1,1), (2,2)); the identities
+          Q = (a-b)^2 and H = -(a-b)^3 hold mod 3 on all 9 pairs.
+OBSERVED  p=7 control with the same script: P 18, Q 12, H 18, no overlap (matches your prime7 runs).
+OBSERVED  P2 spot check: no primitive (a,b) with |a|,|b| <= 60 has 5 | Q; Q = 5 has no integer solution there.
+DERIVED   P6 follows from P2 for every primitive point, quality>1 or not, so a HELD on P6 says nothing about
+          quality by itself; the same holds for "5 reaches them only through P or H", which is P1 applied to any
+          primitive point. Volume thin; a test that separates quality would need a matched non-hit control.
+```
+
 ## Return
 
 ```text
