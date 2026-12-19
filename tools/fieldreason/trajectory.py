@@ -99,14 +99,26 @@ def assess(goal: str, metric: str, metric_is_gauge: Optional[bool], pushes: List
     if not couplings:
         void.append("no couplings listed: what does pushing the metric move besides the metric?")
     couplings_known = bool(couplings) and all(c.get("direction") in DIRECTIONS for c in couplings)
-    if emerge and not bad and not on_metric and couplings_known:  # Gemini WO-REVIEW981 break 4
+    # GPT WO-REVIEW981 break 4: an unknown push target is not "no push on the metric"
+    push_unknown = [p for p in pushes if p.get("acts_on") not in ("metric", "condition")]
+    for p in push_unknown:
+        void.append(f"push '{p.get('action')}': does it act on {metric} or on a condition?")
+    if (emerge and not bad and not on_metric and couplings_known  # Gemini WO-REVIEW981 break 4
+            and not push_unknown and metric_is_gauge is not None):
         verdict = "EMERGENT_PATH"
     elif bad or (on_metric and metric_is_gauge) or not conditions:
         verdict = "TRAJECTORY_RISK"
     else:
         verdict = VOID
-    restated = (f"set {', '.join(c['condition'] for c in emerge)}; read {metric} as the gauge"
-                if emerge else VOID)
+    if not emerge:
+        restated = VOID
+    elif metric_is_gauge is True:
+        restated = f"set {', '.join(c['condition'] for c in emerge)}; read {metric} as the gauge"
+    elif metric_is_gauge is False:
+        restated = f"set {', '.join(c['condition'] for c in emerge)}; {metric} is the thing itself, not a gauge"
+    else:  # GPT WO-REVIEW981 break 4: restatement qualified by gauge status
+        restated = (f"set {', '.join(c['condition'] for c in emerge)}; read {metric} as the gauge "
+                    f"only if it is one (VOID: gauge status unknown)")
     anc = anchor(energy_base, precedent)
     if anc["status"] != "ANCHORED":
         void.append(f"anchor {anc['status']}: missing {', '.join(anc['missing'])}")
