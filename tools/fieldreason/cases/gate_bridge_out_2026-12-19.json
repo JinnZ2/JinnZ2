@@ -1,0 +1,158 @@
+{
+ "bits": "001000010101001010110101000000000001000000000010100000000000010000",
+ "report": {
+  "modality": "scene_structure",
+  "bit_depth": 3,
+  "bits": 66,
+  "checksum": "d20e1281c8818742bf7b41d01f9346d4047a29ffed5b28b1976baadb574beefd",
+  "encoding_version": "0.1"
+ },
+ "layout": {
+  "header": "[n_parts 4b][n_links 4b]",
+  "per part": "[kind 3b] then per field [present 1b][sign 1b, signed fields only][magnitude 3b Gray]",
+  "fields": [
+   {
+    "name": "lean",
+    "from": "lean from true vertical",
+    "signed": true,
+    "unit": "deg",
+    "bands": [
+     0.0,
+     0.5,
+     1.0,
+     2.0,
+     3.0,
+     5.0,
+     10.0,
+     20.0
+    ]
+   },
+   {
+    "name": "lean_rate",
+    "from": "lean rate",
+    "signed": true,
+    "unit": "deg/year",
+    "bands": [
+     0.0,
+     0.1,
+     0.25,
+     0.5,
+     1.0,
+     2.0,
+     5.0,
+     10.0
+    ]
+   },
+   {
+    "name": "rel_depth",
+    "from": "median depth",
+    "signed": false,
+    "unit": "relative 0..1",
+    "bands": [
+     0.0,
+     0.125,
+     0.25,
+     0.375,
+     0.5,
+     0.625,
+     0.75,
+     0.875
+    ]
+   },
+   {
+    "name": "hinge_offset",
+    "from": "hinge offset",
+    "signed": false,
+    "unit": "m",
+    "bands": [
+     0.0,
+     0.002,
+     0.005,
+     0.01,
+     0.02,
+     0.05,
+     0.1,
+     0.2
+    ]
+   },
+   {
+    "name": "sag_ratio",
+    "from": "panel sag over span",
+    "signed": false,
+    "unit": "ratio",
+    "bands": [
+     0.0,
+     0.002,
+     0.005,
+     0.01,
+     0.02,
+     0.05,
+     0.1,
+     0.2
+    ]
+   }
+  ],
+  "per link": "[part index 4b][attached to part index 4b]",
+  "part record bits": 25
+ },
+ "part_order": [
+  "hinge_post",
+  "leaf"
+ ],
+ "decoded": {
+  "parts": [
+   {
+    "index": 0,
+    "kind": "post",
+    "lean": {
+     "band": 3,
+     "magnitude_low": 2.0,
+     "magnitude_high": 3.0,
+     "sign": 1,
+     "unit": "deg"
+    },
+    "lean_rate": {
+     "band": 4,
+     "magnitude_low": 1.0,
+     "magnitude_high": 2.0,
+     "sign": 1,
+     "unit": "deg/year"
+    },
+    "rel_depth": {
+     "band": 3,
+     "magnitude_low": 0.375,
+     "magnitude_high": 0.5,
+     "sign": 1,
+     "unit": "relative 0..1"
+    },
+    "hinge_offset": "VOID",
+    "sag_ratio": "VOID"
+   },
+   {
+    "index": 1,
+    "kind": "gate_leaf",
+    "lean": "VOID",
+    "lean_rate": "VOID",
+    "rel_depth": {
+     "band": 3,
+     "magnitude_low": 0.375,
+     "magnitude_high": 0.5,
+     "sign": 1,
+     "unit": "relative 0..1"
+    },
+    "hinge_offset": "VOID",
+    "sag_ratio": "VOID"
+   }
+  ],
+  "links": [
+   {
+    "part": 1,
+    "attached_to": 0
+   }
+  ]
+ },
+ "round_trip_same_bits": true,
+ "every_value_inside_its_band": true,
+ "not_encodable_atm": "GIES octahedral tokens: no reading of scene parts onto O/I/X/D states exists",
+ "provenance": "DERIVED from the scene record; band edges PROPOSED; layout from the bridge repo's encoder conventions at d77b73e"
+}

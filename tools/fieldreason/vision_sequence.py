@@ -191,8 +191,9 @@ def to_scene(latest: dict, rates: List[dict], scene_name: str, purposes: Dict[st
             "components": comps, "trends": trends}
 
 
-def gate_example() -> dict:
-    """Worked example. Every model output below is HAND-MADE and ILLUSTRATIVE: no model was run."""
+def gate_example(bridge: bool = False) -> dict:
+    """Worked example. Every model output below is HAND-MADE and ILLUSTRATIVE: no model was run.
+    bridge=True adds the optional Geometric-to-Binary bridge output (bridge_out.py) beside the plain scene record."""
     def cap(d, roll, post_top_x):
         return {"date": d, "camera_roll_deg": roll, "scale_ref": None, "stages": {
             "S1": {"model": "yolo-type", "version": "example", "detections": [
@@ -216,8 +217,13 @@ def gate_example() -> dict:
                      {"leaf": ["hinge_post"]})
     req = [{"id": "REQ-ILLUSTRATIVE-2", "text": "post within 5 deg of vertical (illustrative)",
             "variable": "lean from true vertical", "limit": 5.0, "unit": "deg"}]
-    return {"captures": [a, b], "rates": rates, "scene": scene, "scan": ss.scan(scene, req)}
+    out = {"captures": [a, b], "rates": rates, "scene": scene, "scan": ss.scan(scene, req)}
+    if bridge:  # optional stage; the plain scene record above stays the record
+        import bridge_out
+        out["bridge"] = bridge_out.encode_scene(scene)
+    return out
 
 
 if __name__ == "__main__":
-    print(json.dumps(gate_example(), indent=1, default=str))
+    import sys
+    print(json.dumps(gate_example(bridge="--bridge" in sys.argv), indent=1, default=str))

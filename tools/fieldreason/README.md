@@ -1,4 +1,4 @@
-Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; 8 for the vision sequence; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
+Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; 8 for the vision sequence; 7 for the bridge output; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
 fixed 2026-12-19); GPT not yet; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
 written by: Claude (Anthropic family) · fieldreason · 2026-12-19 · co-authored, CC0
 source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received). Owner request,
@@ -233,3 +233,30 @@ GATE EXAMPLE (all model outputs ILLUSTRATIVE)
 Not established (vision sequence): no model has been run; the match floor is uncalibrated; image-axis lean assumes
 the camera looks square-on (perspective not corrected); depth is relative without a scale reference. Also changes
 scene_scan.mandate_overlay so a zero or receding trend says so instead of "watch".
+
+### Optional output: Geometric-to-Binary bridge (added 2026-12-19)
+
+Owner, voice 2026-12-19 15:46 UTC: "Let's set that up as an option on there."
+
+```text
+FILES   bridge_out.py, test_bridge_out.py (7 tests), cases/gate_bridge_out_2026-12-19.json
+USE     vision_sequence.gate_example(bridge=True)   or   python3 vision_sequence.py --bridge
+        bridge_out.encode_scene(scene_record) -> bits, decode, round-trip check, layout, report
+
+FROM THE BRIDGE REPO (Geometric-to-Binary-Computational-Bridge @ d77b73e)
+  BinaryBridgeEncoder shape (from_geometry / to_binary / sha256 checksum / report)
+  bridges/common.py gray_code, bits_from_int, band_index, gray_bits (copied; checked against the repo when
+    BRIDGE_REPO is set)
+  field pattern [flag 1b][magnitude 3b Gray over 8 bands]; fixed-width records (GIES-8)
+
+LAYOUT  [n_parts 4b][n_links 4b]
+        per part [kind 3b] + lean, lean_rate (signed) + rel_depth, hinge_offset, sag_ratio
+          each [present 1b][sign 1b if signed][magnitude 3b Gray]   = 25 bits per part
+        per link [part 4b][attached to 4b]
+GATE    66 bits; post lean band 2-3 deg, rate band 1-2 deg/yr; offset and sag VOID (not measured);
+        leaf -> post link; decode re-encodes to the same bits; every value inside its band
+```
+
+Banded by design: a value comes back as its band, not the number; the plain scene record stays beside it. Band
+edges PROPOSED, uncalibrated. GIES octahedral tokens (O/I/X/D) not used: no reading of scene parts onto those
+states exists, so not encodable atm. Hinge offset and panel sag have slots but no stage measures them yet.
