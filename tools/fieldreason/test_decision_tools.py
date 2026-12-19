@@ -169,5 +169,30 @@ class PromiseGapUnknownBacking(unittest.TestCase):
         self.assertEqual(r["gap_units_is"], "complete")
 
 
+
+class GPTReview981Breaks983(unittest.TestCase):
+    """Regression for GPT WO-REVIEW981 breaks 3-4, with GPT's own inputs."""
+
+    def test_break3_unknown_backing_gap_is_floor(self):
+        import promise_load as pl
+        r = pl.promise_gap([{"promise": "x", "backed_by_structure": None, "delivered_fraction": 0}])
+        self.assertEqual(r["gap_units_is"], "floor")
+        self.assertEqual(r["gap_unknown"], ["x"])
+
+    def test_break4_unknown_gauge_and_target_is_not_emergent(self):
+        import trajectory as tr
+        r = tr.assess("g", "m", None, [{"action": "x", "acts_on": None}],
+                      [{"condition": "c", "makes_metric_emerge": True}],
+                      [{"variable": "v", "entity": "e", "direction": "neutral", "delay": None}])
+        self.assertNotEqual(r["verdict"], "EMERGENT_PATH")
+        self.assertIn("gauge status unknown", r["restated"])
+        self.assertTrue(any("push 'x'" in v for v in r["void"]))
+        k = tr.assess("g", "m", True, [{"action": "x", "acts_on": "condition"}],
+                      [{"condition": "c", "makes_metric_emerge": True}],
+                      [{"variable": "v", "entity": "e", "direction": "neutral", "delay": "immediate"}])
+        self.assertEqual(k["verdict"], "EMERGENT_PATH")
+        self.assertEqual(r["anchor"], k["anchor"])
+
+
 if __name__ == "__main__":
     unittest.main()
