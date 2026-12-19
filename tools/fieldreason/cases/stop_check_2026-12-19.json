@@ -1,0 +1,271 @@
+{
+ "road_treatment": {
+  "her_read": {
+   "wisconsin": "contract plowing per county",
+   "minnesota": "central; pulls crews to the metro when swamped",
+   "wish": "a layered fallback: county first, then state",
+   "crash_count": "I-90/94 Osseo to Wisconsin Dells, about 95 miles, one freeze-thaw event: 7 rigs seen going, 2 more coming back, 9 total, a floor (tow backlog 2 days)",
+   "gauge": "heavy-wrecker and tow company books count every rig off the road; patrol logs miss carrier-dispatched tows and trucks helping trucks",
+   "tag": "OBSERVED (her words)"
+  },
+  "check": {
+   "claim": "we can't layer county and state road treatment: who pays, it's a different jurisdiction, and who's liable",
+   "domain": "winter road maintenance",
+   "classes": [
+    "funding_who_pays",
+    "liability",
+    "jurisdiction_mandate"
+   ],
+   "matched": {
+    "funding_who_pays": [
+     "pays",
+     "who pays"
+    ],
+    "liability": [
+     "liable"
+    ],
+    "jurisdiction_mandate": [
+     "county",
+     "jurisdiction"
+    ]
+   },
+   "per_class": [
+    {
+     "barrier": "funding_who_pays",
+     "verdict": "CHOICE",
+     "why": "this barrier has been beaten before; see mechanisms and what decayed",
+     "precedents": [
+      {
+       "id": "EMAC",
+       "name": "Emergency Management Assistance Compact",
+       "domain": "interstate disaster mutual aid",
+       "when": "ratified by Congress 1996 (Public Law 104-321); all 50 states, DC, PR, Guam, USVI, CNMI",
+       "mechanism": "a compact that settles liability and reimbursement in advance; licenses and certifications honored across state lines; agreed terms form a binding agreement",
+       "decayed_or_failed": "VOID",
+       "sources": [
+        "emacweb.org, 'What is EMAC'"
+       ],
+       "tag": "OBSERVED (source read)"
+      },
+      {
+       "id": "MABAS",
+       "name": "Mutual Aid Box Alarm System",
+       "domain": "fire, rescue and EMS mutual aid",
+       "when": "northern Illinois since the late 1960s; Wisconsin from 1987; Wisconsin SB642 signed 2006-04-05",
+       "mechanism": "members share equipment, personnel and services at no cost; recovered costs shared equitably; responders stay employees of their home department; divisions mostly follow county lines",
+       "decayed_or_failed": "slow and partial build-out: a division takes 12-18 months to stand up; at the article's date 32 Wisconsin counties had divisions, 14 more in progress",
+       "sources": [
+        "City of Fond du Lac Fire, 'Mutual Aid Box Alarm System'"
+       ],
+       "tag": "OBSERVED (source read)"
+      },
+      {
+       "id": "WISDOT_COUNTY",
+       "name": "Wisconsin state highways maintained by county highway departments",
+       "domain": "winter road maintenance",
+       "when": "current: WisDOT contracts with all 72 county highway departments to maintain the state highway system",
+       "mechanism": "the state pays the county crews already on the ground, by contract",
+       "decayed_or_failed": "VOID",
+       "sources": [
+        "WisDOT, 'Everything you've ever wanted to know about winter road maintenance'"
+       ],
+       "tag": "OBSERVED (source read)"
+      }
+     ]
+    },
+    {
+     "barrier": "liability",
+     "verdict": "CHOICE",
+     "why": "this barrier has been beaten before; see mechanisms and what decayed",
+     "precedents": [
+      {
+       "id": "EMAC",
+       "name": "Emergency Management Assistance Compact",
+       "domain": "interstate disaster mutual aid",
+       "when": "ratified by Congress 1996 (Public Law 104-321); all 50 states, DC, PR, Guam, USVI, CNMI",
+       "mechanism": "a compact that settles liability and reimbursement in advance; licenses and certifications honored across state lines; agreed terms form a binding agreement",
+       "decayed_or_failed": "VOID",
+       "sources": [
+        "emacweb.org, 'What is EMAC'"
+       ],
+       "tag": "OBSERVED (source read)"
+      }
+     ]
+    },
+    {
+     "barrier": "jurisdiction_mandate",
+     "verdict": "CHOICE",
+     "why": "this barrier has been beaten before; see mechanisms and what decayed",
+     "precedents": [
+      {
+       "id": "EMAC",
+       "name": "Emergency Management Assistance Compact",
+       "domain": "interstate disaster mutual aid",
+       "when": "ratified by Congress 1996 (Public Law 104-321); all 50 states, DC, PR, Guam, USVI, CNMI",
+       "mechanism": "a compact that settles liability and reimbursement in advance; licenses and certifications honored across state lines; agreed terms form a binding agreement",
+       "decayed_or_failed": "VOID",
+       "sources": [
+        "emacweb.org, 'What is EMAC'"
+       ],
+       "tag": "OBSERVED (source read)"
+      },
+      {
+       "id": "MABAS",
+       "name": "Mutual Aid Box Alarm System",
+       "domain": "fire, rescue and EMS mutual aid",
+       "when": "northern Illinois since the late 1960s; Wisconsin from 1987; Wisconsin SB642 signed 2006-04-05",
+       "mechanism": "members share equipment, personnel and services at no cost; recovered costs shared equitably; responders stay employees of their home department; divisions mostly follow county lines",
+       "decayed_or_failed": "slow and partial build-out: a division takes 12-18 months to stand up; at the article's date 32 Wisconsin counties had divisions, 14 more in progress",
+       "sources": [
+        "City of Fond du Lac Fire, 'Mutual Aid Box Alarm System'"
+       ],
+       "tag": "OBSERVED (source read)"
+      },
+      {
+       "id": "FIRSTNET",
+       "name": "FirstNet nationwide public safety broadband network",
+       "domain": "public safety radio and data",
+       "when": "9/11 showed radios could not easily operate across agencies; 9/11 Commission 2004 recommended a nationwide network; created by the Middle Class Tax Relief and Job Creation Act, Feb 2012 (P.L. 112-96)",
+       "mechanism": "one national authority and one network that agencies join",
+       "decayed_or_failed": "time: about 11 years from the 2001 failure to the 2012 law (DERIVED from the dates)",
+       "sources": [
+        "FirstNet Authority, 'History'"
+       ],
+       "tag": "OBSERVED (source read); lag DERIVED"
+      },
+      {
+       "id": "WISDOT_COUNTY",
+       "name": "Wisconsin state highways maintained by county highway departments",
+       "domain": "winter road maintenance",
+       "when": "current: WisDOT contracts with all 72 county highway departments to maintain the state highway system",
+       "mechanism": "the state pays the county crews already on the ground, by contract",
+       "decayed_or_failed": "VOID",
+       "sources": [
+        "WisDOT, 'Everything you've ever wanted to know about winter road maintenance'"
+       ],
+       "tag": "OBSERVED (source read)"
+      }
+     ]
+    }
+   ],
+   "same_domain_failures": [
+    {
+     "id": "I35W_2021",
+     "decayed_or_failed": "NTSB: probable cause ice on the elevated roadway; the operator's roadway monitoring was deficient and missed the need for more deicing when precipitation came: delegation without monitoring"
+    }
+   ],
+   "questions": [
+    "Is it actually that? What evidence was offered for the barrier: VOID unless given",
+    "What solved it before? (precedents above)",
+    "What part of the fix did not work or decayed? (decayed_or_failed)",
+    "Is there a physical constraint, with its physics? If none is named, it is not a STOP"
+   ],
+   "kind": "ASSESSMENT",
+   "note": "not a judgment of who raised the barrier; precedents show a choice exists, not that this case will go the same way"
+  },
+  "sourced_beside_it": [
+   "WISDOT_COUNTY: the state already pays county crews by contract (Wisconsin)",
+   "I35W_2021: delegated treatment failed where monitoring was deficient: carry the monitoring with the layering"
+  ],
+  "not_read": "Minnesota's arrangement as she describes it: not checked against a MnDOT source (VOID)"
+ },
+ "self_test": {
+  "line": "who pays and who's liable",
+  "raised_by": "the voice assistant on the call (assistant-side)",
+  "check": {
+   "claim": "who pays and who's liable",
+   "domain": "winter road maintenance",
+   "classes": [
+    "funding_who_pays",
+    "liability"
+   ],
+   "matched": {
+    "funding_who_pays": [
+     "pays",
+     "who pays"
+    ],
+    "liability": [
+     "liable"
+    ]
+   },
+   "per_class": [
+    {
+     "barrier": "funding_who_pays",
+     "verdict": "CHOICE",
+     "why": "this barrier has been beaten before; see mechanisms and what decayed",
+     "precedents": [
+      {
+       "id": "EMAC",
+       "name": "Emergency Management Assistance Compact",
+       "domain": "interstate disaster mutual aid",
+       "when": "ratified by Congress 1996 (Public Law 104-321); all 50 states, DC, PR, Guam, USVI, CNMI",
+       "mechanism": "a compact that settles liability and reimbursement in advance; licenses and certifications honored across state lines; agreed terms form a binding agreement",
+       "decayed_or_failed": "VOID",
+       "sources": [
+        "emacweb.org, 'What is EMAC'"
+       ],
+       "tag": "OBSERVED (source read)"
+      },
+      {
+       "id": "MABAS",
+       "name": "Mutual Aid Box Alarm System",
+       "domain": "fire, rescue and EMS mutual aid",
+       "when": "northern Illinois since the late 1960s; Wisconsin from 1987; Wisconsin SB642 signed 2006-04-05",
+       "mechanism": "members share equipment, personnel and services at no cost; recovered costs shared equitably; responders stay employees of their home department; divisions mostly follow county lines",
+       "decayed_or_failed": "slow and partial build-out: a division takes 12-18 months to stand up; at the article's date 32 Wisconsin counties had divisions, 14 more in progress",
+       "sources": [
+        "City of Fond du Lac Fire, 'Mutual Aid Box Alarm System'"
+       ],
+       "tag": "OBSERVED (source read)"
+      },
+      {
+       "id": "WISDOT_COUNTY",
+       "name": "Wisconsin state highways maintained by county highway departments",
+       "domain": "winter road maintenance",
+       "when": "current: WisDOT contracts with all 72 county highway departments to maintain the state highway system",
+       "mechanism": "the state pays the county crews already on the ground, by contract",
+       "decayed_or_failed": "VOID",
+       "sources": [
+        "WisDOT, 'Everything you've ever wanted to know about winter road maintenance'"
+       ],
+       "tag": "OBSERVED (source read)"
+      }
+     ]
+    },
+    {
+     "barrier": "liability",
+     "verdict": "CHOICE",
+     "why": "this barrier has been beaten before; see mechanisms and what decayed",
+     "precedents": [
+      {
+       "id": "EMAC",
+       "name": "Emergency Management Assistance Compact",
+       "domain": "interstate disaster mutual aid",
+       "when": "ratified by Congress 1996 (Public Law 104-321); all 50 states, DC, PR, Guam, USVI, CNMI",
+       "mechanism": "a compact that settles liability and reimbursement in advance; licenses and certifications honored across state lines; agreed terms form a binding agreement",
+       "decayed_or_failed": "VOID",
+       "sources": [
+        "emacweb.org, 'What is EMAC'"
+       ],
+       "tag": "OBSERVED (source read)"
+      }
+     ]
+    }
+   ],
+   "same_domain_failures": [
+    {
+     "id": "I35W_2021",
+     "decayed_or_failed": "NTSB: probable cause ice on the elevated roadway; the operator's roadway monitoring was deficient and missed the need for more deicing when precipitation came: delegation without monitoring"
+    }
+   ],
+   "questions": [
+    "Is it actually that? What evidence was offered for the barrier: VOID unless given",
+    "What solved it before? (precedents above)",
+    "What part of the fix did not work or decayed? (decayed_or_failed)",
+    "Is there a physical constraint, with its physics? If none is named, it is not a STOP"
+   ],
+   "kind": "ASSESSMENT",
+   "note": "not a judgment of who raised the barrier; precedents show a choice exists, not that this case will go the same way"
+  }
+ }
+}

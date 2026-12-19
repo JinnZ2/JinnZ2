@@ -1,5 +1,5 @@
-Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; 8 for the vision sequence; 7 for the bridge output; 12 for the cab case, hand checks, climate and operator read; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
-fixed 2026-12-19); GPT not yet; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
+Status: PROPOSED. Built and tested 2026-12-19 (29 tests for items 1-12; 25 for the decision tools; 7 for the scanner; 8 for the vision sequence; 7 for the bridge output; 12 for the cab case, hand checks, climate and operator read; 7 for the stop check; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
+fixed 2026-12-19). Read by GPT (WO-REVIEW981, REVIEW_FAIL on all five PRs, eight breaks, all reproduced with GPT's inputs and fixed 2026-12-19, each with a regression test; GPT's remaining scope still open); not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
 written by: Claude (Anthropic family) · fieldreason · 2026-12-19 · co-authored, CC0
 source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received). Owner request,
 13:57 UTC: "if you look through this conversation and pull out the things that AIs should know, we could make
@@ -15,7 +15,7 @@ record with a small check each for the rest.
 FILES
   motivation.py           item 1: motivation as a verb (N1..N4 trace + reading audit)
   coupling_checks.py      items 2-12: shared record + one check function each
-  test_fieldreason.py     27 tests
+  test_fieldreason.py     29 tests
   cases/items_2026-12-19.json               shared record, exported (test keeps it current)
   cases/motivation_worked_2026-12-19.json   motivation worked cases W1-W5
 
@@ -125,7 +125,7 @@ FILES
   promise_load.py      promise_gap(): an unbacked promise widens a gap that is itself a load;
                        gradient(): a flow runs down a difference, motive NOT_REQUIRED (her correction)
   combine.py           one decision record, any subset of tools (these + the item 1-12 set), cross-links
-  test_decision_tools.py   22 tests
+  test_decision_tools.py   25 tests
   cases/decision_tools_2026-12-19.json   worked cases + the combined school demo
 
 RUN
@@ -175,7 +175,7 @@ not judgments ... we can give the measurements."
 ```text
 FILES
   scene_scan.py        scan(scene, requirements=None) · validate_scene() · mandate_overlay() · SceneExtractor (interface)
-  test_scene_scan.py   6 tests
+  test_scene_scan.py   7 tests
   cases/gate_scan_2026-12-19.json   gate worked case
 
 FLOW
@@ -378,4 +378,23 @@ HEAT     parked passenger cars: about +40 F within an hour on 72-96 F days (McLa
          hot-region station VOID
 LOOSE    bottles and cans do not stay put on bumps and frost heaves: projectiles (her words only)
 LEFT OUT the call's gulping-vs-sipping claim: not checked
+```
+
+## Stop-check (added 2026-12-19, owner's yes 17:28 UTC)
+
+Owner: "Have a tool that looks back and says, is it? Is it actually that? ... What has solved for that before? What
+has proven to be successful? What parts of that were not very successful? And so, are we actually looking at a
+stop, or is somebody telling me to stop when there's no reason for the stop?"
+
+```text
+FILES    stop_check.py, test_stop_check.py (7 tests), cases/stop_check_2026-12-19.json
+INPUT    a barrier claim ("it's turf", "who pays", "liability", "procedure", "jurisdiction", "data") + domain
+OUTPUT   per barrier class: precedents that beat it, mechanism, what failed or decayed, sources
+         CHOICE (precedent exists) | STOP (named physical constraint with its physics, no precedent) | VOID
+LIBRARY  ICS/FIRESCOPE (1970 fires), EMAC (1996, P.L. 104-321), MABAS (WI 1987, SB642 2006), fusion centers
+         (GAO 2007, 2010), FirstNet (P.L. 112-96, 2012), WisDOT county contracts (72 counties), I-35W 2021 failure
+         (NTSB: 130 vehicles, 6 killed; contracted monitoring deficient)
+CASES    her road-treatment case (county first, then state; 9 rigs, a floor; tow books as the gauge)
+         self-test: the call's own "who pays and who's liable" -> CHOICE on both (EMAC, MABAS, WisDOT)
+NOT      a judgment of whoever raised the barrier; CHOICE says a way exists, not that this case goes the same way
 ```
