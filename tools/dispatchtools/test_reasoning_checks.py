@@ -1,0 +1,304 @@
+"""Known-answer tests for absence_check, baseline_drift, tool_sweep, reasoning_checks and the toolbox. stdlib unittest.
+written by: Claude (claude-opus-5-5) · reasoning checks tests · 2026-12-19 · co-authored, CC0
+run: cd tools/dispatchtools && python3 -m unittest test_reasoning_checks
+"""
+import contextlib
+import io
+import json
+import os
+import tempfile
+import unittest
+
+import absence_check as ac
+import baseline_drift as bd
+import build_toolbox as bt
+import reasoning_checks as rc
+import tool_sweep as ts
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+CASES = os.path.join(HERE, "cases", "reasoning")
+REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
+
+
+def _case(name):
+    with open(os.path.join(CASES, name), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def _quiet(fn, *a):
+    with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+        return fn(*a)
+
+
+class Absence(unittest.TestCase):
+    def test_worked_cases_match_expect(self):
+        for c in _case("absence_specimen.json")["claims"]:
+            self.assertEqual(ac.check_claim(c)["verdict"], c["expect"], c["claim_id"])
+
+    def test_a1_names_gaps_and_cuts(self):
+        r = ac.check_claim(_case("absence_specimen.json")["claims"][0])
+        self.assertEqual(sorted(r["gaps_in_scope"]), ["mobile_workers", "rural_workers", "tail_case_operators"])
+        self.assertIn("internet", r["groups"]["rural_workers"]["cut_by"])
+        self.assertIn("carries_only", r["groups"]["rural_workers"]["cut_by"])
+        self.assertEqual(r["absence_words"], ["no evidence", "rare"])
+        self.assertIn("unmeasured in:", r["rewrite"])
+
+    def test_unknown_channel_is_incomplete_never_clear(self):
+        r = ac.check_claim({"claim": "x", "scope_groups": "general", "sources": [{"id": "S1", "kind": "rumour"}]})
+        self.assertEqual(r["verdict"], "INCOMPLETE")
+        self.assertIn("CHANNEL_VOID:S1", r["flags"])
+        self.assertEqual(r["groups"]["oral_traditions"]["status"], "VOID")
+
+    def test_no_sources_is_incomplete(self):
+        self.assertEqual(ac.check_claim({"claim": "x", "scope_groups": "general"})["verdict"], "INCOMPLETE")
+
+    def test_includes_overrides_cut(self):
+        r = ac.check_claim({"claim": "x", "scope_groups": ["oral_traditions"],
+                            "sources": [{"id": "S1", "kind": "peer_reviewed_paper", "includes": ["oral_traditions"]}]})
+        self.assertEqual(r["groups"]["oral_traditions"]["status"], "MEASURED")
+        self.assertEqual(r["verdict"], "CLEAR")
+
+    def test_scope_void_lists_every_gap(self):
+        r = ac.check_claim({"claim": "x", "sources": [{"id": "S1", "kind": "online_survey"}]})
+        self.assertIn("SCOPE_VOID", r["flags"])
+        self.assertEqual(r["verdict"], "UNMEASURED_GAPS")
+        self.assertIn("offline", r["unmeasured_if_in_scope"])
+
+    def test_gap_outside_scope_is_clear(self):
+        r = ac.check_claim({"claim": "rare", "scope_groups": ["uncredentialed"],
+                            "sources": [{"id": "S1", "kind": "online_survey"}]})
+        self.assertEqual(r["verdict"], "CLEAR")
+
+    def test_stated_channel_and_extensions(self):
+        r = ac.check_claim({"claim": "x", "scope_groups": ["night_shift"],
+                            "extra_groups": {"night_shift": "people at work when the survey line is open"},
+                            "extra_requirements": {"daytime_call": {"excludes": ["night_shift"], "why": "calls by day"}},
+                            "sources": [{"id": "S1", "channel": ["daytime_call", "made_up_req"]}]})
+        self.assertEqual(r["verdict"], "UNMEASURED_GAPS")
+        self.assertEqual(r["groups"]["night_shift"]["cut_by"], ["daytime_call"])
+        self.assertIn("REQUIREMENT_UNKNOWN:made_up_req", r["flags"])
+
+    def test_one_open_channel_makes_reachable(self):
+        r = ac.check_claim({"claim": "x", "scope_groups": ["oral_traditions"],
+                            "sources": [{"id": "S1", "kind": "peer_reviewed_paper"},
+                                        {"id": "S2", "kind": "oral_account"}]})
+        self.assertEqual(r["groups"]["oral_traditions"], {"status": "REACHABLE", "by": ["S2"]})
+
+    def test_exit_code_finding_outranks_incomplete(self):
+        self.assertEqual(ac.exit_code([{"verdict": "INCOMPLETE"}, {"verdict": "UNMEASURED_GAPS"}]), 1)
+        self.assertEqual(ac.exit_code([{"verdict": "INCOMPLETE"}, {"verdict": "CLEAR"}]), 3)
+        self.assertEqual(_quiet(ac.main, [os.path.join(CASES, "absence_specimen.json")]), 1)
+
+
+class Drift(unittest.TestCase):
+    def setUp(self):
+        self.case = _case("drift_2020_road.json")
+
+    def test_2020_road_case(self):
+        obs = self.case["observation"]
+        for c in self.case["claims"]:
+            self.assertEqual(bd.check(c, obs)["verdict"], c["expect"], c["claim_id"])
+        d2 = bd.check(self.case["claims"][1], obs)
+        self.assertIn("NEW_VARIABLE:pedestrians_on_freeway_or_overpass", d2["flags"])
+        self.assertIn("CONDITIONS_MISSING", d2["flags"])
+
+    def test_range_open_ends(self):
+        c = {"claim": "x", "as_of": "2025-01", "conditions": [{"var": "t", "range": [None, 20]}]}
+        self.assertEqual(bd.check(c, {"readings": [{"var": "t", "value": -30, "tag": "OBSERVED",
+                                                     "source": "dash"}]})["verdict"], "HOLDS")
+        self.assertEqual(bd.check(c, {"readings": [{"var": "t", "value": 25, "tag": "OBSERVED",
+                                                     "source": "dash"}]})["verdict"], "DRIFTED")
+
+    def test_unread_is_partial_and_stale(self):
+        c = {"claim": "x", "as_of": "2024-01-01", "recheck_days": 30,
+             "conditions": [{"var": "a", "state": "on"}, {"var": "b", "state": "on"}]}
+        r = bd.check(c, {"as_of": "2024-06-01", "readings": [{"var": "a", "value": "ON", "tag": "OBSERVED",
+                                                               "source": "s"}]})
+        self.assertEqual(r["verdict"], "PARTIAL")
+        self.assertIn("STALE_UNREAD", r["flags"])
+        self.assertEqual([x["status"] for x in r["conditions"]], ["HOLDS", "UNREAD"])
+
+    def test_unanchored(self):
+        r = bd.check({"claim": "x"}, {"readings": []})
+        self.assertEqual(r["verdict"], "UNANCHORED")
+        self.assertIn("AS_OF_VOID", r["flags"])
+
+    def test_place_shift_and_untagged_reading(self):
+        c = {"claim": "x", "where": "airport station", "conditions": [{"var": "t", "range": [0, 10]}]}
+        r = bd.check(c, {"where": "cold pocket", "readings": [{"var": "t", "value": 5}]})
+        self.assertIn("PLACE_SHIFT", r["flags"])
+        self.assertIn("READING_UNTAGGED:t", r["flags"])
+        self.assertIn("READING_NO_SOURCE:t", r["flags"])
+
+    def test_allowed_state_list_and_non_number(self):
+        c = {"claim": "x", "conditions": [{"var": "road", "state": ["dry", "wet"]}, {"var": "t", "range": [0, 1]}]}
+        r = bd.check(c, {"readings": [{"var": "road", "value": "Wet", "tag": "OBSERVED", "source": "s"},
+                                      {"var": "t", "value": "cold", "tag": "OBSERVED", "source": "s"}]})
+        self.assertEqual([x["status"] for x in r["conditions"]], ["HOLDS", "SHIFTED"])
+
+    def test_scan_ledger_cli(self):
+        d = tempfile.mkdtemp()
+        led = os.path.join(d, "claims.jsonl")
+        with open(led, "w") as f:
+            f.write("# ledger\n")
+            for c in self.case["claims"]:
+                f.write(json.dumps(c) + "\n")
+        obs = os.path.join(d, "obs.json")
+        with open(obs, "w") as f:
+            json.dump(self.case["observation"], f)
+        self.assertEqual(_quiet(bd.main, ["scan", led, obs]), 1)
+        self.assertEqual(_quiet(bd.main, ["check", os.path.join(CASES, "drift_2020_road.json"),
+                                          os.path.join(CASES, "drift_2020_road.json")]), 1)
+
+
+class Sweep(unittest.TestCase):
+    def setUp(self):
+        self.box = ts.load_toolbox()
+        self.task = _case("sweep_specimen.json")
+
+    def test_specimen_flags_and_controls(self):
+        sw = ts.sweep(self.task, self.box)
+        self.assertEqual(sorted(sw["flags"]), ["FIT_CONTRADICTS_CARD:precheck", "REASON_VOID:absence_check",
+                                               "REASON_VOID:source_swap"])
+        self.assertEqual(sw["controls"][0]["tool"], "precheck")
+        self.assertEqual(sw["controls"][0]["kind"], "NEAR")
+        self.assertEqual(sw["controls"][1]["kind"], "FAR")
+        self.assertEqual(sw["controls"][1]["result"], "VOID")
+        self.assertNotIn("tool_sweep", [s["tool"] for s in sw["skipped"]])
+        fca = [s for s in sw["skipped"] if s["tool"] == "fix_claim_audit"][0]
+        self.assertFalse(fca["weight_shaped"])
+        self.assertNotIn("fix_claim_audit", [c["tool"] for c in sw["controls"]])
+
+    def test_deterministic(self):
+        a = ts.sweep(self.task, self.box)["controls"]
+        b = ts.sweep(self.task, self.box)["controls"]
+        self.assertEqual(a, b)
+
+    def test_named_condition_task_lacks_is_a_reason(self):
+        sw = ts.sweep(self.task, self.box)
+        dc = [s for s in sw["skipped"] if s["tool"] == "date_candidate"][0]
+        self.assertFalse(dc["weight_shaped"])
+        self.assertEqual(dc["notes"], [])
+
+    def test_far_control_rotates(self):
+        first = ts.sweep(self.task, self.box)
+        far1 = first["controls"][1]["tool"]
+        second = ts.sweep(self.task, self.box, [first])
+        self.assertNotEqual(second["controls"][1]["tool"], far1)
+
+    def test_unknowns_flagged(self):
+        sw = ts.sweep({"task_id": "T", "conditions": ["not_a_tag"], "picked": ["nope"],
+                       "skipped_reasons": {"ghost": {"reason": "COST"}, "echo_check": {"reason": "BOGUS"}}}, self.box)
+        for f in ("CONDITION_UNKNOWN:not_a_tag", "PICKED_NOT_IN_TOOLBOX:nope", "REASON_FOR_UNKNOWN_TOOL:ghost",
+                  "REASON_CODE_UNKNOWN:echo_check=BOGUS"):
+            self.assertIn(f, sw["flags"])
+
+    def test_fit_unnamed_is_weight_shaped(self):
+        sw = ts.sweep({"task_id": "T", "conditions": ["chain_with_gap"], "picked": [],
+                       "skipped_reasons": {"missing_wand": {"reason": "DOES_NOT_FIT"}}}, self.box)
+        mw = [s for s in sw["skipped"] if s["tool"] == "missing_wand"][0]
+        self.assertIn("FIT_UNNAMED", mw["notes"])
+        self.assertTrue(mw["weight_shaped"])
+
+    def test_report_flags_suspect_skip(self):
+        events = []
+        for i in range(3):
+            task = {"task_id": f"T{i}", "conditions": ["chain_with_gap"], "picked": ["open_items"],
+                    "skipped_reasons": {"missing_wand": {"reason": "UNUSUAL"}}}
+            sw = ts.sweep(task, self.box, events, 1)
+            events.append(sw)
+            self.assertEqual(sw["controls"][0]["tool"], "missing_wand")
+        events.append(ts.outcome_event("T0", "missing_wand", "CHANGED_RESULT", "found the gap", "test"))
+        events.append(ts.outcome_event("T1", "missing_wand", "NO_CHANGE", by="test"))
+        events.append(ts.outcome_event("T1", "missing_wand", "ADDED_INFO", by="test"))  # latest wins
+        rep = ts.report(events, self.box)
+        m = rep["tools"]["missing_wand"]
+        self.assertEqual((m["skipped"], m["weight_skips"], m["controls"], m["mattered"], m["open"]), (3, 3, 3, 2, 1))
+        self.assertEqual(m["mattered_under"], {"chain_with_gap": 2})
+        for f in ("WEIGHT_SHAPED_SKIPS:missing_wand", "SKIPPED_BUT_MATTERED:missing_wand",
+                  "SKIP_REASON_SUSPECT:missing_wand"):
+            self.assertIn(f, rep["flags"])
+        self.assertIn("echo_check", rep["never_controlled"])
+
+    def test_outcome_result_checked(self):
+        with self.assertRaises(ValueError):
+            ts.outcome_event("T", "x", "MAYBE")
+
+    def test_cli_log_roundtrip(self):
+        d = tempfile.mkdtemp()
+        log = os.path.join(d, "sweep.jsonl")
+        self.assertEqual(_quiet(ts.main, ["sweep", os.path.join(CASES, "sweep_specimen.json"), "--log", log]), 1)
+        self.assertEqual(_quiet(ts.main, ["outcome", log, "--task", "SPEC-SWEEP-1", "--tool", "precheck",
+                                          "--result", "ADDED_INFO"]), 0)
+        self.assertEqual(_quiet(ts.main, ["report", log]), 0)
+        rep = ts.report(ts.load_log(log))
+        self.assertEqual(rep["tools"]["precheck"]["mattered"], 1)
+
+
+class Toolbox(unittest.TestCase):
+    def test_json_matches_builder(self):
+        self.assertEqual(ts.load_toolbox(), json.loads(json.dumps(bt.build())))
+
+    def test_fits_in_vocabulary_and_ids_unique(self):
+        box = ts.load_toolbox()
+        ids = [t["id"] for t in box["tools"]]
+        self.assertEqual(len(ids), len(set(ids)))
+        for t in box["tools"]:
+            for f in t["fits"]:
+                self.assertIn(f, box["conditions"])
+
+    def test_built_tools_exist_on_disk(self):
+        for t in ts.load_toolbox()["tools"]:
+            if t["status"] in ("BUILT", "SELF"):
+                self.assertTrue(os.path.exists(os.path.join(REPO, t["where"])), t["where"])
+
+
+class Combined(unittest.TestCase):
+    def _rec(self):
+        ab = _case("absence_specimen.json")["claims"][0]
+        dr = _case("drift_2020_road.json")
+        claim = dict(ab, as_of="2019", conditions=dr["claims"][0]["conditions"])
+        return {"run_id": "R1", "order": "WO-TEST", "claims": [claim], "observation": dr["observation"],
+                "task": _case("sweep_specimen.json")}
+
+    def test_all_three_run(self):
+        res = rc.run(self._rec())
+        self.assertEqual(res["status"], "FINDINGS")
+        self.assertEqual(res["absence"][0]["verdict"], "NEGATIVE_ON_UNMEASURED")
+        self.assertEqual(res["drift"][0]["verdict"], "DRIFTED")
+        self.assertEqual(len(res["sweep"]["controls"]), 2)
+        self.assertIn("REASONING CHECKS R1", rc.render(res))
+
+    def test_missing_part_is_void_not_passed(self):
+        rec = {"run_id": "R2", "claims": [_case("absence_specimen.json")["claims"][1]]}
+        res = rc.run(rec)
+        self.assertEqual(res["void_parts"], ["observation", "task"])
+        self.assertEqual(res["status"], "INCOMPLETE")
+
+    def test_clear(self):
+        claim = dict(_case("absence_specimen.json")["claims"][1], as_of="2025",
+                     conditions=[{"var": "t", "range": [-40, 10]}])
+        task = {"task_id": "R3", "conditions": ["route_or_road"], "picked": ["road_hazard", "pulloffs"]}
+        res = rc.run({"run_id": "R3", "claims": [claim], "task": task,
+                      "observation": {"readings": [{"var": "t", "value": -20, "tag": "OBSERVED", "source": "s"}]}})
+        self.assertEqual(res["status"], "CLEAR")
+
+    def test_run_example_file(self):
+        with open(os.path.join(CASES, "run_example.json"), encoding="utf-8") as f:
+            res = rc.run(json.load(f))
+        self.assertEqual(res["status"], "FINDINGS")
+        self.assertEqual(res["drift"][0]["verdict"], "DRIFTED")
+        self.assertIn("PLACE_SHIFT", res["drift"][0]["flags"])
+
+    def test_cli_and_log(self):
+        d = tempfile.mkdtemp()
+        p = os.path.join(d, "run.json")
+        with open(p, "w") as f:
+            json.dump(self._rec(), f)
+        log = os.path.join(d, "l.jsonl")
+        self.assertEqual(_quiet(rc.main, [p, "--log", log]), 1)
+        self.assertEqual(len(ts.load_log(log)), 1)
+
+
+if __name__ == "__main__":
+    unittest.main()

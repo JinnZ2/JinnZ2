@@ -1,0 +1,93 @@
+{
+ "_note": "CONSTRUCTED run record (mechanism only, no measured values): one claim checked for who could not have written its sources and for the conditions it was read under, plus the S1 sweep. Expected: FINDINGS (exit 1).",
+ "_signature": "written by: Claude (claude-opus-5-5) \u00b7 reasoning checks run example \u00b7 2026-12-19 \u00b7 co-authored, CC0",
+ "run_id": "RUN-EXAMPLE-1",
+ "order": "none (example)",
+ "claims": [
+  {
+   "claim_id": "A1",
+   "claim": "Cab cold problems with logging tablets are rare among long-haul drivers; there is no evidence of widespread failure.",
+   "scope_groups": [
+    "mobile_workers",
+    "tail_case_operators",
+    "rural_workers"
+   ],
+   "sources": [
+    {
+     "id": "S1",
+     "kind": "vendor_spec",
+     "note": "the maker's rated operating range"
+    },
+    {
+     "id": "S2",
+     "kind": "online_survey",
+     "note": "an online panel of drivers"
+    }
+   ],
+   "as_of": "2025",
+   "where": "maker's test chamber",
+   "conditions": [
+    {
+     "var": "cab_air_temp_F",
+     "range": [
+      32,
+      null
+     ],
+     "tag": "PROPOSED",
+     "source": "constructed: the band the claim was read under"
+    }
+   ]
+  }
+ ],
+ "observation": {
+  "as_of": "2026-12",
+  "where": "cold-pocket stop, cab",
+  "readings": [
+   {
+    "var": "cab_air_temp_F",
+    "value": -5,
+    "tag": "PROPOSED",
+    "source": "constructed example, not a measurement"
+   }
+  ]
+ },
+ "task": {
+  "task_id": "SPEC-SWEEP-1",
+  "task": "an outside study on driver cold exposure is about to be set against the owner's own cab readings",
+  "by": "specimen",
+  "at": "2026-12-19T00:00:00Z",
+  "conditions": [
+   "claim_from_literature",
+   "population_claim",
+   "source_vs_owner",
+   "tail_case"
+  ],
+  "picked": [
+   "prior_read",
+   "claim_vs_method"
+  ],
+  "skipped_reasons": {
+   "precheck": {
+    "reason": "DOES_NOT_FIT",
+    "condition": "source_vs_owner",
+    "detail": "seemed to be about words only"
+   },
+   "distribution_check": {
+    "reason": "NOT_CONSIDERED"
+   },
+   "date_candidate": {
+    "reason": "DOES_NOT_FIT",
+    "condition": "date_unknown",
+    "detail": "the dates are known"
+   },
+   "road_hazard": {
+    "reason": "DOES_NOT_FIT",
+    "condition": "route_or_road"
+   },
+   "fix_claim_audit": {
+    "reason": "NOT_AVAILABLE",
+    "detail": "in a draft PR, not on main"
+   }
+  }
+ }
+}
