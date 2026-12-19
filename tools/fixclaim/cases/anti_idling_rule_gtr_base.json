@@ -1,0 +1,367 @@
+[
+ {
+  "trace_id": "FC-ANTIIDLE-1/C1_fuel_per_rest_h",
+  "schema_version": "GTR-0.1",
+  "kind": "fix_claim",
+  "subject_text": "an engine-off rest hour saves the idle fuel (0.8 gal/h headline)",
+  "credit": "schema: Gemini LBT 1.0.0 (Perplexity automation); C1-C11 by Claude",
+  "origin": {
+   "observer_id": "FC-ANTIIDLE-1",
+   "observer_type": "rule",
+   "frame_context": "E_hr and NOx_hr: one engine-off rest hou",
+   "timestamp_utc": null,
+   "pointer_kind": "path",
+   "pointer_value": "cases/anti_idling_rule.json",
+   "pointer_sha256": "76388ca14bac88ca81a7f0be0fe745b76a2fc82ad15c21f79675426e6efedbe6"
+  },
+  "rule": {
+   "rule_id": "C1_fuel_per_rest_hour",
+   "set_by": "DOE VTO / Argonne idling fact sheet",
+   "set_at": "2015-08",
+   "dims_chosen_by": "claimant's count (claimant_counts false)",
+   "discretion_at_cut": "deterministic",
+   "quantity": "E_hr",
+   "unit": "MJ h^-1",
+   "sides": "lower_only",
+   "tol_lo": 108.44961284384,
+   "tol_hi": null,
+   "line_band": 0.0,
+   "boundary_assumption": "claimant's count of lines",
+   "discarded": [
+    {
+     "name": "refinery_energy_avoided",
+     "effect_lo": -35.884063073329415,
+     "effect_hi": -9.137995742959815,
+     "tag": "derived",
+     "source": "line refinery_energy_avoided"
+    },
+    {
+     "name": "crude_upstream_avoided",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: upstream_crude"
+    },
+    {
+     "name": "fuel_delivery_avoided",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: fuel_delivery"
+    },
+    {
+     "name": "cab_heat_or_cool_fuel",
+     "effect_lo": 0.0,
+     "effect_hi": 0.0,
+     "tag": "proposed",
+     "source": "line cab_heat_or_cool_fuel"
+    },
+    {
+     "name": "alt_equipment_made",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: alt_embodied"
+    },
+    {
+     "name": "alt_equipment_freight",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: alt_freight"
+    },
+    {
+     "name": "restart_energy",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: start_energy"
+    },
+    {
+     "name": "aftertreatment_reheat",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: aftertreatment_reheat"
+    },
+    {
+     "name": "battery_cycling",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: battery_wear_per_start"
+    },
+    {
+     "name": "cold_start_wear",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: engine_wear_per_start"
+    },
+    {
+     "name": "alt_equipment_upkeep",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: alt_maint"
+    },
+    {
+     "name": "failed_restart_trips",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: failed_start"
+    },
+    {
+     "name": "driver_body_load",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: body_load"
+    }
+   ]
+  },
+  "partition": {
+   "measured_lo": 81.33720963287999,
+   "measured_hi": 203.34302408219997,
+   "label_side": "inside",
+   "collision_notes": "whole-boundary ledger: UNRESOLVED",
+   "status": "unresolved",
+   "margin_lo": -94.89,
+   "margin_hi": 27.11
+  },
+  "hops": [],
+  "restored": [
+   {
+    "dimension": "refinery_energy_avoided",
+    "restored_lo": 90.48,
+    "restored_hi": 239.23,
+    "restored_status": "unresolved",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "crude_upstream_avoided",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "fuel_delivery_avoided",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "cab_heat_or_cool_fuel",
+    "restored_lo": 81.34,
+    "restored_hi": 203.34,
+    "restored_status": "unresolved",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "alt_equipment_made",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "alt_equipment_freight",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "restart_energy",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "aftertreatment_reheat",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "battery_cycling",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "cold_start_wear",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "alt_equipment_upkeep",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "failed_restart_trips",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "driver_body_load",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "ALL_KNOWN",
+    "restored_lo": 90.48,
+    "restored_hi": 239.23,
+    "restored_status": "unresolved",
+    "survives": "unresolved"
+   }
+  ],
+  "hop_count": 0,
+  "verdict": {
+   "grounded": true,
+   "unchecked_inheritance": false,
+   "verdict": "unresolved",
+   "flags": ""
+  }
+ },
+ {
+  "trace_id": "FC-ANTIIDLE-1/C2_nox_per_rest_ho",
+  "schema_version": "GTR-0.1",
+  "kind": "fix_claim",
+  "subject_text": "an engine-off rest hour cuts exhaust NOx",
+  "credit": "schema: Gemini LBT 1.0.0 (Perplexity automation); C1-C11 by Claude",
+  "origin": {
+   "observer_id": "FC-ANTIIDLE-1",
+   "observer_type": "rule",
+   "frame_context": "E_hr and NOx_hr: one engine-off rest hou",
+   "timestamp_utc": null,
+   "pointer_kind": "path",
+   "pointer_value": "cases/anti_idling_rule.json",
+   "pointer_sha256": "76388ca14bac88ca81a7f0be0fe745b76a2fc82ad15c21f79675426e6efedbe6"
+  },
+  "rule": {
+   "rule_id": "C2_nox_per_rest_hour",
+   "set_by": "state and city idling rules (ATRI 2024 l",
+   "set_at": "2024-09",
+   "dims_chosen_by": "claimant's count (claimant_counts false)",
+   "discretion_at_cut": "deterministic",
+   "quantity": "NOx_hr",
+   "unit": "g h^-1",
+   "sides": "lower_only",
+   "tol_lo": null,
+   "tol_hi": null,
+   "line_band": 0.0,
+   "boundary_assumption": "claimant's count of lines",
+   "discarded": [
+    {
+     "name": "restart_nox",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: restart_nox_excess"
+    },
+    {
+     "name": "heater_or_apu_nox",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: heater_nox"
+    }
+   ]
+  },
+  "partition": {
+   "measured_lo": null,
+   "measured_hi": null,
+   "label_side": "inside",
+   "collision_notes": "whole-boundary ledger: UNMEASURED_CLAIM",
+   "status": "unresolved"
+  },
+  "hops": [],
+  "restored": [],
+  "hop_count": 0,
+  "verdict": {
+   "grounded": true,
+   "unchecked_inheritance": false,
+   "verdict": "unresolved",
+   "flags": "TOLERANCE_UNDEFINED"
+  }
+ },
+ {
+  "trace_id": "FC-ANTIIDLE-1/C3_fuel_per_truck_",
+  "schema_version": "GTR-0.1",
+  "kind": "fix_claim",
+  "subject_text": "about 1,500 gal of diesel saved per truck per year",
+  "credit": "schema: Gemini LBT 1.0.0 (Perplexity automation); C1-C11 by Claude",
+  "origin": {
+   "observer_id": "FC-ANTIIDLE-1",
+   "observer_type": "rule",
+   "frame_context": "E_hr and NOx_hr: one engine-off rest hou",
+   "timestamp_utc": null,
+   "pointer_kind": "path",
+   "pointer_value": "cases/anti_idling_rule.json",
+   "pointer_sha256": "76388ca14bac88ca81a7f0be0fe745b76a2fc82ad15c21f79675426e6efedbe6"
+  },
+  "rule": {
+   "rule_id": "C3_fuel_per_truck_year",
+   "set_by": "DOE VTO / Argonne idling fact sheet",
+   "set_at": "2015-08",
+   "dims_chosen_by": "claimant's count (claimant_counts false)",
+   "discretion_at_cut": "deterministic",
+   "quantity": "E_yr",
+   "unit": "MJ yr^-1",
+   "sides": "lower_only",
+   "tol_lo": 203343.0240822,
+   "tol_hi": null,
+   "line_band": 0.0,
+   "boundary_assumption": "claimant's count of lines",
+   "discarded": [
+    {
+     "name": "annual_rest_hour_costs",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: annual_costs"
+    }
+   ]
+  },
+  "partition": {
+   "measured_lo": 0.0,
+   "measured_hi": null,
+   "label_side": "inside",
+   "collision_notes": "whole-boundary ledger: UNRESOLVED",
+   "status": "unresolved"
+  },
+  "hops": [],
+  "restored": [
+   {
+    "dimension": "annual_rest_hour_costs",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   }
+  ],
+  "hop_count": 0,
+  "verdict": {
+   "grounded": true,
+   "unchecked_inheritance": false,
+   "verdict": "unresolved",
+   "flags": "MEASURED_OPEN"
+  }
+ }
+]
