@@ -1,0 +1,145 @@
+Status: fix-claim audit (fix_claim_audit.py) PROPOSED v0.1, built and tested 2026-12-19 (35 tests, stdlib unittest; two worked
+cases: anti-idling rule, DPF + SCR/DEF mandate). Not established: use by another family. PROPOSED until a second
+family has audited it and run it on a fix of its own (dispatch/orders/WO-FIXCLAIM1.md).
+written by: Claude (claude-opus-5-5) · fix-claim audit · 2026-12-19 · co-authored, CC0
+
+# fixclaim
+
+The need (owner, main channel 2026-12-18): "a tool that takes something, a proposed fix; traces the dependencies of the
+proposed fix, analyze the energies and actually compares whether the fix does what it claims".
+Python 3 stdlib only, no network; runs on a phone.
+
+```text
+BUILT FROM
+  inverse_knowledge_tree.py   claude.ai chat "Self-referential equations and substrate cognition", July 2026:
+                              claimed vs demonstrated per dependency node; terminal-gap gate (caught I-35W)
+  WO-DECAUDIT1 A7/A8          displacement ledger in joules: where the energy, labor, body load, material and
+                              waste went; dollars a side column; VOID named, never dropped
+  looked at, not depended on  tools/tracetools/record_trace.py (a missing record never counts against the
+                              account), effect_mechanism_audit.py ("contained": holds without moving cost off
+                              the ledger), scope_exemption_audit.py; first_principles_audit.py ("Improve" kill
+                              test) is in a chat, not in this repo
+  checked before building     no fix-claim tool in JinnZ2/JinnZ2 (grep for displacement / fix_claim /
+                              inverse_knowledge, 2026-12-19)
+```
+
+```text
+FLOW
+  case.json  ->  constants (interval [lo, hi], unit, tag)  ->  ledger lines (calc over constants)
+                                                                 |
+         +-------------------------------------------------------+------------------------------+
+         v                                                       v                              v
+  CLAIM LEDGER per measurand                         OTHER LEDGERS (energy, material)     CHAIN (dependency tree)
+  removes = part of the gain                         counted even with no claim on        closure from the claim's
+  adds    = cost the fix brings or moves            them, so nothing moves unseen        terminal node
+  known net = sum(removes) - sum(adds)              energy price of a non-energy claim   per-node scope gap:
+  VOID add  -> net can only go DOWN                  = known energy serving it / known     claimed range vs
+  VOID remove -> net can only go UP                    removal (exchange rate, not a      demonstrated range,
+  possible outcomes = regions the net can reach        verdict)                           computed, not hand-set
+         |                                                                                       |
+         v                                                                                       v
+  HOLDS        net >= low end of claim                                           UNGROUNDED  node not in the case
+  FALLS_SHORT  0 <= net < claim                                                  CONTRADICTED node shown not to hold
+  REVERSES     net < 0                                                           BORROWS     terminal gap > 0.20, or
+  UNRESOLVED   2-3 still possible; flip point per VOID line                                   chain spend > 0.15 x nodes
+                                                                                 UNMEASURED  a gap still VOID
+  claimant view: same ledger over lines the claimant counts;                     HOLDS
+                 EXTERNALIZED when that count reaches a better verdict
+         |                                                                                       |
+         +--------------------------------------- OVERALL ----------------------------------------+
+           REVERSES / FALLS_SHORT (ledger, definite) > UNGROUNDED / CONTRADICTED (chain) > HOLDS (both) >
+           HOLDS_INSIDE_DEMONSTRATED_SCOPE_ONLY (ledger HOLDS, chain BORROWS) > UNRESOLVED (chain X)
+           both parts always printed; never averaged
+```
+
+```text
+RULES THE TOOL ENFORCES (flag codes)
+  every value tagged      OBSERVED needs source · DERIVED needs calc · PROPOSED needs basis · VOID needs
+                          unit + where_to_look (BAD_TAG, NO_SOURCE, NO_BASIS, VOID_UNNAMED)
+  second law              non-energy claim with no energy ledger in its functional unit: GAIN_WITHOUT_ENERGY_ACCOUNT
+                          claim with no adds-line at all: NO_DISPLACEMENT_COUNTED
+  both sides counted      required stages extraction, refining, manufacture, transport, use, maintenance,
+                          replacement, body; a stage with no line: DROPPED_BOUNDARY; removing one: BOUNDARY_NARROWED;
+                          transport lines name their legs (semi, rail, ship ...): TRANSPORT_LEGS_UNNAMED
+  units                   every calc is unit-checked (tokens with exponents, "MJ gal^-1"): UNIT_MISMATCH
+  money                   a unit with $/USD/dollar: MONEY_DENOMINATOR / MONEY_UNIT
+  missing record          a VOID line never decides the verdict on its own; it only keeps outcomes open
+  contradiction           needs an OBSERVED or DERIVED source (CONTRADICTION_NO_BASIS)
+  calc sandbox            + - * / and integer powers over numbers and constant names; nothing else parses
+  unchecked               values whose page was not read this pass are listed (checked: false)
+```
+
+```text
+RUN
+  python3 fix_claim_audit.py cases/anti_idling_rule.json            # base + every scenario
+  python3 fix_claim_audit.py cases/dpf_def_mandate.json --scenario low_exhaust_temp_duty
+  python3 fix_claim_audit.py cases/dpf_def_mandate.json --json
+  python3 -m unittest test_fix_claim_audit -v                         # 35 tests
+  python3 cases/build_anti_idling_case.py                             # rebuilds the JSON from one readable file
+```
+
+```text
+CASE SCHEMA (one JSON file)
+  id, fix, functional_unit
+  measurands  {name: {unit, kind: energy|emission|material|other, fu}}
+  constants   {id: {value | lo+hi | calc, unit, tag, source|basis|where_to_look, checked}}
+  claims      [{id, measurand, calc, text, terminal}]
+  lines       [{id, measurand, stage, flow, effect: removes|adds, calc, tag, at, legs, claimant_counts, serves}]
+  nodes       {id: {says, requires, tag, source|basis, scope: {var: {claimed: [a,b], demonstrated: [c,d]|none|void}}
+                    | demonstrated: yes|no|void, contradicted: {tag, source}}}
+  scenarios   {name: {constants: {...overrides}, nodes: {...overrides}}}
+  terminal_tol, chain_tol (optional; defaults 0.20 / 0.15 from the inverse knowledge tree, PROPOSED)
+```
+
+## Worked cases (inputs to test, not conclusions)
+
+```text
+(a) ANTI-IDLING RULE  cases/anti_idling_rule.json · report cases/anti_idling_rule_report.txt
+unit       E_hr: one engine-off rest hour, class 8 sleeper (MJ/h) · E_yr: one truck-year
+C1 fuel per rest hour   claim 108.4 MJ/h (0.8 gal/h, DOE) · known gain 90.5-239.2 MJ/h (idle 0.6-1.5 gal/h +
+                        refinery) · cab fuel added: 60 F 0 · -20 F heater 6.0-12.8 · 105 F APU 30.2-79.7
+                        known net: 60 F 90.5-239 · -20 F 77.7-233 · 105 F 10.7-209
+                        LEDGER UNRESOLVED (9 VOID adds, 2 VOID removes)
+                        flips to REVERSES: start energy > 905 / 777 / 107 MJ per start (60 / -20 / 105 F),
+                        body load > 90 / 78 / 11 MJ per rest hour
+                        CHAIN 60 F UNMEASURED · -20 F BORROWS (battery shown to 14 F, claimed at -20 F) ·
+                        105 F UNMEASURED
+C2 NOx per rest hour    claim VOID (idle NOx rate not read) · CHAIN CONTRADICTED: "restart adds no NOx" vs
+                        CARB (SCR limited below 200 C; cold start named) and Dixit 2017 (71-92% of time <= 250 C)
+C3 1,500 gal/truck-yr   CHAIN CONTRADICTED: "a rule reaches every idle hour" vs ATRI 2024 (no statewide rule
+                        in MN or WI; exemptions NY <25 F, CT <20 F, IL <32 F or >80 F, DE/NH < -10 F, ME/RI <0 F,
+                        Madison <20 F or >90 F) · flip: the annual figure holds only if the exempt share of idle
+                        hours stays under ~0.09 (other VOIDs at zero)
+
+(b) DPF + SCR/DEF MANDATE  cases/dpf_def_mandate.json · report cases/dpf_def_mandate_report.txt
+unit       1,000 bhp-hr of engine work, class 8 (the unit the standards are written in)
+C1 PM cut 90 g          LEDGER UNRESOLVED (3 VOID adds: in-use excess, smelter PM, ammonia-plant PM)
+                        energy price 0.09-0.40 MJ per g PM (regens, newer engines) · 1.46-2.00 MJ/g (2007-era,
+                        regen every 500 mi) · CHAIN UNMEASURED (certified, in-use by ambient VOID)
+C2 NOx cut 3,800 g      LEDGER UNRESOLVED · low-exhaust-temperature duty: known net 2,200 g (58% of the claim;
+                        Dixit one truck, thin), HOLDS only if pre-2010 in-use excess >= 1,600 g
+                        energy price 0.006-0.021 MJ per g NOx (DEF ammonia + urea)
+                        CHAIN BORROWS: claimed over exhaust 20-600 C, demonstrated 200-600 C, gap 0.31
+energy     known added 30-115 MJ per 1,000 bhp-hr (newer) · 153-259 (2007-era), against 5,950-6,530 MJ of fuel
+           (peak BTE, so a floor); PGM, substrates, freight, ash cleaning, crew body load: VOID
+material   PGM 4.8-18 g per truck (ICCT 2016, cost model) from Pt ~71% South Africa, Pd ~44% Russia, US one
+           Montana producer (USGS MCS 2026); share per 1,000 bhp-hr VOID (catalyst life)
+```
+
+```text
+CHOICES THIS BUILD MADE (each open to review)
+  K1  claimed vs demonstrated read off condition ranges (ambient F, exhaust C), so the gap is computed;
+      the July tree hand-set them as 0..1 numbers
+  K2  verdict = set of outcomes still reachable; no probability, no weighting
+  K3  flip points computed for a VOID line resting on one VOID constant, affine in it, other VOIDs at zero and
+      constants at their midpoints (stated on every flip line)
+  K4  tolerances 0.20 / 0.15 kept from the tree; the only thresholds in the tool
+  K5  unit check is token algebra: MJ and GJ are different tokens; write constants in one unit
+  K6  joules of body load and joules of fuel sit in one measurand (A8 J0 rule); exergy / quality not separated
+  K7  the July tree's EXCEEDS gate (failure count vs margin) is not carried: no failure counts in these cases
+OPEN
+  O1  a GREET well-to-pump figure would close upstream_crude and fuel_delivery in both cases
+  O2  cold-start penalties (start_energy, aftertreatment_reheat, restart_nox_excess) by ambient
+  O3  catalyst life (catalyst_share) closes PGM, substrate and replacement lines together
+  O4  the owner's field readings (105 F and -20 F cabs, rest quality) as OBSERVED body-load inputs
+```

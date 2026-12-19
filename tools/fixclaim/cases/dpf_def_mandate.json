@@ -1,0 +1,848 @@
+{
+ "id": "FC-DPFDEF-1",
+ "version": "v0.1 PROPOSED, 2026-12-19",
+ "fix": "DPF + SCR/DEF mandate for heavy trucks (EPA 2007 PM, 2010 NOx standards)",
+ "functional_unit": "1,000 bhp-hr of engine work, class 8 diesel truck",
+ "note": "inputs to test, not conclusions. Fuel-scaled lines use PEAK BTE, so they are floors. Owner's worked case, main channel 2026-12-18.",
+ "measurands": {
+  "E": {
+   "unit": "MJ FU^-1",
+   "kind": "energy",
+   "fu": "1000bhphr"
+  },
+  "PM": {
+   "unit": "g FU^-1",
+   "kind": "emission",
+   "fu": "1000bhphr"
+  },
+  "NOx": {
+   "unit": "g FU^-1",
+   "kind": "emission",
+   "fu": "1000bhphr"
+  },
+  "PGM": {
+   "unit": "g FU^-1",
+   "kind": "material",
+   "fu": "1000bhphr"
+  }
+ },
+ "constants": {
+  "work_per_FU": {
+   "value": 1000,
+   "unit": "bhphr FU^-1",
+   "tag": "OBSERVED",
+   "checked": true,
+   "source": "functional unit definition of this case (1,000 bhp-hr of engine work, the unit the standards are written in); a definition, not a measurement"
+  },
+  "hp_hr_MJ": {
+   "value": 2.684519,
+   "unit": "MJ bhphr^-1",
+   "tag": "OBSERVED",
+   "source": "1 hp = 745.69987 W (definition) x 3600 s",
+   "checked": true
+  },
+  "pm_std": {
+   "unit": "g bhphr^-1",
+   "tag": "OBSERVED",
+   "source": "40 CFR 86.007-11 (Cornell LII) and EPA final rule 66 FR 5002 (18 Jan 2001)",
+   "checked": true,
+   "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
+   "value": 0.01
+  },
+  "pm_cut_share": {
+   "unit": "1",
+   "tag": "OBSERVED",
+   "source": "40 CFR 86.007-11 (Cornell LII) and EPA final rule 66 FR 5002 (18 Jan 2001): PM and NOx cut 'by 90 percent and 95 percent below current standard levels'",
+   "checked": true,
+   "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
+   "value": 0.9
+  },
+  "pm_prior": {
+   "calc": "pm_std / (1 - pm_cut_share)",
+   "unit": "g bhphr^-1",
+   "tag": "DERIVED",
+   "note": "prior standard implied by the rule's own 90%"
+  },
+  "nox_std": {
+   "unit": "g bhphr^-1",
+   "tag": "OBSERVED",
+   "source": "40 CFR 86.007-11 (Cornell LII) and EPA final rule 66 FR 5002 (18 Jan 2001)",
+   "checked": true,
+   "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
+   "value": 0.2
+  },
+  "nox_cut_share": {
+   "unit": "1",
+   "tag": "OBSERVED",
+   "source": "40 CFR 86.007-11 (Cornell LII) and EPA final rule 66 FR 5002 (18 Jan 2001)",
+   "checked": true,
+   "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
+   "value": 0.95
+  },
+  "nox_prior": {
+   "calc": "nox_std / (1 - nox_cut_share)",
+   "unit": "g bhphr^-1",
+   "tag": "DERIVED",
+   "note": "prior level implied by the rule's own 95%"
+  },
+  "bte": {
+   "unit": "1",
+   "tag": "OBSERVED",
+   "source": "ICCT 2014 SuperTruck white paper, Table 1: 2009 baseline trucks average PEAK BTE 43.1% (+/-2.0). Peak, not cycle average: cycle fuel per bhp-hr is higher, so every fuel-scaled line here is a floor",
+   "checked": true,
+   "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
+   "lo": 0.411,
+   "hi": 0.451
+  },
+  "fuel_MJ": {
+   "calc": "work_per_FU * hp_hr_MJ / bte",
+   "unit": "MJ FU^-1",
+   "tag": "DERIVED"
+  },
+  "lhv": {
+   "unit": "Btu gal^-1",
+   "tag": "OBSERVED",
+   "source": "AFDC Fuel Properties Comparison, low sulfur diesel, LHV",
+   "checked": true,
+   "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
+   "value": 128488
+  },
+  "mj_per_btu": {
+   "value": 0.00105505585,
+   "unit": "MJ Btu^-1",
+   "tag": "OBSERVED",
+   "source": "International Table Btu (definition)",
+   "checked": true
+  },
+  "fuel_gal": {
+   "calc": "fuel_MJ / (lhv * mj_per_btu)",
+   "unit": "gal FU^-1",
+   "tag": "DERIVED"
+  },
+  "refinery_eff": {
+   "unit": "1",
+   "tag": "OBSERVED",
+   "source": "Argonne/GM 2001 Table 8; Palou-Rivera & Wang 2010; refinery step only",
+   "checked": true,
+   "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
+   "lo": 0.85,
+   "hi": 0.899
+  },
+  "def_share": {
+   "unit": "1",
+   "tag": "OBSERVED",
+   "source": "Maryland Dept of Environment SCR fact sheet ('about 2% of the diesel fuel'); ICCT 2014 SuperTruck ('about 2 to 5%')",
+   "checked": true,
+   "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
+   "lo": 0.02,
+   "hi": 0.05
+  },
+  "L_per_gal": {
+   "value": 3.785411784,
+   "unit": "L gal^-1",
+   "tag": "OBSERVED",
+   "source": "US gallon (definition)",
+   "checked": true
+  },
+  "def_density": {
+   "value": 1.09,
+   "unit": "kg L^-1",
+   "tag": "PROPOSED",
+   "checked": false,
+   "basis": "32.5% urea solution density ~1.09 kg/L (ISO 22241 value; not read this pass)"
+  },
+  "urea_share": {
+   "unit": "1",
+   "tag": "OBSERVED",
+   "source": "Maryland Dept of Environment SCR fact sheet: 32.5% high purity urea, 67.5% deionized water",
+   "checked": true,
+   "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
+   "value": 0.325
+  },
+  "nh3_per_urea": {
+   "calc": "2 * 17.031 / 60.056",
+   "unit": "1",
+   "tag": "DERIVED",
+   "note": "stoichiometry 2 NH3 + CO2 -> CO(NH2)2 + H2O, molar masses 17.031 and 60.056"
+  },
+  "nh3_energy": {
+   "unit": "MJ kg^-1",
+   "tag": "OBSERVED",
+   "source": "IPCC AR4 WG3 7.4.3.2 best plants 28.0-29.3 GJ/t NH3; IFA 2009: 2008 average of 93 plants 36.6 GJ/t",
+   "checked": true,
+   "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
+   "lo": 28.0,
+   "hi": 36.6
+  },
+  "urea_synth": {
+   "unit": "MJ kg^-1",
+   "tag": "OBSERVED",
+   "source": "Lako, ECN-E-09-011 (2009): urea step 3.05 GJ/t Dutch plants, 2.75 modern; Table 3.10 gives 3.78 (source conflicts with itself; range kept)",
+   "checked": true,
+   "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
+   "lo": 2.75,
+   "hi": 3.78
+  },
+  "def_freight": {
+   "unit": "MJ FU^-1",
+   "tag": "VOID",
+   "what": "DEF and urea moved plant -> blender -> truck stop (jugs, totes, bulk)",
+   "where_to_look": "DEF distributor logistics; GREET urea pathway"
+  },
+  "def_containers": {
+   "unit": "MJ FU^-1",
+   "tag": "VOID",
+   "what": "plastic jugs/totes and deionized water for DEF",
+   "where_to_look": "packaging LCA; blender records"
+  },
+  "regen_gal": {
+   "unit": "gal regen^-1",
+   "tag": "OBSERVED",
+   "source": "Truckinginfo/HDT 2011 (TMC Type IV test article), Detroit: 1.8 gal per regeneration (trade article, not peer reviewed)",
+   "checked": true,
+   "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
+   "value": 1.8
+  },
+  "regen_interval": {
+   "unit": "mi regen^-1",
+   "tag": "OBSERVED",
+   "source": "same article: newer Detroit engines ~8,000 mi between regens in summer, ~2,500 in winter",
+   "checked": true,
+   "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
+   "lo": 2500,
+   "hi": 8000
+  },
+  "mpg": {
+   "unit": "mi gal^-1",
+   "tag": "OBSERVED",
+   "source": "Truckinginfo aftertreatment-maintenance article, Cummins X15 interval table fuel-economy bands 5.5-6.5 mpg (used as an operating band)",
+   "checked": true,
+   "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
+   "lo": 5.5,
+   "hi": 6.5
+  },
+  "backpressure_penalty": {
+   "unit": "1",
+   "tag": "VOID",
+   "what": "share of fuel lost to DPF/SCR exhaust backpressure",
+   "where_to_look": "OEM data; ICCT 2014 notes backpressure must be reduced for efficiency but gives no figure"
+  },
+  "scr_tuning_gain": {
+   "unit": "1",
+   "tag": "VOID",
+   "what": "share of fuel saved because SCR lets the engine run higher engine-out NOx (efficiency tuning)",
+   "where_to_look": "ICCT 2014 SuperTruck (direction stated, no figure); OEM calibration data"
+  },
+  "pgm_per_truck": {
+   "unit": "g truck^-1",
+   "tag": "OBSERVED",
+   "source": "ICCT 2016 (Posada, Chambliss, Blumberg) cost white paper: DPF Table 8 3.2 g Pt + 1.6 g Pd; DOC Table 7 ~8.5 g Pt + 4.2 g Pd; text and tables conflict; a cost-model assumption, not a measured inventory",
+   "checked": true,
+   "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
+   "lo": 4.8,
+   "hi": 18.0
+  },
+  "pgm_energy": {
+   "unit": "MJ g^-1",
+   "tag": "OBSERVED",
+   "source": "IPA LCA 3 fact sheet (2022 production, mass + economic allocation): Pd 425,546 MJ/kg, Pt 494,563 MJ/kg (Rh 508,222)",
+   "checked": true,
+   "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
+   "lo": 425.5,
+   "hi": 494.6
+  },
+  "catalyst_share": {
+   "unit": "truck FU^-1",
+   "tag": "VOID",
+   "what": "share of one truck's catalyst set used up per 1,000 bhp-hr (= 1,000 / aftertreatment life in bhp-hr)",
+   "where_to_look": "OEM useful life and warranty; replacement records"
+  },
+  "pgm_recovery": {
+   "unit": "1",
+   "tag": "VOID",
+   "what": "share of PGM recovered from spent catalysts (credit against primary production)",
+   "where_to_look": "IPA recycling data; catalyst recycler records"
+  },
+  "substrate_energy": {
+   "unit": "MJ truck^-1",
+   "tag": "VOID",
+   "what": "DPF/DOC/SCR ceramic substrates (cordierite or SiC), cans, washcoat: manufacture energy per truck set",
+   "where_to_look": "substrate maker LCA; not found 2026-12-19"
+  },
+  "pgm_freight": {
+   "unit": "MJ FU^-1",
+   "tag": "VOID",
+   "what": "PGM concentrate, matte and metal moved mine -> smelter -> refinery -> catalyst coater -> engine plant",
+   "where_to_look": "PGM producer annual reports; IPA LCA transport stage"
+  },
+  "replacement_service": {
+   "unit": "MJ FU^-1",
+   "tag": "VOID",
+   "what": "shop trips and work to swap aftertreatment units, per 1,000 bhp-hr",
+   "where_to_look": "fleet replacement records"
+  },
+  "ash_clean": {
+   "unit": "MJ FU^-1",
+   "tag": "VOID",
+   "what": "DPF ash cleaning (pull, bake, air-knock, reinstall) per 1,000 bhp-hr; interval 250,000-800,000 mi (Cummins X15)",
+   "where_to_look": "shop records; cleaning-oven energy"
+  },
+  "mine_body_load": {
+   "unit": "MJ FU^-1",
+   "tag": "VOID",
+   "what": "body load of PGM mine and smelter crews per 1,000 bhp-hr (deep-level mining, heat)",
+   "where_to_look": "MSHA-equivalent records SA/Russia; mine labor hours per kg PGM"
+  },
+  "shop_body_load": {
+   "unit": "MJ FU^-1",
+   "tag": "VOID",
+   "what": "driver and technician load from regens, DEF handling, ash cleaning",
+   "where_to_look": "shop and driver field readings"
+  },
+  "pm_per_g_pgm": {
+   "unit": "1",
+   "tag": "VOID",
+   "what": "grams of PM emitted per gram of PGM produced (mining, smelting)",
+   "where_to_look": "IPA LCA 3 full report; national pollutant inventories SA/Russia"
+  },
+  "pm_upstream_def": {
+   "unit": "g FU^-1",
+   "tag": "VOID",
+   "what": "PM from ammonia/urea plants and DEF freight per 1,000 bhp-hr",
+   "where_to_look": "ammonia plant emission inventories"
+  },
+  "pm_inuse_excess": {
+   "unit": "g FU^-1",
+   "tag": "VOID",
+   "what": "in-use PM above the certified 0.01 g/bhp-hr (incl. regens, damaged filters)",
+   "where_to_look": "in-use PEMS studies; EPA in-use compliance data"
+  },
+  "pm_prior_inuse_excess": {
+   "unit": "g FU^-1",
+   "tag": "VOID",
+   "what": "in-use PM above the prior 0.1 g/bhp-hr standard on pre-2007 engines",
+   "where_to_look": "older in-use PEMS studies"
+  },
+  "nox_upstream": {
+   "unit": "g FU^-1",
+   "tag": "VOID",
+   "what": "NOx from ammonia/urea plants, smelters and DEF freight per 1,000 bhp-hr",
+   "where_to_look": "plant emission inventories"
+  },
+  "nox_inuse_excess": {
+   "unit": "g bhphr^-1",
+   "tag": "VOID",
+   "what": "in-use NOx above the certified 0.20 g/bhp-hr on this duty",
+   "where_to_look": "in-use PEMS by duty cycle (Dixit 2017 for low-load drayage)"
+  },
+  "nox_prior_inuse_excess": {
+   "unit": "g FU^-1",
+   "tag": "VOID",
+   "what": "in-use NOx above the prior level on pre-2010 engines",
+   "where_to_look": "older in-use PEMS studies"
+  }
+ },
+ "claims": [
+  {
+   "id": "C1_pm_cut",
+   "measurand": "PM",
+   "calc": "(pm_prior - pm_std) * work_per_FU",
+   "text": "PM cut 90% (0.1 -> 0.01 g/bhp-hr)",
+   "terminal": "T_pm"
+  },
+  {
+   "id": "C2_nox_cut",
+   "measurand": "NOx",
+   "calc": "(nox_prior - nox_std) * work_per_FU",
+   "text": "NOx cut 95% (to 0.20 g/bhp-hr)",
+   "terminal": "T_nox"
+  }
+ ],
+ "lines": [
+  {
+   "id": "regen_fuel",
+   "measurand": "E",
+   "stage": "use",
+   "flow": "energy",
+   "effect": "adds",
+   "calc": "fuel_gal * regen_gal * mpg / regen_interval * lhv * mj_per_btu",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "the truck (active DPF regeneration)",
+   "claimant_counts": false,
+   "serves": [
+    "C1_pm_cut"
+   ]
+  },
+  {
+   "id": "regen_refinery",
+   "measurand": "E",
+   "stage": "refining",
+   "flow": "energy",
+   "effect": "adds",
+   "calc": "fuel_gal * regen_gal * mpg / regen_interval * lhv * mj_per_btu * (1 / refinery_eff - 1)",
+   "tag": "DERIVED",
+   "what": "refinery energy behind the regen fuel",
+   "at": "refineries",
+   "claimant_counts": false,
+   "serves": [
+    "C1_pm_cut"
+   ]
+  },
+  {
+   "id": "backpressure_fuel",
+   "measurand": "E",
+   "stage": "use",
+   "flow": "energy",
+   "effect": "adds",
+   "calc": "fuel_MJ * backpressure_penalty / refinery_eff",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "the truck",
+   "claimant_counts": false,
+   "serves": [
+    "C1_pm_cut",
+    "C2_nox_cut"
+   ]
+  },
+  {
+   "id": "scr_tuning_saving",
+   "measurand": "E",
+   "stage": "use",
+   "flow": "energy",
+   "effect": "removes",
+   "calc": "fuel_MJ * scr_tuning_gain / refinery_eff",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "the truck",
+   "claimant_counts": false,
+   "serves": [
+    "C2_nox_cut"
+   ]
+  },
+  {
+   "id": "def_ammonia_and_urea",
+   "measurand": "E",
+   "stage": "manufacture",
+   "flow": "energy",
+   "effect": "adds",
+   "calc": "fuel_gal * def_share * L_per_gal * def_density * urea_share * (nh3_per_urea * nh3_energy + urea_synth)",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "ammonia/urea plants (natural gas)",
+   "claimant_counts": false,
+   "serves": [
+    "C2_nox_cut"
+   ]
+  },
+  {
+   "id": "def_containers_water",
+   "measurand": "E",
+   "stage": "manufacture",
+   "flow": "material",
+   "effect": "adds",
+   "calc": "def_containers",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "DEF blenders",
+   "claimant_counts": false,
+   "serves": [
+    "C2_nox_cut"
+   ]
+  },
+  {
+   "id": "def_freight",
+   "measurand": "E",
+   "stage": "transport",
+   "flow": "energy",
+   "effect": "adds",
+   "calc": "def_freight",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "highways and rail",
+   "claimant_counts": false,
+   "legs": [
+    "semi",
+    "rail"
+   ],
+   "serves": [
+    "C2_nox_cut"
+   ]
+  },
+  {
+   "id": "pgm_mined_refined",
+   "measurand": "E",
+   "stage": "extraction",
+   "flow": "material",
+   "effect": "adds",
+   "calc": "pgm_per_truck * catalyst_share * pgm_energy",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "Bushveld (South Africa), Norilsk (Russia), Great Dyke (Zimbabwe), Stillwater MT; see PGM ledger",
+   "claimant_counts": false,
+   "serves": [
+    "C1_pm_cut",
+    "C2_nox_cut"
+   ]
+  },
+  {
+   "id": "pgm_recycled_credit",
+   "measurand": "E",
+   "stage": "extraction",
+   "flow": "material",
+   "effect": "removes",
+   "calc": "pgm_per_truck * catalyst_share * pgm_energy * pgm_recovery",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "catalyst recyclers",
+   "claimant_counts": false,
+   "serves": [
+    "C1_pm_cut",
+    "C2_nox_cut"
+   ]
+  },
+  {
+   "id": "pgm_freight",
+   "measurand": "E",
+   "stage": "transport",
+   "flow": "energy",
+   "effect": "adds",
+   "calc": "pgm_freight",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "global",
+   "claimant_counts": false,
+   "legs": [
+    "ship",
+    "rail",
+    "semi"
+   ],
+   "serves": [
+    "C1_pm_cut",
+    "C2_nox_cut"
+   ]
+  },
+  {
+   "id": "substrates_made",
+   "measurand": "E",
+   "stage": "manufacture",
+   "flow": "material",
+   "effect": "adds",
+   "calc": "substrate_energy * catalyst_share",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "ceramic substrate plants",
+   "claimant_counts": false,
+   "serves": [
+    "C1_pm_cut",
+    "C2_nox_cut"
+   ]
+  },
+  {
+   "id": "catalyst_replacement_service",
+   "measurand": "E",
+   "stage": "replacement",
+   "flow": "energy",
+   "effect": "adds",
+   "calc": "replacement_service",
+   "tag": "DERIVED",
+   "what": "shop trips and work to swap DPF/DOC/SCR units (the metal and ceramic themselves ride on catalyst_share above)",
+   "at": "engine shop",
+   "claimant_counts": false,
+   "serves": [
+    "C1_pm_cut",
+    "C2_nox_cut"
+   ]
+  },
+  {
+   "id": "dpf_ash_cleaning",
+   "measurand": "E",
+   "stage": "maintenance",
+   "flow": "energy",
+   "effect": "adds",
+   "calc": "ash_clean",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "shop cleaning ovens",
+   "claimant_counts": false,
+   "serves": [
+    "C1_pm_cut"
+   ]
+  },
+  {
+   "id": "mine_crew_body_load",
+   "measurand": "E",
+   "stage": "body",
+   "flow": "body_load",
+   "effect": "adds",
+   "calc": "mine_body_load",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "PGM mine and smelter crews",
+   "claimant_counts": false,
+   "serves": [
+    "C1_pm_cut",
+    "C2_nox_cut"
+   ]
+  },
+  {
+   "id": "shop_driver_body_load",
+   "measurand": "E",
+   "stage": "body",
+   "flow": "body_load",
+   "effect": "adds",
+   "calc": "shop_body_load",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "drivers and technicians",
+   "claimant_counts": false,
+   "serves": [
+    "C1_pm_cut",
+    "C2_nox_cut"
+   ]
+  },
+  {
+   "id": "tailpipe_pm_cut",
+   "measurand": "PM",
+   "stage": "use",
+   "flow": "emission",
+   "effect": "removes",
+   "calc": "(pm_prior - pm_std) * work_per_FU",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "roadside air",
+   "claimant_counts": true
+  },
+  {
+   "id": "prior_inuse_pm_above_std",
+   "measurand": "PM",
+   "stage": "use",
+   "flow": "emission",
+   "effect": "removes",
+   "calc": "pm_prior_inuse_excess",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "roadside air",
+   "claimant_counts": false
+  },
+  {
+   "id": "inuse_pm_above_cert",
+   "measurand": "PM",
+   "stage": "use",
+   "flow": "emission",
+   "effect": "adds",
+   "calc": "pm_inuse_excess",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "roadside air",
+   "claimant_counts": false
+  },
+  {
+   "id": "pgm_smelter_pm",
+   "measurand": "PM",
+   "stage": "extraction",
+   "flow": "emission",
+   "effect": "adds",
+   "calc": "pgm_per_truck * catalyst_share * pm_per_g_pgm",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "Bushveld, Norilsk, Great Dyke, Stillwater",
+   "claimant_counts": false
+  },
+  {
+   "id": "def_plant_pm",
+   "measurand": "PM",
+   "stage": "manufacture",
+   "flow": "emission",
+   "effect": "adds",
+   "calc": "pm_upstream_def",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "ammonia/urea plants",
+   "claimant_counts": false
+  },
+  {
+   "id": "tailpipe_nox_cut",
+   "measurand": "NOx",
+   "stage": "use",
+   "flow": "emission",
+   "effect": "removes",
+   "calc": "(nox_prior - nox_std) * work_per_FU",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "roadside air",
+   "claimant_counts": true
+  },
+  {
+   "id": "prior_inuse_nox_above_std",
+   "measurand": "NOx",
+   "stage": "use",
+   "flow": "emission",
+   "effect": "removes",
+   "calc": "nox_prior_inuse_excess",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "roadside air",
+   "claimant_counts": false
+  },
+  {
+   "id": "inuse_nox_above_cert",
+   "measurand": "NOx",
+   "stage": "use",
+   "flow": "emission",
+   "effect": "adds",
+   "calc": "nox_inuse_excess * work_per_FU",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "roadside air on low-temperature duty",
+   "claimant_counts": false
+  },
+  {
+   "id": "upstream_nox",
+   "measurand": "NOx",
+   "stage": "manufacture",
+   "flow": "emission",
+   "effect": "adds",
+   "calc": "nox_upstream",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "ammonia/urea plants, smelters, freight",
+   "claimant_counts": false
+  },
+  {
+   "id": "pgm_in_catalysts",
+   "measurand": "PGM",
+   "stage": "extraction",
+   "flow": "material",
+   "effect": "adds",
+   "calc": "pgm_per_truck * catalyst_share",
+   "tag": "DERIVED",
+   "what": "",
+   "at": "USGS Mineral Commodity Summaries 2026, platinum-group metals: 2025 mine output Pt SA 120,000 kg of 170,000 world (~71%), Russia 20,000; Pd Russia 84,000 of 190,000 (~44%), SA 70,000; US 1,800 kg Pt, 6,200 kg Pd, one company in Montana (https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf)",
+   "claimant_counts": false
+  }
+ ],
+ "nodes": {
+  "T_pm": {
+   "says": "the mandate cuts truck PM 90% per bhp-hr in use",
+   "tag": "PROPOSED",
+   "basis": "rule's stated purpose",
+   "requires": [
+    "N_dpf_traps",
+    "N_regen_works",
+    "N_ulsd",
+    "N_pgm_supply"
+   ],
+   "scope": {
+    "ambient_F": {
+     "claimed": [
+      -30,
+      110
+     ],
+     "demonstrated": "void"
+    }
+   },
+   "note": "certification is run in a test cell; in-use compliance data by ambient would fill demonstrated (40 CFR 1065 test-cell range and 86 Subpart T in-use data not read this pass)"
+  },
+  "N_dpf_traps": {
+   "says": "a DPF meets 0.01 g/bhp-hr PM on the certification test",
+   "tag": "OBSERVED",
+   "source": "40 CFR 86.007-11 (Cornell LII) and EPA final rule 66 FR 5002 (18 Jan 2001) (engines certified since 2007)",
+   "demonstrated": "yes",
+   "requires": []
+  },
+  "N_regen_works": {
+   "says": "the filter regenerates in service",
+   "tag": "OBSERVED",
+   "source": "Truckinginfo 2011: regens every ~500 mi (2007 engines), 2,500-8,000 mi (newer Detroit)",
+   "demonstrated": "yes",
+   "requires": []
+  },
+  "N_ulsd": {
+   "says": "ultra-low-sulfur diesel is supplied (97% sulfur cut)",
+   "tag": "OBSERVED",
+   "source": "40 CFR 86.007-11 (Cornell LII) and EPA final rule 66 FR 5002 (18 Jan 2001)",
+   "demonstrated": "yes",
+   "requires": []
+  },
+  "N_pgm_supply": {
+   "says": "Pt and Pd supply meets catalyst demand",
+   "tag": "OBSERVED",
+   "source": "USGS Mineral Commodity Summaries 2026, platinum-group metals: 2025 mine output Pt SA 120,000 kg of 170,000 world (~71%), Russia 20,000; Pd Russia 84,000 of 190,000 (~44%), SA 70,000; US 1,800 kg Pt, 6,200 kg Pd, one company in Montana (https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf); Pd can replace about 25% (up to 50%) of Pt in diesel converters",
+   "demonstrated": "yes",
+   "requires": [],
+   "note": "supply has held since 2007; concentration (Pt ~71% South Africa, Pd ~44% Russia) is carried in the PGM ledger, not as a gap"
+  },
+  "T_nox": {
+   "says": "SCR cuts truck NOx 95% per bhp-hr across in-use operation",
+   "tag": "PROPOSED",
+   "basis": "rule's stated purpose",
+   "requires": [
+    "N_scr_window",
+    "N_def_supply"
+   ],
+   "scope": {
+    "exhaust_C": {
+     "claimed": [
+      20,
+      600
+     ],
+     "demonstrated": [
+      200,
+      600
+     ]
+    }
+   },
+   "note": "claimed: operation from cold start (exhaust near ambient, PROPOSED 20 C) to full load; demonstrated: urea decomposition limit 200 C (CARB) up to the widest catalyst window top 600 C (Fe-zeolite, CARB) - DERIVED; Dixit 2017: 71-92% of near-dock time at or below 250 C"
+  },
+  "N_scr_window": {
+   "says": "SCR catalysts convert NOx inside their temperature windows",
+   "tag": "OBSERVED",
+   "source": "CARB diesel technology report: Cu-zeolite 150-450 C, Fe-zeolite 350-600 C, vanadia 300-450 C; urea decomposition limits SCR below 200 C",
+   "demonstrated": "yes",
+   "requires": []
+  },
+  "N_def_supply": {
+   "says": "DEF is on hand and liquid at the truck",
+   "tag": "PROPOSED",
+   "basis": "needed for SCR to dose",
+   "scope": {
+    "ambient_F": {
+     "claimed": [
+      -30,
+      110
+     ],
+     "demonstrated": "void"
+    }
+   },
+   "requires": [],
+   "note": "DEF freeze point and tank heating not read this pass"
+  }
+ },
+ "scenarios": {
+  "era_2007_regen_every_500mi": {
+   "constants": {
+    "regen_interval": {
+     "unit": "mi regen^-1",
+     "tag": "OBSERVED",
+     "source": "Truckinginfo 2011: 2007 engines regenerated about every 500 miles",
+     "checked": true,
+     "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
+     "value": 500
+    }
+   }
+  },
+  "low_exhaust_temp_duty": {
+   "constants": {
+    "nox_inuse_excess": {
+     "value": 1.6,
+     "unit": "g bhphr^-1",
+     "tag": "OBSERVED",
+     "checked": true,
+     "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
+     "source": "Dixit et al. 2017 Atmos. Environ. 166:276-285: one SCR truck 1.8 g/bhp-hr NOx on all near-dock data, minus the 0.20 certified level (volume: thin, one truck)"
+    }
+   }
+  }
+ }
+}

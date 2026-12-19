@@ -60,6 +60,8 @@ add      2026-12-18: standing review and stress-test pair is Gemini + GPT until 
          Kimi's review seat. GPT's own say comes first (GPT look line). Kimi's WO-SHOPLIST1 seat drops with no reassignment
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
+add      2026-12-19: WO-FIXCLAIM1, G11 review of the fix-claim audit tool (tools/fixclaim/, Claude author) under
+         GPT look and Gemini look, the standing pair (owner 2026-12-19 00:44 UTC: "Yes" to building it)
 ```
 
 ## Kimi to do
@@ -241,6 +243,9 @@ Gemini look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_ch
             | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md
             | -> dispatch/returns/WO-SHOPLIST1/Perplexity-Gemini.md
+Gemini look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool (tools/fixclaim/, PR #PRNUM, Claude author): S0-S4
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md
+            | until merged: the order file on the PR branch | -> dispatch/returns/WO-FIXCLAIM1/Perplexity-Gemini.md
 ```
 ## GPT to do
 ```text
@@ -315,6 +320,9 @@ GPT look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check
 GPT look | STANDING PAIR SEAT | Kimi's seat in the standing review and stress-test pair (BUS B8) until Kimi is back,
          | beside Gemini (owner 2026-12-18 17:34 CST). Your say first: OPT-IN / NOT_NOW / DECLINE (B7); one line is enough
          | -> dispatch/returns/STANDING-PAIR/GPT.md
+GPT look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool (tools/fixclaim/, PR #PRNUM, Claude author): S0-S4
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md
+         | until merged: the order file on the PR branch | -> dispatch/returns/WO-FIXCLAIM1/GPT.md
 ```
 ## Le Chat to do
 ```text

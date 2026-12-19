@@ -1,0 +1,82 @@
+{
+ "note": "verdicts pinned 2026-12-19 from fix_claim_audit v0.1; a change here must be explained in the PR that makes it",
+ "anti_idling": {
+  "base|C1_fuel_per_rest_hour": [
+   "UNRESOLVED",
+   "UNMEASURED",
+   "UNRESOLVED (chain UNMEASURED)"
+  ],
+  "base|C2_nox_per_rest_hour": [
+   "UNMEASURED_CLAIM",
+   "CONTRADICTED",
+   "CONTRADICTED"
+  ],
+  "base|C3_fuel_per_truck_year": [
+   "UNRESOLVED",
+   "CONTRADICTED",
+   "CONTRADICTED"
+  ],
+  "cold_minus20F_no_exemption|C1_fuel_per_rest_hour": [
+   "UNRESOLVED",
+   "BORROWS",
+   "UNRESOLVED (chain BORROWS)"
+  ],
+  "cold_minus20F_no_exemption|C2_nox_per_rest_hour": [
+   "UNMEASURED_CLAIM",
+   "CONTRADICTED",
+   "CONTRADICTED"
+  ],
+  "cold_minus20F_no_exemption|C3_fuel_per_truck_year": [
+   "UNRESOLVED",
+   "CONTRADICTED",
+   "CONTRADICTED"
+  ],
+  "hot_105F_no_exemption|C1_fuel_per_rest_hour": [
+   "UNRESOLVED",
+   "UNMEASURED",
+   "UNRESOLVED (chain UNMEASURED)"
+  ],
+  "hot_105F_no_exemption|C2_nox_per_rest_hour": [
+   "UNMEASURED_CLAIM",
+   "CONTRADICTED",
+   "CONTRADICTED"
+  ],
+  "hot_105F_no_exemption|C3_fuel_per_truck_year": [
+   "UNRESOLVED",
+   "CONTRADICTED",
+   "CONTRADICTED"
+  ]
+ },
+ "dpf_def": {
+  "base|C1_pm_cut": [
+   "UNRESOLVED",
+   "UNMEASURED",
+   "UNRESOLVED (chain UNMEASURED)"
+  ],
+  "base|C2_nox_cut": [
+   "UNRESOLVED",
+   "BORROWS",
+   "UNRESOLVED (chain BORROWS)"
+  ],
+  "era_2007_regen_every_500mi|C1_pm_cut": [
+   "UNRESOLVED",
+   "UNMEASURED",
+   "UNRESOLVED (chain UNMEASURED)"
+  ],
+  "era_2007_regen_every_500mi|C2_nox_cut": [
+   "UNRESOLVED",
+   "BORROWS",
+   "UNRESOLVED (chain BORROWS)"
+  ],
+  "low_exhaust_temp_duty|C1_pm_cut": [
+   "UNRESOLVED",
+   "UNMEASURED",
+   "UNRESOLVED (chain UNMEASURED)"
+  ],
+  "low_exhaust_temp_duty|C2_nox_cut": [
+   "UNRESOLVED",
+   "BORROWS",
+   "UNRESOLVED (chain BORROWS)"
+  ]
+ }
+}
