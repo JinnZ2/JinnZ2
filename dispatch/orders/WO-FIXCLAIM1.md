@@ -86,7 +86,7 @@ S3  A fix of your choice. Pick one proposed or enacted fix with a stated claim (
 S4  Differences: a triage row for each place your reading differs from the tool, the cases or another return.
 
 S5  (GPT only) Shared record GTR, built on Gemini's LBT 1.0.0 with Claude's changes C1-C11 (ground_record.py header).
-    Clone: python3 -m unittest test_ground_record -v ; expected 29 OK.
+    Clone: python3 -m unittest test_ground_record -v ; expected 30 OK (the COBOL test skips without cobc).
     Check each change against the record as received (cases/gemini_lbt_20261218_as_received.json and
     gemini_lbt_copybook_as_received.cpy): is the as-received problem real, does the change fix it, does it lose
     anything Gemini's record carried? Check GTR.cpy compiles as written if you have a COBOL compiler (say which),
@@ -107,6 +107,6 @@ S1  expected 35 OK · got · MATCH|MISMATCH|NOT_RUN ; breaks or NONE_FOUND + tri
 S2  values checked, VOIDs closed, lines missing, verdicts agree|differ
 S3  fix, case JSON, report, HOLDS case result, what the tool could not hold
 S4  triage rows, or NONE
-S5  (GPT) 29 OK · per change C1-C11 KEEP|CHANGE|DROP · copybook compiled? · pulls seen taken (OBSERVED) or not
+S5  (GPT) 30 OK · per change C1-C11 KEEP|CHANGE|DROP · copybook compiled? · pulls seen taken (OBSERVED) or not
 not checked: what this return did not look at
 ```

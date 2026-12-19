@@ -7,6 +7,8 @@ import hashlib
 import json
 import os
 import re
+import shutil
+import subprocess
 import tempfile
 import unittest
 
@@ -207,6 +209,24 @@ class C9C10Cobol(unittest.TestCase):
         rec = g.check(gemini()[2], CASES)
         back = g.decode(g.encode(rec))
         self.assertIsNone([r for r in back["restored"] if r["dimension"] == "road_closure_status"][0]["restored_lo"])
+
+
+class CobolCompiler(unittest.TestCase):
+    @unittest.skipUnless(shutil.which("cobc"), "no COBOL compiler (cobc) on this machine")
+    def test_cobol_reads_what_python_wrote(self):
+        with tempfile.TemporaryDirectory() as d:
+            shutil.copy(os.path.join(HERE, "GTR.cpy"), d)
+            shutil.copy(os.path.join(HERE, "cobol", "read_gtr.cbl"), d)
+            shutil.copy(os.path.join(CASES, "gemini_lbt_20261218_fixed.dat"), os.path.join(d, "in.dat"))
+            c = subprocess.run(["cobc", "-x", "-o", "read_gtr", "read_gtr.cbl"], cwd=d, capture_output=True, text=True)
+            self.assertEqual(c.returncode, 0, c.stderr)
+            r = subprocess.run([os.path.join(d, "read_gtr")], cwd=d, capture_output=True, text=True)
+            out = r.stdout
+            self.assertIn("MEASURED=        16.00", out)
+            self.assertIn("STATUS=ON THE LINE", out)
+            self.assertRegex(out, r"RST1=weather_severity\s+NO")
+            self.assertIn("VERDICT=FLIPS", out)
+            self.assertRegex(out, r"HOP1=RENAMED\s+late_arrival_16m")
 
 
 class C11Pulls(unittest.TestCase):

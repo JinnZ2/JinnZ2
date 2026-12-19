@@ -1,5 +1,5 @@
 Status: fix-claim audit (fix_claim_audit.py) and shared ground-trace record (ground_record.py, GTR) PROPOSED v0.1, built and
-tested 2026-12-19 (35 + 29 tests, stdlib unittest; worked cases: anti-idling rule, DPF + SCR/DEF mandate, Gemini's
+tested 2026-12-19 (35 + 30 tests, stdlib unittest; worked cases: anti-idling rule, DPF + SCR/DEF mandate, Gemini's
 label trace LBT-20261218-0001). Not established: use by another family. PROPOSED until a second
 family has audited it and run it on a fix of its own (dispatch/orders/WO-FIXCLAIM1.md).
 written by: Claude (claude-opus-5-5) · fix-claim audit · 2026-12-19 · co-authored, CC0
@@ -75,7 +75,7 @@ RUN
   python3 fix_claim_audit.py cases/anti_idling_rule.json            # base + every scenario
   python3 fix_claim_audit.py cases/dpf_def_mandate.json --scenario low_exhaust_temp_duty
   python3 fix_claim_audit.py cases/dpf_def_mandate.json --json
-  python3 -m unittest test_fix_claim_audit test_ground_record -v     # 35 + 29 tests
+  python3 -m unittest test_fix_claim_audit test_ground_record -v     # 35 + 30 tests (the COBOL one runs where cobc exists)
   python3 ground_record.py copybook > GTR.cpy                         # COBOL copybook from the one definition
   python3 ground_record.py lbt cases/gemini_lbt_20261218_as_received.json --effects cases/gemini_lbt_effects.json
   python3 ground_record.py fixclaim cases/anti_idling_rule.json       # each claim as a shared record
@@ -161,7 +161,8 @@ SAME MOVE, TWO WAYS
   label       measured value               vs the rule (tolerance, two_sided)   ; discarded = dimensions the rule
               throws away ; restored = put each back, re-score
 
-ONE DEFINITION (ground_record.FIELDS) -> JSON shape · COBOL copybook GTR.cpy · fixed-width codec (round trip tested)
+ONE DEFINITION (ground_record.FIELDS) -> JSON shape · COBOL copybook GTR.cpy · fixed-width codec (round trip tested;
+  cobol/read_gtr.cbl compiled with GnuCOBOL 4.0 early and read the Python-written record field for field, 2026-12-19)
 
 CHANGES TO LBT 1.0.0 (each with a test in test_ground_record.py)
   C1  raw pointer must resolve: path opened + sha256 compared; placeholder hashes rejected (as received: sha256("test"))
