@@ -22,21 +22,48 @@ PIPELINE (DERIVED)
 SOURCES were read 2026-12-19; each precedent carries its own. Anything not read is VOID.
 """
 import json
+import re
 import sys
 from typing import Dict, List, Optional
 
 VOID = "VOID"
 
+# Lexicon is PROPOSED. Each entry matches at word boundaries (GPT WO-REVIEW981 break 8: "payload" is not
+# "pay", "flaw" is not "law"). A trailing * lets the word run on ("reimburs*" = reimburse, reimbursement);
+# without it the entry is the whole word, so variants are listed one by one.
 BARRIER_CLASSES = {
-    "turf_credit": ["turf", "credit", "territory", "our area", "not our", "ownership of the call", "pride", "who gets"],
-    "funding_who_pays": ["money", "pay", "funding", "budget", "cost", "afford", "reimburs", "pension", "who pays"],
-    "liability": ["liab", "lawsuit", "sue", "insurance", "risk", "who's responsible", "responsib"],
-    "jurisdiction_mandate": ["jurisdiction", "mandate", "authority", "state line", "county", "not allowed",
-                             "license", "licence", "statute", "law"],
-    "procedure_admin": ["procedur", "process", "paperwork", "administrative", "admin", "policy", "protocol",
-                        "red tape", "bureaucra"],
-    "data_ownership": ["data", "information", "records", "privacy", "share", "classified", "proprietary"],
+    "turf_credit": ["turf", "credit", "credits", "territory", "territorial", "our area", "not our",
+                    "ownership of the call", "pride", "who gets"],
+    "funding_who_pays": ["money", "pay", "pays", "paid", "paying", "payment*", "funding", "fund", "funds", "funded",
+                         "budget*", "cost", "costs", "costly", "afford*", "reimburs*", "pension*", "who pays"],
+    "liability": ["liab*", "lawsuit*", "sue", "sued", "suing", "insurance", "insurer*", "risk", "risks", "risky",
+                  "who's responsible", "responsib*"],
+    "jurisdiction_mandate": ["jurisdiction*", "mandate*", "authority", "authorities", "state line", "county",
+                             "counties", "not allowed", "license*", "licence*", "statute*", "law", "laws"],
+    "procedure_admin": ["procedur*", "process*", "paperwork", "administrative", "admin", "policy", "policies",
+                        "protocol*", "red tape", "bureaucra*"],
+    "data_ownership": ["data", "information", "records", "privacy", "share", "shared", "sharing", "classified",
+                       "proprietary"],
 }
+
+
+def _pattern(entry: str) -> str:
+    stem = entry[:-1] if entry.endswith("*") else entry
+    tail = r"[a-z']*" if entry.endswith("*") else ""
+    return r"(?<![a-z'])" + re.escape(stem) + tail + r"(?![a-z'])"
+
+
+def matched_terms(claim: str) -> Dict[str, List[str]]:
+    """Per class, the words in the claim that matched; empty classes left out. Shown so a reader can see
+    why a class fired and catch a wrong hit (lexicon is PROPOSED)."""
+    low = claim.lower()
+    out: Dict[str, List[str]] = {}
+    for c, entries in BARRIER_CLASSES.items():
+        hits = [m.group(0) for e in entries for m in re.finditer(_pattern(e), low)]
+        if hits:
+            out[c] = sorted(set(hits))
+    return out
+
 
 PRECEDENTS: List[dict] = [
     {"id": "ICS", "name": "FIRESCOPE / Incident Command System", "domain": "wildland and structural fire, then all hazards",
@@ -97,28 +124,33 @@ PRECEDENTS: List[dict] = [
 
 
 def classify(claim: str) -> List[str]:
-    low = claim.lower()
-    return [c for c, words in BARRIER_CLASSES.items() if any(w in low for w in words)]
+    return list(matched_terms(claim))
 
 
 def check(claim: str, domain: str = VOID, physical_constraint: Optional[Dict[str, str]] = None) -> dict:
     """physical_constraint: {"what": ..., "physics": ...} only when a named physical limit is asserted."""
     classes = classify(claim)
+    missing_pc = [k for k in ("what", "physics") if physical_constraint is not None and (
+        not isinstance(physical_constraint.get(k), str) or not physical_constraint.get(k).strip()
+        or physical_constraint.get(k).strip().upper() == VOID)]
     per_class = []
     for c in classes:
         beat = [p for p in PRECEDENTS if c in p["beats"]]
         if beat:
             verdict = "CHOICE"
             why = "this barrier has been beaten before; see mechanisms and what decayed"
-        elif physical_constraint and physical_constraint.get("physics"):
+        elif physical_constraint and not missing_pc:
             verdict, why = "STOP", f"physical constraint: {physical_constraint['what']} ({physical_constraint['physics']})"
+        elif physical_constraint:  # GPT WO-REVIEW981 break 7: a STOP needs the named limit AND its physics
+            verdict, why = VOID, f"incomplete physical constraint: {', '.join(missing_pc)} missing or blank; not a STOP"
         else:
             verdict, why = VOID, "no precedent in this library and no physical constraint stated"
         per_class.append({"barrier": c, "verdict": verdict, "why": why,
                           "precedents": [{k: p[k] for k in ("id", "name", "domain", "when", "mechanism",
                                                             "decayed_or_failed", "sources", "tag")} for p in beat]})
     failure_cases = [p for p in PRECEDENTS if not p["beats"] and p["domain"] == domain]
-    return {"claim": claim, "domain": domain, "classes": classes or [VOID], "per_class": per_class,
+    return {"claim": claim, "domain": domain, "classes": classes or [VOID], "matched": matched_terms(claim),
+            "per_class": per_class,
             "same_domain_failures": [{"id": p["id"], "decayed_or_failed": p["decayed_or_failed"]} for p in failure_cases],
             "questions": ["Is it actually that? What evidence was offered for the barrier: VOID unless given",
                           "What solved it before? (precedents above)",

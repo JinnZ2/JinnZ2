@@ -41,5 +41,34 @@ class StopCheck(unittest.TestCase):
             self.assertIn("decayed_or_failed", p)
 
 
+
+class GPTReview981Breaks990(unittest.TestCase):
+    """Regression for GPT WO-REVIEW981 breaks 7-8, with GPT's own inputs."""
+
+    def setUp(self):
+        import stop_check as sc
+        self.sc = sc
+        self.saved = list(sc.PRECEDENTS)
+        sc.PRECEDENTS.clear()  # as GPT ran it: no precedent, so the physical branch decides
+
+    def tearDown(self):
+        self.sc.PRECEDENTS[:] = self.saved
+
+    def test_break7_blank_or_missing_what_is_not_stop(self):
+        for pc in ({"what": "", "physics": "steel yield"}, {"physics": "steel yield"},
+                   {"what": "beam", "physics": "  "}, {"what": "VOID", "physics": "steel yield"}):
+            v = self.sc.check("procedure", physical_constraint=pc)["per_class"][0]
+            self.assertEqual(v["verdict"], self.sc.VOID, pc)
+        ok = self.sc.check("procedure", physical_constraint={"what": "beam", "physics": "steel yield"})
+        self.assertEqual(ok["per_class"][0]["verdict"], "STOP")
+
+    def test_break8_word_boundaries(self):
+        self.assertEqual(self.sc.classify("the payload is too heavy"), [])
+        self.assertEqual(self.sc.classify("flaw in the steel"), [])
+        self.assertIn("funding_who_pays", self.sc.classify("who pays for it"))
+        self.assertIn("jurisdiction_mandate", self.sc.classify("state law says no"))
+        self.assertIn("liability", self.sc.classify("we'd be liable"))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -16,6 +16,19 @@
     "liability",
     "jurisdiction_mandate"
    ],
+   "matched": {
+    "funding_who_pays": [
+     "pays",
+     "who pays"
+    ],
+    "liability": [
+     "liable"
+    ],
+    "jurisdiction_mandate": [
+     "county",
+     "jurisdiction"
+    ]
+   },
    "per_class": [
     {
      "barrier": "funding_who_pays",
@@ -166,6 +179,15 @@
     "funding_who_pays",
     "liability"
    ],
+   "matched": {
+    "funding_who_pays": [
+     "pays",
+     "who pays"
+    ],
+    "liability": [
+     "liable"
+    ]
+   },
    "per_class": [
     {
      "barrier": "funding_who_pays",
