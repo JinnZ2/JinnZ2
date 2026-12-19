@@ -158,5 +158,16 @@ class Combine(unittest.TestCase):
         self.assertTrue(any(l.startswith("GAP_WIDENING") for l in r["cross_links"]))
 
 
+
+class PromiseGapUnknownBacking(unittest.TestCase):
+    def test_unknown_backing_makes_floor(self):
+        import promise_load as pl
+        r = pl.promise_gap([{"promise": "a", "backed_by_structure": None, "delivered_fraction": 0.2, "outlet": "x"}])
+        self.assertEqual(r["gap_units_is"], "floor")
+        self.assertEqual(r["gap_unknown"], ["a"])
+        r = pl.promise_gap([{"promise": "b", "backed_by_structure": None, "delivered_fraction": 1.0, "outlet": None}])
+        self.assertEqual(r["gap_units_is"], "complete")
+
+
 if __name__ == "__main__":
     unittest.main()
