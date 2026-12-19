@@ -35,12 +35,31 @@ REFERENCE = [  # owner's direct read, voice 2026-12-19, speech recognition; word
               "which is the yellow one, you need to be able to have your hand maneuver between the cup and the "
               "parking brake so you can engage the brake."),
      "label_reading_beside": "knob labels in the photos read yellow = PARKING BRAKE, red = TRAILER AIR SUPPLY (S5)",
-     "mapping": ("'the one on the right' read as the round cup holding the second small can (right of the slanted "
-                 "slot); the pen holder is further right. DERIVED mapping, open to correction")},
+     "mapping": ("'the one on the right' = the round cup holding the second small can (right of the slanted slot); "
+                 "confirmed by the owner 16:00:12 UTC (part 4)")},
     {"at": "15:57:17 UTC", "channel": "voice", "tag": "OBSERVED", "by": "the owner, by eye",
      "text": ("Otherwise, every time that you engage or disengage your brake, you're jostling your coffee and you're "
               "making a mess all over it.")},
+    {"at": "16:00:12 UTC", "channel": "voice", "tag": "OBSERVED", "by": "the owner",
+     "answer_to": "Is the right-side cup you meant the round one with the second Red Bull?",
+     "text": "Yes, I put 2 Red Bulls in there so you could see. Where the space is on any position I try to put liquids."},
 ]
+
+# The owner's observed downstream effect: container size set by clearance. Her words, voice call 2026-12-19,
+# relayed as her words by the coordinator session; raw, OBSERVED.
+DOWNSTREAM = {
+    "tag": "OBSERVED", "channel": "voice", "by": "the owner",
+    "text": ["Henceforth, the 8-ounce coffee mugs where I can, or the 8-ounce Red Bull where I can get my hand around",
+             "my food and drink out here is limited by the constraints that are available to me."],
+    "reading": ("DERIVED: holder geometry + knob position + hand path set the largest container that fits; the "
+                "container size, and so what she can carry to drink, follows from that clearance"),
+}
+
+DRINK_POSITIONS = {
+    "positions": ["holder_left_slanted", "holder_middle_round"],
+    "source": "owner, 16:00:12 UTC: both cans placed to show every position where liquids can go",
+    "not_for_liquids": {"holder_right": "pens, markers and charging gear (S5 read)"},
+}
 
 
 def ob(what, value, unit, conf, note=""):
@@ -158,7 +177,8 @@ def compare(scene: dict) -> list:
 def run() -> dict:
     scene = cab_scene()
     return {"scene": scene, "scan": ss.scan(scene), "bridge": bo.encode_scene(scene),
-            "reference": REFERENCE, "comparison": compare(scene),
+            "reference": REFERENCE, "drink_positions": DRINK_POSITIONS, "downstream_effect": DOWNSTREAM,
+            "comparison": compare(scene),
             "gaps": ["no detector, segmenter or depth model run: every measured slot VOID",
                      "bridge layout has no clearance field: can-to-knob gap not encodable atm",
                      "hand-path gap needs the operator's hand measured and a depth reading; a still photo cannot show "
