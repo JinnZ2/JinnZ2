@@ -205,6 +205,7 @@ READINGS = {
                     "lost motivation", "low motivation", "motivation level", "inner drive"],
 }
 NEGATORS = {"not", "isn't", "isnt", "no", "never", "without", "nor", "aren't", "wasn't"}
+DETERMINER_NEG = {"no", "without"}
 REWRITE = ("Unfreeze to the verb: which node broke? N1 process known? N2 next step known? "
            "N3 side link seen? N4 step taken, and what condition held it?")
 
@@ -224,6 +225,10 @@ def reading_audit(text: str) -> List[dict]:
             for t in terms:
                 for m in re.finditer(r"(?<![a-z])" + re.escape(t) + r"(?![a-z])", low):
                     before = re.findall(r"[a-z']+", low[:m.start()])[-3:]
+                    # "no" / "without" right before the term is part of the judgment ("no work ethic"),
+                    # not a negation of it (Gemini WO-REVIEW981 break 3)
+                    if before and before[-1] in DETERMINER_NEG:
+                        before = before[:-1]
                     negated = any(w in NEGATORS for w in before)
                     flags.append({"term": t, "category": cat, "negated": negated,
                                   "sentence": sent.strip(), "rewrite": None if negated else REWRITE})

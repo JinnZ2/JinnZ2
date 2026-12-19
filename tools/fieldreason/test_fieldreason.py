@@ -86,6 +86,11 @@ class ReadingAudit(unittest.TestCase):
     def test_no_substring_hits(self):
         self.assertEqual(mo.reading_audit("The engine was inspired-free; drivers drive."), [])
 
+    def test_no_plus_term_is_a_judgment_not_a_negation(self):
+        f = mo.reading_audit("He has no work ethic.")
+        self.assertTrue(f and not f[0]["negated"])
+        self.assertTrue(mo.reading_audit("She is not lazy.")[0]["negated"])
+
     def test_clean_text(self):
         self.assertEqual(mo.reading_audit("Know the next step and take it."), [])
 
@@ -104,6 +109,8 @@ class Checks(unittest.TestCase):
         self.assertTrue(cc.root_cause(chain, 0)["verdict"].startswith("HIERARCHY_INVERTED"))
         self.assertEqual(cc.root_cause(chain, 1)["verdict"], "OK")
         self.assertEqual(cc.root_cause([{"link": "x", "fix_level": None}], 0)["verdict"], "VOID")
+        unk = [{"link": "person", "fix_level": None}, {"link": "clutter", "fix_level": "elimination"}]
+        self.assertEqual(cc.root_cause(unk, 0)["verdict"], "VOID")
 
     def test_quiet_sensor(self):
         self.assertTrue(cc.quiet_sensor(5, 0, False)["verdict"].startswith("SENSOR_OFFLINE"))
@@ -140,6 +147,7 @@ class Checks(unittest.TestCase):
         self.assertEqual(r["fraction"], 0.125)
         self.assertTrue(any(f.startswith("BASELINE_LOCK_IN") for f in r["flags"]))
         self.assertEqual(cc.capacity(800, 700, None)["flags"], ["IN_RANGE"])
+        self.assertTrue(cc.capacity(800, 900, None)["flags"][0].startswith("OVERLOAD"))
         self.assertEqual(cc.capacity(None, 1, None)["verdict"], "VOID")
 
     def test_label_revision(self):
