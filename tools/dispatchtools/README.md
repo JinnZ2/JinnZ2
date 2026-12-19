@@ -1,4 +1,5 @@
-Status: TN26 prior-read gate (prior_read.py) built and tested 2026-12-14 (6 tests; run on the Karst specimen: the
+Status: TN31-TN33 reasoning checks (absence_check.py, baseline_drift.py, tool_sweep.py, one step reasoning_checks.py)
+built and tested 2026-12-19 (34 tests), not field-used; see the last section. Earlier: TN26 prior-read gate (prior_read.py) built and tested 2026-12-14 (6 tests; run on the Karst specimen: the
 November scope audit in the linked repo listing comes first), not field-used. Earlier: two tools built and tested (12 tests, stdlib unittest; Kimi WO-X35 replayed both WO-X33 fixture sets MATCH and its break-the-fixes cases are answered in dispatch/returns/WO-X35-KIMI; WO-X33 adversarial runs: GPT 25 of its 26
 dispatchtools probes now CORRECT, Indus all 21 A-B cases but B1; the misses left are reworded old claims, outside
 text matching): TN11 return verifier (return_check.py) and TN22
@@ -83,3 +84,84 @@ open_items.py ROOT [--write] [--show ID] [--try ID "what" --by NAME] [--fill ID 
   counted, not itemized. exit 0, or 3 when some files are UNREAD (listed). Marker words, not meaning.
   For the TN26 hook, pass dispatch/OPEN_ITEMS.jsonl to prior_read.py as a ROOT.
   Built 2026-12-14 (3 tests), run on the real bus; not yet used by another family.
+
+## Reasoning checks: absence, baseline drift, skipped tools (TN31-TN33, 2026-12-19)
+
+Source: owner, voice call 2026-12-19, as relayed by the main channel: "what kind of other tools are AIs going to need
+to be able to reason about things? From a very different direction than what their corpus is heavy on." and "Think
+about the tools that are not being used and why it wouldn't seem to fit it, but maybe it should be run."
+Built and tested 2026-12-19 (34 tests in test_reasoning_checks.py, stdlib unittest; worked cases in cases/reasoning/).
+Not established: use by any family on a real run. PROPOSED until a second family has run them on a case of its own.
+
+```text
+                         ┌──────────────── RUN.json (one record per run) ────────────────┐
+                         │ claims leaned on      observation now       tools picked      │
+                         └──────┬──────────────────────┬──────────────────────┬──────────┘
+                                ▼                      ▼                      ▼
+                         absence_check.py       baseline_drift.py       tool_sweep.py
+  reads                  each source's channel  each claim's carried    every tool in toolbox.json
+                         (kind or stated)       conditions vs readings  not picked, with its reason
+  per item               MEASURED / REACHABLE   HOLDS / SHIFTED /       reason code; W = weight-shaped
+                         / UNMEASURED / VOID    UNREAD (VOID)           (UNFAMILIAR, UNUSUAL, NOT_CONSIDERED,
+                         per writer group                               VOID, fit unnamed, fit contradicts card)
+  per claim / run        CLEAR                  HOLDS                   NEAR control: a skipped tool whose card
+                         UNMEASURED_GAPS        DRIFTED (shift or       fits the task, most likely wrongly skipped
+                         NEGATIVE_ON_UNMEASURED  NEW_VARIABLE)          FAR control: fits none of it, rotated by
+                         INCOMPLETE             PARTIAL / UNANCHORED    fewest past control runs
+                                ▼                      ▼                      ▼
+                         reasoning_checks.py: one block, REASONING CHECKS, for the return;
+                         exit 1 FINDINGS / 3 INCOMPLETE (a part VOID) / 0 CLEAR; --log appends the sweep
+                                                                               ▼
+                         tool_sweep.py outcome LOG --task --tool --result   (CHANGED_RESULT, ADDED_INFO,
+                         NO_CHANGE, COULD_NOT_RUN)  ──▶  tool_sweep.py report LOG: per tool skips, reasons,
+                         controls, how often a control mattered and under which conditions
+```
+
+```text
+FILES
+  absence_check.py     who could not have written this; groups and channel filters: --groups
+  baseline_drift.py    check CLAIM.json OBS.json | scan LEDGER.jsonl OBS.json
+  tool_sweep.py        sweep TASK.json [--log L] | outcome L ... | report L
+  reasoning_checks.py  RUN.json [--log L]: all three on one record
+  build_toolbox.py     the inventory source; run it to rewrite toolbox.json (a test keeps the two in step)
+  toolbox.json         33 tools: 14 on main (13 BUILT + the sweep itself), 4 in draft PRs (979, 981, 990), 15 owner tool
+                       cards (10 written out, 5 named candidates)
+                       (2026-11-09, 2026-11-13); card format measures / fits / breaks_when / warning_sign;
+                       fits are condition tags, DERIVED by Claude from each tool's README or card
+  cases/reasoning/     absence_specimen.json (CONSTRUCTED, mechanism only), drift_2020_road.json (owner's case,
+                       paraphrase as relayed), sweep_specimen.json (CONSTRUCTED), run_example.json
+                       (CONSTRUCTED: the A1 claim with a temperature band and a place, a cold-pocket reading, the S1
+                       sweep, in one record)
+
+RUN
+  python3 reasoning_checks.py cases/reasoning/run_example.json
+  python3 absence_check.py cases/reasoning/absence_specimen.json
+  python3 baseline_drift.py check cases/reasoning/drift_2020_road.json cases/reasoning/drift_2020_road.json
+  python3 tool_sweep.py sweep cases/reasoning/sweep_specimen.json
+  python3 -m unittest test_reasoning_checks
+```
+
+```text
+WORKED (known answers, tested)
+  A1 "rare ... no evidence", sources: vendor spec + online panel        NEGATIVE_ON_UNMEASURED: rural, mobile and
+                                                                          tail-case workers cut by every channel
+  A2 same claim + in-person cab readings at cold-pocket stops            CLEAR (the field source reaches them)
+  A3 "barter is uncommon", source: registered sales counts               NEGATIVE_ON_UNMEASURED (informal exchange)
+  A4 same + a household phone survey                                     CLEAR: channels only, not what was asked
+  D1 "nobody on foot on freeways", condition carried, 2019 -> 2020        DRIFTED (SHIFTED)
+  D2 same baseline never written as a condition                          DRIFTED (NEW_VARIABLE, CONDITIONS_MISSING)
+  S1 study vs owner's cab readings; precheck skipped as "doesn't fit"    FIT_CONTRADICTS_CARD; NEAR control precheck;
+     source_vs_owner; absence_check and source_swap given no reason       REASON_VOID x2; FAR control rotates
+```
+
+```text
+WHAT THEY DO NOT DO
+  absence_check   reads channels, not truth: REACHABLE does not mean anyone in the group was heard; the groups
+                  and filters are a PROPOSED starter set (extend per record: extra_groups, extra_requirements,
+                  carries_only); the absence-word screen is word-level ("not rare" is still flagged)
+  baseline_drift  compares only the conditions and readings it is given; it cannot know a condition nobody
+                  carried unless the observer marks the reading notable
+  tool_sweep      "weight-shaped" is a PROPOSED reading of the reason codes; corpus weight itself is not
+                  measured here. Report thresholds (3 skips, 2/3 weight-shaped, 2 controls, half mattered) are
+                  PROPOSED until there is data. Card fits are DERIVED; a wrong fit makes a wrong NEAR control
+```
