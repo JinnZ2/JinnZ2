@@ -136,11 +136,11 @@ Grok to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic d
 ## Grok look
 ```text
 ~~Grok look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> dispatch/returns/G11-PR<n>/Grok.md~~ RETURNED 2026-12-16 (four PASS)
-Grok look | WO-REVIEW981 NOTE-4 | check Claude's fixes for GPT's eight breaks on JinnZ2 PRs #981 #983 #987 #988 #990
-          | (tools/fieldreason, Claude author): steps V1-V4; second seat (B8 fallback: GPT found these breaks)
-          | OPT-IN / NOT_NOW / DECLINE first
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-4)
-          | -> dispatch/returns/WO-REVIEW981/Grok-note4.md
+~~Grok look | WO-REVIEW981 NOTE-4 | check Claude's fixes for GPT's eight breaks on JinnZ2 PRs #981 #983 #987 #988 #990~~
+~~          | (tools/fieldreason, Claude author): steps V1-V4; second seat (B8 fallback: GPT found these breaks)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-4)~~
+~~          | -> dispatch/returns/WO-REVIEW981/Grok-note4.md~~ RETURNED 2026-12-19 (OPT-IN; all eight FIXED, REVIEW_PASS on #981 #983 #987 #988 #990; owner paste)
 ```
 ## Indus to do
 ```text
