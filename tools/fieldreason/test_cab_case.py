@@ -24,7 +24,7 @@ class CabCase(unittest.TestCase):
                     self.assertIn("confidence", o)
 
     def test_reference_raw_and_compared(self):
-        self.assertEqual(len(cc.REFERENCE), 7)
+        self.assertEqual(len(cc.REFERENCE), 8)
         self.assertTrue(self.r["outcome"]["her_words"].endswith("So that is my diet."))
         self.assertTrue(cc.REFERENCE[0]["text"].startswith("Well, as you can see, the curvature"))
         self.assertTrue(all(p["tag"] == "OBSERVED" for p in cc.REFERENCE))
@@ -65,6 +65,16 @@ class HandEnvelope(unittest.TestCase):
             self.assertTrue(r["sideways_approach_at_knob_height"].startswith("contacts"))
             self.assertTrue(r["grip_vs_left_can"].startswith("ball reaches"))
         self.assertEqual(cc.POS["pull_stroke"], "VOID")
+
+
+class FromAbove(unittest.TestCase):
+    def test_contradiction_kept_open(self):
+        f = cc.from_above_check()
+        self.assertTrue(f["status"].startswith("UNCONFIRMED"))
+        self.assertEqual(f["top_view_photo"]["status"], "VOID")
+        self.assertEqual(cc.ARM["wrist_breadth_mm"]["source"], "VOID")
+        self.assertEqual(cc.ARM["clothing_allowance_mm"]["value"], "VOID")
+        self.assertIn("UNCONFIRMED", cc.hand_envelope()["reading"])
 
 
 class OperatorRead(unittest.TestCase):

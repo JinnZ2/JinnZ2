@@ -338,7 +338,9 @@ def hand_envelope() -> dict:
     return {"model": "ball-shaped curled hand (her words) around the yellow knob head; ball diameter = knuckle breadth",
             "positions_mm": POS, "rows": rows,
             "reading": ("DERIVED: with the 8.4 oz can, every percentile (5th women to 95th men) fits at the grip beside "
-                        "the round cup (27-39 mm to spare), but only if the hand comes down from above. A sideways pass "
+                        "the round cup (27-39 mm to spare) in this ball model, but only if the hand comes down from "
+                        "above; that path is UNCONFIRMED and contradicted by the operator (16:11 UTC), see "
+                        "from_above_check. A sideways pass "
                         "at knob height puts the lower half of the ball into the round-cup can top for every "
                         "percentile: the spill branch. Below and in front, the left-slot can top sits inside the ball's "
                         "reach for every percentile, so the hook has to come from above or the right; a hand forced "
@@ -351,10 +353,59 @@ def hand_envelope() -> dict:
             "tag": "hand breadth sourced (ANSUR II); ball size and every verdict DERIVED; positions S5 estimates, low"}
 
 
+REFERENCE.append({"at": "16:11:21 UTC", "channel": "voice", "tag": "OBSERVED", "by": "the owner",
+                  "text": ("Yeah, you know what? And what I'm going to do is I am going to put my hand into the position "
+                           "that is needed, um, you can try to come in from above, but I will take a top view photo that "
+                           "shows you cannot go directly straight down to engage. And that is not something that a wrist "
+                           "can do um, in any kind of safe way in this environment either.")})
+
+TOP_VIEW_PHOTO = {"status": VOID, "note": "owner will send a top-view photo with her hand in the needed position"}
+
+# Wrist, forearm, sleeve: what else has to fit in the space (owner's yes 16:11 UTC). Her words, stored from the call:
+WRIST_WORDS = ("that wrist and that forearm, or whatever is on that wrist and forearm, if there's any clothes, has to go "
+               "into that space in order to engage with that knob. And to pull it out.")
+ANSUR_1988 = "Gordon et al. 1989, 1988 Anthropometric Survey of U.S. Personnel: Summary Statistics Interim Report, " \
+             "as tabled by Marine Corps Installations East (Anthropometry Data Tables)"
+ARM = {
+    "elbow_wrist_length_mm": {"source": "ANSUR_1988", "men": (266.0, 289.9, 316.1), "women": (237.8, 262.2, 288.3)},
+    "wrist_center_of_grip_mm": {"source": "ANSUR_1988", "men": (62.3, 69.4, 78.3), "women": (58.7, 66.0, 74.9)},
+    "wrist_breadth_mm": {"source": VOID, "note": "not in the sources read"},
+    "wrist_circumference_mm": {"source": VOID, "note": "not in the sources read"},
+    "clothing_allowance_mm": {"value": VOID, "note": ("sleeve or jacket cuff around the wrist and forearm; varies with "
+                                                      "season (winter cuff larger); no published allowance read yet")},
+}
+
+# Joint guidance: RULA (McAtamney & Corlett 1993, Applied Ergonomics 24:91-99), as described by Ergo-Plus's RULA guide:
+# wrist neutral +1, more than 15 deg flexion or extension +3; +1 if bent from the midline (deviation); twist +1 mid
+# range, +2 near end of range; lower arm +1 if working across the midline or out to the side.
+RULA_WRIST = {"neutral": 1, "over_15_deg_flex_ext": 3, "deviation_add": 1, "twist_mid": 1, "twist_end": 2,
+              "source": "McAtamney & Corlett 1993 (RULA), via Ergo-Plus RULA assessment guide"}
+
+
+def from_above_check() -> dict:
+    """DERIVED, against her contradicting read. To come straight down onto a pull-to-apply knob the forearm would have
+    to stand near vertical over the knob; the dash switch row sits above the knobs (S5: roughly 80 mm higher, low
+    confidence, perspective uncorrected), so the forearm has to come in at an angle and the wrist has to bend to hook
+    behind the knob head and pull toward the driver. That puts the wrist past 15 deg of flexion or extension and off
+    the midline: RULA wrist score 3 + 1 = 4 (+ twist), on every brake cycle (count VOID)."""
+    return {"status": "UNCONFIRMED: the model's 'clears coming down from above' path is contradicted by the operator",
+            "operator_read": REFERENCE[-1]["text"],
+            "likely_missing_constraints": ["dash and switch row above the knobs blocks a vertical forearm",
+                                           "hook-and-pull from above needs wrist flexion/extension past 15 deg plus "
+                                           "deviation", "forearm angle from the seat", "sleeve or cuff volume"],
+            "rula_wrist_estimate": {"score": "4 to 6 (3 for >15 deg, +1 deviation, +1 or +2 twist)",
+                                    "tag": "DERIVED from RULA bands; angles not measured"},
+            "dash_above_knobs_mm": {"value": 80, "confidence": "low", "source": SRC},
+            "top_view_photo": TOP_VIEW_PHOTO,
+            "decides_it": "her top-view photo with the hand in position; the model does not overrule her read"}
+
+
 def run() -> dict:
     scene = cab_scene()
     return {"scene": scene, "scan": ss.scan(scene), "bridge": bo.encode_scene(scene),
-            "reference": REFERENCE, "outcome": OUTCOME, "hand_envelope": hand_envelope(),
+            "reference": REFERENCE, "outcome": OUTCOME, "hand_envelope": hand_envelope(), "from_above_check": from_above_check(),
+            "wrist_forearm_sleeve": {"her_words": WRIST_WORDS, "tag": "OBSERVED", "dims": ARM, "sources": {
+                "ANSUR_1988": ANSUR_1988}, "rula": RULA_WRIST},
             "lateral_finger_gap_check": {"status": "superseded as the main test by hand_envelope (owner 16:06 UTC: "
                                                    "the whole curled hand must be in the space above the cups)",
                                          **hand_clearance()}, "failure_branches": FAILURE_BRANCHES, "drink_positions": DRINK_POSITIONS, "downstream_effect": DOWNSTREAM,

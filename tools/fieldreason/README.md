@@ -1,4 +1,4 @@
-Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; 8 for the vision sequence; 7 for the bridge output; 9 for the cab case, hand checks and operator read; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
+Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; 8 for the vision sequence; 7 for the bridge output; 10 for the cab case, hand checks and operator read; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
 fixed 2026-12-19); GPT not yet; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
 written by: Claude (Anthropic family) · fieldreason · 2026-12-19 · co-authored, CC0
 source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received). Owner request,
@@ -264,7 +264,7 @@ states exists, so not encodable atm. Hinge offset and panel sag have slots but n
 ### First real-picture case: truck cab cup holders (added 2026-12-19)
 
 ```text
-FILES   cab_case.py, test_cab_case.py (9 tests), cases/cab_cupholder_2026-12-19.json
+FILES   cab_case.py, test_cab_case.py (10 tests), cases/cab_cupholder_2026-12-19.json
 INPUT   four phone photos from the owner; S1-S4 not run (VOID); S5 = general VLM read by Claude, every field tagged
         with source and confidence; scale = 250 ml slim can, 133 mm x 53 mm (Crown Holdings product page)
 REF     the owner's by-eye read, six voice parts, raw, OBSERVED; drink positions = the two cans (her placement)
@@ -326,4 +326,18 @@ RESULT   grip beside the round cup: all percentiles clear (27-39 mm to spare) IF
            a hand forced low or in from the left is the strain branch
 VOID     hand thickness, her hand, knob height above each can top, front-to-back distances, pull stroke
          the earlier lateral finger-gap check is kept, marked superseded as the main test
+```
+
+### From above: contradicted by the operator (added 2026-12-19, 16:11 UTC)
+
+```text
+OPERATOR "you cannot go directly straight down to engage. And that is not something that a wrist can do um, in any
+         kind of safe way in this environment either."  (OBSERVED; top-view photo with her hand in position to come)
+MODEL    the ball model's "clears coming down from above" is UNCONFIRMED, contradicted by the operator; not resolved
+         in the model's favour
+LIKELY   dash and switch row above the knobs (S5 ~80 mm, low) block a vertical forearm; hooking from above needs the
+MISSING  wrist past 15 deg and off the midline: RULA wrist 3 + 1 deviation (+1-2 twist) per brake cycle (DERIVED;
+         RULA, McAtamney & Corlett 1993)
+ARM      elbow-wrist length and wrist-to-grip (ANSUR 1988); wrist breadth and circumference VOID (not in sources
+         read); sleeve or cuff allowance VOID, season-dependent
 ```
