@@ -96,7 +96,7 @@ def run_capture(capture: dict) -> dict:
         if s["id"] not in st:
             log.append({"stage": s["id"], "name": s["name"], "status": "VOID: not run"})
             continue
-        missing = [d for d in s["needs"] if d not in st]
+        missing = [d for d in s["needs"] if d not in ran]  # GPT WO-REVIEW981: transitive; a stage that broke or never ran does not satisfy its dependents
         if missing:
             log.append({"stage": s["id"], "name": s["name"], "status": f"DEPENDENCY_BROKEN: needs {missing}; ignored"})
             continue

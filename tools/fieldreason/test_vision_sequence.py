@@ -69,5 +69,18 @@ class Sequence(unittest.TestCase):
         self.assertIn("away from", ss.mandate_overlay(t, [{"id": "R", "variable": "v", "limit": 5, "current": 1}])[0]["line"])
 
 
+
+
+class TransitiveDependency(unittest.TestCase):
+    """GPT WO-REVIEW981 break 6, GPT's exact input: S1 missing, S2-S4 present."""
+
+    def test_missing_root_breaks_every_dependent(self):
+        import vision_sequence as vs
+        log = {l["stage"]: l["status"] for l in vs.run_capture({"stages": {"S2": {}, "S3": {}, "S4": {}}})["stage_log"]}
+        self.assertTrue(log["S1"].startswith("VOID"))
+        for st in ("S2", "S3", "S4"):
+            self.assertTrue(log[st].startswith("DEPENDENCY_BROKEN"), (st, log[st]))
+
+
 if __name__ == "__main__":
     unittest.main()

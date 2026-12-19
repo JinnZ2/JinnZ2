@@ -141,6 +141,13 @@ def _assess_component(c: dict, by_id: dict) -> dict:
             "OBSERVED": observed, "COUPLED_TO": coupled, "TO_BE_ASSESSED": to_assess}
 
 
+def _num(v):
+    """Finite int/float, else None (VOID, None, text, bool, NaN, inf)."""
+    if isinstance(v, bool) or not isinstance(v, (int, float)) or v != v or v in (float("inf"), float("-inf")):
+        return None
+    return v
+
+
 def mandate_overlay(trends: List[dict], requirements: List[dict]) -> List[dict]:
     """requirements: [{id, text, variable, limit, unit, current: value|None}]. For each trend on the same
     variable: with a rate and a current value, a projected crossing; without, a WATCH line. Suggestions only."""
@@ -149,7 +156,9 @@ def mandate_overlay(trends: List[dict], requirements: List[dict]) -> List[dict]:
         for t in trends:
             if t.get("variable") != rq.get("variable"):
                 continue
-            rate, cur, lim = t.get("rate"), rq.get("current", t.get("current")), rq.get("limit")
+            raw = {"rate": t.get("rate"), "current": rq.get("current", t.get("current")), "limit": rq.get("limit")}
+            # GPT WO-REVIEW981 break 5: VOID, text or non-finite values never reach the arithmetic
+            rate, cur, lim = (_num(raw[k]) for k in ("rate", "current", "limit"))
             if None not in (rate, cur, lim) and rate != 0 and (lim - cur) / rate > 0:
                 eta = round((lim - cur) / rate, 2)
                 msg = (f"possible future conflict with {rq['id']} if the trend holds: reaches {lim} {rq.get('unit', '')}"

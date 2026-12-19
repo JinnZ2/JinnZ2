@@ -138,8 +138,19 @@ UNDERLOAD_FRACTION = 0.40  # PROPOSED: diesel light-load guidance commonly sits 
 def capacity(rated: Optional[float], used: Optional[float], baseline_measured_on_underloaded: Optional[bool]) -> dict:
     """Item 8. Rated vs used. Underload is waste, and in engines it degrades the unit (wet-stacking); a baseline
     measured on the degraded unit locks the low load in."""
-    if not rated or used is None:
+    if rated is None or used is None:
         return {"verdict": VOID}
+    # GPT WO-REVIEW981 break 1: a physical denominator must be a finite positive number and usage finite, >= 0
+    bad = []
+    for name, val in (("rated", rated), ("used", used)):
+        if isinstance(val, bool) or not isinstance(val, (int, float)) or val != val or val in (float("inf"), float("-inf")):
+            bad.append(f"{name} is not a finite number: {val!r}")
+    if not bad and rated <= 0:
+        bad.append(f"rated capacity must be > 0, got {rated}")
+    if not bad and used < 0:
+        bad.append(f"used must be >= 0, got {used}")
+    if bad:
+        return {"verdict": VOID, "invalid": bad}
     frac = used / rated
     flags = []
     if frac > 1:

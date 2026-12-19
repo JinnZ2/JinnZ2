@@ -36,6 +36,9 @@ def promise_gap(promises: List[dict]) -> dict:
         b, d = p.get("backed_by_structure"), p.get("delivered_fraction")
         if b is None:
             void.append(f"'{p['promise']}': is structural work behind it?")
+            # GPT WO-REVIEW981: unknown backing may hide an unbacked promise, so the gap is a floor, not complete
+            if d is None or d < 1:
+                unknown.append(p["promise"])
         if d is None:
             void.append(f"'{p['promise']}': how much was delivered?")
         if b is False:
@@ -51,7 +54,8 @@ def promise_gap(promises: List[dict]) -> dict:
     return {"verdict": v, "unbacked": unbacked, "gap_units": round(load, 3),
             "gap_units_is": "floor" if unknown else "complete", "gap_unknown": unknown, "void": void,
             "note": "gap_units = sum of undelivered fractions of unbacked promises with known delivery; a count, "
-                    "not a forecast; unbacked promises with unknown delivery are listed, not guessed"}
+                    "not a forecast; promises with unknown delivery or unknown backing (not fully delivered) "
+                    "are listed in gap_unknown, not guessed, and make gap_units a floor"}
 
 
 def gradient(flow: str, from_place: str, to_place: str, difference: Optional[str]) -> dict:
