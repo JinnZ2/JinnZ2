@@ -40,6 +40,8 @@ tools/dispatchtools/README.md             last section; dispatch/TOOL_NEEDS.md T
 
 ```text
 R1  Run: cd tools/dispatchtools && python3 -m unittest test_reasoning_checks   (expected: 34 tests OK)
+    Outside a clone (from the zip), test_built_tools_exist_on_disk fails: it checks the toolbox paths in the repo.
+    Known, not a break; filer's note 2026-12-19.
     and python3 reasoning_checks.py cases/reasoning/run_example.json   (expected: FINDINGS, exit 1).
     Report what you ran, or VOID with why.
 R2  Break absence_check: an input where the verdict is wrong (a channel mislabelled into CLEAR, a group that should
