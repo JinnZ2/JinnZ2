@@ -1045,8 +1045,20 @@
    "by": "the owner",
    "text": "And you can see that if you want to clear, I can clear a Red Bull and I can engage the brake safely. Anything bigger than that, and my hand, in order to position around that and to pull the brake, would have to either hyperflux towards the left, which is an awkward position and can cause multiple injuries if you're doing that repeatedly, or because that's just not a natural pull design. And when you have to engage and disengage the brake as many times as you do, that would not be handy. Or anything bigger than that Red Bull or an open container, I need to brush my hand against the open container, pushing it off to the right hand side, so that whatever would happen, and then when the brake springs out, then it pushes against it as well, creating the spill.",
    "beside_not_hers": "'hyperflux': possible speech-recognition rendering of hyperflex (bending the wrist past neutral); the coordinator's reading, not her word"
+  },
+  {
+   "at": "16:02:23 UTC",
+   "channel": "voice",
+   "tag": "OBSERVED",
+   "by": "the owner",
+   "text": "I can safely operate without any spills and without any unnecessary cleanups every brake engage with 8.4 ounce cans. So that is my diet."
   }
  ],
+ "outcome": {
+  "chain": "knob position + holder geometry + hand path (clearance) -> largest container that clears (8.4 fl oz can, 133 x 53 mm) -> what she drinks on the road",
+  "her_words": "I can safely operate without any spills and without any unnecessary cleanups every brake engage with 8.4 ounce cans. So that is my diet.",
+  "tag": "OBSERVED (her words); chain DERIVED"
+ },
  "failure_branches": [
   {
    "branch": "A",

@@ -24,7 +24,8 @@ class CabCase(unittest.TestCase):
                     self.assertIn("confidence", o)
 
     def test_reference_raw_and_compared(self):
-        self.assertEqual(len(cc.REFERENCE), 5)
+        self.assertEqual(len(cc.REFERENCE), 6)
+        self.assertTrue(self.r["outcome"]["her_words"].endswith("So that is my diet."))
         self.assertTrue(cc.REFERENCE[0]["text"].startswith("Well, as you can see, the curvature"))
         self.assertTrue(all(p["tag"] == "OBSERVED" for p in cc.REFERENCE))
         self.assertEqual(len(self.r["comparison"]), 5)

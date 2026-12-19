@@ -56,6 +56,17 @@ REFERENCE = [  # owner's direct read, voice 2026-12-19, speech recognition; word
                         "neutral); the coordinator's reading, not her word"},
 ]
 
+REFERENCE.append({"at": "16:02:23 UTC", "channel": "voice", "tag": "OBSERVED", "by": "the owner",
+                  "text": ("I can safely operate without any spills and without any unnecessary cleanups every brake "
+                           "engage with 8.4 ounce cans. So that is my diet.")})
+
+# Outcome line, her words (part 6): clearance -> container size -> diet.
+OUTCOME = {"chain": "knob position + holder geometry + hand path (clearance) -> largest container that clears "
+                    "(8.4 fl oz can, 133 x 53 mm) -> what she drinks on the road",
+           "her_words": "I can safely operate without any spills and without any unnecessary cleanups every brake "
+                        "engage with 8.4 ounce cans. So that is my diet.",
+           "tag": "OBSERVED (her words); chain DERIVED"}
+
 # Two failure branches of the hand-path coupling when the container is larger than the small can (her part 5).
 FAILURE_BRANCHES = [
     {"branch": "A", "path": "hand goes around the container toward the left ('hyperflux'), unnatural pull",
@@ -205,7 +216,7 @@ def compare(scene: dict) -> list:
 def run() -> dict:
     scene = cab_scene()
     return {"scene": scene, "scan": ss.scan(scene), "bridge": bo.encode_scene(scene),
-            "reference": REFERENCE, "failure_branches": FAILURE_BRANCHES, "drink_positions": DRINK_POSITIONS, "downstream_effect": DOWNSTREAM,
+            "reference": REFERENCE, "outcome": OUTCOME, "failure_branches": FAILURE_BRANCHES, "drink_positions": DRINK_POSITIONS, "downstream_effect": DOWNSTREAM,
             "comparison": compare(scene),
             "gaps": ["no detector, segmenter or depth model run: every measured slot VOID",
                      "bridge layout has no clearance field: can-to-knob gap not encodable atm",

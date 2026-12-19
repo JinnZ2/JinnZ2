@@ -267,7 +267,7 @@ states exists, so not encodable atm. Hinge offset and panel sag have slots but n
 FILES   cab_case.py, test_cab_case.py (4 tests), cases/cab_cupholder_2026-12-19.json
 INPUT   four phone photos from the owner; S1-S4 not run (VOID); S5 = general VLM read by Claude, every field tagged
         with source and confidence; scale = 250 ml slim can, 133 mm x 53 mm (Crown Holdings product page)
-REF     the owner's by-eye read, five voice parts, raw, OBSERVED; drink positions = the two cans (her placement)
+REF     the owner's by-eye read, six voice parts, raw, OBSERVED; drink positions = the two cans (her placement)
 RESULT  curvature of the slanted slot under the parking brake knob: MATCH
         can rim against the parking brake knob: MATCH in the image plane; contact in depth VOID
         hand path between the round cup and the parking brake knob: MISSED by S5, added from her read
@@ -275,6 +275,7 @@ RESULT  curvature of the slanted slot under the parking brake knob: MATCH
         spill on every brake engage or release: not in a still photo; recorded from her as the failure signature
 BRANCH  bigger than the small can: A hand around to the left, repeated strain; B hand pushes the container and the
         knob springs back into it, spill (her words; cycle count VOID)
+OUTCOME clearance -> container size -> diet: "So that is my diet." (her words)
 EFFECT  her words: container size (8-ounce mug or can) set by the clearance; OBSERVED
 BRIDGE  290 bits, round trip same bits; most fields VOID; no clearance field in the layout (not encodable atm)
 ```
