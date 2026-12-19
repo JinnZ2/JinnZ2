@@ -1,4 +1,4 @@
-Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
+Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; 8 for the vision sequence; 7 for the bridge output; 12 for the cab case, hand checks, climate and operator read; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
 fixed 2026-12-19); GPT not yet; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
 written by: Claude (Anthropic family) · fieldreason · 2026-12-19 · co-authored, CC0
 source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received). Owner request,
@@ -197,3 +197,185 @@ GATE WORKED CASE (her stated observations tagged voice; everything else illustra
 Not established (scanner): the loads-to-consider list per component kind is Claude's starter set; no video has been
 run through it; the gate's age ("let's say, 5 years") is her illustration; calibration against a real gate's
 history is the open test. Run through combine.py as "scene_scan".
+
+## Vision sequence (added 2026-12-19, stacked on PR #987)
+
+Owner, voice 2026-12-19 15:44 UTC: "let's set up that sequence. So that ... whatever specialized models are able to
+input the information in from any given scene, in the sequences needed that would have an output that would be
+readable by you."
+
+```text
+FILES
+  vision_sequence.py        stage contracts, adapters for each model kind's JSON, geometry, cross-capture rates,
+                            to_scene() -> the scanner's scene record
+  test_vision_sequence.py   8 tests
+  cases/gate_vision_sequence_2026-12-19.json   gate example (model outputs HAND-MADE, ILLUSTRATIVE)
+
+ORDER (model names are examples of a kind; no weights, no downloads, models run elsewhere)
+  capture: image + camera roll (phone gravity sensor) + optional scale reference
+  S1 detect    YOLO-type           labels, boxes             cannot: shape, depth, material
+  S2 segment   SAM-type   needs S1 outline per part          cannot: names, depth
+  S3 depth     Depth-Anything-type needs S2  relative depth  cannot: metres without a scale reference
+  S4 features  DINOv2-type needs S2 embedding per part        used to match the same part across two captures
+  S5 label     general VLM, optional, needs S1: kind/material WORDS only, low weight, never a measurement
+  missing stage -> VOID; stage run without its input -> DEPENDENCY_BROKEN, ignored
+
+DERIVED
+  outline axis from image vertical (principal axis of the polygon)
+  lean = axis - camera roll, upright parts only; no roll -> lean VOID
+  rate = lean change per year for a part matched across two dated captures (similarity >= 0.80, PROPOSED floor)
+
+GATE EXAMPLE (all model outputs ILLUSTRATIVE)
+  hinge post lean 1.38 -> 2.08 deg over six months -> 1.38 deg/yr; leaf lean VOID (not an upright part)
+  scanner overlay with an illustrative 5 deg limit: "possible future conflict ... in about 2.12 years" (SUGGESTION)
+```
+
+Not established (vision sequence): no model has been run; the match floor is uncalibrated; image-axis lean assumes
+the camera looks square-on (perspective not corrected); depth is relative without a scale reference. Also changes
+scene_scan.mandate_overlay so a zero or receding trend says so instead of "watch".
+
+### Optional output: Geometric-to-Binary bridge (added 2026-12-19)
+
+Owner, voice 2026-12-19 15:46 UTC: "Let's set that up as an option on there."
+
+```text
+FILES   bridge_out.py, test_bridge_out.py (7 tests), cases/gate_bridge_out_2026-12-19.json
+USE     vision_sequence.gate_example(bridge=True)   or   python3 vision_sequence.py --bridge
+        bridge_out.encode_scene(scene_record) -> bits, decode, round-trip check, layout, report
+
+FROM THE BRIDGE REPO (Geometric-to-Binary-Computational-Bridge @ d77b73e)
+  BinaryBridgeEncoder shape (from_geometry / to_binary / sha256 checksum / report)
+  bridges/common.py gray_code, bits_from_int, band_index, gray_bits (copied; checked against the repo when
+    BRIDGE_REPO is set)
+  field pattern [flag 1b][magnitude 3b Gray over 8 bands]; fixed-width records (GIES-8)
+
+LAYOUT  [n_parts 4b][n_links 4b]
+        per part [kind 3b] + lean, lean_rate (signed) + rel_depth, hinge_offset, sag_ratio
+          each [present 1b][sign 1b if signed][magnitude 3b Gray]   = 25 bits per part
+        per link [part 4b][attached to 4b]
+GATE    66 bits; post lean band 2-3 deg, rate band 1-2 deg/yr; offset and sag VOID (not measured);
+        leaf -> post link; decode re-encodes to the same bits; every value inside its band
+```
+
+Banded by design: a value comes back as its band, not the number; the plain scene record stays beside it. Band
+edges PROPOSED, uncalibrated. GIES octahedral tokens (O/I/X/D) not used: no reading of scene parts onto those
+states exists, so not encodable atm. Hinge offset and panel sag have slots but no stage measures them yet.
+
+### First real-picture case: truck cab cup holders (added 2026-12-19)
+
+```text
+FILES   cab_case.py, test_cab_case.py (12 tests), cases/cab_cupholder_2026-12-19.json
+INPUT   four phone photos from the owner; S1-S4 not run (VOID); S5 = general VLM read by Claude, every field tagged
+        with source and confidence; scale = 250 ml slim can, 133 mm x 53 mm (Crown Holdings product page)
+REF     the owner's by-eye read, six voice parts, raw, OBSERVED; drink positions = the two cans (her placement)
+RESULT  curvature of the slanted slot under the parking brake knob: MATCH
+        can rim against the parking brake knob: MATCH in the image plane; contact in depth VOID
+        hand path between the round cup and the parking brake knob: MISSED by S5, added from her read
+          (image-plane gap about 53-55 mm; operator hand width VOID)
+        spill on every brake engage or release: not in a still photo; recorded from her as the failure signature
+BRANCH  bigger than the small can: A hand around to the left, repeated strain; B hand pushes the container and the
+        knob springs back into it, spill (her words; cycle count VOID)
+OUTCOME clearance -> container size -> diet: "So that is my diet." (her words)
+EFFECT  her words: container size (8-ounce mug or can) set by the clearance; OBSERVED
+BRIDGE  290 bits, round trip same bits; most fields VOID; no clearance field in the layout (not encodable atm)
+```
+
+### Operator read: standing field on every scene record (added 2026-12-19)
+
+Owner, voice 2026-12-19 16:03 UTC: "let's do that for right now, because once the video is able to capture moving
+aspects, then these things can be captured in real life. But at least it's a starting point and more than we had
+yesterday."
+
+```text
+WHY      cab case: the stills caught what sits still (slot curve, can rim at the knob) and missed everything that
+         exists only in use (hand path, knob spring-back, number of pulls). The operator is the only sensor for those.
+FIELD    scene["operator_read"] = {source, words (raw, OBSERVED), motion_paths, duty_cycle {what, count, per},
+                                   failure_signatures, consequences}
+SCAN     scan() returns OPERATOR_READ and incomplete_axes; an empty slot is VOID and listed as
+         "<slot>: motion/use unobserved"; a duty cycle without a count adds "duty_cycle: count VOID".
+         Not a validation problem: the record is well formed, only unobserved on those axes.
+LATER    a video stage that captures motion can fill motion_paths and duty_cycle; until then they come from the operator.
+```
+
+### Hand clearance for the parking brake pull (added 2026-12-19)
+
+```text
+ASK      owner, voice 16:04 UTC: average hand and finger size for pulling the parking brake, and where the hand has to be
+SOURCES  hand breadth: ANSUR II (U.S. Army 2012; Gordon et al. 2014) via NC State Ergonomics Center summary tables
+         hand/palm/finger lengths, finger width: FAA Technical Operations survey (2006-2008; Bradtmiller et al. 2008)
+         hand thickness: VOID (not in either source read); her own hand: VOID (not measured)
+MODEL    hook grip on the yellow knob, pull toward the driver; knuckle breadth overhangs the knob toward the can by
+         (breadth - knob width)/2; knob 40-45 mm and gap 53-55 mm are S5 photo estimates, image plane only
+RESULT   5th women 71.9 mm ... 95th men 96.0 mm breadth: all clear with the 8.4 oz can (least margin ~25 mm, 95th men)
+GAP      the model does not reproduce why a bigger container fails; the limit is likely height into the hand's sweep
+         or depth past the knuckles: measure knob height above the can top, knob-to-can distance, her hand
+```
+
+### Hand as a 3D envelope (added 2026-12-19, owner correction 16:06 UTC)
+
+Owner: "Those fingers come attached to a hand ... That hand is in a ball shape, when it has to go into that
+three-dimensional space above that liquid in order to be in the position to pull that knob in the first place."
+
+```text
+MODEL    ball = curled hand, diameter = knuckle breadth (ANSUR II, sourced; ball size DERIVED), centred on the knob head
+         positions from the photos (S5, can-scaled, low): round-can rim 75 mm to the side, round-can top 20-40 mm below,
+         left-can top ~20 mm below and in front of the knob
+RESULT   grip beside the round cup: all percentiles clear (27-39 mm to spare) IF the hand comes down from above
+         sideways pass at knob height: ball's lower half meets the round-can top for all percentiles (spill branch)
+         left-slot can: inside the ball's reach below the knob for all percentiles; hook from above or the right,
+           a hand forced low or in from the left is the strain branch
+VOID     hand thickness, her hand, knob height above each can top, front-to-back distances, pull stroke
+         the earlier lateral finger-gap check is kept, marked superseded as the main test
+```
+
+### From above: contradicted by the operator (added 2026-12-19, 16:11 UTC)
+
+```text
+OPERATOR "you cannot go directly straight down to engage. And that is not something that a wrist can do um, in any
+         kind of safe way in this environment either."  (OBSERVED; top-view photo with her hand in position to come)
+MODEL    the ball model's "clears coming down from above" is UNCONFIRMED, contradicted by the operator; not resolved
+         in the model's favour
+LIKELY   dash and switch row above the knobs (S5 ~80 mm, low) block a vertical forearm; hooking from above needs the
+MISSING  wrist past 15 deg and off the midline: RULA wrist 3 + 1 deviation (+1-2 twist) per brake cycle (DERIVED;
+         RULA, McAtamney & Corlett 1993)
+ARM      elbow-wrist length and wrist-to-grip (ANSUR 1988); wrist breadth and circumference VOID (not in sources
+         read); sleeve or cuff allowance VOID, season-dependent
+```
+
+### Operator body and stand-in (added 2026-12-19, 16:12 UTC)
+
+```text
+OPERATOR female, about 100 lb (45 kg) (her words, OBSERVED); her hand not measured (VOID); body mass does not set
+         hand size; no hand-to-body correlation checked
+STAND-IN 5th percentile women: knuckle breadth 71.9 mm (ANSUR II), hand length 163 mm (FAA), elbow-wrist 238 mm
+         (ANSUR 1988). Ball model: clears the round cup at the grip by 39 mm; sideways pass still meets the can top
+         (spill); from above still needs the bent wrist (UNCONFIRMED, operator says not safe)
+```
+
+### Her test photos: from above refuted, the real path (added 2026-12-19, 16:13 UTC)
+
+```text
+OPERATOR "The knows are recensés" (raw; reading beside it, not hers: "the knobs are recessed"); photos IMG_4431, IMG_4432
+FROM     REFUTED: from directly above, the dash ledge and switch row cover the recessed knobs (IMG_4432)
+ABOVE
+PATH     IMG_4431: right hand palm down on a diagonal, fingers hooked over the yellow knob from above-right, palm and
+         thumb over the left slot's can, heel of the hand and wrist beside and partly over the round cup's can
+RESULT   every hand size (72-96 mm knuckles) is wider than a 53 mm can top: in plan view the palm covers the left can's
+         opening and the wrist runs beside the round can. Only height above the can tops keeps the hand clear: VOID,
+         needs a tape. A taller container closes that height: her strain and spill branches.
+NOTE     her hand is nearer the camera than the cans, so the can cannot scale her hand; her hand stays VOID
+```
+
+### Climate as its own field (added 2026-12-19, owner's yes 16:22 UTC)
+
+```text
+WHY      one cab spec ships to every region; her words: "another thing that hasn't been calculated in. For regional
+         differences."
+COLD     her observation: -10 F, 3 hours at a receiver, everything in the truck freezes. Duluth record -41 F (NWS);
+         1991-2020 annual avg low 31.3 F (GLISA). January normals VOID (not read yet)
+FREEZE   ice about 9% less dense than water (USGS): sealed rigid containers fail; glass fractures (her rule: no glass)
+HEAT     parked passenger cars: about +40 F within an hour on 72-96 F days (McLaren, Null, Quinn 2005); truck cab VOID;
+         hot-region station VOID
+LOOSE    bottles and cans do not stay put on bumps and frost heaves: projectiles (her words only)
+LEFT OUT the call's gulping-vs-sipping claim: not checked
+```
