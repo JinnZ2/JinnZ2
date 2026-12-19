@@ -206,6 +206,7 @@ READINGS = {
 }
 NEGATORS = {"not", "isn't", "isnt", "no", "never", "without", "nor", "aren't", "wasn't"}
 DETERMINER_NEG = {"no", "without"}
+ADDITIVE_AFTER_NOT = {"only", "just", "merely", "simply", "solely"}  # "not only X but Y" keeps X
 REWRITE = ("Unfreeze to the verb: which node broke? N1 process known? N2 next step known? "
            "N3 side link seen? N4 step taken, and what condition held it?")
 
@@ -229,8 +230,14 @@ def reading_audit(text: str) -> List[dict]:
                     # not a negation of it (Gemini WO-REVIEW981 break 3)
                     if before and before[-1] in DETERMINER_NEG:
                         before = before[:-1]
-                    negated = any(w in NEGATORS for w in before)
+                    # GPT WO-REVIEW981 break 2: "not only / not just X but Y" adds X, it does not negate it
+                    additive = any(before[i] in NEGATORS and before[i + 1] in ADDITIVE_AFTER_NOT
+                                   for i in range(len(before) - 1))
+                    negated = (not additive) and any(w in NEGATORS for w in before)
                     flags.append({"term": t, "category": cat, "negated": negated,
+                                  "negation_basis": ("ADDITIVE: not-only construction keeps the term" if additive
+                                                     else "PROXIMITY: negator within 3 words; scope not parsed"
+                                                     if negated else None),
                                   "sentence": sent.strip(), "rewrite": None if negated else REWRITE})
     return flags
 
