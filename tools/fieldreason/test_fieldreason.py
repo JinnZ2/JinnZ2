@@ -187,5 +187,26 @@ class Checks(unittest.TestCase):
         self.assertEqual(on_disk, json.loads(json.dumps(cc.items(), default=str)))
 
 
+
+class GPTReview981Breaks(unittest.TestCase):
+    """Regression for GPT WO-REVIEW981 breaks 1-2, with GPT's own inputs."""
+
+    def test_break1_capacity_invalid_denominator_is_void(self):
+        import coupling_checks as cc
+        for rated, used in ((-100, 20), (0, 20), (100, -5), (float("nan"), 20), ("100", 20)):
+            r = cc.capacity(rated, used, False)
+            self.assertEqual(r["verdict"], cc.VOID, (rated, used))
+            self.assertTrue(r["invalid"])
+        self.assertIn("UNDERLOAD: unused capacity is waste, not efficiency", cc.capacity(100, 20, False)["flags"])
+
+    def test_break2_not_only_is_not_negation(self):
+        import motivation as mo
+        f = [x for x in mo.reading_audit("Not only lazy but careless.") if x["term"] == "lazy"][0]
+        self.assertFalse(f["negated"])
+        self.assertIsNotNone(f["rewrite"])
+        g = [x for x in mo.reading_audit("Motivation isn't a pep talk.") if x["term"] == "pep talk"][0]
+        self.assertTrue(g["negated"])
+
+
 if __name__ == "__main__":
     unittest.main()
