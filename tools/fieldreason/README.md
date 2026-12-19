@@ -1,4 +1,4 @@
-Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
+Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; 8 for the vision sequence; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
 fixed 2026-12-19); GPT not yet; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
 written by: Claude (Anthropic family) · fieldreason · 2026-12-19 · co-authored, CC0
 source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received). Owner request,
@@ -197,3 +197,39 @@ GATE WORKED CASE (her stated observations tagged voice; everything else illustra
 Not established (scanner): the loads-to-consider list per component kind is Claude's starter set; no video has been
 run through it; the gate's age ("let's say, 5 years") is her illustration; calibration against a real gate's
 history is the open test. Run through combine.py as "scene_scan".
+
+## Vision sequence (added 2026-12-19, stacked on PR #987)
+
+Owner, voice 2026-12-19 15:44 UTC: "let's set up that sequence. So that ... whatever specialized models are able to
+input the information in from any given scene, in the sequences needed that would have an output that would be
+readable by you."
+
+```text
+FILES
+  vision_sequence.py        stage contracts, adapters for each model kind's JSON, geometry, cross-capture rates,
+                            to_scene() -> the scanner's scene record
+  test_vision_sequence.py   8 tests
+  cases/gate_vision_sequence_2026-12-19.json   gate example (model outputs HAND-MADE, ILLUSTRATIVE)
+
+ORDER (model names are examples of a kind; no weights, no downloads, models run elsewhere)
+  capture: image + camera roll (phone gravity sensor) + optional scale reference
+  S1 detect    YOLO-type           labels, boxes             cannot: shape, depth, material
+  S2 segment   SAM-type   needs S1 outline per part          cannot: names, depth
+  S3 depth     Depth-Anything-type needs S2  relative depth  cannot: metres without a scale reference
+  S4 features  DINOv2-type needs S2 embedding per part        used to match the same part across two captures
+  S5 label     general VLM, optional, needs S1: kind/material WORDS only, low weight, never a measurement
+  missing stage -> VOID; stage run without its input -> DEPENDENCY_BROKEN, ignored
+
+DERIVED
+  outline axis from image vertical (principal axis of the polygon)
+  lean = axis - camera roll, upright parts only; no roll -> lean VOID
+  rate = lean change per year for a part matched across two dated captures (similarity >= 0.80, PROPOSED floor)
+
+GATE EXAMPLE (all model outputs ILLUSTRATIVE)
+  hinge post lean 1.38 -> 2.08 deg over six months -> 1.38 deg/yr; leaf lean VOID (not an upright part)
+  scanner overlay with an illustrative 5 deg limit: "possible future conflict ... in about 2.12 years" (SUGGESTION)
+```
+
+Not established (vision sequence): no model has been run; the match floor is uncalibrated; image-axis lean assumes
+the camera looks square-on (perspective not corrected); depth is relative without a scale reference. Also changes
+scene_scan.mandate_overlay so a zero or receding trend says so instead of "watch".

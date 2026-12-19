@@ -120,6 +120,10 @@ def mandate_overlay(trends: List[dict], requirements: List[dict]) -> List[dict]:
                 eta = round((lim - cur) / rate, 2)
                 msg = (f"possible future conflict with {rq['id']} if the trend holds: reaches {lim} {rq.get('unit', '')}"
                        f" in about {eta} {t.get('rate_per', 'time units')}")
+            elif rate == 0 and cur is not None:
+                msg = f"{rq['id']}: no change measured on {t['variable']} between captures; no crossing projected"
+            elif None not in (rate, cur, lim):
+                msg = f"{rq['id']}: the measured trend on {t['variable']} runs away from the limit; no crossing projected"
             else:
                 msg = (f"watch {rq['id']}: the trend on {t['variable']} is observed; rate or current value VOID, "
                        f"so no crossing time; measure it twice to get one")

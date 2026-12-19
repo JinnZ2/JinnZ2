@@ -1,0 +1,478 @@
+{
+ "captures": [
+  {
+   "date": "2026-06-19",
+   "camera_roll_deg": 0.0,
+   "stage_log": [
+    {
+     "stage": "S1",
+     "name": "detect",
+     "status": "ran",
+     "model": "yolo-type example"
+    },
+    {
+     "stage": "S2",
+     "name": "segment",
+     "status": "ran",
+     "model": "sam-type example"
+    },
+    {
+     "stage": "S3",
+     "name": "depth",
+     "status": "ran",
+     "model": "depth-anything-type example"
+    },
+    {
+     "stage": "S4",
+     "name": "features",
+     "status": "ran",
+     "model": "dinov2-type example"
+    },
+    {
+     "stage": "S5",
+     "name": "label",
+     "status": "ran",
+     "model": "vlm example"
+    }
+   ],
+   "parts": {
+    "hinge_post": {
+     "part": "hinge_post",
+     "label": "post",
+     "kind": "post",
+     "box": [
+      100,
+      100,
+      140,
+      600
+     ],
+     "detect_score": 0.93,
+     "detect_model": "yolo-type example",
+     "image_axis_deg": 1.384,
+     "lean_deg": 1.384,
+     "segment_model": "sam-type example",
+     "segment_score": 0.88,
+     "depth": {
+      "value": 0.42,
+      "unit": "relative",
+      "model": "depth-anything-type example"
+     },
+     "embedding": [
+      0.9,
+      0.1,
+      0.2
+     ]
+    },
+    "leaf": {
+     "part": "leaf",
+     "label": "gate",
+     "kind": "gate_leaf",
+     "box": [
+      140,
+      200,
+      700,
+      520
+     ],
+     "detect_score": 0.9,
+     "detect_model": "yolo-type example",
+     "image_axis_deg": -86.468,
+     "segment_model": "sam-type example",
+     "segment_score": 0.85,
+     "depth": {
+      "value": 0.47,
+      "unit": "relative",
+      "model": "depth-anything-type example"
+     },
+     "embedding": [
+      0.1,
+      0.8,
+      0.3
+     ],
+     "vlm_words": {
+      "kind": "gate",
+      "material": "metal",
+      "model": "vlm example",
+      "weight": "low (words, not measurement)"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "camera_roll_deg": 0.0,
+   "stage_log": [
+    {
+     "stage": "S1",
+     "name": "detect",
+     "status": "ran",
+     "model": "yolo-type example"
+    },
+    {
+     "stage": "S2",
+     "name": "segment",
+     "status": "ran",
+     "model": "sam-type example"
+    },
+    {
+     "stage": "S3",
+     "name": "depth",
+     "status": "ran",
+     "model": "depth-anything-type example"
+    },
+    {
+     "stage": "S4",
+     "name": "features",
+     "status": "ran",
+     "model": "dinov2-type example"
+    },
+    {
+     "stage": "S5",
+     "name": "label",
+     "status": "ran",
+     "model": "vlm example"
+    }
+   ],
+   "parts": {
+    "hinge_post": {
+     "part": "hinge_post",
+     "label": "post",
+     "kind": "post",
+     "box": [
+      100,
+      100,
+      140,
+      600
+     ],
+     "detect_score": 0.93,
+     "detect_model": "yolo-type example",
+     "image_axis_deg": 2.075,
+     "lean_deg": 2.075,
+     "segment_model": "sam-type example",
+     "segment_score": 0.88,
+     "depth": {
+      "value": 0.42,
+      "unit": "relative",
+      "model": "depth-anything-type example"
+     },
+     "embedding": [
+      0.9,
+      0.1,
+      0.2
+     ]
+    },
+    "leaf": {
+     "part": "leaf",
+     "label": "gate",
+     "kind": "gate_leaf",
+     "box": [
+      140,
+      200,
+      700,
+      520
+     ],
+     "detect_score": 0.9,
+     "detect_model": "yolo-type example",
+     "image_axis_deg": -86.468,
+     "segment_model": "sam-type example",
+     "segment_score": 0.85,
+     "depth": {
+      "value": 0.47,
+      "unit": "relative",
+      "model": "depth-anything-type example"
+     },
+     "embedding": [
+      0.1,
+      0.8,
+      0.3
+     ],
+     "vlm_words": {
+      "kind": "gate",
+      "material": "metal",
+      "model": "vlm example",
+      "weight": "low (words, not measurement)"
+     }
+    }
+   }
+  }
+ ],
+ "rates": [
+  {
+   "part": "hinge_post",
+   "similarity": 1.0,
+   "rate_deg_per_year": 1.379,
+   "from": 1.384,
+   "to": 2.075
+  },
+  {
+   "part": "leaf",
+   "similarity": 1.0,
+   "rate_deg_per_year": "VOID"
+  }
+ ],
+ "scene": {
+  "scene": "farm gate (ILLUSTRATIVE model outputs)",
+  "source": {
+   "channel": "vision_model",
+   "captures": "2026-12-19"
+  },
+  "components": [
+   {
+    "id": "hinge_post",
+    "kind": "post",
+    "purpose": "carry the leaf's weight and moment",
+    "material": "VOID",
+    "attached_to": [],
+    "observed": [
+     {
+      "what": "outline axis from image vertical",
+      "value": 2.075,
+      "unit": "deg",
+      "channel": "vision_model",
+      "source": "sam-type example; DERIVED from outline",
+      "date": "2026-12-19"
+     },
+     {
+      "what": "lean from true vertical (image axis minus camera roll)",
+      "value": 2.075,
+      "unit": "deg",
+      "channel": "vision_model",
+      "source": "sam-type example; DERIVED from outline",
+      "date": "2026-12-19"
+     },
+     {
+      "what": "median depth",
+      "value": 0.42,
+      "unit": "relative",
+      "channel": "vision_model",
+      "source": "depth-anything-type example",
+      "date": "2026-12-19"
+     }
+    ]
+   },
+   {
+    "id": "leaf",
+    "kind": "gate_leaf",
+    "purpose": "block entrance or exit",
+    "material": "metal",
+    "attached_to": [
+     "hinge_post"
+    ],
+    "observed": [
+     {
+      "what": "outline axis from image vertical",
+      "value": -86.468,
+      "unit": "deg",
+      "channel": "vision_model",
+      "source": "sam-type example; DERIVED from outline",
+      "date": "2026-12-19"
+     },
+     {
+      "what": "median depth",
+      "value": 0.47,
+      "unit": "relative",
+      "channel": "vision_model",
+      "source": "depth-anything-type example",
+      "date": "2026-12-19"
+     }
+    ]
+   }
+  ],
+  "trends": [
+   {
+    "component": "hinge_post",
+    "variable": "lean from true vertical",
+    "rate": 1.379,
+    "rate_per": "years",
+    "current": 2.075,
+    "path": "hinge_post lean keeps changing at the measured rate",
+    "energy_base": "leaf moment and gravity on the post through the soil",
+    "precedent": null,
+    "depends_on": [
+     "same part matched across captures",
+     "camera roll measured both times"
+    ]
+   }
+  ]
+ },
+ "scan": {
+  "scene": "farm gate (ILLUSTRATIVE model outputs)",
+  "source": {
+   "channel": "vision_model",
+   "captures": "2026-12-19"
+  },
+  "environment": "VOID",
+  "problems": [],
+  "components": [
+   {
+    "id": "hinge_post",
+    "kind": "post",
+    "material": "VOID",
+    "purpose": "carry the leaf's weight and moment",
+    "age_years": "VOID",
+    "OBSERVED": [
+     {
+      "what": "outline axis from image vertical",
+      "value": 2.075,
+      "unit": "deg",
+      "channel": "vision_model",
+      "source": "sam-type example; DERIVED from outline"
+     },
+     {
+      "what": "lean from true vertical (image axis minus camera roll)",
+      "value": 2.075,
+      "unit": "deg",
+      "channel": "vision_model",
+      "source": "sam-type example; DERIVED from outline"
+     },
+     {
+      "what": "median depth",
+      "value": 0.42,
+      "unit": "relative",
+      "channel": "vision_model",
+      "source": "depth-anything-type example"
+     }
+    ],
+    "COUPLED_TO": [],
+    "TO_BE_ASSESSED": [
+     {
+      "load": "moment from the gate leaf (hinge post)",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     },
+     {
+      "load": "frost heave",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     },
+     {
+      "load": "soil bearing and moisture change",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     },
+     {
+      "load": "rot or corrosion at grade",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     },
+     {
+      "load": "impact",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     }
+    ]
+   },
+   {
+    "id": "leaf",
+    "kind": "gate_leaf",
+    "material": "metal",
+    "purpose": "block entrance or exit",
+    "age_years": "VOID",
+    "OBSERVED": [
+     {
+      "what": "outline axis from image vertical",
+      "value": -86.468,
+      "unit": "deg",
+      "channel": "vision_model",
+      "source": "sam-type example; DERIVED from outline"
+     },
+     {
+      "what": "median depth",
+      "value": 0.47,
+      "unit": "relative",
+      "channel": "vision_model",
+      "source": "depth-anything-type example"
+     }
+    ],
+    "COUPLED_TO": [
+     {
+      "to": "hinge_post",
+      "kind": "post",
+      "carries": "load path: this part bears on or holds that part"
+     }
+    ],
+    "TO_BE_ASSESSED": [
+     {
+      "load": "gravity (self weight)",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     },
+     {
+      "load": "cantilever moment on the hinge side",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     },
+     {
+      "load": "wind on the leaf area",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     },
+     {
+      "load": "livestock or vehicle push",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     },
+     {
+      "load": "fatigue from open/close cycling",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     }
+    ]
+   }
+  ],
+  "trajectories": [
+   {
+    "path": "hinge_post lean keeps changing at the measured rate",
+    "anchor": {
+     "status": "PARTIAL",
+     "energy_base": "leaf moment and gravity on the post through the soil",
+     "precedent": "VOID",
+     "missing": [
+      "precedent"
+     ],
+     "kept": true
+    },
+    "probability": "VOID",
+    "probability_by": "VOID",
+    "depends_on": [
+     "same part matched across captures",
+     "camera roll measured both times"
+    ],
+    "component": "hinge_post",
+    "variable": "lean from true vertical",
+    "rate": 1.379
+   }
+  ],
+  "mandate_suggestions": [
+   {
+    "requirement": "REQ-ILLUSTRATIVE-2",
+    "text": "post within 5 deg of vertical (illustrative)",
+    "component": "hinge_post",
+    "kind": "SUGGESTION",
+    "line": "possible future conflict with REQ-ILLUSTRATIVE-2 if the trend holds: reaches 5.0 deg in about 2.12 years",
+    "not": "not a judgment and not a pass/fail; the call stays with whoever owns the gate"
+   }
+  ],
+  "kind": "ASSESSMENT",
+  "note": "measurements and couplings only; no verdict, no pass/fail"
+ }
+}
