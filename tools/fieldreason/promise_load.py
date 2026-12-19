@@ -1,0 +1,89 @@
+#!/usr/bin/env python3
+"""promise_load.py - a promise with no structural work behind it is a load of its own; and flows follow gradients.
+Python 3 stdlib only; no network; phone-buildable.
+written by: Claude (Anthropic family) · fieldreason decision tools · 2026-12-19 · co-authored, CC0
+source: owner, voice call 2026-12-19 14:40-14:58 UTC (speech recognition; words as received)
+
+OWNER (OBSERVED)
+  "if you keep promising things or keep talking about things that you do not do the dirty, boring work of looking
+   at the bottom structure and working on the structure ... that is going to be the trajectory"
+  "your base is going to become more upset and angry ... then they're going to point their finger on who to blame"
+  correction: "there doesn't need to be a motivation. It's a structural incentive. ... why does there need to be a
+   motive anywhere?"
+
+CORPUS PULL (PROPOSED)
+  promises counted as free (talk has no cost); flows explained by someone's motive.
+
+RULE (DERIVED)
+  promise ──backed by structural work──▶ delivered        gap closes, pressure drops
+  promise ──no structural work────────▶ gap widens  ──▶  pressure goes somewhere (blame, conflict, exit): VOID
+                                                          until named; a trajectory, not a prediction
+  gradient: a flow runs down a difference (cost, return) with no motive needed; change the gradient, not the minds
+
+usage:  python3 promise_load.py    worked cases
+"""
+import json
+from typing import List, Optional
+
+VOID = "VOID"
+
+
+def promise_gap(promises: List[dict]) -> dict:
+    """promises: [{promise, backed_by_structure: bool|None, delivered_fraction: 0..1|None, outlet: str|None}]
+    outlet = where the unmet pressure is going (blame, conflict, exit, withdrawal); None = VOID."""
+    unbacked, void, load, unknown = [], [], 0.0, []
+    for p in promises:
+        b, d = p.get("backed_by_structure"), p.get("delivered_fraction")
+        if b is None:
+            void.append(f"'{p['promise']}': is structural work behind it?")
+            # GPT WO-REVIEW981: unknown backing may hide an unbacked promise, so the gap is a floor, not complete
+            if d is None or d < 1:
+                unknown.append(p["promise"])
+        if d is None:
+            void.append(f"'{p['promise']}': how much was delivered?")
+        if b is False:
+            unbacked.append(p["promise"])
+            if d is None:  # Gemini WO-REVIEW981 break 5: unknown delivery is VOID, not 0
+                unknown.append(p["promise"])
+            else:
+                load += 1.0 - d
+        if (b is False or (d is not None and d < 1)) and p.get("outlet") is None:
+            void.append(f"'{p['promise']}': where is the unmet pressure going?")
+    v = ("UNBACKED_LOAD: each unbacked promise widens the gap; pressure goes somewhere"
+         if unbacked else (VOID if void else "BACKED"))
+    return {"verdict": v, "unbacked": unbacked, "gap_units": round(load, 3),
+            "gap_units_is": "floor" if unknown else "complete", "gap_unknown": unknown, "void": void,
+            "note": "gap_units = sum of undelivered fractions of unbacked promises with known delivery; a count, "
+                    "not a forecast; promises with unknown delivery or unknown backing (not fully delivered) "
+                    "are listed in gap_unknown, not guessed, and make gap_units a floor"}
+
+
+def gradient(flow: str, from_place: str, to_place: str, difference: Optional[str]) -> dict:
+    """A flow down a difference needs no motive. The motive slot is fixed at NOT_REQUIRED on purpose."""
+    return {"flow": flow, "from": from_place, "to": to_place, "difference": difference or VOID,
+            "motive": "NOT_REQUIRED",
+            "lever": "change the difference (build the structure where you want the flow to stop)"}
+
+
+def worked_cases() -> List[dict]:
+    return [
+        {"id": "P1", "case": "manufacturing promised back with no base work (owner 14:57 UTC)",
+         "result": promise_gap([
+             {"promise": "factory jobs for life", "backed_by_structure": False, "delivered_fraction": None,
+              "outlet": None},
+             {"promise": "onshore drug production", "backed_by_structure": None, "delivered_fraction": None,
+              "outlet": None}]),
+         "context": "the talk named Weimar as a recorded mechanism (promise-delivery gap + a scapegoat story); "
+                    "kept as a trajectory, not a prediction; not re-read here"},
+        {"id": "P2", "case": "capital leaving as the base wears down (owner 14:43 UTC, her correction)",
+         "result": gradient("capital and plants", "degrading home base", "better return elsewhere",
+                            "cost and return difference; patching cost rising")},
+        {"id": "P3", "case": "refinery lockout, skilled crew replaced by a cheaper layer (owner 14:45 UTC)",
+         "result": gradient("work", "skilled bargaining unit", "replacement and contractor layer",
+                            "labor cost difference"),
+         "context": "BP Whiting lockout details came from a web lookup in the talk; not re-read here"},
+    ]
+
+
+if __name__ == "__main__":
+    print(json.dumps(worked_cases(), indent=1))

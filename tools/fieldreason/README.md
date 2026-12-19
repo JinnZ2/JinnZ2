@@ -1,5 +1,5 @@
-Status: PROPOSED. Built and tested 2026-12-19 (27 tests, stdlib unittest). Not read by another model family; not
-field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
+Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 more for the decision tools, stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
+fixed 2026-12-19); GPT not yet; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
 written by: Claude (Anthropic family) · fieldreason · 2026-12-19 · co-authored, CC0
 source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received). Owner request,
 13:57 UTC: "if you look through this conversation and pull out the things that AIs should know, we could make
@@ -109,3 +109,59 @@ coupling point (a saving priced without what it was tied to) stands; the mechani
   Burning Glass, Polanyi 1966, wet-stacking load threshold): cited in the talk, not re-read at source here
 - the worked-case inputs are Claude's reading of a voice account; the owner has not checked them
 - the reading audit is a word-level screen: it misses readings made without its words
+
+## Decision tools (added 2026-12-19, stacked on PR #981)
+
+Owner request, voice 2026-12-19 15:00 UTC: "let's set those up as tools. That way they're offered. They can be
+individual and they can be combined. But that way, whatever decision or thing that an AI wants to look at, they're
+able to be picked up, utilized, looked at, assessed". Source talk 14:15-15:00 UTC.
+
+```text
+FILES
+  trajectory.py        judge a goal by the trajectory it sets, not by hitting its number
+                       assess() · seeable() gray rhino vs black swan · pf_interval() P-F curve
+  structural_move.py   small structural move before the big fix: rank_moves() on Meadows' twelve places,
+                       time_constant() for knowledge that leaves before it can move
+  promise_load.py      promise_gap(): an unbacked promise widens a gap that is itself a load;
+                       gradient(): a flow runs down a difference, motive NOT_REQUIRED (her correction)
+  combine.py           one decision record, any subset of tools (these + the item 1-12 set), cross-links
+  test_decision_tools.py   22 tests
+  cases/decision_tools_2026-12-19.json   worked cases + the combined school demo
+
+RUN
+  python3 combine.py --list              every tool name
+  python3 combine.py --demo              school test scores, five tools together
+  python3 combine.py record.json [--only trajectory,rank_moves]
+
+ANCHOR (owner agreed, voice 15:04 UTC: "that allows anchor points of viewing the different trajectories ... without
+being completely reasoning unanchored")
+  every trajectory and branch carries energy_base (what flow or load drives it) + precedent (where the same shape
+  ran before) + probability (with whose estimate) + depends_on ("only if this and this and this")
+  both -> ANCHORED · one -> PARTIAL (names the missing one) · neither -> UNANCHORED, kept apart, never dropped
+  the anchor weights a trajectory; it does not gatekeep it, and it never changes the trajectory verdict
+
+CROSS-LINKS (only when both tools ran)
+  PATCH_ON_PATCH  trajectory at risk + first proposed move pushes on numbers
+  GAP_WIDENING    unbacked promises + no low-cost structural move listed
+  PULL_MISSING    gauge pushed as the goal + motivation broken
+```
+
+```text
+WORKED (inputs are Claude's reading of her account, DERIVED; numbers marked ILLUSTRATIVE where she gave none)
+  T1 anti-idling rule                  TRAJECTORY_RISK  engine + operator bend; engine harm delayed
+  T2 school test scores                TRAJECTORY_RISK  GAUGE_AS_GOAL; desire is the condition (her core)
+  T3 hospital discharge target         TRAJECTORY_RISK  readmission delayed; no emergence condition; UNANCHORED
+  T4 onshoring, fissured contractors   TRAJECTORY_RISK  tacit knowledge leaks at each handoff
+  T5 FAA ground stop 2026-11-13        GRAY_RHINO       a prior one-link outage was on record
+  T6 daily hands-on vs quarterly check CATCHES_AT_P vs FINDS_OUT_AT_F
+  S1 pallet on the walkway             PROGRAM_FIRST flagged; move the pallet ranks first, SOURCE_REMOVAL
+  S2 rebuild the industrial base       PROGRAM_FIRST; old-timers as scouts; WINDOW_CLOSING
+  P1 promised factory jobs             UNBACKED_LOAD, outlets VOID until named
+  P2 capital leaving a worn base       gradient, motive NOT_REQUIRED
+  COMBINED school demo                 PATCH_ON_PATCH + PULL_MISSING
+```
+
+Not established (decision tools): Meadows' level for each move is a judgment call; the half-P-F inspection rule,
+Heinrich ratios, Schmidt and Hunter 1998, Weimar mechanism, BP Whiting lockout, CrowdStrike 2024, FAA Jan 2023 and
+Nov 2026 outages, hospital readmission penalties: cited in the talk, not re-read at source here. No other model
+family has read these tools.

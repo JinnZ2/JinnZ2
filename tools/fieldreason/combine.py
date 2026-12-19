@@ -1,0 +1,129 @@
+#!/usr/bin/env python3
+"""combine.py - run any subset of the fieldreason tools on one decision record, alone or together.
+Python 3 stdlib only; no network; phone-buildable.
+written by: Claude (Anthropic family) · fieldreason decision tools · 2026-12-19 · co-authored, CC0
+owner request (voice 2026-12-19 15:00 UTC): "They can be individual and they can be combined. ... whatever decision
+or thing that an AI wants to look at, they're able to be picked up, utilized, looked at, assessed"
+
+DECISION RECORD (JSON): {"decision": "...", "<tool>": {kwargs for that tool}, ...}
+  a key present = that tool runs; a key absent = not run (listed as NOT_RUN, never as a pass)
+TOOLS
+  decision tools (this build)  trajectory · seeable · pf_interval · rank_moves · time_constant · promise_gap · gradient
+  PR 981 set                   motivation · goal_envelope · root_cause · prevention_ledger · quiet_sensor ·
+                               decision_channel · redundancy_layer · activation · capacity · label_revision ·
+                               selection_basis · encoder_loss · split_clusters
+CROSS-LINKS (DERIVED; only when both tools ran)
+  PATCH_ON_PATCH   trajectory at risk + first proposed move pushes on numbers
+  GAP_WIDENING     unbacked promises + no low-cost structural move on the list
+  PULL_MISSING     gauge pushed as goal + motivation broken (the next step the metric needs is not being taken)
+
+usage:
+  python3 combine.py --list
+  python3 combine.py record.json [--only trajectory,rank_moves]
+  python3 combine.py --demo                     school test scores, five tools together
+"""
+import json
+import sys
+from datetime import date
+
+import coupling_checks as cc
+import motivation as mo
+import promise_load as pl
+import structural_move as sm
+import trajectory as tr
+
+
+def _motivation(process: dict, actor: dict, segmented: bool = False) -> dict:
+    p = mo.Process(process["name"], process["goes_toward"], [mo.Step(**s) for s in process.get("steps", [])])
+    a = mo.Actor(**actor)
+    return mo.trace(mo.apply_segmentation(p, a) if segmented else p, a)
+
+
+def _label_revision(label, label_revised=None, contents_changed=None, interval_days=None, today=None):
+    d = lambda s: date.fromisoformat(s) if s else None
+    return cc.label_revision(label, d(label_revised), d(contents_changed), interval_days,
+                             d(today) or date.today())
+
+
+TOOLS = {
+    "trajectory": tr.assess, "seeable": tr.seeable, "pf_interval": tr.pf_interval,
+    "rank_moves": sm.rank_moves, "time_constant": sm.time_constant,
+    "promise_gap": pl.promise_gap, "gradient": pl.gradient,
+    "motivation": _motivation, "goal_envelope": cc.goal_envelope, "root_cause": cc.root_cause,
+    "prevention_ledger": cc.prevention_ledger, "quiet_sensor": cc.quiet_sensor,
+    "decision_channel": cc.decision_channel, "redundancy_layer": cc.redundancy_layer,
+    "activation": cc.activation, "capacity": cc.capacity, "label_revision": _label_revision,
+    "selection_basis": cc.selection_basis, "encoder_loss": cc.encoder_loss, "split_clusters": cc.split_clusters,
+}
+
+
+def run(record: dict, only=None) -> dict:
+    results, errors = {}, {}
+    for name, fn in TOOLS.items():
+        if name not in record or (only and name not in only):
+            continue
+        try:
+            results[name] = fn(**record[name])
+        except TypeError as e:  # wrong or missing arguments: report, never guess
+            errors[name] = f"VOID: bad input ({e})"
+    links = []
+    t, m, p, mot = (results.get(k) for k in ("trajectory", "rank_moves", "promise_gap", "motivation"))
+    if t and m and t["verdict"] == "TRAJECTORY_RISK" and any(f.startswith("PROGRAM_FIRST") for f in m["flags"]):
+        links.append("PATCH_ON_PATCH: the fix pushes numbers on a goal whose trajectory already bends")
+    if p and m and p["verdict"].startswith("UNBACKED") and not m["small_structural_first"]:
+        links.append("GAP_WIDENING: promises out, no low-cost structural move on the list")
+    if t and mot and any(f.startswith("GAUGE_AS_GOAL") for f in t["flags"]) and mot["state"] == "BROKEN":
+        links.append(f"PULL_MISSING: the gauge is pushed while the step it needs is broken at {mot['first_break']}")
+    return {"decision": record.get("decision", "VOID"), "ran": sorted(results), "errors": errors,
+            "not_run": sorted(set(TOOLS) - set(results) - set(errors)), "results": results, "cross_links": links}
+
+
+def demo_record() -> dict:
+    """School test scores (owner 14:16-14:26 UTC). Inputs are Claude's reading of her account (DERIVED)."""
+    return {
+        "decision": "raise school test scores",
+        "trajectory": {"goal": "raise test scores", "metric": "test score", "metric_is_gauge": True,
+                       "pushes": [{"action": "test prep", "acts_on": "metric"}],
+                       "conditions": [{"condition": "learning coupled to what the kid wants; same-day feedback",
+                                       "makes_metric_emerge": True}],
+                       "couplings": [{"variable": "desire to learn", "entity": "student",
+                                      "direction": "toward_failure", "delay": "delayed"}]},
+        "rank_moves": {"candidates": [
+            {"move": "more test-prep hours and score targets", "level": 12, "cost": "medium"},
+            {"move": "tie each lesson to something the kid is building or asking an AI for", "level": 6,
+             "cost": "low"},
+            {"move": "teach the tool switch (calculator then, AI now) with the hand-worked model under it",
+             "level": 6, "cost": "low"}]},
+        "motivation": {"process": {"name": "learning the tested skill", "goes_toward": "skill the kid can use",
+                                   "steps": [{"id": "practice", "action": "work the next problem",
+                                              "known_by_actor": True, "taken": False,
+                                              "held_by": "signal_not_delivered"}]},
+                       "actor": {"who": "student", "kind": "human", "knows_process": False}},
+        "label_revision": {"label": "test content", "label_revised": None, "contents_changed": None,
+                           "interval_days": None, "today": "2026-12-19"},
+        "promise_gap": {"promises": [{"promise": "scores will rise with more testing",
+                                      "backed_by_structure": False, "delivered_fraction": None, "outlet": None}]},
+    }
+
+
+def main(argv):
+    if "--list" in argv:
+        print("\n".join(TOOLS))
+        return 0
+    if "--demo" in argv:
+        print(json.dumps(run(demo_record()), indent=1, default=str))
+        return 0
+    if len(argv) < 2:
+        print(__doc__)
+        return 1
+    only = None
+    if "--only" in argv:
+        only = set(argv[argv.index("--only") + 1].split(","))
+    with open(argv[1]) as fh:
+        rec = json.load(fh)
+    print(json.dumps(run(rec, only), indent=1, default=str))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))
