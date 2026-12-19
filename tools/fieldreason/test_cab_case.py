@@ -24,7 +24,7 @@ class CabCase(unittest.TestCase):
                     self.assertIn("confidence", o)
 
     def test_reference_raw_and_compared(self):
-        self.assertEqual(len(cc.REFERENCE), 6)
+        self.assertEqual(len(cc.REFERENCE), 7)
         self.assertTrue(self.r["outcome"]["her_words"].endswith("So that is my diet."))
         self.assertTrue(cc.REFERENCE[0]["text"].startswith("Well, as you can see, the curvature"))
         self.assertTrue(all(p["tag"] == "OBSERVED" for p in cc.REFERENCE))
@@ -38,6 +38,33 @@ class CabCase(unittest.TestCase):
         self.assertEqual({x["to"] for x in hp["COUPLED_TO"]}, {"parking_brake_knob", "can_middle"})
         b = self.r["bridge"]
         self.assertTrue(b["round_trip_same_bits"] and b["every_value_inside_its_band"])
+
+
+class HandClearance(unittest.TestCase):
+    def test_rows_and_voids(self):
+        h = cc.hand_clearance()
+        self.assertEqual(len(h["rows"]), 6)
+        self.assertTrue(all(r["margin_mm"] > 0 for r in h["rows"]))
+        m95 = [r for r in h["rows"] if r["sex"] == "men" and r["percentile"] == "95th"][0]
+        self.assertEqual(m95["overhang_toward_can_mm"], 28.0)
+        self.assertEqual(cc.OWNER_HAND["hand_breadth"], "VOID")
+        self.assertEqual(cc.HAND["hand_thickness"]["men"], "VOID")
+
+    def test_sources_agree_on_breadth(self):
+        for sex in ("men", "women"):
+            for a, b in zip(cc.HAND["hand_breadth"][sex], cc.HAND["hand_breadth_faa"][sex]):
+                self.assertLess(abs(a - b), 2.0)
+
+
+class HandEnvelope(unittest.TestCase):
+    def test_ball_model(self):
+        h = cc.hand_envelope()
+        self.assertEqual(len(h["rows"]), 6)
+        for r in h["rows"]:
+            self.assertTrue(r["grip_vs_round_can"].startswith("clears"))
+            self.assertTrue(r["sideways_approach_at_knob_height"].startswith("contacts"))
+            self.assertTrue(r["grip_vs_left_can"].startswith("ball reaches"))
+        self.assertEqual(cc.POS["pull_stroke"], "VOID")
 
 
 class OperatorRead(unittest.TestCase):

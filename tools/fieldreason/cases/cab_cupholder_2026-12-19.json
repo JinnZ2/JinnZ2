@@ -344,7 +344,8 @@
     "Otherwise, every time that you engage or disengage your brake, you're jostling your coffee and you're making a mess all over it.",
     "Yes, I put 2 Red Bulls in there so you could see. Where the space is on any position I try to put liquids.",
     "And you can see that if you want to clear, I can clear a Red Bull and I can engage the brake safely. Anything bigger than that, and my hand, in order to position around that and to pull the brake, would have to either hyperflux towards the left, which is an awkward position and can cause multiple injuries if you're doing that repeatedly, or because that's just not a natural pull design. And when you have to engage and disengage the brake as many times as you do, that would not be handy. Or anything bigger than that Red Bull or an open container, I need to brush my hand against the open container, pushing it off to the right hand side, so that whatever would happen, and then when the brake springs out, then it pushes against it as well, creating the spill.",
-    "I can safely operate without any spills and without any unnecessary cleanups every brake engage with 8.4 ounce cans. So that is my diet."
+    "I can safely operate without any spills and without any unnecessary cleanups every brake engage with 8.4 ounce cans. So that is my diet.",
+    "Okay. Well, think about this. Those fingers come attached to a hand. The hand has to move into the three-dimensional space. Above the cup holders in order to have the fingers engage with that hand. Okay. So the fingers are attached to a hand. That hand is in a ball shape, when it has to go into that three-dimensional space above that liquid in order to be in the position to pull that knob in the first place. So imagine that hand, because that hand has to be there."
    ],
    "motion_paths": [
     "hand passes between the round cup's contents and the parking brake knob to pull or push it",
@@ -400,7 +401,8 @@
     "Otherwise, every time that you engage or disengage your brake, you're jostling your coffee and you're making a mess all over it.",
     "Yes, I put 2 Red Bulls in there so you could see. Where the space is on any position I try to put liquids.",
     "And you can see that if you want to clear, I can clear a Red Bull and I can engage the brake safely. Anything bigger than that, and my hand, in order to position around that and to pull the brake, would have to either hyperflux towards the left, which is an awkward position and can cause multiple injuries if you're doing that repeatedly, or because that's just not a natural pull design. And when you have to engage and disengage the brake as many times as you do, that would not be handy. Or anything bigger than that Red Bull or an open container, I need to brush my hand against the open container, pushing it off to the right hand side, so that whatever would happen, and then when the brake springs out, then it pushes against it as well, creating the spill.",
-    "I can safely operate without any spills and without any unnecessary cleanups every brake engage with 8.4 ounce cans. So that is my diet."
+    "I can safely operate without any spills and without any unnecessary cleanups every brake engage with 8.4 ounce cans. So that is my diet.",
+    "Okay. Well, think about this. Those fingers come attached to a hand. The hand has to move into the three-dimensional space. Above the cup holders in order to have the fingers engage with that hand. Okay. So the fingers are attached to a hand. That hand is in a ball shape, when it has to go into that three-dimensional space above that liquid in order to be in the position to pull that knob in the first place. So imagine that hand, because that hand has to be there."
    ],
    "motion_paths": [
     "hand passes between the round cup's contents and the parking brake knob to pull or push it",
@@ -1128,12 +1130,184 @@
    "tag": "OBSERVED",
    "by": "the owner",
    "text": "I can safely operate without any spills and without any unnecessary cleanups every brake engage with 8.4 ounce cans. So that is my diet."
+  },
+  {
+   "at": "16:06:02 UTC",
+   "channel": "voice",
+   "tag": "OBSERVED",
+   "by": "the owner",
+   "text": "Okay. Well, think about this. Those fingers come attached to a hand. The hand has to move into the three-dimensional space. Above the cup holders in order to have the fingers engage with that hand. Okay. So the fingers are attached to a hand. That hand is in a ball shape, when it has to go into that three-dimensional space above that liquid in order to be in the position to pull that knob in the first place. So imagine that hand, because that hand has to be there."
   }
  ],
  "outcome": {
   "chain": "knob position + holder geometry + hand path (clearance) -> largest container that clears (8.4 fl oz can, 133 x 53 mm) -> what she drinks on the road",
   "her_words": "I can safely operate without any spills and without any unnecessary cleanups every brake engage with 8.4 ounce cans. So that is my diet.",
   "tag": "OBSERVED (her words); chain DERIVED"
+ },
+ "hand_envelope": {
+  "model": "ball-shaped curled hand (her words) around the yellow knob head; ball diameter = knuckle breadth",
+  "positions_mm": {
+   "knob_half_height": 21,
+   "round_can_rim_lateral": 75,
+   "round_can_top_below": [
+    20,
+    40
+   ],
+   "left_can_top_below": 20,
+   "left_can_in_front": true,
+   "pull_stroke": "VOID"
+  },
+  "rows": [
+   {
+    "sex": "women",
+    "percentile": "5th",
+    "ball_diameter_mm": 71.9,
+    "ball_radius_mm": 36.0,
+    "grip_vs_round_can": "clears by 39.0 mm",
+    "sideways_approach_at_knob_height": "contacts the round-cup can top (spill): ball reaches 36.0 mm down, can top 20-40 mm down",
+    "grip_vs_left_can": "ball reaches 36.0 mm below the knob centre, can top about 20 mm below and in front: contact if the hand sits centred or low; hook from above"
+   },
+   {
+    "sex": "women",
+    "percentile": "50th",
+    "ball_diameter_mm": 78.0,
+    "ball_radius_mm": 39.0,
+    "grip_vs_round_can": "clears by 36.0 mm",
+    "sideways_approach_at_knob_height": "contacts the round-cup can top (spill): ball reaches 39.0 mm down, can top 20-40 mm down",
+    "grip_vs_left_can": "ball reaches 39.0 mm below the knob centre, can top about 20 mm below and in front: contact if the hand sits centred or low; hook from above"
+   },
+   {
+    "sex": "women",
+    "percentile": "95th",
+    "ball_diameter_mm": 85.1,
+    "ball_radius_mm": 42.5,
+    "grip_vs_round_can": "clears by 32.5 mm",
+    "sideways_approach_at_knob_height": "contacts the round-cup can top (spill): ball reaches 42.5 mm down, can top 20-40 mm down",
+    "grip_vs_left_can": "ball reaches 42.5 mm below the knob centre, can top about 20 mm below and in front: contact if the hand sits centred or low; hook from above"
+   },
+   {
+    "sex": "men",
+    "percentile": "5th",
+    "ball_diameter_mm": 81.0,
+    "ball_radius_mm": 40.5,
+    "grip_vs_round_can": "clears by 34.5 mm",
+    "sideways_approach_at_knob_height": "contacts the round-cup can top (spill): ball reaches 40.5 mm down, can top 20-40 mm down",
+    "grip_vs_left_can": "ball reaches 40.5 mm below the knob centre, can top about 20 mm below and in front: contact if the hand sits centred or low; hook from above"
+   },
+   {
+    "sex": "men",
+    "percentile": "50th",
+    "ball_diameter_mm": 87.9,
+    "ball_radius_mm": 44.0,
+    "grip_vs_round_can": "clears by 31.0 mm",
+    "sideways_approach_at_knob_height": "contacts the round-cup can top (spill): ball reaches 44.0 mm down, can top 20-40 mm down",
+    "grip_vs_left_can": "ball reaches 44.0 mm below the knob centre, can top about 20 mm below and in front: contact if the hand sits centred or low; hook from above"
+   },
+   {
+    "sex": "men",
+    "percentile": "95th",
+    "ball_diameter_mm": 96.0,
+    "ball_radius_mm": 48.0,
+    "grip_vs_round_can": "clears by 27.0 mm",
+    "sideways_approach_at_knob_height": "contacts the round-cup can top (spill): ball reaches 48.0 mm down, can top 20-40 mm down",
+    "grip_vs_left_can": "ball reaches 48.0 mm below the knob centre, can top about 20 mm below and in front: contact if the hand sits centred or low; hook from above"
+   }
+  ],
+  "reading": "DERIVED: with the 8.4 oz can, every percentile (5th women to 95th men) fits at the grip beside the round cup (27-39 mm to spare), but only if the hand comes down from above. A sideways pass at knob height puts the lower half of the ball into the round-cup can top for every percentile: the spill branch. Below and in front, the left-slot can top sits inside the ball's reach for every percentile, so the hook has to come from above or the right; a hand forced to come in low or from the left is the wrist-left strain branch.",
+  "spring_back": "the knob's travel toward the driver sweeps its head forward past the left can rim, which S5 shows overlapping the knob's lower edge: contact path for anything taller; stroke VOID",
+  "not_measured": [
+   "hand thickness (curled-hand depth)",
+   "her hand breadth and thickness",
+   "knob height above each can top (tape)",
+   "knob face to each can, front to back (tape)",
+   "pull stroke"
+  ],
+  "tag": "hand breadth sourced (ANSUR II); ball size and every verdict DERIVED; positions S5 estimates, low"
+ },
+ "lateral_finger_gap_check": {
+  "status": "superseded as the main test by hand_envelope (owner 16:06 UTC: the whole curled hand must be in the space above the cups)",
+  "grip": "hook: four fingers around the yellow knob head, pull back toward the driver",
+  "knob_width_mm": [
+   40,
+   45
+  ],
+  "gap_mm": [
+   53,
+   55
+  ],
+  "rows": [
+   {
+    "sex": "women",
+    "percentile": "5th",
+    "hand_breadth_mm": 71.9,
+    "overhang_toward_can_mm": 16.0,
+    "gap_mm": 53,
+    "margin_mm": 37.0,
+    "clears_with_8_4oz_can": "yes (image plane)"
+   },
+   {
+    "sex": "women",
+    "percentile": "50th",
+    "hand_breadth_mm": 78.0,
+    "overhang_toward_can_mm": 19.0,
+    "gap_mm": 53,
+    "margin_mm": 34.0,
+    "clears_with_8_4oz_can": "yes (image plane)"
+   },
+   {
+    "sex": "women",
+    "percentile": "95th",
+    "hand_breadth_mm": 85.1,
+    "overhang_toward_can_mm": 22.5,
+    "gap_mm": 53,
+    "margin_mm": 30.5,
+    "clears_with_8_4oz_can": "yes (image plane)"
+   },
+   {
+    "sex": "men",
+    "percentile": "5th",
+    "hand_breadth_mm": 81.0,
+    "overhang_toward_can_mm": 20.5,
+    "gap_mm": 53,
+    "margin_mm": 32.5,
+    "clears_with_8_4oz_can": "yes (image plane)"
+   },
+   {
+    "sex": "men",
+    "percentile": "50th",
+    "hand_breadth_mm": 87.9,
+    "overhang_toward_can_mm": 24.0,
+    "gap_mm": 53,
+    "margin_mm": 29.0,
+    "clears_with_8_4oz_can": "yes (image plane)"
+   },
+   {
+    "sex": "men",
+    "percentile": "95th",
+    "hand_breadth_mm": 96.0,
+    "overhang_toward_can_mm": 28.0,
+    "gap_mm": 53,
+    "margin_mm": 25.0,
+    "clears_with_8_4oz_can": "yes (image plane)"
+   }
+  ],
+  "sources": {
+   "ANSUR_II": "Gordon et al. 2014, 2012 Anthropometric Survey of U.S. Army Personnel (ANSUR II), via NC State Ergonomics Center Anthropometric Summary Data Tables",
+   "FAA_TECHOPS": "Bradtmiller et al. 2008, Anthropometric Survey of FAA Technical Operations Personnel (2006-2008), FAA HFDS Appendix B Table 2"
+  },
+  "owner_hand": {
+   "hand_breadth": "VOID",
+   "hand_thickness": "VOID",
+   "note": "her own hand not measured"
+  },
+  "finding": "every percentile from 5th women to 95th men clears in the image plane with the 8.4 oz can (least margin about 25 mm, 95th men); agrees with her read that the small can clears",
+  "not_explained": "the image-plane model does not reproduce why a bigger container fails; her read says it does, so the limit is likely container height into the hand's sweep or depth past the knuckles, which stills cannot give",
+  "measure_next": [
+   "knob centerline height above the round-cup can top (tape)",
+   "distance from knob face to the can (tape)",
+   "her hand breadth at the knuckles and hand thickness"
+  ],
+  "tag": "sourced numbers tagged by source; overhang, margin and verdict per row DERIVED; gap and knob width S5 estimates"
  },
  "failure_branches": [
   {

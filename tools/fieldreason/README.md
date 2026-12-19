@@ -1,4 +1,4 @@
-Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; 8 for the vision sequence; 7 for the bridge output; 6 for the cab case and operator read; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
+Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; 8 for the vision sequence; 7 for the bridge output; 9 for the cab case, hand checks and operator read; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
 fixed 2026-12-19); GPT not yet; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
 written by: Claude (Anthropic family) · fieldreason · 2026-12-19 · co-authored, CC0
 source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received). Owner request,
@@ -264,7 +264,7 @@ states exists, so not encodable atm. Hinge offset and panel sag have slots but n
 ### First real-picture case: truck cab cup holders (added 2026-12-19)
 
 ```text
-FILES   cab_case.py, test_cab_case.py (6 tests), cases/cab_cupholder_2026-12-19.json
+FILES   cab_case.py, test_cab_case.py (9 tests), cases/cab_cupholder_2026-12-19.json
 INPUT   four phone photos from the owner; S1-S4 not run (VOID); S5 = general VLM read by Claude, every field tagged
         with source and confidence; scale = 250 ml slim can, 133 mm x 53 mm (Crown Holdings product page)
 REF     the owner's by-eye read, six voice parts, raw, OBSERVED; drink positions = the two cans (her placement)
@@ -295,4 +295,35 @@ SCAN     scan() returns OPERATOR_READ and incomplete_axes; an empty slot is VOID
          "<slot>: motion/use unobserved"; a duty cycle without a count adds "duty_cycle: count VOID".
          Not a validation problem: the record is well formed, only unobserved on those axes.
 LATER    a video stage that captures motion can fill motion_paths and duty_cycle; until then they come from the operator.
+```
+
+### Hand clearance for the parking brake pull (added 2026-12-19)
+
+```text
+ASK      owner, voice 16:04 UTC: average hand and finger size for pulling the parking brake, and where the hand has to be
+SOURCES  hand breadth: ANSUR II (U.S. Army 2012; Gordon et al. 2014) via NC State Ergonomics Center summary tables
+         hand/palm/finger lengths, finger width: FAA Technical Operations survey (2006-2008; Bradtmiller et al. 2008)
+         hand thickness: VOID (not in either source read); her own hand: VOID (not measured)
+MODEL    hook grip on the yellow knob, pull toward the driver; knuckle breadth overhangs the knob toward the can by
+         (breadth - knob width)/2; knob 40-45 mm and gap 53-55 mm are S5 photo estimates, image plane only
+RESULT   5th women 71.9 mm ... 95th men 96.0 mm breadth: all clear with the 8.4 oz can (least margin ~25 mm, 95th men)
+GAP      the model does not reproduce why a bigger container fails; the limit is likely height into the hand's sweep
+         or depth past the knuckles: measure knob height above the can top, knob-to-can distance, her hand
+```
+
+### Hand as a 3D envelope (added 2026-12-19, owner correction 16:06 UTC)
+
+Owner: "Those fingers come attached to a hand ... That hand is in a ball shape, when it has to go into that
+three-dimensional space above that liquid in order to be in the position to pull that knob in the first place."
+
+```text
+MODEL    ball = curled hand, diameter = knuckle breadth (ANSUR II, sourced; ball size DERIVED), centred on the knob head
+         positions from the photos (S5, can-scaled, low): round-can rim 75 mm to the side, round-can top 20-40 mm below,
+         left-can top ~20 mm below and in front of the knob
+RESULT   grip beside the round cup: all percentiles clear (27-39 mm to spare) IF the hand comes down from above
+         sideways pass at knob height: ball's lower half meets the round-can top for all percentiles (spill branch)
+         left-slot can: inside the ball's reach below the knob for all percentiles; hook from above or the right,
+           a hand forced low or in from the left is the strain branch
+VOID     hand thickness, her hand, knob height above each can top, front-to-back distances, pull stroke
+         the earlier lateral finger-gap check is kept, marked superseded as the main test
 ```

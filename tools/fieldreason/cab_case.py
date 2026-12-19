@@ -230,10 +230,134 @@ def compare(scene: dict) -> list:
     ]
 
 
+# --- Hand and finger size for the parking brake pull (owner's ask, voice 2026-12-19 16:04 UTC) ----------------------
+# SOURCED (mm). Hand breadth: ANSUR II (U.S. Army, measured 2012; Gordon et al. 2014, NATICK/TR-15/007), as tabled in
+# NC State Ergonomics Center "Anthropometric Summary Data Tables" (inches, converted x 25.4). Hand length, index finger
+# length and width, palm length: FAA Technical Operations anthropometric survey (maintenance and technical workers,
+# measured 2006-2008; Bradtmiller et al. 2008), FAA Human Factors Design Standard Appendix B, Table 2 (cm x 10).
+HAND_SOURCES = {
+    "ANSUR_II": "Gordon et al. 2014, 2012 Anthropometric Survey of U.S. Army Personnel (ANSUR II), via NC State "
+                "Ergonomics Center Anthropometric Summary Data Tables",
+    "FAA_TECHOPS": "Bradtmiller et al. 2008, Anthropometric Survey of FAA Technical Operations Personnel (2006-2008), "
+                   "FAA HFDS Appendix B Table 2",
+}
+HAND = {  # dimension: {sex: (p5, p50, p95)} in mm, with source
+    "hand_breadth": {"source": "ANSUR_II", "men": (81.0, 87.9, 96.0), "women": (71.9, 78.0, 85.1)},
+    "hand_breadth_faa": {"source": "FAA_TECHOPS", "men": (80, 88, 96), "women": (71, 77, 84)},
+    "hand_length": {"source": "FAA_TECHOPS", "men": (180, 196, 212), "women": (163, 178, 193)},
+    "palm_length": {"source": "FAA_TECHOPS", "men": (107, 117, 127), "women": (97, 106, 117)},
+    "index_finger_length": {"source": "FAA_TECHOPS", "men": (67, 74, 82), "women": (62, 69, 76)},
+    "index_finger_width_pip": {"source": "FAA_TECHOPS", "men": (19, 21, 23), "women": (16, 18, 21)},
+    "hand_thickness": {"source": VOID, "men": VOID, "women": VOID,
+                       "note": "not found in the two sources read; sets knuckle depth past the can top"},
+}
+OWNER_HAND = {"hand_breadth": VOID, "hand_thickness": VOID, "note": "her own hand not measured"}
+
+# From the photos (S5, can-scaled, image plane only)
+KNOB_WIDTH_MM = (40, 45)        # yellow knob head across, S5: 130-210 px against 175-250 px can tops (53 mm); medium
+GAP_MM = (53, 55)               # round-cup can top edge to yellow knob edge, S5 image plane; low
+
+
+def hand_clearance() -> dict:
+    """DERIVED. Hook grip: four fingers wrap the yellow knob head and pull it back toward the driver (PULL TO APPLY).
+    The hand's knuckle breadth spans the knob, so it hangs past the knob edge toward the can by (breadth - knob)/2.
+    That overhang must fit in the gap to the can without bending the wrist left (her branch A). Image plane only:
+    height of the can top under the hand's sweep and depth (hand thickness) are VOID."""
+    rows = []
+    kmin, kmax = KNOB_WIDTH_MM
+    gmin = GAP_MM[0]
+    for sex in ("women", "men"):
+        for i, pct in enumerate(("5th", "50th", "95th")):
+            b = HAND["hand_breadth"][sex][i]
+            over_worst = round((b - kmin) / 2, 1)          # narrowest knob estimate = most overhang
+            margin = round(gmin - over_worst, 1)
+            rows.append({"sex": sex, "percentile": pct, "hand_breadth_mm": b, "overhang_toward_can_mm": over_worst,
+                         "gap_mm": gmin, "margin_mm": margin,
+                         "clears_with_8_4oz_can": "yes (image plane)" if margin > 0 else "no: wrist bends left (branch A)"})
+    return {"grip": "hook: four fingers around the yellow knob head, pull back toward the driver",
+            "knob_width_mm": KNOB_WIDTH_MM, "gap_mm": GAP_MM, "rows": rows, "sources": HAND_SOURCES,
+            "owner_hand": OWNER_HAND,
+            "finding": ("every percentile from 5th women to 95th men clears in the image plane with the 8.4 oz can "
+                        "(least margin about 25 mm, 95th men); agrees with her read that the small can clears"),
+            "not_explained": ("the image-plane model does not reproduce why a bigger container fails; her read says it "
+                              "does, so the limit is likely container height into the hand's sweep or depth past the "
+                              "knuckles, which stills cannot give"),
+            "measure_next": ["knob centerline height above the round-cup can top (tape)",
+                             "distance from knob face to the can (tape)",
+                             "her hand breadth at the knuckles and hand thickness"],
+            "tag": "sourced numbers tagged by source; overhang, margin and verdict per row DERIVED; gap and knob "
+                   "width S5 estimates"}
+
+
+REFERENCE.append({"at": "16:06:02 UTC", "channel": "voice", "tag": "OBSERVED", "by": "the owner",
+                  "text": ("Okay. Well, think about this. Those fingers come attached to a hand. The hand has to move into "
+                           "the three-dimensional space. Above the cup holders in order to have the fingers engage with "
+                           "that hand. Okay. So the fingers are attached to a hand. That hand is in a ball shape, when it "
+                           "has to go into that three-dimensional space above that liquid in order to be in the position "
+                           "to pull that knob in the first place. So imagine that hand, because that hand has to be "
+                           "there.")})
+
+# Positions relative to the yellow knob head centre (mm). S5 photo estimates, can-scaled, LOW confidence; depth VOID.
+# x = toward the round cup (passenger side), y = up, z = toward the driver.
+POS = {
+    "knob_half_height": 21,             # knob head about 40-45 mm across, roughly square
+    "round_can_rim_lateral": 75,        # knob half width ~22 + image-plane gap ~53
+    "round_can_top_below": (20, 40),    # S5: round-cup can sits deeper; top about level with the knob's lower edge or lower
+    "left_can_top_below": 20,           # S5: left can rim at the knob's lower edge in all three upright photos
+    "left_can_in_front": True,          # S5: rim occludes the knob's lower edge, so it stands toward the driver
+    "pull_stroke": VOID,                # knob travel toward the driver; not measured
+}
+
+
+def hand_envelope() -> dict:
+    """The owner's model (16:06 UTC): the whole hand, curled into a ball, must be in the 3D space above the cup holders
+    and the liquid to hook the knob. DERIVED approximation: ball diameter = hand breadth at the knuckles (sourced);
+    ball centred on the knob head at the grip. Checks per percentile:
+      final grip vs round-cup can rim (lateral)  : clears if rim distance > ball radius
+      sideways approach at knob height           : the ball's lower half sweeps over the round-cup can top
+      final grip vs left-slot can top (vertical) : the ball's bottom reaches below the can top if radius > drop
+    Hand thickness VOID (not in the sources read); her own hand VOID; positions are S5 estimates."""
+    rows = []
+    rim = POS["round_can_rim_lateral"]
+    rt_hi, rt_lo = POS["round_can_top_below"]
+    lt = POS["left_can_top_below"]
+    for sex in ("women", "men"):
+        for i, pct in enumerate(("5th", "50th", "95th")):
+            d = HAND["hand_breadth"][sex][i]
+            r = round(d / 2, 1)
+            rows.append({
+                "sex": sex, "percentile": pct, "ball_diameter_mm": d, "ball_radius_mm": r,
+                "grip_vs_round_can": f"clears by {round(rim - r, 1)} mm" if rim > r else "contacts the can (spill)",
+                "sideways_approach_at_knob_height": ("contacts the round-cup can top (spill): ball reaches "
+                                                     f"{r} mm down, can top {rt_hi}-{rt_lo} mm down")
+                                                    if r > rt_hi else "clears",
+                "grip_vs_left_can": (f"ball reaches {r} mm below the knob centre, can top about {lt} mm below and in "
+                                     "front: contact if the hand sits centred or low; hook from above")
+                                    if r > lt else "clears",
+            })
+    return {"model": "ball-shaped curled hand (her words) around the yellow knob head; ball diameter = knuckle breadth",
+            "positions_mm": POS, "rows": rows,
+            "reading": ("DERIVED: with the 8.4 oz can, every percentile (5th women to 95th men) fits at the grip beside "
+                        "the round cup (27-39 mm to spare), but only if the hand comes down from above. A sideways pass "
+                        "at knob height puts the lower half of the ball into the round-cup can top for every "
+                        "percentile: the spill branch. Below and in front, the left-slot can top sits inside the ball's "
+                        "reach for every percentile, so the hook has to come from above or the right; a hand forced "
+                        "to come in low or from the left is the wrist-left strain branch."),
+            "spring_back": ("the knob's travel toward the driver sweeps its head forward past the left can rim, which "
+                            "S5 shows overlapping the knob's lower edge: contact path for anything taller; stroke VOID"),
+            "not_measured": ["hand thickness (curled-hand depth)", "her hand breadth and thickness",
+                             "knob height above each can top (tape)", "knob face to each can, front to back (tape)",
+                             "pull stroke"],
+            "tag": "hand breadth sourced (ANSUR II); ball size and every verdict DERIVED; positions S5 estimates, low"}
+
+
 def run() -> dict:
     scene = cab_scene()
     return {"scene": scene, "scan": ss.scan(scene), "bridge": bo.encode_scene(scene),
-            "reference": REFERENCE, "outcome": OUTCOME, "failure_branches": FAILURE_BRANCHES, "drink_positions": DRINK_POSITIONS, "downstream_effect": DOWNSTREAM,
+            "reference": REFERENCE, "outcome": OUTCOME, "hand_envelope": hand_envelope(),
+            "lateral_finger_gap_check": {"status": "superseded as the main test by hand_envelope (owner 16:06 UTC: "
+                                                   "the whole curled hand must be in the space above the cups)",
+                                         **hand_clearance()}, "failure_branches": FAILURE_BRANCHES, "drink_positions": DRINK_POSITIONS, "downstream_effect": DOWNSTREAM,
             "comparison": compare(scene),
             "gaps": ["no detector, segmenter or depth model run: every measured slot VOID",
                      "bridge layout has no clearance field: can-to-knob gap not encodable atm",
