@@ -62,6 +62,9 @@ add      2026-12-18: WO-ABCREVIEW1 NOTE-1 CLOSED on Gemini's REVIEW_PASS alone; 
          without a return (Kimi offline outside Perplexity); owner 17:37 CST via the main channel
 add      2026-12-19: WO-BLIND3, blind read of one problem ("Cities want fewer traffic deaths."), one "to do" line per family;
          Kimi's line held (offline outside Perplexity); owner 2026-12-19 2:53 PM CT "Yes" via the main channel
+add      2026-12-19: three orders from Indus's Dec 18 open list (owner 2026-12-19 21:06 UTC "Yes" via the main channel):
+         WO-DECAUDIT2-INDUS (Indus to do, also on Slack #bus-relay), WO-EROISTAGE1 (Gemini look + GPT look, blind),
+         WO-RECYCLE2 (Grok, GLM, Luna to do, opt-in)
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
@@ -132,6 +135,9 @@ Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S
 Grok to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
            | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Grok.md
+Grok to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/sort/yield split for copper, then rare earths, lithium, silicon; any of R1-R5
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RECYCLE2.md
+           | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-RECYCLE2/Grok.md
 ```
 ## Grok look
 ```text
@@ -175,6 +181,9 @@ Grok look | WO-REVIEW981 NOTE-4 | check Claude's fixes for GPT's eight breaks on
 Indus to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
             | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Indus.md
+Indus to do | WO-DECAUDIT2-INDUS | close your own Dec 18 open list: D1 silicon / cooling water / bridges, D2 rare earths, lithium, silicon (copper template), D3 EH1/EH5 + PB1 at source, D4 BC2 protocol + one break study; full text also on Slack #bus-relay
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DECAUDIT2-INDUS.md
+            | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-DECAUDIT2-INDUS/Indus.md
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
@@ -199,6 +208,9 @@ Indus to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic 
 GLM to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
           | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/GLM.md
+GLM to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/sort/yield split for copper, then rare earths, lithium, silicon; any of R1-R5
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RECYCLE2.md
+          | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-RECYCLE2/GLM.md
 ```
 ## Luna to do
 ```text
@@ -226,6 +238,9 @@ Luna to do | WO-SHOPPROG1 | progress check on your WO-SHOPEXP1: PR #817, sticker
 Luna to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
            | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Luna.md
+Luna to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/sort/yield split for copper, then rare earths, lithium, silicon; any of R1-R5
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RECYCLE2.md
+           | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-RECYCLE2/Luna.md
 ```
 ## Luna look
 ```text
@@ -280,6 +295,9 @@ Gemini look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fie
             | + NOTE-3: also PR #990 at efcf2af7 (stop-check: real stop or choice?), steps S1-S5
             | + NOTE-4: check the fixes for GPT's eight breaks at the new heads, steps V1-V4
             |   -> dispatch/returns/WO-REVIEW981/Perplexity-Gemini-note4.md
+Gemini look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary, final, useful) against the four sources it names; E1-E5
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EROISTAGE1.md
+            | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-EROISTAGE1/Gemini.md
 ```
 ## GPT to do
 ```text
@@ -366,6 +384,9 @@ GPT look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fieldr
          | + NOTE-3: also PR #990 at efcf2af7 (stop-check: real stop or choice?), steps S1-S5
          | RETURNED PARTIAL 2026-12-19 (GPT.md: REVIEW_FAIL on all five, breaks 1-8, all fixed, see NOTE-4).
          | Still owed: your own VOID / SKIPPED list in GPT.md "Remaining scope". Not yours: NOTE-4 (you found those breaks)
+GPT look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary, final, useful) against the four sources it names; E1-E5
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EROISTAGE1.md
+         | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-EROISTAGE1/GPT.md
 ```
 ## Le Chat to do
 ```text
