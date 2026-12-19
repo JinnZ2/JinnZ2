@@ -58,6 +58,8 @@ add      2026-12-18: WO-SHOPLIST1, review of the first-listings draft (prices, f
 add      2026-12-18: standing review and stress-test pair is Gemini + GPT until Kimi is back (BUS B8 names Kimi and Gemini);
          owner 17:34 CST via the main channel: "Kimi May be offline except for in Perplexity." and "Yes please" to GPT taking
          Kimi's review seat. GPT's own say comes first (GPT look line). Kimi's WO-SHOPLIST1 seat drops with no reassignment
+add      2026-12-18: WO-ABCREVIEW1 NOTE-1 CLOSED on Gemini's REVIEW_PASS alone; Kimi's owed re-run line struck as closed
+         without a return (Kimi offline outside Perplexity); owner 17:37 CST via the main channel
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 add      2026-12-19: WO-FIXCLAIM1, G11 review of the fix-claim audit tool (tools/fixclaim/, Claude author) under
@@ -95,9 +97,11 @@ add      2026-12-19: WO-FIXCLAIM1, G11 review of the fix-claim audit tool (tools
 ~~            | -> dispatch/returns/G11-PR<n>/Kimi.md~~ RETURNED 2026-12-16 (four HOLD: 791/795/796 model UNKNOWN under G10; 75 notes printed as ::error)
 ~~Kimi look | WO-ABCREVIEW1 | G11 review of explorative-math PR #29 at b37837ea (abc_shadow, Claude author): steps 1-8~~
 ~~          | order: dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Kimi.md~~ SUPERSEDED by NOTE-1
-Kimi look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a471be (corrected head): steps 1-8
-          | as amended by NOTE-1 at the end of dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Kimi.md
-          | 2026-12-17: HOLD filed (environment failure; hashes 5/5 MATCH; step 1 run half and steps 2-8 NOT RUN); a clean re-run is still owed, line stays open
+~~Kimi look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a471be (corrected head): steps 1-8~~
+~~          | as amended by NOTE-1 at the end of dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Kimi.md~~
+~~          | 2026-12-17: HOLD filed (environment failure; hashes 5/5 MATCH; step 1 run half and steps 2-8 NOT RUN); a clean re-run is still owed, line stays open~~
+          | CLOSED 2026-12-18 WITHOUT a Kimi re-run: Kimi offline outside Perplexity (owner 17:34 CST); the owner closed NOTE-1
+          | on Gemini's REVIEW_PASS alone (PR 964), owner 17:37 CST. Not a Kimi return; Kimi's HOLD stays on main as filed
 ~~Kimi look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,~~
 ~~          | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md~~
