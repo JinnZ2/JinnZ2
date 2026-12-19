@@ -1,0 +1,207 @@
+#!/usr/bin/env python3
+"""scene_scan.py - physics assessment of a scene: purpose -> loads -> observed state -> what is still to be assessed.
+Python 3 stdlib only; no network; phone-buildable. An ASSESSMENT tool, not a judgment tool: no pass/fail.
+written by: Claude (Anthropic family) · fieldreason scanner · 2026-12-19 · co-authored, CC0
+source: owner, voice call 2026-12-19 15:21-15:24 UTC (speech recognition; words as received)
+
+OWNER (OBSERVED)
+  "any situation, any environment, can take a video, can scan it, and can break it down to the physics, the
+   trajectory, so safety can be assessed from the trajectory of the physics ... that trajectory can then line up
+   with different mandates or requirements ... baked in on the physics level."
+  gate: "assesses the physical structures ... that make that gate do what its purpose is. The purpose of that gate
+   is to block entrance or exit ... What are the forces on it ... Gravity, then you have the tensile strength of the
+   metals, then ... the weathering ... the clasps that are holding those gates to the ... poles."
+  "it's actually just an assessment tool ... The slope gradient shows that it is already mismatched from being up
+   there for, let's say, 5 years. So there is an obvious soil differentiation along those gateposts ... that is
+   going to be a factor. In the future. To what degree? And to how? We don't know. That is to be assessed ...
+   It is not a judgment tool."
+  "it could possibly bring up ideas of, hey, this could be a problem in the future for this mandate. So they're
+   kind of like suggestions, but they're not judgments ... we can give the measurements."
+
+PIPELINE (DERIVED)
+  video / photo / field note / voice
+     │  (EXTRACTOR: a vision model or a person fills the scene record; NOT in this file, stdlib has no vision)
+     ▼
+  scene record ──validate_scene()──▶ problems listed, nothing filled
+     ▼
+  per component:  purpose ──▶ loads to consider ──▶ observed (value, unit, channel, source)
+                                    │
+                                    ├──▶ COUPLED TO   (what this part carries or feeds)
+                                    └──▶ TO BE ASSESSED (rate, degree: VOID with where to measure; never guessed)
+  trends ──▶ anchored trajectory (trajectory.branch: energy base, precedent, probability, depends_on)
+  requirements (optional) ──▶ mandate overlay: SUGGESTION "possible future conflict if trend holds", never a verdict
+
+usage:
+  python3 scene_scan.py              gate worked case
+  python3 scene_scan.py scene.json   any scene record
+"""
+import json
+import sys
+from typing import List, Optional
+
+import trajectory as tr
+
+VOID = "VOID"
+CHANNELS = ("video", "photo", "field_note", "voice", "instrument", "vision_model")
+
+# Loads to consider by component kind. PROPOSED starter set (Claude), each a question, not a finding.
+LOADS = {
+    "gate_leaf": ["gravity (self weight)", "cantilever moment on the hinge side", "wind on the leaf area",
+                  "livestock or vehicle push", "fatigue from open/close cycling"],
+    "post": ["moment from the gate leaf (hinge post)", "frost heave", "soil bearing and moisture change",
+             "rot or corrosion at grade", "impact"],
+    "hinge": ["shear from leaf weight", "wear at the pin", "corrosion (weathering)"],
+    "clasp": ["tension and shear when the leaf is pushed", "corrosion (weathering)", "wear at the catch"],
+    "soil": ["moisture cycle", "frost depth", "compaction or erosion along the post line"],
+}
+
+
+class SceneExtractor:
+    """Interface for the step that turns a video into a scene record. A vision model (or a person) implements
+    extract(); its output must pass validate_scene() and every observation must carry channel='vision_model'
+    and the model's name in source. Not implemented here on purpose."""
+
+    def extract(self, media_path: str) -> dict:  # pragma: no cover - interface only
+        raise NotImplementedError("no vision in stdlib: a vision model or a person fills the scene record")
+
+
+def validate_scene(scene: dict) -> List[str]:
+    """List what is missing or malformed. Never fills a gap."""
+    problems = []
+    ids = {c.get("id") for c in scene.get("components", [])}
+    if not scene.get("components"):
+        problems.append("no components")
+    for c in scene.get("components", []):
+        cid = c.get("id", "?")
+        if not c.get("purpose"):
+            problems.append(f"{cid}: purpose missing (what the part is for sets which loads matter)")
+        for o in c.get("observed", []):
+            if o.get("channel") not in CHANNELS:
+                problems.append(f"{cid}: observation '{o.get('what')}' has no valid channel")
+            if not o.get("source"):
+                problems.append(f"{cid}: observation '{o.get('what')}' has no source")
+        for a in c.get("attached_to", []):
+            if a not in ids:
+                problems.append(f"{cid}: attached_to '{a}' is not a component in the scene")
+    for t in scene.get("trends", []):
+        if t.get("component") not in ids:
+            problems.append(f"trend '{t.get('variable')}': component '{t.get('component')}' not in the scene")
+    return problems
+
+
+def _assess_component(c: dict, by_id: dict) -> dict:
+    loads = list(c.get("loads") or LOADS.get(c.get("kind"), []))
+    observed = [{"what": o["what"], "value": o.get("value", VOID), "unit": o.get("unit", VOID),
+                 "channel": o.get("channel", VOID), "source": o.get("source", VOID)} for o in c.get("observed", [])]
+    coupled = [{"to": a, "kind": by_id[a].get("kind", VOID) if a in by_id else VOID,
+                "carries": "load path: this part bears on or holds that part"} for a in c.get("attached_to", [])]
+    covered = " ".join(o["what"].lower() for o in observed)
+    to_assess = []
+    for ld in loads:
+        key = ld.split(" ")[0].lower()
+        status = "observed, degree VOID" if key in covered else "not observed"
+        to_assess.append({"load": ld, "status": status, "rate": VOID, "degree": VOID,
+                          "measure": "repeat the same measurement at two dates to get a rate"})
+    return {"id": c.get("id"), "kind": c.get("kind", VOID), "material": c.get("material", VOID),
+            "purpose": c.get("purpose", VOID), "age_years": c.get("age_years", VOID),
+            "OBSERVED": observed, "COUPLED_TO": coupled, "TO_BE_ASSESSED": to_assess}
+
+
+def _num(v):
+    """Finite int/float, else None (VOID, None, text, bool, NaN, inf)."""
+    if isinstance(v, bool) or not isinstance(v, (int, float)) or v != v or v in (float("inf"), float("-inf")):
+        return None
+    return v
+
+
+def mandate_overlay(trends: List[dict], requirements: List[dict]) -> List[dict]:
+    """requirements: [{id, text, variable, limit, unit, current: value|None}]. For each trend on the same
+    variable: with a rate and a current value, a projected crossing; without, a WATCH line. Suggestions only."""
+    out = []
+    for rq in requirements:
+        for t in trends:
+            if t.get("variable") != rq.get("variable"):
+                continue
+            raw = {"rate": t.get("rate"), "current": rq.get("current", t.get("current")), "limit": rq.get("limit")}
+            # GPT WO-REVIEW981 break 5: VOID, text or non-finite values never reach the arithmetic
+            rate, cur, lim = (_num(raw[k]) for k in ("rate", "current", "limit"))
+            if None not in (rate, cur, lim) and rate != 0 and (lim - cur) / rate > 0:
+                eta = round((lim - cur) / rate, 2)
+                msg = (f"possible future conflict with {rq['id']} if the trend holds: reaches {lim} {rq.get('unit', '')}"
+                       f" in about {eta} {t.get('rate_per', 'time units')}")
+            else:
+                msg = (f"watch {rq['id']}: the trend on {t['variable']} is observed; rate or current value VOID, "
+                       f"so no crossing time; measure it twice to get one")
+            out.append({"requirement": rq["id"], "text": rq.get("text", VOID), "component": t.get("component"),
+                        "kind": "SUGGESTION", "line": msg,
+                        "not": "not a judgment and not a pass/fail; the call stays with whoever owns the gate"})
+    return out
+
+
+def scan(scene: dict, requirements: Optional[List[dict]] = None) -> dict:
+    by_id = {c.get("id"): c for c in scene.get("components", [])}
+    comps = [_assess_component(c, by_id) for c in scene.get("components", [])]
+    trends = []
+    for t in scene.get("trends", []):
+        b = tr.branch(t.get("path", f"{t.get('component')}: {t.get('variable')} continues"),
+                      t.get("energy_base"), t.get("precedent"), t.get("probability"),
+                      t.get("probability_by"), t.get("depends_on"))
+        trends.append({**b, "component": t.get("component"), "variable": t.get("variable"),
+                       "rate": t.get("rate", VOID) if t.get("rate") is not None else VOID})
+    return {"scene": scene.get("scene", VOID), "source": scene.get("source", VOID),
+            "environment": scene.get("environment", VOID), "problems": validate_scene(scene),
+            "components": comps, "trajectories": trends,
+            "mandate_suggestions": mandate_overlay(scene.get("trends", []), requirements or []),
+            "kind": "ASSESSMENT", "note": "measurements and couplings only; no verdict, no pass/fail"}
+
+
+def gate_scene() -> dict:
+    """Worked case: a farm gate. Her stated observations are tagged OBSERVED (voice); the rest is ILLUSTRATIVE."""
+    her = "owner, voice 2026-12-19 15:21-15:24 UTC"
+    return {
+        "scene": "farm gate, two posts, one swinging leaf",
+        "source": {"channel": "voice", "extractor": "human (owner's spoken account); no video processed"},
+        "environment": {"exposure": "outdoors, weathering (her word)", "climate": VOID, "soil": VOID},
+        "components": [
+            {"id": "leaf", "kind": "gate_leaf", "material": "metal (her word)",
+             "purpose": "block entrance or exit (her words)", "age_years": 5,
+             "attached_to": ["hinge"],
+             "observed": [{"what": "gravity on the leaf (named as a force)", "channel": "voice", "source": her},
+                          {"what": "tensile strength of the metals (named as a factor)", "channel": "voice",
+                           "source": her}]},
+            {"id": "hinge", "kind": "hinge", "purpose": "hold the leaf to the hinge post and let it swing",
+             "attached_to": ["hinge_post"], "observed": []},
+            {"id": "clasp", "kind": "clasp", "purpose": "hold the leaf closed to the latch post",
+             "attached_to": ["latch_post"],
+             "observed": [{"what": "corrosion (weathering) named for the clasps holding gates to the poles",
+                           "channel": "voice", "source": her}]},
+            {"id": "hinge_post", "kind": "post", "purpose": "carry the leaf's weight and moment",
+             "attached_to": ["soil"], "observed": [
+                 {"what": "soil differentiation along the gateposts", "value": VOID, "channel": "voice", "source": her}]},
+            {"id": "latch_post", "kind": "post", "purpose": "give the clasp a fixed point", "attached_to": ["soil"],
+             "observed": [{"what": "soil differentiation along the gateposts", "value": VOID, "channel": "voice",
+                           "source": her}]},
+            {"id": "soil", "kind": "soil", "purpose": "bear and fix the posts", "observed": []},
+        ],
+        "trends": [
+            {"component": "leaf", "variable": "slope mismatch (gate vs its set line)", "rate": None,
+             "path": "slope mismatch grows as the posts settle unevenly",
+             "energy_base": "gravity and the leaf's moment on the hinge post, over soil that differs along the posts",
+             "precedent": None, "probability": None,
+             "depends_on": ["soil differs along the posts (observed)", "moisture and frost cycles (VOID)"]},
+        ],
+    }
+
+
+def gate_requirements() -> List[dict]:
+    """ILLUSTRATIVE requirement, not a real mandate: the leaf must latch closed for containment."""
+    return [{"id": "REQ-ILLUSTRATIVE-1", "text": "gate latches closed without force (illustrative)",
+             "variable": "slope mismatch (gate vs its set line)", "limit": None, "unit": "degrees", "current": None}]
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1:
+        with open(sys.argv[1]) as fh:
+            print(json.dumps(scan(json.load(fh)), indent=1, default=str))
+    else:
+        print(json.dumps(scan(gate_scene(), gate_requirements()), indent=1, default=str))
