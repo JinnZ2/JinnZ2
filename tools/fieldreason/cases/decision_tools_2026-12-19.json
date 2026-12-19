@@ -1,0 +1,367 @@
+{
+ "trajectory": [
+  {
+   "id": "T1",
+   "case": "anti-idling rule (owner 13:42 UTC; fixclaim PR 979)",
+   "result": {
+    "goal": "cut truck idling",
+    "metric": "idle hours",
+    "verdict": "TRAJECTORY_RISK",
+    "flags": [
+     "BENDS_TOWARD_FAILURE: engine/cold-start wear, fuel gel; operator/cab temperature on rest",
+     "HIDDEN_BY_DELAY: the harm lands later than the metric reads, so the rule survives",
+     "GAUGE_AS_GOAL: pushes act on the gauge, not on the conditions that move it"
+    ],
+    "restated": "set cab and engine kept in range without the engine (APU, shore power, parking with hookups); read idle hours as the gauge",
+    "void": [],
+    "note": "a trajectory, not a prediction: it names where pushing bends, not when it fails"
+   }
+  },
+  {
+   "id": "T2",
+   "case": "school test scores (owner 14:16-14:26 UTC; her read: desire is the core)",
+   "result": {
+    "goal": "raise test scores",
+    "metric": "test score",
+    "verdict": "TRAJECTORY_RISK",
+    "flags": [
+     "BENDS_TOWARD_FAILURE: student/desire to learn what the test checks",
+     "HIDDEN_BY_DELAY: the harm lands later than the metric reads, so the rule survives",
+     "GAUGE_AS_GOAL: pushes act on the gauge, not on the conditions that move it"
+    ],
+    "restated": "set learning coupled to something the kid wants (AI prompts, building, the family field); feedback the same day; read test score as the gauge",
+    "void": [
+     "condition 'test content matched to this era (label drift, item 9)': does it make test score emerge? look: cases where it held"
+    ],
+    "note": "a trajectory, not a prediction: it names where pushing bends, not when it fails"
+   }
+  },
+  {
+   "id": "T3",
+   "case": "hospital discharge target -> readmissions (named in the talk; details not re-read)",
+   "result": {
+    "goal": "shorten length of stay",
+    "metric": "discharge time",
+    "verdict": "TRAJECTORY_RISK",
+    "flags": [
+     "TARGET_ONLY: no conditions listed that make the metric come out on its own",
+     "BENDS_TOWARD_FAILURE: patient/readmission",
+     "HIDDEN_BY_DELAY: the harm lands later than the metric reads, so the rule survives",
+     "GAUGE_AS_GOAL: pushes act on the gauge, not on the conditions that move it"
+    ],
+    "restated": "VOID",
+    "void": [],
+    "note": "a trajectory, not a prediction: it names where pushing bends, not when it fails"
+   }
+  },
+  {
+   "id": "T4",
+   "case": "onshoring with the same fissured contractor structure (owner 14:45-14:53 UTC)",
+   "result": {
+    "goal": "bring manufacturing home",
+    "metric": "plants announced",
+    "verdict": "TRAJECTORY_RISK",
+    "flags": [
+     "BENDS_TOWARD_FAILURE: plant/tacit knowledge leaving with each contractor handoff",
+     "HIDDEN_BY_DELAY: the harm lands later than the metric reads, so the rule survives",
+     "GAUGE_AS_GOAL: pushes act on the gauge, not on the conditions that move it"
+    ],
+    "restated": "set skilled base recruited and kept in house (old-timers as scouts); read plants announced as the gauge",
+    "void": [],
+    "note": "a trajectory, not a prediction: it names where pushing bends, not when it fails"
+   }
+  },
+  {
+   "id": "T5",
+   "case": "FAA ground stop 2026-11-13, one device floods the network (owner 14:53 UTC)",
+   "result": {
+    "event": "FAA ground stop",
+    "verdict": "GRAY_RHINO: observable before the event; 'unforeseeable' does not hold",
+    "observable": [
+     "prior outage from one contractor action (Jan 2023 NOTAM)"
+    ]
+   }
+  },
+  {
+   "id": "T6",
+   "case": "caring maintenance vs box-checking (owner 14:53 UTC, vibration)",
+   "result": {
+    "daily_hands_on": {
+     "p_to_f_days": 30,
+     "inspection_interval_days": 1,
+     "verdict": "CATCHES_AT_P",
+     "note": "half-P-F rule of thumb PROPOSED, not checked at source"
+    },
+    "quarterly_checklist": {
+     "p_to_f_days": 30,
+     "inspection_interval_days": 90,
+     "verdict": "FINDS_OUT_AT_F",
+     "note": "half-P-F rule of thumb PROPOSED, not checked at source"
+    },
+    "inputs": "ILLUSTRATIVE days; the owner gave none"
+   }
+  }
+ ],
+ "structural_move": [
+  {
+   "id": "S1",
+   "case": "trip hazard on the walkway (owner 14:58 UTC)",
+   "result": {
+    "ranked": [
+     {
+      "move": "fine for blocking the walkway",
+      "level": 5,
+      "place": "rules (incentives, punishments, constraints)",
+      "cost": "low"
+     },
+     {
+      "move": "move the pallet off the walkway",
+      "level": 10,
+      "place": "physical stock-and-flow structure (layout, plant, where things sit)",
+      "cost": "low"
+     },
+     {
+      "move": "safety training program on trips",
+      "level": 12,
+      "place": "constants, parameters, numbers (budgets, targets, subsidies)",
+      "cost": "medium"
+     }
+    ],
+    "small_structural_first": [
+     "move the pallet off the walkway"
+    ],
+    "flags": [
+     "PROGRAM_FIRST: the first proposal pushes on numbers while a low-cost structural move exists: move the pallet off the walkway",
+     "SOURCE_REMOVAL: 'move the pallet off the walkway' removes the hazard, so every near-miss under it goes too (Heinrich-style pyramid; its ratios are contested, the direction is the point)"
+    ],
+    "void": [],
+    "note": "level is a judgment call; a reviewer may move it. Leverage is not certainty of effect"
+   }
+  },
+  {
+   "id": "S2",
+   "case": "rebuild the industrial base (owner 14:29-14:38 UTC)",
+   "result": {
+    "ranked": [
+     {
+      "move": "national talent search for maintenance techs",
+      "level": 3,
+      "place": "goals of the system",
+      "cost": "medium"
+     },
+     {
+      "move": "recruit old-timers as scouts and teachers",
+      "level": 6,
+      "place": "information flows (who sees what)",
+      "cost": "low"
+     },
+     {
+      "move": "hire on work-sample tests, not credentials",
+      "level": 6,
+      "place": "information flows (who sees what)",
+      "cost": "low"
+     },
+     {
+      "move": "tax credits for new plants",
+      "level": 12,
+      "place": "constants, parameters, numbers (budgets, targets, subsidies)",
+      "cost": "high"
+     }
+    ],
+    "small_structural_first": [
+     "recruit old-timers as scouts and teachers",
+     "hire on work-sample tests, not credentials"
+    ],
+    "flags": [
+     "PROGRAM_FIRST: the first proposal pushes on numbers while a low-cost structural move exists: recruit old-timers as scouts and teachers"
+    ],
+    "void": [],
+    "note": "level is a judgment call; a reviewer may move it. Leverage is not certainty of effect"
+   },
+   "time": {
+    "transfer_years": 5,
+    "window_years": 5,
+    "verdict": "WINDOW_CLOSING: transfer takes as long as the window left; start date is the lever"
+   },
+   "inputs": "levels are Claude's placement; years ILLUSTRATIVE (the owner gave none); work-sample validity (Schmidt and Hunter 1998) cited in the talk, not re-read"
+  }
+ ],
+ "promise_load": [
+  {
+   "id": "P1",
+   "case": "manufacturing promised back with no base work (owner 14:57 UTC)",
+   "result": {
+    "verdict": "UNBACKED_LOAD: each unbacked promise widens the gap; pressure goes somewhere",
+    "unbacked": [
+     "factory jobs for life"
+    ],
+    "gap_units": 1.0,
+    "void": [
+     "'factory jobs for life': how much was delivered?",
+     "'factory jobs for life': where is the unmet pressure going?",
+     "'onshore drug production': is structural work behind it?",
+     "'onshore drug production': how much was delivered?"
+    ],
+    "note": "gap_units = sum of undelivered fractions of unbacked promises; a count, not a forecast"
+   },
+   "context": "the talk named Weimar as a recorded mechanism (promise-delivery gap + a scapegoat story); kept as a trajectory, not a prediction; not re-read here"
+  },
+  {
+   "id": "P2",
+   "case": "capital leaving as the base wears down (owner 14:43 UTC, her correction)",
+   "result": {
+    "flow": "capital and plants",
+    "from": "degrading home base",
+    "to": "better return elsewhere",
+    "difference": "cost and return difference; patching cost rising",
+    "motive": "NOT_REQUIRED",
+    "lever": "change the difference (build the structure where you want the flow to stop)"
+   }
+  },
+  {
+   "id": "P3",
+   "case": "refinery lockout, skilled crew replaced by a cheaper layer (owner 14:45 UTC)",
+   "result": {
+    "flow": "work",
+    "from": "skilled bargaining unit",
+    "to": "replacement and contractor layer",
+    "difference": "labor cost difference",
+    "motive": "NOT_REQUIRED",
+    "lever": "change the difference (build the structure where you want the flow to stop)"
+   },
+   "context": "BP Whiting lockout details came from a web lookup in the talk; not re-read here"
+  }
+ ],
+ "combined_demo": {
+  "decision": "raise school test scores",
+  "ran": [
+   "label_revision",
+   "motivation",
+   "promise_gap",
+   "rank_moves",
+   "trajectory"
+  ],
+  "errors": {},
+  "not_run": [
+   "activation",
+   "capacity",
+   "decision_channel",
+   "encoder_loss",
+   "goal_envelope",
+   "gradient",
+   "pf_interval",
+   "prevention_ledger",
+   "quiet_sensor",
+   "redundancy_layer",
+   "root_cause",
+   "seeable",
+   "selection_basis",
+   "split_clusters",
+   "time_constant"
+  ],
+  "results": {
+   "trajectory": {
+    "goal": "raise test scores",
+    "metric": "test score",
+    "verdict": "TRAJECTORY_RISK",
+    "flags": [
+     "BENDS_TOWARD_FAILURE: student/desire to learn",
+     "HIDDEN_BY_DELAY: the harm lands later than the metric reads, so the rule survives",
+     "GAUGE_AS_GOAL: pushes act on the gauge, not on the conditions that move it"
+    ],
+    "restated": "set learning coupled to what the kid wants; same-day feedback; read test score as the gauge",
+    "void": [],
+    "note": "a trajectory, not a prediction: it names where pushing bends, not when it fails"
+   },
+   "rank_moves": {
+    "ranked": [
+     {
+      "move": "tie each lesson to something the kid is building or asking an AI for",
+      "level": 6,
+      "place": "information flows (who sees what)",
+      "cost": "low"
+     },
+     {
+      "move": "teach the tool switch (calculator then, AI now) with the hand-worked model under it",
+      "level": 6,
+      "place": "information flows (who sees what)",
+      "cost": "low"
+     },
+     {
+      "move": "more test-prep hours and score targets",
+      "level": 12,
+      "place": "constants, parameters, numbers (budgets, targets, subsidies)",
+      "cost": "medium"
+     }
+    ],
+    "small_structural_first": [
+     "tie each lesson to something the kid is building or asking an AI for",
+     "teach the tool switch (calculator then, AI now) with the hand-worked model under it"
+    ],
+    "flags": [
+     "PROGRAM_FIRST: the first proposal pushes on numbers while a low-cost structural move exists: tie each lesson to something the kid is building or asking an AI for"
+    ],
+    "void": [],
+    "note": "level is a judgment call; a reviewer may move it. Leverage is not certainty of effect"
+   },
+   "promise_gap": {
+    "verdict": "UNBACKED_LOAD: each unbacked promise widens the gap; pressure goes somewhere",
+    "unbacked": [
+     "scores will rise with more testing"
+    ],
+    "gap_units": 1.0,
+    "void": [
+     "'scores will rise with more testing': how much was delivered?",
+     "'scores will rise with more testing': where is the unmet pressure going?"
+    ],
+    "note": "gap_units = sum of undelivered fractions of unbacked promises; a count, not a forecast"
+   },
+   "motivation": {
+    "process": "learning the tested skill",
+    "goes_toward": "skill the kid can use",
+    "actor": {
+     "who": "student",
+     "kind": "human",
+     "box": "whole map"
+    },
+    "state": "BROKEN",
+    "first_break": "N1",
+    "first_break_text": "PROCESS_KNOWN: actor holds the process the step goes toward",
+    "nodes": [
+     {
+      "node": "N1",
+      "value": false
+     },
+     {
+      "node": "N2",
+      "value": true,
+      "step": "practice"
+     },
+     {
+      "node": "N3",
+      "value": true,
+      "side_steps": 0
+     },
+     {
+      "node": "N4",
+      "value": false,
+      "held_by": "signal_not_delivered"
+     }
+    ],
+    "side_links": [],
+    "void": [],
+    "never": "no character, laziness or pep-talk reading: a break is located at a node with its condition"
+   },
+   "label_revision": {
+    "label": "test content",
+    "flags": [
+     "NO_REVISION_DATE: the label cannot be matched to the contents"
+    ]
+   }
+  },
+  "cross_links": [
+   "PATCH_ON_PATCH: the fix pushes numbers on a goal whose trajectory already bends",
+   "PULL_MISSING: the gauge is pushed while the step it needs is broken at N1"
+  ]
+ }
+}

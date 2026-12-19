@@ -1,0 +1,119 @@
+"""Tests for trajectory.py, structural_move.py, promise_load.py and combine.py. stdlib unittest.
+written by: Claude (Anthropic family) · fieldreason decision tools tests · 2026-12-19 · co-authored, CC0
+run: python3 -m unittest test_decision_tools.py"""
+import json
+import unittest
+
+import combine as cb
+import promise_load as pl
+import structural_move as sm
+import trajectory as tr
+
+
+class Trajectory(unittest.TestCase):
+    def test_emergent_path(self):
+        r = tr.assess("g", "x", True, [{"action": "a", "acts_on": "condition"}],
+                      [{"condition": "c", "makes_metric_emerge": True}],
+                      [{"variable": "v", "entity": "e", "direction": "neutral", "delay": "immediate"}])
+        self.assertEqual(r["verdict"], "EMERGENT_PATH")
+        self.assertIn("read x as the gauge", r["restated"])
+
+    def test_gauge_as_goal_and_delay(self):
+        r = tr.assess("g", "x", True, [{"action": "a", "acts_on": "metric"}], [],
+                      [{"variable": "v", "entity": "e", "direction": "toward_failure", "delay": "delayed"}])
+        self.assertEqual(r["verdict"], "TRAJECTORY_RISK")
+        for f in ("TARGET_ONLY", "BENDS_TOWARD_FAILURE", "HIDDEN_BY_DELAY", "GAUGE_AS_GOAL"):
+            self.assertTrue(any(x.startswith(f) for x in r["flags"]), f)
+        self.assertEqual(r["restated"], "VOID")
+
+    def test_unknowns_are_void(self):
+        r = tr.assess("g", "x", None, [], [{"condition": "c", "makes_metric_emerge": None}], [])
+        self.assertTrue(r["void"])
+        self.assertEqual(r["verdict"], "VOID")
+
+    def test_seeable(self):
+        self.assertTrue(tr.seeable("e", [{"signal": "s", "observable_before": True}])["verdict"]
+                        .startswith("GRAY_RHINO"))
+        self.assertTrue(tr.seeable("e", [{"signal": "s", "observable_before": False}])["verdict"]
+                        .startswith("BLACK_SWAN"))
+        self.assertEqual(tr.seeable("e", [])["verdict"], "VOID")
+        self.assertEqual(tr.seeable("e", [{"signal": "s", "observable_before": None}])["verdict"], "VOID")
+
+    def test_pf(self):
+        self.assertEqual(tr.pf_interval(30, 1)["verdict"], "CATCHES_AT_P")
+        self.assertEqual(tr.pf_interval(30, 90)["verdict"], "FINDS_OUT_AT_F")
+        self.assertEqual(tr.pf_interval(None, 1)["verdict"], "VOID")
+
+    def test_worked(self):
+        json.dumps(tr.worked_cases())
+
+
+class Structural(unittest.TestCase):
+    def test_program_first_and_rank(self):
+        r = sm.rank_moves([{"move": "budget", "level": 12, "cost": "high"},
+                           {"move": "move pallet", "level": 10, "cost": "low", "removes_hazard_at_source": True}])
+        self.assertEqual(r["ranked"][0]["move"], "move pallet")
+        self.assertTrue(any(f.startswith("PROGRAM_FIRST") for f in r["flags"]))
+        self.assertTrue(any(f.startswith("SOURCE_REMOVAL") for f in r["flags"]))
+
+    def test_no_flag_when_structure_first(self):
+        r = sm.rank_moves([{"move": "move pallet", "level": 10, "cost": "low"},
+                           {"move": "budget", "level": 12, "cost": "high"}])
+        self.assertFalse(any(f.startswith("PROGRAM_FIRST") for f in r["flags"]))
+
+    def test_void_and_time(self):
+        self.assertEqual(sm.rank_moves([{"move": "m", "level": None, "cost": "low"}])["void"], ["m"])
+        self.assertTrue(sm.time_constant(5, 4)["verdict"].startswith("WINDOW_CLOSING"))
+        self.assertTrue(sm.time_constant(2, 5)["verdict"].startswith("SLACK"))
+        self.assertEqual(sm.time_constant(None, 5)["verdict"], "VOID")
+
+
+class Promise(unittest.TestCase):
+    def test_unbacked(self):
+        r = pl.promise_gap([{"promise": "p", "backed_by_structure": False, "delivered_fraction": 0.25,
+                             "outlet": "blame"}])
+        self.assertTrue(r["verdict"].startswith("UNBACKED"))
+        self.assertEqual(r["gap_units"], 0.75)
+
+    def test_backed_and_void(self):
+        self.assertEqual(pl.promise_gap([{"promise": "p", "backed_by_structure": True, "delivered_fraction": 1,
+                                          "outlet": None}])["verdict"], "BACKED")
+        self.assertEqual(pl.promise_gap([{"promise": "p", "backed_by_structure": None,
+                                          "delivered_fraction": None, "outlet": None}])["verdict"], "VOID")
+
+    def test_gradient_needs_no_motive(self):
+        self.assertEqual(pl.gradient("f", "a", "b", None)["motive"], "NOT_REQUIRED")
+
+
+class Combine(unittest.TestCase):
+    def test_demo_links(self):
+        r = cb.run(cb.demo_record())
+        self.assertEqual(r["errors"], {})
+        self.assertTrue(any(l.startswith("PATCH_ON_PATCH") for l in r["cross_links"]))
+        self.assertTrue(any(l.startswith("PULL_MISSING") for l in r["cross_links"]))
+        self.assertIn("capacity", r["not_run"])
+
+    def test_single_tool_and_only(self):
+        rec = cb.demo_record()
+        r = cb.run(rec, only={"rank_moves"})
+        self.assertEqual(r["ran"], ["rank_moves"])
+        self.assertEqual(r["cross_links"], [])
+
+    def test_981_tools_run_through_combinator(self):
+        r = cb.run({"capacity": {"rated": 800, "used": 100, "baseline_measured_on_underloaded": True},
+                    "redundancy_layer": {"layers": [{"name": "s", "units": 3}, {"name": "r", "units": 1}]}})
+        self.assertEqual(r["results"]["redundancy_layer"]["verdict"], "REDUNDANCY_AT_WRONG_LAYER")
+
+    def test_bad_input_reported_not_guessed(self):
+        r = cb.run({"capacity": {"wrong": 1}})
+        self.assertTrue(r["errors"]["capacity"].startswith("VOID"))
+
+    def test_gap_widening(self):
+        r = cb.run({"promise_gap": {"promises": [{"promise": "p", "backed_by_structure": False,
+                                                  "delivered_fraction": 0, "outlet": None}]},
+                    "rank_moves": {"candidates": [{"move": "budget", "level": 12, "cost": "high"}]}})
+        self.assertTrue(any(l.startswith("GAP_WIDENING") for l in r["cross_links"]))
+
+
+if __name__ == "__main__":
+    unittest.main()
