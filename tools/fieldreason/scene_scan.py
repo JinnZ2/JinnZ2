@@ -56,6 +56,40 @@ LOADS = {
 }
 
 
+# OPERATOR READ: standing, required field on every scene record (owner's yes, voice 2026-12-19 16:03 UTC).
+# Why (cab case, 2026-12-19): stills caught what sits still (slot curve, can rim at the knob) and missed everything
+# that exists only in use (hand path, knob spring-back, the number of pulls). The operator is the only sensor for
+# those for now. Owner: "let's do that for right now, because once the video is able to capture moving aspects,
+# then these things can be captured in real life. But at least it's a starting point and more than we had
+# yesterday." A video stage that captures motion can fill these slots later; until then they come from the operator.
+OPERATOR_SLOTS = {
+    "words": "the operator's own words, raw, OBSERVED (source = operator)",
+    "motion_paths": "paths that exist only in use (hand, tool, part travel)",
+    "duty_cycle": "how often the use repeats (count, per what); count may be VOID",
+    "failure_signatures": "event -> load -> result when the use goes wrong",
+    "consequences": "what follows downstream (cost, injury, spill, what changes in how the operator lives or works)",
+}
+
+
+def operator_read(scene: dict) -> dict:
+    """Normalize the operator_read block. Empty or missing slots are VOID and listed as unobserved axes."""
+    raw = scene.get("operator_read") or {}
+    out, unobserved = {}, []
+    for slot in OPERATOR_SLOTS:
+        v = raw.get(slot)
+        if v in (None, "", [], {}):
+            out[slot] = VOID
+            unobserved.append(f"{slot}: motion/use unobserved")
+        else:
+            out[slot] = v
+    dc = raw.get("duty_cycle")
+    if isinstance(dc, dict) and dc.get("count") in (None, VOID):
+        unobserved.append("duty_cycle: count VOID")
+    out["tag"] = "OBSERVED" if raw.get("words") else VOID
+    out["source"] = raw.get("source", "operator" if raw else VOID)
+    return {"block": out, "incomplete_axes": unobserved}
+
+
 class SceneExtractor:
     """Interface for the step that turns a video into a scene record. A vision model (or a person) implements
     extract(); its output must pass validate_scene() and every observation must carry channel='vision_model'
@@ -129,6 +163,10 @@ def mandate_overlay(trends: List[dict], requirements: List[dict]) -> List[dict]:
                 eta = round((lim - cur) / rate, 2)
                 msg = (f"possible future conflict with {rq['id']} if the trend holds: reaches {lim} {rq.get('unit', '')}"
                        f" in about {eta} {t.get('rate_per', 'time units')}")
+            elif rate == 0 and cur is not None:
+                msg = f"{rq['id']}: no change measured on {t['variable']} between captures; no crossing projected"
+            elif None not in (rate, cur, lim):
+                msg = f"{rq['id']}: the measured trend on {t['variable']} runs away from the limit; no crossing projected"
             else:
                 msg = (f"watch {rq['id']}: the trend on {t['variable']} is observed; rate or current value VOID, "
                        f"so no crossing time; measure it twice to get one")
@@ -148,8 +186,10 @@ def scan(scene: dict, requirements: Optional[List[dict]] = None) -> dict:
                       t.get("probability_by"), t.get("depends_on"))
         trends.append({**b, "component": t.get("component"), "variable": t.get("variable"),
                        "rate": t.get("rate", VOID) if t.get("rate") is not None else VOID})
+    op = operator_read(scene)
     return {"scene": scene.get("scene", VOID), "source": scene.get("source", VOID),
             "environment": scene.get("environment", VOID), "problems": validate_scene(scene),
+            "OPERATOR_READ": op["block"], "incomplete_axes": op["incomplete_axes"],
             "components": comps, "trajectories": trends,
             "mandate_suggestions": mandate_overlay(scene.get("trends", []), requirements or []),
             "kind": "ASSESSMENT", "note": "measurements and couplings only; no verdict, no pass/fail"}
