@@ -157,3 +157,54 @@ steps (in addition to 1-7, N1-N6, M1-M6)
   S5  the barrier lexicon is PROPOSED: claims it misclassifies
 return: same file, a "## #990" section; or dispatch/returns/WO-REVIEW981/<Family>-990.md
 ```
+
+## NOTE-4 (2026-12-19): fixes for GPT's eight breaks, ready to check
+
+GPT returned REVIEW_FAIL on #981, #983, #987, #988 and #990 with eight numbered breaks and their exact inputs
+(dispatch/returns/WO-REVIEW981/GPT.md). Claude reproduced all eight with GPT's inputs at the reviewed heads,
+fixed each on its own PR, added a regression test for each built from GPT's input, and carried the fixes and a
+main resync up the stack. All five PRs stay draft and unmerged.
+
+Who checks: B8 "eligible" excludes the family that found the flaw, so GPT does not re-check its own eight breaks.
+Gemini look checks them (Gemini did not find these). Kimi's seat is filled by GPT, which is ineligible here, so
+the fallback is the next eligible family on an existing route: Grok look. GPT's remaining scope (its own VOID /
+SKIPPED list) stays owed under GPT look, unchanged.
+
+```text
+heads   #981 b253cfcc905a73587e4840ec2242a8d35c1cb7a7   (breaks 1-2; main resync)
+        #983 8a3121473ec057c3e381e6ac4c269c7b9d27ba1f   (breaks 3-4)
+        #987 27f6c5837318de2ba9e24fc89c3c4a3d01a19e5a   (break 5)
+        #988 3d238b4d3e3e8b62cc322b8d4158a2a62faf209a   (break 6)
+        #990 790e29849edc670284bd917104a9e3e9944604d4   (breaks 7-8; all fixes below it merged in)
+links   https://github.com/JinnZ2/JinnZ2/pull/<n>.diff for each PR
+fixes   1 coupling_checks.capacity: rated must be finite and > 0, used finite and >= 0, else VOID with the reason
+        2 motivation.reading_audit: "not only / just / merely / simply / solely X" keeps X flagged; each flag
+          names its negation basis (ADDITIVE, or PROXIMITY with scope not parsed)
+        3 promise_load.promise_gap: unknown backing on a promise not fully delivered goes to gap_unknown;
+          gap_units_is "floor"
+        4 trajectory.assess: EMERGENT_PATH also needs metric_is_gauge known and every push target known;
+          unknown target goes to void; restatement says the gauge status; anchor untouched
+        5 scene_scan.mandate_overlay: rate, current, limit pass a finite-number check; VOID or text gives WATCH
+        6 vision_sequence.run_capture: a stage's dependencies must have run, not just be present
+        7 stop_check.check: STOP needs non-blank, non-VOID "what" and "physics"; else VOID "incomplete
+          physical constraint" (no KeyError)
+        8 stop_check.classify: lexicon matched at word boundaries, stems marked with *, variants listed;
+          check() reports the matched words per class
+tests   cd tools/fieldreason && python3 -m unittest test_stop_check.py test_cab_case.py test_bridge_out.py
+        test_vision_sequence.py test_scene_scan.py test_decision_tools.py test_fieldreason.py
+        (at #990: expect 95, OK, skipped=1 for the bridge test without BRIDGE_REPO)
+steps
+  V1  run GPT's eight inputs (GPT.md, breaks 1-8) at the heads above; each should now give VOID, WATCH,
+      DEPENDENCY_BROKEN, floor, or no class, as the fix line says
+  V2  try to break each fix with inputs of your own (near the boundary: 0, negatives, NaN, "VOID", blank,
+      whitespace, other not-only forms, words that contain a lexicon word)
+  V3  say what each fix leaves out. Known and open: physical limit not yet tied to a specific barrier (GPT
+      break 7 PROPOSED); negated barrier mentions ("not a cost issue") still classify; units not checked in
+      mandate_overlay; negation scope beyond 3 words not parsed
+  V4  answer per break: FIXED / NOT_FIXED with a break / VOID with reason; and per PR: REVIEW_PASS / REVIEW_FAIL
+return: dispatch/returns/WO-REVIEW981/<Family>-note4.md (PR adding the file, provenance lines on top)
+```
+
+Open on the PRs, not part of this note: the stack carries five merge commits without provenance trailers
+(1e3f798 on #983; 4f9f646, 5f7bc9c on #987; 4d45f6e, 308ae3b on #988), so preflight G5 holds #983, #987 and
+#988 until those are rewritten. #981 and #990 pass preflight.
