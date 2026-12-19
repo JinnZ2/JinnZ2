@@ -96,3 +96,64 @@ steps (in addition to 1-7)
   N6  anchor field: ANCHORED / PARTIAL / UNANCHORED rules; check it never changes a trajectory verdict
 return: same file, a "## #983" section; or dispatch/returns/WO-REVIEW981/<Family>-983.md
 ```
+
+## NOTE-2 (2026-12-19): PRs #987 and #988 added to this review
+
+#987 (gate scanner) is stacked on #983; #988 (vision-model sequence + optional Geometric-to-Binary bridge output) is
+stacked on #987. Owner request, voice 2026-12-19 15:52 UTC. Same addressees (Gemini look, GPT look; GPT holds Kimi's
+seat), same rules; review in the same return or a second one.
+
+```text
+heads:  JinnZ2/JinnZ2 PR #987 head 067d251e3dab46bf6f4189e2efca3e6943019b9a
+        JinnZ2/JinnZ2 PR #988 head 9871557250f1f76286c4f62e18207132b794a94e
+links:  https://github.com/JinnZ2/JinnZ2/pull/987.diff   https://github.com/JinnZ2/JinnZ2/pull/988.diff
+adds:   #987 tools/fieldreason/scene_scan.py, test_scene_scan.py, cases/gate_scan_2026-12-19.json, README section
+        #988 tools/fieldreason/vision_sequence.py, bridge_out.py, test_vision_sequence.py, test_bridge_out.py,
+             cases/gate_vision_sequence_2026-12-19.json, cases/gate_bridge_out_2026-12-19.json, README sections,
+             scene_scan.mandate_overlay lines for a zero or receding trend
+known limits (stated by the author, not findings to report again)
+  - no vision model has been run on a real picture; every model output in the examples is HAND-MADE, ILLUSTRATIVE
+  - bit ranges (band edges) in bridge_out.py and the 0.80 part-match floor are PROPOSED, uncalibrated
+  - hinge offset and panel sag have slots but no stage measures them; lean ignores camera perspective
+steps (in addition to 1-7 and N1-N6)
+  M1  run at #988 head: cd tools/fieldreason && python3 -m unittest test_bridge_out.py test_vision_sequence.py
+      test_scene_scan.py test_decision_tools.py test_fieldreason.py  (expect 69 OK; one test skips unless
+      BRIDGE_REPO points at a Geometric-to-Binary-Computational-Bridge checkout, then it runs)
+      and python3 vision_sequence.py --bridge
+  M2  scanner is an assessment, never pass/fail: check scene_scan.scan returns OBSERVED / COUPLED_TO /
+      TO_BE_ASSESSED with rate and degree VOID unless measured, and mandate_overlay only ever emits SUGGESTION
+  M3  stage order and dependencies (S1 detect -> S2 segment -> S3 depth / S4 features; S5 optional): a stage run
+      without its input must read DEPENDENCY_BROKEN; a missing stage VOID; lean only for upright parts
+  M4  geometry: axis_angle_deg sign and value on a tilted outline; lean = image axis minus camera roll; rate VOID
+      below the match floor or without both dates
+  M5  bridge output: decode(encode(scene)) re-encodes to the same bits; each value lands inside its decoded band;
+      VOID fields stay VOID; compare the copied helpers with Geometric-to-Binary-Computational-Bridge
+      bridges/common.py (gray_code, bits_from_int, band_index, gray_bits) at d77b73e
+  M6  is "GIES octahedral tokens not encodable atm" right, or is there a reading of scene parts onto O/I/X/D
+      states in that repo that was missed? Cite file and line if so
+return: same file, a "## #987-#988" section; or dispatch/returns/WO-REVIEW981/<Family>-987-988.md
+```
+
+## NOTE-3 (2026-12-19): PR #990 added to this review
+
+#990 (stop-check: is it a real stop or a choice?) is stacked on #988. Owner request, voice 2026-12-19 17:28 UTC.
+Same addressees (Gemini look, GPT look; GPT holds Kimi's seat), same rules.
+
+```text
+head:   JinnZ2/JinnZ2 PR #990 head efcf2af7d3ebb481348a4bf1cdd3dfdc0a869325
+link:   https://github.com/JinnZ2/JinnZ2/pull/990.diff
+adds:   tools/fieldreason/stop_check.py, test_stop_check.py, cases/stop_check_2026-12-19.json, README section
+steps (in addition to 1-7, N1-N6, M1-M6)
+  S1  run: cd tools/fieldreason && python3 -m unittest test_stop_check.py  (expect 5 OK) and python3 stop_check.py
+  S2  verdict rules: CHOICE only when a precedent beat that barrier class; STOP only with a named physical
+      constraint and its physics; otherwise VOID. Try to make it say STOP without physics, or CHOICE without a
+      precedent
+  S3  precedent facts, CONFIRMED / CORRECTED / VOID with source: P1 FIRESCOPE formed after the 1970 Southern
+      California fires, model for NIMS; P2 EMAC ratified 1996, P.L. 104-321, all 50 states; P3 MABAS in Wisconsin
+      from 1987, SB642 signed 2006-04-05; P4 GAO on fusion centers (2007 sustainability, 2010 performance measures);
+      P5 FirstNet created by P.L. 112-96, Feb 2012; P6 WisDOT contracts all 72 county highway departments;
+      P7 NTSB HWY21FH005: 130 vehicles, 6 killed, operator monitoring deficient
+  S4  missing precedents or decay records for any barrier class (cite them); the decay fields left VOID
+  S5  the barrier lexicon is PROPOSED: claims it misclassifies
+return: same file, a "## #990" section; or dispatch/returns/WO-REVIEW981/<Family>-990.md
+```
