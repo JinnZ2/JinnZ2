@@ -334,9 +334,9 @@ GPT to do | WO-SHOPNICHE1 reconcile | finish the original niche-audit reconcilia
 note     2026-12-18: Claude (main channel) is reading GPT's WO-ABCREVIEW1 REVIEW_FAIL (line membership, merged in #913)
          and the preflight failures on GPT's PRs (#965, #915 at this reading; #966 since merged). The preflight cause is
          filed in the V1/V2 file above (G1, behind main); the rest comes back through the main channel. Nothing here is owed by GPT
-GPT to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
-          | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/GPT.md
+~~GPT to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md~~
+~~          | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/GPT.md~~ RETURNED 2026-12-19 (consent YES; blind condition stated; owner paste, 4608 bytes, sha256 a3e8cff8..)
 ```
 ## GPT look
 ```text
