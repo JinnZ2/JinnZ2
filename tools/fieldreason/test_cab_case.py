@@ -24,7 +24,7 @@ class CabCase(unittest.TestCase):
                     self.assertIn("confidence", o)
 
     def test_reference_raw_and_compared(self):
-        self.assertEqual(len(cc.REFERENCE), 8)
+        self.assertEqual(len(cc.REFERENCE), 9)
         self.assertTrue(self.r["outcome"]["her_words"].endswith("So that is my diet."))
         self.assertTrue(cc.REFERENCE[0]["text"].startswith("Well, as you can see, the curvature"))
         self.assertTrue(all(p["tag"] == "OBSERVED" for p in cc.REFERENCE))
@@ -70,11 +70,14 @@ class HandEnvelope(unittest.TestCase):
 class FromAbove(unittest.TestCase):
     def test_contradiction_kept_open(self):
         f = cc.from_above_check()
-        self.assertTrue(f["status"].startswith("UNCONFIRMED"))
-        self.assertEqual(f["top_view_photo"]["status"], "VOID")
+        self.assertTrue(f["status"].startswith("REFUTED"))
+        self.assertTrue(f["top_view_photo"]["status"].startswith("received"))
         self.assertEqual(cc.ARM["wrist_breadth_mm"]["source"], "VOID")
         self.assertEqual(cc.ARM["clothing_allowance_mm"]["value"], "VOID")
-        self.assertIn("UNCONFIRMED", cc.hand_envelope()["reading"])
+        self.assertIn("REFUTED", cc.hand_envelope()["reading"])
+        op = cc.operating_path_check()
+        self.assertTrue(all(r["covers_left_can_opening_in_plan"] for r in op["rows"]))
+        self.assertTrue(all(r["height_above_can_tops_mm"] == "VOID" for r in op["rows"]))
 
 
 class StandIn(unittest.TestCase):

@@ -314,6 +314,28 @@
     "attached_to": []
    },
    {
+    "id": "dash_ledge",
+    "kind": "dash_overhang",
+    "material": "molded plastic",
+    "purpose": "dash top over the switch row and knob panel (carries a notice sticker and a phone mount)",
+    "loads": [
+     "blocks a straight-down approach to the knobs",
+     "sets the forearm angle the hand must come in at"
+    ],
+    "observed": [
+     {
+      "what": "relation to knobs",
+      "value": "overhangs the switch row and the recessed knob panel; from directly above it covers the knobs",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "medium",
+      "note": "IMG_4432"
+     }
+    ],
+    "attached_to": []
+   },
+   {
     "id": "dash_switch_row",
     "kind": "switch_row",
     "material": "plastic",
@@ -346,7 +368,8 @@
     "And you can see that if you want to clear, I can clear a Red Bull and I can engage the brake safely. Anything bigger than that, and my hand, in order to position around that and to pull the brake, would have to either hyperflux towards the left, which is an awkward position and can cause multiple injuries if you're doing that repeatedly, or because that's just not a natural pull design. And when you have to engage and disengage the brake as many times as you do, that would not be handy. Or anything bigger than that Red Bull or an open container, I need to brush my hand against the open container, pushing it off to the right hand side, so that whatever would happen, and then when the brake springs out, then it pushes against it as well, creating the spill.",
     "I can safely operate without any spills and without any unnecessary cleanups every brake engage with 8.4 ounce cans. So that is my diet.",
     "Okay. Well, think about this. Those fingers come attached to a hand. The hand has to move into the three-dimensional space. Above the cup holders in order to have the fingers engage with that hand. Okay. So the fingers are attached to a hand. That hand is in a ball shape, when it has to go into that three-dimensional space above that liquid in order to be in the position to pull that knob in the first place. So imagine that hand, because that hand has to be there.",
-    "Yeah, you know what? And what I'm going to do is I am going to put my hand into the position that is needed, um, you can try to come in from above, but I will take a top view photo that shows you cannot go directly straight down to engage. And that is not something that a wrist can do um, in any kind of safe way in this environment either."
+    "Yeah, you know what? And what I'm going to do is I am going to put my hand into the position that is needed, um, you can try to come in from above, but I will take a top view photo that shows you cannot go directly straight down to engage. And that is not something that a wrist can do um, in any kind of safe way in this environment either.",
+    "The knows are recens\u00e9s"
    ],
    "motion_paths": [
     "hand passes between the round cup's contents and the parking brake knob to pull or push it",
@@ -404,7 +427,8 @@
     "And you can see that if you want to clear, I can clear a Red Bull and I can engage the brake safely. Anything bigger than that, and my hand, in order to position around that and to pull the brake, would have to either hyperflux towards the left, which is an awkward position and can cause multiple injuries if you're doing that repeatedly, or because that's just not a natural pull design. And when you have to engage and disengage the brake as many times as you do, that would not be handy. Or anything bigger than that Red Bull or an open container, I need to brush my hand against the open container, pushing it off to the right hand side, so that whatever would happen, and then when the brake springs out, then it pushes against it as well, creating the spill.",
     "I can safely operate without any spills and without any unnecessary cleanups every brake engage with 8.4 ounce cans. So that is my diet.",
     "Okay. Well, think about this. Those fingers come attached to a hand. The hand has to move into the three-dimensional space. Above the cup holders in order to have the fingers engage with that hand. Okay. So the fingers are attached to a hand. That hand is in a ball shape, when it has to go into that three-dimensional space above that liquid in order to be in the position to pull that knob in the first place. So imagine that hand, because that hand has to be there.",
-    "Yeah, you know what? And what I'm going to do is I am going to put my hand into the position that is needed, um, you can try to come in from above, but I will take a top view photo that shows you cannot go directly straight down to engage. And that is not something that a wrist can do um, in any kind of safe way in this environment either."
+    "Yeah, you know what? And what I'm going to do is I am going to put my hand into the position that is needed, um, you can try to come in from above, but I will take a top view photo that shows you cannot go directly straight down to engage. And that is not something that a wrist can do um, in any kind of safe way in this environment either.",
+    "The knows are recens\u00e9s"
    ],
    "motion_paths": [
     "hand passes between the round cup's contents and the parking brake knob to pull or push it",
@@ -829,6 +853,39 @@
     ]
    },
    {
+    "id": "dash_ledge",
+    "kind": "dash_overhang",
+    "material": "molded plastic",
+    "purpose": "dash top over the switch row and knob panel (carries a notice sticker and a phone mount)",
+    "age_years": "VOID",
+    "OBSERVED": [
+     {
+      "what": "relation to knobs",
+      "value": "overhangs the switch row and the recessed knob panel; from directly above it covers the knobs",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     }
+    ],
+    "COUPLED_TO": [],
+    "TO_BE_ASSESSED": [
+     {
+      "load": "blocks a straight-down approach to the knobs",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     },
+     {
+      "load": "sets the forearm angle the hand must come in at",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     }
+    ]
+   },
+   {
     "id": "dash_switch_row",
     "kind": "switch_row",
     "material": "plastic",
@@ -861,12 +918,12 @@
   "note": "measurements and couplings only; no verdict, no pass/fail"
  },
  "bridge": {
-  "bits": "10100100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010010011000110111000001110110",
+  "bits": "101101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010010011000110111000001110110",
   "report": {
    "modality": "scene_structure",
    "bit_depth": 3,
-   "bits": 290,
-   "checksum": "9420c42305fbec404f5acaf11bf5e26a5e460f5614b71158259a37276e5eb5ce",
+   "bits": 315,
+   "checksum": "8e3cd6b5eb01c43aaf4703800b8d64973dcc84af52b9e201ab350dae005e9441",
    "encoding_version": "0.1"
   },
   "layout": {
@@ -967,6 +1024,7 @@
    "can_middle",
    "hand_path",
    "charger",
+   "dash_ledge",
    "dash_switch_row"
   ],
   "decoded": {
@@ -1060,6 +1118,15 @@
      "rel_depth": "VOID",
      "hinge_offset": "VOID",
      "sag_ratio": "VOID"
+    },
+    {
+     "index": 10,
+     "kind": "VOID",
+     "lean": "VOID",
+     "lean_rate": "VOID",
+     "rel_depth": "VOID",
+     "hinge_offset": "VOID",
+     "sag_ratio": "VOID"
     }
    ],
    "links": [
@@ -1146,6 +1213,18 @@
    "tag": "OBSERVED",
    "by": "the owner",
    "text": "Yeah, you know what? And what I'm going to do is I am going to put my hand into the position that is needed, um, you can try to come in from above, but I will take a top view photo that shows you cannot go directly straight down to engage. And that is not something that a wrist can do um, in any kind of safe way in this environment either."
+  },
+  {
+   "at": "16:13:51 UTC",
+   "channel": "voice",
+   "tag": "OBSERVED",
+   "by": "the owner",
+   "text": "The knows are recens\u00e9s",
+   "beside_not_hers": "possible speech-recognition rendering of 'the knobs are recessed' (reading, not hers)",
+   "with_photos": [
+    "IMG_4431.jpeg",
+    "IMG_4432.jpeg"
+   ]
   }
  ],
  "outcome": {
@@ -1222,7 +1301,7 @@
     "grip_vs_left_can": "ball reaches 48.0 mm below the knob centre, can top about 20 mm below and in front: contact if the hand sits centred or low; hook from above"
    }
   ],
-  "reading": "DERIVED: with the 8.4 oz can, every percentile (5th women to 95th men) fits at the grip beside the round cup (27-39 mm to spare) in this ball model, but only if the hand comes down from above; that path is UNCONFIRMED and contradicted by the operator (16:11 UTC), see from_above_check. A sideways pass at knob height puts the lower half of the ball into the round-cup can top for every percentile: the spill branch. Below and in front, the left-slot can top sits inside the ball's reach for every percentile, so the hook has to come from above or the right; a hand forced to come in low or from the left is the wrist-left strain branch.",
+  "reading": "DERIVED: with the 8.4 oz can, every percentile (5th women to 95th men) fits at the grip beside the round cup (27-39 mm to spare) in this ball model, but only if the hand comes down from above; that path is REFUTED by the operator (16:11 UTC words, IMG_4432), see from_above_check. A sideways pass at knob height puts the lower half of the ball into the round-cup can top for every percentile: the spill branch. Below and in front, the left-slot can top sits inside the ball's reach for every percentile, so the hook has to come from above or the right; a hand forced to come in low or from the left is the wrist-left strain branch.",
   "spring_back": "the knob's travel toward the driver sweeps its head forward past the left can rim, which S5 shows overlapping the knob's lower edge: contact path for anything taller; stroke VOID",
   "not_measured": [
    "hand thickness (curled-hand depth)",
@@ -1234,8 +1313,9 @@
   "tag": "hand breadth sourced (ANSUR II); ball size and every verdict DERIVED; positions S5 estimates, low"
  },
  "from_above_check": {
-  "status": "UNCONFIRMED: the model's 'clears coming down from above' path is contradicted by the operator",
-  "operator_read": "Yeah, you know what? And what I'm going to do is I am going to put my hand into the position that is needed, um, you can try to come in from above, but I will take a top view photo that shows you cannot go directly straight down to engage. And that is not something that a wrist can do um, in any kind of safe way in this environment either.",
+  "status": "REFUTED by the operator: her words (16:11 UTC) and her test photo IMG_4432, where the dash ledge and switch row cover the knobs from directly above",
+  "overhead_obstruction": "dash ledge and switch row above the recessed knob panel (component dash_ledge)",
+  "operator_read": "The knows are recens\u00e9s",
   "likely_missing_constraints": [
    "dash and switch row above the knobs blocks a vertical forearm",
    "hook-and-pull from above needs wrist flexion/extension past 15 deg plus deviation",
@@ -1252,10 +1332,115 @@
    "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
   },
   "top_view_photo": {
-   "status": "VOID",
-   "note": "owner will send a top-view photo with her hand in the needed position"
+   "status": "received 2026-12-19 16:13 UTC (owner's test photos)",
+   "IMG_4431": {
+    "what": "hand in working position, top view",
+    "value": "right hand, palm down, on a diagonal; index, middle and ring fingers hooked over the yellow knob from above and to the right; thumb out toward the red knob; palm and thumb over the left slot's can; heel of the hand and wrist beside and partly over the round cup's can; forearm runs back over the console toward the lower right of the frame",
+    "unit": "text",
+    "channel": "vision_model",
+    "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+    "confidence": "medium",
+    "note": "camera held in the other hand, so posture may differ from seated driving posture; her hand is nearer the camera than the can tops, so the can cannot scale her hand: her hand width stays VOID"
+   },
+   "IMG_4432": {
+    "what": "view from directly above the knob panel",
+    "value": "the dash top and its overhanging ledge (APU notice sticker, phone magnet mount) fill the near field; the switch row sits under the ledge; below them only the can tops and a sliver of the yellow knob show",
+    "unit": "text",
+    "channel": "vision_model",
+    "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+    "confidence": "medium",
+    "note": "S5 reads the can tops as seen from above, so the camera looks down; the coordinator read it as taken from below looking up. Either way: from directly above, the ledge and switch row cover the knobs"
+   }
   },
-  "decides_it": "her top-view photo with the hand in position; the model does not overrule her read"
+  "decided_by": "her top-view photos IMG_4431 and IMG_4432"
+ },
+ "operating_path_check": {
+  "path": {
+   "approach": "diagonal, from behind and to the side, palm down; fingers hook over the yellow knob from above-right",
+   "hand_over": [
+    "left slot can (palm and thumb)",
+    "round cup can (heel of the hand and wrist, beside and partly over)"
+   ],
+   "source": "IMG_4431, S5 read, medium"
+  },
+  "rows": [
+   {
+    "sex": "women",
+    "percentile": "5th",
+    "knuckle_breadth_mm": 71.9,
+    "covers_left_can_opening_in_plan": true,
+    "wrist_beside_round_can": "yes (photo path)",
+    "height_above_can_tops_mm": "VOID"
+   },
+   {
+    "sex": "women",
+    "percentile": "50th",
+    "knuckle_breadth_mm": 78.0,
+    "covers_left_can_opening_in_plan": true,
+    "wrist_beside_round_can": "yes (photo path)",
+    "height_above_can_tops_mm": "VOID"
+   },
+   {
+    "sex": "women",
+    "percentile": "95th",
+    "knuckle_breadth_mm": 85.1,
+    "covers_left_can_opening_in_plan": true,
+    "wrist_beside_round_can": "yes (photo path)",
+    "height_above_can_tops_mm": "VOID"
+   },
+   {
+    "sex": "men",
+    "percentile": "5th",
+    "knuckle_breadth_mm": 81.0,
+    "covers_left_can_opening_in_plan": true,
+    "wrist_beside_round_can": "yes (photo path)",
+    "height_above_can_tops_mm": "VOID"
+   },
+   {
+    "sex": "men",
+    "percentile": "50th",
+    "knuckle_breadth_mm": 87.9,
+    "covers_left_can_opening_in_plan": true,
+    "wrist_beside_round_can": "yes (photo path)",
+    "height_above_can_tops_mm": "VOID"
+   },
+   {
+    "sex": "men",
+    "percentile": "95th",
+    "knuckle_breadth_mm": 96.0,
+    "covers_left_can_opening_in_plan": true,
+    "wrist_beside_round_can": "yes (photo path)",
+    "height_above_can_tops_mm": "VOID"
+   }
+  ],
+  "stand_in": "5th percentile women row",
+  "reading": "on her path the hand sits over the left can and the wrist beside the round can for every hand size; only the height above the can tops keeps it clear, and that is not measurable from the photos",
+  "measure_next": [
+   "palm height above each can top with the hand on the knob (tape)",
+   "wrist breadth with the sleeve she wears in each season",
+   "her hand breadth"
+  ]
+ },
+ "top_view_photos": {
+  "status": "received 2026-12-19 16:13 UTC (owner's test photos)",
+  "IMG_4431": {
+   "what": "hand in working position, top view",
+   "value": "right hand, palm down, on a diagonal; index, middle and ring fingers hooked over the yellow knob from above and to the right; thumb out toward the red knob; palm and thumb over the left slot's can; heel of the hand and wrist beside and partly over the round cup's can; forearm runs back over the console toward the lower right of the frame",
+   "unit": "text",
+   "channel": "vision_model",
+   "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+   "confidence": "medium",
+   "note": "camera held in the other hand, so posture may differ from seated driving posture; her hand is nearer the camera than the can tops, so the can cannot scale her hand: her hand width stays VOID"
+  },
+  "IMG_4432": {
+   "what": "view from directly above the knob panel",
+   "value": "the dash top and its overhanging ledge (APU notice sticker, phone magnet mount) fill the near field; the switch row sits under the ledge; below them only the can tops and a sliver of the yellow knob show",
+   "unit": "text",
+   "channel": "vision_model",
+   "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+   "confidence": "medium",
+   "note": "S5 reads the can tops as seen from above, so the camera looks down; the coordinator read it as taken from below looking up. Either way: from directly above, the ledge and switch row cover the knobs"
+  }
  },
  "operator_body": {
   "sex": "female",
@@ -1287,7 +1472,7 @@
   "grip_vs_round_can": "clears by 39.0 mm (ball model)",
   "sideways_approach": "contacts the round-cup can top (ball reaches 36.0 mm down, can top 20 mm down)",
   "left_can": "ball reaches 36.0 mm below the knob centre, can top about 20 mm below",
-  "from_above": "same wrist problem as every size: the dash blocks a vertical forearm, so hooking from above bends the wrist past 15 deg and off the midline; a smaller hand does not change that angle (DERIVED); UNCONFIRMED, operator says it cannot be done safely",
+  "from_above": "same wrist problem as every size: the dash blocks a vertical forearm, so hooking from above bends the wrist past 15 deg and off the midline; a smaller hand does not change that angle (DERIVED); REFUTED as a path by her test photo IMG_4432",
   "body": {
    "sex": "female",
    "body_mass": "about 100 lb (45 kg)",

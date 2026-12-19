@@ -351,3 +351,17 @@ STAND-IN 5th percentile women: knuckle breadth 71.9 mm (ANSUR II), hand length 1
          (ANSUR 1988). Ball model: clears the round cup at the grip by 39 mm; sideways pass still meets the can top
          (spill); from above still needs the bent wrist (UNCONFIRMED, operator says not safe)
 ```
+
+### Her test photos: from above refuted, the real path (added 2026-12-19, 16:13 UTC)
+
+```text
+OPERATOR "The knows are recensés" (raw; reading beside it, not hers: "the knobs are recessed"); photos IMG_4431, IMG_4432
+FROM     REFUTED: from directly above, the dash ledge and switch row cover the recessed knobs (IMG_4432)
+ABOVE
+PATH     IMG_4431: right hand palm down on a diagonal, fingers hooked over the yellow knob from above-right, palm and
+         thumb over the left slot's can, heel of the hand and wrist beside and partly over the round cup's can
+RESULT   every hand size (72-96 mm knuckles) is wider than a 53 mm can top: in plan view the palm covers the left can's
+         opening and the wrist runs beside the round can. Only height above the can tops keeps the hand clear: VOID,
+         needs a tape. A taller container closes that height: her strain and spill branches.
+NOTE     her hand is nearer the camera than the cans, so the can cannot scale her hand; her hand stays VOID
+```

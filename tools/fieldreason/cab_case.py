@@ -173,6 +173,12 @@ def cab_scene() -> dict:
          "observed": [ob("position", "plugged into a socket above the right holder; blue light on; yellow lead", "text",
                          "medium")],
          "attached_to": []},
+        {"id": "dash_ledge", "kind": "dash_overhang", "material": "molded plastic",
+         "purpose": "dash top over the switch row and knob panel (carries a notice sticker and a phone mount)",
+         "loads": ["blocks a straight-down approach to the knobs", "sets the forearm angle the hand must come in at"],
+         "observed": [ob("relation to knobs", "overhangs the switch row and the recessed knob panel; from directly "
+                         "above it covers the knobs", "text", "medium", "IMG_4432")],
+         "attached_to": []},
         {"id": "dash_switch_row", "kind": "switch_row", "material": "plastic",
          "purpose": "driver switches", "loads": ["reach from the seat"],
          "observed": [ob("labels left to right", "TC, blank, icon + OFF, SPARE, blank, icon, blank; storage pocket; "
@@ -339,7 +345,7 @@ def hand_envelope() -> dict:
             "positions_mm": POS, "rows": rows,
             "reading": ("DERIVED: with the 8.4 oz can, every percentile (5th women to 95th men) fits at the grip beside "
                         "the round cup (27-39 mm to spare) in this ball model, but only if the hand comes down from "
-                        "above; that path is UNCONFIRMED and contradicted by the operator (16:11 UTC), see "
+                        "above; that path is REFUTED by the operator (16:11 UTC words, IMG_4432), see "
                         "from_above_check. A sideways pass "
                         "at knob height puts the lower half of the ball into the round-cup can top for every "
                         "percentile: the spill branch. Below and in front, the left-slot can top sits inside the ball's "
@@ -359,7 +365,34 @@ REFERENCE.append({"at": "16:11:21 UTC", "channel": "voice", "tag": "OBSERVED", "
                            "shows you cannot go directly straight down to engage. And that is not something that a wrist "
                            "can do um, in any kind of safe way in this environment either.")})
 
-TOP_VIEW_PHOTO = {"status": VOID, "note": "owner will send a top-view photo with her hand in the needed position"}
+REFERENCE.append({"at": "16:13:51 UTC", "channel": "voice", "tag": "OBSERVED", "by": "the owner",
+                  "text": "The knows are recensés",
+                  "beside_not_hers": "possible speech-recognition rendering of 'the knobs are recessed' (reading, not hers)",
+                  "with_photos": ["IMG_4431.jpeg", "IMG_4432.jpeg"]})
+
+TOP_VIEW_PHOTO = {
+    "status": "received 2026-12-19 16:13 UTC (owner's test photos)",
+    "IMG_4431": ob("hand in working position, top view",
+                   "right hand, palm down, on a diagonal; index, middle and ring fingers hooked over the yellow knob "
+                   "from above and to the right; thumb out toward the red knob; palm and thumb over the left slot's can; "
+                   "heel of the hand and wrist beside and partly over the round cup's can; forearm runs back over the "
+                   "console toward the lower right of the frame", "text", "medium",
+                   "camera held in the other hand, so posture may differ from seated driving posture; her hand is nearer "
+                   "the camera than the can tops, so the can cannot scale her hand: her hand width stays VOID"),
+    "IMG_4432": ob("view from directly above the knob panel",
+                   "the dash top and its overhanging ledge (APU notice sticker, phone magnet mount) fill the near field; "
+                   "the switch row sits under the ledge; below them only the can tops and a sliver of the yellow knob show",
+                   "text", "medium",
+                   "S5 reads the can tops as seen from above, so the camera looks down; the coordinator read it as taken "
+                   "from below looking up. Either way: from directly above, the ledge and switch row cover the knobs"),
+}
+
+# Operating path, as her photo shows it (OBSERVED in IMG_4431, S5 read).
+OPERATING_PATH = {
+    "approach": "diagonal, from behind and to the side, palm down; fingers hook over the yellow knob from above-right",
+    "hand_over": ["left slot can (palm and thumb)", "round cup can (heel of the hand and wrist, beside and partly over)"],
+    "source": "IMG_4431, S5 read, medium",
+}
 
 # Wrist, forearm, sleeve: what else has to fit in the space (owner's yes 16:11 UTC). Her words, stored from the call:
 WRIST_WORDS = ("that wrist and that forearm, or whatever is on that wrist and forearm, if there's any clothes, has to go "
@@ -388,7 +421,9 @@ def from_above_check() -> dict:
     confidence, perspective uncorrected), so the forearm has to come in at an angle and the wrist has to bend to hook
     behind the knob head and pull toward the driver. That puts the wrist past 15 deg of flexion or extension and off
     the midline: RULA wrist score 3 + 1 = 4 (+ twist), on every brake cycle (count VOID)."""
-    return {"status": "UNCONFIRMED: the model's 'clears coming down from above' path is contradicted by the operator",
+    return {"status": ("REFUTED by the operator: her words (16:11 UTC) and her test photo IMG_4432, where the dash ledge "
+                       "and switch row cover the knobs from directly above"),
+            "overhead_obstruction": "dash ledge and switch row above the recessed knob panel (component dash_ledge)",
             "operator_read": REFERENCE[-1]["text"],
             "likely_missing_constraints": ["dash and switch row above the knobs blocks a vertical forearm",
                                            "hook-and-pull from above needs wrist flexion/extension past 15 deg plus "
@@ -397,7 +432,7 @@ def from_above_check() -> dict:
                                     "tag": "DERIVED from RULA bands; angles not measured"},
             "dash_above_knobs_mm": {"value": 80, "confidence": "low", "source": SRC},
             "top_view_photo": TOP_VIEW_PHOTO,
-            "decides_it": "her top-view photo with the hand in position; the model does not overrule her read"}
+            "decided_by": "her top-view photos IMG_4431 and IMG_4432"}
 
 
 # Operator body, her words (voice 2026-12-19 16:12 UTC): "don't forget to put in that I am a woman and I am 100 pounds.
@@ -424,14 +459,36 @@ def stand_in() -> dict:
             "left_can": f"ball reaches {r} mm below the knob centre, can top about {lt} mm below" if r > lt else "clears",
             "from_above": ("same wrist problem as every size: the dash blocks a vertical forearm, so hooking from above "
                            "bends the wrist past 15 deg and off the midline; a smaller hand does not change that angle "
-                           "(DERIVED); UNCONFIRMED, operator says it cannot be done safely"),
+                           "(DERIVED); REFUTED as a path by her test photo IMG_4432"),
             "body": OPERATOR_BODY}
+
+
+def operating_path_check() -> dict:
+    """DERIVED, plan view, along the path her photo shows. Every hand from 5th women (72 mm knuckles) to 95th men
+    (96 mm) is wider than a 53 mm can top, so in plan view the palm covers the left slot's can opening and the wrist
+    runs beside the round cup's can for every size. What keeps the hand off the cans and out of the open liquid is
+    height above the can tops (VOID: not measurable from stills). A container taller than the 8.4 oz can closes that
+    height: her failure branches."""
+    rows = []
+    for sex in ("women", "men"):
+        for i, pct in enumerate(("5th", "50th", "95th")):
+            b = HAND["hand_breadth"][sex][i]
+            rows.append({"sex": sex, "percentile": pct, "knuckle_breadth_mm": b,
+                         "covers_left_can_opening_in_plan": b > CAN["diameter_mm"],
+                         "wrist_beside_round_can": "yes (photo path)", "height_above_can_tops_mm": VOID})
+    return {"path": OPERATING_PATH, "rows": rows, "stand_in": "5th percentile women row",
+            "reading": ("on her path the hand sits over the left can and the wrist beside the round can for every hand "
+                        "size; only the height above the can tops keeps it clear, and that is not measurable from the "
+                        "photos"),
+            "measure_next": ["palm height above each can top with the hand on the knob (tape)", "wrist breadth with "
+                             "the sleeve she wears in each season", "her hand breadth"]}
 
 
 def run() -> dict:
     scene = cab_scene()
     return {"scene": scene, "scan": ss.scan(scene), "bridge": bo.encode_scene(scene),
             "reference": REFERENCE, "outcome": OUTCOME, "hand_envelope": hand_envelope(), "from_above_check": from_above_check(),
+            "operating_path_check": operating_path_check(), "top_view_photos": TOP_VIEW_PHOTO,
             "operator_body": OPERATOR_BODY, "operator_stand_in": stand_in(),
             "wrist_forearm_sleeve": {"her_words": WRIST_WORDS, "tag": "OBSERVED", "dims": ARM, "sources": {
                 "ANSUR_1988": ANSUR_1988}, "rula": RULA_WRIST},
