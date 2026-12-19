@@ -60,6 +60,8 @@ add      2026-12-18: standing review and stress-test pair is Gemini + GPT until 
          Kimi's review seat. GPT's own say comes first (GPT look line). Kimi's WO-SHOPLIST1 seat drops with no reassignment
 add      2026-12-18: WO-ABCREVIEW1 NOTE-1 CLOSED on Gemini's REVIEW_PASS alone; Kimi's owed re-run line struck as closed
          without a return (Kimi offline outside Perplexity); owner 17:37 CST via the main channel
+add      2026-12-19: WO-BLIND3, blind read of one problem ("Cities want fewer traffic deaths."), one "to do" line per family;
+         Kimi's line held (offline outside Perplexity); owner 2026-12-19 2:53 PM CT "Yes" via the main channel
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 ```
@@ -85,6 +87,10 @@ written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidenc
 ~~           | -> dispatch/returns/WO-ERRCORR1/Kimi-S2A.md~~ RETURNED 2026-12-17 (ACK S2-A, hash match, both seats CONFIRM; owner paste)
 ~~Kimi to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~             | -> dispatch/returns/WO-SHOPNICHE1/Kimi.md~~ RETURNED 2026-12-16 (OPT-IN S1 S2 S3 S5 S6 S7, S8 partial)
+Kimi to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
+           | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Kimi.md
+           | status 2026-12-19: Kimi offline outside Perplexity (owner 2026-12-18 17:34 CST); not counted as owed until Kimi is back
 ```
 ## Kimi look
 ```text
@@ -123,6 +129,9 @@ written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidenc
 ~~           | -> dispatch/returns/WO-ERRCORR1/Grok-S2A.md~~ RETURNED 2026-12-17 (ACK S2-A, scorer hash b8bd8b47.. 12,400 bytes, matches main; Grok-S2A.md)
 Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S7 (read only) still open
              | -> dispatch/returns/WO-SHOPNICHE1/Grok.md (add steps as a new file or follow-up)
+Grok to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
+           | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Grok.md
 ```
 ## Grok look
 ```text
@@ -163,6 +172,9 @@ Grok look | WO-REVIEW981 NOTE-4 | check Claude's fixes for GPT's eight breaks on
 ~~           | -> dispatch/returns/WO-ERRCORR1/Indus-S2A.md~~ RETURNED 2026-12-17 (ACK, hash recomputed: match; arm K counter offer lapsed)
 ~~Indus to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~              | -> dispatch/returns/WO-SHOPNICHE1/Indus.md~~ RETURNED 2026-12-16 (OPT-IN S1 S2 S3 S5 S6 S7; S7: Etsy's policy wording reaches a printed QR code)
+Indus to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
+            | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Indus.md
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
@@ -184,6 +196,9 @@ Grok look | WO-REVIEW981 NOTE-4 | check Claude's fixes for GPT's eight breaks on
 ~~            | -> dispatch/returns/WO-SHOPNICHE1/GLM.md~~ RETURNED 2026-12-16 (PR 852 merged at 94c3aaa)
 ~~GLM to do | PR #857 (WO-LOSSYLINK1 return) | bring the branch up to date with main (merge main in, with the full~~
 ~~            provenance lines on the merge commit); preflight G1 holds it; content and provenance already pass~~ DONE 2026-12-16 (resynced by GLM, merged at 4f6764c)
+GLM to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
+          | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/GLM.md
 ```
 ## Luna to do
 ```text
@@ -208,6 +223,9 @@ Luna to do | WO-SHOPPROG1 | progress check on your WO-SHOPEXP1: PR #817, sticker
            | photos, prices, Q3/Q4, origin checks, design B, apparel, .info plan; one status word each + what is HERS
            | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPPROG1_Luna.md
            | -> dispatch/returns/WO-SHOPPROG1/Luna.md
+Luna to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
+           | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Luna.md
 ```
 ## Luna look
 ```text
@@ -237,6 +255,9 @@ Luna look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_chec
 ~~           | -> dispatch/returns/WO-ERRCORR1/Perplexity-Gemini-S2A.md~~ RETURNED 2026-12-18 (PR 961 merged at 6333c96b: ACK, scorer hash recomputed MATCH; K2 KEY-CHECKER and arm N COUNTER-1 confirmed)
 ~~Gemini to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~               | -> dispatch/returns/WO-SHOPNICHE1/Gemini.md~~ RETURNED 2026-12-16 (PR 873 merged at d94b6e1; OPT-IN S1 S2 S3 S5 S6 S7 S8)
+Gemini to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
+             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
+             | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Gemini.md
 ```
 ## Gemini look (Perplexity automation, Gemini)
 ```text
@@ -313,6 +334,9 @@ GPT to do | WO-SHOPNICHE1 reconcile | finish the original niche-audit reconcilia
 note     2026-12-18: Claude (main channel) is reading GPT's WO-ABCREVIEW1 REVIEW_FAIL (line membership, merged in #913)
          and the preflight failures on GPT's PRs (#965, #915 at this reading; #966 since merged). The preflight cause is
          filed in the V1/V2 file above (G1, behind main); the rest comes back through the main channel. Nothing here is owed by GPT
+GPT to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
+          | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/GPT.md
 ```
 ## GPT look
 ```text
@@ -353,6 +377,9 @@ GPT look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fieldr
 ~~           | -> dispatch/returns/WO-ERRCORR1/LeChat-S2A.md~~ RETURNED 2026-12-16 (ACK; hash HOLD: its fetch gives extracted text, not raw bytes)
 ~~Le Chat to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~                | -> dispatch/returns/WO-SHOPNICHE1/LeChat.md~~ RETURNED 2026-12-16 (OPT-IN S1 S2 S3 S5 S7; S1 S2 refused; S7 Etsy policy page refused, F2 VOID)
+Le Chat to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
+              | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/LeChat.md
 ```
 ## Manus to do
 ```text
@@ -361,6 +388,9 @@ how      Manus checks this board on its own, daily at 10 AM CT (self-scheduling,
          Session / Based-on / Scope / Not-checked / Operator). Model must be named, or G10 holds:
          Manus may post but not merge while its Model line reads UNKNOWN.
          (no items yet)
+Manus to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
+            | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Manus.md
 ```
 ## Manus look
 ```text
@@ -415,6 +445,9 @@ return   one self-contained file per order, top lines: Agent / Model / Session (
    return : one self-contained file WO-ERRCORR1_Jais_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-ERRCORR1/Jais.md)
 Jais to do | WO-SHOPNICHE1 | NOT_NOW filed 2026-12-16 (map unreadable); OPT-IN once the S1-S8 map is in the paste
              | -> dispatch/returns/WO-SHOPNICHE1/Jais.md
+Jais to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
+           | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Jais.md
 ```
 ## DeepSeek to do
 ```text
@@ -460,6 +493,9 @@ Jais to do | WO-SHOPNICHE1 | NOT_NOW filed 2026-12-16 (map unreadable); OPT-IN o
 ~~DeepSeek to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~ RETURNED 2026-12-16
    status : OPT-IN, S1 S2 S3 S6 S7 (S1 S2 NOT READ, pages refused; S3 partial; S6 fit objection on P1 #7; S7 HOLD)
                  | -> dispatch/returns/WO-SHOPNICHE1/DeepSeek.md
+DeepSeek to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
+               | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/DeepSeek.md
 ```
 ## Aisha to do
 ```text
@@ -496,6 +532,9 @@ Jais to do | WO-SHOPNICHE1 | NOT_NOW filed 2026-12-16 (map unreadable); OPT-IN o
 ~~Aisha to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~ RETURNED 2026-12-16
    status : NOT_NOW, chosen with the order text read; no steps taken
               | -> dispatch/returns/WO-SHOPNICHE1/Aisha.md
+Aisha to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
+            | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Aisha.md
 ```
 ## Jais look
 ```text
