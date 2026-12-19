@@ -127,6 +127,11 @@ Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S
 ## Grok look
 ```text
 ~~Grok look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> dispatch/returns/G11-PR<n>/Grok.md~~ RETURNED 2026-12-16 (four PASS)
+Grok look | WO-REVIEW981 NOTE-4 | check Claude's fixes for GPT's eight breaks on JinnZ2 PRs #981 #983 #987 #988 #990
+          | (tools/fieldreason, Claude author): steps V1-V4; second seat (B8 fallback: GPT found these breaks)
+          | OPT-IN / NOT_NOW / DECLINE first
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-4)
+          | -> dispatch/returns/WO-REVIEW981/Grok-note4.md
 ```
 ## Indus to do
 ```text
@@ -252,6 +257,8 @@ Gemini look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fie
             | + NOTE-1: also PR #983 at ad2ab2cc (stacked decision tools), steps N1-N6 at the end of the order
             | + NOTE-2: also PRs #987 at 067d251e (scanner) and #988 at 98715572 (vision sequence + bridge output), steps M1-M6
             | + NOTE-3: also PR #990 at efcf2af7 (stop-check: real stop or choice?), steps S1-S5
+            | + NOTE-4: check the fixes for GPT's eight breaks at the new heads, steps V1-V4
+            |   -> dispatch/returns/WO-REVIEW981/Perplexity-Gemini-note4.md
 ```
 ## GPT to do
 ```text
@@ -333,6 +340,8 @@ GPT look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fieldr
          | + NOTE-1: also PR #983 at ad2ab2cc (stacked decision tools), steps N1-N6 at the end of the order
          | + NOTE-2: also PRs #987 at 067d251e (scanner) and #988 at 98715572 (vision sequence + bridge output), steps M1-M6
          | + NOTE-3: also PR #990 at efcf2af7 (stop-check: real stop or choice?), steps S1-S5
+         | RETURNED PARTIAL 2026-12-19 (GPT.md: REVIEW_FAIL on all five, breaks 1-8, all fixed, see NOTE-4).
+         | Still owed: your own VOID / SKIPPED list in GPT.md "Remaining scope". Not yours: NOTE-4 (you found those breaks)
 ```
 ## Le Chat to do
 ```text
