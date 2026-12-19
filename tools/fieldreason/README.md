@@ -1,4 +1,4 @@
-Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; 8 for the vision sequence; 7 for the bridge output; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
+Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; 8 for the vision sequence; 7 for the bridge output; 4 for the cab case; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
 fixed 2026-12-19); GPT not yet; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
 written by: Claude (Anthropic family) · fieldreason · 2026-12-19 · co-authored, CC0
 source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received). Owner request,
@@ -260,3 +260,18 @@ GATE    66 bits; post lean band 2-3 deg, rate band 1-2 deg/yr; offset and sag VO
 Banded by design: a value comes back as its band, not the number; the plain scene record stays beside it. Band
 edges PROPOSED, uncalibrated. GIES octahedral tokens (O/I/X/D) not used: no reading of scene parts onto those
 states exists, so not encodable atm. Hinge offset and panel sag have slots but no stage measures them yet.
+
+### First real-picture case: truck cab cup holders (added 2026-12-19)
+
+```text
+FILES   cab_case.py, test_cab_case.py (4 tests), cases/cab_cupholder_2026-12-19.json
+INPUT   four phone photos from the owner; S1-S4 not run (VOID); S5 = general VLM read by Claude, every field tagged
+        with source and confidence; scale = 250 ml slim can, 133 mm x 53 mm (Crown Holdings product page)
+REF     the owner's by-eye read, three voice parts, raw, OBSERVED
+RESULT  curvature of the slanted slot under the parking brake knob: MATCH
+        can rim against the parking brake knob: MATCH in the image plane; contact in depth VOID
+        hand path between the round cup and the parking brake knob: MISSED by S5, added from her read
+          (image-plane gap about 53-55 mm; operator hand width VOID)
+        spill on every brake engage or release: not in a still photo; recorded from her as the failure signature
+BRIDGE  290 bits, round trip same bits; most fields VOID; no clearance field in the layout (not encodable atm)
+```

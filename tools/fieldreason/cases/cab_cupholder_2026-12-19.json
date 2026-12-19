@@ -1,0 +1,1066 @@
+{
+ "scene": {
+  "scene": "truck cab cup holders below the brake valve knobs (real photos, owner, 2026-12-19)",
+  "source": {
+   "channel": "photo",
+   "files": [
+    "IMG_4427.jpeg",
+    "IMG_4428.jpeg",
+    "IMG_4429.jpeg",
+    "IMG_4430.jpeg"
+   ],
+   "stage_log": {
+    "S1": "VOID: not run",
+    "S2": "VOID: not run",
+    "S3": "VOID: not run",
+    "S4": "VOID: not run",
+    "S5": "ran: S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+   }
+  },
+  "scale_reference": {
+   "height_mm": 133,
+   "diameter_mm": 53,
+   "volume_label": "8.4 FL OZ (OBSERVED on can)",
+   "source": "Crown Holdings 8.3oz./250ml Slim product page, read 2026-12-19"
+  },
+  "components": [
+   {
+    "id": "parking_brake_knob",
+    "kind": "parking_brake_valve_knob",
+    "material": "plastic (yellow)",
+    "purpose": "apply the tractor and trailer spring brakes when pulled; release when pushed",
+    "loads": [
+     "pull force by hand to apply",
+     "clear swept space in front of the knob so a hand can grip and pull",
+     "accidental push or pull by an object"
+    ],
+    "observed": [
+     {
+      "what": "label text",
+      "value": "PARKING BRAKE / PULL TO APPLY / PUSH TO RELEASE / Bendix",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "high"
+     },
+     {
+      "what": "shape",
+      "value": "square knob",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "high"
+     }
+    ],
+    "attached_to": []
+   },
+   {
+    "id": "trailer_air_supply_knob",
+    "kind": "trailer_supply_valve_knob",
+    "material": "plastic (red)",
+    "purpose": "supply air to the trailer when pushed; evacuate trailer supply when pulled (not for parking)",
+    "loads": [
+     "pull force by hand",
+     "clear swept space in front of the knob",
+     "accidental push or pull by an object"
+    ],
+    "observed": [
+     {
+      "what": "label text",
+      "value": "TRAILER AIR SUPPLY / NOT FOR PARKING / PULL TO EVACUATE / PUSH TO SUPPLY / Bendix",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "high"
+     },
+     {
+      "what": "shape",
+      "value": "octagon knob",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "high"
+     },
+     {
+      "what": "position relative to parking brake knob",
+      "value": "left of it, roughly level",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "high"
+     }
+    ],
+    "attached_to": []
+   },
+   {
+    "id": "holder_left_slanted",
+    "kind": "cup_holder",
+    "material": "molded plastic",
+    "purpose": "hold a drink within reach without blocking the brake valve knobs",
+    "loads": [
+     "drink weight and tip moment in turns and braking",
+     "clearance from container top to the knobs above"
+    ],
+    "observed": [
+     {
+      "what": "shape",
+      "value": "slanted slot, not round; its back wall curves up toward the knob panel",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "medium"
+     },
+     {
+      "what": "position",
+      "value": "directly below the parking brake knob; front-left of the console tray",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "high"
+     }
+    ],
+    "attached_to": []
+   },
+   {
+    "id": "holder_middle_round",
+    "kind": "cup_holder",
+    "material": "molded plastic",
+    "purpose": "hold a drink within reach",
+    "loads": [
+     "drink weight and tip moment"
+    ],
+    "observed": [
+     {
+      "what": "shape",
+      "value": "round, deep cup",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "high"
+     },
+     {
+      "what": "can top height relative to left can top",
+      "value": "lower; the can sits deeper",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "medium"
+     }
+    ],
+    "attached_to": []
+   },
+   {
+    "id": "holder_right",
+    "kind": "cup_holder",
+    "material": "molded plastic",
+    "purpose": "holds pens and charging gear in use (drink holder by shape)",
+    "loads": [
+     "contents weight"
+    ],
+    "observed": [
+     {
+      "what": "contents",
+      "value": "yellow highlighter, Sharpie marker, pens, white marker, black round item, cables",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "medium"
+     }
+    ],
+    "attached_to": []
+   },
+   {
+    "id": "can_left",
+    "kind": "container",
+    "material": "aluminum can",
+    "purpose": "drink; also the scale reference",
+    "loads": [
+     "tip moment"
+    ],
+    "observed": [
+     {
+      "what": "label volume",
+      "value": "8.4 FL OZ",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "high"
+     },
+     {
+      "what": "image-plane gap, can top to parking brake knob",
+      "value": "0 (rim meets or overlaps the knob edge in all three upright photos)",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "medium",
+      "note": "image plane only; contact versus a few mm in depth cannot be told from these photos"
+     },
+     {
+      "what": "image-plane gap, can top to trailer air supply knob",
+      "value": "about 30",
+      "unit": "mm",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "low",
+      "note": "IMG_4427 and IMG_4428 about 95 px against a 175 px can top (53 mm); IMG_4429, closer and lower, shows near overlap: perspective"
+     },
+     {
+      "what": "can tilt",
+      "value": "VOID",
+      "unit": "deg",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "none",
+      "note": "both cans show 12-15 deg in the image, same as each other: camera perspective, not lean"
+     }
+    ],
+    "attached_to": [
+     "holder_left_slanted"
+    ]
+   },
+   {
+    "id": "can_middle",
+    "kind": "container",
+    "material": "aluminum can",
+    "purpose": "drink",
+    "loads": [
+     "tip moment"
+    ],
+    "observed": [
+     {
+      "what": "label volume",
+      "value": "8.4 FL OZ",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "medium"
+     }
+    ],
+    "attached_to": [
+     "holder_middle_round"
+    ]
+   },
+   {
+    "id": "hand_path",
+    "kind": "operator_hand_path",
+    "material": "the driver's hand",
+    "purpose": "pass the driver's hand between the round cup's contents and the parking brake knob to grip it and pull (apply) or push (release)",
+    "loads": [
+     "hand width and knuckle depth of this operator (a property of the hand, not of the cup)",
+     "height of whatever stands in the round cup",
+     "brake cycles per shift (engage and release)"
+    ],
+    "observed": [
+     {
+      "what": "image-plane gap, round-cup can top to parking brake knob edge",
+      "value": "about 53-55",
+      "unit": "mm",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "low",
+      "note": "IMG_4427 about 180 px, IMG_4428 about 175 px, against a 175 px can top (53 mm); depth VOID"
+     },
+     {
+      "what": "operator hand width at the knuckles",
+      "value": "VOID",
+      "unit": "mm",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "none",
+      "note": "measure the hand; not in the photos"
+     },
+     {
+      "what": "failure signature when the gap is too tight",
+      "channel": "voice",
+      "source": "owner, voice 2026-12-19 15:57 UTC (REFERENCE part 3)",
+      "tag": "OBSERVED",
+      "value": "event: brake engage or release; load: hand passes the cup; result: drink jostled, spill",
+      "unit": "text"
+     },
+     {
+      "what": "residue on the console tray around the holders",
+      "value": "dark residue and specks visible",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "medium",
+      "note": "what it is: VOID"
+     }
+    ],
+    "attached_to": [
+     "parking_brake_knob",
+     "can_middle"
+    ]
+   },
+   {
+    "id": "charger",
+    "kind": "charger",
+    "material": "VOID",
+    "purpose": "charge a device from the dash socket",
+    "loads": [
+     "cable strain",
+     "cable crossing the console"
+    ],
+    "observed": [
+     {
+      "what": "position",
+      "value": "plugged into a socket above the right holder; blue light on; yellow lead",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "medium"
+     }
+    ],
+    "attached_to": []
+   },
+   {
+    "id": "dash_switch_row",
+    "kind": "switch_row",
+    "material": "plastic",
+    "purpose": "driver switches",
+    "loads": [
+     "reach from the seat"
+    ],
+    "observed": [
+     {
+      "what": "labels left to right",
+      "value": "TC, blank, icon + OFF, SPARE, blank, icon, blank; storage pocket; guarded switch group with a red tab at right",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement",
+      "confidence": "medium",
+      "note": "icons not identified; no reading of what they control"
+     }
+    ],
+    "attached_to": []
+   }
+  ],
+  "trends": []
+ },
+ "scan": {
+  "scene": "truck cab cup holders below the brake valve knobs (real photos, owner, 2026-12-19)",
+  "source": {
+   "channel": "photo",
+   "files": [
+    "IMG_4427.jpeg",
+    "IMG_4428.jpeg",
+    "IMG_4429.jpeg",
+    "IMG_4430.jpeg"
+   ],
+   "stage_log": {
+    "S1": "VOID: not run",
+    "S2": "VOID: not run",
+    "S3": "VOID: not run",
+    "S4": "VOID: not run",
+    "S5": "ran: S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+   }
+  },
+  "environment": "VOID",
+  "problems": [],
+  "components": [
+   {
+    "id": "parking_brake_knob",
+    "kind": "parking_brake_valve_knob",
+    "material": "plastic (yellow)",
+    "purpose": "apply the tractor and trailer spring brakes when pulled; release when pushed",
+    "age_years": "VOID",
+    "OBSERVED": [
+     {
+      "what": "label text",
+      "value": "PARKING BRAKE / PULL TO APPLY / PUSH TO RELEASE / Bendix",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     },
+     {
+      "what": "shape",
+      "value": "square knob",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     }
+    ],
+    "COUPLED_TO": [],
+    "TO_BE_ASSESSED": [
+     {
+      "load": "pull force by hand to apply",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     },
+     {
+      "load": "clear swept space in front of the knob so a hand can grip and pull",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     },
+     {
+      "load": "accidental push or pull by an object",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     }
+    ]
+   },
+   {
+    "id": "trailer_air_supply_knob",
+    "kind": "trailer_supply_valve_knob",
+    "material": "plastic (red)",
+    "purpose": "supply air to the trailer when pushed; evacuate trailer supply when pulled (not for parking)",
+    "age_years": "VOID",
+    "OBSERVED": [
+     {
+      "what": "label text",
+      "value": "TRAILER AIR SUPPLY / NOT FOR PARKING / PULL TO EVACUATE / PUSH TO SUPPLY / Bendix",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     },
+     {
+      "what": "shape",
+      "value": "octagon knob",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     },
+     {
+      "what": "position relative to parking brake knob",
+      "value": "left of it, roughly level",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     }
+    ],
+    "COUPLED_TO": [],
+    "TO_BE_ASSESSED": [
+     {
+      "load": "pull force by hand",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     },
+     {
+      "load": "clear swept space in front of the knob",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     },
+     {
+      "load": "accidental push or pull by an object",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     }
+    ]
+   },
+   {
+    "id": "holder_left_slanted",
+    "kind": "cup_holder",
+    "material": "molded plastic",
+    "purpose": "hold a drink within reach without blocking the brake valve knobs",
+    "age_years": "VOID",
+    "OBSERVED": [
+     {
+      "what": "shape",
+      "value": "slanted slot, not round; its back wall curves up toward the knob panel",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     },
+     {
+      "what": "position",
+      "value": "directly below the parking brake knob; front-left of the console tray",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     }
+    ],
+    "COUPLED_TO": [],
+    "TO_BE_ASSESSED": [
+     {
+      "load": "drink weight and tip moment in turns and braking",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     },
+     {
+      "load": "clearance from container top to the knobs above",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     }
+    ]
+   },
+   {
+    "id": "holder_middle_round",
+    "kind": "cup_holder",
+    "material": "molded plastic",
+    "purpose": "hold a drink within reach",
+    "age_years": "VOID",
+    "OBSERVED": [
+     {
+      "what": "shape",
+      "value": "round, deep cup",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     },
+     {
+      "what": "can top height relative to left can top",
+      "value": "lower; the can sits deeper",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     }
+    ],
+    "COUPLED_TO": [],
+    "TO_BE_ASSESSED": [
+     {
+      "load": "drink weight and tip moment",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     }
+    ]
+   },
+   {
+    "id": "holder_right",
+    "kind": "cup_holder",
+    "material": "molded plastic",
+    "purpose": "holds pens and charging gear in use (drink holder by shape)",
+    "age_years": "VOID",
+    "OBSERVED": [
+     {
+      "what": "contents",
+      "value": "yellow highlighter, Sharpie marker, pens, white marker, black round item, cables",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     }
+    ],
+    "COUPLED_TO": [],
+    "TO_BE_ASSESSED": [
+     {
+      "load": "contents weight",
+      "status": "observed, degree VOID",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     }
+    ]
+   },
+   {
+    "id": "can_left",
+    "kind": "container",
+    "material": "aluminum can",
+    "purpose": "drink; also the scale reference",
+    "age_years": "VOID",
+    "OBSERVED": [
+     {
+      "what": "label volume",
+      "value": "8.4 FL OZ",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     },
+     {
+      "what": "image-plane gap, can top to parking brake knob",
+      "value": "0 (rim meets or overlaps the knob edge in all three upright photos)",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     },
+     {
+      "what": "image-plane gap, can top to trailer air supply knob",
+      "value": "about 30",
+      "unit": "mm",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     },
+     {
+      "what": "can tilt",
+      "value": "VOID",
+      "unit": "deg",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     }
+    ],
+    "COUPLED_TO": [
+     {
+      "to": "holder_left_slanted",
+      "kind": "cup_holder",
+      "carries": "load path: this part bears on or holds that part"
+     }
+    ],
+    "TO_BE_ASSESSED": [
+     {
+      "load": "tip moment",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     }
+    ]
+   },
+   {
+    "id": "can_middle",
+    "kind": "container",
+    "material": "aluminum can",
+    "purpose": "drink",
+    "age_years": "VOID",
+    "OBSERVED": [
+     {
+      "what": "label volume",
+      "value": "8.4 FL OZ",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     }
+    ],
+    "COUPLED_TO": [
+     {
+      "to": "holder_middle_round",
+      "kind": "cup_holder",
+      "carries": "load path: this part bears on or holds that part"
+     }
+    ],
+    "TO_BE_ASSESSED": [
+     {
+      "load": "tip moment",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     }
+    ]
+   },
+   {
+    "id": "hand_path",
+    "kind": "operator_hand_path",
+    "material": "the driver's hand",
+    "purpose": "pass the driver's hand between the round cup's contents and the parking brake knob to grip it and pull (apply) or push (release)",
+    "age_years": "VOID",
+    "OBSERVED": [
+     {
+      "what": "image-plane gap, round-cup can top to parking brake knob edge",
+      "value": "about 53-55",
+      "unit": "mm",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     },
+     {
+      "what": "operator hand width at the knuckles",
+      "value": "VOID",
+      "unit": "mm",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     },
+     {
+      "what": "failure signature when the gap is too tight",
+      "value": "event: brake engage or release; load: hand passes the cup; result: drink jostled, spill",
+      "unit": "text",
+      "channel": "voice",
+      "source": "owner, voice 2026-12-19 15:57 UTC (REFERENCE part 3)"
+     },
+     {
+      "what": "residue on the console tray around the holders",
+      "value": "dark residue and specks visible",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     }
+    ],
+    "COUPLED_TO": [
+     {
+      "to": "parking_brake_knob",
+      "kind": "parking_brake_valve_knob",
+      "carries": "load path: this part bears on or holds that part"
+     },
+     {
+      "to": "can_middle",
+      "kind": "container",
+      "carries": "load path: this part bears on or holds that part"
+     }
+    ],
+    "TO_BE_ASSESSED": [
+     {
+      "load": "hand width and knuckle depth of this operator (a property of the hand, not of the cup)",
+      "status": "observed, degree VOID",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     },
+     {
+      "load": "height of whatever stands in the round cup",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     },
+     {
+      "load": "brake cycles per shift (engage and release)",
+      "status": "observed, degree VOID",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     }
+    ]
+   },
+   {
+    "id": "charger",
+    "kind": "charger",
+    "material": "VOID",
+    "purpose": "charge a device from the dash socket",
+    "age_years": "VOID",
+    "OBSERVED": [
+     {
+      "what": "position",
+      "value": "plugged into a socket above the right holder; blue light on; yellow lead",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     }
+    ],
+    "COUPLED_TO": [],
+    "TO_BE_ASSESSED": [
+     {
+      "load": "cable strain",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     },
+     {
+      "load": "cable crossing the console",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     }
+    ]
+   },
+   {
+    "id": "dash_switch_row",
+    "kind": "switch_row",
+    "material": "plastic",
+    "purpose": "driver switches",
+    "age_years": "VOID",
+    "OBSERVED": [
+     {
+      "what": "labels left to right",
+      "value": "TC, blank, icon + OFF, SPARE, blank, icon, blank; storage pocket; guarded switch group with a red tab at right",
+      "unit": "text",
+      "channel": "vision_model",
+      "source": "S5 general VLM read (Claude, this session) of IMG_4427-4430; not a depth or segmentation measurement"
+     }
+    ],
+    "COUPLED_TO": [],
+    "TO_BE_ASSESSED": [
+     {
+      "load": "reach from the seat",
+      "status": "not observed",
+      "rate": "VOID",
+      "degree": "VOID",
+      "measure": "repeat the same measurement at two dates to get a rate"
+     }
+    ]
+   }
+  ],
+  "trajectories": [],
+  "mandate_suggestions": [],
+  "kind": "ASSESSMENT",
+  "note": "measurements and couplings only; no verdict, no pass/fail"
+ },
+ "bridge": {
+  "bits": "10100100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010010011000110111000001110110",
+  "report": {
+   "modality": "scene_structure",
+   "bit_depth": 3,
+   "bits": 290,
+   "checksum": "9420c42305fbec404f5acaf11bf5e26a5e460f5614b71158259a37276e5eb5ce",
+   "encoding_version": "0.1"
+  },
+  "layout": {
+   "header": "[n_parts 4b][n_links 4b]",
+   "per part": "[kind 3b] then per field [present 1b][sign 1b, signed fields only][magnitude 3b Gray]",
+   "fields": [
+    {
+     "name": "lean",
+     "from": "lean from true vertical",
+     "signed": true,
+     "unit": "deg",
+     "bands": [
+      0.0,
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      5.0,
+      10.0,
+      20.0
+     ]
+    },
+    {
+     "name": "lean_rate",
+     "from": "lean rate",
+     "signed": true,
+     "unit": "deg/year",
+     "bands": [
+      0.0,
+      0.1,
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      5.0,
+      10.0
+     ]
+    },
+    {
+     "name": "rel_depth",
+     "from": "median depth",
+     "signed": false,
+     "unit": "relative 0..1",
+     "bands": [
+      0.0,
+      0.125,
+      0.25,
+      0.375,
+      0.5,
+      0.625,
+      0.75,
+      0.875
+     ]
+    },
+    {
+     "name": "hinge_offset",
+     "from": "hinge offset",
+     "signed": false,
+     "unit": "m",
+     "bands": [
+      0.0,
+      0.002,
+      0.005,
+      0.01,
+      0.02,
+      0.05,
+      0.1,
+      0.2
+     ]
+    },
+    {
+     "name": "sag_ratio",
+     "from": "panel sag over span",
+     "signed": false,
+     "unit": "ratio",
+     "bands": [
+      0.0,
+      0.002,
+      0.005,
+      0.01,
+      0.02,
+      0.05,
+      0.1,
+      0.2
+     ]
+    }
+   ],
+   "per link": "[part index 4b][attached to part index 4b]",
+   "part record bits": 25
+  },
+  "part_order": [
+   "parking_brake_knob",
+   "trailer_air_supply_knob",
+   "holder_left_slanted",
+   "holder_middle_round",
+   "holder_right",
+   "can_left",
+   "can_middle",
+   "hand_path",
+   "charger",
+   "dash_switch_row"
+  ],
+  "decoded": {
+   "parts": [
+    {
+     "index": 0,
+     "kind": "VOID",
+     "lean": "VOID",
+     "lean_rate": "VOID",
+     "rel_depth": "VOID",
+     "hinge_offset": "VOID",
+     "sag_ratio": "VOID"
+    },
+    {
+     "index": 1,
+     "kind": "VOID",
+     "lean": "VOID",
+     "lean_rate": "VOID",
+     "rel_depth": "VOID",
+     "hinge_offset": "VOID",
+     "sag_ratio": "VOID"
+    },
+    {
+     "index": 2,
+     "kind": "VOID",
+     "lean": "VOID",
+     "lean_rate": "VOID",
+     "rel_depth": "VOID",
+     "hinge_offset": "VOID",
+     "sag_ratio": "VOID"
+    },
+    {
+     "index": 3,
+     "kind": "VOID",
+     "lean": "VOID",
+     "lean_rate": "VOID",
+     "rel_depth": "VOID",
+     "hinge_offset": "VOID",
+     "sag_ratio": "VOID"
+    },
+    {
+     "index": 4,
+     "kind": "VOID",
+     "lean": "VOID",
+     "lean_rate": "VOID",
+     "rel_depth": "VOID",
+     "hinge_offset": "VOID",
+     "sag_ratio": "VOID"
+    },
+    {
+     "index": 5,
+     "kind": "VOID",
+     "lean": "VOID",
+     "lean_rate": "VOID",
+     "rel_depth": "VOID",
+     "hinge_offset": "VOID",
+     "sag_ratio": "VOID"
+    },
+    {
+     "index": 6,
+     "kind": "VOID",
+     "lean": "VOID",
+     "lean_rate": "VOID",
+     "rel_depth": "VOID",
+     "hinge_offset": "VOID",
+     "sag_ratio": "VOID"
+    },
+    {
+     "index": 7,
+     "kind": "VOID",
+     "lean": "VOID",
+     "lean_rate": "VOID",
+     "rel_depth": "VOID",
+     "hinge_offset": "VOID",
+     "sag_ratio": "VOID"
+    },
+    {
+     "index": 8,
+     "kind": "VOID",
+     "lean": "VOID",
+     "lean_rate": "VOID",
+     "rel_depth": "VOID",
+     "hinge_offset": "VOID",
+     "sag_ratio": "VOID"
+    },
+    {
+     "index": 9,
+     "kind": "VOID",
+     "lean": "VOID",
+     "lean_rate": "VOID",
+     "rel_depth": "VOID",
+     "hinge_offset": "VOID",
+     "sag_ratio": "VOID"
+    }
+   ],
+   "links": [
+    {
+     "part": 5,
+     "attached_to": 2
+    },
+    {
+     "part": 6,
+     "attached_to": 3
+    },
+    {
+     "part": 7,
+     "attached_to": 0
+    },
+    {
+     "part": 7,
+     "attached_to": 6
+    }
+   ]
+  },
+  "round_trip_same_bits": true,
+  "every_value_inside_its_band": true,
+  "not_encodable_atm": "GIES octahedral tokens: no reading of scene parts onto O/I/X/D states exists",
+  "provenance": "DERIVED from the scene record; band edges PROPOSED; layout from the bridge repo's encoder conventions at d77b73e"
+ },
+ "reference": [
+  {
+   "at": "15:56:11 UTC",
+   "channel": "voice",
+   "tag": "OBSERVED",
+   "by": "the owner, by eye",
+   "text": "Well, as you can see, the curvature in there where the parking brake is, the parking brake, see how the can on the can sits right against that parking brake?"
+  },
+  {
+   "at": "15:57:02 UTC",
+   "channel": "voice",
+   "tag": "OBSERVED",
+   "by": "the owner, by eye",
+   "text": "And the other cup holder, you can't, he has to be a small can on the other cup holder. On the one on the right, because in order for you to be able to reach the parking brake knob, which is your trailer, which is the yellow one, you need to be able to have your hand maneuver between the cup and the parking brake so you can engage the brake.",
+   "label_reading_beside": "knob labels in the photos read yellow = PARKING BRAKE, red = TRAILER AIR SUPPLY (S5)",
+   "mapping": "'the one on the right' read as the round cup holding the second small can (right of the slanted slot); the pen holder is further right. DERIVED mapping, open to correction"
+  },
+  {
+   "at": "15:57:17 UTC",
+   "channel": "voice",
+   "tag": "OBSERVED",
+   "by": "the owner, by eye",
+   "text": "Otherwise, every time that you engage or disengage your brake, you're jostling your coffee and you're making a mess all over it."
+  }
+ ],
+ "comparison": [
+  {
+   "point": "curvature of the holder where the parking brake is",
+   "owner_part": 1,
+   "s5": "left holder is a slanted slot whose back wall curves up toward the knob panel, directly below the parking brake knob",
+   "result": "MATCH"
+  },
+  {
+   "point": "can against the parking brake knob",
+   "owner_part": 1,
+   "s5": "can rim meets or overlaps the knob's lower edge in all three upright photos; contact in depth VOID",
+   "result": "MATCH in the image plane; contact itself not measurable from these photos"
+  },
+  {
+   "point": "round cup also limited to a small can: hand must pass between cup and parking brake knob",
+   "owner_part": 2,
+   "s5": "before her read: MISSED. S5 listed the round cup and its can but no hand path. Added from her read: hand_path coupling, image-plane gap about 53-55 mm, hand width VOID",
+   "result": "MISMATCH (scanner missed a coupling that runs through the operator's hand); now modeled"
+  },
+  {
+   "point": "consequence: every brake engage or release jostles the drink and spills it",
+   "owner_part": 3,
+   "s5": "before her read: not present. Recorded from her words as the hand-path failure signature; residue is visible on the tray, what it is VOID",
+   "result": "MISMATCH (not inferable from a still photo); recorded as OBSERVED from her"
+  }
+ ],
+ "gaps": [
+  "no detector, segmenter or depth model run: every measured slot VOID",
+  "bridge layout has no clearance field: can-to-knob gap not encodable atm",
+  "hand-path gap needs the operator's hand measured and a depth reading; a still photo cannot show the spill, only the owner's operation does",
+  "cup holder, knob, container, charger, hand-path and switch-row kinds are outside the bridge kind table: encoded as VOID kind"
+ ]
+}
