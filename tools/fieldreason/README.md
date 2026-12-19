@@ -379,3 +379,22 @@ HEAT     parked passenger cars: about +40 F within an hour on 72-96 F days (McLa
 LOOSE    bottles and cans do not stay put on bumps and frost heaves: projectiles (her words only)
 LEFT OUT the call's gulping-vs-sipping claim: not checked
 ```
+
+## Stop-check (added 2026-12-19, owner's yes 17:28 UTC)
+
+Owner: "Have a tool that looks back and says, is it? Is it actually that? ... What has solved for that before? What
+has proven to be successful? What parts of that were not very successful? And so, are we actually looking at a
+stop, or is somebody telling me to stop when there's no reason for the stop?"
+
+```text
+FILES    stop_check.py, test_stop_check.py (5 tests), cases/stop_check_2026-12-19.json
+INPUT    a barrier claim ("it's turf", "who pays", "liability", "procedure", "jurisdiction", "data") + domain
+OUTPUT   per barrier class: precedents that beat it, mechanism, what failed or decayed, sources
+         CHOICE (precedent exists) | STOP (named physical constraint with its physics, no precedent) | VOID
+LIBRARY  ICS/FIRESCOPE (1970 fires), EMAC (1996, P.L. 104-321), MABAS (WI 1987, SB642 2006), fusion centers
+         (GAO 2007, 2010), FirstNet (P.L. 112-96, 2012), WisDOT county contracts (72 counties), I-35W 2021 failure
+         (NTSB: 130 vehicles, 6 killed; contracted monitoring deficient)
+CASES    her road-treatment case (county first, then state; 9 rigs, a floor; tow books as the gauge)
+         self-test: the call's own "who pays and who's liable" -> CHOICE on both (EMAC, MABAS, WisDOT)
+NOT      a judgment of whoever raised the barrier; CHOICE says a way exists, not that this case goes the same way
+```
