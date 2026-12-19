@@ -8,7 +8,8 @@ or thing that an AI wants to look at, they're able to be picked up, utilized, lo
 DECISION RECORD (JSON): {"decision": "...", "<tool>": {kwargs for that tool}, ...}
   a key present = that tool runs; a key absent = not run (listed as NOT_RUN, never as a pass)
 TOOLS
-  decision tools (this build)  trajectory · seeable · pf_interval · rank_moves · time_constant · promise_gap · gradient
+  decision tools               trajectory · seeable · pf_interval · rank_moves · time_constant · promise_gap · gradient
+  scanner                      scene_scan (scene record + optional requirements; assessment only)
   PR 981 set                   motivation · goal_envelope · root_cause · prevention_ledger · quiet_sensor ·
                                decision_channel · redundancy_layer · activation · capacity · label_revision ·
                                selection_basis · encoder_loss · split_clusters
@@ -29,6 +30,7 @@ from datetime import date
 import coupling_checks as cc
 import motivation as mo
 import promise_load as pl
+import scene_scan as ss
 import structural_move as sm
 import trajectory as tr
 
@@ -47,6 +49,7 @@ def _label_revision(label, label_revised=None, contents_changed=None, interval_d
 
 TOOLS = {
     "trajectory": tr.assess, "seeable": tr.seeable, "pf_interval": tr.pf_interval,
+    "scene_scan": ss.scan,
     "rank_moves": sm.rank_moves, "time_constant": sm.time_constant,
     "promise_gap": pl.promise_gap, "gradient": pl.gradient,
     "motivation": _motivation, "goal_envelope": cc.goal_envelope, "root_cause": cc.root_cause,

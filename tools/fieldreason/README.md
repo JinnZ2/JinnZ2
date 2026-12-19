@@ -1,4 +1,4 @@
-Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 more for the decision tools, stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
+Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
 fixed 2026-12-19); GPT not yet; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
 written by: Claude (Anthropic family) · fieldreason · 2026-12-19 · co-authored, CC0
 source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received). Owner request,
@@ -165,3 +165,35 @@ Not established (decision tools): Meadows' level for each move is a judgment cal
 Heinrich ratios, Schmidt and Hunter 1998, Weimar mechanism, BP Whiting lockout, CrowdStrike 2024, FAA Jan 2023 and
 Nov 2026 outages, hospital readmission penalties: cited in the talk, not re-read at source here. No other model
 family has read these tools.
+
+## Scanner (added 2026-12-19, stacked on PR #983)
+
+Owner, voice 2026-12-19 15:21-15:24 UTC: "any situation, any environment, can take a video, can scan it, and can break
+it down to the physics, the trajectory ... It is not a judgment tool." "they're kind of like suggestions, but they're
+not judgments ... we can give the measurements."
+
+```text
+FILES
+  scene_scan.py        scan(scene, requirements=None) · validate_scene() · mandate_overlay() · SceneExtractor (interface)
+  test_scene_scan.py   6 tests
+  cases/gate_scan_2026-12-19.json   gate worked case
+
+FLOW
+  video/photo/field note/voice ──EXTRACTOR (vision model or person; NOT here, stdlib has no vision)──▶ scene record
+  scene record ──validate_scene()──▶ problems listed, nothing filled
+  per component: purpose ──▶ loads to consider ──▶ OBSERVED (value, unit, channel, source)
+                                            ├──▶ COUPLED TO (load path)
+                                            └──▶ TO BE ASSESSED (rate, degree VOID; where to measure)
+  trends ──▶ anchored trajectory (trajectory.branch)
+  requirements (optional) ──▶ SUGGESTION "possible future conflict if trend holds"; never pass/fail
+
+GATE WORKED CASE (her stated observations tagged voice; everything else illustrative)
+  leaf (purpose: block entrance or exit) · hinge · clasp (weathering) · hinge post · latch post · soil
+  observed: gravity, tensile strength of the metals, weathering at the clasps, soil differentiation along the posts
+  trend: slope mismatch grows as the posts settle unevenly; anchor PARTIAL (energy base named, precedent VOID)
+  overlay: REQ-ILLUSTRATIVE-1 (not a real mandate) -> "watch": rate and current value VOID, so no crossing time
+```
+
+Not established (scanner): the loads-to-consider list per component kind is Claude's starter set; no video has been
+run through it; the gate's age ("let's say, 5 years") is her illustration; calibration against a real gate's
+history is the open test. Run through combine.py as "scene_scan".

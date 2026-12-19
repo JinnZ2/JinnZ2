@@ -1,0 +1,353 @@
+{
+ "scene": "farm gate, two posts, one swinging leaf",
+ "source": {
+  "channel": "voice",
+  "extractor": "human (owner's spoken account); no video processed"
+ },
+ "environment": {
+  "exposure": "outdoors, weathering (her word)",
+  "climate": "VOID",
+  "soil": "VOID"
+ },
+ "problems": [],
+ "components": [
+  {
+   "id": "leaf",
+   "kind": "gate_leaf",
+   "material": "metal (her word)",
+   "purpose": "block entrance or exit (her words)",
+   "age_years": 5,
+   "OBSERVED": [
+    {
+     "what": "gravity on the leaf (named as a force)",
+     "value": "VOID",
+     "unit": "VOID",
+     "channel": "voice",
+     "source": "owner, voice 2026-12-19 15:21-15:24 UTC"
+    },
+    {
+     "what": "tensile strength of the metals (named as a factor)",
+     "value": "VOID",
+     "unit": "VOID",
+     "channel": "voice",
+     "source": "owner, voice 2026-12-19 15:21-15:24 UTC"
+    }
+   ],
+   "COUPLED_TO": [
+    {
+     "to": "hinge",
+     "kind": "hinge",
+     "carries": "load path: this part bears on or holds that part"
+    }
+   ],
+   "TO_BE_ASSESSED": [
+    {
+     "load": "gravity (self weight)",
+     "status": "observed, degree VOID",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    },
+    {
+     "load": "cantilever moment on the hinge side",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    },
+    {
+     "load": "wind on the leaf area",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    },
+    {
+     "load": "livestock or vehicle push",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    },
+    {
+     "load": "fatigue from open/close cycling",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    }
+   ]
+  },
+  {
+   "id": "hinge",
+   "kind": "hinge",
+   "material": "VOID",
+   "purpose": "hold the leaf to the hinge post and let it swing",
+   "age_years": "VOID",
+   "OBSERVED": [],
+   "COUPLED_TO": [
+    {
+     "to": "hinge_post",
+     "kind": "post",
+     "carries": "load path: this part bears on or holds that part"
+    }
+   ],
+   "TO_BE_ASSESSED": [
+    {
+     "load": "shear from leaf weight",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    },
+    {
+     "load": "wear at the pin",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    },
+    {
+     "load": "corrosion (weathering)",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    }
+   ]
+  },
+  {
+   "id": "clasp",
+   "kind": "clasp",
+   "material": "VOID",
+   "purpose": "hold the leaf closed to the latch post",
+   "age_years": "VOID",
+   "OBSERVED": [
+    {
+     "what": "corrosion (weathering) named for the clasps holding gates to the poles",
+     "value": "VOID",
+     "unit": "VOID",
+     "channel": "voice",
+     "source": "owner, voice 2026-12-19 15:21-15:24 UTC"
+    }
+   ],
+   "COUPLED_TO": [
+    {
+     "to": "latch_post",
+     "kind": "post",
+     "carries": "load path: this part bears on or holds that part"
+    }
+   ],
+   "TO_BE_ASSESSED": [
+    {
+     "load": "tension and shear when the leaf is pushed",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    },
+    {
+     "load": "corrosion (weathering)",
+     "status": "observed, degree VOID",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    },
+    {
+     "load": "wear at the catch",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    }
+   ]
+  },
+  {
+   "id": "hinge_post",
+   "kind": "post",
+   "material": "VOID",
+   "purpose": "carry the leaf's weight and moment",
+   "age_years": "VOID",
+   "OBSERVED": [
+    {
+     "what": "soil differentiation along the gateposts",
+     "value": "VOID",
+     "unit": "VOID",
+     "channel": "voice",
+     "source": "owner, voice 2026-12-19 15:21-15:24 UTC"
+    }
+   ],
+   "COUPLED_TO": [
+    {
+     "to": "soil",
+     "kind": "soil",
+     "carries": "load path: this part bears on or holds that part"
+    }
+   ],
+   "TO_BE_ASSESSED": [
+    {
+     "load": "moment from the gate leaf (hinge post)",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    },
+    {
+     "load": "frost heave",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    },
+    {
+     "load": "soil bearing and moisture change",
+     "status": "observed, degree VOID",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    },
+    {
+     "load": "rot or corrosion at grade",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    },
+    {
+     "load": "impact",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    }
+   ]
+  },
+  {
+   "id": "latch_post",
+   "kind": "post",
+   "material": "VOID",
+   "purpose": "give the clasp a fixed point",
+   "age_years": "VOID",
+   "OBSERVED": [
+    {
+     "what": "soil differentiation along the gateposts",
+     "value": "VOID",
+     "unit": "VOID",
+     "channel": "voice",
+     "source": "owner, voice 2026-12-19 15:21-15:24 UTC"
+    }
+   ],
+   "COUPLED_TO": [
+    {
+     "to": "soil",
+     "kind": "soil",
+     "carries": "load path: this part bears on or holds that part"
+    }
+   ],
+   "TO_BE_ASSESSED": [
+    {
+     "load": "moment from the gate leaf (hinge post)",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    },
+    {
+     "load": "frost heave",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    },
+    {
+     "load": "soil bearing and moisture change",
+     "status": "observed, degree VOID",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    },
+    {
+     "load": "rot or corrosion at grade",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    },
+    {
+     "load": "impact",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    }
+   ]
+  },
+  {
+   "id": "soil",
+   "kind": "soil",
+   "material": "VOID",
+   "purpose": "bear and fix the posts",
+   "age_years": "VOID",
+   "OBSERVED": [],
+   "COUPLED_TO": [],
+   "TO_BE_ASSESSED": [
+    {
+     "load": "moisture cycle",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    },
+    {
+     "load": "frost depth",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    },
+    {
+     "load": "compaction or erosion along the post line",
+     "status": "not observed",
+     "rate": "VOID",
+     "degree": "VOID",
+     "measure": "repeat the same measurement at two dates to get a rate"
+    }
+   ]
+  }
+ ],
+ "trajectories": [
+  {
+   "path": "slope mismatch grows as the posts settle unevenly",
+   "anchor": {
+    "status": "PARTIAL",
+    "energy_base": "gravity and the leaf's moment on the hinge post, over soil that differs along the posts",
+    "precedent": "VOID",
+    "missing": [
+     "precedent"
+    ],
+    "kept": true
+   },
+   "probability": "VOID",
+   "probability_by": "VOID",
+   "depends_on": [
+    "soil differs along the posts (observed)",
+    "moisture and frost cycles (VOID)"
+   ],
+   "component": "leaf",
+   "variable": "slope mismatch (gate vs its set line)",
+   "rate": "VOID"
+  }
+ ],
+ "mandate_suggestions": [
+  {
+   "requirement": "REQ-ILLUSTRATIVE-1",
+   "text": "gate latches closed without force (illustrative)",
+   "component": "leaf",
+   "kind": "SUGGESTION",
+   "line": "watch REQ-ILLUSTRATIVE-1: the trend on slope mismatch (gate vs its set line) is observed; rate or current value VOID, so no crossing time; measure it twice to get one",
+   "not": "not a judgment and not a pass/fail; the call stays with whoever owns the gate"
+  }
+ ],
+ "kind": "ASSESSMENT",
+ "note": "measurements and couplings only; no verdict, no pass/fail"
+}
