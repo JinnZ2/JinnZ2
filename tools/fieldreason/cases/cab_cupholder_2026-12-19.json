@@ -335,7 +335,43 @@
     "attached_to": []
    }
   ],
-  "trends": []
+  "trends": [],
+  "operator_read": {
+   "source": "operator (the owner), voice 2026-12-19 15:56-16:02 UTC",
+   "words": [
+    "Well, as you can see, the curvature in there where the parking brake is, the parking brake, see how the can on the can sits right against that parking brake?",
+    "And the other cup holder, you can't, he has to be a small can on the other cup holder. On the one on the right, because in order for you to be able to reach the parking brake knob, which is your trailer, which is the yellow one, you need to be able to have your hand maneuver between the cup and the parking brake so you can engage the brake.",
+    "Otherwise, every time that you engage or disengage your brake, you're jostling your coffee and you're making a mess all over it.",
+    "Yes, I put 2 Red Bulls in there so you could see. Where the space is on any position I try to put liquids.",
+    "And you can see that if you want to clear, I can clear a Red Bull and I can engage the brake safely. Anything bigger than that, and my hand, in order to position around that and to pull the brake, would have to either hyperflux towards the left, which is an awkward position and can cause multiple injuries if you're doing that repeatedly, or because that's just not a natural pull design. And when you have to engage and disengage the brake as many times as you do, that would not be handy. Or anything bigger than that Red Bull or an open container, I need to brush my hand against the open container, pushing it off to the right hand side, so that whatever would happen, and then when the brake springs out, then it pushes against it as well, creating the spill.",
+    "I can safely operate without any spills and without any unnecessary cleanups every brake engage with 8.4 ounce cans. So that is my diet."
+   ],
+   "motion_paths": [
+    "hand passes between the round cup's contents and the parking brake knob to pull or push it",
+    "parking brake knob springs back out on release"
+   ],
+   "duty_cycle": {
+    "what": "brake engage and release",
+    "count": "VOID",
+    "per": "shift",
+    "her_words": "when you have to engage and disengage the brake as many times as you do"
+   },
+   "failure_signatures": [
+    {
+     "event": "hand goes around the container toward the left ('hyperflux'), unnatural pull",
+     "result": "awkward position; she states it can cause multiple injuries if repeated"
+    },
+    {
+     "event": "hand brushes the open container, pushing it to the right; knob springs back out against it",
+     "result": "container pushed twice per cycle, spill"
+    }
+   ],
+   "consequences": [
+    "spill and cleanup on every brake cycle when the container is too big",
+    "repeated awkward pull; she states it can cause multiple injuries",
+    "container size limited to 8.4 fl oz cans or 8-ounce mugs: 'So that is my diet.'"
+   ]
+  }
  },
  "scan": {
   "scene": "truck cab cup holders below the brake valve knobs (real photos, owner, 2026-12-19)",
@@ -357,6 +393,46 @@
   },
   "environment": "VOID",
   "problems": [],
+  "OPERATOR_READ": {
+   "words": [
+    "Well, as you can see, the curvature in there where the parking brake is, the parking brake, see how the can on the can sits right against that parking brake?",
+    "And the other cup holder, you can't, he has to be a small can on the other cup holder. On the one on the right, because in order for you to be able to reach the parking brake knob, which is your trailer, which is the yellow one, you need to be able to have your hand maneuver between the cup and the parking brake so you can engage the brake.",
+    "Otherwise, every time that you engage or disengage your brake, you're jostling your coffee and you're making a mess all over it.",
+    "Yes, I put 2 Red Bulls in there so you could see. Where the space is on any position I try to put liquids.",
+    "And you can see that if you want to clear, I can clear a Red Bull and I can engage the brake safely. Anything bigger than that, and my hand, in order to position around that and to pull the brake, would have to either hyperflux towards the left, which is an awkward position and can cause multiple injuries if you're doing that repeatedly, or because that's just not a natural pull design. And when you have to engage and disengage the brake as many times as you do, that would not be handy. Or anything bigger than that Red Bull or an open container, I need to brush my hand against the open container, pushing it off to the right hand side, so that whatever would happen, and then when the brake springs out, then it pushes against it as well, creating the spill.",
+    "I can safely operate without any spills and without any unnecessary cleanups every brake engage with 8.4 ounce cans. So that is my diet."
+   ],
+   "motion_paths": [
+    "hand passes between the round cup's contents and the parking brake knob to pull or push it",
+    "parking brake knob springs back out on release"
+   ],
+   "duty_cycle": {
+    "what": "brake engage and release",
+    "count": "VOID",
+    "per": "shift",
+    "her_words": "when you have to engage and disengage the brake as many times as you do"
+   },
+   "failure_signatures": [
+    {
+     "event": "hand goes around the container toward the left ('hyperflux'), unnatural pull",
+     "result": "awkward position; she states it can cause multiple injuries if repeated"
+    },
+    {
+     "event": "hand brushes the open container, pushing it to the right; knob springs back out against it",
+     "result": "container pushed twice per cycle, spill"
+    }
+   ],
+   "consequences": [
+    "spill and cleanup on every brake cycle when the container is too big",
+    "repeated awkward pull; she states it can cause multiple injuries",
+    "container size limited to 8.4 fl oz cans or 8-ounce mugs: 'So that is my diet.'"
+   ],
+   "tag": "OBSERVED",
+   "source": "operator (the owner), voice 2026-12-19 15:56-16:02 UTC"
+  },
+  "incomplete_axes": [
+   "duty_cycle: count VOID"
+  ],
   "components": [
    {
     "id": "parking_brake_knob",

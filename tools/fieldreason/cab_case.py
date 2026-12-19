@@ -184,7 +184,24 @@ def cab_scene() -> dict:
             "source": {"channel": "photo", "files": PHOTOS, "stage_log": {
                 "S1": "VOID: not run", "S2": "VOID: not run", "S3": "VOID: not run", "S4": "VOID: not run",
                 "S5": "ran: " + SRC}},
-            "scale_reference": CAN, "components": comps, "trends": []}
+            "scale_reference": CAN, "components": comps, "trends": [], "operator_read": cab_operator_read()}
+
+
+def cab_operator_read() -> dict:
+    """The owner's read as the standing operator_read block. Her words raw; slot sorting is Claude's (DERIVED)."""
+    return {
+        "source": "operator (the owner), voice 2026-12-19 15:56-16:02 UTC",
+        "words": [p["text"] for p in REFERENCE],
+        "motion_paths": ["hand passes between the round cup's contents and the parking brake knob to pull or push it",
+                         "parking brake knob springs back out on release"],
+        "duty_cycle": {"what": "brake engage and release", "count": VOID, "per": "shift",
+                       "her_words": "when you have to engage and disengage the brake as many times as you do"},
+        "failure_signatures": [{"event": b["path"], "result": b["result"]} for b in FAILURE_BRANCHES
+                               if b["branch"] in ("A", "B")],
+        "consequences": ["spill and cleanup on every brake cycle when the container is too big",
+                         "repeated awkward pull; she states it can cause multiple injuries",
+                         "container size limited to 8.4 fl oz cans or 8-ounce mugs: 'So that is my diet.'"],
+    }
 
 
 def compare(scene: dict) -> list:

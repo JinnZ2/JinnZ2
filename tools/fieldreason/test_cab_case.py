@@ -40,5 +40,22 @@ class CabCase(unittest.TestCase):
         self.assertTrue(b["round_trip_same_bits"] and b["every_value_inside_its_band"])
 
 
+class OperatorRead(unittest.TestCase):
+    def test_cab_case_fills_operator_read(self):
+        r = cc.run()["scan"]
+        op = r["OPERATOR_READ"]
+        self.assertEqual(op["tag"], "OBSERVED")
+        self.assertEqual(op["words"], [p["text"] for p in cc.REFERENCE])
+        self.assertEqual(r["incomplete_axes"], ["duty_cycle: count VOID"])
+
+    def test_case_without_operator_read_marked_incomplete(self):
+        import scene_scan as ss
+        r = ss.scan(ss.gate_scene())
+        self.assertEqual(r["OPERATOR_READ"]["words"], "VOID")
+        self.assertEqual(len(r["incomplete_axes"]), len(ss.OPERATOR_SLOTS))
+        self.assertTrue(all("motion/use unobserved" in a for a in r["incomplete_axes"]))
+        self.assertEqual(r["problems"], [])  # incomplete on use axes, not a malformed record
+
+
 if __name__ == "__main__":
     unittest.main()

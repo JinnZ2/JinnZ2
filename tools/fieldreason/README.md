@@ -1,4 +1,4 @@
-Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; 8 for the vision sequence; 7 for the bridge output; 4 for the cab case; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
+Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; 8 for the vision sequence; 7 for the bridge output; 6 for the cab case and operator read; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
 fixed 2026-12-19); GPT not yet; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
 written by: Claude (Anthropic family) · fieldreason · 2026-12-19 · co-authored, CC0
 source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received). Owner request,
@@ -264,7 +264,7 @@ states exists, so not encodable atm. Hinge offset and panel sag have slots but n
 ### First real-picture case: truck cab cup holders (added 2026-12-19)
 
 ```text
-FILES   cab_case.py, test_cab_case.py (4 tests), cases/cab_cupholder_2026-12-19.json
+FILES   cab_case.py, test_cab_case.py (6 tests), cases/cab_cupholder_2026-12-19.json
 INPUT   four phone photos from the owner; S1-S4 not run (VOID); S5 = general VLM read by Claude, every field tagged
         with source and confidence; scale = 250 ml slim can, 133 mm x 53 mm (Crown Holdings product page)
 REF     the owner's by-eye read, six voice parts, raw, OBSERVED; drink positions = the two cans (her placement)
@@ -278,4 +278,21 @@ BRANCH  bigger than the small can: A hand around to the left, repeated strain; B
 OUTCOME clearance -> container size -> diet: "So that is my diet." (her words)
 EFFECT  her words: container size (8-ounce mug or can) set by the clearance; OBSERVED
 BRIDGE  290 bits, round trip same bits; most fields VOID; no clearance field in the layout (not encodable atm)
+```
+
+### Operator read: standing field on every scene record (added 2026-12-19)
+
+Owner, voice 2026-12-19 16:03 UTC: "let's do that for right now, because once the video is able to capture moving
+aspects, then these things can be captured in real life. But at least it's a starting point and more than we had
+yesterday."
+
+```text
+WHY      cab case: the stills caught what sits still (slot curve, can rim at the knob) and missed everything that
+         exists only in use (hand path, knob spring-back, number of pulls). The operator is the only sensor for those.
+FIELD    scene["operator_read"] = {source, words (raw, OBSERVED), motion_paths, duty_cycle {what, count, per},
+                                   failure_signatures, consequences}
+SCAN     scan() returns OPERATOR_READ and incomplete_axes; an empty slot is VOID and listed as
+         "<slot>: motion/use unobserved"; a duty cycle without a count adds "duty_cycle: count VOID".
+         Not a validation problem: the record is well formed, only unobserved on those axes.
+LATER    a video stage that captures motion can fill motion_paths and duty_cycle; until then they come from the operator.
 ```

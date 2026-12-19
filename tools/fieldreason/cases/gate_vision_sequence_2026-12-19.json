@@ -302,6 +302,22 @@
   },
   "environment": "VOID",
   "problems": [],
+  "OPERATOR_READ": {
+   "words": "VOID",
+   "motion_paths": "VOID",
+   "duty_cycle": "VOID",
+   "failure_signatures": "VOID",
+   "consequences": "VOID",
+   "tag": "VOID",
+   "source": "VOID"
+  },
+  "incomplete_axes": [
+   "words: motion/use unobserved",
+   "motion_paths: motion/use unobserved",
+   "duty_cycle: motion/use unobserved",
+   "failure_signatures: motion/use unobserved",
+   "consequences: motion/use unobserved"
+  ],
   "components": [
    {
     "id": "hinge_post",
