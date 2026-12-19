@@ -1,0 +1,221 @@
+[
+ {
+  "id": "W1",
+  "source": "owner 13:37 UTC (farm, iced tea)",
+  "result": {
+   "process": "farm chores",
+   "goes_toward": "animals tended, crops in",
+   "actor": {
+    "who": "farmer",
+    "kind": "human",
+    "box": "whole map"
+   },
+   "state": "PRESENT",
+   "first_break": null,
+   "first_break_text": null,
+   "nodes": [
+    {
+     "node": "N1",
+     "value": true
+    },
+    {
+     "node": "N2",
+     "value": true,
+     "step": null,
+     "note": "main line complete or all taken"
+    },
+    {
+     "node": "N3",
+     "value": true,
+     "side_steps": 0
+    },
+    {
+     "node": "N4",
+     "value": true,
+     "held_by": null
+    }
+   ],
+   "side_links": [],
+   "void": [],
+   "never": "no character, laziness or pep-talk reading: a break is located at a node with its condition"
+  }
+ },
+ {
+  "id": "W2",
+  "source": "owner 13:11-13:18 UTC (trailer sweep, top-stacked freight)",
+  "result": {
+   "process": "store delivery cycle",
+   "goes_toward": "clean trailer accepted at the next load",
+   "actor": {
+    "who": "dock crew",
+    "kind": "crew",
+    "box": "dock"
+   },
+   "state": "BROKEN",
+   "first_break": "N1",
+   "first_break_text": "PROCESS_KNOWN: actor holds the process the step goes toward",
+   "nodes": [
+    {
+     "node": "N1",
+     "value": false
+    },
+    {
+     "node": "N2",
+     "value": true,
+     "step": "sweep"
+    },
+    {
+     "node": "N3",
+     "value": false,
+     "side_steps": 1
+    },
+    {
+     "node": "N4",
+     "value": false,
+     "held_by": "signal_not_delivered"
+    }
+   ],
+   "side_links": [
+    {
+     "step": "catch_top",
+     "action": "pull top-stacked freight before it tips at the reefer",
+     "feeds_back_to": "accept",
+     "seen": false,
+     "crosses_box": true
+    }
+   ],
+   "void": [],
+   "never": "no character, laziness or pep-talk reading: a break is located at a node with its condition"
+  }
+ },
+ {
+  "id": "W3",
+  "source": "owner 13:34-13:35 UTC ('I start ... then people will follow')",
+  "result": {
+   "process": "dock leveler raised",
+   "goes_toward": "trailer ready to unload",
+   "actor": {
+    "who": "receiver",
+    "kind": "human",
+    "box": "whole map"
+   },
+   "state": "BROKEN",
+   "first_break": "N4",
+   "first_break_text": "STEP_TAKEN: the known step is being acted on",
+   "nodes": [
+    {
+     "node": "N1",
+     "value": true
+    },
+    {
+     "node": "N2",
+     "value": true,
+     "step": "push_button"
+    },
+    {
+     "node": "N3",
+     "value": true,
+     "side_steps": 0
+    },
+    {
+     "node": "N4",
+     "value": false,
+     "held_by": "nobody_started"
+    }
+   ],
+   "side_links": [],
+   "void": [],
+   "never": "no character, laziness or pep-talk reading: a break is located at a node with its condition"
+  }
+ },
+ {
+  "id": "W4",
+  "source": "owner 13:58 UTC (trees, animals, humans: same thing)",
+  "result": {
+   "process": "canopy gap",
+   "goes_toward": "leaf area in light",
+   "actor": {
+    "who": "maple",
+    "kind": "plant",
+    "box": "whole map"
+   },
+   "state": "PRESENT",
+   "first_break": null,
+   "first_break_text": null,
+   "nodes": [
+    {
+     "node": "N1",
+     "value": true
+    },
+    {
+     "node": "N2",
+     "value": true,
+     "step": null,
+     "note": "main line complete or all taken"
+    },
+    {
+     "node": "N3",
+     "value": true,
+     "side_steps": 0
+    },
+    {
+     "node": "N4",
+     "value": true,
+     "held_by": null
+    }
+   ],
+   "side_links": [],
+   "void": [],
+   "never": "no character, laziness or pep-talk reading: a break is located at a node with its condition"
+  }
+ },
+ {
+  "id": "W5",
+  "source": "owner 13:24 UTC (production control, QC off-limits)",
+  "result": {
+   "process": "production run",
+   "goes_toward": "good parts out",
+   "actor": {
+    "who": "production control",
+    "kind": "human",
+    "box": "desk"
+   },
+   "state": "BROKEN",
+   "first_break": "N3",
+   "first_break_text": "SIDE_LINK_SEEN: actor sees how a side step feeds back",
+   "nodes": [
+    {
+     "node": "N1",
+     "value": true
+    },
+    {
+     "node": "N2",
+     "value": true,
+     "step": null,
+     "note": "main line complete or all taken"
+    },
+    {
+     "node": "N3",
+     "value": false,
+     "side_steps": 1
+    },
+    {
+     "node": "N4",
+     "value": true,
+     "held_by": null
+    }
+   ],
+   "side_links": [
+    {
+     "step": "qc_read",
+     "action": "read QC findings on the floor",
+     "feeds_back_to": "schedule",
+     "seen": false,
+     "crosses_box": true
+    }
+   ],
+   "void": [],
+   "never": "no character, laziness or pep-talk reading: a break is located at a node with its condition"
+  }
+ }
+]

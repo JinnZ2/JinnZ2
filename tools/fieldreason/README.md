@@ -1,0 +1,111 @@
+Status: PROPOSED. Built and tested 2026-12-19 (27 tests, stdlib unittest). Not read by another model family; not
+field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
+written by: Claude (Anthropic family) · fieldreason · 2026-12-19 · co-authored, CC0
+source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received). Owner request,
+13:57 UTC: "if you look through this conversation and pull out the things that AIs should know, we could make
+tools around those items."
+
+# fieldreason
+
+Python 3 stdlib only, no network, runs on a phone. Twelve readings an AI tends to miss, pulled from one talk about
+dock work, idling, production control, hiring and certificates. One tool for the first (motivation), one shared
+record with a small check each for the rest.
+
+```text
+FILES
+  motivation.py           item 1: motivation as a verb (N1..N4 trace + reading audit)
+  coupling_checks.py      items 2-12: shared record + one check function each
+  test_fieldreason.py     27 tests
+  cases/items_2026-12-19.json               shared record, exported (test keeps it current)
+  cases/motivation_worked_2026-12-19.json   motivation worked cases W1-W5
+
+RUN
+  python3 motivation.py                     worked cases
+  python3 motivation.py --audit "text"      flag social/judgment readings of "motivation"
+  python3 coupling_checks.py                item map, one worked case each
+  python3 -m unittest test_fieldreason.py
+```
+
+## Item 1: motivation (owner's definition, OBSERVED)
+
+> "Motivation is knowing a step to take, taking that step. That action. ... Motivation is not projecting some kind
+> of judgment on somebody. ... It is just knowing the next step and doing it."
+> "We talk about trees being motivated. We talk about animals being motivated. If we talk about humans being
+> motivated, same thing."
+
+```text
+process ──▶ next step ──▶ action                 N1 PROCESS_KNOWN
+   N1          N2           N4                   N2 NEXT_STEP_KNOWN
+                ╲                                N3 SIDE_LINK_SEEN (side step that looks unrelated feeds back)
+                 ╲── side step ──▶ feeds back    N4 STEP_TAKEN; if known and not taken: WHAT CONDITION held it
+                        N3
+hold conditions (starter set): resource_missing · permission_withheld · outside_envelope · nobody_started ·
+                               step_not_visible · signal_not_delivered
+segmentation: an actor in a box sees only its box; a side link that crosses a box edge breaks N3
+
+WORKED (inputs are Claude's reading of her account, DERIVED)
+  W1 farm, iced tea, "take a sip, put it down, and go"     PRESENT
+  W2 dock crew box, trailer sweep, top-stacked freight      BROKEN N1 (process past the box not held), N3 unseen
+  W3 receiver at the leveler button, nobody started         BROKEN N4, held_by nobody_started
+  W4 maple extending toward a canopy gap                    PRESENT (same structure, no human-only layer)
+  W5 production control kept off the floor and QC           BROKEN N3 (QC side link sits in another box)
+```
+
+The reading audit flags terms the owner named as wrong for her word (laziness, pep speech, judging, talking about,
+advertising, life coach) plus a short PROPOSED extension (mindset, willpower, work ethic ...). A term under negation
+in its own sentence is reported, not flagged. A flag is a question for the reader, not a verdict.
+
+## Items 2-12 (coupling_checks.py)
+
+```text
+id  item                                   check              case from the talk                  verdict
+ 2  goal coupled to operating envelope     goal_envelope      no-idling at -20 F: engine, cab     GOAL_BREAKS_COUPLED_ENTITY
+ 3  chain backward, not the last link      root_cause         dock plate / cluttered button       HIERARCHY_INVERTED
+ 4  prevention unrecorded; quiet sensor    prevention_ledger  sweep, top freight; reports stop    2 uncounted; SENSOR_OFFLINE
+                                           + quiet_sensor
+ 5  desk decides on filtered data          decision_channel   production control, QC off-limits   FILTERED_ONLY
+ 6  redundancy at the wrong layer          redundancy_layer   tablet + app + buzzer -> 1 person   REDUNDANCY_AT_WRONG_LAYER
+ 7  activation: one start, others follow   activation         receiver moves once she walks up    ACTIVATION_THRESHOLD
+ 8  underloaded capacity                   capacity           800 hp engine run at 100            UNDERLOAD, BASELINE_LOCK_IN
+ 9  same label, changed contents           label_revision     old SDS on new powder; certificate  STALE; NO_REVISION_DATE
+ 10 procurement logic pointed at people    selection_basis    "box from China" hiring             PROCUREMENT_LOGIC
+ 11 tacit knowledge, encoder loss          encoder_loss       school as the format encoder        LOSSY
+ 12 coupled facts in split text clusters   split_clusters     idling policy vs warm-up manuals    SPLIT
+```
+
+Each entry in the shared record carries: her words (OBSERVED), the corpus pull (PROPOSED: her report, not
+counted), the rule (DERIVED), the worked case, what already covers it in JinnZ2, and outside facts cited in the
+talk with their check status. Unfilled inputs return VOID. The underload threshold (0.40 of rated) is PROPOSED.
+Item 9's dates are ILLUSTRATIVE; she gave none.
+
+## What JinnZ2 already had (checked against main at d26d2176 and draft PR 979)
+
+```text
+item  coverage   where
+ 1    NEW        near: tools/fieldtools/precheck.py (TN24, general motive/moral layers; no motivation nodes)
+ 2    PARTLY     draft PR 979 tools/fixclaim/ (anti-idling, DPF/DEF claim audits); this is the general goal check
+ 3    PARTLY     dispatch/orders/WO-DECAUDIT1.md (order, not a tool); NOTICE_FOR_AI_ROLE_LIMIT.md (dock case)
+ 4    PARTLY     NOTICE_FOR_AI_ABSORBED_COST.md (notice, no ledger or sensor check)
+ 5    PARTLY     dispatch/orders/WO-BIOEXEMPT1_Q1-evidence-notes.md "OFFICE vs FLOOR" (notes)
+ 6    NEW
+ 7    NEW        feeds motivation.py hold condition nobody_started
+ 8    NEW        in this repo
+ 9    NEW        near: tools/tracetools/record_trace.py (field account vs record; different check)
+ 10   NEW        near: credential_primary.py (an operator frame, not a selection check)
+ 11   PARTLY     NOTICE_FOR_AI_UNSPOKEN_VARIABLES.md
+ 12   PARTLY     draft PR 979 C11 AI_PULLS (pulls near one label; this checks cluster splits)
+```
+
+## Corrected from the talk
+
+Apollo 1: a reply in the talk said the cabin "ran at low pressure on pure oxygen". In the pad test the cabin held pure
+oxygen slightly above sea-level pressure; the pure-oxygen choice came from the low-pressure flight design. The
+coupling point (a saving priced without what it was tied to) stands; the mechanism is fixed in item 2's record.
+
+## Not established
+
+- that the twelve are the full set from the talk; the 00:19-00:24 UTC idling/DPF talk is already in PR 979
+- any cited outside fact (HazCom three-month SDS rule, Toyota genchi genbutsu, Ford 1913-14 turnover, Rivera 2012,
+  Burning Glass, Polanyi 1966, wet-stacking load threshold): cited in the talk, not re-read at source here
+- the worked-case inputs are Claude's reading of a voice account; the owner has not checked them
+- the reading audit is a word-level screen: it misses readings made without its words
