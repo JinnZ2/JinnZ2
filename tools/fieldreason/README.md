@@ -1,4 +1,4 @@
-Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; 8 for the vision sequence; 7 for the bridge output; 11 for the cab case, hand checks and operator read; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
+Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; 8 for the vision sequence; 7 for the bridge output; 12 for the cab case, hand checks, climate and operator read; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
 fixed 2026-12-19); GPT not yet; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
 written by: Claude (Anthropic family) · fieldreason · 2026-12-19 · co-authored, CC0
 source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received). Owner request,
@@ -264,7 +264,7 @@ states exists, so not encodable atm. Hinge offset and panel sag have slots but n
 ### First real-picture case: truck cab cup holders (added 2026-12-19)
 
 ```text
-FILES   cab_case.py, test_cab_case.py (11 tests), cases/cab_cupholder_2026-12-19.json
+FILES   cab_case.py, test_cab_case.py (12 tests), cases/cab_cupholder_2026-12-19.json
 INPUT   four phone photos from the owner; S1-S4 not run (VOID); S5 = general VLM read by Claude, every field tagged
         with source and confidence; scale = 250 ml slim can, 133 mm x 53 mm (Crown Holdings product page)
 REF     the owner's by-eye read, six voice parts, raw, OBSERVED; drink positions = the two cans (her placement)
@@ -364,4 +364,18 @@ RESULT   every hand size (72-96 mm knuckles) is wider than a 53 mm can top: in p
          opening and the wrist runs beside the round can. Only height above the can tops keeps the hand clear: VOID,
          needs a tape. A taller container closes that height: her strain and spill branches.
 NOTE     her hand is nearer the camera than the cans, so the can cannot scale her hand; her hand stays VOID
+```
+
+### Climate as its own field (added 2026-12-19, owner's yes 16:22 UTC)
+
+```text
+WHY      one cab spec ships to every region; her words: "another thing that hasn't been calculated in. For regional
+         differences."
+COLD     her observation: -10 F, 3 hours at a receiver, everything in the truck freezes. Duluth record -41 F (NWS);
+         1991-2020 annual avg low 31.3 F (GLISA). January normals VOID (not read yet)
+FREEZE   ice about 9% less dense than water (USGS): sealed rigid containers fail; glass fractures (her rule: no glass)
+HEAT     parked passenger cars: about +40 F within an hour on 72-96 F days (McLaren, Null, Quinn 2005); truck cab VOID;
+         hot-region station VOID
+LOOSE    bottles and cans do not stay put on bumps and frost heaves: projectiles (her words only)
+LEFT OUT the call's gulping-vs-sipping claim: not checked
 ```

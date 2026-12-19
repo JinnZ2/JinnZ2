@@ -484,12 +484,64 @@ def operating_path_check() -> dict:
                              "the sleeve she wears in each season", "her hand breadth"]}
 
 
+# Operator's words on containers, glass, freezing and regions (voice call 2026-12-19, relayed as her words): OBSERVED.
+CONTAINER_WORDS = [
+    "these things do not come up and they do not allow modification for any kind of positioning of cups",
+    "I have to use plastic bottles. Glass bottles will break in here.",
+    "if there is a bumpy road or frost heaves or sudden shifts ... the bottles will not stay put. Cans will not stay put.",
+    ("You try to drink whatever you can as fast as you possibly can ... so that you drink it before you ... actually get "
+     "to where you have to engage the brake. And that's your hydration."),
+    "there can be no glass inside a truck. None.",
+    "if I have to wait at a receiver for 3 hours and let's say that it's -10 Fahrenheit outside, anything in my truck will freeze.",
+    "I suppose that is another thing that hasn't been calculated in. For regional differences.",
+]
+OPERATOR_BODY["hand_note_her_words"] = ("I'm a woman and my hands might be a little wider than most women's, but most "
+                                        "men's hands are larger than mine ... it's not workable.")
+OPERATOR_BODY["note"] = ("her hand not measured (VOID); by her words it may be wider than the female average and smaller "
+                         "than most men's; body mass does not determine hand size")
+
+# CLIMATE: its own field (owner's yes, 16:22 UTC). Same cab spec ships to every region; the load differs by climate.
+CLIMATE = {
+    "regions": {
+        "upper_midwest_winter": {
+            "her_observation": "-10 F at a receiver for 3 hours: anything in the truck freezes (OBSERVED, her words)",
+            "record_low_duluth_F": (-41, "NWS Duluth winter climate page: -41 F on 1885-01-02 (record, tied)"),
+            "normals": {"annual_avg_low_F": 31.3, "annual_avg_high_F": 49.3,
+                        "source": "GLISA (Univ. of Michigan) Duluth station page, 1991-2020",
+                        "january_normals": VOID},
+        },
+        "hot_region_summer": {"station": VOID, "normals": VOID,
+                              "note": "no hot-region station read yet; choose one on her routes"},
+    },
+    "parked_cab_heat": {
+        "value": "about +40 F inside within an hour on sunny 72-96 F days; 80% of the rise in the first 30 minutes",
+        "source": "McLaren, Null, Quinn 2005, Pediatrics (July), as reported by Stanford Medicine news 2005-07-05",
+        "scope": "passenger car study, not a truck cab: cab value VOID until measured",
+    },
+    "container_failures": [
+        {"container": "any sealed rigid container of water-based drink", "cold": "freezing: ice is about 9% less "
+         "dense than water, so the liquid expands as it freezes (USGS Water Science School)", "tag": "SOURCED"},
+        {"container": "glass", "cold": "expansion in a rigid sealed shell: fracture", "operator": "her words: no glass "
+         "in a truck", "tag": "DERIVED + OBSERVED"},
+        {"container": "aluminum can", "cold": "lid or seam bulge or split", "heat": "internal pressure rises, swelling",
+         "tag": "DERIVED, no source read"},
+        {"container": "plastic bottle", "cold": "bulges; usually survives", "heat": "softens", "tag": "DERIVED, no source read"},
+    ],
+    "loose_containers": {"hazard": "bottles and cans do not stay put on bumps, frost heaves, sudden shifts: "
+                                   "projectiles in the cab", "tag": "OBSERVED (her words) only; no source read"},
+    "workaround_observed": {"what": "plastic bottles and a thermos on the passenger seat, caps screwed tight; drink fast "
+                                    "before the next brake engagement", "tag": "OBSERVED (her words)"},
+    "left_out": "a claim from the call that gulping water is absorbed worse than sipping: not checked, left out",
+}
+
+
 def run() -> dict:
     scene = cab_scene()
     return {"scene": scene, "scan": ss.scan(scene), "bridge": bo.encode_scene(scene),
             "reference": REFERENCE, "outcome": OUTCOME, "hand_envelope": hand_envelope(), "from_above_check": from_above_check(),
             "operating_path_check": operating_path_check(), "top_view_photos": TOP_VIEW_PHOTO,
-            "operator_body": OPERATOR_BODY, "operator_stand_in": stand_in(),
+            "operator_body": OPERATOR_BODY, "climate": CLIMATE,
+            "container_words": {"text": CONTAINER_WORDS, "tag": "OBSERVED (her words)"}, "operator_stand_in": stand_in(),
             "wrist_forearm_sleeve": {"her_words": WRIST_WORDS, "tag": "OBSERVED", "dims": ARM, "sources": {
                 "ANSUR_1988": ANSUR_1988}, "rula": RULA_WRIST},
             "lateral_finger_gap_check": {"status": "superseded as the main test by hand_envelope (owner 16:06 UTC: "

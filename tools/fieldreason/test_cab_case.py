@@ -90,6 +90,16 @@ class StandIn(unittest.TestCase):
         self.assertTrue(st["sideways_approach"].startswith("contacts"))
 
 
+class Climate(unittest.TestCase):
+    def test_climate_field(self):
+        c = cc.run()["climate"]
+        self.assertIn("upper_midwest_winter", c["regions"])
+        self.assertEqual(c["regions"]["hot_region_summer"]["normals"], "VOID")
+        self.assertIn("not a truck cab", c["parked_cab_heat"]["scope"])
+        self.assertIn("left out", c["left_out"])
+        self.assertIn("no glass inside a truck", " ".join(cc.CONTAINER_WORDS).replace("can be no glass", "no glass"))
+
+
 class OperatorRead(unittest.TestCase):
     def test_cab_case_fills_operator_read(self):
         r = cc.run()["scan"]
