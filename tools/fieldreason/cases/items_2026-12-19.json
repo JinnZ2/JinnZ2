@@ -1,0 +1,352 @@
+[
+ {
+  "id": 1,
+  "name": "motivation is a verb",
+  "module": "motivation.py",
+  "her_words": [
+   "Motivation is knowing a step to take, taking that step. That action.",
+   "Motivation is not projecting some kind of judgment on somebody.",
+   "We talk about trees being motivated. We talk about animals being motivated."
+  ],
+  "ai_pull": "motivation as inner state or character: laziness, pep talk, life coach",
+  "rule": "locate the break at N1 process / N2 next step / N3 side link / N4 step taken + condition",
+  "covered_by": "NEW. Near: tools/fieldtools/precheck.py (TN24) flags added motive/moral layers in general; it has no motivation nodes",
+  "cited_facts": []
+ },
+ {
+  "id": 2,
+  "name": "goal coupled to operating envelope",
+  "check": "goal_envelope",
+  "her_words": [
+   "if the conditions are not safe for not idling, then not idling should not be a goal",
+   "We don't choose to turn on our tractors and let them run for an hour before breakfast ... It is something that we do to maintain our equipment."
+  ],
+  "ai_pull": "single-variable goal read as good in itself (idle less = good)",
+  "rule": "a goal holds only while every coupled machine and body stays in its working range",
+  "worked": {
+   "goal": "do not idle",
+   "verdict": "GOAL_BREAKS_COUPLED_ENTITY",
+   "outside": [
+    {
+     "entity": "engine",
+     "variable": "oil and fuel temperature at -20 F",
+     "inside": false
+    },
+    {
+     "entity": "operator",
+     "variable": "cab temperature on rest break",
+     "inside": false
+    }
+   ],
+   "void": [
+    {
+     "entity": "aftertreatment",
+     "variable": "exhaust temperature",
+     "inside": null
+    }
+   ],
+   "restated_goal": "keep aftertreatment, engine, operator inside their working range; pursue 'do not idle' as far as that allows",
+   "note": "no couplings listed = VOID: a goal with no coupling map is unchecked, not safe"
+  },
+  "covered_by": "PARTLY: draft PR 979 tools/fixclaim/ audits the anti-idling and DPF/DEF claims as cases; this is the general goal check",
+  "cited_facts": [
+   {
+    "fact": "Apollo 1 (1967-01-27): fire in a pure-oxygen cabin killed three crew on the pad",
+    "status": "CORRECTED from the talk: the talk said the cabin ran at low pressure; in that pad test it held pure O2 slightly ABOVE sea-level pressure. The pure-O2 choice was tied to low-pressure flight design; carried onto the pad it set the fire load. Coupling point stands; mechanism wording fixed. Not re-read at primary source in this build"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "name": "run the chain backward, not at the last link",
+  "check": "root_cause",
+  "her_words": [
+   "The cause point is having that button area cluttered with pallets and with heavy machinery.",
+   "she yells at me. The driver. When I am doing the safest thing that that spot allows."
+  ],
+  "ai_pull": "correct the person at the end of the chain (administrative/blame)",
+  "rule": "hierarchy of controls: elimination > substitution > engineering > administrative > PPE",
+  "worked": {
+   "applied_to": "receiver upset at driver on dock plate",
+   "applied_level": "blame",
+   "upstream_fix": "no clear standing spot at the button",
+   "upstream_fix_level": "elimination",
+   "verdict": "HIERARCHY_INVERTED: correction aimed at the last link",
+   "chain_backward": [
+    "receiver upset at driver on dock plate",
+    "driver stands on plate (most stable surface left)",
+    "no clear standing spot at the button",
+    "pinch point unguarded",
+    "pallets and equipment parked at the button",
+    "dock space limited (zoning)"
+   ]
+  },
+  "covered_by": "PARTLY: dispatch/orders/WO-DECAUDIT1.md (trace injuries upstream; order, not a tool); NOTICE_FOR_AI_ROLE_LIMIT.md (dock case)",
+  "cited_facts": [
+   {
+    "fact": "hierarchy of controls order",
+    "status": "standard NIOSH ordering; not re-read"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "name": "prevention leaves no record; a quiet sensor is not 'all fine'",
+  "check": "prevention_ledger + quiet_sensor",
+  "her_words": [
+   "It's like prevention. The whole damn thing, my whole life is like prevention.",
+   "I won't report anything I see ... And then suddenly an entire sensor network is offline."
+  ],
+  "ai_pull": "clean record = no hazard; fewer reports = fewer problems",
+  "rule": "count prevented failures; read silence as VOID until the sensor is known to be on",
+  "worked": {
+   "ledger": {
+    "prevention_actions": 3,
+    "uncounted": [
+     "sweep trailer",
+     "pull top-stacked freight at the reefer"
+    ],
+    "failures_prevented_uncounted": [
+     "next load rejects trailer, empty miles, washout",
+     "tipped freight, contamination"
+    ],
+    "void": [
+     "haul repaired pallets back to the DC"
+    ],
+    "note": "a prevented failure leaves no record; a clean record cannot show who prevented it"
+   },
+   "sensor": {
+    "verdict": "SENSOR_OFFLINE: silence carries no information about conditions"
+   }
+  },
+  "covered_by": "PARTLY: NOTICE_FOR_AI_ABSORBED_COST.md (clean record can mean absorbed cost; notice, no ledger)",
+  "cited_facts": []
+ },
+ {
+  "id": 5,
+  "name": "desk decides on filtered data",
+  "check": "decision_channel",
+  "her_words": [
+   "until you have that raw data, you can't make good decisions.",
+   "when the incentive was not to go to the floor and suddenly you can't go to QC and look"
+  ],
+  "ai_pull": "the report is the reality; the desk view is complete",
+  "rule": "raw floor data in, decide, return to the floor to check (go and see)",
+  "worked": {
+   "verdict": "FILTERED_ONLY: the desk sees only what got counted",
+   "inputs": [
+    {
+     "source": "dashboard",
+     "layer": "filtered"
+    },
+    {
+     "source": "QC findings",
+     "layer": "filtered"
+    }
+   ]
+  },
+  "covered_by": "PARTLY: dispatch/orders/WO-BIOEXEMPT1_Q1-evidence-notes.md 'OFFICE vs FLOOR' (notes)",
+  "cited_facts": [
+   {
+    "fact": "Toyota genchi genbutsu ('go and see')",
+    "status": "widely documented; not re-read"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "name": "redundancy at the wrong layer",
+  "check": "redundancy_layer",
+  "her_words": [
+   "Getting the alerts is not the problem. They have the alerts. They have two alert systems ... Then I'm the backup alert."
+  ],
+  "ai_pull": "more alerts = more reliable",
+  "rule": "the layer with the fewest units sets throughput; add capacity there",
+  "worked": {
+   "bottleneck_layer": "receiver on the dock",
+   "bottleneck_units": 1,
+   "redundant_layer": "senders (tablet, app, buzzer)",
+   "redundant_units": 3,
+   "verdict": "REDUNDANCY_AT_WRONG_LAYER"
+  },
+  "covered_by": "NEW",
+  "cited_facts": []
+ },
+ {
+  "id": 7,
+  "name": "activation energy: one start, others follow",
+  "check": "activation",
+  "her_words": [
+   "I show up, I start doing something that is supposed to be theirs, and they know it. And then suddenly the action starts taking place.",
+   "somebody needs to start the dang process."
+  ],
+  "ai_pull": "people did not act, so they did not know or did not care",
+  "rule": "knowledge present + no action + action after a start = threshold, located at N4 'nobody_started'",
+  "worked": {
+   "verdict": "ACTIVATION_THRESHOLD: knowledge present, action held until a start",
+   "start_step_counted": false,
+   "note": "the start is the leverage step; if it is not counted it is not paid and not planned for"
+  },
+  "worked_note": "counts from her dock account (one receiver, moved once she walked to the button)",
+  "covered_by": "NEW (feeds motivation.py N4 hold condition 'nobody_started')",
+  "cited_facts": []
+ },
+ {
+  "id": 8,
+  "name": "underloaded capacity",
+  "check": "capacity",
+  "her_words": [
+   "You wouldn't say to a machine ... that a machine operating at 100 horsepower ... was good enough. Consistently. If the whole engine was built for 800 horsepower",
+   "It is pure energy waste."
+  ],
+  "ai_pull": "a filled role = productive work",
+  "rule": "used / rated; underload is waste and degrades the unit; a baseline taken on it locks it in",
+  "worked": {
+   "rated": 800,
+   "used": 100,
+   "fraction": 0.125,
+   "threshold": 0.4,
+   "flags": [
+    "UNDERLOAD: unused capacity is waste, not efficiency",
+    "DEGRADATION_RISK: long light load wears the unit (engines: wet-stacking; people: unused skills fade) (PROPOSED transfer)",
+    "BASELINE_LOCK_IN: the next role is written around the worn-down reading"
+   ]
+  },
+  "covered_by": "NEW in this repo (biological load accounting lives elsewhere in the ecosystem; not checked)",
+  "cited_facts": [
+   {
+    "fact": "diesel wet-stacking under long light load",
+    "status": "widely documented; threshold value PROPOSED, not checked"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "name": "same label, changed contents",
+  "check": "label_revision",
+  "her_words": [
+   "you're looking at an old MSDS sheet still being labeled on something that is different nowadays just because it carries the same name.",
+   "Look at how old they are. What really matters is how much I still use them"
+  ],
+  "ai_pull": "same name = same thing; a certificate certifies now",
+  "rule": "a label speaks only between its revision date and the next contents change or interval",
+  "worked": {
+   "msds": {
+    "label": "specialty powder SDS",
+    "flags": [
+     "STALE: contents changed after the label was revised (same name, new process)",
+     "NO_INTERVAL: nothing triggers a recheck"
+    ]
+   },
+   "certificate": {
+    "label": "certificate",
+    "flags": [
+     "NO_REVISION_DATE: the label cannot be matched to the contents"
+    ]
+   }
+  },
+  "worked_note": "ILLUSTRATIVE dates: the owner gave no dates for the SDS; the shape is hers, the numbers are not",
+  "covered_by": "NEW. Near: tools/tracetools/record_trace.py (field account vs record; different check)",
+  "cited_facts": [
+   {
+    "fact": "OSHA HazCom 29 CFR 1910.1200(g)(5): revise the SDS within three months of new significant hazard information",
+    "status": "cited in the talk; not re-read here"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "name": "procurement logic pointed at people",
+  "check": "selection_basis",
+  "her_words": [
+   "everybody is just this large box that comes in from China ... they're all the same.",
+   "HR used to be about finding that talent and developing the talent."
+  ],
+  "ai_pull": "certificates and fit measure capability",
+  "rule": "count how much of selection rests on proxy labels and fit vs measured capability",
+  "worked": {
+   "proxy_fraction": 0.75,
+   "verdict": "PROCUREMENT_LOGIC: selects the box a person fits, not what they can do",
+   "criteria": [
+    {
+     "name": "degree",
+     "kind": "proxy_label"
+    },
+    {
+     "name": "certificate",
+     "kind": "proxy_label"
+    },
+    {
+     "name": "team fit",
+     "kind": "fit"
+    },
+    {
+     "name": "work sample",
+     "kind": "measured_capability"
+    }
+   ]
+  },
+  "covered_by": "NEW. Near: credential_primary.py (credential-led operator frame, not a selection check)",
+  "cited_facts": [
+   {
+    "fact": "Rivera 2012 (cultural matching in elite hiring); Burning Glass degree inflation report",
+    "status": "cited in the talk; not re-read here"
+   },
+   {
+    "fact": "Ford 1913-14 turnover ~370%",
+    "status": "cited in the talk; not re-read"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "name": "tacit knowledge and encoder loss",
+  "check": "encoder_loss",
+  "her_words": [
+   "what I learned from school and from colleges is how to put what I know into a familiar format of English that somebody else will be able to interpret."
+  ],
+  "ai_pull": "what can be written is what is known",
+  "rule": "list the channels the format drops; they stay in the body",
+  "worked": {
+   "carried": [
+    "verbal"
+   ],
+   "dropped": [
+    "kinesthetic",
+    "sound",
+    "smell",
+    "timing",
+    "spatial"
+   ],
+   "verdict": "LOSSY: the reader receives only the carried channels",
+   "note": "a channel not listed is not counted; this is a floor on the loss, not its size"
+  },
+  "covered_by": "PARTLY: NOTICE_FOR_AI_UNSPOKEN_VARIABLES.md (compressed statements carry more variables)",
+  "cited_facts": [
+   {
+    "fact": "Polanyi, 'we can know more than we can tell' (The Tacit Dimension, 1966)",
+    "status": "standard citation; not re-read"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "name": "coupled facts split across text clusters",
+  "check": "split_clusters",
+  "her_words": [
+   "AIs are being trained on a bunch of text, that is shown tangentially or in sequence, segmented in these different places, but also isolated. Now, those things aren't isolated.",
+   "It has nothing to do with social, it has to do with physics."
+  ],
+  "ai_pull": "'relational' read as social; coupled facts held as separate topics",
+  "rule": "when coupled facts sit in different clusters, write the coupling beside both",
+  "worked": {
+   "clusters": [
+    "emissions policy",
+    "maintenance manuals"
+   ],
+   "verdict": "SPLIT: coupled facts in separate clusters, link unwritten; write the coupling next to both"
+  },
+  "covered_by": "PARTLY: draft PR 979 C11 AI_PULLS (pulls near one label); this checks cluster splits",
+  "cited_facts": []
+ }
+]
