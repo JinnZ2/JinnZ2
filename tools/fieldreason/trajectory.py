@@ -21,6 +21,18 @@ RULE (DERIVED)
   3 if X is a gauge and the pushes act on the gauge, not the conditions: GAUGE_AS_GOAL
   4 restate: "set C1..Cn; read X as the gauge"
 
+ANCHOR (owner, voice 2026-12-19 15:04 UTC, agreeing to the field): "that allows anchor points of viewing the
+  different trajectories ... without being completely reasoning unanchored ... there's only about a 5% chance of that
+  trajectory happening, and that would only happen if this and this and this."
+  every trajectory (and every branch) carries:
+    energy_base  what flow or load drives it
+    precedent    where the same shape ran before
+    probability  her estimate or the reader's, with whose it is; VOID if none given
+    depends_on   the conditions it needs ("only if this and this and this")
+  both anchors -> ANCHORED (stands) · one -> PARTIAL (names the missing one) · neither -> UNANCHORED (kept apart,
+  never dropped). The field weights a trajectory; it does not gatekeep it: an anchored trajectory is real whether
+  or not anyone denies it.
+
 ALSO HERE
   seeable(): gray rhino vs black swan (was the path observable before the event?)
   pf_interval(): P-F curve; does the inspection interval fit inside the detect-to-fail window?
@@ -35,8 +47,29 @@ VOID = "VOID"
 DIRECTIONS = ("toward_failure", "neutral", "toward_health")
 
 
+def anchor(energy_base: Optional[str], precedent: Optional[str]) -> dict:
+    """ANCHORED with both, PARTIAL with one (names what is missing), UNANCHORED with neither (kept apart)."""
+    missing = [n for n, v in (("energy_base", energy_base), ("precedent", precedent)) if not v]
+    status = "ANCHORED" if not missing else ("UNANCHORED" if len(missing) == 2 else "PARTIAL")
+    return {"status": status, "energy_base": energy_base or VOID, "precedent": precedent or VOID,
+            "missing": missing, "kept": True}
+
+
+def branch(path: str, energy_base: Optional[str] = None, precedent: Optional[str] = None,
+           probability: Optional[float] = None, probability_by: Optional[str] = None,
+           depends_on: Optional[List[str]] = None) -> dict:
+    """One possible trajectory with its anchor, probability and the conditions it needs."""
+    if probability is not None and not 0 <= probability <= 1:
+        raise ValueError("probability is a fraction 0..1")
+    return {"path": path, "anchor": anchor(energy_base, precedent),
+            "probability": VOID if probability is None else probability,
+            "probability_by": probability_by or VOID,
+            "depends_on": depends_on if depends_on else VOID}
+
+
 def assess(goal: str, metric: str, metric_is_gauge: Optional[bool], pushes: List[dict],
-           conditions: List[dict], couplings: List[dict]) -> dict:
+           conditions: List[dict], couplings: List[dict], energy_base: Optional[str] = None,
+           precedent: Optional[str] = None, branches: Optional[List[dict]] = None) -> dict:
     """pushes: [{action, acts_on: 'metric'|'condition'|None}]
     conditions: [{condition, makes_metric_emerge: True|False|None}]
     couplings: [{variable, entity, direction: one of DIRECTIONS|None, delay: 'immediate'|'delayed'|None}]"""
@@ -73,8 +106,15 @@ def assess(goal: str, metric: str, metric_is_gauge: Optional[bool], pushes: List
         verdict = VOID
     restated = (f"set {', '.join(c['condition'] for c in emerge)}; read {metric} as the gauge"
                 if emerge else VOID)
+    anc = anchor(energy_base, precedent)
+    if anc["status"] != "ANCHORED":
+        void.append(f"anchor {anc['status']}: missing {', '.join(anc['missing'])}")
+    br = [branch(**b) for b in (branches or [])]
     return {"goal": goal, "metric": metric, "verdict": verdict, "flags": flags, "restated": restated,
-            "void": void, "note": "a trajectory, not a prediction: it names where pushing bends, not when it fails"}
+            "anchor": anc, "branches": br,
+            "unanchored_branches": [b["path"] for b in br if b["anchor"]["status"] == "UNANCHORED"],
+            "void": void, "note": "a trajectory, not a prediction: it names where pushing bends, not when it fails; "
+                                  "the anchor weights it, it does not gatekeep it"}
 
 
 def seeable(event: str, signals_before: List[dict]) -> dict:
@@ -114,7 +154,10 @@ def worked_cases() -> List[dict]:
                           [{"variable": "cold-start wear, fuel gel", "entity": "engine", "direction": "toward_failure",
                             "delay": "delayed"},
                            {"variable": "cab temperature on rest", "entity": "operator", "direction": "toward_failure",
-                            "delay": "immediate"}])},
+                            "delay": "immediate"}],
+                          energy_base="heat loss from engine and cab at low ambient temperature",
+                          precedent="tractor warm-up before plowing (owner 13:42 UTC); Apollo 1 pure-O2 trade "
+                                    "(cited, not re-read)")},
         {"id": "T2", "case": "school test scores (owner 14:16-14:26 UTC; her read: desire is the core)",
          "result": assess("raise test scores", "test score", True,
                           [{"action": "test prep, more testing time", "acts_on": "metric"}],
@@ -123,7 +166,10 @@ def worked_cases() -> List[dict]:
                            {"condition": "test content matched to this era (label drift, item 9)",
                             "makes_metric_emerge": None}],
                           [{"variable": "desire to learn what the test checks", "entity": "student",
-                            "direction": "toward_failure", "delay": "delayed"}])},
+                            "direction": "toward_failure", "delay": "delayed"}],
+                          energy_base="the pull: effort flows to the learning with the nearest payoff",
+                          precedent="1800s kids walking miles to a one-room school; twelve-year-olds leaving for the "
+                                    "family field (owner 14:17-14:19 UTC)")},
         {"id": "T3", "case": "hospital discharge target -> readmissions (named in the talk; details not re-read)",
          "result": assess("shorten length of stay", "discharge time", True,
                           [{"action": "discharge sooner", "acts_on": "metric"}], [],
@@ -135,7 +181,17 @@ def worked_cases() -> List[dict]:
                           [{"condition": "skilled base recruited and kept in house (old-timers as scouts)",
                             "makes_metric_emerge": True}],
                           [{"variable": "tacit knowledge leaving with each contractor handoff", "entity": "plant",
-                            "direction": "toward_failure", "delay": "delayed"}])},
+                            "direction": "toward_failure", "delay": "delayed"}],
+                          energy_base="cost gradient toward the cheaper contractor layer",
+                          precedent="US steel protection rounds while mini-mills changed the work (cited in the "
+                                    "talk, not re-read)",
+                          branches=[{"path": "patch inflow keeps the system up until a shock it cannot absorb",
+                                     "energy_base": "constant subsidy input", "precedent": "US steel 1970s-80s",
+                                     "probability": None, "depends_on": ["structure unchanged", "subsidy continues"]},
+                                    {"path": "promise-delivery gap feeds a blame story (Weimar shape)",
+                                     "energy_base": "unmet promises as pressure", "precedent": "Weimar (cited)",
+                                     "probability": None, "probability_by": None,
+                                     "depends_on": ["promises unbacked", "economic shocks", "a scapegoat sold"]}])},
         {"id": "T5", "case": "FAA ground stop 2026-11-13, one device floods the network (owner 14:53 UTC)",
          "result": seeable("FAA ground stop", [
              {"signal": "single-point message path, no rate limit at the edge", "observable_before": None,

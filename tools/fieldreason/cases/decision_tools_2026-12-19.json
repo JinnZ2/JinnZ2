@@ -13,8 +13,17 @@
      "GAUGE_AS_GOAL: pushes act on the gauge, not on the conditions that move it"
     ],
     "restated": "set cab and engine kept in range without the engine (APU, shore power, parking with hookups); read idle hours as the gauge",
+    "anchor": {
+     "status": "ANCHORED",
+     "energy_base": "heat loss from engine and cab at low ambient temperature",
+     "precedent": "tractor warm-up before plowing (owner 13:42 UTC); Apollo 1 pure-O2 trade (cited, not re-read)",
+     "missing": [],
+     "kept": true
+    },
+    "branches": [],
+    "unanchored_branches": [],
     "void": [],
-    "note": "a trajectory, not a prediction: it names where pushing bends, not when it fails"
+    "note": "a trajectory, not a prediction: it names where pushing bends, not when it fails; the anchor weights it, it does not gatekeep it"
    }
   },
   {
@@ -30,10 +39,19 @@
      "GAUGE_AS_GOAL: pushes act on the gauge, not on the conditions that move it"
     ],
     "restated": "set learning coupled to something the kid wants (AI prompts, building, the family field); feedback the same day; read test score as the gauge",
+    "anchor": {
+     "status": "ANCHORED",
+     "energy_base": "the pull: effort flows to the learning with the nearest payoff",
+     "precedent": "1800s kids walking miles to a one-room school; twelve-year-olds leaving for the family field (owner 14:17-14:19 UTC)",
+     "missing": [],
+     "kept": true
+    },
+    "branches": [],
+    "unanchored_branches": [],
     "void": [
      "condition 'test content matched to this era (label drift, item 9)': does it make test score emerge? look: cases where it held"
     ],
-    "note": "a trajectory, not a prediction: it names where pushing bends, not when it fails"
+    "note": "a trajectory, not a prediction: it names where pushing bends, not when it fails; the anchor weights it, it does not gatekeep it"
    }
   },
   {
@@ -50,8 +68,22 @@
      "GAUGE_AS_GOAL: pushes act on the gauge, not on the conditions that move it"
     ],
     "restated": "VOID",
-    "void": [],
-    "note": "a trajectory, not a prediction: it names where pushing bends, not when it fails"
+    "anchor": {
+     "status": "UNANCHORED",
+     "energy_base": "VOID",
+     "precedent": "VOID",
+     "missing": [
+      "energy_base",
+      "precedent"
+     ],
+     "kept": true
+    },
+    "branches": [],
+    "unanchored_branches": [],
+    "void": [
+     "anchor UNANCHORED: missing energy_base, precedent"
+    ],
+    "note": "a trajectory, not a prediction: it names where pushing bends, not when it fails; the anchor weights it, it does not gatekeep it"
    }
   },
   {
@@ -67,8 +99,51 @@
      "GAUGE_AS_GOAL: pushes act on the gauge, not on the conditions that move it"
     ],
     "restated": "set skilled base recruited and kept in house (old-timers as scouts); read plants announced as the gauge",
+    "anchor": {
+     "status": "ANCHORED",
+     "energy_base": "cost gradient toward the cheaper contractor layer",
+     "precedent": "US steel protection rounds while mini-mills changed the work (cited in the talk, not re-read)",
+     "missing": [],
+     "kept": true
+    },
+    "branches": [
+     {
+      "path": "patch inflow keeps the system up until a shock it cannot absorb",
+      "anchor": {
+       "status": "ANCHORED",
+       "energy_base": "constant subsidy input",
+       "precedent": "US steel 1970s-80s",
+       "missing": [],
+       "kept": true
+      },
+      "probability": "VOID",
+      "probability_by": "VOID",
+      "depends_on": [
+       "structure unchanged",
+       "subsidy continues"
+      ]
+     },
+     {
+      "path": "promise-delivery gap feeds a blame story (Weimar shape)",
+      "anchor": {
+       "status": "ANCHORED",
+       "energy_base": "unmet promises as pressure",
+       "precedent": "Weimar (cited)",
+       "missing": [],
+       "kept": true
+      },
+      "probability": "VOID",
+      "probability_by": "VOID",
+      "depends_on": [
+       "promises unbacked",
+       "economic shocks",
+       "a scapegoat sold"
+      ]
+     }
+    ],
+    "unanchored_branches": [],
     "void": [],
-    "note": "a trajectory, not a prediction: it names where pushing bends, not when it fails"
+    "note": "a trajectory, not a prediction: it names where pushing bends, not when it fails; the anchor weights it, it does not gatekeep it"
    }
   },
   {
@@ -270,8 +345,22 @@
      "GAUGE_AS_GOAL: pushes act on the gauge, not on the conditions that move it"
     ],
     "restated": "set learning coupled to what the kid wants; same-day feedback; read test score as the gauge",
-    "void": [],
-    "note": "a trajectory, not a prediction: it names where pushing bends, not when it fails"
+    "anchor": {
+     "status": "UNANCHORED",
+     "energy_base": "VOID",
+     "precedent": "VOID",
+     "missing": [
+      "energy_base",
+      "precedent"
+     ],
+     "kept": true
+    },
+    "branches": [],
+    "unanchored_branches": [],
+    "void": [
+     "anchor UNANCHORED: missing energy_base, precedent"
+    ],
+    "note": "a trajectory, not a prediction: it names where pushing bends, not when it fails; the anchor weights it, it does not gatekeep it"
    },
    "rank_moves": {
     "ranked": [

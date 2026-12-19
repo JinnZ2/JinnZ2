@@ -47,6 +47,35 @@ class Trajectory(unittest.TestCase):
     def test_worked(self):
         json.dumps(tr.worked_cases())
 
+    def test_anchor_states(self):
+        self.assertEqual(tr.anchor("load", "1913")["status"], "ANCHORED")
+        p = tr.anchor("load", None)
+        self.assertEqual((p["status"], p["missing"]), ("PARTIAL", ["precedent"]))
+        u = tr.anchor(None, None)
+        self.assertEqual(u["status"], "UNANCHORED")
+        self.assertTrue(u["kept"])
+
+    def test_unanchored_kept_not_dropped_and_verdict_unchanged(self):
+        kw = dict(goal="g", metric="x", metric_is_gauge=True, pushes=[{"action": "a", "acts_on": "metric"}],
+                  conditions=[], couplings=[{"variable": "v", "entity": "e", "direction": "toward_failure",
+                                             "delay": "delayed"}])
+        a = tr.assess(**kw)
+        b = tr.assess(**kw, energy_base="load", precedent="case")
+        self.assertEqual(a["verdict"], b["verdict"])
+        self.assertEqual(a["anchor"]["status"], "UNANCHORED")
+        self.assertEqual(b["anchor"]["status"], "ANCHORED")
+        r = tr.assess(**kw, branches=[{"path": "p1", "probability": 0.05, "probability_by": "owner",
+                                       "depends_on": ["a", "b", "c"]},
+                                      {"path": "p2", "energy_base": "e", "precedent": "q"}])
+        self.assertEqual(len(r["branches"]), 2)
+        self.assertEqual(r["unanchored_branches"], ["p1"])
+        self.assertEqual(r["branches"][0]["probability"], 0.05)
+        self.assertEqual(r["branches"][1]["probability"], "VOID")
+
+    def test_probability_range(self):
+        with self.assertRaises(ValueError):
+            tr.branch("p", probability=5)
+
 
 class Structural(unittest.TestCase):
     def test_program_first_and_rank(self):

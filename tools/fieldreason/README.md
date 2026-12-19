@@ -1,4 +1,4 @@
-Status: PROPOSED. Built and tested 2026-12-19 (26 tests for items 1-12; 17 more for the decision tools, stdlib unittest). Not read by another model family; not
+Status: PROPOSED. Built and tested 2026-12-19 (26 tests for items 1-12; 20 more for the decision tools, stdlib unittest). Not read by another model family; not
 field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
 written by: Claude (Anthropic family) · fieldreason · 2026-12-19 · co-authored, CC0
 source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received). Owner request,
@@ -125,13 +125,20 @@ FILES
   promise_load.py      promise_gap(): an unbacked promise widens a gap that is itself a load;
                        gradient(): a flow runs down a difference, motive NOT_REQUIRED (her correction)
   combine.py           one decision record, any subset of tools (these + the item 1-12 set), cross-links
-  test_decision_tools.py   17 tests
+  test_decision_tools.py   20 tests
   cases/decision_tools_2026-12-19.json   worked cases + the combined school demo
 
 RUN
   python3 combine.py --list              every tool name
   python3 combine.py --demo              school test scores, five tools together
   python3 combine.py record.json [--only trajectory,rank_moves]
+
+ANCHOR (owner agreed, voice 15:04 UTC: "that allows anchor points of viewing the different trajectories ... without
+being completely reasoning unanchored")
+  every trajectory and branch carries energy_base (what flow or load drives it) + precedent (where the same shape
+  ran before) + probability (with whose estimate) + depends_on ("only if this and this and this")
+  both -> ANCHORED · one -> PARTIAL (names the missing one) · neither -> UNANCHORED, kept apart, never dropped
+  the anchor weights a trajectory; it does not gatekeep it, and it never changes the trajectory verdict
 
 CROSS-LINKS (only when both tools ran)
   PATCH_ON_PATCH  trajectory at risk + first proposed move pushes on numbers
@@ -143,7 +150,7 @@ CROSS-LINKS (only when both tools ran)
 WORKED (inputs are Claude's reading of her account, DERIVED; numbers marked ILLUSTRATIVE where she gave none)
   T1 anti-idling rule                  TRAJECTORY_RISK  engine + operator bend; engine harm delayed
   T2 school test scores                TRAJECTORY_RISK  GAUGE_AS_GOAL; desire is the condition (her core)
-  T3 hospital discharge target         TRAJECTORY_RISK  readmission delayed; no emergence condition listed
+  T3 hospital discharge target         TRAJECTORY_RISK  readmission delayed; no emergence condition; UNANCHORED
   T4 onshoring, fissured contractors   TRAJECTORY_RISK  tacit knowledge leaks at each handoff
   T5 FAA ground stop 2026-11-13        GRAY_RHINO       a prior one-link outage was on record
   T6 daily hands-on vs quarterly check CATCHES_AT_P vs FINDS_OUT_AT_F
