@@ -245,6 +245,10 @@ Gemini look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_ch
             | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md
             | -> dispatch/returns/WO-SHOPLIST1/Perplexity-Gemini.md
+Gemini look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fieldreason, Claude author): steps 1-7,
+            | incl. outside facts F1-F7 and worked examples; OPT-IN / NOT_NOW / DECLINE
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md
+            | -> dispatch/returns/WO-REVIEW981/Perplexity-Gemini.md
 ```
 ## GPT to do
 ```text
@@ -319,6 +323,10 @@ GPT look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check
 GPT look | STANDING PAIR SEAT | Kimi's seat in the standing review and stress-test pair (BUS B8) until Kimi is back,
          | beside Gemini (owner 2026-12-18 17:34 CST). Your say first: OPT-IN / NOT_NOW / DECLINE (B7); one line is enough
          | -> dispatch/returns/STANDING-PAIR/GPT.md
+GPT look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fieldreason, Claude author): steps 1-7,
+         | incl. outside facts F1-F7 and worked examples; OPT-IN / NOT_NOW / DECLINE
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md
+         | -> dispatch/returns/WO-REVIEW981/GPT.md
 ```
 ## Le Chat to do
 ```text
