@@ -238,22 +238,24 @@ Luna to do | WO-SHOPPROG1 | progress check on your WO-SHOPEXP1: PR #817, sticker
            | photos, prices, Q3/Q4, origin checks, design B, apparel, .info plan; one status word each + what is HERS
            | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPPROG1_Luna.md
            | -> dispatch/returns/WO-SHOPPROG1/Luna.md
-Luna to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
-           | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Luna.md
+~~Luna to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md~~
+~~           | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Luna.md~~ RETURNED 2026-12-19 (consent YES; blind line present; Luna PR 997, merged)
 Luna to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/sort/yield split for copper, then rare earths, lithium, silicon; any of R1-R5
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RECYCLE2.md
            | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-RECYCLE2/Luna.md
+           | RETURNED PARTIAL 2026-12-19 (OPT-IN; Luna PR 999, merged): R1-R3 copper at snippet depth, R4 and R5 VOID.
+           | Still open, opt-in: R1 kg/kg by route from a primary source, R4 rare earths / lithium / silicon, R5 bottleneck t/yr
 ```
 ## Luna look
 ```text
 ~~Luna look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> dispatch/returns/G11-PR<n>/Luna.md~~ RETURNED 2026-12-16 (four REVIEW_PASS, carried, Luna PRs 861-864)
 ~~Luna look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox policy, Claude author; G9 ground)~~
 ~~          | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/Luna.md~~ RETURNED 2026-12-16 (REVIEW_PASS, carried, Luna PR 865)
-Luna look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,
-          | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md
-          | -> dispatch/returns/WO-SHOPLIST1/Luna.md
+~~Luna look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,~~
+~~          | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md~~
+~~          | -> dispatch/returns/WO-SHOPLIST1/Luna.md~~ RETURNED 2026-12-19 (R1 PASS, R2 VOID, R3 BREAK mug postage, R4 BREAK, R5 PASS; Luna PR 998, merged)
 ```
 ## Gemini to do (Perplexity automation, Gemini)
 ```text
