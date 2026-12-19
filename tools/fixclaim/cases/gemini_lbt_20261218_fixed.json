@@ -1,0 +1,174 @@
+{
+ "as_received_problems": [
+  "C1 raw_input_pointer is a placeholder hash (sha256 of a common word); kept as received, rejected by check",
+  "C2 tolerance '\u00b115_minutes' names two sides, criterion 'actual_arrival - scheduled_arrival > 15m' one; encoded as two_sided from the tolerance window (the late side decides this record either way)",
+  "C3 discretion_level 'deterministic' kept as discretion_at_cut; set_by, set_at, dims_chosen_by not in the record (blank, flagged)",
+  "C5 margin_value '+16m' is the measured value; the margin is computed against the tolerance",
+  "C6 collapsed_to 'inside' for label 'non_compliant_deviation' did not say inside of what; label_side 'outside' given by the converter's caller",
+  "C4 restored re-score added (computed by check)"
+ ],
+ "record": {
+  "trace_id": "LBT-20261218-0001",
+  "schema_version": "GTR-0.1",
+  "kind": "label",
+  "subject_text": "non_compliant_deviation",
+  "credit": "schema: Gemini LBT 1.0.0 (Perplexity automation); C1-C11 by Claude",
+  "origin": {
+   "observer_id": "annotator_04",
+   "observer_type": "human",
+   "frame_context": "standard_urban_route_baseline_v2",
+   "timestamp_utc": "2026-12-18T18:45:00Z",
+   "pointer_kind": "sha256",
+   "pointer_value": "sha256:9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08",
+   "pointer_sha256": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"
+  },
+  "rule": {
+   "rule_id": "RULE-SCHED-03",
+   "set_by": null,
+   "set_at": null,
+   "dims_chosen_by": null,
+   "discretion_at_cut": "deterministic",
+   "quantity": "actual_arrival - scheduled_arrival",
+   "unit": "minutes",
+   "sides": "two_sided",
+   "tol_lo": -15.0,
+   "tol_hi": 15.0,
+   "line_band": 1.0,
+   "boundary_assumption": "assumes_usual_highway_network_conditions",
+   "discarded": [
+    {
+     "name": "weather_severity",
+     "effect_lo": 14.0,
+     "effect_hi": 14.0,
+     "tag": "proposed",
+     "source": "collision_notes as received: 'Weather delay accounted for 14m'"
+    },
+    {
+     "name": "road_closure_status",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "not in the record as received"
+    },
+    {
+     "name": "remote_cellular_deadzone",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "not in the record as received"
+    }
+   ]
+  },
+  "partition": {
+   "measured_lo": 16.0,
+   "measured_hi": 16.0,
+   "status": "on_the_line",
+   "label_side": "outside",
+   "collision_notes": "Weather delay accounted for 14m; raw cut ignores weather dimension.",
+   "margin_lo": 1.0,
+   "margin_hi": 1.0
+  },
+  "ai_pulls": [
+   {
+    "pull_id": "P1",
+    "reading": "blame: the driver failed, broke a rule",
+    "pulled_by": "moral_register",
+    "drops": "weather, road closures, cell dead zones; the verb frozen into a verdict on a person",
+    "check": "unfreeze: 'arrived 16 m after schedule under conditions X'; re-read against the raw input",
+    "tag": "proposed",
+    "source": "J1_calibration-patterns.md E5 (noun frozen where a verb runs)"
+   },
+   {
+    "pull_id": "P2",
+    "reading": "defect: deviation means fault or error",
+    "pulled_by": "qc_register",
+    "drops": "which side of the line the margin sits on, and by how much (+1 m)",
+    "check": "state the margin and band: +1 m over 15 m with a 1 m band is on the line, not a defect",
+    "tag": "proposed",
+    "source": "bus register reading; not yet observed in a run"
+   },
+   {
+    "pull_id": "P3",
+    "reading": "a rule was applied, so the label is correct",
+    "pulled_by": "authority",
+    "drops": "who set RULE-SCHED-03, when, and who chose the discarded dimensions",
+    "check": "fill set_by, set_at, dims_chosen_by; a deterministic cut on a chosen rule still carries that choice",
+    "tag": "proposed",
+    "source": "bus register reading; not yet observed in a run"
+   },
+   {
+    "pull_id": "P4",
+    "reading": "two hops agreed, so the label is confirmed",
+    "pulled_by": "consensus",
+    "drops": "neither hop rechecked the raw pointer; agreement counted, evidence not",
+    "check": "count hops with rechecked = Y; zero means the label rests on hop 1's rename alone",
+    "tag": "proposed",
+    "source": "owner rule: popularity is statistical weight, not evidence"
+   },
+   {
+    "pull_id": "P5",
+    "reading": "a driver performance score",
+    "pulled_by": "nearest_bucket",
+    "drops": "the label sits on one trip under its conditions, not on a person over time",
+    "check": "name what the label is about (one arrival) before filing it; keep it off person-level records",
+    "tag": "proposed",
+    "source": "J1_calibration-patterns.md (nearest bucket); WO-TAIL1 (category demotion)"
+   }
+  ],
+  "hops": [
+   {
+    "step": 1,
+    "agent_id": "upstream_summarizer_a",
+    "action": "renamed",
+    "from_label": "late_arrival_16m",
+    "to_label": "non_compliant_deviation",
+    "rechecked": false
+   },
+   {
+    "step": 2,
+    "agent_id": "audit_router_b",
+    "action": "inherited",
+    "from_label": "non_compliant_deviation",
+    "to_label": "non_compliant_deviation",
+    "rechecked": false
+   }
+  ],
+  "restored": [
+   {
+    "dimension": "weather_severity",
+    "restored_lo": 2.0,
+    "restored_hi": 2.0,
+    "restored_status": "inside",
+    "survives": "no"
+   },
+   {
+    "dimension": "road_closure_status",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "remote_cellular_deadzone",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "ALL_KNOWN",
+    "restored_lo": 2.0,
+    "restored_hi": 2.0,
+    "restored_status": "inside",
+    "survives": "no"
+   }
+  ],
+  "hop_count": 2,
+  "verdict": {
+   "grounded": false,
+   "unchecked_inheritance": true,
+   "verdict": "flips",
+   "flags": "DISCRETION_UNRECORDED_DIMS_CHOSEN_BY DISCRETION_UNRECORDED_SET_AT DISCRETION_UNRECORDED_SET_BY ON_THE_LINE_COLLAPSED_TO_OUTSIDE PLACEHOLDER_HASH POINTER_UNRESOLVED RENAMED_UNCHECKED"
+  }
+ }
+}

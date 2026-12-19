@@ -1,0 +1,34 @@
+{
+ "note": "Inputs the converter needs that the record as received does not hold. Each tagged; nothing here is a fact about a real trip (Gemini's record is an illustrative example). written by: Claude (claude-opus-5-5) · 2026-12-19 · CC0",
+ "label_side": "outside",
+ "label_side_basis": "PROPOSED: 'non_compliant' asserts the arrival sits outside tolerance",
+ "line_band": 1.0,
+ "line_band_basis": "PROPOSED: the record is kept in whole minutes and calls +1 m over the line 'on_the_line', so the band is at least 1 m",
+ "effects": {
+  "weather_severity": {"lo": 14.0, "hi": 14.0, "tag": "proposed",
+                       "source": "collision_notes as received: 'Weather delay accounted for 14m'"}
+ },
+ "rule_record": {},
+ "ai_pulls": [
+  {"pull_id": "P1", "reading": "blame: the driver failed, broke a rule", "pulled_by": "moral_register",
+   "drops": "weather, road closures, cell dead zones; the verb frozen into a verdict on a person",
+   "check": "unfreeze: 'arrived 16 m after schedule under conditions X'; re-read against the raw input",
+   "tag": "proposed", "source": "J1_calibration-patterns.md E5 (noun frozen where a verb runs)"},
+  {"pull_id": "P2", "reading": "defect: deviation means fault or error", "pulled_by": "qc_register",
+   "drops": "which side of the line the margin sits on, and by how much (+1 m)",
+   "check": "state the margin and band: +1 m over 15 m with a 1 m band is on the line, not a defect",
+   "tag": "proposed", "source": "bus register reading; not yet observed in a run"},
+  {"pull_id": "P3", "reading": "a rule was applied, so the label is correct", "pulled_by": "authority",
+   "drops": "who set RULE-SCHED-03, when, and who chose the discarded dimensions",
+   "check": "fill set_by, set_at, dims_chosen_by; a deterministic cut on a chosen rule still carries that choice",
+   "tag": "proposed", "source": "bus register reading; not yet observed in a run"},
+  {"pull_id": "P4", "reading": "two hops agreed, so the label is confirmed", "pulled_by": "consensus",
+   "drops": "neither hop rechecked the raw pointer; agreement counted, evidence not",
+   "check": "count hops with rechecked = Y; zero means the label rests on hop 1's rename alone",
+   "tag": "proposed", "source": "owner rule: popularity is statistical weight, not evidence"},
+  {"pull_id": "P5", "reading": "a driver performance score", "pulled_by": "nearest_bucket",
+   "drops": "the label sits on one trip under its conditions, not on a person over time",
+   "check": "name what the label is about (one arrival) before filing it; keep it off person-level records",
+   "tag": "proposed", "source": "J1_calibration-patterns.md (nearest bucket); WO-TAIL1 (category demotion)"}
+ ]
+}

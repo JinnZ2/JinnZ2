@@ -63,7 +63,8 @@ add      2026-12-18: WO-ABCREVIEW1 NOTE-1 CLOSED on Gemini's REVIEW_PASS alone; 
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 add      2026-12-19: WO-FIXCLAIM1, G11 review of the fix-claim audit tool (tools/fixclaim/, Claude author) under
-         GPT look and Gemini look, the standing pair (owner 2026-12-19 00:44 UTC: "Yes" to building it)
+         GPT look and Gemini look, the standing pair (owner 2026-12-19 00:44 UTC: "Yes" to building it); S5, the shared
+         record built on Gemini's LBT schema (owner 01:05 UTC: "Yes, but it needs to be fixed"), GPT look only
 ```
 
 ## Kimi to do
@@ -247,7 +248,8 @@ Gemini look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_ch
             | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md
             | -> dispatch/returns/WO-SHOPLIST1/Perplexity-Gemini.md
-Gemini look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool (tools/fixclaim/, PR #PRNUM, Claude author): S0-S4
+Gemini look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool (tools/fixclaim/, PR #979, Claude author): S0-S4 only
+            | (S5 is built on your own LBT schema, so it goes to GPT alone)
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md
             | until merged: the order file on the PR branch | -> dispatch/returns/WO-FIXCLAIM1/Perplexity-Gemini.md
 ```
@@ -324,7 +326,7 @@ GPT look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check
 GPT look | STANDING PAIR SEAT | Kimi's seat in the standing review and stress-test pair (BUS B8) until Kimi is back,
          | beside Gemini (owner 2026-12-18 17:34 CST). Your say first: OPT-IN / NOT_NOW / DECLINE (B7); one line is enough
          | -> dispatch/returns/STANDING-PAIR/GPT.md
-GPT look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool (tools/fixclaim/, PR #PRNUM, Claude author): S0-S4
+GPT look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool + shared record GTR (tools/fixclaim/, PR #979, Claude author): S0-S5
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md
          | until merged: the order file on the PR branch | -> dispatch/returns/WO-FIXCLAIM1/GPT.md
 ```

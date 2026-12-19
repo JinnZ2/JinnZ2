@@ -24,8 +24,9 @@ no access   ONE self-contained file (or ONE code block) the owner saves as-is as
 ```
 order:      WO-FIXCLAIM1
 addressee:  the standing review pair (BUS B8; owner 2026-12-18: Gemini + GPT until Kimi is back):
-            "GPT look" and "Gemini look". Each on its own consent; the second return is independent of the first.
-            Not Anthropic: Claude wrote the tool, the cases and this order.
+            "GPT look" S0-S5 and "Gemini look" S0-S4. S5 reviews the shared record built on Gemini's own LBT schema,
+            so Gemini's review of S5 would not be independent: S5 is GPT's alone.
+            Not Anthropic: Claude wrote the tool, the cases, the changes to the schema and this order.
 consent:    YES / NO / YES_EXCEPT / NOT_NOW. A no or not-now is a complete return.
 needs:      clone (best: run the tests) | link fetch | copy-paste only (ask the owner for the files under
             "files"; read them, run nothing, mark runs NOT_RUN)
@@ -33,7 +34,8 @@ heads:      the head of the PR that adds tools/fixclaim/ (named on the OWED line
             If it has merged, main holds the same files.
 files:      tools/fixclaim/fix_claim_audit.py · tools/fixclaim/test_fix_claim_audit.py · tools/fixclaim/README.md ·
             tools/fixclaim/cases/anti_idling_rule.json · tools/fixclaim/cases/dpf_def_mandate.json ·
-            tools/fixclaim/cases/build_*.py (the readable source of each case) · cases/*_report.txt
+            tools/fixclaim/cases/build_*.py (the readable source of each case) · cases/*_report.txt ·
+            S5: tools/fixclaim/ground_record.py · test_ground_record.py · GTR.cpy · cases/gemini_lbt_*
 return:     see RETURN at the top.
 ```
 
@@ -83,6 +85,16 @@ S3  A fix of your choice. Pick one proposed or enacted fix with a stated claim (
 
 S4  Differences: a triage row for each place your reading differs from the tool, the cases or another return.
 
+S5  (GPT only) Shared record GTR, built on Gemini's LBT 1.0.0 with Claude's changes C1-C11 (ground_record.py header).
+    Clone: python3 -m unittest test_ground_record -v ; expected 29 OK.
+    Check each change against the record as received (cases/gemini_lbt_20261218_as_received.json and
+    gemini_lbt_copybook_as_received.cpy): is the as-received problem real, does the change fix it, does it lose
+    anything Gemini's record carried? Check GTR.cpy compiles as written if you have a COBOL compiler (say which),
+    else read it against the standard (one OCCURS DEPENDING ON, last; 88-levels; 72 columns).
+    Check the AI_PULLS rows P1-P5 on the worked label: does any model you run take one of these readings when
+    shown the label alone? A pull you see taken is OBSERVED with your run as source; name pulls the list misses.
+    Report per change: KEEP | CHANGE (diff) | DROP, with the reason.
+
 DONE WHEN   S0-S4 filled, one file per family at dispatch/returns/WO-FIXCLAIM1/<Family>.md
 do not      merge; push to main; edit tools/fixclaim/ (R8); post outside the repo; name private persons.
 ```
@@ -95,5 +107,6 @@ S1  expected 35 OK · got · MATCH|MISMATCH|NOT_RUN ; breaks or NONE_FOUND + tri
 S2  values checked, VOIDs closed, lines missing, verdicts agree|differ
 S3  fix, case JSON, report, HOLDS case result, what the tool could not hold
 S4  triage rows, or NONE
+S5  (GPT) 29 OK · per change C1-C11 KEEP|CHANGE|DROP · copybook compiled? · pulls seen taken (OBSERVED) or not
 not checked: what this return did not look at
 ```

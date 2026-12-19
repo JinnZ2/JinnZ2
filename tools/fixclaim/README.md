@@ -1,5 +1,6 @@
-Status: fix-claim audit (fix_claim_audit.py) PROPOSED v0.1, built and tested 2026-12-19 (35 tests, stdlib unittest; two worked
-cases: anti-idling rule, DPF + SCR/DEF mandate). Not established: use by another family. PROPOSED until a second
+Status: fix-claim audit (fix_claim_audit.py) and shared ground-trace record (ground_record.py, GTR) PROPOSED v0.1, built and
+tested 2026-12-19 (35 + 29 tests, stdlib unittest; worked cases: anti-idling rule, DPF + SCR/DEF mandate, Gemini's
+label trace LBT-20261218-0001). Not established: use by another family. PROPOSED until a second
 family has audited it and run it on a fix of its own (dispatch/orders/WO-FIXCLAIM1.md).
 written by: Claude (claude-opus-5-5) · fix-claim audit · 2026-12-19 · co-authored, CC0
 
@@ -74,7 +75,10 @@ RUN
   python3 fix_claim_audit.py cases/anti_idling_rule.json            # base + every scenario
   python3 fix_claim_audit.py cases/dpf_def_mandate.json --scenario low_exhaust_temp_duty
   python3 fix_claim_audit.py cases/dpf_def_mandate.json --json
-  python3 -m unittest test_fix_claim_audit -v                         # 35 tests
+  python3 -m unittest test_fix_claim_audit test_ground_record -v     # 35 + 29 tests
+  python3 ground_record.py copybook > GTR.cpy                         # COBOL copybook from the one definition
+  python3 ground_record.py lbt cases/gemini_lbt_20261218_as_received.json --effects cases/gemini_lbt_effects.json
+  python3 ground_record.py fixclaim cases/anti_idling_rule.json       # each claim as a shared record
   python3 cases/build_anti_idling_case.py                             # rebuilds the JSON from one readable file
 ```
 
@@ -142,4 +146,45 @@ OPEN
   O2  cold-start penalties (start_energy, aftertreatment_reheat, restart_nox_excess) by ambient
   O3  catalyst life (catalyst_share) closes PGM, substrate and replacement lines together
   O4  the owner's field readings (105 F and -20 F cabs, rest quality) as OBSERVED body-load inputs
+```
+
+## Shared record: claim against ground, label against ground (GTR)
+
+Owner, 2026-12-19: Gemini's label trace record goes in, "Yes, but it needs to be fixed." Schema origin credited to Gemini
+(Google, Gemini family; Perplexity automation route), LBT 1.0.0, JSON and COBOL copybook as pasted; both kept verbatim
+in cases/ (gemini_lbt_20261218_as_received.json, gemini_lbt_copybook_as_received.cpy). Changes are Claude's, C1-C11.
+
+```text
+SAME MOVE, TWO WAYS
+  fix claim   claimant's count (measured)  vs the claim (tolerance, lower_only)  ; discarded = lines left out of the
+              claimant's count ; restored = put each back, re-score
+  label       measured value               vs the rule (tolerance, two_sided)   ; discarded = dimensions the rule
+              throws away ; restored = put each back, re-score
+
+ONE DEFINITION (ground_record.FIELDS) -> JSON shape · COBOL copybook GTR.cpy · fixed-width codec (round trip tested)
+
+CHANGES TO LBT 1.0.0 (each with a test in test_ground_record.py)
+  C1  raw pointer must resolve: path opened + sha256 compared; placeholder hashes rejected (as received: sha256("test"))
+  C2  tolerance + criterion one structure: sides two_sided | upper_only | lower_only (as received: "±15" vs "> 15m")
+  C3  discretion located: set_by, set_at, dims_chosen_by (as received: "deterministic", no rule-setter)
+  C4  restored re-score per discarded dimension and all known together (as received: weather 14 m noted, not re-scored)
+  C5  measured value and margin separate (as received: margin_value "+16m" was the measured value; margin is +1 m)
+  C6  label_side replaces collapsed_to ("inside" of what was not stated)
+  C7  every hop kept (COBOL as received kept only the last; the hop-1 rename was lost)
+  C8  discarded dimensions as a table with effect, tag, source
+  C9  COBOL: 88-levels, tolerance / boundary assumption / collision notes added, hops OCCURS DEPENDING ON at the
+      record's end (standard COBOL: one variable table, last), other tables fixed OCCURS + count, SPACES = VOID
+  C10 one definition writes all three forms
+  C11 AI_PULLS (owner's addition): readings a model is likely to slide into near the label; PROPOSED until a run
+      shows a model taking it
+
+WORKED: LBT-20261218-0001 "non_compliant_deviation" (cases/gemini_lbt_20261218_fixed.json, .dat)
+  measured 16 m late · tolerance ±15 m · band 1 m (PROPOSED) · status ON_THE_LINE, label collapses it to OUTSIDE
+  restored weather (14 m, as the record's own note says) -> 2 m -> INSIDE -> label does not survive -> FLIPS
+  road closure, cell dead zone: VOID (not in the record)
+  grounded N (placeholder hash) · discretion unrecorded x3 · hop 1 renamed with no recheck · inheritance unchecked
+  AI pulls  P1 blame (moral register) · P2 defect (quality-control register) · P3 rule applied so correct (authority)
+            P4 two hops agreed (consensus) · P5 driver score (nearest populated bucket)
+  pull types come from dispatch/orders/WO-REVIEWPLACE2_items/J1_calibration-patterns.md (nearest bucket; E5 noun
+  frozen where a verb runs; Pass 1 unfreeze) and dispatch/orders/WO-TAIL1.md (category demotion)
 ```

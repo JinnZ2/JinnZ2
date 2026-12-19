@@ -125,11 +125,13 @@ case = {
  "constants": constants,
  "claims": [
    {"id": "C1_fuel_per_rest_hour", "measurand": E, "calc": "idle_rate_headline * lhv * mj_per_btu",
-    "text": "an engine-off rest hour saves the idle fuel (0.8 gal/h headline)", "terminal": "T1_rest_saves_idle_fuel"},
+    "text": "an engine-off rest hour saves the idle fuel (0.8 gal/h headline)", "terminal": "T1_rest_saves_idle_fuel",
+    "set_by": "DOE VTO / Argonne idling fact sheet", "set_at": "2015-08"},
    {"id": "C2_nox_per_rest_hour", "measurand": N, "calc": "idle_nox", "text": "an engine-off rest hour cuts exhaust NOx",
-    "terminal": "T2_rest_cuts_nox"},
+    "terminal": "T2_rest_cuts_nox", "set_by": "state and city idling rules (ATRI 2024 list)", "set_at": "2024-09"},
    {"id": "C3_fuel_per_truck_year", "measurand": Y, "calc": "annual_gal_claim * lhv * mj_per_btu",
-    "text": "about 1,500 gal of diesel saved per truck per year", "terminal": "T3_annual_saving_per_truck"}],
+    "text": "about 1,500 gal of diesel saved per truck per year", "terminal": "T3_annual_saving_per_truck",
+    "set_by": "DOE VTO / Argonne idling fact sheet", "set_at": "2015-08"}],
  "lines": lines,
  "nodes": nodes,
  "scenarios": {

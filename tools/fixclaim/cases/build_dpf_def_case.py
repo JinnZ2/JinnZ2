@@ -141,8 +141,10 @@ case = {
    "PGM": {"unit": "g FU^-1", "kind": "material", "fu": "1000bhphr"}},
  "constants": constants,
  "claims": [
-   {"id": "C1_pm_cut", "measurand": P, "calc": "(pm_prior - pm_std) * work_per_FU", "text": "PM cut 90% (0.1 -> 0.01 g/bhp-hr)", "terminal": "T_pm"},
-   {"id": "C2_nox_cut", "measurand": X, "calc": "(nox_prior - nox_std) * work_per_FU", "text": "NOx cut 95% (to 0.20 g/bhp-hr)", "terminal": "T_nox"}],
+   {"id": "C1_pm_cut", "measurand": P, "calc": "(pm_prior - pm_std) * work_per_FU", "text": "PM cut 90% (0.1 -> 0.01 g/bhp-hr)", "terminal": "T_pm",
+    "set_by": "US EPA, final rule 66 FR 5002", "set_at": "2001-01-18"},
+   {"id": "C2_nox_cut", "measurand": X, "calc": "(nox_prior - nox_std) * work_per_FU", "text": "NOx cut 95% (to 0.20 g/bhp-hr)", "terminal": "T_nox",
+    "set_by": "US EPA, final rule 66 FR 5002", "set_at": "2001-01-18"}],
  "lines": lines,
  "nodes": nodes,
  "scenarios": {
