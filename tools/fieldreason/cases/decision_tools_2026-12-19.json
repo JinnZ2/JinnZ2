@@ -270,14 +270,18 @@
     "unbacked": [
      "factory jobs for life"
     ],
-    "gap_units": 1.0,
+    "gap_units": 0.0,
+    "gap_units_is": "floor",
+    "gap_unknown": [
+     "factory jobs for life"
+    ],
     "void": [
      "'factory jobs for life': how much was delivered?",
      "'factory jobs for life': where is the unmet pressure going?",
      "'onshore drug production': is structural work behind it?",
      "'onshore drug production': how much was delivered?"
     ],
-    "note": "gap_units = sum of undelivered fractions of unbacked promises; a count, not a forecast"
+    "note": "gap_units = sum of undelivered fractions of unbacked promises with known delivery; a count, not a forecast; unbacked promises with unknown delivery are listed, not guessed"
    },
    "context": "the talk named Weimar as a recorded mechanism (promise-delivery gap + a scapegoat story); kept as a trajectory, not a prediction; not re-read here"
   },
@@ -398,12 +402,16 @@
     "unbacked": [
      "scores will rise with more testing"
     ],
-    "gap_units": 1.0,
+    "gap_units": 0.0,
+    "gap_units_is": "floor",
+    "gap_unknown": [
+     "scores will rise with more testing"
+    ],
     "void": [
      "'scores will rise with more testing': how much was delivered?",
      "'scores will rise with more testing': where is the unmet pressure going?"
     ],
-    "note": "gap_units = sum of undelivered fractions of unbacked promises; a count, not a forecast"
+    "note": "gap_units = sum of undelivered fractions of unbacked promises with known delivery; a count, not a forecast; unbacked promises with unknown delivery are listed, not guessed"
    },
    "motivation": {
     "process": "learning the tested skill",

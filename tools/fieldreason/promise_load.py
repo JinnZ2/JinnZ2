@@ -31,7 +31,7 @@ VOID = "VOID"
 def promise_gap(promises: List[dict]) -> dict:
     """promises: [{promise, backed_by_structure: bool|None, delivered_fraction: 0..1|None, outlet: str|None}]
     outlet = where the unmet pressure is going (blame, conflict, exit, withdrawal); None = VOID."""
-    unbacked, void, load = [], [], 0.0
+    unbacked, void, load, unknown = [], [], 0.0, []
     for p in promises:
         b, d = p.get("backed_by_structure"), p.get("delivered_fraction")
         if b is None:
@@ -40,13 +40,18 @@ def promise_gap(promises: List[dict]) -> dict:
             void.append(f"'{p['promise']}': how much was delivered?")
         if b is False:
             unbacked.append(p["promise"])
-            load += 1.0 - (d if d is not None else 0.0)
+            if d is None:  # Gemini WO-REVIEW981 break 5: unknown delivery is VOID, not 0
+                unknown.append(p["promise"])
+            else:
+                load += 1.0 - d
         if (b is False or (d is not None and d < 1)) and p.get("outlet") is None:
             void.append(f"'{p['promise']}': where is the unmet pressure going?")
     v = ("UNBACKED_LOAD: each unbacked promise widens the gap; pressure goes somewhere"
          if unbacked else (VOID if void else "BACKED"))
-    return {"verdict": v, "unbacked": unbacked, "gap_units": round(load, 3), "void": void,
-            "note": "gap_units = sum of undelivered fractions of unbacked promises; a count, not a forecast"}
+    return {"verdict": v, "unbacked": unbacked, "gap_units": round(load, 3),
+            "gap_units_is": "floor" if unknown else "complete", "gap_unknown": unknown, "void": void,
+            "note": "gap_units = sum of undelivered fractions of unbacked promises with known delivery; a count, "
+                    "not a forecast; unbacked promises with unknown delivery are listed, not guessed"}
 
 
 def gradient(flow: str, from_place: str, to_place: str, difference: Optional[str]) -> dict:

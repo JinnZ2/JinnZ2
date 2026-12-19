@@ -26,6 +26,13 @@ class Trajectory(unittest.TestCase):
             self.assertTrue(any(x.startswith(f) for x in r["flags"]), f)
         self.assertEqual(r["restated"], "VOID")
 
+    def test_no_emergent_path_without_known_couplings(self):
+        base = dict(goal="g", metric="x", metric_is_gauge=True, pushes=[],
+                    conditions=[{"condition": "c", "makes_metric_emerge": True}])
+        self.assertEqual(tr.assess(**base, couplings=[])["verdict"], "VOID")
+        self.assertEqual(tr.assess(**base, couplings=[{"variable": "v", "entity": "e", "direction": None,
+                                                       "delay": "immediate"}])["verdict"], "VOID")
+
     def test_unknowns_are_void(self):
         r = tr.assess("g", "x", None, [], [{"condition": "c", "makes_metric_emerge": None}], [])
         self.assertTrue(r["void"])
@@ -103,6 +110,13 @@ class Promise(unittest.TestCase):
                              "outlet": "blame"}])
         self.assertTrue(r["verdict"].startswith("UNBACKED"))
         self.assertEqual(r["gap_units"], 0.75)
+
+    def test_unknown_delivery_not_counted_as_zero(self):
+        r = pl.promise_gap([{"promise": "a", "backed_by_structure": False, "delivered_fraction": None, "outlet": "x"},
+                            {"promise": "b", "backed_by_structure": False, "delivered_fraction": 0.5, "outlet": "x"}])
+        self.assertEqual(r["gap_units"], 0.5)
+        self.assertEqual(r["gap_units_is"], "floor")
+        self.assertEqual(r["gap_unknown"], ["a"])
 
     def test_backed_and_void(self):
         self.assertEqual(pl.promise_gap([{"promise": "p", "backed_by_structure": True, "delivered_fraction": 1,

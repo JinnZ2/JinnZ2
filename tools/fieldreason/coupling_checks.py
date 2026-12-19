@@ -63,7 +63,7 @@ def root_cause(chain: List[dict], correction_at: int) -> dict:
             "upstream_fix": chain[best[0]]["link"] if best else VOID,
             "upstream_fix_level": best[1] if best else VOID,
             "verdict": "HIERARCHY_INVERTED: correction aimed at the last link" if inverted else
-                       ("OK" if best else VOID),
+                       ("OK" if best and app_lvl in CONTROL_ORDER else VOID),
             "chain_backward": [l["link"] for l in chain]}
 
 
@@ -142,6 +142,8 @@ def capacity(rated: Optional[float], used: Optional[float], baseline_measured_on
         return {"verdict": VOID}
     frac = used / rated
     flags = []
+    if frac > 1:
+        flags.append("OVERLOAD: used above rated; the unit is outside its envelope (see goal_envelope)")
     if frac < UNDERLOAD_FRACTION:
         flags.append("UNDERLOAD: unused capacity is waste, not efficiency")
         flags.append("DEGRADATION_RISK: long light load wears the unit (engines: wet-stacking; people: unused "

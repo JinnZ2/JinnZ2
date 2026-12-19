@@ -98,7 +98,8 @@ def assess(goal: str, metric: str, metric_is_gauge: Optional[bool], pushes: List
         void.append(f"is '{metric}' a gauge of something else, or the thing itself?")
     if not couplings:
         void.append("no couplings listed: what does pushing the metric move besides the metric?")
-    if emerge and not bad and not on_metric:
+    couplings_known = bool(couplings) and all(c.get("direction") in DIRECTIONS for c in couplings)
+    if emerge and not bad and not on_metric and couplings_known:  # Gemini WO-REVIEW981 break 4
         verdict = "EMERGENT_PATH"
     elif bad or (on_metric and metric_is_gauge) or not conditions:
         verdict = "TRAJECTORY_RISK"

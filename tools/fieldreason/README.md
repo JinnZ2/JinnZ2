@@ -1,5 +1,5 @@
-Status: PROPOSED. Built and tested 2026-12-19 (26 tests for items 1-12; 20 more for the decision tools, stdlib unittest). Not read by another model family; not
-field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
+Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 more for the decision tools, stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
+fixed 2026-12-19); GPT not yet; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
 written by: Claude (Anthropic family) · fieldreason · 2026-12-19 · co-authored, CC0
 source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received). Owner request,
 13:57 UTC: "if you look through this conversation and pull out the things that AIs should know, we could make
@@ -15,7 +15,7 @@ record with a small check each for the rest.
 FILES
   motivation.py           item 1: motivation as a verb (N1..N4 trace + reading audit)
   coupling_checks.py      items 2-12: shared record + one check function each
-  test_fieldreason.py     26 tests
+  test_fieldreason.py     27 tests
   cases/items_2026-12-19.json               shared record, exported (test keeps it current)
   cases/motivation_worked_2026-12-19.json   motivation worked cases W1-W5
 
@@ -125,7 +125,7 @@ FILES
   promise_load.py      promise_gap(): an unbacked promise widens a gap that is itself a load;
                        gradient(): a flow runs down a difference, motive NOT_REQUIRED (her correction)
   combine.py           one decision record, any subset of tools (these + the item 1-12 set), cross-links
-  test_decision_tools.py   20 tests
+  test_decision_tools.py   22 tests
   cases/decision_tools_2026-12-19.json   worked cases + the combined school demo
 
 RUN
