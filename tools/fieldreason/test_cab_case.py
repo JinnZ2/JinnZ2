@@ -77,6 +77,16 @@ class FromAbove(unittest.TestCase):
         self.assertIn("UNCONFIRMED", cc.hand_envelope()["reading"])
 
 
+class StandIn(unittest.TestCase):
+    def test_stand_in_labelled(self):
+        st = cc.stand_in()
+        self.assertTrue(st["label"].startswith("STAND-IN"))
+        self.assertEqual(st["hand_breadth_mm"], (71.9, "ANSUR II"))
+        self.assertEqual(cc.OPERATOR_BODY["hand_dims"], "VOID")
+        self.assertTrue(st["grip_vs_round_can"].startswith("clears"))
+        self.assertTrue(st["sideways_approach"].startswith("contacts"))
+
+
 class OperatorRead(unittest.TestCase):
     def test_cab_case_fills_operator_read(self):
         r = cc.run()["scan"]

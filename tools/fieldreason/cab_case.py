@@ -400,10 +400,39 @@ def from_above_check() -> dict:
             "decides_it": "her top-view photo with the hand in position; the model does not overrule her read"}
 
 
+# Operator body, her words (voice 2026-12-19 16:12 UTC): "don't forget to put in that I am a woman and I am 100 pounds.
+# So my hands may be smaller uh, or may not be."
+OPERATOR_BODY = {"sex": "female", "body_mass": "about 100 lb (45 kg)", "tag": "OBSERVED (her words)",
+                 "hand_dims": VOID, "note": "her hand not measured; body mass does not determine hand size",
+                 "hand_to_body_correlation": "none checked in the sources read"}
+
+
+def stand_in() -> dict:
+    """Labelled stand-in for the operator: 5th-percentile women from the cited surveys. A stand-in, not her hand."""
+    i = 0
+    d = HAND["hand_breadth"]["women"][i]
+    r = round(d / 2, 1)
+    rim, (rt_hi, _), lt = POS["round_can_rim_lateral"], POS["round_can_top_below"], POS["left_can_top_below"]
+    return {"label": "STAND-IN: 5th percentile women (not the operator's measured hand)",
+            "hand_breadth_mm": (d, "ANSUR II"), "hand_length_mm": (HAND["hand_length"]["women"][i], "FAA_TECHOPS"),
+            "elbow_wrist_length_mm": (ARM["elbow_wrist_length_mm"]["women"][i], "ANSUR_1988"),
+            "wrist_center_of_grip_mm": (ARM["wrist_center_of_grip_mm"]["women"][i], "ANSUR_1988"),
+            "ball_radius_mm": r,
+            "grip_vs_round_can": f"clears by {round(rim - r, 1)} mm (ball model)",
+            "sideways_approach": f"contacts the round-cup can top (ball reaches {r} mm down, can top {rt_hi} mm down)"
+                                 if r > rt_hi else "clears",
+            "left_can": f"ball reaches {r} mm below the knob centre, can top about {lt} mm below" if r > lt else "clears",
+            "from_above": ("same wrist problem as every size: the dash blocks a vertical forearm, so hooking from above "
+                           "bends the wrist past 15 deg and off the midline; a smaller hand does not change that angle "
+                           "(DERIVED); UNCONFIRMED, operator says it cannot be done safely"),
+            "body": OPERATOR_BODY}
+
+
 def run() -> dict:
     scene = cab_scene()
     return {"scene": scene, "scan": ss.scan(scene), "bridge": bo.encode_scene(scene),
             "reference": REFERENCE, "outcome": OUTCOME, "hand_envelope": hand_envelope(), "from_above_check": from_above_check(),
+            "operator_body": OPERATOR_BODY, "operator_stand_in": stand_in(),
             "wrist_forearm_sleeve": {"her_words": WRIST_WORDS, "tag": "OBSERVED", "dims": ARM, "sources": {
                 "ANSUR_1988": ANSUR_1988}, "rula": RULA_WRIST},
             "lateral_finger_gap_check": {"status": "superseded as the main test by hand_envelope (owner 16:06 UTC: "

@@ -1257,6 +1257,46 @@
   },
   "decides_it": "her top-view photo with the hand in position; the model does not overrule her read"
  },
+ "operator_body": {
+  "sex": "female",
+  "body_mass": "about 100 lb (45 kg)",
+  "tag": "OBSERVED (her words)",
+  "hand_dims": "VOID",
+  "note": "her hand not measured; body mass does not determine hand size",
+  "hand_to_body_correlation": "none checked in the sources read"
+ },
+ "operator_stand_in": {
+  "label": "STAND-IN: 5th percentile women (not the operator's measured hand)",
+  "hand_breadth_mm": [
+   71.9,
+   "ANSUR II"
+  ],
+  "hand_length_mm": [
+   163,
+   "FAA_TECHOPS"
+  ],
+  "elbow_wrist_length_mm": [
+   237.8,
+   "ANSUR_1988"
+  ],
+  "wrist_center_of_grip_mm": [
+   58.7,
+   "ANSUR_1988"
+  ],
+  "ball_radius_mm": 36.0,
+  "grip_vs_round_can": "clears by 39.0 mm (ball model)",
+  "sideways_approach": "contacts the round-cup can top (ball reaches 36.0 mm down, can top 20 mm down)",
+  "left_can": "ball reaches 36.0 mm below the knob centre, can top about 20 mm below",
+  "from_above": "same wrist problem as every size: the dash blocks a vertical forearm, so hooking from above bends the wrist past 15 deg and off the midline; a smaller hand does not change that angle (DERIVED); UNCONFIRMED, operator says it cannot be done safely",
+  "body": {
+   "sex": "female",
+   "body_mass": "about 100 lb (45 kg)",
+   "tag": "OBSERVED (her words)",
+   "hand_dims": "VOID",
+   "note": "her hand not measured; body mass does not determine hand size",
+   "hand_to_body_correlation": "none checked in the sources read"
+  }
+ },
  "wrist_forearm_sleeve": {
   "her_words": "that wrist and that forearm, or whatever is on that wrist and forearm, if there's any clothes, has to go into that space in order to engage with that knob. And to pull it out.",
   "tag": "OBSERVED",

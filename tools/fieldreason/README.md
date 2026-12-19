@@ -1,4 +1,4 @@
-Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; 8 for the vision sequence; 7 for the bridge output; 10 for the cab case, hand checks and operator read; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
+Status: PROPOSED. Built and tested 2026-12-19 (27 tests for items 1-12; 22 for the decision tools; 6 for the scanner; 8 for the vision sequence; 7 for the bridge output; 11 for the cab case, hand checks and operator read; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
 fixed 2026-12-19); GPT not yet; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
 written by: Claude (Anthropic family) · fieldreason · 2026-12-19 · co-authored, CC0
 source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received). Owner request,
@@ -264,7 +264,7 @@ states exists, so not encodable atm. Hinge offset and panel sag have slots but n
 ### First real-picture case: truck cab cup holders (added 2026-12-19)
 
 ```text
-FILES   cab_case.py, test_cab_case.py (10 tests), cases/cab_cupholder_2026-12-19.json
+FILES   cab_case.py, test_cab_case.py (11 tests), cases/cab_cupholder_2026-12-19.json
 INPUT   four phone photos from the owner; S1-S4 not run (VOID); S5 = general VLM read by Claude, every field tagged
         with source and confidence; scale = 250 ml slim can, 133 mm x 53 mm (Crown Holdings product page)
 REF     the owner's by-eye read, six voice parts, raw, OBSERVED; drink positions = the two cans (her placement)
@@ -340,4 +340,14 @@ MISSING  wrist past 15 deg and off the midline: RULA wrist 3 + 1 deviation (+1-2
          RULA, McAtamney & Corlett 1993)
 ARM      elbow-wrist length and wrist-to-grip (ANSUR 1988); wrist breadth and circumference VOID (not in sources
          read); sleeve or cuff allowance VOID, season-dependent
+```
+
+### Operator body and stand-in (added 2026-12-19, 16:12 UTC)
+
+```text
+OPERATOR female, about 100 lb (45 kg) (her words, OBSERVED); her hand not measured (VOID); body mass does not set
+         hand size; no hand-to-body correlation checked
+STAND-IN 5th percentile women: knuckle breadth 71.9 mm (ANSUR II), hand length 163 mm (FAA), elbow-wrist 238 mm
+         (ANSUR 1988). Ball model: clears the round cup at the grip by 39 mm; sideways pass still meets the can top
+         (spill); from above still needs the bent wrist (UNCONFIRMED, operator says not safe)
 ```
