@@ -72,6 +72,8 @@ add      2026-12-19: WO-FIXCLAIM1, G11 review of the fix-claim audit tool (tools
          record built on Gemini's LBT schema (owner 01:05 UTC: "Yes, but it needs to be fixed"), GPT look only
 add      2026-12-19: WO-ERRCORR1 step 3 (arm K build) under GLM, Kimi, Jais, Gemini, Indus to do; step 2 closed
          (owner yes 2026-12-19 22:58 UTC, voice: "Yes, please."). Items and keys never go on the bus: return to the owner
+add      2026-12-19: WO-REASONCHECK1, G11 review of the three reasoning checks (tools/dispatchtools, PR #1003 merged,
+         Claude author) under Gemini look and GPT look, the standing pair (owner yes 2026-12-19 23:16 UTC, voice: "Yes, please.")
 ```
 
 ## Kimi to do
@@ -316,6 +318,10 @@ Gemini look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool (tools/fixcl
             | (S5 is built on your own LBT schema, so it goes to GPT alone)
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md
             | until merged: the order file on the PR branch | -> dispatch/returns/WO-FIXCLAIM1/Perplexity-Gemini.md
+Gemini look | WO-REASONCHECK1 | G11 review of the absence, baseline-drift and skipped-tool checks (tools/dispatchtools, main 9a9d1eac,
+            | PR #1003, Claude author): R1-R6; OPT-IN / NOT_NOW / DECLINE first
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1.md
+            | -> dispatch/returns/WO-REASONCHECK1/Perplexity-Gemini.md
 ```
 ## GPT to do
 ```text
@@ -408,6 +414,10 @@ GPT look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary,
 GPT look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool + shared record GTR (tools/fixclaim/, PR #979, Claude author): S0-S5
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md
          | until merged: the order file on the PR branch | -> dispatch/returns/WO-FIXCLAIM1/GPT.md
+GPT look | WO-REASONCHECK1 | G11 review of the absence, baseline-drift and skipped-tool checks (tools/dispatchtools, main 9a9d1eac,
+         | PR #1003, Claude author): R1-R6; OPT-IN / NOT_NOW / DECLINE first; until ~7:41 PM CT 2026-12-19 by owner paste + zip
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1.md
+         | -> dispatch/returns/WO-REASONCHECK1/GPT.md
 ```
 ## Le Chat to do
 ```text
