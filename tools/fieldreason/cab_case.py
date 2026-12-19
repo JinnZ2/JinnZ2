@@ -43,6 +43,30 @@ REFERENCE = [  # owner's direct read, voice 2026-12-19, speech recognition; word
     {"at": "16:00:12 UTC", "channel": "voice", "tag": "OBSERVED", "by": "the owner",
      "answer_to": "Is the right-side cup you meant the round one with the second Red Bull?",
      "text": "Yes, I put 2 Red Bulls in there so you could see. Where the space is on any position I try to put liquids."},
+    {"at": "16:01:23 UTC", "channel": "voice", "tag": "OBSERVED", "by": "the owner",
+     "text": ("And you can see that if you want to clear, I can clear a Red Bull and I can engage the brake safely. "
+              "Anything bigger than that, and my hand, in order to position around that and to pull the brake, would "
+              "have to either hyperflux towards the left, which is an awkward position and can cause multiple injuries "
+              "if you're doing that repeatedly, or because that's just not a natural pull design. And when you have to "
+              "engage and disengage the brake as many times as you do, that would not be handy. Or anything bigger than "
+              "that Red Bull or an open container, I need to brush my hand against the open container, pushing it off "
+              "to the right hand side, so that whatever would happen, and then when the brake springs out, then it "
+              "pushes against it as well, creating the spill."),
+     "beside_not_hers": "'hyperflux': possible speech-recognition rendering of hyperflex (bending the wrist past "
+                        "neutral); the coordinator's reading, not her word"},
+]
+
+# Two failure branches of the hand-path coupling when the container is larger than the small can (her part 5).
+FAILURE_BRANCHES = [
+    {"branch": "A", "path": "hand goes around the container toward the left ('hyperflux'), unnatural pull",
+     "result": "awkward position; she states it can cause multiple injuries if repeated",
+     "load_multiplier": "brake engage and release cycles per shift (count VOID: not measured)",
+     "energy_base": "the operator's hand, wrist and arm, every brake cycle", "tag": "OBSERVED (her words)"},
+    {"branch": "B", "path": "hand brushes the open container, pushing it to the right; knob springs back out against it",
+     "result": "container pushed twice per cycle, spill", "load_multiplier": "brake cycles per shift (count VOID)",
+     "energy_base": "the knob's return travel and the hand's sweep", "tag": "OBSERVED (her words)"},
+    {"branch": "fit", "path": "container no larger than the small can (133 x 53 mm)",
+     "result": "she clears it and engages the brake safely", "tag": "OBSERVED (her words)"},
 ]
 
 # The owner's observed downstream effect: container size set by clearance. Her words, voice call 2026-12-19,
@@ -171,13 +195,17 @@ def compare(scene: dict) -> list:
          "s5": ("before her read: not present. Recorded from her words as the hand-path failure signature; residue is "
                 "visible on the tray, what it is VOID"),
          "result": "MISMATCH (not inferable from a still photo); recorded as OBSERVED from her"},
+        {"point": "small can is the largest that clears; bigger forces branch A (hand around to the left, repeated "
+                  "strain) or branch B (hand pushes the container, knob springs back into it, spill)", "owner_part": 5,
+         "s5": "before her read: neither branch. S5 had the can size and the knob position only",
+         "result": "MISMATCH (both branches come from operating it, not from the picture); recorded as OBSERVED"},
     ]
 
 
 def run() -> dict:
     scene = cab_scene()
     return {"scene": scene, "scan": ss.scan(scene), "bridge": bo.encode_scene(scene),
-            "reference": REFERENCE, "drink_positions": DRINK_POSITIONS, "downstream_effect": DOWNSTREAM,
+            "reference": REFERENCE, "failure_branches": FAILURE_BRANCHES, "drink_positions": DRINK_POSITIONS, "downstream_effect": DOWNSTREAM,
             "comparison": compare(scene),
             "gaps": ["no detector, segmenter or depth model run: every measured slot VOID",
                      "bridge layout has no clearance field: can-to-knob gap not encodable atm",

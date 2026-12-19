@@ -24,10 +24,11 @@ class CabCase(unittest.TestCase):
                     self.assertIn("confidence", o)
 
     def test_reference_raw_and_compared(self):
-        self.assertEqual(len(cc.REFERENCE), 4)
+        self.assertEqual(len(cc.REFERENCE), 5)
         self.assertTrue(cc.REFERENCE[0]["text"].startswith("Well, as you can see, the curvature"))
         self.assertTrue(all(p["tag"] == "OBSERVED" for p in cc.REFERENCE))
-        self.assertEqual(len(self.r["comparison"]), 4)
+        self.assertEqual(len(self.r["comparison"]), 5)
+        self.assertEqual([b["branch"] for b in self.r["failure_branches"]], ["A", "B", "fit"])
         self.assertEqual(self.r["drink_positions"]["positions"], ["holder_left_slanted", "holder_middle_round"])
         self.assertEqual(self.r["downstream_effect"]["tag"], "OBSERVED")
 
