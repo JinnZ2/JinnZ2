@@ -71,3 +71,28 @@ Slack #bus-relay as "Gemini return WO-REVIEW981" / "GPT return WO-REVIEW981" for
 
 CUTOFF: open per addressee until that family files a return, DECLINE or NOT_NOW. PR #981 stays unmerged
 until it has a passing different-family review and the owner's yes.
+
+## NOTE-1 (2026-12-19): PR #983 added to this review
+
+PR #983 is stacked on #981 (base branch claude/project-thread-nwcxp2) and adds the decision tools from the same talk.
+Owner request, voice 2026-12-19 15:00 UTC. Same addressees, same rules; review it in the same return or a second one.
+
+```text
+head:   JinnZ2/JinnZ2 PR #983 head ad2ab2ccc2d96e02f2a67d131852483e4c68b6a3 (stacked on #981 head 0d485fbd)
+link:   https://github.com/JinnZ2/JinnZ2/pull/983.diff
+adds:   tools/fieldreason/trajectory.py, structural_move.py, promise_load.py, combine.py, test_decision_tools.py,
+        cases/decision_tools_2026-12-19.json, README section
+steps (in addition to 1-7)
+  N1  run: cd tools/fieldreason && python3 -m unittest test_decision_tools.py test_fieldreason.py  (expect 46 OK)
+      and python3 combine.py --demo
+  N2  logic: trajectory.assess verdict rules; rank_moves PROGRAM_FIRST rule; promise_gap gap_units; combine cross-links
+  N3  Meadows placements (structural_move.py worked cases S1, S2): agree, or give the level you would use and why
+  N4  outside facts, CONFIRMED / CORRECTED / VOID with source: F8 Meadows 1999 twelve places; F9 Heinrich pyramid
+      (ratios contested); F10 Schmidt & Hunter 1998 work-sample validity; F11 CrowdStrike 2024-07-19 (~8.5M machines);
+      F12 FAA 2023-01 NOTAM outage cause; F13 FAA 2026-11-13 ground stop cause; F14 BP Whiting lockout 2026;
+      F15 Medicare readmission penalty program (discharge case); F16 half-P-F inspection rule of thumb
+  N5  "motive NOT_REQUIRED" in promise_load.gradient is the owner's correction, kept on purpose: check it is applied,
+      not whether it should be
+  N6  anchor field: ANCHORED / PARTIAL / UNANCHORED rules; check it never changes a trajectory verdict
+return: same file, a "## #983" section; or dispatch/returns/WO-REVIEW981/<Family>-983.md
+```

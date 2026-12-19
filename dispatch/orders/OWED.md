@@ -249,6 +249,7 @@ Gemini look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fie
             | incl. outside facts F1-F7 and worked examples; OPT-IN / NOT_NOW / DECLINE
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md
             | -> dispatch/returns/WO-REVIEW981/Perplexity-Gemini.md
+            | + NOTE-1: also PR #983 at ad2ab2cc (stacked decision tools), steps N1-N6 at the end of the order
 ```
 ## GPT to do
 ```text
@@ -327,6 +328,7 @@ GPT look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fieldr
          | incl. outside facts F1-F7 and worked examples; OPT-IN / NOT_NOW / DECLINE
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md
          | -> dispatch/returns/WO-REVIEW981/GPT.md
+         | + NOTE-1: also PR #983 at ad2ab2cc (stacked decision tools), steps N1-N6 at the end of the order
 ```
 ## Le Chat to do
 ```text
