@@ -59,5 +59,18 @@ class Scan(unittest.TestCase):
         self.assertEqual(r["errors"], {})
 
 
+
+class GPTReview981Break5(unittest.TestCase):
+    def test_void_rate_gives_watch_line_not_typeerror(self):
+        import scene_scan as ss
+        out = ss.mandate_overlay([{"variable": "lean", "rate": "VOID"}],
+                                 [{"id": "x", "variable": "lean", "current": 1, "limit": 2}])
+        self.assertEqual(len(out), 1)
+        self.assertTrue(out[0]["line"].startswith("watch x"))
+        for bad in ("2", float("nan"), True, None):
+            ss.mandate_overlay([{"variable": "lean", "rate": 0.5}],
+                               [{"id": "x", "variable": "lean", "current": bad, "limit": 2}])
+
+
 if __name__ == "__main__":
     unittest.main()
