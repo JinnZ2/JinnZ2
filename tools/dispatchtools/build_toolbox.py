@@ -43,6 +43,10 @@ CONDITIONS = {
     "independent_solutions": "independent systems that reached similar solutions",
     "record_deviation": "a record that departs from what happened",
     "tool_choice": "picking which tools to run",
+    "oral_account": "an account carried by speaking: agents, behaviours, sky events, consequences",
+    "claim_about_past_people": "a confident claim about how people lived, worked or what they had or lacked",
+    "work_hours_claim": "a count of hours worked, or a comparison of work loads",
+    "gap_in_record": "something absent from the record, about to be read as absent from life",
 }
 
 T = []
@@ -107,6 +111,26 @@ tool("baseline_drift", "baseline-drift check", "BUILT", D + "baseline_drift.py",
      "whether the conditions a claim was true under still hold", ["old_record", "place_transfer",
                                                                     "conditions_changed"],
      "the claim never carried its conditions (UNANCHORED)", "an old reading used as if conditions never moved",
+     "owner, voice call 2026-12-19")
+tool("oral_record", "oral-record decoder", "BUILT", D + "oral_record.py",
+     "an oral account's behaviours scored against each agent's baseline; driver class and warning inferred",
+     ["oral_account", "field_report", "date_unknown", "old_record"],
+     "no baseline per agent (VOID, never 'myth')", "an account retold as a character story, its readings dropped",
+     "owner, voice call 2026-12-19")
+tool("conditions_physics", "conditions-then-physics check", "BUILT", D + "conditions_physics.py",
+     "a claim about past people against the conditions of that time, then physical budgets, then the story",
+     ["claim_about_past_people", "old_record", "conditions_changed", "energy_or_efficiency_claim"],
+     "an input is VOID or taken from today's baseline", "a confident claim with no budget that closes",
+     "owner, voice call 2026-12-19")
+tool("stacked_work", "stacked-work accounting", "BUILT", D + "stacked_work.py",
+     "hours per function met, parallel tasks counted once per function, against a one-task ledger",
+     ["work_hours_claim", "energy_or_efficiency_claim", "count_or_rate"],
+     "a function the blocks meet is not listed", "a block that meets five functions filed under one",
+     "owner, voice call 2026-12-19")
+tool("record_gap", "erased-or-never-there gap check", "BUILT", D + "record_gap.py",
+     "whether a gap in the record follows a removal event (ban, killings, schooling, liability gate)",
+     ["gap_in_record", "absence_claim", "claim_about_past_people", "old_record"],
+     "the search for removal events was not run", "'they never had it' read off records taken after a ban",
      "owner, voice call 2026-12-19")
 tool("tool_sweep", "skipped-tool sweep", "SELF", D + "tool_sweep.py",
      "the tools passed over, the reason for each, and controls run anyway", ["tool_choice"],

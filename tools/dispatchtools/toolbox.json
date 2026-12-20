@@ -30,7 +30,11 @@
   "multimodal_data": "data with more than one cluster or mode",
   "independent_solutions": "independent systems that reached similar solutions",
   "record_deviation": "a record that departs from what happened",
-  "tool_choice": "picking which tools to run"
+  "tool_choice": "picking which tools to run",
+  "oral_account": "an account carried by speaking: agents, behaviours, sky events, consequences",
+  "claim_about_past_people": "a confident claim about how people lived, worked or what they had or lacked",
+  "work_hours_claim": "a count of hours worked, or a comparison of work loads",
+  "gap_in_record": "something absent from the record, about to be read as absent from life"
  },
  "tools": [
   {
@@ -223,6 +227,73 @@
    "fits_tag": "DERIVED",
    "breaks_when": "the claim never carried its conditions (UNANCHORED)",
    "warning_sign": "an old reading used as if conditions never moved",
+   "source": "owner, voice call 2026-12-19"
+  },
+  {
+   "id": "oral_record",
+   "name": "oral-record decoder",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/oral_record.py",
+   "measures": "an oral account's behaviours scored against each agent's baseline; driver class and warning inferred",
+   "fits": [
+    "oral_account",
+    "field_report",
+    "date_unknown",
+    "old_record"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "no baseline per agent (VOID, never 'myth')",
+   "warning_sign": "an account retold as a character story, its readings dropped",
+   "source": "owner, voice call 2026-12-19"
+  },
+  {
+   "id": "conditions_physics",
+   "name": "conditions-then-physics check",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/conditions_physics.py",
+   "measures": "a claim about past people against the conditions of that time, then physical budgets, then the story",
+   "fits": [
+    "claim_about_past_people",
+    "old_record",
+    "conditions_changed",
+    "energy_or_efficiency_claim"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "an input is VOID or taken from today's baseline",
+   "warning_sign": "a confident claim with no budget that closes",
+   "source": "owner, voice call 2026-12-19"
+  },
+  {
+   "id": "stacked_work",
+   "name": "stacked-work accounting",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/stacked_work.py",
+   "measures": "hours per function met, parallel tasks counted once per function, against a one-task ledger",
+   "fits": [
+    "work_hours_claim",
+    "energy_or_efficiency_claim",
+    "count_or_rate"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "a function the blocks meet is not listed",
+   "warning_sign": "a block that meets five functions filed under one",
+   "source": "owner, voice call 2026-12-19"
+  },
+  {
+   "id": "record_gap",
+   "name": "erased-or-never-there gap check",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/record_gap.py",
+   "measures": "whether a gap in the record follows a removal event (ban, killings, schooling, liability gate)",
+   "fits": [
+    "gap_in_record",
+    "absence_claim",
+    "claim_about_past_people",
+    "old_record"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "the search for removal events was not run",
+   "warning_sign": "'they never had it' read off records taken after a ban",
    "source": "owner, voice call 2026-12-19"
   },
   {
