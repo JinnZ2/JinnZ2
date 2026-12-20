@@ -1,4 +1,5 @@
-Status: TN31-TN33 reasoning checks (absence_check.py, baseline_drift.py, tool_sweep.py, one step reasoning_checks.py)
+Status: TN34-TN37 oral-record tools (oral_record.py, conditions_physics.py, stacked_work.py, record_gap.py)
+built and tested 2026-12-19 (24 tests), not field-used; see "Something else exists" below. Earlier: TN31-TN33 reasoning checks (absence_check.py, baseline_drift.py, tool_sweep.py, one step reasoning_checks.py)
 built and tested 2026-12-19 (34 tests), not field-used; see the last section. Earlier: TN26 prior-read gate (prior_read.py) built and tested 2026-12-14 (6 tests; run on the Karst specimen: the
 November scope audit in the linked repo listing comes first), not field-used. Earlier: two tools built and tested (12 tests, stdlib unittest; Kimi WO-X35 replayed both WO-X33 fixture sets MATCH and its break-the-fixes cases are answered in dispatch/returns/WO-X35-KIMI; WO-X33 adversarial runs: GPT 25 of its 26
 dispatchtools probes now CORRECT, Indus all 21 A-B cases but B1; the misses left are reworded old claims, outside
@@ -124,7 +125,7 @@ FILES
   tool_sweep.py        sweep TASK.json [--log L] | outcome L ... | report L
   reasoning_checks.py  RUN.json [--log L]: all three on one record
   build_toolbox.py     the inventory source; run it to rewrite toolbox.json (a test keeps the two in step)
-  toolbox.json         33 tools: 14 on main (13 BUILT + the sweep itself), 4 in draft PRs (979, 981, 990), 15 owner tool
+  toolbox.json         37 tools: 18 on main (17 BUILT + the sweep itself), 4 in draft PRs (979, 981, 990), 15 owner tool
                        cards (10 written out, 5 named candidates)
                        (2026-11-09, 2026-11-13); card format measures / fits / breaks_when / warning_sign;
                        fits are condition tags, DERIVED by Claude from each tool's README or card
@@ -165,3 +166,71 @@ WHAT THEY DO NOT DO
                   measured here. Report thresholds (3 skips, 2/3 weight-shaped, 2 controls, half mattered) are
                   PROPOSED until there is data. Card fits are DERIVED; a wrong fit makes a wrong NEAR control
 ```
+
+## Something else exists: oral-record tools (TN34-TN37, 2026-12-19)
+
+Source: owner, voice call 2026-12-19 (~10:37 PM CT), as relayed by the main channel: "this is the thing that I wish
+AI would understand. So if there was a tool of some sort ... for AIs to at least know something else exists."
+Built and tested 2026-12-19 (24 tests in test_oral_tools.py, stdlib unittest; worked cases in cases/oral/).
+Not established: use by any family on a real run. PROPOSED until a second family has run them on a case of its own.
+
+```text
+   an account carried by speaking            a confident claim about past people         a gap in the record
+              │                                        │                                         │
+              ▼                                        ▼                                         ▼
+   oral_record.py                          conditions_physics.py                        record_gap.py
+   behaviour per agent vs its baseline     1 conditions of THAT time (not today's)     removal events (ban, killings,
+   (diet, range, cycles, what it avoids)   2 physics: budgets close or fail            schooling, liability gate ...)
+   NORMAL / SHIFT / AVOIDANCE_BROKEN       3 story, last                               vs the records' window
+   driver class: GUILD_ENTRY,              CLOSES / FAILS_PHYSICS /                    UNMEASURED_ERASURE /
+   PREY_RESPONSE, CASCADE, DISPLACEMENT    BASELINE_SHIFTED / STORY_ONLY               UNMEASURED_ONGOING /
+   consequence -> WARNING                  alternatives that close, listed             CONTRADICTED_BY_PERSISTENCE
+   no baseline -> VOID, never "myth"                   │                                 runs absence_check.py
+   retelling -> READING_LOSS                           ▼                                 on the sources it is given
+                                           stacked_work.py
+                                           hours per function met, parallel work counted once per function;
+                                           one-task ledger shows what it cannot see (INVISIBLE functions);
+                                           0 hours on the comparison side -> DISPLACED_NOT_ZERO; money -> MONEY_NODE
+```
+
+```text
+RUN
+  python3 oral_record.py cases/oral/coyote_1833.json
+  python3 conditions_physics.py cases/oral/winter_nomads.json
+  python3 stacked_work.py cases/oral/stacked_water_nuts.json
+  python3 record_gap.py cases/oral/record_gaps.json
+  python3 -m unittest test_oral_tools
+```
+
+```text
+WORKED (known answers, tested)
+  ORAL-1833-COYOTE   stars fell, night like day (candidate: Leonid storm 1833, PROPOSED); coyotes into moose/wolf
+                     ground, watching moose to find wolves, competing with wolves; deer changed; hunting worse
+                     -> DECODED: GUILD_ENTRY + PREY_RESPONSE = CASCADE; WARNING C1 led by R1, R2.
+                     Outside retelling (coyote seeks knowledge from moose; a dance): READING_LOSS 3, warning dropped
+  same, no baselines -> VOID_NO_BASELINE, LABEL_ON_UNREAD:myth
+  WINTER-NOMADS      H1 "moved camp through winter": snow condition SHIFTED (deep then), fuel 3 months vs 9 to
+                     season -> FAILS_PHYSICS, CONFIDENT_FAILS. H2 sites prepared a year ahead, trees stripped and
+                     left standing over a year -> CLOSES
+  STACK-WATER-NUTS   4 wall hours, 21 function-hours, ratio 5.25; one-task ledger sees 2 of 7 functions;
+                     unstacked 10 h with water at 0 -> DISPLACED_NOT_ZERO (hours CONSTRUCTED, not measured)
+  GAP-BAN            records 1900-1960 after a ban starting 1883 (date from the call, unverified) -> UNMEASURED_ERASURE
+  GAP-LIABILITY      knowledge kept out of the record by legal liability, gate in force -> UNMEASURED_ONGOING
+  GAP-WINTER         "lacked the means to stay warm", people persisted for generations -> CONTRADICTED_BY_PERSISTENCE
+  GAP-CITE           a later study cites GAP-BAN's blank -> CIRCULAR_BLANK
+```
+
+```text
+WHAT THEY DO NOT DO
+  oral_record        reads only what the record supplies; baselines in the worked case are DERIVED by Claude from
+                     general ecology and are meant to be replaced by the carriers' own; it does not say what an
+                     account means to the people who carry it; candidate dates stay PROPOSED
+  conditions_physics checks arithmetic over the inputs given; a wrong or untagged number gives a wrong verdict;
+                     the 9-month seasoning figure in the worked case is PROPOSED, not measured
+  stacked_work       hours in the worked case are CONSTRUCTED to show the arithmetic
+  record_gap         holds no history of its own: removal events are data the runner supplies with tag and source;
+                     the ban dates in the worked case are the assistant's from the call, not read from a primary text
+  none of these hold, or ask for, knowledge a community keeps to itself; a gap kept by the owner of that
+  knowledge is marked UNMEASURED and left there
+```
+

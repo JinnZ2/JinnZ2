@@ -1,0 +1,38 @@
+{
+ "_signature": "written by: Claude (claude-opus-5-5) · stacked-work worked case · 2026-12-19 · co-authored, CC0",
+ "_provenance": "functions and blocks: owner, voice call 2026-12-19, paraphrase as relayed (hauling water with friends; cracking nuts while teaching kids, carrying traditions, mentoring: 5-7 jobs in parallel). Hours: CONSTRUCTED by Claude to show the arithmetic, not measured.",
+ "cases": [
+  {
+   "case_id": "STACK-WATER-NUTS",
+   "expect": "COMPARED",
+   "functions": {
+    "water": "water hauled for the household",
+    "food_processing": "nuts cracked for food",
+    "teaching_children": "children taught the work as it is done",
+    "carrying_tradition": "the knowledge passed on in the telling and the doing",
+    "mentoring": "older youth guided",
+    "social_ties": "ties with friends kept up",
+    "childcare": "children watched"
+   },
+   "blocks": [
+    {"id": "B1", "what": "haul water with friends, children along", "hours": 1.5, "primary": "water",
+     "functions": ["water", "social_ties", "childcare", "teaching_children"]},
+    {"id": "B2", "what": "crack nuts while teaching, telling and mentoring", "hours": 2.5, "primary": "food_processing",
+     "functions": ["food_processing", "teaching_children", "carrying_tradition", "mentoring", "social_ties", "childcare"]}
+   ],
+   "single_ledger_label": "time-allocation count, one task per block",
+   "unstacked": {
+    "label": "industrial day, one function per block of hours", "tag": "CONSTRUCTED",
+    "hours_per_function": {"water": 0, "food_processing": 1.0, "teaching_children": 2.0, "carrying_tradition": 1.0,
+                           "mentoring": 1.0, "social_ties": 1.0, "childcare": 4.0}
+   }
+  },
+  {
+   "case_id": "STACK-INCOMPLETE",
+   "expect": "INCOMPLETE",
+   "functions": {"water": "w", "childcare": "c"},
+   "blocks": [{"id": "B1", "hours": 2, "functions": ["water", "childcare"], "wage": 0}],
+   "unstacked": {"hours_per_function": {"water": 1}}
+  }
+ ]
+}
