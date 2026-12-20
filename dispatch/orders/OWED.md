@@ -103,6 +103,7 @@ Kimi to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic d
            | status 2026-12-19: Kimi offline outside Perplexity (owner 2026-12-18 17:34 CST); not counted as owed until Kimi is back
 Kimi to do | WO-ERRCORR1 step 3 K1 KEY-CHECKER | by OWNER PASTE in Perplexity (you are offline elsewhere): re-check GLM's K1 key
            | paste: dispatch/work/family_dependence/K1_check_Kimi_paste.md + GLM's draft | -> one code block to the owner, NOT the bus
+           | status 2026-12-20: run 1 came back MISSING (pasted before GLM's draft existed; correct answer); re-run after GLM's K1
 ```
 ## Kimi look
 ```text
@@ -287,8 +288,8 @@ Luna look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_chec
 Gemini to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
              | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Gemini.md
-Gemini to do | WO-ERRCORR1 step 3 K2 KEY-CHECKER | re-check Jais's K2 key when the owner relays it; seal off the bus with
-           | tools/sealed_build/seal.py and file the manifest digest only, or hand the checked half to the owner for Claude to seal
+~~Gemini to do | WO-ERRCORR1 step 3 K2 KEY-CHECKER | re-check Jais's K2 key when the owner relays it; seal off the bus with~~
+~~           | tools/sealed_build/seal.py and file the manifest digest only, or hand the checked half to the owner for Claude to seal~~ RETURNED 2026-12-20 (OK 27/27, owner paste; sealed by Claude)
 ```
 ## Gemini look (Perplexity automation, Gemini)
 ```text
@@ -500,8 +501,8 @@ Jais to do | WO-SHOPNICHE1 | NOT_NOW filed 2026-12-16 (map unreadable); OPT-IN o
 Jais to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
            | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Jais.md
-Jais to do | WO-ERRCORR1 step 3 K2 ITEM-WRITER | owner paste: dispatch/work/family_dependence/K2_write_Jais_paste.md
-           | -> one code block to the owner, NOT the bus; owner relays it to Gemini
+~~Jais to do | WO-ERRCORR1 step 3 K2 ITEM-WRITER | owner paste: dispatch/work/family_dependence/K2_write_Jais_paste.md~~
+~~           | -> one code block to the owner, NOT the bus; owner relays it to Gemini~~ RETURNED 2026-12-20 (27 items, sealed; manifest K2_seal_manifest.json)
 ```
 ## DeepSeek to do
 ```text
