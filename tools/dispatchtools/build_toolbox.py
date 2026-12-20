@@ -47,6 +47,8 @@ CONDITIONS = {
     "claim_about_past_people": "a confident claim about how people lived, worked or what they had or lacked",
     "work_hours_claim": "a count of hours worked, or a comparison of work loads",
     "gap_in_record": "something absent from the record, about to be read as absent from life",
+    "mandate_or_backup_removal": "a mandate or rule that removes a working backup, or pushes cost down to others",
+    "training_data_pipeline": "a filter or pipeline that decides what text a model is trained on",
 }
 
 T = []
@@ -132,6 +134,18 @@ tool("record_gap", "erased-or-never-there gap check", "BUILT", D + "record_gap.p
      ["gap_in_record", "absence_claim", "claim_about_past_people", "old_record"],
      "the search for removal events was not run", "'they never had it' read off records taken after a ban",
      "owner, voice call 2026-12-19")
+tool("two_sided_ledger", "two-sided ledger check", "BUILT", D + "two_sided_ledger.py",
+     "the uncounted column of a mandate or efficiency claim: displaced vs lost, unpaid infrastructure, guarantor, "
+     "who pays for a removed backup, two standards for one risk, one-sided insurance scoring",
+     ["mandate_or_backup_removal", "fix_or_intervention", "energy_or_efficiency_claim", "infrastructure_dependency"],
+     "an uncounted slot was never searched (NOT_SEARCHED, never read as empty)",
+     "a gain with no line for where it went; a backup removed with no one named to guarantee the rest",
+     "owner, voice call 2026-12-20")
+tool("tail_loss", "training-filter tail-loss check", "BUILT", D + "tail_loss.py",
+     "which tail groups a data filter drops, what was measured, and whether model text feeds back in",
+     ["training_data_pipeline", "model_output_as_input", "absence_claim"],
+     "a stage of unknown kind, or nobody said whether model text is in the source",
+     "a model's silence on a group read as evidence about the group", "owner, voice call 2026-12-20")
 tool("tool_sweep", "skipped-tool sweep", "SELF", D + "tool_sweep.py",
      "the tools passed over, the reason for each, and controls run anyway", ["tool_choice"],
      "the toolbox is missing the tool that mattered", "every skip reason reads 'doesn't fit' with no condition named",

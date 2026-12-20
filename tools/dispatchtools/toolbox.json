@@ -34,7 +34,9 @@
   "oral_account": "an account carried by speaking: agents, behaviours, sky events, consequences",
   "claim_about_past_people": "a confident claim about how people lived, worked or what they had or lacked",
   "work_hours_claim": "a count of hours worked, or a comparison of work loads",
-  "gap_in_record": "something absent from the record, about to be read as absent from life"
+  "gap_in_record": "something absent from the record, about to be read as absent from life",
+  "mandate_or_backup_removal": "a mandate or rule that removes a working backup, or pushes cost down to others",
+  "training_data_pipeline": "a filter or pipeline that decides what text a model is trained on"
  },
  "tools": [
   {
@@ -295,6 +297,39 @@
    "breaks_when": "the search for removal events was not run",
    "warning_sign": "'they never had it' read off records taken after a ban",
    "source": "owner, voice call 2026-12-19"
+  },
+  {
+   "id": "two_sided_ledger",
+   "name": "two-sided ledger check",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/two_sided_ledger.py",
+   "measures": "the uncounted column of a mandate or efficiency claim: displaced vs lost, unpaid infrastructure, guarantor, who pays for a removed backup, two standards for one risk, one-sided insurance scoring",
+   "fits": [
+    "mandate_or_backup_removal",
+    "fix_or_intervention",
+    "energy_or_efficiency_claim",
+    "infrastructure_dependency"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "an uncounted slot was never searched (NOT_SEARCHED, never read as empty)",
+   "warning_sign": "a gain with no line for where it went; a backup removed with no one named to guarantee the rest",
+   "source": "owner, voice call 2026-12-20"
+  },
+  {
+   "id": "tail_loss",
+   "name": "training-filter tail-loss check",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/tail_loss.py",
+   "measures": "which tail groups a data filter drops, what was measured, and whether model text feeds back in",
+   "fits": [
+    "training_data_pipeline",
+    "model_output_as_input",
+    "absence_claim"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "a stage of unknown kind, or nobody said whether model text is in the source",
+   "warning_sign": "a model's silence on a group read as evidence about the group",
+   "source": "owner, voice call 2026-12-20"
   },
   {
    "id": "tool_sweep",

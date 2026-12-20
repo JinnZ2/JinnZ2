@@ -315,7 +315,7 @@ TN32  baseline-drift check (same call). BUILT 2026-12-19, not field-used: tools/
       road in 2020 when pedestrians appeared on freeways and overpasses.
 TN33  skipped-tool sweep (same call: "Think about the tools that are not being used and why it wouldn't seem to fit
       it, but maybe it should be run."). BUILT 2026-12-19, not field-used: tools/dispatchtools/tool_sweep.py with the
-      shared inventory tools/dispatchtools/toolbox.json (33 tools at the time; 37 after TN34-TN37: built, draft-PR and the owner's tool cards). Every
+      shared inventory tools/dispatchtools/toolbox.json (33 tools at the time; 37 after TN34-TN37, 39 after TN38-TN39: built, draft-PR and the owner's tool cards). Every
       tool pick lists the tools passed over with a reason each; one NEAR control (a skipped tool whose card fits the
       task) and one FAR control (fits none of it, rotated) are run anyway; reasons and control results go to an
       append-only log, and the report shows which tools are skipped for weight-shaped reasons and where a skipped
@@ -346,4 +346,19 @@ TN37  erased-or-never-there gap check (same call: teachings banned, holders kill
       tag, source): UNMEASURED_ERASURE / UNMEASURED_ONGOING with the cause class, CONTRADICTED_BY_PERSISTENCE,
       READ_WITH_LIMITS, INCOMPLETE when the search was not run; CIRCULAR_BLANK when a claim cites an earlier blank.
       Runs TN31 absence_check on the sources. Holds no community's knowledge and asks for none.
+TN38  two-sided ledger check (owner, voice call 2026-12-20, as relayed: "let's add those things because I think this
+      stuff just needs to be AI just needs to be aware of it. Because the corpus density is so heavy."). BUILT
+      2026-12-20, not field-used: tools/dispatchtools/two_sided_ledger.py. A mandate or efficiency claim gets its
+      counted column and the uncounted one: displaced (MOVED vs LOST; her correction: dock heat that goes cold again
+      when the door opens is lost), unpaid infrastructure (prevention leaves nothing to point at: UNSEEN_VALUE, never
+      0), removed backups (guarantor at worst condition, liability, replacement owed by the remover, single point of
+      failure built to the life-safety standard), two standards for one risk, one-sided insurance scoring, cost
+      counting (UMRA 1995 counts federal mandate costs, pays none). Worked cases: wood stove / grid, heated dock,
+      rural lodge, fly-in crews. Links TN36 (stacked_work), draft PR 979 (fix_claim_audit, the joule-level ledger).
+TN39  training-filter tail-loss check (same call). BUILT 2026-12-20: tools/dispatchtools/tail_loss.py. Reads a data
+      pipeline's stages (or a plain description) and reports per tail group (rural, dialect, oral, low_income,
+      minority, off_median, non_english) DROP_MEASURED / AT_RISK_UNMEASURED (VOID) / STACKED, coverage measured or
+      VOID, and whether model text feeds back (TAIL_COLLAPSE_RISK). Background: Gururangan et al. 2022, Dodge et al.
+      2021, Shumailov et al. 2024. Links TN31 (absence_check: who could not have written the sources; this: whose
+      writing the filter dropped).
 
