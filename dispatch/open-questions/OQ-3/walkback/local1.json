@@ -1,0 +1,426 @@
+{
+  "adaptive_events": {
+    "area sign alone": 130752,
+    "both signs": 27744,
+    "heading known": 46656,
+    "marker alone": 48924,
+    "origin reset": 15768,
+    "radial sign alone": 10092
+  },
+  "adaptive_length": 6,
+  "adaptive_path_readout_count": {
+    "2": 1692,
+    "3": 9396,
+    "4": 11976,
+    "5": 12576,
+    "6": 7368,
+    "7": 3648
+  },
+  "bound": 30,
+  "first_collision": {
+    "markers+signs": {
+      "directions": [
+        3,
+        4
+      ],
+      "key": [
+        [
+          1,
+          1,
+          4
+        ],
+        1,
+        1
+      ],
+      "point": [
+        -12,
+        3
+      ],
+      "radius": 12
+    },
+    "signs only": {
+      "directions": [
+        1,
+        2
+      ],
+      "key": [
+        1,
+        -1
+      ],
+      "point": [
+        -2,
+        1
+      ],
+      "radius": 2
+    }
+  },
+  "local_counts": {
+    "markers+exact radial+area sign": {
+      "1": {
+        "ambiguous": 0,
+        "safe": 6
+      },
+      "10": {
+        "ambiguous": 0,
+        "safe": 60
+      },
+      "11": {
+        "ambiguous": 0,
+        "safe": 66
+      },
+      "12": {
+        "ambiguous": 0,
+        "safe": 72
+      },
+      "13": {
+        "ambiguous": 0,
+        "safe": 78
+      },
+      "14": {
+        "ambiguous": 0,
+        "safe": 84
+      },
+      "15": {
+        "ambiguous": 0,
+        "safe": 90
+      },
+      "16": {
+        "ambiguous": 0,
+        "safe": 96
+      },
+      "17": {
+        "ambiguous": 0,
+        "safe": 102
+      },
+      "18": {
+        "ambiguous": 0,
+        "safe": 108
+      },
+      "19": {
+        "ambiguous": 0,
+        "safe": 114
+      },
+      "2": {
+        "ambiguous": 0,
+        "safe": 12
+      },
+      "20": {
+        "ambiguous": 0,
+        "safe": 120
+      },
+      "21": {
+        "ambiguous": 0,
+        "safe": 126
+      },
+      "22": {
+        "ambiguous": 0,
+        "safe": 132
+      },
+      "23": {
+        "ambiguous": 0,
+        "safe": 138
+      },
+      "24": {
+        "ambiguous": 0,
+        "safe": 144
+      },
+      "25": {
+        "ambiguous": 0,
+        "safe": 150
+      },
+      "26": {
+        "ambiguous": 0,
+        "safe": 156
+      },
+      "27": {
+        "ambiguous": 0,
+        "safe": 162
+      },
+      "28": {
+        "ambiguous": 0,
+        "safe": 168
+      },
+      "29": {
+        "ambiguous": 0,
+        "safe": 174
+      },
+      "3": {
+        "ambiguous": 0,
+        "safe": 18
+      },
+      "30": {
+        "ambiguous": 0,
+        "safe": 180
+      },
+      "4": {
+        "ambiguous": 0,
+        "safe": 24
+      },
+      "5": {
+        "ambiguous": 0,
+        "safe": 30
+      },
+      "6": {
+        "ambiguous": 0,
+        "safe": 36
+      },
+      "7": {
+        "ambiguous": 0,
+        "safe": 42
+      },
+      "8": {
+        "ambiguous": 0,
+        "safe": 48
+      },
+      "9": {
+        "ambiguous": 0,
+        "safe": 54
+      }
+    },
+    "markers+signs": {
+      "1": {
+        "ambiguous": 0,
+        "safe": 6
+      },
+      "10": {
+        "ambiguous": 0,
+        "safe": 60
+      },
+      "11": {
+        "ambiguous": 0,
+        "safe": 66
+      },
+      "12": {
+        "ambiguous": 12,
+        "safe": 60
+      },
+      "13": {
+        "ambiguous": 12,
+        "safe": 66
+      },
+      "14": {
+        "ambiguous": 0,
+        "safe": 84
+      },
+      "15": {
+        "ambiguous": 0,
+        "safe": 90
+      },
+      "16": {
+        "ambiguous": 0,
+        "safe": 96
+      },
+      "17": {
+        "ambiguous": 12,
+        "safe": 90
+      },
+      "18": {
+        "ambiguous": 18,
+        "safe": 90
+      },
+      "19": {
+        "ambiguous": 24,
+        "safe": 90
+      },
+      "2": {
+        "ambiguous": 0,
+        "safe": 12
+      },
+      "20": {
+        "ambiguous": 0,
+        "safe": 120
+      },
+      "21": {
+        "ambiguous": 0,
+        "safe": 126
+      },
+      "22": {
+        "ambiguous": 12,
+        "safe": 120
+      },
+      "23": {
+        "ambiguous": 12,
+        "safe": 126
+      },
+      "24": {
+        "ambiguous": 0,
+        "safe": 144
+      },
+      "25": {
+        "ambiguous": 12,
+        "safe": 138
+      },
+      "26": {
+        "ambiguous": 18,
+        "safe": 138
+      },
+      "27": {
+        "ambiguous": 12,
+        "safe": 150
+      },
+      "28": {
+        "ambiguous": 6,
+        "safe": 162
+      },
+      "29": {
+        "ambiguous": 12,
+        "safe": 162
+      },
+      "3": {
+        "ambiguous": 0,
+        "safe": 18
+      },
+      "30": {
+        "ambiguous": 0,
+        "safe": 180
+      },
+      "4": {
+        "ambiguous": 0,
+        "safe": 24
+      },
+      "5": {
+        "ambiguous": 0,
+        "safe": 30
+      },
+      "6": {
+        "ambiguous": 0,
+        "safe": 36
+      },
+      "7": {
+        "ambiguous": 0,
+        "safe": 42
+      },
+      "8": {
+        "ambiguous": 0,
+        "safe": 48
+      },
+      "9": {
+        "ambiguous": 0,
+        "safe": 54
+      }
+    },
+    "signs only": {
+      "1": {
+        "ambiguous": 0,
+        "safe": 6
+      },
+      "10": {
+        "ambiguous": 54,
+        "safe": 6
+      },
+      "11": {
+        "ambiguous": 60,
+        "safe": 6
+      },
+      "12": {
+        "ambiguous": 66,
+        "safe": 6
+      },
+      "13": {
+        "ambiguous": 72,
+        "safe": 6
+      },
+      "14": {
+        "ambiguous": 78,
+        "safe": 6
+      },
+      "15": {
+        "ambiguous": 84,
+        "safe": 6
+      },
+      "16": {
+        "ambiguous": 90,
+        "safe": 6
+      },
+      "17": {
+        "ambiguous": 96,
+        "safe": 6
+      },
+      "18": {
+        "ambiguous": 102,
+        "safe": 6
+      },
+      "19": {
+        "ambiguous": 108,
+        "safe": 6
+      },
+      "2": {
+        "ambiguous": 6,
+        "safe": 6
+      },
+      "20": {
+        "ambiguous": 114,
+        "safe": 6
+      },
+      "21": {
+        "ambiguous": 120,
+        "safe": 6
+      },
+      "22": {
+        "ambiguous": 126,
+        "safe": 6
+      },
+      "23": {
+        "ambiguous": 132,
+        "safe": 6
+      },
+      "24": {
+        "ambiguous": 138,
+        "safe": 6
+      },
+      "25": {
+        "ambiguous": 144,
+        "safe": 6
+      },
+      "26": {
+        "ambiguous": 150,
+        "safe": 6
+      },
+      "27": {
+        "ambiguous": 156,
+        "safe": 6
+      },
+      "28": {
+        "ambiguous": 162,
+        "safe": 6
+      },
+      "29": {
+        "ambiguous": 168,
+        "safe": 6
+      },
+      "3": {
+        "ambiguous": 12,
+        "safe": 6
+      },
+      "30": {
+        "ambiguous": 174,
+        "safe": 6
+      },
+      "4": {
+        "ambiguous": 18,
+        "safe": 6
+      },
+      "5": {
+        "ambiguous": 24,
+        "safe": 6
+      },
+      "6": {
+        "ambiguous": 30,
+        "safe": 6
+      },
+      "7": {
+        "ambiguous": 36,
+        "safe": 6
+      },
+      "8": {
+        "ambiguous": 42,
+        "safe": 6
+      },
+      "9": {
+        "ambiguous": 48,
+        "safe": 6
+      }
+    }
+  },
+  "mean_additional_readouts": 4.546039094650205
+}

@@ -1,0 +1,348 @@
+[
+  {
+    "length": 3,
+    "local_checks": {
+      "(False, 1)": 396,
+      "(True, 6)": 252
+    },
+    "origin_resets": {
+      "0": 180,
+      "1": 36
+    },
+    "paths": 216,
+    "results": {
+      "area magnitude and sign": {
+        "classes": 186,
+        "conditional_entropy_bits": 0.430827083453526,
+        "max_cluster": 6,
+        "unique_paths": 180
+      },
+      "area sign": {
+        "classes": 162,
+        "conditional_entropy_bits": 0.6530493056757481,
+        "max_cluster": 6,
+        "unique_paths": 132
+      },
+      "directed turns + heading (control)": {
+        "classes": 216,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 216
+      },
+      "markers": {
+        "classes": 48,
+        "conditional_entropy_bits": 2.4075287350849197,
+        "max_cluster": 8,
+        "unique_paths": 6
+      },
+      "radial": {
+        "classes": 72,
+        "conditional_entropy_bits": 1.7641604167868594,
+        "max_cluster": 6,
+        "unique_paths": 12
+      },
+      "radial + area sign": {
+        "classes": 186,
+        "conditional_entropy_bits": 0.430827083453526,
+        "max_cluster": 6,
+        "unique_paths": 180
+      },
+      "radial + area sign + origin reset": {
+        "classes": 216,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 216
+      },
+      "radial + area sign + reset (no markers)": {
+        "classes": 216,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 216
+      },
+      "radial modulo 2 + area sign + reset": {
+        "classes": 216,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 216
+      },
+      "radial modulo 3 + area sign + reset": {
+        "classes": 192,
+        "conditional_entropy_bits": 0.2222222222222222,
+        "max_cluster": 2,
+        "unique_paths": 168
+      },
+      "radial modulo 5 + area sign + reset": {
+        "classes": 216,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 216
+      },
+      "radial sign + area sign + reset": {
+        "classes": 216,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 216
+      }
+    }
+  },
+  {
+    "length": 4,
+    "local_checks": {
+      "(False, 1)": 3600,
+      "(True, 6)": 1584
+    },
+    "origin_resets": {
+      "0": 1008,
+      "1": 288
+    },
+    "paths": 1296,
+    "results": {
+      "area magnitude and sign": {
+        "classes": 1050,
+        "conditional_entropy_bits": 0.5836953705306273,
+        "max_cluster": 6,
+        "unique_paths": 996
+      },
+      "area sign": {
+        "classes": 870,
+        "conditional_entropy_bits": 0.861473148308405,
+        "max_cluster": 6,
+        "unique_paths": 636
+      },
+      "directed turns + heading (control)": {
+        "classes": 1296,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 1296
+      },
+      "markers": {
+        "classes": 174,
+        "conditional_entropy_bits": 3.3336372812873005,
+        "max_cluster": 24,
+        "unique_paths": 0
+      },
+      "radial": {
+        "classes": 282,
+        "conditional_entropy_bits": 2.4818435186787755,
+        "max_cluster": 12,
+        "unique_paths": 24
+      },
+      "radial + area sign": {
+        "classes": 1056,
+        "conditional_entropy_bits": 0.574436111271368,
+        "max_cluster": 6,
+        "unique_paths": 1008
+      },
+      "radial + area sign + origin reset": {
+        "classes": 1296,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 1296
+      },
+      "radial + area sign + reset (no markers)": {
+        "classes": 1296,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 1296
+      },
+      "radial modulo 2 + area sign + reset": {
+        "classes": 1290,
+        "conditional_entropy_bits": 0.009259259259259259,
+        "max_cluster": 2,
+        "unique_paths": 1284
+      },
+      "radial modulo 3 + area sign + reset": {
+        "classes": 1110,
+        "conditional_entropy_bits": 0.28703703703703703,
+        "max_cluster": 2,
+        "unique_paths": 924
+      },
+      "radial modulo 5 + area sign + reset": {
+        "classes": 1296,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 1296
+      },
+      "radial sign + area sign + reset": {
+        "classes": 1296,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 1296
+      }
+    }
+  },
+  {
+    "length": 5,
+    "local_checks": {
+      "(False, 1)": 28836,
+      "(True, 6)": 10044
+    },
+    "origin_resets": {
+      "0": 5724,
+      "1": 1836,
+      "2": 216
+    },
+    "paths": 7776,
+    "results": {
+      "area magnitude and sign": {
+        "classes": 5958,
+        "conditional_entropy_bits": 0.7740091244387323,
+        "max_cluster": 36,
+        "unique_paths": 5568
+      },
+      "area sign": {
+        "classes": 4758,
+        "conditional_entropy_bits": 1.1382066553029297,
+        "max_cluster": 36,
+        "unique_paths": 3408
+      },
+      "directed turns + heading (control)": {
+        "classes": 7776,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 7776
+      },
+      "markers": {
+        "classes": 690,
+        "conditional_entropy_bits": 4.261842671708437,
+        "max_cluster": 64,
+        "unique_paths": 12
+      },
+      "radial": {
+        "classes": 1116,
+        "conditional_entropy_bits": 3.2416017170313247,
+        "max_cluster": 36,
+        "unique_paths": 36
+      },
+      "radial + area sign": {
+        "classes": 6036,
+        "conditional_entropy_bits": 0.7539473960436704,
+        "max_cluster": 36,
+        "unique_paths": 5724
+      },
+      "radial + area sign + origin reset": {
+        "classes": 7776,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 7776
+      },
+      "radial + area sign + reset (no markers)": {
+        "classes": 7776,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 7776
+      },
+      "radial modulo 2 + area sign + reset": {
+        "classes": 7698,
+        "conditional_entropy_bits": 0.020061728395061727,
+        "max_cluster": 2,
+        "unique_paths": 7620
+      },
+      "radial modulo 3 + area sign + reset": {
+        "classes": 6378,
+        "conditional_entropy_bits": 0.38425925925925924,
+        "max_cluster": 4,
+        "unique_paths": 5172
+      },
+      "radial modulo 5 + area sign + reset": {
+        "classes": 7776,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 7776
+      },
+      "radial sign + area sign + reset": {
+        "classes": 7776,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 7776
+      }
+    }
+  },
+  {
+    "length": 6,
+    "local_checks": {
+      "(False, 1)": 217512,
+      "(True, 6)": 62424
+    },
+    "origin_resets": {
+      "0": 33048,
+      "1": 11448,
+      "2": 2160
+    },
+    "paths": 46656,
+    "results": {
+      "area magnitude and sign": {
+        "classes": 34494,
+        "conditional_entropy_bits": 0.8975413389782919,
+        "max_cluster": 36,
+        "unique_paths": 32028
+      },
+      "area sign": {
+        "classes": 26682,
+        "conditional_entropy_bits": 1.317294425398045,
+        "max_cluster": 36,
+        "unique_paths": 18540
+      },
+      "directed turns + heading (control)": {
+        "classes": 46656,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 46656
+      },
+      "markers": {
+        "classes": 2946,
+        "conditional_entropy_bits": 5.061218651225591,
+        "max_cluster": 192,
+        "unique_paths": 18
+      },
+      "radial": {
+        "classes": 4764,
+        "conditional_entropy_bits": 3.8890536846573043,
+        "max_cluster": 72,
+        "unique_paths": 72
+      },
+      "radial + area sign": {
+        "classes": 35016,
+        "conditional_entropy_bits": 0.8736215858918721,
+        "max_cluster": 36,
+        "unique_paths": 33048
+      },
+      "radial + area sign + origin reset": {
+        "classes": 46656,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 46656
+      },
+      "radial + area sign + reset (no markers)": {
+        "classes": 46656,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 46656
+      },
+      "radial modulo 2 + area sign + reset": {
+        "classes": 46104,
+        "conditional_entropy_bits": 0.023919753086419752,
+        "max_cluster": 4,
+        "unique_paths": 45564
+      },
+      "radial modulo 3 + area sign + reset": {
+        "classes": 37152,
+        "conditional_entropy_bits": 0.44367283950617287,
+        "max_cluster": 4,
+        "unique_paths": 29340
+      },
+      "radial modulo 5 + area sign + reset": {
+        "classes": 46656,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 46656
+      },
+      "radial sign + area sign + reset": {
+        "classes": 46656,
+        "conditional_entropy_bits": 0.0,
+        "max_cluster": 1,
+        "unique_paths": 46656
+      }
+    }
+  }
+]
