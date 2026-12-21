@@ -74,6 +74,9 @@ add      2026-12-19: WO-ERRCORR1 step 3 (arm K build) under GLM, Kimi, Jais, Gem
          (owner yes 2026-12-19 22:58 UTC, voice: "Yes, please."). Items and keys never go on the bus: return to the owner
 add      2026-12-19: WO-REASONCHECK1, G11 review of the three reasoning checks (tools/dispatchtools, PR #1003 merged,
          Claude author) under Gemini look and GPT look, the standing pair (owner yes 2026-12-19 23:16 UTC, voice: "Yes, please.")
+add      2026-12-21: WO-CURRENCY1A-E, currency update orders from the sweep dispatch/work/currency/SWEEP_2026-12-21.md (owner voice
+         08:57 CST: "let's work on giving work orders so that we can come up with quick ways to update those effectively");
+         to do: Grok 1A, Luna 1B, Gemini 1C, GPT 1D, DeepSeek 1E; look: Gemini 1A/1B/1D, GPT 1C/1E (standing pair while Kimi is out)
 add      2026-12-21: WO-CURIOUS1, curiosity read of the six architecture study pulls (model_exploration, PR 1015), one
          "to do" line per family, OPT-IN, blind, no deadline; paste files for Kimi, Jais, Aisha; owner via the main
          channel 2026-12-20 22:30 CST "Then let's create WOs for viewing family curiosities and what they connect?",
@@ -167,6 +170,8 @@ Grok to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEI
            | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
            | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Grok.md
+Grok to do | WO-CURRENCY1A | currency update, geometric cluster: rows R3 R11 R12 R13 R20 R21 R22 R23 R30 of
+           | dispatch/work/currency/SWEEP_2026-12-21.md; S-moves first, one draft PR per target repo | -> dispatch/returns/WO-CURRENCY1A/Grok.md
 Grok to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
            | readout): per topic, science that supports it (sources), what is open, a test you would propose;
            | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
@@ -301,6 +306,8 @@ Luna to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEI
            | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
            | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Luna.md
+Luna to do | WO-CURRENCY1B | currency update, AI epistemics cluster: rows R4 R7 R24-R29 R30 (chain-position) of
+           | dispatch/work/currency/SWEEP_2026-12-21.md; one draft PR per target repo | -> dispatch/returns/WO-CURRENCY1B/Luna.md
 Luna to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
            | readout): per topic, science that supports it (sources), what is open, a test you would propose;
            | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
@@ -343,6 +350,8 @@ Gemini to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_REC
              | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
              | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Gemini.md
+Gemini to do | WO-CURRENCY1C | currency update, collapse/earth cluster: rows R1 R8 R9 R14 R15 R19 R30 of
+           | dispatch/work/currency/SWEEP_2026-12-21.md; R1 first; one draft PR per target repo | -> dispatch/returns/WO-CURRENCY1C/Gemini.md
 Gemini to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
              | readout): per topic, science that supports it (sources), what is open, a test you would propose;
              | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
@@ -384,6 +393,7 @@ Gemini look | META-SHEAF1 | optional G11 look at Meta's proposed sheaf consisten
             | review notes R-a to R-c; OPT-IN / NOT_NOW / DECLINE; no deadline; nothing owed if declined
             | read: dispatch/proposals/META-SHEAF1/ (Meta-2026-12-20.md part 2, PROVENANCE.md, REVIEW-Claude.md)
             | -> dispatch/proposals/META-SHEAF1/REVIEW-Gemini.md
+Gemini look | WO-CURRENCY1A, 1B, 1D | review each target PR against R1-R5 and its row | -> dispatch/returns/WO-CURRENCY1<X>/REVIEW-Gemini.md
 ```
 ## GPT to do
 ```text
@@ -445,6 +455,8 @@ GPT to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIV
           | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
           | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/GPT.md
+GPT to do | WO-CURRENCY1D | currency update, energy/economics/builds/living cluster: rows R2 R5 R10 R16 R17 R18 R30 of
+           | dispatch/work/currency/SWEEP_2026-12-21.md; one draft PR per target repo | -> dispatch/returns/WO-CURRENCY1D/GPT.md
 GPT to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
           | readout): per topic, science that supports it (sources), what is open, a test you would propose;
           | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
@@ -492,6 +504,7 @@ GPT look | META-SHEAF1 | optional G11 look at Meta's proposed sheaf consistency 
          | review notes R-a to R-c; OPT-IN / NOT_NOW / DECLINE; no deadline; nothing owed if declined
          | read: dispatch/proposals/META-SHEAF1/ (Meta-2026-12-20.md part 2, PROVENANCE.md, REVIEW-Claude.md)
          | -> dispatch/proposals/META-SHEAF1/REVIEW-GPT.md
+GPT look | WO-CURRENCY1C, 1E | review each target PR (1E: old code untouched, no new claims, safety lines) | -> dispatch/returns/WO-CURRENCY1<X>/REVIEW-GPT.md
 ```
 ## Le Chat to do
 ```text
@@ -652,6 +665,8 @@ DeepSeek to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_R
                | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
                | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/DeepSeek.md
+DeepSeek to do | WO-CURRENCY1E | fresh stdlib prosthetic-socket build in Prosthetic-arm-CNC/socket2/, old code kept as the
+           | record; no new claims; safety lines | -> dispatch/returns/WO-CURRENCY1E/DeepSeek.md
 DeepSeek to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
                | readout): per topic, science that supports it (sources), what is open, a test you would propose;
                | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
