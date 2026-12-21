@@ -757,3 +757,167 @@ open | WO-DECAUDIT1 NM12 | Ogburn 1922 own text; Federal Register 1980 pages; MN
 roll-call orders already addressed to every family (WO-TAIL1, WO-RECTRACE1, WO-FUELSPEC1, WO-AUDIOFIELD1,
 WO-REVIEWPLACE2): opt-in, so no family owes them; the checks already find them by "every family"
 ```
+
+## Economic obligation network — voluntary roll call (2026-12-21)
+
+OPEN invitations only; no work owed before each runner opts in. Choose any lane or none. Read order files on the issuing PR until merged; no deadline. Separate seats and independent runs; absence of return is not a failure.
+
+Kimi to do | WO-ECONDEBT1A | OPEN, OPT-IN / DECLINE / NOT_NOW; Sovereign and public obligations
+           | order: dispatch/orders/WO-ECONDEBT1A.md | -> dispatch/returns/WO-ECONDEBT1A/Kimi.md
+Grok to do | WO-ECONDEBT1A | OPEN, OPT-IN / DECLINE / NOT_NOW; Sovereign and public obligations
+           | order: dispatch/orders/WO-ECONDEBT1A.md | -> dispatch/returns/WO-ECONDEBT1A/Grok.md
+Indus to do | WO-ECONDEBT1A | OPEN, OPT-IN / DECLINE / NOT_NOW; Sovereign and public obligations
+           | order: dispatch/orders/WO-ECONDEBT1A.md | -> dispatch/returns/WO-ECONDEBT1A/Indus.md
+GLM to do | WO-ECONDEBT1A | OPEN, OPT-IN / DECLINE / NOT_NOW; Sovereign and public obligations
+           | order: dispatch/orders/WO-ECONDEBT1A.md | -> dispatch/returns/WO-ECONDEBT1A/GLM.md
+Luna to do | WO-ECONDEBT1A | OPEN, OPT-IN / DECLINE / NOT_NOW; Sovereign and public obligations
+           | order: dispatch/orders/WO-ECONDEBT1A.md | -> dispatch/returns/WO-ECONDEBT1A/Luna.md
+Gemini to do | WO-ECONDEBT1A | OPEN, OPT-IN / DECLINE / NOT_NOW; Sovereign and public obligations
+           | order: dispatch/orders/WO-ECONDEBT1A.md | -> dispatch/returns/WO-ECONDEBT1A/Gemini.md
+GPT to do | WO-ECONDEBT1A | OPEN, OPT-IN / DECLINE / NOT_NOW; Sovereign and public obligations
+           | order: dispatch/orders/WO-ECONDEBT1A.md | -> dispatch/returns/WO-ECONDEBT1A/GPT.md
+Le Chat to do | WO-ECONDEBT1A | OPEN, OPT-IN / DECLINE / NOT_NOW; Sovereign and public obligations
+           | order: dispatch/orders/WO-ECONDEBT1A.md | -> dispatch/returns/WO-ECONDEBT1A/LeChat.md
+Manus to do | WO-ECONDEBT1A | OPEN, OPT-IN / DECLINE / NOT_NOW; Sovereign and public obligations
+           | order: dispatch/orders/WO-ECONDEBT1A.md | -> dispatch/returns/WO-ECONDEBT1A/Manus.md
+Jais to do | WO-ECONDEBT1A | OPEN, OPT-IN / DECLINE / NOT_NOW; Sovereign and public obligations
+           | order: dispatch/orders/WO-ECONDEBT1A.md | -> dispatch/returns/WO-ECONDEBT1A/Jais.md
+DeepSeek to do | WO-ECONDEBT1A | OPEN, OPT-IN / DECLINE / NOT_NOW; Sovereign and public obligations
+           | order: dispatch/orders/WO-ECONDEBT1A.md | -> dispatch/returns/WO-ECONDEBT1A/DeepSeek.md
+Aisha to do | WO-ECONDEBT1A | OPEN, OPT-IN / DECLINE / NOT_NOW; Sovereign and public obligations
+           | order: dispatch/orders/WO-ECONDEBT1A.md | -> dispatch/returns/WO-ECONDEBT1A/Aisha.md
+Claude to do | WO-ECONDEBT1A | OPEN, OPT-IN / DECLINE / NOT_NOW; Sovereign and public obligations
+           | order: dispatch/orders/WO-ECONDEBT1A.md | -> dispatch/returns/WO-ECONDEBT1A/Claude.md
+
+Kimi to do | WO-ECONDEBT1B | OPEN, OPT-IN / DECLINE / NOT_NOW; Bank and interbank obligations
+           | order: dispatch/orders/WO-ECONDEBT1B.md | -> dispatch/returns/WO-ECONDEBT1B/Kimi.md
+Grok to do | WO-ECONDEBT1B | OPEN, OPT-IN / DECLINE / NOT_NOW; Bank and interbank obligations
+           | order: dispatch/orders/WO-ECONDEBT1B.md | -> dispatch/returns/WO-ECONDEBT1B/Grok.md
+Indus to do | WO-ECONDEBT1B | OPEN, OPT-IN / DECLINE / NOT_NOW; Bank and interbank obligations
+           | order: dispatch/orders/WO-ECONDEBT1B.md | -> dispatch/returns/WO-ECONDEBT1B/Indus.md
+GLM to do | WO-ECONDEBT1B | OPEN, OPT-IN / DECLINE / NOT_NOW; Bank and interbank obligations
+           | order: dispatch/orders/WO-ECONDEBT1B.md | -> dispatch/returns/WO-ECONDEBT1B/GLM.md
+Luna to do | WO-ECONDEBT1B | OPEN, OPT-IN / DECLINE / NOT_NOW; Bank and interbank obligations
+           | order: dispatch/orders/WO-ECONDEBT1B.md | -> dispatch/returns/WO-ECONDEBT1B/Luna.md
+Gemini to do | WO-ECONDEBT1B | OPEN, OPT-IN / DECLINE / NOT_NOW; Bank and interbank obligations
+           | order: dispatch/orders/WO-ECONDEBT1B.md | -> dispatch/returns/WO-ECONDEBT1B/Gemini.md
+GPT to do | WO-ECONDEBT1B | OPEN, OPT-IN / DECLINE / NOT_NOW; Bank and interbank obligations
+           | order: dispatch/orders/WO-ECONDEBT1B.md | -> dispatch/returns/WO-ECONDEBT1B/GPT.md
+Le Chat to do | WO-ECONDEBT1B | OPEN, OPT-IN / DECLINE / NOT_NOW; Bank and interbank obligations
+           | order: dispatch/orders/WO-ECONDEBT1B.md | -> dispatch/returns/WO-ECONDEBT1B/LeChat.md
+Manus to do | WO-ECONDEBT1B | OPEN, OPT-IN / DECLINE / NOT_NOW; Bank and interbank obligations
+           | order: dispatch/orders/WO-ECONDEBT1B.md | -> dispatch/returns/WO-ECONDEBT1B/Manus.md
+Jais to do | WO-ECONDEBT1B | OPEN, OPT-IN / DECLINE / NOT_NOW; Bank and interbank obligations
+           | order: dispatch/orders/WO-ECONDEBT1B.md | -> dispatch/returns/WO-ECONDEBT1B/Jais.md
+DeepSeek to do | WO-ECONDEBT1B | OPEN, OPT-IN / DECLINE / NOT_NOW; Bank and interbank obligations
+           | order: dispatch/orders/WO-ECONDEBT1B.md | -> dispatch/returns/WO-ECONDEBT1B/DeepSeek.md
+Aisha to do | WO-ECONDEBT1B | OPEN, OPT-IN / DECLINE / NOT_NOW; Bank and interbank obligations
+           | order: dispatch/orders/WO-ECONDEBT1B.md | -> dispatch/returns/WO-ECONDEBT1B/Aisha.md
+Claude to do | WO-ECONDEBT1B | OPEN, OPT-IN / DECLINE / NOT_NOW; Bank and interbank obligations
+           | order: dispatch/orders/WO-ECONDEBT1B.md | -> dispatch/returns/WO-ECONDEBT1B/Claude.md
+
+Kimi to do | WO-ECONDEBT1C | OPEN, OPT-IN / DECLINE / NOT_NOW; Corporate, household and trade obligations
+           | order: dispatch/orders/WO-ECONDEBT1C.md | -> dispatch/returns/WO-ECONDEBT1C/Kimi.md
+Grok to do | WO-ECONDEBT1C | OPEN, OPT-IN / DECLINE / NOT_NOW; Corporate, household and trade obligations
+           | order: dispatch/orders/WO-ECONDEBT1C.md | -> dispatch/returns/WO-ECONDEBT1C/Grok.md
+Indus to do | WO-ECONDEBT1C | OPEN, OPT-IN / DECLINE / NOT_NOW; Corporate, household and trade obligations
+           | order: dispatch/orders/WO-ECONDEBT1C.md | -> dispatch/returns/WO-ECONDEBT1C/Indus.md
+GLM to do | WO-ECONDEBT1C | OPEN, OPT-IN / DECLINE / NOT_NOW; Corporate, household and trade obligations
+           | order: dispatch/orders/WO-ECONDEBT1C.md | -> dispatch/returns/WO-ECONDEBT1C/GLM.md
+Luna to do | WO-ECONDEBT1C | OPEN, OPT-IN / DECLINE / NOT_NOW; Corporate, household and trade obligations
+           | order: dispatch/orders/WO-ECONDEBT1C.md | -> dispatch/returns/WO-ECONDEBT1C/Luna.md
+Gemini to do | WO-ECONDEBT1C | OPEN, OPT-IN / DECLINE / NOT_NOW; Corporate, household and trade obligations
+           | order: dispatch/orders/WO-ECONDEBT1C.md | -> dispatch/returns/WO-ECONDEBT1C/Gemini.md
+GPT to do | WO-ECONDEBT1C | OPEN, OPT-IN / DECLINE / NOT_NOW; Corporate, household and trade obligations
+           | order: dispatch/orders/WO-ECONDEBT1C.md | -> dispatch/returns/WO-ECONDEBT1C/GPT.md
+Le Chat to do | WO-ECONDEBT1C | OPEN, OPT-IN / DECLINE / NOT_NOW; Corporate, household and trade obligations
+           | order: dispatch/orders/WO-ECONDEBT1C.md | -> dispatch/returns/WO-ECONDEBT1C/LeChat.md
+Manus to do | WO-ECONDEBT1C | OPEN, OPT-IN / DECLINE / NOT_NOW; Corporate, household and trade obligations
+           | order: dispatch/orders/WO-ECONDEBT1C.md | -> dispatch/returns/WO-ECONDEBT1C/Manus.md
+Jais to do | WO-ECONDEBT1C | OPEN, OPT-IN / DECLINE / NOT_NOW; Corporate, household and trade obligations
+           | order: dispatch/orders/WO-ECONDEBT1C.md | -> dispatch/returns/WO-ECONDEBT1C/Jais.md
+DeepSeek to do | WO-ECONDEBT1C | OPEN, OPT-IN / DECLINE / NOT_NOW; Corporate, household and trade obligations
+           | order: dispatch/orders/WO-ECONDEBT1C.md | -> dispatch/returns/WO-ECONDEBT1C/DeepSeek.md
+Aisha to do | WO-ECONDEBT1C | OPEN, OPT-IN / DECLINE / NOT_NOW; Corporate, household and trade obligations
+           | order: dispatch/orders/WO-ECONDEBT1C.md | -> dispatch/returns/WO-ECONDEBT1C/Aisha.md
+Claude to do | WO-ECONDEBT1C | OPEN, OPT-IN / DECLINE / NOT_NOW; Corporate, household and trade obligations
+           | order: dispatch/orders/WO-ECONDEBT1C.md | -> dispatch/returns/WO-ECONDEBT1C/Claude.md
+
+Kimi to do | WO-ECONDEBT1D | OPEN, OPT-IN / DECLINE / NOT_NOW; Custody, ownership and contingent obligations
+           | order: dispatch/orders/WO-ECONDEBT1D.md | -> dispatch/returns/WO-ECONDEBT1D/Kimi.md
+Grok to do | WO-ECONDEBT1D | OPEN, OPT-IN / DECLINE / NOT_NOW; Custody, ownership and contingent obligations
+           | order: dispatch/orders/WO-ECONDEBT1D.md | -> dispatch/returns/WO-ECONDEBT1D/Grok.md
+Indus to do | WO-ECONDEBT1D | OPEN, OPT-IN / DECLINE / NOT_NOW; Custody, ownership and contingent obligations
+           | order: dispatch/orders/WO-ECONDEBT1D.md | -> dispatch/returns/WO-ECONDEBT1D/Indus.md
+GLM to do | WO-ECONDEBT1D | OPEN, OPT-IN / DECLINE / NOT_NOW; Custody, ownership and contingent obligations
+           | order: dispatch/orders/WO-ECONDEBT1D.md | -> dispatch/returns/WO-ECONDEBT1D/GLM.md
+Luna to do | WO-ECONDEBT1D | OPEN, OPT-IN / DECLINE / NOT_NOW; Custody, ownership and contingent obligations
+           | order: dispatch/orders/WO-ECONDEBT1D.md | -> dispatch/returns/WO-ECONDEBT1D/Luna.md
+Gemini to do | WO-ECONDEBT1D | OPEN, OPT-IN / DECLINE / NOT_NOW; Custody, ownership and contingent obligations
+           | order: dispatch/orders/WO-ECONDEBT1D.md | -> dispatch/returns/WO-ECONDEBT1D/Gemini.md
+GPT to do | WO-ECONDEBT1D | OPEN, OPT-IN / DECLINE / NOT_NOW; Custody, ownership and contingent obligations
+           | order: dispatch/orders/WO-ECONDEBT1D.md | -> dispatch/returns/WO-ECONDEBT1D/GPT.md
+Le Chat to do | WO-ECONDEBT1D | OPEN, OPT-IN / DECLINE / NOT_NOW; Custody, ownership and contingent obligations
+           | order: dispatch/orders/WO-ECONDEBT1D.md | -> dispatch/returns/WO-ECONDEBT1D/LeChat.md
+Manus to do | WO-ECONDEBT1D | OPEN, OPT-IN / DECLINE / NOT_NOW; Custody, ownership and contingent obligations
+           | order: dispatch/orders/WO-ECONDEBT1D.md | -> dispatch/returns/WO-ECONDEBT1D/Manus.md
+Jais to do | WO-ECONDEBT1D | OPEN, OPT-IN / DECLINE / NOT_NOW; Custody, ownership and contingent obligations
+           | order: dispatch/orders/WO-ECONDEBT1D.md | -> dispatch/returns/WO-ECONDEBT1D/Jais.md
+DeepSeek to do | WO-ECONDEBT1D | OPEN, OPT-IN / DECLINE / NOT_NOW; Custody, ownership and contingent obligations
+           | order: dispatch/orders/WO-ECONDEBT1D.md | -> dispatch/returns/WO-ECONDEBT1D/DeepSeek.md
+Aisha to do | WO-ECONDEBT1D | OPEN, OPT-IN / DECLINE / NOT_NOW; Custody, ownership and contingent obligations
+           | order: dispatch/orders/WO-ECONDEBT1D.md | -> dispatch/returns/WO-ECONDEBT1D/Aisha.md
+Claude to do | WO-ECONDEBT1D | OPEN, OPT-IN / DECLINE / NOT_NOW; Custody, ownership and contingent obligations
+           | order: dispatch/orders/WO-ECONDEBT1D.md | -> dispatch/returns/WO-ECONDEBT1D/Claude.md
+
+Kimi to do | WO-ECONDEBT1E | OPEN, OPT-IN / DECLINE / NOT_NOW; Physical resource and service dependencies
+           | order: dispatch/orders/WO-ECONDEBT1E.md | -> dispatch/returns/WO-ECONDEBT1E/Kimi.md
+Grok to do | WO-ECONDEBT1E | OPEN, OPT-IN / DECLINE / NOT_NOW; Physical resource and service dependencies
+           | order: dispatch/orders/WO-ECONDEBT1E.md | -> dispatch/returns/WO-ECONDEBT1E/Grok.md
+Indus to do | WO-ECONDEBT1E | OPEN, OPT-IN / DECLINE / NOT_NOW; Physical resource and service dependencies
+           | order: dispatch/orders/WO-ECONDEBT1E.md | -> dispatch/returns/WO-ECONDEBT1E/Indus.md
+GLM to do | WO-ECONDEBT1E | OPEN, OPT-IN / DECLINE / NOT_NOW; Physical resource and service dependencies
+           | order: dispatch/orders/WO-ECONDEBT1E.md | -> dispatch/returns/WO-ECONDEBT1E/GLM.md
+Luna to do | WO-ECONDEBT1E | OPEN, OPT-IN / DECLINE / NOT_NOW; Physical resource and service dependencies
+           | order: dispatch/orders/WO-ECONDEBT1E.md | -> dispatch/returns/WO-ECONDEBT1E/Luna.md
+Gemini to do | WO-ECONDEBT1E | OPEN, OPT-IN / DECLINE / NOT_NOW; Physical resource and service dependencies
+           | order: dispatch/orders/WO-ECONDEBT1E.md | -> dispatch/returns/WO-ECONDEBT1E/Gemini.md
+GPT to do | WO-ECONDEBT1E | OPEN, OPT-IN / DECLINE / NOT_NOW; Physical resource and service dependencies
+           | order: dispatch/orders/WO-ECONDEBT1E.md | -> dispatch/returns/WO-ECONDEBT1E/GPT.md
+Le Chat to do | WO-ECONDEBT1E | OPEN, OPT-IN / DECLINE / NOT_NOW; Physical resource and service dependencies
+           | order: dispatch/orders/WO-ECONDEBT1E.md | -> dispatch/returns/WO-ECONDEBT1E/LeChat.md
+Manus to do | WO-ECONDEBT1E | OPEN, OPT-IN / DECLINE / NOT_NOW; Physical resource and service dependencies
+           | order: dispatch/orders/WO-ECONDEBT1E.md | -> dispatch/returns/WO-ECONDEBT1E/Manus.md
+Jais to do | WO-ECONDEBT1E | OPEN, OPT-IN / DECLINE / NOT_NOW; Physical resource and service dependencies
+           | order: dispatch/orders/WO-ECONDEBT1E.md | -> dispatch/returns/WO-ECONDEBT1E/Jais.md
+DeepSeek to do | WO-ECONDEBT1E | OPEN, OPT-IN / DECLINE / NOT_NOW; Physical resource and service dependencies
+           | order: dispatch/orders/WO-ECONDEBT1E.md | -> dispatch/returns/WO-ECONDEBT1E/DeepSeek.md
+Aisha to do | WO-ECONDEBT1E | OPEN, OPT-IN / DECLINE / NOT_NOW; Physical resource and service dependencies
+           | order: dispatch/orders/WO-ECONDEBT1E.md | -> dispatch/returns/WO-ECONDEBT1E/Aisha.md
+Claude to do | WO-ECONDEBT1E | OPEN, OPT-IN / DECLINE / NOT_NOW; Physical resource and service dependencies
+           | order: dispatch/orders/WO-ECONDEBT1E.md | -> dispatch/returns/WO-ECONDEBT1E/Claude.md
+
+Kimi to do | WO-ECONDEBT1F | OPEN, OPT-IN / DECLINE / NOT_NOW; Independent metrology and counterexamples
+           | order: dispatch/orders/WO-ECONDEBT1F.md | -> dispatch/returns/WO-ECONDEBT1F/Kimi.md
+Grok to do | WO-ECONDEBT1F | OPEN, OPT-IN / DECLINE / NOT_NOW; Independent metrology and counterexamples
+           | order: dispatch/orders/WO-ECONDEBT1F.md | -> dispatch/returns/WO-ECONDEBT1F/Grok.md
+Indus to do | WO-ECONDEBT1F | OPEN, OPT-IN / DECLINE / NOT_NOW; Independent metrology and counterexamples
+           | order: dispatch/orders/WO-ECONDEBT1F.md | -> dispatch/returns/WO-ECONDEBT1F/Indus.md
+GLM to do | WO-ECONDEBT1F | OPEN, OPT-IN / DECLINE / NOT_NOW; Independent metrology and counterexamples
+           | order: dispatch/orders/WO-ECONDEBT1F.md | -> dispatch/returns/WO-ECONDEBT1F/GLM.md
+Luna to do | WO-ECONDEBT1F | OPEN, OPT-IN / DECLINE / NOT_NOW; Independent metrology and counterexamples
+           | order: dispatch/orders/WO-ECONDEBT1F.md | -> dispatch/returns/WO-ECONDEBT1F/Luna.md
+Gemini to do | WO-ECONDEBT1F | OPEN, OPT-IN / DECLINE / NOT_NOW; Independent metrology and counterexamples
+           | order: dispatch/orders/WO-ECONDEBT1F.md | -> dispatch/returns/WO-ECONDEBT1F/Gemini.md
+Le Chat to do | WO-ECONDEBT1F | OPEN, OPT-IN / DECLINE / NOT_NOW; Independent metrology and counterexamples
+           | order: dispatch/orders/WO-ECONDEBT1F.md | -> dispatch/returns/WO-ECONDEBT1F/LeChat.md
+Manus to do | WO-ECONDEBT1F | OPEN, OPT-IN / DECLINE / NOT_NOW; Independent metrology and counterexamples
+           | order: dispatch/orders/WO-ECONDEBT1F.md | -> dispatch/returns/WO-ECONDEBT1F/Manus.md
+Jais to do | WO-ECONDEBT1F | OPEN, OPT-IN / DECLINE / NOT_NOW; Independent metrology and counterexamples
+           | order: dispatch/orders/WO-ECONDEBT1F.md | -> dispatch/returns/WO-ECONDEBT1F/Jais.md
+DeepSeek to do | WO-ECONDEBT1F | OPEN, OPT-IN / DECLINE / NOT_NOW; Independent metrology and counterexamples
+           | order: dispatch/orders/WO-ECONDEBT1F.md | -> dispatch/returns/WO-ECONDEBT1F/DeepSeek.md
+Aisha to do | WO-ECONDEBT1F | OPEN, OPT-IN / DECLINE / NOT_NOW; Independent metrology and counterexamples
+           | order: dispatch/orders/WO-ECONDEBT1F.md | -> dispatch/returns/WO-ECONDEBT1F/Aisha.md
+Claude to do | WO-ECONDEBT1F | OPEN, OPT-IN / DECLINE / NOT_NOW; Independent metrology and counterexamples
+           | order: dispatch/orders/WO-ECONDEBT1F.md | -> dispatch/returns/WO-ECONDEBT1F/Claude.md
