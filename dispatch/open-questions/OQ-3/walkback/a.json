@@ -1,0 +1,1863 @@
+[
+  {
+    "absolute_orientation_symmetry_checked": 216,
+    "future_direction_oracle": 0.16666666666666666,
+    "future_unsigned_turn_oracle": 0.3333333333333333,
+    "history": [
+      {
+        "cluster_size_histogram": {
+          "6": 1,
+          "12": 1,
+          "36": 2,
+          "126": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 5,
+            "conditional_entropy_bits": 3.1115071379005155,
+            "max_cluster": 126,
+            "oracle_accuracy": 0.1712962962962963,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 5,
+            "conditional_entropy_bits": 0.5034869983305348,
+            "max_cluster": 126,
+            "oracle_accuracy": 0.8333333333333334,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 5,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 126,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 5,
+            "conditional_entropy_bits": 1.3399629410653882,
+            "max_cluster": 126,
+            "oracle_accuracy": 0.5277777777777778,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 5,
+            "conditional_entropy_bits": 6.064357386471373,
+            "max_cluster": 126,
+            "oracle_accuracy": 0.023148148148148147,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8863636363636364,
+          "coverage": 1.0,
+          "n_test": 44,
+          "n_train": 172
+        },
+        "heldout_turn": {
+          "accuracy": 0.5454545454545454,
+          "coverage": 1.0,
+          "n_test": 44,
+          "n_train": 172
+        },
+        "history": 1,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.8863636363636364,
+          "coverage": 1.0,
+          "n_test": 44,
+          "n_train": 172
+        },
+        "shuffled_turn": {
+          "accuracy": 0.5454545454545454,
+          "coverage": 1.0,
+          "n_test": 44,
+          "n_train": 172
+        }
+      },
+      {
+        "cluster_size_histogram": {
+          "6": 1,
+          "12": 2,
+          "24": 1,
+          "36": 2,
+          "42": 1,
+          "48": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 8,
+            "conditional_entropy_bits": 2.998071361235714,
+            "max_cluster": 48,
+            "oracle_accuracy": 0.1712962962962963,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 8,
+            "conditional_entropy_bits": 0.39005122166573375,
+            "max_cluster": 48,
+            "oracle_accuracy": 0.8333333333333334,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 8,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 48,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 8,
+            "conditional_entropy_bits": 1.1087818600248232,
+            "max_cluster": 48,
+            "oracle_accuracy": 0.5833333333333334,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 8,
+            "conditional_entropy_bits": 4.992491235806075,
+            "max_cluster": 48,
+            "oracle_accuracy": 0.037037037037037035,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8863636363636364,
+          "coverage": 1.0,
+          "n_test": 44,
+          "n_train": 172
+        },
+        "heldout_turn": {
+          "accuracy": 0.5,
+          "coverage": 1.0,
+          "n_test": 44,
+          "n_train": 172
+        },
+        "history": 2,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.8863636363636364,
+          "coverage": 1.0,
+          "n_test": 44,
+          "n_train": 172
+        },
+        "shuffled_turn": {
+          "accuracy": 0.5227272727272727,
+          "coverage": 1.0,
+          "n_test": 44,
+          "n_train": 172
+        }
+      },
+      {
+        "cluster_size_histogram": {
+          "6": 1,
+          "12": 2,
+          "24": 1,
+          "36": 2,
+          "42": 1,
+          "48": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 8,
+            "conditional_entropy_bits": 2.998071361235714,
+            "max_cluster": 48,
+            "oracle_accuracy": 0.1712962962962963,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 8,
+            "conditional_entropy_bits": 0.39005122166573375,
+            "max_cluster": 48,
+            "oracle_accuracy": 0.8333333333333334,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 8,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 48,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 8,
+            "conditional_entropy_bits": 1.1087818600248232,
+            "max_cluster": 48,
+            "oracle_accuracy": 0.5833333333333334,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 8,
+            "conditional_entropy_bits": 4.992491235806075,
+            "max_cluster": 48,
+            "oracle_accuracy": 0.037037037037037035,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8863636363636364,
+          "coverage": 1.0,
+          "n_test": 44,
+          "n_train": 172
+        },
+        "heldout_turn": {
+          "accuracy": 0.5,
+          "coverage": 1.0,
+          "n_test": 44,
+          "n_train": 172
+        },
+        "history": 3,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.8863636363636364,
+          "coverage": 1.0,
+          "n_test": 44,
+          "n_train": 172
+        },
+        "shuffled_turn": {
+          "accuracy": 0.5681818181818182,
+          "coverage": 1.0,
+          "n_test": 44,
+          "n_train": 172
+        }
+      },
+      {
+        "cluster_size_histogram": {
+          "6": 1,
+          "12": 2,
+          "24": 1,
+          "36": 2,
+          "42": 1,
+          "48": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 8,
+            "conditional_entropy_bits": 2.998071361235714,
+            "max_cluster": 48,
+            "oracle_accuracy": 0.1712962962962963,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 8,
+            "conditional_entropy_bits": 0.39005122166573375,
+            "max_cluster": 48,
+            "oracle_accuracy": 0.8333333333333334,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 8,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 48,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 8,
+            "conditional_entropy_bits": 1.1087818600248232,
+            "max_cluster": 48,
+            "oracle_accuracy": 0.5833333333333334,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 8,
+            "conditional_entropy_bits": 4.992491235806075,
+            "max_cluster": 48,
+            "oracle_accuracy": 0.037037037037037035,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8863636363636364,
+          "coverage": 1.0,
+          "n_test": 44,
+          "n_train": 172
+        },
+        "heldout_turn": {
+          "accuracy": 0.5,
+          "coverage": 1.0,
+          "n_test": 44,
+          "n_train": 172
+        },
+        "history": 4,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.8863636363636364,
+          "coverage": 1.0,
+          "n_test": 44,
+          "n_train": 172
+        },
+        "shuffled_turn": {
+          "accuracy": 0.5454545454545454,
+          "coverage": 1.0,
+          "n_test": 44,
+          "n_train": 172
+        }
+      }
+    ],
+    "length": 3,
+    "paths": 216,
+    "signed_mod3_walkback_verified": 216,
+    "translation_alias_period": 105
+  },
+  {
+    "absolute_orientation_symmetry_checked": 1296,
+    "future_direction_oracle": 0.16666666666666666,
+    "future_unsigned_turn_oracle": 0.3333333333333333,
+    "history": [
+      {
+        "cluster_size_histogram": {
+          "48": 1,
+          "72": 1,
+          "90": 1,
+          "192": 1,
+          "324": 1,
+          "570": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 6,
+            "conditional_entropy_bits": 3.164363533218771,
+            "max_cluster": 570,
+            "oracle_accuracy": 0.17746913580246915,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 6,
+            "conditional_entropy_bits": 0.5737271320847327,
+            "max_cluster": 570,
+            "oracle_accuracy": 0.8101851851851852,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 6,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 570,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 6,
+            "conditional_entropy_bits": 1.7444831674811447,
+            "max_cluster": 570,
+            "oracle_accuracy": 0.4444444444444444,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 6,
+            "conditional_entropy_bits": 8.23553248614268,
+            "max_cluster": 570,
+            "oracle_accuracy": 0.004629629629629629,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8192307692307692,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        },
+        "heldout_turn": {
+          "accuracy": 0.46923076923076923,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        },
+        "history": 1,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.8192307692307692,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        },
+        "shuffled_turn": {
+          "accuracy": 0.46923076923076923,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        }
+      },
+      {
+        "cluster_size_histogram": {
+          "12": 3,
+          "36": 5,
+          "72": 4,
+          "90": 1,
+          "144": 1,
+          "252": 1,
+          "306": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 16,
+            "conditional_entropy_bits": 2.9729189634233686,
+            "max_cluster": 306,
+            "oracle_accuracy": 0.18287037037037038,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 16,
+            "conditional_entropy_bits": 0.3822825622893299,
+            "max_cluster": 306,
+            "oracle_accuracy": 0.8425925925925926,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 16,
+            "conditional_entropy_bits": 2.5849625007211556,
+            "max_cluster": 306,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 16,
+            "conditional_entropy_bits": 1.62497772232722,
+            "max_cluster": 306,
+            "oracle_accuracy": 0.47685185185185186,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 16,
+            "conditional_entropy_bits": 6.9370021220403215,
+            "max_cluster": 306,
+            "oracle_accuracy": 0.012345679012345678,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8576923076923076,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        },
+        "heldout_turn": {
+          "accuracy": 0.5,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        },
+        "history": 2,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.8076923076923077,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        },
+        "shuffled_turn": {
+          "accuracy": 0.4807692307692308,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        }
+      },
+      {
+        "cluster_size_histogram": {
+          "12": 8,
+          "24": 8,
+          "30": 1,
+          "36": 1,
+          "48": 2,
+          "72": 3,
+          "84": 1,
+          "96": 2,
+          "102": 1,
+          "108": 1,
+          "144": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 29,
+            "conditional_entropy_bits": 2.9719672012381686,
+            "max_cluster": 144,
+            "oracle_accuracy": 0.18287037037037038,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 29,
+            "conditional_entropy_bits": 0.38133080010412973,
+            "max_cluster": 144,
+            "oracle_accuracy": 0.8425925925925926,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 29,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 144,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 29,
+            "conditional_entropy_bits": 0.8525407426362804,
+            "max_cluster": 144,
+            "oracle_accuracy": 0.6805555555555556,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 29,
+            "conditional_entropy_bits": 5.918599782008457,
+            "max_cluster": 144,
+            "oracle_accuracy": 0.022376543209876542,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8576923076923076,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        },
+        "heldout_turn": {
+          "accuracy": 0.6730769230769231,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        },
+        "history": 3,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.7923076923076923,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        },
+        "shuffled_turn": {
+          "accuracy": 0.4653846153846154,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        }
+      },
+      {
+        "cluster_size_histogram": {
+          "12": 8,
+          "24": 8,
+          "30": 1,
+          "36": 1,
+          "48": 2,
+          "72": 3,
+          "84": 1,
+          "96": 2,
+          "102": 1,
+          "108": 1,
+          "144": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 29,
+            "conditional_entropy_bits": 2.9719672012381686,
+            "max_cluster": 144,
+            "oracle_accuracy": 0.18287037037037038,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 29,
+            "conditional_entropy_bits": 0.38133080010412973,
+            "max_cluster": 144,
+            "oracle_accuracy": 0.8425925925925926,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 29,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 144,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 29,
+            "conditional_entropy_bits": 0.8525407426362804,
+            "max_cluster": 144,
+            "oracle_accuracy": 0.6805555555555556,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 29,
+            "conditional_entropy_bits": 5.918599782008457,
+            "max_cluster": 144,
+            "oracle_accuracy": 0.022376543209876542,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8576923076923076,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        },
+        "heldout_turn": {
+          "accuracy": 0.6730769230769231,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        },
+        "history": 4,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.8076923076923077,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        },
+        "shuffled_turn": {
+          "accuracy": 0.4269230769230769,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        }
+      },
+      {
+        "cluster_size_histogram": {
+          "12": 8,
+          "24": 8,
+          "30": 1,
+          "36": 1,
+          "48": 2,
+          "72": 3,
+          "84": 1,
+          "96": 2,
+          "102": 1,
+          "108": 1,
+          "144": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 29,
+            "conditional_entropy_bits": 2.9719672012381686,
+            "max_cluster": 144,
+            "oracle_accuracy": 0.18287037037037038,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 29,
+            "conditional_entropy_bits": 0.38133080010412973,
+            "max_cluster": 144,
+            "oracle_accuracy": 0.8425925925925926,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 29,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 144,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 29,
+            "conditional_entropy_bits": 0.8525407426362804,
+            "max_cluster": 144,
+            "oracle_accuracy": 0.6805555555555556,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 29,
+            "conditional_entropy_bits": 5.918599782008457,
+            "max_cluster": 144,
+            "oracle_accuracy": 0.022376543209876542,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8576923076923076,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        },
+        "heldout_turn": {
+          "accuracy": 0.6730769230769231,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        },
+        "history": 5,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.8038461538461539,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        },
+        "shuffled_turn": {
+          "accuracy": 0.4423076923076923,
+          "coverage": 1.0,
+          "n_test": 260,
+          "n_train": 1036
+        }
+      }
+    ],
+    "length": 4,
+    "paths": 1296,
+    "signed_mod3_walkback_verified": 1296,
+    "translation_alias_period": 105
+  },
+  {
+    "absolute_orientation_symmetry_checked": 7776,
+    "future_direction_oracle": 0.16666666666666666,
+    "future_unsigned_turn_oracle": 0.3333333333333333,
+    "history": [
+      {
+        "cluster_size_histogram": {
+          "6": 1,
+          "60": 1,
+          "120": 1,
+          "360": 1,
+          "420": 1,
+          "450": 1,
+          "1440": 1,
+          "1560": 1,
+          "3360": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 9,
+            "conditional_entropy_bits": 3.3441734512789334,
+            "max_cluster": 3360,
+            "oracle_accuracy": 0.14994855967078188,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 9,
+            "conditional_entropy_bits": 0.6165394613936336,
+            "max_cluster": 3360,
+            "oracle_accuracy": 0.7993827160493827,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 9,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 3360,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 9,
+            "conditional_entropy_bits": 1.8393209400705397,
+            "max_cluster": 3360,
+            "oracle_accuracy": 0.3881172839506173,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 9,
+            "conditional_entropy_bits": 10.660695799624778,
+            "max_cluster": 3360,
+            "oracle_accuracy": 0.0011574074074074073,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8052699228791774,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        },
+        "heldout_turn": {
+          "accuracy": 0.39781491002570696,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        },
+        "history": 1,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.8052699228791774,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        },
+        "shuffled_turn": {
+          "accuracy": 0.39781491002570696,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        }
+      },
+      {
+        "cluster_size_histogram": {
+          "6": 1,
+          "12": 2,
+          "48": 6,
+          "72": 2,
+          "144": 3,
+          "192": 4,
+          "210": 1,
+          "360": 1,
+          "384": 1,
+          "408": 1,
+          "540": 1,
+          "648": 1,
+          "1128": 1,
+          "1152": 1,
+          "1284": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 27,
+            "conditional_entropy_bits": 3.0850223942728925,
+            "max_cluster": 1284,
+            "oracle_accuracy": 0.15766460905349794,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 27,
+            "conditional_entropy_bits": 0.35738840438759223,
+            "max_cluster": 1284,
+            "oracle_accuracy": 0.845679012345679,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 27,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 1284,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 27,
+            "conditional_entropy_bits": 1.757212419801181,
+            "max_cluster": 1284,
+            "oracle_accuracy": 0.4243827160493827,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 27,
+            "conditional_entropy_bits": 9.053393274525837,
+            "max_cluster": 1284,
+            "oracle_accuracy": 0.003472222222222222,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8451156812339332,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        },
+        "heldout_turn": {
+          "accuracy": 0.43251928020565555,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        },
+        "history": 2,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.8052699228791774,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        },
+        "shuffled_turn": {
+          "accuracy": 0.397172236503856,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        }
+      },
+      {
+        "cluster_size_histogram": {
+          "6": 2,
+          "12": 15,
+          "24": 1,
+          "36": 12,
+          "72": 22,
+          "90": 1,
+          "144": 6,
+          "180": 1,
+          "216": 2,
+          "288": 2,
+          "504": 1,
+          "540": 1,
+          "612": 1,
+          "738": 1,
+          "1008": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 69,
+            "conditional_entropy_bits": 3.0820135423281734,
+            "max_cluster": 1008,
+            "oracle_accuracy": 0.15766460905349794,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 69,
+            "conditional_entropy_bits": 0.3543795524428734,
+            "max_cluster": 1008,
+            "oracle_accuracy": 0.845679012345679,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 69,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 1008,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 69,
+            "conditional_entropy_bits": 0.9070571512702802,
+            "max_cluster": 1008,
+            "oracle_accuracy": 0.6597222222222222,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 69,
+            "conditional_entropy_bits": 7.864769997302447,
+            "max_cluster": 1008,
+            "oracle_accuracy": 0.008873456790123456,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8451156812339332,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        },
+        "heldout_turn": {
+          "accuracy": 0.6516709511568124,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        },
+        "history": 3,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.8059125964010283,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        },
+        "shuffled_turn": {
+          "accuracy": 0.3939588688946015,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        }
+      },
+      {
+        "cluster_size_histogram": {
+          "6": 2,
+          "12": 27,
+          "24": 29,
+          "30": 1,
+          "36": 1,
+          "48": 19,
+          "60": 1,
+          "72": 11,
+          "96": 3,
+          "144": 5,
+          "168": 1,
+          "180": 1,
+          "192": 2,
+          "204": 1,
+          "216": 3,
+          "240": 1,
+          "246": 1,
+          "252": 1,
+          "288": 3,
+          "336": 1,
+          "384": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 115,
+            "conditional_entropy_bits": 3.0820023025172554,
+            "max_cluster": 384,
+            "oracle_accuracy": 0.15766460905349794,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 115,
+            "conditional_entropy_bits": 0.3543683126319554,
+            "max_cluster": 384,
+            "oracle_accuracy": 0.845679012345679,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 115,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 384,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 115,
+            "conditional_entropy_bits": 0.8913302815460307,
+            "max_cluster": 384,
+            "oracle_accuracy": 0.6597222222222222,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 115,
+            "conditional_entropy_bits": 6.846805172429593,
+            "max_cluster": 384,
+            "oracle_accuracy": 0.014789094650205762,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8393316195372751,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        },
+        "heldout_turn": {
+          "accuracy": 0.6446015424164524,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        },
+        "history": 4,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.8039845758354756,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        },
+        "shuffled_turn": {
+          "accuracy": 0.39010282776349614,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        }
+      },
+      {
+        "cluster_size_histogram": {
+          "6": 2,
+          "12": 27,
+          "24": 29,
+          "30": 1,
+          "36": 1,
+          "48": 19,
+          "60": 1,
+          "72": 11,
+          "96": 3,
+          "144": 5,
+          "168": 1,
+          "180": 1,
+          "192": 2,
+          "204": 1,
+          "216": 3,
+          "240": 1,
+          "246": 1,
+          "252": 1,
+          "288": 3,
+          "336": 1,
+          "384": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 115,
+            "conditional_entropy_bits": 3.0820023025172554,
+            "max_cluster": 384,
+            "oracle_accuracy": 0.15766460905349794,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 115,
+            "conditional_entropy_bits": 0.3543683126319554,
+            "max_cluster": 384,
+            "oracle_accuracy": 0.845679012345679,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 115,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 384,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 115,
+            "conditional_entropy_bits": 0.8913302815460307,
+            "max_cluster": 384,
+            "oracle_accuracy": 0.6597222222222222,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 115,
+            "conditional_entropy_bits": 6.846805172429593,
+            "max_cluster": 384,
+            "oracle_accuracy": 0.014789094650205762,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8393316195372751,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        },
+        "heldout_turn": {
+          "accuracy": 0.6446015424164524,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        },
+        "history": 5,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.800771208226221,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        },
+        "shuffled_turn": {
+          "accuracy": 0.37982005141388175,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        }
+      },
+      {
+        "cluster_size_histogram": {
+          "6": 2,
+          "12": 27,
+          "24": 29,
+          "30": 1,
+          "36": 1,
+          "48": 19,
+          "60": 1,
+          "72": 11,
+          "96": 3,
+          "144": 5,
+          "168": 1,
+          "180": 1,
+          "192": 2,
+          "204": 1,
+          "216": 3,
+          "240": 1,
+          "246": 1,
+          "252": 1,
+          "288": 3,
+          "336": 1,
+          "384": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 115,
+            "conditional_entropy_bits": 3.0820023025172554,
+            "max_cluster": 384,
+            "oracle_accuracy": 0.15766460905349794,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 115,
+            "conditional_entropy_bits": 0.3543683126319554,
+            "max_cluster": 384,
+            "oracle_accuracy": 0.845679012345679,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 115,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 384,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 115,
+            "conditional_entropy_bits": 0.8913302815460307,
+            "max_cluster": 384,
+            "oracle_accuracy": 0.6597222222222222,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 115,
+            "conditional_entropy_bits": 6.846805172429593,
+            "max_cluster": 384,
+            "oracle_accuracy": 0.014789094650205762,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8393316195372751,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        },
+        "heldout_turn": {
+          "accuracy": 0.6446015424164524,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        },
+        "history": 6,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.7975578406169666,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        },
+        "shuffled_turn": {
+          "accuracy": 0.38624678663239076,
+          "coverage": 1.0,
+          "n_test": 1556,
+          "n_train": 6220
+        }
+      }
+    ],
+    "length": 5,
+    "paths": 7776,
+    "signed_mod3_walkback_verified": 7776,
+    "translation_alias_period": 105
+  },
+  {
+    "absolute_orientation_symmetry_checked": 46656,
+    "future_direction_oracle": 0.16666666666666666,
+    "future_unsigned_turn_oracle": 0.3333333333333333,
+    "history": [
+      {
+        "cluster_size_histogram": {
+          "120": 1,
+          "180": 1,
+          "792": 1,
+          "1152": 1,
+          "2040": 1,
+          "3186": 1,
+          "3240": 1,
+          "8460": 1,
+          "9900": 1,
+          "17586": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 10,
+            "conditional_entropy_bits": 3.412571901702499,
+            "max_cluster": 17586,
+            "oracle_accuracy": 0.1443758573388203,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 10,
+            "conditional_entropy_bits": 0.6481967531219284,
+            "max_cluster": 17586,
+            "oracle_accuracy": 0.7911522633744856,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 10,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 17586,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 10,
+            "conditional_entropy_bits": 1.8757596381547414,
+            "max_cluster": 17586,
+            "oracle_accuracy": 0.375,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 10,
+            "conditional_entropy_bits": 13.044138251455124,
+            "max_cluster": 17586,
+            "oracle_accuracy": 0.0002143347050754458,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.7923274753536219,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "heldout_turn": {
+          "accuracy": 0.38030432918988427,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "history": 1,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.7923274753536219,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "shuffled_turn": {
+          "accuracy": 0.38030432918988427,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        }
+      },
+      {
+        "cluster_size_histogram": {
+          "6": 2,
+          "12": 2,
+          "60": 4,
+          "120": 8,
+          "240": 2,
+          "420": 6,
+          "480": 2,
+          "900": 3,
+          "1320": 1,
+          "1440": 4,
+          "2040": 1,
+          "2160": 1,
+          "2400": 1,
+          "2880": 1,
+          "3120": 1,
+          "5280": 1,
+          "6480": 1,
+          "7320": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 42,
+            "conditional_entropy_bits": 3.0950673246866383,
+            "max_cluster": 7320,
+            "oracle_accuracy": 0.15515689300411523,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 42,
+            "conditional_entropy_bits": 0.33069217610606794,
+            "max_cluster": 7320,
+            "oracle_accuracy": 0.8578960905349794,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 42,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 7320,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 42,
+            "conditional_entropy_bits": 1.8022482947793137,
+            "max_cluster": 7320,
+            "oracle_accuracy": 0.4020061728395062,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 42,
+            "conditional_entropy_bits": 11.29573670676517,
+            "max_cluster": 7320,
+            "oracle_accuracy": 0.0009002057613168725,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8555507929704244,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "heldout_turn": {
+          "accuracy": 0.4081654522074582,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "history": 2,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.7923274753536219,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "shuffled_turn": {
+          "accuracy": 0.37891127303900557,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        }
+      },
+      {
+        "cluster_size_histogram": {
+          "6": 2,
+          "12": 12,
+          "24": 1,
+          "48": 16,
+          "72": 14,
+          "96": 10,
+          "144": 15,
+          "192": 12,
+          "288": 1,
+          "360": 1,
+          "384": 8,
+          "408": 4,
+          "420": 3,
+          "540": 1,
+          "576": 2,
+          "648": 4,
+          "720": 1,
+          "768": 2,
+          "816": 1,
+          "924": 1,
+          "1080": 1,
+          "1152": 1,
+          "1296": 1,
+          "1620": 1,
+          "2160": 1,
+          "2256": 1,
+          "2304": 2,
+          "2568": 1,
+          "3132": 1,
+          "4512": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 122,
+            "conditional_entropy_bits": 3.0918290680893805,
+            "max_cluster": 4512,
+            "oracle_accuracy": 0.15515689300411523,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 122,
+            "conditional_entropy_bits": 0.3274539195088096,
+            "max_cluster": 4512,
+            "oracle_accuracy": 0.8578960905349794,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 122,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 4512,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 122,
+            "conditional_entropy_bits": 0.802754590457721,
+            "max_cluster": 4512,
+            "oracle_accuracy": 0.6932870370370371,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 122,
+            "conditional_entropy_bits": 9.851325759065572,
+            "max_cluster": 4512,
+            "oracle_accuracy": 0.002614883401920439,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8526575225032147,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "heldout_turn": {
+          "accuracy": 0.686455207886841,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "history": 3,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.7925417916845263,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "shuffled_turn": {
+          "accuracy": 0.3809472781825975,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        }
+      },
+      {
+        "cluster_size_histogram": {
+          "6": 3,
+          "12": 45,
+          "18": 1,
+          "24": 24,
+          "36": 33,
+          "48": 3,
+          "72": 96,
+          "108": 1,
+          "144": 37,
+          "180": 7,
+          "216": 2,
+          "288": 10,
+          "360": 1,
+          "432": 4,
+          "504": 7,
+          "522": 1,
+          "540": 1,
+          "576": 3,
+          "720": 1,
+          "1008": 2,
+          "1080": 1,
+          "1152": 1,
+          "1224": 1,
+          "1296": 1,
+          "1476": 1,
+          "1620": 1,
+          "1782": 1,
+          "2016": 2,
+          "2448": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 292,
+            "conditional_entropy_bits": 3.0918104699795608,
+            "max_cluster": 2448,
+            "oracle_accuracy": 0.15515689300411523,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 292,
+            "conditional_entropy_bits": 0.32743532139898995,
+            "max_cluster": 2448,
+            "oracle_accuracy": 0.8578960905349794,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 292,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 2448,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 292,
+            "conditional_entropy_bits": 0.7793851819056985,
+            "max_cluster": 2448,
+            "oracle_accuracy": 0.6941872427983539,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 292,
+            "conditional_entropy_bits": 8.664140811252606,
+            "max_cluster": 2448,
+            "oracle_accuracy": 0.006258573388203018,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8513716245177883,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "heldout_turn": {
+          "accuracy": 0.6817402486069438,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "history": 4,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.791791684526361,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "shuffled_turn": {
+          "accuracy": 0.37301757393913415,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        }
+      },
+      {
+        "cluster_size_histogram": {
+          "6": 3,
+          "12": 78,
+          "18": 1,
+          "24": 139,
+          "36": 1,
+          "48": 111,
+          "60": 7,
+          "72": 25,
+          "96": 26,
+          "120": 1,
+          "144": 29,
+          "168": 7,
+          "174": 1,
+          "180": 2,
+          "192": 12,
+          "216": 2,
+          "288": 7,
+          "336": 2,
+          "360": 1,
+          "384": 3,
+          "408": 1,
+          "432": 9,
+          "480": 1,
+          "492": 1,
+          "504": 2,
+          "540": 1,
+          "576": 6,
+          "594": 1,
+          "612": 1,
+          "648": 1,
+          "672": 2,
+          "720": 1,
+          "768": 3,
+          "816": 1,
+          "864": 1,
+          "1152": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 491,
+            "conditional_entropy_bits": 3.091810336912369,
+            "max_cluster": 1152,
+            "oracle_accuracy": 0.15515689300411523,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 491,
+            "conditional_entropy_bits": 0.32743518833179824,
+            "max_cluster": 1152,
+            "oracle_accuracy": 0.8578960905349794,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 491,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 1152,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 491,
+            "conditional_entropy_bits": 0.7792533127916512,
+            "max_cluster": 1152,
+            "oracle_accuracy": 0.6941872427983539,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 491,
+            "conditional_entropy_bits": 7.646181151946747,
+            "max_cluster": 1152,
+            "oracle_accuracy": 0.010523834019204389,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8478354050578654,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "heldout_turn": {
+          "accuracy": 0.678204029147021,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "history": 5,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.7911487355336476,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "shuffled_turn": {
+          "accuracy": 0.36851693099014143,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        }
+      },
+      {
+        "cluster_size_histogram": {
+          "6": 3,
+          "12": 78,
+          "18": 1,
+          "24": 139,
+          "36": 1,
+          "48": 111,
+          "60": 7,
+          "72": 25,
+          "96": 26,
+          "120": 1,
+          "144": 29,
+          "168": 7,
+          "174": 1,
+          "180": 2,
+          "192": 12,
+          "216": 2,
+          "288": 7,
+          "336": 2,
+          "360": 1,
+          "384": 3,
+          "408": 1,
+          "432": 9,
+          "480": 1,
+          "492": 1,
+          "504": 2,
+          "540": 1,
+          "576": 6,
+          "594": 1,
+          "612": 1,
+          "648": 1,
+          "672": 2,
+          "720": 1,
+          "768": 3,
+          "816": 1,
+          "864": 1,
+          "1152": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 491,
+            "conditional_entropy_bits": 3.091810336912369,
+            "max_cluster": 1152,
+            "oracle_accuracy": 0.15515689300411523,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 491,
+            "conditional_entropy_bits": 0.32743518833179824,
+            "max_cluster": 1152,
+            "oracle_accuracy": 0.8578960905349794,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 491,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 1152,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 491,
+            "conditional_entropy_bits": 0.7792533127916512,
+            "max_cluster": 1152,
+            "oracle_accuracy": 0.6941872427983539,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 491,
+            "conditional_entropy_bits": 7.646181151946747,
+            "max_cluster": 1152,
+            "oracle_accuracy": 0.010523834019204389,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8478354050578654,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "heldout_turn": {
+          "accuracy": 0.678204029147021,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "history": 6,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.7906129447063867,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "shuffled_turn": {
+          "accuracy": 0.35972996142306046,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        }
+      },
+      {
+        "cluster_size_histogram": {
+          "6": 3,
+          "12": 78,
+          "18": 1,
+          "24": 139,
+          "36": 1,
+          "48": 111,
+          "60": 7,
+          "72": 25,
+          "96": 26,
+          "120": 1,
+          "144": 29,
+          "168": 7,
+          "174": 1,
+          "180": 2,
+          "192": 12,
+          "216": 2,
+          "288": 7,
+          "336": 2,
+          "360": 1,
+          "384": 3,
+          "408": 1,
+          "432": 9,
+          "480": 1,
+          "492": 1,
+          "504": 2,
+          "540": 1,
+          "576": 6,
+          "594": 1,
+          "612": 1,
+          "648": 1,
+          "672": 2,
+          "720": 1,
+          "768": 3,
+          "816": 1,
+          "864": 1,
+          "1152": 1
+        },
+        "exact": {
+          "end": {
+            "classes": 491,
+            "conditional_entropy_bits": 3.091810336912369,
+            "max_cluster": 1152,
+            "oracle_accuracy": 0.15515689300411523,
+            "unique_samples": 0
+          },
+          "end_orbit": {
+            "classes": 491,
+            "conditional_entropy_bits": 0.32743518833179824,
+            "max_cluster": 1152,
+            "oracle_accuracy": 0.8578960905349794,
+            "unique_samples": 0
+          },
+          "last_dir": {
+            "classes": 491,
+            "conditional_entropy_bits": 2.584962500721156,
+            "max_cluster": 1152,
+            "oracle_accuracy": 0.16666666666666666,
+            "unique_samples": 0
+          },
+          "last_turn": {
+            "classes": 491,
+            "conditional_entropy_bits": 0.7792533127916512,
+            "max_cluster": 1152,
+            "oracle_accuracy": 0.6941872427983539,
+            "unique_samples": 0
+          },
+          "path": {
+            "classes": 491,
+            "conditional_entropy_bits": 7.646181151946747,
+            "max_cluster": 1152,
+            "oracle_accuracy": 0.010523834019204389,
+            "unique_samples": 0
+          }
+        },
+        "heldout_endpoint_orbit": {
+          "accuracy": 0.8478354050578654,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "heldout_turn": {
+          "accuracy": 0.678204029147021,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "history": 7,
+        "shuffled_endpoint_orbit": {
+          "accuracy": 0.7903986283754822,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        },
+        "shuffled_turn": {
+          "accuracy": 0.3581225889412773,
+          "coverage": 1.0,
+          "n_test": 9332,
+          "n_train": 37324
+        }
+      }
+    ],
+    "length": 6,
+    "paths": 46656,
+    "signed_mod3_walkback_verified": 46656,
+    "translation_alias_period": 105
+  }
+]
