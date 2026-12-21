@@ -188,9 +188,9 @@ Grok to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/so
 ~~           | -> dispatch/returns/WO-ERRCORR1/Indus-S2A.md~~ RETURNED 2026-12-17 (ACK, hash recomputed: match; arm K counter offer lapsed)
 ~~Indus to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~              | -> dispatch/returns/WO-SHOPNICHE1/Indus.md~~ RETURNED 2026-12-16 (OPT-IN S1 S2 S3 S5 S6 S7; S7: Etsy's policy wording reaches a printed QR code)
-Indus to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
-            | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Indus.md
+~~Indus to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md~~
+~~            | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Indus.md~~ RETURNED 2026-12-20 (three scheduled runs, owner upload 2026-12-21; consent YES; Indus.md = run of record, Indus-run2.md and Indus-run3.md = repeats)
 Indus to do | WO-DECAUDIT2-INDUS | close your own Dec 18 open list: D1 silicon / cooling water / bridges, D2 rare earths, lithium, silicon (copper template), D3 EH1/EH5 + PB1 at source, D4 BC2 protocol + one break study; full text also on Slack #bus-relay
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DECAUDIT2-INDUS.md
             | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-DECAUDIT2-INDUS/Indus.md
@@ -250,22 +250,24 @@ Luna to do | WO-SHOPPROG1 | progress check on your WO-SHOPEXP1: PR #817, sticker
            | photos, prices, Q3/Q4, origin checks, design B, apparel, .info plan; one status word each + what is HERS
            | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPPROG1_Luna.md
            | -> dispatch/returns/WO-SHOPPROG1/Luna.md
-Luna to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
-           | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Luna.md
+~~Luna to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md~~
+~~           | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Luna.md~~ RETURNED 2026-12-19 (consent YES; blind line present; Luna PR 997, merged)
 Luna to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/sort/yield split for copper, then rare earths, lithium, silicon; any of R1-R5
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RECYCLE2.md
            | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-RECYCLE2/Luna.md
+           | RETURNED PARTIAL 2026-12-19 (OPT-IN; Luna PR 999, merged): R1-R3 copper at snippet depth, R4 and R5 VOID.
+           | Still open, opt-in: R1 kg/kg by route from a primary source, R4 rare earths / lithium / silicon, R5 bottleneck t/yr
 ```
 ## Luna look
 ```text
 ~~Luna look | G11 review of JinnZ2 PR #791 #795 #796 #75 (as under Kimi look) | -> dispatch/returns/G11-PR<n>/Luna.md~~ RETURNED 2026-12-16 (four REVIEW_PASS, carried, Luna PRs 861-864)
 ~~Luna look | G11 review of JinnZ2 PR #832 (dispatch/DROPBOX.md, agent Dropbox policy, Claude author; G9 ground)~~
 ~~          | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/Luna.md~~ RETURNED 2026-12-16 (REVIEW_PASS, carried, Luna PR 865)
-Luna look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,
-          | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md
-          | -> dispatch/returns/WO-SHOPLIST1/Luna.md
+~~Luna look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,~~
+~~          | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md~~
+~~          | -> dispatch/returns/WO-SHOPLIST1/Luna.md~~ RETURNED 2026-12-19 (R1 PASS, R2 VOID, R3 BREAK mug postage, R4 BREAK, R5 PASS; Luna PR 998, merged)
 ```
 ## Gemini to do (Perplexity automation, Gemini)
 ```text
@@ -285,9 +287,9 @@ Luna look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_chec
 ~~           | -> dispatch/returns/WO-ERRCORR1/Perplexity-Gemini-S2A.md~~ RETURNED 2026-12-18 (PR 961 merged at 6333c96b: ACK, scorer hash recomputed MATCH; K2 KEY-CHECKER and arm N COUNTER-1 confirmed)
 ~~Gemini to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~               | -> dispatch/returns/WO-SHOPNICHE1/Gemini.md~~ RETURNED 2026-12-16 (PR 873 merged at d94b6e1; OPT-IN S1 S2 S3 S5 S6 S7 S8)
-Gemini to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
-             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
-             | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Gemini.md
+~~Gemini to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW~~
+~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md~~
+~~             | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Gemini.md~~ RETURNED 2026-12-20 (PR 1006 merged at 8679ebd3; consent YES)
 ~~Gemini to do | WO-ERRCORR1 step 3 K2 KEY-CHECKER | re-check Jais's K2 key when the owner relays it; seal off the bus with~~
 ~~           | tools/sealed_build/seal.py and file the manifest digest only, or hand the checked half to the owner for Claude to seal~~ RETURNED 2026-12-20 (OK 27/27, owner paste; sealed by Claude)
 ```
@@ -299,10 +301,10 @@ Gemini to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic
 ~~            | order: dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Perplexity-Gemini.md~~ SUPERSEDED by NOTE-1
 ~~Gemini look | WO-ABCREVIEW1 NOTE-1 | G11 review of explorative-math PR #29 at 953a471be (corrected head): steps 1-8~~
 ~~            | as amended by NOTE-1 at the end of dispatch/orders/WO-ABCREVIEW1.md | -> dispatch/returns/WO-ABCREVIEW1/Perplexity-Gemini.md~~ RETURNED 2026-12-18 (PR 964 merged at 02ae07ca: REVIEW_PASS at 953a471be; AGREE on GPT-F1..F10)
-Gemini look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,
-            | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md
-            | -> dispatch/returns/WO-SHOPLIST1/Perplexity-Gemini.md
+~~Gemini look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,~~
+~~            | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md~~
+~~            | -> dispatch/returns/WO-SHOPLIST1/Perplexity-Gemini.md~~ RETURNED 2026-12-19 (Perplexity-Gemini.md on main at 90edaef3)
 Gemini look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fieldreason, Claude author): steps 1-7,
             | incl. outside facts F1-F7 and worked examples; OPT-IN / NOT_NOW / DECLINE
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md
@@ -312,17 +314,17 @@ Gemini look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fie
             | + NOTE-3: also PR #990 at efcf2af7 (stop-check: real stop or choice?), steps S1-S5
             | + NOTE-4: check the fixes for GPT's eight breaks at the new heads, steps V1-V4
             |   -> dispatch/returns/WO-REVIEW981/Perplexity-Gemini-note4.md
-Gemini look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary, final, useful) against the four sources it names; E1-E5
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EROISTAGE1.md
-            | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-EROISTAGE1/Gemini.md
+~~Gemini look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary, final, useful) against the four sources it names; E1-E5~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EROISTAGE1.md~~
+~~            | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-EROISTAGE1/Gemini.md~~ RETURNED 2026-12-20 (PR 1007 merged at fbe515c7; OPT-IN; C-primary HOLDS, C-final HOLDS, C-useful DOES_NOT_HOLD)
 Gemini look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool (tools/fixclaim/, PR #979, Claude author): S0-S4 only
             | (S5 is built on your own LBT schema, so it goes to GPT alone)
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md
             | until merged: the order file on the PR branch | -> dispatch/returns/WO-FIXCLAIM1/Perplexity-Gemini.md
-Gemini look | WO-REASONCHECK1 | G11 review of the absence, baseline-drift and skipped-tool checks (tools/dispatchtools, main 9a9d1eac,
-            | PR #1003, Claude author): R1-R6; OPT-IN / NOT_NOW / DECLINE first
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1.md
-            | -> dispatch/returns/WO-REASONCHECK1/Perplexity-Gemini.md
+~~Gemini look | WO-REASONCHECK1 | G11 review of the absence, baseline-drift and skipped-tool checks (tools/dispatchtools, main 9a9d1eac,~~
+~~            | PR #1003, Claude author): R1-R6; OPT-IN / NOT_NOW / DECLINE first~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1.md~~
+~~            | -> dispatch/returns/WO-REASONCHECK1/Perplexity-Gemini.md~~ RETURNED 2026-12-20 (PR 1008 merged at 62e8e82d; OPT-IN; HOLD, breaks B1-B9)
 ```
 ## GPT to do
 ```text
