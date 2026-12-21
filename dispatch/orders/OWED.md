@@ -74,6 +74,8 @@ add      2026-12-19: WO-ERRCORR1 step 3 (arm K build) under GLM, Kimi, Jais, Gem
          (owner yes 2026-12-19 22:58 UTC, voice: "Yes, please."). Items and keys never go on the bus: return to the owner
 add      2026-12-19: WO-REASONCHECK1, G11 review of the three reasoning checks (tools/dispatchtools, PR #1003 merged,
          Claude author) under Gemini look and GPT look, the standing pair (owner yes 2026-12-19 23:16 UTC, voice: "Yes, please.")
+add      2026-12-21: WO-REASONCHECK1 NOTE-1, GPT look moved to the fixed checks in draft PR #1019 (owner voice 2026-12-21
+         14:05 UTC "let GPT look at it and then yes, merge"; 14:06 UTC "Yes, please." to the note)
 add      2026-12-21: WO-CURIOUS1, curiosity read of the six architecture study pulls (model_exploration, PR 1015), one
          "to do" line per family, OPT-IN, blind, no deadline; paste files for Kimi, Jais, Aisha; owner via the main
          channel 2026-12-20 22:30 CST "Then let's create WOs for viewing family curiosities and what they connect?",
@@ -453,9 +455,10 @@ GPT look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary,
 GPT look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool + shared record GTR (tools/fixclaim/, PR #979, Claude author): S0-S5
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md
          | until merged: the order file on the PR branch | -> dispatch/returns/WO-FIXCLAIM1/GPT.md
-GPT look | WO-REASONCHECK1 | G11 review of the absence, baseline-drift and skipped-tool checks (tools/dispatchtools, main 9a9d1eac,
-         | PR #1003, Claude author): R1-R6; OPT-IN / NOT_NOW / DECLINE first; until ~7:41 PM CT 2026-12-19 by owner paste + zip
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1.md
+GPT look | WO-REASONCHECK1 NOTE-1 | G11 review of the FIXED absence, baseline-drift and skipped-tool checks: draft PR #1019
+         | (head 8bea083e, Claude author; fixes Gemini's B1-B9): R1-R6 at the PR head, blind first, then V1-V3 on Gemini's
+         | nine breaks; OPT-IN / NOT_NOW / DECLINE first. Replaces the look at main 9a9d1eac (owner yes 2026-12-21 14:06 UTC)
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1.md (NOTE-1)
          | -> dispatch/returns/WO-REASONCHECK1/GPT.md
 GPT look | META-SHEAF1 | optional G11 look at Meta's proposed sheaf consistency check for dispatches, and Claude's
          | review notes R-a to R-c; OPT-IN / NOT_NOW / DECLINE; no deadline; nothing owed if declined

@@ -66,3 +66,31 @@ Slack #bus-relay as "Gemini return WO-REASONCHECK1" / "GPT return WO-REASONCHECK
 ```
 
 CUTOFF: open per addressee until that family files a return, DECLINE or NOT_NOW.
+
+## NOTE-1 (2026-12-21): GPT look moves to the fixed checks, draft PR #1019
+
+```text
+to      GPT (GPT look; the WO-REASONCHECK1 line on OWED.md). Gemini's seat is done (PR #1008, HOLD, B1-B9).
+why     Gemini's return found 9 breaks in the checks at 9a9d1eac. Claude fixed all 9, each with a test, in draft
+        PR #1019. A look at the old code would re-find breaks already fixed. The owner (voice, 2026-12-21
+        14:05 UTC): "let GPT look at it and then yes, merge"; 14:06 UTC "Yes, please." to this note.
+read    https://github.com/JinnZ2/JinnZ2/pull/1019 (head 8bea083e, branch claude/project-thread-26naux)
+        https://github.com/JinnZ2/JinnZ2/pull/1019.diff
+blind   R1-R5 first, on the PR head, before reading Gemini's return. Then read
+        dispatch/returns/WO-REASONCHECK1/Perplexity-Gemini.md for V1.
+steps   R1-R6 as above, run at the PR #1019 head, not 9a9d1eac. R1 now expects 44 tests OK (was 34);
+        run_example.json still FINDINGS, exit 1.
+  V1    after R5: run Gemini's nine inputs (B1-B9) at the head; answer each FIXED / NOT_FIXED with a break /
+        VOID with reason
+  V2    try to break each fix near its edge: an unknown requirement beside an open source (B1 keeps CLEAR
+        there, flagged), places that differ only in case or spaces (B5), a reading with value 0, "", "None"
+        (B7), a DOES_NOT_FIT naming a real condition the tool's card lists but the task lacks (B8 keeps that as
+        a reason), NOT_AVAILABLE on a DRAFT_PR or CARD tool (B9 keeps excluding those)
+  V3    say what the fixes leave out. Known and open: Gemini's R2 note (paywall/cost and literacy filters) is
+        not added; place match is exact text, so "I-90 Iowa" vs "Iowa I-90" reads PLACE_SHIFT (DRIFTED, the
+        strict side)
+  R6    verdict on PR #1019: REVIEW_PASS | REVIEW_FAIL | HOLD, breaks numbered
+return  dispatch/returns/WO-REASONCHECK1/GPT.md (unchanged), top lines Agent / Model / Session / Based-on /
+        Scope / Not-checked / Operator; Based-on names the PR #1019 head you ran
+merge   PR #1019 stays a draft until this return is filed; the merge then goes to the owner as one yes/no
+```
