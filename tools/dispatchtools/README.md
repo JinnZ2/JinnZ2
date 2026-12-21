@@ -1,4 +1,5 @@
-Status: TN34-TN37 oral-record tools (oral_record.py, conditions_physics.py, stacked_work.py, record_gap.py)
+Status: TN38-TN39 two-sided ledger and tail-loss tools (two_sided_ledger.py, tail_loss.py) built and tested 2026-12-20
+(22 tests), not field-used; see "What the corpus underweights" below. Earlier: TN34-TN37 oral-record tools (oral_record.py, conditions_physics.py, stacked_work.py, record_gap.py)
 built and tested 2026-12-19 (24 tests), not field-used; see "Something else exists" below. Earlier: TN31-TN33 reasoning checks (absence_check.py, baseline_drift.py, tool_sweep.py, one step reasoning_checks.py)
 built and tested 2026-12-19 (34 tests), not field-used; see the last section. Earlier: TN26 prior-read gate (prior_read.py) built and tested 2026-12-14 (6 tests; run on the Karst specimen: the
 November scope audit in the linked repo listing comes first), not field-used. Earlier: two tools built and tested (12 tests, stdlib unittest; Kimi WO-X35 replayed both WO-X33 fixture sets MATCH and its break-the-fixes cases are answered in dispatch/returns/WO-X35-KIMI; WO-X33 adversarial runs: GPT 25 of its 26
@@ -125,7 +126,7 @@ FILES
   tool_sweep.py        sweep TASK.json [--log L] | outcome L ... | report L
   reasoning_checks.py  RUN.json [--log L]: all three on one record
   build_toolbox.py     the inventory source; run it to rewrite toolbox.json (a test keeps the two in step)
-  toolbox.json         37 tools: 18 on main (17 BUILT + the sweep itself), 4 in draft PRs (979, 981, 990), 15 owner tool
+  toolbox.json         39 tools: 20 on main (19 BUILT + the sweep itself), 4 in draft PRs (979, 981, 990), 15 owner tool
                        cards (10 written out, 5 named candidates)
                        (2026-11-09, 2026-11-13); card format measures / fits / breaks_when / warning_sign;
                        fits are condition tags, DERIVED by Claude from each tool's README or card
@@ -234,3 +235,91 @@ WHAT THEY DO NOT DO
   knowledge is marked UNMEASURED and left there
 ```
 
+
+## What the corpus underweights: two-sided ledger and tail loss (TN38-TN39, 2026-12-20)
+
+Source: owner, voice call 2026-12-20, as relayed by the main channel: "Yeah, let's add those things because I think this
+stuff just needs to be AI just needs to be aware of it. Because the corpus density is so heavy."
+Built and tested 2026-12-20 (22 tests in test_ledger_tools.py, stdlib unittest; worked cases in cases/ledger/ and
+cases/tailloss/). Not established: use by any family on a real run. PROPOSED until a second family has run them.
+
+```text
+   a mandate, an efficiency or savings claim                  a training-data filter or corpus pipeline
+                     │                                                         │
+                     ▼                                                         ▼
+           two_sided_ledger.py                                          tail_loss.py
+   COUNTED (the claimant's column, as given)            stages: quality classifier, blocklist, toxicity,
+   UNCOUNTED, six slots, each FILLED / NONE_FOUND /     language id, perplexity, line heuristics, source
+   VOID / NOT_SEARCHED (never read as empty):           selection, dedup, synthetic mix (or a plain
+     displaced    MOVED / LOST (dock heat) /            description read by keywords: DERIVED)
+                  WHERE_VOID; none on a gain:                    │
+                  SECOND_LAW_OPEN                                ▼
+     free_infra   UNSEEN_VALUE, never 0;                per tail group (rural, dialect, oral, low_income,
+                  ZERO_ON_UNSEEN, REMOVES_UNCOUNTED     minority, off_median, non_english):
+     backups      GUARANTOR_VOID (risk lands on),       DROP_MEASURED (survival multiplied) /
+                  LIABILITY_VOID,                       AT_RISK_UNMEASURED (VOID) / STACKED / NOT_MAPPED,
+                  REPLACEMENT_OWED_BY_REMOVER,          coverage measured or COVERAGE_VOID
+                  SINGLE_POINT_OF_FAILURE ->                     │
+                  LIFE_SAFETY_STANDARD_REQUIRED /                ▼
+                  BELOW_LIFE_SAFETY_STANDARD            model text: MODEL_TEXT_FED_BACK, PROVENANCE_UNMARKED,
+     standards    TWO_STANDARDS (hospital keeps a       FEEDBACK_VOID; with a tail at risk: TAIL_COLLAPSE_RISK
+                  backup, the house loses one)
+     insurance    ONE_SIDED_SCORING (breadcrumb)        TAILS_DROPPED / READ_WITH_LIMITS / INCOMPLETE
+     cost_count   COUNTED_NOT_PAID / COST_COUNT_VOID
+   TWO_SIDED / ONE_SIDED / INCOMPLETE
+```
+
+```text
+RUN
+  python3 two_sided_ledger.py cases/ledger/mandate_cases.json
+  python3 tail_loss.py cases/tailloss/pipelines.json
+  python3 tail_loss.py --text "Common Crawl, fastText English only, bad words list, perplexity filter"
+  python3 -m unittest test_ledger_tools
+```
+
+```text
+WORKED (known answers, tested; all quantities VOID: nobody in this record measured them)
+  WOODSTOVE-GRID  electrify heat, remove stoves (northern MN/WI, -30 to -60 F, grid down): guarantor and liability
+                  VOID, risk lands on the household, replacement owed by the remover, single point of failure on a
+                  life-safety load below the life-safety standard; TWO_STANDARDS against the hospital rule (NFPA 110
+                  Level 1, NFPA 99); insurance scores the stove's fire risk, not the heat loss; UMRA 1995 counts
+                  federal mandate costs (individuals included, over $100M a year) but requires no payment, and does
+                  not reach a state or local rule
+  HEATED-DOCK     the dock heat is LOST at each door opening (owner's correction); body load MOVED to the workers
+                  crossing between heat and -30; condensation fate VOID
+  RURAL-LODGE     preventive upkeep: UNSEEN_VALUE, counted as 0 by the claim -> ZERO_ON_UNSEEN; who does it next VOID
+  FIFO-CREWS      fly-in crews: travel fuel LOST, host-town load and crew body load MOVED, local knowledge WHERE_VOID,
+                  volunteer fire / SAR removed uncounted, storm-access backup gone with no guarantor
+  C4-BLOCKLIST    blocklist drops measured for dialect (AAE 0.42, Hispanic-aligned 0.32; Dodge et al. 2021) but the
+                  line rules and language id are unmeasured; web crawl, no model-text filter -> TAIL_COLLAPSE_RISK
+  GPT3-QUALITY    quality filter (Gururangan et al. 2022): rural, low_income, dialect, off_median AT_RISK_UNMEASURED
+  SYNTH-MIX       synthetic share 0.3: off_median at risk, model text fed back (Shumailov et al. 2024)
+  MEASURED-CLEAN  every mapped group measured at 0 drop, model text filtered -> READ_WITH_LIMITS
+```
+
+```text
+SOURCES (read 2026-12-20; background, not proof of any one pipeline)
+  Gururangan, Card, Dreier, Gade, Wang, Wang, Zettlemoyer, Smith. Whose Language Counts as High Quality? Measuring
+    Language Ideologies in Text Data Selection. EMNLP 2022, pp. 2562-2580. doi:10.18653/v1/2022.emnlp-main.165
+  Dodge, Sap, Marasović, Agnew, Ilharco, Groeneveld, Mitchell, Gardner. Documenting Large Webtext Corpora: A Case
+    Study on the Colossal Clean Crawled Corpus. EMNLP 2021, pp. 1286-1305. doi:10.18653/v1/2021.emnlp-main.98
+    (rates: section 5.3, read on ar5iv)
+  Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal. AI models collapse when trained on recursively generated data.
+    Nature 631, 755-759 (2024). doi:10.1038/s41586-024-07566-y
+  Unfunded Mandates Reform Act of 1995, P.L. 104-4, sec. 2, 421, 424 (govinfo.gov)
+  NFPA 110 / NFPA 99 lines: from a trade article (Consulting-Specifying Engineer, "The role of NFPA 110 and its
+    interaction with other codes"); the NFPA texts themselves were not read this pass
+```
+
+```text
+WHAT THEY DO NOT DO
+  two_sided_ledger  holds no facts of its own about any place, law or insurer; the runner supplies every line with a
+                    tag. It does not measure the uncounted column, it makes the column visible and marks what is
+                    VOID. "BELOW_LIFE_SAFETY_STANDARD" compares the standard the runner names, nothing more
+  tail_loss         the stage -> group map is a starter set: OBSERVED links rest on the three papers above, the rest
+                    DERIVED; it reads what a pipeline does to groups, not what any model knows. A keyword read of a
+                    description can miss a stage; NOT_MAPPED is "no known stage", not "kept"
+  neither one says what should be done; the owner's rules they carry (show where the efficiency went; whoever removes
+  a redundancy owes the replacement; a single point of failure on a life-safety load is built to the life-safety
+  standard) are quoted from her, not settled by the tool
+```
