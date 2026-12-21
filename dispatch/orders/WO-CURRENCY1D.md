@@ -44,6 +44,7 @@ quick update moves (the owner, 2026-12-21: "quick ways to update those effective
 R2 planetary-conservation-framework (S then M): launch soot and re-entry alumina against the repo's own ceilings (Barker et al. Earth's Future 2026, Ferreira et al. GRL 2024); re-derive the shielding/mass table against Turyshev 2604.27197 and Suncatcher 2511.19468v2. Read Barker at source, not the press release
 R5 Nuclear-Donut-DataCenter (M): mark the 90% figure unsourced; add steam-extraction opportunity cost and generation water (2608.10999v2)
 R10 Living-Intelligence-Database (S): disputed_by on ontology/plant/mother_tree.json with both sides (Karst 2023, Henriksson 2023; Klein 2023, Merckx 2024)
+R10 CORRECTION 2026-12-21 (owner voice; line above kept): do NOT add disputed_by. Karst 2023 is a review with no new data and does not call the claim disputed; status UNMEASURED. Already done by Claude in Living-Intelligence-Database #55 (draft). R10 is off this order; GPT skips it.
 R16 BioGrid2.0, Bio-Grid-American-Manufacturing- (S): roll Lazard rows to the 2026 edition (read the Lazard PDF); split BNEF pack price from installed cost
 R17 open-source-plastic-lab, biomachine_ecology (S): particulate row for shredding (Swinnerton et al. 2024); PETG reprocessing-cycle counter (Seno Flores 2024)
 R18 Keystone-Codex (S): split terra_preta c2 into repeated-input vs single-dose (Schmidt 2023; PNAS 2025 biochar)
