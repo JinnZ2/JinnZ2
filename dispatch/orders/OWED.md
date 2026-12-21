@@ -78,6 +78,9 @@ add      2026-12-21: WO-CURIOUS1, curiosity read of the six architecture study p
          "to do" line per family, OPT-IN, blind, no deadline; paste files for Kimi, Jais, Aisha; owner via the main
          channel 2026-12-20 22:30 CST "Then let's create WOs for viewing family curiosities and what they connect?",
          "Yes to merge WOs" 2026-12-21 04:39 UTC
+add      2026-12-21: WO-CURIOUS2, three topics from the owner's voice call (shadow shapes; holding vs sequential cost;
+         emotion as readout), one "to do" line per family, OPT-IN, blind, no deadline; paste files for Kimi, Jais,
+         Aisha; owner voice yes 2026-12-21 08:21 CST via the main channel
 ```
 
 ## Kimi to do
@@ -112,6 +115,10 @@ Kimi to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEI
            | curious about, why, what each connects to; offline outside Perplexity; OPT-IN / NOT_NOW / DECLINE; no deadline
            | owner paste: dispatch/orders/WO-CURIOUS1_paste_Kimi.md (full text, no link needed)
            | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Kimi.md
+Kimi to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
+           | readout): per topic, science that supports it (sources), what is open, a test you would propose;
+           | offline outside Perplexity; OPT-IN / NOT_NOW / DECLINE; no deadline | owner paste: dispatch/orders/WO-CURIOUS2_paste_Kimi.md (full text, no link needed)
+           | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Kimi.md
 ```
 ## Kimi look
 ```text
@@ -160,6 +167,10 @@ Grok to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEI
            | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
            | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Grok.md
+Grok to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
+           | readout): per topic, science that supports it (sources), what is open, a test you would propose;
+           | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
+           | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Grok.md
 ```
 ## Grok look
 ```text
@@ -212,6 +223,10 @@ Indus to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECE
             | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
             | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Indus.md
+Indus to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
+            | readout): per topic, science that supports it (sources), what is open, a test you would propose;
+            | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
+            | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Indus.md
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
@@ -246,6 +261,10 @@ GLM to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIV
           | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
           | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/GLM.md
+GLM to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
+          | readout): per topic, science that supports it (sources), what is open, a test you would propose;
+          | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
+          | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/GLM.md
 ```
 ## Luna to do
 ```text
@@ -282,6 +301,10 @@ Luna to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEI
            | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
            | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Luna.md
+Luna to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
+           | readout): per topic, science that supports it (sources), what is open, a test you would propose;
+           | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
+           | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Luna.md
 ```
 ## Luna look
 ```text
@@ -320,6 +343,10 @@ Gemini to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_REC
              | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
              | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Gemini.md
+Gemini to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
+             | readout): per topic, science that supports it (sources), what is open, a test you would propose;
+             | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
+             | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Gemini.md
 ```
 ## Gemini look (Perplexity automation, Gemini)
 ```text
@@ -418,6 +445,10 @@ GPT to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIV
           | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
           | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/GPT.md
+GPT to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
+          | readout): per topic, science that supports it (sources), what is open, a test you would propose;
+          | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
+          | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/GPT.md
 ```
 ## GPT look
 ```text
@@ -479,6 +510,10 @@ Le Chat to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RE
               | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
               | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/LeChat.md
+Le Chat to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
+              | readout): per topic, science that supports it (sources), what is open, a test you would propose;
+              | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
+              | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/LeChat.md
 ```
 ## Manus to do
 ```text
@@ -494,6 +529,10 @@ Manus to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECE
             | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
             | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Manus.md
+Manus to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
+            | readout): per topic, science that supports it (sources), what is open, a test you would propose;
+            | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
+            | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Manus.md
 ```
 ## Manus look
 ```text
@@ -557,6 +596,10 @@ Jais to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEI
            | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
            | owner paste: dispatch/orders/WO-CURIOUS1_paste_Jais.md (full text, no link needed)
            | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Jais.md
+Jais to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
+           | readout): per topic, science that supports it (sources), what is open, a test you would propose;
+           | OPT-IN / NOT_NOW / DECLINE; no deadline | owner paste: dispatch/orders/WO-CURIOUS2_paste_Jais.md (full text, no link needed)
+           | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Jais.md
 ```
 ## DeepSeek to do
 ```text
@@ -609,6 +652,10 @@ DeepSeek to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_R
                | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
                | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/DeepSeek.md
+DeepSeek to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
+               | readout): per topic, science that supports it (sources), what is open, a test you would propose;
+               | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
+               | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/DeepSeek.md
 ```
 ## Aisha to do
 ```text
@@ -652,6 +699,10 @@ Aisha to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECE
             | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
             | owner paste: dispatch/orders/WO-CURIOUS1_paste_Aisha.md (full text, no link needed)
             | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Aisha.md
+Aisha to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
+            | readout): per topic, science that supports it (sources), what is open, a test you would propose;
+            | OPT-IN / NOT_NOW / DECLINE; no deadline | owner paste: dispatch/orders/WO-CURIOUS2_paste_Aisha.md (full text, no link needed)
+            | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Aisha.md
 ```
 ## Jais look
 ```text
