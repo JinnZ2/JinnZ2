@@ -71,3 +71,22 @@ Key potential discriminant: pressure response without corresponding evidence of 
 Records portals: https://www.egle.state.mi.us/wellogic/ ; https://waterdata.usgs.gov/monitoring-location/country/US/state/26/county/013
 
 Evidence scope: preliminary public-source reconnaissance, not a systematic review; historical analogues and regional data cannot establish LM conditions. No proprietary core logs, direct pressure series, site-specific water balance or resolved hydraulic model were accessed.
+
+## Appendix A — exterior dependencies (21 December 2026)
+
+The drilling system also operates inside logistical, economic, institutional and ecological fields. A disturbance's source, transmission pathway, duration and pre-existing system state are independent descriptors. The following is a research register; actual dependency capacities and redundancies remain open.
+
+| Field | Documented relation or general mechanism | Missing evidence |
+|---|---|---|
+| Access and seasonal transport | Bitterroot reported obtaining a three-year timber-company road-use arrangement in August 2026 [14]. Winter road conditions and spring thaw can change transport availability. | Project-specific seasonal access history, alternate access arrangements, maintenance and emergency access policies. |
+| Power and fuel | Drilling and site support require energy; actual energy architecture not established. | Energy sources, seasonal consumption and resilience arrangements. |
+| Materials, workforce, suppliers | Exploration depends on people, supplies and services; local arrangements unknown. | Supplier diversity, lead times, contractor and staffing arrangements. |
+| Finance and policy | Federal funding is up to $5.223 million on a 50/50 cost-share basis [1, 15]. | Actual expenditure, committed matching capital, program terms, schedule flexibility. |
+| Processing and market | LM is still exploration. Talon operates Eagle/Humboldt and announced selection of Humboldt for potential future Tamarack processing [16]. No LM processing agreement established. | Potential future processing arrangements, capacity, commodity exposure, independent alternatives. |
+| Environmental monitoring and emergency response | Regional watershed records and hydrogeological studies exist [4,11]. | Current monitoring coverage, response and contingency plans, coordination with regulators and affected communities. |
+
+Couplings to investigate: weather with road access and groundwater recharge; transport and supply with energy and staffing; financing with monitoring continuity; regional processing decisions with future economic viability. Assess these using documented recovery arrangements and independent evidence, without assuming dependencies are shared merely because projects are geographically close.
+
+[14] Bitterroot August 11, 2026 property update: https://bitterrootresources.com/news/bitterroot-resources-update-on-the-lm-nickel-copper-project-michigan/
+[15] Bitterroot September 15, 2026 funding announcement: https://bitterrootresources.com/news/u.s-department-of-war-invests-us-5.22-million-in-the-lm-nickel-copper-project-michigan/
+[16] Talon September 10, 2026 processing announcement: https://talonmetals.com/talon-metals-selects-humboldt-mill-as-the-processing-location-for-tamarack-project/
