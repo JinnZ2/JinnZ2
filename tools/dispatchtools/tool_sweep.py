@@ -13,9 +13,16 @@ like weight, and the conditions under which a skipped tool turned out to matter.
   reason codes   DOES_NOT_FIT (names a condition: a task condition the tool does not serve, or the condition the
                  tool is for that this task lacks) · NOT_AVAILABLE · COST · UNFAMILIAR ·
                  UNUSUAL (not usually used for this) · NOT_CONSIDERED · VOID (no reason given)
-  weight-shaped  UNFAMILIAR, UNUSUAL, NOT_CONSIDERED, VOID, a DOES_NOT_FIT that names no condition, and a
-                 DOES_NOT_FIT naming a task condition that the tool's own card lists under fits (FIT_CONTRADICTS_CARD).
+  weight-shaped  UNFAMILIAR, UNUSUAL, NOT_CONSIDERED, VOID, a DOES_NOT_FIT that names no condition, a
+                 DOES_NOT_FIT naming a task condition that the tool's own card lists under fits (FIT_CONTRADICTS_CARD),
+                 a DOES_NOT_FIT naming a condition outside the toolbox vocabulary (FIT_CONDITION_UNKNOWN), and a
+                 DOES_NOT_FIT naming a condition that is neither this task's nor on the tool's card
+                 (FIT_CONDITION_IRRELEVANT): an invalid reason counts as no reason.
                  PROPOSED: these are the reasons that say more about the picker than about the task
+  availability   NOT_AVAILABLE keeps a DRAFT_PR or CARD tool out of the controls. A BUILT tool is on disk, so
+                 NOT_AVAILABLE on it is a claim to test, not a reason to skip the test: the tool stays a control
+                 candidate (UNAVAILABLE_BUT_BUILT), and a control that truly cannot run is recorded COULD_NOT_RUN.
+                 With no detail it is weight-shaped too.
   controls       NEAR: a skipped tool whose card fits a condition of this task (the one most likely wrongly skipped)
                  FAR:  a skipped tool that fits none of them (the lateral run), rotated by fewest past control runs
                  so every tool gets run in time. Choice is reproducible (ties broken by a hash of task + tool)
@@ -26,12 +33,16 @@ usage:
   python3 tool_sweep.py sweep TASK.json [--toolbox toolbox.json] [--log LEDGER.jsonl] [--controls 2] [--json]
   python3 tool_sweep.py outcome LEDGER.jsonl --task ID --tool ID --result CHANGED_RESULT [--detail TEXT] [--by WHO]
   python3 tool_sweep.py report LEDGER.jsonl [--toolbox toolbox.json] [--json]
+Fixes 2026-12-21 (Claude, from the WO-REASONCHECK1 Gemini review, PR 1008, breaks B8-B9): a DOES_NOT_FIT naming an
+unknown or irrelevant condition is weight-shaped and fails like a missing reason (B8); NOT_AVAILABLE no longer removes
+a BUILT tool from the controls (B9).
 TASK.json: {"task_id", "task", "conditions": [tags], "picked": [tool ids],
             "skipped_reasons": {tool_id: {"reason": CODE, "condition": tag, "detail": text}}, "by": who}
 A reason is required for every skipped tool whose card fits a condition of the task (REASON_VOID flag); for the
 rest a missing reason is logged as VOID (weight-shaped) without failing the sweep.
-exit (sweep): 0 every fitting skip has a reason and none contradicts its card / 1 REASON_VOID or
-              FIT_CONTRADICTS_CARD / 2 usage. Controls are printed either way.
+exit (sweep): 0 every fitting skip has a valid reason and none contradicts its card / 1 REASON_VOID,
+              FIT_CONTRADICTS_CARD, FIT_CONDITION_UNKNOWN or FIT_CONDITION_IRRELEVANT on a tool whose card fits the
+              task / 2 usage. Controls are printed either way.
 """
 import argparse
 import collections
@@ -49,6 +60,10 @@ WEIGHT_REASONS = {"UNFAMILIAR", "UNUSUAL", "NOT_CONSIDERED", "VOID"}
 RESULTS = ("CHANGED_RESULT", "ADDED_INFO", "NO_CHANGE", "COULD_NOT_RUN")
 MATTERED = {"CHANGED_RESULT", "ADDED_INFO"}
 RUNNABLE = {"BUILT", "DRAFT_PR", "CARD"}
+# sweep flags that make the sweep fail (exit 1); shared with reasoning_checks.py
+FAIL_FLAGS = ("REASON_VOID", "FIT_CONTRADICTS_CARD", "FIT_CONDITION_UNKNOWN", "FIT_CONDITION_IRRELEVANT")
+# reason notes that count as a missing reason where the tool's card fits the task
+INVALID_REASON = ("REASON_VOID", "FIT_CONDITION_UNKNOWN", "FIT_CONDITION_IRRELEVANT")
 
 # report thresholds, PROPOSED (no data yet to set them from)
 MIN_SKIPS = 3
@@ -127,7 +142,17 @@ def sweep(task, toolbox, events=(), n_controls=2):
             elif named in conds and named in t.get("fits", []):
                 notes.append("FIT_CONTRADICTS_CARD")
                 weight = True
-        if overlap and code == "DOES_NOT_FIT" and "FIT_CONTRADICTS_CARD" not in notes:
+            elif named not in vocab:
+                notes.append("FIT_CONDITION_UNKNOWN")  # B8: a made-up condition is no reason
+                weight = True
+            elif named not in conds and named not in t.get("fits", []):
+                notes.append("FIT_CONDITION_IRRELEVANT")  # B8: names neither this task's need nor the tool's use
+                weight = True
+        if code == "NOT_AVAILABLE" and t["status"] == "BUILT":
+            notes.append("UNAVAILABLE_BUT_BUILT")  # B9: the tool is on disk; the control run tests the claim
+            if not r.get("detail"):
+                weight = True
+        if overlap and code == "DOES_NOT_FIT" and not any(n.startswith("FIT_") for n in notes):
             notes.append("CARD_FITS_TASK")
         skipped.append({"tool": t["id"], "name": t["name"], "status": t["status"], "reason": code,
                         "condition": r.get("condition", ""), "detail": r.get("detail", ""),
@@ -135,13 +160,17 @@ def sweep(task, toolbox, events=(), n_controls=2):
     for s in skipped:
         for n in s["notes"]:
             # a VOID reason is a failure only where the tool's own card fits this task; for the rest it is logged
-            if n == "FIT_CONTRADICTS_CARD" or (n == "REASON_VOID" and s["overlap"]):
+            if n == "FIT_CONTRADICTS_CARD" or (n in INVALID_REASON and s["overlap"]):
+                flags.append(f"{n}:{s['tool']}")
+            elif n == "UNAVAILABLE_BUT_BUILT":
                 flags.append(f"{n}:{s['tool']}")
 
     past = past_controls(events)
-    cand = [s for s in skipped if s["status"] in RUNNABLE and s["reason"] != "NOT_AVAILABLE"]
+    cand = [s for s in skipped if s["status"] in RUNNABLE and
+            (s["reason"] != "NOT_AVAILABLE" or s["status"] == "BUILT")]
     near = sorted([s for s in cand if s["overlap"]],
-                  key=lambda s: (-("FIT_CONTRADICTS_CARD" in s["notes"]), -s["weight_shaped"], -len(s["overlap"]),
+                  key=lambda s: (-any(n in ("FIT_CONTRADICTS_CARD", "UNAVAILABLE_BUT_BUILT") for n in s["notes"]),
+                                 -s["weight_shaped"], -len(s["overlap"]),
                                  past[s["tool"]], _h(tid, s["tool"])))
     far = sorted([s for s in cand if not s["overlap"]],
                  key=lambda s: (past[s["tool"]], -s["weight_shaped"], _h(tid, s["tool"])))
@@ -306,7 +335,7 @@ def main(argv=None):
             if a.log:
                 _append(a.log, sw)
             print(json.dumps(sw, indent=2) if a.json else render_sweep(sw))
-            bad = any(f.startswith(("REASON_VOID", "FIT_CONTRADICTS_CARD")) for f in sw["flags"])
+            bad = any(f.startswith(FAIL_FLAGS) for f in sw["flags"])
             return 1 if bad else 0
         if a.cmd == "outcome":
             _append(a.log, outcome_event(a.task, a.tool, a.result, a.detail, a.by))

@@ -16,11 +16,14 @@ thing is absent in that group. The check reports, per group:
 
 and, per claim:
 
-  CLEAR                    no group inside the claim's scope is UNMEASURED
+  CLEAR                    no group inside the claim's scope is UNMEASURED or VOID
   UNMEASURED_GAPS          groups inside the scope are UNMEASURED (named, with the channel requirement that cut them)
   NEGATIVE_ON_UNMEASURED   the claim's own words say "no evidence / rare / never reported / anecdotal" while groups
                            inside its scope are UNMEASURED: absence of a reading was read as a reading of absence
-  INCOMPLETE               a source's channel is unknown (CHANNEL_VOID); never reported as CLEAR
+  INCOMPLETE               a source's channel is unknown (CHANNEL_VOID), a channel names a requirement this check
+                           does not know (REQUIREMENT_UNKNOWN) and that leaves a group in scope unplaced (VOID),
+                           or the scope names a group it does not know
+                           (SCOPE_GROUP_UNKNOWN); never reported as CLEAR. A gap finding still outranks it.
 
 Scope: the claim names the groups it covers (scope_groups) or says "general" (every group). A claim with no scope
 is SCOPE_VOID: every unmeasured group is listed as "unmeasured if in scope".
@@ -29,7 +32,13 @@ The groups and the channel filters below are a starter set, PROPOSED (basis: the
 rural workers, oral traditions, tail-case operators, people without time to publish; the rest DERIVED by Claude
 from the channel a source kind needs). A record can add groups (extra_groups) and filters (extra_requirements)
 without editing this file. A source that carries only some writers (a spec sheet carries the maker's test, no
-user's account) says so with carries_only: [groups]; every other group is cut by "carries_only". It reads channels, not truth: REACHABLE does not mean anyone in the group was heard.
+user's account) says so with carries_only: [groups]; every other group is cut by "carries_only", and an includes
+entry for a group the source's carries_only cuts is a contradiction (INCLUDES_CONTRADICTS_CARRIES_ONLY), not a
+measurement. It reads channels, not truth: REACHABLE does not mean anyone in the group was heard.
+
+Fixes 2026-12-21 (Claude, from the WO-REASONCHECK1 Gemini review, PR 1008, breaks B1-B4): unknown requirements and
+unknown scope groups no longer fail open (B1, B2); includes cannot override carries_only (B3); more absence wording
+(B4).
 
 usage:
   python3 absence_check.py CLAIM.json [--json]        one claim record, or {"claims": [...]}
@@ -99,9 +108,12 @@ KIND_CARRIES_ONLY = {
 }
 
 ABSENCE_WORDS = re.compile(
-    r"\b(no evidence|not supported|no (?:studies|data|reports?) (?:show|find|support)|not documented|"
-    r"undocumented|never reported|not reported|does not occur|rarely|rare|uncommon|unproven|anecdotal|"
-    r"no record of|has not been observed|not observed)\b", re.I)
+    r"\b(no evidence|(?:little|limited|scant|sparse|insufficient|weak) evidence|not supported|"
+    r"no (?:studies|data|reports?) (?:show|find|support)|no record of|"
+    r"(?:no|zero|few) (?:known )?(?:reports?|cases?|studies|records?|accounts?)|not documented|undocumented|"
+    r"never reported|not reported|does not occur|rarely|rare|"
+    r"seldom|uncommon|unproven|anecdotal|has not been observed|not observed|not found|not detected|"
+    r"virtually absent|largely absent|absent|non-?existent)\b", re.I)
 
 
 def _tables(rec):
@@ -132,14 +144,17 @@ def check_claim(rec):
     per_source = []
     unknown_reqs = set()
     for s in sources:
+        sid = s.get("id", "?")
         chan, how = source_channel(s)
         cut = {}
+        unknown_here = []
         if chan is None:
-            flags.append(f"CHANNEL_VOID:{s.get('id', '?')}")
+            flags.append(f"CHANNEL_VOID:{sid}")
         else:
             for r in chan:
                 if r not in reqs:
                     unknown_reqs.add(r)
+                    unknown_here.append(r)
                     continue
                 for g in reqs[r][0]:
                     cut.setdefault(g, []).append(r)
@@ -148,8 +163,18 @@ def check_claim(rec):
             for g in groups:
                 if g not in only:
                     cut.setdefault(g, []).append("carries_only")
-        per_source.append({"id": s.get("id", "?"), "kind": s.get("kind", "VOID"), "channel": chan,
-                           "channel_how": how, "cuts": cut, "includes": list(s.get("includes") or [])})
+        includes = []
+        for g in s.get("includes") or []:
+            if g not in groups:
+                flags.append(f"INCLUDES_GROUP_UNKNOWN:{sid}:{g}")
+            elif "carries_only" in cut.get(g, []):
+                # B3: the source's own kind (or its stated carries_only) says it cannot carry this group
+                flags.append(f"INCLUDES_CONTRADICTS_CARRIES_ONLY:{sid}:{g}")
+            else:
+                includes.append(g)
+        per_source.append({"id": sid, "kind": s.get("kind", "VOID"), "channel": chan,
+                           "channel_how": how, "cuts": cut, "includes": includes,
+                           "unknown_requirements": unknown_here})
     for r in sorted(unknown_reqs):
         flags.append(f"REQUIREMENT_UNKNOWN:{r}")
 
@@ -160,15 +185,19 @@ def check_claim(rec):
         if measured_by:
             status[g] = {"status": "MEASURED", "by": measured_by}
             continue
-        open_by = [p["id"] for p in per_source if p["channel"] is not None and g not in p["cuts"]]
+        # B1: a source with an unknown requirement cannot vouch that a group was left open
+        open_by = [p["id"] for p in per_source if p["channel"] is not None and not p["unknown_requirements"]
+                   and g not in p["cuts"]]
+        partial = [p["id"] for p in per_source if p["unknown_requirements"] and g not in p["cuts"]]
         if open_by:
             status[g] = {"status": "REACHABLE", "by": open_by}
-        elif any_void or not per_source:
-            status[g] = {"status": "VOID", "by": []}
+        elif any_void or not per_source or partial:
+            status[g] = {"status": "VOID", "by": [], "unknown_by": partial}
         else:
             why = sorted({r for p in per_source for r in p["cuts"].get(g, [])})
             status[g] = {"status": "UNMEASURED", "cut_by": why}
 
+    scope_unknown = False
     scope = rec.get("scope_groups")
     if scope == "general" or rec.get("scope") == "general":
         in_scope = list(groups)
@@ -177,6 +206,7 @@ def check_claim(rec):
         for g in in_scope:
             if g not in groups:
                 flags.append(f"SCOPE_GROUP_UNKNOWN:{g}")
+                scope_unknown = True  # B2: a typo must not drop the group from the check silently
     else:
         in_scope = None
         flags.append("SCOPE_VOID")
@@ -191,6 +221,9 @@ def check_claim(rec):
         verdict = "NEGATIVE_ON_UNMEASURED"
     elif gaps:
         verdict = "UNMEASURED_GAPS"
+    elif scope_unknown or any(v["status"] == "VOID" for g, v in status.items()
+                                              if in_scope is None or g in in_scope):
+        verdict = "INCOMPLETE"
     else:
         verdict = "CLEAR"
 
@@ -233,7 +266,7 @@ def render(res):
             out.append(f"  MEASURED    {g} - by {', '.join(v['by'])}")
     void = [g for g, v in groups.items() if v["status"] == "VOID"]
     if void:
-        out.append(f"  VOID        {', '.join(void)} (a source channel is unknown)")
+        out.append(f"  VOID        {', '.join(void)} (a source channel or one of its requirements is unknown)")
     if res["absence_words"]:
         out.append(f"  absence wording: {', '.join(res['absence_words'])}")
     if res["rewrite"]:

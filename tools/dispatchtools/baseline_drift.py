@@ -18,12 +18,23 @@ Each claim record carries its conditions. A current observation is compared agai
                                re-check the claim before leaning on it
                   PARTIAL      nothing shifted, some conditions UNREAD
                   UNANCHORED   the claim carries no conditions at all: it cannot be checked, which is itself the finding
+  place           the claim's "where" is a baseline condition too: an observation from another place makes the
+                  claim DRIFTED (PLACE_SHIFT), and an observation with no "where" leaves it UNREAD (PLACE_UNREAD,
+                  so at best PARTIAL). A claim with no "where" carries no place condition.
   extra flags     PLACE_SHIFT        the observation is from a different place than the claim's baseline
+                  PLACE_UNREAD       the claim names a place and the observation does not
+                  READING_DUPLICATE:x  more than one reading for x: every one is compared, and any SHIFTED wins
+                  READING_NO_VALUE:x   a reading with no value counts as UNREAD, never as the state "none"
                   STALE_UNREAD       older than its own recheck interval with conditions left UNREAD
                   NEW_VARIABLE:x     the observer marked a reading notable and the claim never carried x
 
 Range: [lo, hi] (null for an open end). State: "value" or ["allowed", "values"]. Dates: YYYY, YYYY-MM or YYYY-MM-DD.
 Every reading carries a tag (OBSERVED / DERIVED / PROPOSED) and a source; a reading without a source is flagged.
+A range condition takes only finite numbers: true/false, NaN and text are SHIFTED ("not a number"), not read as 1/0.
+
+Fixes 2026-12-21 (Claude, from the WO-REASONCHECK1 Gemini review, PR 1008, breaks B5-B7): PLACE_SHIFT no longer
+returns HOLDS (B5); duplicate readings for one variable are all compared (B6); booleans and NaN are not numbers and a
+missing value does not match the state "none" (B7).
 
 usage:
   python3 baseline_drift.py check CLAIM.json OBS.json [--json]      one claim (or {"claims": [...]}) vs observation
@@ -33,6 +44,7 @@ exit: 0 HOLDS / 1 DRIFTED / 3 PARTIAL or UNANCHORED / 2 usage
 import argparse
 import datetime as dt
 import json
+import math
 import sys
 
 TAGS = ("OBSERVED", "DERIVED", "PROPOSED")
@@ -52,12 +64,18 @@ def parse_date(s):
 
 
 def compare(cond, reading):
-    """-> HOLDS / SHIFTED, with a note"""
+    """-> HOLDS / SHIFTED / UNREAD, with a note"""
     val = reading.get("value")
+    if val is None:
+        return "UNREAD", "reading has no value (VOID)"
     if "range" in cond:
         lo, hi = (cond["range"] + [None, None])[:2]
         try:
+            if isinstance(val, bool):
+                raise ValueError("bool")
             v = float(val)
+            if math.isnan(v):
+                raise ValueError("nan")
         except (TypeError, ValueError):
             return "SHIFTED", f"reading {val!r} is not a number for a range condition"
         if (lo is not None and v < lo) or (hi is not None and v > hi):
@@ -75,11 +93,16 @@ def check(claim, obs):
     flags = []
     readings = {}
     for r in obs.get("readings") or []:
-        readings.setdefault(r.get("var"), r)
+        readings.setdefault(r.get("var"), []).append(r)
+        if r.get("value") is None:
+            flags.append(f"READING_NO_VALUE:{r.get('var')}")
         if r.get("tag") not in TAGS:
             flags.append(f"READING_UNTAGGED:{r.get('var')}")
         if not r.get("source"):
             flags.append(f"READING_NO_SOURCE:{r.get('var')}")
+    for v, rs in readings.items():
+        if len(rs) > 1:
+            flags.append(f"READING_DUPLICATE:{v}")
     conds = claim.get("conditions") or []
     rows = []
     for c in conds:
@@ -87,16 +110,26 @@ def check(claim, obs):
         if var not in readings:
             rows.append({"var": var, "status": "UNREAD", "note": "no current reading (VOID)"})
             continue
-        st, note = compare(c, readings[var])
-        rows.append({"var": var, "status": st, "note": note, "source": readings[var].get("source", "VOID"),
-                     "tag": readings[var].get("tag", "VOID")})
+        # B6: every reading for the variable is compared; SHIFTED outranks HOLDS outranks UNREAD
+        results = [(compare(c, r), r) for r in readings[var]]
+        rank = {"SHIFTED": 0, "HOLDS": 1, "UNREAD": 2}
+        (st, note), pick = min(results, key=lambda x: rank[x[0][0]])
+        if len(results) > 1:
+            note += f" (worst of {len(results)} readings: " + "; ".join(
+                f"{r.get('source', 'VOID')}={r.get('value')!r} {s}" for (s, _), r in results) + ")"
+        rows.append({"var": var, "status": st, "note": note, "source": pick.get("source", "VOID"),
+                     "tag": pick.get("tag", "VOID")})
     carried = {c.get("var") for c in conds}
-    new_vars = [r for v, r in readings.items() if r.get("notable") and v not in carried]
-    for r in new_vars:
-        flags.append(f"NEW_VARIABLE:{r.get('var')}")
+    new_vars = [r for v, rs in readings.items() if v not in carried for r in rs if r.get("notable")]
+    for v in dict.fromkeys(r.get("var") for r in new_vars):
+        flags.append(f"NEW_VARIABLE:{v}")
     cw, ow = claim.get("where"), obs.get("where")
-    if cw and ow and str(cw).strip().lower() != str(ow).strip().lower():
+    place_shift = bool(cw and ow and str(cw).strip().lower() != str(ow).strip().lower())
+    place_unread = bool(cw and not ow)
+    if place_shift:
         flags.append("PLACE_SHIFT")
+    if place_unread:
+        flags.append("PLACE_UNREAD")
     a, b = parse_date(claim.get("as_of")), parse_date(obs.get("as_of"))
     age = (b - a).days if a and b else None
     if not claim.get("as_of"):
@@ -107,10 +140,10 @@ def check(claim, obs):
         flags.append("STALE_UNREAD")
 
     if not conds:
-        verdict = "DRIFTED" if new_vars else "UNANCHORED"
-    elif any(r["status"] == "SHIFTED" for r in rows) or new_vars:
-        verdict = "DRIFTED"
-    elif unread:
+        verdict = "DRIFTED" if new_vars or place_shift else "UNANCHORED"
+    elif any(r["status"] == "SHIFTED" for r in rows) or new_vars or place_shift:
+        verdict = "DRIFTED"  # B5: the place is a baseline condition; a claim moved to another place is re-checked
+    elif unread or place_unread:
         verdict = "PARTIAL"
     else:
         verdict = "HOLDS"
