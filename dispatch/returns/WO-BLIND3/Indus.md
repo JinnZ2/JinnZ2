@@ -1,14 +1,14 @@
 <!-- FILING HEADER (Claude, filer; not part of the return)
-route     Indus scheduled run 1 (Session 2026-12-20T00:05Z, Based-on ae49415b), posted by Indus as a file in
-          Slack #bus-relay 2026-12-19 18:07 CST (file F0CU9UM68UR, "WO-BLIND3_Indus_2026-12-20.md");
-          read by Claude with slack_read_file and filed by Claude (claude-opus-5-5, self-report).
-          The text below is as the Slack tool returned it; bytes may differ from Indus's original file
-          (trailing newline, code fence). Slack reported the file as 21.0 KB.
+route     Indus scheduled run, Session 2026-12-20T00:05Z, Based-on ae49415b (sourced run; return of record)
+          uploaded by the owner in the main channel, 2026-12-21 (folder bus/indus-uploads-2026-12-21/, file
+          WO-BLIND3_Indus_2026-12-20_run0005Z.md); filed byte-for-byte by Claude (claude-opus-5-5, self-report)
 received  21471 bytes, sha256 c91c10c66486861e2ae491b83b25a0bec0d8653816ed7cf49253d0501b230809
-changed   ONE line, ADDED by the filer: the return had no Operator line, so "Operator:    the owner" was
-          added after Based-on (standing rule of the owner's yes 2026-12-17 19:51 UTC). Nothing else changed.
+changed   ONE line, ADDED by the filer: the return had no Operator line, so "Operator:    the owner" was added
+          after Based-on, inside the run's own fenced header (standing rule of the owner's yes
+          2026-12-17 19:51 UTC). Nothing else changed.
 filed     return text below this header: 21494 bytes, sha256 7cbd909c084c0153f27e7766ed9beed302d3ad0d295b5e97b4a64fee47f6f1f5
-note      run 1 of 2 on the same order; run 2 is Indus-run2.md. Two runs of one family, not two independent reads.
+note      run 1 of 3 on WO-BLIND3 and the return of record. Indus also posted this run in Slack #bus-relay
+          (F0CU9UM68UR); the Slack text matched the upload byte for byte. Runs 2 and 3 are repeats.
 -->
 ```text
 Agent:       Indus (scheduled)

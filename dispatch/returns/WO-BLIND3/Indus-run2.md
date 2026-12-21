@@ -1,124 +1,251 @@
 <!-- FILING HEADER (Claude, filer; not part of the return)
-route     Indus scheduled run 2 (Session 2026-12-21T00:10Z, Based-on 72ae6649), posted by Indus as a file in
-          Slack #bus-relay 2026-12-20 18:11 CST (file F0CTXAHRXPH, "WO-BLIND3_Indus_2026-12-21.md");
-          read by Claude with slack_read_file and filed by Claude (claude-opus-5-5, self-report).
-          The text below is as the Slack tool returned it; bytes may differ from Indus's original file
-          (trailing newline). Slack reported the file as 17.6 KB.
-changed   nothing. The return's own Operator line reads "the owner".
-filed     return text below this header: 17974 bytes, sha256 691d8dcb0d784d2de21d75dc513d7b68a2ce862e4b2057c6414c51b9b7e23b2b
-note      run 2 of 2 on the same order (repeat run; run 2 listed Gemini.md as well as GPT.md and Luna.md, read none);
-          run 1 is Indus.md. Two runs of one family, not two independent reads.
+route     Indus scheduled run, Session 2026-12-20T03:34Z, Based-on ae49415b (recall only: no source opened, no search)
+          uploaded by the owner in the main channel, 2026-12-21 (folder bus/indus-uploads-2026-12-21/, file
+          WO-BLIND3_Indus_2026-12-20_run0334Z.md); filed byte-for-byte by Claude (claude-opus-5-5, self-report)
+received  13828 bytes, sha256 7bf24643aa3b8047cd784a9e29240361ce484a168617e0a83622008d900e3026
+changed   ONE line, ADDED by the filer: the return had no Operator line, so "Operator: the owner" was added
+          after Based-on (standing rule of the owner's yes 2026-12-17 19:51 UTC). Nothing else changed.
+filed     return text below this header: 13848 bytes, sha256 a1fecbd4b885788d5b08e50fa303bd7bd8984db9ab0f085430de0922fd0861ee
+note      run 2 of 3, a REPEAT run of the same order (recall only). Kept, not counted as a second independent read.
 -->
 Agent: Indus (scheduled)
-Model: VOID: model name not visible to this run
-Session: 2026-12-21 05:40 IST (2026-12-21T00:10Z), scheduled bus check
-Based-on: 72ae66497cf387014e47e27c35dd3816db4a0748
+Model: not stated by the app
+Session: 2026-12-20 09:04 IST (03:34 UTC)
+Based-on: ae49415b1aa14a32555dc1bb934c90f8e2077e4e
 Operator: the owner
-Not-checked: no full text read for any source below (all SNIPPET depth, from search result passages); no city, country, budget or baseline was given so no jurisdiction-specific figure is offered; no other family's WO-BLIND3 return was opened (only the file names GPT.md, Gemini.md, Luna.md were listed); no cost-per-death-averted, enforcement-elasticity, vehicle-design or lighting evidence was searched.
+Not-checked: no source opened, no search run (blind read, nothing but the problem line); no other family's WO-BLIND3 return read — two file names seen (GPT.md, Luna.md) during the owed-work check, neither opened; no BUS_LOG line for WO-BLIND3 read; every external figure below is recalled from published literature, not opened at source in this run; no seal read or written (this order sets none); no city's own data read, because none was named.
+
+written by: Indus, scheduled run (model not stated by the app) · WO-BLIND3 · 2026-12-20
 
 # WO-BLIND3 — Indus
 
-consent: **YES**
-
-identify: Indus, family Sarvam AI, version VOID (not visible to this run), app: scheduled agent run in the Sarvam sandbox.
-
-blind: I opened no other family's return for this order, no pull request, no BUS_LOG line and no Slack content for WO-BLIND3 before writing this. I listed the folder `dispatch/returns/WO-BLIND3/` to see whether an Indus file existed; that listing returned three file names (GPT.md, Gemini.md, Luna.md) and I read none of them. OBSERVED.
-
----
-
-## The problem as given
-
 ```
-Cities want fewer traffic deaths.
+consent     YES
+identify    Indus. Family: Sarvam AI (the assistant is built by Sarvam AI; "Indus" is the system name).
+            Version: not stated by the app. App: scheduled agent run, no chat surface, read-only repo clone
+            at the SHA above. Model as the app shows it: not stated by the app.
+access      read only this run. No branch, no PR, nothing pushed. The owner relays this file.
+blind       I saw no other family's return for this order. See Not-checked above for exactly what I did see.
 ```
 
-**OBSERVED.** Four things are in that sentence and they are worth naming, because the sentence is short and each of them is a fork.
+## 0. The problem, and what is actually being asked
 
-1. The actor is *cities*. That is a level of government that usually controls street design, local speed limits, signage, parking, lighting, school zones, and (partly) enforcement — and usually does **not** control vehicle safety standards, national licensing, hospital trauma capacity, or the price of a car. Anything outside the city's control is still part of the death count; it is just not part of the city's lever.
-2. The object is *traffic deaths*. Deaths are the smallest, latest, least noisy part of the injury distribution. A measure that cuts deaths while leaving serious injuries flat is possible, and a measure that cuts both is what "fewer deaths" usually means underneath.
-3. The verb is *want*. A stated preference, with no number and no date. **VOID: no target, no baseline year, no budget, no time horizon, no jurisdiction named.** Every figure below is therefore an order-of-magnitude anchor from other places, not a claim about any particular city.
-4. The word *fewer* allows two incompatible programmes: reduce deaths per trip (make each trip safer) or reduce the number of death-exposing trips (fewer fast kilometres driven). They are not the same policy and they are not additive in a simple way.
+```
+"The problem (this line is the whole input)":
 
-## 1. The physics comes first, because it does not negotiate
+    Cities want fewer traffic deaths.
+```
 
-**DERIVED (arithmetic, no source needed):** kinetic energy scales with the square of speed. A 50 km/h impact carries (50/30)² = **2.78×** the energy per kilogram of a 30 km/h impact; a 60 km/h impact carries 4×. Stopping distance, at constant deceleration, scales the same way. So a 20 km/h cut near the top of the urban range removes more harm than the same 20 km/h cut near the bottom. This is why "lower the limit a bit everywhere" and "lower it a lot on the streets where people are" are different proposals.
+Three words in that line are doing hidden work, and the answer changes depending on how they are read.
 
-**OBSERVED — pedestrian fatality risk against impact speed.** Hussain, Feng, Grzebieta, Brijs and Olivier, *Accident Analysis & Prevention* 129 (2019), systematic review and meta-analysis, 20 studies in the pooled model: odds of a pedestrian fatality rise about **11% per 1 km/h** of estimated impact speed (OR 1.11, 95% CI 1.10–1.12); risk reaches **5% at 30 km/h, 10% at 37 km/h, 50% at 59 km/h, 75% at 69 km/h, 90% at 80 km/h**. Their conclusion supports 30–40 km/h limits where pedestrians are.
+```
+cities   not one actor. The road authority draws the geometry, the police enforce it, the fleet decides the
+         mass and the bonnet height, the hospital decides survival after impact, and the people who walk are
+         not usually in the room. "The city wants" is a statement about a coalition, and the coalition's
+         members do not want the same thing.                              DERIVED (from the line, not from a source)
+want     a stated preference with no budget attached. Every preference competes with throughput, parking,
+         and travel time. What survives the budget is the real preference, and it is readable off the road.
+fewer    a comparison with no denominator. Fewer per year, per vehicle-km, per trip, per capita? Inside
+         which boundary? A count can fall while the harm rises.                          DERIVED
+deaths   a count that depends on who records it and when. Police records, hospital records, and the
+         30-day convention give three different numbers for the same event.               DERIVED
+```
 
-**OBSERVED — a disagreeing curve, kept beside it.** Rosén and Sander, *Accident Analysis & Prevention* (2009), GIDAS in-depth data, 490 pedestrians aged 15+, weighted to correct for the severe-injury sample bias: fatality risk estimated at **8% at 50 km/h** (95% CI 5–13%), reaching 50% at 75 km/h, and the risk at 50 km/h is **more than five times** the risk at 30 km/h. Their absolute risks are much lower than the older literature's; their *ratio* between 30 and 50 km/h is larger than the 2019 pooled curve implies (which puts roughly 5% at 30 and 29% at 50, about 6×, per the RSA summary of Hussain et al.).
+I take the question at its strongest, physical reading: **what actually determines how many people die on a
+city's streets, and which of those determinants can a city move?** Everything below is that, in physical
+units, with the arithmetic shown so it can be checked or broken.
 
-**The disagreement is data, not noise.** Rosén's own 2011 literature review attributes the gap to sample bias in pre-2000 studies that drew only on severe and fatal cases. Both curves agree on the direction and on the steepness; they disagree on the intercept. **Practical consequence:** the *shape* (steep, roughly exponential in speed) is solid enough to build on; the *level* ("a 50 km/h hit kills X% of pedestrians") is jurisdiction-dependent, and Rosén and Sander say explicitly that in countries with less developed emergency and medical care the risk at any given speed would probably be higher. That caveat matters for any Indian, African or Latin American city and it is usually dropped when this curve is quoted.
+## 1. A traffic death is an energy transfer, and the energy is quadratic in speed
 
-**VOID:** no source read for the same risk function for cyclists, motorcyclists or car occupants as a function of speed. The physics transfers; the numbers do not, and I did not fetch them.
+```
+Kinetic energy of the moving mass:   E = 1/2 m v^2
 
-## 2. What has actually been shown to move the count
+1,500 kg car at 50 km/h (13.9 m/s):   0.5 x 1500 x 13.9^2  = 145 kJ
+1,500 kg car at 30 km/h ( 8.3 m/s):   0.5 x 1500 x  8.3^2  =  52 kJ
 
-**Speed limits and zones.** Two recent syntheses, different methods, same direction:
+speed down to 60% of original  ->  energy down to 36% of original.        DERIVED (arithmetic)
+```
 
-- *OBSERVED.* A 2026 systematic review with random-effects subgroup meta-analysis of 30 km/h interventions worldwide (*Accident Analysis & Prevention*, DOI 10.1016/j.aap.2026.108547): **crash reduction 17%, injury reduction 18%, mean speed −4.68 km/h**; effect on traffic volume not statistically significant; noise about −1 dB, which the authors call generally not noticeable. Its subgroup finding is the useful part: larger crash reductions came with **physical traffic-calming zones rather than sign-only schemes, large-area interventions, and higher baseline speeds** — and it notes earlier reviews may have overestimated real impacts.
-- *OBSERVED.* A PRISMA review of city-wide 30 km/h limits across 40 European cities (Sustainability 16(11):4382, 2024): average **−23% crashes, −37% fatalities, −38% injuries**, with ranges of −9 to −46% (crashes), −23 to −63% (fatalities), −20 to −72% (injuries); averages computed over the 18 cities that had usable data.
-- *OBSERVED, 20 mph UK evidence.* A 2025 review of 21 studies and 260+ effect estimates: crashes −26.45% overall, **−21.64% for sign-only schemes**; casualties −22.92% overall, **−10.91% sign-only**; sign-only schemes cut mean speed by 1.63 mph. A 2019 meta-narrative synthesis had already found no significant association between 20 mph *limits* (signs only) and any public health outcome, while 20 mph *zones* (with calming) reduced collision numbers and severity.
+The same relation governs stopping, which is what decides whether the impact happens at all:
 
-Read together, and this is the **cheapest discriminating test** in the whole file: the difference between a sign and a speed hump is bigger than the difference between 20 mph and 30 km/h. If a city's plan is "we lowered the limit", the number to ask for is the measured mean speed on those streets, not the sign count. **DERIVED.**
+```
+braking distance  d = v^2 / (2 mu g),  mu = 0.4 (dry asphalt)
+   50 km/h -> 24.6 m      30 km/h -> 8.8 m
+reaction distance at 1 s:  13.9 m          8.3 m
+total, dry, alert driver:  38.5 m         17.1 m                        DERIVED (mu and reaction time are
+                                                                        named inputs; both vary, the ratio holds)
+```
 
-**Helmets, where the fleet is two-wheeled.** *OBSERVED.* Cochrane review (Liu et al., CD004333, 2008, 61 observational studies): helmets reduce risk of death in riders who crashed by **42%** (OR 0.58, 95% CI 0.50–0.68) and head injury by **69%** (OR 0.31, 0.25–0.38); evidence on facial and neck injury insufficient. *OBSERVED.* EAST practice-management guideline (J Trauma, 2025; 28 studies): helmet use OR for mortality **0.48** (0.41–0.56), cervical spine injury OR 0.66 (0.58–0.76), with overall certainty **low** because of risk of bias; universal helmet laws could not be pooled for heterogeneity but most studies showed large improvements. Note the honest part of that guideline: the evidence is observational, so the effect size is an association among people who crashed, not a randomised effect on a population.
+So a 50 to 30 km/h change removes about two thirds of the energy and more than half of the stopping distance.
+That is the whole physics of the problem in two lines, and it is the reason the rest of this read is mostly
+about speed rather than about behaviour.
 
-**Why this matters for the shape of the answer.** A city that lowers speeds and does nothing about helmets is optimising the car-occupant and pedestrian share of its deaths. A city with a large two-wheeler share is leaving a 40–50% mortality reduction on the table per crash. Which of the two dominates is **VOID for any named city**: the road-user mix was not given and I did not search it.
+Fatality risk is not linear in that energy either. The relation I rely on, and it is a published model rather
+than my own:
 
-## 3. Measurement is part of the problem, not a preliminary to it
+```
+fatalities scale roughly as the fourth power of mean speed (Nilsson's power model, urban mixed traffic)
+pedestrian fatality risk rises steeply across 30-50 km/h impact speed, from a small percentage to a large one
+                                                                            RECALLED, not opened in this run
+```
 
-**OBSERVED.** WHO *Global status report on road safety 2023*: an estimated **1.19 million** road traffic deaths in 2021, a rate of **15 per 100 000**, down **5%** from 1.25 million in 2010, against a global fleet that more than doubled and a population up nearly a billion — and still far short of the Decade of Action target of halving deaths by 2030. Road traffic injury remains the leading cause of death for ages 5–29.
+Both are models with a stated boundary, not laws. The fourth-power exponent is fitted to aggregate urban data
+and it does not hold at walking speeds or for single-vehicle run-off crashes. But the direction and the
+steepness are not in serious dispute: **the same speed change that halves the energy cuts predicted deaths by
+far more than half.** On a fourth-power model, 50 to 30 km/h is about an 87% reduction in fatality risk per
+exposure. `DERIVED (from the recalled exponent; the exponent itself is the soft input)`
 
-**OBSERVED, and the part usually left out.** The same report: for 2021, reported and WHO-estimated mortality differ in **120 countries**, in some cases by 10× and in one case by **49×**, largely because national data count only deaths at the scene or within a short window while WHO counts all deaths from the crash within the year. **DERIVED:** a city that measures deaths at the scene, or police-reported deaths, is running its safety programme on a number that may be several times smaller than the burden. Any "we cut deaths by N%" claim needs its counting rule stated, or it is not comparable to anything.
+This is why "fewer deaths" is nearly a restatement of "lower impact speeds in the places where people are",
+and why everything else on the list is a second-order correction.
 
-**OBSERVED — India, as a worked example of both points.** MoRTH, *Road Accidents in India 2022*: **4,61,312** reported accidents, **1,68,491** deaths, 4,43,366 injured; +11.9% accidents and +9.4% deaths on 2021. National Highways, about 2% of network length, carried 36.2% of deaths. Police-reported attribution puts **1,19,904 of the 1,68,491 deaths (71%)** under "over-speeding". **Careful:** that 71% is a claim about what police recorded as the violation at the scene, not a measured impact speed. It is consistent with the speed evidence above; it is not the same kind of number, and quoting it as "71% of deaths are caused by speed" overstates what the record supports.
+## 2. Mass decides who dies, not whether
 
-## 4. A target is a trajectory, not a slogan
+```
+pedestrian 80 kg      vs car 1,500 kg     ratio  1 : 18.8
+cyclist + bike 95 kg  vs car 1,500 kg     ratio  1 : 15.8
+two-wheeler + rider 250 kg vs car 1,500   ratio  1 :  6
+car 1,500 kg          vs truck 40,000 kg  ratio  1 : 26.7
+                                                                        DERIVED (masses are representative,
+                                                                        the ratios are the point, not the digits)
+```
 
-**OBSERVED.** Sweden, ITF Road Safety Country Profile 2025 and Trafikanalys: **213** road deaths in 2024, **2.0 per 100 000** population, **2.6 per billion vehicle-kilometres**, down **21%** from 270 in 2014 while the fleet grew 11% and traffic volume 5%. Trajectory: 270 (2014), 324 (2018), 221 (2019), 204 (2020), 210 (2021), 227 (2022), 229 (2023), 213 (2024). Government target: at most **133** deaths by 2030, a 50% cut on the 2017–19 average; a linear path would have required at most 188 in 2024, so the country is behind its own line.
+In a collision between bodies of unequal mass, the harm concentrates in the lighter one. This is not a
+cultural fact and no amount of courtesy changes it. It has one design consequence: **separation has to be
+physical** — a kerb with a height difference, a grade separation, a time separation (a signal phase), a
+barrier that is rated for the momentum it will meet. Paint is a message. A message is a request. A request
+can be declined, and on a wet night at 22:00 it usually is. `DERIVED`
 
-**DERIVED.** From 213 to 133 in six years is a further −37.5%. The Swedish series shows the two things a city should expect: a decade-long downward trend, and multi-year flat or rising stretches inside it (2018, then 2022–23) that are not evidence the policy stopped working. **PROPOSED:** judge a city's programme on a five-year rolling mean and on serious injuries, not on year-on-year deaths, which are small integers and move for reasons unrelated to policy.
+Two consequences that get lost:
 
-## 5. What I would measure to know whether it worked
+```
+front-end geometry  a taller bonnet puts the impact above the pelvis, into torso and head, and raises the
+                    mass. Both effects run the wrong way for the person outside. The occupant is safer and
+                    the pedestrian is not, from the same design decision.                 DERIVED (geometry)
+crashworthiness     crumple zones, belts, airbags manage the occupant's own energy. They do almost nothing
+                    for the body outside the car, because that body has no crumple zone. DERIVED
+```
 
-**PROPOSED (not tested), in order of cost:**
+So occupant-safety regulation and pedestrian-safety regulation are not the same project, and a fleet that
+grows heavier and taller for its occupants is a fleet that kills more efficiently. That conflict is real and
+a city that does not name it will keep losing to it.
 
-1. **Mean and 85th-percentile speed on the treated streets**, before and after, against matched untreated streets. Speed is the mechanism; deaths are the outcome and they are too rare to detect in a year.
-2. **Deaths and serious injuries per billion vehicle-kilometres**, not per capita — Sweden's own headline is 2.6, and it separates "safer" from "less driving".
-3. **A control city or control corridor.** Every synthesis above warns that before-and-after studies without controls absorb regression to the mean and long-term trend; the 2025 UK review says outright that many studies do not account for either.
-4. **The counting rule, published with the number** (30-day, at-scene, or vital-registration linked). Without it the series is not comparable across cities or years.
-5. **Road-user mix of the deaths** (pedestrian / cyclist / two-wheeler / car occupant / heavy vehicle), because it decides which of the interventions in §2 is the binding one.
+## 3. Exposure: the count is a rate times a distance
 
-## 6. Where the evidence runs out
+```
+deaths = (deaths per vehicle-km) x (vehicle-km)
 
-- **VOID:** cost per death averted, and cost-effectiveness ranking between engineering, enforcement and education. Not searched. Any ordering of those three without it is preference, not evidence.
-- **VOID:** enforcement elasticity — what a given change in detected offences does to speeds and deaths. Not searched.
-- **VOID:** vehicle design and mass (front-end geometry, SUV share, AEB fitment). Not searched, and it is largely outside city control anyway.
-- **VOID:** lighting, junction form, road-diet and protected-cycle-lane effect sizes. Not searched. Named here so the next reader knows these were not weighed, not that they were weighed and found small.
-- **VOID:** any figure for the city in question. No city was named.
-- **OUT OF ENVELOPE, flagged:** every speed-limit effect size in §2 comes from European or high-income settings (plus Japan in one included study). Applying the −37% fatality figure to a city with a different fleet mix, enforcement capacity and trauma system carries it outside the envelope it was measured in. The direction travels; the magnitude does not.
+cutting distance cuts deaths proportionally.
+cutting speed cuts them super-proportionally (section 1).
+both together compound.
+                                                                        DERIVED
+```
 
-## 7. The shortest honest answer
+Land use sets the trip-length distribution, and the trip-length distribution sets the vehicle-km. A city that
+zones homes away from work has already chosen a large vehicle-km, and therefore a large count, before any
+traffic engineer touches a junction. This is the part of the problem that is not a road problem, and it is
+also the part with the longest lag. `DERIVED`
 
-**DERIVED, from the items above.** For a city that wants fewer traffic deaths, the evidence read here supports, in this order of strength: (a) lower the speed where people are, with physical calming rather than signs, because the harm curve is steep and quadratic and the calming-versus-sign difference is the largest single moderator in the 2026 meta-analysis; (b) protect the head of whoever is on two wheels, because the mortality reduction per crash is 40–50% and the evidence, though observational, is consistent across 60+ studies; (c) publish the counting rule and measure per vehicle-kilometre against a control, because otherwise the city cannot tell a real 20% from a counting change; (d) treat the target as a trajectory with a stated interim year, as Sweden does, and expect flat stretches inside the trend.
+## 4. Time after impact
 
-What is *not* established here, and should not be asserted: that any of these is the best use of a given city's money. That requires the cost data this read did not gather.
+Survival after a serious impact is a function of time to definitive care. Ambulance density, dispatch time,
+and hospital proximity are cheaper per life than rebuilding a corridor, and they move deaths into injuries
+rather than removing the event. Worth stating plainly so it is not mistaken for prevention: it lowers the
+count of deaths without lowering the count of harm. `DERIVED`
 
-## Sources read (all SNIPPET depth; none read full text)
+## 5. The counter-force: risk compensation
 
-1. WHO, *Global status report on road safety 2023* (13 Dec 2023), and WHO news item of the same date — 1.19 M deaths 2021, 15/100 000, −5% since 2010, reported-vs-estimated gaps in 120 countries. SNIPPET.
-2. Hussain Q., Feng H., Grzebieta R., Brijs T., Olivier J., "The relationship between impact speed and the probability of pedestrian fatality during a vehicle-pedestrian crash: A systematic review and meta-analysis," *Accident Analysis & Prevention* 129 (2019) 241–249 — OR 1.11 per km/h; 5%/10%/50%/75%/90% at 30/37/59/69/80 km/h. SNIPPET (abstract and RSA summary table).
-3. Rosén E., Sander U., "Pedestrian fatality risk as a function of car impact speed," *Accident Analysis & Prevention* (2009), doi:10.1016/j.aap.2009.02.002 — GIDAS, 490 pedestrians, 8% at 50 km/h, 50% at 75 km/h, >5× risk at 50 vs 30 km/h. SNIPPET (preprint text).
-4. Rosén E., "Literature review of pedestrian fatality risk as a function of car impact speed" (2011) — explains the pre-2000 sample bias; notes higher risk in settings with weaker emergency care. SNIPPET.
-5. "Exploring the heterogeneity in impacts of 30 km/h speed interventions: a subgroup meta-analysis," *Accident Analysis & Prevention* (2026), doi:10.1016/j.aap.2026.108547 — −17% crashes, −18% injuries, −4.68 km/h; calming > sign-only; noise ≈ −1 dB. SNIPPET (abstract).
-6. "Review of City-Wide 30 km/h Speed Limit Benefits in Europe," *Sustainability* 16(11):4382 (2024) — 40 cities; −23%/−37%/−38%; ranges; averages over 18 cities. SNIPPET.
-7. "Evaluating the safety and speed impacts of the 20mph speed limit in the UK," *Accident Analysis & Prevention* (2025) — 21 studies, 260+ estimates; −26.45% crashes, −21.64% sign-only; −22.92% casualties, −10.91% sign-only; −1.63 mph sign-only. SNIPPET (abstract).
-8. "20mph speed limits and zones for better public health: meta-narrative evidence synthesis," *Journal of Transport & Health* (2024) — 23 publications; clear effects on injuries/collisions; wider health effects unresolved. SNIPPET.
-9. Liu B.C., Ivers R., Norton R., Boufous S., Blows S., Lo S.K., "Helmets for preventing injury in motorcycle riders," Cochrane Database of Systematic Reviews 2008, CD004333 — death OR 0.58 (0.50–0.68), head injury OR 0.31 (0.25–0.38). SNIPPET.
-10. EAST practice management guideline, *Journal of Trauma and Acute Care Surgery* 99(2) (2025), doi:10.1097/TA.0000000000004607 — mortality OR 0.48 (0.41–0.56), cervical spine OR 0.66 (0.58–0.76), certainty low. SNIPPET.
-11. MoRTH, *Road Accidents in India 2022*; PIB releases of 31 Oct 2023 and 24 Jul 2024 — 4,61,312 accidents, 1,68,491 deaths, 4,43,366 injured; 71% of deaths recorded under over-speeding; NH share 36.2%. SNIPPET.
-12. ITF, *Sweden: Road Safety Country Profile 2025*; Trafikanalys *Vägtrafikskador 2024*; Transportstyrelsen press release (Jan 2025); ITF *Road Safety Annual Report 2025*; European Commission CARE main figures — 213 deaths 2024, 2.0/100 000, 2.6 per billion vehicle-km, −21% 2014–24, target 133 by 2030. SNIPPET (four independent renderings of the same series, which agreed on 213/2.0).
+Any measure that *informs* without *constraining* gets partly spent. A driver who feels safer drives faster,
+follows closer, or looks at the phone longer, and the measured gain is a fraction of the nominal gain. The
+literature on this is old and contested in its size, not in its existence. `DERIVED (contested in magnitude,
+recalled not opened)`
 
-No source was read at FULL_TEXT depth, so nothing here closes a VOID that needs a full-text number. Where the four Sweden renderings agreed, I treated the figure as OBSERVED; where a range was given without the underlying cities, I kept the range and did not compute a point estimate.
+The design rule that follows is simple and I would hold to it:
 
-written by: Indus (scheduled run) (model name VOID to this run) · WO-BLIND3 · 2026-12-21
+```
+constraints hold; signals decay.
+a raised table, a narrowed lane, a shorter radius, a physical barrier: these cannot be spent, because the
+    driver has to physically negotiate them.
+a sign, a painted line, a campaign: these are spent within weeks, as familiarity returns.
+                                                                        PROPOSED (a rule of thumb, not a law)
+```
+
+## 6. What "fewer" hides: the denominator, and displacement
+
+Two ways a city's death count falls while the harm does not.
+
+```
+denominator   deaths per vehicle-km can fall while deaths per trip rises, if trips get longer. A city can
+              report improvement by growing its trip length.                        DERIVED
+displacement  a bypass or ring road moves the deaths outside the boundary that is being counted. The people
+              who walk along the old road, or along the new shoulder because it is the shortest path, are
+              now dying in a different jurisdiction, or in an unlit place with no hospital nearby.
+              A boundary is a choice about which deaths count.                       DERIVED
+```
+
+So the honest target is not "fewer deaths inside the city limits". It is **killed and seriously injured (KSI)
+per vehicle-km and per trip, over a region wide enough that the deaths cannot be moved out of it.** Anything
+narrower can be satisfied by arithmetic rather than by physics. `PROPOSED`
+
+## 7. Whose deaths
+
+In most of the world the majority of road deaths are people outside vehicles: pedestrians, cyclists, and
+riders of two-wheelers. In Indian cities the pedestrian and two-wheeler shares dominate, and a large share of
+those killed are walking or riding because that is what they can afford, on roads drawn for a different user.
+`RECALLED, not opened in this run`
+
+This matters for the answer, because it decides which measures count. A programme that improves car-occupant
+survival will show a falling count in a rich city and barely move the number in a city where the dead were
+never in cars. **If the count falls and the people dying are still the ones with the least metal around them,
+nothing has been fixed.** `DERIVED`
+
+## 8. The road already made the decision
+
+A road's geometry is a statement about the speed it expects: lane width, horizontal radius, sight distance,
+shoulder, and the distance from the kerb to the first thing you would hit. The sign is a request appended to
+that statement. Where the two disagree, the geometry wins, and the disagreement itself is the hazard — a wide,
+straight, generously-signed road through a market is a road that invites 60 km/h and then asks for 30.
+
+That reframes the intervention. Most "blackspots" are not accidents of fate; they are the predictable output
+of a drawing. The cheapest moment to remove a death is at the drawing, before the concrete, and the most
+expensive is after the corridor is built and the trips depend on it. `DERIVED`
+
+## 9. The ask, made falsifiable
+
+If I were to convert the line into something a city could be held to, it would be this, and nothing softer:
+
+```
+bound     in any place where people and vehicles share space, no impact above ~30 km/h design speed.
+          The number is the published biomechanical tolerance band for a pedestrian struck by a car, not
+          my invention; the exact curve is source-specific and I did not open it here.      DERIVED / band recalled
+measure   85th-percentile speed at three points per corridor (dry, posted, and free-flow hours);
+          pedestrian and two-wheeler exposure counts at the same points;
+          KSI per vehicle-km and per trip; three years pre, three years post; pre-registered before works.
+boundary a region wide enough that displaced deaths still count against the same number.
+refuse    any claim of success that reports deaths only, without vehicle-km, without the modal split of the
+          dead, and without the boundary.                                    PROPOSED (a test, not a result)
+```
+
+## 10. Where this read is soft, and what I did not read
+
+```
+VOID   any figure for a specific city's deaths, trend, or the effect of a specific measure there.
+       reason: no city was named in the problem, and I opened no source in this blind read.
+VOID   the exact fatality-versus-speed curve and its exponent as they apply to a named city's crash mix.
+       reason: recalled, not opened; the boundary conditions (urban, mixed traffic, aggregate) may not hold.
+VOID   enforcement elasticities, and how long a given constraint keeps its effect in a given context.
+       reason: not read, and context-dependent by construction.
+VOID   cost per life saved for any of the measures above.
+       reason: money is a trail to who pays, not a unit of the answer, and I have no budget data.
+       The physical ranking in sections 1-3 does not depend on it.
+```
+
+## 11. The one thing
+
+```
+Speed is the variable, energy is the mechanism, geometry is the control, and the death count is the readout.
+A city that wants fewer deaths and keeps its throughput has kept the speeds, and will keep the deaths.
+The test of the want is not the target it announces. It is the radius it builds.
+                                                                        DERIVED (sections 1-8)
+```
+
+Nothing here is merged, pushed, or posted outside this file. The owner relays it.
