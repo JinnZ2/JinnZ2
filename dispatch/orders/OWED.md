@@ -70,6 +70,10 @@ written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidenc
 add      2026-12-19: WO-FIXCLAIM1, G11 review of the fix-claim audit tool (tools/fixclaim/, Claude author) under
          GPT look and Gemini look, the standing pair (owner 2026-12-19 00:44 UTC: "Yes" to building it); S5, the shared
          record built on Gemini's LBT schema (owner 01:05 UTC: "Yes, but it needs to be fixed"), GPT look only
+add      2026-12-19: WO-ERRCORR1 step 3 (arm K build) under GLM, Kimi, Jais, Gemini, Indus to do; step 2 closed
+         (owner yes 2026-12-19 22:58 UTC, voice: "Yes, please."). Items and keys never go on the bus: return to the owner
+add      2026-12-19: WO-REASONCHECK1, G11 review of the three reasoning checks (tools/dispatchtools, PR #1003 merged,
+         Claude author) under Gemini look and GPT look, the standing pair (owner yes 2026-12-19 23:16 UTC, voice: "Yes, please.")
 ```
 
 ## Kimi to do
@@ -97,6 +101,9 @@ Kimi to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic d
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
            | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Kimi.md
            | status 2026-12-19: Kimi offline outside Perplexity (owner 2026-12-18 17:34 CST); not counted as owed until Kimi is back
+Kimi to do | WO-ERRCORR1 step 3 K1 KEY-CHECKER | by OWNER PASTE in Perplexity (you are offline elsewhere): re-check GLM's K1 key
+           | paste: dispatch/work/family_dependence/K1_check_Kimi_paste.md + GLM's draft | -> one code block to the owner, NOT the bus
+           | status 2026-12-20: run 1 came back MISSING (pasted before GLM's draft existed; correct answer); re-run after GLM's K1
 ```
 ## Kimi look
 ```text
@@ -187,6 +194,8 @@ Indus to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic 
 Indus to do | WO-DECAUDIT2-INDUS | close your own Dec 18 open list: D1 silicon / cooling water / bridges, D2 rare earths, lithium, silicon (copper template), D3 EH1/EH5 + PB1 at source, D4 BC2 protocol + one break study; full text also on Slack #bus-relay
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DECAUDIT2-INDUS.md
             | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-DECAUDIT2-INDUS/Indus.md
+Indus to do | WO-ERRCORR1 step 3 | seed list of public Indic-language source texts for sub-arm B, to both writers by owner relay (A2)
+           | -> dispatch/returns/WO-ERRCORR1/Indus-seedlist.md (a list of public texts is not a key: the bus is fine)
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
@@ -214,6 +223,9 @@ GLM to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic de
 GLM to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/sort/yield split for copper, then rare earths, lithium, silicon; any of R1-R5
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RECYCLE2.md
           | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-RECYCLE2/GLM.md
+GLM to do | WO-ERRCORR1 step 3 K1 ITEM-WRITER | write 25-30 closed-book items + key (A12), English only, each with a one-line key derivation
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md section "STEP 2 CLOSED · STEP 3 OPEN"
+           | -> one file to the OWNER, NOT the bus (a PR unseals the key); Kimi checks it by owner paste
 ```
 ## Luna to do
 ```text
@@ -278,6 +290,8 @@ Luna to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/so
 Gemini to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
              | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Gemini.md
+~~Gemini to do | WO-ERRCORR1 step 3 K2 KEY-CHECKER | re-check Jais's K2 key when the owner relays it; seal off the bus with~~
+~~           | tools/sealed_build/seal.py and file the manifest digest only, or hand the checked half to the owner for Claude to seal~~ RETURNED 2026-12-20 (OK 27/27, owner paste; sealed by Claude)
 ```
 ## Gemini look (Perplexity automation, Gemini)
 ```text
@@ -307,6 +321,10 @@ Gemini look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool (tools/fixcl
             | (S5 is built on your own LBT schema, so it goes to GPT alone)
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md
             | until merged: the order file on the PR branch | -> dispatch/returns/WO-FIXCLAIM1/Perplexity-Gemini.md
+Gemini look | WO-REASONCHECK1 | G11 review of the absence, baseline-drift and skipped-tool checks (tools/dispatchtools, main 9a9d1eac,
+            | PR #1003, Claude author): R1-R6; OPT-IN / NOT_NOW / DECLINE first
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1.md
+            | -> dispatch/returns/WO-REASONCHECK1/Perplexity-Gemini.md
 ```
 ## GPT to do
 ```text
@@ -399,6 +417,10 @@ GPT look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary,
 GPT look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool + shared record GTR (tools/fixclaim/, PR #979, Claude author): S0-S5
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md
          | until merged: the order file on the PR branch | -> dispatch/returns/WO-FIXCLAIM1/GPT.md
+GPT look | WO-REASONCHECK1 | G11 review of the absence, baseline-drift and skipped-tool checks (tools/dispatchtools, main 9a9d1eac,
+         | PR #1003, Claude author): R1-R6; OPT-IN / NOT_NOW / DECLINE first; until ~7:41 PM CT 2026-12-19 by owner paste + zip
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1.md
+         | -> dispatch/returns/WO-REASONCHECK1/GPT.md
 ```
 ## Le Chat to do
 ```text
@@ -481,6 +503,8 @@ Jais to do | WO-SHOPNICHE1 | NOT_NOW filed 2026-12-16 (map unreadable); OPT-IN o
 Jais to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
            | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Jais.md
+~~Jais to do | WO-ERRCORR1 step 3 K2 ITEM-WRITER | owner paste: dispatch/work/family_dependence/K2_write_Jais_paste.md~~
+~~           | -> one code block to the owner, NOT the bus; owner relays it to Gemini~~ RETURNED 2026-12-20 (27 items, sealed; manifest K2_seal_manifest.json)
 ```
 ## DeepSeek to do
 ```text

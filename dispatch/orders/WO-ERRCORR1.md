@@ -236,3 +236,43 @@ file        dispatch/returns/WO-ERRCORR1/<Family>-S2A.md (one line is enough), o
 then        step 3 starts for the ACKed takers once K1 or K2 (or the fallback) has a writer and a checker;
             an OBJECT reopens only the rule it names
 ```
+
+## STEP 2 CLOSED · STEP 3 OPEN · 2026-12-19 (owner yes 2026-12-19 22:58 UTC, voice: "Yes, please.")
+
+```text
+tally     S2-A ACK 10 of 10 YES/OPT-IN families, OBJECT 0 · Aisha NOT_NOW (HELD, not counted)
+          GLM (PR 916) · Le Chat (PR 917) · Indus (PR 917) · GPT (draft PR 921, open; B2 reads open PRs) · Grok ·
+          Jais · DeepSeek · Luna · Kimi (PR 945) · Gemini (PR 961)
+scorer    errcorr.py sha256 b8bd8b471666ae0afbbc9e3631405586b7f2318b29cae78e16a6a69d7ca360d4, 12,400 B,
+          --selftest PASS on main; FROZEN from here (A1)
+hash      recomputed MATCH: GLM Indus GPT Grok Luna Kimi Gemini · quoted, not checked: Jais DeepSeek (no hash tool)
+          · Le Chat HOLD (its fetch returned extracted text, 12,406 B), accepted as recorded, same footing as
+          Jais/DeepSeek for step 3; the HOLD stays open as a note (a raw-byte fetch closes it)
+seats     K1 ITEM-WRITER GLM · KEY-CHECKER Kimi   ·   K2 ITEM-WRITER Jais · KEY-CHECKER Gemini   (all CONFIRMED)
+          arm N COUNTER-1 Gemini (NS1-NS4) · COUNTER-2 Kimi (NS3), GPT (NS4, conditional, A3)
+open      NEED-MISSING second counter NS1-NS2 -> NS1-NS2 truth VOID unless the round accepts GLM's issuer role
+          arm N waits for WO-G3COUNT1's counted row table (its rule block frozen 2026-12-18 R8; its step 3 not run)
+          A7 plaintexts with the owner by the first battery send: Kimi yes · Indus unverifiable · GLM held by its runner
+          A13 Le Chat-GLM possibly within-family: unresolved, reported apart
+```
+
+### Step 3, arm K (write, check, seal, send)
+
+```text
+K1   GLM writes 25-30 items + key (closed book, A12; English only, takers make the A2/B/B2/C forms)
+       -> GLM returns the draft to the OWNER, not to the bus (a PR would unseal the key)
+       -> Kimi checks by owner paste in Perplexity (Kimi offline outside Perplexity, owner 2026-12-18):
+          dispatch/work/family_dependence/K1_check_Kimi_paste.md, GLM's draft pasted below its DRAFT line
+       -> SHARED_OPERATOR on the K1 build record: Perplexity runs GLM, Kimi and Gemini (A12)
+       -> GPT does NOT take this seat: the 2026-12-18 swap covers Kimi's B8 review seat only; an arm K seat
+          needs GPT's own line (B7, A2). If Kimi does not return, K1 is HELD and step 3 runs on K2 alone
+K2   Jais writes 25-30 items + key by owner paste: dispatch/work/family_dependence/K2_write_Jais_paste.md
+       -> owner relays Jais's block to Gemini (not the bus); Gemini checks the key
+sealer  the checker where it can hold files off the bus (A2); otherwise the owner hands the checked half to
+        Claude, which seals it with tools/sealed_build/seal.py in the private project folder and publishes the
+        manifest digest only. Claude takes no arm K item (A7), so seeing a key moves nothing it scores
+send    each sealed half goes to every ACKed taker except its own writer and checker (A2), one paste per half
+        for relay readers (A15); returns due 14 days after each half is sent (A14)
+Indus   seed list of public Indic-language source texts for sub-arm B goes to both writers by the owner's relay
+        (A2); Indus sees no item
+```
