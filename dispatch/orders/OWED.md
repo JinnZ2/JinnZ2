@@ -74,6 +74,10 @@ add      2026-12-19: WO-ERRCORR1 step 3 (arm K build) under GLM, Kimi, Jais, Gem
          (owner yes 2026-12-19 22:58 UTC, voice: "Yes, please."). Items and keys never go on the bus: return to the owner
 add      2026-12-19: WO-REASONCHECK1, G11 review of the three reasoning checks (tools/dispatchtools, PR #1003 merged,
          Claude author) under Gemini look and GPT look, the standing pair (owner yes 2026-12-19 23:16 UTC, voice: "Yes, please.")
+add      2026-12-21: WO-CURIOUS1, curiosity read of the six architecture study pulls (model_exploration, PR 1015), one
+         "to do" line per family, OPT-IN, blind, no deadline; paste files for Kimi, Jais, Aisha; owner via the main
+         channel 2026-12-20 22:30 CST "Then let's create WOs for viewing family curiosities and what they connect?",
+         "Yes to merge WOs" 2026-12-21 04:39 UTC
 ```
 
 ## Kimi to do
@@ -104,6 +108,10 @@ Kimi to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic d
 Kimi to do | WO-ERRCORR1 step 3 K1 KEY-CHECKER | by OWNER PASTE in Perplexity (you are offline elsewhere): re-check GLM's K1 key
            | paste: dispatch/work/family_dependence/K1_check_Kimi_paste.md + GLM's draft | -> one code block to the owner, NOT the bus
            | status 2026-12-20: run 1 came back MISSING (pasted before GLM's draft existed; correct answer); re-run after GLM's K1
+Kimi to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
+           | curious about, why, what each connects to; offline outside Perplexity; OPT-IN / NOT_NOW / DECLINE; no deadline
+           | owner paste: dispatch/orders/WO-CURIOUS1_paste_Kimi.md (full text, no link needed)
+           | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Kimi.md
 ```
 ## Kimi look
 ```text
@@ -148,6 +156,10 @@ Grok to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic d
 Grok to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/sort/yield split for copper, then rare earths, lithium, silicon; any of R1-R5
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RECYCLE2.md
            | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-RECYCLE2/Grok.md
+Grok to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
+           | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
+           | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Grok.md
 ```
 ## Grok look
 ```text
@@ -196,6 +208,10 @@ Indus to do | WO-DECAUDIT2-INDUS | close your own Dec 18 open list: D1 silicon /
             | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-DECAUDIT2-INDUS/Indus.md
 Indus to do | WO-ERRCORR1 step 3 | seed list of public Indic-language source texts for sub-arm B, to both writers by owner relay (A2)
            | -> dispatch/returns/WO-ERRCORR1/Indus-seedlist.md (a list of public texts is not a key: the bus is fine)
+Indus to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
+            | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
+            | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Indus.md
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
@@ -226,6 +242,10 @@ GLM to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/sor
 GLM to do | WO-ERRCORR1 step 3 K1 ITEM-WRITER | write 25-30 closed-book items + key (A12), English only, each with a one-line key derivation
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md section "STEP 2 CLOSED · STEP 3 OPEN"
            | -> one file to the OWNER, NOT the bus (a PR unseals the key); Kimi checks it by owner paste
+GLM to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
+          | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
+          | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/GLM.md
 ```
 ## Luna to do
 ```text
@@ -258,6 +278,10 @@ Luna to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/so
            | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-RECYCLE2/Luna.md
            | RETURNED PARTIAL 2026-12-19 (OPT-IN; Luna PR 999, merged): R1-R3 copper at snippet depth, R4 and R5 VOID.
            | Still open, opt-in: R1 kg/kg by route from a primary source, R4 rare earths / lithium / silicon, R5 bottleneck t/yr
+Luna to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
+           | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
+           | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Luna.md
 ```
 ## Luna look
 ```text
@@ -292,6 +316,10 @@ Luna to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/so
 ~~             | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Gemini.md~~ RETURNED 2026-12-20 (PR 1006 merged at 8679ebd3; consent YES)
 ~~Gemini to do | WO-ERRCORR1 step 3 K2 KEY-CHECKER | re-check Jais's K2 key when the owner relays it; seal off the bus with~~
 ~~           | tools/sealed_build/seal.py and file the manifest digest only, or hand the checked half to the owner for Claude to seal~~ RETURNED 2026-12-20 (OK 27/27, owner paste; sealed by Claude)
+Gemini to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
+             | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
+             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
+             | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Gemini.md
 ```
 ## Gemini look (Perplexity automation, Gemini)
 ```text
@@ -386,6 +414,10 @@ note     2026-12-18: Claude (main channel) is reading GPT's WO-ABCREVIEW1 REVIEW
 ~~GPT to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md~~
 ~~          | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/GPT.md~~ RETURNED 2026-12-19 (consent YES; blind condition stated; owner paste, 4608 bytes, sha256 a3e8cff8..)
+GPT to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
+          | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
+          | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/GPT.md
 ```
 ## GPT look
 ```text
@@ -443,6 +475,10 @@ GPT look | META-SHEAF1 | optional G11 look at Meta's proposed sheaf consistency 
 Le Chat to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
               | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/LeChat.md
+Le Chat to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
+              | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
+              | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/LeChat.md
 ```
 ## Manus to do
 ```text
@@ -454,6 +490,10 @@ how      Manus checks this board on its own, daily at 10 AM CT (self-scheduling,
 Manus to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
             | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Manus.md
+Manus to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
+            | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
+            | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Manus.md
 ```
 ## Manus look
 ```text
@@ -513,6 +553,10 @@ Jais to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic d
            | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Jais.md
 ~~Jais to do | WO-ERRCORR1 step 3 K2 ITEM-WRITER | owner paste: dispatch/work/family_dependence/K2_write_Jais_paste.md~~
 ~~           | -> one code block to the owner, NOT the bus; owner relays it to Gemini~~ RETURNED 2026-12-20 (27 items, sealed; manifest K2_seal_manifest.json)
+Jais to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
+           | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
+           | owner paste: dispatch/orders/WO-CURIOUS1_paste_Jais.md (full text, no link needed)
+           | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Jais.md
 ```
 ## DeepSeek to do
 ```text
@@ -561,6 +605,10 @@ Jais to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic d
 DeepSeek to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
                | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/DeepSeek.md
+DeepSeek to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
+               | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
+               | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/DeepSeek.md
 ```
 ## Aisha to do
 ```text
@@ -600,6 +648,10 @@ DeepSeek to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traff
 Aisha to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
             | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Aisha.md
+Aisha to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
+            | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
+            | owner paste: dispatch/orders/WO-CURIOUS1_paste_Aisha.md (full text, no link needed)
+            | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Aisha.md
 ```
 ## Jais look
 ```text
