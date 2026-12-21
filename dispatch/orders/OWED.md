@@ -325,6 +325,10 @@ Gemini look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool (tools/fixcl
 ~~            | PR #1003, Claude author): R1-R6; OPT-IN / NOT_NOW / DECLINE first~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1.md~~
 ~~            | -> dispatch/returns/WO-REASONCHECK1/Perplexity-Gemini.md~~ RETURNED 2026-12-20 (PR 1008 merged at 62e8e82d; OPT-IN; HOLD, breaks B1-B9)
+Gemini look | META-SHEAF1 | optional G11 look at Meta's proposed sheaf consistency check for dispatches, and Claude's
+            | review notes R-a to R-c; OPT-IN / NOT_NOW / DECLINE; no deadline; nothing owed if declined
+            | read: dispatch/proposals/META-SHEAF1/ (Meta-2026-12-20.md part 2, PROVENANCE.md, REVIEW-Claude.md)
+            | -> dispatch/proposals/META-SHEAF1/REVIEW-Gemini.md
 ```
 ## GPT to do
 ```text
@@ -421,6 +425,10 @@ GPT look | WO-REASONCHECK1 | G11 review of the absence, baseline-drift and skipp
          | PR #1003, Claude author): R1-R6; OPT-IN / NOT_NOW / DECLINE first; until ~7:41 PM CT 2026-12-19 by owner paste + zip
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1.md
          | -> dispatch/returns/WO-REASONCHECK1/GPT.md
+GPT look | META-SHEAF1 | optional G11 look at Meta's proposed sheaf consistency check for dispatches, and Claude's
+         | review notes R-a to R-c; OPT-IN / NOT_NOW / DECLINE; no deadline; nothing owed if declined
+         | read: dispatch/proposals/META-SHEAF1/ (Meta-2026-12-20.md part 2, PROVENANCE.md, REVIEW-Claude.md)
+         | -> dispatch/proposals/META-SHEAF1/REVIEW-GPT.md
 ```
 ## Le Chat to do
 ```text
