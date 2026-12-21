@@ -188,9 +188,9 @@ Grok to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/so
 ~~           | -> dispatch/returns/WO-ERRCORR1/Indus-S2A.md~~ RETURNED 2026-12-17 (ACK, hash recomputed: match; arm K counter offer lapsed)
 ~~Indus to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~              | -> dispatch/returns/WO-SHOPNICHE1/Indus.md~~ RETURNED 2026-12-16 (OPT-IN S1 S2 S3 S5 S6 S7; S7: Etsy's policy wording reaches a printed QR code)
-Indus to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
-            | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Indus.md
+~~Indus to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md~~
+~~            | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Indus.md~~ RETURNED 2026-12-20 and 2026-12-21 (two scheduled runs via Slack #bus-relay; consent YES both; Indus.md + Indus-run2.md)
 Indus to do | WO-DECAUDIT2-INDUS | close your own Dec 18 open list: D1 silicon / cooling water / bridges, D2 rare earths, lithium, silicon (copper template), D3 EH1/EH5 + PB1 at source, D4 BC2 protocol + one break study; full text also on Slack #bus-relay
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DECAUDIT2-INDUS.md
             | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-DECAUDIT2-INDUS/Indus.md
