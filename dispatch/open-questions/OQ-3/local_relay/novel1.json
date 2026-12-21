@@ -1,0 +1,586 @@
+{
+  "exhaustive": [
+    {
+      "first_all_sufficient": {
+        "actions": [],
+        "all_actions_sufficient_unknown_phases": 2,
+        "conditional_novel_hit": 0.000181422351233672,
+        "example": {
+          "marker_history": [
+            [
+              6,
+              8,
+              8
+            ]
+          ],
+          "next_markers": {
+            "0": [
+              1,
+              1,
+              1
+            ],
+            "1": [
+              1,
+              1,
+              1
+            ],
+            "2": [
+              1,
+              1,
+              1
+            ],
+            "3": [
+              1,
+              1,
+              1
+            ],
+            "4": [
+              1,
+              1,
+              1
+            ],
+            "5": [
+              1,
+              1,
+              1
+            ]
+          },
+          "phases": 2
+        },
+        "novel_actions": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "novel_hits": 12,
+        "novel_trials": 66144,
+        "unknown_phases": 11024
+      },
+      "history_steps": 0,
+      "hits": 12,
+      "trials": 66144
+    },
+    {
+      "first_all_sufficient": {
+        "actions": [
+          0
+        ],
+        "all_actions_sufficient_unknown_phases": 8,
+        "conditional_novel_hit": 0.0037759825723881276,
+        "example": {
+          "marker_history": [
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              6,
+              1,
+              1
+            ]
+          ],
+          "next_markers": {
+            "0": [
+              1,
+              1,
+              1
+            ],
+            "1": [
+              1,
+              4,
+              4
+            ],
+            "2": [
+              1,
+              1,
+              1
+            ],
+            "3": [
+              1,
+              8,
+              8
+            ],
+            "4": [
+              1,
+              1,
+              1
+            ],
+            "5": [
+              1,
+              4,
+              4
+            ]
+          },
+          "phases": 2
+        },
+        "novel_actions": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        "novel_hits": 208,
+        "novel_trials": 55085,
+        "unknown_phases": 11017
+      },
+      "history_steps": 1,
+      "hits": 1248,
+      "trials": 330510
+    },
+    {
+      "first_all_sufficient": {
+        "actions": [
+          0,
+          0
+        ],
+        "all_actions_sufficient_unknown_phases": 18,
+        "conditional_novel_hit": 0.08903436988543371,
+        "example": {
+          "marker_history": [
+            [
+              1,
+              8,
+              8
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              6,
+              1,
+              1
+            ]
+          ],
+          "next_markers": {
+            "0": [
+              1,
+              1,
+              1
+            ],
+            "1": [
+              1,
+              4,
+              2
+            ],
+            "2": [
+              1,
+              4,
+              4
+            ],
+            "3": [
+              1,
+              1,
+              1
+            ],
+            "4": [
+              1,
+              4,
+              4
+            ],
+            "5": [
+              1,
+              4,
+              2
+            ]
+          },
+          "phases": 2
+        },
+        "novel_actions": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        "novel_hits": 4896,
+        "novel_trials": 54990,
+        "unknown_phases": 10998
+      },
+      "history_steps": 2,
+      "hits": 122040,
+      "trials": 1843374
+    }
+  ],
+  "selected": [
+    {
+      "actions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "all_actions_sufficient_unknown_phases": 70,
+      "conditional_novel_hit": 0.27692307692307694,
+      "example": {
+        "marker_history": [
+          [
+            6,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            6,
+            1,
+            1
+          ],
+          [
+            1,
+            8,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            6,
+            1,
+            8
+          ]
+        ],
+        "next_markers": {
+          "0": [
+            1,
+            1,
+            1
+          ],
+          "1": [
+            1,
+            4,
+            1
+          ],
+          "2": [
+            1,
+            4,
+            1
+          ],
+          "3": [
+            1,
+            1,
+            1
+          ],
+          "4": [
+            1,
+            4,
+            1
+          ],
+          "5": [
+            1,
+            4,
+            1
+          ]
+        },
+        "phases": 2
+      },
+      "novel_actions": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "novel_hits": 15120,
+      "novel_trials": 54600,
+      "unknown_phases": 10920
+    },
+    {
+      "actions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "all_actions_sufficient_unknown_phases": 228,
+      "conditional_novel_hit": 0.2746804759806082,
+      "example": {
+        "marker_history": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            6,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            8,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            6,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "next_markers": {
+          "0": [
+            6,
+            1,
+            2
+          ],
+          "1": [
+            1,
+            8,
+            1
+          ],
+          "2": [
+            6,
+            1,
+            2
+          ],
+          "3": [
+            1,
+            4,
+            4
+          ],
+          "4": [
+            8,
+            1,
+            1
+          ],
+          "5": [
+            1,
+            4,
+            4
+          ]
+        },
+        "phases": 2
+      },
+      "novel_actions": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "novel_hits": 7479,
+      "novel_trials": 27228,
+      "unknown_phases": 6807
+    },
+    {
+      "actions": [
+        0,
+        3,
+        0,
+        3,
+        0,
+        3
+      ],
+      "all_actions_sufficient_unknown_phases": 8,
+      "conditional_novel_hit": 0.0037759825723881276,
+      "example": {
+        "marker_history": [
+          [
+            6,
+            1,
+            8
+          ],
+          [
+            1,
+            8,
+            1
+          ],
+          [
+            6,
+            1,
+            8
+          ],
+          [
+            1,
+            8,
+            1
+          ],
+          [
+            6,
+            1,
+            8
+          ],
+          [
+            1,
+            8,
+            1
+          ],
+          [
+            6,
+            1,
+            8
+          ]
+        ],
+        "next_markers": {
+          "0": [
+            1,
+            8,
+            1
+          ],
+          "1": [
+            1,
+            1,
+            1
+          ],
+          "2": [
+            1,
+            4,
+            1
+          ],
+          "3": [
+            1,
+            1,
+            1
+          ],
+          "4": [
+            1,
+            4,
+            1
+          ],
+          "5": [
+            1,
+            1,
+            1
+          ]
+        },
+        "phases": 2
+      },
+      "novel_actions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "novel_hits": 208,
+      "novel_trials": 55085,
+      "unknown_phases": 11017
+    },
+    {
+      "actions": [
+        0,
+        1,
+        3,
+        4,
+        2,
+        5
+      ],
+      "all_actions_sufficient_unknown_phases": 966,
+      "conditional_novel_hit": 0.2912471655328798,
+      "example": {
+        "marker_history": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            6,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            8,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            6,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "next_markers": {
+          "0": [
+            6,
+            1,
+            2
+          ],
+          "1": [
+            1,
+            8,
+            1
+          ],
+          "2": [
+            6,
+            1,
+            2
+          ],
+          "3": [
+            1,
+            4,
+            4
+          ],
+          "4": [
+            8,
+            1,
+            1
+          ],
+          "5": [
+            1,
+            4,
+            4
+          ]
+        },
+        "phases": 2
+      },
+      "novel_actions": [
+        3,
+        4,
+        5
+      ],
+      "novel_hits": 6422,
+      "novel_trials": 22050,
+      "unknown_phases": 7350
+    }
+  ]
+}
