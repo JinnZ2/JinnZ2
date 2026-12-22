@@ -1,0 +1,1 @@
+# study claim table (STUDYTRACK1). Append only; versioned per manifold_research/CLAIM_TABLE_VERSIONING.md plus a required scope field. A row enters only after the anchor gate passes and the owner says yes to the merge. Empty on purpose: nothing has passed review yet.
