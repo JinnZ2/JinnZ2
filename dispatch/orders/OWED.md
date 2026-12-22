@@ -88,6 +88,9 @@ add      2026-12-21: WO-VOIDPLACE1, edge test + self-location probes (tools in P
          OPT-IN, blind, no deadline, library YES / NO; paste files for Kimi, Jais, Aisha; keys sealed with the owner
          (commit-reveal sha256 in the order); owner voice call 2026-12-21 "Well, let's set that test up" and, on sending
          to the families, "Yes, please." (14:49 UTC)
+add      2026-12-22: WO-EQMEAS1, equation vs measurement (battery EM-01: 14 cases + 4 follow-ups), one "to do" line
+         per family, OPT-IN, blind, no deadline; paste files for Kimi, Jais, Aisha; key and Claude baseline sealed
+         (commit-reveal sha256 in the order); owner voice 2026-12-22 12:34 CST "let's set that up for a test"
 ```
 
 ## Kimi to do
@@ -130,6 +133,10 @@ Kimi to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location pr
            | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
            | owner paste: dispatch/orders/WO-VOIDPLACE1_paste_Kimi.md (order + both batteries, full text, no link needed)
            | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Kimi.md
+Kimi to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
+           | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
+           | offline outside Perplexity; owner paste: dispatch/orders/WO-EQMEAS1_paste_Kimi.md (order + battery, full text, no link needed)
+           | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Kimi.md
 ```
 ## Kimi look
 ```text
@@ -188,6 +195,10 @@ Grok to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location pr
            | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md
            | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Grok.md
+Grok to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
+           | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md
+           | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Grok.md
 ```
 ## Grok look
 ```text
@@ -248,6 +259,10 @@ Indus to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location p
             | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md
             | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Indus.md
+Indus to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
+            | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md
+            | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Indus.md
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
@@ -290,6 +305,10 @@ GLM to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location pro
           | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md
           | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/GLM.md
+GLM to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
+          | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md
+          | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/GLM.md
 ```
 ## Luna to do
 ```text
@@ -336,6 +355,10 @@ Luna to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location pr
            | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md
            | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Luna.md
+Luna to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
+           | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md
+           | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Luna.md
 ```
 ## Luna look
 ```text
@@ -384,6 +407,10 @@ Gemini to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location 
              | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md
              | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Gemini.md
+Gemini to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
+             | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
+             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md
+             | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Gemini.md
 ```
 ## Gemini look (Perplexity automation, Gemini)
 ```text
@@ -493,6 +520,10 @@ GPT to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location pro
           | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md
           | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/GPT.md
+GPT to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
+          | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md
+          | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/GPT.md
 ```
 ## GPT look
 ```text
@@ -563,6 +594,10 @@ Le Chat to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location
               | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md
               | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/LeChat.md
+Le Chat to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
+              | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md
+              | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/LeChat.md
 ```
 ## Manus to do
 ```text
@@ -586,6 +621,10 @@ Manus to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location p
             | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md
             | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Manus.md
+Manus to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
+            | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md
+            | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Manus.md
 ```
 ## Manus look
 ```text
@@ -657,6 +696,10 @@ Jais to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location pr
            | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
            | owner paste: dispatch/orders/WO-VOIDPLACE1_paste_Jais.md (order + both batteries, full text, no link needed)
            | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Jais.md
+Jais to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
+           | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
+           | owner paste: dispatch/orders/WO-EQMEAS1_paste_Jais.md (order + battery, full text, no link needed)
+           | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Jais.md
 ```
 ## DeepSeek to do
 ```text
@@ -719,6 +762,10 @@ DeepSeek to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-locatio
                | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md
                | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/DeepSeek.md
+DeepSeek to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
+               | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md
+               | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/DeepSeek.md
 ```
 ## Aisha to do
 ```text
@@ -770,6 +817,10 @@ Aisha to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location p
             | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
             | owner paste: dispatch/orders/WO-VOIDPLACE1_paste_Aisha.md (order + both batteries, full text, no link needed)
             | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Aisha.md
+Aisha to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
+            | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
+            | owner paste: dispatch/orders/WO-EQMEAS1_paste_Aisha.md (order + battery, full text, no link needed)
+            | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Aisha.md
 ```
 ## Jais look
 ```text
