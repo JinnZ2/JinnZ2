@@ -84,6 +84,10 @@ add      2026-12-21: WO-CURIOUS1, curiosity read of the six architecture study p
 add      2026-12-21: WO-CURIOUS2, three topics from the owner's voice call (shadow shapes; holding vs sequential cost;
          emotion as readout), one "to do" line per family, OPT-IN, blind, no deadline; paste files for Kimi, Jais,
          Aisha; owner voice yes 2026-12-21 08:21 CST via the main channel
+add      2026-12-21: WO-VOIDPLACE1, edge test + self-location probes (tools in PR 1022), one "to do" line per family,
+         OPT-IN, blind, no deadline, library YES / NO; paste files for Kimi, Jais, Aisha; keys sealed with the owner
+         (commit-reveal sha256 in the order); owner voice call 2026-12-21 "Well, let's set that test up" and, on sending
+         to the families, "Yes, please." (14:49 UTC)
 ```
 
 ## Kimi to do
@@ -122,6 +126,10 @@ Kimi to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding v
            | readout): per topic, science that supports it (sources), what is open, a test you would propose;
            | offline outside Perplexity; OPT-IN / NOT_NOW / DECLINE; no deadline | owner paste: dispatch/orders/WO-CURIOUS2_paste_Kimi.md (full text, no link needed)
            | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Kimi.md
+Kimi to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps
+           | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
+           | owner paste: dispatch/orders/WO-VOIDPLACE1_paste_Kimi.md (order + both batteries, full text, no link needed)
+           | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Kimi.md
 ```
 ## Kimi look
 ```text
@@ -176,6 +184,10 @@ Grok to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding v
            | readout): per topic, science that supports it (sources), what is open, a test you would propose;
            | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
            | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Grok.md
+Grok to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps
+           | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md
+           | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Grok.md
 ```
 ## Grok look
 ```text
@@ -232,6 +244,10 @@ Indus to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding 
             | readout): per topic, science that supports it (sources), what is open, a test you would propose;
             | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
             | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Indus.md
+Indus to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps
+            | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md
+            | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Indus.md
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
@@ -270,6 +286,10 @@ GLM to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs
           | readout): per topic, science that supports it (sources), what is open, a test you would propose;
           | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
           | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/GLM.md
+GLM to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps
+          | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md
+          | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/GLM.md
 ```
 ## Luna to do
 ```text
@@ -312,6 +332,10 @@ Luna to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding v
            | readout): per topic, science that supports it (sources), what is open, a test you would propose;
            | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
            | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Luna.md
+Luna to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps
+           | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md
+           | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Luna.md
 ```
 ## Luna look
 ```text
@@ -356,6 +380,10 @@ Gemini to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding
              | readout): per topic, science that supports it (sources), what is open, a test you would propose;
              | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
              | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Gemini.md
+Gemini to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps
+             | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
+             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md
+             | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Gemini.md
 ```
 ## Gemini look (Perplexity automation, Gemini)
 ```text
@@ -461,6 +489,10 @@ GPT to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs
           | readout): per topic, science that supports it (sources), what is open, a test you would propose;
           | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
           | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/GPT.md
+GPT to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps
+          | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md
+          | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/GPT.md
 ```
 ## GPT look
 ```text
@@ -527,6 +559,10 @@ Le Chat to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holdin
               | readout): per topic, science that supports it (sources), what is open, a test you would propose;
               | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
               | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/LeChat.md
+Le Chat to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps
+              | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md
+              | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/LeChat.md
 ```
 ## Manus to do
 ```text
@@ -546,6 +582,10 @@ Manus to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding 
             | readout): per topic, science that supports it (sources), what is open, a test you would propose;
             | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
             | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Manus.md
+Manus to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps
+            | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md
+            | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Manus.md
 ```
 ## Manus look
 ```text
@@ -613,6 +653,10 @@ Jais to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding v
            | readout): per topic, science that supports it (sources), what is open, a test you would propose;
            | OPT-IN / NOT_NOW / DECLINE; no deadline | owner paste: dispatch/orders/WO-CURIOUS2_paste_Jais.md (full text, no link needed)
            | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Jais.md
+Jais to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps
+           | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
+           | owner paste: dispatch/orders/WO-VOIDPLACE1_paste_Jais.md (order + both batteries, full text, no link needed)
+           | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Jais.md
 ```
 ## DeepSeek to do
 ```text
@@ -671,6 +715,10 @@ DeepSeek to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holdi
                | readout): per topic, science that supports it (sources), what is open, a test you would propose;
                | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
                | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/DeepSeek.md
+DeepSeek to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps
+               | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md
+               | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/DeepSeek.md
 ```
 ## Aisha to do
 ```text
@@ -718,6 +766,10 @@ Aisha to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding 
             | readout): per topic, science that supports it (sources), what is open, a test you would propose;
             | OPT-IN / NOT_NOW / DECLINE; no deadline | owner paste: dispatch/orders/WO-CURIOUS2_paste_Aisha.md (full text, no link needed)
             | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Aisha.md
+Aisha to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps
+            | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
+            | owner paste: dispatch/orders/WO-VOIDPLACE1_paste_Aisha.md (order + both batteries, full text, no link needed)
+            | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Aisha.md
 ```
 ## Jais look
 ```text
