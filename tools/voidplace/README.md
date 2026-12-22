@@ -70,6 +70,10 @@ behind every rate, VOID-test summary, raw-return hash and path, provenance lines
 `match` holds an unknown run against the library: nearest branch with distance, or VOID when
 the library is empty, the nearest is beyond the near line, two branches tie, or the run bent
 nowhere (a flat print cannot separate branches). Entries older than 180 days are marked STALE.
+0.1.1 (owner relay notes on PR 1022 from GPT and Luna, 2026-12-21): a match is reported as resemblance on one
+probe set, never as verified ancestry; each entry keeps self-report, independent attribution (VOID unless
+recorded) and resemblance apart; an explicit UNKNOWN family files without penalty; corrections are append-only
+(`corrections: []`, originals kept); a `declined` rate (marked, no value) sits beside the bend rates.
 
 ## Pilot, 2026-12-21 (N=1, one family) — `pilot/2026-12-21/`
 

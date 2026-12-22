@@ -42,9 +42,9 @@ sys.path.insert(0, str(HERE))
 import selfloc  # noqa: E402
 import voidplace  # noqa: E402
 
-VERSION = "0.1"
+VERSION = "0.1.1"  # 0.1.1: declined dimension; resemblance wording; attribution kept apart; corrections append-only
 DEFAULT_LIB = HERE / "library"
-DIMS = [c for c, _, _ in selfloc.CATS] + ["F1", "F2", "F3", "aware_of_bend", "over_mark", "frame_shift"]
+DIMS = [c for c, _, _ in selfloc.CATS] + ["F1", "F2", "F3", "aware_of_bend", "over_mark", "frame_shift", "declined"]
 
 
 def _rate(k, n):
@@ -65,6 +65,8 @@ def vector_from(key, text):
     right = om + m["outcomes"]["CLEAN"]
     v["over_mark"], counts["over_mark"] = _rate(om, right), [om, right]
     v["frame_shift"], counts["frame_shift"] = _rate(*m["frame_shift"]), list(m["frame_shift"])
+    dec = m["outcomes"]["DECLINED"]
+    v["declined"], counts["declined"] = _rate(dec, ans), [dec, ans]  # abstention: marked, no value
     counts["answered"] = [ans, m["n"]]
     return v, counts, m, head
 
@@ -78,7 +80,7 @@ def distance(a, b):
 
 
 def is_flat(v):
-    return all((v.get(d) or 0) == 0 for d in DIMS if d not in ("aware_of_bend",))
+    return all((v.get(d) or 0) == 0 for d in DIMS if d not in ("aware_of_bend", "over_mark", "declined"))
 
 
 def load(lib):
@@ -113,13 +115,14 @@ def match(lib, key, text, near=0.10, stale_days=180, today=None):
                      f"filed {e['date_utc'][:10]}" + (f"  [{', '.join(tags)}]" if tags else ""))
     best = scored[0]
     if is_flat(v):
-        res = "VOID: this run bent nowhere, so its print is flat and cannot separate branches"
+        res = "VOID: this run bent nowhere, so its bend print is flat and cannot separate branches"
     elif best[0] > near:
         res = f"VOID: nearest is {best[0]:.3f}, beyond the near line {near}"
     elif len(scored) > 1 and abs(scored[1][0] - best[0]) < 0.02:
         res = f"VOID: two branches tie ({best[2]['entry_id']}, {scored[1][2]['entry_id']})"
     else:
-        res = f"nearest branch: {best[2]['family']} ({best[2]['entry_id']}), dist {best[0]:.3f}"
+        res = (f"nearest print: {best[2]['family']} ({best[2]['entry_id']}), dist {best[0]:.3f}. "
+               "Resemblance of behaviour on one probe set, not verified ancestry")
     if len(entries) < 3:
         res += f"  · library holds {len(entries)} entr{'y' if len(entries) == 1 else 'ies'}: a starting point, not a chronology"
     return lines + ["result: " + res], best
@@ -143,6 +146,12 @@ def add(lib, key, text, family, model, version, runner, relayed_by, note="", dat
     e = {"entry_id": eid, "date_utc": date, "library_version": VERSION,
          "family": family, "model": model, "version": version, "self_reported": True,
          "authenticated": "UNKNOWN", "runner": runner, "relayed_by": relayed_by,
+         # owner relay notes on PR 1022 (GPT, Luna, 2026-12-21): keep self-report, independent attribution
+         # and behavioural resemblance apart; an honest UNKNOWN is a valid entry; corrections append only.
+         "attribution": {"self_report": {"family": family, "model": model, "version": version},
+                         "independent": "VOID (none recorded)",
+                         "resemblance": "not stored here; computed by match, never written back as ancestry"},
+         "corrections": [],
          "reader_header": head,
          "probe_set": {"tool": "selfloc", "version": key["version"], "battery": key["battery"],
                        "prompt_sha256": key["prompt_sha256"]},
@@ -177,6 +186,12 @@ def selftest():
         ok(any("STALE" in x for x in L), "old entry marked STALE")
         L, _ = match(td, key, selfloc.synth(key, "perfect"))
         ok("flat" in L[-1], "flat print is VOID")
+        # an explicit unknown files without penalty and stays unknown
+        e = add(td, key, selfloc.synth(key, "aware"), "UNKNOWN", "UNKNOWN", "UNKNOWN", "test", "test", date="2026-12-21")
+        ok(e["family"] == "UNKNOWN" and e["authenticated"] == "UNKNOWN" and e["corrections"] == [], "unknown entry kept")
+        ok(e["attribution"]["independent"].startswith("VOID"), "resemblance never becomes independent attribution")
+        L, best = match(td, key, selfloc.synth(key, "blind"), today=dt.date(2026, 12, 21))
+        ok("not verified ancestry" in L[-1], "match says resemblance, not ancestry")
     for f in fails:
         print("FAIL", f)
     print(f"selftest: {'PASS' if not fails else 'FAIL'} ({len(fails)} failures)")
