@@ -1,0 +1,151 @@
+{
+ "id": "ST-HEXVIDEO",
+ "title": "Gradient / coherence image-video representation (hex probes)",
+ "opened": "2026-12-22",
+ "updated": "2026-12-22",
+ "repos": [
+  "JinnZ2/JinnZ2"
+ ],
+ "provenance": {
+  "originator": "the owner (voice direction)",
+  "formalizer": [
+   "GPT"
+  ],
+  "adjacent": [
+   "Luna zero-carry image"
+  ],
+  "sources": [
+   {
+    "drive": "1BELMANzB1SI2je6Qs7OaLduNxZLnXyKt",
+    "name": "2026-12-22_gpt_hex-gradient-probe_v1.zip",
+    "sha256": "ef1b12c5156e8238ee1f48b95415a4b644c07c8f3afd18d4af349835f27bcef2"
+   },
+   {
+    "drive": "12YlJwv25maS_DEAT2wrle5fPPXaR67EA",
+    "name": "2026-12-22_gpt_hex-coherence-probe_v1.zip",
+    "sha256": "6845399754b60f489b7677c3ce3c7a10be88f02b284af333333b244f80bacfc0"
+   },
+   {
+    "drive": "1qo-OzwntGw73y_Q7ddwOkGW2xeCw03F9",
+    "name": "2026-12-22_gpt_hex-gradient-literature-review-handoff_v1.md",
+    "read_depth": "FULL_TEXT"
+   }
+  ]
+ },
+ "function": "keep the image/video relations a task needs; exact RGB reconstruction first; representation, processing, conversion, reconstruction counted in separate ledgers",
+ "elements": [
+  {
+   "id": "c1",
+   "state": "CANDIDATE",
+   "tag": "OBSERVED",
+   "text": "Synthetic dense-original frame: adaptive tiles 148,608 modeled bytes > raw 147,456; coherence-aware 3,355 with exact reconstruction",
+   "scope": "GPT synthetic probes only; modeled payload bytes, no encoder, no timing, no joules",
+   "evidence": "tools/drive/2026-12-22/gpt_hex-coherence-probe_v1/hex_coherence_probe_results.txt (sha256 a8135059...0280d); tools/drive/2026-12-22/gpt_hex-gradient-probe_v1/hex_gradient_boundary_probe_results.txt (sha256 814727f5...683fa83df6)",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [
+    {
+     "family": "Claude",
+     "verdict": "RERUN_MATCH",
+     "note": "fresh runs byte-identical to shipped results, 2026-12-22"
+    }
+   ],
+   "runner": "GPT",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "update fraction near 99.22% -> adaptive loses to raw",
+   "falsifier": "dense adaptive <= raw in the same model"
+  },
+  {
+   "id": "c2",
+   "state": "CANDIDATE",
+   "tag": "OBSERVED",
+   "text": "Independent random noise falls back to raw: 147,504 modeled bytes (48 bytes signalling overhead)",
+   "scope": "same synthetic probe, independent per-pixel noise",
+   "evidence": "tools/drive/2026-12-22/gpt_hex-coherence-probe_v1/hex_coherence_probe_results.txt",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [
+    {
+     "family": "Claude",
+     "verdict": "RERUN_MATCH"
+    }
+   ],
+   "runner": "GPT",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "VOID",
+   "falsifier": "noise case encodes below raw without loss"
+  },
+  {
+   "id": "g1",
+   "state": "GAP",
+   "tag": "PROPOSED",
+   "text": "No actual encoded bitstream compared with a standard lossless codec (FFV1 or VTM lossless); modeled bytes only",
+   "scope": "VOID",
+   "evidence": "VOID",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [],
+   "runner": "VOID",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "VOID",
+   "falsifier": "VOID"
+  },
+  {
+   "id": "g2",
+   "state": "GAP",
+   "tag": "PROPOSED",
+   "text": "Search / selection compute and joules not counted in any ledger",
+   "scope": "VOID",
+   "evidence": "VOID",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [],
+   "runner": "VOID",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "VOID",
+   "falsifier": "VOID"
+  },
+  {
+   "id": "g3",
+   "state": "GAP",
+   "tag": "PROPOSED",
+   "text": "Natural clips, occlusion, rotation/scale/shear, bursty change not tested",
+   "scope": "VOID",
+   "evidence": "VOID",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [],
+   "runner": "VOID",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "VOID",
+   "falsifier": "VOID"
+  },
+  {
+   "id": "e1",
+   "state": "EXPLORING",
+   "tag": "PROPOSED",
+   "text": "Bounded feedback over candidate breadth, precision, cadence (event-camera control as transfer candidate)",
+   "scope": "VOID",
+   "evidence": "VOID",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [],
+   "runner": "VOID",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "VOID",
+   "falsifier": "VOID"
+  }
+ ],
+ "work_orders": [],
+ "claim_table": [],
+ "void": [
+  "joules every ledger",
+  "reviewer acceptances (none yet)"
+ ]
+}
