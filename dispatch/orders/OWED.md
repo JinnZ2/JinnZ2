@@ -695,15 +695,15 @@ GPT look | WO-STUDYWATCH3 steps 1, 2, 6 | the web steps Gemini could not run on 
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-23/dispatch/orders/WO-STUDYWATCH3.md
          | Gemini's steps 3 4 5 7: dispatch/returns/WO-STUDYWATCH3/Gemini.md | -> dispatch/returns/WO-STUDYWATCH3/GPT.md
          | owner yes 2026-12-23
-GPT look | WO-CNCREPAIR2 | G11 review of Vibe's repair: JinnZ2/Prosthetic-arm-CNC draft PR #8 at edfd5abf (socket2/sim.py
-         | billet-edge rule + 2 tests; base main 67c0ef1b). OPT-IN / NOT_NOW / DECLINE first; no deadline
-         | C1 full suite at base and head (expect 30 and 32 OK) · C2 uniform radius 47.249 / 47.250 / 47.251 ·
-         | C3 the second new test also passes on the old sim.py: should the probe in the PR body become a test? ·
-         | C4 try to break the rule with inputs of your own · C5 FIXED / NOT_FIXED with a break / VOID with reason
-         | say on top that you reproduced this flaw and wrote the repair order (Vibe found it and wrote the fix)
-         | computational only: physical/clinical stays HOLD; read-only on PR #8, no merge
-         | read: https://github.com/JinnZ2/Prosthetic-arm-CNC/pull/8
-         | -> dispatch/returns/WO-CNCREPAIR2/GPT.md (by PR, Agent / Model / Session / Based-on on top)
+~~GPT look | WO-CNCREPAIR2 | G11 review of Vibe's repair: JinnZ2/Prosthetic-arm-CNC draft PR #8 at edfd5abf (socket2/sim.py~~
+~~         | billet-edge rule + 2 tests; base main 67c0ef1b). OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~         | C1 full suite at base and head (expect 30 and 32 OK) · C2 uniform radius 47.249 / 47.250 / 47.251 ·~~
+~~         | C3 the second new test also passes on the old sim.py: should the probe in the PR body become a test? ·~~
+~~         | C4 try to break the rule with inputs of your own · C5 FIXED / NOT_FIXED with a break / VOID with reason~~
+~~         | say on top that you reproduced this flaw and wrote the repair order (Vibe found it and wrote the fix)~~
+~~         | computational only: physical/clinical stays HOLD; read-only on PR #8, no merge~~
+~~         | read: https://github.com/JinnZ2/Prosthetic-arm-CNC/pull/8~~
+~~         | -> dispatch/returns/WO-CNCREPAIR2/GPT.md (by PR, Agent / Model / Session / Based-on on top)~~ RETURNED 2026-12-23 (PR 1127 merged at 7460350c: REVIEW_FAIL, C5 NOT_FIXED; C1 and C2 pass, C4 an empty program passes with a thin ring left; fix being built, held off GitHub; PR #8 not merged; physical/clinical HOLD)
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
