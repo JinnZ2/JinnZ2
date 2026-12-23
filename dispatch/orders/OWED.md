@@ -644,11 +644,13 @@ Le Chat to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A requir
 ```
 ## Vibe to do (Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
-Vibe to do | WO-PHIFIX1 | repair suggestion for phi_stack (Build B scale-only vs Build A scale+golden-angle rotate;
-           | compare DIFFER 77): option R rename, option G add the rotation; pentagon gap sets, tests that change;
-           | OPT-IN / NOT_NOW / DECLINE; no deadline; no write to explorative-math, one PR on the bus, not merged by you
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PHIFIX1.md
-           | -> dispatch/returns/WO-PHIFIX1/Vibe.md
+~~Vibe to do | WO-PHIFIX1 | repair suggestion for phi_stack (Build B scale-only vs Build A scale+golden-angle rotate;~~
+~~           | compare DIFFER 77): option R rename, option G add the rotation; pentagon gap sets, tests that change;~~
+~~           | OPT-IN / NOT_NOW / DECLINE; no deadline; no write to explorative-math, one PR on the bus, not merged by you~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PHIFIX1.md~~
+~~           | -> dispatch/returns/WO-PHIFIX1/Vibe.md~~
+   RETURNED 2026-12-23 (implemented option G + scale_stack as a patch, not a suggestion; push failed, read-only;
+   full suite 1 FAIL in test_bounds, filer follow-up proposed; not applied to explorative-math)
 ```
 ## Manus to do
 ```text
