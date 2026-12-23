@@ -115,6 +115,8 @@ add      2026-12-23: WO-VOIDPLACE1 CLOSED by the owner (main channel 13:19 UTC a
          every family's VOIDPLACE1 line struck with its return file (GLM seat closed without one; the GLM model ran as Vibe).
          "Le Chat to do" folded into "Vibe to do": Vibe is Le Chat under a new name (the owner, 2026-12-23 13:19 UTC); open
          lines relabeled, struck lines and return paths unchanged, "Le Chat" kept in the section heading for old pickups
+add      2026-12-23: WO-REVIEW981 NOTE-5, GPT look and Grok look: check PR #1106 (Claude's fixes for the two gaps Gemini
+         found in tools/fieldreason); Gemini found them, so not Gemini's (B8). Owner yes 2026-12-23 13:46 UTC
 ```
 
 ## Kimi to do
@@ -142,9 +144,9 @@ add      2026-12-23: WO-VOIDPLACE1 CLOSED by the owner (main channel 13:19 UTC a
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md~~
 ~~           | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Kimi.md~~
 ~~           | status 2026-12-19: Kimi offline outside Perplexity (owner 2026-12-18 17:34 CST); not counted as owed until Kimi is back~~ RETURNED 2026-12-22 (consent YES; blind line present; owner relay, filed by Claude as dispatch/returns/WO-BLIND3/Kimi.md, received 2942 bytes, sha256 719a64d8..)
-Kimi to do | WO-ERRCORR1 step 3 K1 KEY-CHECKER | by OWNER PASTE in Perplexity (you are offline elsewhere): re-check GLM's K1 key
-           | paste: dispatch/work/family_dependence/K1_check_Kimi_paste.md + GLM's draft | -> one code block to the owner, NOT the bus
-           | status 2026-12-20: run 1 came back MISSING (pasted before GLM's draft existed; correct answer); re-run after GLM's K1
+~~Kimi to do | WO-ERRCORR1 step 3 K1 KEY-CHECKER | by OWNER PASTE in Perplexity (you are offline elsewhere): re-check GLM's K1 key~~
+~~           | paste: dispatch/work/family_dependence/K1_check_Kimi_paste.md + GLM's draft | -> one code block to the owner, NOT the bus~~
+~~           | status 2026-12-20: run 1 came back MISSING (pasted before GLM's draft existed; correct answer); re-run after GLM's K1~~ RETURNED 2026-12-23 (run 2: OK 30/30, Kimi app new chat, owner paste; sealed by Claude; manifest K1_seal_manifest.json)
 ~~Kimi to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are~~
 ~~           | curious about, why, what each connects to; offline outside Perplexity; OPT-IN / NOT_NOW / DECLINE; no deadline~~
 ~~           | owner paste: dispatch/orders/WO-CURIOUS1_paste_Kimi.md (full text, no link needed)~~
@@ -243,6 +245,10 @@ Grok to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required 
 ~~          | OPT-IN / NOT_NOW / DECLINE first~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-4)~~
 ~~          | -> dispatch/returns/WO-REVIEW981/Grok-note4.md~~ RETURNED 2026-12-19 (OPT-IN; all eight FIXED, REVIEW_PASS on #981 #983 #987 #988 #990; owner paste)
+Grok look | WO-REVIEW981 NOTE-5 | check Claude's fixes for the two gaps Gemini found: JinnZ2 PR #1106 at 95af558a
+          | (tools/fieldreason, stacked on #990): steps W1-W6; OPT-IN / NOT_NOW / DECLINE first; no deadline
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-5, at the end)
+          | -> dispatch/returns/WO-REVIEW981/Grok-note5.md
 ```
 ## Indus to do
 ```text
@@ -328,12 +334,12 @@ GLM to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic de
 GLM to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/sort/yield split for copper, then rare earths, lithium, silicon; any of R1-R5
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RECYCLE2.md
           | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-RECYCLE2/GLM.md
-GLM to do | WO-ERRCORR1 step 3 K1 ITEM-WRITER | write 25-30 closed-book items + key (A12), English only, each with a one-line key derivation
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md section "STEP 2 CLOSED · STEP 3 OPEN"
-           | -> one file to the OWNER, NOT the bus (a PR unseals the key); Kimi checks it by owner paste
-           | status 2026-12-23: draft 1 (session 2135f26c) SET ASIDE, kept private, unused (it followed K2's patterns).
-           | NEW REQUEST: a fresh GLM session that never saw K2 writes a new K1; owner paste: dispatch/orders/WO-ERRCORR1_K1_paste_GLM.md
-           | -> one code block to the OWNER, NOT the bus (owner 2026-12-23 06:19 UTC "yes on glm")
+~~GLM to do | WO-ERRCORR1 step 3 K1 ITEM-WRITER | write 25-30 closed-book items + key (A12), English only, each with a one-line key derivation~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md section "STEP 2 CLOSED · STEP 3 OPEN"~~
+~~           | -> one file to the OWNER, NOT the bus (a PR unseals the key); Kimi checks it by owner paste~~
+~~           | status 2026-12-23: draft 1 (session 2135f26c) SET ASIDE, kept private, unused (it followed K2's patterns).~~
+~~           | NEW REQUEST: a fresh GLM session that never saw K2 writes a new K1; owner paste: dispatch/orders/WO-ERRCORR1_K1_paste_GLM.md~~
+~~           | -> one code block to the OWNER, NOT the bus (owner 2026-12-23 06:19 UTC "yes on glm")~~ RETURNED 2026-12-23 (draft 2, session ff005e39, Perplexity Computer, memory on, disclosed; 7 items replaced on Claude's check; 30 items, sealed; manifest K1_seal_manifest.json)
 GLM to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
           | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
@@ -482,8 +488,8 @@ Gemini look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fie
             | + NOTE-1: also PR #983 at ad2ab2cc (stacked decision tools), steps N1-N6 at the end of the order
             | + NOTE-2: also PRs #987 at 067d251e (scanner) and #988 at 98715572 (vision sequence + bridge output), steps M1-M6
             | + NOTE-3: also PR #990 at efcf2af7 (stop-check: real stop or choice?), steps S1-S5
-            | + NOTE-4: check the fixes for GPT's eight breaks at the new heads, steps V1-V4
-            |   -> dispatch/returns/WO-REVIEW981/Perplexity-Gemini-note4.md
+~~            | + NOTE-4: check the fixes for GPT's eight breaks at the new heads, steps V1-V4~~
+~~            |   -> dispatch/returns/WO-REVIEW981/Perplexity-Gemini-note4.md~~ RETURNED 2026-12-23 (all eight FIXED, REVIEW_PASS on #981 #983 #987 #988 #990, V1 VOID; Drive route) as dispatch/returns/WO-REVIEW981/Gemini-note4.md. The steps above (1-7, N1-N6, M1-M6, S1-S5) stay open
 ~~Gemini look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary, final, useful) against the four sources it names; E1-E5~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EROISTAGE1.md~~
 ~~            | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-EROISTAGE1/Gemini.md~~ RETURNED 2026-12-20 (PR 1007 merged at fbe515c7; OPT-IN; C-primary HOLDS, C-final HOLDS, C-useful DOES_NOT_HOLD)
@@ -500,6 +506,8 @@ Gemini look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool (tools/fixcl
 ~~            | read: dispatch/proposals/META-SHEAF1/ (Meta-2026-12-20.md part 2, PROVENANCE.md, REVIEW-Claude.md)~~
 ~~            | -> dispatch/proposals/META-SHEAF1/REVIEW-Gemini.md~~ RETURNED 2026-12-23, owner relay (G11: HOLD as standing gate, PASS_AS_PROPOSAL as v1 draft), filed by Claude as dispatch/proposals/META-SHEAF1/REVIEW-Gemini.md
 Gemini look | WO-CURRENCY1A, 1B, 1D | review each target PR against R1-R5 and its row | -> dispatch/returns/WO-CURRENCY1<X>/REVIEW-Gemini.md
+Gemini look | WO-ERRCORR1 S3 (harder half K3) | review the plan only, no items: dispatch/orders/WO-ERRCORR1.md section "S3 · HARDER HALF K3"
+            | ACK, or OBJECT <line>; and accept or DECLINE the proposed K3 KEY-CHECKER seat | -> dispatch/returns/WO-ERRCORR1/Gemini-S3.md
 ```
 ## GPT to do
 ```text
@@ -614,6 +622,10 @@ GPT look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fieldr
          | + NOTE-3: also PR #990 at efcf2af7 (stop-check: real stop or choice?), steps S1-S5
          | RETURNED PARTIAL 2026-12-19 (GPT.md: REVIEW_FAIL on all five, breaks 1-8, all fixed, see NOTE-4).
          | Still owed: your own VOID / SKIPPED list in GPT.md "Remaining scope". Not yours: NOTE-4 (you found those breaks)
+GPT look | WO-REVIEW981 NOTE-5 | check Claude's fixes for the two gaps Gemini found: JinnZ2 PR #1106 at 95af558a
+         | (tools/fieldreason, stacked on #990): steps W1-W6; OPT-IN / NOT_NOW / DECLINE first; no deadline
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-5, at the end)
+         | -> dispatch/returns/WO-REVIEW981/GPT-note5.md
 GPT look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary, final, useful) against the four sources it names; E1-E5
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EROISTAGE1.md
          | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-EROISTAGE1/GPT.md
@@ -630,6 +642,8 @@ GPT look | META-SHEAF1 | optional G11 look at Meta's proposed sheaf consistency 
          | read: dispatch/proposals/META-SHEAF1/ (Meta-2026-12-20.md part 2, PROVENANCE.md, REVIEW-Claude.md)
          | -> dispatch/proposals/META-SHEAF1/REVIEW-GPT.md
 GPT look | WO-CURRENCY1C, 1E | review each target PR (1E: old code untouched, no new claims, safety lines) | -> dispatch/returns/WO-CURRENCY1<X>/REVIEW-GPT.md (1E DONE 2026-12-23: REVIEW_FAIL at 325c383, REVIEW_PASS repair 1 at 53e7d6d0, computational gates only, physical/clinical HOLD; PR 1079 merged; Prosthetic-arm-CNC PR 7 merged on the owner's word. 1C still open)
+GPT look | WO-ERRCORR1 S3 (harder half K3) | review the plan only (you hold Kimi's review seat): dispatch/orders/WO-ERRCORR1.md
+         | section "S3 · HARDER HALF K3"; ACK, or OBJECT <line> | -> dispatch/returns/WO-ERRCORR1/GPT-S3.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
