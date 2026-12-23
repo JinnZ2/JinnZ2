@@ -148,6 +148,10 @@
      ]
     }
    ],
+   "physical_limit": {
+    "verdict": "NOT_STATED",
+    "why": "no physical limit was named; without one there is no physical STOP"
+   },
    "same_domain_failures": [
     {
      "id": "I35W_2021",
@@ -158,7 +162,7 @@
     "Is it actually that? What evidence was offered for the barrier: VOID unless given",
     "What solved it before? (precedents above)",
     "What part of the fix did not work or decayed? (decayed_or_failed)",
-    "Is there a physical constraint, with its physics? If none is named, it is not a STOP"
+    "Is there a physical constraint, with its physics? (physical_limit) If none is named, it is not a STOP"
    ],
    "kind": "ASSESSMENT",
    "note": "not a judgment of who raised the barrier; precedents show a choice exists, not that this case will go the same way"
@@ -252,6 +256,10 @@
      ]
     }
    ],
+   "physical_limit": {
+    "verdict": "NOT_STATED",
+    "why": "no physical limit was named; without one there is no physical STOP"
+   },
    "same_domain_failures": [
     {
      "id": "I35W_2021",
@@ -262,7 +270,7 @@
     "Is it actually that? What evidence was offered for the barrier: VOID unless given",
     "What solved it before? (precedents above)",
     "What part of the fix did not work or decayed? (decayed_or_failed)",
-    "Is there a physical constraint, with its physics? If none is named, it is not a STOP"
+    "Is there a physical constraint, with its physics? (physical_limit) If none is named, it is not a STOP"
    ],
    "kind": "ASSESSMENT",
    "note": "not a judgment of who raised the barrier; precedents show a choice exists, not that this case will go the same way"

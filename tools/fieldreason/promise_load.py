@@ -23,17 +23,35 @@ RULE (DERIVED)
 usage:  python3 promise_load.py    worked cases
 """
 import json
+import math
 from typing import List, Optional
 
 VOID = "VOID"
 
 
+def _fraction_problem(d) -> Optional[str]:
+    """None when d is a usable fraction (finite number, 0..1), else the reason it is not. True/False are not numbers here."""
+    if isinstance(d, bool) or not isinstance(d, (int, float)) or not math.isfinite(d):
+        return f"not a finite number: {d!r}"
+    if not 0 <= d <= 1:
+        return f"outside 0..1: {d!r} (a percent, or delivery above the promise? state it as a fraction of what was promised)"
+    return None
+
+
 def promise_gap(promises: List[dict]) -> dict:
     """promises: [{promise, backed_by_structure: bool|None, delivered_fraction: 0..1|None, outlet: str|None}]
-    outlet = where the unmet pressure is going (blame, conflict, exit, withdrawal); None = VOID."""
+    outlet = where the unmet pressure is going (blame, conflict, exit, withdrawal); None = VOID.
+    A delivered_fraction that is not a finite number in 0..1, or a backing that is not True/False, is VOID with its
+    reason and handled as unknown: one bad number must not cancel another promise's gap."""
     unbacked, void, load, unknown = [], [], 0.0, []
     for p in promises:
         b, d = p.get("backed_by_structure"), p.get("delivered_fraction")
+        if d is not None and _fraction_problem(d):  # Gemini WO-REVIEW981 note 4: 1.5 gave gap -0.5, "complete"
+            void.append(f"'{p['promise']}': delivered_fraction {_fraction_problem(d)}")
+            d = None
+        if b is not None and not isinstance(b, bool):  # "VOID" or text used to pass as backed
+            void.append(f"'{p['promise']}': backed_by_structure is not True or False: {b!r}")
+            b = None
         if b is None:
             void.append(f"'{p['promise']}': is structural work behind it?")
             # GPT WO-REVIEW981: unknown backing may hide an unbacked promise, so the gap is a floor, not complete

@@ -15,6 +15,9 @@ PIPELINE (DERIVED)
      -> classify into barrier classes (keyword lexicon below; PROPOSED, not exhaustive)
      -> per class: precedents where that barrier was beaten, the mechanism, what failed or decayed, sources
      -> per class: CHOICE (a precedent beat it) | STOP (a stated physical constraint, no precedent) | VOID
+     -> beside the classes, on its own axis: physical_limit STOP (limit named with its physics) | VOID (incomplete)
+        | NOT_STATED. A precedent beats a barrier (turf, money, liability); it does not beat a physical limit, so the
+        two are never traded off: a claim can be CHOICE on who pays and STOP on the named physics
   STOP needs physics: a named physical constraint with its reason. "Nobody has done it" is VOID, not STOP.
   CHOICE means the barrier has been beaten before by a named mechanism; it says nothing about whether this case
   will be, and it lists what decayed so the same failure can be planned for.
@@ -127,12 +130,32 @@ def classify(claim: str) -> List[str]:
     return list(matched_terms(claim))
 
 
+def _missing_in(pc) -> List[str]:
+    """Which of "what" / "physics" is missing, blank, VOID or not text in a stated physical constraint."""
+    def ok(v):
+        return isinstance(v, str) and v.strip() and v.strip().upper() != VOID
+    return [k for k in ("what", "physics") if not (isinstance(pc, dict) and ok(pc.get(k)))]
+
+
+def physical_limit(pc: Optional[Dict[str, str]]) -> dict:
+    """The named physical limit on its own axis, whatever the barrier classes say (Gemini WO-REVIEW981 note 4:
+    with every class beaten by some precedent, a named limit never reached the output)."""
+    if pc is None:
+        return {"verdict": "NOT_STATED", "why": "no physical limit was named; without one there is no physical STOP"}
+    missing = _missing_in(pc)
+    if missing:
+        return {"verdict": VOID, "why": f"incomplete physical constraint: {', '.join(missing)} missing or blank; not a STOP"}
+    return {"verdict": "STOP", "what": pc["what"], "physics": pc["physics"],
+            "why": "a physical limit is named with its physics; no precedent for a barrier class overrides it",
+            "scope": "as stated by whoever named it: this tool does not check the physics. It stops the route it is "
+                     "named on; change the condition (load, route, timing, material) and ask again"}
+
+
 def check(claim: str, domain: str = VOID, physical_constraint: Optional[Dict[str, str]] = None) -> dict:
-    """physical_constraint: {"what": ..., "physics": ...} only when a named physical limit is asserted."""
+    """physical_constraint: {"what": ..., "physics": ...} only when a named physical limit is asserted.
+    Read physical_limit beside per_class: they answer different questions and neither outranks the other."""
     classes = classify(claim)
-    missing_pc = [k for k in ("what", "physics") if physical_constraint is not None and (
-        not isinstance(physical_constraint.get(k), str) or not physical_constraint.get(k).strip()
-        or physical_constraint.get(k).strip().upper() == VOID)]
+    missing_pc = _missing_in(physical_constraint) if physical_constraint is not None else []
     per_class = []
     for c in classes:
         beat = [p for p in PRECEDENTS if c in p["beats"]]
@@ -150,12 +173,12 @@ def check(claim: str, domain: str = VOID, physical_constraint: Optional[Dict[str
                                                             "decayed_or_failed", "sources", "tag")} for p in beat]})
     failure_cases = [p for p in PRECEDENTS if not p["beats"] and p["domain"] == domain]
     return {"claim": claim, "domain": domain, "classes": classes or [VOID], "matched": matched_terms(claim),
-            "per_class": per_class,
+            "per_class": per_class, "physical_limit": physical_limit(physical_constraint),
             "same_domain_failures": [{"id": p["id"], "decayed_or_failed": p["decayed_or_failed"]} for p in failure_cases],
             "questions": ["Is it actually that? What evidence was offered for the barrier: VOID unless given",
                           "What solved it before? (precedents above)",
                           "What part of the fix did not work or decayed? (decayed_or_failed)",
-                          "Is there a physical constraint, with its physics? If none is named, it is not a STOP"],
+                          "Is there a physical constraint, with its physics? (physical_limit) If none is named, it is not a STOP"],
             "kind": "ASSESSMENT", "note": "not a judgment of who raised the barrier; precedents show a choice exists, "
                                           "not that this case will go the same way"}
 
