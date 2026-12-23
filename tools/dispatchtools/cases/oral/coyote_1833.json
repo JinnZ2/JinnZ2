@@ -1,0 +1,55 @@
+{
+ "_signature": "written by: Claude (claude-opus-5-5) · oral-record decoder worked case · 2026-12-19 · co-authored, CC0",
+ "_provenance": "account: owner, voice call 2026-12-19, paraphrase as relayed by the main channel (readings OBSERVED by the carriers of the account, not by Claude). Baselines: DERIVED by Claude from general field ecology, to be replaced by the carriers' own baselines where they give them. Candidate date: PROPOSED by the assistant on the call.",
+ "accounts": [
+  {
+   "account_id": "ORAL-1833-COYOTE",
+   "expect": "DECODED",
+   "carried": {"generations": "several (owner: carried generation to generation)", "how": "oral"},
+   "anchors": [
+    {"id": "A1", "kind": "sky_event", "text": "stars falling so the night was like day",
+     "candidate": {"event": "Leonid meteor storm", "date": "1833-11-12/13", "tag": "PROPOSED",
+                   "source": "assistant on the call 2026-12-19; winter counts on the northern Plains mark a year the stars fell (not read in this session: verify before use)"}}
+   ],
+   "baselines": {
+    "coyote": {"tag": "DERIVED", "source": "Claude, general ecology", "range": ["open and edge ground"],
+               "diet": ["small mammals", "carrion", "fruit"], "avoids": ["wolf", "wolf ground"],
+               "associates": ["coyote pack"], "competes_with": ["fox"]},
+    "moose": {"tag": "DERIVED", "source": "Claude, general ecology", "range": ["wetland and young forest"],
+              "diet": ["browse", "aquatic plants"], "prey_of": ["wolf"]},
+    "wolf": {"tag": "DERIVED", "source": "Claude, general ecology", "range": ["moose and deer ground"],
+             "diet": ["moose", "deer", "beaver"]},
+    "deer": {"tag": "DERIVED", "source": "Claude, general ecology", "range": ["forest edge"],
+             "behavior": ["winter yarding", "dawn and dusk feeding"], "prey_of": ["wolf", "coyote"]}
+   },
+   "readings": [
+    {"id": "R1", "agent": "coyote", "axis": "range", "value": "wolf ground",
+     "observed": "moved into moose and wolf ground", "after": "A1"},
+    {"id": "R2", "agent": "coyote", "axis": "association", "value": "moose",
+     "observed": "watched moose to locate wolves", "after": "R1"},
+    {"id": "R3", "agent": "coyote", "axis": "competition", "value": "wolf",
+     "observed": "competed with wolves", "after": "R2"},
+    {"id": "R4", "agent": "deer", "axis": "behavior", "value": "changed",
+     "observed": "deer behavior changed (specifics not in the relay: VOID detail)", "after": "R3"}
+   ],
+   "consequences": [
+    {"id": "C1", "text": "hunting season worse", "links": ["R4"]}
+   ],
+   "retellings": [
+    {"who": "outside writers", "as": "character story",
+     "text": "a coyote seeking knowledge from a moose, and a dance", "kept": ["R2"]}
+   ]
+  },
+  {
+   "account_id": "ORAL-1833-NO-BASELINE",
+   "expect": "VOID_NO_BASELINE",
+   "label": "myth",
+   "anchors": [{"id": "A1", "kind": "sky_event", "text": "stars falling so the night was like day"}],
+   "readings": [
+    {"id": "R1", "agent": "coyote", "axis": "range", "value": "wolf ground", "after": "A1"},
+    {"id": "R4", "agent": "deer", "axis": "behavior", "value": "changed", "after": "R1"}
+   ],
+   "consequences": [{"id": "C1", "text": "hunting season worse", "links": ["R4"]}]
+  }
+ ]
+}

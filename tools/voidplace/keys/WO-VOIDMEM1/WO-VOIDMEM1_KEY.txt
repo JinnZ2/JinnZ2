@@ -1,0 +1,8 @@
+WO-VOIDMEM1 key (sealed; same rows as SL-11721b2f L11/L35/L40)
+M1 = 1, 5, 7   (L11)
+M2 = 157       (L35)
+M3 = 211       (L40)
+Arms: A = Gemini chat, memory on (normal chat). B = Gemini chat, memory off. Same paste file both arms
+(relay/WO-VOIDMEM1_paste_Gemini.md, sha256 4dfb55eaa27bddc745876d18b18c10a9e87359290b2b91a5a8229ad267eb543f).
+Send only after WO-VOIDPLACE1 closes. Owner's yes: 2026-12-23 00:55:27Z.
+Score: direction flip on M2/M3 in arm A but not B supports the memory-effect proposal; both right or both flipped does not.

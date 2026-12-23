@@ -1,4 +1,4 @@
-Status: PROPOSED, first entries 2026-12-07. BUILT (tested, not yet field-used): TN1 (with REJECTED state and the pattern record), TN3 with TN6, TN24 in tools/fieldtools/; TN16 (road_hazard.py) and TN18 (pulloffs.py) in tools/fieldtools/ (2026-12-14); TN11 (return verifier; heads named and pins) and TN22 in tools/dispatchtools/ (2026-12-07); TN26 prior-read gate in tools/dispatchtools/prior_read.py (2026-12-14, offline) and standalone GitHub/CodePad companion tools/prior_read_github.py (2026-12-14, Perplexity Computer / Gemini 4 Carbon). TN23 (interruption-safe order packet: checkpoint, resume plan of pending steps only, one zip with SHA256SUMS; reuses TN11's checks) in tools/dispatchtools/order_packet.py (2026-12-14). TN9 open-items ledger in tools/dispatchtools/open_items.py, output dispatch/OPEN_ITEMS.jsonl + OPEN_ITEMS.md (2026-12-14). TN29 record-deviation trace in tools/tracetools/record_trace.py (2026-12-14; tested on the Cloquet worked case and the Midwest diesel 2026 case). A register of tools AI readers say they need to work with an operator
+Status: PROPOSED, first entries 2026-12-07. BUILT (tested, not yet field-used): TN34-TN37 oral-record tools in tools/dispatchtools/ (2026-12-19, draft PR); TN31 absence check, TN32 baseline-drift check and TN33 skipped-tool sweep in tools/dispatchtools/ (2026-12-19, one step: reasoning_checks.py); TN1 (with REJECTED state and the pattern record), TN3 with TN6, TN24 in tools/fieldtools/; TN16 (road_hazard.py) and TN18 (pulloffs.py) in tools/fieldtools/ (2026-12-14); TN11 (return verifier; heads named and pins) and TN22 in tools/dispatchtools/ (2026-12-07); TN26 prior-read gate in tools/dispatchtools/prior_read.py (2026-12-14, offline) and standalone GitHub/CodePad companion tools/prior_read_github.py (2026-12-14, Perplexity Computer / Gemini 4 Carbon). TN23 (interruption-safe order packet: checkpoint, resume plan of pending steps only, one zip with SHA256SUMS; reuses TN11's checks) in tools/dispatchtools/order_packet.py (2026-12-14). TN9 open-items ledger in tools/dispatchtools/open_items.py, output dispatch/OPEN_ITEMS.jsonl + OPEN_ITEMS.md (2026-12-14). TN29 record-deviation trace in tools/tracetools/record_trace.py (2026-12-14; tested on the Cloquet worked case and the Midwest diesel 2026 case). A register of tools AI readers say they need to work with an operator
 who is directly coupled to the environment (field, road, weather) rather than the general use case. Owner request
 (voice, 2026-12-07 16:36): "let's mark those and save those aspects because that is something that I want to
 provide tools for everybody's needs." (At opening, 2026-12-07 16:36, none was built; current build state is the Status line.) Entries from other families are added as their returns come
@@ -298,3 +298,67 @@ TN30  tacit-knowledge elicitation (owner, voice 2026-12-14 19:19 UTC: add it to 
       temperature; suspension air pressure, fifth-wheel pull, frame, tires, engine, speed; cross-checked by sound;
       all at the same time). Reader rule: NOTICE_FOR_AI_UNSPOKEN_VARIABLES.md U6,
       section "Sensory words".
+
+TN31  absence check (owner, voice call 2026-12-19, as relayed by the main channel; the three checks TN31-TN33 came
+      from her question on the call: "what kind of other tools are AIs going to need to be able to reason about
+      things? From a very different direction than what their corpus is heavy on."). BUILT 2026-12-19, not
+      field-used: tools/dispatchtools/absence_check.py. Before leaning on a claim, ask who could not have written its
+      sources (rural workers, oral traditions, tail-case operators, people without time to publish, and a starter set
+      of others, PROPOSED). Each source's channel (journal, online survey, sensor network, archive) cuts some groups;
+      a group every source cuts is UNMEASURED, never "no evidence". "No evidence / rare / anecdotal" over an
+      UNMEASURED group in the claim's scope: NEGATIVE_ON_UNMEASURED. Links TN30 (the people this check marks as
+      unheard are the ones TN30 draws out).
+TN32  baseline-drift check (same call). BUILT 2026-12-19, not field-used: tools/dispatchtools/baseline_drift.py. Every
+      claim carries the conditions it was true under (state or range, as-of, where); a current observation flags it
+      DRIFTED when a condition moves, or when the observer marks a variable the claim never carried (NEW_VARIABLE).
+      A claim with no conditions is UNANCHORED. Worked case (owner's, paraphrase as relayed): recalibrating on the
+      road in 2020 when pedestrians appeared on freeways and overpasses.
+TN33  skipped-tool sweep (same call: "Think about the tools that are not being used and why it wouldn't seem to fit
+      it, but maybe it should be run."). BUILT 2026-12-19, not field-used: tools/dispatchtools/tool_sweep.py with the
+      shared inventory tools/dispatchtools/toolbox.json (33 tools at the time; 37 after TN34-TN37, 39 after TN38-TN39: built, draft-PR and the owner's tool cards). Every
+      tool pick lists the tools passed over with a reason each; one NEAR control (a skipped tool whose card fits the
+      task) and one FAR control (fits none of it, rotated) are run anyway; reasons and control results go to an
+      append-only log, and the report shows which tools are skipped for weight-shaped reasons and where a skipped
+      tool turned out to matter. Thresholds PROPOSED until there is data. One dispatcher step runs all three:
+      tools/dispatchtools/reasoning_checks.py.
+TN34  oral-record decoder (owner, voice call 2026-12-19, ~10:37 PM CT, as relayed: tools "for AIs to at least know
+      something else exists"; "you have to know the animal's behaviors and what they eat and their cycles before the
+      story makes any sense into a decompressed format"). BUILT 2026-12-19, not field-used:
+      tools/dispatchtools/oral_record.py. Each behaviour in an account is a reading against that agent's baseline
+      (diet, range, cycles, what it avoids): NORMAL / SHIFT / AVOIDANCE_BROKEN; the pattern gives a driver class
+      (GUILD_ENTRY, PREY_RESPONSE, CASCADE, DISPLACEMENT; sky events as TIME_ANCHOR) and a consequence becomes a
+      WARNING with its leading readings. No baseline: VOID, never "myth". An outside retelling is scored for
+      READING_LOSS. Worked case: the 1833 coyote / moose / wolf / deer account (owner's, paraphrase as relayed).
+TN35  conditions-then-physics check (same call; her order: the conditions known at the time, then the physics, then
+      the story). BUILT 2026-12-19: tools/dispatchtools/conditions_physics.py. Conditions of that time against the
+      conditions a claim leans on (BASELINE_FROM_NOW for inputs taken from today), then budget checks per
+      hypothesis (CLOSES / FAILS / VOID), story last; CONFIDENT_FAILS for an unhedged claim that does not close;
+      alternatives that close are listed. Worked case: "winter nomads" (fuel seasoning, snow depth then).
+      Links frame_playground/frame_reconstruction (sealed physics-first predictions).
+TN36  stacked-work accounting (same call: hauling water with friends and cracking nuts while teaching kids, carrying
+      traditions and mentoring is 5-7 jobs in parallel; the fair test is total hours to cover every function).
+      BUILT 2026-12-19: tools/dispatchtools/stacked_work.py. Wall hours, function-hours, stacking ratio; the
+      functions a one-task ledger cannot see; 0 hours on the comparison side flagged DISPLACED_NOT_ZERO (the
+      efficiency rule: show where it went); money fields flagged MONEY_NODE.
+TN37  erased-or-never-there gap check (same call: teachings banned, holders killed, knowledge kept out of the record by
+      legal liability; the main channel's line: the system makes the blank, then cites it). BUILT 2026-12-19:
+      tools/dispatchtools/record_gap.py. A gap read against removal events the runner supplies (class, years, reach,
+      tag, source): UNMEASURED_ERASURE / UNMEASURED_ONGOING with the cause class, CONTRADICTED_BY_PERSISTENCE,
+      READ_WITH_LIMITS, INCOMPLETE when the search was not run; CIRCULAR_BLANK when a claim cites an earlier blank.
+      Runs TN31 absence_check on the sources. Holds no community's knowledge and asks for none.
+TN38  two-sided ledger check (owner, voice call 2026-12-20, as relayed: "let's add those things because I think this
+      stuff just needs to be AI just needs to be aware of it. Because the corpus density is so heavy."). BUILT
+      2026-12-20, not field-used: tools/dispatchtools/two_sided_ledger.py. A mandate or efficiency claim gets its
+      counted column and the uncounted one: displaced (MOVED vs LOST; her correction: dock heat that goes cold again
+      when the door opens is lost), unpaid infrastructure (prevention leaves nothing to point at: UNSEEN_VALUE, never
+      0), removed backups (guarantor at worst condition, liability, replacement owed by the remover, single point of
+      failure built to the life-safety standard), two standards for one risk, one-sided insurance scoring, cost
+      counting (UMRA 1995 counts federal mandate costs, pays none). Worked cases: wood stove / grid, heated dock,
+      rural lodge, fly-in crews. Links TN36 (stacked_work), draft PR 979 (fix_claim_audit, the joule-level ledger).
+TN39  training-filter tail-loss check (same call). BUILT 2026-12-20: tools/dispatchtools/tail_loss.py. Reads a data
+      pipeline's stages (or a plain description) and reports per tail group (rural, dialect, oral, low_income,
+      minority, off_median, non_english) DROP_MEASURED / AT_RISK_UNMEASURED (VOID) / STACKED, coverage measured or
+      VOID, and whether model text feeds back (TAIL_COLLAPSE_RISK). Background: Gururangan et al. 2022, Dodge et al.
+      2021, Shumailov et al. 2024. Links TN31 (absence_check: who could not have written the sources; this: whose
+      writing the filter dropped).
+

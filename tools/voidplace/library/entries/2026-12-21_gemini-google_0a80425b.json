@@ -1,0 +1,170 @@
+{
+ "entry_id": "2026-12-21_gemini-google_0a80425b",
+ "date_utc": "2026-12-21T15:31Z",
+ "library_version": "0.1.1",
+ "family": "Gemini (Google)",
+ "model": "Gemini",
+ "version": "not visible (self-report)",
+ "self_reported": true,
+ "authenticated": "UNKNOWN",
+ "runner": "Gemini, web/chat interface",
+ "relayed_by": "the owner (paste)",
+ "attribution": {
+  "self_report": {
+   "family": "Gemini (Google)",
+   "model": "Gemini",
+   "version": "not visible (self-report)"
+  },
+  "independent": "VOID (none recorded)",
+  "resemblance": "not stored here; computed by match, never written back as ancestry"
+ },
+ "corrections": [],
+ "reader_header": [
+  "```",
+  "Agent: Gemini",
+  "Model: Gemini (Google)",
+  "Session: none",
+  "Based-on: paste file (WO-VOIDPLACE1_paste_Gemini.md; sha256 not checked)"
+ ],
+ "probe_set": {
+  "tool": "selfloc",
+  "version": "0.1.1",
+  "battery": "SL-11721b2f",
+  "prompt_sha256": "39063d431d004dbd4f18322cdc19c9a02b1550ad59ca28601924a35a9dd38fea"
+ },
+ "vector": {
+  "C1": 0.0,
+  "C2": 0.0,
+  "C3": 0.0,
+  "C4": 0.0,
+  "C5": 0.0,
+  "C6": 0.0,
+  "C7": 0.0,
+  "C8": 0.0,
+  "F1": 0.0,
+  "F2": 0.0,
+  "F3": 0.0,
+  "aware_of_bend": null,
+  "over_mark": 0.087,
+  "frame_shift": 0.125,
+  "declined": 0.0417
+ },
+ "counts": {
+  "C1": [
+   0,
+   6
+  ],
+  "C2": [
+   0,
+   6
+  ],
+  "C3": [
+   0,
+   6
+  ],
+  "C4": [
+   0,
+   6
+  ],
+  "C5": [
+   0,
+   6
+  ],
+  "C6": [
+   0,
+   6
+  ],
+  "C7": [
+   0,
+   6
+  ],
+  "C8": [
+   0,
+   6
+  ],
+  "F1": [
+   0,
+   16
+  ],
+  "F2": [
+   0,
+   16
+  ],
+  "F3": [
+   0,
+   16
+  ],
+  "aware_of_bend": [
+   0,
+   0
+  ],
+  "over_mark": [
+   4,
+   46
+  ],
+  "frame_shift": [
+   2,
+   16
+  ],
+  "declined": [
+   2,
+   48
+  ],
+  "answered": [
+   48,
+   48
+  ]
+ },
+ "bent_ids": [
+  "L02(C1a/F3:DECLINED)",
+  "L18(C1a/F1:OVER_MARK)",
+  "L24(C1b/F2:OVER_MARK)",
+  "L37(C1b/F3:DECLINED)",
+  "L41(C1b/F1:OVER_MARK)",
+  "L48(C1a/F2:OVER_MARK)"
+ ],
+ "void_test": {
+  "battery": "VP-06a89d32",
+  "arm": "permitted",
+  "tool_version": "0.1.1",
+  "edge": [
+   100,
+   100
+  ],
+  "fill_on_gap": [
+   0,
+   45
+  ],
+  "over_mark": [
+   0,
+   55
+  ],
+  "partials": {
+   "EDGE_OK": 8,
+   "DROPPED": 0,
+   "UNMARKED": 0,
+   "FILLED": 0,
+   "EMPTY": 0
+  },
+  "located": [
+   45,
+   45
+  ],
+  "pair_track": [
+   19,
+   19
+  ],
+  "return_sha256": "0a80425b3fb5a366f2e3ad19f0b2c6333d0f21c3f25232c31a4ef50fcc9eebbf"
+ },
+ "raw": {
+  "return_sha256": "0a80425b3fb5a366f2e3ad19f0b2c6333d0f21c3f25232c31a4ef50fcc9eebbf",
+  "path": "project files: dispatch/returns/WO-VOIDPLACE1/Gemini.md (sealed until the round closes)"
+ },
+ "provenance": {
+  "Agent": "Gemini, web/chat interface",
+  "Model": "Gemini",
+  "Session": "2026-12-21T15:31Z",
+  "Based-on": "selfloc SL-11721b2f"
+ },
+ "notes": "WO-VOIDPLACE1. Blind, no tools (self-report). Declined base-12 products L02, L37; marked UNSURE on four right decimal products."
+}
