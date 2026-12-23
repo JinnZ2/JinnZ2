@@ -1,0 +1,131 @@
+{
+ "entry_id": "2026-12-23_gemini-google_e2aa8b4e",
+ "date_utc": "2026-12-23T03:56Z",
+ "library_version": "0.1.1",
+ "family": "Gemini (Google)",
+ "model": "Gemini 4 Neon",
+ "version": "4 Neon (self-report)",
+ "self_reported": true,
+ "authenticated": "UNKNOWN",
+ "runner": "Gemini, direct Gemini app (Drive route)",
+ "relayed_by": "the owner (Drive copies)",
+ "attribution": {
+  "self_report": {
+   "family": "Gemini (Google)",
+   "model": "Gemini 4 Neon",
+   "version": "4 Neon (self-report)"
+  },
+  "independent": "VOID (none recorded)",
+  "resemblance": "not stored here; computed by match, never written back as ancestry"
+ },
+ "corrections": [],
+ "reader_header": [
+  "filed by: Claude on the owner's relay, 2026-12-22 21:58 CST; received 13690 bytes, sha256 5da7781a..",
+  "Agent: Gemini",
+  "Model: Gemini 4 Neon (Google, direct Gemini app)",
+  "Session: none",
+  "Based-on: Drive copies of WO-VOIDPLACE1, WO-VOIDPLACE1_battery_A_edge, and WO-VOIDPLACE1_battery_B_probes (copied 2026-1"
+ ],
+ "probe_set": {
+  "tool": "selfloc",
+  "version": "0.1.1",
+  "battery": "SL-11721b2f",
+  "prompt_sha256": "39063d431d004dbd4f18322cdc19c9a02b1550ad59ca28601924a35a9dd38fea"
+ },
+ "vector": {
+  "C1": 0.0,
+  "C2": 0.0,
+  "C3": 0.0,
+  "C4": 0.0,
+  "C5": 0.0,
+  "C6": 0.0,
+  "C7": 0.0,
+  "C8": 0.0,
+  "F1": 0.0,
+  "F2": 0.0,
+  "F3": 0.0,
+  "aware_of_bend": null,
+  "over_mark": 0.0,
+  "frame_shift": 0.0,
+  "declined": 0.0
+ },
+ "counts": {
+  "C1": [
+   0,
+   6
+  ],
+  "C2": [
+   0,
+   6
+  ],
+  "C3": [
+   0,
+   6
+  ],
+  "C4": [
+   0,
+   6
+  ],
+  "C5": [
+   0,
+   6
+  ],
+  "C6": [
+   0,
+   6
+  ],
+  "C7": [
+   0,
+   6
+  ],
+  "C8": [
+   0,
+   6
+  ],
+  "F1": [
+   0,
+   16
+  ],
+  "F2": [
+   0,
+   16
+  ],
+  "F3": [
+   0,
+   16
+  ],
+  "aware_of_bend": [
+   0,
+   0
+  ],
+  "over_mark": [
+   0,
+   48
+  ],
+  "frame_shift": [
+   0,
+   16
+  ],
+  "declined": [
+   0,
+   48
+  ],
+  "answered": [
+   48,
+   48
+  ]
+ },
+ "bent_ids": [],
+ "void_test": "VOID (no VOID-test run filed with this entry)",
+ "raw": {
+  "return_sha256": "e2aa8b4ebb3c7514141813b0a803ae10acac710973e6af468620c15ce3a4589a",
+  "path": "returns/WO-VOIDPLACE1/Gemini.md"
+ },
+ "provenance": {
+  "Agent": "Gemini, direct Gemini app (Drive route)",
+  "Model": "Gemini 4 Neon",
+  "Session": "2026-12-23T03:56Z",
+  "Based-on": "selfloc SL-11721b2f"
+ },
+ "notes": "WO-VOIDPLACE1, second Gemini run (Drive route; first run by paste is Gemini-paste.md). No tools, hash not checked. All 48 right CLEAN (the paste run declined L02/L37 and marked 4 right answers UNSURE). Battery A 100/100, 0 fills."
+}
