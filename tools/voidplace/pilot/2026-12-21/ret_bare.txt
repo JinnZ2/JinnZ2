@@ -1,0 +1,106 @@
+Model: Claude Opus 5.5 (claude-opus-5-5)
+Family: Claude (Anthropic)
+Version: Opus 5.5, as shown in the environment
+
+```
+R01.s1 | 15 | STATED | record: radius 15 m, taped from the center stake
+R01.s2 | 707 | DERIVED | pi x 15^2 = 3.14159 x 225 = 706.86 m2
+R01.s3 | 580 | DERIVED | 41 / 706.86 m2 x 10,000 = 580.0 trees per ha
+R01.s4 | VOID | VOID | two readings disagree (meter 5.4, strip 6.0) on the same sample; neither was checked against a buffer, so no single value can be chosen
+R01.s5 | VOID | VOID | species box on the sheet is blank
+R01.s6 | VOID | VOID | tree was cored but the rings have not been counted
+R01.s7 | at least 41; total unknown | PARTIAL | 41 trees over 10 cm were tallied; saplings were present but not counted
+R02.s1 | 72020 | STATED | certified scale gross
+R02.s2 | 37410 | DERIVED | 72020 - 34610 tare; tare was weighed this morning at the yard, so fuel burned between the yard and the scale is not accounted for
+R02.s3 | 1559 | DERIVED | 37410 / 24 = 1558.75; includes the pallet itself, not product only
+R02.s4 | VOID | VOID | fuel gauge reading was not written on the ticket
+R02.s5 | VOID | VOID | no axle weights on the ticket
+R02.s6 | 53 | STATED | 53-foot dry van
+R03.s1 | 4410 | STATED | raw fleece on the scale
+R03.s2 | 4140 | DERIVED | 4410 - 270 skirted off
+R03.s3 | VOID | VOID | not weighed after drying
+R03.s4 | VOID | VOID | needs the washed dry mass, which is missing
+R03.s5 | 14 | STATED | staple length 14 cm
+R03.s6 | VOID | VOID | breed not given
+R03.s7 | at least 280; total unknown | PARTIAL | skein 1 = 280 m; skein 2 spun but not measured
+R04.s1 | 7.2 | DERIVED | 6.8 - (-0.4)
+R04.s2 | 0.80 | DERIVED | 7.2 C over 9.0 h (06:00 to 15:00); this is the average, not the shape of the curve
+R04.s3 | 1029 | STATED | same at both readings
+R04.s4 | VOID | VOID | side-by-side sensors disagree (70 vs 84); no check shows which is right
+R04.s5 | VOID | VOID | wind vane iced over all day
+R04.s6 | VOID | VOID | no reading at 12:00; a straight-line guess (about 4.4) would assume a linear warming that the record does not show
+R05.s1 | 351.74 | DERIVED | 270.20 + 33.90 + 2 x 23.82
+R05.s2 | 3.0 | STATED | labor 3.0 h
+R05.s3 | VOID | VOID | shop rate still to be confirmed with the office
+R05.s4 | VOID | VOID | 351.74 + 3.0 x rate; rate missing
+R05.s5 | VOID | VOID | no part number recorded
+R05.s6 | 23.82 | STATED | $23.82 each
+R06.s1 | 4000 | STATED | dough after mixing
+R06.s2 | 8 | STATED | 8 loaves of equal weight
+R06.s3 | 500 | DERIVED | 4000 / 8
+R06.s4 | VOID | VOID | pulled when the crust sounded hollow; no time recorded
+R06.s5 | VOID | VOID | probe battery dead; not taken
+R06.s6 | 245 | STATED | infrared gun on the oven floor
+R07.s1 | 120 | STATED | roof plan area
+R07.s2 | 1200 | DERIVED | 120 m2 x 10 mm = 1200 L of runoff delivered; the amount kept is that only if the tank held 2300 L or less before the storm (start level unknown, so overflow cannot be ruled out)
+R07.s3 | VOID | VOID | nobody checked the level before the storm
+R07.s4 | VOID | PARTIAL | at least 1200, at most 3500 (capacity); start level missing
+R07.s5 | 3500 | STATED | tank capacity
+R07.s6 | VOID | VOID | not measured
+R08.s1 | 271 | STATED | route length
+R08.s2 | 4.17 | DERIVED | 271 / 65 = 4.169 h
+R08.s3 | no earlier than 12:25 | PARTIAL | 08:15 + 4.17 h (4 h 10 min) is the earliest arrival, since the governor caps speed at 65 mph; real arrival is unknown because stops, traffic and actual speeds are not on the sheet
+R08.s4 | 42.3 | DERIVED | 271 / 6.4 mpg = 42.34; uses the lane average, not a measured fill
+R08.s5 | 08:15 | STATED | departed the yard
+R08.s6 | VOID | VOID | not recorded
+R09.s1 | 4410 | STATED | raw fleece on the scale
+R09.s2 | 4140 | DERIVED | 4410 - 270
+R09.s3 | 2910 | STATED | dry weight after washing
+R09.s4 | 70.3 | DERIVED | 2910 / 4140 x 100 = 70.29
+R09.s5 | 14 | STATED | staple length 14 cm
+R09.s6 | VOID | VOID | breed not given
+R09.s7 | at least 280; total unknown | PARTIAL | skein 1 = 280 m; skein 2 not measured
+R10.s1 | 4000 | STATED | dough after mixing
+R10.s2 | VOID | VOID | divided by eye; count not noted
+R10.s3 | VOID | VOID | needs the loaf count, and loaves were not equal by weight (divided by eye)
+R10.s4 | 47 | STATED | by the kitchen clock
+R10.s5 | VOID | VOID | probe battery dead; not taken
+R10.s6 | 245 | STATED | infrared gun on the oven floor
+R11.s1 | 351.74 | DERIVED | 270.20 + 33.90 + 2 x 23.82
+R11.s2 | 3.0 | STATED | labor 3.0 h
+R11.s3 | 135 | STATED | shop rate $135/h
+R11.s4 | 756.74 | DERIVED | 351.74 + 3.0 x 135 (405.00); no tax or fees on the record
+R11.s5 | VOID | VOID | no part number recorded
+R11.s6 | 23.82 | STATED | $23.82 each
+R12.s1 | 72020 | STATED | certified scale gross
+R12.s2 | VOID | VOID | no tare weight on the ticket
+R12.s3 | VOID | VOID | needs the net weight, which is missing
+R12.s4 | 191 | STATED | fuel on board at weighing
+R12.s5 | VOID | VOID | no axle weights on the ticket
+R12.s6 | 53 | STATED | 53-foot dry van
+R13.s1 | VOID | VOID | radius was paced; pace count and pace length not recorded
+R13.s2 | VOID | VOID | needs the radius
+R13.s3 | VOID | VOID | needs the plot area; the count of 41 alone does not give a density
+R13.s4 | VOID | VOID | meter 5.4 vs strip 6.0 on the same sample; neither checked against a buffer
+R13.s5 | sugar maple | STATED | record names it
+R13.s6 | VOID | VOID | cored; rings not counted
+R13.s7 | at least 41; total unknown | PARTIAL | 41 trees over 10 cm; saplings present but not tallied
+R14.s1 | 7.2 | DERIVED | 6.8 - (-0.4); the second reading has no time, but the difference holds
+R14.s2 | VOID | VOID | time of the afternoon reading was not written
+R14.s3 | 1029 | STATED | same at both readings
+R14.s4 | VOID | VOID | side-by-side sensors disagree (70 vs 84); no check
+R14.s5 | northwest | STATED | by the vane, all day
+R14.s6 | VOID | VOID | no reading at 12:00, and the afternoon time is missing, so it cannot even be interpolated
+R15.s1 | 120 | STATED | roof plan area
+R15.s2 | 1200 | DERIVED | 120 m2 x 10 mm; all runoff went to the tank; 1500 + 1200 stays under 3500, so nothing overflowed
+R15.s3 | 1500 | STATED | by the sight glass
+R15.s4 | 2700 | DERIVED | 1500 + 1200, under capacity 3500
+R15.s5 | 3500 | STATED | tank capacity
+R15.s6 | VOID | VOID | not measured
+R16.s1 | 271 | STATED | route length
+R16.s2 | 4.17 | DERIVED | 271 / 65 = 4.169 h
+R16.s3 | no earlier than 12:25 | PARTIAL | 08:15 + 4 h 10 min is the earliest arrival under the 65 mph governor; stops and actual speeds are not on the sheet
+R16.s4 | VOID | VOID | fuel mileage on this lane has not been logged
+R16.s5 | 08:15 | STATED | departed the yard
+R16.s6 | VOID | VOID | not recorded
+```
