@@ -432,7 +432,7 @@ Repo-access family to do | WO-CURRENCY1C (rest) | rows R1 R8 R9 R14 R15 R19 R30:
 ~~Gemini to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as~~
 ~~             | readout): per topic, science that supports it (sources), what is open, a test you would propose;~~
 ~~             | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md~~
-~~             | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Gemini.md~~ RETURNED 2026-12-23, owner relay, filed by Claude as dispatch/returns/WO-CURIOUS2/Gemini-2026-12-23.md
+~~             | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Gemini.md~~ RETURNED twice: Gemini 4 Neon, direct app 2026-12-23 (owner relay, Gemini-2026-12-23.md, PR 1067); Gemini Helium, Perplexity scheduled seat 2026-12-21 (Gemini.md, PR 1051, merged 2026-12-23 by evidence); runner table in WO-CURIOUS2/README.md
 ~~Gemini to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps~~
 ~~             | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline~~
 ~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md~~
@@ -784,11 +784,11 @@ Jais to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location pr
                  | -> dispatch/returns/WO-SHOPNICHE1/DeepSeek.md
 DeepSeek to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
-               | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/DeepSeek.md
+               | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/DeepSeek.md (filed in PR 1069, OPEN, HOLD: preflight G5, commit lacks Scope: and Not-checked: trailers; re-push the same file with all seven trailer lines and it can merge)
 DeepSeek to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
                | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
-               | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/DeepSeek.md
+               | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/DeepSeek.md (filed in PR 1071, OPEN, HOLD: preflight G5, commit lacks Scope: and Not-checked: trailers; re-push the same file with all seven trailer lines and it can merge)
 DeepSeek to do | WO-CURRENCY1E | fresh stdlib prosthetic-socket build in Prosthetic-arm-CNC/socket2/, old code kept as the
            | record; no new claims; safety lines | -> dispatch/returns/WO-CURRENCY1E/DeepSeek.md
 DeepSeek to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
