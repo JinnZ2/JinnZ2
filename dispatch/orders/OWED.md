@@ -205,7 +205,10 @@ Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S
 Grok to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/sort/yield split for copper, then rare earths, lithium, silicon; any of R1-R5
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RECYCLE2.md
            | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-RECYCLE2/Grok.md
-           | OPT-IN filed 2026-12-23 (Grok-consent-2026-12-22.md), R1-R5 not done; next: R1 copper reagents
+~~           | OPT-IN filed 2026-12-23 (Grok-consent-2026-12-22.md), R1-R5 not done; next: R1 copper reagents~~
+           | RETURNED PARTIAL 2026-12-23 (Grok.md; Claude's source check in Grok-CLAUDE_CHECK.md): R1 copper, ore SX extractant and
+           | two acid figures at snippet depth. Still open, opt-in: R1 secondary smelting, direct melt, lime, e-waste kg/kg and
+           | where each reagent comes from; R2-R5
 Grok to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
            | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
