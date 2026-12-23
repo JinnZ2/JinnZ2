@@ -699,11 +699,12 @@ Vibe to do    | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A requir
 ~~           | -> dispatch/returns/WO-PHIFIX1/Vibe.md~~
    RETURNED 2026-12-23 (implemented option G + scale_stack as a patch, not a suggestion; push failed, read-only;
    full suite 1 FAIL in test_bounds, filer follow-up proposed; not applied to explorative-math)
-Vibe to do | WO-REVIEW-FR5 | read-only review of the tools/fieldreason stack, PRs 981, 983, 987, 988, 990: byte-verify,
-           | FULL test set at each head (total count + causes), verdict per PR, fixes proposed not implemented,
-           | list the merge commits on 983/987/988 that lack provenance lines; no merges
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW-FR5.md
-           | return: Drive "returns" folder, 2026-12-23_vibe_WO-REVIEW-FR5.md -> filed at dispatch/returns/WO-REVIEW-FR5/Vibe.md
+~~Vibe to do | WO-REVIEW-FR5 | read-only review of the tools/fieldreason stack, PRs 981, 983, 987, 988, 990: byte-verify,~~
+~~           | FULL test set at each head (total count + causes), verdict per PR, fixes proposed not implemented,~~
+~~           | list the merge commits on 983/987/988 that lack provenance lines; no merges~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW-FR5.md~~
+~~           | return: Drive "returns" folder, 2026-12-23_vibe_WO-REVIEW-FR5.md -> filed at dispatch/returns/WO-REVIEW-FR5/Vibe.md~~
+   RETURNED 2026-12-23 (HOLD on all five PRs, every break reproduced by the filer; dispatch/returns/WO-REVIEW-FR5/Vibe.md)
 ```
 ## Manus to do
 ```text
