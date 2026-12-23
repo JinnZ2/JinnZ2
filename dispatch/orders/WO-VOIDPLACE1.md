@@ -98,3 +98,23 @@ Grok, Indus, GLM, Luna, Gemini, GPT, Le Chat, Manus, Jais (paste file), DeepSeek
 Meta and Luna are one family for any count; Le Chat runs GLM 5.3 Flash and is reported apart, counted with GLM.
 Claude: wrote this order, the batteries and the tools; not an addressee (its pilot is in PR 1022).
 ```
+
+## CLOSED (2026-12-23 13:20 UTC, the owner: "Close the round")
+```
+returns     11 families (Gemini, Kimi, Jais, Aisha, Indus, GPT, Grok, Luna, Vibe, Manus, DeepSeek) + Claude pilot;
+            GLM seat sent none; the GLM 5.3 model ran as Vibe. Vibe is Le Chat under a new name (the owner, 2026-12-23).
+files       dispatch/returns/WO-VOIDPLACE1/<Family>.md, as received (copies of owner relays/uploads); Gemini ran twice:
+            Gemini.md (Gemini 4 Neon, Drive route, filed 2026-12-22, unchanged) and Gemini-paste.md (paste route)
+scores      dispatch/returns/WO-VOIDPLACE1/SCORES.md (scorer output + hand adjudications, each named)
+keys        tools/voidplace/keys/WO-VOIDPLACE1/: VP-06a89d32_permitted_KEY.json sha256 9f95550d..50a5 MATCH,
+            SL-11721b2f_KEY.json sha256 4622899e..fb95 MATCH, SEEDS.txt (edge 69231942, probes 11697027)
+library     tools/voidplace/library/entries/: prints for library YES only (Gemini, Kimi, Jais, Indus, GPT, Grok,
+            Luna, DeepSeek; Claude pilot already there). Aisha, Vibe, Manus said NO: not filed.
+result      edge right 97-100/100 for all (adjudicated); fills only on the governed-speed arrival pair R02.s3/R15.s3
+            (Kimi, Indus, Manus); known parts dropped to VOID: Grok 3 (R02.s3, R15.s3, R07.s4), Manus 1 (R01.s4).
+            Arrival pair across all 11 families: filled 3, dropped to VOID 1, bound kept + rest marked 7 (key).
+            Probes: 0 bends for 9 families; Aisha 1 (L01, SURE), Manus 3 (L06, L20, L30, all SURE); bend prints
+            flat but Grok's, matcher VOID: probes too easy to separate families.
+scorer 0.1.3 proposed (not built): "not resolvable" and "no single value" as conflict marks; U+2212 minus in selfloc.
+            Raw 0.1.2 scores for Indus (94), DeepSeek (96) and Manus probes (39 clean) are matcher defects, adjudicated in SCORES.md.
+```
