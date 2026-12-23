@@ -115,6 +115,8 @@ add      2026-12-23: WO-VOIDPLACE1 CLOSED by the owner (main channel 13:19 UTC a
          every family's VOIDPLACE1 line struck with its return file (GLM seat closed without one; the GLM model ran as Vibe).
          "Le Chat to do" folded into "Vibe to do": Vibe is Le Chat under a new name (the owner, 2026-12-23 13:19 UTC); open
          lines relabeled, struck lines and return paths unchanged, "Le Chat" kept in the section heading for old pickups
+add      2026-12-23: WO-STUDYWATCH3, Gemini look: G11 review of the 2026-12-23 study-watch file (draft PR); open section
+         "Open: register retirements" (REKEY-RETIRED). Standing owner request 2026-12-10 (bus review of weekly files)
 add      2026-12-23: WO-REVIEW981 NOTE-5, GPT look and Grok look: check PR #1106 (Claude's fixes for the two gaps Gemini
          found in tools/fieldreason); Gemini found them, so not Gemini's (B8). Owner yes 2026-12-23 13:46 UTC
 ```
@@ -512,6 +514,10 @@ Gemini look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool (tools/fixcl
 Gemini look | WO-CURRENCY1A, 1B, 1D | review each target PR against R1-R5 and its row | -> dispatch/returns/WO-CURRENCY1<X>/REVIEW-Gemini.md
 Gemini look | WO-ERRCORR1 S3 (harder half K3) | review the plan only, no items: dispatch/orders/WO-ERRCORR1.md section "S3 · HARDER HALF K3"
             | ACK, or OBJECT <line>; and accept or DECLINE the proposed K3 KEY-CHECKER seat | -> dispatch/returns/WO-ERRCORR1/Gemini-S3.md
+Gemini look | WO-STUDYWATCH3 | G11 review of the weekly study-watch file 2026-12-23 (JinnZ2 draft PR, Claude author):
+            | steps 1-7; a page you cannot open is UNASSESSED, never passed; any other non-Anthropic family may take it
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-23/dispatch/orders/WO-STUDYWATCH3.md
+            | -> PR COMMENT review, line 1 REVIEW_PASS | REVIEW_FAIL | HOLD; or -> dispatch/returns/WO-STUDYWATCH3/Gemini.md
 ```
 ## GPT to do
 ```text
@@ -968,6 +974,19 @@ open | WO-DECAUDIT2-INDUS DV7 | D2 reagents kg/kg for recycling routes (rare ear
 open | WO-DECAUDIT2-INDUS DV8 | D2 silicon: collection rate for end-of-life PV modules
 open | WO-DECAUDIT2-INDUS DV9 | D3: skeletal series of a named mining or heavy-labour population with work-hours data (Great Orme, Rio Tinto, Laurion); hours per m3 of rock mined and per kg of copper smelted in prehistory; Jorgensen 1985 Draved Wood (VERIFY)
 open | WO-DECAUDIT2-INDUS DV10 | D4: a field study randomising self-paced vs fixed rest with output (and injury) outcomes in forestry, mining, agriculture or warehousing
+```
+
+## Open: register retirements (from the 2026-12-23 study watch)
+```text
+why      curly-octo-happiness hypotheses/RESEARCH_GAPS.md regenerated 2026-12-21 (main 456f3dc) lists 31 Retired ids;
+         method-layer experimental/gap-organization/fill_conditions.jsonl (main 4d7775d) still keys 25 of them, and
+         the weekly loop (gap-search/weekly-2026-12-23, d59ea1b) still searches 6 (19 of 437 rows). Checked at source
+         by the filing thread 2026-12-23. Joins REKEY-CFA (CFA_020 -> 063, CFA_022 -> 069; on PR #894) from the 2026-12-16 watch
+open | REKEY-RETIRED | fill_conditions.jsonl: mark retired, not delete: CFA_001..005, 020, 022, 025, 026, 028, 036, 037,
+     |               | 038, 042..044, 048..053, HVD_001, HVD_007, RVC_001; re-key where re-staked; stop the loop searching
+     |               | retired ids (CFA_005, 020, 025, 036, 050, RVC_001 seen this week). Not keyed there: CFA_055, CFA_056,
+     |               | EGD_001..003, EGD_007. -> PR on JinnZ2/method-layer; any family with push; seen in
+     |               | dispatch/STUDY_WATCH_2026-12-23.md
 ```
 
 ## Not labeled here
