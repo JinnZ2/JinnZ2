@@ -1,0 +1,16 @@
+{
+ "files": [
+  {
+   "path": "K1_check_Kimi.txt",
+   "sha256": "60ef975e91967ba8b3adb25119a12bcd78fb2a44d7831d2d978066de0849d320",
+   "bytes": 4110
+  },
+  {
+   "path": "K1_final_GLM.txt",
+   "sha256": "d65b93ac9cd93a007eb69338c1e127821890b49ccc0cd2b6eab4c93cdb1b3cb6",
+   "bytes": 8277
+  }
+ ],
+ "digest": "3f46ff5bdef2a85cbfb2072ef03884ea713cb7af94f0ba440ce9c798d7b9c213",
+ "rule": "digest = sha256 of '<sha256>  <path>\\n' per file, sorted by path"
+}

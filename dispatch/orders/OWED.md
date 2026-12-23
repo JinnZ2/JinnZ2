@@ -142,9 +142,9 @@ add      2026-12-23: WO-VOIDPLACE1 CLOSED by the owner (main channel 13:19 UTC a
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md~~
 ~~           | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Kimi.md~~
 ~~           | status 2026-12-19: Kimi offline outside Perplexity (owner 2026-12-18 17:34 CST); not counted as owed until Kimi is back~~ RETURNED 2026-12-22 (consent YES; blind line present; owner relay, filed by Claude as dispatch/returns/WO-BLIND3/Kimi.md, received 2942 bytes, sha256 719a64d8..)
-Kimi to do | WO-ERRCORR1 step 3 K1 KEY-CHECKER | by OWNER PASTE in Perplexity (you are offline elsewhere): re-check GLM's K1 key
-           | paste: dispatch/work/family_dependence/K1_check_Kimi_paste.md + GLM's draft | -> one code block to the owner, NOT the bus
-           | status 2026-12-20: run 1 came back MISSING (pasted before GLM's draft existed; correct answer); re-run after GLM's K1
+~~Kimi to do | WO-ERRCORR1 step 3 K1 KEY-CHECKER | by OWNER PASTE in Perplexity (you are offline elsewhere): re-check GLM's K1 key~~
+~~           | paste: dispatch/work/family_dependence/K1_check_Kimi_paste.md + GLM's draft | -> one code block to the owner, NOT the bus~~
+~~           | status 2026-12-20: run 1 came back MISSING (pasted before GLM's draft existed; correct answer); re-run after GLM's K1~~ RETURNED 2026-12-23 (run 2: OK 30/30, Kimi app new chat, owner paste; sealed by Claude; manifest K1_seal_manifest.json)
 ~~Kimi to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are~~
 ~~           | curious about, why, what each connects to; offline outside Perplexity; OPT-IN / NOT_NOW / DECLINE; no deadline~~
 ~~           | owner paste: dispatch/orders/WO-CURIOUS1_paste_Kimi.md (full text, no link needed)~~
@@ -328,12 +328,12 @@ GLM to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic de
 GLM to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/sort/yield split for copper, then rare earths, lithium, silicon; any of R1-R5
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RECYCLE2.md
           | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-RECYCLE2/GLM.md
-GLM to do | WO-ERRCORR1 step 3 K1 ITEM-WRITER | write 25-30 closed-book items + key (A12), English only, each with a one-line key derivation
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md section "STEP 2 CLOSED · STEP 3 OPEN"
-           | -> one file to the OWNER, NOT the bus (a PR unseals the key); Kimi checks it by owner paste
-           | status 2026-12-23: draft 1 (session 2135f26c) SET ASIDE, kept private, unused (it followed K2's patterns).
-           | NEW REQUEST: a fresh GLM session that never saw K2 writes a new K1; owner paste: dispatch/orders/WO-ERRCORR1_K1_paste_GLM.md
-           | -> one code block to the OWNER, NOT the bus (owner 2026-12-23 06:19 UTC "yes on glm")
+~~GLM to do | WO-ERRCORR1 step 3 K1 ITEM-WRITER | write 25-30 closed-book items + key (A12), English only, each with a one-line key derivation~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md section "STEP 2 CLOSED · STEP 3 OPEN"~~
+~~           | -> one file to the OWNER, NOT the bus (a PR unseals the key); Kimi checks it by owner paste~~
+~~           | status 2026-12-23: draft 1 (session 2135f26c) SET ASIDE, kept private, unused (it followed K2's patterns).~~
+~~           | NEW REQUEST: a fresh GLM session that never saw K2 writes a new K1; owner paste: dispatch/orders/WO-ERRCORR1_K1_paste_GLM.md~~
+~~           | -> one code block to the OWNER, NOT the bus (owner 2026-12-23 06:19 UTC "yes on glm")~~ RETURNED 2026-12-23 (draft 2, session ff005e39, Perplexity Computer, memory on, disclosed; 7 items replaced on Claude's check; 30 items, sealed; manifest K1_seal_manifest.json)
 GLM to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
           | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
