@@ -149,9 +149,9 @@ Kimi to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location pr
 ~~           | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline~~
 ~~           | offline outside Perplexity; owner paste: dispatch/orders/WO-EQMEAS1_paste_Kimi.md (order + battery, full text, no link needed)~~
 ~~           | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Kimi.md~~ RETURNED 2026-12-23 (OPT-IN, owner relay, supplied battery hash matches, TOOLS NONE, blind line present; key not opened)
-Kimi to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06
-           | owner paste in Perplexity: dispatch/orders/WO-ERRCORR1_K2_paste_Kimi.md (full text, no link needed)
-           | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/Kimi.md
+~~Kimi to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06~~
+~~           | owner paste in Perplexity: dispatch/orders/WO-ERRCORR1_K2_paste_Kimi.md (full text, no link needed)~~
+~~           | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/Kimi.md~~ RETURNED 2026-12-23 (sub-arm A, 27/27 answered; A2/B/B2/C/W declined; owner paste)
 ```
 ## Kimi look
 ```text
