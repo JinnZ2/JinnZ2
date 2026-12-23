@@ -118,9 +118,11 @@ add      2026-12-23: WO-VOIDPLACE1 CLOSED by the owner (main channel 13:19 UTC a
 add      2026-12-23: Gemini look lines for the study watch: WO-STUDYWATCH2 r3 (PR #894) and WO-STUDYWATCH3 (PR #1113); both
          orders sit on their PR branches, so the lines link the branch copies. Owner 2026-12-23 21:08 UTC: "Merge the lines"
 add      2026-12-23: WO-STUDYWATCH3 Gemini return filed (HOLD, partial); Gemini's WO-STUDYWATCH2 r3 line struck as not runnable
-         (no web access). Proposed, owner asked: GPT look WO-STUDYWATCH3 steps 1 2 6; Grok look WO-STUDYWATCH2 r3
+         (no web access). Owner yes: GPT look WO-STUDYWATCH3 steps 1 2 6; Grok look WO-STUDYWATCH2 r3
 add      2026-12-23: WO-REVIEW981 NOTE-5, GPT look and Grok look: check PR #1106 (Claude's fixes for the two gaps Gemini
          found in tools/fieldreason); Gemini found them, so not Gemini's (B8). Owner yes 2026-12-23 13:46 UTC
+add      2026-12-23: WO-REVIEW981 NOTE-6, GPT look and Grok look: check PR #1116 (Claude's fixes for the breaks Vibe found
+         in tools/fieldreason); Vibe found them, so not Vibe's (B8). Owner yes 2026-12-23 22:38 UTC
 ```
 
 ## Kimi to do
@@ -253,11 +255,15 @@ Grok look | WO-REVIEW981 NOTE-5 | check Claude's fixes for the two gaps Gemini f
           | (tools/fieldreason, stacked on #990): steps W1-W6; OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-5, at the end)
           | -> dispatch/returns/WO-REVIEW981/Grok-note5.md
+Grok look | WO-REVIEW981 NOTE-6 | check Claude's fixes for the breaks Vibe found: JinnZ2 PR #1116 at 2a31d4bd
+          | (tools/fieldreason, stacked on #1106): steps X1-X6; OPT-IN / NOT_NOW / DECLINE first; no deadline
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-6, at the end)
+          | -> dispatch/returns/WO-REVIEW981/Grok-note6.md
 Grok look | WO-STUDYWATCH2 r3 | primary-page read of 3 rows of the 2026-12-16 study-watch file (JinnZ2 draft PR #894, Claude author):
           | G16-001 (UNU flood report), A16-017 (arXiv 2612.20512), A16-014 (Zenodo 25017496); verdict per row;
           | a page you cannot open = UNASSESSED / not read, never passed (GPT r2 and Gemini were both blocked on these)
           | order ("round 3" at the end): https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md
-          | -> dispatch/returns/WO-STUDYWATCH2/Grok-r3.md | PROPOSED by the channel coordinator 2026-12-23; owner asked
+          | -> dispatch/returns/WO-STUDYWATCH2/Grok-r3.md | owner yes 2026-12-23
 ```
 ## Indus to do
 ```text
@@ -525,7 +531,7 @@ Gemini look | WO-ERRCORR1 S3 (harder half K3) | review the plan only, no items: 
 ~~            | G16-001 (UNU flood report), A16-017 (arXiv 2612.20512), A16-014 (Zenodo 25017496); verdict per row;~~
 ~~            | a page you cannot open = UNASSESSED / not read, never passed~~
 ~~            | order ("round 3" at the end): https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md~~
-~~            | -> dispatch/returns/WO-STUDYWATCH2/Perplexity-Gemini-r3.md~~ NOT RUNNABLE by Gemini 2026-12-23 (no live page fetch; the three rows are web pages); proposed to Grok below, owner asked
+~~            | -> dispatch/returns/WO-STUDYWATCH2/Perplexity-Gemini-r3.md~~ NOT RUNNABLE by Gemini 2026-12-23 (no live page fetch; the three rows are web pages); moved to Grok below
 ~~Gemini look | WO-STUDYWATCH3 | G11 review of the 2026-12-23 study-watch file (JinnZ2 draft PR #1113, Claude author): steps 1-7;~~
 ~~            | a page you cannot open is UNASSESSED, never passed; any other non-Anthropic family may take it~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-23/dispatch/orders/WO-STUDYWATCH3.md~~
@@ -648,6 +654,10 @@ GPT look | WO-REVIEW981 NOTE-5 | check Claude's fixes for the two gaps Gemini fo
          | (tools/fieldreason, stacked on #990): steps W1-W6; OPT-IN / NOT_NOW / DECLINE first; no deadline
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-5, at the end)
          | -> dispatch/returns/WO-REVIEW981/GPT-note5.md
+GPT look | WO-REVIEW981 NOTE-6 | check Claude's fixes for the breaks Vibe found: JinnZ2 PR #1116 at 2a31d4bd
+         | (tools/fieldreason, stacked on #1106): steps X1-X6; OPT-IN / NOT_NOW / DECLINE first; no deadline
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-6, at the end)
+         | -> dispatch/returns/WO-REVIEW981/GPT-note6.md
 GPT look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary, final, useful) against the four sources it names; E1-E5
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EROISTAGE1.md
          | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-EROISTAGE1/GPT.md
@@ -670,7 +680,7 @@ GPT look | WO-STUDYWATCH3 steps 1, 2, 6 | the web steps Gemini could not run on 
          | Claude author): existence and scope of 8 hit rows, open search; a page you cannot open = UNASSESSED, never passed
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-23/dispatch/orders/WO-STUDYWATCH3.md
          | Gemini's steps 3 4 5 7: dispatch/returns/WO-STUDYWATCH3/Gemini.md | -> dispatch/returns/WO-STUDYWATCH3/GPT.md
-         | PROPOSED by the channel coordinator 2026-12-23; owner asked
+         | owner yes 2026-12-23
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
