@@ -265,10 +265,10 @@ Grok look | WO-REVIEW981 NOTE-6 | check Claude's fixes for the breaks Vibe found
           | (tools/fieldreason, stacked on #1106): steps X1-X6; OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-6, at the end)
           | -> dispatch/returns/WO-REVIEW981/Grok-note6.md
-Grok look | WO-FIXCLAIM1 NOTE-2 | check Claude's fixes for the breaks Gemini and GPT found: JinnZ2 PR #979 at 29b8a6a3
-          | (tools/fixclaim): steps M1-M6; OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md (NOTE-2, at the end)
-          | -> dispatch/returns/WO-FIXCLAIM1/Grok-note2.md
+~~Grok look | WO-FIXCLAIM1 NOTE-2 | check Claude's fixes for the breaks Gemini and GPT found: JinnZ2 PR #979 at 29b8a6a3~~
+~~          | (tools/fixclaim): steps M1-M6; OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md (NOTE-2, at the end)~~
+~~          | -> dispatch/returns/WO-FIXCLAIM1/Grok-note2.md~~ RETURNED 2026-12-23 (PR 1128 merged at f5e76592: REVIEW_FAIL, NaN ranges, unit_map money, CHAIN word on gated units; fixes being built on PR #979)
 Grok look | WO-STUDYWATCH2 r3 | primary-page read of 3 rows of the 2026-12-16 study-watch file (JinnZ2 draft PR #894, Claude author):
           | G16-001 (UNU flood report), A16-017 (arXiv 2612.20512), A16-014 (Zenodo 25017496); verdict per row;
           | a page you cannot open = UNASSESSED / not read, never passed (GPT r2 and Gemini were both blocked on these)
