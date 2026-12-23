@@ -70,5 +70,34 @@ class GPTReview981Breaks990(unittest.TestCase):
         self.assertIn("liability", self.sc.classify("we'd be liable"))
 
 
+class GeminiReview981Note4PhysicalLimit(unittest.TestCase):
+    """Regression for Gemini WO-REVIEW981 note 4: with the shipped PRECEDENTS a named physical limit must show."""
+    PC = {"what": "bridge load", "physics": "steel yield"}
+
+    def test_limit_shows_beside_every_barrier_class(self):
+        for c, claim in (("turf_credit", "it's turf"), ("funding_who_pays", "who pays"), ("liability", "liability"),
+                         ("jurisdiction_mandate", "jurisdiction"), ("procedure_admin", "procedure"),
+                         ("data_ownership", "it's a data issue")):
+            r = sc.check(claim, physical_constraint=self.PC)
+            self.assertEqual([(x["barrier"], x["verdict"]) for x in r["per_class"]], [(c, "CHOICE")])
+            self.assertEqual((r["physical_limit"]["verdict"], r["physical_limit"]["what"]), ("STOP", "bridge load"))
+
+    def test_limit_shows_when_no_class_matches(self):
+        r = sc.check("the deck can't carry it", physical_constraint=self.PC)
+        self.assertEqual((r["classes"], r["per_class"]), (["VOID"], []))
+        self.assertEqual(r["physical_limit"]["verdict"], "STOP")
+
+    def test_incomplete_limit_is_void_and_never_raises(self):
+        for pc in ({}, {"what": "x"}, {"physics": "gravity"}, {"what": " ", "physics": "gravity"},
+                   {"what": "x", "physics": "void"}, {"what": 123, "physics": "gravity"}, "gravity", ["x"]):
+            for claim in ("who pays", "the deck can't carry it"):
+                self.assertEqual(sc.check(claim, physical_constraint=pc)["physical_limit"]["verdict"], "VOID", pc)
+
+    def test_no_limit_named_is_not_a_stop(self):
+        r = sc.check("who pays and nobody has done it")
+        self.assertEqual(r["physical_limit"]["verdict"], "NOT_STATED")
+        self.assertEqual(sc.assistant_self_test()["check"]["physical_limit"]["verdict"], "NOT_STATED")
+
+
 if __name__ == "__main__":
     unittest.main()

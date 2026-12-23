@@ -194,5 +194,41 @@ class GPTReview981Breaks983(unittest.TestCase):
         self.assertEqual(r["anchor"], k["anchor"])
 
 
+class GeminiReview981Note4PromiseGap(unittest.TestCase):
+    """Regression for Gemini WO-REVIEW981 note 4: an out-of-range delivered_fraction is VOID, never arithmetic."""
+
+    @staticmethod
+    def _p(name, backed, delivered):
+        return {"promise": name, "backed_by_structure": backed, "delivered_fraction": delivered, "outlet": "x"}
+
+    def test_gemini_input_is_void_not_negative_gap(self):
+        r = pl.promise_gap([self._p("a", False, 1.5)])
+        self.assertEqual((r["gap_units"], r["gap_units_is"], r["gap_unknown"]), (0.0, "floor", ["a"]))
+        self.assertTrue(any("outside 0..1: 1.5" in v for v in r["void"]))
+        self.assertTrue(r["verdict"].startswith("UNBACKED"))  # the backing is known; only the size is not
+
+    def test_out_of_range_does_not_cancel_a_real_gap(self):
+        r = pl.promise_gap([self._p("a", False, 1.5), self._p("b", False, 0.5)])
+        self.assertEqual((r["gap_units"], r["gap_units_is"], r["gap_unknown"]), (0.5, "floor", ["a"]))
+
+    def test_every_unusable_fraction(self):
+        for bad in (1.0000001, 50, -0.01, -1, float("nan"), float("inf"), float("-inf"), True, False, "0.5", "VOID", [1]):
+            r = pl.promise_gap([self._p("a", False, bad), self._p("b", False, 0.25)])
+            self.assertEqual((r["gap_units"], r["gap_units_is"]), (0.75, "floor"), bad)
+            self.assertTrue(any("delivered_fraction" in v for v in r["void"]), bad)
+            self.assertEqual(pl.promise_gap([self._p("a", True, bad)])["verdict"], "VOID", bad)
+            self.assertEqual(pl.promise_gap([self._p("a", None, bad)])["gap_unknown"], ["a"], bad)
+
+    def test_range_ends_still_count(self):
+        for d, gap in ((0, 1.0), (0.0, 1.0), (1, 0.0), (1.0, 0.0)):
+            r = pl.promise_gap([self._p("a", False, d)])
+            self.assertEqual((r["gap_units"], r["gap_units_is"], r["void"]), (gap, "complete", []), d)
+
+    def test_unreadable_backing_is_unknown_not_backed(self):
+        for b in ("VOID", "yes", "", 1, 0):
+            r = pl.promise_gap([self._p("a", b, 0.2)])
+            self.assertEqual((r["verdict"], r["gap_units_is"], r["gap_unknown"]), ("VOID", "floor", ["a"]), b)
+
+
 if __name__ == "__main__":
     unittest.main()

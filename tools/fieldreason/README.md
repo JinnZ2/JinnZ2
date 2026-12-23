@@ -1,5 +1,5 @@
-Status: PROPOSED. Built and tested 2026-12-19 (29 tests for items 1-12; 25 for the decision tools; 7 for the scanner; 8 for the vision sequence; 7 for the bridge output; 12 for the cab case, hand checks, climate and operator read; 7 for the stop check; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
-fixed 2026-12-19). Read by GPT (WO-REVIEW981, REVIEW_FAIL on all five PRs, eight breaks, all reproduced with GPT's inputs and fixed 2026-12-19, each with a regression test; GPT's remaining scope still open); not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
+Status: PROPOSED. Built and tested 2026-12-19 (29 tests for items 1-12; 30 for the decision tools; 7 for the scanner; 8 for the vision sequence; 7 for the bridge output; 12 for the cab case, hand checks, climate and operator read; 11 for the stop check; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
+fixed 2026-12-19). Read by GPT (WO-REVIEW981, REVIEW_FAIL on all five PRs, eight breaks, all reproduced with GPT's inputs and fixed 2026-12-19, each with a regression test; GPT's remaining scope still open). Fix check by Grok (2026-12-19) and Gemini (2026-12-23): all eight FIXED; Gemini's two side findings, promise_gap range and stop_check physical limit, fixed 2026-12-23 with regression tests and not yet read by another family; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
 written by: Claude (Anthropic family) · fieldreason · 2026-12-19 · co-authored, CC0
 source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received). Owner request,
 13:57 UTC: "if you look through this conversation and pull out the things that AIs should know, we could make
@@ -123,9 +123,11 @@ FILES
   structural_move.py   small structural move before the big fix: rank_moves() on Meadows' twelve places,
                        time_constant() for knowledge that leaves before it can move
   promise_load.py      promise_gap(): an unbacked promise widens a gap that is itself a load;
+                       delivered_fraction must be a finite number in 0..1 and backing True/False, else VOID with
+                       the reason and the gap is a floor: one bad number never cancels another promise's gap;
                        gradient(): a flow runs down a difference, motive NOT_REQUIRED (her correction)
   combine.py           one decision record, any subset of tools (these + the item 1-12 set), cross-links
-  test_decision_tools.py   25 tests
+  test_decision_tools.py   30 tests
   cases/decision_tools_2026-12-19.json   worked cases + the combined school demo
 
 RUN
@@ -387,10 +389,15 @@ has proven to be successful? What parts of that were not very successful? And so
 stop, or is somebody telling me to stop when there's no reason for the stop?"
 
 ```text
-FILES    stop_check.py, test_stop_check.py (7 tests), cases/stop_check_2026-12-19.json
+FILES    stop_check.py, test_stop_check.py (11 tests), cases/stop_check_2026-12-19.json
 INPUT    a barrier claim ("it's turf", "who pays", "liability", "procedure", "jurisdiction", "data") + domain
 OUTPUT   per barrier class: precedents that beat it, mechanism, what failed or decayed, sources
          CHOICE (precedent exists) | STOP (named physical constraint with its physics, no precedent) | VOID
+         physical_limit, its own axis beside the classes: STOP (limit named with its physics) | VOID (incomplete) |
+         NOT_STATED. Precedents beat barriers, not physics, so both show: CHOICE on who pays AND STOP on the named
+         physics. The tool does not check the physics; the STOP holds for the route and condition it is named on
+OPEN     the command line takes the claim only; a physical limit goes in through check(..., physical_constraint=...)
+         a class with no precedent still takes STOP from a limit that may not belong to it (GPT break 7, PROPOSED)
 LIBRARY  ICS/FIRESCOPE (1970 fires), EMAC (1996, P.L. 104-321), MABAS (WI 1987, SB642 2006), fusion centers
          (GAO 2007, 2010), FirstNet (P.L. 112-96, 2012), WisDOT county contracts (72 counties), I-35W 2021 failure
          (NTSB: 130 vehicles, 6 killed; contracted monitoring deficient)
