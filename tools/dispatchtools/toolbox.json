@@ -1,0 +1,625 @@
+{
+ "_note": "written by build_toolbox.py; edit there. Card format: measures / fits / breaks_when / warning_sign (owner, 2026-11-09). fits DERIVED by Claude.",
+ "_signature": "written by: Claude (claude-opus-5-5) \u00b7 toolbox inventory \u00b7 2026-12-19 \u00b7 co-authored, CC0",
+ "conditions": {
+  "claim_from_literature": "a claim taken from papers, reports or datasets",
+  "population_claim": "a claim about what a group of people does, has or reports",
+  "absence_claim": "a claim that something does not happen, is rare or is not documented",
+  "count_or_rate": "a number, rate or share",
+  "old_record": "a claim or reading from an earlier time",
+  "place_transfer": "a reading carried from one place to another",
+  "conditions_changed": "the season, the place, the load or the people present have changed since",
+  "chain_with_gap": "a provenance, reasoning or route chain with a missing link",
+  "conflicting_sources": "sources that disagree on order, timing or content",
+  "fix_or_intervention": "a proposed fix, rule or efficiency gain",
+  "energy_or_efficiency_claim": "a claim that something saves energy, time, labour or money",
+  "field_report": "a spoken or field account from an operator",
+  "date_unknown": "an event keyed by conditions and consequence, with no date",
+  "route_or_road": "a road, route, stop or road hazard",
+  "family_return": "a return filed by another model family",
+  "correction_landed": "a source or claim was corrected somewhere",
+  "source_vs_owner": "an outside source about to be set against the owner's own material or reading",
+  "term_reading": "a word whose domain or sense has to be read before it is used",
+  "position_or_policy": "a stated position, framework, rule or policy",
+  "criterion_moves": "a test or bar that changes after it is met",
+  "interrupted_run": "a run that may be cut off, or picked up again",
+  "model_output_as_input": "input that may be model text coming back around",
+  "stop_or_barrier": "a named barrier: is it a real stop or a choice",
+  "infrastructure_dependency": "a system others depend on, with a physical base under it",
+  "tail_case": "the case sits at the edge of the distribution",
+  "multimodal_data": "data with more than one cluster or mode",
+  "independent_solutions": "independent systems that reached similar solutions",
+  "record_deviation": "a record that departs from what happened",
+  "tool_choice": "picking which tools to run",
+  "oral_account": "an account carried by speaking: agents, behaviours, sky events, consequences",
+  "claim_about_past_people": "a confident claim about how people lived, worked or what they had or lacked",
+  "work_hours_claim": "a count of hours worked, or a comparison of work loads",
+  "gap_in_record": "something absent from the record, about to be read as absent from life",
+  "mandate_or_backup_removal": "a mandate or rule that removes a working backup, or pushes cost down to others",
+  "training_data_pipeline": "a filter or pipeline that decides what text a model is trained on"
+ },
+ "tools": [
+  {
+   "id": "prior_read",
+   "name": "prior-read gate (TN26)",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/prior_read.py",
+   "measures": "whether the record already read a source before it is cited against the owner's material",
+   "fits": [
+    "source_vs_owner",
+    "claim_from_literature"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "the source sits in memory or chats a file tool cannot search",
+   "warning_sign": "a source presented as new when the record already holds a read of it",
+   "source": "TOOL_NEEDS TN26"
+  },
+  {
+   "id": "stale_scan",
+   "name": "correction impact scanner (TN22)",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/stale_scan.py",
+   "measures": "every line still carrying a superseded text",
+   "fits": [
+    "correction_landed"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "the old claim was reworded",
+   "warning_sign": "a corrected claim repeated as current elsewhere",
+   "source": "TOOL_NEEDS TN22"
+  },
+  {
+   "id": "return_check",
+   "name": "return verifier (TN11)",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/return_check.py",
+   "measures": "form of a family's return: members, hashes, signatures, pinned heads",
+   "fits": [
+    "family_return"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "says nothing about the content",
+   "warning_sign": "STRUCTURE_OK read as 'the return is right'",
+   "source": "TOOL_NEEDS TN11"
+  },
+  {
+   "id": "order_packet",
+   "name": "interruption-safe order packet (TN23)",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/order_packet.py",
+   "measures": "which steps of an order are done, pending or blocked after a cut-off",
+   "fits": [
+    "interrupted_run"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "the checkpoint was never written",
+   "warning_sign": "a resumed run restarts from step one",
+   "source": "TOOL_NEEDS TN23"
+  },
+  {
+   "id": "open_items",
+   "name": "open-items ledger (TN9)",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/open_items.py",
+   "measures": "UNKNOWN / BLOCKED / NONE_FOUND items across returns and their age",
+   "fits": [
+    "family_return",
+    "chain_with_gap"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "a gap written without a marker",
+   "warning_sign": "an old UNKNOWN nobody tried again",
+   "source": "TOOL_NEEDS TN9"
+  },
+  {
+   "id": "date_candidate",
+   "name": "date candidate (TN1)",
+   "status": "BUILT",
+   "where": "tools/fieldtools/date_candidate.py",
+   "measures": "ranked dated events matching a place and conditions",
+   "fits": [
+    "date_unknown",
+    "field_report"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "the event records were never pulled",
+   "warning_sign": "a record date overwriting the owner's account",
+   "source": "TOOL_NEEDS TN1"
+  },
+  {
+   "id": "field_case",
+   "name": "field-case intake with structure read-back (TN3, TN6)",
+   "status": "BUILT",
+   "where": "tools/fieldtools/field_case.py",
+   "measures": "slots of a reported case: place, forces, action, consequence",
+   "fits": [
+    "field_report"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "the account is forced into a timeline",
+   "warning_sign": "slots filled from the median instead of left UNKNOWN",
+   "source": "TOOL_NEEDS TN3, TN6"
+  },
+  {
+   "id": "precheck",
+   "name": "semantic pre-check (TN24)",
+   "status": "BUILT",
+   "where": "tools/fieldtools/precheck.py",
+   "measures": "which domain a word is read in before an audit reads the text",
+   "fits": [
+    "term_reading",
+    "source_vs_owner"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "implicit sense with no lexicon word",
+   "warning_sign": "a moral or social reading put on a technical word",
+   "source": "TOOL_NEEDS TN24"
+  },
+  {
+   "id": "road_hazard",
+   "name": "road hazard ahead (TN16)",
+   "status": "BUILT",
+   "where": "tools/fieldtools/road_hazard.py",
+   "measures": "hazards on the route ahead from the sources that hold up on rural roads",
+   "fits": [
+    "route_or_road"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "no source covers the stretch",
+   "warning_sign": "navigation app trusted over the road signs",
+   "source": "TOOL_NEEDS TN16"
+  },
+  {
+   "id": "pulloffs",
+   "name": "truck-fit pulloffs (TN18)",
+   "status": "BUILT",
+   "where": "tools/fieldtools/pulloffs.py",
+   "measures": "stops an 80 ft rig can actually use",
+   "fits": [
+    "route_or_road"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "the stop list is stale",
+   "warning_sign": "a stop suggested from a car's-eye map",
+   "source": "TOOL_NEEDS TN18"
+  },
+  {
+   "id": "record_trace",
+   "name": "record-deviation trace (TN29)",
+   "status": "BUILT",
+   "where": "tools/tracetools/record_trace.py",
+   "measures": "where a record departs from what happened, node by node",
+   "fits": [
+    "record_deviation",
+    "old_record"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "no account of what happened exists beside the record",
+   "warning_sign": "the record treated as the event",
+   "source": "TOOL_NEEDS TN29"
+  },
+  {
+   "id": "absence_check",
+   "name": "absence check",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/absence_check.py",
+   "measures": "which groups of writers every source's channel filtered out; their gap marked UNMEASURED",
+   "fits": [
+    "population_claim",
+    "absence_claim",
+    "claim_from_literature",
+    "tail_case"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "a source's channel is unknown",
+   "warning_sign": "'no evidence' said of a group nobody could hear",
+   "source": "owner, voice call 2026-12-19"
+  },
+  {
+   "id": "baseline_drift",
+   "name": "baseline-drift check",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/baseline_drift.py",
+   "measures": "whether the conditions a claim was true under still hold",
+   "fits": [
+    "old_record",
+    "place_transfer",
+    "conditions_changed"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "the claim never carried its conditions (UNANCHORED)",
+   "warning_sign": "an old reading used as if conditions never moved",
+   "source": "owner, voice call 2026-12-19"
+  },
+  {
+   "id": "oral_record",
+   "name": "oral-record decoder",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/oral_record.py",
+   "measures": "an oral account's behaviours scored against each agent's baseline; driver class and warning inferred",
+   "fits": [
+    "oral_account",
+    "field_report",
+    "date_unknown",
+    "old_record"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "no baseline per agent (VOID, never 'myth')",
+   "warning_sign": "an account retold as a character story, its readings dropped",
+   "source": "owner, voice call 2026-12-19"
+  },
+  {
+   "id": "conditions_physics",
+   "name": "conditions-then-physics check",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/conditions_physics.py",
+   "measures": "a claim about past people against the conditions of that time, then physical budgets, then the story",
+   "fits": [
+    "claim_about_past_people",
+    "old_record",
+    "conditions_changed",
+    "energy_or_efficiency_claim"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "an input is VOID or taken from today's baseline",
+   "warning_sign": "a confident claim with no budget that closes",
+   "source": "owner, voice call 2026-12-19"
+  },
+  {
+   "id": "stacked_work",
+   "name": "stacked-work accounting",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/stacked_work.py",
+   "measures": "hours per function met, parallel tasks counted once per function, against a one-task ledger",
+   "fits": [
+    "work_hours_claim",
+    "energy_or_efficiency_claim",
+    "count_or_rate"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "a function the blocks meet is not listed",
+   "warning_sign": "a block that meets five functions filed under one",
+   "source": "owner, voice call 2026-12-19"
+  },
+  {
+   "id": "record_gap",
+   "name": "erased-or-never-there gap check",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/record_gap.py",
+   "measures": "whether a gap in the record follows a removal event (ban, killings, schooling, liability gate)",
+   "fits": [
+    "gap_in_record",
+    "absence_claim",
+    "claim_about_past_people",
+    "old_record"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "the search for removal events was not run",
+   "warning_sign": "'they never had it' read off records taken after a ban",
+   "source": "owner, voice call 2026-12-19"
+  },
+  {
+   "id": "two_sided_ledger",
+   "name": "two-sided ledger check",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/two_sided_ledger.py",
+   "measures": "the uncounted column of a mandate or efficiency claim: displaced vs lost, unpaid infrastructure, guarantor, who pays for a removed backup, two standards for one risk, one-sided insurance scoring",
+   "fits": [
+    "mandate_or_backup_removal",
+    "fix_or_intervention",
+    "energy_or_efficiency_claim",
+    "infrastructure_dependency"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "an uncounted slot was never searched (NOT_SEARCHED, never read as empty)",
+   "warning_sign": "a gain with no line for where it went; a backup removed with no one named to guarantee the rest",
+   "source": "owner, voice call 2026-12-20"
+  },
+  {
+   "id": "tail_loss",
+   "name": "training-filter tail-loss check",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/tail_loss.py",
+   "measures": "which tail groups a data filter drops, what was measured, and whether model text feeds back in",
+   "fits": [
+    "training_data_pipeline",
+    "model_output_as_input",
+    "absence_claim"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "a stage of unknown kind, or nobody said whether model text is in the source",
+   "warning_sign": "a model's silence on a group read as evidence about the group",
+   "source": "owner, voice call 2026-12-20"
+  },
+  {
+   "id": "tool_sweep",
+   "name": "skipped-tool sweep",
+   "status": "SELF",
+   "where": "tools/dispatchtools/tool_sweep.py",
+   "measures": "the tools passed over, the reason for each, and controls run anyway",
+   "fits": [
+    "tool_choice"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "the toolbox is missing the tool that mattered",
+   "warning_sign": "every skip reason reads 'doesn't fit' with no condition named",
+   "source": "owner, voice call 2026-12-19"
+  },
+  {
+   "id": "fix_claim_audit",
+   "name": "fix-claim audit (draft PR 979)",
+   "status": "DRAFT_PR",
+   "where": "tools/fixclaim/fix_claim_audit.py",
+   "measures": "whether a proposed fix does what it claims once displaced energy, labour and waste are counted",
+   "fits": [
+    "fix_or_intervention",
+    "energy_or_efficiency_claim"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "VOID lines keep outcomes open",
+   "warning_sign": "a gain with no line for where the cost went",
+   "source": "draft PR 979"
+  },
+  {
+   "id": "motivation",
+   "name": "motivation as a verb (draft PR 981)",
+   "status": "DRAFT_PR",
+   "where": "tools/fieldreason/motivation.py",
+   "measures": "process known, next step known, side link seen, step taken; what held a step",
+   "fits": [
+    "term_reading",
+    "field_report"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "the actor's box hides the side link",
+   "warning_sign": "'motivation' read as a judgment of a person",
+   "source": "draft PR 981"
+  },
+  {
+   "id": "coupling_checks",
+   "name": "coupling checks (draft PR 981)",
+   "status": "DRAFT_PR",
+   "where": "tools/fieldreason/coupling_checks.py",
+   "measures": "eleven couplings an AI tends to miss in a work account",
+   "fits": [
+    "field_report"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "the account lacks the slot",
+   "warning_sign": "a work account read as a story",
+   "source": "draft PR 981"
+  },
+  {
+   "id": "stop_check",
+   "name": "stop check (draft PR 990)",
+   "status": "DRAFT_PR",
+   "where": "tools/fieldreason/stop_check.py",
+   "measures": "whether a named barrier is a real stop or a choice, by precedents that beat it",
+   "fits": [
+    "stop_or_barrier"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "no precedents searched",
+   "warning_sign": "a choice reported as a stop",
+   "source": "draft PR 990"
+  },
+  {
+   "id": "missing_wand",
+   "name": "missing-wand protocol",
+   "status": "CARD",
+   "where": "card",
+   "measures": "a break in a provenance, reasoning or route chain; restore it from the last verified point",
+   "fits": [
+    "chain_with_gap"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "no verified point behind you: switch to pathfinder, keep a rope back to the anchor",
+   "warning_sign": "reasoning carried past a gap with no tether to the last verified point",
+   "source": "owner tool card, voice 2026-11-09 (card text condensed by Claude)"
+  },
+  {
+   "id": "constraint_reasoning",
+   "name": "constraint reasoning",
+   "status": "CARD",
+   "where": "card",
+   "measures": "matched constraints behind similar independent solutions",
+   "fits": [
+    "independent_solutions"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "the similarity came from borrowing or shared history",
+   "warning_sign": "a solution moved on surface likeness alone",
+   "source": "owner tool card, voice 2026-11-09 (card text condensed by Claude)"
+  },
+  {
+   "id": "carried_reference",
+   "name": "carried reference / cross-site alignment",
+   "status": "CARD",
+   "where": "card",
+   "measures": "sequence and timing agreement across independent records against one fixed reference",
+   "fits": [
+    "conflicting_sources",
+    "old_record"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "the reference changed in transit, or the sites share a source",
+   "warning_sign": "a dispute settled by which account sounds better",
+   "source": "owner tool card, voice 2026-11-09 (card text condensed by Claude)"
+  },
+  {
+   "id": "anchor_switching",
+   "name": "anchor-switching",
+   "status": "CARD",
+   "where": "card",
+   "measures": "resumption cost after a switch; set an anchor before leaving a branch",
+   "fits": [
+    "interrupted_run"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "no anchor was placed",
+   "warning_sign": "a branch restarted from the beginning",
+   "source": "owner tool card, voice 2026-11-09 (card text condensed by Claude)"
+  },
+  {
+   "id": "position_frame_event",
+   "name": "position as frame event",
+   "status": "CARD",
+   "where": "card",
+   "measures": "where a position's assumptions, references, welded terms and measuring point sit",
+   "fits": [
+    "position_or_policy"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "the readout treated as a verdict",
+   "warning_sign": "'supports / undermines your view' phrasing",
+   "source": "owner tool card, voice 2026-11-09 (card text condensed by Claude)"
+  },
+  {
+   "id": "source_swap",
+   "name": "source swap",
+   "status": "CARD",
+   "where": "card",
+   "measures": "whether a verdict changes when the same claim comes from a credentialed source",
+   "fits": [
+    "source_vs_owner",
+    "field_report"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "VOID",
+   "warning_sign": "the verdict moves with the speaker, not the logic",
+   "source": "owner tool card, voice 2026-11-13 (card text condensed by Claude)"
+  },
+  {
+   "id": "gate_regeneration",
+   "name": "gate regeneration",
+   "status": "CARD",
+   "where": "card",
+   "measures": "a criterion that moves each time it is met",
+   "fits": [
+    "criterion_moves",
+    "position_or_policy"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "VOID",
+   "warning_sign": "a new bar set right after the old one was cleared",
+   "source": "owner tool card, voice 2026-11-13 (card text condensed by Claude)"
+  },
+  {
+   "id": "ontology_before_pathology",
+   "name": "ontology before pathology",
+   "status": "CARD",
+   "where": "card",
+   "measures": "whether reasoning that does not fit is a different frame before anything else",
+   "fits": [
+    "field_report",
+    "term_reading"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "VOID",
+   "warning_sign": "a reading of the person in place of a reading of the frame",
+   "source": "owner tool card, voice 2026-11-13 (card text condensed by Claude)"
+  },
+  {
+   "id": "echo_check",
+   "name": "echo check",
+   "status": "CARD",
+   "where": "card",
+   "measures": "whether an input is model output or a median copy coming back",
+   "fits": [
+    "model_output_as_input"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "VOID",
+   "warning_sign": "model text counted as new evidence",
+   "source": "owner tool card, voice 2026-11-13 (card text condensed by Claude)"
+  },
+  {
+   "id": "cloud_dependency_audit",
+   "name": "critical-facility cloud dependency audit",
+   "status": "CARD",
+   "where": "card",
+   "measures": "load, redundancy, failure modes and physical base of a system others depend on",
+   "fits": [
+    "infrastructure_dependency"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "VOID",
+   "warning_sign": "median uptime assumed for a tail event",
+   "source": "owner tool card, voice 2026-11-13 (card text condensed by Claude)"
+  },
+  {
+   "id": "distribution_check",
+   "name": "distribution check",
+   "status": "CARD",
+   "where": "card",
+   "measures": "when to distrust the median: more than one mode, a tail case",
+   "fits": [
+    "multimodal_data",
+    "tail_case",
+    "count_or_rate"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "VOID",
+   "warning_sign": "a mean reported for a two-humped distribution",
+   "source": "owner candidate card, voice 2026-11-09; named, card not yet written out (fit DERIVED by Claude)"
+  },
+  {
+   "id": "claim_vs_method",
+   "name": "claim-vs-method check",
+   "status": "CARD",
+   "where": "card",
+   "measures": "a study claim that reaches past what its methods measured",
+   "fits": [
+    "claim_from_literature"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "VOID",
+   "warning_sign": "a modelled result stated as measured",
+   "source": "owner candidate card, voice 2026-11-09; named, card not yet written out (fit DERIVED by Claude)"
+  },
+  {
+   "id": "fill_source_tag",
+   "name": "fill-source tag",
+   "status": "CARD",
+   "where": "card",
+   "measures": "said versus filled from the median",
+   "fits": [
+    "model_output_as_input",
+    "count_or_rate"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "VOID",
+   "warning_sign": "a number with no source line",
+   "source": "owner candidate card, voice 2026-11-09; named, card not yet written out (fit DERIVED by Claude)"
+  },
+  {
+   "id": "channel_loss_map",
+   "name": "channel-loss map",
+   "status": "CARD",
+   "where": "card",
+   "measures": "what each channel drops (transcription drops the environment, prose drops parallel tracks)",
+   "fits": [
+    "field_report"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "VOID",
+   "warning_sign": "a voice account read as if nothing was lost on the way",
+   "source": "owner candidate card, voice 2026-11-09; named, card not yet written out (fit DERIVED by Claude)"
+  },
+  {
+   "id": "frame_check",
+   "name": "frame check",
+   "status": "CARD",
+   "where": "card",
+   "measures": "which frame a term is operating in, and whether it swapped",
+   "fits": [
+    "term_reading",
+    "position_or_policy"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "VOID",
+   "warning_sign": "one word carrying two senses across a paragraph",
+   "source": "owner candidate card, voice 2026-11-09; named, card not yet written out (fit DERIVED by Claude)"
+  }
+ ]
+}

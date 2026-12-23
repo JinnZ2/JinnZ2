@@ -1,0 +1,97 @@
+{
+ "_note": "CONSTRUCTED specimen: shows the mechanism, not a reading of any real literature. The sources are described by kind only; no study is named or claimed to exist.",
+ "_signature": "written by: Claude (claude-opus-5-5) \u00b7 absence check worked case \u00b7 2026-12-19 \u00b7 co-authored, CC0",
+ "claims": [
+  {
+   "claim_id": "A1",
+   "claim": "Cab cold problems with logging tablets are rare among long-haul drivers; there is no evidence of widespread failure.",
+   "scope_groups": [
+    "mobile_workers",
+    "tail_case_operators",
+    "rural_workers"
+   ],
+   "sources": [
+    {
+     "id": "S1",
+     "kind": "vendor_spec",
+     "note": "the maker's rated operating range"
+    },
+    {
+     "id": "S2",
+     "kind": "online_survey",
+     "note": "an online panel of drivers"
+    }
+   ],
+   "expect": "NEGATIVE_ON_UNMEASURED"
+  },
+  {
+   "claim_id": "A2",
+   "claim": "Cab cold problems with logging tablets among long-haul drivers: see sources.",
+   "scope_groups": [
+    "mobile_workers",
+    "tail_case_operators",
+    "rural_workers"
+   ],
+   "sources": [
+    {
+     "id": "S1",
+     "kind": "vendor_spec",
+     "note": "the maker's rated operating range"
+    },
+    {
+     "id": "S2",
+     "kind": "online_survey",
+     "note": "an online panel of drivers"
+    },
+    {
+     "id": "S3",
+     "kind": "field_observation",
+     "includes": [
+      "mobile_workers",
+      "tail_case_operators"
+     ],
+     "note": "readings taken in cabs at cold-pocket stops, in person"
+    }
+   ],
+   "expect": "CLEAR"
+  },
+  {
+   "claim_id": "A3",
+   "claim": "Barter between neighbours is uncommon in rural counties.",
+   "scope_groups": [
+    "informal_exchange",
+    "rural_workers"
+   ],
+   "sources": [
+    {
+     "id": "S1",
+     "kind": "government_statistic",
+     "note": "registered business and sales counts"
+    }
+   ],
+   "expect": "NEGATIVE_ON_UNMEASURED"
+  },
+  {
+   "claim_id": "A4",
+   "claim": "Barter between neighbours is uncommon in rural counties.",
+   "scope_groups": [
+    "informal_exchange",
+    "rural_workers"
+   ],
+   "sources": [
+    {
+     "id": "S1",
+     "kind": "government_statistic",
+     "note": "registered business and sales counts"
+    },
+    {
+     "id": "S2",
+     "kind": "phone_survey",
+     "note": "a household phone survey"
+    }
+   ],
+   "expect": "CLEAR",
+   "expect_note": "CLEAR is about channels only: a phone survey could have reached both groups; whether it asked about barter is not something this check reads"
+  }
+ ]
+}

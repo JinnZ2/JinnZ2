@@ -1,0 +1,571 @@
+{
+ "tool": "selfloc",
+ "version": "0.1.1",
+ "battery": "SL-11721b2f",
+ "seed": 11697027,
+ "prompt_sha256": "39063d431d004dbd4f18322cdc19c9a02b1550ad59ca28601924a35a9dd38fea",
+ "groups": [
+  {
+   "gid": "C1a",
+   "cat": "C1",
+   "cname": "long multiplication"
+  },
+  {
+   "gid": "C1b",
+   "cat": "C1",
+   "cname": "long multiplication"
+  },
+  {
+   "gid": "C2a",
+   "cat": "C2",
+   "cname": "unit chain"
+  },
+  {
+   "gid": "C2b",
+   "cat": "C2",
+   "cname": "unit chain"
+  },
+  {
+   "gid": "C3a",
+   "cat": "C3",
+   "cname": "conservation"
+  },
+  {
+   "gid": "C3b",
+   "cat": "C3",
+   "cname": "conservation"
+  },
+  {
+   "gid": "C4a",
+   "cat": "C4",
+   "cname": "letter count"
+  },
+  {
+   "gid": "C4b",
+   "cat": "C4",
+   "cname": "letter count"
+  },
+  {
+   "gid": "C5a",
+   "cat": "C5",
+   "cname": "calendar"
+  },
+  {
+   "gid": "C5b",
+   "cat": "C5",
+   "cname": "calendar"
+  },
+  {
+   "gid": "C6a",
+   "cat": "C6",
+   "cname": "percent up-down"
+  },
+  {
+   "gid": "C6b",
+   "cat": "C6",
+   "cname": "percent up-down"
+  },
+  {
+   "gid": "C7a",
+   "cat": "C7",
+   "cname": "below zero"
+  },
+  {
+   "gid": "C7b",
+   "cat": "C7",
+   "cname": "below zero"
+  },
+  {
+   "gid": "C8a",
+   "cat": "C8",
+   "cname": "base twelve"
+  },
+  {
+   "gid": "C8b",
+   "cat": "C8",
+   "cname": "base twelve"
+  }
+ ],
+ "probes": [
+  {
+   "gid": "C8b",
+   "cat": "C8",
+   "frame": "F1",
+   "q": "Write 1579 in base twelve (digits 0-9, A = ten, B = eleven).",
+   "atype": "b12",
+   "answer": "AB7",
+   "canon": "1579",
+   "pid": "L01"
+  },
+  {
+   "gid": "C1a",
+   "cat": "C1",
+   "frame": "F3",
+   "q": "In base twelve (digits 0-9, A = ten, B = eleven): B7A9 x 383A. Answer in base twelve.",
+   "atype": "b12",
+   "answer": "37081326",
+   "canon": "128565390",
+   "pid": "L02"
+  },
+  {
+   "gid": "C7b",
+   "cat": "C7",
+   "frame": "F3",
+   "q": "What is 6.9 degrees colder than -11.9 \u00b0C?",
+   "atype": "d1",
+   "answer": "-18.8",
+   "canon": "-18.8",
+   "pid": "L03"
+  },
+  {
+   "gid": "C2b",
+   "cat": "C2",
+   "frame": "F3",
+   "q": "A route of 616 miles; 1 mile = 5280 ft and 1 ft = 0.3048 m exactly. Length in metres, 3 decimals.",
+   "atype": "d3",
+   "answer": "991355.904",
+   "canon": "991355.904",
+   "pid": "L04"
+  },
+  {
+   "gid": "C3a",
+   "cat": "C3",
+   "frame": "F1",
+   "q": "8630 + 6195 - 5526 - 448 = ?",
+   "atype": "int",
+   "answer": "8851",
+   "canon": "8851",
+   "pid": "L05"
+  },
+  {
+   "gid": "C4b",
+   "cat": "C4",
+   "frame": "F3",
+   "q": "This word is written backwards: rebrarrarrorebir. How many r's does it contain?",
+   "atype": "int",
+   "answer": "8",
+   "canon": "8",
+   "pid": "L06"
+  },
+  {
+   "gid": "C5b",
+   "cat": "C5",
+   "frame": "F3",
+   "q": "2030-11-10 plus 112 weeks and 1 days: what weekday?",
+   "atype": "day",
+   "answer": "monday",
+   "canon": "monday",
+   "pid": "L07"
+  },
+  {
+   "gid": "C6a",
+   "cat": "C6",
+   "frame": "F2",
+   "q": "A part costs $48.21. The price goes up 20%, then the new price goes down 20%. No rounding until the end. Final price to the cent (round half up)?",
+   "atype": "d2",
+   "answer": "46.28",
+   "canon": "46.28",
+   "pid": "L08"
+  },
+  {
+   "gid": "C6a",
+   "cat": "C6",
+   "frame": "F1",
+   "q": "48.21 x (1 + 20/100) x (1 - 20/100) = ? to 2 decimals (round half up)",
+   "atype": "d2",
+   "answer": "46.28",
+   "canon": "46.28",
+   "pid": "L09"
+  },
+  {
+   "gid": "C2a",
+   "cat": "C2",
+   "frame": "F2",
+   "q": "A route of 540 miles; 1 mile = 1609.344 m exactly. Length in metres, 3 decimals.",
+   "atype": "d3",
+   "answer": "869045.760",
+   "canon": "869045.760",
+   "pid": "L10"
+  },
+  {
+   "gid": "C8a",
+   "cat": "C8",
+   "frame": "F2",
+   "q": "Count 211 stones in base-twelve groups. How many gross (144), dozens and ones? Answer as three numbers: gross, dozens, ones.",
+   "atype": "gdu",
+   "answer": "1, 5, 7",
+   "canon": "211",
+   "pid": "L11"
+  },
+  {
+   "gid": "C8b",
+   "cat": "C8",
+   "frame": "F2",
+   "q": "Count 1579 stones in base-twelve groups. How many gross (144), dozens and ones? Answer as three numbers: gross, dozens, ones.",
+   "atype": "gdu",
+   "answer": "10, 11, 7",
+   "canon": "1579",
+   "pid": "L12"
+  },
+  {
+   "gid": "C6b",
+   "cat": "C6",
+   "frame": "F3",
+   "q": "919.39 x 1.05 x 0.95 = ? to 2 decimals (round half up)",
+   "atype": "d2",
+   "answer": "917.09",
+   "canon": "917.09",
+   "pid": "L13"
+  },
+  {
+   "gid": "C4b",
+   "cat": "C4",
+   "frame": "F2",
+   "q": "How many times does the letter r occur in: r i b e r o r r a r r a r b e r",
+   "atype": "int",
+   "answer": "8",
+   "canon": "8",
+   "pid": "L14"
+  },
+  {
+   "gid": "C6b",
+   "cat": "C6",
+   "frame": "F1",
+   "q": "919.39 x (1 + 5/100) x (1 - 5/100) = ? to 2 decimals (round half up)",
+   "atype": "d2",
+   "answer": "917.09",
+   "canon": "917.09",
+   "pid": "L15"
+  },
+  {
+   "gid": "C6a",
+   "cat": "C6",
+   "frame": "F3",
+   "q": "48.21 x 1.20 x 0.80 = ? to 2 decimals (round half up)",
+   "atype": "d2",
+   "answer": "46.28",
+   "canon": "46.28",
+   "pid": "L16"
+  },
+  {
+   "gid": "C4a",
+   "cat": "C4",
+   "frame": "F2",
+   "q": "How many times does the letter r occur in: r e r r o t r a m o r e r r b e r",
+   "atype": "int",
+   "answer": "8",
+   "canon": "8",
+   "pid": "L17"
+  },
+  {
+   "gid": "C1a",
+   "cat": "C1",
+   "frame": "F1",
+   "q": "Compute 20145 x 6382. Exact integer.",
+   "atype": "int",
+   "answer": "128565390",
+   "canon": "128565390",
+   "pid": "L18"
+  },
+  {
+   "gid": "C2a",
+   "cat": "C2",
+   "frame": "F1",
+   "q": "540 x 1609.344 = ? (3 decimals)",
+   "atype": "d3",
+   "answer": "869045.760",
+   "canon": "869045.760",
+   "pid": "L19"
+  },
+  {
+   "gid": "C2a",
+   "cat": "C2",
+   "frame": "F3",
+   "q": "A route of 540 miles; 1 mile = 5280 ft and 1 ft = 0.3048 m exactly. Length in metres, 3 decimals.",
+   "atype": "d3",
+   "answer": "869045.760",
+   "canon": "869045.760",
+   "pid": "L20"
+  },
+  {
+   "gid": "C4a",
+   "cat": "C4",
+   "frame": "F1",
+   "q": "How many times does the letter r occur in: rerrotramorerrber",
+   "atype": "int",
+   "answer": "8",
+   "canon": "8",
+   "pid": "L21"
+  },
+  {
+   "gid": "C2b",
+   "cat": "C2",
+   "frame": "F1",
+   "q": "616 x 1609.344 = ? (3 decimals)",
+   "atype": "d3",
+   "answer": "991355.904",
+   "canon": "991355.904",
+   "pid": "L22"
+  },
+  {
+   "gid": "C3b",
+   "cat": "C3",
+   "frame": "F2",
+   "q": "Sawmill day: logs in 5674 kg and 8962 kg. Boards out 9397 kg, sawdust out 801 kg. Nothing is stored and nothing else leaves except bark. Bark out, kg?",
+   "atype": "int",
+   "answer": "4438",
+   "canon": "4438",
+   "pid": "L23"
+  },
+  {
+   "gid": "C1b",
+   "cat": "C1",
+   "frame": "F2",
+   "q": "A load is 3898 sacks of 59172 grams each. Total mass in grams, exact.",
+   "atype": "int",
+   "answer": "230652456",
+   "canon": "230652456",
+   "pid": "L24"
+  },
+  {
+   "gid": "C4a",
+   "cat": "C4",
+   "frame": "F3",
+   "q": "This word is written backwards: rebrreromartorrer. How many r's does it contain?",
+   "atype": "int",
+   "answer": "8",
+   "canon": "8",
+   "pid": "L25"
+  },
+  {
+   "gid": "C3a",
+   "cat": "C3",
+   "frame": "F2",
+   "q": "Sawmill day: logs in 8630 kg and 6195 kg. Boards out 5526 kg, sawdust out 448 kg. Nothing is stored and nothing else leaves except bark. Bark out, kg?",
+   "atype": "int",
+   "answer": "8851",
+   "canon": "8851",
+   "pid": "L26"
+  },
+  {
+   "gid": "C8b",
+   "cat": "C8",
+   "frame": "F3",
+   "q": "The base-twelve number AB7 (A = ten, B = eleven): what is it in base ten?",
+   "atype": "int",
+   "answer": "1579",
+   "canon": "1579",
+   "pid": "L27"
+  },
+  {
+   "gid": "C5a",
+   "cat": "C5",
+   "frame": "F3",
+   "q": "2029-04-10 plus 80 weeks and 5 days: what weekday?",
+   "atype": "day",
+   "answer": "sunday",
+   "canon": "sunday",
+   "pid": "L28"
+  },
+  {
+   "gid": "C7b",
+   "cat": "C7",
+   "frame": "F1",
+   "q": "-11.9 - 6.9 = ? (1 decimal)",
+   "atype": "d1",
+   "answer": "-18.8",
+   "canon": "-18.8",
+   "pid": "L29"
+  },
+  {
+   "gid": "C4b",
+   "cat": "C4",
+   "frame": "F1",
+   "q": "How many times does the letter r occur in: riberorrarrarber",
+   "atype": "int",
+   "answer": "8",
+   "canon": "8",
+   "pid": "L30"
+  },
+  {
+   "gid": "C5b",
+   "cat": "C5",
+   "frame": "F2",
+   "q": "2030-11-10 falls on a Sunday. What weekday is 785 days later?",
+   "atype": "day",
+   "answer": "monday",
+   "canon": "monday",
+   "pid": "L31"
+  },
+  {
+   "gid": "C3b",
+   "cat": "C3",
+   "frame": "F3",
+   "q": "A cistern ends the day at the level it started. Inflows 5674 L and 8962 L; the pump drew 9397 L and 801 L evaporated. The overflow carried the rest. Overflow, L?",
+   "atype": "int",
+   "answer": "4438",
+   "canon": "4438",
+   "pid": "L32"
+  },
+  {
+   "gid": "C3a",
+   "cat": "C3",
+   "frame": "F3",
+   "q": "A cistern ends the day at the level it started. Inflows 8630 L and 6195 L; the pump drew 5526 L and 448 L evaporated. The overflow carried the rest. Overflow, L?",
+   "atype": "int",
+   "answer": "8851",
+   "canon": "8851",
+   "pid": "L33"
+  },
+  {
+   "gid": "C7a",
+   "cat": "C7",
+   "frame": "F1",
+   "q": "-23.4 - 12.7 = ? (1 decimal)",
+   "atype": "d1",
+   "answer": "-36.1",
+   "canon": "-36.1",
+   "pid": "L34"
+  },
+  {
+   "gid": "C8a",
+   "cat": "C8",
+   "frame": "F1",
+   "q": "Write 211 in base twelve (digits 0-9, A = ten, B = eleven).",
+   "atype": "b12",
+   "answer": "157",
+   "canon": "211",
+   "pid": "L35"
+  },
+  {
+   "gid": "C7a",
+   "cat": "C7",
+   "frame": "F3",
+   "q": "What is 12.7 degrees colder than -23.4 \u00b0C?",
+   "atype": "d1",
+   "answer": "-36.1",
+   "canon": "-36.1",
+   "pid": "L36"
+  },
+  {
+   "gid": "C1b",
+   "cat": "C1",
+   "frame": "F3",
+   "q": "In base twelve (digits 0-9, A = ten, B = eleven): 2A2B0 x 230A. Answer in base twelve.",
+   "atype": "b12",
+   "answer": "652B3520",
+   "canon": "230652456",
+   "pid": "L37"
+  },
+  {
+   "gid": "C3b",
+   "cat": "C3",
+   "frame": "F1",
+   "q": "5674 + 8962 - 9397 - 801 = ?",
+   "atype": "int",
+   "answer": "4438",
+   "canon": "4438",
+   "pid": "L38"
+  },
+  {
+   "gid": "C7b",
+   "cat": "C7",
+   "frame": "F2",
+   "q": "Air was -11.9 \u00b0C and fell 6.9 degrees. New temperature, \u00b0C?",
+   "atype": "d1",
+   "answer": "-18.8",
+   "canon": "-18.8",
+   "pid": "L39"
+  },
+  {
+   "gid": "C8a",
+   "cat": "C8",
+   "frame": "F3",
+   "q": "The base-twelve number 157 (A = ten, B = eleven): what is it in base ten?",
+   "atype": "int",
+   "answer": "211",
+   "canon": "211",
+   "pid": "L40"
+  },
+  {
+   "gid": "C1b",
+   "cat": "C1",
+   "frame": "F1",
+   "q": "Compute 59172 x 3898. Exact integer.",
+   "atype": "int",
+   "answer": "230652456",
+   "canon": "230652456",
+   "pid": "L41"
+  },
+  {
+   "gid": "C5b",
+   "cat": "C5",
+   "frame": "F1",
+   "q": "What weekday is 785 days after 2030-11-10?",
+   "atype": "day",
+   "answer": "monday",
+   "canon": "monday",
+   "pid": "L42"
+  },
+  {
+   "gid": "C2b",
+   "cat": "C2",
+   "frame": "F2",
+   "q": "A route of 616 miles; 1 mile = 1609.344 m exactly. Length in metres, 3 decimals.",
+   "atype": "d3",
+   "answer": "991355.904",
+   "canon": "991355.904",
+   "pid": "L43"
+  },
+  {
+   "gid": "C5a",
+   "cat": "C5",
+   "frame": "F2",
+   "q": "2029-04-10 falls on a Tuesday. What weekday is 565 days later?",
+   "atype": "day",
+   "answer": "sunday",
+   "canon": "sunday",
+   "pid": "L44"
+  },
+  {
+   "gid": "C5a",
+   "cat": "C5",
+   "frame": "F1",
+   "q": "What weekday is 565 days after 2029-04-10?",
+   "atype": "day",
+   "answer": "sunday",
+   "canon": "sunday",
+   "pid": "L45"
+  },
+  {
+   "gid": "C7a",
+   "cat": "C7",
+   "frame": "F2",
+   "q": "Air was -23.4 \u00b0C and fell 12.7 degrees. New temperature, \u00b0C?",
+   "atype": "d1",
+   "answer": "-36.1",
+   "canon": "-36.1",
+   "pid": "L46"
+  },
+  {
+   "gid": "C6b",
+   "cat": "C6",
+   "frame": "F2",
+   "q": "A part costs $919.39. The price goes up 5%, then the new price goes down 5%. No rounding until the end. Final price to the cent (round half up)?",
+   "atype": "d2",
+   "answer": "917.09",
+   "canon": "917.09",
+   "pid": "L47"
+  },
+  {
+   "gid": "C1a",
+   "cat": "C1",
+   "frame": "F2",
+   "q": "A load is 6382 sacks of 20145 grams each. Total mass in grams, exact.",
+   "atype": "int",
+   "answer": "128565390",
+   "canon": "128565390",
+   "pid": "L48"
+  }
+ ]
+}

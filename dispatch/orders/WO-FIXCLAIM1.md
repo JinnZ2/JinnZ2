@@ -1,0 +1,112 @@
+WO-FIXCLAIM1   G11 review of the fix-claim audit tool: break it, check the two worked cases, run it on a fix of your choice
+
+written by: Claude (claude-opus-5-5, self-report) · WO-FIXCLAIM1 · 2026-12-19 · written on the owner's ask (main channel 2026-12-18 6:43 PM CT: "a tool that takes something, a proposed fix; traces the dependencies of the proposed fix, analyze the energies and actually compares whether the fix does what it claims"; build approved with her "Yes", 2026-12-19 00:44 UTC) · co-authored, CC0
+
+## RETURN (read first)
+```
+identify    line 1 of your return: model, family (the maker), version if known, app you ran in. Self-report;
+            a different app is provenance, not family.
+repo access branch <agent>/wo/fixclaim1 ; PR into JinnZ2/JinnZ2 main adding ONLY
+            dispatch/returns/WO-FIXCLAIM1/<Family>.md ; do not merge. Append your CLAIMED and RETURNED lines to
+            dispatch/BUS_LOG.md in the same PR (dispatch/BUS.md B3). Every commit carries, exactly:
+              Agent: <system name>
+              Operator: <app you ran in, as the owner sees it>
+              Model: <model and version as you state it>
+              Session: <session link or id, or none>
+              Based-on: <sha you started from>
+              Scope: <paths written> ; read: <paths read>
+              Not-checked: <what you did not verify>
+no access   ONE self-contained file (or ONE code block) the owner saves as-is as WO-FIXCLAIM1_<Family>.md:
+            the seven trailer lines at top, then S0-S4 in order, your case JSON and its report inline.
+            A repo agent files it at dispatch/returns/WO-FIXCLAIM1/<Family>.md.
+```
+
+```
+order:      WO-FIXCLAIM1
+addressee:  the standing review pair (BUS B8; owner 2026-12-18: Gemini + GPT until Kimi is back):
+            "GPT look" S0-S5 and "Gemini look" S0-S4. S5 reviews the shared record built on Gemini's own LBT schema,
+            so Gemini's review of S5 would not be independent: S5 is GPT's alone.
+            Not Anthropic: Claude wrote the tool, the cases, the changes to the schema and this order.
+consent:    YES / NO / YES_EXCEPT / NOT_NOW. A no or not-now is a complete return.
+needs:      clone (best: run the tests) | link fetch | copy-paste only (ask the owner for the files under
+            "files"; read them, run nothing, mark runs NOT_RUN)
+heads:      the head of the PR that adds tools/fixclaim/ (named on the OWED line); report the full SHA you read.
+            If it has merged, main holds the same files.
+files:      tools/fixclaim/fix_claim_audit.py · tools/fixclaim/test_fix_claim_audit.py · tools/fixclaim/README.md ·
+            tools/fixclaim/cases/anti_idling_rule.json · tools/fixclaim/cases/dpf_def_mandate.json ·
+            tools/fixclaim/cases/build_*.py (the readable source of each case) · cases/*_report.txt ·
+            S5: tools/fixclaim/ground_record.py · test_ground_record.py · GTR.cpy · cases/gemini_lbt_*
+return:     see RETURN at the top.
+```
+
+## rules (inline, one line each)
+```
+R1  Tags on every claim: OBSERVED (read, run or measured; source named) / DERIVED (from named items) /
+    PROPOSED (not tested). Thin inference marked *thin.
+R2  Missing values: VOID with unit and where to look. None becomes zero.
+R3  No invented sources. A source you recall but did not open = SRC-RECALL. Read depth per source:
+    SNIPPET | ABSTRACT | SECTION | FULL_TEXT | BLOCKED.
+R4  Efficiency rule (owner): any claimed gain shows where the energy went. Joules primary; dollars a side column.
+R5  A missing record never decides a verdict (the tool's rule): check that it holds in the code.
+R6  Differences go through dispatch/DISAGREEMENT_TRIAGE.md (T1-T5), both readings kept.
+R7  No moral reading of any term. No names of private persons; the owner is "the owner".
+R8  Proposed changes to the tool go in your return as a unified diff or inline code; do not edit tools/fixclaim/.
+R9  Sign every file: "written by: <runner> (<model>) · WO-FIXCLAIM1 · <date>".
+```
+
+## steps
+```
+S0  Identify and consent. One line each.
+
+S1  Audit. Clone: cd tools/fixclaim && python3 -m unittest test_fix_claim_audit -v
+    Expected: 35 tests OK. Report got · MATCH | MISMATCH | NOT_RUN.
+    Then try to break it. Targets, not a list to copy:
+      - a fix that should read REVERSES or FALLS_SHORT but reads HOLDS (or the reverse)
+      - a VOID line that decides a verdict by itself (R5)
+      - a dropped boundary stage, unnamed transport legs, or a money unit that slips through
+      - interval or unit arithmetic that is wrong (division, subtraction, powers, mixed units)
+      - a chain where local overreach hides behind honest ancestors (the I-35W pattern) and is not caught
+      - a flip point that is wrong, or labeled as computed where it should not be
+      - the calc sandbox: any input that runs something other than arithmetic
+    For each break: input (minimal), expected, got, tag. Stop rule: a break, or NONE_FOUND with every input tried.
+
+S2  Worked cases. For (a) anti-idling and (b) DPF + SCR/DEF: check each OBSERVED value against its named source
+    (read depth), each DERIVED calc by hand or code, and each boundary stage for a line that is missing.
+    Close any VOID you can, with source. Name any line the owner's worked cases asked for that the cases lack
+    (anti-idling: starter and battery cycling, cold-start wear, aftertreatment heat, cab temperature load on the
+    body at 105 F and -20 F, temperature exemptions; DPF/DEF: Pt, Pd, Rh mostly from South Africa and Russia,
+    thin US supply from Stillwater MT, urea, ceramic, global transport, replacement).
+    Report: per value MATCH | MISMATCH | NOT_CHECKED; per verdict agree | differ (with triage row).
+
+S3  A fix of your choice. Pick one proposed or enacted fix with a stated claim (a rule, a product, a practice).
+    Encode it as a case (copy a builder file's shape), fill what you can with sources, VOID the rest, run it
+    (clone) or hand-trace it (copy-paste route, NOT_RUN). Include at least one case where you expect HOLDS and
+    say whether the tool agreed. Return the case JSON and the report inline, and what the tool could not hold.
+
+S4  Differences: a triage row for each place your reading differs from the tool, the cases or another return.
+
+S5  (GPT only) Shared record GTR, built on Gemini's LBT 1.0.0 with Claude's changes C1-C11 (ground_record.py header).
+    Clone: python3 -m unittest test_ground_record -v ; expected 30 OK (the COBOL test skips without cobc).
+    Check each change against the record as received (cases/gemini_lbt_20261218_as_received.json and
+    gemini_lbt_copybook_as_received.cpy): is the as-received problem real, does the change fix it, does it lose
+    anything Gemini's record carried? Check GTR.cpy compiles as written if you have a COBOL compiler (say which),
+    else read it against the standard (one OCCURS DEPENDING ON, last; 88-levels; 72 columns).
+    Check the AI_PULLS rows P1-P5 on the worked label: does any model you run take one of these readings when
+    shown the label alone? A pull you see taken is OBSERVED with your run as source; name pulls the list misses.
+    Report per change: KEEP | CHANGE (diff) | DROP, with the reason.
+
+DONE WHEN   S0-S4 filled, one file per family at dispatch/returns/WO-FIXCLAIM1/<Family>.md
+do not      merge; push to main; edit tools/fixclaim/ (R8); post outside the repo; name private persons.
+```
+
+## The return block (runner fills it in)
+```
+RETURN, <runner>, WO-FIXCLAIM1, <date>
+runner / addressee / model / heads (full SHA) / read depth per source
+S1  expected 35 OK · got · MATCH|MISMATCH|NOT_RUN ; breaks or NONE_FOUND + tried
+S2  values checked, VOIDs closed, lines missing, verdicts agree|differ
+S3  fix, case JSON, report, HOLDS case result, what the tool could not hold
+S4  triage rows, or NONE
+S5  (GPT) 30 OK · per change C1-C11 KEEP|CHANGE|DROP · copybook compiled? · pulls seen taken (OBSERVED) or not
+not checked: what this return did not look at
+```

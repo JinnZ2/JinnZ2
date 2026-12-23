@@ -1,4 +1,5 @@
 > Read first: [READING_PROTOCOL.md](READING_PROTOCOL.md) (how to read this repo).
+> "Glyph" here = a method held as geometry, not a symbol, ceremony or oracle: [GLYPH_CROSSWALK.md](GLYPH_CROSSWALK.md).
 > Map, not prescription. Errors are data. Check it. Built for the need, revisable.
 
 > Before reading or editing anything here, read READ_ME_THIS_WAY.md.
@@ -7,6 +8,8 @@
 > See TOOL_FINDER: https://github.com/JinnZ2/Simulators/blob/main/TOOL_FINDER/TOOL_FINDER.md
 
 # JinnZ2 — read this first
+
+Index of every repo, grouped by domain: https://jinnz2.com
 
 All repos CC0, stdlib-only, single-file where possible. This page is
 the lens; individual repos read wrong without it.

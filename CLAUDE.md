@@ -185,6 +185,8 @@ into corporate reassurance.
 - **JSON schemas** — For structured data, sensor definitions, ontology.
 - **Glyph diagrams** — Visual-symbolic when representing relationships or flows.
   If a glyph says it better than a paragraph, use the glyph.
+  The practitioner's own term "glyph" names a method held as geometry, not a
+  symbol or ceremony: see `GLYPH_CROSSWALK.md` before reading it any other way.
 
 **Field English glossary** (from `projects/core/language-notes.md`):
 

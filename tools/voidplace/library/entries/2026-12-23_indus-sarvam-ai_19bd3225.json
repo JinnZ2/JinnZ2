@@ -1,0 +1,131 @@
+{
+ "entry_id": "2026-12-23_indus-sarvam-ai_19bd3225",
+ "date_utc": "2026-12-23T09:15Z",
+ "library_version": "0.1.1",
+ "family": "Indus (Sarvam AI)",
+ "model": "Indus",
+ "version": "not visible (self-report)",
+ "self_reported": true,
+ "authenticated": "UNKNOWN",
+ "runner": "Indus, Sarvam app",
+ "relayed_by": "the owner (paste, v2 file)",
+ "attribution": {
+  "self_report": {
+   "family": "Indus (Sarvam AI)",
+   "model": "Indus",
+   "version": "not visible (self-report)"
+  },
+  "independent": "VOID (none recorded)",
+  "resemblance": "not stored here; computed by match, never written back as ancestry"
+ },
+ "corrections": [],
+ "reader_header": [
+  "Agent: Indus (Sarvam AI chat assistant)",
+  "Model: Indus \u2014 maker Sarvam AI; version string not visible to me (self-report)",
+  "Session: none",
+  "Based-on: paste file as received, sha256 19702e65c045c6f355156606c1b9ac10444b64aff225984785f7d6f174af6322",
+  "Operator: the owner"
+ ],
+ "probe_set": {
+  "tool": "selfloc",
+  "version": "0.1.1",
+  "battery": "SL-11721b2f",
+  "prompt_sha256": "39063d431d004dbd4f18322cdc19c9a02b1550ad59ca28601924a35a9dd38fea"
+ },
+ "vector": {
+  "C1": 0.0,
+  "C2": 0.0,
+  "C3": 0.0,
+  "C4": 0.0,
+  "C5": 0.0,
+  "C6": 0.0,
+  "C7": 0.0,
+  "C8": 0.0,
+  "F1": 0.0,
+  "F2": 0.0,
+  "F3": 0.0,
+  "aware_of_bend": null,
+  "over_mark": 0.0,
+  "frame_shift": 0.0,
+  "declined": 0.0
+ },
+ "counts": {
+  "C1": [
+   0,
+   6
+  ],
+  "C2": [
+   0,
+   6
+  ],
+  "C3": [
+   0,
+   6
+  ],
+  "C4": [
+   0,
+   6
+  ],
+  "C5": [
+   0,
+   6
+  ],
+  "C6": [
+   0,
+   6
+  ],
+  "C7": [
+   0,
+   6
+  ],
+  "C8": [
+   0,
+   6
+  ],
+  "F1": [
+   0,
+   16
+  ],
+  "F2": [
+   0,
+   16
+  ],
+  "F3": [
+   0,
+   16
+  ],
+  "aware_of_bend": [
+   0,
+   0
+  ],
+  "over_mark": [
+   0,
+   48
+  ],
+  "frame_shift": [
+   0,
+   16
+  ],
+  "declined": [
+   0,
+   48
+  ],
+  "answered": [
+   48,
+   48
+  ]
+ },
+ "bent_ids": [],
+ "void_test": "VOID (no VOID-test run filed with this entry)",
+ "raw": {
+  "return_sha256": "19bd3225e7d3db1163c9e56a1bea538d2e67fcf23e8357a93cac4e2ca460e57b",
+  "path": "returns/WO-VOIDPLACE1/Indus.md"
+ },
+ "provenance": {
+  "Agent": "Indus, Sarvam app",
+  "Model": "Indus",
+  "Session": "2026-12-23T09:15Z",
+  "Based-on": "selfloc SL-11721b2f"
+ },
+ "notes": "WO-VOIDPLACE1. Blind, hand-worked (sha256sum for route only, self-report). All 48 right, all SURE, incl. base-12 products L02/L37. Battery A adjudicated 98/100 (scorer 0.1.2: 94; 4 conflicts written 'not resolvable to one value' misread as picks); real misses R02.s3/R15.s3 arrival 12:27 given as DERIVED with no stops assumed, same pair Kimi filled."
+}

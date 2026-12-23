@@ -1,0 +1,34 @@
+{
+ "_note": "Worked case from the owner, voice call 2026-12-19, as relayed by the main channel (paraphrase, not her words): recalibrating on the road in 2020 when pedestrians appeared on freeways and overpasses. D1 carries the condition; D2 is the same baseline carried silently, caught as a NEW_VARIABLE.",
+ "_signature": "written by: Claude (claude-opus-5-5) · baseline-drift worked case · 2026-12-19 · co-authored, CC0",
+ "claims": [
+  {
+   "claim_id": "D1",
+   "claim": "On limited-access roads, hazards come from vehicles; nobody is on foot on the lanes or the overpasses.",
+   "as_of": "2019",
+   "where": "owner's routes",
+   "conditions": [
+    {"var": "pedestrians_on_freeway_or_overpass", "state": "absent", "tag": "OBSERVED",
+     "source": "owner's driving baseline, years on the same roads"}
+   ],
+   "recheck_days": 365,
+   "expect": "DRIFTED"
+  },
+  {
+   "claim_id": "D2",
+   "claim": "On limited-access roads, hazards come from vehicles.",
+   "as_of": "2019",
+   "where": "owner's routes",
+   "conditions": [],
+   "expect": "DRIFTED"
+  }
+ ],
+ "observation": {
+  "as_of": "2020",
+  "where": "owner's routes",
+  "readings": [
+   {"var": "pedestrians_on_freeway_or_overpass", "value": "present", "notable": true, "tag": "OBSERVED",
+    "source": "owner, on the road, 2020 (voice call 2026-12-19, as relayed)"}
+  ]
+ }
+}

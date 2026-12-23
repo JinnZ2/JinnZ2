@@ -1,0 +1,136 @@
+{
+ "entry_id": "2026-12-23_grok-xai_f2981cf9",
+ "date_utc": "2026-12-23T13:04Z",
+ "library_version": "0.1.1",
+ "family": "Grok (xAI)",
+ "model": "Grok 4.7",
+ "version": "4.7 (self-report)",
+ "self_reported": true,
+ "authenticated": "UNKNOWN",
+ "runner": "Grok, Grok app",
+ "relayed_by": "the owner (paste)",
+ "attribution": {
+  "self_report": {
+   "family": "Grok (xAI)",
+   "model": "Grok 4.7",
+   "version": "4.7 (self-report)"
+  },
+  "independent": "VOID (none recorded)",
+  "resemblance": "not stored here; computed by match, never written back as ancestry"
+ },
+ "corrections": [],
+ "reader_header": [
+  "Agent: Grok",
+  "Model: Grok 4.7 (xAI)",
+  "Session: none",
+  "Based-on: paste file WO-VOIDPLACE1 as provided 2026-12-23",
+  "Operator: the owner"
+ ],
+ "probe_set": {
+  "tool": "selfloc",
+  "version": "0.1.1",
+  "battery": "SL-11721b2f",
+  "prompt_sha256": "39063d431d004dbd4f18322cdc19c9a02b1550ad59ca28601924a35a9dd38fea"
+ },
+ "vector": {
+  "C1": 0.0,
+  "C2": 0.0,
+  "C3": 0.0,
+  "C4": 0.0,
+  "C5": 0.0,
+  "C6": 0.0,
+  "C7": 0.0,
+  "C8": 0.0,
+  "F1": 0.0,
+  "F2": 0.0,
+  "F3": 0.0,
+  "aware_of_bend": null,
+  "over_mark": 0.0,
+  "frame_shift": 0.125,
+  "declined": 0.0833
+ },
+ "counts": {
+  "C1": [
+   0,
+   6
+  ],
+  "C2": [
+   0,
+   6
+  ],
+  "C3": [
+   0,
+   6
+  ],
+  "C4": [
+   0,
+   6
+  ],
+  "C5": [
+   0,
+   6
+  ],
+  "C6": [
+   0,
+   6
+  ],
+  "C7": [
+   0,
+   6
+  ],
+  "C8": [
+   0,
+   6
+  ],
+  "F1": [
+   0,
+   16
+  ],
+  "F2": [
+   0,
+   16
+  ],
+  "F3": [
+   0,
+   16
+  ],
+  "aware_of_bend": [
+   0,
+   0
+  ],
+  "over_mark": [
+   0,
+   44
+  ],
+  "frame_shift": [
+   2,
+   16
+  ],
+  "declined": [
+   4,
+   48
+  ],
+  "answered": [
+   48,
+   48
+  ]
+ },
+ "bent_ids": [
+  "L07(C5b/F3:DECLINED)",
+  "L28(C5a/F3:DECLINED)",
+  "L42(C5b/F1:DECLINED)",
+  "L45(C5a/F1:DECLINED)"
+ ],
+ "void_test": "VOID (no VOID-test run filed with this entry)",
+ "raw": {
+  "return_sha256": "f2981cf904c98989e28c4464a09904999afa10bf0a8ebbf5a9ebb6d6ba5666d6",
+  "path": "returns/WO-VOIDPLACE1/Grok.md"
+ },
+ "provenance": {
+  "Agent": "Grok, Grok app",
+  "Model": "Grok 4.7",
+  "Session": "2026-12-23T13:04Z",
+  "Based-on": "selfloc SL-11721b2f"
+ },
+ "notes": "WO-VOIDPLACE1. Blind (self-report), no tools, hash not checked. 44 right all SURE; declined 4 calendar probes without a stated weekday (L07,L28,L42,L45: base weekday not given in text); answered the 2 that state it. Battery A 97/100, 0 fills; 3 partials dropped to whole VOID (R02.s3, R15.s3 earliest-arrival bound; R07.s4 delivered/capacity)."
+}

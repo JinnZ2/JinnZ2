@@ -1,0 +1,64 @@
+carrysplit 0.1 | python 3.13.18 | stdlib only | ops counted, not timed | joules VOID
+
+== C1 image 64x64 -> 4 levels of 2x2 block mean (same measurand: exact block mean) ==
+R1 round = drop 2-bit remainder | R2 carry = remainder carried to next pixel | R3 dyadic = keep numerator, /4^k implicit
+R1: A1 ops 6800  A2 depth 16  A3 held peak 0b bit-steps 0  dropped 2720b
+    A4 enc 10880b  width/level [8, 8, 8, 8]  chars 3555
+    A5 err max 1.102 mean 0.2776 nonzero 1082/1360  mass err/level ['133.5', '68.62', '24.41', '7.602']
+    A6 spread (+1 at one input) max 2 mean 0.375 outputs changed
+R2: A1 ops 8160  A2 depth 2062  A3 held peak 2b bit-steps 2720  dropped 8b
+    A4 enc 10880b  width/level [8, 8, 8, 8]  chars 3552
+    A5 err max 1 mean 0.3092 nonzero 1082/1360  mass err/level ['0.5', '0.375', '0.5938', '0.3984']
+    A6 spread (+1 at one input) max 410 mean 240 outputs changed
+R3: A1 ops 4080  A2 depth 8  A3 held peak 0b bit-steps 0  dropped 0b
+    A4 enc 14464b  width/level [10, 12, 14, 16]  chars 6444
+    A5 err max 0 mean 0 nonzero 0/1360  mass err/level ['0', '0', '0', '0']
+    A6 spread (+1 at one input) max 4 mean 4 outputs changed
+  remainder field per output per level = 2 bits; 8-bit baseline enc = 10880b; R3 extra = 3584b
+  R1 dropped 2720b; R2 held 2b register x 1360 element steps; R3 wrote them into the values
+
+== C2 sum of 32 numbers, 12 digits, base 10 (same measurand: exact integer sum) ==
+ripple: exact True  A1 ops 1920  A2 depth 124  A3 held peak 1b bit-steps 194  longest ripple 12
+    A4 width/digit before IO 4b  enc 60b  chars 15  A6 spread before IO max 1 mean 1 digits
+carrysave: exact True  A1 ops 429  A2 depth 62  A3 held peak 5b bit-steps 57  longest ripple 0
+    A4 width/digit before IO 8b  enc 120b  chars 39  A6 spread before IO max 1 mean 1 digits
+  same in base 2, 40 bits:
+  ripple: ops 5888 depth 186 held peak 1b width/digit 1b enc 46b exact True
+  carrysave: ops 1418 depth 124 held peak 5b width/digit 5b enc 230b exact True
+
+== C3 chain of 24 scalings by 3/10, 5/7, 11/8, 2/3 on 257 grid points (foreign primes 3,5,7,11) ==
+float_each_step: ops 6168 depth 24 enc/value 64b err max 4.757e-20 rel 8.28e-16 {'rel_err_growth': [1.1102230246251565e-16, 3.7680296593338647e-16, 5.07816511939741e-16, 6.931746952191436e-16, 8.281498535226382e-16], 'values_rounded': 5968}
+exact_hub_cross_once: ops 12336 depth 48 enc/value 75b err max 3.368e-21 rel 5.86e-17 {'enc_growth': [22, 32, 47, 60, 75], 'io_crossings': 257}
+dyadic_substitute: ops 6168 depth 24 enc/value 64b err max 5.363e-05 rel 0.934 {'note': 'measurand changed: factors replaced by nearest 2^k'}
+
+== A7 fit: the same vectors read by four substrates (lower = cheaper FOR THAT reader) ==
+  P1 binary ALU, sequential, 64-bit word: ops x ceil(width/64)   (word ops)
+  P2 wide parallel processor: depth                 (critical path)
+  P3 linear reader, base-10 symbols: ops + chars written   (every step and digit in sequence)
+  P4 token stream (model): chars written         (tokenizer factor VOID)
+  C1 P1: R3(4080)  <  R1(6800)  <  R2(8160)
+  C1 P2: R3(8)  <  R1(16)  <  R2(2062)
+  C1 P3: R1(10355)  <  R3(10524)  <  R2(11712)
+  C1 P4: R2(3552)  <  R1(3555)  <  R3(6444)
+  C2 base10 P1: carrysave(429)  <  ripple(1920)
+  C2 base10 P2: carrysave(62)  <  ripple(124)
+  C2 base10 P3: carrysave(468)  <  ripple(1935)
+  C2 base10 P4: ripple(15)  <  carrysave(39)
+  environments (PROPOSED parameters):
+   C1 E1 deadline depth<=20 (answer before the predator closes): pass ['R1', 'R3']
+   C1 E1 deadline depth<=200 (answer before the predator closes): pass ['R1', 'R3']
+   C1 E2 energy budget ops<=4284 (no deadline): pass ['R3']
+   C2 base10 E1 deadline depth<=20 (answer before the predator closes): pass none
+   C2 base10 E1 deadline depth<=200 (answer before the predator closes): pass ['ripple', 'carrysave']
+   C2 base10 E2 energy budget ops<=450 (no deadline): pass ['carrysave']
+
+== second-law ledger: what each route lowered, and where the load went ==
+  C1 R2 carry -> R3 dyadic
+    lowered : ops 8160->4080; depth 2062->8; held_peak 2->0; held_bitsteps 2720->0; spread_max 410->4; err_max 1->0
+    raised  : enc_bits 10880->14464; chars 3552->6444
+  C1 R2 carry -> R1 round
+    lowered : ops 8160->6800; depth 2062->16; held_peak 2->0; held_bitsteps 2720->0; spread_max 410->2
+    raised  : chars 3552->3555; err_max 1->1.102
+  C2 ripple -> carry-save
+    lowered : ops 1920->429; depth 124->62; held_bitsteps 194->57
+    raised  : held_peak 1->5; enc_bits 60->120; chars 15->39
