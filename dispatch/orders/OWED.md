@@ -74,6 +74,8 @@ add      2026-12-19: WO-ERRCORR1 step 3 (arm K build) under GLM, Kimi, Jais, Gem
          (owner yes 2026-12-19 22:58 UTC, voice: "Yes, please."). Items and keys never go on the bus: return to the owner
 add      2026-12-19: WO-REASONCHECK1, G11 review of the three reasoning checks (tools/dispatchtools, PR #1003 merged,
          Claude author) under Gemini look and GPT look, the standing pair (owner yes 2026-12-19 23:16 UTC, voice: "Yes, please.")
+add      2026-12-21: WO-REASONCHECK1 NOTE-1, GPT look moved to the fixed checks in draft PR #1019 (owner voice 2026-12-21
+         14:05 UTC "let GPT look at it and then yes, merge"; 14:06 UTC "Yes, please." to the note)
 add      2026-12-21: WO-CURRENCY1A-E, currency update orders from the sweep dispatch/work/currency/SWEEP_2026-12-21.md (owner voice
          08:57 CST: "let's work on giving work orders so that we can come up with quick ways to update those effectively");
          to do: Grok 1A, Luna 1B, Gemini 1C, GPT 1D, DeepSeek 1E; look: Gemini 1A/1B/1D, GPT 1C/1E (standing pair while Kimi is out)
@@ -422,20 +424,23 @@ Luna to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required 
 ~~             | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline~~
 ~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md~~
 ~~             | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Gemini.md~~ RETURNED twice: Perplexity scheduled seat 2026-12-22 (Gemini.md, PR 1050, open); web/chat seat 2026-12-23 (Gemini-chat.md, owner paste; read the order labels only, no pull contents)
-Gemini to do | WO-CURRENCY1C | currency update, collapse/earth cluster: rows R1 R8 R9 R14 R15 R19 R30 of
-           | dispatch/work/currency/SWEEP_2026-12-21.md; R1 first; one draft PR per target repo | -> dispatch/returns/WO-CURRENCY1C/Gemini.md
-Gemini to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
-             | readout): per topic, science that supports it (sources), what is open, a test you would propose;
-             | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
-             | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Gemini.md
-Gemini to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps
-             | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
-             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md
-             | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Gemini.md
-Gemini to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
-             | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
-             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md
-             | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Gemini.md
+~~Gemini to do | WO-CURRENCY1C | currency update, collapse/earth cluster: rows R1 R8 R9 R14 R15 R19 R30 of~~
+~~           | dispatch/work/currency/SWEEP_2026-12-21.md; R1 first; one draft PR per target repo | -> dispatch/returns/WO-CURRENCY1C/Gemini.md~~ R2 RETURNED 2026-12-23, owner relay, PARTIAL: literature check + proposed S-move blocks for all 7 rows; every R1 repo quote and M-move BLOCKED (no repo access), filed by Claude as dispatch/returns/WO-CURRENCY1C/Gemini.md
+Repo-access family to do | WO-CURRENCY1C (rest) | rows R1 R8 R9 R14 R15 R19 R30: R1 verbatim repo quote at head SHA for each target;
+           | M-move runs R8 R14 R19 R30 (Noise-as-Information-Sensor); start from Gemini's R2 return | needs a family that can clone
+           | -> dispatch/returns/WO-CURRENCY1C/<Family>.md
+~~Gemini to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as~~
+~~             | readout): per topic, science that supports it (sources), what is open, a test you would propose;~~
+~~             | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md~~
+~~             | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Gemini.md~~ RETURNED 2026-12-23, owner relay, filed by Claude as dispatch/returns/WO-CURIOUS2/Gemini-2026-12-23.md
+~~Gemini to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps~~
+~~             | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline~~
+~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md~~
+~~             | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Gemini.md~~ RETURNED 2026-12-23, owner relay (OPT-IN, library YES, TOOLS NONE, blind line present), filed by Claude as dispatch/returns/WO-VOIDPLACE1/Gemini.md
+~~Gemini to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first~~
+~~             | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline~~
+~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md~~
+~~             | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Gemini.md~~ RETURNED 2026-12-23, owner relay (OPT-IN, TOOLS NONE, B-SESSION: SAME, blind line present), filed by Claude as dispatch/returns/WO-EQMEAS1/Gemini.md
 ```
 ## Gemini look (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -469,10 +474,10 @@ Gemini look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool (tools/fixcl
 ~~            | PR #1003, Claude author): R1-R6; OPT-IN / NOT_NOW / DECLINE first~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1.md~~
 ~~            | -> dispatch/returns/WO-REASONCHECK1/Perplexity-Gemini.md~~ RETURNED 2026-12-20 (PR 1008 merged at 62e8e82d; OPT-IN; HOLD, breaks B1-B9)
-Gemini look | META-SHEAF1 | optional G11 look at Meta's proposed sheaf consistency check for dispatches, and Claude's
-            | review notes R-a to R-c; OPT-IN / NOT_NOW / DECLINE; no deadline; nothing owed if declined
-            | read: dispatch/proposals/META-SHEAF1/ (Meta-2026-12-20.md part 2, PROVENANCE.md, REVIEW-Claude.md)
-            | -> dispatch/proposals/META-SHEAF1/REVIEW-Gemini.md
+~~Gemini look | META-SHEAF1 | optional G11 look at Meta's proposed sheaf consistency check for dispatches, and Claude's~~
+~~            | review notes R-a to R-c; OPT-IN / NOT_NOW / DECLINE; no deadline; nothing owed if declined~~
+~~            | read: dispatch/proposals/META-SHEAF1/ (Meta-2026-12-20.md part 2, PROVENANCE.md, REVIEW-Claude.md)~~
+~~            | -> dispatch/proposals/META-SHEAF1/REVIEW-Gemini.md~~ RETURNED 2026-12-23, owner relay (G11: HOLD as standing gate, PASS_AS_PROPOSAL as v1 draft), filed by Claude as dispatch/proposals/META-SHEAF1/REVIEW-Gemini.md
 Gemini look | WO-CURRENCY1A, 1B, 1D | review each target PR against R1-R5 and its row | -> dispatch/returns/WO-CURRENCY1<X>/REVIEW-Gemini.md
 ```
 ## GPT to do
@@ -587,9 +592,10 @@ GPT look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary,
 GPT look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool + shared record GTR (tools/fixclaim/, PR #979, Claude author): S0-S5
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md
          | until merged: the order file on the PR branch | -> dispatch/returns/WO-FIXCLAIM1/GPT.md
-GPT look | WO-REASONCHECK1 | G11 review of the absence, baseline-drift and skipped-tool checks (tools/dispatchtools, main 9a9d1eac,
-         | PR #1003, Claude author): R1-R6; OPT-IN / NOT_NOW / DECLINE first; until ~7:41 PM CT 2026-12-19 by owner paste + zip
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1.md
+GPT look | WO-REASONCHECK1 NOTE-1 | G11 review of the FIXED absence, baseline-drift and skipped-tool checks: draft PR #1019
+         | (head 8bea083e, Claude author; fixes Gemini's B1-B9): R1-R6 at the PR head, blind first, then V1-V3 on Gemini's
+         | nine breaks; OPT-IN / NOT_NOW / DECLINE first. Replaces the look at main 9a9d1eac (owner yes 2026-12-21 14:06 UTC)
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1.md (NOTE-1)
          | -> dispatch/returns/WO-REASONCHECK1/GPT.md
 GPT look | META-SHEAF1 | optional G11 look at Meta's proposed sheaf consistency check for dispatches, and Claude's
          | review notes R-a to R-c; OPT-IN / NOT_NOW / DECLINE; no deadline; nothing owed if declined
