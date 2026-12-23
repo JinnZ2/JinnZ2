@@ -248,5 +248,46 @@ class VibeFR5Decision(unittest.TestCase):
         self.assertEqual(cb.run({"promise_gap": {"promises": []}})["errors"], {})
 
 
+class GPTNote5Numbers(unittest.TestCase):
+    """Regression for GPT WO-REVIEW981 note 5, with GPT's inputs, and the same hole in the sibling tools."""
+
+    @staticmethod
+    def _p(name, d, backed=False):
+        return {"promise": name, "backed_by_structure": backed, "delivered_fraction": d, "outlet": "x"}
+
+    def test_integer_past_float_range_is_void(self):
+        for big in (10 ** 400, -10 ** 400, 10 ** 5000):  # repr of the last one raises on its own
+            r = pl.promise_gap([self._p("a", big)])
+            self.assertEqual((r["gap_units"], r["gap_units_is"], r["gap_unknown"]), (0.0, "floor", ["a"]))
+            self.assertEqual(r["rejected"][0]["field"], "delivered_fraction")
+            json.dumps(r)
+
+    def test_floor_never_shows_more_than_is_known(self):
+        r = pl.promise_gap([self._p("a", []), self._p("b", {}), self._p("c", 0.5004)])
+        self.assertEqual((r["gap_units"], r["gap_units_is"], r["gap_unknown"]), (0.499, "floor", ["a", "b"]))
+        for n in range(0, 10001, 7):  # every step of 0.0007 across 0..1, against exact integer arithmetic
+            g = pl.promise_gap([self._p("a", None), self._p("c", n / 10000)])["gap_units"]
+            self.assertEqual(round(g * 1000), (10000 - n) // 10, n)
+
+    def test_decimal_fractions_are_read_as_written(self):
+        self.assertEqual(pl.promise_gap([self._p("a", None), self._p("c", 0.1)])["gap_units"], 0.9)
+        r = pl.promise_gap([self._p(str(k), 0.9) for k in range(10)])
+        self.assertEqual((r["gap_units"], r["gap_units_is"]), (1.0, "complete"))
+
+    def test_raw_value_is_kept_for_reconciling(self):
+        self.assertEqual(pl.promise_gap([self._p("a", 1.5), self._p("b", 0.5, "yes")])["rejected"],
+                         [{"promise": "a", "field": "delivered_fraction", "value": "1.5"},
+                          {"promise": "b", "field": "backed_by_structure", "value": "'yes'"}])
+
+    def test_sibling_tools_give_void_not_an_exception(self):
+        import coupling_checks as cc
+        for bad in (10 ** 400, float("nan"), float("inf"), -1, True, "5"):
+            for r in (sm.time_constant(bad, 5), sm.time_constant(5, bad), tr.pf_interval(bad, 1), tr.pf_interval(10, bad),
+                      cc.capacity(100, bad, None), cc.capacity(bad, 1, None), cc.quiet_sensor(bad, 1, True),
+                      cc.activation(bad, 0, 1, None),
+                      cc.redundancy_layer([{"name": "a", "units": bad}, {"name": "b", "units": 1}])):
+                self.assertEqual((r["verdict"], bool(r["invalid"])), ("VOID", True), bad)
+
+
 if __name__ == "__main__":
     unittest.main()

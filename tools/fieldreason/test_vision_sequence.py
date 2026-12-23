@@ -105,5 +105,40 @@ class VibeFR5MatchRates(unittest.TestCase):
             self.assertTrue(r["note"])
 
 
+class GPTNote6Chronology(unittest.TestCase):
+    """Regression for GPT WO-REVIEW981 note 6, #988: earlier and later come from the dates, not the argument order."""
+    P = {"lean_deg": 1.0, "embedding": [1.0, 0.0]}
+
+    def _note(self, date_a, date_b, part_in="a"):
+        a, b = ({"parts": {"lost": self.P} if part_in == n else {}} for n in "ab")
+        a.update({"date": date_a} if date_a else {})
+        b.update({"date": date_b} if date_b else {})
+        return vs.match_rates(a, b)[0]["note"]
+
+    def test_order_of_the_call_does_not_set_the_order_in_time(self):
+        jan, feb = "2026-01-01", "2026-02-01"
+        self.assertIn("only in the earlier capture (a, 2026-01-01)", self._note(jan, feb))
+        self.assertIn("only in the earlier capture (b, 2026-01-01)", self._note(feb, jan, "b"))
+        self.assertIn("only in the later capture (a, 2026-02-01)", self._note(feb, jan))
+
+    def test_unknown_order_is_said_not_guessed(self):
+        for da, db in (("2026-01-01", "2026-01-01"), (None, "2026-01-01"), ("2026-01-01", None), (None, None), ("June", "2026-01-01")):
+            n = self._note(da, db)
+            self.assertIn("don't show which capture came first", n, (da, db))
+            self.assertNotIn("earlier", n)
+            self.assertNotIn("later", n)
+
+    def test_reversed_or_unusable_input_gives_no_rate(self):
+        def rate(a, b, da="2026-01-01", db="2026-07-01"):
+            return vs.match_rates({"date": da, "parts": {"k": a}}, {"date": db, "parts": {"k": b}})[0]
+        self.assertIn("dated before", rate(self.P, self.P, "2026-07-01", "2026-01-01")["note"])
+        for bad in (float("nan"), float("inf"), True, "1", 10 ** 400):
+            r = rate(self.P, {**self.P, "lean_deg": bad})
+            self.assertEqual((r["rate_deg_per_year"], "to" in r), ("VOID", False), bad)
+            r = rate(self.P, {**self.P, "embedding": [bad, 0.0]})
+            self.assertEqual((r["similarity"], r["rate_deg_per_year"]), ("VOID", "VOID"), bad)
+            self.assertIsNone(vs.axis_angle_deg([[0, 0], [bad, 1], [2, 3]]))
+
+
 if __name__ == "__main__":
     unittest.main()

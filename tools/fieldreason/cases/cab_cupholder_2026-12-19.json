@@ -489,7 +489,8 @@
      {
       "load": "pull force by hand to apply",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -497,7 +498,8 @@
      {
       "load": "clear swept space in front of the knob so a hand can grip and pull",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -505,7 +507,8 @@
      {
       "load": "accidental push or pull by an object",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -550,7 +553,8 @@
      {
       "load": "pull force by hand",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -558,7 +562,8 @@
      {
       "load": "clear swept space in front of the knob",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -566,7 +571,8 @@
      {
       "load": "accidental push or pull by an object",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -605,7 +611,8 @@
      {
       "load": "drink weight and tip moment in turns and braking",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -613,7 +620,8 @@
      {
       "load": "clearance from container top to the knobs above",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -651,7 +659,8 @@
      {
       "load": "drink weight and tip moment",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -681,9 +690,15 @@
     "TO_BE_ASSESSED": [
      {
       "load": "contents weight",
-      "status": "observed, degree VOID",
-      "matched_on": [
-       "contents"
+      "status": "candidate by words only: confirm by naming the load on the observation",
+      "observed_by": [],
+      "candidates": [
+       {
+        "observation": "contents",
+        "words": [
+         "contents"
+        ]
+       }
       ],
       "rate": "VOID",
       "degree": "VOID",
@@ -739,7 +754,8 @@
      {
       "load": "tip moment",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -778,7 +794,8 @@
      {
       "load": "tip moment",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -839,9 +856,15 @@
     "TO_BE_ASSESSED": [
      {
       "load": "hand width and knuckle depth of this operator (a property of the hand, not of the cup)",
-      "status": "observed, degree VOID",
-      "matched_on": [
-       "hand"
+      "status": "candidate by words only: confirm by naming the load on the observation",
+      "observed_by": [],
+      "candidates": [
+       {
+        "observation": "operator hand width at the knuckles",
+        "words": [
+         "hand"
+        ]
+       }
       ],
       "rate": "VOID",
       "degree": "VOID",
@@ -850,16 +873,23 @@
      {
       "load": "height of whatever stands in the round cup",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
      },
      {
       "load": "brake cycles per shift (engage and release)",
-      "status": "observed, degree VOID",
-      "matched_on": [
-       "brake"
+      "status": "candidate by words only: confirm by naming the load on the observation",
+      "observed_by": [],
+      "candidates": [
+       {
+        "observation": "image-plane gap, round-cup can top to parking brake knob edge",
+        "words": [
+         "brake"
+        ]
+       }
       ],
       "rate": "VOID",
       "degree": "VOID",
@@ -891,7 +921,8 @@
      {
       "load": "cable strain",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -899,7 +930,8 @@
      {
       "load": "cable crossing the console",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -929,7 +961,8 @@
      {
       "load": "blocks a straight-down approach to the knobs",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -937,7 +970,8 @@
      {
       "load": "sets the forearm angle the hand must come in at",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -967,7 +1001,8 @@
      {
       "load": "reach from the seat",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"

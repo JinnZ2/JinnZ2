@@ -40,6 +40,7 @@ import re
 import sys
 from typing import List, Optional
 
+import numeric as nu
 import trajectory as tr
 
 VOID = "VOID"
@@ -56,15 +57,20 @@ LOADS = {
     "soil": ["moisture cycle", "frost depth", "compaction or erosion along the post line"],
 }
 
-# Words in an observation that count as a look at a load. PROPOSED starter set (Claude); matched at word starts, a
-# trailing * lets the word run on. Before, only the load's first word counted, so "vehicle push" left "livestock or
-# vehicle push" marked not observed (Vibe WO-REVIEW-FR5, PR 987). A word match can still miss or overreach, so the
-# words that matched are shown, and an observation can name its load outright: {"what": ..., "load": "<load text>"}.
+# Words that make an observation a CANDIDATE for a load, never more than that. PROPOSED starter set (Claude); matched at
+# word starts, a trailing * lets the word run on. "vehicle push" used to leave "livestock or vehicle push" marked not
+# observed (Vibe WO-REVIEW-FR5, PR 987); then "vehicle paint temperature" marked it observed (GPT WO-REVIEW981 note 6).
+# Words cannot settle which load was looked at, so a load is observed only when the observation names it:
+#   {"what": ..., "load": "<load text>"}   one text or a list; [] says it belongs to no load on the list
+OBSERVED = "observed, degree VOID"
+CANDIDATE = "candidate by words only: confirm by naming the load on the observation"
+NOT_OBSERVED = "not observed"
 LOAD_TERMS = {
     "gravity (self weight)": ["gravity", "weight", "mass"],
     "cantilever moment on the hinge side": ["cantilever*", "moment", "torque"],
     "wind on the leaf area": ["wind", "gust*"],
-    "livestock or vehicle push": ["livestock", "cattle", "animal*", "vehicle*", "push*"],
+    "livestock or vehicle push": ["livestock", "cattle", "cow*", "bull*", "horse*", "animal*", "vehicle*", "truck*",
+                                  "tractor*", "trailer*", "push*", "impact*", "ramm*", "struck", "leaning"],
     "fatigue from open/close cycling": ["fatigue*", "cycling", "cycle*", "open/close"],
     "moment from the gate leaf (hinge post)": ["moment", "torque"],
     "frost heave": ["frost", "heav*"],
@@ -87,7 +93,7 @@ def _loads_of(c: dict) -> List[str]:
 
 
 def _load_words(load: str, text: str) -> List[str]:
-    """Words of text that count as a look at this load. A load with no entry above falls back to its first word."""
+    """Words of text that make it a candidate for this load. A load with no entry above falls back to its first word."""
     out = []
     for t in LOAD_TERMS.get(load) or [load.split(" ")[0].lower() + "*"]:
         stem, tail = (t[:-1], r"\w*") if t.endswith("*") else (t, r"(?!\w)")
@@ -96,9 +102,13 @@ def _load_words(load: str, text: str) -> List[str]:
 
 
 def _linked(o: dict) -> List[str]:
-    """Loads an observation names outright (one text or a list)."""
+    """Loads an observation names outright (one text or a list). See _is_bound for "named none"."""
     v = o.get("load")
     return [] if v is None else [v] if isinstance(v, str) else list(v)
+
+
+def _is_bound(o: dict) -> bool:
+    return o.get("load") is not None
 
 
 # OPERATOR READ: standing, required field on every scene record (owner's yes, voice 2026-12-19 16:03 UTC).
@@ -191,14 +201,19 @@ def _assess_component(c: dict, by_id: dict) -> dict:
                 "carries": "load path: this part bears on or holds that part"} for a in c.get("attached_to", [])]
     to_assess, used = [], set()
     for ld in loads:
-        on = []
+        named, candidates = [], []
         for i, o in enumerate(c.get("observed", [])):
-            links = _linked(o)  # a named load is taken as given; words are read only when none is named
-            hit = (["named in the observation"] if ld in links else []) if links else _load_words(ld, o["what"])
-            if hit:
-                used.add(i)
-                on += [h for h in hit if h not in on]
-        to_assess.append({"load": ld, "status": "observed, degree VOID" if on else "not observed", "matched_on": on,
+            if _is_bound(o):  # words are read only when no load is named
+                if ld in _linked(o):
+                    named.append(o["what"])
+                    used.add(i)
+            else:
+                words = _load_words(ld, o["what"])
+                if words:
+                    candidates.append({"observation": o["what"], "words": words})
+                    used.add(i)
+        status = OBSERVED if named else CANDIDATE if candidates else NOT_OBSERVED
+        to_assess.append({"load": ld, "status": status, "observed_by": named, "candidates": candidates,
                           "rate": VOID, "degree": VOID,
                           "measure": "repeat the same measurement at two dates to get a rate"})
     unmatched = [o["what"] for i, o in enumerate(c.get("observed", [])) if i not in used]
@@ -206,13 +221,6 @@ def _assess_component(c: dict, by_id: dict) -> dict:
             "purpose": c.get("purpose", VOID), "age_years": c.get("age_years", VOID),
             "OBSERVED": observed, "COUPLED_TO": coupled, "TO_BE_ASSESSED": to_assess,
             "OBSERVED_NOT_TIED_TO_A_LOAD": unmatched}
-
-
-def _num(v):
-    """Finite int/float, else None (VOID, None, text, bool, NaN, inf)."""
-    if isinstance(v, bool) or not isinstance(v, (int, float)) or v != v or v in (float("inf"), float("-inf")):
-        return None
-    return v
 
 
 def mandate_overlay(trends: List[dict], requirements: List[dict]) -> List[dict]:
@@ -225,9 +233,12 @@ def mandate_overlay(trends: List[dict], requirements: List[dict]) -> List[dict]:
                 continue
             raw = {"rate": t.get("rate"), "current": rq.get("current", t.get("current")), "limit": rq.get("limit")}
             # GPT WO-REVIEW981 break 5: VOID, text or non-finite values never reach the arithmetic
-            rate, cur, lim = (_num(raw[k]) for k in ("rate", "current", "limit"))
-            if None not in (rate, cur, lim) and rate != 0 and (lim - cur) / rate > 0:
-                eta = round((lim - cur) / rate, 2)
+            rate, cur, lim = (nu.number(raw[k]) for k in ("rate", "current", "limit"))
+            eta = (lim - cur) / rate if None not in (rate, cur, lim) and rate != 0 else None
+            if eta is not None and nu.problem(eta):
+                msg = f"{rq['id']}: the rate on {t['variable']} is too small to give a crossing time"
+            elif eta is not None and eta > 0:
+                eta = round(eta, 2)
                 msg = (f"possible future conflict with {rq['id']} if the trend holds: reaches {lim} {rq.get('unit', '')}"
                        f" in about {eta} {t.get('rate_per', 'time units')}")
             elif rate == 0 and cur is not None:
@@ -235,7 +246,7 @@ def mandate_overlay(trends: List[dict], requirements: List[dict]) -> List[dict]:
             elif None not in (rate, cur, lim):
                 msg = f"{rq['id']}: the measured trend on {t['variable']} runs away from the limit; no crossing projected"
             else:
-                msg = (f"watch {rq['id']}: the trend on {t['variable']} is observed; rate or current value VOID, "
+                msg = (f"watch {rq['id']}: the trend on {t['variable']} is observed; rate, current value or limit VOID, "
                        f"so no crossing time; measure it twice to get one")
             out.append({"requirement": rq["id"], "text": rq.get("text", VOID), "component": t.get("component"),
                         "kind": "SUGGESTION", "line": msg,
@@ -274,7 +285,8 @@ def gate_scene() -> dict:
             {"id": "leaf", "kind": "gate_leaf", "material": "metal (her word)",
              "purpose": "block entrance or exit (her words)", "age_years": 5,
              "attached_to": ["hinge"],
-             "observed": [{"what": "gravity on the leaf (named as a force)", "channel": "voice", "source": her},
+             "observed": [{"what": "gravity on the leaf (named as a force)", "load": "gravity (self weight)",
+                          "channel": "voice", "source": her},
                           {"what": "tensile strength of the metals (named as a factor)", "channel": "voice",
                            "source": her}]},
             {"id": "hinge", "kind": "hinge", "purpose": "hold the leaf to the hinge post and let it swing",
@@ -282,6 +294,7 @@ def gate_scene() -> dict:
             {"id": "clasp", "kind": "clasp", "purpose": "hold the leaf closed to the latch post",
              "attached_to": ["latch_post"],
              "observed": [{"what": "corrosion (weathering) named for the clasps holding gates to the poles",
+                           "load": "corrosion (weathering)",
                            "channel": "voice", "source": her}]},
             {"id": "hinge_post", "kind": "post", "purpose": "carry the leaf's weight and moment",
              "attached_to": ["soil"], "observed": [

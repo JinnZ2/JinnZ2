@@ -33,35 +33,59 @@ VOID = "VOID"
 
 # Lexicon is PROPOSED. Each entry matches at word boundaries (GPT WO-REVIEW981 break 8: "payload" is not
 # "pay", "flaw" is not "law"). A trailing * lets the word run on ("reimburs*" = reimburse, reimbursement);
-# without it the entry is the whole word, so variants are listed one by one.
+# without it the entry is the whole word, so variants are listed one by one. " .. " allows up to three words between.
+# Words that also have a physical sense are not here on their own: they are in TWO_MEANINGS, and only a phrase that
+# settles the sense ("state law", "the budget", "data sharing") picks the class.
 BARRIER_CLASSES = {
     "turf_credit": ["turf", "credit", "credits", "territory", "territorial", "our area", "not our",
                     "ownership of the call", "pride", "who gets"],
     "funding_who_pays": ["money", "pay", "pays", "paid", "paying", "payment*", "funding", "fund", "funds", "funded",
-                         "budget*", "cost", "costs", "costly", "afford*", "reimburs*", "pension*", "who pays"],
+                         "afford*", "reimburs*", "pension*", "who pays", "dollar*", "the budget", "our budget",
+                         "their budget", "no budget", "over budget", "budget cut*"],
     "liability": ["liab*", "lawsuit*", "sue", "sued", "suing", "insurance", "insurer*", "legal risk*",
-                  "who's responsible", "responsib*"],
+                  "who's responsible", "who is responsible", "held responsible", "legally responsible",
+                  "legal responsib*"],
     "jurisdiction_mandate": ["jurisdiction*", "mandate*", "authority", "authorities", "state line", "county",
-                             "counties", "not allowed", "license*", "licence*", "statute*", "law", "laws"],
-    "procedure_admin": ["procedur*", "process*", "paperwork", "administrative", "admin", "policy", "policies",
-                        "protocol*", "red tape", "bureaucra*"],
-    "data_ownership": ["data", "information", "records", "privacy", "share", "shared", "sharing", "classified",
-                       "proprietary"],
+                             "counties", "not allowed", "license*", "licence*", "statute*", "state law*",
+                             "federal law*", "against the law", "the law says", "the law requires", "required by law",
+                             "prohibited by law", "law enforcement", "unlawful*", "illegal*"],
+    "procedure_admin": ["procedur*", "paperwork", "administrative", "admin", "policy", "policies", "protocol*",
+                        "red tape", "bureaucra*", "approval process*", "permit process*", "permitting process*",
+                        "application process*", "review process*", "hiring process*", "due process"],
+    "data_ownership": ["privacy", "proprietary", "confidential*", "data sharing", "information sharing",
+                       "records sharing", "share .. data", "share .. information", "share .. records",
+                       "sharing .. data", "sharing .. information", "sharing .. records", "whose data", "our data",
+                       "their data", "owns .. data", "classified information", "classified data"],
 }
 
-
-# Words that weld two meanings: they open a question instead of picking a class. "risk of steel fracture" used to be
-# answered as legal liability, with an interstate compact as its precedent (Vibe WO-REVIEW-FR5, PR 990).
-TWO_MEANINGS = {
-    "risk*": "risk of what: physical harm (name the limit and its physics in physical_constraint) or legal and "
-             "money exposure (say liability, insurance, legal risk)?",
-}
+# Words that weld two meanings: they ask a question instead of picking a class. "risk of steel fracture" used to be
+# answered as legal liability, with an interstate compact as its precedent (Vibe WO-REVIEW-FR5, PR 990); "law of
+# gravity", "heat transfer process", "energy cost", "load sharing" and "the beam is responsible for carrying load" did
+# the same on their own classes (GPT WO-REVIEW981 note 6). Entry: words, the class if a barrier is meant, the question.
+TWO_MEANINGS = [
+    (["risk", "risks", "risky"], "liability",
+     "risk of what: physical harm (name the limit and its physics in physical_constraint) or legal and money exposure "
+     "(say liability, insurance, legal risk)?"),
+    (["responsible", "responsibility", "responsibilities"], "liability",
+     "responsible how: the part that carries or causes it, or who answers for it (say who's responsible, liability)?"),
+    (["cost", "costs", "costly", "budget", "budgets"], "funding_who_pays",
+     "cost or budget of what: energy, time, load or material (name the axis), or money (say who pays, the budget)?"),
+    (["law", "laws"], "jurisdiction_mandate",
+     "which law: a law of physics (name it in physical_constraint) or a legal one (say state law, statute, jurisdiction)?"),
+    (["process", "processes", "processing"], "procedure_admin",
+     "which process: a physical one (heat, chemistry, machining) or an administrative one (say procedure, approval "
+     "process, paperwork)?"),
+    (["data", "information", "records", "share", "shares", "shared", "sharing", "classified"], "data_ownership",
+     "what is held or shared: a load, a part or a measurement, or who may see the data (say data sharing, privacy, "
+     "whose data)?"),
+]
 
 
 def _pattern(entry: str) -> str:
-    stem = entry[:-1] if entry.endswith("*") else entry
-    tail = r"[a-z']*" if entry.endswith("*") else ""
-    return r"(?<![a-z'])" + re.escape(stem) + tail + r"(?![a-z'])"
+    def word(w: str) -> str:
+        return re.escape(w[:-1]) + r"[a-z']*" if w.endswith("*") else re.escape(w)
+    body = r"(?:[^a-z']+[a-z']+){0,3}?[^a-z']+".join(word(part) for part in entry.split(" .. "))
+    return r"(?<![a-z'])" + body + r"(?![a-z'])"
 
 
 def matched_terms(claim: str) -> Dict[str, List[str]]:
@@ -77,13 +101,18 @@ def matched_terms(claim: str) -> Dict[str, List[str]]:
 
 
 def two_meanings(claim: str) -> List[dict]:
-    """Welded words in the claim that no barrier class has already accounted for, each with its question."""
+    """Welded words in the claim that no barrier phrase has already settled: one row per question, with the class it
+    would be if a barrier is meant. Nothing here is counted as a class."""
     low = claim.lower()
     for entries in BARRIER_CLASSES.values():  # "legal risk" is already read as liability
         for e in entries:
-            low = re.sub(_pattern(e), " ", low)
-    return [{"word": w, "ask": ask} for e, ask in TWO_MEANINGS.items()
-            for w in sorted({m.group(0) for m in re.finditer(_pattern(e), low)})]
+            low = re.sub(_pattern(e), " ; ", low)
+    out = []
+    for entries, cls, ask in TWO_MEANINGS:
+        words = sorted({m.group(0) for e in entries for m in re.finditer(_pattern(e), low)})
+        if words:
+            out.append({"word": ", ".join(words), "class_if_barrier": cls, "ask": ask})
+    return out
 
 
 PRECEDENTS: List[dict] = [
@@ -155,6 +184,11 @@ def _missing_in(pc) -> List[str]:
     return [k for k in ("what", "physics") if not (isinstance(pc, dict) and ok(pc.get(k)))]
 
 
+def _applies_to(pc: dict) -> set:
+    v = pc.get("applies_to")
+    return {v} if isinstance(v, str) else {x for x in v if isinstance(x, str)} if isinstance(v, (list, tuple, set)) else set()
+
+
 def physical_limit(pc: Optional[Dict[str, str]]) -> dict:
     """The named physical limit on its own axis, whatever the barrier classes say (Gemini WO-REVIEW981 note 4:
     with every class beaten by some precedent, a named limit never reached the output)."""
@@ -163,14 +197,16 @@ def physical_limit(pc: Optional[Dict[str, str]]) -> dict:
     missing = _missing_in(pc)
     if missing:
         return {"verdict": VOID, "why": f"incomplete physical constraint: {', '.join(missing)} missing or blank; not a STOP"}
-    return {"verdict": "STOP", "what": pc["what"], "physics": pc["physics"],
+    return {"verdict": "STOP", "what": pc["what"], "physics": pc["physics"], "physics_checked": "NOT_CHECKED",
+            "route": pc.get("route") or VOID, "applies_to": sorted(_applies_to(pc)) or VOID,
             "why": "a physical limit is named with its physics; no precedent for a barrier class overrides it",
             "scope": "as stated by whoever named it: this tool does not check the physics. It stops the route it is "
                      "named on; change the condition (load, route, timing, material) and ask again"}
 
 
 def check(claim: str, domain: str = VOID, physical_constraint: Optional[Dict[str, str]] = None) -> dict:
-    """physical_constraint: {"what": ..., "physics": ...} only when a named physical limit is asserted.
+    """physical_constraint: {"what": ..., "physics": ...} only when a named physical limit is asserted; optional "route"
+    (what it blocks) and "applies_to" (barrier class names it belongs to).
     Read physical_limit beside per_class: they answer different questions and neither outranks the other."""
     classes = classify(claim)
     missing_pc = _missing_in(physical_constraint) if physical_constraint is not None else []
@@ -180,6 +216,10 @@ def check(claim: str, domain: str = VOID, physical_constraint: Optional[Dict[str
         if beat:
             verdict = "CHOICE"
             why = "this barrier has been beaten before; see mechanisms and what decayed"
+        elif physical_constraint and not missing_pc and c not in _applies_to(physical_constraint):
+            # GPT WO-REVIEW981 break 7 and note 5: a limit doesn't pass its STOP to a barrier nobody tied it to
+            verdict, why = VOID, ("no precedent in this library; a physical limit is named but not tied to this barrier "
+                                  "(applies_to), see physical_limit")
         elif physical_constraint and not missing_pc:
             verdict, why = "STOP", f"physical constraint: {physical_constraint['what']} ({physical_constraint['physics']})"
         elif physical_constraint:  # GPT WO-REVIEW981 break 7: a STOP needs the named limit AND its physics

@@ -31,6 +31,8 @@ import hashlib
 import json
 from typing import Dict, List, Optional
 
+import numeric as nu
+
 VOID = "VOID"
 MODALITY = "scene_structure"     # plain description of the input; PROPOSED label
 ENCODING_VERSION = "0.1"
@@ -100,7 +102,7 @@ LAYOUT = {
 
 def _observed(comp: dict, what_prefix: str) -> Optional[float]:
     for o in comp.get("observed", []):
-        if str(o.get("what", "")).startswith(what_prefix) and isinstance(o.get("value"), (int, float)):
+        if str(o.get("what", "")).startswith(what_prefix) and nu.number(o.get("value")) is not None:
             return float(o["value"])
     return None
 
@@ -109,7 +111,7 @@ def scene_values(scene: dict) -> List[dict]:
     """Pull the field values out of a scanner scene record. A value the record does not carry stays None (VOID)."""
     rates = {}
     for t in scene.get("trends", []):
-        if str(t.get("variable", "")).startswith("lean") and isinstance(t.get("rate"), (int, float)) \
+        if str(t.get("variable", "")).startswith("lean") and nu.number(t.get("rate")) is not None \
                 and t.get("rate_per") == "years":
             rates[t["component"]] = float(t["rate"])
     out = []

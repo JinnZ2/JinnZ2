@@ -20,6 +20,8 @@ import sys
 from datetime import date
 from typing import List, Optional
 
+import numeric as nu
+
 VOID = "VOID"
 
 # ---------------------------------------------------------------- checks
@@ -91,6 +93,9 @@ def quiet_sensor(reports_before: Optional[float], reports_now: Optional[float],
     """Item 4b. Fewer reports is read as 'all fine' only if the sensor is known to be on."""
     if reports_before is None or reports_now is None:
         return {"verdict": VOID, "why": "report counts missing"}
+    bad = nu.problems(("reports_before", reports_before, 0), ("reports_now", reports_now, 0))
+    if bad:
+        return {"verdict": VOID, "invalid": bad}
     if reports_now >= reports_before:
         return {"verdict": "NO_DROP"}
     if sensor_still_reporting is True:
@@ -121,6 +126,9 @@ def redundancy_layer(layers: List[dict]) -> dict:
     The layer with the fewest units sets throughput; redundancy added elsewhere does not move it."""
     if not layers or any(l.get("units") is None for l in layers):
         return {"verdict": VOID}
+    bad = nu.problems(*((f"units of '{l.get('name')}'", l["units"], 0) for l in layers))
+    if bad:
+        return {"verdict": VOID, "invalid": bad}
     neck = min(layers, key=lambda l: l["units"])
     most = max(layers, key=lambda l: l["units"])
     wrong = most["units"] > neck["units"]
@@ -134,6 +142,10 @@ def activation(knowers: Optional[int], acting_before: Optional[int], acting_afte
     """Item 7. Everyone knows the job; nobody moves until one starts; then they follow."""
     if None in (knowers, acting_before, acting_after_start):
         return {"verdict": VOID}
+    bad = nu.problems(("knowers", knowers, 0), ("acting_before", acting_before, 0),
+                      ("acting_after_start", acting_after_start, 0))
+    if bad:
+        return {"verdict": VOID, "invalid": bad}
     stalled = knowers > 0 and acting_before == 0
     followed = acting_after_start > acting_before
     v = ("ACTIVATION_THRESHOLD: knowledge present, action held until a start"
@@ -151,14 +163,9 @@ def capacity(rated: Optional[float], used: Optional[float], baseline_measured_on
     if rated is None or used is None:
         return {"verdict": VOID}
     # GPT WO-REVIEW981 break 1: a physical denominator must be a finite positive number and usage finite, >= 0
-    bad = []
-    for name, val in (("rated", rated), ("used", used)):
-        if isinstance(val, bool) or not isinstance(val, (int, float)) or val != val or val in (float("inf"), float("-inf")):
-            bad.append(f"{name} is not a finite number: {val!r}")
-    if not bad and rated <= 0:
-        bad.append(f"rated capacity must be > 0, got {rated}")
-    if not bad and used < 0:
-        bad.append(f"used must be >= 0, got {used}")
+    bad = nu.problems(("rated", rated, 0), ("used", used, 0))
+    if not bad and (rated == 0 or nu.problem(used / rated)):
+        bad.append(f"rated capacity must be > 0 and used / rated a usable number, got {nu.show(used)} / {nu.show(rated)}")
     if bad:
         return {"verdict": VOID, "invalid": bad}
     frac = used / rated

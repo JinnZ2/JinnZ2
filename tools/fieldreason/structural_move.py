@@ -24,6 +24,8 @@ usage:  python3 structural_move.py    worked cases
 import json
 from typing import List, Optional
 
+import numeric as nu
+
 VOID = "VOID"
 
 # Meadows, "Leverage Points: Places to Intervene in a System" (1999). Numbers as in her list; higher number =
@@ -73,6 +75,9 @@ def time_constant(transfer_years: Optional[float], window_years: Optional[float]
     """Knowledge that moves person to person takes transfer_years; the holders leave in window_years."""
     if transfer_years is None or window_years is None:
         return {"verdict": VOID}
+    bad = nu.problems(("transfer_years", transfer_years, 0), ("window_years", window_years, 0))
+    if bad:
+        return {"verdict": VOID, "invalid": bad}
     if transfer_years >= window_years:
         v = "WINDOW_CLOSING: transfer takes as long as the window left; start date is the lever"
     else:

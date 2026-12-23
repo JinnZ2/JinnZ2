@@ -43,6 +43,8 @@ import json
 import sys
 from typing import List, Optional
 
+import numeric as nu
+
 VOID = "VOID"
 DIRECTIONS = ("toward_failure", "neutral", "toward_health")
 
@@ -151,6 +153,9 @@ def pf_interval(p_to_f_days: Optional[float], inspection_interval_days: Optional
     P-F interval misses the fault. A person on the machine every day (caring maintenance) is a short interval."""
     if p_to_f_days is None or inspection_interval_days is None:
         return {"verdict": VOID}
+    bad = nu.problems(("p_to_f_days", p_to_f_days, 0), ("inspection_interval_days", inspection_interval_days, 0))
+    if bad:
+        return {"verdict": VOID, "invalid": bad}
     ok = inspection_interval_days <= p_to_f_days / 2  # PROPOSED: common practice inspects at about half P-F
     return {"p_to_f_days": p_to_f_days, "inspection_interval_days": inspection_interval_days,
             "verdict": "CATCHES_AT_P" if ok else "FINDS_OUT_AT_F",

@@ -354,7 +354,8 @@
      {
       "load": "moment from the gate leaf (hinge post)",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -362,7 +363,8 @@
      {
       "load": "frost heave",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -370,7 +372,8 @@
      {
       "load": "soil bearing and moisture change",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -378,7 +381,8 @@
      {
       "load": "rot or corrosion at grade",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -386,7 +390,8 @@
      {
       "load": "impact",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -431,7 +436,8 @@
      {
       "load": "gravity (self weight)",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -439,7 +445,8 @@
      {
       "load": "cantilever moment on the hinge side",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -447,7 +454,8 @@
      {
       "load": "wind on the leaf area",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -455,7 +463,8 @@
      {
       "load": "livestock or vehicle push",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -463,7 +472,8 @@
      {
       "load": "fatigue from open/close cycling",
       "status": "not observed",
-      "matched_on": [],
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
