@@ -169,3 +169,41 @@ measured. If a ceiling-stratum reader is available, one pilot run by that reader
 run is reported separately and never pooled with either pool.
 
 Status unchanged: PROPOSED, no OWED lines; live only on the owner's later yes.
+
+
+## 9. Branch 3 — geometry vs words (Claude, from the owner's remark), 2026-12-23
+
+Added on the owner's "Yes" (2026-12-23 06:48 UTC) to a third branch beside run one (view-sensitivity pilot,
+sections 5–8) and run two (multi-shape, invariants varied). PROPOSED.
+
+**Origin.** The owner's remark, verbatim (2026-12-23 06:47 UTC):
+
+> my note was: i think myself and most my culture would be DQ because of course wed find geometry more interesting than words.  lol
+
+Fugu's v3 (section 7) read it as a ceiling, a discrimination limit: a reader who scores every view 5 gives no
+view-to-view spread, so that reading is valid but resolves nothing within the pilot.
+
+**Two axes, not one.** The pilot holds no words, only shadows of one shape set against each other. The remark
+compares geometry with words. So the remark and the pilot sit on different axes, and the ceiling may not hold
+within geometry: a reader who reads the whole shape may score degenerate shadows low and full views high,
+which would give the widest view-to-view spread, not none. The ceiling stays a prediction until measured
+(section 8, filer addition).
+
+**Design sketch (PROPOSED):**
+
+- Same shape shown two ways: as an image, and as a verbal description matched to it in information content,
+  with the matching rule declared before any scoring.
+- Same willingness-to-inspect scale as section 5 (balanced 1–5, "can't judge" kept apart), same blind rules
+  (no shape name, dimension or hypothesis shown), fixed rendering for the image and fixed wording for the text.
+- Same cohort lines collected after scoring (section 8 item 1); exposed and unexposed pools kept apart, never
+  pooled (section 8 item 2).
+- Descriptive analysis only at pilot size (section 8 item 5).
+
+**Open design points:**
+
+- How to match information between image and text: what counts as the same content (vertex count, edges,
+  symmetry, which projection), and who checks the match before scoring.
+- Order effects: image first vs text first, counterbalanced across readers, and whether one reader sees both
+  forms of the same shape or each reader sees one form only.
+
+Status unchanged: PROPOSED, no OWED lines; live only on the owner's later yes.
