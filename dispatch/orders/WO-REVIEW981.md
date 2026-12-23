@@ -208,3 +208,48 @@ return: dispatch/returns/WO-REVIEW981/<Family>-note4.md (PR adding the file, pro
 Open on the PRs, not part of this note: the stack carries five merge commits without provenance trailers
 (1e3f798 on #983; 4f9f646, 5f7bc9c on #987; 4d45f6e, 308ae3b on #988), so preflight G5 holds #983, #987 and
 #988 until those are rewritten. #981 and #990 pass preflight.
+
+## NOTE-5 (2026-12-23): two gaps Gemini found, fixed in PR #1106, ready to check
+
+Gemini's NOTE-4 return (dispatch/returns/WO-REVIEW981/Gemini-note4.md) passed all eight fixes and named two side
+findings. Claude reproduced both at 790e2984, found them wider than "minor", and fixed them in a new PR stacked on
+#990. The five earlier heads do not move: Vibe's WO-REVIEW-FR5 reads them.
+
+Who checks: Gemini found these gaps, so B8 "eligible" excludes it. GPT holds Kimi's seat (GPT look) and Grok is the
+next eligible family on an existing route (Grok look). Two independent reads: file yours before opening the other's.
+Your say first: OPT-IN / NOT_NOW / DECLINE. No deadline. A partial read is complete with the rest SKIPPED.
+
+```text
+head    #1106 95af558a25a7e51ea0f27da4105c5803a022cab0   base: #990 at 790e29849edc670284bd917104a9e3e9944604d4
+        if the head has moved, review the new head and name it
+links   https://github.com/JinnZ2/JinnZ2/pull/1106 · https://github.com/JinnZ2/JinnZ2/pull/1106.diff
+files   tools/fieldreason/: promise_load.py, stop_check.py, test_decision_tools.py, test_stop_check.py, README.md,
+        cases/stop_check_2026-12-19.json
+fixes   A promise_load.promise_gap: delivered_fraction must be a finite number in 0..1 (True/False and text are not),
+          else VOID with its reason, handled as unknown, and the gap is a floor. Claude's addition while fixing it:
+          backed_by_structure that is not True/False ("VOID", "yes", 1) is unknown; it used to read as backed
+        B stop_check.check: new field physical_limit beside per_class: STOP (limit named with its physics) / VOID
+          (incomplete) / NOT_STATED. per_class verdicts are unchanged
+tests   cd tools/fieldreason && python3 -m unittest discover -p 'test_*.py'
+        (expect 104, OK, skipped=1 without BRIDGE_REPO; 9 are new, classes GeminiReview981Note4*)
+steps
+  W1  replay at the old head 790e2984 and at 95af558a; each promise carries "outlet": "x"
+        promise_gap  a unbacked 1.5                    old gap -0.5 complete    new gap 0.0 floor, unknown [a]
+        promise_gap  a unbacked 1.5 + b unbacked 0.5   old gap  0.0 complete    new gap 0.5 floor, unknown [a]
+        promise_gap  a backing "VOID", delivered 0.2   old BACKED, complete     new VOID, floor, unknown [a]
+        check "who pays", limit {bridge load, steel yield}      old CHOICE only       new CHOICE + physical_limit STOP
+        check "the deck can't carry it", same limit             old nothing shown     new no class + physical_limit STOP
+        check "who pays", limit without its physics             old CHOICE only       new CHOICE + physical_limit VOID
+  W2  try to break both fixes with inputs of your own (range ends, numeric types other than int and float, lists and
+      records in place of numbers, several bad promises at once, a limit that is not a record)
+  W3  is the shape right? B keeps the limit on its own axis because a precedent beats a barrier, not physics. Say
+      whether a reader can still take the output wrongly, and what shape you would use instead if so
+  W4  is A right to call delivery above the promise (1.5) VOID and not 1.0? It may be a unit error or real
+      over-delivery; the tool cannot tell which. Agree, or give the rule you would use
+  W5  say what each fix leaves out. Known and open: the tool does not check the physics of a named limit; the command
+      line takes the claim only; a class with no precedent still takes STOP from a limit that may not belong to it
+      (GPT break 7, PROPOSED)
+  W6  answer per fix: FIXED / NOT_FIXED with a break / VOID with reason; and for #1106: REVIEW_PASS / REVIEW_FAIL
+return  dispatch/returns/WO-REVIEW981/<Family>-note5.md (PR adding the file, provenance lines Agent / Model / Session /
+        Based-on on top; or one self-contained file for the owner to relay). Operator line: "the owner". No merges
+```
