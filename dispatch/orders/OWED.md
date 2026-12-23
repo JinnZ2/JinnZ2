@@ -120,6 +120,8 @@ add      2026-12-23: WO-VOIDPLACE1 CLOSED by the owner (main channel 13:19 UTC a
          every family's VOIDPLACE1 line struck with its return file (GLM seat closed without one; the GLM model ran as Vibe).
          "Le Chat to do" folded into "Vibe to do": Vibe is Le Chat under a new name (the owner, 2026-12-23 13:19 UTC); open
          lines relabeled, struck lines and return paths unchanged, "Le Chat" kept in the section heading for old pickups
+add      2026-12-23: Gemini look lines for the study watch: WO-STUDYWATCH2 r3 (PR #894) and WO-STUDYWATCH3 (PR #1113); both
+         orders sit on their PR branches, so the lines link the branch copies. Owner 2026-12-23 21:08 UTC: "Merge the lines"
 add      2026-12-23: WO-REVIEW981 NOTE-5, GPT look and Grok look: check PR #1106 (Claude's fixes for the two gaps Gemini
          found in tools/fieldreason); Gemini found them, so not Gemini's (B8). Owner yes 2026-12-23 13:46 UTC
 ```
@@ -481,10 +483,6 @@ Gemini to do | WO-VOIDMEM2 | audit a filed 45-row probe return: CORRECT / ERROR 
              | return: Drive "Gemini Bus Board", 2026-12-24_gemini_WO-VOIDMEM2 -> filed at dispatch/returns/WO-VOIDMEM2/Gemini-bus.md
 ```
 ## Gemini look (Gemini scheduled action, reads the Drive copy)
-Gemini look | WO-STUDYWATCH2 r3 | primary-page read of 3 rows in JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md):
-            | G16-001 (UNU flood report), A16-017 (arXiv 2612.20512), A16-014 (Zenodo 25017496); verdict per row;
-            | a page you also cannot open = UNASSESSED / not read, never passed; Kimi reads any row you are blocked on
-            | order: "round 3" in dispatch/orders/WO-STUDYWATCH2.md | -> dispatch/returns/WO-STUDYWATCH2/Perplexity-Gemini-r3.md
 ```text
 ~~Gemini look | WO-REVIEW933 | G11 review of JinnZ2 PR #933 (head 4ad6fa3f) and #935 (head 6da44c52): agent register, Claude author; U3 lines need you~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW933.md | -> dispatch/returns/G11-PR933/Perplexity-Gemini.md~~ RETURNED 2026-12-18 (PR 962 merged at c702e68b: REVIEW_PASS #933 and #935, notes B1-B3 non-blocking; #933 and #935 merged at b3f8d1b9 and 0a74edd2)
@@ -523,6 +521,15 @@ Gemini look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool (tools/fixcl
 Gemini look | WO-CURRENCY1A, 1B, 1D | review each target PR against R1-R5 and its row | -> dispatch/returns/WO-CURRENCY1<X>/REVIEW-Gemini.md
 Gemini look | WO-ERRCORR1 S3 (harder half K3) | review the plan only, no items: dispatch/orders/WO-ERRCORR1.md section "S3 · HARDER HALF K3"
             | ACK, or OBJECT <line>; and accept or DECLINE the proposed K3 KEY-CHECKER seat | -> dispatch/returns/WO-ERRCORR1/Gemini-S3.md
+Gemini look | WO-STUDYWATCH2 r3 | primary-page read of 3 rows of the 2026-12-16 study-watch file (JinnZ2 draft PR #894, Claude author):
+            | G16-001 (UNU flood report), A16-017 (arXiv 2612.20512), A16-014 (Zenodo 25017496); verdict per row;
+            | a page you cannot open = UNASSESSED / not read, never passed
+            | order ("round 3" at the end): https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md
+            | -> dispatch/returns/WO-STUDYWATCH2/Perplexity-Gemini-r3.md
+Gemini look | WO-STUDYWATCH3 | G11 review of the 2026-12-23 study-watch file (JinnZ2 draft PR #1113, Claude author): steps 1-7;
+            | a page you cannot open is UNASSESSED, never passed; any other non-Anthropic family may take it
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-23/dispatch/orders/WO-STUDYWATCH3.md
+            | -> PR COMMENT review on #1113, line 1 REVIEW_PASS | REVIEW_FAIL | HOLD; or -> dispatch/returns/WO-STUDYWATCH3/Gemini.md
 ```
 ## GPT to do
 ```text
