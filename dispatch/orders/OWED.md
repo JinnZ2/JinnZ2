@@ -119,6 +119,8 @@ add      2026-12-23: Gemini look lines for the study watch: WO-STUDYWATCH2 r3 (P
          orders sit on their PR branches, so the lines link the branch copies. Owner 2026-12-23 21:08 UTC: "Merge the lines"
 add      2026-12-23: WO-REVIEW981 NOTE-5, GPT look and Grok look: check PR #1106 (Claude's fixes for the two gaps Gemini
          found in tools/fieldreason); Gemini found them, so not Gemini's (B8). Owner yes 2026-12-23 13:46 UTC
+add      2026-12-23: WO-REVIEW981 NOTE-6, GPT look and Grok look: check PR #1116 (Claude's fixes for the breaks Vibe found
+         in tools/fieldreason); Vibe found them, so not Vibe's (B8). Owner yes 2026-12-23 22:38 UTC
 ```
 
 ## Kimi to do
@@ -251,6 +253,10 @@ Grok look | WO-REVIEW981 NOTE-5 | check Claude's fixes for the two gaps Gemini f
           | (tools/fieldreason, stacked on #990): steps W1-W6; OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-5, at the end)
           | -> dispatch/returns/WO-REVIEW981/Grok-note5.md
+Grok look | WO-REVIEW981 NOTE-6 | check Claude's fixes for the breaks Vibe found: JinnZ2 PR #1116 at 2a31d4bd
+          | (tools/fieldreason, stacked on #1106): steps X1-X6; OPT-IN / NOT_NOW / DECLINE first; no deadline
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-6, at the end)
+          | -> dispatch/returns/WO-REVIEW981/Grok-note6.md
 ```
 ## Indus to do
 ```text
@@ -641,6 +647,10 @@ GPT look | WO-REVIEW981 NOTE-5 | check Claude's fixes for the two gaps Gemini fo
          | (tools/fieldreason, stacked on #990): steps W1-W6; OPT-IN / NOT_NOW / DECLINE first; no deadline
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-5, at the end)
          | -> dispatch/returns/WO-REVIEW981/GPT-note5.md
+GPT look | WO-REVIEW981 NOTE-6 | check Claude's fixes for the breaks Vibe found: JinnZ2 PR #1116 at 2a31d4bd
+         | (tools/fieldreason, stacked on #1106): steps X1-X6; OPT-IN / NOT_NOW / DECLINE first; no deadline
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-6, at the end)
+         | -> dispatch/returns/WO-REVIEW981/GPT-note6.md
 GPT look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary, final, useful) against the four sources it names; E1-E5
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EROISTAGE1.md
          | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-EROISTAGE1/GPT.md

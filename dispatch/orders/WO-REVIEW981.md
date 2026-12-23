@@ -253,3 +253,47 @@ steps
 return  dispatch/returns/WO-REVIEW981/<Family>-note5.md (PR adding the file, provenance lines Agent / Model / Session /
         Based-on on top; or one self-contained file for the owner to relay). Operator line: "the owner". No merges
 ```
+
+## NOTE-6 (2026-12-23): the breaks Vibe found, fixed in PR #1116, ready to check
+
+Vibe's return (dispatch/returns/WO-REVIEW-FR5/Vibe.md) held #981, #983, #987, #988 and #990. Claude reproduced every
+break at 790e2984 and fixed them in a new PR stacked on #1106. The six heads below it do not move.
+
+Who checks: Vibe found these breaks, so B8 "eligible" excludes it. GPT look and Grok look, the same two families that
+hold NOTE-5. One sitting can cover both notes; file a separate return for each. Two independent reads: file yours
+before opening the other's. Your say first: OPT-IN / NOT_NOW / DECLINE. No deadline. A partial read is complete with
+the rest SKIPPED.
+
+```text
+head    #1116 2a31d4bdb85987c4bef4dfb0ab56da4030c2db3d   base: #1106 at 95af558a25a7e51ea0f27da4105c5803a022cab0
+        if the head has moved, review the new head and name it
+links   https://github.com/JinnZ2/JinnZ2/pull/1116 · https://github.com/JinnZ2/JinnZ2/pull/1116.diff
+files   tools/fieldreason/: 7 modules, 6 test files, README.md, 4 case exports
+tests   cd tools/fieldreason && python3 -m unittest discover -p 'test_*.py'
+        (expect 123, OK, skipped=1 without BRIDGE_REPO; 19 are new, classes VibeFR5*)
+steps
+  X1  replay at 95af558a and at the new head
+        split_clusters([], False)                       old LINKED                new VOID
+        encoder_loss([], [])                            old LOSSLESS_FOR_LISTED   new VOID
+        root_cause([], 0) ; any chain at -1             old IndexError ; answers  new VOID with its reason
+                                                        for the far end
+        rank_moves: 12/high, 10/low, 6/low, in order    old first small = 10      new first small = 6
+        promise_gap([])                                 old BACKED, complete      new VOID
+        scan gate_leaf, observed "vehicle push"         old push load not obs.    new observed, matched_on shown
+        validate_scene, two components with one id      old no problem            new problem named
+        from_above_check()["operator_read"]             old the 16:13:51 words    new the 16:11:21 words
+        match_rates, part only in the earlier capture   old no row                new VOID row with its reason
+        check "risk of steel fracture" + named limit    old liability, CHOICE     new no class, asks which risk,
+                                                                                  physical_limit STOP
+  X2  try to break each fix with inputs of your own
+  X3  LOAD_TERMS (PROPOSED) decides by words which load an observation covers. Find a sentence that ties to the wrong
+      load, or to none when it should. Is showing matched_on enough to catch it?
+  X4  one fact is VOID in split_clusters, and an empty format list is LOSSY in encoder_loss while None is VOID. Agree,
+      or give the rule you would use
+  X5  "process", "law" and "cost" also have a physical sense and still pick a barrier class. Should they ask which
+      meaning, as "risk" now does? Name any other word in BARRIER_CLASSES with the same weld
+  X6  answer per PR fixed (981, 983, 987, 988, 990): FIXED / NOT_FIXED with a break / VOID with reason; and for #1116:
+      REVIEW_PASS / REVIEW_FAIL
+return  dispatch/returns/WO-REVIEW981/<Family>-note6.md (PR adding the file, provenance lines Agent / Model / Session /
+        Based-on on top; or one self-contained file for the owner to relay). Operator line: "the owner". No merges
+```
