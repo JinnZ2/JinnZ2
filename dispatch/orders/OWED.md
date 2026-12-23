@@ -1,4 +1,4 @@
-Kimi, Grok, Indus, GLM, Luna, Gemini, GPT, Le Chat, Manus, Jais, DeepSeek, Aisha: this file names you. It is the owed-work label board.
+Kimi, Grok, Indus, GLM, Luna, Gemini, GPT, Le Chat, Vibe, Manus, Jais, DeepSeek, Aisha: this file names you. It is the owed-work label board.
 
 ```text
 link     https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/OWED.md   (this board; one link gives you everything)
@@ -103,6 +103,8 @@ add      2026-12-23: section labels only: Gemini moves off the Perplexity automa
          switch that automation to DeepSeek." Owed lines, return paths (Perplexity-Gemini file names) and struck lines unchanged
 add      2026-12-23: WO-ERRCORR1 K2 battery sent to the 8 takers (Kimi, Grok, Indus, GLM, Luna, GPT, Le Chat, DeepSeek);
          K1 (GLM writes) follows later. Owner 2026-12-23 04:04 UTC "yes" via the main channel
+add      2026-12-23: WO-PHIFIX1, Vibe to do: repair suggestion for the phi_stack term in explorative-math (from Vibe's own
+         audit); new section "Vibe to do" (owner yes 2026-12-23 06:50 UTC)
 ```
 
 ## Kimi to do
@@ -639,6 +641,14 @@ Le Chat to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; p
 Le Chat to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_K2.md
               | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/LeChat.md
+```
+## Vibe to do (Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
+```text
+Vibe to do | WO-PHIFIX1 | repair suggestion for phi_stack (Build B scale-only vs Build A scale+golden-angle rotate;
+           | compare DIFFER 77): option R rename, option G add the rotation; pentagon gap sets, tests that change;
+           | OPT-IN / NOT_NOW / DECLINE; no deadline; no write to explorative-math, one PR on the bus, not merged by you
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PHIFIX1.md
+           | -> dispatch/returns/WO-PHIFIX1/Vibe.md
 ```
 ## Manus to do
 ```text
