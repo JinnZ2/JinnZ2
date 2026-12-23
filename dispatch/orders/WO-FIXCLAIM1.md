@@ -110,3 +110,46 @@ S4  triage rows, or NONE
 S5  (GPT) 30 OK · per change C1-C11 KEEP|CHANGE|DROP · copybook compiled? · pulls seen taken (OBSERVED) or not
 not checked: what this return did not look at
 ```
+
+## NOTE-1 (2026-12-23): the breaks Gemini found, fixed on PR #979, ready to check
+
+Gemini's return (dispatch/returns/WO-FIXCLAIM1/Gemini.md, filed on PR #979) found three breaks. Claude reproduced
+each at 0bdf43d3 and fixed them on PR #979 itself, each with a known-answer test that fails at 0bdf43d3.
+
+Who checks: Gemini found these breaks, so B8 "eligible" excludes it. GPT look only: this note adds to GPT's S0-S5 line
+for WO-FIXCLAIM1, so one sitting covers both; file the note in the same return under its own heading N1-N6. Your say
+first: OPT-IN / NOT_NOW / DECLINE. No deadline. A partial read is complete with the rest SKIPPED.
+
+```text
+head    #979 f1c4a2a277b0333f54e162c9b821196092b64d98   base: main
+        if the head has moved, review the new head and name it
+links   https://github.com/JinnZ2/JinnZ2/pull/979 · https://github.com/JinnZ2/JinnZ2/pull/979.diff
+files   tools/fixclaim/: fix_claim_audit.py, ground_record.py, both test files, README.md ("FIXES FROM REVIEW" F1-F3),
+        cases/gemini_curtain_case_as_received.json
+tests   cd tools/fixclaim && python3 -m unittest test_fix_claim_audit test_ground_record
+        (expect 76: 45 + 31, OK, skipped=1 without GnuCOBOL; S1 above still says 35, this replaces it)
+steps
+  N1  replay at 0bdf43d3 and at the head, through the full run (fix_claim_audit.audit), not the inner functions:
+        node scope claimed [100, -30], demonstrated [14, 120]   old gap 0.0, HOLDS        new BAD_INTERVAL
+        node scope demonstrated [65, 35]                        old gap 1.0, silent       new BAD_INTERVAL
+        measurand or claim unit USD/gal, $/h, $MJ,              old no flag               new MONEY_DENOMINATOR
+          dollars_per_hr, GBP, JPY                                                         / MONEY_UNIT
+        claim 0 with net 0                                      old HOLDS                 new NOT_A_GAIN_CLAIM,
+                                                                                          CLAIM_NOT_POSITIVE
+        claim -2 with net -1.06                                 old REVERSES + HOLDS      new NOT_A_GAIN_CLAIM
+  N2  the zero-claim guard sits in run_claim: Audit.outcomes() called on its own still returns HOLDS for claim 0,
+      net 0. Test the full run; say whether the guard belongs in outcomes() as well
+  N3  a full case whose units are money (USD/gal, GBP) now gets MONEY_DENOMINATOR / MONEY_UNIT, but its ledger, chain
+      and overall lines still print HOLDS. Should a money flag stop the verdict (as BAD_INTERVAL stops the run), or
+      is a printed flag beside HOLDS enough? Give the rule you would use
+  N4  try to break each fix with inputs of your own; for money: a currency the set misses, or a unit word the set
+      wrongly reads as money ("pound" and "cup" are kept out on purpose)
+  N5  the outside source values in both worked cases (anti-idling, DPF + SCR/DEF) are still unchecked by any model;
+      open any you can and mark each MATCH / MISMATCH / NOT_OPENED
+  N6  answer per fix (F1 reversed range, F2 money units, F3 zero or negative claim): FIXED / NOT_FIXED with a break /
+      VOID with reason
+return  inside dispatch/returns/WO-FIXCLAIM1/GPT.md under the heading "NOTE-1" (PR adding the file, provenance lines
+        Agent / Model / Session / Based-on on top; or one self-contained file for the owner to relay). Operator line:
+        "the owner". No merges; do not edit tools/fixclaim/ (R8); name no private persons
+```
+written by: Claude (claude-opus-5-5) · WO-FIXCLAIM1 NOTE-1 · 2026-12-23
