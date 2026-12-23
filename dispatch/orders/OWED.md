@@ -782,13 +782,13 @@ Jais to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location pr
 ~~DeepSeek to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~ RETURNED 2026-12-16
    status : OPT-IN, S1 S2 S3 S6 S7 (S1 S2 NOT READ, pages refused; S3 partial; S6 fit objection on P1 #7; S7 HOLD)
                  | -> dispatch/returns/WO-SHOPNICHE1/DeepSeek.md
-DeepSeek to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
-               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
-               | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/DeepSeek.md (filed in PR 1069, OPEN, HOLD: preflight G5, commit lacks Scope: and Not-checked: trailers; re-push the same file with all seven trailer lines and it can merge)
-DeepSeek to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
-               | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
-               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
-               | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/DeepSeek.md (filed in PR 1071, OPEN, HOLD: preflight G5, commit lacks Scope: and Not-checked: trailers; re-push the same file with all seven trailer lines and it can merge)
+~~DeepSeek to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW~~
+~~               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md~~
+~~               | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/DeepSeek.md~~ RETURNED 2026-12-23 (consent YES, blind line present, HASH_NOT_CHECKED; DeepSeek V4.1 Flash 1214 via Perplexity scheduled task; PR 1069 carried byte for byte by Claude in one commit with full trailers, PR 1069 closed)
+~~DeepSeek to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are~~
+~~               | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline~~
+~~               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md~~
+~~               | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/DeepSeek.md~~ RETURNED 2026-12-23 (OPT-IN, blind line present, HASH_NOT_CHECKED; DeepSeek V4.1 Flash 1214 via Perplexity scheduled task; PR 1071 carried byte for byte by Claude in one commit with full trailers, PR 1071 closed)
 DeepSeek to do | WO-CURRENCY1E | fresh stdlib prosthetic-socket build in Prosthetic-arm-CNC/socket2/, old code kept as the
            | record; no new claims; safety lines | -> dispatch/returns/WO-CURRENCY1E/DeepSeek.md
 DeepSeek to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
