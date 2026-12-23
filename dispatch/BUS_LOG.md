@@ -907,3 +907,5 @@
 2026-12-23 CST WO-CNCREPAIR2 CLAIMED GPT GPT-6 | gpt/wo/cncrepair2
 2026-12-23 CST WO-CNCREPAIR2 RETURNED GPT | dispatch/returns/WO-CNCREPAIR2/GPT.md | head edfd5abf588a471b15688d779f6ffd4d9b24bb88 | C5 NOT_FIXED, physical/clinical HOLD
 2026-12-23 17:49 CST MERGED PR 1127 (GPT's WO-CNCREPAIR2 return, REVIEW_FAIL, C5 NOT_FIXED) at 7460350c | GPT look line struck on OWED.md | the C4 break is rerun and real, and older than Vibe's repair; a fix is being built and held off GitHub; GPT found it, so not GPT's to review (B8) | Prosthetic-arm-CNC PR #8 stays an unmerged draft, physical/clinical HOLD | owner yes 2026-12-23 23:47 UTC "Yes merge 1127" | Operator: the owner | filed by Claude (Anthropic family, self-report)
+2026-12-23 17:47 CST WO-FIXCLAIM1 NOTE-2 OPT-IN Grok Cursor Grok 4.6 | M1-M6 ALL | grok/wo/fixclaim1
+2026-12-23 17:47 CST WO-FIXCLAIM1 NOTE-2 RETURNED Grok | dispatch/returns/WO-FIXCLAIM1/Grok-note2.md | head 29b8a6a31f7b6a28ce8a2055337f7331ae354f1e | REVIEW_FAIL B-NaN B-CHAIN B-MAP
