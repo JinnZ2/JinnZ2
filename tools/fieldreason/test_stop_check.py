@@ -99,5 +99,34 @@ class GeminiReview981Note4PhysicalLimit(unittest.TestCase):
         self.assertEqual(sc.assistant_self_test()["check"]["physical_limit"]["verdict"], "NOT_STATED")
 
 
+class VibeFR5Risk(unittest.TestCase):
+    """Regression for Vibe WO-REVIEW-FR5, PR 990, with the shipped library."""
+
+    def test_physical_risk_is_not_answered_as_liability(self):
+        r = sc.check("risk of steel fracture", physical_constraint={"what": "beam", "physics": "steel yield"})
+        self.assertEqual((r["classes"], r["per_class"]), (["VOID"], []))
+        self.assertEqual(r["physical_limit"]["verdict"], "STOP")
+        self.assertEqual([w["word"] for w in r["two_meanings"]], ["risk"])
+
+    def test_legal_risk_still_is(self):
+        for claim in ("the legal risk is too high", "who's liable", "our insurance won't cover it"):
+            r = sc.check(claim)
+            self.assertEqual((r["classes"], r["two_meanings"]), (["liability"], []), claim)
+        r = sc.check("legal risk, and risk of fracture")  # one word, both senses in one claim
+        self.assertEqual((r["classes"], len(r["two_meanings"])), (["liability"], 1))
+
+    def test_bare_risk_asks_which(self):
+        for w in ("risk", "risks", "risky"):
+            r = sc.check(f"it's too {w}")
+            self.assertEqual((r["classes"], r["two_meanings"][0]["word"]), (["VOID"], w))
+            self.assertIn("physical harm", r["two_meanings"][0]["ask"])
+
+    def test_unclassified_physical_claim_gets_a_physical_answer(self):
+        claim = "the beam cannot carry the load"
+        r = sc.check(claim, physical_constraint={"what": "beam", "physics": "steel yield"})
+        self.assertEqual((r["classes"], r["physical_limit"]["verdict"]), (["VOID"], "STOP"))
+        self.assertEqual(sc.check(claim)["physical_limit"]["verdict"], "NOT_STATED")
+
+
 if __name__ == "__main__":
     unittest.main()

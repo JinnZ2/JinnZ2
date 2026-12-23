@@ -82,5 +82,28 @@ class TransitiveDependency(unittest.TestCase):
             self.assertTrue(log[st].startswith("DEPENDENCY_BROKEN"), (st, log[st]))
 
 
+class VibeFR5MatchRates(unittest.TestCase):
+    """Regression for Vibe WO-REVIEW-FR5, PR 988: a part in only one capture gets a VOID row, not silence."""
+
+    def test_part_in_one_capture_only(self):
+        p = {"lean_deg": 1.0, "embedding": [1.0, 0.0]}
+        a = {"date": "2026-01-01", "parts": {"old_part": p, "both": p}}
+        b = {"date": "2026-07-01", "parts": {"both": p, "new_part": p}}
+        rows = {r["part"]: r for r in vs.match_rates(a, b)}
+        self.assertEqual(set(rows), {"old_part", "both", "new_part"})
+        self.assertEqual(rows["both"]["rate_deg_per_year"], 0.0)
+        for part, side in (("old_part", "earlier"), ("new_part", "later")):
+            self.assertEqual((rows[part]["rate_deg_per_year"], rows[part]["similarity"]), ("VOID", "VOID"))
+            self.assertIn(f"only in the {side} capture", rows[part]["note"])
+        self.assertEqual([r["part"] for r in vs.match_rates(a, {"date": "2026-07-01", "parts": {}})], ["old_part", "both"])
+
+    def test_every_void_rate_says_why(self):
+        p, q = {"lean_deg": 1.0, "embedding": [1.0, 0.0]}, {"lean_deg": "VOID", "embedding": [1.0, 0.0]}
+        for x, y, d in ((p, {"lean_deg": 1.0}, "2026-07-01"), (p, q, "2026-07-01"), (p, p, "2026-01-01"), (p, p, None)):
+            r = vs.match_rates({"date": "2026-01-01", "parts": {"k": x}}, {"date": d, "parts": {"k": y}})[0]
+            self.assertEqual(r["rate_deg_per_year"], "VOID")
+            self.assertTrue(r["note"])
+
+
 if __name__ == "__main__":
     unittest.main()

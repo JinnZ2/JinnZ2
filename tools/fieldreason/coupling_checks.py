@@ -49,7 +49,17 @@ def goal_envelope(goal: str, couplings: List[dict]) -> dict:
 def root_cause(chain: List[dict], correction_at: int) -> dict:
     """Item 3. chain[0] is the symptom (last link); higher index = further upstream.
     each link: {link, fix: str|None, fix_level: one of CONTROL_ORDER|None}
-    correction_at: index of the link the applied correction targets."""
+    correction_at: index of the link the applied correction targets.
+    An empty chain, or an index that names no link in it, is VOID with its reason (Vibe WO-REVIEW-FR5, PR 981):
+    a negative index used to count from the far end and answer for the wrong link."""
+    bad = None
+    if not chain:
+        bad = "no chain listed"
+    elif isinstance(correction_at, bool) or not isinstance(correction_at, int) or not 0 <= correction_at < len(chain):
+        bad = f"correction_at names no link: {correction_at!r} (chain has links 0..{len(chain) - 1})"
+    if bad:
+        return {"applied_to": VOID, "applied_level": VOID, "upstream_fix": VOID, "upstream_fix_level": VOID,
+                "verdict": VOID, "why": bad, "chain_backward": [l["link"] for l in chain or []]}
     applied = chain[correction_at]
     best = None
     for i, l in enumerate(chain):
@@ -201,7 +211,13 @@ def selection_basis(criteria: List[dict]) -> dict:
 
 
 def encoder_loss(signal_channels: List[str], format_channels: List[str]) -> dict:
-    """Item 11. Tacit knowledge: what the body holds minus what the format can carry stays in the body."""
+    """Item 11. Tacit knowledge: what the body holds minus what the format can carry stays in the body.
+    No signal channels listed = VOID, not lossless (Vibe WO-REVIEW-FR5, PR 981). An empty format list is an answer
+    (this format carries none of them); None is unfilled."""
+    if not signal_channels or format_channels is None:
+        return {"carried": [], "dropped": [], "verdict": VOID,
+                "why": "no signal channels listed" if not signal_channels else "format channels not stated",
+                "note": "nothing listed is nothing checked; it does not show the format is lossless"}
     carried = [c for c in signal_channels if c in format_channels]
     dropped = [c for c in signal_channels if c not in format_channels]
     return {"carried": carried, "dropped": dropped,
@@ -211,7 +227,11 @@ def encoder_loss(signal_channels: List[str], format_channels: List[str]) -> dict
 
 def split_clusters(facts: List[dict], link_written: Optional[bool]) -> dict:
     """Item 12. facts: [{claim, cluster}] that are physically coupled. If they live in different text clusters
-    and nobody wrote the link, a text-trained reader holds them apart ('relational' = coupling, not social)."""
+    and nobody wrote the link, a text-trained reader holds them apart ('relational' = coupling, not social).
+    Fewer than two facts = VOID: there is nothing to link, so nothing is shown linked (Vibe WO-REVIEW-FR5, PR 981)."""
+    if len(facts or []) < 2:
+        return {"clusters": sorted({f["cluster"] for f in facts or []}), "verdict": VOID,
+                "why": f"{len(facts or [])} fact(s) listed; a coupling needs at least two"}
     clusters = {f["cluster"] for f in facts}
     if link_written is None:
         v = VOID

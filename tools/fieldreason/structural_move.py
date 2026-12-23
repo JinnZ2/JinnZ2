@@ -54,7 +54,8 @@ def rank_moves(candidates: List[dict]) -> dict:
     ranked = sorted(known, key=lambda c: (c["level"], COST[c["cost"]]))
     flags = []
     first = candidates[0] if candidates else None
-    small = [c for c in known if c["level"] in STRUCTURAL and c["cost"] == "low"]
+    # from ranked, not from proposal order: "first" here means highest leverage (Vibe WO-REVIEW-FR5, PR 983)
+    small = [c for c in ranked if c["level"] in STRUCTURAL and c["cost"] == "low"]
     if first and first.get("level") in (12, 11) and small:
         flags.append("PROGRAM_FIRST: the first proposal pushes on numbers while a low-cost structural move exists: "
                      + small[0]["move"])

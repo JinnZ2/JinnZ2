@@ -60,6 +60,9 @@
     {
      "load": "gravity (self weight)",
      "status": "observed, degree VOID",
+     "matched_on": [
+      "gravity"
+     ],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
@@ -67,6 +70,7 @@
     {
      "load": "cantilever moment on the hinge side",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
@@ -74,6 +78,7 @@
     {
      "load": "wind on the leaf area",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
@@ -81,6 +86,7 @@
     {
      "load": "livestock or vehicle push",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
@@ -88,10 +94,14 @@
     {
      "load": "fatigue from open/close cycling",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
     }
+   ],
+   "OBSERVED_NOT_TIED_TO_A_LOAD": [
+    "tensile strength of the metals (named as a factor)"
    ]
   },
   {
@@ -112,6 +122,7 @@
     {
      "load": "shear from leaf weight",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
@@ -119,6 +130,7 @@
     {
      "load": "wear at the pin",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
@@ -126,11 +138,13 @@
     {
      "load": "corrosion (weathering)",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
     }
-   ]
+   ],
+   "OBSERVED_NOT_TIED_TO_A_LOAD": []
   },
   {
    "id": "clasp",
@@ -158,6 +172,7 @@
     {
      "load": "tension and shear when the leaf is pushed",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
@@ -165,6 +180,10 @@
     {
      "load": "corrosion (weathering)",
      "status": "observed, degree VOID",
+     "matched_on": [
+      "corrosion",
+      "weathering"
+     ],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
@@ -172,11 +191,13 @@
     {
      "load": "wear at the catch",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
     }
-   ]
+   ],
+   "OBSERVED_NOT_TIED_TO_A_LOAD": []
   },
   {
    "id": "hinge_post",
@@ -204,6 +225,7 @@
     {
      "load": "moment from the gate leaf (hinge post)",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
@@ -211,6 +233,7 @@
     {
      "load": "frost heave",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
@@ -218,6 +241,9 @@
     {
      "load": "soil bearing and moisture change",
      "status": "observed, degree VOID",
+     "matched_on": [
+      "soil"
+     ],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
@@ -225,6 +251,7 @@
     {
      "load": "rot or corrosion at grade",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
@@ -232,11 +259,13 @@
     {
      "load": "impact",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
     }
-   ]
+   ],
+   "OBSERVED_NOT_TIED_TO_A_LOAD": []
   },
   {
    "id": "latch_post",
@@ -264,6 +293,7 @@
     {
      "load": "moment from the gate leaf (hinge post)",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
@@ -271,6 +301,7 @@
     {
      "load": "frost heave",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
@@ -278,6 +309,9 @@
     {
      "load": "soil bearing and moisture change",
      "status": "observed, degree VOID",
+     "matched_on": [
+      "soil"
+     ],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
@@ -285,6 +319,7 @@
     {
      "load": "rot or corrosion at grade",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
@@ -292,11 +327,13 @@
     {
      "load": "impact",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
     }
-   ]
+   ],
+   "OBSERVED_NOT_TIED_TO_A_LOAD": []
   },
   {
    "id": "soil",
@@ -310,6 +347,7 @@
     {
      "load": "moisture cycle",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
@@ -317,6 +355,7 @@
     {
      "load": "frost depth",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
@@ -324,11 +363,13 @@
     {
      "load": "compaction or erosion along the post line",
      "status": "not observed",
+     "matched_on": [],
      "rate": "VOID",
      "degree": "VOID",
      "measure": "repeat the same measurement at two dates to get a rate"
     }
-   ]
+   ],
+   "OBSERVED_NOT_TIED_TO_A_LOAD": []
   }
  ],
  "trajectories": [

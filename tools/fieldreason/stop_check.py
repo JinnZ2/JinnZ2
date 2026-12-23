@@ -39,7 +39,7 @@ BARRIER_CLASSES = {
                     "ownership of the call", "pride", "who gets"],
     "funding_who_pays": ["money", "pay", "pays", "paid", "paying", "payment*", "funding", "fund", "funds", "funded",
                          "budget*", "cost", "costs", "costly", "afford*", "reimburs*", "pension*", "who pays"],
-    "liability": ["liab*", "lawsuit*", "sue", "sued", "suing", "insurance", "insurer*", "risk", "risks", "risky",
+    "liability": ["liab*", "lawsuit*", "sue", "sued", "suing", "insurance", "insurer*", "legal risk*",
                   "who's responsible", "responsib*"],
     "jurisdiction_mandate": ["jurisdiction*", "mandate*", "authority", "authorities", "state line", "county",
                              "counties", "not allowed", "license*", "licence*", "statute*", "law", "laws"],
@@ -47,6 +47,14 @@ BARRIER_CLASSES = {
                         "protocol*", "red tape", "bureaucra*"],
     "data_ownership": ["data", "information", "records", "privacy", "share", "shared", "sharing", "classified",
                        "proprietary"],
+}
+
+
+# Words that weld two meanings: they open a question instead of picking a class. "risk of steel fracture" used to be
+# answered as legal liability, with an interstate compact as its precedent (Vibe WO-REVIEW-FR5, PR 990).
+TWO_MEANINGS = {
+    "risk*": "risk of what: physical harm (name the limit and its physics in physical_constraint) or legal and "
+             "money exposure (say liability, insurance, legal risk)?",
 }
 
 
@@ -66,6 +74,16 @@ def matched_terms(claim: str) -> Dict[str, List[str]]:
         if hits:
             out[c] = sorted(set(hits))
     return out
+
+
+def two_meanings(claim: str) -> List[dict]:
+    """Welded words in the claim that no barrier class has already accounted for, each with its question."""
+    low = claim.lower()
+    for entries in BARRIER_CLASSES.values():  # "legal risk" is already read as liability
+        for e in entries:
+            low = re.sub(_pattern(e), " ", low)
+    return [{"word": w, "ask": ask} for e, ask in TWO_MEANINGS.items()
+            for w in sorted({m.group(0) for m in re.finditer(_pattern(e), low)})]
 
 
 PRECEDENTS: List[dict] = [
@@ -173,6 +191,7 @@ def check(claim: str, domain: str = VOID, physical_constraint: Optional[Dict[str
                                                             "decayed_or_failed", "sources", "tag")} for p in beat]})
     failure_cases = [p for p in PRECEDENTS if not p["beats"] and p["domain"] == domain]
     return {"claim": claim, "domain": domain, "classes": classes or [VOID], "matched": matched_terms(claim),
+            "two_meanings": two_meanings(claim),
             "per_class": per_class, "physical_limit": physical_limit(physical_constraint),
             "same_domain_failures": [{"id": p["id"], "decayed_or_failed": p["decayed_or_failed"]} for p in failure_cases],
             "questions": ["Is it actually that? What evidence was offered for the barrier: VOID unless given",

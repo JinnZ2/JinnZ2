@@ -230,5 +230,23 @@ class GeminiReview981Note4PromiseGap(unittest.TestCase):
             self.assertEqual((r["verdict"], r["gap_units_is"], r["gap_unknown"]), ("VOID", "floor", ["a"]), b)
 
 
+class VibeFR5Decision(unittest.TestCase):
+    """Regression for Vibe WO-REVIEW-FR5, PR 983, with Vibe's candidates."""
+
+    def test_small_first_follows_leverage_not_proposal_order(self):
+        a = {"move": "numbers program", "level": 12, "cost": "high"}
+        b = {"move": "physical layout", "level": 10, "cost": "low"}
+        c = {"move": "information flow", "level": 6, "cost": "low"}
+        for order in ([a, b, c], [a, c, b]):
+            r = sm.rank_moves(order)
+            self.assertEqual(r["small_structural_first"], ["information flow", "physical layout"])
+            self.assertTrue([f for f in r["flags"] if f.startswith("PROGRAM_FIRST")][0].endswith("information flow"))
+
+    def test_no_promises_is_not_backed(self):
+        r = pl.promise_gap([])
+        self.assertEqual((r["verdict"], r["gap_units"], r["gap_units_is"]), ("VOID", "VOID", "VOID"))
+        self.assertEqual(cb.run({"promise_gap": {"promises": []}})["errors"], {})
+
+
 if __name__ == "__main__":
     unittest.main()

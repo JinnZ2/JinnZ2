@@ -72,5 +72,55 @@ class GPTReview981Break5(unittest.TestCase):
                                [{"id": "x", "variable": "lean", "current": bad, "limit": 2}])
 
 
+class VibeFR5Scanner(unittest.TestCase):
+    """Regression for Vibe WO-REVIEW-FR5, PR 987."""
+
+    @staticmethod
+    def _part(kind, *observed, **more):
+        c = {"id": "a", "kind": kind, "purpose": "p",
+             "observed": [{"channel": "instrument", "source": "s", "value": 1, "unit": "u", **o} for o in observed]}
+        return ss.scan({"components": [{**c, **more}]})
+
+    @staticmethod
+    def _load(scan, load):
+        return [x for x in scan["components"][0]["TO_BE_ASSESSED"] if x["load"] == load][0]
+
+    def test_other_wording_of_a_load_counts(self):
+        r = self._load(self._part("gate_leaf", {"what": "vehicle push"}), "livestock or vehicle push")
+        self.assertEqual((r["status"], r["matched_on"]), ("observed, degree VOID", ["push", "vehicle"]))
+        r = self._load(self._part("post", {"what": "moisture change"}), "soil bearing and moisture change")
+        self.assertEqual((r["status"], r["matched_on"]), ("observed, degree VOID", ["moisture"]))  # bearing not claimed
+
+    def test_every_starter_load_matches_its_own_text(self):
+        for kind, loads in ss.LOADS.items():
+            for ld in loads:
+                self.assertIn(ld, ss.LOAD_TERMS)
+                self.assertTrue(ss._load_words(ld, ld), (kind, ld))
+
+    def test_words_match_whole_words(self):
+        r = self._part("gate_leaf", {"what": "window glass"})
+        self.assertEqual(self._load(r, "wind on the leaf area")["status"], "not observed")
+        self.assertEqual(r["components"][0]["OBSERVED_NOT_TIED_TO_A_LOAD"], ["window glass"])
+
+    def test_named_load_wins_over_words(self):
+        r = self._part("gate_leaf", {"what": "bull leaning, push gauge", "load": "gravity (self weight)"})
+        self.assertEqual(r["problems"], [])
+        self.assertEqual(self._load(r, "gravity (self weight)")["matched_on"], ["named in the observation"])
+        self.assertEqual(self._load(r, "livestock or vehicle push")["status"], "not observed")
+
+    def test_named_load_must_belong_to_the_part(self):
+        r = self._part("gate_leaf", {"what": "x", "load": "frost heave"})
+        self.assertTrue(any("names load 'frost heave'" in p for p in r["problems"]))
+        self.assertEqual(r["components"][0]["OBSERVED_NOT_TIED_TO_A_LOAD"], ["x"])
+
+    def test_duplicate_and_missing_ids_reported(self):
+        s = {"components": [{"id": "p", "kind": "post", "purpose": "1"}, {"id": "p", "kind": "soil", "purpose": "2"},
+                            {"id": "leaf", "purpose": "3", "attached_to": ["p"]}, {"purpose": "4"}]}
+        r = ss.scan(s)
+        self.assertTrue(any(x.startswith("p: id used by 2 components") for x in r["problems"]))
+        self.assertIn("1 component(s) with no id", r["problems"])
+        self.assertEqual(r["components"][2]["COUPLED_TO"][0]["kind"], "VOID")  # which p is unknown
+
+
 if __name__ == "__main__":
     unittest.main()

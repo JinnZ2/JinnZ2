@@ -141,22 +141,32 @@ def run_capture(capture: dict) -> dict:
 
 
 def match_rates(a: dict, b: dict) -> List[dict]:
-    """Same part across two captures (S4 similarity) -> lean change per year. Unmatched or unknown -> VOID."""
+    """Same part across two captures (S4 similarity) -> lean change per year. Unmatched or unknown -> VOID, with the
+    reason in note. Every part of either capture gets a row: a part that is gone from the later capture is itself
+    something to look at, not something to drop (Vibe WO-REVIEW-FR5, PR 988)."""
     out = []
     try:
         years = (date.fromisoformat(b["date"]) - date.fromisoformat(a["date"])).days / 365.25
     except (TypeError, ValueError):
         years = None
-    for pid, pb in b["parts"].items():
-        pa = a["parts"].get(pid)
-        sim = cosine(pa.get("embedding"), pb.get("embedding")) if pa else None
+    for pid in list(b["parts"]) + [p for p in a["parts"] if p not in b["parts"]]:
+        pa, pb = a["parts"].get(pid), b["parts"].get(pid)
+        sim = cosine(pa.get("embedding"), pb.get("embedding")) if pa and pb else None
         row = {"part": pid, "similarity": VOID if sim is None else round(sim, 3), "rate_deg_per_year": VOID}
         if sim is not None and sim >= MATCH_MIN and years and years > 0 \
                 and isinstance(pa.get("lean_deg"), (int, float)) and isinstance(pb.get("lean_deg"), (int, float)):
             row["rate_deg_per_year"] = round((pb["lean_deg"] - pa["lean_deg"]) / years, 3)
             row["from"], row["to"] = pa["lean_deg"], pb["lean_deg"]
-        elif sim is not None and sim < MATCH_MIN:
+        elif pa is None or pb is None:
+            row["note"] = f"only in the {'later' if pa is None else 'earlier'} capture: no match, no rate"
+        elif sim is None:
+            row["note"] = "no usable S4 features for both captures: match unknown"
+        elif sim < MATCH_MIN:
             row["note"] = "below match floor: may not be the same part"
+        elif not years or years <= 0:
+            row["note"] = "capture dates missing, equal or reversed: no rate"
+        else:
+            row["note"] = "lean not measured in both captures: no rate"
         out.append(row)
     return out
 

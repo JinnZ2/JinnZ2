@@ -208,5 +208,30 @@ class GPTReview981Breaks(unittest.TestCase):
         self.assertTrue(g["negated"])
 
 
+class VibeFR5EmptyInputs(unittest.TestCase):
+    """Regression for Vibe WO-REVIEW-FR5, PR 981: nothing listed is VOID, never a positive finding or an exception."""
+
+    def test_no_facts_or_one_fact_is_not_linked(self):
+        for link in (True, False, None):
+            for facts in ([], [{"claim": "x", "cluster": "1"}]):
+                self.assertEqual(cc.split_clusters(facts, link)["verdict"], "VOID", (facts, link))
+        same = [{"claim": "x", "cluster": "1"}, {"claim": "y", "cluster": "1"}]
+        self.assertEqual(cc.split_clusters(same, True)["verdict"], "LINKED")
+
+    def test_no_channels_is_not_lossless(self):
+        self.assertEqual(cc.encoder_loss([], [])["verdict"], "VOID")
+        self.assertEqual(cc.encoder_loss(["sound"], None)["verdict"], "VOID")
+        self.assertTrue(cc.encoder_loss(["sound"], [])["verdict"].startswith("LOSSY"))
+        self.assertEqual(cc.encoder_loss(["sound"], ["sound"])["verdict"], "LOSSLESS_FOR_LISTED")
+
+    def test_root_cause_needs_a_link_that_exists(self):
+        chain = [{"link": "a", "fix_level": "blame"}, {"link": "b", "fix_level": "elimination"}]
+        self.assertEqual(cc.root_cause([], 0)["verdict"], "VOID")
+        for at in (2, -1, None, "0", True):  # -1 used to answer for the far end of the chain
+            r = cc.root_cause(chain, at)
+            self.assertEqual((r["verdict"], r["chain_backward"]), ("VOID", ["a", "b"]), at)
+            self.assertIn("names no link", r["why"])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -29,6 +29,7 @@
      "jurisdiction"
     ]
    },
+   "two_meanings": [],
    "per_class": [
     {
      "barrier": "funding_who_pays",
@@ -192,6 +193,7 @@
      "liable"
     ]
    },
+   "two_meanings": [],
    "per_class": [
     {
      "barrier": "funding_who_pays",

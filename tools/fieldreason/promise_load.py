@@ -42,7 +42,11 @@ def promise_gap(promises: List[dict]) -> dict:
     """promises: [{promise, backed_by_structure: bool|None, delivered_fraction: 0..1|None, outlet: str|None}]
     outlet = where the unmet pressure is going (blame, conflict, exit, withdrawal); None = VOID.
     A delivered_fraction that is not a finite number in 0..1, or a backing that is not True/False, is VOID with its
-    reason and handled as unknown: one bad number must not cancel another promise's gap."""
+    reason and handled as unknown: one bad number must not cancel another promise's gap.
+    No promises listed = VOID, not BACKED (Vibe WO-REVIEW-FR5, PR 983)."""
+    if not promises:
+        return {"verdict": VOID, "unbacked": [], "gap_units": VOID, "gap_units_is": VOID, "gap_unknown": [],
+                "void": ["no promises listed"], "note": "nothing listed is nothing checked; it does not show backing"}
     unbacked, void, load, unknown = [], [], 0.0, []
     for p in promises:
         b, d = p.get("backed_by_structure"), p.get("delivered_fraction")
