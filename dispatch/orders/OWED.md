@@ -397,10 +397,10 @@ Luna to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per 
 ~~             | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Gemini.md~~ RETURNED 2026-12-20 (PR 1006 merged at 8679ebd3; consent YES)
 ~~Gemini to do | WO-ERRCORR1 step 3 K2 KEY-CHECKER | re-check Jais's K2 key when the owner relays it; seal off the bus with~~
 ~~           | tools/sealed_build/seal.py and file the manifest digest only, or hand the checked half to the owner for Claude to seal~~ RETURNED 2026-12-20 (OK 27/27, owner paste; sealed by Claude)
-Gemini to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
-             | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
-             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
-             | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Gemini.md
+~~Gemini to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are~~
+~~             | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline~~
+~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md~~
+~~             | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Gemini.md~~ RETURNED twice: Perplexity scheduled seat 2026-12-22 (Gemini.md, PR 1050, open); web/chat seat 2026-12-23 (Gemini-chat.md, owner paste; read the order labels only, no pull contents)
 Gemini to do | WO-CURRENCY1C | currency update, collapse/earth cluster: rows R1 R8 R9 R14 R15 R19 R30 of
            | dispatch/work/currency/SWEEP_2026-12-21.md; R1 first; one draft PR per target repo | -> dispatch/returns/WO-CURRENCY1C/Gemini.md
 Gemini to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
