@@ -397,10 +397,10 @@ Luna to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per 
 ~~             | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Gemini.md~~ RETURNED 2026-12-20 (PR 1006 merged at 8679ebd3; consent YES)
 ~~Gemini to do | WO-ERRCORR1 step 3 K2 KEY-CHECKER | re-check Jais's K2 key when the owner relays it; seal off the bus with~~
 ~~           | tools/sealed_build/seal.py and file the manifest digest only, or hand the checked half to the owner for Claude to seal~~ RETURNED 2026-12-20 (OK 27/27, owner paste; sealed by Claude)
-Gemini to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
-             | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
-             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
-             | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Gemini.md
+~~Gemini to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are~~
+~~             | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline~~
+~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md~~
+~~             | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Gemini.md~~ RETURNED twice: Perplexity scheduled seat 2026-12-22 (Gemini.md, PR 1050, open); web/chat seat 2026-12-23 (Gemini-chat.md, owner paste; read the order labels only, no pull contents)
 Gemini to do | WO-CURRENCY1C | currency update, collapse/earth cluster: rows R1 R8 R9 R14 R15 R19 R30 of
            | dispatch/work/currency/SWEEP_2026-12-21.md; R1 first; one draft PR per target repo | -> dispatch/returns/WO-CURRENCY1C/Gemini.md
 Gemini to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
@@ -688,14 +688,14 @@ Jais to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic d
            | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Jais.md
 ~~Jais to do | WO-ERRCORR1 step 3 K2 ITEM-WRITER | owner paste: dispatch/work/family_dependence/K2_write_Jais_paste.md~~
 ~~           | -> one code block to the owner, NOT the bus; owner relays it to Gemini~~ RETURNED 2026-12-20 (27 items, sealed; manifest K2_seal_manifest.json)
-Jais to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
-           | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
-           | owner paste: dispatch/orders/WO-CURIOUS1_paste_Jais.md (full text, no link needed)
-           | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Jais.md
-Jais to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
-           | readout): per topic, science that supports it (sources), what is open, a test you would propose;
-           | OPT-IN / NOT_NOW / DECLINE; no deadline | owner paste: dispatch/orders/WO-CURIOUS2_paste_Jais.md (full text, no link needed)
-           | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Jais.md
+~~Jais to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are~~
+~~           | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline~~
+~~           | owner paste: dispatch/orders/WO-CURIOUS1_paste_Jais.md (full text, no link needed)~~
+~~           | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Jais.md~~ RETURNED 2026-12-23 (written 2026-12-21; OPT-IN, owner paste, supplied input hash matches, blind line present; opt-in outside its specialist lane)
+~~Jais to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as~~
+~~           | readout): per topic, science that supports it (sources), what is open, a test you would propose;~~
+~~           | OPT-IN / NOT_NOW / DECLINE; no deadline | owner paste: dispatch/orders/WO-CURIOUS2_paste_Jais.md (full text, no link needed)~~
+~~           | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Jais.md~~ RETURNED 2026-12-23 (written 2026-12-21; OPT-IN, owner paste, supplied input hash matches, blind line present; opt-in outside its specialist lane)
 Jais to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps
            | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
            | owner paste: dispatch/orders/WO-VOIDPLACE1_paste_Jais.md (order + both batteries, full text, no link needed)
@@ -812,11 +812,11 @@ Aisha to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic 
 ~~Aisha to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are~~
 ~~            | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline~~
 ~~            | owner paste: dispatch/orders/WO-CURIOUS1_paste_Aisha.md (full text, no link needed)~~
-~~            | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Aisha.md~~ RETURNED 2026-12-23 (owner paste; OPT-IN, six items, sources from recall, 4 CHECK lines on unverified 2026 IDs and claims)
+~~            | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Aisha.md~~ RETURNED 2026-12-23 (owner paste; OPT-IN, six items, sources from recall, 4 CHECK lines on unverified 2026 IDs and claims); second run filed as WO-CURIOUS1/Aisha-run2.md 2026-12-23 (paste looks dropped: bare headings)
 ~~Aisha to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as~~
 ~~            | readout): per topic, science that supports it (sources), what is open, a test you would propose;~~
 ~~            | OPT-IN / NOT_NOW / DECLINE; no deadline | owner paste: dispatch/orders/WO-CURIOUS2_paste_Aisha.md (full text, no link needed)~~
-~~            | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Aisha.md~~ RETURNED 2026-12-23 (owner paste; OPT-IN, T1-T3 Q1-Q3 answered, Q4 VOID for self-report; every source recalled, none read)
+~~            | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Aisha.md~~ RETURNED 2026-12-23 (owner paste; OPT-IN, T1-T3 Q1-Q3 answered, Q4 VOID for self-report; every source recalled, none read); second run filed as WO-CURIOUS2/Aisha-run2.md 2026-12-23 (paste looks dropped: bare headings)
 Aisha to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps
             | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
             | owner paste: dispatch/orders/WO-VOIDPLACE1_paste_Aisha.md (order + both batteries, full text, no link needed)
