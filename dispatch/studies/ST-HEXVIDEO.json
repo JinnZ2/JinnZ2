@@ -2,7 +2,7 @@
  "id": "ST-HEXVIDEO",
  "title": "Gradient / coherence image-video representation (hex probes)",
  "opened": "2026-12-22",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "repos": [
   "JinnZ2/JinnZ2"
  ],
@@ -48,6 +48,11 @@
      "family": "Claude",
      "verdict": "RERUN_MATCH",
      "note": "fresh runs byte-identical to shipped results, 2026-12-22"
+    },
+    {
+     "family": "Kimi",
+     "verdict": "REPRODUCED",
+     "note": "reran the coherence probe, output matches every column; arithmetic recomputed; dispatch/returns/ST-HEXVIDEO/Kimi-check-hexcoh-v1/RETURN.md, 2026-12-22 (self-report)"
     }
    ],
    "runner": "GPT",
@@ -69,6 +74,11 @@
     {
      "family": "Claude",
      "verdict": "RERUN_MATCH"
+    },
+    {
+     "family": "Kimi",
+     "verdict": "REPRODUCED",
+     "note": "reran the coherence probe, output matches every column; arithmetic recomputed; dispatch/returns/ST-HEXVIDEO/Kimi-check-hexcoh-v1/RETURN.md, 2026-12-22 (self-report)"
     }
    ],
    "runner": "GPT",
@@ -124,6 +134,22 @@
    "claim_id": "VOID",
    "predicate": "VOID",
    "falsifier": "VOID"
+  },
+  {
+   "id": "g4",
+   "state": "GAP",
+   "tag": "OBSERVED",
+   "text": "Coherence probe tested only 1 px/frame motion: the +/-2 candidate window's edge (delta = 2) and heavy noise (above ~50% of sampled pixels, against the most-common-delta estimator) are unfired corners",
+   "scope": "GPT hex coherence probe v1, synthetic scenes",
+   "evidence": "dispatch/returns/ST-HEXVIDEO/Kimi-check-hexcoh-v1/RETURN.md (Kimi boundary note, not a break)",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [],
+   "runner": "VOID",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "VOID",
+   "falsifier": "a run at delta = 2 and at >50% sampled-pixel noise where exact reconstruction or the selected transform fails"
   },
   {
    "id": "e1",
