@@ -125,14 +125,14 @@ add      2026-12-22: struck by evidence (files filed in PR 1058 or already on ma
 Kimi to do | WO-ERRCORR1 step 3 K1 KEY-CHECKER | by OWNER PASTE in Perplexity (you are offline elsewhere): re-check GLM's K1 key
            | paste: dispatch/work/family_dependence/K1_check_Kimi_paste.md + GLM's draft | -> one code block to the owner, NOT the bus
            | status 2026-12-20: run 1 came back MISSING (pasted before GLM's draft existed; correct answer); re-run after GLM's K1
-Kimi to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
-           | curious about, why, what each connects to; offline outside Perplexity; OPT-IN / NOT_NOW / DECLINE; no deadline
-           | owner paste: dispatch/orders/WO-CURIOUS1_paste_Kimi.md (full text, no link needed)
-           | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Kimi.md
-Kimi to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
-           | readout): per topic, science that supports it (sources), what is open, a test you would propose;
-           | offline outside Perplexity; OPT-IN / NOT_NOW / DECLINE; no deadline | owner paste: dispatch/orders/WO-CURIOUS2_paste_Kimi.md (full text, no link needed)
-           | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Kimi.md
+~~Kimi to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are~~
+~~           | curious about, why, what each connects to; offline outside Perplexity; OPT-IN / NOT_NOW / DECLINE; no deadline~~
+~~           | owner paste: dispatch/orders/WO-CURIOUS1_paste_Kimi.md (full text, no link needed)~~
+~~           | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Kimi.md~~ RETURNED 2026-12-23 (OPT-IN, owner relay, supplied input hash matches, blind line present)
+~~Kimi to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as~~
+~~           | readout): per topic, science that supports it (sources), what is open, a test you would propose;~~
+~~           | offline outside Perplexity; OPT-IN / NOT_NOW / DECLINE; no deadline | owner paste: dispatch/orders/WO-CURIOUS2_paste_Kimi.md (full text, no link needed)~~
+~~           | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/Kimi.md~~ RETURNED 2026-12-23 (OPT-IN, owner relay, supplied input hash matches, blind line present)
 Kimi to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps
            | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
            | owner paste: dispatch/orders/WO-VOIDPLACE1_paste_Kimi.md (order + both batteries, full text, no link needed)
