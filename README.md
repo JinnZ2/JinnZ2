@@ -1,4 +1,5 @@
 > Read first: [READING_PROTOCOL.md](READING_PROTOCOL.md) (how to read this repo).
+> "Glyph" here = a method held as geometry, not a symbol, ceremony or oracle: [GLYPH_CROSSWALK.md](GLYPH_CROSSWALK.md).
 > Map, not prescription. Errors are data. Check it. Built for the need, revisable.
 
 > Before reading or editing anything here, read READ_ME_THIS_WAY.md.
