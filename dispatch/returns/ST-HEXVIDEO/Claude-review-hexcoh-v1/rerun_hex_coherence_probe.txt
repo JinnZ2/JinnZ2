@@ -1,0 +1,6 @@
+scene | modeled bytes | reduction_vs_raw_percent | predictive_frames | raw_frames | residual_pixels | sampled_candidate_pixel_checks | full_prediction_pixels | selected_transform_counts
+dense-original | 3355 | 97.7247 | 47 | 1 | 0 | 71675 | 48128 | {'color': 47}
+translation | 3355 | 97.7247 | 47 | 1 | 0 | 71675 | 48128 | {'translation+identity': 47}
+translation-color | 3355 | 97.7247 | 47 | 1 | 0 | 71675 | 48128 | {'translation+color': 47}
+mixed-sparse-noise | 13844 | 90.6114 | 47 | 1 | 1491 | 71675 | 48128 | {'translation+color': 47}
+independent-noise | 147504 | -0.0326 | 0 | 48 | 0 | 71675 | 48128 | {}
