@@ -428,6 +428,8 @@ def check(rec, base=None):
         flags.append("TOLERANCE_UNDEFINED")
     if sides is None:
         flags.append("TOLERANCE_UNDEFINED")
+    if rec.get("kind") == "fix_claim" and r.get("tol_lo") is not None and r["tol_lo"] <= 0:
+        flags.append("NO_GAIN_CLAIMED")  # WO-FIXCLAIM1 F3: the audit prints NOT_A_GAIN_CLAIM for this claim
     p = rec.setdefault("partition", {})
     restored = []
     verdict = "unresolved"

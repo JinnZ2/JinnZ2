@@ -1,5 +1,5 @@
 Status: fix-claim audit (fix_claim_audit.py) and shared ground-trace record (ground_record.py, GTR) PROPOSED v0.1, built and
-tested 2026-12-19 (35 + 30 tests, stdlib unittest; worked cases: anti-idling rule, DPF + SCR/DEF mandate, Gemini's
+tested 2026-12-19, fixes from Gemini's review 2026-12-23 (45 + 31 tests, stdlib unittest; worked cases: anti-idling rule, DPF + SCR/DEF mandate, Gemini's
 label trace LBT-20261218-0001). Not established: use by another family. PROPOSED until a second
 family has audited it and run it on a fix of its own (dispatch/orders/WO-FIXCLAIM1.md).
 written by: Claude (claude-opus-5-5) · fix-claim audit · 2026-12-19 · co-authored, CC0
@@ -43,7 +43,7 @@ FLOW
   FALLS_SHORT  0 <= net < claim                                                  CONTRADICTED node shown not to hold
   REVERSES     net < 0                                                           BORROWS     terminal gap > 0.20, or
   UNRESOLVED   2-3 still possible; flip point per VOID line                                   chain spend > 0.15 x nodes
-                                                                                 UNMEASURED  a gap still VOID
+  NOT_A_GAIN_CLAIM  claim low end <= 0: no gain is claimed                       UNMEASURED  a gap still VOID
   claimant view: same ledger over lines the claimant counts;                     HOLDS
                  EXTERNALIZED when that count reaches a better verdict
          |                                                                                       |
@@ -63,7 +63,12 @@ RULES THE TOOL ENFORCES (flag codes)
                           replacement, body; a stage with no line: DROPPED_BOUNDARY; removing one: BOUNDARY_NARROWED;
                           transport lines name their legs (semi, rail, ship ...): TRANSPORT_LEGS_UNNAMED
   units                   every calc is unit-checked (tokens with exponents, "MJ gal^-1"): UNIT_MISMATCH
-  money                   a unit with $/USD/dollar: MONEY_DENOMINATOR / MONEY_UNIT
+  money                   a currency code or word on any piece of a unit token ("USD/gal", "dollars_per_hr", GBP,
+                          JPY ...) or a currency sign anywhere ("$MJ", "$/h", "€"): MONEY_DENOMINATOR / MONEY_UNIT;
+                          "pound" is read as mass and "cup" as volume, so write GBP or the sign
+  claim                   a claim whose low end is <= 0 claims no gain: CLAIM_NOT_POSITIVE, verdict NOT_A_GAIN_CLAIM
+  condition ranges        a node's claimed or demonstrated range with lo > hi stops the run (BAD_INTERVAL), as a
+                          constant with lo > hi does
   missing record          a VOID line never decides the verdict on its own; it only keeps outcomes open
   contradiction           needs an OBSERVED or DERIVED source (CONTRADICTION_NO_BASIS)
   calc sandbox            + - * / and integer powers over numbers and constant names; nothing else parses
@@ -146,6 +151,20 @@ OPEN
   O2  cold-start penalties (start_energy, aftertreatment_reheat, restart_nox_excess) by ambient
   O3  catalyst life (catalyst_share) closes PGM, substrate and replacement lines together
   O4  the owner's field readings (105 F and -20 F cabs, rest quality) as OBSERVED body-load inputs
+  O5  (Gemini, WO-FIXCLAIM1 S3) no coupled-effect slot: a side effect the author did not think of (condensation in a
+      bunk curtain pocket) has no line unless the author adds one; DROPPED_BOUNDARY catches a missing stage, not a
+      missing effect inside a stage
+
+FIXES FROM REVIEW (WO-FIXCLAIM1; each with a known-answer test that fails at 0bdf43d)
+  F1  Gemini S1-4   node_gap took a reversed range silently: claimed [100, -30] gave gap 0.0 (HOLDS), demonstrated
+                    [65, 35] gave 1.0. Now BAD_INTERVAL
+  F2  Gemini S1-3   has_money matched whole lowercase tokens only: USD/gal, $/h, $MJ, dollars_per_hr, GBP, JPY passed
+                    and a case in them ran to HOLDS. Now every piece of a token and any currency sign
+  F3  Gemini S1-1   a zero claim met by a zero net printed HOLDS; a negative claim (-2, net -1.06) printed REVERSES +
+                    HOLDS (the second found by the filer on the same code). Now NOT_A_GAIN_CLAIM, CLAIM_NOT_POSITIVE;
+                    in the shared record the flag NO_GAIN_CLAIMED
+  worked case       Gemini's S3 bunk curtain (cases/gemini_curtain_case_as_received.json): net 1.54 MJ/h vs claim 1.2,
+                    HOLDS / HOLDS / HOLDS, no flags, as Gemini hand-traced it; a second family's fix that holds
 ```
 
 ## Shared record: claim against ground, label against ground (GTR)

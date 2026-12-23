@@ -31,6 +31,7 @@ FLOW
                    FALLS_SHORT  net >= 0 but below the claim (gain real, smaller than claimed)
                    REVERSES     net < 0 (the fix costs more of the measurand than it removes)
                    UNRESOLVED   more than one of the three is still possible; flip points named
+                   NOT_A_GAIN_CLAIM  the claim's low end is <= 0, so it claims no gain (CLAIM_NOT_POSITIVE)
                  a VOID adds-line can only lower the net, a VOID removes-line can only raise it, so a missing
                  record never decides the verdict on its own; it only keeps outcomes open
   claimant view  the same ledger counted only over lines the claimant counts; EXTERNALIZED when the claimant's
@@ -55,6 +56,7 @@ output and overridable per case. No other threshold is set by the tool.
 import argparse
 import ast
 import json
+import re
 import math
 import sys
 
@@ -62,7 +64,18 @@ TAGS = ("OBSERVED", "DERIVED", "PROPOSED", "VOID")
 TAG_RANK = {"OBSERVED": 0, "DERIVED": 1, "PROPOSED": 2, "VOID": 3}
 REQUIRED_STAGES = ("extraction", "refining", "manufacture", "transport", "use", "maintenance", "replacement", "body")
 FLOWS = ("energy", "labor", "body_load", "material", "waste", "emission")
-MONEY_TOKENS = {"$", "usd", "dollar", "dollars", "eur", "cad"}
+# money: currency codes and words (matched case-insensitively on every alphanumeric piece of a unit token, so
+# "USD/gal", "dollars_per_hr" and "usd" all match) and currency signs (matched anywhere, so "$MJ" and "$/h"
+# match). "pound" is left out on purpose: in a unit it is a mass (lb); write GBP, sterling or the sign.
+# Codes that are also unit words (CUP = Cuban peso, a cup is a volume) are left out for the same reason.
+MONEY_TOKENS = {
+    "usd", "eur", "cad", "gbp", "jpy", "cny", "rmb", "inr", "aud", "nzd", "chf", "mxn", "brl", "krw", "rub",
+    "sek", "nok", "dkk", "zar", "sgd", "hkd", "try", "pln", "ars", "clp", "cop",
+    "dollar", "dollars", "euro", "euros", "cent", "cents", "yen", "yuan", "renminbi", "rupee", "rupees",
+    "peso", "pesos", "sterling", "franc", "francs", "krona", "kronor", "krone", "kroner", "ruble", "rubles",
+    "rouble", "roubles", "money", "currency",
+}
+MONEY_SIGNS = set("$\u00a2\u00a3\u00a5\u20ac\u20b9\u20a9\u20bd\u20ba\u20b1\u20aa\u20ab")  # $ ¢ £ ¥ € ₹ ₩ ₽ ₺ ₱ ₪ ₫
 DEFAULT_TERMINAL_TOL = 0.20
 DEFAULT_CHAIN_TOL = 0.15
 INF = float("inf")
@@ -102,7 +115,14 @@ def unit_mul(a, b, sign=1):
 
 
 def has_money(u):
-    return any(k.lower() in MONEY_TOKENS for k in u)
+    """True if any unit token names money. Splits each token on every non-alphanumeric character, so a
+    compound token ('USD/gal', 'dollars_per_hr') cannot hide a currency; a currency sign anywhere counts."""
+    for k in u:
+        if any(ch in MONEY_SIGNS for ch in k):
+            return True
+        if any(p in MONEY_TOKENS for p in re.split(r"[^0-9a-z]+", k.lower()) if p):
+            return True
+    return False
 
 
 # ------------------------------------------------------------------------------------ interval values
@@ -454,6 +474,8 @@ class Audit:
         gaps, held, detail = [], [], {}
         for var, spec in scope.items():
             a, b = spec["claimed"]
+            if a > b:
+                raise AuditError("BAD_INTERVAL: node %s %s claimed [%g, %g] has lo > hi" % (nid, var, a, b))
             dem = spec.get("demonstrated", "void")
             if dem == "void":
                 gaps.append(None)
@@ -464,6 +486,8 @@ class Audit:
                 detail[var] = "claimed [%g, %g], demonstrated NONE (searched)" % (a, b)
                 continue
             c, d = dem
+            if c > d:
+                raise AuditError("BAD_INTERVAL: node %s %s demonstrated [%g, %g] has lo > hi" % (nid, var, c, d))
             width = b - a
             ov = max(0.0, min(b, d) - max(a, c))
             if width <= 0:
@@ -586,6 +610,15 @@ class Audit:
             res["possible"] = ["UNMEASURED_CLAIM"]
             res["ledger_verdict"] = "UNMEASURED_CLAIM"
             res["claimant_verdict"] = "UNMEASURED_CLAIM"
+        elif cq.lo <= 0:
+            # a claim whose low end is zero or negative claims no gain; HOLDS / FALLS_SHORT / REVERSES are
+            # defined against a positive claim, so none of them is printed (a zero claim met by a zero net
+            # is not a fix that works)
+            self.flag("CLAIM_NOT_POSITIVE", claim["id"], "claim low end %s %s: no gain is claimed" % (fmt(cq.lo), m["unit"]))
+            res["possible"] = ["NOT_A_GAIN_CLAIM"]
+            res["ledger_verdict"] = "NOT_A_GAIN_CLAIM"
+            res["claimant_verdict"] = "NOT_A_GAIN_CLAIM"
+            res["claimant_net"] = cl_led["net"]
         else:
             poss = self.outcomes(led["net"], cq, bool(led["void_adds"]), bool(led["void_removes"]))
             res["possible"] = poss
@@ -635,6 +668,8 @@ class Audit:
 
     @staticmethod
     def overall(lv, cv):
+        if lv == "NOT_A_GAIN_CLAIM":
+            return lv
         if lv in ("REVERSES", "FALLS_SHORT"):
             return lv
         if cv in ("UNGROUNDED", "CONTRADICTED"):

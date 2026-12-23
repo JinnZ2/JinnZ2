@@ -275,6 +275,20 @@ class SharedWithFixClaim(unittest.TestCase):
             rec = g.check(g.from_fix_claim(out, out["claims"][0], p, case, d), d)
             self.assertEqual(rec["verdict"]["verdict"], "survives")
 
+    def test_zero_claim_carries_no_gain_flag(self):
+        """WO-FIXCLAIM1 F3 in the shared record: a claim of 0 met by a net of 0 is not a fix that works."""
+        case = tfa.base_case()
+        case["constants"]["saved"] = tfa.obs(5, "MJ yr^-1")
+        case["constants"]["claim"] = tfa.obs(0, "MJ yr^-1")
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, "case.json")
+            with open(p, "w") as f:
+                json.dump(case, f)
+            out = fca.audit(case)
+            rec = g.check(g.from_fix_claim(out, out["claims"][0], p, case, d), d)
+        self.assertIn("NO_GAIN_CLAIMED", rec["verdict"]["flags"].split())
+        self.assertIn("NOT_A_GAIN_CLAIM", rec["partition"]["collision_notes"])
+
     def test_worked_fix_cases_round_trip(self):
         for fn in ("anti_idling_rule.json", "dpf_def_mandate.json"):
             path = os.path.join(CASES, fn)

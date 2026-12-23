@@ -242,6 +242,94 @@ class Rules(unittest.TestCase):
         case["measurands"]["M"] = {"unit": "USD yr^-1", "kind": "other", "fu": "heater-year"}
         self.assertIn("MONEY_DENOMINATOR", codes(run(case)))
 
+    # -- WO-FIXCLAIM1 Gemini return (2026-12-23), S1 items 3, 4, 1; each test fails on PR 979 at 0bdf43d
+    def test_money_in_compound_or_other_currency_units_is_caught(self):
+        """S1 item 3: has_money matched whole lowercase tokens only, so 'USD/gal', '$/h', '$MJ',
+        'dollars_per_hr', 'GBP' and 'JPY' passed with no flag and a full case ran to HOLDS."""
+        for u in ("USD/gal", "$/h", "$MJ", "dollars_per_hr", "GBP", "JPY", "\u20ac kg^-1"):
+            self.assertTrue(fca.has_money(fca.parse_unit(u)), u)
+            case = base_case()
+            case["measurands"]["M"] = {"unit": u, "kind": "other", "fu": "heater-year"}
+            self.assertIn("MONEY_DENOMINATOR", codes(run(case)), u)
+            case = base_case()
+            case["constants"]["claim"] = obs(90, u)          # a constant the case uses (constants are read lazily)
+            self.assertIn("MONEY_UNIT", codes(run(case)), u)
+
+    def test_mass_and_volume_words_are_not_money(self):
+        """'pound' is a mass in a unit and 'cup' a volume; neither may trip the money gate."""
+        for u in ("MJ yr^-1", "lb", "pound", "cup", "g bhp^-1 hr^-1", "percent", "kg gal^-1"):
+            self.assertFalse(fca.has_money(fca.parse_unit(u)), u)
+
+    def test_reversed_claimed_range_is_refused(self):
+        """S1 item 4: claimed [100, -30] took the point branch and gave gap 0.0 (overall HOLDS);
+        the same range written [-30, 100] gives gap 1 - 40/130 = 0.3385."""
+        case = base_case()
+        case["nodes"]["T"]["scope"] = {"ambient_F": {"claimed": [100, -30], "demonstrated": [14, 120]}}
+        with self.assertRaises(fca.AuditError) as e:
+            run(case)
+        self.assertIn("BAD_INTERVAL", str(e.exception))
+        case["nodes"]["T"]["scope"] = {"ambient_F": {"claimed": [-30, 100], "demonstrated": [14, 120]}}
+        c = claim(run(case))
+        self.assertAlmostEqual(c["chain"]["per_node"]["T"]["gap"], round(1 - 86 / 130, 4))
+
+    def test_reversed_demonstrated_range_is_refused(self):
+        """S1 item 4: demonstrated [65, 35] gave gap 1.0 silently."""
+        case = base_case()
+        case["nodes"]["T"]["scope"] = {"room_F": {"claimed": [40, 90], "demonstrated": [100, 30]}}
+        with self.assertRaises(fca.AuditError) as e:
+            run(case)
+        self.assertIn("BAD_INTERVAL", str(e.exception))
+
+    def test_reversed_claimed_range_refused_even_when_demonstrated_is_void(self):
+        case = base_case()
+        case["nodes"]["T"]["scope"] = {"room_F": {"claimed": [90, 40], "demonstrated": "void"}}
+        with self.assertRaises(fca.AuditError):
+            run(case)
+
+    def test_zero_claim_is_not_a_gain_claim(self):
+        """S1 item 1: claim 0 with net 0 printed HOLDS. A claim of no gain is not a fix that works."""
+        case = base_case()
+        case["constants"]["saved"] = obs(5, "MJ yr^-1")     # removes 5, adds 3 + 2: net 0
+        case["constants"]["claim"] = obs(0, "MJ yr^-1")
+        out = run(case)
+        c = claim(out)
+        self.assertEqual(fca.fq(c["ledger"]["net"]), fca.fq(fca.Q(0.0, 0.0, {"MJ": 1, "yr": -1})))
+        self.assertEqual(c["possible"], ["NOT_A_GAIN_CLAIM"])
+        self.assertEqual(c["overall"], "NOT_A_GAIN_CLAIM")
+        self.assertIn("CLAIM_NOT_POSITIVE", codes(out))
+        self.assertNotIn("HOLDS", c["possible"])
+
+    def test_negative_claim_is_not_a_gain_claim(self):
+        """Coordinator's check on the same code: claim -2 with net -1.06 gave REVERSES + HOLDS (UNRESOLVED)."""
+        case = base_case()
+        case["constants"]["saved"] = obs(3.94, "MJ yr^-1")  # net 3.94 - 5 = -1.06
+        case["constants"]["claim"] = obs(-2, "MJ yr^-1")
+        c = claim(run(case))
+        self.assertEqual(c["ledger_verdict"], "NOT_A_GAIN_CLAIM")
+        self.assertEqual(c["overall"], "NOT_A_GAIN_CLAIM")
+
+    def test_claim_interval_reaching_zero_is_not_a_gain_claim(self):
+        """the verdict uses the claim's low end; a claim of [0, 5] guarantees no gain."""
+        case = base_case()
+        case["constants"]["claim"] = obs(None, "MJ yr^-1", 0, 5)
+        self.assertEqual(claim(run(case))["overall"], "NOT_A_GAIN_CLAIM")
+
+    def test_smallest_positive_claim_still_scores(self):
+        """the gate is lo <= 0 only: a claim of 0.01 met by net 95 still HOLDS."""
+        case = base_case()
+        case["constants"]["claim"] = obs(0.01, "MJ yr^-1")
+        self.assertEqual(claim(run(case))["overall"], "HOLDS")
+
+    def test_gemini_curtain_case_holds_as_hand_traced(self):
+        """WO-FIXCLAIM1 S3: Gemini's own fix (insulated bunk curtain), hand-traced NOT_RUN as net 1.54 vs claim 1.2,
+        HOLDS / HOLDS / HOLDS. A second family's fix that holds, run here as received."""
+        with open(os.path.join(HERE, "cases", "gemini_curtain_case_as_received.json"), encoding="utf-8") as f:
+            out = run(json.load(f))
+        c = claim(out)
+        self.assertEqual(fca.fq(c["ledger"]["net"]), "1.54")
+        self.assertEqual((c["ledger_verdict"], c["chain"]["verdict"], c["overall"]), ("HOLDS", "HOLDS", "HOLDS"))
+        self.assertEqual(out["flags"], [])
+
     def test_non_energy_claim_needs_energy_ledger(self):
         case = base_case()
         case["measurands"]["P"] = {"unit": "g yr^-1", "kind": "emission", "fu": "other-unit"}
