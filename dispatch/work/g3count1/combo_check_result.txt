@@ -1,0 +1,23 @@
+agreements enumerated: 11432
+R16b+literal   {'OK': 6284, 'LOOSE': 5148}
+R16b+needed    {'OK': 6328, 'LOOSE': 5104}
+R16c+literal   {'OK': 11416, 'LOOSE': 16}
+R16c+needed    {'OK': 11432}
+counters split ('R16c+literal', 'R16c+needed') 16
+counters split ('R16b+literal', 'R16b+needed') 44
+('R16b+literal', 'LOOSE') ('N U', 'UK', ['N'])
+('R16b+literal', 'LOOSE') ('B U', 'UK', ['N'])
+('R16b+literal', 'LOOSE') ('Ra N U', 'UK', ['N'])
+('R16c+literal', 'LOOSE') ('N U', 'UK', ['N'])
+('R16c+literal', 'LOOSE') ('B U', 'UK', ['N'])
+('R16c+literal', 'LOOSE') ('N U U', 'UK', ['N'])
+('split', 'R16c+literal') ('N U', 'UK', 'AS')
+('split', 'R16c+literal') ('B U', 'UK', 'CS')
+('split', 'R16c+literal') ('N U U', 'UK', 'AS')
+('split', 'R16b+literal') ('N U', 'UK', 'AS')
+('split', 'R16b+literal') ('B U', 'UK', 'CS')
+('split', 'R16b+literal') ('N N U', 'UK', 'AS')
+('R16b+needed', 'LOOSE') ('Ra N U', 'UK', ['N'])
+('R16b+needed', 'LOOSE') ('Ra B U', 'UK', ['N'])
+('R16b+needed', 'LOOSE') ('Rb N U', 'UK', ['N'])
+run B check (R16c+needed): 11432 agreements, 0 where run B narrows or contradicts run A

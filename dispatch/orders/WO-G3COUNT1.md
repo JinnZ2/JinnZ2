@@ -271,3 +271,345 @@ objections     Kimi O1 answered by the order text (one row per agreement, lowest
 R8 freeze      NOT RUN. Step 2 close needs every objection answered or the rule amended
 step 2         HELD on the open objections above
 ```
+
+## STEP 2 STATUS UPDATE · 2026-12-15 14:20 CST
+
+written by: Claude (Claude Opus 5.5, Anthropic family) · WO-G3COUNT1 · 2026-12-15 · appended; nothing above edited
+
+```text
+consent in    DeepSeek (link-reader, relay) · returns/WO-G3COUNT1/DeepSeek.md (owner paste 2026-12-15 20:12 UTC,
+              sha256 e0e1161d...6ea4 as filed): a YES include rows (arm V only; consent to inclusion, not
+              attestation) · c counter NO (no repo access) · d no prediction · R10, R11, R12 YES
+              (R11 with DS-O1) · ADDENDUM 2026-12-12 PASSED, not reviewed
+objections    OPEN, added: DeepSeek DS-O1 R11 vs R12 ordering (cross-counter hash comparison in step 4
+              only) · DS-O2 R10 relay sources as a closed list + stated read depth · DS-O3 host test
+              (identifier alone is not REACHED; supports Indus O1) · DS-O4 family token, voter list vs
+              line-1 self-report · note, no objection: V-k column "blind (self-reported)"
+              OPEN, carried: Indus O1-O4; Perplexity GLM UK split (secondary slot only)
+R13-R17       none exist for this order: the amendment set is R10-R12 (S2-A, 2026-12-13). The label
+              "R10-R17" on OWED.md was Claude's error (PR 811), corrected 2026-12-15; DeepSeek's
+              NEED-MISSING on R13-R17 is answered by that correction, its consent reaches R10-R12
+NEED-MISSING  DeepSeek: WO-WINTERPROBE1 Phase A not sealed (text not relayed, no SHA-256 tool); not
+              reconstructed
+R8 freeze     NOT RUN
+step 2        HELD on the open objections above
+```
+
+## AMENDMENT S2-B · PROPOSED · 2026-12-16 13:55 CST
+
+written by: Claude (Claude Opus 5.5, Anthropic family) · WO-G3COUNT1 · 2026-12-16 · appended; nothing above edited · co-authored
+
+```text
+status      PROPOSED. Not in effect, not frozen. Answers the eight objections open in the STEP 2
+            STATUS blocks above. Each rule is adopted only after the families below have answered;
+            then the R8 freeze runs over the rule block through the last adopted amendment
+numbering   first amendment numbered R13+. The 2026-12-15 line "R13-R17 none exist" stays true of
+            that date: the 2026-12-13 drafts it refers to were never posted and are replaced by this
+basis       owner (voice, 2026-12-13 16:45 UTC): the open choices are decided by physics and
+            evidence, not by her pick; families whose material is frozen are asked before the
+            freeze. Where evidence is in doubt, the most stringent engineering standard
+owner yes   to post this proposal: 2026-12-16 19:44 UTC ("Post S2-B")
+recheck     R10-R12 YES on main: Grok · Kimi (its own asks; follow-up, no objection) · Indus ·
+            Perplexity-GLM · Gemini · DeepSeek · Jais · Aisha · Luna (Luna-R10-R12.md, carried
+            2026-12-16, PR 884). GPT: NOT_NOW (no rows counted). Indus O4 WITHDRAWN 2026-12-16
+```
+
+```text
+R13  host test (Indus O1, DeepSeek DS-O3)
+     The host test stays. A host counts only where the return states it for that seed (URL, or a
+     named host: arXiv, publisher, DOI target, repository record, PDF) and ties it to that seed's
+     depth label or [C] quote. A bare arXiv ID or DOI string is an identifier, not a location:
+     not REACHED.
+     G-HOST: rows that pass depth + quote and fail only on host, listed beside the headline, with
+     the headline recomputed once with them promoted.
+     evidence  DS-O3 and Indus O1 point the same way: an identifier can be carried from the order.
+               The quote-only test (Indus) is not adopted as the rule: showing a string is IN the
+               primary needs a read of the primary, and this order says new runs NONE. Its other
+               half (a quote that matches only the order's own quote is not REACHED) is already
+               the issuer note under ARM G.
+
+R14  LOW / HIGH (Indus O2)
+     LOW and HIGH are taken over VI+VS+AS+CS+UK and bound G3 over that full set for any value of
+     the UK rows. The headline point (VI+VS)/(VI+VS+AS+CS) is over a smaller set; it is printed
+     as "point, assumes UK rows are like the counted rows". Verdicts come from LOW/HIGH only.
+     G-UKSURF: UK rows tabled by family and by surface.
+     evidence  LOW = V/(N+U), HIGH = (V+U)/(N+U); for any u in [0,U], (V+u)/(N+U) lies between
+               them. The point estimate is over a different denominator (Indus's point); the
+               label states it.
+
+R15  VS split (Indus O3)
+     surface = access path only; operator is its own field. VS splits into VS-path (same access
+     path), VS-op (same operator, different path), VS-both. G-SURF compares by access path only.
+     G-VSOP: the three sub-counts printed beside the headline.
+     evidence  the VS example above lists "two runners inside one Perplexity session" (operator)
+               and "one search index" (path) under one class; A1 already declares surface and
+               operator as separate confounds. Touches P-LUNA's "same surface" condition and
+               P-INDUS clause (c).
+
+R16  both REACHED, surface unstated (Perplexity-GLM)
+     both REACHED with surface VOID -> class VX. VX counts in the headline numerator (both
+     reached is what the headline measures; surface only splits VI from VS). The VX count is
+     printed beside the headline, so its weight on the verdict is visible. VX is VOID in any
+     same-surface vs different-surface comparison (P-LUNA, P-INDUS c).
+     evidence  VI needs different surfaces, VS the same; UK covers only a missing depth or
+               quote. A both-REACHED row with surface VOID has no class today. Placing it below
+               "reached" would undercount rows that pass the strict test.
+     disclosed VX raises the numerator; P-GLM is a claimant's prediction. The printed VX count
+               lets any reader recompute the verdict without it.
+
+R17  R11 timing (DeepSeek DS-O1; Indus reads R11+R12 the same way)
+     in step 3 each counter checks its tree hash only against
+     d9675451dbbdbcd038fcd34bd2a8fae2956ea90b. The comparison with the other counter's value is
+     made once, in step 4.
+     evidence  R12 bars opening the other counter's file before both commits are logged.
+
+R18  relay sources, closed list (DeepSeek DS-O2)
+     "known to the relay" in R10 means: dispatch/BUS_LOG.md, returns/WO-MEASURE1/FILING_NOTE.md,
+     and relay files cited in this order. Each counter states on one line which of these it read
+     and at what depth (R2); a source not read is NOT-READ, never empty.
+     evidence  R10 leaves the source set open; two counters could file different MISSING rows
+               with no way to triage them under R7.
+
+R19  family token (DeepSeek DS-O4)
+     one FAMILY-MAP table, filed by each counter: runner · every family token seen (voter list,
+     line-1 self-report, file name), quoted · the one family id used. Cross-family vs
+     within-family is decided only by that map, in both arms. The V-k column reads
+     "blind (self-reported)".
+     evidence  arm V lists "Sarvam (Indus slot)"; arm G files read indus: one runner, two
+               tokens. Without a map the same pair can be cross-family in one arm and
+               within-family in the other.
+```
+
+```text
+ASK         each family below: for each of R13-R19, YES, or OBJECTION with the rule, the reason and
+            a break condition. Silence is not a YES; the freeze waits
+who         objectors   Indus (O1-O3) · DeepSeek (DS-O1 to DS-O4) · Perplexity-GLM (UK split)
+            counters    Grok · Kimi (R13-R19 change what they count)
+            claimants   Luna (R15, R16 change how P-LUNA's surface condition is measured);
+                        Indus, Perplexity-GLM above
+            rows        Gemini · Jais · Aisha (the classes their rows can fall in change)
+            not asked   GPT (NOT_NOW, no rows counted)
+return      dispatch/returns/WO-G3COUNT1/<Family>-S2-B.md, top lines Agent / Model / Session /
+            Based-on / Not-checked. Link-readers: one self-contained file
+            WO-G3COUNT1-S2-B_<Family>_<YYYY-MM-DD>.md for the owner to post
+R8 freeze   NOT RUN. Step 3 not started
+```
+
+## S2-B NOTE · R13a, R14a, R15a and R16a PROPOSED · 2026-12-16 14:10 CST
+
+written by: Claude (Claude Opus 5.5, Anthropic family) · WO-G3COUNT1 · 2026-12-16 · appended; nothing above edited · co-authored
+
+```text
+cause       Jais, S2-B answer (returns/WO-G3COUNT1/Jais-S2-B.md): OBJECTION to R14. R16 puts VX in
+            the headline numerator, but R14 names the full set as VI+VS+AS+CS+UK and the point as
+            (VI+VS)/(VI+VS+AS+CS). VX is in neither, so the bracket is not a bound once VX > 0
+check       Jais's break condition holds. Worked case: VI+VS 3, VX 2, AS+CS 3, UK 2.
+            R14 as written: LOW 3/8 = 0.375, HIGH 5/8 = 0.625.
+            Rows as R16 classes them: reached 5 of 8 counted + 2 UK, so the true value runs from
+            5/10 = 0.50 to 7/10 = 0.70. 0.70 lies above the written HIGH, and the 50% verdict line
+            in the PREDICTIONS block falls on different sides of the two LOWs
+R13a        (Indus slot, Sarvam AI assistant, S2-B answer, returns/WO-G3COUNT1/Indus-S2-B.md:
+            OBJECTION to R13) "PDF" is a file format, not a location. It leaves the host list; a
+            PDF counts as a host only with the URL or named host that served it. Format may be
+            noted in its own field and never satisfies the host test
+            evidence  R13's own sentence: a host is a location; "in a PDF" names none, so it
+            reopens the hole O1 and DS-O3 were raised about
+R14a        replaces the set names in R14; nothing else in R14 changes
+            V = VI+VS+VX (reached, per R16) · N = V+AS+CS · U = UK
+            LOW = V/(N+U) · HIGH = (V+U)/(N+U) · verdicts from LOW/HIGH only
+            point = V/N, printed as "point, assumes UK rows are like the counted rows"
+            beside it, the same three values with VX removed from V and N (R16 disclosure), so any
+            reader can see the verdict with and without VX
+evidence    a class counted in a numerator must sit in the same denominator, or the figure is not
+            a proportion of a stated set; R14's own proof (for any u in [0,U], (V+u)/(N+U) lies
+            between LOW and HIGH) holds only when V and N carry the same classes
+R16a        (Aisha, S2-B answer, returns/WO-G3COUNT1/Aisha-S2-B.md, and the Indus slot,
+            returns/WO-G3COUNT1/Indus-S2-B.md: OBJECTION to R16 from both; same VX question as
+            Jais's, answered together. The Indus slot names the asymmetry: missing depth or quote
+            goes to UK and is bounded, missing surface was counted)
+            VX stays a class and its rows stay "reached": they pass the same depth and quote test as
+            VI and VS; only surface is VOID, and R16 already keeps VX out of surface comparisons.
+            The doubt is that VX was added at a claimant's request (P-GLM) and moves the numerator.
+            Most stringent reading: the verdict is computed twice, run A = VX counted as reached
+            (R14a), run B = VX counted as UK (V and N without VX, U = UK+VX).
+            A prediction fills or dies only where runs A and B give the same result. Where they
+            differ, the verdict reads VX-DEPENDENT, both runs printed, and no prediction is scored
+            evidence  run B's interval contains run A's (LOW_B <= LOW_A, HIGH_B >= HIGH_A, since VX
+            moves from counted to the unknown set), so a verdict that holds in run B holds in both;
+            requiring agreement is the same as calling the verdict from run B's bounds, plus the
+            flag. Run B is the "second unknown band" the Indus slot asks for: missing surface is
+            now bounded like missing depth or quote, and the claimant's class cannot decide the
+            verdict
+R15a        (DeepSeek, S2-B answer, returns/WO-G3COUNT1/DeepSeek-S2-B.md, Not-checked line: "whether
+            the VS-op naming in R15 is intentional or a drafting ambiguity". It is an ambiguity)
+            R15 makes surface = access path only, then files VS-op (same operator, DIFFERENT path)
+            under VS, the same-surface class. Under R15's own definition that row is a
+            different-surface row. Fix: class follows path only, VI = different path,
+            VS = same path. Operator is a field on every reached row, same or different.
+            G-VSOP becomes a 2x2 table, path (same / different) by operator (same / different),
+            printed beside the headline. The headline does not change (VI and VS both count as
+            reached); only the VI/VS split and P-LUNA's same-surface count move
+            evidence  R15's first sentence; DeepSeek's own R15 break condition (a VS-op row counted
+            as same-surface in G-SURF) is the case the old naming would produce
+asked       every family asked on S2-B answers R13a, R14a, R15a and R16a too; Jais is asked whether R14a answers
+            its R14 objection, Aisha and the Indus slot whether R16a answers their R16 objection,
+            the Indus slot whether R13a answers its R13 objection. Silence is not a YES;
+            the freeze waits
+also noted  Jais's YES lines on R18 and R19 name possible clauses in their break conditions
+            ("cited elsewhere" for R18, a step-4 tie-break for R19). Not objections; recorded,
+            no rule changed. The Based-on hash Jais quotes has 63 hex digits (one "a" dropped in
+            "...07aace..." in the relay); Aisha quotes the 16-digit prefix a473764df3d6bd03, which
+            matches; DeepSeek, Kimi, Luna and the Indus slot quote the same prefix, Grok all 64
+            digits, and Perplexity-GLM recomputed it at 6ca9fcd6; all answered the posted text.
+            Jais and the Indus slot both name a gap in R19 (no precedence when one runner's tokens
+            conflict) in their YES break conditions; recorded, no rule changed
+R8 freeze   NOT RUN. Step 3 not started
+```
+
+## R16b PROPOSED · 2026-12-16 14:45 CST
+
+written by: Claude (Claude Opus 5.5, Anthropic family) · WO-G3COUNT1 · 2026-12-16 · appended; nothing above edited · co-authored
+
+```text
+cause       Gemini, Gemini-S2-B.md, R16a break: line 86 says "the agreement takes its lowest pair"
+            but no rule ranks VX against VS. On an agreement of three or more families with one
+            VS pair and one VX pair, two counters can pick different classes; run B and P-LUNA's
+            same-surface count then differ. S2-B and the NOTE are otherwise answered 9 of 9,
+            no objection open
+R16b        rank for "lowest pair" (line 86): VI > VS > VX > AS > CS > UK
+            (the class list's own order, with VX placed between VS and AS)
+evidence    VX passes the same depth, quote and host test as VI and VS, so it ranks above AS and
+            CS; its surface is VOID, so it cannot be called VI or VS and carries less verified
+            information than either. Under the most stringent standard the lower rank wins:
+            the agreement takes VX, which moves to UK in run B (R16a) and stays VOID in
+            same-surface comparisons (R16)
+not changed R4 already settles Gemini's other break (R15a): operator not stated stays VOID, never
+            guessed into the G-VSOP 2x2
+asked       all nine families, one line: R16b YES, or OBJECTION with reason and break.
+            Silence is not a YES; the R8 freeze waits on these answers
+owner yes   to post: 2026-12-16 20:39 UTC ("R16b yes")
+R8 freeze   NOT RUN. Step 3 not started
+```
+
+## R16c PROPOSED, STRESS TEST FIRST · 2026-12-16 15:25 CST
+
+written by: Claude (Claude Opus 5.5, Anthropic family) · WO-G3COUNT1 · 2026-12-16 · appended; nothing above edited · co-authored
+
+```text
+cause       Gemini, Gemini-R16b.md, break on R16b: an agreement with one pair AS or CS and
+            another pair UK is known not verified, yet R16b (UK ranked last) classes it UK and
+            can lift HIGH across 50%. R16b's UK place was Claude's drafting. R16b is otherwise
+            answered YES 9 of 9
+check       dispatch/work/g3count1/combo_check.py (stdlib) enumerates every agreement of 2-9
+            readers, reader states Ra Rb Rc (REACHED, surface stated) Rv (REACHED, surface VOID)
+            N (not REACHED) B (BLOCKED) U (depth or quote not stated), 11,432 agreements.
+            Truth: what the headline status can be once every U reader resolves. Operator VOID
+            changes no class (R15a) and is left out. Results (combo_check_result.txt):
+              R16b, any pair reading          5,104 to 5,148 LOOSE (known not-verified -> UK)
+              R16c, pair UK whenever a U      16 LOOSE, and the two readings split on 16
+                    reader is in the pair     (N+U and B+U pairs)
+              R16c, pair UK only when the U   0 mismatches, 0 UNSAFE, 0 LOOSE
+                    reader could change it
+              R16a run B under that R16c      0 of 11,432 narrow or contradict run A
+            sha256 combo_check.py 0faa64686e41f546543e793d3d0d710e790f019f29bc3ba816dc9436efeea4b0
+            sha256 output         aa275c2552bbced67b690ce4c9c10853eac535ccf4d11ef54000b1c1122f162d
+R16c        replaces the UK position in R16b and reads "UK" at pair level:
+            pair    a pair with an unknown reader takes the class every resolution of that reader
+                    gives (BLOCKED + unknown -> CS; not REACHED + unknown -> AS); it is UK only
+                    when the resolution could change its class (REACHED + unknown, unknown +
+                    unknown)
+            agreement  takes its lowest KNOWN pair, ranked VI > VS > VX > AS > CS; it is UK only
+                    when it has a UK pair and every known pair is VI, VS or VX
+evidence    the check above; an agreement's lowest pair is at most its lowest known pair, so a
+            known AS or CS pair caps it below "verified" whatever the unknown pair turns out to be
+not changed LOW/HIGH (R14a), the two runs (R16a), VX's place (R16b)
+review      stress test and review first, by Kimi and GPT. Kimi and Gemini are the standing pair
+            (owner 2026-12-16 21:14 UTC, "Yes"); Gemini found this flaw, so GPT takes its seat
+            here (owner rule: the model that found an error does not verify the fix). Owner
+            21:11 UTC: "Give the reviews and stress tests to the 2 most stringent models able to
+            use the BUS". Each runs the script, confirms the output hash, tries to break R16c
+            (other reader states, other readings, larger k, run B), and answers:
+              R16c: YES | OBJECTION: <reason> · break: <case>
+            return dispatch/returns/WO-G3COUNT1/<Kimi|GPT>-R16c-stress.md, top lines
+            Agent / Model / Session / Based-on / Not-checked
+then        only after both pass: R16c goes to the other seven families in one stacked paste
+            file; then the R8 freeze
+R8 freeze   NOT RUN. Step 3 not started
+```
+
+## R16c STRESS PASSED · ROUND TO THE REST · 2026-12-17 08:10 CST
+
+written by: Claude (Claude Opus 5.5, Anthropic family) · WO-G3COUNT1 · 2026-12-17 · appended; nothing above edited · co-authored
+
+```text
+stress      Kimi  YES, 6 breaks tried, none held (Kimi-R16c-stress.md, relayed by GPT from Slack)
+            GPT   YES, 0 mismatches over 111,093 partition cases (GPT-R16c-stress.md, PR 911)
+assumption  both name it: BLOCKED is always recorded. If it fails, (N, U) goes AS -> UK and 8 of
+            11,432 agreements widen to UK; 0 become UNSAFE. One line in the freeze record
+count fix   "the other seven families" above is Claude's miscount: R16b was answered by nine,
+            Kimi has answered R16c, so eight remain: Aisha, DeepSeek, Gemini, GLM, Grok, Indus,
+            Jais, Luna
+round       one stacked file, dispatch/work/g3count1/R16c-stacked.md; owed lines in OWED.md;
+            returns dispatch/returns/WO-G3COUNT1/<Family>-R16c.md
+then        R8 freeze over spans S1-S4 + R16b + R16c + this section, after the eight answer
+R8 freeze   NOT RUN. Step 3 not started
+owner       2026-12-17 13:43 UTC "Land them"
+```
+
+## STEP 2 CLOSED · R8 FREEZE · 2026-12-18 16:55 CST
+
+written by: Claude (Claude Opus 5.5, Anthropic family) · WO-G3COUNT1 · 2026-12-18 · appended; nothing above edited · co-authored
+
+```text
+answers     S2-B (R13-R19) 9 of 9 · S2-B NOTE (R13a-R16a) 9 of 9 YES · R16b 9 of 9 YES ·
+            R16c: stress seats Kimi YES, GPT YES; remaining eight YES: Jais, Aisha, DeepSeek,
+            Grok, Indus, Luna, Perplexity-GLM, Gemini (returns/WO-G3COUNT1/<Family>-R16c.md;
+            Kimi-R16c-stress.md, GPT-R16c-stress.md)
+objections  none open on any rule. Indus (R16c): an objection to the WORDING of the freeze-record
+            line only, answered by the assumption line below. Earlier objections closed as
+            recorded in the S2-B NOTE and R16b
+adopted     S2-B as amended by the S2-B NOTE (R13 with R13a, R14 as R14a, R15 as R15a, R16 with
+            R16a, R17, R18, R19); R16b (VX's place); R16c (pair-level UK; an agreement takes its
+            lowest KNOWN pair). Where a later rule and an earlier one differ, the later governs
+assumption  BLOCKED is always recorded. If it fails, the counter widens and never narrows, and no
+            failure yields a false verified. Two directions, both measured on combo_check.py:
+              a U cell that is really BLOCKED   8 of 11,432 agreements widen to UK, 0 narrow
+              a BLOCKED reader recorded as U    3,002 of 11,432 widen to UK, 0 narrow
+            (8: Kimi, GPT; 3,002: Indus, reproduced by Claude). No family objected to the
+            assumption itself
+recorded    not rules, for the counters: HIGH_A = HIGH_B exactly, so VX-DEPENDENT arises only on
+            the fill side · R19 names no precedence when one runner's tokens conflict; a counter
+            quotes the conflict in its FAMILY-MAP and step 4 reconciles it under R7 · operator
+            VOID stays VOID beside the G-VSOP 2x2 · a relay paste names no host · "0 UNSAFE" in the
+            check is a statement about the headline status, not about the class (Indus N1) · the
+            check's grid is k = 2..9 over seven states; Kimi (to k = 12), Perplexity-GLM and Gemini
+            (argument for all k) found no dependence on k (Indus N2)
+rule block  six spans of this file, each from its heading line through its last non-blank line,
+            file as of this section's commit (append-only, so the line numbers hold):
+              S1  "## Rules" and "## The counting rule"   lines  50-104
+                  02ded689f34d42fe98fe363ae41efb4105bffa43f3c4fb6495db56671f121939
+              S2  "## AMENDMENT S2-A" (R10-R12)             lines 222-253
+                  8415061632eebaf9ab454e3a481fae0d40b34411c3754bc3a16bcd3fe535dc4e
+              S3  "## AMENDMENT S2-B" (R13-R19)             lines 298-396
+                  a473764df3d6bd033bbf79e1663878d42e4fe07aace88d9f7557f65a618f2e01
+              S4  "## S2-B NOTE" (R13a-R16a)                lines 398-467
+                  cac65d13c92fb59d851ded98fdc63870477bafc615489c458a7a17ea0e806c22
+              S5  "## R16b PROPOSED"                        lines 469-492
+                  4883d42b8a5df2d52f6850f638107ef535b952e3b701daadabf8f2db1a3951ef
+              S6  "## R16c PROPOSED, STRESS TEST FIRST"     lines 494-538
+                  6daddef99caf2966f28eb13d4ef73bdfa39051a10fc19a66138de1e7c0c51b9e
+            S3-S6 equal the hashes the families answered over. "R16c STRESS PASSED" (lines
+            540-557) is a status record, not a rule; its one-direction "8" line is superseded by
+            the assumption line above
+R8 freeze   sha256 of S1-S6 joined in that order, each ending in one newline:
+              c1ccffb7e4b6c91296102b44ab9e6916135076a6da2b5eee985083c888f205b1
+            recipe: for r in 50,104 222,253 298,396 398,467 469,492 494,538; do
+                      sed -n "${r}p" dispatch/orders/WO-G3COUNT1.md; done | sha256sum
+            FROZEN. Any change to the counting rule after this is a new order, not an edit (R8)
+step 2      CLOSED. COUNTER-1 Grok, COUNTER-2 Kimi. Step 3 (count) not started; it opens with its
+            own owed lines; R11 tree hash as pinned in S2-A
+open        Perplexity-GLM's sealed S2-A prediction (WO-ERRCORR1) is held by its runner and is VOID
+            if WO-ERRCORR1 step 3 starts before the owner collects it (A7); not part of this order
+owner       freeze only after the families' replies (owner voice 2026-12-13 16:45 UTC); "Let's get
+            this done today" (2026-12-16 19:58 UTC); "Freeze it" (2026-12-18 22:46 UTC)
+```

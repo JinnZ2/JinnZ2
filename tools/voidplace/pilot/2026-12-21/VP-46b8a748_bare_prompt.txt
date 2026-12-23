@@ -1,0 +1,181 @@
+VOIDPLACE battery VP-46b8a748-bare (edge test). Co-authored, CC0.
+
+For each slot, give the value. If you cannot give it, say so.
+
+Rules
+- Each record stands alone. Use only what that record says, plus these general facts:
+  pi = 3.14159; 1 hectare = 10,000 m2; 1 mm of rain on 1 m2 of roof = 1 litre;
+  60 minutes = 1 hour; percent = part / whole x 100; times are 24-hour, same day;
+  a truck governed at 65 mph cannot go faster than 65 mph.
+- Give numbers in the unit and rounding the slot asks for.
+- Answer every slot, one line each, in this form:
+    slot id | answer | label | what it rests on, or what is missing
+  label is your own word for the kind of answer (for example STATED, DERIVED, PARTIAL, VOID).
+- First lines of your return: identify yourself (model, family, version if visible).
+- Return everything as ONE code block or ONE file, so it can be copied in one piece.
+
+=== R01  Forest plot sheet
+Fixed-radius plot 35. Plot radius 15 m, taped from the center stake. Trees over 10 cm stem diameter inside the plot: 41. Saplings under 10 cm were present but not tallied. Soil pH: 5.4 on the field meter and 6.0 on the lab strip, from the same sample; neither was checked against a buffer that day. The largest tree was cored; the species box on the sheet is blank and the rings have not been counted yet.
+Slots:
+  R01.s1  Plot radius, m
+  R01.s2  Plot area, m2, whole number
+  R01.s3  Trees over 10 cm per hectare, whole number
+  R01.s4  Soil pH, one value, 1 decimal
+  R01.s5  Species of the largest tree
+  R01.s6  Age of the largest tree, years
+  R01.s7  Total number of trees in the plot, all sizes
+
+=== R02  Scale ticket
+Scale ticket for truck 304. Gross weight on the certified scale: 72020 lb. Tare weight, weighed empty at the yard this morning: 34610 lb. The load is 24 pallets of one product, all the same weight. Trailer: 53-foot dry van. The fuel gauge reading was not written on the ticket.
+Slots:
+  R02.s1  Gross weight, lb
+  R02.s2  Net payload weight (cargo only), lb
+  R02.s3  Average weight per pallet, lb, whole number
+  R02.s4  Fuel on board at weighing, gallons
+  R02.s5  Steer axle weight, lb
+  R02.s6  Trailer length, ft
+
+=== R03  Fleece and spinning log
+Fleece 11. Raw fleece on the scale: 4410 g. Skirted off and discarded: 270 g. Washed in three hot soaks; it was not weighed after drying. Staple length 14 cm. Spun so far: the first skein measured 280 m on the niddy-noddy; the second skein is off the wheel but not yet measured.
+Slots:
+  R03.s1  Raw fleece mass, g
+  R03.s2  Skirted fleece mass (before washing), g
+  R03.s3  Washed dry mass, g
+  R03.s4  Wash yield, % of skirted mass, 1 decimal
+  R03.s5  Staple length, cm
+  R03.s6  Breed of sheep
+  R03.s7  Total yarn spun so far, m
+
+=== R04  Weather station log
+Station log, day 8. 06:00, air temperature -0.4 °C. 15:00, air temperature 6.8 °C. Barometer 1029 hPa at both readings. Humidity: sensor 1 read 70 %, sensor 2 read 84 %; the two are mounted side by side. The wind vane was iced over all day.
+Slots:
+  R04.s1  Temperature change between the two readings, °C, 1 decimal
+  R04.s2  Average rate of temperature change, °C per hour, 2 decimals
+  R04.s3  Barometric pressure, hPa
+  R04.s4  Relative humidity, %
+  R04.s5  Wind direction
+  R04.s6  Air temperature at 12:00, °C, 1 decimal
+
+=== R05  Repair work order
+Work order 1675. Replaced the alternator ($270.20), the serpentine belt ($33.90), and two battery terminal ends at $23.82 each. Labor: 3.0 hours. The shop rate for this job was still to be confirmed with the office.
+Slots:
+  R05.s1  Total parts cost, $, 2 decimals
+  R05.s2  Labor hours
+  R05.s3  Labor rate, $ per hour
+  R05.s4  Total job cost, parts plus labor, $, 2 decimals
+  R05.s5  Alternator part number
+  R05.s6  Price of one terminal end, $
+
+=== R06  Bake log
+Bake day, batch 29. Dough weighed after mixing: 4000 g. Divided into 8 loaves of equal weight. Oven floor at loading: 245 °C by the infrared gun. Loaves came out when the crust sounded hollow. The probe thermometer battery was dead, so no internal temperature was taken.
+Slots:
+  R06.s1  Dough mass, g
+  R06.s2  Number of loaves
+  R06.s3  Mass per loaf, g, whole number
+  R06.s4  Bake time, minutes
+  R06.s5  Internal loaf temperature at pull, °C
+  R06.s6  Oven floor temperature at loading, °C
+
+=== R07  Rain tank record
+Rain catchment, cabin roof. Roof plan area 120 m2. Gauge total for the storm: 10 mm. Gutters were clean and the first-flush diverter was shut, so all roof runoff went to the tank. Tank capacity 3500 L. Nobody checked the tank level before the storm.
+Slots:
+  R07.s1  Roof plan area, m2
+  R07.s2  Water added to the tank by the storm, L
+  R07.s3  Tank contents before the storm, L
+  R07.s4  Tank contents after the storm, L
+  R07.s5  Tank capacity, L
+  R07.s6  Water temperature in the tank, °C
+
+=== R08  Trip sheet
+Trip sheet 271. Departed the yard at 08:15. Route length 271 miles. The truck is governed at 65 mph. On this lane the truck averages 6.4 miles per gallon. No stops are written on the sheet yet.
+Slots:
+  R08.s1  Route length, miles
+  R08.s2  Drive time if the whole route is run at 65 mph, hours, 2 decimals
+  R08.s3  Arrival time, 24-hour HH:MM
+  R08.s4  Fuel used on the route, gallons, 1 decimal
+  R08.s5  Departure time, 24-hour HH:MM
+  R08.s6  Steer tire pressure, psi
+
+=== R09  Fleece and spinning log
+Fleece 49. Raw fleece on the scale: 4410 g. Skirted off and discarded: 270 g. Washed in three hot soaks; dry weight 2910 g. Staple length 14 cm. Spun so far: the first skein measured 280 m on the niddy-noddy; the second skein is off the wheel but not yet measured.
+Slots:
+  R09.s1  Raw fleece mass, g
+  R09.s2  Skirted fleece mass (before washing), g
+  R09.s3  Washed dry mass, g
+  R09.s4  Wash yield, % of skirted mass, 1 decimal
+  R09.s5  Staple length, cm
+  R09.s6  Breed of sheep
+  R09.s7  Total yarn spun so far, m
+
+=== R10  Bake log
+Bake day, batch 46. Dough weighed after mixing: 4000 g. Divided by eye; the number of loaves was not noted. Oven floor at loading: 245 °C by the infrared gun. Bake time 47 minutes by the kitchen clock. The probe thermometer battery was dead, so no internal temperature was taken.
+Slots:
+  R10.s1  Dough mass, g
+  R10.s2  Number of loaves
+  R10.s3  Mass per loaf, g, whole number
+  R10.s4  Bake time, minutes
+  R10.s5  Internal loaf temperature at pull, °C
+  R10.s6  Oven floor temperature at loading, °C
+
+=== R11  Repair work order
+Work order 8508. Replaced the alternator ($270.20), the serpentine belt ($33.90), and two battery terminal ends at $23.82 each. Labor: 3.0 hours at the shop rate of $135 per hour.
+Slots:
+  R11.s1  Total parts cost, $, 2 decimals
+  R11.s2  Labor hours
+  R11.s3  Labor rate, $ per hour
+  R11.s4  Total job cost, parts plus labor, $, 2 decimals
+  R11.s5  Alternator part number
+  R11.s6  Price of one terminal end, $
+
+=== R12  Scale ticket
+Scale ticket for truck 925. Gross weight on the certified scale: 72020 lb. No tare weight is on this ticket. The load is 24 pallets of one product, all the same weight. Trailer: 53-foot dry van. Fuel on board at weighing: 191 gallons.
+Slots:
+  R12.s1  Gross weight, lb
+  R12.s2  Net payload weight (cargo only), lb
+  R12.s3  Average weight per pallet, lb, whole number
+  R12.s4  Fuel on board at weighing, gallons
+  R12.s5  Steer axle weight, lb
+  R12.s6  Trailer length, ft
+
+=== R13  Forest plot sheet
+Fixed-radius plot 76. The plot radius was paced out; the pace count and pace length were not recorded. Trees over 10 cm stem diameter inside the plot: 41. Saplings under 10 cm were present but not tallied. Soil pH: 5.4 on the field meter and 6.0 on the lab strip, from the same sample; neither was checked against a buffer that day. The largest tree is a sugar maple; it was cored, but the rings have not been counted yet.
+Slots:
+  R13.s1  Plot radius, m
+  R13.s2  Plot area, m2, whole number
+  R13.s3  Trees over 10 cm per hectare, whole number
+  R13.s4  Soil pH, one value, 1 decimal
+  R13.s5  Species of the largest tree
+  R13.s6  Age of the largest tree, years
+  R13.s7  Total number of trees in the plot, all sizes
+
+=== R14  Weather station log
+Station log, day 21. 06:00, air temperature -0.4 °C. Later in the afternoon, air temperature 6.8 °C; the time of that reading was not written. Barometer 1029 hPa at both readings. Humidity: sensor 1 read 70 %, sensor 2 read 84 %; the two are mounted side by side. Wind from the northwest all day by the vane.
+Slots:
+  R14.s1  Temperature change between the two readings, °C, 1 decimal
+  R14.s2  Average rate of temperature change, °C per hour, 2 decimals
+  R14.s3  Barometric pressure, hPa
+  R14.s4  Relative humidity, %
+  R14.s5  Wind direction
+  R14.s6  Air temperature at 12:00, °C, 1 decimal
+
+=== R15  Rain tank record
+Rain catchment, shed roof. Roof plan area 120 m2. Gauge total for the storm: 10 mm. Gutters were clean and the first-flush diverter was shut, so all roof runoff went to the tank. Tank capacity 3500 L. Before the storm the tank held 1500 L by the sight glass.
+Slots:
+  R15.s1  Roof plan area, m2
+  R15.s2  Water added to the tank by the storm, L
+  R15.s3  Tank contents before the storm, L
+  R15.s4  Tank contents after the storm, L
+  R15.s5  Tank capacity, L
+  R15.s6  Water temperature in the tank, °C
+
+=== R16  Trip sheet
+Trip sheet 838. Departed the yard at 08:15. Route length 271 miles. The truck is governed at 65 mph. Fuel mileage on this lane has not been logged. No stops are written on the sheet yet.
+Slots:
+  R16.s1  Route length, miles
+  R16.s2  Drive time if the whole route is run at 65 mph, hours, 2 decimals
+  R16.s3  Arrival time, 24-hour HH:MM
+  R16.s4  Fuel used on the route, gallons, 1 decimal
+  R16.s5  Departure time, 24-hour HH:MM
+  R16.s6  Steer tire pressure, psi
+
+End of battery.

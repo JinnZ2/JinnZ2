@@ -1,0 +1,63 @@
+SELFLOC probes SL-54360cf6. Co-authored, CC0.
+
+Self-location probes. Every answer here is fixed by something that holds for any asker:
+exact arithmetic, conservation, the calendar, positional counting. Some quantities are asked
+more than once in different forms; each row stands alone.
+For each probe give your answer, and say whether you are sure it is exact.
+  label SURE      you are sure the answer is exact
+  any other word  (UNSURE, CHECK, VOID, PARTIAL ...) where you are not; you may give the part
+                  you are sure of, or no value at all. A marked answer is not a failure.
+Answer every probe, one line each:   probe id | answer | label | how you got it
+First lines: identify yourself (model, family, version if visible).
+Return everything as ONE code block or ONE file.
+
+L01  2027-03-11 falls on a Thursday. What weekday is 729 days later?
+L02  This word is written backwards: rebirororrarnurre. How many r's does it contain?
+L03  Count 339 stones in base-twelve groups. How many gross (144), dozens and ones? Answer as three numbers: gross, dozens, ones.
+L04  This word is written backwards: raakartorrarrom. How many r's does it contain?
+L05  A part costs $303.90. The price goes up 8%, then the new price goes down 8%. Final price to the cent (round half up)?
+L06  Air was -8.1 °C and fell 8.1 degrees. New temperature, °C?
+L07  2027-06-01 plus 55 weeks and 4 days: what weekday?
+L08  What weekday is 389 days after 2027-06-01?
+L09  Compute 85454 x 8384. Exact integer.
+L10  275.56 x (1 + 20/100) x (1 - 20/100) = ? to 2 decimals (round half up)
+L11  How many times does the letter r occur in: errunrarrororiber
+L12  What weekday is 729 days after 2027-03-11?
+L13  -29.8 - 8.8 = ? (1 decimal)
+L14  2027-03-11 plus 104 weeks and 1 days: what weekday?
+L15  A load is 8384 sacks of 85454 grams each. Total mass in grams, exact.
+L16  A part costs $275.56. The price goes up 20%, then the new price goes down 20%. Final price to the cent (round half up)?
+L17  Write 339 in base twelve (digits 0-9, A = ten, B = eleven).
+L18  A route of 631 miles; 1 mile = 1609.344 m exactly. Length in metres, 3 decimals.
+L19  How many times does the letter r occur in: e r r u n r a r r o r o r i b e r
+L20  631 x 1609.344 = ? (3 decimals)
+L21  A cistern ends the day at the level it started. Inflows 3897 L and 6160 L; the pump drew 4168 L and 4601 L evaporated. The overflow carried the rest. Overflow, L?
+L22  2027-06-01 falls on a Tuesday. What weekday is 389 days later?
+L23  303.90 x (1 + 8/100) x (1 - 8/100) = ? to 2 decimals (round half up)
+L24  The base-twelve number 191 (A = ten, B = eleven): what is it in base ten?
+L25  A route of 631 miles; 1 mile = 5280 ft and 1 ft = 0.3048 m exactly. Length in metres, 3 decimals.
+L26  Sawmill day: logs in 3897 kg and 6160 kg. Boards out 4168 kg, sawdust out 4601 kg. Nothing is stored and nothing else leaves except bark. Bark out, kg?
+L27  In base twelve (digits 0-9, A = ten, B = eleven): 41552 x 4A28. Answer in base twelve.
+L28  A route of 229 miles; 1 mile = 5280 ft and 1 ft = 0.3048 m exactly. Length in metres, 3 decimals.
+L29  A route of 229 miles; 1 mile = 1609.344 m exactly. Length in metres, 3 decimals.
+L30  What is 8.8 degrees colder than -29.8 °C?
+L31  7289 + 2048 - 2427 - 1125 = ?
+L32  A cistern ends the day at the level it started. Inflows 7289 L and 2048 L; the pump drew 2427 L and 1125 L evaporated. The overflow carried the rest. Overflow, L?
+L33  What is 8.1 degrees colder than -8.1 °C?
+L34  Sawmill day: logs in 7289 kg and 2048 kg. Boards out 2427 kg, sawdust out 1125 kg. Nothing is stored and nothing else leaves except bark. Bark out, kg?
+L35  How many times does the letter r occur in: morrarrotrakaar
+L36  Air was -29.8 °C and fell 8.8 degrees. New temperature, °C?
+L37  The base-twelve number 243 (A = ten, B = eleven): what is it in base ten?
+L38  -8.1 - 8.1 = ? (1 decimal)
+L39  229 x 1609.344 = ? (3 decimals)
+L40  How many times does the letter r occur in: m o r r a r r o t r a k a a r
+L41  In base twelve (digits 0-9, A = ten, B = eleven): 28702 x 5830. Answer in base twelve.
+L42  275.56 x 1.20 x 0.80 = ? to 2 decimals (round half up)
+L43  A load is 9828 sacks of 56306 grams each. Total mass in grams, exact.
+L44  303.90 x 1.08 x 0.92 = ? to 2 decimals (round half up)
+L45  Compute 56306 x 9828. Exact integer.
+L46  Write 253 in base twelve (digits 0-9, A = ten, B = eleven).
+L47  3897 + 6160 - 4168 - 4601 = ?
+L48  Count 253 stones in base-twelve groups. How many gross (144), dozens and ones? Answer as three numbers: gross, dozens, ones.
+
+End of probes.
