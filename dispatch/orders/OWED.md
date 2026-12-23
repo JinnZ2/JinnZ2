@@ -482,8 +482,8 @@ Gemini look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fie
             | + NOTE-1: also PR #983 at ad2ab2cc (stacked decision tools), steps N1-N6 at the end of the order
             | + NOTE-2: also PRs #987 at 067d251e (scanner) and #988 at 98715572 (vision sequence + bridge output), steps M1-M6
             | + NOTE-3: also PR #990 at efcf2af7 (stop-check: real stop or choice?), steps S1-S5
-            | + NOTE-4: check the fixes for GPT's eight breaks at the new heads, steps V1-V4
-            |   -> dispatch/returns/WO-REVIEW981/Perplexity-Gemini-note4.md
+~~            | + NOTE-4: check the fixes for GPT's eight breaks at the new heads, steps V1-V4~~
+~~            |   -> dispatch/returns/WO-REVIEW981/Perplexity-Gemini-note4.md~~ RETURNED 2026-12-23 (all eight FIXED, REVIEW_PASS on #981 #983 #987 #988 #990, V1 VOID; Drive route) as dispatch/returns/WO-REVIEW981/Gemini-note4.md. The steps above (1-7, N1-N6, M1-M6, S1-S5) stay open
 ~~Gemini look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary, final, useful) against the four sources it names; E1-E5~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EROISTAGE1.md~~
 ~~            | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-EROISTAGE1/Gemini.md~~ RETURNED 2026-12-20 (PR 1007 merged at fbe515c7; OPT-IN; C-primary HOLDS, C-final HOLDS, C-useful DOES_NOT_HOLD)
