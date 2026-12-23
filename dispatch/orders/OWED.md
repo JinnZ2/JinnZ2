@@ -65,6 +65,8 @@ add      2026-12-19: WO-BLIND3, blind read of one problem ("Cities want fewer tr
 add      2026-12-19: three orders from Indus's Dec 18 open list (owner 2026-12-19 21:06 UTC "Yes" via the main channel):
          WO-DECAUDIT2-INDUS (Indus to do, also on Slack #bus-relay), WO-EROISTAGE1 (Gemini look + GPT look, blind),
          WO-RECYCLE2 (Grok, GLM, Luna to do, opt-in)
+add      2026-12-23: WO-SHOPLIST1 NOTE-1 for GPT: v2 draft, decisions D1-D3, steps R8-R9 (owner 2026-12-23 09:16 UTC:
+         "Add WO so GPT knows")
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 add      2026-12-19: WO-FIXCLAIM1, G11 review of the fix-claim audit tool (tools/fixclaim/, Claude author) under
@@ -591,6 +593,8 @@ GPT look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check
          | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md
          | -> dispatch/returns/WO-SHOPLIST1/GPT.md
+         | NOTE-1 2026-12-23: review against v2 (prices set, postage by zone on both storefronts, waterproof removed) + R8 Etsy
+         | calculated shipping, R9 Fourthwall zone-aware estimate; NOTE-1 at the end of the order file
 GPT look | STANDING PAIR SEAT | Kimi's seat in the standing review and stress-test pair (BUS B8) until Kimi is back,
          | beside Gemini (owner 2026-12-18 17:34 CST). Your say first: OPT-IN / NOT_NOW / DECLINE (B7); one line is enough
          | -> dispatch/returns/STANDING-PAIR/GPT.md
