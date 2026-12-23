@@ -167,12 +167,12 @@
   },
   "nh3_energy": {
    "unit": "MJ kg^-1",
-   "tag": "OBSERVED",
-   "source": "IPCC AR4 WG3 7.4.3.2 best plants 28.0-29.3 GJ/t NH3; IFA 2009: 2008 average of 93 plants 36.6 GJ/t",
-   "checked": true,
-   "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
    "lo": 28.0,
-   "hi": 36.6
+   "hi": 36.6,
+   "tag": "PROPOSED",
+   "basis": "low edge: IPCC AR4 WG3 7.4.3.2 best plants 28.0-29.3 GJ/t NH3; high edge: IFA 2009, 2008 AVERAGE of 93 plants 36.6 GJ/t, used as the edge though plants above the average exist, so the DEF line's high end can be low (GPT WO-FIXCLAIM1 S2: a mean, not an upper bound)",
+   "source": "IPCC AR4 WG3 7.4.3.2; IFA 2009 energy efficiency report",
+   "checked": true
   },
   "urea_synth": {
    "unit": "MJ kg^-1",
@@ -236,11 +236,11 @@
   "pgm_per_truck": {
    "unit": "g truck^-1",
    "tag": "OBSERVED",
-   "source": "ICCT 2016 (Posada, Chambliss, Blumberg) cost white paper: DPF Table 8 3.2 g Pt + 1.6 g Pd; DOC Table 7 ~8.5 g Pt + 4.2 g Pd; text and tables conflict; a cost-model assumption, not a measured inventory",
+   "source": "ICCT 2016 (Posada, Chambliss, Blumberg) cost white paper: DPF Table 8 3.2 g Pt + 1.6 g Pd = 4.8; plus DOC Table 7 ~8.5 g Pt + 4.2 g Pd = 17.5 (was 18.0, a rounded edge; GPT WO-FIXCLAIM1 S2); text and tables conflict; a cost-model assumption, not a measured inventory",
    "checked": true,
    "read_note": "page read 2026-12-19 by a research helper of this session; values copied from that read",
    "lo": 4.8,
-   "hi": 18.0
+   "hi": 17.5
   },
   "pgm_energy": {
    "unit": "MJ g^-1",

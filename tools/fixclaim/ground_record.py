@@ -516,6 +516,39 @@ def check(rec, base=None):
 
 
 # --------------------------------------------------------------------------- adapters
+def lbt_received(raw, label_side):
+    """Sidecar beside a converted LBT record (no wire-format change): the received criterion, window and collapse,
+    word for word, and the two choices the conversion made that the record cannot show (GPT WO-FIXCLAIM1 S5, C2 and
+    C6 CHANGE). The GTR record keeps one reading; this keeps the other open."""
+    o, cut, part = raw["origin"], raw["cut_predicate"], raw["partition"]
+    tol_txt, crit = o.get("tolerance_window", ""), cut.get("criterion", "")
+    m_tol = re.match(r"\s*\u00b1\s*(\d+(?:\.\d+)?)", tol_txt)
+    m_crit = re.search(r">\s*(\d+(?:\.\d+)?)", crit)
+    diverge = None
+    if m_tol and m_crit and "<" not in crit:
+        t = float(m_tol.group(1))
+        mv = re.match(r"\s*([+-]?\d+(?:\.\d+)?)", str(part.get("margin_value", "")))
+        where = "measured value not readable"
+        if mv:
+            x = float(mv.group(1))
+            where = ("this record (%s) is in the early band, where they disagree" % mv.group(1) if x < -t
+                     else "this record (%s) is outside that band, where both agree" % mv.group(1))
+        diverge = ("deviation below -%s (early): the criterion '%s' reads compliant, the window '%s' reads outside; "
+                   "%s (DERIVED)" % (m_tol.group(1), crit, tol_txt, where))
+    return {
+        "trace_id": raw.get("trace_id"),
+        "criterion_received": crit,
+        "window_received": tol_txt,
+        "collapsed_received": part.get("collapsed_to"),
+        "label_text_received": raw.get("label_text"),
+        "early_policy": "VOID" if diverge else "not needed",
+        "readings_diverge": diverge,
+        "label_side_used": label_side,
+        "side_authority": "caller (the received collapsed_to did not say inside of what)",
+        "credit": "fields named by GPT, WO-FIXCLAIM1 S5 C2/C6 (PROPOSED migration diff, sidecar form)",
+    }
+
+
 def from_lbt_v1(raw, label_side, effects=None, line_band=None, rule_record=None, ai_pulls=None):
     """Gemini LBT 1.0.0 JSON -> GTR, with as-received problems listed (C1-C8). Nothing is invented: what the
     record does not hold stays blank and is flagged by check()."""
@@ -647,7 +680,8 @@ def main(argv):
         rec, notes = from_lbt_v1(raw, eff.get("label_side", "outside"), eff.get("effects"), eff.get("line_band"),
                                  eff.get("rule_record"), eff.get("ai_pulls"))
         rec = check(rec, a.base)
-        print(json.dumps({"as_received_problems": notes, "record": rec, "cobol": encode(rec)}, indent=1))
+        print(json.dumps({"as_received_problems": notes, "record": rec, "cobol": encode(rec),
+                          "received": lbt_received(raw, eff.get("label_side", "outside"))}, indent=1))
     elif a.cmd == "fixclaim":
         import fix_claim_audit as fca
         case = json.load(open(a.case, encoding="utf-8"))

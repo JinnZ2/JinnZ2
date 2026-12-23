@@ -587,7 +587,8 @@
    "demonstrated": "void",
    "requires": [],
    "contradicted": {
-    "tag": "OBSERVED",
+    "tag": "DERIVED",
+    "calc": "restart after an engine-off rest starts with cold exhaust (below 200 C) -> SCR limited -> NOx above the warm rate: any excess > 0 contradicts 'no penalty'; the g per start stays VOID (restart_nox_excess). DERIVED from the two OBSERVED sources below, not a paired restart measurement (GPT WO-FIXCLAIM1 S4)",
     "source": "CARB diesel technology report: SCR limited by urea decomposition below 200 C exhaust; low exhaust temperatures occur in cold start and extended idling (https://ww2.arb.ca.gov/sites/default/files/classic/msprog/tech/techreport/diesel_tech_report.pdf); Dixit et al. 2017 Atmos. Environ. 166:276-285: SCR trucks 71-92% of time at or below 250 C on a near-dock cycle, one truck 1.8 vs 0.77 g/bhp-hr NOx (all data vs above 250 C)"
    }
   },

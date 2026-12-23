@@ -12,7 +12,7 @@
    "timestamp_utc": null,
    "pointer_kind": "path",
    "pointer_value": "cases/dpf_def_mandate.json",
-   "pointer_sha256": "db8d48a0929c2df9cf410cdb2c6404a55606965e5f511c4264dd37ec937e3ad2"
+   "pointer_sha256": "f97ae5d0a57a8c6386737f26892158c8731113bc5ea2807bb24cbb6d48fa3501"
   },
   "rule": {
    "rule_id": "C1_pm_cut",
@@ -119,7 +119,7 @@
    "timestamp_utc": null,
    "pointer_kind": "path",
    "pointer_value": "cases/dpf_def_mandate.json",
-   "pointer_sha256": "db8d48a0929c2df9cf410cdb2c6404a55606965e5f511c4264dd37ec937e3ad2"
+   "pointer_sha256": "f97ae5d0a57a8c6386737f26892158c8731113bc5ea2807bb24cbb6d48fa3501"
   },
   "rule": {
    "rule_id": "C2_nox_cut",

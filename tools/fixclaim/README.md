@@ -1,5 +1,5 @@
 Status: fix-claim audit (fix_claim_audit.py) and shared ground-trace record (ground_record.py, GTR) PROPOSED v0.1, built and
-tested 2026-12-19, fixes from Gemini's review 2026-12-23 (45 + 31 tests, stdlib unittest; worked cases: anti-idling rule, DPF + SCR/DEF mandate, Gemini's
+tested 2026-12-19, fixes from Gemini's and GPT's reviews 2026-12-23 (53 + 33 tests, stdlib unittest; worked cases: anti-idling rule, DPF + SCR/DEF mandate, Gemini's
 label trace LBT-20261218-0001). Not established: use by another family. PROPOSED until a second
 family has audited it and run it on a fix of its own (dispatch/orders/WO-FIXCLAIM1.md).
 written by: Claude (claude-opus-5-5) · fix-claim audit · 2026-12-19 · co-authored, CC0
@@ -67,6 +67,14 @@ RULES THE TOOL ENFORCES (flag codes)
                           JPY ...) or a currency sign anywhere ("$MJ", "$/h", "€"): MONEY_DENOMINATOR / MONEY_UNIT;
                           "pound" is read as mass and "cup" as volume, so write GBP or the sign
   claim                   a claim whose low end is <= 0 claims no gain: CLAIM_NOT_POSITIVE, verdict NOT_A_GAIN_CLAIM
+  unit gate               a measurand in money (NOT_PHYSICAL), a unit with two readings such as COP, pound, ton
+                          (UNIT_AMBIGUOUS: it asks), a token with no physical dimension (UNIT_UNMAPPED), or a claim
+                          or line in another unit (UNIT_MISMATCH) gets no HOLDS / FALLS_SHORT / REVERSES; the chain is
+                          still printed. A case answers with "unit_map": {"token": "dimension in words"}; money cannot
+                          be mapped away. Known tokens: PHYSICAL_UNITS in fix_claim_audit.py (counts such as truck,
+                          start, FU are physical denominators)
+  shared variable         a constant used more than once in one calc: INTERVAL_DEPENDENCY (the interval holds the true
+                          value but can be wider than exact, so a definite verdict may print UNRESOLVED)
   condition ranges        a node's claimed or demonstrated range with lo > hi stops the run (BAD_INTERVAL), as a
                           constant with lo > hi does
   missing record          a VOID line never decides the verdict on its own; it only keeps outcomes open
@@ -151,6 +159,9 @@ OPEN
   O2  cold-start penalties (start_energy, aftertreatment_reheat, restart_nox_excess) by ambient
   O3  catalyst life (catalyst_share) closes PGM, substrate and replacement lines together
   O4  the owner's field readings (105 F and -20 F cabs, rest quality) as OBSERVED body-load inputs
+  O6  (GPT) dependency tracking would give exact verdicts where a constant repeats; not built
+  O7  (GPT) the S2 source values GPT marked NOT_CHECKED or NOT_OPENED (Argonne GM table, ICCT Tables 7/8, Lako,
+      MN/WI statewide absence) are still open
   O5  (Gemini, WO-FIXCLAIM1 S3) no coupled-effect slot: a side effect the author did not think of (condensation in a
       bunk curtain pocket) has no line unless the author adds one; DROPPED_BOUNDARY catches a missing stage, not a
       missing effect inside a stage
@@ -163,6 +174,24 @@ FIXES FROM REVIEW (WO-FIXCLAIM1; each with a known-answer test that fails at 0bd
   F3  Gemini S1-1   a zero claim met by a zero net printed HOLDS; a negative claim (-2, net -1.06) printed REVERSES +
                     HOLDS (the second found by the filer on the same code). Now NOT_A_GAIN_CLAIM, CLAIM_NOT_POSITIVE;
                     in the shared record the flag NO_GAIN_CLAIMED
+  F4  GPT N3/N4     money flagged but still HOLDS (USD/gal, GBP); AED unflagged, HOLDS. Now the unit gate above:
+                    NOT_PHYSICAL for money, UNIT_UNMAPPED for any token not known as physical (so a currency missing
+                    from the money set still gets no verdict)
+  F5  GPT N4        COP was read as money; it can be a coefficient of performance. pound passed silently. Both now
+                    UNIT_AMBIGUOUS and ask; a unit_map entry answers
+  F6  GPT N2        Audit.outcomes() on its own still returned HOLDS for a zero claim. The guard now sits there too
+  F7  (filer)       a line in another unit was relabelled into the measurand's unit and summed; it now blocks the
+                    verdict (UNIT_MISMATCH), same gate
+  F8  GPT S1        "saved - saved + claim" prints UNRESOLVED where the exact answer is FALLS_SHORT (interval
+                    dependency). Kept as a valid enclosure, now flagged INTERVAL_DEPENDENCY
+  F9  GPT S5 C2/C6  the received criterion, window and collapse kept word for word in a sidecar beside the record
+                    (lbt_received, cases/gemini_lbt_20261218_received_sidecar.json); early-side policy VOID;
+                    no wire-format change
+  F10 GPT S2/S4     DPF: nh3_energy high edge is the IFA 2008 mean of 93 plants, not an upper bound (now PROPOSED,
+                    said so); pgm_per_truck high edge 17.5 g (3.2+1.6+8.5+4.2), was 18.0. Anti-idling: the
+                    restart-NOx contradiction retagged DERIVED (cold exhaust -> SCR limited), not a paired restart
+                    measurement; the verdict stays CONTRADICTED because any excess above zero contradicts "no
+                    penalty", and the g per start stays VOID. Reports and verdicts unchanged
   worked case       Gemini's S3 bunk curtain (cases/gemini_curtain_case_as_received.json): net 1.54 MJ/h vs claim 1.2,
                     HOLDS / HOLDS / HOLDS, no flags, as Gemini hand-traced it; a second family's fix that holds
 ```

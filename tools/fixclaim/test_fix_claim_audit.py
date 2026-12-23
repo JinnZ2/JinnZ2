@@ -330,6 +330,83 @@ class Rules(unittest.TestCase):
         self.assertEqual((c["ledger_verdict"], c["chain"]["verdict"], c["overall"]), ("HOLDS", "HOLDS", "HOLDS"))
         self.assertEqual(out["flags"], [])
 
+    # -- WO-FIXCLAIM1 GPT return (PR 1123, 2026-12-23), NOTE-1 N2-N4 and S1; each fails at f1c4a2a2
+    def _all_units(self, u, unit_map=None):
+        case = base_case()
+        case["measurands"]["E"]["unit"] = u
+        for k in case["constants"].values():
+            k["unit"] = u
+        if unit_map:
+            case["unit_map"] = unit_map
+        return run(case)
+
+    def test_money_case_never_prints_a_physical_verdict(self):
+        """N3: USD/gal and GBP were flagged but ledger, chain and overall all printed HOLDS. Now the ledger and overall
+        say NOT_PHYSICAL; the chain is still printed on its own (it is about evidence, not units)."""
+        for u in ("GBP", "JPY", "USD/gal", "$/h", "AED"):
+            c = claim(self._all_units(u))
+            self.assertEqual(c["ledger_verdict"], "NOT_PHYSICAL", u)
+            self.assertEqual(c["overall"], "NOT_PHYSICAL", u)
+            self.assertNotIn("HOLDS", c["possible"], u)
+            self.assertEqual(c["chain"]["verdict"], "HOLDS", u)
+
+    def test_currency_missing_from_the_set_still_gets_no_verdict(self):
+        """N4: AED had no flag and printed HOLDS. A currency not in MONEY_TOKENS is also not a physical token."""
+        out = self._all_units("XOF")              # West African CFA franc, deliberately not in the money set
+        self.assertEqual(claim(out)["overall"], "UNIT_UNMAPPED")
+        self.assertIn("UNIT_UNMAPPED", codes(out))
+
+    def test_ambiguous_unit_asks_and_a_mapping_answers(self):
+        """N4: COP was read as money though it can be a coefficient of performance; pound passed as nothing.
+        Both now ask; a unit_map entry answers, and money can never be mapped away."""
+        for u in ("COP", "pound", "ton"):
+            out = self._all_units(u)
+            self.assertEqual(claim(out)["overall"], "UNIT_AMBIGUOUS", u)
+            self.assertIn("UNIT_AMBIGUOUS", codes(out), u)
+        self.assertEqual(claim(self._all_units("COP", {"COP": "dimensionless coefficient of performance"}))["overall"],
+                         "HOLDS")
+        self.assertEqual(claim(self._all_units("GBP", {"GBP": "energy"}))["overall"], "NOT_PHYSICAL")
+
+    def test_unknown_token_needs_a_mapping(self):
+        self.assertEqual(claim(self._all_units("widget"))["overall"], "UNIT_UNMAPPED")
+        self.assertEqual(claim(self._all_units("widget", {"widget": "count of widgets"}))["overall"], "HOLDS")
+
+    def test_bad_unit_map_is_refused(self):
+        case = base_case()
+        case["unit_map"] = {"widget": ""}
+        with self.assertRaises(fca.AuditError):
+            run(case)
+
+    def test_line_in_another_unit_blocks_the_verdict(self):
+        """same gate: a line summed into the ledger in another unit used to be relabelled and could give HOLDS."""
+        case = base_case()
+        case["constants"]["haul"] = obs(2, "MJ")
+        out = run(case)
+        self.assertIn("UNIT_MISMATCH", codes(out))
+        self.assertEqual(claim(out)["overall"], "UNIT_MISMATCH")
+
+    def test_zero_claim_guard_at_both_entry_points(self):
+        """N2: Audit.outcomes(Q(0,0), Q(0,0)) called on its own still returned HOLDS."""
+        z = fca.Q(0.0, 0.0, {})
+        self.assertEqual(fca.Audit.outcomes(z, z, False, False), ["NOT_A_GAIN_CLAIM"])
+        self.assertEqual(fca.Audit.outcomes(z, fca.Q(-2.0, -2.0, {}), False, False), ["NOT_A_GAIN_CLAIM"])
+        self.assertEqual(fca.Audit.outcomes(z, fca.Q(None, None, {}, True), False, False), ["UNMEASURED_CLAIM"])
+        self.assertEqual(fca.Audit.outcomes(fca.Q(95.0, 95.0, {}), fca.Q(90.0, 90.0, {}), False, False), ["HOLDS"])
+
+    def test_shared_variable_is_flagged(self):
+        """S1: saved = [100, 110], line calc "saved - saved + claim" is exactly the claim (90), net 85, FALLS_SHORT;
+        interval arithmetic treats the two uses as independent and prints UNRESOLVED. The enclosure is valid, so the
+        verdict stays as computed; the flag says why it is wider than exact."""
+        case = base_case()
+        case["constants"]["saved"] = obs(None, "MJ yr^-1", 100, 110)
+        case["lines"][0]["calc"] = "saved - saved + claim"
+        out = run(case)
+        self.assertEqual(claim(out)["ledger_verdict"], "UNRESOLVED")
+        self.assertIn("INTERVAL_DEPENDENCY", codes(out))
+        case["lines"][0]["calc"] = "claim"
+        self.assertNotIn("INTERVAL_DEPENDENCY", codes(run(case)))
+        self.assertEqual(claim(run(case))["ledger_verdict"], "FALLS_SHORT")
+
     def test_non_energy_claim_needs_energy_ledger(self):
         case = base_case()
         case["measurands"]["P"] = {"unit": "g yr^-1", "kind": "emission", "fu": "other-unit"}

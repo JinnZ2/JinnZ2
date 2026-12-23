@@ -32,6 +32,9 @@ FLOW
                    REVERSES     net < 0 (the fix costs more of the measurand than it removes)
                    UNRESOLVED   more than one of the three is still possible; flip points named
                    NOT_A_GAIN_CLAIM  the claim's low end is <= 0, so it claims no gain (CLAIM_NOT_POSITIVE)
+                   NOT_PHYSICAL / UNIT_AMBIGUOUS / UNIT_UNMAPPED / UNIT_MISMATCH  the measurand is money, a unit
+                     with two readings, a token with no physical dimension (map it in "unit_map"), or a claim or
+                     line in another unit: no HOLDS / FALLS_SHORT / REVERSES is printed, the chain still is
                  a VOID adds-line can only lower the net, a VOID removes-line can only raise it, so a missing
                  record never decides the verdict on its own; it only keeps outcomes open
   claimant view  the same ledger counted only over lines the claimant counts; EXTERNALIZED when the claimant's
@@ -66,14 +69,46 @@ REQUIRED_STAGES = ("extraction", "refining", "manufacture", "transport", "use", 
 FLOWS = ("energy", "labor", "body_load", "material", "waste", "emission")
 # money: currency codes and words (matched case-insensitively on every alphanumeric piece of a unit token, so
 # "USD/gal", "dollars_per_hr" and "usd" all match) and currency signs (matched anywhere, so "$MJ" and "$/h"
-# match). "pound" is left out on purpose: in a unit it is a mass (lb); write GBP, sterling or the sign.
-# Codes that are also unit words (CUP = Cuban peso, a cup is a volume) are left out for the same reason.
+# match). Tokens with a money reading and a physical one ("cop", "pound") are not here: they are in AMBIGUOUS_UNITS
+# and the tool asks. Codes that are also unit words (CUP = Cuban peso, a cup is a volume) are left out. A currency
+# missing from this set still gets no verdict: it is not in PHYSICAL_TOKENS either (UNIT_UNMAPPED).
 MONEY_TOKENS = {
     "usd", "eur", "cad", "gbp", "jpy", "cny", "rmb", "inr", "aud", "nzd", "chf", "mxn", "brl", "krw", "rub",
-    "sek", "nok", "dkk", "zar", "sgd", "hkd", "try", "pln", "ars", "clp", "cop",
+    "sek", "nok", "dkk", "zar", "sgd", "hkd", "try", "pln", "ars", "clp", "aed", "sar", "egp", "ngn", "kes",
+    "idr", "php", "thb", "vnd", "myr", "twd", "ils", "czk", "huf",
     "dollar", "dollars", "euro", "euros", "cent", "cents", "yen", "yuan", "renminbi", "rupee", "rupees",
     "peso", "pesos", "sterling", "franc", "francs", "krona", "kronor", "krone", "kroner", "ruble", "rubles",
     "rouble", "roubles", "money", "currency",
+}
+# physical unit tokens the tool knows (case-sensitive: MJ is not mJ). A measurand whose unit has a token outside this
+# table, outside the case's own "unit_map", or in AMBIGUOUS_UNITS gets no HOLDS / FALLS_SHORT / REVERSES verdict:
+# it asks for the mapping instead (WO-FIXCLAIM1 GPT NOTE-1 N3/N4). Counting units (per truck, per start) are physical
+# denominators here: they count things, not money.
+PHYSICAL_UNITS = {
+    "energy": "J kJ MJ GJ TJ PJ EJ Wh kWh MWh GWh TWh Btu MMBtu therm kcal eV",
+    "power": "W kW MW GW TW hp bhp",
+    "work": "bhphr hphr",
+    "mass": "ug mg g kg t tonne Mt kt Gt lb oz",
+    "length": "mm cm m km in ft yd mi",
+    "area": "ha acre",
+    "volume": "mL L gal bbl qt cup",
+    "time": "s min minutes h hr d day days wk yr year years",
+    "temperature": "K C F degC degF",
+    "amount": "mol kmol",
+    "pressure": "Pa kPa MPa bar psi atm",
+    "electric": "A Ah V",
+    "count": "FU cycle cycles start starts regen truck trucks vehicle vehicles trip trips event events item items person plant",
+    "ratio": "percent ppm ppb",
+}
+PHYSICAL_TOKENS = {tok: dim for dim, toks in PHYSICAL_UNITS.items() for tok in toks.split()}
+# tokens with more than one plausible reading: the tool asks which (a unit_map entry answers it), never guesses
+AMBIGUOUS_UNITS = {
+    "cop": "Colombian peso (money) or coefficient of performance (dimensionless)",
+    "pound": "mass (lb), force (lbf) or money (GBP)",
+    "pounds": "mass (lb), force (lbf) or money (GBP)",
+    "ton": "short ton, long ton, metric tonne or refrigeration ton (power)",
+    "tons": "short ton, long ton, metric tonne or refrigeration ton (power)",
+    "cal": "small calorie or food Calorie (kcal)",
 }
 MONEY_SIGNS = set("$\u00a2\u00a3\u00a5\u20ac\u20b9\u20a9\u20bd\u20ba\u20b1\u20aa\u20ab")  # $ ¢ £ ¥ € ₹ ₩ ₽ ₺ ₱ ₪ ₫
 DEFAULT_TERMINAL_TOL = 0.20
@@ -123,6 +158,30 @@ def has_money(u):
         if any(p in MONEY_TOKENS for p in re.split(r"[^0-9a-z]+", k.lower()) if p):
             return True
     return False
+
+
+def unit_status(u, unit_map=None):
+    """(gate, detail) for a parsed unit. gate: None (physical) | NOT_PHYSICAL (money) | UNIT_AMBIGUOUS | UNIT_UNMAPPED.
+    A unit_map entry maps a token the tool does not know, or answers an ambiguous one; it cannot map money away."""
+    unit_map = unit_map or {}
+    if has_money(u):
+        return "NOT_PHYSICAL", "money: %s" % unit_str(u)
+    amb = [k for k in u if k not in unit_map and k.lower() in AMBIGUOUS_UNITS]
+    if amb:
+        return "UNIT_AMBIGUOUS", "; ".join("%s = %s? map it in unit_map" % (k, AMBIGUOUS_UNITS[k.lower()]) for k in amb)
+    unk = [k for k in u if k not in unit_map and k not in PHYSICAL_TOKENS]
+    if unk:
+        return "UNIT_UNMAPPED", "no physical dimension for %s: map it in unit_map" % ", ".join(unk)
+    return None, ""
+
+
+def calc_repeats(expr):
+    """names that appear more than once in a calc (interval arithmetic treats each use as independent)."""
+    try:
+        names = [n.id for n in ast.walk(ast.parse(expr, mode="eval")) if isinstance(n, ast.Name)]
+    except SyntaxError:
+        return []
+    return sorted({n for n in names if names.count(n) > 1})
 
 
 # ------------------------------------------------------------------------------------ interval values
@@ -234,6 +293,7 @@ class Audit:
         self.void_vars = {}      # constant id -> spec, for VOID constants actually used
         self.weakest = {}        # const id -> weakest tag it rests on
         self._stack = []
+        self.mismatched = set()  # line ids whose calc unit differs from the measurand unit
         self._prepare()
 
     # -- setup
@@ -268,6 +328,11 @@ class Audit:
         self.boundary = list(c.get("boundary", REQUIRED_STAGES))
         self.terminal_tol = c.get("terminal_tol", DEFAULT_TERMINAL_TOL)
         self.chain_tol = c.get("chain_tol", DEFAULT_CHAIN_TOL)
+        um = c.get("unit_map", {})
+        if not isinstance(um, dict) or not all(isinstance(k, str) and isinstance(v, str) and v.strip()
+                                               for k, v in um.items()):
+            raise AuditError("BAD_UNIT_MAP: unit_map is {token: physical dimension in words}")
+        self.unit_map = um
 
     # -- constants
     def constant(self, cid):
@@ -293,6 +358,13 @@ class Audit:
             self.flag("BAD_TAG", cid, repr(tag))
         if has_money(unit):
             self.flag("MONEY_UNIT", cid, "dollars are a side column, never a value in the ledger")
+        else:
+            g, why = unit_status(unit, self.unit_map)
+            if g:
+                self.flag(g, cid, why)
+        if spec.get("calc") and calc_repeats(spec["calc"]):
+            self.flag("INTERVAL_DEPENDENCY", cid, "%s used more than once: the interval encloses the value but can be "
+                      "wider than the exact range" % ", ".join(calc_repeats(spec["calc"])))
         if tag == "VOID":
             if not spec.get("unit") or not spec.get("where_to_look"):
                 self.flag("VOID_UNNAMED", cid, "a VOID needs unit and where_to_look")
@@ -340,7 +412,13 @@ class Audit:
             raise AuditError("NO_VALUE: line %s has no calc and is not VOID" % ln.get("id"))
         q = eval_calc(ln["calc"], self.constant)
         if q.unit != unit:
-            self.flag("UNIT_MISMATCH", ln.get("id"), "calc gives %s, measurand is %s" % (unit_str(q.unit), unit_str(unit)))
+            if ln.get("id") not in self.mismatched:
+                self.flag("UNIT_MISMATCH", ln.get("id"), "calc gives %s, measurand is %s" % (unit_str(q.unit), unit_str(unit)))
+            self.mismatched.add(ln.get("id"))
+        if calc_repeats(ln["calc"]) and ("INTERVAL_DEPENDENCY", ln.get("id")) not in {(a, b) for a, b, _ in self.flags}:
+            self.flag("INTERVAL_DEPENDENCY", ln.get("id"), "%s used more than once: the interval encloses the value but "
+                      "can be wider than the exact range, so a definite verdict may print UNRESOLVED"
+                      % ", ".join(calc_repeats(ln["calc"])))
         voids = sorted(n for n in names if self.weakest.get(n) == "VOID" or self._rests_on_void(n))
         weakest = max([TAG_RANK[self.weakest.get(n, "OBSERVED")] for n in names] + [TAG_RANK.get(tag, 0)])
         return Q(q.lo, q.hi, unit, q.void), TAGS[weakest], voids
@@ -429,6 +507,10 @@ class Audit:
 
     @staticmethod
     def outcomes(net, claim, open_down, open_up):
+        if claim.void:
+            return ["UNMEASURED_CLAIM"]
+        if claim.lo <= 0:
+            return ["NOT_A_GAIN_CLAIM"]
         lo = -INF if open_down else net.lo
         hi = INF if open_up else net.hi
         c = claim.lo
@@ -555,6 +637,10 @@ class Audit:
         for mid, m in self.measurands.items():
             if has_money(parse_unit(m.get("unit", ""))):
                 self.flag("MONEY_DENOMINATOR", mid, "money cannot be a measurand or denominator")
+            else:
+                g, why = unit_status(parse_unit(m.get("unit", "")), self.unit_map)
+                if g:
+                    self.flag(g, mid, why)
         missing_req = [s for s in REQUIRED_STAGES if s not in self.boundary]
         for s in missing_req:
             self.flag("BOUNDARY_NARROWED", s, "a required stage was removed from the boundary")
@@ -606,7 +692,17 @@ class Audit:
             same_fu = [k for k, v in self.measurands.items() if v.get("kind") == "energy" and v.get("fu") == m.get("fu")]
             if not any(ln.get("measurand") in same_fu for ln in self.lines):
                 self.flag("GAIN_WITHOUT_ENERGY_ACCOUNT", claim["id"], "no energy ledger in the same functional unit")
-        if cq.void:
+        gate, why = unit_status(parse_unit(m["unit"]), self.unit_map)
+        bad_lines = sorted(r["id"] for r in led["rows"] if r["id"] in self.mismatched)
+        if not gate and ((not cq.void and cq.unit != parse_unit(m["unit"])) or bad_lines):
+            gate, why = "UNIT_MISMATCH", "claim or lines in another unit: %s" % (", ".join(bad_lines) or "claim")
+        if gate:
+            # no HOLDS / FALLS_SHORT / REVERSES on a quantity that is not one physical dimension (GPT NOTE-1 N3)
+            res["possible"] = [gate]
+            res["ledger_verdict"] = gate
+            res["claimant_verdict"] = gate
+            res["unit_gate"] = why
+        elif cq.void:
             res["possible"] = ["UNMEASURED_CLAIM"]
             res["ledger_verdict"] = "UNMEASURED_CLAIM"
             res["claimant_verdict"] = "UNMEASURED_CLAIM"
@@ -648,7 +744,7 @@ class Audit:
         ch = self.chain(claim.get("terminal"))
         res["chain"] = ch
         res["overall"] = self.overall(res["ledger_verdict"], ch["verdict"])
-        if m.get("kind") != "energy" and not cq.void:
+        if m.get("kind") != "energy" and not cq.void and not gate:
             res["energy_price"] = self.energy_price(m.get("fu"), cq, led, claim["id"])
         return res
 
@@ -668,7 +764,7 @@ class Audit:
 
     @staticmethod
     def overall(lv, cv):
-        if lv == "NOT_A_GAIN_CLAIM":
+        if lv in ("NOT_A_GAIN_CLAIM", "NOT_PHYSICAL", "UNIT_AMBIGUOUS", "UNIT_UNMAPPED", "UNIT_MISMATCH"):
             return lv
         if lv in ("REVERSES", "FALLS_SHORT"):
             return lv
@@ -729,6 +825,8 @@ def report(out):
                  % (len(led["void_adds"]), len(led["void_removes"])))
         L.append("  possible     %s" % " · ".join(c["possible"]))
         L.append("  LEDGER       %s" % c["ledger_verdict"])
+        if c.get("unit_gate"):
+            L.append("  unit gate    %s" % c["unit_gate"])
         if "claimant_net" in c:
             L.append("  claimant     net %s -> %s" % (fq(c["claimant_net"]), c["claimant_verdict"]))
         for f in c.get("flips", []):

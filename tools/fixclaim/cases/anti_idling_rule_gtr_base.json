@@ -12,7 +12,7 @@
    "timestamp_utc": null,
    "pointer_kind": "path",
    "pointer_value": "cases/anti_idling_rule.json",
-   "pointer_sha256": "76388ca14bac88ca81a7f0be0fe745b76a2fc82ad15c21f79675426e6efedbe6"
+   "pointer_sha256": "e4dcf16c02e033810b04e68689b47b254d17c6919baa7219b6015fab1a8f35f1"
   },
   "rule": {
    "rule_id": "C1_fuel_per_rest_hour",
@@ -252,7 +252,7 @@
    "timestamp_utc": null,
    "pointer_kind": "path",
    "pointer_value": "cases/anti_idling_rule.json",
-   "pointer_sha256": "76388ca14bac88ca81a7f0be0fe745b76a2fc82ad15c21f79675426e6efedbe6"
+   "pointer_sha256": "e4dcf16c02e033810b04e68689b47b254d17c6919baa7219b6015fab1a8f35f1"
   },
   "rule": {
    "rule_id": "C2_nox_per_rest_hour",
@@ -314,7 +314,7 @@
    "timestamp_utc": null,
    "pointer_kind": "path",
    "pointer_value": "cases/anti_idling_rule.json",
-   "pointer_sha256": "76388ca14bac88ca81a7f0be0fe745b76a2fc82ad15c21f79675426e6efedbe6"
+   "pointer_sha256": "e4dcf16c02e033810b04e68689b47b254d17c6919baa7219b6015fab1a8f35f1"
   },
   "rule": {
    "rule_id": "C3_fuel_per_truck_year",

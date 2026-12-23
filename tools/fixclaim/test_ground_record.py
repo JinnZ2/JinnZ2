@@ -99,6 +99,27 @@ class C2Tolerance(unittest.TestCase):
         self.assertIn("TOLERANCE_UNDEFINED", flags(g.check(label(sides="upper_only"))))   # lo left set
 
 
+class C2C6Received(unittest.TestCase):
+    """GPT WO-FIXCLAIM1 S5: C2 and C6 CHANGE. The received criterion, window and collapse stay beside the record,
+    word for word, with the early-side policy left VOID (sidecar; no wire-format change)."""
+
+    def test_received_fields_kept_word_for_word(self):
+        raw = load(os.path.join(CASES, "gemini_lbt_20261218_as_received.json"))
+        sc = g.lbt_received(raw, "outside")
+        self.assertEqual(sc["criterion_received"], raw["cut_predicate"]["criterion"])
+        self.assertEqual(sc["window_received"], raw["origin"]["tolerance_window"])
+        self.assertEqual(sc["collapsed_received"], raw["partition"]["collapsed_to"])
+        self.assertEqual(sc["early_policy"], "VOID")
+        self.assertIn("caller", sc["side_authority"])
+        self.assertIn("outside that band, where both agree", sc["readings_diverge"])
+        self.assertEqual(sc, load(os.path.join(CASES, "gemini_lbt_20261218_received_sidecar.json")))
+
+    def test_early_record_is_named_as_the_disagreement(self):
+        raw = load(os.path.join(CASES, "gemini_lbt_20261218_as_received.json"))
+        raw["partition"]["margin_value"] = "-16m"
+        self.assertIn("early band, where they disagree", g.lbt_received(raw, "outside")["readings_diverge"])
+
+
 class C3Discretion(unittest.TestCase):
     def test_unrecorded_rule_setter_flagged(self):
         out = g.check(gemini()[2], CASES)

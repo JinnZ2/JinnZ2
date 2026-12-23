@@ -1,0 +1,12 @@
+{
+ "trace_id": "LBT-20261218-0001",
+ "criterion_received": "actual_arrival - scheduled_arrival > 15m",
+ "window_received": "±15_minutes",
+ "collapsed_received": "inside",
+ "label_text_received": "non_compliant_deviation",
+ "early_policy": "VOID",
+ "readings_diverge": "deviation below -15 (early): the criterion 'actual_arrival - scheduled_arrival > 15m' reads compliant, the window '±15_minutes' reads outside; this record (+16) is outside that band, where both agree (DERIVED)",
+ "label_side_used": "outside",
+ "side_authority": "caller (the received collapsed_to did not say inside of what)",
+ "credit": "fields named by GPT, WO-FIXCLAIM1 S5 C2/C6 (PROPOSED migration diff, sidecar form)"
+}
