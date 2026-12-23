@@ -276,3 +276,30 @@ send    each sealed half goes to every ACKed taker except its own writer and che
 Indus   seed list of public Indic-language source texts for sub-arm B goes to both writers by the owner's relay
         (A2); Indus sees no item
 ```
+
+## S3 · HARDER HALF K3 (PROPOSED, for round review) · 2026-12-23
+
+```text
+why        ceiling: the first returns have 0 misses (Jais on K1: 0 of 30; Kimi on K2: 0 of 27). errcorr.py (frozen)
+           needs >= 10 misses per family and >= 20 informative units per pair (MIN_MISS, MIN_INFO); at 0-2 misses per
+           family on ~57 items, every pair prints NOT_ESTIMABLE. K1 and K2 stay as filed and are scored as filed.
+K3         a third half-battery: 50 closed-book items, one key each, harder than K1 and K2 (owner 2026-12-23 14:36 UTC
+           "Yes" to 50 with a trial bar of 14). Keys computed in code where a computation exists; logic items
+           brute-forced for one answer. The kinds of item are held with the sealed items until every return is filed.
+writer     Claude (owner 2026-12-23 14:32 UTC "Draft a harder half"). Claude takes no arm K item (A7), so A2 holds.
+checker    PROPOSED Gemini (already a builder on K2; checking K3 leaves it K1 only, so the taker pool for K3 stays
+           Jais, Grok, Indus, GPT, DeepSeek, Luna, Kimi, GLM; Le Chat / Vibe counts as GLM, one family, owner 2026-12-23). The checker may DECLINE; then the round names one.
+pilot      K3 goes to ONE taker first. errcorr.py's thin gate needs, per pair, BOTH (1) >= 10 misses from each family
+           (MIN_MISS) AND (2) >= 20 informative units, i.e. items at least one of the two missed (MIN_INFO).
+           Bar: the trial taker must miss >= 14 of 50. DERIVED, independence assumed: two families at 14 of 50 each give
+           about 24 informative units (14 + 14 - 14x14/50). Correlated misses, the thing being measured, lower that
+           count, so the margin over 20 matters. If the trial taker misses fewer than 14 of 50, K3 is HELD and the round
+           decides (harder kinds, a longer K3, or arm K reported NOT_ESTIMABLE as it stands). Otherwise it goes to the rest.
+scoring    K3 is its own population (A4): scored as a separate run beside K1 and K2, never pooled; the same frozen
+           errcorr.py, the same thin gate. A pair may still print NOT_ESTIMABLE; that result is reported, not hidden.
+consent    a change after the step 2 freeze is a new order: each taker's K3 paste opens with TAKE / DECLINE / NOT_NOW
+           (B7: no model is put in an experiment without its own say); silence = VOID.
+due        14 days after each K3 send (A14). Items and key stay off the bus until every K3 return is filed; then the
+           seal opens with the others.
+open       objections to any line above: OBJECT <line> on the bus; the owner decides after the review pair has read it.
+```

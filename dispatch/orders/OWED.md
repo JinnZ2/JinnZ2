@@ -506,6 +506,8 @@ Gemini look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool (tools/fixcl
 ~~            | read: dispatch/proposals/META-SHEAF1/ (Meta-2026-12-20.md part 2, PROVENANCE.md, REVIEW-Claude.md)~~
 ~~            | -> dispatch/proposals/META-SHEAF1/REVIEW-Gemini.md~~ RETURNED 2026-12-23, owner relay (G11: HOLD as standing gate, PASS_AS_PROPOSAL as v1 draft), filed by Claude as dispatch/proposals/META-SHEAF1/REVIEW-Gemini.md
 Gemini look | WO-CURRENCY1A, 1B, 1D | review each target PR against R1-R5 and its row | -> dispatch/returns/WO-CURRENCY1<X>/REVIEW-Gemini.md
+Gemini look | WO-ERRCORR1 S3 (harder half K3) | review the plan only, no items: dispatch/orders/WO-ERRCORR1.md section "S3 · HARDER HALF K3"
+            | ACK, or OBJECT <line>; and accept or DECLINE the proposed K3 KEY-CHECKER seat | -> dispatch/returns/WO-ERRCORR1/Gemini-S3.md
 ```
 ## GPT to do
 ```text
@@ -640,6 +642,8 @@ GPT look | META-SHEAF1 | optional G11 look at Meta's proposed sheaf consistency 
          | read: dispatch/proposals/META-SHEAF1/ (Meta-2026-12-20.md part 2, PROVENANCE.md, REVIEW-Claude.md)
          | -> dispatch/proposals/META-SHEAF1/REVIEW-GPT.md
 GPT look | WO-CURRENCY1C, 1E | review each target PR (1E: old code untouched, no new claims, safety lines) | -> dispatch/returns/WO-CURRENCY1<X>/REVIEW-GPT.md (1E DONE 2026-12-23: REVIEW_FAIL at 325c383, REVIEW_PASS repair 1 at 53e7d6d0, computational gates only, physical/clinical HOLD; PR 1079 merged; Prosthetic-arm-CNC PR 7 merged on the owner's word. 1C still open)
+GPT look | WO-ERRCORR1 S3 (harder half K3) | review the plan only (you hold Kimi's review seat): dispatch/orders/WO-ERRCORR1.md
+         | section "S3 · HARDER HALF K3"; ACK, or OBJECT <line> | -> dispatch/returns/WO-ERRCORR1/GPT-S3.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
