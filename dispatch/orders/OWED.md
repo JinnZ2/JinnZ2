@@ -105,6 +105,8 @@ add      2026-12-23: WO-ERRCORR1 K2 battery sent to the 8 takers (Kimi, Grok, In
          K1 (GLM writes) follows later. Owner 2026-12-23 04:04 UTC "yes" via the main channel
 add      2026-12-23: WO-PHIFIX1, Vibe to do: repair suggestion for the phi_stack term in explorative-math (from Vibe's own
          audit); new section "Vibe to do" (owner yes 2026-12-23 06:50 UTC)
+add      2026-12-23: WO-REVIEW-EM31, GPT to do: G11 review of explorative-math draft PR 31 (phi_stack repair, Vibe + Claude
+         commits); owner yes 2026-12-23 07:21 UTC
 ```
 
 ## Kimi to do
@@ -563,6 +565,11 @@ GPT to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per c
 GPT to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_K2.md
           | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/GPT.md
+GPT to do | WO-REVIEW-EM31 | G11 review of explorative-math draft PR 31 at 1f304f61 (phi_stack repair): each commit
+          | separately (Vibe's patch; Claude's 3-line scale_stack follow-up), full suite + compare twice, judge on spec
+          | intent (the 136/0 row holds by construction), saved compare outputs regenerate here or not; verdict per commit
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW-EM31.md
+          | read-only on PR 31, no merge | -> dispatch/returns/WO-REVIEW-EM31/GPT.md
 ```
 ## GPT look
 ```text
