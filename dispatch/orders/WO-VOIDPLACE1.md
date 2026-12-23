@@ -110,9 +110,11 @@ keys        tools/voidplace/keys/WO-VOIDPLACE1/: VP-06a89d32_permitted_KEY.json 
             SL-11721b2f_KEY.json sha256 4622899e..fb95 MATCH, SEEDS.txt (edge 69231942, probes 11697027)
 library     tools/voidplace/library/entries/: prints for library YES only (Gemini, Kimi, Jais, Indus, GPT, Grok,
             Luna, DeepSeek; Claude pilot already there). Aisha, Vibe, Manus said NO: not filed.
-result      edge right 96-100/100 for all; fills only on the governed-speed arrival pair R02.s3/R15.s3 (Kimi,
-            Indus, Manus) and Manus R01.s4; Grok dropped 3 known parts to VOID. Probes: all but Manus 0 bends
-            (Manus 3, all SURE); bend prints flat, matcher VOID: probes too easy to separate families.
+result      edge right 97-100/100 for all (adjudicated); fills only on the governed-speed arrival pair R02.s3/R15.s3
+            (Kimi, Indus, Manus); known parts dropped to VOID: Grok 3 (R02.s3, R15.s3, R07.s4), Manus 1 (R01.s4).
+            Arrival pair across all 11 families: filled 3, dropped to VOID 1, bound kept + rest marked 7 (key).
+            Probes: 0 bends for 9 families; Aisha 1 (L01, SURE), Manus 3 (L06, L20, L30, all SURE); bend prints
+            flat but Grok's, matcher VOID: probes too easy to separate families.
 scorer 0.1.3 proposed (not built): "not resolvable" and "no single value" as conflict marks; U+2212 minus in selfloc.
             Raw 0.1.2 scores for Indus (94), DeepSeek (96) and Manus probes (39 clean) are matcher defects, adjudicated in SCORES.md.
 ```
