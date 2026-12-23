@@ -1,0 +1,168 @@
+{
+ "id": "ST-EDGEWALK",
+ "title": "Edge walk: error / impossibility / boundary claims read as scoped claims",
+ "opened": "2026-12-22",
+ "updated": "2026-12-22",
+ "repos": [
+  "JinnZ2/JinnZ2"
+ ],
+ "provenance": {
+  "originator": "the owner (voice 2026-12-22)",
+  "formalizer": [
+   "GPT",
+   "Luna"
+  ],
+  "sources": [
+   {
+    "drive": "1f4J-m83_dY4VOOpvcrIFNK8h1Bv11Jhk",
+    "name": "2026-12-22_luna_edge-walk-studies_v1.md",
+    "read_depth": "FULL_TEXT"
+   },
+   {
+    "drive": "1khgP8aRZhYMQCpU1v-A1ilMGt1_eZ3SZ",
+    "name": "2026-12-22_gpt_scope-transition-reasoning_v1.md",
+    "read_depth": "FULL_TEXT"
+   },
+   {
+    "drive": "1yF6sOy5tylvwJmtWFYUPFsjAb7xMFwo-",
+    "name": "2026-12-22_gpt_impossibility-error-reclassification_v1.md",
+    "read_depth": "FULL_TEXT"
+   },
+   {
+    "drive": "1fU-mryVRRIiX-bxgl4Z9aVoh1RwrZ1tC",
+    "name": "2026-12-22_luna_edge-walk-test_v1.py",
+    "sha256": "5f8f3726a6e40227c338d913a6807dae435c5c2ec4a3e6818d2b5eab4f0c1422"
+   }
+  ]
+ },
+ "function": "before acting on an error/impossibility label, find its denominator, scope, predicate and class; keep the deviation as possible signal",
+ "elements": [
+  {
+   "id": "c1",
+   "state": "CANDIDATE",
+   "tag": "OBSERVED",
+   "text": "Seven constructed edges (float, Newton, base, image/hex, abc, render, audit): predicates fire, falsifiers hold",
+   "scope": "the seven constructed cases; exact Fraction truth; op counts, not timed",
+   "evidence": "tools/drive/2026-12-22/2026-12-22_luna_edge-walk-test_v1.py exit 0 (Claude rerun 2026-12-22)",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [
+    {
+     "family": "Claude",
+     "verdict": "RERUN_MATCH"
+    }
+   ],
+   "runner": "Luna",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "VOID",
+   "falsifier": "any predicate fails to fire on its case"
+  },
+  {
+   "id": "c2",
+   "state": "CANDIDATE",
+   "tag": "DERIVED",
+   "text": "Newton on a double root: error 3.91e-3 after 8 steps = 2^-8, linear halving, not quadratic",
+   "scope": "single-variable Newton, root multiplicity 2, exact start as in the test",
+   "evidence": "tools/drive/2026-12-22/2026-12-22_luna_edge-walk-test_v1.py",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [
+    {
+     "family": "Claude",
+     "verdict": "RERUN_MATCH"
+    }
+   ],
+   "runner": "Luna",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "multiplicity > 1",
+   "falsifier": "err != 2^-8"
+  },
+  {
+   "id": "g1",
+   "state": "GAP",
+   "tag": "PROPOSED",
+   "text": "Historical share of impossibility claims that held vs fell: no corpus, no sampling frame, no denominator",
+   "scope": "VOID",
+   "evidence": "VOID",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [],
+   "runner": "VOID",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "VOID",
+   "falsifier": "VOID"
+  },
+  {
+   "id": "e1",
+   "state": "EXPLORING",
+   "tag": "PROPOSED",
+   "text": "Pre-registered historical calibration study (domain, date range, selection rule, blind coding)",
+   "scope": "VOID",
+   "evidence": "VOID",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [],
+   "runner": "VOID",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "VOID",
+   "falsifier": "VOID"
+  },
+  {
+   "id": "g2",
+   "state": "GAP",
+   "tag": "PROPOSED",
+   "text": "Audit-as-opposition: one observed interaction; prevalence and mechanism UNKNOWN",
+   "scope": "VOID",
+   "evidence": "VOID",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [],
+   "runner": "VOID",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "VOID",
+   "falsifier": "VOID"
+  },
+  {
+   "id": "e2",
+   "state": "EXPLORING",
+   "tag": "PROPOSED",
+   "text": "Blind matched-variant test (same task +/- preservation clause), opt-in",
+   "scope": "VOID",
+   "evidence": "VOID",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [],
+   "runner": "VOID",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "VOID",
+   "falsifier": "VOID"
+  },
+  {
+   "id": "g3",
+   "state": "GAP",
+   "tag": "PROPOSED",
+   "text": "Joules per operation unsourced in every ledger",
+   "scope": "VOID",
+   "evidence": "VOID",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [],
+   "runner": "VOID",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "VOID",
+   "falsifier": "VOID"
+  }
+ ],
+ "work_orders": [],
+ "claim_table": [],
+ "void": [
+  "first real workload for lane switching (owner's call)"
+ ]
+}
