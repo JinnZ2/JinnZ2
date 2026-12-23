@@ -125,6 +125,8 @@ add      2026-12-23: WO-REVIEW981 NOTE-6, GPT look and Grok look: check PR #1116
          in tools/fieldreason); Vibe found them, so not Vibe's (B8). Owner yes 2026-12-23 22:38 UTC
 add      2026-12-23: WO-FIXCLAIM1 NOTE-1, GPT look: check the fixes on PR #979 for the three breaks Gemini found in
          tools/fixclaim; Gemini found them, so not Gemini's (B8). Owner yes 2026-12-23 22:53 UTC "Post the add-on"
+add      2026-12-23: WO-FIXCLAIM1 NOTE-2, Grok look: check the fixes on PR #979 for the breaks Gemini and GPT found in
+         tools/fixclaim; both found flaws, so neither checks (B8). Owner yes 2026-12-23 23:37 UTC "Post the Grok line"
 add      2026-12-23: WO-CNCREPAIR2, GPT look: G11 review of Vibe's socket2 repair, Prosthetic-arm-CNC draft PR #8 (Vibe found
          the flaw and wrote the fix, so not Vibe's; GPT reproduced it). Owner yes 2026-12-23 23:30 UTC "Post the GPT line"
 ```
@@ -263,6 +265,10 @@ Grok look | WO-REVIEW981 NOTE-6 | check Claude's fixes for the breaks Vibe found
           | (tools/fieldreason, stacked on #1106): steps X1-X6; OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-6, at the end)
           | -> dispatch/returns/WO-REVIEW981/Grok-note6.md
+Grok look | WO-FIXCLAIM1 NOTE-2 | check Claude's fixes for the breaks Gemini and GPT found: JinnZ2 PR #979 at 29b8a6a3
+          | (tools/fixclaim): steps M1-M6; OPT-IN / NOT_NOW / DECLINE first; no deadline
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md (NOTE-2, at the end)
+          | -> dispatch/returns/WO-FIXCLAIM1/Grok-note2.md
 Grok look | WO-STUDYWATCH2 r3 | primary-page read of 3 rows of the 2026-12-16 study-watch file (JinnZ2 draft PR #894, Claude author):
           | G16-001 (UNU flood report), A16-017 (arXiv 2612.20512), A16-014 (Zenodo 25017496); verdict per row;
           | a page you cannot open = UNASSESSED / not read, never passed (GPT r2 and Gemini were both blocked on these)
@@ -665,13 +671,13 @@ GPT look | WO-REVIEW981 NOTE-6 | check Claude's fixes for the breaks Vibe found:
 GPT look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary, final, useful) against the four sources it names; E1-E5
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EROISTAGE1.md
          | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-EROISTAGE1/GPT.md
-GPT look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool + shared record GTR (tools/fixclaim/, PR #979, Claude author): S0-S5
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md
-         | until merged: the order file on the PR branch | -> dispatch/returns/WO-FIXCLAIM1/GPT.md
-GPT look | WO-FIXCLAIM1 NOTE-1 | check Claude's fixes for the breaks Gemini found: JinnZ2 PR #979 at f1c4a2a2
-         | (tools/fixclaim): steps N1-N6, same sitting as the S0-S5 line above; OPT-IN / NOT_NOW / DECLINE first; no deadline
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md (NOTE-1, at the end)
-         | -> dispatch/returns/WO-FIXCLAIM1/GPT.md, heading "NOTE-1"
+~~GPT look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool + shared record GTR (tools/fixclaim/, PR #979, Claude author): S0-S5~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md~~
+~~         | until merged: the order file on the PR branch | -> dispatch/returns/WO-FIXCLAIM1/GPT.md~~
+~~GPT look | WO-FIXCLAIM1 NOTE-1 | check Claude's fixes for the breaks Gemini found: JinnZ2 PR #979 at f1c4a2a2~~
+~~         | (tools/fixclaim): steps N1-N6, same sitting as the S0-S5 line above; OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md (NOTE-1, at the end)~~
+~~         | -> dispatch/returns/WO-FIXCLAIM1/GPT.md, heading "NOTE-1"~~ RETURNED 2026-12-23 (S0-S5 and NOTE-1 in one file, PR 1123 merged at 348c063a: REVIEW_FAIL; fixes on PR #979 at 29b8a6a3, NOTE-2 to Grok)
 GPT look | WO-REASONCHECK1 NOTE-1 | G11 review of the FIXED absence, baseline-drift and skipped-tool checks: draft PR #1019
          | (head 8bea083e, Claude author; fixes Gemini's B1-B9): R1-R6 at the PR head, blind first, then V1-V3 on Gemini's
          | nine breaks; OPT-IN / NOT_NOW / DECLINE first. Replaces the look at main 9a9d1eac (owner yes 2026-12-21 14:06 UTC)
