@@ -314,6 +314,7 @@ GLM to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/sor
 GLM to do | WO-ERRCORR1 step 3 K1 ITEM-WRITER | write 25-30 closed-book items + key (A12), English only, each with a one-line key derivation
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md section "STEP 2 CLOSED · STEP 3 OPEN"
            | -> one file to the OWNER, NOT the bus (a PR unseals the key); Kimi checks it by owner paste
+           | status 2026-12-23: draft received off-bus from session 2135f26c (owner relay); HELD, see BUS_LOG 2026-12-23 00:10 CST
 GLM to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
           | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
@@ -333,6 +334,7 @@ GLM to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per c
 GLM to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_K2.md
           | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/Perplexity-GLM.md
+          | status 2026-12-23: DECLINE from Perplexity session 2135f26c (closed book could not hold there); open for a FRESH GLM session
 ```
 ## Luna to do
 ```text
