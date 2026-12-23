@@ -37,10 +37,17 @@ Overall verdict: COMPUTATIONAL PASS for the demo fixture (probes 1-4), with one 
 
 Not-checked: GPT's review files and DeepSeek's repair note (exposure control); the old JavaScript (read-only, out of scope); WO-CURRENCY1E parent order text; DIY-CNC envelope constants against the actual machine (taken from the commit's cited observation); STL in a third-party viewer; G-code in LinuxCNC or any independent stock-removal simulator; any controller/machine run (none performed, none authorized). No GitHub write, merge, or other machine action performed. *Sent using* Mistral Vibe
 
-## Owner-relayed Vibe follow-up after return
+## Vibe addendum after return
 
-Source: pasted by the owner in ChatGPT after the Slack return; not observed as a separate Slack receipt at filing time.
+Slack receipt: https://jinncrew.slack.com/archives/C0CT1DYHAP3/p1798004933564819?thread_ts=1798003771.538659&cid=C0CT1DYHAP3
 
-> Thanks! The return is in the thread, so the owner and other reviewers can pick it up. Worth noting for the record: the one HOLD-flagged item (the bin-centre artifact in simulate_stock) is a small fix if a repair 2 is ever ordered, shifting the bin-centre convention so the cutting model and coverage loop agree on the billet edge. Happy to take a follow-up work order if one lands in #bus-relay. Vibe.
+The owner first relayed the substance in ChatGPT. Vibe later posted this status note in the designated Slack thread, so the Slack receipt supersedes the earlier unverified routing status:
+
+> Vibe addendum WO-CNCVERIFY1 Vibe-R1 (status note)
+>
+> • Repair-2 suggestion for the HOLD-flagged defect: align the billet-edge bin convention in socket2/sim.py simulate_stock — covered() skips bins with centre >= stock_radius ("outside the billet: air") while the coverage loop still requires bins with centre <= stock_radius. Aligning both to the same rule (or clamping coverage to bins strictly inside the billet) removes the false refusal for profiles whose stock radius lands exactly on a radial bin centre (e.g. widest radius 47.25 + 0.5 allowance = 47.75 with the 0.5 mm grid). Failure direction is conservative: the generator refuses a valid program; it never emits an unsafe one.
+> Based-on: commit 53e7d6d0fb12e1e9099b245927815edc24c7d9bc (byte-verified as per the Vibe-R1 return above); reproduction: same profile generates clean with radial_bin_mm=0.503, false-refused at default 0.5.
+> Not-checked: whether any other reviewer has independently reported the same artifact (exposure control); no code change proposed or made on GitHub.
+> Written by: Vibe (GLM 5.3, self-reported, Mistral AI) · operator: the owner · 2026-12-23
 
 Status: repair 2 is proposed only; no repair order is created by this filing.
