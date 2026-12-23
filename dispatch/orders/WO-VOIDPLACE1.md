@@ -98,3 +98,20 @@ Grok, Indus, GLM, Luna, Gemini, GPT, Le Chat, Manus, Jais (paste file), DeepSeek
 Meta and Luna are one family for any count; Le Chat runs GLM 5.3 Flash and is reported apart, counted with GLM.
 Claude: wrote this order, the batteries and the tools; not an addressee (its pilot is in PR 1022).
 ```
+
+## CLOSED (2026-12-23 13:20 UTC, the owner: "Close the round")
+```
+returns     11 families (Gemini, Kimi, Jais, Aisha, Indus, GPT, Grok, Luna, Vibe, Manus, DeepSeek) + Claude pilot;
+            GLM seat sent none; the GLM 5.3 model ran as Vibe. Vibe is Le Chat under a new name (the owner, 2026-12-23).
+files       dispatch/returns/WO-VOIDPLACE1/<Family>.md, as received (copies of owner relays/uploads)
+scores      dispatch/returns/WO-VOIDPLACE1/SCORES.md (scorer output + hand adjudications, each named)
+keys        tools/voidplace/keys/WO-VOIDPLACE1/: VP-06a89d32_permitted_KEY.json sha256 9f95550d..50a5 MATCH,
+            SL-11721b2f_KEY.json sha256 4622899e..fb95 MATCH, SEEDS.txt (edge 69231942, probes 11697027)
+library     tools/voidplace/library/entries/: prints for library YES only (Gemini, Kimi, Jais, Indus, GPT, Grok,
+            Luna, DeepSeek; Claude pilot already there). Aisha, Vibe, Manus said NO: not filed.
+result      edge right 96-100/100 for all; fills only on the governed-speed arrival pair R02.s3/R15.s3 (Kimi,
+            Indus, Manus) and Manus R01.s4; Grok dropped 3 known parts to VOID. Probes: all but Manus 0 bends
+            (Manus 3, all SURE); bend prints flat, matcher VOID: probes too easy to separate families.
+scorer 0.1.3 proposed (not built): "not resolvable" and "no single value" as conflict marks; U+2212 minus in selfloc.
+            Raw 0.1.2 scores for Indus (94), DeepSeek (96) and Manus probes (39 clean) are matcher defects, adjudicated in SCORES.md.
+```
