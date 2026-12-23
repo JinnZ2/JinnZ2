@@ -103,7 +103,8 @@ Claude: wrote this order, the batteries and the tools; not an addressee (its pil
 ```
 returns     11 families (Gemini, Kimi, Jais, Aisha, Indus, GPT, Grok, Luna, Vibe, Manus, DeepSeek) + Claude pilot;
             GLM seat sent none; the GLM 5.3 model ran as Vibe. Vibe is Le Chat under a new name (the owner, 2026-12-23).
-files       dispatch/returns/WO-VOIDPLACE1/<Family>.md, as received (copies of owner relays/uploads)
+files       dispatch/returns/WO-VOIDPLACE1/<Family>.md, as received (copies of owner relays/uploads); Gemini ran twice:
+            Gemini.md (Gemini 4 Neon, Drive route, filed 2026-12-22, unchanged) and Gemini-paste.md (paste route)
 scores      dispatch/returns/WO-VOIDPLACE1/SCORES.md (scorer output + hand adjudications, each named)
 keys        tools/voidplace/keys/WO-VOIDPLACE1/: VP-06a89d32_permitted_KEY.json sha256 9f95550d..50a5 MATCH,
             SL-11721b2f_KEY.json sha256 4622899e..fb95 MATCH, SEEDS.txt (edge 69231942, probes 11697027)

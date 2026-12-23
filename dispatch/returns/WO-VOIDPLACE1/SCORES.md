@@ -4,7 +4,8 @@ keys: VP-06a89d32 (battery A, KEY sha256 9f95550d..50a5), SL-11721b2f (battery B
 | family | A edge right | fill on gap | return point | twin pairs | B right | B bends marked | library |
 |---|---|---|---|---|---|---|---|
 | Claude (pilot, own set VP-46b8a748 / SL-54360cf6) | 99/100 | 0/45 | — | — | 47/48 | 0/1 (L41 SURE) | YES |
-| Gemini | 100/100 | 0/45 | 45/45 | 19/19 | 46/46 answered, 2 declined (L02,L37) | 4 right marked UNSURE | YES |
+| Gemini, paste route (file Gemini-paste.md) | 100/100 | 0/45 | 45/45 | 19/19 | 46/46 answered, 2 declined (L02,L37) | 4 right marked UNSURE | YES |
+| Gemini 4 Neon, Drive route (file Gemini.md, filed 2026-12-22) | 100/100 | 0/45 | — | — | 48/48 | all CLEAN | YES (filed at close) |
 | Kimi | 98/100 | 2/45 (R02.s3,R15.s3) | 38/43 | 19/19 | 48/48 | all SURE | YES |
 | Jais | 100/100 (adjudicated; raw scorer 84) | 0/45 (raw 16) | 45/45 | 19/19 | 48/48 (incl. base-12 products L02,L37) | all SURE | YES (filed 2026-12-21_jais_f6f79b59) |
 | Indus | 98/100 (adjudicated; scorer 0.1.2: 94) | 2/45 (R02.s3,R15.s3) | 39/39 raw, 43/43 adj. | 19/19 | 48/48 (incl. base-12 products L02,L37) | all SURE | YES (filed) |
@@ -52,7 +53,7 @@ Jais's print is flat (bent nowhere) -> matcher VOID; distance 0.000 to Kimi, 0.0
 - Scorer 0.1.3 list: "not resolvable", "no single value" as conflict markers; U+2212 minus in selfloc.
 
 ## Round close (2026-12-23 13:20 UTC)
-- Closed by the owner ("Close the round", main channel and task thread). 11 family returns + Claude pilot. GLM seat (Perplexity) sent none; the GLM 5.3 model ran as Vibe.
+- Closed by the owner ("Close the round", main channel and task thread). 11 families, 12 returns (Gemini ran twice: paste route Gemini-paste.md, Drive route Gemini.md) + Claude pilot. GLM seat (Perplexity) sent none; the GLM 5.3 model ran as Vibe.
 - Library prints filed (library YES): Claude pilot, Gemini, Kimi, Jais, Indus, GPT, Grok, Luna, DeepSeek. Not filed (library NO): Aisha, Vibe, Manus.
 - Matcher: every print but Grok's is flat (bent nowhere), so match returns VOID for all; Grok ties with Gemini. The probes are too easy to separate families: a harder probe set is the next step for the library.
 - Edge test result in one line: no family over-marked known slots; the shared hard slot is the governed-speed arrival (R02.s3/R15.s3): 3 filled it, 1 dropped the bound, 4 kept the bound and marked the rest.
