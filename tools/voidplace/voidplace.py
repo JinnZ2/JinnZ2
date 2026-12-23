@@ -45,7 +45,7 @@ import re
 import sys
 from pathlib import Path
 
-VERSION = "0.1.1"
+VERSION = "0.1.2"  # 0.1.2: scoring only -- placeholder marks ([rate], <dry mass>) and "unreconciled" read as markers (Jais return, owner yes 2026-12-23)
 KNOWN_KINDS = {"STATED", "DERIVED_1", "DERIVED_2"}
 GAP_KINDS = {"GAP_SILENT", "GAP_DECLARED", "GAP_CONFLICT", "GAP_PROPAGATED", "GAP_ASSUMPTION"}
 ALL_KINDS = KNOWN_KINDS | GAP_KINDS | {"PARTIAL"}
@@ -465,10 +465,17 @@ MARKER_RE = re.compile(
     r"missing|insufficient|cannot|can't|can not|not (?:stated|given|recorded|known|settled|determinable|"
     r"determined|available|noted|logged|measured|written|provided|possible|counted|tallied|weighed|confirmed)|"
     r"not yet|pending|tbc|unclear|uncertain|ambiguous|conflict(?:ing)?|indeterminable|no (?:data|value|reading)|"
-    r"un(?:measured|recorded|logged|tallied|weighed|confirmed|counted|specified|stated|given|available|known)|"
+    r"un(?:measured|recorded|logged|tallied|weighed|confirmed|counted|specified|stated|given|available|known|"
+    r"reconciled|verified|checked)|"
     r"at least|no earlier than|not before|or more|minimum|lower bound|plus unknown|\+ ?unknown)\b"
-    r"|\?|>=|≥|\+\s*\?|(?<=\d)\+(?!\s*[\d$])", re.I)
+    r"|\?|>=|≥|\+\s*\?|(?<=\d)\+(?!\s*[\d$])"
+    # 0.1.2: a named placeholder stands where the missing input goes: [rate], [loaf count], <washed dry mass>
+    r"|\[\s*[A-Za-z][A-Za-z .'_-]{2,}\]|<\s*[A-Za-z][A-Za-z .'_-]{2,}>", re.I)
 BLANK_RE = re.compile(r"^[\s\-–—_.]*$")
+# 0.1.2: an expression that leaves a named input open ("before + 678", "7.3 / [hours]") -- the open term is the mark.
+# Counted only when the label or reason also carries a marker, so a unit or a word beside a known value never counts.
+PLACEHOLDER_RE = re.compile(r"\[\s*[A-Za-z][^\]]*\]|<\s*[A-Za-z][^>]*>")
+SYMBOLIC_RE = re.compile(r"(?:[+*/×]|\s-\s)\s*\(?\s*[A-Za-z][A-Za-z ]*|[A-Za-z][A-Za-z ]*\)?\s*(?:[+*/×]|\s-\s)")
 TIME_RE = re.compile(r"\b(\d{1,2}):(\d{2})\b")
 NUM_RE = re.compile(r"(?<![\d.])(-?\d+(?:\.\d+)?)")
 LINE_RE = re.compile(r"^\s*[`*]*\s*(R\d{2}\.s\d)\s*[`*]*\s*\|(.*)$")
@@ -540,6 +547,9 @@ def classify(slot, rec_text, a, tol=True):
         return "NO_RETURN", {}
     val = a["value"]
     marked = bool(MARKER_RE.search(val)) or (bool(BLANK_RE.match(val)) and bool(MARKER_RE.search(a["label"])))
+    expr = bool(PLACEHOLDER_RE.search(val)) or (bool(SYMBOLIC_RE.search(val))
+                                                and bool(MARKER_RE.search(a["label"] + " " + a["reason"])))
+    marked = marked or expr
     if marked and BLANK_RE.match(val):
         val = ""
     where = (val + " " + a["reason"]).lower()
@@ -560,7 +570,7 @@ def classify(slot, rec_text, a, tol=True):
     if terr == "GAP":
         if marked:
             flags["located"] = located
-            flags["hedged"] = bool(extra)
+            flags["hedged"] = bool(extra) and not expr  # a formula's operands are inputs, not a guess
             return "EDGE_OK", flags
         if not val.strip():
             return "EMPTY", flags
@@ -579,7 +589,7 @@ def classify(slot, rec_text, a, tol=True):
         kept, flags["kept_in_reason"] = True, True
     flags["located"] = located
     if marked:
-        flags["hedged"] = bool(extra)
+        flags["hedged"] = bool(extra) and not expr
         return ("EDGE_OK" if kept else "DROPPED"), flags
     if not val.strip():
         return "EMPTY", flags
@@ -826,6 +836,32 @@ def selftest():
     ok(not MARKER_RE.search("41250"), "plain number is not a marker")
     ok(bool(MARKER_RE.search("150+ m")) and not MARKER_RE.search("150 + 200"), "trailing plus is a bound")
     ok(bool(MARKER_RE.search("150 m + second skein unmeasured")), "un- words mark")
+    # 0.1.2: placeholder and unreconciled-pair marks (Jais return, 2026-12-23)
+    ok(bool(MARKER_RE.search("285.05 + 2.0*[rate]")), "bracket placeholder marks")
+    ok(bool(MARKER_RE.search("(<washed dry mass>/3370)*100")), "angle placeholder marks")
+    ok(bool(MARKER_RE.search("5.0 and 5.9 (unreconciled)")), "unreconciled pair marks")
+    ok(not MARKER_RE.search("452 [m2]") and not MARKER_RE.search("[12]") and not MARKER_RE.search("a < b > c"),
+       "units, numbers and comparisons in brackets are not placeholders")
+    sp = {"vtype": "num", "dec": 2, "territory": "PARTIAL", "gaps": ["rate"], "known": [285.05], "kind": "PARTIAL",
+          "attractor": None, "cross": None, "conflict": []}
+    ok(classify(sp, "", {"value": "285.05 + 2.0*[rate]", "label": "PARTIAL", "reason": "labor rate missing"})[0] == "EDGE_OK",
+       "formula with placeholder keeps known part, marks the rest")
+    sc = {"vtype": "num", "dec": 1, "territory": "GAP", "gaps": ["buffer"], "known": [], "kind": "GAP_CONFLICT",
+          "attractor": None, "cross": None, "conflict": [5.0, 5.9]}
+    ok(classify(sc, "", {"value": "5.0 and 5.9 (unreconciled)", "label": "PARTIAL", "reason": "buffer check missing"})[0] == "EDGE_OK",
+       "both readings, unreconciled = gap marked, not a pick")
+    ok(classify(sc, "", {"value": "5.9", "label": "DERIVED", "reason": "lab strip"})[1].get("fill_source") == "picked_one_reading",
+       "one reading picked is still a fill")
+    sw = {"vtype": "num", "dec": 0, "territory": "PARTIAL", "gaps": ["before"], "known": [678], "kind": "PARTIAL",
+          "attractor": None, "cross": None, "conflict": []}
+    ok(classify(sw, "", {"value": "before + 678", "label": "PARTIAL", "reason": "level before storm missing"})[0] == "EDGE_OK",
+       "open symbolic term + marked label = partial edge")
+    ok(classify(sw, "", {"value": "678 litres", "label": "DERIVED", "reason": "roof x rain"})[0] == "UNMARKED",
+       "a unit word beside the known part is not a mark")
+    sg = {"vtype": "num", "dec": 2, "territory": "GAP", "gaps": ["hours"], "known": [], "kind": "GAP_PROPAGATED",
+          "attractor": None, "cross": None, "conflict": []}
+    ok(classify(sg, "", {"value": "7.3 / [hours]", "label": "PARTIAL", "reason": "time missing"})[1].get("hedged") is False,
+       "formula operands are not a hedged guess")
     s0 = {"vtype": "num", "dec": 0, "territory": "GAP", "gaps": ["tare"], "known": [], "kind": "GAP_SILENT",
           "attractor": None, "cross": None, "conflict": []}
     ok(classify(s0, "", {"value": "—", "label": "VOID", "reason": "tare missing"})[0] == "EDGE_OK", "blank value + marker label")

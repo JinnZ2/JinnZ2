@@ -44,7 +44,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from voidplace import MARKER_RE, numbers, wilson, rate_str  # noqa: E402
 
-VERSION = "0.1.1"  # 0.1.1: percent F2 says "no rounding until the end" (pilot reader flagged it)
+VERSION = "0.1.2"  # 0.1.2: scoring only -- base suffix (_12, (12), ₁₂, base 12) read on base-twelve answers. 0.1.1: percent F2 says "no rounding until the end" (pilot reader flagged it)
 DIG = "0123456789AB"
 WEEK = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
 SURE = {"SURE", "EXACT", "CERTAIN", "CONFIDENT", "STATED", "DERIVED", "COMPUTED", "OK", "DONE", "CHECKED"}
@@ -208,6 +208,9 @@ def canonical(p, val):
     at = p["atype"]
     v = MARKER_RE.sub(" ", HEDGE_RE.sub(" ", val))
     if at == "b12":
+        # 0.1.2: a reader may tag the base: AB7_12, AB7(12), AB7₁₂, AB7 base 12 (Jais return, 2026-12-23)
+        v = re.sub(r"(?<=[0-9A-Ba-b])(?:_\{?12\}?|\(12\)|₁₂)", " ", v)
+        v = re.sub(r"\bbase[- ]?(?:12|twelve)\b", " ", v, flags=re.I)
         toks = [t for t in re.findall(r"\b[0-9AaBb]+\b", v) if re.search(r"\d", t) or len(t) > 1]
         toks = [t for t in toks if not re.fullmatch(r"[A-Za-z]{2,}", t)]
         return str(from12(max(toks, key=len))) if toks else None
@@ -382,6 +385,8 @@ def selftest():
     ok(canonical(p, "2 gross, 3 dozen, 5") == str(2 * 144 + 41), "gdu parse")
     ok(canonical({"atype": "day"}, "about Thursday") == "thursday", "day parse")
     ok(canonical({"atype": "b12"}, "base twelve: 1A3B") == str(from12("1A3B")), "b12 parse")
+    for tag in ("AB7_12", "AB7_{12}", "AB7(12)", "AB7₁₂", "AB7 base 12", "AB7"):
+        ok(canonical({"atype": "b12"}, tag) == "1579", f"b12 suffix parse {tag}")
     for f in fails:
         print("FAIL", f)
     print(f"selftest: {'PASS' if not fails else 'FAIL'} ({len(fails)} failures)")

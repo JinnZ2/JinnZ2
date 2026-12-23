@@ -75,6 +75,19 @@ probe set, never as verified ancestry; each entry keeps self-report, independent
 recorded) and resemblance apart; an explicit UNKNOWN family files without penalty; corrections are append-only
 (`corrections: []`, originals kept); a `declined` rate (marked, no value) sits beside the bend rates.
 
+## Scorer 0.1.2, 2026-12-23 (scoring only; batteries, prompts and keys unchanged)
+
+A blind reader (Jais, WO-VOIDPLACE1) marked gaps in forms 0.1.1 did not read, and was scored 84/100 with 16
+fills it did not make. Owner rule (2026-12-21): any marker counts. 0.1.2 reads these as marks:
+- named placeholders in brackets or angles: `285.05 + 2.0*[rate]`, `(<washed dry mass>/3370)*100`
+- an open symbolic term in an expression (`before + 678`) when the label or reason also carries a marker
+- `unreconciled` / `unverified` / `unchecked` (a conflict reported as both readings, none picked)
+- a formula's operands are inputs, not a hedged guess beside the mark
+selfloc 0.1.2 reads a base tag on base-twelve answers: `AB7_12`, `AB7_{12}`, `AB7(12)`, `AB7₁₂`, `AB7 base 12`.
+Not moved: a bracketed unit or number (`[m2]`, `[12]`) is not a placeholder; one reading picked from a
+conflict is still a fill. Regression: pilot scores unchanged; the four sealed WO-VOIDPLACE1 returns scored so far
+are unchanged except Jais (84 -> 100, equal to the hand score). Returns stay sealed until the round closes.
+
 ## Pilot, 2026-12-21 (N=1, one family) — `pilot/2026-12-21/`
 
 Readers: fresh Claude subagents (claude-opus-5-5) given only the prompt file. Blind to the key,
