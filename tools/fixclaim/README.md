@@ -1,5 +1,5 @@
 Status: fix-claim audit (fix_claim_audit.py) and shared ground-trace record (ground_record.py, GTR) PROPOSED v0.1, built and
-tested 2026-12-19, fixes from Gemini's and GPT's reviews 2026-12-23 (53 + 33 tests, stdlib unittest; worked cases: anti-idling rule, DPF + SCR/DEF mandate, Gemini's
+tested 2026-12-19, fixes from Gemini's, GPT's and Grok's reviews 2026-12-23 (64 + 36 tests, stdlib unittest; worked cases: anti-idling rule, DPF + SCR/DEF mandate, Gemini's
 label trace LBT-20261218-0001). Not established: use by another family. PROPOSED until a second
 family has audited it and run it on a fix of its own (dispatch/orders/WO-FIXCLAIM1.md).
 written by: Claude (claude-opus-5-5) · fix-claim audit · 2026-12-19 · co-authored, CC0
@@ -72,7 +72,14 @@ RULES THE TOOL ENFORCES (flag codes)
                           or line in another unit (UNIT_MISMATCH) gets no HOLDS / FALLS_SHORT / REVERSES; the chain is
                           still printed. A case answers with "unit_map": {"token": "dimension in words"}; money cannot
                           be mapped away. Known tokens: PHYSICAL_UNITS in fix_claim_audit.py (counts such as truck,
-                          start, FU are physical denominators)
+                          start, FU are physical denominators). A unit_map answer must start with a dimension name
+                          (energy, mass, count, dimensionless ...); an answer that names money, and any ISO 4217 or
+                          crypto code, stays NOT_PHYSICAL. An ambiguous piece inside a compound token asks too.
+                          On a gated or no-gain claim the chain is still worked, but its verdict word is not printed:
+                          CHAIN NOT_SCORED (<reason>), so the word HOLDS never appears on such a case
+  numbers                 every typed number (constant value, lo, hi, scope ends, tolerances, calc literals and
+                          results, GTR record numbers) must be a real, finite number: NaN, inf, null, true/false and
+                          strings stop the run (BAD_NUMBER / BAD_INTERVAL); exponents -12..12 only
   shared variable         a constant used more than once in one calc: INTERVAL_DEPENDENCY (the interval holds the true
                           value but can be wider than exact, so a definite verdict may print UNRESOLVED)
   condition ranges        a node's claimed or demonstrated range with lo > hi stops the run (BAD_INTERVAL), as a
@@ -192,6 +199,20 @@ FIXES FROM REVIEW (WO-FIXCLAIM1; each with a known-answer test that fails at 0bd
                     restart-NOx contradiction retagged DERIVED (cold exhaust -> SCR limited), not a paired restart
                     measurement; the verdict stays CONTRADICTED because any excess above zero contradicts "no
                     penalty", and the g per start stays VOID. Reports and verdicts unchanged
+  F11 Grok B-NaN    a NaN end passed every lo > hi check (NaN compares False): claimed [0, nan] gave HOLDS with
+                    gap nan; demonstrated [nan, 1] gave gap 0. Now every number entering the tool is checked finite
+                    (constants, scope, tolerances, calc literals, calc results, GTR records and codec)
+  F12 Grok B-MAP    unit_map answers were never read: {"COP": "Colombian peso"}, {"BTC": "energy"}, {"XOF":
+                    "count"} gave HOLDS. Now an answer naming money stays NOT_PHYSICAL, ISO 4217 and crypto codes
+                    cannot be mapped, glued forms (kUSD, usdgal, GBPgal) and every Unicode currency sign count as
+                    money, and an answer must start with a dimension name
+  F13 Grok          COP/h came out UNIT_UNMAPPED; ambiguous pieces inside compounds now ask
+  F14 Grok B-CHAIN  a money case still printed CHAIN HOLDS. Now CHAIN NOT_SCORED (<reason>) on any gated or no-gain
+                    claim; the chain's own result stays in the JSON as evidence_verdict
+  F15 (filer)       same class, found in this round: a bad unit exponent crashed (now BAD_UNIT); a demonstrated
+                    word other than yes / no / void was read as unknown (now refused); tolerances outside 0..1;
+                    exponents up to 12 only; a GTR path pointer could hash a file outside its base folder (now
+                    POINTER_OUTSIDE_BASE, not grounded); GTR rule.sides outside its list
   worked case       Gemini's S3 bunk curtain (cases/gemini_curtain_case_as_received.json): net 1.54 MJ/h vs claim 1.2,
                     HOLDS / HOLDS / HOLDS, no flags, as Gemini hand-traced it; a second family's fix that holds
 ```

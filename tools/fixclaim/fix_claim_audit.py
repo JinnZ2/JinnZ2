@@ -101,6 +101,18 @@ PHYSICAL_UNITS = {
     "ratio": "percent ppm ppb",
 }
 PHYSICAL_TOKENS = {tok: dim for dim, toks in PHYSICAL_UNITS.items() for tok in toks.split()}
+# ISO 4217 currency codes and common crypto tickers, matched as whole tokens or pieces in upper case only (so the
+# volume "cup" is not the Cuban peso "CUP"). A case cannot map one of these to a physical dimension. COP is left
+# out: it is also a coefficient of performance, so it sits in AMBIGUOUS_UNITS and the tool asks.
+CURRENCY_CODES = set("""
+AED AFN ALL AMD ANG AOA ARS AUD AWG AZN BAM BBD BDT BGN BHD BIF BMD BND BOB BRL BSD BTN BWP BYN BZD CAD CDF CHF
+CLP CNY CRC CUC CUP CVE CZK DJF DKK DOP DZD EGP ERN ETB EUR FJD FKP GBP GEL GHS GIP GMD GNF GTQ GYD HKD HNL
+HRK HTG HUF IDR ILS INR IQD IRR ISK JMD JOD JPY KES KGS KHR KMF KPW KRW KWD KYD KZT LAK LBP LKR LRD LSL LYD MAD
+MDL MGA MKD MMK MNT MOP MRU MUR MVR MWK MXN MYR MZN NAD NGN NIO NOK NPR NZD OMR PAB PEN PGK PHP PKR PLN PYG QAR
+RON RSD RUB RWF SAR SBD SCR SDG SEK SGD SHP SLE SLL SOS SRD SSP STN SVC SYP SZL THB TJS TMT TND TOP TRY TTD TWD
+TZS UAH UGX USD UYU UZS VES VND VUV WST XAF XCD XOF XPF YER ZAR ZMW ZWL
+BTC XBT ETH USDT USDC BNB XRP SOL ADA DOGE DAI SAT SATS
+""".split())
 # tokens with more than one plausible reading: the tool asks which (a unit_map entry answers it), never guesses
 AMBIGUOUS_UNITS = {
     "cop": "Colombian peso (money) or coefficient of performance (dimensionless)",
@@ -111,6 +123,9 @@ AMBIGUOUS_UNITS = {
     "cal": "small calorie or food Calorie (kcal)",
 }
 MONEY_SIGNS = set("$\u00a2\u00a3\u00a5\u20ac\u20b9\u20a9\u20bd\u20ba\u20b1\u20aa\u20ab")  # $ ¢ £ ¥ € ₹ ₩ ₽ ₺ ₱ ₪ ₫
+# every other sign in the Unicode currency block (U+20A0-U+20C0, incl. ₿ ₦ ₴ ₵ ₸ ₲ ₡ ₭ ₮ ₼ ₾ ₨), the baht ฿, and the
+# full-width and small forms of $ ¢ £ ¥
+MONEY_SIGNS |= {chr(c) for c in range(0x20A0, 0x20C1)} | set("\u0e3f\uff04\uffe0\uffe1\uffe5\ufe69\u17db\u060b")
 DEFAULT_TERMINAL_TOL = 0.20
 DEFAULT_CHAIN_TOL = 0.15
 INF = float("inf")
@@ -129,7 +144,10 @@ def parse_unit(s):
             continue
         if "^" in tok:
             name, exp = tok.split("^", 1)
-            e = int(exp)
+            try:
+                e = int(exp)
+            except ValueError:
+                raise AuditError("BAD_UNIT: %r: an exponent must be a whole number" % tok)
         else:
             name, e = tok, 1
         out[name] = out.get(name, 0) + e
@@ -149,29 +167,68 @@ def unit_mul(a, b, sign=1):
     return {k: v for k, v in out.items() if v}
 
 
-def has_money(u):
-    """True if any unit token names money. Splits each token on every non-alphanumeric character, so a
-    compound token ('USD/gal', 'dollars_per_hr') cannot hide a currency; a currency sign anywhere counts."""
-    for k in u:
-        if any(ch in MONEY_SIGNS for ch in k):
+def _pieces(tok):
+    return [p for p in re.split(r"[^0-9A-Za-z]+", tok) if p]
+
+
+def text_has_money(text):
+    """money in free words or a unit token: a currency sign anywhere, a currency word or code (any case) as a
+    piece, or an ISO 4217 / crypto code in upper case as a piece or glued to a unit ('kUSD', 'GBPgal')."""
+    text = text or ""
+    if any(ch in MONEY_SIGNS for ch in text):
+        return True
+    for p in _pieces(text):
+        if p.lower() in MONEY_TOKENS or p.upper() == p and p in CURRENCY_CODES:
             return True
-        if any(p in MONEY_TOKENS for p in re.split(r"[^0-9a-z]+", k.lower()) if p):
+        if p.lower().startswith(("usd", "eur", "gbp", "jpy", "cad")) or p.lower().endswith(("usd", "eur", "gbp")):
             return True
     return False
 
 
+def has_money(u):
+    """True if any unit token names money. Splits each token on every non-alphanumeric character, so a
+    compound token ('USD/gal', 'dollars_per_hr') cannot hide a currency; a currency sign anywhere counts;
+    glued forms ('kUSD', 'usdgal') count too."""
+    return any(text_has_money(k) for k in u)
+
+
+def finite_number(x, where):
+    """a typed number must be a real, finite number: not NaN, not inf, not null, not a bool or a string."""
+    if isinstance(x, bool) or not isinstance(x, (int, float)) or not math.isfinite(x):
+        raise AuditError("BAD_NUMBER: %s is %r, not a finite number" % (where, x))
+    return float(x)
+
+
+def finite_pair(v, where):
+    if not isinstance(v, (list, tuple)) or len(v) != 2:
+        raise AuditError("BAD_INTERVAL: %s is %r, not a [lo, hi] pair" % (where, v))
+    lo, hi = finite_number(v[0], where + " lo"), finite_number(v[1], where + " hi")
+    if lo > hi:
+        raise AuditError("BAD_INTERVAL: %s [%g, %g] has lo > hi" % (where, lo, hi))
+    return lo, hi
+
+
+MAP_DIMENSIONS = set(PHYSICAL_UNITS) | {"dimensionless"}
+
+
 def unit_status(u, unit_map=None):
     """(gate, detail) for a parsed unit. gate: None (physical) | NOT_PHYSICAL (money) | UNIT_AMBIGUOUS | UNIT_UNMAPPED.
-    A unit_map entry maps a token the tool does not know, or answers an ambiguous one; it cannot map money away."""
+    A unit_map entry maps a token the tool does not know, or answers an ambiguous one. It cannot map money away:
+    money in the token or in the answer stays NOT_PHYSICAL, and the answer must start with a named dimension."""
     unit_map = unit_map or {}
     if has_money(u):
         return "NOT_PHYSICAL", "money: %s" % unit_str(u)
-    amb = [k for k in u if k not in unit_map and k.lower() in AMBIGUOUS_UNITS]
+    for k in u:
+        if k in unit_map and text_has_money(unit_map[k]):
+            return "NOT_PHYSICAL", "unit_map answers %s with money: %r" % (k, unit_map[k])
+    amb = [(k, p) for k in u if k not in unit_map for p in _pieces(k) if p.lower() in AMBIGUOUS_UNITS]
     if amb:
-        return "UNIT_AMBIGUOUS", "; ".join("%s = %s? map it in unit_map" % (k, AMBIGUOUS_UNITS[k.lower()]) for k in amb)
+        return "UNIT_AMBIGUOUS", "; ".join("%s in %s = %s? map %s in unit_map" % (p, k, AMBIGUOUS_UNITS[p.lower()], k)
+                                           for k, p in amb)
     unk = [k for k in u if k not in unit_map and k not in PHYSICAL_TOKENS]
     if unk:
-        return "UNIT_UNMAPPED", "no physical dimension for %s: map it in unit_map" % ", ".join(unk)
+        hint = " (units are tokens with spaces and ^: write MJ h^-1, not MJ/h)" if any("/" in k for k in unk) else ""
+        return "UNIT_UNMAPPED", "no physical dimension for %s: map it in unit_map%s" % (", ".join(unk), hint)
     return None, ""
 
 
@@ -248,7 +305,8 @@ def eval_calc(expr, lookup):
         if isinstance(n, ast.Expression):
             return ev(n.body)
         if isinstance(n, ast.Constant) and isinstance(n.value, (int, float)) and not isinstance(n.value, bool):
-            return Q(float(n.value), float(n.value), {})
+            v = finite_number(n.value, "number in calc %r" % expr)
+            return Q(v, v, {})
         if isinstance(n, ast.Name):
             return lookup(n.id)
         if isinstance(n, ast.UnaryOp) and isinstance(n.op, (ast.USub, ast.UAdd)):
@@ -258,8 +316,9 @@ def eval_calc(expr, lookup):
             return Q(-v.hi, -v.lo, v.unit)
         if isinstance(n, ast.BinOp):
             if isinstance(n.op, ast.Pow):
-                if not (isinstance(n.right, ast.Constant) and isinstance(n.right.value, int)):
-                    raise AuditError("BAD_CALC: exponent must be an integer literal in %r" % expr)
+                if not (isinstance(n.right, ast.Constant) and isinstance(n.right.value, int)
+                        and not isinstance(n.right.value, bool) and abs(n.right.value) <= 12):
+                    raise AuditError("BAD_CALC: exponent must be an integer literal from -12 to 12 in %r" % expr)
                 return q_pow(ev(n.left), n.right.value)
             a, b = ev(n.left), ev(n.right)
             if isinstance(n.op, ast.Add):
@@ -272,7 +331,13 @@ def eval_calc(expr, lookup):
                 return q_div(a, b)
         raise AuditError("BAD_CALC: %r uses %s, which is not allowed" % (expr, type(n).__name__))
 
-    return ev(tree)
+    try:
+        q = ev(tree)
+    except OverflowError:
+        raise AuditError("BAD_NUMBER: %r overflows" % expr)
+    if not q.void and not (math.isfinite(q.lo) and math.isfinite(q.hi)):
+        raise AuditError("BAD_NUMBER: %r gives a non-finite value [%s, %s]" % (expr, q.lo, q.hi))
+    return q
 
 
 def calc_names(expr):
@@ -326,12 +391,20 @@ class Audit:
         self.lines = c.get("lines", [])
         self.claims = c.get("claims", [])
         self.boundary = list(c.get("boundary", REQUIRED_STAGES))
-        self.terminal_tol = c.get("terminal_tol", DEFAULT_TERMINAL_TOL)
-        self.chain_tol = c.get("chain_tol", DEFAULT_CHAIN_TOL)
+        self.terminal_tol = finite_number(c.get("terminal_tol", DEFAULT_TERMINAL_TOL), "terminal_tol")
+        self.chain_tol = finite_number(c.get("chain_tol", DEFAULT_CHAIN_TOL), "chain_tol")
+        for name, t in (("terminal_tol", self.terminal_tol), ("chain_tol", self.chain_tol)):
+            if not 0 <= t <= 1:
+                raise AuditError("BAD_NUMBER: %s %g is a share, so it must be from 0 to 1" % (name, t))
         um = c.get("unit_map", {})
         if not isinstance(um, dict) or not all(isinstance(k, str) and isinstance(v, str) and v.strip()
                                                for k, v in um.items()):
             raise AuditError("BAD_UNIT_MAP: unit_map is {token: physical dimension in words}")
+        for k, v in um.items():
+            first = re.split(r"[^a-z]+", v.strip().lower())[0]
+            if first not in MAP_DIMENSIONS and not text_has_money(v):
+                raise AuditError("BAD_UNIT_MAP: %s = %r: start the answer with one of %s"
+                                 % (k, v, ", ".join(sorted(MAP_DIMENSIONS))))
         self.unit_map = um
 
     # -- constants
@@ -386,13 +459,11 @@ class Audit:
         if tag == "DERIVED":
             self.flag("NO_BASIS", cid, "a DERIVED value needs calc")
         if "value" in spec:
-            lo = hi = float(spec["value"])
+            lo = hi = finite_number(spec["value"], "constant %s value" % cid)
         elif "lo" in spec and "hi" in spec:
-            lo, hi = float(spec["lo"]), float(spec["hi"])
+            lo, hi = finite_pair([spec["lo"], spec["hi"]], "constant %s" % cid)
         else:
             raise AuditError("NO_VALUE: %s has neither value nor lo/hi nor calc" % cid)
-        if lo > hi:
-            raise AuditError("BAD_INTERVAL: %s lo > hi" % cid)
         self.weakest[cid] = tag if tag in TAGS else "PROPOSED"
         return Q(lo, hi, unit)
 
@@ -552,12 +623,12 @@ class Audit:
         scope = node.get("scope", {})
         if not scope:
             d = node.get("demonstrated", "void")
+            if d not in ("yes", "no", "void"):
+                raise AuditError("BAD_DEMONSTRATED: node %s demonstrated is %r, not yes / no / void" % (nid, d))
             return ({"yes": 0.0, "no": 1.0}.get(d), 0.0, {"demonstrated": d})
         gaps, held, detail = [], [], {}
         for var, spec in scope.items():
-            a, b = spec["claimed"]
-            if a > b:
-                raise AuditError("BAD_INTERVAL: node %s %s claimed [%g, %g] has lo > hi" % (nid, var, a, b))
+            a, b = finite_pair(spec.get("claimed"), "node %s %s claimed" % (nid, var))
             dem = spec.get("demonstrated", "void")
             if dem == "void":
                 gaps.append(None)
@@ -567,9 +638,7 @@ class Audit:
                 gaps.append(1.0)
                 detail[var] = "claimed [%g, %g], demonstrated NONE (searched)" % (a, b)
                 continue
-            c, d = dem
-            if c > d:
-                raise AuditError("BAD_INTERVAL: node %s %s demonstrated [%g, %g] has lo > hi" % (nid, var, c, d))
+            c, d = finite_pair(dem, "node %s %s demonstrated" % (nid, var))
             width = b - a
             ov = max(0.0, min(b, d) - max(a, c))
             if width <= 0:
@@ -744,6 +813,12 @@ class Audit:
         ch = self.chain(claim.get("terminal"))
         res["chain"] = ch
         res["overall"] = self.overall(res["ledger_verdict"], ch["verdict"])
+        if gate or res["ledger_verdict"] == "NOT_A_GAIN_CLAIM":
+            # the chain is still worked (its node gaps print), but its verdict word is not shown: a reader who sees
+            # HOLDS anywhere on a money or no-gain case reads it as a pass (Grok NOTE-2 B-CHAIN)
+            ch["evidence_verdict"] = ch["verdict"]
+            ch["verdict"] = "NOT_SCORED"
+            ch["not_scored_because"] = res["ledger_verdict"]
         if m.get("kind") != "energy" and not cq.void and not gate:
             res["energy_price"] = self.energy_price(m.get("fu"), cq, led, claim["id"])
         return res
@@ -843,8 +918,9 @@ def report(out):
                          "open adds %d, open removes %d)"
                          % (fq(ep["price"]), unit_str(ep["price"].unit), len(ep["open_adds"]), len(ep["open_removes"])))
         ch = c["chain"]
+        shown = ch["verdict"] if ch["verdict"] != "NOT_SCORED" else "NOT_SCORED (%s)" % ch["not_scored_because"]
         L.append("  CHAIN        %s   terminal gap %s   spend %s over %d nodes"
-                 % (ch["verdict"], fmt(ch["terminal_gap"]), fmt(ch["spend"]), len(ch["nodes"])))
+                 % (shown, fmt(ch["terminal_gap"]), fmt(ch["spend"]), len(ch["nodes"])))
         for nid in ch["nodes"]:
             p = ch["per_node"][nid]
             det = "; ".join("%s: %s" % kv for kv in p["detail"].items())

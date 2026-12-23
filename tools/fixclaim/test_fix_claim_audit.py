@@ -348,13 +348,16 @@ class Rules(unittest.TestCase):
             self.assertEqual(c["ledger_verdict"], "NOT_PHYSICAL", u)
             self.assertEqual(c["overall"], "NOT_PHYSICAL", u)
             self.assertNotIn("HOLDS", c["possible"], u)
-            self.assertEqual(c["chain"]["verdict"], "HOLDS", u)
+            self.assertEqual(c["chain"]["verdict"], "NOT_SCORED", u)          # Grok NOTE-2 B-CHAIN
+            self.assertEqual(c["chain"]["evidence_verdict"], "HOLDS", u)
+            self.assertNotIn("HOLDS", fca.report(self._all_units(u)), u)
 
     def test_currency_missing_from_the_set_still_gets_no_verdict(self):
         """N4: AED had no flag and printed HOLDS. A currency not in MONEY_TOKENS is also not a physical token."""
-        out = self._all_units("XOF")              # West African CFA franc, deliberately not in the money set
+        out = self._all_units("XAU")              # gold, troy ounce, an ISO code deliberately not in either table
         self.assertEqual(claim(out)["overall"], "UNIT_UNMAPPED")
         self.assertIn("UNIT_UNMAPPED", codes(out))
+        self.assertEqual(claim(self._all_units("XOF"))["overall"], "NOT_PHYSICAL")   # ISO 4217, now in the code table
 
     def test_ambiguous_unit_asks_and_a_mapping_answers(self):
         """N4: COP was read as money though it can be a coefficient of performance; pound passed as nothing.
@@ -406,6 +409,95 @@ class Rules(unittest.TestCase):
         case["lines"][0]["calc"] = "claim"
         self.assertNotIn("INTERVAL_DEPENDENCY", codes(run(case)))
         self.assertEqual(claim(run(case))["ledger_verdict"], "FALLS_SHORT")
+
+    # -- WO-FIXCLAIM1 Grok NOTE-2 return (PR 1128, 2026-12-23) and the same class elsewhere; each fails at 29b8a6a3
+    def _refused(self, case, word="BAD_"):
+        with self.assertRaises(fca.AuditError) as e:
+            run(case)
+        self.assertIn(word, str(e.exception))
+
+    def test_non_finite_or_non_number_scope_ends_are_refused(self):
+        """B-NaN: claimed [0, nan] gave HOLDS with terminal gap nan; demonstrated [nan, 1] gave gap 0, HOLDS. NaN
+        compares False with everything, so it passed the lo > hi check. A null crashed with a bare TypeError."""
+        nan, inf = float("nan"), float("inf")
+        bad = [([0, nan], [0, 1]), ([nan, 0], [0, 1]), ([nan, nan], [0, 1]), ([0, 1], [nan, 1]), ([0, inf], [0, 1]),
+               ([0, None], [0, 1]), (["0", 1], [0, 1]), ([0, 1], [0, None]), ([0, 1, 2], [0, 1]), ([True, 1], [0, 1])]
+        for cl, dm in bad:
+            case = base_case()
+            case["nodes"]["T"]["scope"] = {"room_F": {"claimed": cl, "demonstrated": dm}}
+            self._refused(case)
+
+    def test_non_finite_or_non_number_constants_are_refused(self):
+        nan, inf = float("nan"), float("inf")
+        for spec in ({"value": nan}, {"value": inf}, {"value": None}, {"value": "100"}, {"value": True},
+                     {"lo": 0, "hi": nan}, {"lo": nan, "hi": 1}, {"lo": -inf, "hi": 1}):
+            case = base_case()
+            case["constants"]["saved"] = dict({"unit": "MJ yr^-1", "tag": "OBSERVED", "source": "fixture"}, **spec)
+            self._refused(case)
+
+    def test_calc_cannot_make_a_non_finite_number(self):
+        for calc in ("saved * 1e999", "saved ** 13", "saved * 1e308 * 10"):
+            case = base_case()
+            case["lines"][0]["calc"] = calc
+            self._refused(case)
+        case = base_case()
+        case["constants"]["big"] = obs(1e200, "MJ yr^-1")
+        case["constants"]["big2"] = obs(1e200, "1")
+        case["lines"][0]["calc"] = "big * big2"
+        self._refused(case)
+
+    def test_tolerances_must_be_shares(self):
+        for k, v in (("terminal_tol", float("nan")), ("chain_tol", 2), ("terminal_tol", -0.1), ("chain_tol", "0.15")):
+            case = base_case()
+            case[k] = v
+            self._refused(case)
+
+    def test_demonstrated_word_must_be_yes_no_or_void(self):
+        case = base_case()
+        case["nodes"]["A"]["demonstrated"] = "maybe"
+        self._refused(case, "BAD_DEMONSTRATED")
+
+    def test_bad_unit_exponent_is_a_clean_refusal(self):
+        case = base_case()
+        case["measurands"]["E"]["unit"] = "MJ yr^x"
+        self._refused(case, "BAD_UNIT")
+
+    def test_unit_map_cannot_launder_money(self):
+        """B-MAP: {"COP": "Colombian peso"}, {"BTC": "energy"}, {"XOF": "count"} all gave overall HOLDS."""
+        for u, m in (("COP", "Colombian peso"), ("BTC", "energy"), ("XOF", "count"), ("COP", "count of pesos"),
+                     ("widget", "energy worth $2")):
+            self.assertEqual(claim(self._all_units(u, {u: m}))["overall"], "NOT_PHYSICAL", (u, m))
+        for u in ("kUSD", "usdgal", "GBPgal^-1", "USDT", "\u20bf", "\u0e3f", "\uff04MJ", "\u20a6"):
+            self.assertEqual(claim(self._all_units(u))["overall"], "NOT_PHYSICAL", u)
+
+    def test_unit_map_answer_must_name_a_dimension(self):
+        case = base_case()
+        case["unit_map"] = {"widget": "thing"}
+        self._refused(case, "BAD_UNIT_MAP")
+        self.assertEqual(claim(self._all_units("widget", {"widget": "count of widgets"}))["overall"], "HOLDS")
+
+    def test_ambiguous_piece_inside_a_compound_asks(self):
+        """COP/h came out UNIT_UNMAPPED; the ambiguous piece now asks, and a map of the whole token answers."""
+        self.assertEqual(claim(self._all_units("COP/h"))["overall"], "UNIT_AMBIGUOUS")
+        self.assertEqual(claim(self._all_units("COP/h", {"COP/h": "dimensionless coefficient per hour"}))["overall"],
+                         "HOLDS")
+
+    def test_no_holds_word_on_a_gated_or_no_gain_case(self):
+        """B-CHAIN: a GBP case printed CHAIN HOLDS beside ledger and overall NOT_PHYSICAL."""
+        for u in ("GBP", "pound", "widget"):
+            out = self._all_units(u)
+            self.assertNotIn("HOLDS", fca.report(out), u)
+            self.assertEqual(claim(out)["chain"]["not_scored_because"], claim(out)["ledger_verdict"])
+        case = base_case()
+        case["constants"]["saved"] = obs(5, "MJ yr^-1")
+        case["constants"]["claim"] = obs(0, "MJ yr^-1")
+        out = run(case)
+        self.assertNotIn("HOLDS", fca.report(out))
+        self.assertIn("NOT_SCORED (NOT_A_GAIN_CLAIM)", fca.report(out))
+
+    def test_physical_units_still_score(self):
+        for u in ("MJ", "kWh", "MMBtu", "J s^-1", "g bhphr^-1"):
+            self.assertEqual(claim(self._all_units(u))["overall"], "HOLDS", u)
 
     def test_non_energy_claim_needs_energy_ledger(self):
         case = base_case()

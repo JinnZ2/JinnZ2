@@ -41,6 +41,7 @@ import argparse
 import copy
 import hashlib
 import json
+import math
 import os
 import re
 import sys
@@ -238,6 +239,8 @@ def enc_x(v, w, enum, where):
 def enc_s(v, where):
     if v is None:
         return " " * NUM_W
+    if isinstance(v, bool) or not isinstance(v, (int, float)) or not math.isfinite(v):
+        raise RecordError("BAD_NUMBER %s=%r (a finite number or null)" % (where, v))
     n = int(round(abs(float(v)) * 100))
     if n >= 10 ** 11:
         raise RecordError("NUMBER_OVERFLOW %s=%r" % (where, v))
@@ -393,8 +396,11 @@ def check_pointer(o, base):
     if kind in (None, "none") or not val:
         flags.append("POINTER_MISSING")
     elif kind == "path":
-        p = os.path.join(base or ".", val)
-        if not os.path.isfile(p):
+        root = os.path.realpath(base or ".")
+        p = os.path.realpath(os.path.join(root, val))
+        if os.path.isabs(val) or os.path.commonpath([root, p]) != root:
+            flags.append("POINTER_OUTSIDE_BASE")   # a record may only point at a file under its own base folder
+        elif not os.path.isfile(p):
             flags.append("POINTER_UNRESOLVED")
         else:
             got = sha_file(p)
@@ -409,9 +415,40 @@ def check_pointer(o, base):
     return grounded, sorted(set(flags))
 
 
+def _num_or_none(v, where):
+    if v is None:
+        return None
+    if isinstance(v, bool) or not isinstance(v, (int, float)) or not math.isfinite(v):
+        raise RecordError("BAD_NUMBER %s=%r (a finite number or null)" % (where, v))
+    return float(v)
+
+
+def _validate_numbers(rec):
+    """every number a record carries in from outside is finite or null, and its pair is ordered (Grok NOTE-2 B-NaN:
+    a NaN compares False with everything, so it passed every lo > hi check)."""
+    r, p = rec.get("rule", {}) or {}, rec.get("partition", {}) or {}
+    if r.get("sides") not in (None, "two_sided", "upper_only", "lower_only"):
+        raise RecordError("BAD_ENUM rule.sides=%r" % r.get("sides"))
+    tl, th = _num_or_none(r.get("tol_lo"), "rule.tol_lo"), _num_or_none(r.get("tol_hi"), "rule.tol_hi")
+    band = _num_or_none(r.get("line_band"), "rule.line_band")
+    if band is not None and band < 0:
+        raise RecordError("BAD_NUMBER rule.line_band=%r (a band is not negative)" % band)
+    ml, mh = _num_or_none(p.get("measured_lo"), "partition.measured_lo"), _num_or_none(p.get("measured_hi"), "partition.measured_hi")
+    for a, b, where in ((tl, th, "rule.tol"), (ml, mh, "partition.measured")):
+        if a is not None and b is not None and a > b:
+            raise RecordError("BAD_INTERVAL %s [%g, %g] lo > hi" % (where, a, b))
+    for i, d in enumerate(r.get("discarded") or []):
+        el, eh = _num_or_none(d.get("effect_lo"), "discarded[%d].effect_lo" % i), _num_or_none(d.get("effect_hi"), "discarded[%d].effect_hi" % i)
+        if (el is None) != (eh is None):
+            raise RecordError("BAD_INTERVAL discarded[%d] has one end only" % i)
+        if el is not None and el > eh:
+            raise RecordError("BAD_INTERVAL discarded[%d] [%g, %g] lo > hi" % (i, el, eh))
+
+
 def check(rec, base=None):
     """fill the computed fields (status, margins, restored, verdict) and the flags. Returns a new record."""
     rec = copy.deepcopy(rec)
+    _validate_numbers(rec)
     flags = []
     grounded, pf = check_pointer(rec.get("origin", {}), base)
     flags += pf

@@ -120,6 +120,51 @@ class C2C6Received(unittest.TestCase):
         self.assertIn("early band, where they disagree", g.lbt_received(raw, "outside")["readings_diverge"])
 
 
+class NumbersAndPaths(unittest.TestCase):
+    """Grok WO-FIXCLAIM1 NOTE-2 B-NaN, same class in the shared record: numbers from a record file are finite or
+    null and ordered; a path pointer stays under its base folder."""
+
+    def _rec(self):
+        return load(os.path.join(CASES, "gemini_lbt_20261218_fixed.json"))["record"]
+
+    def test_non_finite_numbers_refused(self):
+        nan = float("nan")
+        for path, v in ((("rule", "tol_lo"), nan), (("rule", "tol_hi"), float("inf")), (("rule", "line_band"), -1),
+                        (("partition", "measured_lo"), nan), (("partition", "measured_hi"), "16"),
+                        (("rule", "sides"), "sideways")):
+            rec = self._rec()
+            rec[path[0]][path[1]] = v
+            with self.assertRaises(g.RecordError, msg=str(path)):
+                g.check(rec, CASES)
+        rec = self._rec()
+        rec["partition"]["measured_lo"], rec["partition"]["measured_hi"] = 20, 10
+        with self.assertRaises(g.RecordError):
+            g.check(rec, CASES)
+        rec = self._rec()
+        rec["rule"]["discarded"][0]["effect_lo"], rec["rule"]["discarded"][0]["effect_hi"] = nan, 14
+        with self.assertRaises(g.RecordError):
+            g.check(rec, CASES)
+
+    def test_codec_refuses_non_finite(self):
+        rec = self._rec()
+        rec["partition"]["measured_lo"] = float("nan")
+        with self.assertRaises(g.RecordError):
+            g.encode(rec)
+
+    def test_path_pointer_cannot_leave_its_base(self):
+        with tempfile.TemporaryDirectory() as d:
+            inner = os.path.join(d, "base")
+            os.mkdir(inner)
+            outside = os.path.join(d, "secret.txt")
+            with open(outside, "w") as f:
+                f.write("x")
+            for val in ("../secret.txt", outside):
+                o = {"pointer_kind": "path", "pointer_value": val, "pointer_sha256": g.sha_file(outside)}
+                grounded, flags = g.check_pointer(o, inner)
+                self.assertFalse(grounded, val)
+                self.assertIn("POINTER_OUTSIDE_BASE", flags, val)
+
+
 class C3Discretion(unittest.TestCase):
     def test_unrecorded_rule_setter_flagged(self):
         out = g.check(gemini()[2], CASES)
