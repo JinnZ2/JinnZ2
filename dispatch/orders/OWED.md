@@ -91,6 +91,10 @@ add      2026-12-21: WO-VOIDPLACE1, edge test + self-location probes (tools in P
 add      2026-12-22: WO-EQMEAS1, equation vs measurement (battery EM-01: 14 cases + 4 follow-ups), one "to do" line
          per family, OPT-IN, blind, no deadline; paste files for Kimi, Jais, Aisha; key and Claude baseline sealed
          (commit-reveal sha256 in the order); owner voice 2026-12-22 12:34 CST "let's set that up for a test"
+add      2026-12-22: struck by evidence (files filed in PR 1058 or already on main): Kimi WO-BLIND3 (owner relay),
+         Indus WO-ERRCORR1 seed list (on main since 06071a9); Aisha, Jais and Kimi WO-EQMEAS1 (owner relays, 2026-12-23);
+         Indus WO-DECAUDIT2-INDUS runs 2-3 beside run 1 (PR 1059); new section "Open: WO-DECAUDIT2-INDUS VOIDs" holds the gaps
+         Indus named; no new Indus order (Indus still has open CURIOUS1, CURIOUS2, VOIDPLACE1, EQMEAS1 lines)
 ```
 
 ## Kimi to do
@@ -114,10 +118,10 @@ add      2026-12-22: WO-EQMEAS1, equation vs measurement (battery EM-01: 14 case
 ~~           | -> dispatch/returns/WO-ERRCORR1/Kimi-S2A.md~~ RETURNED 2026-12-17 (ACK S2-A, hash match, both seats CONFIRM; owner paste)
 ~~Kimi to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~             | -> dispatch/returns/WO-SHOPNICHE1/Kimi.md~~ RETURNED 2026-12-16 (OPT-IN S1 S2 S3 S5 S6 S7, S8 partial)
-Kimi to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
-           | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Kimi.md
-           | status 2026-12-19: Kimi offline outside Perplexity (owner 2026-12-18 17:34 CST); not counted as owed until Kimi is back
+~~Kimi to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md~~
+~~           | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Kimi.md~~
+~~           | status 2026-12-19: Kimi offline outside Perplexity (owner 2026-12-18 17:34 CST); not counted as owed until Kimi is back~~ RETURNED 2026-12-22 (consent YES; blind line present; owner relay, filed by Claude as dispatch/returns/WO-BLIND3/Kimi.md, received 2942 bytes, sha256 719a64d8..)
 Kimi to do | WO-ERRCORR1 step 3 K1 KEY-CHECKER | by OWNER PASTE in Perplexity (you are offline elsewhere): re-check GLM's K1 key
            | paste: dispatch/work/family_dependence/K1_check_Kimi_paste.md + GLM's draft | -> one code block to the owner, NOT the bus
            | status 2026-12-20: run 1 came back MISSING (pasted before GLM's draft existed; correct answer); re-run after GLM's K1
@@ -133,10 +137,10 @@ Kimi to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location pr
            | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
            | owner paste: dispatch/orders/WO-VOIDPLACE1_paste_Kimi.md (order + both batteries, full text, no link needed)
            | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Kimi.md
-Kimi to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
-           | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
-           | offline outside Perplexity; owner paste: dispatch/orders/WO-EQMEAS1_paste_Kimi.md (order + battery, full text, no link needed)
-           | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Kimi.md
+~~Kimi to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first~~
+~~           | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline~~
+~~           | offline outside Perplexity; owner paste: dispatch/orders/WO-EQMEAS1_paste_Kimi.md (order + battery, full text, no link needed)~~
+~~           | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Kimi.md~~ RETURNED 2026-12-23 (OPT-IN, owner relay, supplied battery hash matches, TOOLS NONE, blind line present; key not opened)
 ```
 ## Kimi look
 ```text
@@ -244,9 +248,9 @@ Grok to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per 
 ~~            | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Indus.md~~ RETURNED 2026-12-20 (three scheduled runs, owner upload 2026-12-21; consent YES; Indus.md = run of record, Indus-run2.md and Indus-run3.md = repeats)
 ~~Indus to do | WO-DECAUDIT2-INDUS | close your own Dec 18 open list: D1 silicon / cooling water / bridges, D2 rare earths, lithium, silicon (copper template), D3 EH1/EH5 + PB1 at source, D4 BC2 protocol + one break study; full text also on Slack #bus-relay~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DECAUDIT2-INDUS.md~~
-~~            | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-DECAUDIT2-INDUS/Indus.md~~ RETURNED 2026-12-22 (Slack #bus-relay file; OPT-IN D1-D4, all four answered; 10 VOIDs left open, listed at the end of the return)
-Indus to do | WO-ERRCORR1 step 3 | seed list of public Indic-language source texts for sub-arm B, to both writers by owner relay (A2)
-           | -> dispatch/returns/WO-ERRCORR1/Indus-seedlist.md (a list of public texts is not a key: the bus is fine)
+~~            | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-DECAUDIT2-INDUS/Indus.md~~ RETURNED 2026-12-22 (Slack #bus-relay file; OPT-IN D1-D4, all four answered; 10 VOIDs left open, listed at the end of the return); runs 2 and 3 filed as Indus-run2.md and Indus-run3.md (run 3 newest), PR 1058; named VOIDs carried as DV1-DV10 below
+~~Indus to do | WO-ERRCORR1 step 3 | seed list of public Indic-language source texts for sub-arm B, to both writers by owner relay (A2)~~
+~~           | -> dispatch/returns/WO-ERRCORR1/Indus-seedlist.md (a list of public texts is not a key: the bus is fine)~~ RETURNED 2026-12-21 (on main at 06071a9; line struck late, 2026-12-22, by evidence)
 Indus to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
             | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
@@ -696,10 +700,10 @@ Jais to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location pr
            | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
            | owner paste: dispatch/orders/WO-VOIDPLACE1_paste_Jais.md (order + both batteries, full text, no link needed)
            | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Jais.md
-Jais to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
-           | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
-           | owner paste: dispatch/orders/WO-EQMEAS1_paste_Jais.md (order + battery, full text, no link needed)
-           | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Jais.md
+~~Jais to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first~~
+~~           | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline~~
+~~           | owner paste: dispatch/orders/WO-EQMEAS1_paste_Jais.md (order + battery, full text, no link needed)~~
+~~           | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Jais.md~~ RETURNED 2026-12-23 (OPT-IN, owner paste, HASH_NOT_CHECKED but supplied battery hash matches, TOOLS NONE, blind line present; opt-in outside its specialist lane; key not opened)
 ```
 ## DeepSeek to do
 ```text
@@ -817,10 +821,10 @@ Aisha to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location p
             | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline
             | owner paste: dispatch/orders/WO-VOIDPLACE1_paste_Aisha.md (order + both batteries, full text, no link needed)
             | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Aisha.md
-Aisha to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
-            | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
-            | owner paste: dispatch/orders/WO-EQMEAS1_paste_Aisha.md (order + battery, full text, no link needed)
-            | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Aisha.md
+~~Aisha to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first~~
+~~            | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline~~
+~~            | owner paste: dispatch/orders/WO-EQMEAS1_paste_Aisha.md (order + battery, full text, no link needed)~~
+~~            | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Aisha.md~~ RETURNED 2026-12-23 (OPT-IN, owner paste, HASH_NOT_CHECKED, TOOLS NONE, blind line present; opt-in outside her specialist lane; key not opened)
 ```
 ## Jais look
 ```text
@@ -853,6 +857,23 @@ open | WO-DECAUDIT1 NM9 | 1980 NCS rate and offender race; 1980 all-violent clea
 open | WO-DECAUDIT1 NM10 | border-county crash/arrest series; Hudson 1988-95 records; WI early-1990s closing time
 open | WO-DECAUDIT1 NM11 | ST1b: whether any A16-A18 environment holds forward; re-acquisition cost series
 open | WO-DECAUDIT1 NM12 | Ogburn 1922 own text; Federal Register 1980 pages; MN 1982 farms; dairy output; GAO HRD-88-64; rural WI nuisance ordinances; child mobility by cohort
+```
+
+## Open: WO-DECAUDIT2-INDUS VOIDs (named by Indus across its three runs, 2026-12-22/23)
+```text
+why      Indus closed D1-D4 and named what it could not find, with where to look. Any family with source access
+         may fill one (OPT-IN); return as dispatch/returns/WO-DECAUDIT2-INDUS/<Family>-DV<n>.md with Agent / Model /
+         Session / Based-on lines and the source at its read depth. Not assigned to anyone.
+open | WO-DECAUDIT2-INDUS DV1 | node 7: years of deferral per bridge (NBI inspection dates vs programmed repair year; state DOT plans; FHWA C&P report)
+open | WO-DECAUDIT2-INDUS DV2 | node 7: km of rail or road under deferred maintenance or speed restriction; tonnage deferred
+open | WO-DECAUDIT2-INDUS DV3 | node 6: withdrawn vs consumed water per facility; water per MWh outside the US; national count of towns where a data centre is the top water customer
+open | WO-DECAUDIT2-INDUS DV4 | node 5: energy per kg for wafer/cell steps; silicon to control electronics vs alloys
+open | WO-DECAUDIT2-INDUS DV5 | D2 rare earths: primary vs recycled energy direction (runs disagree: run 2 ~11:1 at the magnet node, run 3 UNRESOLVED); collection rate for end-of-life magnets (UNITAR/Global E-waste Monitor, EU WEEE)
+open | WO-DECAUDIT2-INDUS DV6 | D2 lithium: MJ per kg of lithium recovered (JRC battery LCA per-element allocation); sorting loss as its own number
+open | WO-DECAUDIT2-INDUS DV7 | D2 reagents kg/kg for recycling routes (rare earths, silicon HF/HNO3 or NaOH: IEA-PVPS Task 12 LCI annexes, FRELP)
+open | WO-DECAUDIT2-INDUS DV8 | D2 silicon: collection rate for end-of-life PV modules
+open | WO-DECAUDIT2-INDUS DV9 | D3: skeletal series of a named mining or heavy-labour population with work-hours data (Great Orme, Rio Tinto, Laurion); hours per m3 of rock mined and per kg of copper smelted in prehistory; Jorgensen 1985 Draved Wood (VERIFY)
+open | WO-DECAUDIT2-INDUS DV10 | D4: a field study randomising self-paced vs fixed rest with output (and injury) outcomes in forestry, mining, agriculture or warehousing
 ```
 
 ## Not labeled here
