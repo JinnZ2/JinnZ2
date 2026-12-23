@@ -601,7 +601,7 @@ GPT look | META-SHEAF1 | optional G11 look at Meta's proposed sheaf consistency 
          | review notes R-a to R-c; OPT-IN / NOT_NOW / DECLINE; no deadline; nothing owed if declined
          | read: dispatch/proposals/META-SHEAF1/ (Meta-2026-12-20.md part 2, PROVENANCE.md, REVIEW-Claude.md)
          | -> dispatch/proposals/META-SHEAF1/REVIEW-GPT.md
-GPT look | WO-CURRENCY1C, 1E | review each target PR (1E: old code untouched, no new claims, safety lines) | -> dispatch/returns/WO-CURRENCY1<X>/REVIEW-GPT.md
+GPT look | WO-CURRENCY1C, 1E | review each target PR (1E: old code untouched, no new claims, safety lines) | -> dispatch/returns/WO-CURRENCY1<X>/REVIEW-GPT.md (1E target: Prosthetic-arm-CNC PR 7, DeepSeek build, draft; return at dispatch/returns/WO-CURRENCY1E/DeepSeek.md)
 ```
 ## Le Chat to do
 ```text
@@ -789,8 +789,8 @@ Jais to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location pr
 ~~               | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline~~
 ~~               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md~~
 ~~               | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/DeepSeek.md~~ RETURNED 2026-12-23 (OPT-IN, blind line present, HASH_NOT_CHECKED; DeepSeek V4.1 Flash 1214 via Perplexity scheduled task; PR 1071 carried byte for byte by Claude in one commit with full trailers, PR 1071 closed)
-DeepSeek to do | WO-CURRENCY1E | fresh stdlib prosthetic-socket build in Prosthetic-arm-CNC/socket2/, old code kept as the
-           | record; no new claims; safety lines | -> dispatch/returns/WO-CURRENCY1E/DeepSeek.md
+~~DeepSeek to do | WO-CURRENCY1E | fresh stdlib prosthetic-socket build in Prosthetic-arm-CNC/socket2/, old code kept as the~~
+~~           | record; no new claims; safety lines | -> dispatch/returns/WO-CURRENCY1E/DeepSeek.md~~ RETURNED 2026-12-23 (OPT-IN, PR 1077 merged by evidence; build in Prosthetic-arm-CNC PR 7, DRAFT, not merged: owner's decision; UNTESTED: real limb scan, third-party STL viewer, independent G-code simulator or machine cut, structural test)
 DeepSeek to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
                | readout): per topic, science that supports it (sources), what is open, a test you would propose;
                | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
