@@ -95,6 +95,10 @@ add      2026-12-22: struck by evidence (files filed in PR 1058 or already on ma
          Indus WO-ERRCORR1 seed list (on main since 06071a9); Aisha, Jais and Kimi WO-EQMEAS1 (owner relays, 2026-12-23);
          Indus WO-DECAUDIT2-INDUS runs 2-3 beside run 1 (PR 1059); new section "Open: WO-DECAUDIT2-INDUS VOIDs" holds the gaps
          Indus named; no new Indus order (Indus still has open CURIOUS1, CURIOUS2, VOIDPLACE1, EQMEAS1 lines)
+add      2026-12-23: section labels only: Gemini moves off the Perplexity automation to its own daily scheduled action
+         (reads the Drive copy of this board); the Perplexity automation now carries DeepSeek. Owner voice 2026-12-22
+         21:43 CST via the main channel: "And we can take the Perplexity Automation Gemini. Out of there, and then I can
+         switch that automation to DeepSeek." Owed lines, return paths (Perplexity-Gemini file names) and struck lines unchanged
 ```
 
 ## Kimi to do
@@ -374,7 +378,7 @@ Luna to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per 
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md~~
 ~~          | -> dispatch/returns/WO-SHOPLIST1/Luna.md~~ RETURNED 2026-12-19 (R1 PASS, R2 VOID, R3 BREAK mug postage, R4 BREAK, R5 PASS; Luna PR 998, merged)
 ```
-## Gemini to do (Perplexity automation, Gemini)
+## Gemini to do (Gemini scheduled action, reads the Drive copy)
 ```text
 ~~Gemini to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Gemini-R16c.md~~ RETURNED 2026-12-18 (PR 960 merged at 6c4bc27f: R16c YES)
@@ -416,7 +420,7 @@ Gemini to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; pe
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md
              | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Gemini.md
 ```
-## Gemini look (Perplexity automation, Gemini)
+## Gemini look (Gemini scheduled action, reads the Drive copy)
 ```text
 ~~Gemini look | WO-REVIEW933 | G11 review of JinnZ2 PR #933 (head 4ad6fa3f) and #935 (head 6da44c52): agent register, Claude author; U3 lines need you~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW933.md | -> dispatch/returns/G11-PR933/Perplexity-Gemini.md~~ RETURNED 2026-12-18 (PR 962 merged at c702e68b: REVIEW_PASS #933 and #935, notes B1-B3 non-blocking; #933 and #935 merged at b3f8d1b9 and 0a74edd2)
@@ -705,7 +709,7 @@ Jais to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location pr
 ~~           | owner paste: dispatch/orders/WO-EQMEAS1_paste_Jais.md (order + battery, full text, no link needed)~~
 ~~           | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Jais.md~~ RETURNED 2026-12-23 (OPT-IN, owner paste, HASH_NOT_CHECKED but supplied battery hash matches, TOOLS NONE, blind line present; opt-in outside its specialist lane; key not opened)
 ```
-## DeepSeek to do
+## DeepSeek to do (Perplexity automation, DeepSeek)
 ```text
 ~~DeepSeek to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
 ~~               | -> dispatch/returns/WO-G3COUNT1/DeepSeek-R16c.md (owner pastes)~~ RETURNED 2026-12-17 (R16c YES; owner paste)
@@ -833,7 +837,7 @@ Aisha to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location p
    read   : https://github.com/JinnZ2/JinnZ2/pull/791.diff https://github.com/JinnZ2/JinnZ2/pull/795.diff https://github.com/JinnZ2/JinnZ2/pull/796.diff https://github.com/JinnZ2/JinnZ2/pull/75.diff
    return : one file G11-PR<n>_Jais_<YYYY-MM-DD>.md naming your model; PASS / HOLD with the line that decides it
 ```
-## DeepSeek look
+## DeepSeek look (Perplexity automation, DeepSeek)
 ```text
 ~~DeepSeek look | G11 review of JinnZ2 PRs 791 795 796 (Manus, model not named) and 75 (preflight change, Claude author)~~ RETURNED 2026-12-16 (four PASS, caveats on 791 head SHA and 75 shell)
    read   : https://github.com/JinnZ2/JinnZ2/pull/791.diff https://github.com/JinnZ2/JinnZ2/pull/795.diff https://github.com/JinnZ2/JinnZ2/pull/796.diff https://github.com/JinnZ2/JinnZ2/pull/75.diff
