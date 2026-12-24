@@ -137,6 +137,8 @@ add      2026-12-23: WO-CNCREPAIR2, GPT look: G11 review of Vibe's socket2 repai
 add      2026-12-23: WO-CNCREPAIR2 NOTE-1, Grok look: check Claude's fix on Prosthetic-arm-CNC draft PR #8 for the break GPT
          found in Vibe's repair; GPT found it and Vibe wrote the code under it, so neither checks (B8).
          Owner yes 2026-12-24 00:06 UTC "Push and ask Grok"
+add      2026-12-24: G11 review of PR #1141 (BUS.md B9 filing rule, Claude author) under GPT look
+         (owner 2026-12-24 16:53 UTC: "Yes for 1141")
 ```
 
 ## Kimi to do
@@ -726,6 +728,14 @@ GPT look | WO-CURRENCY1C, 1E | review each target PR (1E: old code untouched, no
 ~~         | section "S3 · HARDER HALF K3"; ACK, or OBJECT <line> | -> dispatch/returns/WO-ERRCORR1/GPT-S3.md~~ RETURNED 2026-12-23 (OBJECT pilot, scoring, due; keeps 14 of 50; PR 1124)
 GPT look | WO-ERRCORR1 S4 (same-version review arm R) | review the plan only (you hold Kimi's review seat): dispatch/orders/WO-ERRCORR1.md
          | section "S4 · SAME-VERSION REVIEW ARM R"; ACK, or OBJECT <line>; and TAKE / DECLINE / NOT_NOW for arm R | -> dispatch/returns/WO-ERRCORR1/GPT-S4.md
+GPT look | G11-PR1141 | G11 review of JinnZ2 PR #1141 at 935a9090 (BUS.md B9: mark answers daily, merge answer-only PRs the
+         | same day; Claude author). Scope: section B9 + dispatch/work/filing-rule/. OPT-IN / NOT_NOW / DECLINE first; no deadline
+         | read: https://github.com/JinnZ2/JinnZ2/blob/935a9090e4e49c2a15d0b7dbcff29c37c53cbe9e/dispatch/BUS.md (B9)
+         |       https://github.com/JinnZ2/JinnZ2/blob/935a9090e4e49c2a15d0b7dbcff29c37c53cbe9e/dispatch/work/filing-rule/README.md
+         | F1 try to break B9: a case where it merges or marks something it should not, or leaves an answer stuck; line number each
+         | F2 rerun rule_check.py (commands in that README); give your output or its sha256, and the rows that differ from the file
+         | F3 does any step in B9 weaken G1-G11 or B1-B8 · F4 verdict PASS / FAIL / HOLD, and what would change it
+         | -> dispatch/returns/G11-PR1141/GPT.md (keep the contents of any held PR out of the return)
 ~~GPT look | WO-STUDYWATCH3 steps 1, 2, 6 | the web steps Gemini could not run on the 2026-12-23 study-watch file (JinnZ2 draft PR #1113,~~
 ~~         | Claude author): existence and scope of 8 hit rows, open search; a page you cannot open = UNASSESSED, never passed~~
 ~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-23/dispatch/orders/WO-STUDYWATCH3.md~~
