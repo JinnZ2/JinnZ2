@@ -355,9 +355,8 @@ unchanged  builder exclusion (A2, A7), separate K3 consent (B7: TAKE / DECLINE /
 ## S4 · SAME-VERSION REVIEW ARM R (PROPOSED, for round review) · 2026-12-24
 
 ```text
-why        arm K sits at its ceiling: three closed keyed sets, three takers, 0 misses each (K1, K2, and the K3 pilot;
-           K3 stays HELD under S3a P5, its counts off the bus). Computable items give every family the same answer, so
-           nothing varies between families. Misses DO vary in real review work: on JinnZ2 PR 1106 at 95af558a, GPT
+why        arm K sits at its ceiling on the halves scored so far: K1 and K2, 0 misses each (Jais on K1, Kimi on K2).
+           Computable items give every family the same answer, so nothing varies between families. Misses DO vary in real review work: on JinnZ2 PR 1106 at 95af558a, GPT
            (ran code) found three breaks that a later rerun confirmed; Grok (read only) passed the same commit.
 census     DRAFT, Claude, 2026-12-24 (owner "Yes" 14:24 UTC to measuring shared misses from the families' own reviews):
            81 breaks confirmed by a code rerun across 15 reviewed commits; 23 more claimed but never rerun, kept apart.
@@ -388,7 +387,7 @@ R6 score   arm R is its own population and its own errcorr run (A5): frozen errc
 consent    counting a family's reviews this way is a new use (B7: no model is put in an experiment without its own say).
            Each family answers TAKE / DECLINE / NOT_NOW for arm R with its next review return; silence = VOID, and its
            reviews stay reviews, uncounted.
-unchanged  arm K as filed (K1, K2 scored as filed; K3 HELD, seal intact); A2-A14; the review pair rule (Gemini + Kimi,
+unchanged  arm K as filed (K1, K2 scored as filed; K3 under S3/S3a as filed); A2-A14; the review pair rule (Gemini + Kimi,
            GPT holds Kimi's seat while Kimi is offline).
 open       objections to any line above: OBJECT <line> on the bus; the owner decides after the review pair has read it.
 ```
