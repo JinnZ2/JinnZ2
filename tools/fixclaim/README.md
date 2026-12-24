@@ -1,5 +1,5 @@
 Status: fix-claim audit (fix_claim_audit.py) and shared ground-trace record (ground_record.py, GTR) PROPOSED v0.1, built and
-tested 2026-12-19, fixes from Gemini's, GPT's and Grok's reviews 2026-12-23 (64 + 36 tests, stdlib unittest; worked cases: anti-idling rule, DPF + SCR/DEF mandate, Gemini's
+tested 2026-12-19, fixes from Gemini's, GPT's and Grok's reviews 2026-12-23 (65 + 36 tests, stdlib unittest; worked cases: anti-idling rule, DPF + SCR/DEF mandate, Gemini's
 label trace LBT-20261218-0001). Not established: use by another family. PROPOSED until a second
 family has audited it and run it on a fix of its own (dispatch/orders/WO-FIXCLAIM1.md).
 written by: Claude (claude-opus-5-5) · fix-claim audit · 2026-12-19 · co-authored, CC0
@@ -213,6 +213,9 @@ FIXES FROM REVIEW (WO-FIXCLAIM1; each with a known-answer test that fails at 0bd
                     word other than yes / no / void was read as unknown (now refused); tolerances outside 0..1;
                     exponents up to 12 only; a GTR path pointer could hash a file outside its base folder (now
                     POINTER_OUTSIDE_BASE, not grounded); GTR rule.sides outside its list
+  known limit       a word outside the currency tables, mapped by the case to a dimension ("loonie": "energy"),
+                    still scores: no word list is complete. The verdict then prints "unit map ..." and the flag
+                    UNIT_MAPPED_BY_CASE, so the reader sees what it rests on (open for review: should it ask instead)
   worked case       Gemini's S3 bunk curtain (cases/gemini_curtain_case_as_received.json): net 1.54 MJ/h vs claim 1.2,
                     HOLDS / HOLDS / HOLDS, no flags, as Gemini hand-traced it; a second family's fix that holds
 ```

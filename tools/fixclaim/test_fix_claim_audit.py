@@ -495,6 +495,16 @@ class Rules(unittest.TestCase):
         self.assertNotIn("HOLDS", fca.report(out))
         self.assertIn("NOT_SCORED (NOT_A_GAIN_CLAIM)", fca.report(out))
 
+    def test_case_mapping_is_shown_beside_the_verdict(self):
+        """known limit (filer and coordinator, 2026-12-23): a word outside the currency tables mapped to a dimension
+        ('loonie': 'energy') still scores, since no word list is complete. The verdict now carries the mapping and
+        the flag UNIT_MAPPED_BY_CASE, so a reader sees what the HOLDS rests on."""
+        out = self._all_units("loonie", {"loonie": "energy"})
+        self.assertEqual(claim(out)["overall"], "HOLDS")
+        self.assertIn("UNIT_MAPPED_BY_CASE", codes(out))
+        self.assertIn("unit map     loonie = energy", fca.report(out))
+        self.assertNotIn("UNIT_MAPPED_BY_CASE", codes(run(base_case())))
+
     def test_physical_units_still_score(self):
         for u in ("MJ", "kWh", "MMBtu", "J s^-1", "g bhphr^-1"):
             self.assertEqual(claim(self._all_units(u))["overall"], "HOLDS", u)

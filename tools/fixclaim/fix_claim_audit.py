@@ -762,6 +762,11 @@ class Audit:
             if not any(ln.get("measurand") in same_fu for ln in self.lines):
                 self.flag("GAIN_WITHOUT_ENERGY_ACCOUNT", claim["id"], "no energy ledger in the same functional unit")
         gate, why = unit_status(parse_unit(m["unit"]), self.unit_map)
+        mapped = {k: self.unit_map[k] for k in parse_unit(m["unit"]) if k in self.unit_map}
+        if mapped and not gate:
+            # a case's own mapping is the author's word, not checked by the tool: say so on the verdict
+            res["unit_mapped"] = mapped
+            self.flag("UNIT_MAPPED_BY_CASE", claim["id"], "; ".join("%s = %s" % kv for kv in sorted(mapped.items())))
         bad_lines = sorted(r["id"] for r in led["rows"] if r["id"] in self.mismatched)
         if not gate and ((not cq.void and cq.unit != parse_unit(m["unit"])) or bad_lines):
             gate, why = "UNIT_MISMATCH", "claim or lines in another unit: %s" % (", ".join(bad_lines) or "claim")
@@ -902,6 +907,9 @@ def report(out):
         L.append("  LEDGER       %s" % c["ledger_verdict"])
         if c.get("unit_gate"):
             L.append("  unit gate    %s" % c["unit_gate"])
+        if c.get("unit_mapped"):
+            L.append("  unit map     %s (the case's own mapping; the verdict rests on it, the tool did not check it)"
+                     % "; ".join("%s = %s" % kv for kv in sorted(c["unit_mapped"].items())))
         if "claimant_net" in c:
             L.append("  claimant     net %s -> %s" % (fq(c["claimant_net"]), c["claimant_verdict"]))
         for f in c.get("flips", []):
