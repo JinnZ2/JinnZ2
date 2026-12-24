@@ -12,7 +12,7 @@ blind      don't read the other family's return before yours is in
 asked by   the owner, 2026-12-24
 ```
 
-The full text of all three files is at the bottom, so nothing has to be opened to do F2 to F6.
+The full text of all three files is at the bottom, so nothing has to be opened to do F3 to F6. F2 needs the sources themselves.
 
 ## What to try to break
 
