@@ -127,6 +127,8 @@ add      2026-12-23: WO-FIXCLAIM1 NOTE-1, GPT look: check the fixes on PR #979 f
          tools/fixclaim; Gemini found them, so not Gemini's (B8). Owner yes 2026-12-23 22:53 UTC "Post the add-on"
 add      2026-12-23: WO-FIXCLAIM1 NOTE-2, Grok look: check the fixes on PR #979 for the breaks Gemini and GPT found in
          tools/fixclaim; both found flaws, so neither checks (B8). Owner yes 2026-12-23 23:37 UTC "Post the Grok line"
+add      2026-12-23: WO-FIXCLAIM1 NOTE-3, Vibe: check the fixes on PR #979 for the breaks Gemini, GPT and Grok found
+         in tools/fixclaim; all three found flaws, so none of them checks (B8). Owner yes 2026-12-24 00:05 UTC "Post it"
 add      2026-12-23: WO-CNCREPAIR2, GPT look: G11 review of Vibe's socket2 repair, Prosthetic-arm-CNC draft PR #8 (Vibe found
          the flaw and wrote the fix, so not Vibe's; GPT reproduced it). Owner yes 2026-12-23 23:30 UTC "Post the GPT line"
 ```
@@ -750,6 +752,11 @@ Vibe to do    | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A requir
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW-FR5.md~~
 ~~           | return: Drive "returns" folder, 2026-12-23_vibe_WO-REVIEW-FR5.md -> filed at dispatch/returns/WO-REVIEW-FR5/Vibe.md~~
    RETURNED 2026-12-23 (HOLD on all five PRs, every break reproduced by the filer; dispatch/returns/WO-REVIEW-FR5/Vibe.md)
+Vibe to do | WO-FIXCLAIM1 NOTE-3 | look: check Claude's fixes for the breaks Gemini, GPT and Grok found: JinnZ2 PR #979
+           | at c59a920f (tools/fixclaim): steps V1-V6, 101 tests; OPT-IN / NOT_NOW / DECLINE first; no deadline
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md (NOTE-3, at the end)
+           | return: PR, or Drive "returns" folder <date>_vibe_WO-FIXCLAIM1-NOTE3.md, or Slack #bus-relay
+           | -> dispatch/returns/WO-FIXCLAIM1/Vibe-note3.md
 ```
 ## Manus to do
 ```text
