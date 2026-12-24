@@ -1,0 +1,167 @@
+{
+ "id": "FC-CURTAIN-1",
+ "fix": "insulated sleeper bunk curtain",
+ "functional_unit": "one rest-hour (MJ h^-1)",
+ "measurands": {
+  "E_hr": {
+   "unit": "MJ h^-1",
+   "kind": "energy",
+   "fu": "rest-hour"
+  }
+ },
+ "constants": {
+  "saved": {
+   "value": 1.6,
+   "unit": "MJ h^-1",
+   "tag": "PROPOSED",
+   "basis": "20% of ~8 MJ/h heater draw"
+  },
+  "curtain_embodied": {
+   "value": 0.05,
+   "unit": "MJ h^-1",
+   "tag": "PROPOSED",
+   "basis": "textile amortized over 2000 rest hours"
+  },
+  "curtain_haul": {
+   "value": 0.01,
+   "unit": "MJ h^-1",
+   "tag": "PROPOSED",
+   "basis": "parcel/semi leg amortized"
+  },
+  "zero": {
+   "value": 0.0,
+   "unit": "MJ h^-1",
+   "tag": "OBSERVED",
+   "source": "passive item: no fuel, power, or moving-part wear"
+  },
+  "claim": {
+   "value": 1.2,
+   "unit": "MJ h^-1",
+   "tag": "PROPOSED",
+   "basis": "conservative net saving claim"
+  }
+ },
+ "claims": [
+  {
+   "id": "C1",
+   "measurand": "E_hr",
+   "calc": "claim",
+   "text": "saves 1.2 MJ/h heater fuel",
+   "terminal": "T"
+  }
+ ],
+ "lines": [
+  {
+   "id": "heater_fuel_saved",
+   "measurand": "E_hr",
+   "stage": "use",
+   "flow": "energy",
+   "effect": "removes",
+   "calc": "saved",
+   "tag": "PROPOSED",
+   "basis": "see constant"
+  },
+  {
+   "id": "curtain_make",
+   "measurand": "E_hr",
+   "stage": "manufacture",
+   "flow": "energy",
+   "effect": "adds",
+   "calc": "curtain_embodied",
+   "tag": "PROPOSED",
+   "basis": "see constant"
+  },
+  {
+   "id": "curtain_ship",
+   "measurand": "E_hr",
+   "stage": "transport",
+   "flow": "energy",
+   "effect": "adds",
+   "calc": "curtain_haul",
+   "tag": "PROPOSED",
+   "basis": "see constant",
+   "legs": [
+    "semi"
+   ]
+  },
+  {
+   "id": "z_ext",
+   "measurand": "E_hr",
+   "stage": "extraction",
+   "flow": "energy",
+   "effect": "adds",
+   "calc": "zero",
+   "tag": "PROPOSED",
+   "basis": "negligible placeholder"
+  },
+  {
+   "id": "z_ref",
+   "measurand": "E_hr",
+   "stage": "refining",
+   "flow": "energy",
+   "effect": "adds",
+   "calc": "zero",
+   "tag": "PROPOSED",
+   "basis": "negligible placeholder"
+  },
+  {
+   "id": "z_mnt",
+   "measurand": "E_hr",
+   "stage": "maintenance",
+   "flow": "energy",
+   "effect": "adds",
+   "calc": "zero",
+   "tag": "PROPOSED",
+   "basis": "washing only"
+  },
+  {
+   "id": "z_rep",
+   "measurand": "E_hr",
+   "stage": "replacement",
+   "flow": "energy",
+   "effect": "adds",
+   "calc": "zero",
+   "tag": "PROPOSED",
+   "basis": "counted in curtain_make"
+  },
+  {
+   "id": "z_body",
+   "measurand": "E_hr",
+   "stage": "body",
+   "flow": "body_load",
+   "effect": "adds",
+   "calc": "zero",
+   "tag": "PROPOSED",
+   "basis": "no adverse load"
+  }
+ ],
+ "nodes": {
+  "T": {
+   "says": "curtain reduces convective loss from sleeper",
+   "requires": [
+    "A"
+   ],
+   "tag": "PROPOSED",
+   "basis": "heat-transfer geometry",
+   "scope": {
+    "ambient_F": {
+     "claimed": [
+      40,
+      60
+     ],
+     "demonstrated": [
+      35,
+      65
+     ]
+    }
+   }
+  },
+  "A": {
+   "says": "insulating barrier lowers air exchange",
+   "requires": [],
+   "tag": "OBSERVED",
+   "source": "standard building/cab heat-loss physics",
+   "demonstrated": "yes"
+  }
+ }
+}

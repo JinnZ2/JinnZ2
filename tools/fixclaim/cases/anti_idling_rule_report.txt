@@ -1,0 +1,378 @@
+FIX-CLAIM AUDIT  FC-ANTIIDLE-1  scenario=base
+fix            anti-idling rule for class 8 sleeper trucks (engine off during rest)
+unit           E_hr and NOx_hr: one engine-off rest hour of a class 8 sleeper cab; E_yr: one truck-year
+tolerances     terminal 0.20 · chain 0.15 per node (PROPOSED defaults, inverse knowledge tree)
+
+CLAIM C1_fuel_per_rest_hour  [E_hr MJ h^-1]
+  says         an engine-off rest hour saves the idle fuel (0.8 gal/h headline)
+  claimed      108.4
+  + use        energy       idle_fuel_not_burned [81.34, 203.3]             DERIVED
+      at: the truck at the rest stop
+  + refining   energy       refinery_energy_avoided [9.138, 35.88]             DERIVED  (outside claimant count)
+      at: refineries
+  + extraction energy       crude_upstream_avoided VOID                       VOID  VOID: upstream_crude  (outside claimant count)
+      at: oil fields, crude pipelines and tankers
+  + transport  energy       fuel_delivery_avoided VOID                       VOID  VOID: fuel_delivery  (outside claimant count)
+      at: product pipelines and tanker semis
+  - use        energy       cab_heat_or_cool_fuel 0                          PROPOSED  (outside claimant count)
+      at: the truck: bunk heater (cold) or APU (hot)
+  - manufacture energy       alt_equipment_made VOID                       VOID  VOID: alt_embodied  (outside claimant count)
+      at: equipment and battery makers
+  - transport  energy       alt_equipment_freight VOID                       VOID  VOID: alt_freight  (outside claimant count)
+      at: supply chain
+  - use        energy       restart_energy     VOID                       VOID  VOID: start_energy  (outside claimant count)
+      at: the truck at the rest stop
+  - use        energy       aftertreatment_reheat VOID                       VOID  VOID: aftertreatment_reheat  (outside claimant count)
+      at: the truck after restart
+  - replacement material     battery_cycling    VOID                       VOID  VOID: battery_wear_per_start  (outside claimant count)
+      at: lead mines and smelters, battery plants, semi legs to the shop
+  - maintenance material     cold_start_wear    VOID                       VOID  VOID: engine_wear_per_start  (outside claimant count)
+      at: engine shop
+  - maintenance energy       alt_equipment_upkeep VOID                       VOID  VOID: alt_maint  (outside claimant count)
+      at: shop
+  - maintenance energy       failed_restart_trips VOID                       VOID  VOID: failed_start  (outside claimant count)
+      at: roadside service, tow
+  - body       body_load    driver_body_load   VOID                       VOID  VOID: body_load  (outside claimant count)
+      at: the driver in the sleeper
+  known gain   [90.48, 239.2]   known cost 0   known net [90.48, 239.2]
+  open         9 VOID adds (can only lower net) · 2 VOID removes (can only raise net)
+  possible     REVERSES · FALLS_SHORT · HOLDS
+  LEDGER       UNRESOLVED
+  claimant     net [81.34, 203.3] -> UNRESOLVED
+  flip         alt_equipment_made to REVERSES: line would need 90.48 MJ h^-1  = alt_embodied above 90.48 MJ h^-1 (other VOIDs at zero, constants at midpoints)
+  flip         alt_equipment_freight to REVERSES: line would need 90.48 MJ h^-1  = alt_freight above 90.48 MJ h^-1 (other VOIDs at zero, constants at midpoints)
+  flip         restart_energy to REVERSES: line would need 90.48 MJ h^-1  = start_energy above 904.8 MJ start^-1 (other VOIDs at zero, constants at midpoints)
+  flip         aftertreatment_reheat to REVERSES: line would need 90.48 MJ h^-1  = aftertreatment_reheat above 904.8 MJ start^-1 (other VOIDs at zero, constants at midpoints)
+  flip         battery_cycling to REVERSES: line would need 90.48 MJ h^-1  = battery_wear_per_start above 904.8 MJ start^-1 (other VOIDs at zero, constants at midpoints)
+  flip         cold_start_wear to REVERSES: line would need 90.48 MJ h^-1  = engine_wear_per_start above 904.8 MJ start^-1 (other VOIDs at zero, constants at midpoints)
+  flip         alt_equipment_upkeep to REVERSES: line would need 90.48 MJ h^-1  = alt_maint above 90.48 MJ h^-1 (other VOIDs at zero, constants at midpoints)
+  flip         failed_restart_trips to REVERSES: line would need 90.48 MJ h^-1  = failed_start above 90.48 MJ h^-1 (other VOIDs at zero, constants at midpoints)
+  flip         driver_body_load to REVERSES: line would need 90.48 MJ h^-1  = body_load above 90.48 MJ h^-1 (other VOIDs at zero, constants at midpoints)
+  CHAIN        UNMEASURED   terminal gap VOID   spend 0.3385 over 6 nodes
+    T1_rest_saves_idle_fuel gap VOID? PROPOSED  ambient_F: claimed [-30, 100], demonstrated VOID
+    N_restart              gap VOID? PROPOSED  ambient_F: claimed [-30, 100], demonstrated VOID
+    N_battery              gap 0.3385 PROPOSED  ambient_F: claimed [-30, 100], demonstrated [14, 120], uncovered 0.34
+    N_cab_safe_engine_off  gap VOID? PROPOSED  ambient_F: claimed [-30, 100], demonstrated VOID
+    N_alt_equipment        gap 0     OBSERVED  demonstrated: yes
+    N_idle_rate            gap 0     OBSERVED  demonstrated: yes
+  OVERALL      UNRESOLVED (chain UNMEASURED)
+
+CLAIM C2_nox_per_rest_hour  [NOx_hr g h^-1]
+  says         an engine-off rest hour cuts exhaust NOx
+  claimed      VOID
+  + use        emission     idle_nox_not_emitted VOID                       VOID  VOID: idle_nox
+      at: the rest stop air
+  - use        emission     restart_nox        VOID                       VOID  VOID: restart_nox_excess  (outside claimant count)
+      at: the rest stop air
+  - use        emission     heater_or_apu_nox  VOID                       VOID  VOID: heater_nox  (outside claimant count)
+      at: the rest stop air
+  known gain   0   known cost 0   known net 0
+  open         2 VOID adds (can only lower net) · 1 VOID removes (can only raise net)
+  possible     UNMEASURED_CLAIM
+  LEDGER       UNMEASURED_CLAIM
+  CHAIN        CONTRADICTED   terminal gap VOID   spend 0 over 3 nodes
+    T2_rest_cuts_nox       gap VOID? PROPOSED  demonstrated: void
+    N_restart_no_nox_penalty gap VOID? PROPOSED  demonstrated: void
+    N_idle_nox             gap VOID? PROPOSED  demonstrated: void
+    CONTRADICTED N_restart_no_nox_penalty
+  OVERALL      CONTRADICTED
+
+CLAIM C3_fuel_per_truck_year  [E_yr MJ yr^-1]
+  says         about 1,500 gal of diesel saved per truck per year
+  claimed      2.03e+05
+  + use        energy       annual_fuel_and_refinery_avoided VOID                       VOID  VOID: exempt_share
+      at: the truck and the refineries
+  - use        energy       annual_rest_hour_costs VOID                       VOID  VOID: annual_costs  (outside claimant count)
+      at: see E_hr ledger
+  known gain   0   known cost 0   known net 0
+  open         1 VOID adds (can only lower net) · 1 VOID removes (can only raise net)
+  possible     REVERSES · FALLS_SHORT · HOLDS
+  LEDGER       UNRESOLVED
+  claimant     net 0 -> UNRESOLVED
+  flip         annual_fuel_and_refinery_avoided up to the claim: line would need 2.03e+05 MJ yr^-1  = exempt_share below 0.08906 1 (other VOIDs at zero, constants at midpoints)
+  CHAIN        CONTRADICTED   terminal gap VOID   spend 0.3385 over 8 nodes
+    T3_annual_saving_per_truck gap VOID? PROPOSED  demonstrated: void
+    N_rules_reach_every_idle_hour gap VOID? PROPOSED  demonstrated: void
+    T1_rest_saves_idle_fuel gap VOID? PROPOSED  ambient_F: claimed [-30, 100], demonstrated VOID
+    N_restart              gap VOID? PROPOSED  ambient_F: claimed [-30, 100], demonstrated VOID
+    N_battery              gap 0.3385 PROPOSED  ambient_F: claimed [-30, 100], demonstrated [14, 120], uncovered 0.34
+    N_cab_safe_engine_off  gap VOID? PROPOSED  ambient_F: claimed [-30, 100], demonstrated VOID
+    N_alt_equipment        gap 0     OBSERVED  demonstrated: yes
+    N_idle_rate            gap 0     OBSERVED  demonstrated: yes
+    CONTRADICTED N_rules_reach_every_idle_hour
+  OVERALL      CONTRADICTED
+
+BOUNDARY       extraction 1 · refining 1 · manufacture 1 · transport 2 · use 9 · maintenance 3 · replacement 1 · body 1
+VOID variables (16), named, kept open:
+  aftertreatment_reheat          [MJ start^-1]  look: OEM thermal-management data; CARB / Dixit 2017 low-temperature duty
+  alt_embodied                   [MJ h^-1]  look: equipment LCA; service life records
+  alt_freight                    [MJ h^-1]  look: supply chain records
+  alt_maint                      [MJ h^-1]  look: fleet maintenance records
+  annual_costs                   [MJ yr^-1]  look: run the E_hr ledger per scenario, weight by the route's idle hours per ambient
+  battery_wear_per_start         [MJ start^-1]  look: BCI cycle-life data; battery LCA
+  body_load                      [MJ h^-1]  look: thermal physiology; driver field readings (owner channel: 105 F and -20 F cabs)
+  engine_wear_per_start          [MJ start^-1]  look: engine OEM wear studies; fleet maintenance records
+  exempt_share                   [1]  look: route log of idle hours by place and ambient, against ATRI 2024 Compendium of Idling Regulations and Cab Card, https://truckingresearch.org/wp-content/uploads/2024/09/2024-ATRI-IdlingCompendium-Sept.pdf (says to verify against the codes)
+  failed_start                   [MJ h^-1]  look: roadside service records by ambient
+  fuel_delivery                  [1]  look: GREET distribution stage; terminal and tanker-truck records
+  heater_nox                     [g h^-1]  look: heater / APU emission certifications
+  idle_nox                       [g h^-1]  look: EPA MOVES idle emission rates; in-use PEMS studies
+  restart_nox_excess             [g start^-1]  look: PEMS cold-start studies; Dixit 2017 data set
+  start_energy                   [MJ start^-1]  look: starter draw x crank time x recharge; OEM and fleet data
+  upstream_crude                 [1]  look: Argonne GREET well-to-pump, diesel pathway
+UNCHECKED (page not read this pass): starts_per_h
+FLAGS          none
+
+====================================================================================================
+
+FIX-CLAIM AUDIT  FC-ANTIIDLE-1  scenario=cold_minus20F_no_exemption
+fix            anti-idling rule for class 8 sleeper trucks (engine off during rest)
+unit           E_hr and NOx_hr: one engine-off rest hour of a class 8 sleeper cab; E_yr: one truck-year
+tolerances     terminal 0.20 · chain 0.15 per node (PROPOSED defaults, inverse knowledge tree)
+
+CLAIM C1_fuel_per_rest_hour  [E_hr MJ h^-1]
+  says         an engine-off rest hour saves the idle fuel (0.8 gal/h headline)
+  claimed      108.4
+  + use        energy       idle_fuel_not_burned [81.34, 203.3]             DERIVED
+      at: the truck at the rest stop
+  + refining   energy       refinery_energy_avoided [9.138, 35.88]             DERIVED  (outside claimant count)
+      at: refineries
+  + extraction energy       crude_upstream_avoided VOID                       VOID  VOID: upstream_crude  (outside claimant count)
+      at: oil fields, crude pipelines and tankers
+  + transport  energy       fuel_delivery_avoided VOID                       VOID  VOID: fuel_delivery  (outside claimant count)
+      at: product pipelines and tanker semis
+  - use        energy       cab_heat_or_cool_fuel [6.032, 12.76]             DERIVED  (outside claimant count)
+      at: the truck: bunk heater (cold) or APU (hot)
+  - manufacture energy       alt_equipment_made VOID                       VOID  VOID: alt_embodied  (outside claimant count)
+      at: equipment and battery makers
+  - transport  energy       alt_equipment_freight VOID                       VOID  VOID: alt_freight  (outside claimant count)
+      at: supply chain
+  - use        energy       restart_energy     VOID                       VOID  VOID: start_energy  (outside claimant count)
+      at: the truck at the rest stop
+  - use        energy       aftertreatment_reheat VOID                       VOID  VOID: aftertreatment_reheat  (outside claimant count)
+      at: the truck after restart
+  - replacement material     battery_cycling    VOID                       VOID  VOID: battery_wear_per_start  (outside claimant count)
+      at: lead mines and smelters, battery plants, semi legs to the shop
+  - maintenance material     cold_start_wear    VOID                       VOID  VOID: engine_wear_per_start  (outside claimant count)
+      at: engine shop
+  - maintenance energy       alt_equipment_upkeep VOID                       VOID  VOID: alt_maint  (outside claimant count)
+      at: shop
+  - maintenance energy       failed_restart_trips VOID                       VOID  VOID: failed_start  (outside claimant count)
+      at: roadside service, tow
+  - body       body_load    driver_body_load   VOID                       VOID  VOID: body_load  (outside claimant count)
+      at: the driver in the sleeper
+  known gain   [90.48, 239.2]   known cost [6.032, 12.76]   known net [77.72, 233.2]
+  open         9 VOID adds (can only lower net) · 2 VOID removes (can only raise net)
+  possible     REVERSES · FALLS_SHORT · HOLDS
+  LEDGER       UNRESOLVED
+  claimant     net [81.34, 203.3] -> UNRESOLVED
+  flip         alt_equipment_made to REVERSES: line would need 77.72 MJ h^-1  = alt_embodied above 77.72 MJ h^-1 (other VOIDs at zero, constants at midpoints)
+  flip         alt_equipment_freight to REVERSES: line would need 77.72 MJ h^-1  = alt_freight above 77.72 MJ h^-1 (other VOIDs at zero, constants at midpoints)
+  flip         restart_energy to REVERSES: line would need 77.72 MJ h^-1  = start_energy above 777.2 MJ start^-1 (other VOIDs at zero, constants at midpoints)
+  flip         aftertreatment_reheat to REVERSES: line would need 77.72 MJ h^-1  = aftertreatment_reheat above 777.2 MJ start^-1 (other VOIDs at zero, constants at midpoints)
+  flip         battery_cycling to REVERSES: line would need 77.72 MJ h^-1  = battery_wear_per_start above 777.2 MJ start^-1 (other VOIDs at zero, constants at midpoints)
+  flip         cold_start_wear to REVERSES: line would need 77.72 MJ h^-1  = engine_wear_per_start above 777.2 MJ start^-1 (other VOIDs at zero, constants at midpoints)
+  flip         alt_equipment_upkeep to REVERSES: line would need 77.72 MJ h^-1  = alt_maint above 77.72 MJ h^-1 (other VOIDs at zero, constants at midpoints)
+  flip         failed_restart_trips to REVERSES: line would need 77.72 MJ h^-1  = failed_start above 77.72 MJ h^-1 (other VOIDs at zero, constants at midpoints)
+  flip         driver_body_load to REVERSES: line would need 77.72 MJ h^-1  = body_load above 77.72 MJ h^-1 (other VOIDs at zero, constants at midpoints)
+  CHAIN        BORROWS   terminal gap VOID   spend 1 over 6 nodes
+    T1_rest_saves_idle_fuel gap VOID? PROPOSED  ambient_F: claimed [-20, -20], demonstrated VOID
+    N_restart              gap VOID? PROPOSED  ambient_F: claimed [-20, -20], demonstrated VOID
+    N_battery              gap 1     PROPOSED  ambient_F: claimed [-20, -20], demonstrated [14, 120], uncovered 1.00
+    N_cab_safe_engine_off  gap VOID? PROPOSED  ambient_F: claimed [-20, -20], demonstrated VOID
+    N_alt_equipment        gap 0     OBSERVED  demonstrated: yes
+    N_idle_rate            gap 0     OBSERVED  demonstrated: yes
+  OVERALL      UNRESOLVED (chain BORROWS)
+
+CLAIM C2_nox_per_rest_hour  [NOx_hr g h^-1]
+  says         an engine-off rest hour cuts exhaust NOx
+  claimed      VOID
+  + use        emission     idle_nox_not_emitted VOID                       VOID  VOID: idle_nox
+      at: the rest stop air
+  - use        emission     restart_nox        VOID                       VOID  VOID: restart_nox_excess  (outside claimant count)
+      at: the rest stop air
+  - use        emission     heater_or_apu_nox  VOID                       VOID  VOID: heater_nox  (outside claimant count)
+      at: the rest stop air
+  known gain   0   known cost 0   known net 0
+  open         2 VOID adds (can only lower net) · 1 VOID removes (can only raise net)
+  possible     UNMEASURED_CLAIM
+  LEDGER       UNMEASURED_CLAIM
+  CHAIN        CONTRADICTED   terminal gap VOID   spend 0 over 3 nodes
+    T2_rest_cuts_nox       gap VOID? PROPOSED  demonstrated: void
+    N_restart_no_nox_penalty gap VOID? PROPOSED  demonstrated: void
+    N_idle_nox             gap VOID? PROPOSED  demonstrated: void
+    CONTRADICTED N_restart_no_nox_penalty
+  OVERALL      CONTRADICTED
+
+CLAIM C3_fuel_per_truck_year  [E_yr MJ yr^-1]
+  says         about 1,500 gal of diesel saved per truck per year
+  claimed      2.03e+05
+  + use        energy       annual_fuel_and_refinery_avoided VOID                       VOID  VOID: exempt_share
+      at: the truck and the refineries
+  - use        energy       annual_rest_hour_costs VOID                       VOID  VOID: annual_costs  (outside claimant count)
+      at: see E_hr ledger
+  known gain   0   known cost 0   known net 0
+  open         1 VOID adds (can only lower net) · 1 VOID removes (can only raise net)
+  possible     REVERSES · FALLS_SHORT · HOLDS
+  LEDGER       UNRESOLVED
+  claimant     net 0 -> UNRESOLVED
+  flip         annual_fuel_and_refinery_avoided up to the claim: line would need 2.03e+05 MJ yr^-1  = exempt_share below 0.08906 1 (other VOIDs at zero, constants at midpoints)
+  CHAIN        CONTRADICTED   terminal gap VOID   spend 1 over 8 nodes
+    T3_annual_saving_per_truck gap VOID? PROPOSED  demonstrated: void
+    N_rules_reach_every_idle_hour gap VOID? PROPOSED  demonstrated: void
+    T1_rest_saves_idle_fuel gap VOID? PROPOSED  ambient_F: claimed [-20, -20], demonstrated VOID
+    N_restart              gap VOID? PROPOSED  ambient_F: claimed [-20, -20], demonstrated VOID
+    N_battery              gap 1     PROPOSED  ambient_F: claimed [-20, -20], demonstrated [14, 120], uncovered 1.00
+    N_cab_safe_engine_off  gap VOID? PROPOSED  ambient_F: claimed [-20, -20], demonstrated VOID
+    N_alt_equipment        gap 0     OBSERVED  demonstrated: yes
+    N_idle_rate            gap 0     OBSERVED  demonstrated: yes
+    CONTRADICTED N_rules_reach_every_idle_hour
+  OVERALL      CONTRADICTED
+
+BOUNDARY       extraction 1 · refining 1 · manufacture 1 · transport 2 · use 9 · maintenance 3 · replacement 1 · body 1
+VOID variables (16), named, kept open:
+  aftertreatment_reheat          [MJ start^-1]  look: OEM thermal-management data; CARB / Dixit 2017 low-temperature duty
+  alt_embodied                   [MJ h^-1]  look: equipment LCA; service life records
+  alt_freight                    [MJ h^-1]  look: supply chain records
+  alt_maint                      [MJ h^-1]  look: fleet maintenance records
+  annual_costs                   [MJ yr^-1]  look: run the E_hr ledger per scenario, weight by the route's idle hours per ambient
+  battery_wear_per_start         [MJ start^-1]  look: BCI cycle-life data; battery LCA
+  body_load                      [MJ h^-1]  look: thermal physiology; driver field readings (owner channel: 105 F and -20 F cabs)
+  engine_wear_per_start          [MJ start^-1]  look: engine OEM wear studies; fleet maintenance records
+  exempt_share                   [1]  look: route log of idle hours by place and ambient, against ATRI 2024 Compendium of Idling Regulations and Cab Card, https://truckingresearch.org/wp-content/uploads/2024/09/2024-ATRI-IdlingCompendium-Sept.pdf (says to verify against the codes)
+  failed_start                   [MJ h^-1]  look: roadside service records by ambient
+  fuel_delivery                  [1]  look: GREET distribution stage; terminal and tanker-truck records
+  heater_nox                     [g h^-1]  look: heater / APU emission certifications
+  idle_nox                       [g h^-1]  look: EPA MOVES idle emission rates; in-use PEMS studies
+  restart_nox_excess             [g start^-1]  look: PEMS cold-start studies; Dixit 2017 data set
+  start_energy                   [MJ start^-1]  look: starter draw x crank time x recharge; OEM and fleet data
+  upstream_crude                 [1]  look: Argonne GREET well-to-pump, diesel pathway
+UNCHECKED (page not read this pass): starts_per_h
+FLAGS          none
+
+====================================================================================================
+
+FIX-CLAIM AUDIT  FC-ANTIIDLE-1  scenario=hot_105F_no_exemption
+fix            anti-idling rule for class 8 sleeper trucks (engine off during rest)
+unit           E_hr and NOx_hr: one engine-off rest hour of a class 8 sleeper cab; E_yr: one truck-year
+tolerances     terminal 0.20 · chain 0.15 per node (PROPOSED defaults, inverse knowledge tree)
+
+CLAIM C1_fuel_per_rest_hour  [E_hr MJ h^-1]
+  says         an engine-off rest hour saves the idle fuel (0.8 gal/h headline)
+  claimed      108.4
+  + use        energy       idle_fuel_not_burned [81.34, 203.3]             DERIVED
+      at: the truck at the rest stop
+  + refining   energy       refinery_energy_avoided [9.138, 35.88]             DERIVED  (outside claimant count)
+      at: refineries
+  + extraction energy       crude_upstream_avoided VOID                       VOID  VOID: upstream_crude  (outside claimant count)
+      at: oil fields, crude pipelines and tankers
+  + transport  energy       fuel_delivery_avoided VOID                       VOID  VOID: fuel_delivery  (outside claimant count)
+      at: product pipelines and tanker semis
+  - use        energy       cab_heat_or_cool_fuel [30.16, 79.74]             DERIVED  (outside claimant count)
+      at: the truck: bunk heater (cold) or APU (hot)
+  - manufacture energy       alt_equipment_made VOID                       VOID  VOID: alt_embodied  (outside claimant count)
+      at: equipment and battery makers
+  - transport  energy       alt_equipment_freight VOID                       VOID  VOID: alt_freight  (outside claimant count)
+      at: supply chain
+  - use        energy       restart_energy     VOID                       VOID  VOID: start_energy  (outside claimant count)
+      at: the truck at the rest stop
+  - use        energy       aftertreatment_reheat VOID                       VOID  VOID: aftertreatment_reheat  (outside claimant count)
+      at: the truck after restart
+  - replacement material     battery_cycling    VOID                       VOID  VOID: battery_wear_per_start  (outside claimant count)
+      at: lead mines and smelters, battery plants, semi legs to the shop
+  - maintenance material     cold_start_wear    VOID                       VOID  VOID: engine_wear_per_start  (outside claimant count)
+      at: engine shop
+  - maintenance energy       alt_equipment_upkeep VOID                       VOID  VOID: alt_maint  (outside claimant count)
+      at: shop
+  - maintenance energy       failed_restart_trips VOID                       VOID  VOID: failed_start  (outside claimant count)
+      at: roadside service, tow
+  - body       body_load    driver_body_load   VOID                       VOID  VOID: body_load  (outside claimant count)
+      at: the driver in the sleeper
+  known gain   [90.48, 239.2]   known cost [30.16, 79.74]   known net [10.73, 209.1]
+  open         9 VOID adds (can only lower net) · 2 VOID removes (can only raise net)
+  possible     REVERSES · FALLS_SHORT · HOLDS
+  LEDGER       UNRESOLVED
+  claimant     net [81.34, 203.3] -> UNRESOLVED
+  flip         alt_equipment_made to REVERSES: line would need 10.73 MJ h^-1  = alt_embodied above 10.73 MJ h^-1 (other VOIDs at zero, constants at midpoints)
+  flip         alt_equipment_freight to REVERSES: line would need 10.73 MJ h^-1  = alt_freight above 10.73 MJ h^-1 (other VOIDs at zero, constants at midpoints)
+  flip         restart_energy to REVERSES: line would need 10.73 MJ h^-1  = start_energy above 107.3 MJ start^-1 (other VOIDs at zero, constants at midpoints)
+  flip         aftertreatment_reheat to REVERSES: line would need 10.73 MJ h^-1  = aftertreatment_reheat above 107.3 MJ start^-1 (other VOIDs at zero, constants at midpoints)
+  flip         battery_cycling to REVERSES: line would need 10.73 MJ h^-1  = battery_wear_per_start above 107.3 MJ start^-1 (other VOIDs at zero, constants at midpoints)
+  flip         cold_start_wear to REVERSES: line would need 10.73 MJ h^-1  = engine_wear_per_start above 107.3 MJ start^-1 (other VOIDs at zero, constants at midpoints)
+  flip         alt_equipment_upkeep to REVERSES: line would need 10.73 MJ h^-1  = alt_maint above 10.73 MJ h^-1 (other VOIDs at zero, constants at midpoints)
+  flip         failed_restart_trips to REVERSES: line would need 10.73 MJ h^-1  = failed_start above 10.73 MJ h^-1 (other VOIDs at zero, constants at midpoints)
+  flip         driver_body_load to REVERSES: line would need 10.73 MJ h^-1  = body_load above 10.73 MJ h^-1 (other VOIDs at zero, constants at midpoints)
+  CHAIN        UNMEASURED   terminal gap VOID   spend 0 over 6 nodes
+    T1_rest_saves_idle_fuel gap VOID? PROPOSED  ambient_F: claimed [105, 105], demonstrated VOID
+    N_restart              gap VOID? PROPOSED  ambient_F: claimed [105, 105], demonstrated VOID
+    N_battery              gap 0     PROPOSED  ambient_F: claimed [105, 105], demonstrated [14, 120], uncovered 0.00
+    N_cab_safe_engine_off  gap VOID? PROPOSED  ambient_F: claimed [105, 105], demonstrated VOID
+    N_alt_equipment        gap 0     OBSERVED  demonstrated: yes
+    N_idle_rate            gap 0     OBSERVED  demonstrated: yes
+  OVERALL      UNRESOLVED (chain UNMEASURED)
+
+CLAIM C2_nox_per_rest_hour  [NOx_hr g h^-1]
+  says         an engine-off rest hour cuts exhaust NOx
+  claimed      VOID
+  + use        emission     idle_nox_not_emitted VOID                       VOID  VOID: idle_nox
+      at: the rest stop air
+  - use        emission     restart_nox        VOID                       VOID  VOID: restart_nox_excess  (outside claimant count)
+      at: the rest stop air
+  - use        emission     heater_or_apu_nox  VOID                       VOID  VOID: heater_nox  (outside claimant count)
+      at: the rest stop air
+  known gain   0   known cost 0   known net 0
+  open         2 VOID adds (can only lower net) · 1 VOID removes (can only raise net)
+  possible     UNMEASURED_CLAIM
+  LEDGER       UNMEASURED_CLAIM
+  CHAIN        CONTRADICTED   terminal gap VOID   spend 0 over 3 nodes
+    T2_rest_cuts_nox       gap VOID? PROPOSED  demonstrated: void
+    N_restart_no_nox_penalty gap VOID? PROPOSED  demonstrated: void
+    N_idle_nox             gap VOID? PROPOSED  demonstrated: void
+    CONTRADICTED N_restart_no_nox_penalty
+  OVERALL      CONTRADICTED
+
+CLAIM C3_fuel_per_truck_year  [E_yr MJ yr^-1]
+  says         about 1,500 gal of diesel saved per truck per year
+  claimed      2.03e+05
+  + use        energy       annual_fuel_and_refinery_avoided VOID                       VOID  VOID: exempt_share
+      at: the truck and the refineries
+  - use        energy       annual_rest_hour_costs VOID                       VOID  VOID: annual_costs  (outside claimant count)
+      at: see E_hr ledger
+  known gain   0   known cost 0   known net 0
+  open         1 VOID adds (can only lower net) · 1 VOID removes (can only raise net)
+  possible     REVERSES · FALLS_SHORT · HOLDS
+  LEDGER       UNRESOLVED
+  claimant     net 0 -> UNRESOLVED
+  flip         annual_fuel_and_refinery_avoided up to the claim: line would need 2.03e+05 MJ yr^-1  = exempt_share below 0.08906 1 (other VOIDs at zero, constants at midpoints)
+  CHAIN        CONTRADICTED   terminal gap VOID   spend 0 over 8 nodes
+    T3_annual_saving_per_truck gap VOID? PROPOSED  demonstrated: void
+    N_rules_reach_every_idle_hour gap VOID? PROPOSED  demonstrated: void
+    T1_rest_saves_idle_fuel gap VOID? PROPOSED  ambient_F: claimed [105, 105], demonstrated VOID
+    N_restart              gap VOID? PROPOSED  ambient_F: claimed [105, 105], demonstrated VOID
+    N_battery              gap 0     PROPOSED  ambient_F: claimed [105, 105], demonstrated [14, 120], uncovered 0.00
+    N_cab_safe_engine_off  gap VOID? PROPOSED  ambient_F: claimed [105, 105], demonstrated VOID
+    N_alt_equipment        gap 0     OBSERVED  demonstrated: yes
+    N_idle_rate            gap 0     OBSERVED  demonstrated: yes
+    CONTRADICTED N_rules_reach_every_idle_hour
+  OVERALL      CONTRADICTED
+
+BOUNDARY       extraction 1 · refining 1 · manufacture 1 · transport 2 · use 9 · maintenance 3 · replacement 1 · body 1
+VOID variables (16), named, kept open:
+  aftertreatment_reheat          [MJ start^-1]  look: OEM thermal-management data; CARB / Dixit 2017 low-temperature duty
+  alt_embodied                   [MJ h^-1]  look: equipment LCA; service life records
+  alt_freight                    [MJ h^-1]  look: supply chain records
+  alt_maint                      [MJ h^-1]  look: fleet maintenance records
+  annual_costs                   [MJ yr^-1]  look: run the E_hr ledger per scenario, weight by the route's idle hours per ambient
+  battery_wear_per_start         [MJ start^-1]  look: BCI cycle-life data; battery LCA
+  body_load                      [MJ h^-1]  look: thermal physiology; driver field readings (owner channel: 105 F and -20 F cabs)
+  engine_wear_per_start          [MJ start^-1]  look: engine OEM wear studies; fleet maintenance records
+  exempt_share                   [1]  look: route log of idle hours by place and ambient, against ATRI 2024 Compendium of Idling Regulations and Cab Card, https://truckingresearch.org/wp-content/uploads/2024/09/2024-ATRI-IdlingCompendium-Sept.pdf (says to verify against the codes)
+  failed_start                   [MJ h^-1]  look: roadside service records by ambient
+  fuel_delivery                  [1]  look: GREET distribution stage; terminal and tanker-truck records
+  heater_nox                     [g h^-1]  look: heater / APU emission certifications
+  idle_nox                       [g h^-1]  look: EPA MOVES idle emission rates; in-use PEMS studies
+  restart_nox_excess             [g start^-1]  look: PEMS cold-start studies; Dixit 2017 data set
+  start_energy                   [MJ start^-1]  look: starter draw x crank time x recharge; OEM and fleet data
+  upstream_crude                 [1]  look: Argonne GREET well-to-pump, diesel pathway
+UNCHECKED (page not read this pass): starts_per_h
+FLAGS          none

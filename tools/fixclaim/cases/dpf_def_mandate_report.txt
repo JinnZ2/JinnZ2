@@ -1,0 +1,374 @@
+FIX-CLAIM AUDIT  FC-DPFDEF-1  scenario=base
+fix            DPF + SCR/DEF mandate for heavy trucks (EPA 2007 PM, 2010 NOx standards)
+unit           1,000 bhp-hr of engine work, class 8 diesel truck
+tolerances     terminal 0.20 · chain 0.15 per node (PROPOSED defaults, inverse knowledge tree)
+
+CLAIM C1_pm_cut  [PM g FU^-1]
+  says         PM cut 90% (0.1 -> 0.01 g/bhp-hr)
+  claimed      90
+  + use        emission     tailpipe_pm_cut    90                         DERIVED
+      at: roadside air
+  + use        emission     prior_inuse_pm_above_std VOID                       VOID  VOID: pm_prior_inuse_excess  (outside claimant count)
+      at: roadside air
+  - use        emission     inuse_pm_above_cert VOID                       VOID  VOID: pm_inuse_excess  (outside claimant count)
+      at: roadside air
+  - extraction emission     pgm_smelter_pm     VOID                       VOID  VOID: catalyst_share, pm_per_g_pgm  (outside claimant count)
+      at: Bushveld, Norilsk, Great Dyke, Stillwater
+  - manufacture emission     def_plant_pm       VOID                       VOID  VOID: pm_upstream_def  (outside claimant count)
+      at: ammonia/urea plants
+  known gain   90   known cost 0   known net 90
+  open         3 VOID adds (can only lower net) · 1 VOID removes (can only raise net)
+  possible     REVERSES · FALLS_SHORT · HOLDS
+  LEDGER       UNRESOLVED
+  claimant     net 90 -> HOLDS
+  flip         inuse_pm_above_cert to REVERSES: line would need 90 g FU^-1  = pm_inuse_excess above 90 g FU^-1 (other VOIDs at zero, constants at midpoints)
+  flip         pgm_smelter_pm to REVERSES: line would need 90 g FU^-1
+  flip         def_plant_pm to REVERSES: line would need 90 g FU^-1  = pm_upstream_def above 90 g FU^-1 (other VOIDs at zero, constants at midpoints)
+  energy price [0.09104, 0.3996] MJ g^-1 (known energy lines serving this claim; open adds 8, open removes 1)
+  CHAIN        UNMEASURED   terminal gap VOID   spend 0 over 5 nodes
+    T_pm                   gap VOID? PROPOSED  ambient_F: claimed [-30, 110], demonstrated VOID
+    N_pgm_supply           gap 0     OBSERVED  demonstrated: yes
+    N_ulsd                 gap 0     OBSERVED  demonstrated: yes
+    N_regen_works          gap 0     OBSERVED  demonstrated: yes
+    N_dpf_traps            gap 0     OBSERVED  demonstrated: yes
+  OVERALL      UNRESOLVED (chain UNMEASURED)
+
+CLAIM C2_nox_cut  [NOx g FU^-1]
+  says         NOx cut 95% (to 0.20 g/bhp-hr)
+  claimed      3800
+  + use        emission     tailpipe_nox_cut   3800                       DERIVED
+      at: roadside air
+  + use        emission     prior_inuse_nox_above_std VOID                       VOID  VOID: nox_prior_inuse_excess  (outside claimant count)
+      at: roadside air
+  - use        emission     inuse_nox_above_cert VOID                       VOID  VOID: nox_inuse_excess  (outside claimant count)
+      at: roadside air on low-temperature duty
+  - manufacture emission     upstream_nox       VOID                       VOID  VOID: nox_upstream  (outside claimant count)
+      at: ammonia/urea plants, smelters, freight
+  known gain   3800   known cost 0   known net 3800
+  open         2 VOID adds (can only lower net) · 1 VOID removes (can only raise net)
+  possible     REVERSES · FALLS_SHORT · HOLDS
+  LEDGER       UNRESOLVED
+  claimant     net 3800 -> HOLDS
+  flip         inuse_nox_above_cert to REVERSES: line would need 3800 g FU^-1  = nox_inuse_excess above 3.8 g bhphr^-1 (other VOIDs at zero, constants at midpoints)
+  flip         upstream_nox to REVERSES: line would need 3800 g FU^-1  = nox_upstream above 3800 g FU^-1 (other VOIDs at zero, constants at midpoints)
+  energy price [0.00577, 0.02086] MJ g^-1 (known energy lines serving this claim; open adds 9, open removes 2)
+  CHAIN        BORROWS   terminal gap 0.3103   spend 0.3103 over 3 nodes
+    T_nox                  gap 0.3103 PROPOSED  exhaust_C: claimed [20, 600], demonstrated [200, 600], uncovered 0.31
+    N_def_supply           gap VOID? PROPOSED  ambient_F: claimed [-30, 110], demonstrated VOID
+    N_scr_window           gap 0     OBSERVED  demonstrated: yes
+  OVERALL      UNRESOLVED (chain BORROWS)
+
+ENERGY LEDGER E [MJ FU^-1] (no claim on it; counted so nothing moves unseen)
+  - use        energy       regen_fuel         [7.366, 30.57]             DERIVED
+      at: the truck (active DPF regeneration)
+  - refining   energy       regen_refinery     [0.8276, 5.394]            DERIVED
+      at: refineries
+  - use        energy       backpressure_fuel  VOID                       VOID  VOID: backpressure_penalty
+      at: the truck
+  + use        energy       scr_tuning_saving  VOID                       VOID  VOID: scr_tuning_gain
+      at: the truck
+  - manufacture energy       def_ammonia_and_urea [21.94, 79.27]             PROPOSED
+      at: ammonia/urea plants (natural gas)
+  - manufacture material     def_containers_water VOID                       VOID  VOID: def_containers
+      at: DEF blenders
+  - transport  energy       def_freight        VOID                       VOID  VOID: def_freight
+      at: highways and rail
+  - extraction material     pgm_mined_refined  VOID                       VOID  VOID: catalyst_share
+      at: Bushveld (South Africa), Norilsk (Russia), Great Dyke (Zimbabwe), Stillwater MT; see PGM ledger
+  + extraction material     pgm_recycled_credit VOID                       VOID  VOID: catalyst_share, pgm_recovery
+      at: catalyst recyclers
+  - transport  energy       pgm_freight        VOID                       VOID  VOID: pgm_freight
+      at: global
+  - manufacture material     substrates_made    VOID                       VOID  VOID: catalyst_share, substrate_energy
+      at: ceramic substrate plants
+  - replacement energy       catalyst_replacement_service VOID                       VOID  VOID: replacement_service
+      at: engine shop
+  - maintenance energy       dpf_ash_cleaning   VOID                       VOID  VOID: ash_clean
+      at: shop cleaning ovens
+  - body       body_load    mine_crew_body_load VOID                       VOID  VOID: mine_body_load
+      at: PGM mine and smelter crews
+  - body       body_load    shop_driver_body_load VOID                       VOID  VOID: shop_body_load
+      at: drivers and technicians
+  known removed 0   known added [30.13, 115.2]   open adds 10 · open removes 2
+
+MATERIAL LEDGER PGM [g FU^-1] (no claim on it; counted so nothing moves unseen)
+  - extraction material     pgm_in_catalysts   VOID                       VOID  VOID: catalyst_share
+      at: USGS Mineral Commodity Summaries 2026, platinum-group metals: 2025 mine output Pt SA 120,000 kg of 170,000 world (~71%), Russia 20,000; Pd Russia 84,000 of 190,000 (~44%), SA 70,000; US 1,800 kg Pt, 6,200 kg Pd, one company in Montana (https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf)
+  known removed 0   known added 0   open adds 1 · open removes 0
+
+BOUNDARY       extraction 4 · refining 1 · manufacture 5 · transport 2 · use 9 · maintenance 1 · replacement 1 · body 2
+VOID variables (19), named, kept open:
+  ash_clean                      [MJ FU^-1]  look: shop records; cleaning-oven energy
+  backpressure_penalty           [1]  look: OEM data; ICCT 2014 notes backpressure must be reduced for efficiency but gives no figure
+  catalyst_share                 [truck FU^-1]  look: OEM useful life and warranty; replacement records
+  def_containers                 [MJ FU^-1]  look: packaging LCA; blender records
+  def_freight                    [MJ FU^-1]  look: DEF distributor logistics; GREET urea pathway
+  mine_body_load                 [MJ FU^-1]  look: MSHA-equivalent records SA/Russia; mine labor hours per kg PGM
+  nox_inuse_excess               [g bhphr^-1]  look: in-use PEMS by duty cycle (Dixit 2017 for low-load drayage)
+  nox_prior_inuse_excess         [g FU^-1]  look: older in-use PEMS studies
+  nox_upstream                   [g FU^-1]  look: plant emission inventories
+  pgm_freight                    [MJ FU^-1]  look: PGM producer annual reports; IPA LCA transport stage
+  pgm_recovery                   [1]  look: IPA recycling data; catalyst recycler records
+  pm_inuse_excess                [g FU^-1]  look: in-use PEMS studies; EPA in-use compliance data
+  pm_per_g_pgm                   [1]  look: IPA LCA 3 full report; national pollutant inventories SA/Russia
+  pm_prior_inuse_excess          [g FU^-1]  look: older in-use PEMS studies
+  pm_upstream_def                [g FU^-1]  look: ammonia plant emission inventories
+  replacement_service            [MJ FU^-1]  look: fleet replacement records
+  scr_tuning_gain                [1]  look: ICCT 2014 SuperTruck (direction stated, no figure); OEM calibration data
+  shop_body_load                 [MJ FU^-1]  look: shop and driver field readings
+  substrate_energy               [MJ truck^-1]  look: substrate maker LCA; not found 2026-12-19
+UNCHECKED (page not read this pass): def_density
+FLAGS
+  EXTERNALIZED               C1_pm_cut                claimant count reaches HOLDS; whole boundary REVERSES/FALLS_SHORT/HOLDS
+  EXTERNALIZED               C2_nox_cut               claimant count reaches HOLDS; whole boundary REVERSES/FALLS_SHORT/HOLDS
+
+====================================================================================================
+
+FIX-CLAIM AUDIT  FC-DPFDEF-1  scenario=era_2007_regen_every_500mi
+fix            DPF + SCR/DEF mandate for heavy trucks (EPA 2007 PM, 2010 NOx standards)
+unit           1,000 bhp-hr of engine work, class 8 diesel truck
+tolerances     terminal 0.20 · chain 0.15 per node (PROPOSED defaults, inverse knowledge tree)
+
+CLAIM C1_pm_cut  [PM g FU^-1]
+  says         PM cut 90% (0.1 -> 0.01 g/bhp-hr)
+  claimed      90
+  + use        emission     tailpipe_pm_cut    90                         DERIVED
+      at: roadside air
+  + use        emission     prior_inuse_pm_above_std VOID                       VOID  VOID: pm_prior_inuse_excess  (outside claimant count)
+      at: roadside air
+  - use        emission     inuse_pm_above_cert VOID                       VOID  VOID: pm_inuse_excess  (outside claimant count)
+      at: roadside air
+  - extraction emission     pgm_smelter_pm     VOID                       VOID  VOID: catalyst_share, pm_per_g_pgm  (outside claimant count)
+      at: Bushveld, Norilsk, Great Dyke, Stillwater
+  - manufacture emission     def_plant_pm       VOID                       VOID  VOID: pm_upstream_def  (outside claimant count)
+      at: ammonia/urea plants
+  known gain   90   known cost 0   known net 90
+  open         3 VOID adds (can only lower net) · 1 VOID removes (can only raise net)
+  possible     REVERSES · FALLS_SHORT · HOLDS
+  LEDGER       UNRESOLVED
+  claimant     net 90 -> HOLDS
+  flip         inuse_pm_above_cert to REVERSES: line would need 90 g FU^-1  = pm_inuse_excess above 90 g FU^-1 (other VOIDs at zero, constants at midpoints)
+  flip         pgm_smelter_pm to REVERSES: line would need 90 g FU^-1
+  flip         def_plant_pm to REVERSES: line would need 90 g FU^-1  = pm_upstream_def above 90 g FU^-1 (other VOIDs at zero, constants at midpoints)
+  energy price [1.457, 1.998] MJ g^-1 (known energy lines serving this claim; open adds 8, open removes 1)
+  CHAIN        UNMEASURED   terminal gap VOID   spend 0 over 5 nodes
+    T_pm                   gap VOID? PROPOSED  ambient_F: claimed [-30, 110], demonstrated VOID
+    N_pgm_supply           gap 0     OBSERVED  demonstrated: yes
+    N_ulsd                 gap 0     OBSERVED  demonstrated: yes
+    N_regen_works          gap 0     OBSERVED  demonstrated: yes
+    N_dpf_traps            gap 0     OBSERVED  demonstrated: yes
+  OVERALL      UNRESOLVED (chain UNMEASURED)
+
+CLAIM C2_nox_cut  [NOx g FU^-1]
+  says         NOx cut 95% (to 0.20 g/bhp-hr)
+  claimed      3800
+  + use        emission     tailpipe_nox_cut   3800                       DERIVED
+      at: roadside air
+  + use        emission     prior_inuse_nox_above_std VOID                       VOID  VOID: nox_prior_inuse_excess  (outside claimant count)
+      at: roadside air
+  - use        emission     inuse_nox_above_cert VOID                       VOID  VOID: nox_inuse_excess  (outside claimant count)
+      at: roadside air on low-temperature duty
+  - manufacture emission     upstream_nox       VOID                       VOID  VOID: nox_upstream  (outside claimant count)
+      at: ammonia/urea plants, smelters, freight
+  known gain   3800   known cost 0   known net 3800
+  open         2 VOID adds (can only lower net) · 1 VOID removes (can only raise net)
+  possible     REVERSES · FALLS_SHORT · HOLDS
+  LEDGER       UNRESOLVED
+  claimant     net 3800 -> HOLDS
+  flip         inuse_nox_above_cert to REVERSES: line would need 3800 g FU^-1  = nox_inuse_excess above 3.8 g bhphr^-1 (other VOIDs at zero, constants at midpoints)
+  flip         upstream_nox to REVERSES: line would need 3800 g FU^-1  = nox_upstream above 3800 g FU^-1 (other VOIDs at zero, constants at midpoints)
+  energy price [0.00577, 0.02086] MJ g^-1 (known energy lines serving this claim; open adds 9, open removes 2)
+  CHAIN        BORROWS   terminal gap 0.3103   spend 0.3103 over 3 nodes
+    T_nox                  gap 0.3103 PROPOSED  exhaust_C: claimed [20, 600], demonstrated [200, 600], uncovered 0.31
+    N_def_supply           gap VOID? PROPOSED  ambient_F: claimed [-30, 110], demonstrated VOID
+    N_scr_window           gap 0     OBSERVED  demonstrated: yes
+  OVERALL      UNRESOLVED (chain BORROWS)
+
+ENERGY LEDGER E [MJ FU^-1] (no claim on it; counted so nothing moves unseen)
+  - use        energy       regen_fuel         [117.9, 152.8]             DERIVED
+      at: the truck (active DPF regeneration)
+  - refining   energy       regen_refinery     [13.24, 26.97]             DERIVED
+      at: refineries
+  - use        energy       backpressure_fuel  VOID                       VOID  VOID: backpressure_penalty
+      at: the truck
+  + use        energy       scr_tuning_saving  VOID                       VOID  VOID: scr_tuning_gain
+      at: the truck
+  - manufacture energy       def_ammonia_and_urea [21.94, 79.27]             PROPOSED
+      at: ammonia/urea plants (natural gas)
+  - manufacture material     def_containers_water VOID                       VOID  VOID: def_containers
+      at: DEF blenders
+  - transport  energy       def_freight        VOID                       VOID  VOID: def_freight
+      at: highways and rail
+  - extraction material     pgm_mined_refined  VOID                       VOID  VOID: catalyst_share
+      at: Bushveld (South Africa), Norilsk (Russia), Great Dyke (Zimbabwe), Stillwater MT; see PGM ledger
+  + extraction material     pgm_recycled_credit VOID                       VOID  VOID: catalyst_share, pgm_recovery
+      at: catalyst recyclers
+  - transport  energy       pgm_freight        VOID                       VOID  VOID: pgm_freight
+      at: global
+  - manufacture material     substrates_made    VOID                       VOID  VOID: catalyst_share, substrate_energy
+      at: ceramic substrate plants
+  - replacement energy       catalyst_replacement_service VOID                       VOID  VOID: replacement_service
+      at: engine shop
+  - maintenance energy       dpf_ash_cleaning   VOID                       VOID  VOID: ash_clean
+      at: shop cleaning ovens
+  - body       body_load    mine_crew_body_load VOID                       VOID  VOID: mine_body_load
+      at: PGM mine and smelter crews
+  - body       body_load    shop_driver_body_load VOID                       VOID  VOID: shop_body_load
+      at: drivers and technicians
+  known removed 0   known added [153, 259.1]   open adds 10 · open removes 2
+
+MATERIAL LEDGER PGM [g FU^-1] (no claim on it; counted so nothing moves unseen)
+  - extraction material     pgm_in_catalysts   VOID                       VOID  VOID: catalyst_share
+      at: USGS Mineral Commodity Summaries 2026, platinum-group metals: 2025 mine output Pt SA 120,000 kg of 170,000 world (~71%), Russia 20,000; Pd Russia 84,000 of 190,000 (~44%), SA 70,000; US 1,800 kg Pt, 6,200 kg Pd, one company in Montana (https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf)
+  known removed 0   known added 0   open adds 1 · open removes 0
+
+BOUNDARY       extraction 4 · refining 1 · manufacture 5 · transport 2 · use 9 · maintenance 1 · replacement 1 · body 2
+VOID variables (19), named, kept open:
+  ash_clean                      [MJ FU^-1]  look: shop records; cleaning-oven energy
+  backpressure_penalty           [1]  look: OEM data; ICCT 2014 notes backpressure must be reduced for efficiency but gives no figure
+  catalyst_share                 [truck FU^-1]  look: OEM useful life and warranty; replacement records
+  def_containers                 [MJ FU^-1]  look: packaging LCA; blender records
+  def_freight                    [MJ FU^-1]  look: DEF distributor logistics; GREET urea pathway
+  mine_body_load                 [MJ FU^-1]  look: MSHA-equivalent records SA/Russia; mine labor hours per kg PGM
+  nox_inuse_excess               [g bhphr^-1]  look: in-use PEMS by duty cycle (Dixit 2017 for low-load drayage)
+  nox_prior_inuse_excess         [g FU^-1]  look: older in-use PEMS studies
+  nox_upstream                   [g FU^-1]  look: plant emission inventories
+  pgm_freight                    [MJ FU^-1]  look: PGM producer annual reports; IPA LCA transport stage
+  pgm_recovery                   [1]  look: IPA recycling data; catalyst recycler records
+  pm_inuse_excess                [g FU^-1]  look: in-use PEMS studies; EPA in-use compliance data
+  pm_per_g_pgm                   [1]  look: IPA LCA 3 full report; national pollutant inventories SA/Russia
+  pm_prior_inuse_excess          [g FU^-1]  look: older in-use PEMS studies
+  pm_upstream_def                [g FU^-1]  look: ammonia plant emission inventories
+  replacement_service            [MJ FU^-1]  look: fleet replacement records
+  scr_tuning_gain                [1]  look: ICCT 2014 SuperTruck (direction stated, no figure); OEM calibration data
+  shop_body_load                 [MJ FU^-1]  look: shop and driver field readings
+  substrate_energy               [MJ truck^-1]  look: substrate maker LCA; not found 2026-12-19
+UNCHECKED (page not read this pass): def_density
+FLAGS
+  EXTERNALIZED               C1_pm_cut                claimant count reaches HOLDS; whole boundary REVERSES/FALLS_SHORT/HOLDS
+  EXTERNALIZED               C2_nox_cut               claimant count reaches HOLDS; whole boundary REVERSES/FALLS_SHORT/HOLDS
+
+====================================================================================================
+
+FIX-CLAIM AUDIT  FC-DPFDEF-1  scenario=low_exhaust_temp_duty
+fix            DPF + SCR/DEF mandate for heavy trucks (EPA 2007 PM, 2010 NOx standards)
+unit           1,000 bhp-hr of engine work, class 8 diesel truck
+tolerances     terminal 0.20 · chain 0.15 per node (PROPOSED defaults, inverse knowledge tree)
+
+CLAIM C1_pm_cut  [PM g FU^-1]
+  says         PM cut 90% (0.1 -> 0.01 g/bhp-hr)
+  claimed      90
+  + use        emission     tailpipe_pm_cut    90                         DERIVED
+      at: roadside air
+  + use        emission     prior_inuse_pm_above_std VOID                       VOID  VOID: pm_prior_inuse_excess  (outside claimant count)
+      at: roadside air
+  - use        emission     inuse_pm_above_cert VOID                       VOID  VOID: pm_inuse_excess  (outside claimant count)
+      at: roadside air
+  - extraction emission     pgm_smelter_pm     VOID                       VOID  VOID: catalyst_share, pm_per_g_pgm  (outside claimant count)
+      at: Bushveld, Norilsk, Great Dyke, Stillwater
+  - manufacture emission     def_plant_pm       VOID                       VOID  VOID: pm_upstream_def  (outside claimant count)
+      at: ammonia/urea plants
+  known gain   90   known cost 0   known net 90
+  open         3 VOID adds (can only lower net) · 1 VOID removes (can only raise net)
+  possible     REVERSES · FALLS_SHORT · HOLDS
+  LEDGER       UNRESOLVED
+  claimant     net 90 -> HOLDS
+  flip         inuse_pm_above_cert to REVERSES: line would need 90 g FU^-1  = pm_inuse_excess above 90 g FU^-1 (other VOIDs at zero, constants at midpoints)
+  flip         pgm_smelter_pm to REVERSES: line would need 90 g FU^-1
+  flip         def_plant_pm to REVERSES: line would need 90 g FU^-1  = pm_upstream_def above 90 g FU^-1 (other VOIDs at zero, constants at midpoints)
+  energy price [0.09104, 0.3996] MJ g^-1 (known energy lines serving this claim; open adds 8, open removes 1)
+  CHAIN        UNMEASURED   terminal gap VOID   spend 0 over 5 nodes
+    T_pm                   gap VOID? PROPOSED  ambient_F: claimed [-30, 110], demonstrated VOID
+    N_pgm_supply           gap 0     OBSERVED  demonstrated: yes
+    N_ulsd                 gap 0     OBSERVED  demonstrated: yes
+    N_regen_works          gap 0     OBSERVED  demonstrated: yes
+    N_dpf_traps            gap 0     OBSERVED  demonstrated: yes
+  OVERALL      UNRESOLVED (chain UNMEASURED)
+
+CLAIM C2_nox_cut  [NOx g FU^-1]
+  says         NOx cut 95% (to 0.20 g/bhp-hr)
+  claimed      3800
+  + use        emission     tailpipe_nox_cut   3800                       DERIVED
+      at: roadside air
+  + use        emission     prior_inuse_nox_above_std VOID                       VOID  VOID: nox_prior_inuse_excess  (outside claimant count)
+      at: roadside air
+  - use        emission     inuse_nox_above_cert 1600                       DERIVED  (outside claimant count)
+      at: roadside air on low-temperature duty
+  - manufacture emission     upstream_nox       VOID                       VOID  VOID: nox_upstream  (outside claimant count)
+      at: ammonia/urea plants, smelters, freight
+  known gain   3800   known cost 1600   known net 2200
+  open         1 VOID adds (can only lower net) · 1 VOID removes (can only raise net)
+  possible     REVERSES · FALLS_SHORT · HOLDS
+  LEDGER       UNRESOLVED
+  claimant     net 3800 -> HOLDS
+  flip         upstream_nox to REVERSES: line would need 2200 g FU^-1  = nox_upstream above 2200 g FU^-1 (other VOIDs at zero, constants at midpoints)
+  flip         prior_inuse_nox_above_std up to the claim: line would need 1600 g FU^-1  = nox_prior_inuse_excess above 1600 g FU^-1 (other VOIDs at zero, constants at midpoints)
+  energy price [0.00577, 0.02086] MJ g^-1 (known energy lines serving this claim; open adds 9, open removes 2)
+  CHAIN        BORROWS   terminal gap 0.3103   spend 0.3103 over 3 nodes
+    T_nox                  gap 0.3103 PROPOSED  exhaust_C: claimed [20, 600], demonstrated [200, 600], uncovered 0.31
+    N_def_supply           gap VOID? PROPOSED  ambient_F: claimed [-30, 110], demonstrated VOID
+    N_scr_window           gap 0     OBSERVED  demonstrated: yes
+  OVERALL      UNRESOLVED (chain BORROWS)
+
+ENERGY LEDGER E [MJ FU^-1] (no claim on it; counted so nothing moves unseen)
+  - use        energy       regen_fuel         [7.366, 30.57]             DERIVED
+      at: the truck (active DPF regeneration)
+  - refining   energy       regen_refinery     [0.8276, 5.394]            DERIVED
+      at: refineries
+  - use        energy       backpressure_fuel  VOID                       VOID  VOID: backpressure_penalty
+      at: the truck
+  + use        energy       scr_tuning_saving  VOID                       VOID  VOID: scr_tuning_gain
+      at: the truck
+  - manufacture energy       def_ammonia_and_urea [21.94, 79.27]             PROPOSED
+      at: ammonia/urea plants (natural gas)
+  - manufacture material     def_containers_water VOID                       VOID  VOID: def_containers
+      at: DEF blenders
+  - transport  energy       def_freight        VOID                       VOID  VOID: def_freight
+      at: highways and rail
+  - extraction material     pgm_mined_refined  VOID                       VOID  VOID: catalyst_share
+      at: Bushveld (South Africa), Norilsk (Russia), Great Dyke (Zimbabwe), Stillwater MT; see PGM ledger
+  + extraction material     pgm_recycled_credit VOID                       VOID  VOID: catalyst_share, pgm_recovery
+      at: catalyst recyclers
+  - transport  energy       pgm_freight        VOID                       VOID  VOID: pgm_freight
+      at: global
+  - manufacture material     substrates_made    VOID                       VOID  VOID: catalyst_share, substrate_energy
+      at: ceramic substrate plants
+  - replacement energy       catalyst_replacement_service VOID                       VOID  VOID: replacement_service
+      at: engine shop
+  - maintenance energy       dpf_ash_cleaning   VOID                       VOID  VOID: ash_clean
+      at: shop cleaning ovens
+  - body       body_load    mine_crew_body_load VOID                       VOID  VOID: mine_body_load
+      at: PGM mine and smelter crews
+  - body       body_load    shop_driver_body_load VOID                       VOID  VOID: shop_body_load
+      at: drivers and technicians
+  known removed 0   known added [30.13, 115.2]   open adds 10 · open removes 2
+
+MATERIAL LEDGER PGM [g FU^-1] (no claim on it; counted so nothing moves unseen)
+  - extraction material     pgm_in_catalysts   VOID                       VOID  VOID: catalyst_share
+      at: USGS Mineral Commodity Summaries 2026, platinum-group metals: 2025 mine output Pt SA 120,000 kg of 170,000 world (~71%), Russia 20,000; Pd Russia 84,000 of 190,000 (~44%), SA 70,000; US 1,800 kg Pt, 6,200 kg Pd, one company in Montana (https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf)
+  known removed 0   known added 0   open adds 1 · open removes 0
+
+BOUNDARY       extraction 4 · refining 1 · manufacture 5 · transport 2 · use 9 · maintenance 1 · replacement 1 · body 2
+VOID variables (18), named, kept open:
+  ash_clean                      [MJ FU^-1]  look: shop records; cleaning-oven energy
+  backpressure_penalty           [1]  look: OEM data; ICCT 2014 notes backpressure must be reduced for efficiency but gives no figure
+  catalyst_share                 [truck FU^-1]  look: OEM useful life and warranty; replacement records
+  def_containers                 [MJ FU^-1]  look: packaging LCA; blender records
+  def_freight                    [MJ FU^-1]  look: DEF distributor logistics; GREET urea pathway
+  mine_body_load                 [MJ FU^-1]  look: MSHA-equivalent records SA/Russia; mine labor hours per kg PGM
+  nox_prior_inuse_excess         [g FU^-1]  look: older in-use PEMS studies
+  nox_upstream                   [g FU^-1]  look: plant emission inventories
+  pgm_freight                    [MJ FU^-1]  look: PGM producer annual reports; IPA LCA transport stage
+  pgm_recovery                   [1]  look: IPA recycling data; catalyst recycler records
+  pm_inuse_excess                [g FU^-1]  look: in-use PEMS studies; EPA in-use compliance data
+  pm_per_g_pgm                   [1]  look: IPA LCA 3 full report; national pollutant inventories SA/Russia
+  pm_prior_inuse_excess          [g FU^-1]  look: older in-use PEMS studies
+  pm_upstream_def                [g FU^-1]  look: ammonia plant emission inventories
+  replacement_service            [MJ FU^-1]  look: fleet replacement records
+  scr_tuning_gain                [1]  look: ICCT 2014 SuperTruck (direction stated, no figure); OEM calibration data
+  shop_body_load                 [MJ FU^-1]  look: shop and driver field readings
+  substrate_energy               [MJ truck^-1]  look: substrate maker LCA; not found 2026-12-19
+UNCHECKED (page not read this pass): def_density
+FLAGS
+  EXTERNALIZED               C1_pm_cut                claimant count reaches HOLDS; whole boundary REVERSES/FALLS_SHORT/HOLDS
+  EXTERNALIZED               C2_nox_cut               claimant count reaches HOLDS; whole boundary REVERSES/FALLS_SHORT/HOLDS
