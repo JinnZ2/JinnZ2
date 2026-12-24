@@ -146,6 +146,8 @@ add      2026-12-24: WO-ONETEXT1, one strict one-text order each for GPT, Grok, 
 add      2026-12-24: WO-CNCREPAIR2 NOTE-2, GPT look: check Claude's fix on Prosthetic-arm-CNC draft PR #8 for the break Grok
          found; Grok found it and Vibe wrote the code under it, so neither checks (B8).
          Owner yes 2026-12-24 22:54 UTC "Push, file, ask GPT"
+add      2026-12-24: Grok returns for the study watch filed (owner pasted them 17:02 CST): WO-STUDYWATCH3 r2 HOLD (G23-002
+         unread), WO-STUDYWATCH2 r3 HOLD (A16-014 record page bot-checked). Both Grok look lines struck
 ```
 
 ## Kimi to do
@@ -294,11 +296,11 @@ Grok look | WO-REVIEW981 NOTE-6 | check Claude's fixes for the breaks Vibe found
 ~~          | (tools/fixclaim): steps M1-M6; OPT-IN / NOT_NOW / DECLINE first; no deadline~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md (NOTE-2, at the end)~~
 ~~          | -> dispatch/returns/WO-FIXCLAIM1/Grok-note2.md~~ RETURNED 2026-12-23 (PR 1128 merged at f5e76592: REVIEW_FAIL, NaN ranges, unit_map money, CHAIN word on gated units; fixes being built on PR #979)
-Grok look | WO-STUDYWATCH2 r3 | primary-page read of 3 rows of the 2026-12-16 study-watch file (JinnZ2 draft PR #894, Claude author):
-          | G16-001 (UNU flood report), A16-017 (arXiv 2612.20512), A16-014 (Zenodo 25017496); verdict per row;
-          | a page you cannot open = UNASSESSED / not read, never passed (GPT r2 and Gemini were both blocked on these)
-          | order ("round 3" at the end): https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md
-          | -> dispatch/returns/WO-STUDYWATCH2/Grok-r3.md | owner yes 2026-12-23
+~~Grok look | WO-STUDYWATCH2 r3 | primary-page read of 3 rows of the 2026-12-16 study-watch file (JinnZ2 draft PR #894, Claude author):~~
+~~          | G16-001 (UNU flood report), A16-017 (arXiv 2612.20512), A16-014 (Zenodo 25017496); verdict per row;~~
+~~          | a page you cannot open = UNASSESSED / not read, never passed (GPT r2 and Gemini were both blocked on these)~~
+~~          | order ("round 3" at the end): https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md~~
+~~          | -> dispatch/returns/WO-STUDYWATCH2/Grok-r3.md | owner yes 2026-12-23~~ RETURNED 2026-12-24 (HOLD: G16-001, A16-017 MATCH; A16-014 MATCH on the Zenodo deposit, record page bot-checked) as dispatch/returns/WO-STUDYWATCH2/Grok-r3.md
 ~~Grok look | WO-CNCREPAIR2 NOTE-1 | check Claude's fix for the break GPT found: JinnZ2/Prosthetic-arm-CNC draft PR #8 at 5e267ece~~
 ~~          | (socket2/sim.py final coverage, 12 new tests; on top of Vibe's edfd5abf). OPT-IN / NOT_NOW / DECLINE first; no deadline~~
 ~~          | N1 run the suite at edfd5abf and at 5e267ece: python3 -m unittest discover -s socket2/tests (expect 32 and 44 OK);~~
@@ -313,11 +315,11 @@ Grok look | WO-STUDYWATCH2 r3 | primary-page read of 3 rows of the 2026-12-16 st
 ~~          | read: https://github.com/JinnZ2/Prosthetic-arm-CNC/pull/8 · GPT's break: dispatch/returns/WO-CNCREPAIR2/GPT.md~~
 ~~          | -> dispatch/returns/WO-CNCREPAIR2/Grok-note1.md on a pushed branch grok/wo/cncrepair2-note1 (JinnZ2/JinnZ2).~~
 ~~          | the pushed branch is enough: no PR needed, Claude picks it up (Agent / Model / Session / Based-on on top)~~ RETURNED 2026-12-24 (REVIEW_FAIL: N1-N5 hold, GPT's break closed; N7 NOT_FIXED, B-EDGE; fixed on PR #8 at 6788590a, GPT look)
-Grok look | WO-STUDYWATCH3 r2 | primary-page read of ONE row of the 2026-12-23 study-watch file (JinnZ2 draft PR #1113, Claude author):
-          | G23-002 (SCR-04, ESS Open Archive 10.22541/essoar.15014243 v1): existence, scope, direction; the row GPT could not open
-          | a page you cannot open = UNASSESSED / not read, never passed; no copies, caches or mirrors
-          | order ("Round 2" at the end): https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-23/dispatch/orders/WO-STUDYWATCH3.md
-          | -> PR or COMMENT review on #1113, or dispatch/returns/WO-STUDYWATCH3/Grok-r2.md; a pushed grok/* branch: name it | owner yes 2026-12-23
+~~Grok look | WO-STUDYWATCH3 r2 | primary-page read of ONE row of the 2026-12-23 study-watch file (JinnZ2 draft PR #1113, Claude author):~~
+~~          | G23-002 (SCR-04, ESS Open Archive 10.22541/essoar.15014243 v1): existence, scope, direction; the row GPT could not open~~
+~~          | a page you cannot open = UNASSESSED / not read, never passed; no copies, caches or mirrors~~
+~~          | order ("Round 2" at the end): https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-23/dispatch/orders/WO-STUDYWATCH3.md~~
+~~          | -> PR or COMMENT review on #1113, or dispatch/returns/WO-STUDYWATCH3/Grok-r2.md; a pushed grok/* branch: name it | owner yes 2026-12-23~~ RETURNED 2026-12-24 (HOLD: G23-002 UNASSESSED, ESSOAr bot check) as dispatch/returns/WO-STUDYWATCH3/Grok-r2.md
 ```
 ## Indus to do
 ```text
