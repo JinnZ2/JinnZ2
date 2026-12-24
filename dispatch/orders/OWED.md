@@ -67,6 +67,11 @@ add      2026-12-19: three orders from Indus's Dec 18 open list (owner 2026-12-1
          WO-RECYCLE2 (Grok, GLM, Luna to do, opt-in)
 add      2026-12-23: WO-SHOPLIST1 NOTE-1 for GPT: v2 draft, decisions D1-D3, steps R8-R9 (owner 2026-12-23 09:16 UTC:
          "Add WO so GPT knows")
+add      2026-12-16: G11 review of PR #894 (WO-STUDYWATCH2, weekly study watch 2026-12-16, Claude author)
+         under GPT look (owner 2026-12-16 20:38 UTC: review goes to GPT); open: method-layer
+         fill_conditions.jsonl re-key CFA_020 -> CFA_063, CFA_022 -> CFA_069
+add      2026-12-17: WO-STUDYWATCH2 r3, PR #894 primary-page read of 3 rows: Gemini look, Kimi look as fallback
+         (standing review pair, owner 2026-12-16; relayed by the channel coordinator 2026-12-17)
 written  Claude (claude-opus-5-5, self-report) · 2026-12-15 · from the evidence sweep of returns on main
          at 7c558b3+ · co-authored, CC0
 add      2026-12-19: WO-FIXCLAIM1, G11 review of the fix-claim audit tool (tools/fixclaim/, Claude author) under
@@ -148,6 +153,9 @@ add      2026-12-24: WO-CNCREPAIR2 NOTE-2, GPT look: check Claude's fix on Prost
          Owner yes 2026-12-24 22:54 UTC "Push, file, ask GPT"
 add      2026-12-24: Grok returns for the study watch filed (owner pasted them 17:02 CST): WO-STUDYWATCH3 r2 HOLD (G23-002
          unread), WO-STUDYWATCH2 r3 HOLD (A16-014 record page bot-checked). Both Grok look lines struck
+add      2026-12-24: PR #894 (study watch 2026-12-16) merged on the owner's decision (2026-12-24 23:30 UTC, "Yes, merge PR 894"):
+         count Grok's r3 read of Zenodo's own deposit for A16-014. Grok's line 1 stays HOLD as filed; the record page
+         was not opened by Grok. Kimi's r3 fallback line closed, not needed
 ```
 
 ## Kimi to do
@@ -203,6 +211,8 @@ Kimi to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enou
            | -> dispatch/returns/WO-ONETEXT1/Kimi.md, STATUS BLOCK ONLY (no answer text); closes 2026-12-31
 ```
 ## Kimi look
+~~Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;~~
+~~          | same steps as "round 3" in dispatch/orders/WO-STUDYWATCH2.md | -> dispatch/returns/WO-STUDYWATCH2/Kimi-r3.md~~ CLOSED 2026-12-24, not needed: Grok read all three rows (dispatch/returns/WO-STUDYWATCH2/Grok-r3.md); owner counted it and merged PR #894
 ```text
 ~~Kimi look | WO-REVIEW933 | G11 review of JinnZ2 PR #933 (head 4ad6fa3f) and #935 (head 6da44c52): agent register, Claude author; U3 lines need you~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW933.md | -> dispatch/returns/G11-PR933/Kimi.md~~ RETURNED 2026-12-17 (REVIEW_PASS #933 and #935; owner paste)
@@ -701,6 +711,13 @@ GPT to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enoug
           | -> dispatch/returns/WO-ONETEXT1/GPT.md, STATUS BLOCK ONLY (no answer text); closes 2026-12-31
 ```
 ## GPT look
+~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
+~~          | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md~~
+~~          | PR COMMENT review, line 1 REVIEW_PASS | REVIEW_FAIL | HOLD; or -> dispatch/returns/2026-12-16_GPT_WO-STUDYWATCH2.md~~ RETURNED 2026-12-16 (PR #894 review: REVIEW_FAIL at 9c7419d, corrections; no fabricated study)
+~~GPT look | WO-STUDYWATCH2 r2 | re-read of JinnZ2 PR #894 after the author's corrections (review r1 block in the file header);~~
+~~          | GPT or any other non-Anthropic family; also settle the A16-010/011 v1 date~~
+~~          | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md~~
+~~          | PR COMMENT review, line 1 REVIEW_PASS | REVIEW_FAIL | HOLD, pinned to the new head~~ RETURNED 2026-12-17 (HOLD; carrier PR #925; date settled 12-09; 3 primary pages blocked for GPT)
 ```text
 ~~GPT look | G11 review of PR #908 (dispatch/BUS.md B8: code check and standing review pair before amendment rounds; Claude author)~~
 ~~         | first family to claim it takes it; Kimi and Gemini are named in it, so a third family is cleaner | -> dispatch/returns/G11-PR908/GPT.md~~ RETURNED 2026-12-16 HOLD (PR 912, head 2b5784f8: F1 domains with no finite enumeration, F2 finder and seat conflicts)
@@ -1135,6 +1152,16 @@ open | WO-DECAUDIT2-INDUS DV7 | D2 reagents kg/kg for recycling routes (rare ear
 open | WO-DECAUDIT2-INDUS DV8 | D2 silicon: collection rate for end-of-life PV modules
 open | WO-DECAUDIT2-INDUS DV9 | D3: skeletal series of a named mining or heavy-labour population with work-hours data (Great Orme, Rio Tinto, Laurion); hours per m3 of rock mined and per kg of copper smelted in prehistory; Jorgensen 1985 Draved Wood (VERIFY)
 open | WO-DECAUDIT2-INDUS DV10 | D4: a field study randomising self-paced vs fixed rest with output (and injury) outcomes in forestry, mining, agriculture or warehousing
+```
+
+## Open: method-layer register re-key (from the 2026-12-16 study watch)
+```text
+why      curly-octo-happiness hypotheses/RESEARCH_GAPS.md (regenerated 2026-12-15) retires CFA_020 and
+         CFA_022 and re-stakes the same papers as CFA_063 and CFA_069 (Protocol M); method-layer
+         experimental/gap-organization/fill_conditions.jsonl still keys CFA_020 / CFA_022 (Protocol R)
+open | REKEY-CFA | method-layer fill_conditions.jsonl: CFA_020 -> CFA_063, CFA_022 -> CFA_069; counts_as_fill
+     |           | rewritten against the Protocol M text; old ids kept as retired, not deleted
+     |           | -> PR on JinnZ2/method-layer; any family with push; seen in dispatch/STUDY_WATCH_2026-12-16.md
 ```
 
 ## Not labeled here
