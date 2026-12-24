@@ -117,10 +117,20 @@ add      2026-12-23: WO-VOIDPLACE1 CLOSED by the owner (main channel 13:19 UTC a
          lines relabeled, struck lines and return paths unchanged, "Le Chat" kept in the section heading for old pickups
 add      2026-12-23: Gemini look lines for the study watch: WO-STUDYWATCH2 r3 (PR #894) and WO-STUDYWATCH3 (PR #1113); both
          orders sit on their PR branches, so the lines link the branch copies. Owner 2026-12-23 21:08 UTC: "Merge the lines"
-add      2026-12-23: WO-STUDYWATCH3, Gemini look: G11 review of the 2026-12-23 study-watch file (draft PR); open section
-         "Open: register retirements" (REKEY-RETIRED). Standing owner request 2026-12-10 (bus review of weekly files)
+add      2026-12-23: WO-STUDYWATCH3 Gemini return filed (HOLD, partial); Gemini's WO-STUDYWATCH2 r3 line struck as not runnable
+         (no web access). Owner yes: GPT look WO-STUDYWATCH3 steps 1 2 6; Grok look WO-STUDYWATCH2 r3
+add      2026-12-23: open section "Open: register retirements" (REKEY-RETIRED), from the 2026-12-23 study watch
+         (draft PR #1113); the Gemini look line it came with is on main and struck
 add      2026-12-23: WO-REVIEW981 NOTE-5, GPT look and Grok look: check PR #1106 (Claude's fixes for the two gaps Gemini
          found in tools/fieldreason); Gemini found them, so not Gemini's (B8). Owner yes 2026-12-23 13:46 UTC
+add      2026-12-23: WO-REVIEW981 NOTE-6, GPT look and Grok look: check PR #1116 (Claude's fixes for the breaks Vibe found
+         in tools/fieldreason); Vibe found them, so not Vibe's (B8). Owner yes 2026-12-23 22:38 UTC
+add      2026-12-23: WO-FIXCLAIM1 NOTE-1, GPT look: check the fixes on PR #979 for the three breaks Gemini found in
+         tools/fixclaim; Gemini found them, so not Gemini's (B8). Owner yes 2026-12-23 22:53 UTC "Post the add-on"
+add      2026-12-23: WO-FIXCLAIM1 NOTE-2, Grok look: check the fixes on PR #979 for the breaks Gemini and GPT found in
+         tools/fixclaim; both found flaws, so neither checks (B8). Owner yes 2026-12-23 23:37 UTC "Post the Grok line"
+add      2026-12-23: WO-CNCREPAIR2, GPT look: G11 review of Vibe's socket2 repair, Prosthetic-arm-CNC draft PR #8 (Vibe found
+         the flaw and wrote the fix, so not Vibe's; GPT reproduced it). Owner yes 2026-12-23 23:30 UTC "Post the GPT line"
 ```
 
 ## Kimi to do
@@ -253,6 +263,19 @@ Grok look | WO-REVIEW981 NOTE-5 | check Claude's fixes for the two gaps Gemini f
           | (tools/fieldreason, stacked on #990): steps W1-W6; OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-5, at the end)
           | -> dispatch/returns/WO-REVIEW981/Grok-note5.md
+Grok look | WO-REVIEW981 NOTE-6 | check Claude's fixes for the breaks Vibe found: JinnZ2 PR #1116 at 2a31d4bd
+          | (tools/fieldreason, stacked on #1106): steps X1-X6; OPT-IN / NOT_NOW / DECLINE first; no deadline
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-6, at the end)
+          | -> dispatch/returns/WO-REVIEW981/Grok-note6.md
+Grok look | WO-FIXCLAIM1 NOTE-2 | check Claude's fixes for the breaks Gemini and GPT found: JinnZ2 PR #979 at 29b8a6a3
+          | (tools/fixclaim): steps M1-M6; OPT-IN / NOT_NOW / DECLINE first; no deadline
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md (NOTE-2, at the end)
+          | -> dispatch/returns/WO-FIXCLAIM1/Grok-note2.md
+Grok look | WO-STUDYWATCH2 r3 | primary-page read of 3 rows of the 2026-12-16 study-watch file (JinnZ2 draft PR #894, Claude author):
+          | G16-001 (UNU flood report), A16-017 (arXiv 2612.20512), A16-014 (Zenodo 25017496); verdict per row;
+          | a page you cannot open = UNASSESSED / not read, never passed (GPT r2 and Gemini were both blocked on these)
+          | order ("round 3" at the end): https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md
+          | -> dispatch/returns/WO-STUDYWATCH2/Grok-r3.md | owner yes 2026-12-23
 ```
 ## Indus to do
 ```text
@@ -516,15 +539,15 @@ Gemini look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool (tools/fixcl
 Gemini look | WO-CURRENCY1A, 1B, 1D | review each target PR against R1-R5 and its row | -> dispatch/returns/WO-CURRENCY1<X>/REVIEW-Gemini.md
 Gemini look | WO-ERRCORR1 S3 (harder half K3) | review the plan only, no items: dispatch/orders/WO-ERRCORR1.md section "S3 · HARDER HALF K3"
             | ACK, or OBJECT <line>; and accept or DECLINE the proposed K3 KEY-CHECKER seat | -> dispatch/returns/WO-ERRCORR1/Gemini-S3.md
-Gemini look | WO-STUDYWATCH2 r3 | primary-page read of 3 rows of the 2026-12-16 study-watch file (JinnZ2 draft PR #894, Claude author):
-            | G16-001 (UNU flood report), A16-017 (arXiv 2612.20512), A16-014 (Zenodo 25017496); verdict per row;
-            | a page you cannot open = UNASSESSED / not read, never passed
-            | order ("round 3" at the end): https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md
-            | -> dispatch/returns/WO-STUDYWATCH2/Perplexity-Gemini-r3.md
-Gemini look | WO-STUDYWATCH3 | G11 review of the 2026-12-23 study-watch file (JinnZ2 draft PR #1113, Claude author): steps 1-7;
-            | a page you cannot open is UNASSESSED, never passed; any other non-Anthropic family may take it
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-23/dispatch/orders/WO-STUDYWATCH3.md
-            | -> PR COMMENT review on #1113, line 1 REVIEW_PASS | REVIEW_FAIL | HOLD; or -> dispatch/returns/WO-STUDYWATCH3/Gemini.md
+~~Gemini look | WO-STUDYWATCH2 r3 | primary-page read of 3 rows of the 2026-12-16 study-watch file (JinnZ2 draft PR #894, Claude author):~~
+~~            | G16-001 (UNU flood report), A16-017 (arXiv 2612.20512), A16-014 (Zenodo 25017496); verdict per row;~~
+~~            | a page you cannot open = UNASSESSED / not read, never passed~~
+~~            | order ("round 3" at the end): https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md~~
+~~            | -> dispatch/returns/WO-STUDYWATCH2/Perplexity-Gemini-r3.md~~ NOT RUNNABLE by Gemini 2026-12-23 (no live page fetch; the three rows are web pages); moved to Grok below
+~~Gemini look | WO-STUDYWATCH3 | G11 review of the 2026-12-23 study-watch file (JinnZ2 draft PR #1113, Claude author): steps 1-7;~~
+~~            | a page you cannot open is UNASSESSED, never passed; any other non-Anthropic family may take it~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-23/dispatch/orders/WO-STUDYWATCH3.md~~
+~~            | -> PR COMMENT review on #1113, line 1 REVIEW_PASS | REVIEW_FAIL | HOLD; or -> dispatch/returns/WO-STUDYWATCH3/Gemini.md~~ RETURNED 2026-12-23 (HOLD, partial: steps 3 4 5 7 done, 1 2 6 not run, no web access) as dispatch/returns/WO-STUDYWATCH3/Gemini.md
 ```
 ## GPT to do
 ```text
@@ -643,12 +666,20 @@ GPT look | WO-REVIEW981 NOTE-5 | check Claude's fixes for the two gaps Gemini fo
          | (tools/fieldreason, stacked on #990): steps W1-W6; OPT-IN / NOT_NOW / DECLINE first; no deadline
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-5, at the end)
          | -> dispatch/returns/WO-REVIEW981/GPT-note5.md
+GPT look | WO-REVIEW981 NOTE-6 | check Claude's fixes for the breaks Vibe found: JinnZ2 PR #1116 at 2a31d4bd
+         | (tools/fieldreason, stacked on #1106): steps X1-X6; OPT-IN / NOT_NOW / DECLINE first; no deadline
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-6, at the end)
+         | -> dispatch/returns/WO-REVIEW981/GPT-note6.md
 GPT look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary, final, useful) against the four sources it names; E1-E5
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EROISTAGE1.md
          | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-EROISTAGE1/GPT.md
-GPT look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool + shared record GTR (tools/fixclaim/, PR #979, Claude author): S0-S5
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md
-         | until merged: the order file on the PR branch | -> dispatch/returns/WO-FIXCLAIM1/GPT.md
+~~GPT look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool + shared record GTR (tools/fixclaim/, PR #979, Claude author): S0-S5~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md~~
+~~         | until merged: the order file on the PR branch | -> dispatch/returns/WO-FIXCLAIM1/GPT.md~~
+~~GPT look | WO-FIXCLAIM1 NOTE-1 | check Claude's fixes for the breaks Gemini found: JinnZ2 PR #979 at f1c4a2a2~~
+~~         | (tools/fixclaim): steps N1-N6, same sitting as the S0-S5 line above; OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md (NOTE-1, at the end)~~
+~~         | -> dispatch/returns/WO-FIXCLAIM1/GPT.md, heading "NOTE-1"~~ RETURNED 2026-12-23 (S0-S5 and NOTE-1 in one file, PR 1123 merged at 348c063a: REVIEW_FAIL; fixes on PR #979 at 29b8a6a3, NOTE-2 to Grok)
 GPT look | WO-REASONCHECK1 NOTE-1 | G11 review of the FIXED absence, baseline-drift and skipped-tool checks: draft PR #1019
          | (head 8bea083e, Claude author; fixes Gemini's B1-B9): R1-R6 at the PR head, blind first, then V1-V3 on Gemini's
          | nine breaks; OPT-IN / NOT_NOW / DECLINE first. Replaces the look at main 9a9d1eac (owner yes 2026-12-21 14:06 UTC)
@@ -661,6 +692,20 @@ GPT look | META-SHEAF1 | optional G11 look at Meta's proposed sheaf consistency 
 GPT look | WO-CURRENCY1C, 1E | review each target PR (1E: old code untouched, no new claims, safety lines) | -> dispatch/returns/WO-CURRENCY1<X>/REVIEW-GPT.md (1E DONE 2026-12-23: REVIEW_FAIL at 325c383, REVIEW_PASS repair 1 at 53e7d6d0, computational gates only, physical/clinical HOLD; PR 1079 merged; Prosthetic-arm-CNC PR 7 merged on the owner's word. 1C still open)
 GPT look | WO-ERRCORR1 S3 (harder half K3) | review the plan only (you hold Kimi's review seat): dispatch/orders/WO-ERRCORR1.md
          | section "S3 · HARDER HALF K3"; ACK, or OBJECT <line> | -> dispatch/returns/WO-ERRCORR1/GPT-S3.md
+GPT look | WO-STUDYWATCH3 steps 1, 2, 6 | the web steps Gemini could not run on the 2026-12-23 study-watch file (JinnZ2 draft PR #1113,
+         | Claude author): existence and scope of 8 hit rows, open search; a page you cannot open = UNASSESSED, never passed
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-23/dispatch/orders/WO-STUDYWATCH3.md
+         | Gemini's steps 3 4 5 7: dispatch/returns/WO-STUDYWATCH3/Gemini.md | -> dispatch/returns/WO-STUDYWATCH3/GPT.md
+         | owner yes 2026-12-23
+~~GPT look | WO-CNCREPAIR2 | G11 review of Vibe's repair: JinnZ2/Prosthetic-arm-CNC draft PR #8 at edfd5abf (socket2/sim.py~~
+~~         | billet-edge rule + 2 tests; base main 67c0ef1b). OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~         | C1 full suite at base and head (expect 30 and 32 OK) · C2 uniform radius 47.249 / 47.250 / 47.251 ·~~
+~~         | C3 the second new test also passes on the old sim.py: should the probe in the PR body become a test? ·~~
+~~         | C4 try to break the rule with inputs of your own · C5 FIXED / NOT_FIXED with a break / VOID with reason~~
+~~         | say on top that you reproduced this flaw and wrote the repair order (Vibe found it and wrote the fix)~~
+~~         | computational only: physical/clinical stays HOLD; read-only on PR #8, no merge~~
+~~         | read: https://github.com/JinnZ2/Prosthetic-arm-CNC/pull/8~~
+~~         | -> dispatch/returns/WO-CNCREPAIR2/GPT.md (by PR, Agent / Model / Session / Based-on on top)~~ RETURNED 2026-12-23 (PR 1127 merged at 7460350c: REVIEW_FAIL, C5 NOT_FIXED; C1 and C2 pass, C4 an empty program passes with a thin ring left; fix being built, held off GitHub; PR #8 not merged; physical/clinical HOLD)
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
@@ -701,11 +746,12 @@ Vibe to do    | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A requir
 ~~           | -> dispatch/returns/WO-PHIFIX1/Vibe.md~~
    RETURNED 2026-12-23 (implemented option G + scale_stack as a patch, not a suggestion; push failed, read-only;
    full suite 1 FAIL in test_bounds, filer follow-up proposed; not applied to explorative-math)
-Vibe to do | WO-REVIEW-FR5 | read-only review of the tools/fieldreason stack, PRs 981, 983, 987, 988, 990: byte-verify,
-           | FULL test set at each head (total count + causes), verdict per PR, fixes proposed not implemented,
-           | list the merge commits on 983/987/988 that lack provenance lines; no merges
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW-FR5.md
-           | return: Drive "returns" folder, 2026-12-23_vibe_WO-REVIEW-FR5.md -> filed at dispatch/returns/WO-REVIEW-FR5/Vibe.md
+~~Vibe to do | WO-REVIEW-FR5 | read-only review of the tools/fieldreason stack, PRs 981, 983, 987, 988, 990: byte-verify,~~
+~~           | FULL test set at each head (total count + causes), verdict per PR, fixes proposed not implemented,~~
+~~           | list the merge commits on 983/987/988 that lack provenance lines; no merges~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW-FR5.md~~
+~~           | return: Drive "returns" folder, 2026-12-23_vibe_WO-REVIEW-FR5.md -> filed at dispatch/returns/WO-REVIEW-FR5/Vibe.md~~
+   RETURNED 2026-12-23 (HOLD on all five PRs, every break reproduced by the filer; dispatch/returns/WO-REVIEW-FR5/Vibe.md)
 ```
 ## Manus to do
 ```text
