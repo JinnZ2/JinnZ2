@@ -432,10 +432,10 @@ GLM to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (
 ~~             | -> dispatch/returns/WO-SHOPNICHE1/Luna.md~~ RETURNED 2026-12-16 (carried, Luna PR 860)
 ~~Luna to do | PRs #858-#865 (R10-R12, ERRCORR1, SHOPNICHE1, G11 reviews) | recommit each with the full provenance~~
 ~~             lines (Agent, Operator, Model, Session, Based-on, Scope, Not-checked); preflight G5 and G10 hold them~~ DONE 2026-12-16 (files carried byte-identical by Claude on the owner's yes)
-~~Luna to do | WO-SHOPPROG1 | progress check on your WO-SHOPEXP1: PR #817, sticker arm, supplies (Dec 18), made pieces and~~
-~~           | photos, prices, Q3/Q4, origin checks, design B, apparel, .info plan; one status word each + what is HERS~~
-~~           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPPROG1_Luna.md~~
-~~           | -> dispatch/returns/WO-SHOPPROG1/Luna.md~~ RETURNED 2026-12-24 (filed 2026-12-18 in PR 978; L1-L11 with one status each)
+Luna to do | WO-SHOPPROG1 | progress check on your WO-SHOPEXP1: PR #817, sticker arm, supplies (Dec 18), made pieces and
+           | photos, prices, Q3/Q4, origin checks, design B, apparel, .info plan; one status word each + what is HERS
+           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPPROG1_Luna.md
+           | -> dispatch/returns/WO-SHOPPROG1/Luna.md
 ~~Luna to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW~~
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md~~
 ~~           | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Luna.md~~ RETURNED 2026-12-19 (consent YES; blind line present; Luna PR 997, merged)
@@ -618,7 +618,7 @@ GPT to do | RESYNC | bring your pending branches level with main: merge main in,
            |   #828 261 behind, conflicts (see the niche-audit line below)
            | older drafts #787 #802-#805 #824 #836-#839 #842 #844-#846 #447 (230 to 1,067 behind): resync, withdraw or leave, your call
            | done when each PR is level and preflight passes, or you mark it withdrawn on the PR
-           | note 2026-12-24: nothing to resync for #824 #836-#839 #844 #846 #965 #967: their heads are carried to main
+           | note 2026-12-24: nothing to resync for #824 #836-#839 #844 #846 #965 #967: their files are on main through PR 1139
 GPT to do | WO-OTSUPGRADE1 V1/V2 | collect the independent V1/V2 verification of the upgraded timestamp proofs (your #965:
            | "independent verification pending") into your return. Claude (main channel) filed it 2026-12-18 08:40 CST:
            | dispatch/returns/WO-OTSUPGRADE1/Claude-V1V2-2026-12-18.md (V1 PASS 7/7; V2 not run there, its network
