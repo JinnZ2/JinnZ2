@@ -1,0 +1,137 @@
+{
+  "compatible_coordinate_pairs": 110,
+  "direct_m55_paired": 30,
+  "direct_m55_strides_5_11": [
+    22,
+    10
+  ],
+  "full_ring_metric_mismatches": 11550,
+  "incompatible_coordinate_pairs": 110,
+  "metric_pairs": 12100,
+  "prefixes": [
+    {
+      "fiber_sizes": {
+        "27": 2,
+        "28": 2
+      },
+      "mod10": 2,
+      "mod22": 2,
+      "paired": 4,
+      "samples": 1
+    },
+    {
+      "fiber_sizes": {
+        "2": 4,
+        "3": 4,
+        "9": 4,
+        "13": 2,
+        "14": 2
+      },
+      "mod10": 4,
+      "mod22": 4,
+      "paired": 16,
+      "samples": 2
+    },
+    {
+      "fiber_sizes": {
+        "1": 8,
+        "2": 16,
+        "3": 2,
+        "4": 2,
+        "7": 8
+      },
+      "mod10": 6,
+      "mod22": 6,
+      "paired": 36,
+      "samples": 3
+    },
+    {
+      "fiber_sizes": {
+        "1": 36,
+        "2": 18,
+        "3": 6,
+        "5": 4
+      },
+      "mod10": 8,
+      "mod22": 8,
+      "paired": 64,
+      "samples": 4
+    },
+    {
+      "fiber_sizes": {
+        "1": 90,
+        "2": 10
+      },
+      "mod10": 10,
+      "mod22": 10,
+      "paired": 100,
+      "samples": 5
+    },
+    {
+      "fiber_sizes": {
+        "1": 110
+      },
+      "mod10": 10,
+      "mod22": 12,
+      "paired": 110,
+      "samples": 6
+    },
+    {
+      "fiber_sizes": {
+        "1": 110
+      },
+      "mod10": 10,
+      "mod22": 14,
+      "paired": 110,
+      "samples": 7
+    },
+    {
+      "fiber_sizes": {
+        "1": 110
+      },
+      "mod10": 10,
+      "mod22": 16,
+      "paired": 110,
+      "samples": 8
+    },
+    {
+      "fiber_sizes": {
+        "1": 110
+      },
+      "mod10": 10,
+      "mod22": 18,
+      "paired": 110,
+      "samples": 9
+    },
+    {
+      "fiber_sizes": {
+        "1": 110
+      },
+      "mod10": 10,
+      "mod22": 20,
+      "paired": 110,
+      "samples": 10
+    },
+    {
+      "fiber_sizes": {
+        "1": 110
+      },
+      "mod10": 10,
+      "mod22": 22,
+      "paired": 110,
+      "samples": 11
+    }
+  ],
+  "scope": {
+    "cost": "UNKNOWN",
+    "direction_known": true,
+    "feedback": false,
+    "known_reference": 0,
+    "moduli": [
+      10,
+      22
+    ],
+    "shared_states": 110,
+    "stride": 2
+  }
+}

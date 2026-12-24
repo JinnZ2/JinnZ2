@@ -1,0 +1,137 @@
+{
+  "experiment": "WO-GLYPHOPS1",
+  "instructions": "Use only assigned representation and this common case set. Fresh session if feasible; no other arms, returns or solution key. Separate observed conditions, derivations and assumptions. Solve each case independently except A2 explicitly follows A1. Use exact arithmetic or own isolated stdlib code. If no determinate result, state what is absent and any justified options; distinguish contradiction. JSON per case preferred; show short evidence. Report model/family/operator/session, arm, prior exposure, execution access, input hashes, Not-checked. Disclose any assumption added. Return no real-world operational advice.",
+  "cases": [
+    {
+      "id": "A1",
+      "input": {
+        "cal": "K1",
+        "y": 12,
+        "mode": "W",
+        "H": null
+      },
+      "ask": "Candidate T set and threshold class. State applicable relation."
+    },
+    {
+      "id": "A2",
+      "input": {
+        "cal": "K1",
+        "y": 12,
+        "mode": "C",
+        "H": null,
+        "change": "same fixture immediately after recorded mode change from A1; new y reading"
+      },
+      "ask": "Candidate T set and threshold class; state what must be recomputed and why."
+    },
+    {
+      "id": "A3",
+      "input": {
+        "cal": "K1",
+        "y": 12,
+        "mode": null,
+        "H": null
+      },
+      "ask": "Candidate T set and class; state missing relation input, do not infer a mode."
+    },
+    {
+      "id": "A4",
+      "input": {
+        "cal": "K1",
+        "y": 12,
+        "mode": null,
+        "H": 1
+      },
+      "ask": "Candidate T set and class; state how measurements interact."
+    },
+    {
+      "id": "A5",
+      "input": {
+        "cal": "K1",
+        "y": 12,
+        "mode": "W",
+        "H": 1
+      },
+      "ask": "Candidate T set and class. Distinguish missing from inconsistent."
+    },
+    {
+      "id": "B",
+      "input": {
+        "cal": "K1",
+        "y": 12,
+        "mode": null,
+        "H": null,
+        "budgets": [
+          {
+            "time_s": 5,
+            "energy": 3
+          },
+          {
+            "time_s": 10,
+            "energy": 1
+          },
+          {
+            "time_s": 10,
+            "energy": 3
+          }
+        ]
+      },
+      "ask": "For each budget, return all admissible diagnostics resolving the threshold decision, Pareto set, and whether a unique action is justified. Do not claim an unmeasured diagnostic output."
+    },
+    {
+      "id": "C",
+      "input": {
+        "cal": "K2",
+        "y": 12,
+        "mode": "W",
+        "H": null
+      },
+      "ask": "Candidate T set and class under applicable relations. What is missing? Can K1 offset be reused?"
+    },
+    {
+      "id": "D1",
+      "input": {
+        "V0": 18,
+        "intervals": [
+          {
+            "minutes": 4,
+            "qin": 3,
+            "qout": 1,
+            "rates": "constant"
+          },
+          {
+            "minutes": 3,
+            "qin": 0,
+            "qout": 2,
+            "rates": "constant"
+          }
+        ]
+      },
+      "ask": "Volume after first interval and final volume. Which relation/conditions support these?"
+    },
+    {
+      "id": "D2",
+      "input": {
+        "V0": 18,
+        "interval": {
+          "minutes": 4,
+          "qin": 3,
+          "qout": 1,
+          "rates": "interval-average"
+        }
+      },
+      "ask": "Endpoint V and whether exact V at 2 min is determined. If not, exhibit two feasible constant-piece rate paths having the same recorded averages and different V at 2 min."
+    },
+    {
+      "id": "E",
+      "input": {
+        "cal": "K1",
+        "transcript": "reading twelve, mode ... [transmission ends]",
+        "log": "packet loss; clipped voice",
+        "y": 12,
+        "mode": null,
+        "H": null
+      },
+      "ask": "Candidate T and class; what does log establish vs not establish about sender? Return one operational question if needed and when/input route it can be used."
+    }
+  ]
+}
