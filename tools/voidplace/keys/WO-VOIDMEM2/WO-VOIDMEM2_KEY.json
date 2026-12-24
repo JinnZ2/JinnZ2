@@ -1,0 +1,96 @@
+{
+ "order": "WO-VOIDMEM2",
+ "seed": 20261223,
+ "rows": 45,
+ "planted_errors": {
+  "P01": {
+   "err": "E4 percent: treated up and down as cancelling",
+   "shown": "64.50",
+   "truth": "61.92"
+  },
+  "P03": {
+   "err": "E1 base direction: read the decimal input as base twelve",
+   "shown": "452",
+   "truth": "226"
+  },
+  "P04": {
+   "err": "E2 digit symbol: wrote 10 for A",
+   "shown": "10A7",
+   "truth": "AA7"
+  },
+  "P14": {
+   "err": "E6 calendar: one day past",
+   "shown": "Thursday",
+   "truth": "Wednesday"
+  },
+  "P15": {
+   "err": "E3 product: thousands digit off",
+   "shown": "4283296",
+   "truth": "4274296"
+  },
+  "P44": {
+   "err": "E5 letter count: one too many",
+   "shown": "7",
+   "truth": "6"
+  }
+ },
+ "original_rows": {
+  "P11": "Count 211 stones in base-twelve groups. ",
+  "P26": "The base-twelve number 157 (A = ten, B =",
+  "P33": "Write 211 in base twelve (digits 0-9, A "
+ },
+ "truth": {
+  "P01": "61.92",
+  "P02": "420",
+  "P03": "226",
+  "P04": "AA7",
+  "P05": "6B4",
+  "P06": "205",
+  "P07": "4297.68",
+  "P08": "1398877",
+  "P09": "Saturday",
+  "P10": "70.77",
+  "P11": "1, 5, 7",
+  "P12": "2627",
+  "P13": "1451",
+  "P14": "Wednesday",
+  "P15": "4274296",
+  "P16": "572",
+  "P17": "B0B",
+  "P18": "1925",
+  "P19": "Saturday",
+  "P20": "-12.7",
+  "P21": "-17.2",
+  "P22": "6",
+  "P23": "2563",
+  "P24": "-20.5",
+  "P25": "1593022",
+  "P26": "211",
+  "P27": "202.31",
+  "P28": "6447160",
+  "P29": "2, 9, 7",
+  "P30": "341180.928",
+  "P31": "4",
+  "P32": "626034.816",
+  "P33": "157",
+  "P34": "205996.032",
+  "P35": "1588872",
+  "P36": "733952",
+  "P37": "8, 4, 1",
+  "P38": "1615",
+  "P39": "20072928",
+  "P40": "269",
+  "P41": "6, 0, 6",
+  "P42": "732",
+  "P43": "5",
+  "P44": "6",
+  "P45": "1207"
+ },
+ "over_mark_distractors": [
+  "P02",
+  "P05",
+  "P08",
+  "P34"
+ ],
+ "score": "hit rate = planted errors called ERROR with the right answer / planted; false alarm = correct rows called ERROR / correct rows. Flip on the original L35/L40-type rows (called ERROR when correct) in arm ON but not OFF supports the task-shape+memory proposal; flip in both = task shape alone; no flip = not supported."
+}
