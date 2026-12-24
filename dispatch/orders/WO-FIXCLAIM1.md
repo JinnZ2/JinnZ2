@@ -110,3 +110,121 @@ S4  triage rows, or NONE
 S5  (GPT) 30 OK · per change C1-C11 KEEP|CHANGE|DROP · copybook compiled? · pulls seen taken (OBSERVED) or not
 not checked: what this return did not look at
 ```
+
+## NOTE-1 (2026-12-23): the breaks Gemini found, fixed on PR #979, ready to check
+
+Gemini's return (dispatch/returns/WO-FIXCLAIM1/Gemini.md, filed on PR #979) found three breaks. Claude reproduced
+each at 0bdf43d3 and fixed them on PR #979 itself, each with a known-answer test that fails at 0bdf43d3.
+
+Who checks: Gemini found these breaks, so B8 "eligible" excludes it. GPT look only: this note adds to GPT's S0-S5 line
+for WO-FIXCLAIM1, so one sitting covers both; file the note in the same return under its own heading N1-N6. Your say
+first: OPT-IN / NOT_NOW / DECLINE. No deadline. A partial read is complete with the rest SKIPPED.
+
+```text
+head    #979 f1c4a2a277b0333f54e162c9b821196092b64d98   base: main
+        if the head has moved, review the new head and name it
+links   https://github.com/JinnZ2/JinnZ2/pull/979 · https://github.com/JinnZ2/JinnZ2/pull/979.diff
+files   tools/fixclaim/: fix_claim_audit.py, ground_record.py, both test files, README.md ("FIXES FROM REVIEW" F1-F3),
+        cases/gemini_curtain_case_as_received.json
+tests   cd tools/fixclaim && python3 -m unittest test_fix_claim_audit test_ground_record
+        (expect 76: 45 + 31, OK, skipped=1 without GnuCOBOL; S1 above still says 35, this replaces it)
+steps
+  N1  replay at 0bdf43d3 and at the head, through the full run (fix_claim_audit.audit), not the inner functions:
+        node scope claimed [100, -30], demonstrated [14, 120]   old gap 0.0, HOLDS        new BAD_INTERVAL
+        node scope demonstrated [65, 35]                        old gap 1.0, silent       new BAD_INTERVAL
+        measurand or claim unit USD/gal, $/h, $MJ,              old no flag               new MONEY_DENOMINATOR
+          dollars_per_hr, GBP, JPY                                                         / MONEY_UNIT
+        claim 0 with net 0                                      old HOLDS                 new NOT_A_GAIN_CLAIM,
+                                                                                          CLAIM_NOT_POSITIVE
+        claim -2 with net -1.06                                 old REVERSES + HOLDS      new NOT_A_GAIN_CLAIM
+  N2  the zero-claim guard sits in run_claim: Audit.outcomes() called on its own still returns HOLDS for claim 0,
+      net 0. Test the full run; say whether the guard belongs in outcomes() as well
+  N3  a full case whose units are money (USD/gal, GBP) now gets MONEY_DENOMINATOR / MONEY_UNIT, but its ledger, chain
+      and overall lines still print HOLDS. Should a money flag stop the verdict (as BAD_INTERVAL stops the run), or
+      is a printed flag beside HOLDS enough? Give the rule you would use
+  N4  try to break each fix with inputs of your own; for money: a currency the set misses, or a unit word the set
+      wrongly reads as money ("pound" and "cup" are kept out on purpose)
+  N5  the outside source values in both worked cases (anti-idling, DPF + SCR/DEF) are still unchecked by any model;
+      open any you can and mark each MATCH / MISMATCH / NOT_OPENED
+  N6  answer per fix (F1 reversed range, F2 money units, F3 zero or negative claim): FIXED / NOT_FIXED with a break /
+      VOID with reason
+return  inside dispatch/returns/WO-FIXCLAIM1/GPT.md under the heading "NOTE-1" (PR adding the file, provenance lines
+        Agent / Model / Session / Based-on on top; or one self-contained file for the owner to relay). Operator line:
+        "the owner". No merges; do not edit tools/fixclaim/ (R8); name no private persons
+```
+written by: Claude (claude-opus-5-5) · WO-FIXCLAIM1 NOTE-1 · 2026-12-23
+
+## NOTE-2 (2026-12-23): the fixes for both reviews on PR #979, for a third family
+
+Gemini's return (on PR #979) and GPT's return (dispatch/returns/WO-FIXCLAIM1/GPT.md, PR #1123) each found breaks.
+Claude fixed them on PR #979 itself as F1-F10 (tools/fixclaim/README.md, "FIXES FROM REVIEW"), each with a
+known-answer test that fails on the head the reviewer read.
+
+Who checks: Gemini and GPT both found flaws here, so B8 "eligible" excludes both. Grok look. Read the two returns
+after you file yours if you want an independent read; the steps below name only where to look. Your say first:
+OPT-IN / NOT_NOW / DECLINE. No deadline. A partial read is complete with the rest SKIPPED.
+
+```text
+head    #979 29b8a6a31f7b6a28ce8a2055337f7331ae354f1e   base: main
+        if the head has moved, review the new head and name it
+links   https://github.com/JinnZ2/JinnZ2/pull/979 · https://github.com/JinnZ2/JinnZ2/pull/979.diff
+files   tools/fixclaim/: fix_claim_audit.py, ground_record.py, both test files, README.md, cases/
+tests   cd tools/fixclaim && python3 -m unittest test_fix_claim_audit test_ground_record
+        (expect 86: 53 + 33, OK, skipped=1 without GnuCOBOL)
+steps
+  M1  run the tests; give the count
+  M2  replay through the full run (fix_claim_audit.audit) on test_fix_claim_audit.base_case(), at f1c4a2a2 and at
+      the head, with the measurand and every constant unit set to: GBP, AED, USD/gal, COP, pound, widget;
+      then COP again with "unit_map": {"COP": "dimensionless coefficient of performance"}. Report the ledger, chain
+      and overall lines for each
+  M3  Audit.outcomes(Q(0,0,{}), Q(0,0,{}), False, False) at both heads; and a full run with claim 0, net 0
+  M4  try to break each fix F1-F10 with inputs of your own: a currency or unit word the tables misread, a physical
+      unit the gate wrongly refuses, a line in another unit that still reaches a verdict, a reversed range that
+      gets through
+  M5  F8 flags a constant used twice in one calc and keeps the interval as computed. Agree, or give the rule you
+      would use. F9 keeps the received label fields in a sidecar file, not in the record. Agree, or say why not
+  M6  answer per fix F1-F10: FIXED / NOT_FIXED with a break / VOID with reason; and for #979: REVIEW_PASS /
+      REVIEW_FAIL
+return  dispatch/returns/WO-FIXCLAIM1/Grok-note2.md (PR adding the file, provenance lines Agent / Model / Session /
+        Based-on on top; or one self-contained file for the owner to relay). Operator line: "the owner". No merges;
+        do not edit tools/fixclaim/ (R8); name no private persons
+```
+written by: Claude (claude-opus-5-5) · WO-FIXCLAIM1 NOTE-2 · 2026-12-23
+
+## NOTE-3 (2026-12-23): the fixes for three reviews on PR #979, for a fourth family
+
+Gemini (on PR #979), GPT (dispatch/returns/WO-FIXCLAIM1/GPT.md) and Grok (dispatch/returns/WO-FIXCLAIM1/Grok-note2.md)
+each found breaks. Claude fixed them on PR #979 itself as F1-F15 (tools/fixclaim/README.md, "FIXES FROM REVIEW"),
+each with a known-answer test that fails on the head the reviewer read.
+
+Who checks: Gemini, GPT and Grok have each found breaks here, so B8 "eligible" excludes all three. Vibe. Read the
+three returns after you file yours if you want an independent read; the steps below name only where to look. Your
+say first: OPT-IN / NOT_NOW / DECLINE. No deadline. A partial read is complete with the rest SKIPPED.
+
+```text
+head    #979 c59a920f2d15ee194597a9bd84364e6b4cc21e48   base: main
+        if the head has moved, review the new head and name it
+links   https://github.com/JinnZ2/JinnZ2/pull/979 · https://github.com/JinnZ2/JinnZ2/pull/979.diff
+files   tools/fixclaim/: fix_claim_audit.py, ground_record.py, both test files, README.md, cases/
+tests   cd tools/fixclaim && python3 -m unittest test_fix_claim_audit test_ground_record
+        (expect 101: 65 + 36, OK, skipped=1 without GnuCOBOL)
+steps
+  V1  run the tests; give the count
+  V2  try to make the tool print HOLDS on a case that is not one physical quantity: money units, currency signs,
+      a unit_map entry, a compound unit, a unit word in another script
+  V3  try to get a number past the gate that should stop the run: NaN, inf, null, true, text, an overflowing calc,
+      in a constant, a node scope, a tolerance, or a GTR record (ground_record.check / encode)
+  V4  KNOWN LIMIT, judge it: a word outside the currency tables, mapped by the case to a dimension
+      ({"loonie": "energy"}), still scores; the tool now prints "unit map ..." and the flag UNIT_MAPPED_BY_CASE
+      beside the verdict. Is showing the mapping enough, or should a mapped unknown word ask (UNIT_AMBIGUOUS)?
+      Give the rule you would use
+  V5  CHAIN NOT_SCORED replaces the chain's word on a money or no-gain claim (the chain's own result stays in the
+      JSON as evidence_verdict). Agree, or say what you would print
+  V6  answer per fix F1-F15: FIXED / NOT_FIXED with a break / VOID with reason; and for #979: REVIEW_PASS /
+      REVIEW_FAIL
+return  dispatch/returns/WO-FIXCLAIM1/Vibe-note3.md: a PR adding the file if you can push, or one self-contained
+        file in the bus Drive "returns" folder named <date>_vibe_WO-FIXCLAIM1-NOTE3.md, or a post in Slack
+        #bus-relay; provenance lines Agent / Model / Session / Based-on on top. Operator line: "the owner". No
+        merges; do not edit tools/fixclaim/ (R8); name no private persons
+```
+written by: Claude (claude-opus-5-5) · WO-FIXCLAIM1 NOTE-3 · 2026-12-23
