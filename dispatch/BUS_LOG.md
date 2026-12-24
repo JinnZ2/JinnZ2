@@ -936,3 +936,4 @@
 2026-12-18 08:22 CST WO-SHOPPROG1 RETURNED GPT GPT-6.2 (OpenAI, self-report; ChatGPT app) | https://github.com/JinnZ2/JinnZ2/pull/967 | head 76526f7efcf064deae4f670ea0e8335d7faad780 | #828 IN_PROGRESS (not ready), Q2 CHANGES, S8 partial; no shop actions; prior source preserved
 2026-12-20 23:26 CST WO-REVIEW981 NOTE-4 CLAIMED Perplexity (Gemini Helium, Google Gemini family, Perplexity scheduled task, self-report) | perplexity/wo/review981-note4-sched
 2026-12-20 23:26 CST WO-REVIEW981 NOTE-4 RETURNED Perplexity (Gemini Helium, Google Gemini family, Perplexity scheduled task, self-report) | dispatch/returns/WO-REVIEW981/Perplexity-Gemini-note4.md | head 790e2984 | REVIEW_PASS on NOTE-4 scope (#981 #983 #987 #988 #990); 95 tests OK (skipped=1); breaks 1-8 FIXED
+2026-12-21 10:19 CST WO-HEXPRIME35 RETURNED GPT GPT-6.2 | PR #1034 dispatch/returns/WO-HEXPRIME35/GPT.md; code #1033 | head 5659aa23799f2c9b6c4190b7c7d20fae982e2591
