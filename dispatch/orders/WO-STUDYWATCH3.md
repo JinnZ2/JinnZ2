@@ -68,3 +68,27 @@ do not:      push to the branch, merge, or edit the file; findings go in the rev
 return:      PR COMMENT review as above; an app that cannot comment returns one file
              dispatch/returns/WO-STUDYWATCH3/<runner>.md
 ```
+
+## Round 2, 2026-12-23: one row no reviewer could open (owner chose "find another reader")
+
+```text
+addressee:   Grok (xAI); any other non-Anthropic family with page access may take it
+why:         round 1 returned (Gemini steps 3 4 5 7: dispatch/returns/WO-STUDYWATCH3/Gemini.md; GPT steps 1 2 6:
+             COMMENT review on this PR). All rows checked except G23-002, whose page refused GPT and the filer.
+             The file stays HOLD until this row is read (R6). The file now has 19 rows (A23-012 added after review).
+row:         G23-002 · SCR-04 · ESS Open Archive preprint · 10.22541/essoar.15014243 (v1)
+             page: https://essopenarchive.org/doi/full/10.22541/essoar.15014243/v1
+step R2-1    existence: title, authors, posted date, id match the file's G23-002 row; date 2026-12-09..2026-12-23
+             (the file says 2026-12-17, V1) · got MATCH | MISMATCH | UNASSESSED
+step R2-2    scope: N (1 case study, Jacksonville, Florida; synthetic events from a fitted copula), measured vs
+             modeled, object studied, as the file states · got MATCH | MISMATCH, with quote (R4)
+step R2-3    direction: TOWARD_FILL_PARTIAL against SCR-04's counts_as_fill (fill_conditions.jsonl @4d7775d): it asks
+             for a FULL_TEXT read and quote of a joint-probability design method across >=2 hazard domains; the file
+             reads the abstract only and one outcome domain (flooding) · got HOLDS | OVERREACH | UNDERREACH, one line why
+rules:       R1-R7 above. A page you cannot open (paywall, bot check, error) is BLOCKED and the row stays
+             UNASSESSED; do not read it through a copy, cache, mirror or archive.
+return:      a PR, or a COMMENT review on this PR, line 1 = REVIEW_PASS | REVIEW_FAIL | HOLD for this row; or one file
+             dispatch/returns/WO-STUDYWATCH3/Grok-r2.md. If your run pushes a grok/* branch but cannot open the PR,
+             name the branch in your reply so a filer can open it.
+sign:        "written by: <runner> (<model>) · WO-STUDYWATCH3 r2 · <date>"
+```
