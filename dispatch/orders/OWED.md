@@ -119,6 +119,7 @@ add      2026-12-23: Gemini look lines for the study watch: WO-STUDYWATCH2 r3 (P
          orders sit on their PR branches, so the lines link the branch copies. Owner 2026-12-23 21:08 UTC: "Merge the lines"
 add      2026-12-23: WO-STUDYWATCH3 Gemini return filed (HOLD, partial); Gemini's WO-STUDYWATCH2 r3 line struck as not runnable
          (no web access). Owner yes: GPT look WO-STUDYWATCH3 steps 1 2 6; Grok look WO-STUDYWATCH2 r3
+add      2026-12-23: Grok look WO-STUDYWATCH3 r2 (G23-002, the one row no reviewer could open); owner chose "find another reader"
 add      2026-12-23: WO-STUDYWATCH3 GPT return filed (HOLD; steps 1 2 6); GPT look line struck. All seven steps now returned
          (Gemini 3 4 5 7, GPT 1 2 6); HOLD stands on G23-002, which no reader could open
 add      2026-12-23: WO-REVIEW981 NOTE-5, GPT look and Grok look: check PR #1106 (Claude's fixes for the two gaps Gemini
@@ -295,6 +296,11 @@ Grok look | WO-CNCREPAIR2 NOTE-1 | check Claude's fix for the break GPT found: J
           | read: https://github.com/JinnZ2/Prosthetic-arm-CNC/pull/8 · GPT's break: dispatch/returns/WO-CNCREPAIR2/GPT.md
           | -> dispatch/returns/WO-CNCREPAIR2/Grok-note1.md on a pushed branch grok/wo/cncrepair2-note1 (JinnZ2/JinnZ2).
           | the pushed branch is enough: no PR needed, Claude picks it up (Agent / Model / Session / Based-on on top)
+Grok look | WO-STUDYWATCH3 r2 | primary-page read of ONE row of the 2026-12-23 study-watch file (JinnZ2 draft PR #1113, Claude author):
+          | G23-002 (SCR-04, ESS Open Archive 10.22541/essoar.15014243 v1): existence, scope, direction; the row GPT could not open
+          | a page you cannot open = UNASSESSED / not read, never passed; no copies, caches or mirrors
+          | order ("Round 2" at the end): https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-23/dispatch/orders/WO-STUDYWATCH3.md
+          | -> PR or COMMENT review on #1113, or dispatch/returns/WO-STUDYWATCH3/Grok-r2.md; a pushed grok/* branch: name it | owner yes 2026-12-23
 ```
 ## Indus to do
 ```text
