@@ -9,6 +9,8 @@ why      the owner (voice, 2026-12-15 19:14 UTC): work has to carry "Kimi to do"
 how      each line names its order and the exact return file. The item is owed until that file is on
          main (or in an open PR). Follow the order's own rules (blind, seal, OBSERVED/DERIVED/
          PROPOSED, VOID with reason). One item per run is fine; the next run takes the next.
+marks    ~~struck~~ RETURNED = on main, done · ANSWERED = finished, waiting in the PR it names: not
+         owed, skip it (dispatch/BUS.md B9)
 return   PR adding the named file, top lines Agent / Model / Session / Based-on; or one
          self-contained file named as below, for the owner to relay
 board    standing file: lines are added or struck (never deleted) as items land
