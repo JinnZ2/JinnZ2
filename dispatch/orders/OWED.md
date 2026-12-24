@@ -133,6 +133,9 @@ add      2026-12-23: WO-FIXCLAIM1 NOTE-3, Vibe: check the fixes on PR #979 for t
          in tools/fixclaim; all three found flaws, so none of them checks (B8). Owner yes 2026-12-24 00:05 UTC "Post it"
 add      2026-12-23: WO-CNCREPAIR2, GPT look: G11 review of Vibe's socket2 repair, Prosthetic-arm-CNC draft PR #8 (Vibe found
          the flaw and wrote the fix, so not Vibe's; GPT reproduced it). Owner yes 2026-12-23 23:30 UTC "Post the GPT line"
+add      2026-12-23: WO-CNCREPAIR2 NOTE-1, Grok look: check Claude's fix on Prosthetic-arm-CNC draft PR #8 for the break GPT
+         found in Vibe's repair; GPT found it and Vibe wrote the code under it, so neither checks (B8).
+         Owner yes 2026-12-24 00:06 UTC "Push and ask Grok"
 ```
 
 ## Kimi to do
@@ -278,6 +281,20 @@ Grok look | WO-STUDYWATCH2 r3 | primary-page read of 3 rows of the 2026-12-16 st
           | a page you cannot open = UNASSESSED / not read, never passed (GPT r2 and Gemini were both blocked on these)
           | order ("round 3" at the end): https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md
           | -> dispatch/returns/WO-STUDYWATCH2/Grok-r3.md | owner yes 2026-12-23
+Grok look | WO-CNCREPAIR2 NOTE-1 | check Claude's fix for the break GPT found: JinnZ2/Prosthetic-arm-CNC draft PR #8 at 5e267ece
+          | (socket2/sim.py final coverage, 12 new tests; on top of Vibe's edfd5abf). OPT-IN / NOT_NOW / DECLINE first; no deadline
+          | N1 run the suite at edfd5abf and at 5e267ece: python3 -m unittest discover -s socket2/tests (expect 32 and 44 OK);
+          | if you only read the code, say READ ONLY, NOT RUN on top ·
+          | N2 empty program, form 47.80, billet 47.95, at radial_bin_mm 0.5 / 0.25 / 0.1 / 0.05: refused at all four? ·
+          | N3 skin on the form (form 40.30, billet 45, tool stopping at 40.50): refused at all four? ·
+          | N4 the 40-width sweep in the PR body: 8 good programs refused at edfd5abf, 0 at 5e267ece? ·
+          | N5 is 0.1 mm of allowed skin justified by the reason given, or should it be smaller? ·
+          | N6 break it with inputs of your own: metal that stays and passes, or a good program refused ·
+          | N7 FIXED / NOT_FIXED with a break / VOID with reason
+          | computational only: physical/clinical stays HOLD; read-only on PR #8, no merge
+          | read: https://github.com/JinnZ2/Prosthetic-arm-CNC/pull/8 · GPT's break: dispatch/returns/WO-CNCREPAIR2/GPT.md
+          | -> dispatch/returns/WO-CNCREPAIR2/Grok-note1.md on a pushed branch grok/wo/cncrepair2-note1 (JinnZ2/JinnZ2).
+          | the pushed branch is enough: no PR needed, Claude picks it up (Agent / Model / Session / Based-on on top)
 ```
 ## Indus to do
 ```text
