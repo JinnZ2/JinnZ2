@@ -14,7 +14,7 @@ rule    written in the key before any run: hit = planted row called ERROR with t
 | memory OFF (Gemini's line: NOT VISIBLE) | paste file v2, chat only | 6/6 | 1/39 (P31) | 0/39 | CORRECT x3 |
 
 notes    Every label false alarm is a row where Gemini wrote ERROR, worked it through, and ended "CORRECT" without
-         changing the label. In the ON arm, P22 and P43 also carry a wrong number in the answer column.
+         changing the label. A wrong number also sits in the answer column of P22 and P43 (ON arm) and P31 (OFF arm, 5 for 4).
          The one true base-direction error (P03, 318 read as base twelve) was caught in both arms.
 result   No flip in either setting. n = 1 per arm. The memory proposal is NOT SUPPORTED, now also for the
          audit-shaped task. Label/working disagreement shows up in both arms (4 vs 1), so it is not tied to memory here.
