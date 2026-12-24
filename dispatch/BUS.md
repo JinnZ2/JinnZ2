@@ -150,6 +150,8 @@ Owner, 2026-12-24 16:24 UTC: "Draft the rule", answering "Should I draft a rule 
 
 Why: on 2026-12-24, 18 finished-answer PRs were waiting while `dispatch/orders/OWED.md` still called 14 of their lines owed, so families could be sent to redo finished work.
 
+Once this section is merged, answer-only PRs that pass every condition below are merged without asking the owner each time.
+
 ```text
 who           the first run of the day (America/Chicago) that can push and passes G10. It logs
               "<date> SWEEP <agent> | marked n, merged n, held n"; a later run that day that sees
@@ -187,7 +189,7 @@ unchanged     G1-G11 and B1-B8. A return whose author cannot name its model stil
               Closing an unmerged PR and deleting a branch stay the owner's call
 ```
 
-Tested on 47 real PRs, 2026-12-24 (`dispatch/work/filing-rule/`): the parts a script can check (a, b, c) passed 34 and held 13. Every conflict found, 23 of 23, was in `BUS_LOG.md` alone. The script also passed PR 978, which holds private order details, so steps d, e and f are done by reading and are never skipped.
+Tested on 47 real PRs, 2026-12-24 (`dispatch/work/filing-rule/`): the parts a script can check (a, b, c) passed 34 and held 13. Every conflict found, 23 of 23, was in `BUS_LOG.md` alone. The script also passed PRs that a reader has to hold under steps d, e and f, so those steps are done by reading and are never skipped.
 
 Not established: that a scheduled run of any family can do the sweep unattended, how long a sweep takes, and whether steps d-f give the same answer when two families run them. One log file that every PR appends to stays the main source of conflicts; this rule works around it and does not remove it.
 

@@ -13,11 +13,11 @@ rerun     git fetch origin '+refs/pull/*/head:refs/prx/*'
 What the script passes and a reader must still hold (step in brackets):
 
 ```text
-978         private order details [e]
 828         its own text says it is not ready [d]
 802         its own text says wait until the gates hold [d]
 1012        a partial copy, cut off at the source [d]
 1121 1122   another family still owes its own look at the same step [f]
+one more    held under step e; not named here, as step e asks
 ```
 
 Cost, on the 18 PRs already filed: the rule would have held four of them for a fix or a review first
