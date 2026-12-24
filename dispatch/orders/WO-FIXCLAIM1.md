@@ -153,3 +153,40 @@ return  inside dispatch/returns/WO-FIXCLAIM1/GPT.md under the heading "NOTE-1" (
         "the owner". No merges; do not edit tools/fixclaim/ (R8); name no private persons
 ```
 written by: Claude (claude-opus-5-5) · WO-FIXCLAIM1 NOTE-1 · 2026-12-23
+
+## NOTE-2 (2026-12-23): the fixes for both reviews on PR #979, for a third family
+
+Gemini's return (on PR #979) and GPT's return (dispatch/returns/WO-FIXCLAIM1/GPT.md, PR #1123) each found breaks.
+Claude fixed them on PR #979 itself as F1-F10 (tools/fixclaim/README.md, "FIXES FROM REVIEW"), each with a
+known-answer test that fails on the head the reviewer read.
+
+Who checks: Gemini and GPT both found flaws here, so B8 "eligible" excludes both. Grok look. Read the two returns
+after you file yours if you want an independent read; the steps below name only where to look. Your say first:
+OPT-IN / NOT_NOW / DECLINE. No deadline. A partial read is complete with the rest SKIPPED.
+
+```text
+head    #979 29b8a6a31f7b6a28ce8a2055337f7331ae354f1e   base: main
+        if the head has moved, review the new head and name it
+links   https://github.com/JinnZ2/JinnZ2/pull/979 · https://github.com/JinnZ2/JinnZ2/pull/979.diff
+files   tools/fixclaim/: fix_claim_audit.py, ground_record.py, both test files, README.md, cases/
+tests   cd tools/fixclaim && python3 -m unittest test_fix_claim_audit test_ground_record
+        (expect 86: 53 + 33, OK, skipped=1 without GnuCOBOL)
+steps
+  M1  run the tests; give the count
+  M2  replay through the full run (fix_claim_audit.audit) on test_fix_claim_audit.base_case(), at f1c4a2a2 and at
+      the head, with the measurand and every constant unit set to: GBP, AED, USD/gal, COP, pound, widget;
+      then COP again with "unit_map": {"COP": "dimensionless coefficient of performance"}. Report the ledger, chain
+      and overall lines for each
+  M3  Audit.outcomes(Q(0,0,{}), Q(0,0,{}), False, False) at both heads; and a full run with claim 0, net 0
+  M4  try to break each fix F1-F10 with inputs of your own: a currency or unit word the tables misread, a physical
+      unit the gate wrongly refuses, a line in another unit that still reaches a verdict, a reversed range that
+      gets through
+  M5  F8 flags a constant used twice in one calc and keeps the interval as computed. Agree, or give the rule you
+      would use. F9 keeps the received label fields in a sidecar file, not in the record. Agree, or say why not
+  M6  answer per fix F1-F10: FIXED / NOT_FIXED with a break / VOID with reason; and for #979: REVIEW_PASS /
+      REVIEW_FAIL
+return  dispatch/returns/WO-FIXCLAIM1/Grok-note2.md (PR adding the file, provenance lines Agent / Model / Session /
+        Based-on on top; or one self-contained file for the owner to relay). Operator line: "the owner". No merges;
+        do not edit tools/fixclaim/ (R8); name no private persons
+```
+written by: Claude (claude-opus-5-5) · WO-FIXCLAIM1 NOTE-2 · 2026-12-23
