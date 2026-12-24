@@ -153,6 +153,9 @@ add      2026-12-24: WO-CNCREPAIR2 NOTE-2, GPT look: check Claude's fix on Prost
          Owner yes 2026-12-24 22:54 UTC "Push, file, ask GPT"
 add      2026-12-24: Grok returns for the study watch filed (owner pasted them 17:02 CST): WO-STUDYWATCH3 r2 HOLD (G23-002
          unread), WO-STUDYWATCH2 r3 HOLD (A16-014 record page bot-checked). Both Grok look lines struck
+add      2026-12-24: PR #894 (study watch 2026-12-16) merged on the owner's decision (2026-12-24 23:30 UTC, "Yes, merge PR 894"):
+         count Grok's r3 read of Zenodo's own deposit for A16-014. Grok's line 1 stays HOLD as filed; the record page
+         was not opened by Grok. Kimi's r3 fallback line closed, not needed
 ```
 
 ## Kimi to do
@@ -208,8 +211,8 @@ Kimi to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enou
            | -> dispatch/returns/WO-ONETEXT1/Kimi.md, STATUS BLOCK ONLY (no answer text); closes 2026-12-31
 ```
 ## Kimi look
-Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;
-          | same steps as "round 3" in dispatch/orders/WO-STUDYWATCH2.md | -> dispatch/returns/WO-STUDYWATCH2/Kimi-r3.md
+~~Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;~~
+~~          | same steps as "round 3" in dispatch/orders/WO-STUDYWATCH2.md | -> dispatch/returns/WO-STUDYWATCH2/Kimi-r3.md~~ CLOSED 2026-12-24, not needed: Grok read all three rows (dispatch/returns/WO-STUDYWATCH2/Grok-r3.md); owner counted it and merged PR #894
 ```text
 ~~Kimi look | WO-REVIEW933 | G11 review of JinnZ2 PR #933 (head 4ad6fa3f) and #935 (head 6da44c52): agent register, Claude author; U3 lines need you~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW933.md | -> dispatch/returns/G11-PR933/Kimi.md~~ RETURNED 2026-12-17 (REVIEW_PASS #933 and #935; owner paste)
