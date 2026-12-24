@@ -24,8 +24,8 @@ window          own scan 2026-12-16 .. 2026-12-23; loop items accepted across th
 lanes           LOOP   weekly-2026-12-23: 437 rows / 309 works triaged by title; ~35 checked at snippet or deeper
                 GEO    web scan, 8 queries (1 non-English, VERIFY_NATIVE)
                 AI     alphaXiv discover x3 (window-bounded) + 1 web query
-counts          in-window hits 18 rows on 18 unique works, 13 gaps
-                {TOWARD_FILL_PARTIAL: 8, BOUNDS: 10, CONFIRMS_OPEN: 0, AGAINST: 0}
+counts          in-window hits 19 rows on 19 unique works, 13 gaps (18 / 18 at the run; +A23-012 after review)
+                {TOWARD_FILL_PARTIAL: 8, BOUNDS: 11, CONFIRMS_OPEN: 0, AGAINST: 0}
                 dedupe by DOI, else arXiv id, else normalized title; works already in the 12-10 or 12-16
                 files skipped (arXiv 2612.18744, ESSOAr 10.22541/essoar.15013937, arXiv 2612.25066)
 register flag   RESEARCH_GAPS.md regenerated 2026-12-21 now lists as Retired ids:
@@ -57,6 +57,15 @@ local files     written by the run in its own workspace (this file + evidence.js
                 (18 rows / 18 works / 13 gaps; 10 BOUNDS, 8 TOWARD_FILL_PARTIAL), deduped against the
                 project's seen list (no repeats; seen list now 180 works, kept in the owner's project
                 folder). No row re-fetched. Review order: dispatch/orders/WO-STUDYWATCH3.md.
+after review    2026-12-23, by the filing thread, from the reviews on this PR (Gemini steps 3 4 5 7,
+                dispatch/returns/WO-STUDYWATCH3/Gemini.md; GPT steps 1 2 6, COMMENT review on this PR):
+                + A23-012 (CFA_047, BOUNDS), the in-window work GPT's step 6 found; not in the seen list
+                  before; counts above updated (19 / 19 / 13; BOUNDS 11). Gemini's step 4 count (18) and
+                  the register check line ("None of the 18 hits") were made before this row; A23-012 sits
+                  on CFA_047, listed open at 456f3dc, so no hit sits on a retired id.
+                G23-002 (SCR-04) not opened by GPT or by the filing thread (ESS Open Archive and the DOI
+                  resolver refused both; no author copy found); its row is unchanged, UNASSESSED at review.
+                No other row changed.
 audit           decisions go to search/audit.jsonl by a person; this file decides nothing
 ```
 
@@ -328,6 +337,23 @@ does not show: new data
 why: bounds any verbalized-confidence falsifier for CFA_047/CFA_033: the elicitation instrument itself shifts the reading
 loop note: loop tagged CFA_025, CFA_033, CFA_047; CFA_025 retired 2026-12-21
 feeds: CFA_033, ORG-4 (judge readouts)
+```
+
+```
+A23-012 · CFA_047 · arXiv cs.CL (cross-list cs.AI, cs.LG)   [added after review, 2026-12-23: GPT step 6]
+direction BOUNDS · bearing PROPOSED * · claim OBSERVED · read ABSTRACT
+Confidence Has Parts: The Circuit Components Behind Verbalised Confidence in LLMs
+Benjamin Wong, Lihu Chen, Francesca Toni | arXiv 2612.36174 v1 | 2026-12-22 | en
+URL: https://arxiv.org/abs/2612.36174
+N: 2 models, 2 datasets
+measured/modeled: measured; circuit-component analysis and Targeted Component Steering
+object: the components that compute verbalised confidence (context-processing, confidence-direction, confidence-converter, nearly all MLP blocks)
+suff/nec: necessity-type limit on reading overconfidence as a fixed lack of self-awareness
+shows: verbalised confidence can be steered by targeting components "with minimal impact on the semantic meaning of its answer"
+does not show: general self-awareness or its absence; results beyond 2 models and 2 datasets
+why: CFA_047's claim reads overconfidence as lacking self-awareness; the stated confidence is computed by separable parts and moves while the answer holds, so a falsifier must score correctness, answer stability and stated confidence apart -> bounds
+found by: GPT, WO-STUDYWATCH3 step 6 (review on this PR); abstract re-read by the filing thread on the arXiv page (v1 only, 2026-12-22)
+feeds: CFA_033, CFA_009
 ```
 
 ### ORG-2 (unfiled; capped at TOWARD_FILL_PARTIAL)
