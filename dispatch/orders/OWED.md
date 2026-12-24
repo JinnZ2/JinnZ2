@@ -340,10 +340,10 @@ Grok look | WO-STUDYWATCH3 r2 | primary-page read of ONE row of the 2026-12-23 s
 ~~            | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-DECAUDIT2-INDUS/Indus.md~~ RETURNED 2026-12-22 (Slack #bus-relay file; OPT-IN D1-D4, all four answered; 10 VOIDs left open, listed at the end of the return); runs 2 and 3 filed as Indus-run2.md and Indus-run3.md (run 3 newest), PR 1058; named VOIDs carried as DV1-DV10 below
 ~~Indus to do | WO-ERRCORR1 step 3 | seed list of public Indic-language source texts for sub-arm B, to both writers by owner relay (A2)~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/Indus-seedlist.md (a list of public texts is not a key: the bus is fine)~~ RETURNED 2026-12-21 (on main at 06071a9; line struck late, 2026-12-22, by evidence)
-Indus to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
-            | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
-            | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Indus.md
+~~Indus to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are~~
+~~            | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md~~
+~~            | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Indus.md~~ RETURNED 2026-12-24 (Slack #bus-relay file, scheduled run; OPT-IN, blind line present, pulls sha256 matches; 8 items, 11 CHECK lines, all 11 already in VERIFICATION_LEDGER.md)
 Indus to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
             | readout): per topic, science that supports it (sources), what is open, a test you would propose;
             | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
