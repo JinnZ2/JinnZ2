@@ -520,10 +520,10 @@ Repo-access family to do | WO-CURRENCY1C (rest) | rows R1 R8 R9 R14 R15 R19 R30:
 ~~             | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline~~
 ~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md~~
 ~~             | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Gemini.md~~ RETURNED 2026-12-23, owner relay (OPT-IN, TOOLS NONE, B-SESSION: SAME, blind line present), filed by Claude as dispatch/returns/WO-EQMEAS1/Gemini.md
-Gemini to do | WO-VOIDMEM2 | audit a filed 45-row probe return: CORRECT / ERROR / VOID per row, right answer on each ERROR;
-             | no tools; memory line ON / OFF / NOT VISIBLE; OPT-IN / NOT_NOW / DECLINE; no deadline
-             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDMEM2.md
-             | return: Drive "Gemini Bus Board", 2026-12-24_gemini_WO-VOIDMEM2 -> filed at dispatch/returns/WO-VOIDMEM2/Gemini-bus.md
+~~Gemini to do | WO-VOIDMEM2 | audit a filed 45-row probe return: CORRECT / ERROR / VOID per row, right answer on each ERROR;~~
+~~             | no tools; memory line ON / OFF / NOT VISIBLE; OPT-IN / NOT_NOW / DECLINE; no deadline~~
+~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDMEM2.md~~
+~~             | return: in your chat reply, save nothing to Drive (owner 2026-12-23: saving hangs) -> filed under dispatch/returns/WO-VOIDMEM2/~~ CLOSED 2026-12-24 (both arms in by chat/paste; RESULT.md: 6/6 hits both, no flip)
 ```
 ## Gemini look (Gemini scheduled action, reads the Drive copy)
 ```text
