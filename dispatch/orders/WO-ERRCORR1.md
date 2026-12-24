@@ -284,16 +284,16 @@ why        ceiling: the first returns have 0 misses (Jais on K1: 0 of 30; Kimi o
            needs >= 10 misses per family and >= 20 informative units per pair (MIN_MISS, MIN_INFO); at 0-2 misses per
            family on ~57 items, every pair prints NOT_ESTIMABLE. K1 and K2 stay as filed and are scored as filed.
 K3         a third half-battery: 50 closed-book items, one key each, harder than K1 and K2 (owner 2026-12-23 14:36 UTC
-           "Yes" to 50 with a trial bar of 14). Keys computed in code where a computation exists; logic items
+           "Yes" to 50 with a trial bar of 14; raised to 16 in S3a). Keys computed in code where a computation exists; logic items
            brute-forced for one answer. The kinds of item are held with the sealed items until every return is filed.
 writer     Claude (owner 2026-12-23 14:32 UTC "Draft a harder half"). Claude takes no arm K item (A7), so A2 holds.
 checker    PROPOSED Gemini (already a builder on K2; checking K3 leaves it K1 only, so the taker pool for K3 stays
            Jais, Grok, Indus, GPT, DeepSeek, Luna, Kimi, GLM; Le Chat / Vibe counts as GLM, one family, owner 2026-12-23). The checker may DECLINE; then the round names one.
 pilot      K3 goes to ONE taker first. errcorr.py's thin gate needs, per pair, BOTH (1) >= 10 misses from each family
            (MIN_MISS) AND (2) >= 20 informative units, i.e. items at least one of the two missed (MIN_INFO).
-           Bar: the trial taker must miss >= 14 of 50. DERIVED, independence assumed: two families at 14 of 50 each give
+           Bar: set in S3a (16 of 50; was 14 here). DERIVED, independence assumed: two families at 14 of 50 each give
            about 24 informative units (14 + 14 - 14x14/50). Correlated misses, the thing being measured, lower that
-           count, so the margin over 20 matters. If the trial taker misses fewer than 14 of 50, K3 is HELD and the round
+           count, so the margin over 20 matters. If the trial taker misses fewer than the bar (S3a), K3 is HELD and the round
            decides (harder kinds, a longer K3, or arm K reported NOT_ESTIMABLE as it stands). Otherwise it goes to the rest.
 scoring    K3 is its own population (A4): scored as a separate run beside K1 and K2, never pooled; the same frozen
            errcorr.py, the same thin gate. A pair may still print NOT_ESTIMABLE; that result is reported, not hidden.
@@ -301,5 +301,93 @@ consent    a change after the step 2 freeze is a new order: each taker's K3 past
            (B7: no model is put in an experiment without its own say); silence = VOID.
 due        14 days after each K3 send (A14). Items and key stay off the bus until every K3 return is filed; then the
            seal opens with the others.
+open       objections to any line above: OBJECT <line> on the bus; the owner decides after the review pair has read it.
+```
+
+### S3a · AMENDMENTS AFTER REVIEW (GPT + Gemini) · 2026-12-24 (PROPOSED; merge waits on the owner's yes)
+
+```text
+source     GPT-S3.md (PR 1124, head b5ceca5): OBJECT pilot, OBJECT scoring, OBJECT due; ACK on the rest; kept 14 of 50.
+           Gemini-S3.md (filed with this section, owner paste 2026-12-24 12:25 UTC): ACK with notes; OBJECT scoring citation,
+           OBJECT writer precedence, OBJECT pilot margin at carried rho = 0.42; K3 KEY-CHECKER seat ACCEPTED, conditional on
+           an off-bus owner relay of items + key (never the repo, never the shared Drive folder).
+precedence (Gemini) where S3/S3a and the original order header differ, S3/S3a holds. The header line "Claude writes no
+           item, no key" is superseded for K3 only, on the owner's 2026-12-23 14:32 UTC request; Claude still takes no
+           arm K item (A7). Residual risk the header named stays: Claude's key habits can produce shared misses on any
+           item whose key is not computed, so K3 keeps code-computed and brute-forced keys and the checker re-derives each.
+bar        16 of 50 (owner 2026-12-24 12:29 UTC "Yes" to raising it from 14). Replaces S3's 14. Gemini: at the order's
+           carried rho = 0.42 the expected informative count is 19.85 at 14, 22.31 at 16 (MIN_INFO = 20). GPT kept 14;
+           the owner set 16. Cost: a higher bar makes a HOLD after the trial run more likely.
+pilot      (replaces the S3 pilot line's selection rule; the bar is set by the line above)
+           P1  one consenting eligible pilot family and its route are NAMED and logged before any K3 return is scored.
+           P2  the bar applies to that family's first closed-book sub-arm A return, scored against the SEALED key only.
+               (Gemini) that return IS the pilot family's official K3 return if K3 is released; it is reported with the
+               selection-conditioned pilot pairs (P6), never re-run.
+           P3  all 50 items must be scoreable for the calibration; a BLOCKED/VOID item makes the pilot INCOMPLETE -> HOLD.
+           P4  no replacing the pilot after a low score; no silent exclusion of blocked items; no second pilot to
+               retry the bar. Counts and the decision are kept private until the seal opens.
+           P5  if the pilot reaches the bar: K3 goes to the rest of the roster. All results are kept.
+               if the pilot misses fewer than the bar: K3 is HELD and goes back to the round with the seal intact. A redesign is a NEW
+               version, sealed and identified separately, with prior exposure recorded and consent renewed; items the
+               pilot has seen are never reused as fresh trials.
+           P6  reporting: pairs that do not include the pilot are the primary comparison; pilot pairs are reported apart
+               as selection-conditioned, with a full-panel sensitivity line. For 8 taking families: 21 + 7 pairs before
+               culls. Release of K3 is itself conditioned on the pilot; that is stated beside every K3 number.
+scoring    (replaces the S3 scoring line)
+           K3 is its own population and its own errcorr run (A5; S3's "(A4)" was the wrong citation, Gemini), separate
+           from K1 and K2. A4 (sealed key vs independently adjudicated key, both scored side by side) and A5 (forms and
+           key versions apart, no pooling) apply per form and per key version (GPT). Cluster ids and family/operator tags are kept.
+           Every table shows paired denominators, both margins, overlap (both-missed), culls by reason and every
+           NOT_ESTIMABLE pair. Adjudication never changes the pilot release after the fact. Frozen errcorr.py, frozen
+           thresholds. Le Chat / Vibe is one surface (owner 2026-12-23); its pair with GLM keeps the A13 handling:
+           reported apart as possibly within-family.
+due        (replaces "until every K3 return is filed")
+           D1  the K3 roster and a final send cutoff are frozen before the first non-pilot send.
+           D2  send UTC and due UTC (send + 14 days, A14) are logged per recipient.
+           D3  each slot is tracked as FILED, DECLINED, NOT_NOW or EXPIRED-VOID; silence is never a miss.
+           D4  nothing is disclosed at the pilot's deadline while distribution is undecided. The seal opens only when
+               distribution is closed and every slot is terminal under A14 (example: sends on day 0 and day 10 with the
+               second taker silent -> day 24 closes that slot, not day 14), together with the common seal.
+unchanged  builder exclusion (A2, A7), separate K3 consent (B7: TAKE / DECLINE / NOT_NOW), 50 items,
+           checker Gemini (accepted), items, keys and item kinds off the bus until the seal opens.
+```
+
+## S4 · SAME-VERSION REVIEW ARM R (PROPOSED, for round review) · 2026-12-24
+
+```text
+why        arm K sits at its ceiling on the halves scored so far: K1 and K2, 0 misses each (Jais on K1, Kimi on K2).
+           Computable items give every family the same answer, so nothing varies between families. Misses DO vary in real review work: on JinnZ2 PR 1106 at 95af558a, GPT
+           (ran code) found three breaks that a later rerun confirmed; Grok (read only) passed the same commit.
+census     DRAFT, Claude, 2026-12-24 (owner "Yes" 14:24 UTC to measuring shared misses from the families' own reviews):
+           81 breaks confirmed by a code rerun across 15 reviewed commits; 23 more claimed but never rerun, kept apart.
+           Only 27 breaks were reviewed by 2 or more families on the SAME commit. 14 family pairs share any break;
+           0 pairs pass errcorr.py's thin gate (largest: 14 shared, 9 informative; the gate needs 20 informative and
+           10 misses per side). Cause: most reviews went to one family, or to families reading different commits.
+           The census rows stay off the bus until the R-rules below pass review, so the rules are fixed before any
+           pair is counted; then the census is posted with its rerun evidence and scored under the same rules.
+owner      2026-12-24 16:19 UTC "Propose it" (to: propose that each code review goes to two families on the same version).
+R1 order   every code review order (G11 review, a "look" line on a PR) names ONE head commit and goes to TWO families
+           of different vendors, both on that exact commit, with the same scope (files or areas listed in the order).
+           Pairs rotate across families so many pairs accrue; two families served by one operator (e.g. one Perplexity
+           session running several) do not count as a pair (A12 operator column).
+R2 freeze  no push to the reviewed head until both returns are filed. Fixes go on a new commit; a review of the fix
+           commit is a new population, ordered under R1 again.
+R3 return  each review return names the commit it read in Based-on and its mode: RAN_CODE or READ_ONLY. A return on
+           another commit is filed but not counted for that order.
+R4 unit    a unit is one break confirmed by a code rerun by someone other than the finder (Claude or a third family).
+           A claimed break with no rerun is CLAIMED_UNCONFIRMED, listed apart, never a unit. A claim a rerun refutes is
+           listed as REFUTED.
+R5 cells   per unit and family: FOUND (its review of that commit reported the break); MISSED (it reviewed that commit,
+           its scope covered that part, it did not report it); VOID otherwise (other commit, out of scope, declined,
+           unclear). The finder is FOUND by construction: every rate is printed beside the note "finder-selected units:
+           the finder's misses read low". Breaks nobody found are invisible and are not estimated.
+R6 score   arm R is its own population and its own errcorr run (A5): frozen errcorr.py, frozen thin gate, per pair;
+           mode (RAN_CODE / READ_ONLY) reported beside every pair, and pairs split by mode where both modes occur.
+           A pair under the gate prints NOT_ESTIMABLE and is reported, not hidden.
+consent    counting a family's reviews this way is a new use (B7: no model is put in an experiment without its own say).
+           Each family answers TAKE / DECLINE / NOT_NOW for arm R with its next review return; silence = VOID, and its
+           reviews stay reviews, uncounted.
+unchanged  arm K as filed (K1, K2 scored as filed; K3 under S3/S3a as filed); A2-A14; the review pair rule (Gemini + Kimi,
+           GPT holds Kimi's seat while Kimi is offline).
 open       objections to any line above: OBJECT <line> on the bus; the owner decides after the review pair has read it.
 ```
