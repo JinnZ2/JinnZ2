@@ -24,8 +24,9 @@ window          own scan 2026-12-16 .. 2026-12-23; loop items accepted across th
 lanes           LOOP   weekly-2026-12-23: 437 rows / 309 works triaged by title; ~35 checked at snippet or deeper
                 GEO    web scan, 8 queries (1 non-English, VERIFY_NATIVE)
                 AI     alphaXiv discover x3 (window-bounded) + 1 web query
-counts          in-window hits 19 rows on 19 unique works, 13 gaps (18 / 18 at the run; +A23-012 after review)
-                {TOWARD_FILL_PARTIAL: 8, BOUNDS: 11, CONFIRMS_OPEN: 0, AGAINST: 0}
+counts          in-window hits 18 rows on 18 unique works, 12 gaps (18 / 18 / 13 at the run; +A23-012 after review;
+                G23-002 moved to Unread on the owner's decision 2026-12-24)
+                {TOWARD_FILL_PARTIAL: 7, BOUNDS: 11, CONFIRMS_OPEN: 0, AGAINST: 0}
                 dedupe by DOI, else arXiv id, else normalized title; works already in the 12-10 or 12-16
                 files skipped (arXiv 2612.18744, ESSOAr 10.22541/essoar.15013937, arXiv 2612.25066)
 register flag   RESEARCH_GAPS.md regenerated 2026-12-21 now lists as Retired ids:
@@ -63,8 +64,11 @@ after review    2026-12-23, by the filing thread, from the reviews on this PR (G
                   before; counts above updated (19 / 19 / 13; BOUNDS 11). Gemini's step 4 count (18) and
                   the register check line ("None of the 18 hits") were made before this row; A23-012 sits
                   on CFA_047, listed open at 456f3dc, so no hit sits on a retired id.
-                G23-002 (SCR-04) not opened by GPT or by the filing thread (ESS Open Archive and the DOI
-                  resolver refused both; no author copy found); its row is unchanged, UNASSESSED at review.
+                G23-002 (SCR-04): no reviewer could open its page (GPT and the filing thread 2026-12-23;
+                  Grok round 2, 2026-12-24, dispatch/returns/WO-STUDYWATCH3/Grok-r2.md). On 2026-12-24 the owner
+                  chose to move it out of the hits to the "Unread" list below (owner's decision, not a review
+                  pass). Counts now 18 / 18 / 12; TOWARD_FILL_PARTIAL 7, BOUNDS 11. SCR-04 has no hit this week.
+                  The register check line above still holds for the 18 rows now listed.
                 No other row changed.
 audit           decisions go to search/audit.jsonl by a person; this file decides nothing
 ```
@@ -107,24 +111,6 @@ shows: one per-impoundment series with a stated start (1994) from repeat range-l
 does not show: storage volume loss figure in the abstract, any Landsat area trend, any US impoundment
 why: same shape as last week's G16-004: a working per-reservoir method, outside scope -> bounds how a fill is built, does not fill
 feeds: STR-02 (sediment near embankment changes release behaviour), SCR-02
-```
-
-### SCR-04-COMPOUND-DESIGN-CASE
-
-```
-G23-002 · SCR-04 · ESS Open Archive (preprint, 2026 AGU Annual Meeting)
-direction TOWARD_FILL_PARTIAL · bearing PROPOSED ** · claim OBSERVED · read ABSTRACT
-A Framework for Non-Tropical Coastal Compound Events Modeling for Flood Hazard Quantification
-Pranavesh Panakkal, Robert Jane, Muthukumar Narayanaswamy, Arslaan Khalid, Thomas Wahl | ESSOAr | 2026-12-17 (V1) | en
-URL/DOI: https://essopenarchive.org/doi/full/10.22541/essoar.15014243/v1 · 10.22541/essoar.15014243/v1
-N: 1 case study (Jacksonville, Florida); synthetic event sets from fitted copula
-measured/modeled: modeled (vine copulas on observed driver records, flood model runs); not peer reviewed
-object: joint distribution of rainfall, tide, streamflow, wind for non-tropical coastal events
-suff/nec: sufficiency-type example of a joint-probability design method
-shows: a design-oriented method that fits multivariate joint probability across interacting drivers and turns it into hazard maps
-does not show: full text not read; drivers all feed one hazard outcome (flooding), so "≥2 hazard domains" is arguable; no located quote or table
-why: counts_as_fill wants FULL_TEXT read with a located quote of a joint-probability design method across ≥2 hazard domains; abstract-only read and one outcome domain -> partial
-feeds: SCR-05, STR-02 (joint arrival), THW-01 (coastal design levels)
 ```
 
 ### SCR-05-CASCADING-PROCESS-CHAIN-CLASSIFICATION
@@ -210,6 +196,10 @@ feeds: THW-03 (icequake rates counted per 2-h window with no detection-sensitivi
 - STR-01 · two 15WCEE papers (10.71846/15-wcee-0076 "Aftershock fragility curves and tagging assessments for a mainshock-damaged building"; 10.71846/15-wcee-0691 RC frames under MS-AS): NOT READ (proceedings-wcee.org robots-disallowed). Same building-only shape as G23-001 by title.
 - STR-01 · "Dynamic Response and Stability Evolution of Weak-Interlayered Slopes under Mainshock–Aftershock Sequences", 2026-12-14, 10.5220/0015269800005372, loop snippet only. Slopes, not dams.
 - SCR-05 · Hazcade open-data catalogue (Zenodo 10.5281/zenodo.25413017, 2026-12-19): NOT READ (Zenodo 403; loop quote empty).
+
+## Unread (moved out of the hits, owner's decision 2026-12-24)
+
+- SCR-04 · G23-002 · Panakkal, Jane, Narayanaswamy, Khalid, Wahl, "A Framework for Non-Tropical Coastal Compound Events Modeling for Flood Hazard Quantification", ESS Open Archive preprint, 2026-12-17 (V1), DOI 10.22541/essoar.15014243/v1 (the DOI resolves only with "/v1"). The run read its abstract (case study Jacksonville, Florida; vine copulas; flooding only) and proposed TOWARD_FILL_PARTIAL. No reviewer could open the page: GPT (2026-12-23), the filing thread (2026-12-23, 2026-12-24) and Grok (2026-12-24, bot check on three ESSOAr paths) were all refused. Not a hit and not counted until a reader of another family opens it; then it can come back with its own review.
 
 # AI lane
 
@@ -438,7 +428,7 @@ feeds: cross-family diversity (correlated errors), CFA_046
 # Loop triage (gap-search/weekly-2026-12-23)
 
 ```
-rows 437 · unique works 309 · ~35 checked at the loop's abstract snippet or deeper (count approximate) · hits from loop 13 (G23-001..004,006,007,008; A23-001..004,006,007); own scan 5 (A23-005,008..011)
+rows 437 · unique works 309 · ~35 checked at the loop's abstract snippet or deeper (count approximate) · hits from loop 12 (G23-001, 003, 004, 006, 007, 008; A23-001..004,006,007; G23-002 moved to Unread 2026-12-24); own scan 5 (A23-005,008..011)
 title-level rejects (lexical match, off-object), by gap family:
   SUB-04 / STR-01 (28 works): Spanish "réplica" (reply/replication) and "presión" matches — replication packages, essays, biology; 0 plausible
   CSS_001 (16): number theory, quantum circuits, causal-inference theses; 0 plausible
