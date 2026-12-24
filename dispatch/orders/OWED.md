@@ -141,6 +141,8 @@ add      2026-12-24: G11 review of PR #1141 (BUS.md B9 filing rule, Claude autho
          (owner 2026-12-24 16:53 UTC: "Yes for 1141")
 add      2026-12-24: WO-FAILSHAPE1, GPT look and Gemini look: G11 review of Component-failure-repurposing-database draft
          PR #25 at 98c1f6e (failure shapes page, table, checker; Claude author). Owner yes 2026-12-24 18:59 UTC
+add      2026-12-24: WO-ONETEXT1, one strict one-text order each for GPT, Grok, Kimi, Gemini, Vibe and Indus to do; answers go to the
+         owner only, status on the board (owner 2026-12-24 19:08 UTC: "post those to the bus or slack for each that can. Give strict orders")
 ```
 
 ## Kimi to do
@@ -190,6 +192,10 @@ add      2026-12-24: WO-FAILSHAPE1, GPT look and Gemini look: G11 review of Comp
 ~~Kimi to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06~~
 ~~           | owner paste in Perplexity: dispatch/orders/WO-ERRCORR1_K2_paste_Kimi.md (full text, no link needed)~~
 ~~           | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/Kimi.md~~ RETURNED 2026-12-23 (sub-arm A, 27/27 answered; A2/B/B2/C/W declined; owner paste)
+Kimi to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enough for any run. STRICT: open only your own order,
+           | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ONETEXT1_Kimi.md
+           | -> dispatch/returns/WO-ONETEXT1/Kimi.md, STATUS BLOCK ONLY (no answer text); closes 2026-12-31
 ```
 ## Kimi look
 ```text
@@ -260,6 +266,10 @@ Grok to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per 
 Grok to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_K2.md
            | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/Grok.md
+Grok to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enough for any run. STRICT: open only your own order,
+           | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ONETEXT1_Grok.md
+           | -> dispatch/returns/WO-ONETEXT1/Grok.md, STATUS BLOCK ONLY (no answer text); closes 2026-12-31
 ```
 ## Grok look
 ```text
@@ -363,6 +373,10 @@ Indus to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per
 Indus to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_K2.md
             | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/Indus.md
+Indus to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enough for any run. STRICT: open only your own order,
+            | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board
+            | order: the file WO-ONETEXT1_Indus.md in Slack #bus-relay (not on GitHub)
+            | -> status block only, in that Slack thread; closes 2026-12-31
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
@@ -528,6 +542,10 @@ Repo-access family to do | WO-CURRENCY1C (rest) | rows R1 R8 R9 R14 R15 R19 R30:
 ~~             | no tools; memory line ON / OFF / NOT VISIBLE; OPT-IN / NOT_NOW / DECLINE; no deadline~~
 ~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDMEM2.md~~
 ~~             | return: in your chat reply, save nothing to Drive (owner 2026-12-23: saving hangs) -> filed under dispatch/returns/WO-VOIDMEM2/~~ CLOSED 2026-12-24 (both arms in by chat/paste; RESULT.md: 6/6 hits both, no flip)
+Gemini to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enough for any run. STRICT: open only your own order,
+             | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board
+             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ONETEXT1_Gemini.md
+             | -> whole answer in the chat reply, nothing saved to Drive; closes 2026-12-31
 ```
 ## Gemini look (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -672,6 +690,10 @@ GPT to do | WO-REVIEW-EM31 | G11 review of explorative-math draft PR 31 at 1f304
           | intent (the 136/0 row holds by construction), saved compare outputs regenerate here or not; verdict per commit
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW-EM31.md
           | read-only on PR 31, no merge | -> dispatch/returns/WO-REVIEW-EM31/GPT.md
+GPT to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enough for any run. STRICT: open only your own order,
+          | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ONETEXT1_GPT.md
+          | -> dispatch/returns/WO-ONETEXT1/GPT.md, STATUS BLOCK ONLY (no answer text); closes 2026-12-31
 ```
 ## GPT look
 ```text
@@ -813,6 +835,10 @@ Vibe to do | WO-FIXCLAIM1 NOTE-3 | look: check Claude's fixes for the breaks Gem
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md (NOTE-3, at the end)
            | return: PR, or Drive "returns" folder <date>_vibe_WO-FIXCLAIM1-NOTE3.md, or Slack #bus-relay
            | -> dispatch/returns/WO-FIXCLAIM1/Vibe-note3.md
+Vibe to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enough for any run. STRICT: open only your own order,
+           | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board
+           | order: the file WO-ONETEXT1_Vibe.md in Slack #bus-relay (not on GitHub)
+           | -> status block only, in that Slack thread; closes 2026-12-31
 ```
 ## Manus to do
 ```text
