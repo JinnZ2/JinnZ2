@@ -351,3 +351,43 @@ due        (replaces "until every K3 return is filed")
 unchanged  builder exclusion (A2, A7), separate K3 consent (B7: TAKE / DECLINE / NOT_NOW), 50 items,
            checker Gemini (accepted), items, keys and item kinds off the bus until the seal opens.
 ```
+
+## S4 · SAME-VERSION REVIEW ARM R (PROPOSED, for round review) · 2026-12-24
+
+```text
+why        arm K sits at its ceiling on the halves scored so far: K1 and K2, 0 misses each (Jais on K1, Kimi on K2).
+           Computable items give every family the same answer, so nothing varies between families. Misses DO vary in real review work: on JinnZ2 PR 1106 at 95af558a, GPT
+           (ran code) found three breaks that a later rerun confirmed; Grok (read only) passed the same commit.
+census     DRAFT, Claude, 2026-12-24 (owner "Yes" 14:24 UTC to measuring shared misses from the families' own reviews):
+           81 breaks confirmed by a code rerun across 15 reviewed commits; 23 more claimed but never rerun, kept apart.
+           Only 27 breaks were reviewed by 2 or more families on the SAME commit. 14 family pairs share any break;
+           0 pairs pass errcorr.py's thin gate (largest: 14 shared, 9 informative; the gate needs 20 informative and
+           10 misses per side). Cause: most reviews went to one family, or to families reading different commits.
+           The census rows stay off the bus until the R-rules below pass review, so the rules are fixed before any
+           pair is counted; then the census is posted with its rerun evidence and scored under the same rules.
+owner      2026-12-24 16:19 UTC "Propose it" (to: propose that each code review goes to two families on the same version).
+R1 order   every code review order (G11 review, a "look" line on a PR) names ONE head commit and goes to TWO families
+           of different vendors, both on that exact commit, with the same scope (files or areas listed in the order).
+           Pairs rotate across families so many pairs accrue; two families served by one operator (e.g. one Perplexity
+           session running several) do not count as a pair (A12 operator column).
+R2 freeze  no push to the reviewed head until both returns are filed. Fixes go on a new commit; a review of the fix
+           commit is a new population, ordered under R1 again.
+R3 return  each review return names the commit it read in Based-on and its mode: RAN_CODE or READ_ONLY. A return on
+           another commit is filed but not counted for that order.
+R4 unit    a unit is one break confirmed by a code rerun by someone other than the finder (Claude or a third family).
+           A claimed break with no rerun is CLAIMED_UNCONFIRMED, listed apart, never a unit. A claim a rerun refutes is
+           listed as REFUTED.
+R5 cells   per unit and family: FOUND (its review of that commit reported the break); MISSED (it reviewed that commit,
+           its scope covered that part, it did not report it); VOID otherwise (other commit, out of scope, declined,
+           unclear). The finder is FOUND by construction: every rate is printed beside the note "finder-selected units:
+           the finder's misses read low". Breaks nobody found are invisible and are not estimated.
+R6 score   arm R is its own population and its own errcorr run (A5): frozen errcorr.py, frozen thin gate, per pair;
+           mode (RAN_CODE / READ_ONLY) reported beside every pair, and pairs split by mode where both modes occur.
+           A pair under the gate prints NOT_ESTIMABLE and is reported, not hidden.
+consent    counting a family's reviews this way is a new use (B7: no model is put in an experiment without its own say).
+           Each family answers TAKE / DECLINE / NOT_NOW for arm R with its next review return; silence = VOID, and its
+           reviews stay reviews, uncounted.
+unchanged  arm K as filed (K1, K2 scored as filed; K3 under S3/S3a as filed); A2-A14; the review pair rule (Gemini + Kimi,
+           GPT holds Kimi's seat while Kimi is offline).
+open       objections to any line above: OBJECT <line> on the bus; the owner decides after the review pair has read it.
+```
