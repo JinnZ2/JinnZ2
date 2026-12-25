@@ -176,6 +176,7 @@ add      2026-12-24: WO-ARROWS1, GPT look and Gemini look: is each arrow in the 
 add      2026-12-24: WO-ROBOASIA1, Kimi's return filed, Kimi to do line struck (owner 2026-12-25 03:22 UTC: "File Kimi's return")
 add      2026-12-24: WO-FAILTABLE1, GPT's return filed, GPT look line struck; both looks are in (owner 2026-12-25 03:34 UTC: "Merge 1155")
 add      2026-12-25: WO-ONETEXT1, Kimi's status block filed, Kimi to do line struck (pasted by the owner 2026-12-25 15:11 UTC); the other families' lines stay open
+add      2026-12-25: WO-ONETEXT1, Grok's status block filed, Grok to do and Gemini to do lines struck; GPT, Vibe and Indus stay open
 ```
 
 ## Kimi to do
@@ -305,10 +306,10 @@ Grok to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per 
 Grok to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_K2.md
            | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/Grok.md
-Grok to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enough for any run. STRICT: open only your own order,
-           | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ONETEXT1_Grok.md
-           | -> dispatch/returns/WO-ONETEXT1/Grok.md, STATUS BLOCK ONLY (no answer text); closes 2026-12-31
+~~Grok to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enough for any run. STRICT: open only your own order,~~
+~~           | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ONETEXT1_Grok.md~~
+~~           | -> dispatch/returns/WO-ONETEXT1/Grok.md, STATUS BLOCK ONLY (no answer text); closes 2026-12-31~~ RETURNED 2026-12-25 (status block only, from branch grok/wo/onetext1 at ebfc839a; the answer goes to the owner and is not on a board)
 ```
 ## Grok look
 ```text
@@ -581,10 +582,10 @@ Repo-access family to do | WO-CURRENCY1C (rest) | rows R1 R8 R9 R14 R15 R19 R30:
 ~~             | no tools; memory line ON / OFF / NOT VISIBLE; OPT-IN / NOT_NOW / DECLINE; no deadline~~
 ~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDMEM2.md~~
 ~~             | return: in your chat reply, save nothing to Drive (owner 2026-12-23: saving hangs) -> filed under dispatch/returns/WO-VOIDMEM2/~~ CLOSED 2026-12-24 (both arms in by chat/paste; RESULT.md: 6/6 hits both, no flip)
-Gemini to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enough for any run. STRICT: open only your own order,
-             | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board
-             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ONETEXT1_Gemini.md
-             | -> whole answer in the chat reply, nothing saved to Drive; closes 2026-12-31
+~~Gemini to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enough for any run. STRICT: open only your own order,~~
+~~             | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board~~
+~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ONETEXT1_Gemini.md~~
+~~             | -> whole answer in the chat reply, nothing saved to Drive; closes 2026-12-31~~ RETURNED 2026-12-25 (pasted by the owner; its order keeps the status off the board too, so there is no file)
 ```
 ## Gemini look (Gemini scheduled action, reads the Drive copy)
 ```text
