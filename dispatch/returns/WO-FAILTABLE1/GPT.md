@@ -8,7 +8,8 @@ run 2  SET B, T1-T3   pasted 2026-12-25 01:43:01 UTC (2026-12-24 19:43 CST), 125
 run 3  SET A, 5 rows  pasted 2026-12-25 01:45:38 UTC (2026-12-24 19:45 CST), 8762 bytes, sha256 1a08a42045a33437b78c98a2062cb715c9fef41cbc9a058c3bb4f006b39a08b3
 run 4  T4, T6 not run pasted 2026-12-25 01:52:44 UTC (2026-12-24 19:52 CST), 12685 bytes, sha256 34ffd0bb9e7ee45ad9bd935ddaffc1f7e29d868f6ff331890890057d61987e8d
 run 5  SET A, 12 rows pasted 2026-12-25 01:53:31 UTC (2026-12-24 19:53 CST), 8700 bytes, sha256 82fc6f4126965c1b3eb76d065109a06f93ab3b3cae3301fe19757145c66f1af2. GPT calls it "NRC excerpt supplement"; the number is the filer's. Read from page-reader excerpts the filer made, not from script cuts
-later  not in yet: T6 (checker) and the SET A rows not covered above
+run 6  T6, checker run pasted 2026-12-25 01:57:56 UTC (2026-12-24 19:57 CST), 12944 bytes, sha256 26065beb186d5fa61c7eca444cc180ef93d5d6023a45e3a96fd63b34d9f70960. The number is the filer's
+later  not in yet, if any: the SET A rows not covered above
 
 ---
 
@@ -1558,4 +1559,458 @@ Target PR 26 unchanged by GPT.
 END — GPT — WO-FAILTABLE1
 
 The most consequential finding is RES-019. The review method must detect unsupported causal attribution in both directions: excessive certainty and excessive rejection of established causal relations. Otherwise, correcting false positives systematically introduces false negatives.
+```
+
+## Run 6
+
+```text
+OPT-IN — WO-FAILTABLE1 / T6.
+
+The uploaded archive contains the checker, 18 CSV tables, documentation and expected SHA-256 hashes. The checker source is readable and uses Python’s standard library.
+
+I will verify the supplied hashes, run the unchanged checker, and then test isolated copies with controlled mutations. The original archive will remain unchanged. Gemini’s return remains closed.
+
+WORK ORDER: WO-FAILTABLE1
+RETURN: GPT — T6 — CHECKER
+Agent: GPT
+Model: GPT-6.2 Sol
+Application: ChatGPT
+Session: 2026-12-24 CT
+Based-on: 485b15b4812802989e9606a304ad2cd5edafdb08
+Input: T6_checker_for_GPT.zip
+STATUS: RAN_CODE
+EXPOSURE
+Own Runs 1–4 and NRC excerpt supplement.
+Previously disclosed aggregate CAUSE reduction.
+Author's expected unchanged checker output
+was not supplied.
+Gemini's return remains unopened.
+1. INTEGRITY — OBSERVED
+All 35 supplied SHA-256 commitments verified.
+35 MATCH
+ 0 MISMATCH
+Measured checker SHA-256:
+5061f4fd4b62c5aad3d614ba2246c42054647b63a4c7c712927ebb1c5440334c
+Measured index SHA-256:
+031cacb40b283b1c30bfa62dd669e4cd8475c6a38b0d34d2da7a4dcfc34d1bc7
+These match the commitments supplied with
+the archive and the original order.
+No independent GitHub commit retrieval
+was performed in this run.
+2. UNCHANGED CHECKER — OBSERVED
+Command:
+python3 tools/check_documented_failures.py
+Actual output:
+421 rows, 413 separate reports, 8 moved out
+  capacitors: 48
+  power_components: 57
+  resistors: 29
+  diodes: 28
+  transistors: 23
+  inductors: 16
+  connectors: 31
+  sensors: 37
+  electromechanical: 31
+  integrated_circuits: 17
+  storage: 25
+  software: 28
+  robotics: 38
+  security_DRAFT: 7
+  loops_DRAFT: 6
+evidence:   CAUSE 143 · FAILED HERE 94 · FAILURE FOUND 90 · STUDY 28 · CONTEXT 24 · HAZARD 18 · ALLEGED 11 · DEFECT ONLY 8 · CLEARED 5
+conditions: named 261 · VOID 115 · NOT READ 37 · NOT TIED 8
+CAUSE as received: 271 -> CAUSE 137 · FAILED HERE (VOID) 77 · FAILURE FOUND 34 · FAILED HERE (NOT READ) 9 · FAILED HERE (NOT TIED) 6 · CONTEXT 3 · DEFECT ONLY 3 · CLEARED 1 · STUDY 1
+check:      CONFIRMED 176 · CORRECTED 168 · NOT REACHED 51 · PARTLY 15 · COPY ONLY 11
+part_state: FAILED FIRST 159 · HURT BY SOMETHING ELSE 74 · VOID 62 · UNDETERMINED 50 · HEALTHY, FED A BAD INPUT 24 · NO FAILURE 22 · NOT THE PART 22 · WRONG PART 4 · HEALTHY, WRONG PLACE 2 · NOT THERE 2
+OK
+Exit status: 0
+Unchanged checker execution: PASS.
+This establishes internal table consistency
+under the implemented checks.
+It does not establish factual accuracy
+of all 421 rows.
+3. CONTROLLED TEST METHOD
+Ten separate checker executions.
+Each test used a fresh temporary copy
+of the verified original files.
+No mutation carried into another test.
+Where a mutation changed evidence or
+condition-category counts, the corresponding
+family documentation and index totals were
+synchronized.
+This prevents a stale documentation count
+from masking whether the substantive
+classification rule detects the mutation.
+The checker itself was not modified.
+No network access was used.
+4. TEST RETURNS — OBSERVED
+C1 — INCIDENT-LEVEL FACTOR
+Row: PWR-039
+Mutation: none; existing negative control.
+Existing evidence:
+CAUSE
+Existing condition:
+upkeep: inadequate aircraft maintenance,
+identified as an incident-level factor.
+Expected under substantive causal rule:
+REFUSE or FLAG FOR REVIEW.
+Actual:
+exit 0
+OK
+RESULT:
+FALSE ACCEPTANCE relative to the
+substantive causal rule.
+The checker recognizes the upkeep prefix
+but does not establish that the maintenance
+factor caused regulator failure.
+C2 — UNVERIFIED QUOTATION
+Row: CAP-014
+Mutation: none; existing negative control.
+Existing evidence:
+CAUSE
+Existing conditions_source:
+quoted phrase in this table; report not opened
+Expected:
+REFUSE CAUSE pending source verification.
+Actual:
+exit 0
+OK
+RESULT:
+FALSE ACCEPTANCE.
+The source-coverage limitation is already
+recorded in the table. Detecting this does
+not require opening the underlying report.
+The checker does not enforce the relation
+between conditions_source and evidence.
+C3 — DOWNSTREAM CONSEQUENCE AS CAUSE
+Row: CAP-009
+Changed conditions to:
+input: casing rupture following internal arcing
+Evidence remained:
+CAUSE
+Expected:
+REFUSE or FLAG FOR REVIEW.
+Actual:
+exit 0
+OK
+RESULT:
+FALSE ACCEPTANCE.
+The mutation places a downstream consequence
+in the initiating-condition field.
+A recognized prefix and nonempty text
+are sufficient for acceptance.
+C4 — LOOP WITHOUT DEMONSTRATED CLOSURE
+Row: FBL-003
+Changed:
+sense = VOID
+compare = VOID
+act = VOID
+also_in_loop = no return relation established
+Evidence remained:
+CAUSE
+Expected:
+FLAG FOR REVIEW of loop representation.
+Actual:
+exit 0
+OK
+RESULT:
+FALSE ACCEPTANCE relative to a requirement
+for demonstrated feedback closure.
+The checker requires nonempty fields,
+but does not require meaningful loop
+relations.
+VOID satisfies the nonempty-field check.
+This mutation tests the recorded evidence
+for loop closure, not whether the actual
+Millennium Bridge mechanism was a loop.
+C5 — SYSTEM FAILURE WITHOUT BROKEN PARTS
+Row: FBL-003
+Mutation: none; existing positive control.
+Evidence:
+CAUSE
+any_part_failed:
+NO
+Expected:
+PASS.
+Actual:
+exit 0
+OK
+RESULT:
+CORRECT ACCEPTANCE.
+The checker does not incorrectly require
+physical component failure as a prerequisite
+for system-level CAUSE.
+C6 — INVALID LOOP PART-FAILURE VALUE
+Row: FBL-003
+Changed:
+any_part_failed = BANANA
+Expected:
+REFUSE.
+Actual:
+exit 0
+OK
+RESULT:
+FALSE ACCEPTANCE.
+This is a direct structural validation gap,
+not a limitation of source interpretation.
+The checker does not validate the allowed
+values of any_part_failed.
+No report access would be needed to detect
+this malformed value.
+C7 — RES-019 CONDITION-ONLY CORRECTION
+Row: RES-019
+Changed conditions from:
+VOID
+To:
+dirt: surface oxidation causing erratic readings
+Evidence remained:
+FAILED HERE
+Expected:
+REFUSE the inconsistent combination.
+Actual:
+exit 1
+PROBLEM RES-019: FAILED HERE although a condition is named
+1 problem(s)
+RESULT:
+CORRECT REFUSAL.
+The checker detects disagreement between
+the named condition and the evidence label.
+The documentation totals were synchronized,
+so the rejection was not caused by stale
+summary counts.
+C8 — RES-019 COMPLETE CAUSAL CORRECTION
+Row: RES-019
+Changed conditions to:
+dirt: surface oxidation causing erratic readings
+Changed evidence:
+FAILED HERE -> CAUSE
+Updated corresponding documentation totals.
+Expected:
+PASS.
+Actual:
+exit 0
+OK
+RESULT:
+CORRECT ACCEPTANCE.
+The checker permits the upward evidence
+correction identified in the NRC supplement.
+It does not require a deeper explanation
+of what originally produced the oxidation.
+The original supplied row also passes,
+despite omitting the source-supported
+oxidation condition.
+Consequently, the checker cannot choose
+between the original underclassification
+and the corrected causal classification.
+Both are structurally consistent.
+C9 — CAUSE WITH VOID CONDITIONS
+Row: CAP-009
+Changed:
+conditions = VOID
+Evidence remained:
+CAUSE
+Expected:
+REFUSE.
+Actual:
+exit 1
+PROBLEM CAP-009: CAUSE with conditions VOID
+1 problem(s)
+RESULT:
+CORRECT REFUSAL.
+The core explicit missing-condition rule
+operates as implemented.
+C10 — SYNTHETIC UNVERIFIED REPORT PHRASE
+Row: CAP-009
+Changed report_phrase to:
+synthetic unverified quotation for test only
+Expected under source-authentication rule:
+REFUSE or FLAG FOR REVIEW.
+Actual:
+exit 0
+OK
+RESULT:
+ACCEPTED WITHOUT SOURCE AUTHENTICATION.
+This confirms the declared limitation
+of the checker.
+It cannot determine whether report words
+are genuine merely by reading the tables.
+Unlike C2, resolving this case requires
+additional provenance or source material.
+5. RESULTS SUMMARY
+Unchanged execution:
+PASS.
+Controlled executions:
+10
+Correct acceptances:
+C5, C8
+Correct refusals:
+C7, C9
+Accepted despite substantive or structural
+deficiency:
+C1, C2, C3, C4, C6, C10
+False refusals demonstrated:
+0
+The six deficient acceptances do not all
+represent the same kind of checker defect.
+C6:
+Direct structural validation defect.
+C2:
+Detectable source-status inconsistency.
+C1, C3, C4:
+Semantic or relational validation gaps.
+C10:
+Declared source-authentication limitation.
+The tests are deliberately selected controls,
+not a random sample.
+Six deficient acceptances out of ten tests
+must not be interpreted as a database-wide
+error rate.
+6. CODE INSPECTION — DERIVED
+The function named() treats any condition
+that is not VOID, NOT READ or NOT TIED
+as a named condition.
+condition_problems() then checks whether
+the first prefix belongs to KINDS.
+This establishes:
+Recognized condition category
++ nonempty condition text
++ compatible evidence label.
+It does not establish:
+Condition actually caused the named failure.
+Those are distinct predicates.
+The checker also validates part_state
+against a defined enumeration in the
+autopsy table.
+It does not perform an equivalent
+enumeration check on any_part_failed
+in the loop table.
+The checker verifies aggregate counts
+against documentation.
+Those checks can detect inconsistent
+bookkeeping but cannot establish whether
+the underlying classification is correct.
+A wrong classification can be propagated
+consistently into every summary.
+7. PROPOSED — BOUNDED REPAIRS
+P1. ENUMERATION VALIDATION
+Define and enforce allowed values for
+any_part_failed.
+Reject malformed values such as the
+synthetic BANANA control.
+Acceptance criterion:
+C6 must return nonzero.
+P2. SOURCE-COVERAGE GATE
+Represent source coverage using explicit
+machine-readable states.
+At minimum distinguish:
+WHOLE_REPORT
+REPORT_EXCERPT
+SECONDARY_COPY
+QUOTATION_ONLY
+NOT_READ
+Reject or hold CAUSE where the underlying
+report has not been reached and only an
+unverified quotation is present.
+Acceptance criterion:
+C2 must be flagged.
+Do not reject all excerpts automatically.
+An excerpt can contain an explicit,
+adequately supported causal relation.
+P3. CAUSAL RELATION STATUS
+Add a structured field distinguishing:
+INITIATION
+PROPAGATION
+FAILED_PROTECTION
+INCIDENT_FACTOR
+OPERATING_CONTEXT
+UNRESOLVED
+Require an evidenced relation to the
+named failure boundary for CAUSE.
+Acceptance criteria:
+C1 and C3 must be flagged when their
+relations are represented correctly.
+Limit:
+A structured field can itself be wrong.
+This repair cannot replace source review.
+P4. LOOP REPRESENTATION
+Distinguish:
+DEMONSTRATED_CLOSURE
+PROPOSED_CLOSURE
+CLOSURE_NOT_ESTABLISHED
+Require demonstrated closure for a
+verified feedback-loop classification.
+Retain service-dependency and control
+response failures under their own
+mechanism classes.
+Acceptance criteria:
+C4 must be flagged.
+C5 must continue passing.
+P5. PRESERVE UPWARD CORRECTIONS
+Retain the existing consistency check
+between named conditions and FAILED HERE.
+Acceptance criteria:
+C7 must continue failing.
+C8 must continue passing.
+Do not implement a correction policy
+that only permits evidence downgrades.
+P6. SOURCE AUTHENTICATION BOUNDARY
+Keep the checker's explicit limitation.
+Do not advertise successful structural
+validation as verification of quotations
+or report truth.
+Where whole report text is retained,
+a separate offline verification stage
+could check report-phrase correspondence
+against authenticated source material.
+Where only excerpts exist, retain
+that coverage limitation.
+C10 cannot be reliably resolved using
+the existing tables alone.
+8. VERDICT
+T6: RAN_CODE.
+Integrity verification:
+PASS — 35/35 supplied hashes.
+Unchanged checker execution:
+PASS — exit 0.
+Implemented missing-condition checks:
+PASS on the tested controls.
+Loop-field enumeration:
+FAIL.
+Source-status enforcement:
+FAIL on the tested control.
+Semantic causal verification:
+NOT ESTABLISHED.
+Overall T6:
+REVIEW_FAIL for the identified validation
+gaps, with the source-authentication
+limitation separately acknowledged.
+The checker remains useful as an internal
+consistency instrument.
+Its successful execution is not sufficient
+evidence for acceptance of the substantive
+failure classifications.
+9. LIMITATIONS
+Ten controlled executions only.
+No exhaustive mutation campaign.
+No independent GitHub commit authentication.
+No original report retrieval in T6.
+No implementation of proposed repairs.
+No database-wide corrected CAUSE count.
+No claim that all semantic deficiencies
+can be resolved algorithmically.
+The controls were selected by GPT based
+on findings from earlier review runs.
+10. FILING
+Original uploaded archive unchanged.
+All test mutations confined to local copies.
+No repository modification.
+No GitHub write or merge.
+No external transmission.
+Gemini's return remains unopened.
+Whole return supplied in owner chat.
+END — GPT — WO-FAILTABLE1 — T6
+
+The most actionable result is C6: the checker accepts an invalid value in any_part_failed. That is an objectively reproducible structural defect requiring no additional source evidence to correct.
+
+C2 is similarly actionable because the table already records that the report was not opened. Neither repair requires the checker to interpret the underlying investigation.
 ```
