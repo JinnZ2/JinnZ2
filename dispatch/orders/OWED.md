@@ -135,6 +135,8 @@ add      2026-12-23: WO-REVIEW981 NOTE-6, GPT look and Grok look: check PR #1116
          in tools/fieldreason); Vibe found them, so not Vibe's (B8). Owner yes 2026-12-23 22:38 UTC
 add      2026-12-24: REKEY-RETIRED struck CLOSED (method-layer PR #81 merged on the owner's yes, 07e80fa); new open line
          REKEY-SUCCESSORS keeps the 11 unkeyed successor gaps and the 4 ids with no successor visible
+add      2026-12-24: REKEY-SUCCESSORS, 10 of its 11 gaps now have rows (method-layer PR #82 merged on the owner's yes,
+         b7389cc); still open: RVC_008, CFA_061's paper, 4 ids with no successor
 add      2026-12-23: WO-FIXCLAIM1 NOTE-1, GPT look: check the fixes on PR #979 for the three breaks Gemini found in
          tools/fixclaim; Gemini found them, so not Gemini's (B8). Owner yes 2026-12-23 22:53 UTC "Post the add-on"
 add      2026-12-23: WO-FIXCLAIM1 NOTE-2, Grok look: check the fixes on PR #979 for the breaks Gemini and GPT found in
@@ -1192,6 +1194,7 @@ open | REKEY-CFA | method-layer fill_conditions.jsonl: CFA_020 -> CFA_063, CFA_0
      |           | -> PR on JinnZ2/method-layer; any family with push; seen in dispatch/STUDY_WATCH_2026-12-16.md
      |           | 2026-12-24: old ids marked retired (method-layer PR #81, 07e80fa); re-key to 063/069 NOT done,
      |           | still open under REKEY-SUCCESSORS
+     |           | 2026-12-24: CFA_063 and CFA_069 have their own rows (method-layer PR #82, b7389cc); tests PROPOSED
 ```
 
 ## Open: register retirements (from the 2026-12-23 study watch)
@@ -1212,6 +1215,11 @@ open | REKEY-SUCCESSORS | from REKEY-RETIRED (closed): 25 retired ids -> 8 with 
      |                  | HVD_001, HVD_007. Successors matched by source paper (DERIVED), not named by the register.
      |                  | 10 of the 11 have no fixed falsifier in the register: a test has to be written before a
      |                  | fill row. -> PR on JinnZ2/method-layer (fill_conditions + gaps_v1 rows); owner decides
+     |                  | 2026-12-24, PARTLY DONE by method-layer PR #82 (merge b7389cc): the 10 CFA gaps have rows,
+     |                  | each with a PROPOSED test; 9 are searched from the next weekly run, none has run live yet.
+     |                  | STILL OPEN: (1) RVC_008 has no row; (2) CFA_061 has a row marked "waiting", not searched
+     |                  | until the full text of doi:10.2139/ssrn.7517899 is read; (3) CFA_028, CFA_038, HVD_001,
+     |                  | HVD_007 have no successor found. -> PR on JinnZ2/method-layer; owner decides
 ```
 
 ## Not labeled here
