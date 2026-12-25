@@ -1,6 +1,7 @@
 """Known-answer tests for absence_check, baseline_drift, tool_sweep, reasoning_checks and the toolbox. stdlib unittest.
 written by: Claude (claude-opus-5-5) · reasoning checks tests · 2026-12-19 · co-authored, CC0
 run: cd tools/dispatchtools && python3 -m unittest test_reasoning_checks
+2026-12-21: ReviewBreaks1008 adds one test per break B1-B9 from the Gemini review (PR 1008), Claude.
 """
 import contextlib
 import io
@@ -233,6 +234,125 @@ class Sweep(unittest.TestCase):
         self.assertEqual(_quiet(ts.main, ["report", log]), 0)
         rep = ts.report(ts.load_log(log))
         self.assertEqual(rep["tools"]["precheck"]["mattered"], 1)
+
+
+class ReviewBreaks1008(unittest.TestCase):
+    """B1-B9 from the WO-REASONCHECK1 Gemini review (PR 1008), each with the reviewer's own input.
+    Claude, 2026-12-21."""
+
+    def setUp(self):
+        self.box = ts.load_toolbox()
+
+    def _skip(self, sw, tool):
+        return [s for s in sw["skipped"] if s["tool"] == tool][0]
+
+    def test_b1_unknown_requirement_never_clear(self):
+        r = ac.check_claim({"claim": "There is no evidence of failure.", "scope_groups": ["rural_workers"],
+                            "sources": [{"id": "S1", "channel": ["paywall_only"]}]})
+        self.assertEqual(r["verdict"], "INCOMPLETE")
+        self.assertEqual(r["groups"]["rural_workers"]["status"], "VOID")
+        self.assertIn("REQUIREMENT_UNKNOWN:paywall_only", r["flags"])
+        self.assertEqual(ac.exit_code([r]), 3)
+        # an open channel elsewhere still places the group; the unknown requirement stays flagged
+        r2 = ac.check_claim({"claim": "x", "scope_groups": ["rural_workers"],
+                             "sources": [{"id": "S1", "kind": "oral_account"},
+                                         {"id": "S2", "channel": ["paywall_only"]}]})
+        self.assertEqual(r2["verdict"], "CLEAR")
+        self.assertIn("REQUIREMENT_UNKNOWN:paywall_only", r2["flags"])
+
+    def test_b2_unknown_scope_group_never_clear(self):
+        r = ac.check_claim({"claim": "x", "scope_groups": ["nonexistent_group"],
+                            "sources": [{"id": "S1", "kind": "oral_account"}]})
+        self.assertEqual(r["verdict"], "INCOMPLETE")
+        self.assertIn("SCOPE_GROUP_UNKNOWN:nonexistent_group", r["flags"])
+
+    def test_b3_includes_cannot_override_carries_only(self):
+        r = ac.check_claim({"claim": "x", "scope_groups": ["rural_workers"],
+                            "sources": [{"id": "S1", "kind": "vendor_spec", "includes": ["rural_workers"]}]})
+        self.assertEqual(r["groups"]["rural_workers"]["status"], "UNMEASURED")
+        self.assertEqual(r["verdict"], "UNMEASURED_GAPS")
+        self.assertIn("INCLUDES_CONTRADICTS_CARRIES_ONLY:S1:rural_workers", r["flags"])
+        r2 = ac.check_claim({"claim": "x", "scope_groups": "general",
+                             "sources": [{"id": "S1", "kind": "oral_account", "includes": ["typo_group"]}]})
+        self.assertIn("INCLUDES_GROUP_UNKNOWN:S1:typo_group", r2["flags"])
+
+    def test_b4_more_absence_wording(self):
+        r = ac.check_claim({"claim": "Little evidence and zero reports exist; the issue is virtually absent.",
+                            "scope_groups": "general", "sources": [{"id": "S1", "kind": "peer_reviewed_paper"}]})
+        self.assertEqual(r["verdict"], "NEGATIVE_ON_UNMEASURED")
+        self.assertEqual(r["absence_words"], ["little evidence", "virtually absent", "zero reports"])
+
+    def test_b5_place_shift_is_not_holds(self):
+        c = {"claim": "x", "as_of": "2024", "where": "Iowa flat highway",
+             "conditions": [{"var": "temp_F", "range": [0, 90]}]}
+        rd = [{"var": "temp_F", "value": 40, "tag": "OBSERVED", "source": "dash"}]
+        r = bd.check(c, {"where": "Colorado steep pass", "readings": rd})
+        self.assertEqual(r["verdict"], "DRIFTED")
+        self.assertIn("PLACE_SHIFT", r["flags"])
+        r2 = bd.check(c, {"readings": rd})
+        self.assertEqual(r2["verdict"], "PARTIAL")
+        self.assertIn("PLACE_UNREAD", r2["flags"])
+        self.assertEqual(bd.check(c, {"where": "iowa flat highway ", "readings": rd})["verdict"], "HOLDS")
+
+    def test_b6_duplicate_readings_all_compared(self):
+        c = {"claim": "x", "as_of": "2024", "conditions": [{"var": "temp_F", "range": [32, 100]}]}
+        r = bd.check(c, {"readings": [{"var": "temp_F", "value": 40, "source": "morning", "tag": "OBSERVED"},
+                                      {"var": "temp_F", "value": -10, "source": "night", "tag": "OBSERVED"}]})
+        self.assertEqual(r["verdict"], "DRIFTED")
+        self.assertEqual(r["conditions"][0]["source"], "night")
+        self.assertIn("READING_DUPLICATE:temp_F", r["flags"])
+
+    def test_b7_bool_nan_and_missing_value(self):
+        c = {"claim": "x", "as_of": "2024", "conditions": [{"var": "w", "range": [0, 15]}]}
+        for v in (True, False, float("nan"), "nan"):
+            r = bd.check(c, {"readings": [{"var": "w", "value": v, "tag": "OBSERVED", "source": "s"}]})
+            self.assertEqual(r["conditions"][0]["status"], "SHIFTED", repr(v))
+        c2 = {"claim": "x", "as_of": "2024", "conditions": [{"var": "ice", "state": "none"}]}
+        r = bd.check(c2, {"readings": [{"var": "ice", "value": None, "tag": "OBSERVED", "source": "s"}]})
+        self.assertEqual(r["verdict"], "PARTIAL")
+        self.assertIn("READING_NO_VALUE:ice", r["flags"])
+
+    def test_b8_bogus_fit_condition_is_weight_and_fails(self):
+        sw = ts.sweep({"task_id": "B8", "conditions": ["claim_from_literature", "population_claim"], "picked": [],
+                       "skipped_reasons": {"absence_check": {"reason": "DOES_NOT_FIT",
+                                                             "condition": "bogus_nonexistent_cond"}}}, self.box)
+        s = self._skip(sw, "absence_check")
+        self.assertTrue(s["weight_shaped"])
+        self.assertIn("FIT_CONDITION_UNKNOWN", s["notes"])
+        self.assertNotIn("CARD_FITS_TASK", s["notes"])
+        self.assertIn("FIT_CONDITION_UNKNOWN:absence_check", sw["flags"])
+        # a real condition that is neither this task's nor on the tool's card is no reason either
+        sw2 = ts.sweep({"task_id": "B8b", "conditions": ["claim_from_literature"], "picked": [],
+                        "skipped_reasons": {"absence_check": {"reason": "DOES_NOT_FIT", "condition": "date_unknown"}}},
+                       self.box)
+        self.assertIn("FIT_CONDITION_IRRELEVANT:absence_check", sw2["flags"])
+        d = tempfile.mkdtemp()
+        task = os.path.join(d, "t.json")
+        with open(task, "w") as f:
+            json.dump({"task_id": "B8", "conditions": ["claim_from_literature"], "picked": [],
+                       "skipped_reasons": {"absence_check": {"reason": "DOES_NOT_FIT", "condition": "nope"}}}, f)
+        self.assertEqual(_quiet(ts.main, ["sweep", task]), 1)
+
+    def test_b9_not_available_built_stays_a_control(self):
+        sw = ts.sweep({"task_id": "B9", "conditions": ["old_record"], "picked": [],
+                       "skipped_reasons": {"baseline_drift": {"reason": "NOT_AVAILABLE",
+                                                              "detail": "just claiming unavailable"}}}, self.box)
+        s = self._skip(sw, "baseline_drift")
+        self.assertIn("UNAVAILABLE_BUT_BUILT", s["notes"])
+        self.assertIn("UNAVAILABLE_BUT_BUILT:baseline_drift", sw["flags"])
+        self.assertEqual(sw["controls"][0]["tool"], "baseline_drift")
+        sw2 = ts.sweep({"task_id": "B9b", "conditions": ["old_record"], "picked": [],
+                        "skipped_reasons": {"baseline_drift": {"reason": "NOT_AVAILABLE"}}}, self.box)
+        self.assertTrue(self._skip(sw2, "baseline_drift")["weight_shaped"])
+        # a draft-PR tool can still be honestly not available
+        sw3 = ts.sweep(_case("sweep_specimen.json"), self.box)
+        self.assertNotIn("fix_claim_audit", [c["tool"] for c in sw3["controls"]])
+
+    def test_combined_step_counts_new_fail_flags(self):
+        out = rc.run({"run_id": "R", "task": {"task_id": "T", "conditions": ["claim_from_literature"], "picked": [],
+                                              "skipped_reasons": {"absence_check": {"reason": "DOES_NOT_FIT",
+                                                                                    "condition": "nope"}}}})
+        self.assertEqual(out["status"], "FINDINGS")
 
 
 class Toolbox(unittest.TestCase):
