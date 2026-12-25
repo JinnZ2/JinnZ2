@@ -176,6 +176,7 @@ add      2026-12-24: WO-ARROWS1, GPT look and Gemini look: is each arrow in the 
 add      2026-12-24: WO-ROBOASIA1, Kimi's return filed, Kimi to do line struck (owner 2026-12-25 03:22 UTC: "File Kimi's return")
 add      2026-12-24: WO-FAILTABLE1, GPT's return filed, GPT look line struck; both looks are in (owner 2026-12-25 03:34 UTC: "Merge 1155")
 add      2026-12-25: WO-ONETEXT1, Kimi's status block filed, Kimi to do line struck (pasted by the owner 2026-12-25 15:11 UTC); the other families' lines stay open
+add      2026-12-25: WO-REVIEW981 NOTE-5, Grok's return filed, its Grok look NOTE-5 line struck; Grok's NOTE-6 line stays open
 ```
 
 ## Kimi to do
@@ -318,10 +319,10 @@ Grok to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enou
 ~~          | OPT-IN / NOT_NOW / DECLINE first~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-4)~~
 ~~          | -> dispatch/returns/WO-REVIEW981/Grok-note4.md~~ RETURNED 2026-12-19 (OPT-IN; all eight FIXED, REVIEW_PASS on #981 #983 #987 #988 #990; owner paste)
-Grok look | WO-REVIEW981 NOTE-5 | check Claude's fixes for the two gaps Gemini found: JinnZ2 PR #1106 at 95af558a
-          | (tools/fieldreason, stacked on #990): steps W1-W6; OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-5, at the end)
-          | -> dispatch/returns/WO-REVIEW981/Grok-note5.md
+~~Grok look | WO-REVIEW981 NOTE-5 | check Claude's fixes for the two gaps Gemini found: JinnZ2 PR #1106 at 95af558a~~
+~~          | (tools/fieldreason, stacked on #990): steps W1-W6; OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-5, at the end)~~
+~~          | -> dispatch/returns/WO-REVIEW981/Grok-note5.md~~ RETURNED 2026-12-23 (OPT-IN; REVIEW_PASS from reading the code, no tests run; branch grok/wo-review981-note5-2026-12-23, filed 2026-12-25). NOTE-6 below stays open
 Grok look | WO-REVIEW981 NOTE-6 | check Claude's fixes for the breaks Vibe found: JinnZ2 PR #1116 at 2a31d4bd
           | (tools/fieldreason, stacked on #1106): steps X1-X6; OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-6, at the end)
