@@ -1,0 +1,48 @@
+  787 open     log-conflict PASS a b c
+  791 open     log-conflict HOLD: a preflight failure; a model not named in 1f69ec64; a model not named in e9584417
+  795 open     log-conflict HOLD: a model not named in 30a0ce2b; a model not named in d56ffcd3
+  796 open     log-conflict HOLD: a model not named in e28aa976; a model not named in 40e704db
+  802 open     log-conflict PASS a b c
+  803 open     log-conflict PASS a b c
+  804 open     log-conflict PASS a b c
+  808 open     log-conflict PASS a b c
+  824 carried  log-conflict PASS a b c
+  828 open     log-conflict PASS a b c
+  836 carried  log-conflict PASS a b c
+  837 carried  clean        PASS a b c
+  838 carried  log-conflict PASS a b c
+  839 carried  log-conflict PASS a b c
+  842 open     log-conflict PASS a b c
+  844 carried  clean        PASS a b c
+  846 carried  clean        PASS a b c
+  847 open     log-conflict PASS a b c
+  912 open     clean        PASS a b c
+  921 open     clean        PASS a b c
+  925 open     clean        PASS a b c
+  954 open     clean        PASS a b c
+  965 carried  clean        HOLD: a preflight failure
+  967 carried  log-conflict HOLD: a preflight none
+  977 open     clean        HOLD: a preflight failure; a model not named in 5ab7cfed
+  978 open     clean        PASS a b c
+ 1001 open     clean        PASS a b c
+ 1012 open     clean        PASS a b c
+ 1016 carried  log-conflict PASS a b c
+ 1017 open     log-conflict HOLD: b path also in PR 979
+ 1025 open     clean        HOLD: b path already on base
+ 1026 carried  clean        PASS a b c
+ 1027 carried  clean        PASS a b c
+ 1028 carried  clean        HOLD: a preflight failure; a model not named in ab046717
+ 1030 open     clean        PASS a b c
+ 1031 carried  clean        PASS a b c
+ 1032 carried  clean        PASS a b c
+ 1034 carried  log-conflict PASS a b c
+ 1035 open     clean        HOLD: a preflight failure; a model not named in 85891da4
+ 1040 open     clean        HOLD: a preflight failure
+ 1044 open     clean        HOLD: a preflight failure; a model not named in d58bc706
+ 1045 open     clean        PASS a b c
+ 1049 open     log-conflict PASS a b c
+ 1110 carried  clean        HOLD: a model not named in d9eb503b; a model not named in b0211ac3; a model not named in 7443a144
+ 1121 open     log-conflict PASS a b c
+ 1122 open     log-conflict PASS a b c
+ 1134 carried  log-conflict PASS a b c
+TOTAL 47 {'PASS': 34, 'conflict, BUS_LOG only': 23, 'HOLD': 13, 'no conflict': 24}
