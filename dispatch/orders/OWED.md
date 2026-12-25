@@ -171,6 +171,7 @@ add      2026-12-24: WO-FAILTABLE1, GPT look and Gemini look: G11 review of Comp
          PR #26 at 485b15b (421 documented failures, conditions rule; rows Indus unconfirmed, checks Claude).
          Owner yes 2026-12-25 01:12 UTC ("Yes", to asking GPT and Gemini to review PR 26)
 add      2026-12-24: WO-FAILTABLE1, Gemini's return filed, Gemini look line struck; GPT look stays open and blind
+add      2026-12-24: WO-ROBOASIA1, Kimi's return filed, Kimi to do line struck (owner 2026-12-25 03:22 UTC: "File Kimi's return")
 ```
 
 ## Kimi to do
@@ -224,10 +225,10 @@ Kimi to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enou
            | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ONETEXT1_Kimi.md
            | -> dispatch/returns/WO-ONETEXT1/Kimi.md, STATUS BLOCK ONLY (no answer text); closes 2026-12-31
-Kimi to do | WO-ROBOASIA1 | robot failures from Japan, China, India, Vietnam and South Korea, up to 5 rows per country, searched in
-           | those languages; OPT-IN / NOT NOW / DECLINE first, all or part; no deadline; an empty result with the searches listed is an answer
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROBOASIA1.md
-           | -> dispatch/returns/WO-ROBOASIA1/Kimi.md
+~~Kimi to do | WO-ROBOASIA1 | robot failures from Japan, China, India, Vietnam and South Korea, up to 5 rows per country, searched in~~
+~~           | those languages; OPT-IN / NOT NOW / DECLINE first, all or part; no deadline; an empty result with the searches listed is an answer~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROBOASIA1.md~~
+~~           | -> dispatch/returns/WO-ROBOASIA1/Kimi.md~~ RETURNED 2026-12-24 (file sent by the owner in chat; 18 rows: Japan 5, China 5, South Korea 5, India 3, Vietnam 0 with the searches listed; rates VOID) as dispatch/returns/WO-ROBOASIA1/Kimi.md
 ```
 ## Kimi look
 ~~Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;~~
