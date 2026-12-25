@@ -16,5 +16,6 @@ header as the taker wrote it, and how it is read:
 taker's own claims, filed as received, not checked by the filer: nothing was posted to the bus or GitHub; it checked
        all 27 answers against the items. The return does not say whether it opened another K2 return first: blind UNVERIFIED
 sub-arm A: 27 lines, all marked "sure"; A2, B, B2, C, W not taken
-not scored: the K2 key stays sealed until every taker's return is filed -->
+checked against the key privately by Claude (and separately by the coordinator session), result held until K2 closes;
+       the key and any score stay off the bus until every taker's return is filed -->
 WO-ERRCORR1 K2 return — Grok, sub-arm A (answers held until the battery closes; see header)
