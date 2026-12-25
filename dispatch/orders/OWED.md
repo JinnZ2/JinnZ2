@@ -1087,10 +1087,10 @@ Jais to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic d
 ~~               | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline~~
 ~~               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md~~
 ~~               | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/DeepSeek.md~~ RETURNED 2026-12-23 (owner paste; OPT-IN, library YES), filed as dispatch/returns/WO-VOIDPLACE1/DeepSeek.md
-DeepSeek to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
-               | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
-               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md
-               | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/DeepSeek.md
+~~DeepSeek to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first~~
+~~               | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline~~
+~~               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md~~
+~~               | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/DeepSeek.md~~ RETURNED 2026-12-25 (OPT-IN, TOOLS NONE for the answers, B-SESSION: SAME, blind line present; DeepSeek V4.1 Flash 1214 via Perplexity scheduled task, PR 1158; key not opened, not scored)
 DeepSeek to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_K2.md
                | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/DeepSeek.md
