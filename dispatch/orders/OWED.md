@@ -171,6 +171,8 @@ add      2026-12-24: WO-FAILTABLE1, GPT look and Gemini look: G11 review of Comp
          PR #26 at 485b15b (421 documented failures, conditions rule; rows Indus unconfirmed, checks Claude).
          Owner yes 2026-12-25 01:12 UTC ("Yes", to asking GPT and Gemini to review PR 26)
 add      2026-12-24: WO-FAILTABLE1, Gemini's return filed, Gemini look line struck; GPT look stays open and blind
+add      2026-12-24: WO-ARROWS1, GPT look and Gemini look: is each arrow in the failure tables tied in the report?
+         (Component-failure-repurposing-database draft PR #26 at a712a42; the owner's yes 2026-12-25 02:37 UTC)
 add      2026-12-24: WO-ROBOASIA1, Kimi's return filed, Kimi to do line struck (owner 2026-12-25 03:22 UTC: "File Kimi's return")
 ```
 
@@ -644,6 +646,12 @@ Gemini look | WO-FAILSHAPE1 | G11 review of the failure shapes page, table and c
 ~~            | OPT-IN / NOT_NOW / DECLINE first; a report you can't open = NOT READ; whole return in your chat reply~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILTABLE1.md~~
 ~~            | -> dispatch/returns/WO-FAILTABLE1/Gemini.md~~ RETURNED 2026-12-24 (in chat, pasted by the owner; OPT-IN; SET B, T5, T8 done; SET A, T4 not run; T6, T7 VOID) as dispatch/returns/WO-FAILTABLE1/Gemini.md; GPT look still open, blind
+Gemini look | WO-ARROWS1 | is each arrow tied in the report? (Component-failure-repurposing-database draft PR #26 at a712a42):
+            | the 14 rows with report text inside the order first, then the rest where you can open the address; Q1-Q7;
+            | the nine mistakes by name; say what you read for each row. OPT-IN / NOT_NOW / DECLINE first; no deadline;
+            | a report you can't open = NOT READ; blind to GPT's return; whole return in your chat reply
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ARROWS1.md
+            | -> dispatch/returns/WO-ARROWS1/Gemini.md
 ```
 ## GPT to do
 ```text
@@ -837,6 +845,12 @@ GPT look | WO-FAILTABLE1 | G11 review of the documented failure tables (Componen
          | a report you can't open = NOT READ; read-only on PR #26, no merge
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILTABLE1.md
          | -> dispatch/returns/WO-FAILTABLE1/GPT.md (by PR, Agent / Model / Session / Based-on on top)
+GPT look | WO-ARROWS1 | is each arrow tied in the report? (Component-failure-repurposing-database draft PR #26 at a712a42):
+         | Q1-Q7 on two sets, 33 and 17 rows, weakest first; the nine mistakes the checker can't see, by name; say what you
+         | read for each row. OPT-IN / NOT_NOW / DECLINE first; no deadline; a report you can't open = NOT READ;
+         | blind to Gemini's return; read-only on PR #26, no merge
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ARROWS1.md
+         | -> dispatch/returns/WO-ARROWS1/GPT.md (by PR, Agent / Model / Session / Based-on on top)
 GPT look | WO-CNCREPAIR2 NOTE-2 | check Claude's fix for the break Grok found (B-EDGE): JinnZ2/Prosthetic-arm-CNC draft PR #8
          | at 6788590a (socket2/sim.py form reading, one line in gcode.py, 3 new tests; on top of 5e267ece).
          | OPT-IN / NOT_NOW / DECLINE first; no deadline
