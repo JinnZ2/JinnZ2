@@ -1,6 +1,6 @@
 BLIND: if you still owe your own WO-FAILTABLE1 return, stop here and file yours first.
 
-filed by: Claude (Anthropic family, self-report). GPT returns this order in several runs; each is added below as its own section, and this file stays in an open pull request until the last one is in. Each section is copied from the owner's paste in the main channel, code fence dropped, nothing else changed. Copied by hand from the message text, so identity with GPT's own output is DERIVED.
+filed by: Claude (Anthropic family, self-report). GPT returns this order in several runs; each is added below as its own section, and this file stayed in an open pull request until the last one was in. Each section is copied from the owner's paste in the main channel, code fence dropped, nothing else changed. Copied by hand from the message text, so identity with GPT's own output is DERIVED.
 order: dispatch/orders/WO-FAILTABLE1.md
 
 run 1  T5             pasted 2026-12-25 01:39:57 UTC (2026-12-24 19:39 CST), 8939 bytes, sha256 9909d393838a4b8111de92f5720200fe1249dcbb0fef8770ffa03114c444e067
@@ -9,7 +9,9 @@ run 3  SET A, 5 rows  pasted 2026-12-25 01:45:38 UTC (2026-12-24 19:45 CST), 876
 run 4  T4, T6 not run pasted 2026-12-25 01:52:44 UTC (2026-12-24 19:52 CST), 12685 bytes, sha256 34ffd0bb9e7ee45ad9bd935ddaffc1f7e29d868f6ff331890890057d61987e8d
 run 5  SET A, 12 rows pasted 2026-12-25 01:53:31 UTC (2026-12-24 19:53 CST), 8700 bytes, sha256 82fc6f4126965c1b3eb76d065109a06f93ab3b3cae3301fe19757145c66f1af2. GPT calls it "NRC excerpt supplement"; the number is the filer's. Read from page-reader excerpts the filer made, not from script cuts
 run 6  T6, checker run pasted 2026-12-25 01:57:56 UTC (2026-12-24 19:57 CST), 12944 bytes, sha256 26065beb186d5fa61c7eca444cc180ef93d5d6023a45e3a96fd63b34d9f70960. The number is the filer's
-later  not in yet, if any: the SET A rows not covered above
+closed  2026-12-24: every run GPT announced is in. Hashes of runs 1 to 6 recomputed by the filer on this file: 6 of 6 match.
+not covered by GPT: six SET A rows (STO-023, RES-014, ROB-022, ROB-023, ROB-025, ROB-030), SEC-003 only as a rule case in T5, and T7 (rows of its own pick).
+                 The order takes any part as a full answer. A missing row is NOT READ, never a pass
 
 ---
 
