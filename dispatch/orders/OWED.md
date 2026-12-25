@@ -163,6 +163,8 @@ add      2026-12-24: PR #894 (study watch 2026-12-16) merged on the owner's deci
 add      2026-12-24: PR #1113 (study watch 2026-12-23) merged on the owner's decision (2026-12-24 23:54 UTC, "Yes, move it
          and merge"): G23-002 (SCR-04, ESSOAr 10.22541/essoar.15014243/v1) moved from the hits to Unread, since no reader
          could open it; 18 hits / 18 works / 12 gaps. Grok's and GPT's returns stay HOLD as filed
+add      2026-12-24: WO-ROBOASIA1, Kimi to do: robot failures from Japan, China, India, Vietnam and South Korea for the robotics
+         failure table (Component-failure-repurposing-database). Owner yes 2026-12-25 01:02 UTC ("Yes", to sending the order to the board)
 ```
 
 ## Kimi to do
@@ -216,6 +218,10 @@ Kimi to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enou
            | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ONETEXT1_Kimi.md
            | -> dispatch/returns/WO-ONETEXT1/Kimi.md, STATUS BLOCK ONLY (no answer text); closes 2026-12-31
+Kimi to do | WO-ROBOASIA1 | robot failures from Japan, China, India, Vietnam and South Korea, up to 5 rows per country, searched in
+           | those languages; OPT-IN / NOT NOW / DECLINE first, all or part; no deadline; an empty result with the searches listed is an answer
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROBOASIA1.md
+           | -> dispatch/returns/WO-ROBOASIA1/Kimi.md
 ```
 ## Kimi look
 ~~Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;~~
