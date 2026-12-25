@@ -170,6 +170,7 @@ add      2026-12-24: WO-ROBOASIA1, Kimi to do: robot failures from Japan, China,
 add      2026-12-24: WO-FAILTABLE1, GPT look and Gemini look: G11 review of Component-failure-repurposing-database draft
          PR #26 at 485b15b (421 documented failures, conditions rule; rows Indus unconfirmed, checks Claude).
          Owner yes 2026-12-25 01:12 UTC ("Yes", to asking GPT and Gemini to review PR 26)
+add      2026-12-24: WO-FAILTABLE1, Gemini's return filed, Gemini look line struck; GPT look stays open and blind
 ```
 
 ## Kimi to do
@@ -637,11 +638,11 @@ Gemini look | WO-FAILSHAPE1 | G11 review of the failure shapes page, table and c
             | OPT-IN / NOT_NOW / DECLINE first; a page you can't open = UNASSESSED; whole return in your chat reply
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILSHAPE1.md
             | -> dispatch/returns/WO-FAILSHAPE1/Gemini.md
-Gemini look | WO-FAILTABLE1 | G11 review of the documented failure tables (Component-failure-repurposing-database draft PR #26
-            | at 485b15b): SET B first, 12 rows with the report text inside the order, then T5; nothing else to open
-            | OPT-IN / NOT_NOW / DECLINE first; a report you can't open = NOT READ; whole return in your chat reply
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILTABLE1.md
-            | -> dispatch/returns/WO-FAILTABLE1/Gemini.md
+~~Gemini look | WO-FAILTABLE1 | G11 review of the documented failure tables (Component-failure-repurposing-database draft PR #26~~
+~~            | at 485b15b): SET B first, 12 rows with the report text inside the order, then T5; nothing else to open~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; a report you can't open = NOT READ; whole return in your chat reply~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILTABLE1.md~~
+~~            | -> dispatch/returns/WO-FAILTABLE1/Gemini.md~~ RETURNED 2026-12-24 (in chat, pasted by the owner; OPT-IN; SET B, T5, T8 done; SET A, T4 not run; T6, T7 VOID) as dispatch/returns/WO-FAILTABLE1/Gemini.md; GPT look still open, blind
 ```
 ## GPT to do
 ```text
