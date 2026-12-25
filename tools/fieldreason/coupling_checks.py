@@ -1,0 +1,399 @@
+#!/usr/bin/env python3
+"""coupling_checks.py - one shared record, one small check per item AIs tend to miss, from the 2026-12-19 talk.
+Python 3 stdlib only; no network; phone-buildable.
+written by: Claude (Anthropic family) · fieldreason build · 2026-12-19 · co-authored, CC0
+source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received); idling and
+        DPF/DEF claims are audited separately in tools/fixclaim/ (draft PR 979).
+
+Item 1 (motivation as a verb) lives in motivation.py. Items 2-12 are here.
+Every item carries: the owner's words (OBSERVED), the corpus pull it guards against (PROPOSED: not measured),
+the rule (DERIVED), a check function, a worked case from the talk, what already covers it in JinnZ2, and
+outside facts cited in the talk with their check status. Unfilled inputs return VOID; nothing is guessed.
+Thresholds marked PROPOSED are starting values for a reviewer to move, not findings.
+
+usage:
+  python3 coupling_checks.py            item map + worked case per item
+  python3 coupling_checks.py --json     shared record as JSON (cases/items_2026-12-19.json)
+"""
+import json
+import sys
+from datetime import date
+from typing import List, Optional
+
+VOID = "VOID"
+
+# ---------------------------------------------------------------- checks
+
+CONTROL_ORDER = ["elimination", "substitution", "engineering", "administrative", "ppe", "blame"]
+
+
+def goal_envelope(goal: str, couplings: List[dict]) -> dict:
+    """Item 2. A goal holds only while every coupled entity stays inside its operating envelope.
+    couplings: [{entity, variable, inside: True|False|None}]"""
+    out = [c for c in couplings if c.get("inside") is False]
+    void = [c for c in couplings if c.get("inside") is None]
+    if out:
+        verdict = "GOAL_BREAKS_COUPLED_ENTITY"
+        restated = (f"keep {', '.join(sorted({c['entity'] for c in couplings}))} inside their working range; "
+                    f"pursue '{goal}' as far as that allows")
+    elif void:
+        verdict, restated = VOID, None
+    elif not couplings:
+        verdict, restated = VOID, None
+    else:
+        verdict, restated = "GOAL_HOLDS", goal
+    return {"goal": goal, "verdict": verdict, "outside": out, "void": void, "restated_goal": restated,
+            "note": "no couplings listed = VOID: a goal with no coupling map is unchecked, not safe"}
+
+
+def root_cause(chain: List[dict], correction_at: int) -> dict:
+    """Item 3. chain[0] is the symptom (last link); higher index = further upstream.
+    each link: {link, fix: str|None, fix_level: one of CONTROL_ORDER|None}
+    correction_at: index of the link the applied correction targets."""
+    applied = chain[correction_at]
+    best = None
+    for i, l in enumerate(chain):
+        lvl = l.get("fix_level")
+        if lvl in CONTROL_ORDER and (best is None or CONTROL_ORDER.index(lvl) < CONTROL_ORDER.index(best[1])):
+            best = (i, lvl)
+    app_lvl = applied.get("fix_level")
+    inverted = (best is not None and app_lvl in CONTROL_ORDER
+                and CONTROL_ORDER.index(app_lvl) > CONTROL_ORDER.index(best[1]))
+    return {"applied_to": applied["link"], "applied_level": app_lvl or VOID,
+            "upstream_fix": chain[best[0]]["link"] if best else VOID,
+            "upstream_fix_level": best[1] if best else VOID,
+            "verdict": "HIERARCHY_INVERTED: correction aimed at the last link" if inverted else
+                       ("OK" if best and app_lvl in CONTROL_ORDER else VOID),
+            "chain_backward": [l["link"] for l in chain]}
+
+
+def prevention_ledger(work: List[dict]) -> dict:
+    """Item 4a. work: [{action, prevents, cost_if_missed: str|None, counted_in_record: bool|None}]"""
+    uncounted = [w for w in work if w.get("counted_in_record") is False]
+    void = [w["action"] for w in work if w.get("counted_in_record") is None]
+    return {"prevention_actions": len(work), "uncounted": [w["action"] for w in uncounted],
+            "failures_prevented_uncounted": [w["prevents"] for w in uncounted], "void": void,
+            "note": "a prevented failure leaves no record; a clean record cannot show who prevented it"}
+
+
+def quiet_sensor(reports_before: Optional[float], reports_now: Optional[float],
+                 sensor_still_reporting: Optional[bool]) -> dict:
+    """Item 4b. Fewer reports is read as 'all fine' only if the sensor is known to be on."""
+    if reports_before is None or reports_now is None:
+        return {"verdict": VOID, "why": "report counts missing"}
+    if reports_now >= reports_before:
+        return {"verdict": "NO_DROP"}
+    if sensor_still_reporting is True:
+        return {"verdict": "DROP_WITH_SENSOR_ON: may be real improvement; check at the floor"}
+    if sensor_still_reporting is False:
+        return {"verdict": "SENSOR_OFFLINE: silence carries no information about conditions"}
+    return {"verdict": "AMBIGUOUS_SILENCE: sensor state VOID; do not read as 'all fine'"}
+
+
+def decision_channel(inputs: List[dict], floor_check_after: Optional[bool]) -> dict:
+    """Item 5. inputs: [{source, layer: 'raw'|'filtered'|None}]. The loop is raw -> desk -> back to floor."""
+    layers = [i.get("layer") for i in inputs]
+    if not inputs or None in layers:
+        v = VOID
+    elif "raw" not in layers:
+        v = "FILTERED_ONLY: the desk sees only what got counted"
+    elif floor_check_after is False:
+        v = "OPEN_LOOP: raw in, no return to the floor to check the decision"
+    elif floor_check_after is None:
+        v = "VOID: return-to-floor check unknown"
+    else:
+        v = "CLOSED_LOOP"
+    return {"verdict": v, "inputs": inputs}
+
+
+def redundancy_layer(layers: List[dict]) -> dict:
+    """Item 6. layers: [{name, units: int}] in signal order (senders ... receivers).
+    The layer with the fewest units sets throughput; redundancy added elsewhere does not move it."""
+    if not layers or any(l.get("units") is None for l in layers):
+        return {"verdict": VOID}
+    neck = min(layers, key=lambda l: l["units"])
+    most = max(layers, key=lambda l: l["units"])
+    wrong = most["units"] > neck["units"]
+    return {"bottleneck_layer": neck["name"], "bottleneck_units": neck["units"],
+            "redundant_layer": most["name"], "redundant_units": most["units"],
+            "verdict": "REDUNDANCY_AT_WRONG_LAYER" if wrong else "BALANCED"}
+
+
+def activation(knowers: Optional[int], acting_before: Optional[int], acting_after_start: Optional[int],
+               start_counted: Optional[bool]) -> dict:
+    """Item 7. Everyone knows the job; nobody moves until one starts; then they follow."""
+    if None in (knowers, acting_before, acting_after_start):
+        return {"verdict": VOID}
+    stalled = knowers > 0 and acting_before == 0
+    followed = acting_after_start > acting_before
+    v = ("ACTIVATION_THRESHOLD: knowledge present, action held until a start"
+         if stalled and followed else "NO_THRESHOLD_SIGNATURE")
+    return {"verdict": v, "start_step_counted": VOID if start_counted is None else start_counted,
+            "note": "the start is the leverage step; if it is not counted it is not paid and not planned for"}
+
+
+UNDERLOAD_FRACTION = 0.40  # PROPOSED: diesel light-load guidance commonly sits near 30-40% of rated; not checked
+
+
+def capacity(rated: Optional[float], used: Optional[float], baseline_measured_on_underloaded: Optional[bool]) -> dict:
+    """Item 8. Rated vs used. Underload is waste, and in engines it degrades the unit (wet-stacking); a baseline
+    measured on the degraded unit locks the low load in."""
+    if rated is None or used is None:
+        return {"verdict": VOID}
+    # GPT WO-REVIEW981 break 1: a physical denominator must be a finite positive number and usage finite, >= 0
+    bad = []
+    for name, val in (("rated", rated), ("used", used)):
+        if isinstance(val, bool) or not isinstance(val, (int, float)) or val != val or val in (float("inf"), float("-inf")):
+            bad.append(f"{name} is not a finite number: {val!r}")
+    if not bad and rated <= 0:
+        bad.append(f"rated capacity must be > 0, got {rated}")
+    if not bad and used < 0:
+        bad.append(f"used must be >= 0, got {used}")
+    if bad:
+        return {"verdict": VOID, "invalid": bad}
+    frac = used / rated
+    flags = []
+    if frac > 1:
+        flags.append("OVERLOAD: used above rated; the unit is outside its envelope (see goal_envelope)")
+    if frac < UNDERLOAD_FRACTION:
+        flags.append("UNDERLOAD: unused capacity is waste, not efficiency")
+        flags.append("DEGRADATION_RISK: long light load wears the unit (engines: wet-stacking; people: unused "
+                     "skills fade) (PROPOSED transfer)")
+        if baseline_measured_on_underloaded:
+            flags.append("BASELINE_LOCK_IN: the next role is written around the worn-down reading")
+        elif baseline_measured_on_underloaded is None:
+            flags.append("VOID: was the baseline measured on the underloaded unit?")
+    return {"rated": rated, "used": used, "fraction": round(frac, 3),
+            "threshold": UNDERLOAD_FRACTION, "flags": flags or ["IN_RANGE"]}
+
+
+def label_revision(label: str, label_revised: Optional[date], contents_changed: Optional[date],
+                   interval_days: Optional[int], today: date) -> dict:
+    """Item 9. A label speaks for its contents only from its revision date until the contents change or its
+    interval runs out. No revision date = it says nothing about today."""
+    flags = []
+    if label_revised is None:
+        flags.append("NO_REVISION_DATE: the label cannot be matched to the contents")
+    else:
+        if contents_changed is not None and contents_changed > label_revised:
+            flags.append("STALE: contents changed after the label was revised (same name, new process)")
+        elif contents_changed is None:
+            flags.append("VOID: date of the last process or curriculum change")
+        if interval_days is not None and (today - label_revised).days > interval_days:
+            flags.append("OUT_OF_INTERVAL: past its recheck interval")
+        elif interval_days is None:
+            flags.append("NO_INTERVAL: nothing triggers a recheck")
+    return {"label": label, "flags": flags or ["CURRENT"]}
+
+
+def selection_basis(criteria: List[dict]) -> dict:
+    """Item 10. criteria: [{name, kind: 'measured_capability'|'proxy_label'|'fit'|None}].
+    Interchangeable-parts procurement pointed at people selects on proxy and fit."""
+    kinds = [c.get("kind") for c in criteria]
+    if not criteria or None in kinds:
+        return {"verdict": VOID, "criteria": criteria}
+    proxy = sum(1 for k in kinds if k in ("proxy_label", "fit"))
+    frac = proxy / len(kinds)
+    return {"proxy_fraction": round(frac, 3),
+            "verdict": "PROCUREMENT_LOGIC: selects the box a person fits, not what they can do"
+                       if frac > 0.5 else "CAPABILITY_LED",
+            "criteria": criteria}
+
+
+def encoder_loss(signal_channels: List[str], format_channels: List[str]) -> dict:
+    """Item 11. Tacit knowledge: what the body holds minus what the format can carry stays in the body."""
+    carried = [c for c in signal_channels if c in format_channels]
+    dropped = [c for c in signal_channels if c not in format_channels]
+    return {"carried": carried, "dropped": dropped,
+            "verdict": "LOSSY: the reader receives only the carried channels" if dropped else "LOSSLESS_FOR_LISTED",
+            "note": "a channel not listed is not counted; this is a floor on the loss, not its size"}
+
+
+def split_clusters(facts: List[dict], link_written: Optional[bool]) -> dict:
+    """Item 12. facts: [{claim, cluster}] that are physically coupled. If they live in different text clusters
+    and nobody wrote the link, a text-trained reader holds them apart ('relational' = coupling, not social)."""
+    clusters = {f["cluster"] for f in facts}
+    if link_written is None:
+        v = VOID
+    elif len(clusters) > 1 and not link_written:
+        v = "SPLIT: coupled facts in separate clusters, link unwritten; write the coupling next to both"
+    else:
+        v = "LINKED"
+    return {"clusters": sorted(clusters), "verdict": v}
+
+
+# ---------------------------------------------------------------- shared record
+
+def items() -> List[dict]:
+    """One entry per item. her_words are OBSERVED (voice, speech recognition). cited facts carry check status."""
+    return [
+        {"id": 1, "name": "motivation is a verb", "module": "motivation.py",
+         "her_words": ["Motivation is knowing a step to take, taking that step. That action.",
+                       "Motivation is not projecting some kind of judgment on somebody.",
+                       "We talk about trees being motivated. We talk about animals being motivated."],
+         "ai_pull": "motivation as inner state or character: laziness, pep talk, life coach",
+         "rule": "locate the break at N1 process / N2 next step / N3 side link / N4 step taken + condition",
+         "covered_by": "NEW. Near: tools/fieldtools/precheck.py (TN24) flags added motive/moral layers in "
+                       "general; it has no motivation nodes",
+         "cited_facts": []},
+        {"id": 2, "name": "goal coupled to operating envelope", "check": "goal_envelope",
+         "her_words": ["if the conditions are not safe for not idling, then not idling should not be a goal",
+                       "We don't choose to turn on our tractors and let them run for an hour before breakfast ... "
+                       "It is something that we do to maintain our equipment."],
+         "ai_pull": "single-variable goal read as good in itself (idle less = good)",
+         "rule": "a goal holds only while every coupled machine and body stays in its working range",
+         "worked": goal_envelope("do not idle", [
+             {"entity": "engine", "variable": "oil and fuel temperature at -20 F", "inside": False},
+             {"entity": "operator", "variable": "cab temperature on rest break", "inside": False},
+             {"entity": "aftertreatment", "variable": "exhaust temperature", "inside": None}]),
+         "covered_by": "PARTLY: draft PR 979 tools/fixclaim/ audits the anti-idling and DPF/DEF claims as cases; "
+                       "this is the general goal check",
+         "cited_facts": [
+             {"fact": "Apollo 1 (1967-01-27): fire in a pure-oxygen cabin killed three crew on the pad",
+              "status": "CORRECTED from the talk: the talk said the cabin ran at low pressure; in that pad test "
+                        "it held pure O2 slightly ABOVE sea-level pressure. The pure-O2 choice was tied to "
+                        "low-pressure flight design; carried onto the pad it set the fire load. Coupling point "
+                        "stands; mechanism wording fixed. Not re-read at primary source in this build"}]},
+        {"id": 3, "name": "run the chain backward, not at the last link", "check": "root_cause",
+         "her_words": ["The cause point is having that button area cluttered with pallets and with heavy machinery.",
+                       "she yells at me. The driver. When I am doing the safest thing that that spot allows."],
+         "ai_pull": "correct the person at the end of the chain (administrative/blame)",
+         "rule": "hierarchy of controls: elimination > substitution > engineering > administrative > PPE",
+         "worked": root_cause([
+             {"link": "receiver upset at driver on dock plate", "fix": "tell driver off", "fix_level": "blame"},
+             {"link": "driver stands on plate (most stable surface left)", "fix": None, "fix_level": None},
+             {"link": "no clear standing spot at the button", "fix": "clear zone", "fix_level": "elimination"},
+             {"link": "pinch point unguarded", "fix": "toe guard", "fix_level": "engineering"},
+             {"link": "pallets and equipment parked at the button", "fix": "keep-clear rule + floor marking",
+              "fix_level": "administrative"},
+             {"link": "dock space limited (zoning)", "fix": None, "fix_level": None}], correction_at=0),
+         "covered_by": "PARTLY: dispatch/orders/WO-DECAUDIT1.md (trace injuries upstream; order, not a tool); "
+                       "NOTICE_FOR_AI_ROLE_LIMIT.md (dock case)",
+         "cited_facts": [{"fact": "hierarchy of controls order", "status": "standard NIOSH ordering; not re-read"}]},
+        {"id": 4, "name": "prevention leaves no record; a quiet sensor is not 'all fine'",
+         "check": "prevention_ledger + quiet_sensor",
+         "her_words": ["It's like prevention. The whole damn thing, my whole life is like prevention.",
+                       "I won't report anything I see ... And then suddenly an entire sensor network is offline."],
+         "ai_pull": "clean record = no hazard; fewer reports = fewer problems",
+         "rule": "count prevented failures; read silence as VOID until the sensor is known to be on",
+         "worked": {"ledger": prevention_ledger([
+             {"action": "sweep trailer", "prevents": "next load rejects trailer, empty miles, washout",
+              "cost_if_missed": "fuel, engine hours, drive clock", "counted_in_record": False},
+             {"action": "pull top-stacked freight at the reefer", "prevents": "tipped freight, contamination",
+              "cost_if_missed": "claim, cleanup", "counted_in_record": False},
+             {"action": "haul repaired pallets back to the DC", "prevents": "pallet shortage", "cost_if_missed":
+              None, "counted_in_record": None}]),
+             "sensor": quiet_sensor(5, 0, False)},
+         "covered_by": "PARTLY: NOTICE_FOR_AI_ABSORBED_COST.md (clean record can mean absorbed cost; notice, "
+                       "no ledger)", "cited_facts": []},
+        {"id": 5, "name": "desk decides on filtered data", "check": "decision_channel",
+         "her_words": ["until you have that raw data, you can't make good decisions.",
+                       "when the incentive was not to go to the floor and suddenly you can't go to QC and look"],
+         "ai_pull": "the report is the reality; the desk view is complete",
+         "rule": "raw floor data in, decide, return to the floor to check (go and see)",
+         "worked": decision_channel([{"source": "dashboard", "layer": "filtered"},
+                                     {"source": "QC findings", "layer": "filtered"}], floor_check_after=False),
+         "covered_by": "PARTLY: dispatch/orders/WO-BIOEXEMPT1_Q1-evidence-notes.md 'OFFICE vs FLOOR' (notes)",
+         "cited_facts": [{"fact": "Toyota genchi genbutsu ('go and see')", "status": "widely documented; not re-read"}]},
+        {"id": 6, "name": "redundancy at the wrong layer", "check": "redundancy_layer",
+         "her_words": ["Getting the alerts is not the problem. They have the alerts. They have two alert systems ... "
+                       "Then I'm the backup alert."],
+         "ai_pull": "more alerts = more reliable",
+         "rule": "the layer with the fewest units sets throughput; add capacity there",
+         "worked": redundancy_layer([{"name": "senders (tablet, app, buzzer)", "units": 3},
+                                     {"name": "receiver on the dock", "units": 1}]),
+         "covered_by": "NEW", "cited_facts": []},
+        {"id": 7, "name": "activation energy: one start, others follow", "check": "activation",
+         "her_words": ["I show up, I start doing something that is supposed to be theirs, and they know it. "
+                       "And then suddenly the action starts taking place.",
+                       "somebody needs to start the dang process."],
+         "ai_pull": "people did not act, so they did not know or did not care",
+         "rule": "knowledge present + no action + action after a start = threshold, located at N4 'nobody_started'",
+         "worked": activation(knowers=1, acting_before=0, acting_after_start=1, start_counted=False),
+         "worked_note": "counts from her dock account (one receiver, moved once she walked to the button)",
+         "covered_by": "NEW (feeds motivation.py N4 hold condition 'nobody_started')", "cited_facts": []},
+        {"id": 8, "name": "underloaded capacity", "check": "capacity",
+         "her_words": ["You wouldn't say to a machine ... that a machine operating at 100 horsepower ... was good "
+                       "enough. Consistently. If the whole engine was built for 800 horsepower",
+                       "It is pure energy waste."],
+         "ai_pull": "a filled role = productive work",
+         "rule": "used / rated; underload is waste and degrades the unit; a baseline taken on it locks it in",
+         "worked": capacity(800, 100, True),
+         "covered_by": "NEW in this repo (biological load accounting lives elsewhere in the ecosystem; not checked)",
+         "cited_facts": [{"fact": "diesel wet-stacking under long light load", "status": "widely documented; "
+                          "threshold value PROPOSED, not checked"}]},
+        {"id": 9, "name": "same label, changed contents", "check": "label_revision",
+         "her_words": ["you're looking at an old MSDS sheet still being labeled on something that is different "
+                       "nowadays just because it carries the same name.",
+                       "Look at how old they are. What really matters is how much I still use them"],
+         "ai_pull": "same name = same thing; a certificate certifies now",
+         "rule": "a label speaks only between its revision date and the next contents change or interval",
+         "worked": {"msds": label_revision("specialty powder SDS", date(2015, 3, 1), date(2024, 6, 1), None,
+                                           date(2026, 12, 19)),
+                    "certificate": label_revision("certificate", None, None, None, date(2026, 12, 19))},
+         "worked_note": "ILLUSTRATIVE dates: the owner gave no dates for the SDS; the shape is hers, the numbers are not",
+         "covered_by": "NEW. Near: tools/tracetools/record_trace.py (field account vs record; different check)",
+         "cited_facts": [{"fact": "OSHA HazCom 29 CFR 1910.1200(g)(5): revise the SDS within three months of new "
+                          "significant hazard information", "status": "cited in the talk; not re-read here"}]},
+        {"id": 10, "name": "procurement logic pointed at people", "check": "selection_basis",
+         "her_words": ["everybody is just this large box that comes in from China ... they're all the same.",
+                       "HR used to be about finding that talent and developing the talent."],
+         "ai_pull": "certificates and fit measure capability",
+         "rule": "count how much of selection rests on proxy labels and fit vs measured capability",
+         "worked": selection_basis([{"name": "degree", "kind": "proxy_label"},
+                                    {"name": "certificate", "kind": "proxy_label"},
+                                    {"name": "team fit", "kind": "fit"},
+                                    {"name": "work sample", "kind": "measured_capability"}]),
+         "covered_by": "NEW. Near: credential_primary.py (credential-led operator frame, not a selection check)",
+         "cited_facts": [{"fact": "Rivera 2012 (cultural matching in elite hiring); Burning Glass degree "
+                          "inflation report", "status": "cited in the talk; not re-read here"},
+                         {"fact": "Ford 1913-14 turnover ~370%", "status": "cited in the talk; not re-read"}]},
+        {"id": 11, "name": "tacit knowledge and encoder loss", "check": "encoder_loss",
+         "her_words": ["what I learned from school and from colleges is how to put what I know into a familiar "
+                       "format of English that somebody else will be able to interpret."],
+         "ai_pull": "what can be written is what is known",
+         "rule": "list the channels the format drops; they stay in the body",
+         "worked": encoder_loss(["kinesthetic", "sound", "smell", "timing", "spatial", "verbal"],
+                                ["verbal"]),
+         "covered_by": "PARTLY: NOTICE_FOR_AI_UNSPOKEN_VARIABLES.md (compressed statements carry more variables)",
+         "cited_facts": [{"fact": "Polanyi, 'we can know more than we can tell' (The Tacit Dimension, 1966)",
+                          "status": "standard citation; not re-read"}]},
+        {"id": 12, "name": "coupled facts split across text clusters", "check": "split_clusters",
+         "her_words": ["AIs are being trained on a bunch of text, that is shown tangentially or in sequence, "
+                       "segmented in these different places, but also isolated. Now, those things aren't isolated.",
+                       "It has nothing to do with social, it has to do with physics."],
+         "ai_pull": "'relational' read as social; coupled facts held as separate topics",
+         "rule": "when coupled facts sit in different clusters, write the coupling beside both",
+         "worked": split_clusters([{"claim": "idling wastes fuel and emits", "cluster": "emissions policy"},
+                                   {"claim": "warm-up protects the engine in cold", "cluster": "maintenance manuals"}],
+                                  link_written=False),
+         "covered_by": "PARTLY: draft PR 979 C11 AI_PULLS (pulls near one label); this checks cluster splits",
+         "cited_facts": []},
+    ]
+
+
+def summarize(w: dict):
+    """Short verdict for a worked case (one check, or a dict of named checks)."""
+    for key in ("verdict", "flags", "uncounted"):
+        if key in w:
+            return w[key]
+    return {k: summarize(x) for k, x in w.items() if isinstance(x, dict)}
+
+
+def main(argv: List[str]) -> int:
+    rec = items()
+    if len(argv) > 1 and argv[1] == "--json":
+        print(json.dumps(rec, indent=1, default=str))
+        return 0
+    for it in rec:
+        print(f"{it['id']:>2}  {it['name']}")
+        print(f"    pull  {it['ai_pull']}")
+        print(f"    rule  {it['rule']}")
+        if "worked" in it:
+            print(f"    case  {summarize(it['worked'])}")
+        print(f"    have  {it['covered_by']}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))
