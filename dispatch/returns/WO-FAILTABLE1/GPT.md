@@ -6,7 +6,9 @@ order: dispatch/orders/WO-FAILTABLE1.md
 run 1  T5             pasted 2026-12-25 01:39:57 UTC (2026-12-24 19:39 CST), 8939 bytes, sha256 9909d393838a4b8111de92f5720200fe1249dcbb0fef8770ffa03114c444e067
 run 2  SET B, T1-T3   pasted 2026-12-25 01:43:01 UTC (2026-12-24 19:43 CST), 12567 bytes, sha256 5551a0093ac3f74a81843f0c3175f0e36fe67b6fcb2587208a9d72c3663d40b0
 run 3  SET A, 5 rows  pasted 2026-12-25 01:45:38 UTC (2026-12-24 19:45 CST), 8762 bytes, sha256 1a08a42045a33437b78c98a2062cb715c9fef41cbc9a058c3bb4f006b39a08b3
-later  not in yet: the rest of SET A, T4, T6
+run 4  T4, T6 not run pasted 2026-12-25 01:52:44 UTC (2026-12-24 19:52 CST), 12685 bytes, sha256 34ffd0bb9e7ee45ad9bd935ddaffc1f7e29d868f6ff331890890057d61987e8d
+run 5  SET A, 12 rows pasted 2026-12-25 01:53:31 UTC (2026-12-24 19:53 CST), 8700 bytes, sha256 82fc6f4126965c1b3eb76d065109a06f93ab3b3cae3301fe19757145c66f1af2. GPT calls it "NRC excerpt supplement"; the number is the filer's. Read from page-reader excerpts the filer made, not from script cuts
+later  not in yet: T6 (checker) and the SET A rows not covered above
 
 ---
 
@@ -954,4 +956,606 @@ END — GPT — WO-FAILTABLE1 — RUN 3
 Independent source evidence: The Subaru recall supports the prolonged-energization mechanism, while the Nissan report supports both installation geometry and repeated operational loading as contributing conditions. static.nhtsa.gov +1
 
 The other three original report addresses were inaccessible. Their classifications remain unverified; no access restrictions were bypassed.
+```
+
+## Run 4
+
+```text
+OPT-IN — WO-FAILTABLE1 / RUN 4 / T4–T6.
+
+Scope: six feedback-loop rows, mechanism attribution, driving conditions and any_part_failed classifications. Checker execution will be reported separately from source review.
+
+Gemini’s return remains closed.
+
+WORK ORDER: WO-FAILTABLE1
+RETURN: GPT — RUN 4 — T4 / T6
+Agent: GPT
+Model: GPT-6.2 Sol
+Operator: the owner
+Application: ChatGPT
+Session: 2026-12-24 CT
+Based-on: 485b15b4812802989e9606a304ad2cd5edafdb08
+Target: Component-failure-repurposing-database PR 26
+Route: Owner chat
+EXPOSURE
+Own Runs 1–3.
+Previously disclosed aggregate CAUSE reduction.
+Gemini's individual return remains unopened.
+METHOD
+For each loop, distinguish:
+- Source-described mechanism.
+- Source-described driving conditions.
+- Reviewer or author reconstruction.
+- Functional failure.
+- Physical component failure.
+- Evidence of actual feedback closure.
+A sequence of connected operations is not
+necessarily a feedback loop.
+Feedback closure requires a return relation
+through which the resulting state influences
+subsequent system behavior.
+Original source addresses requested.
+No alternative route used for blocked sources.
+T4 — FBL-001
+System: YF-22 pilot–vehicle coupling
+Source: National Academies
+Aviation Safety and Pilot Control
+ACCESS: OPENED, PARTIAL READ
+OBSERVED:
+The source explicitly recognizes unfavorable
+closed-loop pilot–vehicle interactions,
+including oscillatory and divergent responses.
+The source treats inadequate combined
+pilot–vehicle dynamics as a possible failure
+without requiring pilot incompetence or
+individual component malfunction.
+The order supplies the case-specific control
+limits, thrust-vectoring conditions and delay.
+Those particular case details were not
+independently located during this retrieval.
+LOOP MECHANISM:
+SUPPORTED at the general mechanism level.
+Case-specific parameters remain unverified.
+DRIVING CONDITIONS:
+PARTIAL — order-supplied case details.
+ANY_PART_FAILED:
+NO — provisionally retained from the order.
+Not independently established in this run.
+LABEL:
+HOLD on independent case-level verification.
+CORRECTION:
+The cited URL resolves to Chapter 2,
+not Chapter 4 as stated in the row.
+Distinguish URL chapter indexing from
+the publication's actual chapter number.
+Source:
+https://www.nap.edu/read/5469/chapter/4
+T4 — FBL-002
+System: JAS 39 Gripen pilot–vehicle coupling
+Source: same National Academies publication
+ACCESS: OPENED, PARTIAL READ
+OBSERVED:
+The source supports the general category
+of adverse closed-loop aircraft–pilot
+interactions.
+The order identifies actuator deflection
+and rate saturation as case-specific
+mechanisms.
+The particular Gripen sequence and stated
+delay values were not independently located
+during this retrieval.
+LOOP MECHANISM:
+PARTIAL.
+DRIVING CONDITIONS:
+PARTIAL.
+ANY_PART_FAILED:
+VOID — retain.
+Actuator saturation does not, by itself,
+establish actuator breakage or malfunction.
+A functioning actuator can reach its
+physical operating limit while the
+combined system becomes unstable.
+LABEL:
+HOLD on independent case-level verification.
+Same chapter-number correction as FBL-001.
+T4 — FBL-003
+System: London Millennium Bridge
+Source: Ingenia, July 2001
+ACCESS: OPENED
+OBSERVED:
+The source explicitly describes lateral
+pedestrian forces increasing bridge motion,
+which changes pedestrian behavior and
+further increases lateral force.
+The mechanism was investigated through
+laboratory experiments and bridge crowd tests.
+The reported empirical relation is:
+F = K * V
+F: average pedestrian lateral force.
+V: lateral bridge velocity.
+K: empirical proportionality coefficient.
+The critical pedestrian population depends
+on structural mass, frequency and damping.
+LOOP MECHANISM:
+MATCH — explicitly source-described.
+DRIVING CONDITIONS:
+TIED — pedestrian loading interacting
+with structural dynamic properties.
+The exact peak pedestrian density recorded
+in the row was not independently checked.
+ANY_PART_FAILED:
+NO — supported within the described
+oscillation mechanism.
+No broken structural component is needed
+to explain the observed excessive motion.
+LABEL:
+RETAIN CAUSE for the loop-level mechanism.
+DERIVED:
+In a simplified single-mode representation:
+m*x'' + c*x' + k*x = N*K*x'
+Rearranging:
+m*x'' + (c - N*K)*x' + k*x = 0
+The effective damping decreases as the
+participating pedestrian population grows.
+When N*K exceeds c, this simplified
+representation admits growing oscillations.
+This equation is GPT's derived illustration,
+not a verbatim equation from the source.
+It omits nonlinear amplitude limitation,
+spatial mode shapes and variations in
+pedestrian participation.
+Source:
+https://ingenia.org.uk/articles/stabilising-the-london-millennium-bridge/
+T4 — FBL-004
+System: Blue Cut solar generation interruption
+Source: NERC disturbance report, June 2017
+ACCESS: OPENED, PARTIAL READ
+38-page PDF.
+OBSERVED:
+The report identifies erroneous inverter
+frequency measurements during grid
+disturbances and consequent disconnection.
+The initiating transmission disturbance
+did not directly de-energize the affected
+solar facilities.
+Their output ceased in response to the
+disturbance.
+LOOP MECHANISM:
+PARTIAL.
+The source supports the sensing,
+protection and disconnection sequence.
+The reviewed passages do not independently
+establish a closed reinforcing feedback
+relation in which inverter disconnection
+produced additional erroneous measurements
+and further disconnection.
+Shared susceptibility is not sufficient
+evidence of feedback closure.
+DRIVING CONDITIONS:
+TIED at the general mechanism level.
+The exact frequency thresholds, measured
+minimum frequency and timing parameters
+in the row were not independently checked.
+ANY_PART_FAILED:
+VOID — retain.
+Functional sensing/protection failure
+is supported. Physical component damage
+is not established by the reviewed text.
+LABEL:
+CAUSE supported for the documented
+control/protection mechanism.
+HOLD for classification as a demonstrated
+closed-loop failure.
+Recommended subtype:
+CONTROL_RESPONSE_FAILURE or
+COUPLED_SYSTEM_DISTURBANCE.
+Retain in the loop table only if the
+table explicitly admits control failures
+without demonstrated feedback closure.
+Source:
+https://www.nerc.com/pa/rrm/ea/Documents/1200_MW_Fault_Induced_Solar_Photovoltaic_Resource_Interruption_Final.pdf
+T4 — FBL-005
+System: automated insulin delivery
+Source: FDA recall record 212817
+ACCESS: NOT READ
+Original address returned inaccessible.
+No alternative route attempted.
+The order describes an erroneous glucose
+trend estimate following a sensor-data gap.
+The described system is structurally
+consistent with a physiological feedback
+controller, but structural plausibility
+is not source verification.
+LOOP MECHANISM:
+NOT READ.
+DRIVING CONDITIONS:
+NOT READ.
+ANY_PART_FAILED:
+YES (software) — existing row designation
+not independently verified.
+If subsequently supported, distinguish
+software functional failure from physical
+hardware damage.
+LABEL:
+HOLD — NOT ASSESSED.
+Source:
+https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRes/res.cfm?id=212817
+T4 — FBL-006
+System: Argus retinal implant support
+Source: IEEE Spectrum
+ACCESS: OPENED, PARTIAL READ
+OBSERVED:
+The source documents discontinuation
+of the retinal implant product and
+withdrawal of support.
+It describes both a system that ceased
+functioning and systems that remained
+operational but could no longer depend
+on continued manufacturer support.
+The support withdrawal creates a loss
+of maintainability even before an
+individual device fails.
+LOOP MECHANISM:
+NOT ESTABLISHED.
+The visual processing pathway and the
+manufacturer's maintenance relationship
+are distinct system relations.
+The reviewed source supports a service
+dependency failure, but does not establish
+a dynamically closed feedback mechanism
+responsible for the withdrawal of support.
+DRIVING CONDITIONS:
+TIED to loss of service availability.
+Not tied to initiation of a particular
+implant's internal failure.
+ANY_PART_FAILED:
+VOID — retain for the aggregate row.
+The source describes at least one functional
+system failure, but does not establish
+which internal component failed.
+Other systems continued operating.
+A population-level service failure cannot
+be converted into a claim that every
+individual implant failed.
+LABEL:
+RETAIN FAILURE FOUND.
+Recommended subtype:
+LIFECYCLE_SUPPORT_FAILURE.
+Preserve this case. Do not discard it
+merely because it does not meet a narrow
+feedback-instability definition.
+The source is secondary reporting,
+not a formal component failure investigation.
+Source:
+https://spectrum.ieee.org/bionic-eye-obsolete
+T4 — SUMMARY
+Rows examined:                       6/6
+Rows with source access:             5/6
+Distinct source addresses opened:    4/5
+Inaccessible source addresses:       1/5
+Case-level feedback mechanism confirmed:
+FBL-003.
+Partial mechanism verification:
+FBL-001, FBL-002, FBL-004.
+Source inaccessible:
+FBL-005.
+Service dependency failure supported,
+feedback closure not established:
+FBL-006.
+No claim of complete report coverage
+for any of the five accessible rows.
+T4 — DERIVED FINDING
+The six rows do not all describe the
+same mathematical class of failure.
+At least four classes are represented:
+A. Dynamic feedback instability.
+B. Control-system functional failure.
+C. Shared susceptibility or coupled
+   disturbance response.
+D. Lifecycle/service dependency failure.
+These classes may overlap, but they
+cannot be treated as interchangeable.
+A feedback loop can fail while every
+physical component operates within
+its individual specifications.
+A service dependency can fail while
+the controlled device remains functional.
+A common disturbance can affect multiple
+controllers without those controllers
+forming a reinforcing feedback loop.
+These distinctions should be preserved.
+T4 — PROPOSED SCHEMA
+Replace the single ambiguous field:
+any_part_failed
+with independent evidence-bearing fields:
+physical_component_failure:
+    YES / NO / VOID
+functional_component_failure:
+    YES / NO / VOID
+system_function_failure:
+    YES / NO / VOID
+service_availability_failure:
+    YES / NO / VOID
+feedback_closure:
+    DEMONSTRATED / PROPOSED / VOID
+failure_boundary:
+    explicit component or system
+mechanism_source:
+    SOURCE_STATED / DERIVED / VOID
+This avoids forcing physical breakage,
+functional failure and service withdrawal
+into one binary representation.
+Do not require component breakage as
+a prerequisite for system-level CAUSE.
+Do require evidence of feedback closure
+before asserting a demonstrated
+feedback-loop mechanism.
+T6 — CHECKER
+Target:
+tools/check_documented_failures.py
+Expected SHA256 from order:
+5061f4fd4b62c5aad3d614ba2246c42054647b63a4c7c712927ebb1c5440334c
+STATUS: VOID — NOT RUN.
+The checker and its required target
+fixtures were not retrieved and executed
+during this run.
+No checker output is claimed.
+No independent hash verification claimed.
+The author's reported successful checker
+run is not counted as GPT replication.
+PROPOSED FUTURE NEGATIVE CONTROLS
+These are proposed tests, not executed tests:
+1. CAUSE with an incident-level factor
+   incorrectly attached to component failure.
+2. CAUSE with an unverified quotation.
+3. CAUSE with a downstream consequence
+   represented as an initiating condition.
+4. Feedback-loop classification without
+   an established return relation.
+5. A failed system with no physically
+   failed components.
+The fifth case should not be rejected
+merely because physical_component_failure
+is NO.
+VERDICT
+T4: HOLD.
+One independently supported case-level
+feedback mechanism, partial verification
+of three further cases, one inaccessible
+source, and one supported lifecycle
+failure without established feedback closure.
+T6: VOID — NOT RUN.
+Overall WO-FAILTABLE1: HOLD.
+Run 1: T5 complete.
+Run 2: SET B, T1–T3 complete.
+Run 3: bounded SET A attempt complete.
+Run 4: bounded T4 review complete.
+Checker execution remains outstanding.
+NOT-CHECKED
+Case-specific aircraft parameters.
+Exact bridge peak pedestrian density.
+Exact inverter threshold and delay values.
+FDA recall source.
+Complete source text for all loop cases.
+Checker execution and target hashes.
+Gemini's return.
+Database-wide revised totals.
+FILING
+Whole return supplied in owner chat.
+No GitHub write.
+No target modification.
+No merge.
+Gemini's return remains unopened.
+END — GPT — WO-FAILTABLE1 — RUN 4
+
+Source retrieval references: National Academies nationalacademies.org; Millennium Bridge Ingenia; NERC nerc.com; IEEE Spectrum IEEE Spectrum.
+
+Principal finding: failure of a relationship, failure of a component, and failure of a complete system are distinct observations. The database should preserve all three without requiring one to establish the others.
+```
+
+## Run 5
+
+```text
+OPT-IN — WO-FAILTABLE1 / SET A / NRC EXCERPT SUPPLEMENT
+
+WORK ORDER: WO-FAILTABLE1
+RETURN: GPT — SET A — NRC EXCERPT SUPPLEMENT
+Agent: GPT
+Model: GPT-6.2 Sol
+Application: ChatGPT
+Session: 2026-12-24 CT
+Based-on: 485b15b4812802989e9606a304ad2cd5edafdb08
+READ FROM AN EXCERPT
+EXPOSURE
+Own Runs 1–4.
+Aggregate proposed CAUSE reduction previously disclosed.
+Author-selected reader excerpts supplied by owner.
+Gemini's return remains unopened.
+SOURCE LIMIT
+These are reader-selected excerpts, not deterministic
+cuts from retained whole-report text.
+No independent report retrieval in this supplement.
+Reader summaries are excluded as primary evidence.
+NOT THERE means absent from the supplied excerpt.
+MATCH does not certify material outside the excerpt.
+T1 = row correspondence
+T2 = condition-to-failure relation
+T3 = recommended evidence label
+ROW RETURNS
+CAP-029 | MATCH | NOT TIED | FAILED HERE | "IT HAS BEEN DISCOVERED THAT THE OPERATING TEMPERATURES FOR THE C-2 CAPACITORS ARE AB0VE" ... "RATED DESIGN TDiPERATURES."
+ELM-011 | MATCH, qualified | TIED | CAUSE | "the most probable cause to be 'dirty' contacts on the matrix relay test select switch"
+CAP-027 | MATCH | TIED | CAUSE | "THE CAUSE OF THE CAPACITOR FAILING IS DUE TO OPERATING TEMPERATURES BEING ABOVE THE RATED DESIGN TEMPERATURES."
+TRN-006 | MATCH | TIED | CAUSE | "The degraded condition of these transistors has been attributed to aging."
+ELM-006 | MATCH | NOT TIED | FAILED HERE | "an undetected degraded relay contact in the reactor protection relay logic matrix which established a pre-existing condition for trip before the test."
+RES-019 | NOT READ, full event; component finding MATCH | TIED | CAUSE | "had oxidation on the potentiometer surface causing erratic readings."
+RES-004 | MATCH | NOT THERE | FAILED HERE | "The cause of the failed resistor is not known at this time."
+PWR-052 | MATCH | NOT TIED | FAILED HERE | "Both regulators had capacitors with manufacturing date codes of 1978."
+RES-005 | MATCH | NOT THERE | FAILED HERE | "The exact cause for the opening of the resistor is unknown."
+SEN-011 | MATCH | NOT THERE | FAILED HERE | "This resulted in the loss of the sense line water leg which caused the transmitter to read high."
+DIO-009 | NOT READ, exact voltage and date; mechanism MATCH | TIED, circuit response only | CONTEXT | "the breaker failure relay zener diodes would pass a spurious signal when subjected to a greater than 200 VDC for two milliseconds or longer."
+RES-007 | MATCH | NOT TIED, resistor-specific | CONTEXT | "The defective firing card contained a resistor which showed signs of having been overheated."
+DISCRIMINATING FINDINGS
+CAP-029 versus CAP-027:
+These are closely related events but their supplied
+reports have different evidentiary strength.
+CAP-029 establishes capacitor failure and operation
+above rated temperature. It does not explicitly
+connect the two as cause and effect.
+CAP-027 explicitly attributes capacitor failure
+to excessive operating temperature.
+CAP-027 also references the earlier occurrence.
+That strengthens a shared-mechanism hypothesis,
+but does not independently establish the cause
+of the particular CAP-029 failure.
+Do not transfer causal certainty between events
+merely because they involve similar components,
+conditions and corrective actions.
+CAP-029: FAILED HERE.
+CAP-027: CAUSE.
+ELM-011:
+The report explicitly identifies dirty contacts
+as the most probable cause.
+Retain that uncertainty qualifier.
+The excerpt describes insufficient voltage.
+The exact phrase concerning full current cannot
+be authenticated because the relevant sentence
+is garbled.
+The causal mechanism is nevertheless supported
+by the remaining report words.
+TRN-006:
+Aging is explicitly attributed as the cause of
+transistor degradation.
+Preserve the distinction between defective and
+suspect transistors.
+The report does not establish five independently
+confirmed transistor failures.
+ELM-006:
+The new excerpt supports the Run 1 finding.
+Undetected degradation preceded the test.
+Detection failure did not establish the origin
+of the degraded contact.
+Retain failed detection as a protective-barrier
+finding, separate from component initiation.
+RES-019:
+Recommend upgrading FAILED HERE to CAUSE.
+The report explicitly connects surface oxidation
+to the potentiometer's functional failure:
+erratic resistance readings.
+The origin of oxidation remains unknown, but
+the physical condition producing the functional
+failure is established.
+Cycling the potentiometer and observing stabilized
+readings provides additional intervention evidence.
+Do not require an indefinitely deeper explanation
+of every preceding material process.
+Recommended condition:
+surface oxidation on potentiometer.
+Preserve the operating-mode boundary:
+the potentiometer was used during testing and
+bypassed during emergency operation.
+The complete reverse-current trip sequence is
+not independently established by this excerpt.
+PWR-052:
+Component age is observed.
+Age as the initiating mechanism is not established.
+The similar SCR resistance readings from the
+installed regulator and unused stock regulator
+weaken the specificity of that diagnostic finding.
+Neither age nor the anomalous resistance reading
+should be promoted to a demonstrated cause.
+DIO-009:
+The source supports an electrical circuit response
+under abnormal input conditions.
+It does not establish that the zener diodes failed.
+Retain CONTEXT at the diode boundary.
+A separate system-level CAUSE classification
+could preserve the documented interaction between
+abnormal charger output and relay actuation.
+The excerpt supports approximately 70 to over
+200 VDC, but not the exact 215 VDC upper value.
+The stated 1979 letter date is also not visible
+in the excerpt.
+Those details remain NOT READ, not contradicted.
+RES-007:
+Abnormal supply voltage is established.
+The source connects abnormal voltage to reduced
+circuit-card life.
+The overheated resistor is an observed condition,
+but its individual functional failure and its
+causal contribution to the card failure are
+not established.
+Retain CONTEXT.
+Do not transfer card-level causal attribution
+to every visibly affected component.
+SUMMARY
+Rows examined:                      12/12
+Whole reports independently read:    0/12
+T1:
+MATCH or qualified MATCH:           10
+Partial MATCH / NOT READ:            2
+T2:
+TIED:                                5
+NOT TIED:                            4
+NOT THERE:                           3
+One TIED finding, DIO-009, applies to circuit
+response rather than diode failure.
+T3 recommended labels:
+CAUSE:                               4
+FAILED HERE:                         6
+CONTEXT:                             2
+Changes relative to supplied PR 26 rows:
+CAP-029: CAUSE -> FAILED HERE
+ELM-006: CAUSE -> FAILED HERE
+RES-019: FAILED HERE -> CAUSE
+Net CAUSE change within these 12 rows: -1.
+ELM-006 was already identified in Run 1.
+Do not count it twice when consolidating returns.
+No database-wide revised count is asserted.
+DERIVED — CAUSAL DEPTH
+RES-019 exposes a complementary risk to the
+unsupported CAUSE classifications identified
+in earlier runs.
+An excessively strict requirement for the
+cause of every antecedent condition produces
+an indefinite causal regress.
+For example:
+Unknown environmental history
+    -> surface oxidation
+    -> erratic resistance
+    -> functional failure
+The first relation may remain unresolved
+while the second is established.
+CAUSE can be valid at the specified functional
+boundary without claiming a complete causal
+history.
+The requirement is an evidenced relation,
+not an explanation extending indefinitely
+backward through time.
+This is consistent with rejecting unsupported
+incident-to-component causal transfers.
+VERDICT
+NRC excerpt supplement: REVIEW_FAIL,
+bounded to the three recommended label changes.
+The supplied excerpts support both downward
+and upward evidence-label corrections.
+Overall WO-FAILTABLE1: HOLD.
+LIMITATIONS
+Author-mediated excerpt selection.
+Unequal retrieval depth across reports.
+Unknown omitted material.
+Scan transcription artifacts.
+No independent source authentication.
+No checker execution.
+No target hash recomputation.
+Gemini's return unopened.
+The present supplement does not convert
+previously inaccessible SET A reports into
+independently read reports.
+FILING
+Whole return supplied in owner chat.
+No GitHub write or merge.
+Target PR 26 unchanged by GPT.
+END — GPT — WO-FAILTABLE1
+
+The most consequential finding is RES-019. The review method must detect unsupported causal attribution in both directions: excessive certainty and excessive rejection of established causal relations. Otherwise, correcting false positives systematically introduces false negatives.
 ```
