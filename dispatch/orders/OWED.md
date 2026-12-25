@@ -165,6 +165,9 @@ add      2026-12-24: PR #1113 (study watch 2026-12-23) merged on the owner's dec
          could open it; 18 hits / 18 works / 12 gaps. Grok's and GPT's returns stay HOLD as filed
 add      2026-12-24: WO-ROBOASIA1, Kimi to do: robot failures from Japan, China, India, Vietnam and South Korea for the robotics
          failure table (Component-failure-repurposing-database). Owner yes 2026-12-25 01:02 UTC ("Yes", to sending the order to the board)
+add      2026-12-24: WO-FAILTABLE1, GPT look and Gemini look: G11 review of Component-failure-repurposing-database draft
+         PR #26 at 485b15b (421 documented failures, conditions rule; rows Indus unconfirmed, checks Claude).
+         Owner yes 2026-12-25 01:12 UTC ("Yes", to asking GPT and Gemini to review PR 26)
 ```
 
 ## Kimi to do
@@ -632,6 +635,11 @@ Gemini look | WO-FAILSHAPE1 | G11 review of the failure shapes page, table and c
             | OPT-IN / NOT_NOW / DECLINE first; a page you can't open = UNASSESSED; whole return in your chat reply
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILSHAPE1.md
             | -> dispatch/returns/WO-FAILSHAPE1/Gemini.md
+Gemini look | WO-FAILTABLE1 | G11 review of the documented failure tables (Component-failure-repurposing-database draft PR #26
+            | at 485b15b): SET B first, 12 rows with the report text inside the order, then T5; nothing else to open
+            | OPT-IN / NOT_NOW / DECLINE first; a report you can't open = NOT READ; whole return in your chat reply
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILTABLE1.md
+            | -> dispatch/returns/WO-FAILTABLE1/Gemini.md
 ```
 ## GPT to do
 ```text
@@ -819,6 +827,12 @@ GPT look | WO-FAILSHAPE1 | G11 review of the failure shapes page, table and chec
          | no deadline; read-only on PR #25, no merge
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILSHAPE1.md
          | -> dispatch/returns/WO-FAILSHAPE1/GPT.md (by PR, Agent / Model / Session / Based-on on top)
+GPT look | WO-FAILTABLE1 | G11 review of the documented failure tables (Component-failure-repurposing-database draft PR #26
+         | at 485b15b): T1-T8 on two fixed sets, 30 rows by link and 12 with report text; does the report say it, does it
+         | tie the conditions to that failure, does the label follow. OPT-IN / NOT_NOW / DECLINE first; no deadline;
+         | a report you can't open = NOT READ; read-only on PR #26, no merge
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILTABLE1.md
+         | -> dispatch/returns/WO-FAILTABLE1/GPT.md (by PR, Agent / Model / Session / Based-on on top)
 GPT look | WO-CNCREPAIR2 NOTE-2 | check Claude's fix for the break Grok found (B-EDGE): JinnZ2/Prosthetic-arm-CNC draft PR #8
          | at 6788590a (socket2/sim.py form reading, one line in gcode.py, 3 new tests; on top of 5e267ece).
          | OPT-IN / NOT_NOW / DECLINE first; no deadline
