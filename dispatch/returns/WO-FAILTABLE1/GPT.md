@@ -4,8 +4,9 @@ filed by: Claude (Anthropic family, self-report). GPT returns this order in seve
 order: dispatch/orders/WO-FAILTABLE1.md
 
 run 1  T5             pasted 2026-12-25 01:39:57 UTC (2026-12-24 19:39 CST), 8939 bytes, sha256 9909d393838a4b8111de92f5720200fe1249dcbb0fef8770ffa03114c444e067
-run 2  not in yet
-run 3  not in yet
+run 2  SET B, T1-T3   pasted 2026-12-25 01:43:01 UTC (2026-12-24 19:43 CST), 12567 bytes, sha256 5551a0093ac3f74a81843f0c3175f0e36fe67b6fcb2587208a9d72c3663d40b0
+run 3  SET A, 5 rows  pasted 2026-12-25 01:45:38 UTC (2026-12-24 19:45 CST), 8762 bytes, sha256 1a08a42045a33437b78c98a2062cb715c9fef41cbc9a058c3bb4f006b39a08b3
+later  not in yet: the rest of SET A, T4, T6
 
 ---
 
@@ -268,4 +269,689 @@ No target modification or merge.
 END — GPT — WO-FAILTABLE1 — RUN 1
 
 The important distinction from this run is IND-004: a protective element can also be a constitutive operating constraint. Removing it can change the physics that initiates failure, rather than merely removing a barrier to subsequent damage. A blanket rejection of every guard-only condition would therefore introduce a different classification error.
+```
+
+## Run 2
+
+```text
+OPT-IN — WO-FAILTABLE1 / RUN 2 / SET B.
+
+Scope: T1–T3, all 12 rows, using the supplied report cuts. Gemini’s return remains closed. Prior exposure includes the aggregate CAUSE reduction and GPT’s own completed T5 review.
+
+Evidence designation: READ FROM THE CUT, not independently verified against the complete reports.
+
+WORK ORDER: WO-FAILTABLE1
+RETURN: GPT — RUN 2 — SET B — T1–T3
+Agent: GPT
+Model: GPT-6.2 Sol
+Operator: the owner
+Application: ChatGPT
+Session: 2026-12-24 CT
+Based-on: 485b15b4812802989e9606a304ad2cd5edafdb08
+Order blob: 6d16e6ab520f54e9e2b62270f0aab7b9a9dab9a7
+Target: Component-failure-repurposing-database PR 26
+Route: Owner chat
+EXPOSURE
+Aggregate proposed CAUSE reduction previously
+disclosed: 143 to 127.
+Own T5 return completed before this run.
+Gemini's individual return remains unopened.
+METHOD
+All 12 rows examined against the report cuts
+contained in WO-FAILTABLE1.
+READ FROM THE CUT applies to every verdict.
+T1: factual correspondence between row and cut.
+T2: whether the condition is tied to failure
+of the named component, rather than merely
+to the larger incident.
+T3: whether the current evidence label follows.
+A report's designation of a component as the
+cause of an incident does not necessarily
+establish what caused that component to fail.
+Absence from a cut is not proof of absence
+from the complete report.
+ROW RETURNS
+01 IND-014
+Source: NHTSA 19V-743
+T1: MATCH, with qualification
+T2: TIED
+T3: RETAIN CAUSE
+Report:
+"the ignition coil may remain energized longer
+than designed after the engine is OFF"
+The report connects extended energization,
+temperature increase, short circuit and
+possible loss of motive power.
+The ECM reprogramming remedy supports the
+software attribution, but the supplied cut
+does not explicitly identify the internal
+software defect.
+Recommended condition:
+input: extended coil energization after
+engine shutdown.
+Preserve the conditional language of the
+recall. A possible failure mechanism is not
+a measured failure in every recalled vehicle.
+02 PWR-039
+Source: NTSB DEN92IA046
+T1: MATCH
+T2: NOT TIED
+T3: CHANGE CAUSE -> FAILED HERE
+Report:
+"FAILURE OF THE LEFT VOLTAGE REGULATOR."
+The report identifies inadequate aircraft
+maintenance as an incident-level factor.
+It does not establish which maintenance
+omission caused the regulator to fail.
+The regulator-to-fire relation is supported.
+The maintenance-to-regulator relation is not
+established by the cut.
+Recommended conditions: NOT TIED.
+Preserve inadequate maintenance separately
+as an incident-level contributing factor.
+03 PWR-038
+Source: NHTSA 17V-741
+T1: MATCH
+T2: NOT THERE — VOID supported within cut
+T3: RETAIN FAILED HERE
+Report:
+"The alternator ... may experience diode
+failure."
+The cut describes possible shutdown and fire
+following alternator diode failure.
+No initiating condition for diode failure
+is established in the supplied text.
+A replacement procedure is not evidence of
+the initiating failure mechanism.
+04 SW-013
+Source: NHTSA 24E-086
+T1: MATCH
+T2: TIED
+T3: RETAIN CAUSE
+Report:
+"Electrical noise and low signal to the power
+line carrier may cause the ECU to incorrectly
+process commands or stop working."
+The initiating input conditions and the
+functional failure are explicitly connected.
+No broken physical component is required
+for this failure classification.
+Retain conditional wording. The population
+recalled is not the population demonstrated
+to have experienced failure.
+05 SEN-031
+Source: NHTSA 24V-510
+T1: MISMATCH — condition detail unsupported
+T2: NOT TIED
+T3: RETAIN FAILURE FOUND
+Row:
+"supplied from January 2019 to December 2023"
+The cut identifies suspect production periods
+and supplier records, but does not establish
+that particular supplier shipment interval.
+Report:
+"Description of the Cause : NR"
+The disrupted connector is identified.
+The Hall effect sensor itself is not
+established as the failed component.
+The manufacturing interval is a population
+descriptor, not a demonstrated physical
+condition causing connector disruption.
+Recommended:
+Preserve the connector finding.
+Move the suspect period to population scope.
+Mark initiating conditions VOID unless
+additional report text establishes them.
+The shipment-date detail is unsupported
+within the cut, not proven false.
+06 CAP-035
+Source: NHTSA 19E-043
+T1: MATCH
+T2: NOT TIED
+T3: RETAIN FAILURE FOUND
+Report:
+"purportedly due to the manufacturing process
+at KEMET"
+The report records out-of-specification ESR
+and a field event. It also records continuing
+root-cause investigation.
+The manufacturing attribution is explicitly
+qualified rather than established.
+Retain the proposed manufacturing relation
+as a hypothesis with source attribution.
+Do not convert an unresolved manufacturing
+attribution into a verified CAUSE.
+07 CON-001
+Source: NTSB ATL92IA025
+T1: MATCH
+T2: NOT TIED
+T3: CHANGE CAUSE -> FAILED HERE
+Row:
+Improper installation, listed as a factor.
+Report:
+"THE REASON FOR THE SHORT WAS NOT DETERMINED."
+The report identifies improper installation
+as an incident factor and records damaged
+connector pins.
+Attempts to reproduce the failure mode
+were unsuccessful.
+The short-to-connector-failure relation
+is established. The installation-to-short
+relation remains unresolved.
+Recommended conditions: NOT TIED.
+Preserve the damaged-pin observation and
+installation factor without asserting a
+demonstrated initiating mechanism.
+08 PWR-042
+Source: NTSB FTW98LA118
+T1: MATCH
+T2: NOT THERE — VOID supported within cut
+T3: RETAIN FAILED HERE
+Report:
+"Maintenance history for the electrical
+system components is unknown."
+The voltage regulator malfunction and total
+electrical failure are connected.
+Night conditions, pilot experience and
+obstacles concern the subsequent accident,
+not initiation of regulator failure.
+No initiating regulator-failure condition
+is established.
+09 SW-001
+Source: NTSB DCA20CA003
+T1: MATCH
+T2: TIED
+T3: RETAIN CAUSE
+Report:
+"the priority associated with the script
+allowed for the script to utilize significant
+processing resources"
+The cut identifies a causal chain:
+Improper script termination
+-> persistent erroneous execution
+-> processing-resource consumption
+-> timing error
+-> degraded flight control.
+The manufacturer reproduced the cause and
+effects using hardware-in-the-loop simulation.
+This is stronger mechanistic evidence than
+a component attribution alone.
+Recommended refinement:
+Preserve processor priority and resource
+contention as explicit intermediate
+conditions rather than recording only
+operator error.
+10 DIO-014
+Source: NTSB MIA92LA167
+T1: MATCH
+T2: NOT THERE — VOID supported within cut
+T3: RETAIN FAILED HERE
+Report:
+"FAILURE (SHORT) OF A DIODE"
+The diode short explains transformer
+overheating and smoke.
+The report cut does not explain what
+initiated the diode short.
+The existence of similar occurrences does
+not establish a common initiating mechanism.
+Do not move downstream transformer heating
+into the diode's initiating conditions.
+11 SW-004
+Source: NTSB DCA16FR006
+T1: MATCH
+T2: TIED, with condition refinement
+T3: RETAIN CAUSE
+Report:
+"identified a coding error in the software
+upgrade"
+The report explicitly connects the coding
+error to an incorrect speed command during
+a particular crossover movement.
+The demonstration-test period is context,
+not itself an initiating cause.
+The simulator reproduction and the
+different-direction control support the
+specific conditional failure mechanism.
+Recommended condition:
+make: coding error in upgraded software;
+input: particular crossover configuration.
+Preserve the directional asymmetry.
+Do not generalize the failure to every
+crossover movement.
+12 CON-028
+Source: Subaru WRD-23
+T1: MATCH
+T2: NOT THERE — VOID supported within cut
+T3: RETAIN FAILED HERE
+Report:
+"may corrode, and over time, could cause
+the terminal to break."
+Corrosion is identified as a mechanism
+leading to terminal breakage.
+The cut does not establish what initiated
+the corrosion.
+Improved isolation and protective caps
+are remedial measures. They do not, by
+themselves, prove the original exposure
+mechanism.
+Preserve corrosion and temporal progression
+as intermediate failure mechanisms.
+Do not infer water ingress, road salt,
+galvanic coupling or another initiating
+condition from the remedy alone.
+SUMMARY — OBSERVED
+Rows examined from supplied cuts: 12/12
+Complete reports independently opened: 0/12
+T1:
+MATCH:                 11
+MISMATCH:               1
+NOT READ:               0
+The one mismatch concerns an unsupported
+supplier-period detail, not a demonstrated
+contradiction of the entire row.
+T2:
+TIED:                   4
+NOT TIED:               4
+NOT THERE:              4
+NOT READ:               0
+NOT THERE applies only to the available cut.
+T3:
+Retain current label:  10
+Change current label:   2
+Label changes:
+PWR-039: CAUSE -> FAILED HERE
+CON-001: CAUSE -> FAILED HERE
+Condition refinements are additional to
+these two label changes.
+No combined database-wide row count is
+asserted.
+DERIVED — CROSS-ROW FINDINGS
+1. CAUSAL BOUNDARY ERROR
+PWR-039 and CON-001 demonstrate the same
+structural reasoning problem:
+The investigation identifies a component
+as the cause of a larger incident.
+The investigation also identifies a
+contributing incident-level circumstance.
+The database joins these into a causal
+relation at the component level.
+That join is not established merely
+because both statements occur in the
+same probable-cause section.
+2. REMEDY-TO-CAUSE INVERSION
+CON-028 demonstrates why a corrective
+measure cannot automatically be inverted
+into an initiating condition.
+A remedy may interrupt multiple possible
+causal pathways without identifying which
+pathway initiated the original failure.
+The same caution applies to IND-014's
+software reprogramming remedy.
+3. OPERATING CONTEXT VERSUS CAUSAL INPUT
+SEN-031's production period and SW-004's
+demonstration-test period identify scope
+or chronology.
+Neither period alone is a physical
+condition initiating failure.
+Preserve temporal scope separately from
+causal attribution.
+4. REPRODUCTION EVIDENCE
+SW-001 and SW-004 contain mechanistic
+reproduction evidence.
+These cases support distinguishing:
+- Report attribution.
+- Observed failure mechanism.
+- Reproduced causal mechanism.
+- Discriminating control condition.
+These are not equivalent evidentiary
+strengths, even when all receive CAUSE.
+PROPOSED — SCHEMA REFINEMENT
+Preserve the existing labels but add
+relation-specific evidence fields:
+causal_target
+initiating_condition
+intermediate_mechanism
+contributing_incident_factor
+failed_protection
+population_scope
+source_coverage
+reproduction_status
+The critical constraint:
+Evidence for one causal edge cannot
+automatically authorize an adjacent edge.
+If A -> B is established, and B -> C
+is established, their composition may
+be considered under compatible conditions.
+If A and B merely occur in the same
+incident report, A -> B remains unresolved.
+BREAK CONDITIONS
+PWR-039:
+A complete report establishes a specific
+maintenance omission that caused the
+regulator failure.
+CON-001:
+A complete report establishes the
+installation-to-short mechanism despite
+the quoted unresolved-cause finding.
+SEN-031:
+The omitted report text establishes
+the exact supplier shipment interval.
+This would resolve the T1 discrepancy,
+but would not alone establish causation.
+CON-028:
+Additional report text identifies the
+condition initiating terminal corrosion.
+Any such evidence requires reconsideration
+of the corresponding verdict.
+VERDICT
+SET B / T1–T3: REVIEW_FAIL
+Bounded to the supplied cuts and the
+two unsupported CAUSE classifications.
+Overall WO-FAILTABLE1: HOLD.
+Run 1: T5 complete.
+Run 2: SET B, T1–T3 complete.
+Run 3: SET A independent report opening pending.
+Run 4: T4 and T6 pending.
+NOT-CHECKED
+Full original reports.
+Text omitted by the report-cut script.
+Exact target file hashes.
+Independent source authentication.
+Checker execution.
+Gemini's return.
+Database-wide classification totals.
+The retrieval output was length-limited.
+Relevant causal passages were available
+for all 12 rows, but completeness of the
+remaining excerpt text is not certified.
+FILING
+Return supplied in owner chat.
+No GitHub write or merge.
+PR 26 remains untouched.
+Gemini's return remains unopened.
+END — GPT — WO-FAILTABLE1 — RUN 2
+
+Principal finding: two additional CAUSE classifications should be reduced to FAILED HERE. Both arise from transferring incident-level causal attribution into a component-level causal relation without sufficient evidence. This is a systematic classification vulnerability rather than merely a transcription error.
+```
+
+## Run 3
+
+```text
+OPT-IN — WO-FAILTABLE1 / RUN 3 / SET A.
+
+Scope: T1–T3, five rows from the fixed sample, using independently opened source reports.
+
+Gemini’s return remains closed. Prior exposure includes GPT’s own Runs 1 and 2 and the previously disclosed aggregate CAUSE reduction.
+
+I will use the original report addresses. An inaccessible source will be marked NOT READ, without attempting an alternative route.
+
+WORK ORDER: WO-FAILTABLE1
+RETURN: GPT — RUN 3 — SET A — T1–T3
+Agent: GPT
+Model: GPT-6.2 Sol
+Operator: the owner
+Application: ChatGPT
+Session: 2026-12-24 CT
+Based-on: 485b15b4812802989e9606a304ad2cd5edafdb08
+Target: Component-failure-repurposing-database PR 26
+Route: Owner chat
+EXPOSURE
+Prior GPT Runs 1 and 2.
+Previously disclosed aggregate CAUSE reduction.
+Gemini's individual return remains unopened.
+IND-014 and PWR-039 were examined previously
+using SET B report cuts. Their inclusion here
+is source verification, not a fresh blind read.
+METHOD
+Selected five consecutive non-loop rows
+from the fixed SET A sequence.
+IND-014
+CAP-029
+ELM-011
+ELM-015
+PWR-039
+Opened each original report URL directly.
+No replacement sources, mirrors, alternate
+addresses or retries used for inaccessible
+reports.
+T1: ROW
+T2: CONDITIONS
+T3: LABEL
+01 — IND-014
+Source: NHTSA 19V-743
+Subaru Safety Recall WUQ-02
+December 2019
+ACCESS: OPENED
+Coverage: 2-page PDF, extracted text available.
+T1: MATCH, with qualification
+T2: TIED
+T3: RETAIN CAUSE
+Source, page 1:
+"the ignition coil may remain energized
+longer than designed after the engine is OFF"
+OBSERVED:
+The report explicitly connects prolonged
+energization to increased internal temperature,
+possible short circuit and fuse failure.
+The proposed remedy includes reprogramming
+the electronic control module.
+DERIVED:
+The initiating operating condition is supported.
+The particular internal software mechanism
+is not explicitly established by this report.
+Recommended condition refinement:
+input: prolonged energization after shutdown
+heat: increased internal coil temperature
+Preserve the distinction between a documented
+potential failure mechanism and an individually
+observed failure.
+Run 2 finding survives independent source
+retrieval.
+Source:
+https://static.nhtsa.gov/odi/rcl/2019/RCONL-19V743-1890.pdf
+02 — CAP-029
+Source: NRC LER 81-027/03L
+D.C. Cook 2 capacitor failure.
+ACCESS: NOT READ
+Returned:
+URL is not accessible via this tool.
+T1: NOT READ
+T2: NOT READ
+T3: HOLD — NOT ASSESSED
+No independent determination of whether
+operation above rated design temperature
+caused the capacitor failure.
+The existing CAUSE classification is neither
+confirmed nor contradicted by this attempt.
+No alternative route attempted.
+Source:
+https://www.nrc.gov/docs/ML2000/ML20009C045.pdf
+03 — ELM-011
+Source: NRC LER 87-008-00
+Matrix relay test switch contacts.
+ACCESS: NOT READ
+Returned:
+URL is not accessible via this tool.
+T1: NOT READ
+T2: NOT READ
+T3: HOLD — NOT ASSESSED
+No independent determination of whether
+contamination caused inadequate test-coil
+current or whether the row correctly
+represents the reactor-trip mechanism.
+No alternative route attempted.
+Source:
+https://www.nrc.gov/docs/ML1805/ML18052A931.pdf
+04 — ELM-015
+Source: NHTSA 21V-020
+Nissan Defect Information Report
+January 20, 2021
+ACCESS: OPENED
+Coverage: 4-page PDF, extracted text available.
+T1: MATCH
+T2: TIED
+T3: RETAIN CAUSE
+Source, page 3:
+"frequent stop-and-go driving with repeated
+brake pedal input"
+OBSERVED:
+The report identifies the interaction between
+switch positioning and brake-pedal ratio.
+It explicitly describes repeated braking
+as an operating condition that can produce
+relay-contact degradation through chattering.
+The eventual functional failure is a relay
+remaining in the energized position.
+The reported recall population is 267,276.
+The estimated defect percentage is 1.17%,
+rounded to 1% for the reporting portal.
+DERIVED:
+The existing installation condition is valid
+but incomplete.
+The report supplies a second condition:
+repeated operational loading.
+The failure is not adequately represented
+as an isolated defective relay.
+The source-supported causal chain is:
+Switch geometry and pedal ratio
++ repeated brake actuation
+-> relay chattering
+-> accumulated contact degradation
+-> relay remains ON.
+Recommended condition expansion:
+install: switch positioning and pedal ratio
+load: repeated brake actuation, particularly
+      stop-and-go operation
+The interaction between geometry, operating
+frequency and accumulated degradation is
+important to the failure mechanism.
+Retain CAUSE.
+Do not represent the entire recall population
+as having experienced the defect.
+Source:
+https://static.nhtsa.gov/odi/rcl/2021/RMISC-21V020-1640.pdf
+05 — PWR-039
+Source: NTSB DEN92IA046
+Left voltage regulator failure.
+ACCESS: NOT READ
+Returned:
+URL is not accessible via this tool.
+T1: NOT READ
+T2: NOT READ
+T3: HOLD — NOT ASSESSED
+Run 2 recommended reducing CAUSE to FAILED
+HERE because the supplied cut did not connect
+inadequate maintenance specifically to
+regulator failure.
+That remains a cut-supported finding.
+This independent retrieval attempt neither
+strengthens nor overturns it.
+No alternative route attempted.
+Source:
+https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/18169/pdf
+SUMMARY — OBSERVED
+SET A rows attempted:             5
+Original reports opened:          2
+Original reports inaccessible:    3
+Alternative retrieval attempts:   0
+T1:
+MATCH:                            2
+MISMATCH:                         0
+NOT READ:                         3
+T2:
+TIED:                             2
+NOT TIED:                         0
+NOT THERE:                        0
+NOT READ:                         3
+T3:
+Retain CAUSE:                     2
+Change label:                     0
+Unassessed:                       3
+Condition refinements proposed:   2
+SET A coverage:
+Attempted:                       5/30
+Independently read:              2/30
+No inaccessible report counted as a pass.
+DERIVED — ADDITIONAL FINDING
+ELM-015 demonstrates a limitation of
+single-condition failure descriptions.
+The initiating conditions are coupled:
+installation geometry
+    x operational repetition
+    x accumulated degradation
+The source identifies the interaction,
+rather than merely naming a failed part.
+A database that retains only installation
+geometry loses the operational history
+that converts susceptibility into failure.
+A database that retains only repeated
+operation loses the geometric condition
+that makes that operation damaging.
+Both conditions should remain attached
+to the same causal mechanism.
+PROPOSED
+Allow multiple source-supported conditions
+within one causal relation.
+Distinguish:
+susceptibility
+operating exposure
+accumulated degradation
+functional failure
+downstream consequence
+These need not be five independent causes.
+They may constitute one interacting process.
+Also distinguish recall population from
+estimated defect prevalence and observed
+failure count.
+Neither recall population nor estimated
+defect prevalence establishes the number
+of realized failures.
+BREAK CONDITIONS
+IND-014:
+Additional source evidence establishes
+that extended energization is unrelated
+to the reported coil damage.
+ELM-015:
+Additional source evidence establishes
+that contact degradation occurs independently
+of the stated chattering mechanism.
+Either would require reconsideration of
+the corresponding CAUSE verdict.
+The three inaccessible reports require
+authorized readable source material before
+their SET A verdicts can be determined.
+VERDICT
+SET A — RUN 3: HOLD
+Two source-supported row classifications.
+Three NOT READ.
+No new label reductions established.
+Overall WO-FAILTABLE1: HOLD.
+Run 1: T5 complete.
+Run 2: SET B, T1–T3 complete.
+Run 3: bounded five-row SET A attempt complete.
+Run 4: T4 and T6 pending.
+NOT-CHECKED
+Remaining 25 SET A rows.
+Three inaccessible original reports.
+PDF image-to-text fidelity.
+Independent target file hashes.
+Checker execution.
+Gemini's return.
+Database-wide classification totals.
+The five-row subset was selected by GPT
+using consecutive non-loop sample positions,
+not by an additional randomized draw.
+Source coverage is insufficient to estimate
+database-wide error prevalence.
+FILING
+Whole return supplied in owner chat.
+No GitHub write.
+No target modification.
+No merge.
+Gemini's return remains unopened.
+END — GPT — WO-FAILTABLE1 — RUN 3
+
+Independent source evidence: The Subaru recall supports the prolonged-energization mechanism, while the Nissan report supports both installation geometry and repeated operational loading as contributing conditions. static.nhtsa.gov +1
+
+The other three original report addresses were inaccessible. Their classifications remain unverified; no access restrictions were bypassed.
 ```
