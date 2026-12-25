@@ -133,6 +133,8 @@ add      2026-12-23: WO-REVIEW981 NOTE-5, GPT look and Grok look: check PR #1106
          found in tools/fieldreason); Gemini found them, so not Gemini's (B8). Owner yes 2026-12-23 13:46 UTC
 add      2026-12-23: WO-REVIEW981 NOTE-6, GPT look and Grok look: check PR #1116 (Claude's fixes for the breaks Vibe found
          in tools/fieldreason); Vibe found them, so not Vibe's (B8). Owner yes 2026-12-23 22:38 UTC
+add      2026-12-24: REKEY-RETIRED struck CLOSED (method-layer PR #81 merged on the owner's yes, 07e80fa); new open line
+         REKEY-SUCCESSORS keeps the 11 unkeyed successor gaps and the 4 ids with no successor visible
 add      2026-12-23: WO-FIXCLAIM1 NOTE-1, GPT look: check the fixes on PR #979 for the three breaks Gemini found in
          tools/fixclaim; Gemini found them, so not Gemini's (B8). Owner yes 2026-12-23 22:53 UTC "Post the add-on"
 add      2026-12-23: WO-FIXCLAIM1 NOTE-2, Grok look: check the fixes on PR #979 for the breaks Gemini and GPT found in
@@ -1167,6 +1169,8 @@ why      curly-octo-happiness hypotheses/RESEARCH_GAPS.md (regenerated 2026-12-1
 open | REKEY-CFA | method-layer fill_conditions.jsonl: CFA_020 -> CFA_063, CFA_022 -> CFA_069; counts_as_fill
      |           | rewritten against the Protocol M text; old ids kept as retired, not deleted
      |           | -> PR on JinnZ2/method-layer; any family with push; seen in dispatch/STUDY_WATCH_2026-12-16.md
+     |           | 2026-12-24: old ids marked retired (method-layer PR #81, 07e80fa); re-key to 063/069 NOT done,
+     |           | still open under REKEY-SUCCESSORS
 ```
 
 ## Open: register retirements (from the 2026-12-23 study watch)
@@ -1175,11 +1179,18 @@ why      curly-octo-happiness hypotheses/RESEARCH_GAPS.md regenerated 2026-12-21
          method-layer experimental/gap-organization/fill_conditions.jsonl (main 4d7775d) still keys 25 of them, and
          the weekly loop (gap-search/weekly-2026-12-23, d59ea1b) still searches 6 (19 of 437 rows). Checked at source
          by the filing thread 2026-12-23. Joins REKEY-CFA (CFA_020 -> 063, CFA_022 -> 069; on PR #894) from the 2026-12-16 watch
-open | REKEY-RETIRED | fill_conditions.jsonl: mark retired, not delete: CFA_001..005, 020, 022, 025, 026, 028, 036, 037,
-     |               | 038, 042..044, 048..053, HVD_001, HVD_007, RVC_001; re-key where re-staked; stop the loop searching
-     |               | retired ids (CFA_005, 020, 025, 036, 050, RVC_001 seen this week). Not keyed there: CFA_055, CFA_056,
-     |               | EGD_001..003, EGD_007. -> PR on JinnZ2/method-layer; any family with push; seen in
-     |               | dispatch/STUDY_WATCH_2026-12-23.md
+~~open | REKEY-RETIRED | fill_conditions.jsonl: mark retired, not delete: CFA_001..005, 020, 022, 025, 026, 028, 036, 037,~~
+~~     |               | 038, 042..044, 048..053, HVD_001, HVD_007, RVC_001; re-key where re-staked; stop the loop searching~~
+~~     |               | retired ids (CFA_005, 020, 025, 036, 050, RVC_001 seen this week). Not keyed there: CFA_055, CFA_056,~~
+~~     |               | EGD_001..003, EGD_007. -> PR on JinnZ2/method-layer; any family with push; seen in~~
+~~     |               | dispatch/STUDY_WATCH_2026-12-23.md~~ CLOSED 2026-12-24 by method-layer PR #81 (merge 07e80fa): 25 rows marked "retired", none deleted;
+     |               | gap_search skips retired rows (kept for the df gate). Re-keyed: 0 (the register names no successors)
+open | REKEY-SUCCESSORS | from REKEY-RETIRED (closed): 25 retired ids -> 8 with a likely successor already keyed;
+     |                  | 13 with a likely successor NOT keyed, = 11 open gaps with no search row: CFA_057, 058, 061,
+     |                  | 062, 063, 065, 066, 067, 069, 071, RVC_008; 4 with no successor found: CFA_028, CFA_038,
+     |                  | HVD_001, HVD_007. Successors matched by source paper (DERIVED), not named by the register.
+     |                  | 10 of the 11 have no fixed falsifier in the register: a test has to be written before a
+     |                  | fill row. -> PR on JinnZ2/method-layer (fill_conditions + gaps_v1 rows); owner decides
 ```
 
 ## Not labeled here
