@@ -127,6 +127,8 @@ add      2026-12-23: WO-STUDYWATCH3 Gemini return filed (HOLD, partial); Gemini'
 add      2026-12-23: Grok look WO-STUDYWATCH3 r2 (G23-002, the one row no reviewer could open); owner chose "find another reader"
 add      2026-12-23: WO-STUDYWATCH3 GPT return filed (HOLD; steps 1 2 6); GPT look line struck. All seven steps now returned
          (Gemini 3 4 5 7, GPT 1 2 6); HOLD stands on G23-002, which no reader could open
+add      2026-12-23: open section "Open: register retirements" (REKEY-RETIRED), from the 2026-12-23 study watch
+         (draft PR #1113); the Gemini look line it came with is on main and struck
 add      2026-12-23: WO-REVIEW981 NOTE-5, GPT look and Grok look: check PR #1106 (Claude's fixes for the two gaps Gemini
          found in tools/fieldreason); Gemini found them, so not Gemini's (B8). Owner yes 2026-12-23 13:46 UTC
 add      2026-12-23: WO-REVIEW981 NOTE-6, GPT look and Grok look: check PR #1116 (Claude's fixes for the breaks Vibe found
@@ -156,6 +158,9 @@ add      2026-12-24: Grok returns for the study watch filed (owner pasted them 1
 add      2026-12-24: PR #894 (study watch 2026-12-16) merged on the owner's decision (2026-12-24 23:30 UTC, "Yes, merge PR 894"):
          count Grok's r3 read of Zenodo's own deposit for A16-014. Grok's line 1 stays HOLD as filed; the record page
          was not opened by Grok. Kimi's r3 fallback line closed, not needed
+add      2026-12-24: PR #1113 (study watch 2026-12-23) merged on the owner's decision (2026-12-24 23:54 UTC, "Yes, move it
+         and merge"): G23-002 (SCR-04, ESSOAr 10.22541/essoar.15014243/v1) moved from the hits to Unread, since no reader
+         could open it; 18 hits / 18 works / 12 gaps. Grok's and GPT's returns stay HOLD as filed
 ```
 
 ## Kimi to do
@@ -1162,6 +1167,19 @@ why      curly-octo-happiness hypotheses/RESEARCH_GAPS.md (regenerated 2026-12-1
 open | REKEY-CFA | method-layer fill_conditions.jsonl: CFA_020 -> CFA_063, CFA_022 -> CFA_069; counts_as_fill
      |           | rewritten against the Protocol M text; old ids kept as retired, not deleted
      |           | -> PR on JinnZ2/method-layer; any family with push; seen in dispatch/STUDY_WATCH_2026-12-16.md
+```
+
+## Open: register retirements (from the 2026-12-23 study watch)
+```text
+why      curly-octo-happiness hypotheses/RESEARCH_GAPS.md regenerated 2026-12-21 (main 456f3dc) lists 31 Retired ids;
+         method-layer experimental/gap-organization/fill_conditions.jsonl (main 4d7775d) still keys 25 of them, and
+         the weekly loop (gap-search/weekly-2026-12-23, d59ea1b) still searches 6 (19 of 437 rows). Checked at source
+         by the filing thread 2026-12-23. Joins REKEY-CFA (CFA_020 -> 063, CFA_022 -> 069; on PR #894) from the 2026-12-16 watch
+open | REKEY-RETIRED | fill_conditions.jsonl: mark retired, not delete: CFA_001..005, 020, 022, 025, 026, 028, 036, 037,
+     |               | 038, 042..044, 048..053, HVD_001, HVD_007, RVC_001; re-key where re-staked; stop the loop searching
+     |               | retired ids (CFA_005, 020, 025, 036, 050, RVC_001 seen this week). Not keyed there: CFA_055, CFA_056,
+     |               | EGD_001..003, EGD_007. -> PR on JinnZ2/method-layer; any family with push; seen in
+     |               | dispatch/STUDY_WATCH_2026-12-23.md
 ```
 
 ## Not labeled here
