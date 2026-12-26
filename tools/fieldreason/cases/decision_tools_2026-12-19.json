@@ -282,7 +282,8 @@
      "'onshore drug production': is structural work behind it?",
      "'onshore drug production': how much was delivered?"
     ],
-    "note": "gap_units = sum of undelivered fractions of unbacked promises with known delivery; a count, not a forecast; promises with unknown delivery or unknown backing (not fully delivered) are listed in gap_unknown, not guessed, and make gap_units a floor"
+    "rejected": [],
+    "note": "gap_units shown to 3 places, a floor rounded down; it is the sum of undelivered fractions of unbacked promises with known delivery; a count, not a forecast; promises with unknown delivery or unknown backing (not fully delivered) are listed in gap_unknown, not guessed, and make gap_units a floor"
    },
    "context": "the talk named Weimar as a recorded mechanism (promise-delivery gap + a scapegoat story); kept as a trajectory, not a prediction; not re-read here"
   },
@@ -334,6 +335,7 @@
    "quiet_sensor",
    "redundancy_layer",
    "root_cause",
+   "scene_scan",
    "seeable",
    "selection_basis",
    "split_clusters",
@@ -412,7 +414,8 @@
      "'scores will rise with more testing': how much was delivered?",
      "'scores will rise with more testing': where is the unmet pressure going?"
     ],
-    "note": "gap_units = sum of undelivered fractions of unbacked promises with known delivery; a count, not a forecast; promises with unknown delivery or unknown backing (not fully delivered) are listed in gap_unknown, not guessed, and make gap_units a floor"
+    "rejected": [],
+    "note": "gap_units shown to 3 places, a floor rounded down; it is the sum of undelivered fractions of unbacked promises with known delivery; a count, not a forecast; promises with unknown delivery or unknown backing (not fully delivered) are listed in gap_unknown, not guessed, and make gap_units a floor"
    },
    "motivation": {
     "process": "learning the tested skill",

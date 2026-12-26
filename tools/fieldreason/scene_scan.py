@@ -36,9 +36,11 @@ usage:
   python3 scene_scan.py scene.json   any scene record
 """
 import json
+import re
 import sys
 from typing import List, Optional
 
+import numeric as nu
 import trajectory as tr
 
 VOID = "VOID"
@@ -54,6 +56,59 @@ LOADS = {
     "clasp": ["tension and shear when the leaf is pushed", "corrosion (weathering)", "wear at the catch"],
     "soil": ["moisture cycle", "frost depth", "compaction or erosion along the post line"],
 }
+
+# Words that make an observation a CANDIDATE for a load, never more than that. PROPOSED starter set (Claude); matched at
+# word starts, a trailing * lets the word run on. "vehicle push" used to leave "livestock or vehicle push" marked not
+# observed (Vibe WO-REVIEW-FR5, PR 987); then "vehicle paint temperature" marked it observed (GPT WO-REVIEW981 note 6).
+# Words cannot settle which load was looked at, so a load is observed only when the observation names it:
+#   {"what": ..., "load": "<load text>"}   one text or a list; [] says it belongs to no load on the list
+OBSERVED = "observed, degree VOID"
+CANDIDATE = "candidate by words only: confirm by naming the load on the observation"
+NOT_OBSERVED = "not observed"
+LOAD_TERMS = {
+    "gravity (self weight)": ["gravity", "weight", "mass"],
+    "cantilever moment on the hinge side": ["cantilever*", "moment", "torque"],
+    "wind on the leaf area": ["wind", "gust*"],
+    "livestock or vehicle push": ["livestock", "cattle", "cow*", "bull*", "horse*", "animal*", "vehicle*", "truck*",
+                                  "tractor*", "trailer*", "push*", "impact*", "ramm*", "struck", "leaning"],
+    "fatigue from open/close cycling": ["fatigue*", "cycling", "cycle*", "open/close"],
+    "moment from the gate leaf (hinge post)": ["moment", "torque"],
+    "frost heave": ["frost", "heav*"],
+    "soil bearing and moisture change": ["soil", "bearing", "moisture"],
+    "rot or corrosion at grade": ["rot", "rotted", "rotten", "corro*", "rust*"],
+    "impact": ["impact*", "struck", "hit"],
+    "shear from leaf weight": ["shear*", "weight"],
+    "wear at the pin": ["wear", "worn"],
+    "corrosion (weathering)": ["corro*", "rust*", "weathering", "weathered"],
+    "tension and shear when the leaf is pushed": ["tension", "shear*", "push*"],
+    "wear at the catch": ["wear", "worn"],
+    "moisture cycle": ["moisture"],
+    "frost depth": ["frost"],
+    "compaction or erosion along the post line": ["compact*", "erosion", "erod*"],
+}
+
+
+def _loads_of(c: dict) -> List[str]:
+    return list(c.get("loads") or LOADS.get(c.get("kind"), []))
+
+
+def _load_words(load: str, text: str) -> List[str]:
+    """Words of text that make it a candidate for this load. A load with no entry above falls back to its first word."""
+    out = []
+    for t in LOAD_TERMS.get(load) or [load.split(" ")[0].lower() + "*"]:
+        stem, tail = (t[:-1], r"\w*") if t.endswith("*") else (t, r"(?!\w)")
+        out += [m.group(0) for m in re.finditer(r"(?<!\w)" + re.escape(stem) + tail, text.lower())]
+    return sorted(set(out))
+
+
+def _linked(o: dict) -> List[str]:
+    """Loads an observation names outright (one text or a list). See _is_bound for "named none"."""
+    v = o.get("load")
+    return [] if v is None else [v] if isinstance(v, str) else list(v)
+
+
+def _is_bound(o: dict) -> bool:
+    return o.get("load") is not None
 
 
 # OPERATOR READ: standing, required field on every scene record (owner's yes, voice 2026-12-19 16:03 UTC).
@@ -99,12 +154,24 @@ class SceneExtractor:
         raise NotImplementedError("no vision in stdlib: a vision model or a person fills the scene record")
 
 
+def _id_counts(scene: dict) -> dict:
+    out = {}
+    for c in scene.get("components", []):
+        out[c.get("id")] = out.get(c.get("id"), 0) + 1
+    return out
+
+
 def validate_scene(scene: dict) -> List[str]:
     """List what is missing or malformed. Never fills a gap."""
     problems = []
     ids = {c.get("id") for c in scene.get("components", [])}
     if not scene.get("components"):
         problems.append("no components")
+    for cid, n in _id_counts(scene).items():
+        if cid is None:
+            problems.append(f"{n} component(s) with no id")
+        elif n > 1:
+            problems.append(f"{cid}: id used by {n} components; attached_to and trends cannot tell them apart")
     for c in scene.get("components", []):
         cid = c.get("id", "?")
         if not c.get("purpose"):
@@ -114,6 +181,9 @@ def validate_scene(scene: dict) -> List[str]:
                 problems.append(f"{cid}: observation '{o.get('what')}' has no valid channel")
             if not o.get("source"):
                 problems.append(f"{cid}: observation '{o.get('what')}' has no source")
+            for ld in _linked(o):
+                if ld not in _loads_of(c):
+                    problems.append(f"{cid}: observation '{o.get('what')}' names load '{ld}', not a load of this part")
         for a in c.get("attached_to", []):
             if a not in ids:
                 problems.append(f"{cid}: attached_to '{a}' is not a component in the scene")
@@ -124,28 +194,33 @@ def validate_scene(scene: dict) -> List[str]:
 
 
 def _assess_component(c: dict, by_id: dict) -> dict:
-    loads = list(c.get("loads") or LOADS.get(c.get("kind"), []))
+    loads = _loads_of(c)
     observed = [{"what": o["what"], "value": o.get("value", VOID), "unit": o.get("unit", VOID),
                  "channel": o.get("channel", VOID), "source": o.get("source", VOID)} for o in c.get("observed", [])]
     coupled = [{"to": a, "kind": by_id[a].get("kind", VOID) if a in by_id else VOID,
                 "carries": "load path: this part bears on or holds that part"} for a in c.get("attached_to", [])]
-    covered = " ".join(o["what"].lower() for o in observed)
-    to_assess = []
+    to_assess, used = [], set()
     for ld in loads:
-        key = ld.split(" ")[0].lower()
-        status = "observed, degree VOID" if key in covered else "not observed"
-        to_assess.append({"load": ld, "status": status, "rate": VOID, "degree": VOID,
+        named, candidates = [], []
+        for i, o in enumerate(c.get("observed", [])):
+            if _is_bound(o):  # words are read only when no load is named
+                if ld in _linked(o):
+                    named.append(o["what"])
+                    used.add(i)
+            else:
+                words = _load_words(ld, o["what"])
+                if words:
+                    candidates.append({"observation": o["what"], "words": words})
+                    used.add(i)
+        status = OBSERVED if named else CANDIDATE if candidates else NOT_OBSERVED
+        to_assess.append({"load": ld, "status": status, "observed_by": named, "candidates": candidates,
+                          "rate": VOID, "degree": VOID,
                           "measure": "repeat the same measurement at two dates to get a rate"})
+    unmatched = [o["what"] for i, o in enumerate(c.get("observed", [])) if i not in used]
     return {"id": c.get("id"), "kind": c.get("kind", VOID), "material": c.get("material", VOID),
             "purpose": c.get("purpose", VOID), "age_years": c.get("age_years", VOID),
-            "OBSERVED": observed, "COUPLED_TO": coupled, "TO_BE_ASSESSED": to_assess}
-
-
-def _num(v):
-    """Finite int/float, else None (VOID, None, text, bool, NaN, inf)."""
-    if isinstance(v, bool) or not isinstance(v, (int, float)) or v != v or v in (float("inf"), float("-inf")):
-        return None
-    return v
+            "OBSERVED": observed, "COUPLED_TO": coupled, "TO_BE_ASSESSED": to_assess,
+            "OBSERVED_NOT_TIED_TO_A_LOAD": unmatched}
 
 
 def mandate_overlay(trends: List[dict], requirements: List[dict]) -> List[dict]:
@@ -158,9 +233,12 @@ def mandate_overlay(trends: List[dict], requirements: List[dict]) -> List[dict]:
                 continue
             raw = {"rate": t.get("rate"), "current": rq.get("current", t.get("current")), "limit": rq.get("limit")}
             # GPT WO-REVIEW981 break 5: VOID, text or non-finite values never reach the arithmetic
-            rate, cur, lim = (_num(raw[k]) for k in ("rate", "current", "limit"))
-            if None not in (rate, cur, lim) and rate != 0 and (lim - cur) / rate > 0:
-                eta = round((lim - cur) / rate, 2)
+            rate, cur, lim = (nu.number(raw[k]) for k in ("rate", "current", "limit"))
+            eta = (lim - cur) / rate if None not in (rate, cur, lim) and rate != 0 else None
+            if eta is not None and nu.problem(eta):
+                msg = f"{rq['id']}: the rate on {t['variable']} is too small to give a crossing time"
+            elif eta is not None and eta > 0:
+                eta = round(eta, 2)
                 msg = (f"possible future conflict with {rq['id']} if the trend holds: reaches {lim} {rq.get('unit', '')}"
                        f" in about {eta} {t.get('rate_per', 'time units')}")
             elif rate == 0 and cur is not None:
@@ -168,7 +246,7 @@ def mandate_overlay(trends: List[dict], requirements: List[dict]) -> List[dict]:
             elif None not in (rate, cur, lim):
                 msg = f"{rq['id']}: the measured trend on {t['variable']} runs away from the limit; no crossing projected"
             else:
-                msg = (f"watch {rq['id']}: the trend on {t['variable']} is observed; rate or current value VOID, "
+                msg = (f"watch {rq['id']}: the trend on {t['variable']} is observed; rate, current value or limit VOID, "
                        f"so no crossing time; measure it twice to get one")
             out.append({"requirement": rq["id"], "text": rq.get("text", VOID), "component": t.get("component"),
                         "kind": "SUGGESTION", "line": msg,
@@ -177,7 +255,8 @@ def mandate_overlay(trends: List[dict], requirements: List[dict]) -> List[dict]:
 
 
 def scan(scene: dict, requirements: Optional[List[dict]] = None) -> dict:
-    by_id = {c.get("id"): c for c in scene.get("components", [])}
+    counts = _id_counts(scene)  # an id used twice names no single part, so its kind stays VOID in COUPLED_TO
+    by_id = {c.get("id"): c for c in scene.get("components", []) if counts[c.get("id")] == 1}
     comps = [_assess_component(c, by_id) for c in scene.get("components", [])]
     trends = []
     for t in scene.get("trends", []):
@@ -206,7 +285,8 @@ def gate_scene() -> dict:
             {"id": "leaf", "kind": "gate_leaf", "material": "metal (her word)",
              "purpose": "block entrance or exit (her words)", "age_years": 5,
              "attached_to": ["hinge"],
-             "observed": [{"what": "gravity on the leaf (named as a force)", "channel": "voice", "source": her},
+             "observed": [{"what": "gravity on the leaf (named as a force)", "load": "gravity (self weight)",
+                          "channel": "voice", "source": her},
                           {"what": "tensile strength of the metals (named as a factor)", "channel": "voice",
                            "source": her}]},
             {"id": "hinge", "kind": "hinge", "purpose": "hold the leaf to the hinge post and let it swing",
@@ -214,6 +294,7 @@ def gate_scene() -> dict:
             {"id": "clasp", "kind": "clasp", "purpose": "hold the leaf closed to the latch post",
              "attached_to": ["latch_post"],
              "observed": [{"what": "corrosion (weathering) named for the clasps holding gates to the poles",
+                           "load": "corrosion (weathering)",
                            "channel": "voice", "source": her}]},
             {"id": "hinge_post", "kind": "post", "purpose": "carry the leaf's weight and moment",
              "attached_to": ["soil"], "observed": [

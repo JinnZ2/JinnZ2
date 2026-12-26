@@ -1,5 +1,5 @@
-Status: PROPOSED. Built and tested 2026-12-19 (29 tests for items 1-12; 30 for the decision tools; 7 for the scanner; 8 for the vision sequence; 7 for the bridge output; 12 for the cab case, hand checks, climate and operator read; 11 for the stop check; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
-fixed 2026-12-19). Read by GPT (WO-REVIEW981, REVIEW_FAIL on all five PRs, eight breaks, all reproduced with GPT's inputs and fixed 2026-12-19, each with a regression test; GPT's remaining scope still open). Fix check by Grok (2026-12-19) and Gemini (2026-12-23): all eight FIXED; Gemini's two side findings, promise_gap range and stop_check physical limit, fixed 2026-12-23 with regression tests and not yet read by another family; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
+Status: PROPOSED. Built and tested 2026-12-19 (32 tests for items 1-12; 37 for the decision tools; 17 for the scanner; 13 for the vision sequence; 7 for the bridge output; 14 for the cab case, hand checks, climate and operator read; 20 for the stop check; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
+fixed 2026-12-19). Read by GPT (WO-REVIEW981, REVIEW_FAIL on all five PRs, eight breaks, all reproduced with GPT's inputs and fixed 2026-12-19, each with a regression test; GPT's remaining scope still open). Fix check by Grok (2026-12-19) and Gemini (2026-12-23): all eight FIXED; Gemini's two side findings, promise_gap range and stop_check physical limit, fixed 2026-12-23 with regression tests and not yet read by another family. Read by Vibe (WO-REVIEW-FR5, 2026-12-23, HOLD on all five PRs): every break reproduced and fixed 2026-12-23 with regression tests. Those fixes read by GPT (WO-REVIEW981 notes 5 and 6, 2026-12-23, REVIEW_FAIL: 981, 983 and 990 fixed; 987 and 988 not; new breaks in the arithmetic, the load words and the capture order): every break reproduced and fixed with regression tests. Same two notes read by Grok (2026-12-23 and 2026-12-26, REVIEW_PASS from reading the code, no tests run; it named process, law and cost as two-sense words still open, and overlapping load words as a possible mis-tie, both covered by these fixes). These last fixes are not yet read by another family; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
 written by: Claude (Anthropic family) · fieldreason · 2026-12-19 · co-authored, CC0
 source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received). Owner request,
 13:57 UTC: "if you look through this conversation and pull out the things that AIs should know, we could make
@@ -15,7 +15,7 @@ record with a small check each for the rest.
 FILES
   motivation.py           item 1: motivation as a verb (N1..N4 trace + reading audit)
   coupling_checks.py      items 2-12: shared record + one check function each
-  test_fieldreason.py     29 tests
+  test_fieldreason.py     32 tests
   cases/items_2026-12-19.json               shared record, exported (test keeps it current)
   cases/motivation_worked_2026-12-19.json   motivation worked cases W1-W5
 
@@ -75,7 +75,8 @@ id  item                                   check              case from the talk
 
 Each entry in the shared record carries: her words (OBSERVED), the corpus pull (PROPOSED: her report, not
 counted), the rule (DERIVED), the worked case, what already covers it in JinnZ2, and outside facts cited in the
-talk with their check status. Unfilled inputs return VOID. The underload threshold (0.40 of rated) is PROPOSED.
+talk with their check status. Unfilled inputs return VOID, and so does an empty list: no facts, no signal channels or
+no chain is nothing checked, not LINKED, LOSSLESS or an error (Vibe WO-REVIEW-FR5). The underload threshold (0.40 of rated) is PROPOSED.
 Item 9's dates are ILLUSTRATIVE; she gave none.
 
 ## What JinnZ2 already had (checked against main at d26d2176 and draft PR 979)
@@ -120,14 +121,19 @@ able to be picked up, utilized, looked at, assessed". Source talk 14:15-15:00 UT
 FILES
   trajectory.py        judge a goal by the trajectory it sets, not by hitting its number
                        assess() · seeable() gray rhino vs black swan · pf_interval() P-F curve
-  structural_move.py   small structural move before the big fix: rank_moves() on Meadows' twelve places,
+  structural_move.py   small structural move before the big fix: rank_moves() on Meadows' twelve places (small moves
+                       listed highest leverage first, whatever order they were proposed in),
                        time_constant() for knowledge that leaves before it can move
   promise_load.py      promise_gap(): an unbacked promise widens a gap that is itself a load;
                        delivered_fraction must be a finite number in 0..1 and backing True/False, else VOID with
-                       the reason and the gap is a floor: one bad number never cancels another promise's gap;
+                       the reason (raw value kept in "rejected") and the gap is a floor, rounded down so it never
+                       shows more than is known: one bad number never cancels another promise's gap;
+                       no promises listed is VOID, not BACKED;
                        gradient(): a flow runs down a difference, motive NOT_REQUIRED (her correction)
   combine.py           one decision record, any subset of tools (these + the item 1-12 set), cross-links
-  test_decision_tools.py   30 tests
+  numeric.py           what counts as a usable number, shared by every tool here (finite int or float, not true/false,
+                       within 1e300); anything else is VOID with its reason and the raw value
+  test_decision_tools.py   37 tests
   cases/decision_tools_2026-12-19.json   worked cases + the combined school demo
 
 RUN
@@ -177,7 +183,7 @@ not judgments ... we can give the measurements."
 ```text
 FILES
   scene_scan.py        scan(scene, requirements=None) · validate_scene() · mandate_overlay() · SceneExtractor (interface)
-  test_scene_scan.py   7 tests
+  test_scene_scan.py   17 tests
   cases/gate_scan_2026-12-19.json   gate worked case
 
 FLOW
@@ -186,6 +192,10 @@ FLOW
   per component: purpose ──▶ loads to consider ──▶ OBSERVED (value, unit, channel, source)
                                             ├──▶ COUPLED TO (load path)
                                             └──▶ TO BE ASSESSED (rate, degree VOID; where to measure)
+  observation -> load: observed only when the observation names it ("load": "<load text>", or [] for none of them).
+    Words in LOAD_TERMS (PROPOSED) make a candidate to confirm, with the observation and the words shown, so "vehicle
+    paint temperature" is not read as a push and "vehicle push" is not lost;
+    what ties to no load is listed in OBSERVED_NOT_TIED_TO_A_LOAD. Duplicate or missing component ids are problems
   trends ──▶ anchored trajectory (trajectory.branch)
   requirements (optional) ──▶ SUGGESTION "possible future conflict if trend holds"; never pass/fail
 
@@ -210,7 +220,7 @@ readable by you."
 FILES
   vision_sequence.py        stage contracts, adapters for each model kind's JSON, geometry, cross-capture rates,
                             to_scene() -> the scanner's scene record
-  test_vision_sequence.py   8 tests
+  test_vision_sequence.py   13 tests
   cases/gate_vision_sequence_2026-12-19.json   gate example (model outputs HAND-MADE, ILLUSTRATIVE)
 
 ORDER (model names are examples of a kind; no weights, no downloads, models run elsewhere)
@@ -226,6 +236,7 @@ DERIVED
   outline axis from image vertical (principal axis of the polygon)
   lean = axis - camera roll, upright parts only; no roll -> lean VOID
   rate = lean change per year for a part matched across two dated captures (similarity >= 0.80, PROPOSED floor)
+  every part of either capture gets a row; a part seen in only one, or any other missing rate, is VOID with its reason; earlier and later are said only when both dates show it, never from the order of the call
 
 GATE EXAMPLE (all model outputs ILLUSTRATIVE)
   hinge post lean 1.38 -> 2.08 deg over six months -> 1.38 deg/yr; leaf lean VOID (not an upright part)
@@ -266,7 +277,7 @@ states exists, so not encodable atm. Hinge offset and panel sag have slots but n
 ### First real-picture case: truck cab cup holders (added 2026-12-19)
 
 ```text
-FILES   cab_case.py, test_cab_case.py (12 tests), cases/cab_cupholder_2026-12-19.json
+FILES   cab_case.py, test_cab_case.py (14 tests), cases/cab_cupholder_2026-12-19.json
 INPUT   four phone photos from the owner; S1-S4 not run (VOID); S5 = general VLM read by Claude, every field tagged
         with source and confidence; scale = 250 ml slim can, 133 mm x 53 mm (Crown Holdings product page)
 REF     the owner's by-eye read, six voice parts, raw, OBSERVED; drink positions = the two cans (her placement)
@@ -389,15 +400,21 @@ has proven to be successful? What parts of that were not very successful? And so
 stop, or is somebody telling me to stop when there's no reason for the stop?"
 
 ```text
-FILES    stop_check.py, test_stop_check.py (11 tests), cases/stop_check_2026-12-19.json
-INPUT    a barrier claim ("it's turf", "who pays", "liability", "procedure", "jurisdiction", "data") + domain
+FILES    stop_check.py, test_stop_check.py (20 tests), cases/stop_check_2026-12-19.json
+INPUT    a barrier claim ("it's turf", "who pays", "liability", "procedure", "jurisdiction", "whose data") + domain
 OUTPUT   per barrier class: precedents that beat it, mechanism, what failed or decayed, sources
          CHOICE (precedent exists) | STOP (named physical constraint with its physics, no precedent) | VOID
          physical_limit, its own axis beside the classes: STOP (limit named with its physics) | VOID (incomplete) |
          NOT_STATED. Precedents beat barriers, not physics, so both show: CHOICE on who pays AND STOP on the named
          physics. The tool does not check the physics; the STOP holds for the route and condition it is named on
-OPEN     the command line takes the claim only; a physical limit goes in through check(..., physical_constraint=...)
-         a class with no precedent still takes STOP from a limit that may not belong to it (GPT break 7, PROPOSED)
+WELD     words with a physical sense name no class on their own: risk, responsible, cost, budget, law, process, data,
+         information, records, share, classified. two_meanings asks which sense is meant and names the class it would be
+         if a barrier is meant. A phrase that settles it still picks the class ("state law", "the budget", "approval
+         process", "data sharing", "who's responsible")
+LIMIT    optional "route" and "applies_to" on a physical limit: a barrier class with no precedent takes its STOP only when
+         the limit is tied to that class; physics_checked is always NOT_CHECKED
+OPEN     the phrases are a starter list: a barrier claim worded another way gets a question, not a class
+         the command line takes the claim only; a physical limit goes in through check(..., physical_constraint=...)
 LIBRARY  ICS/FIRESCOPE (1970 fires), EMAC (1996, P.L. 104-321), MABAS (WI 1987, SB642 2006), fusion centers
          (GAO 2007, 2010), FirstNet (P.L. 112-96, 2012), WisDOT county contracts (72 counties), I-35W 2021 failure
          (NTSB: 130 vehicles, 6 killed; contracted monitoring deficient)

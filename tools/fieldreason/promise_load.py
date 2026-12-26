@@ -24,33 +24,48 @@ usage:  python3 promise_load.py    worked cases
 """
 import json
 import math
+from fractions import Fraction
 from typing import List, Optional
+
+import numeric as nu
 
 VOID = "VOID"
 
 
 def _fraction_problem(d) -> Optional[str]:
-    """None when d is a usable fraction (finite number, 0..1), else the reason it is not. True/False are not numbers here."""
-    if isinstance(d, bool) or not isinstance(d, (int, float)) or not math.isfinite(d):
-        return f"not a finite number: {d!r}"
+    """None when d is a usable fraction (int or float, 0..1), else the reason it is not. True/False are not numbers here."""
+    why = nu.problem(d)
+    if why:
+        return why
     if not 0 <= d <= 1:
-        return f"outside 0..1: {d!r} (a percent, or delivery above the promise? state it as a fraction of what was promised)"
+        return f"outside 0..1: {nu.show(d)} (a percent, or delivery above the promise? state it as a fraction of what was promised)"
     return None
+
+
+def _exact(d) -> Fraction:
+    """d as written (0.5004 is 5004/10000), so the sum carries no binary float error."""
+    return Fraction(float.__repr__(d)) if isinstance(d, float) else Fraction(d)
 
 
 def promise_gap(promises: List[dict]) -> dict:
     """promises: [{promise, backed_by_structure: bool|None, delivered_fraction: 0..1|None, outlet: str|None}]
     outlet = where the unmet pressure is going (blame, conflict, exit, withdrawal); None = VOID.
     A delivered_fraction that is not a finite number in 0..1, or a backing that is not True/False, is VOID with its
-    reason and handled as unknown: one bad number must not cancel another promise's gap."""
-    unbacked, void, load, unknown = [], [], 0.0, []
+    reason and handled as unknown: one bad number must not cancel another promise's gap.
+    No promises listed = VOID, not BACKED (Vibe WO-REVIEW-FR5, PR 983)."""
+    if not promises:
+        return {"verdict": VOID, "unbacked": [], "gap_units": VOID, "gap_units_is": VOID, "gap_unknown": [],
+                "void": ["no promises listed"], "rejected": [], "note": "nothing listed is nothing checked; it does not show backing"}
+    unbacked, void, load, unknown, rejected = [], [], Fraction(0), [], []
     for p in promises:
         b, d = p.get("backed_by_structure"), p.get("delivered_fraction")
         if d is not None and _fraction_problem(d):  # Gemini WO-REVIEW981 note 4: 1.5 gave gap -0.5, "complete"
             void.append(f"'{p['promise']}': delivered_fraction {_fraction_problem(d)}")
+            rejected.append({"promise": p["promise"], "field": "delivered_fraction", "value": nu.show(d)})
             d = None
         if b is not None and not isinstance(b, bool):  # "VOID" or text used to pass as backed
-            void.append(f"'{p['promise']}': backed_by_structure is not True or False: {b!r}")
+            void.append(f"'{p['promise']}': backed_by_structure is not True or False: {nu.show(b)}")
+            rejected.append({"promise": p["promise"], "field": "backed_by_structure", "value": nu.show(b)})
             b = None
         if b is None:
             void.append(f"'{p['promise']}': is structural work behind it?")
@@ -64,14 +79,17 @@ def promise_gap(promises: List[dict]) -> dict:
             if d is None:  # Gemini WO-REVIEW981 break 5: unknown delivery is VOID, not 0
                 unknown.append(p["promise"])
             else:
-                load += 1.0 - d
+                load += 1 - _exact(d)
         if (b is False or (d is not None and d < 1)) and p.get("outlet") is None:
             void.append(f"'{p['promise']}': where is the unmet pressure going?")
     v = ("UNBACKED_LOAD: each unbacked promise widens the gap; pressure goes somewhere"
          if unbacked else (VOID if void else "BACKED"))
-    return {"verdict": v, "unbacked": unbacked, "gap_units": round(load, 3),
+    # a floor is rounded down: 0.4996 shown as 0.5 would claim more than is known (GPT WO-REVIEW981 note 5)
+    shown = math.floor(load * 1000) / 1000 if unknown else float(round(load, 3))
+    return {"verdict": v, "unbacked": unbacked, "gap_units": shown,
             "gap_units_is": "floor" if unknown else "complete", "gap_unknown": unknown, "void": void,
-            "note": "gap_units = sum of undelivered fractions of unbacked promises with known delivery; a count, "
+            "rejected": rejected,  # raw values kept, so a unit error or a surplus can be reconciled
+            "note": "gap_units shown to 3 places, a floor rounded down; it is the sum of undelivered fractions of unbacked promises with known delivery; a count, "
                     "not a forecast; promises with unknown delivery or unknown backing (not fully delivered) "
                     "are listed in gap_unknown, not guessed, and make gap_units a floor"}
 

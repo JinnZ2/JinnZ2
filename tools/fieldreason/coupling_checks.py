@@ -20,6 +20,8 @@ import sys
 from datetime import date
 from typing import List, Optional
 
+import numeric as nu
+
 VOID = "VOID"
 
 # ---------------------------------------------------------------- checks
@@ -49,7 +51,17 @@ def goal_envelope(goal: str, couplings: List[dict]) -> dict:
 def root_cause(chain: List[dict], correction_at: int) -> dict:
     """Item 3. chain[0] is the symptom (last link); higher index = further upstream.
     each link: {link, fix: str|None, fix_level: one of CONTROL_ORDER|None}
-    correction_at: index of the link the applied correction targets."""
+    correction_at: index of the link the applied correction targets.
+    An empty chain, or an index that names no link in it, is VOID with its reason (Vibe WO-REVIEW-FR5, PR 981):
+    a negative index used to count from the far end and answer for the wrong link."""
+    bad = None
+    if not chain:
+        bad = "no chain listed"
+    elif isinstance(correction_at, bool) or not isinstance(correction_at, int) or not 0 <= correction_at < len(chain):
+        bad = f"correction_at names no link: {correction_at!r} (chain has links 0..{len(chain) - 1})"
+    if bad:
+        return {"applied_to": VOID, "applied_level": VOID, "upstream_fix": VOID, "upstream_fix_level": VOID,
+                "verdict": VOID, "why": bad, "chain_backward": [l["link"] for l in chain or []]}
     applied = chain[correction_at]
     best = None
     for i, l in enumerate(chain):
@@ -81,6 +93,9 @@ def quiet_sensor(reports_before: Optional[float], reports_now: Optional[float],
     """Item 4b. Fewer reports is read as 'all fine' only if the sensor is known to be on."""
     if reports_before is None or reports_now is None:
         return {"verdict": VOID, "why": "report counts missing"}
+    bad = nu.problems(("reports_before", reports_before, 0), ("reports_now", reports_now, 0))
+    if bad:
+        return {"verdict": VOID, "invalid": bad}
     if reports_now >= reports_before:
         return {"verdict": "NO_DROP"}
     if sensor_still_reporting is True:
@@ -111,6 +126,9 @@ def redundancy_layer(layers: List[dict]) -> dict:
     The layer with the fewest units sets throughput; redundancy added elsewhere does not move it."""
     if not layers or any(l.get("units") is None for l in layers):
         return {"verdict": VOID}
+    bad = nu.problems(*((f"units of '{l.get('name')}'", l["units"], 0) for l in layers))
+    if bad:
+        return {"verdict": VOID, "invalid": bad}
     neck = min(layers, key=lambda l: l["units"])
     most = max(layers, key=lambda l: l["units"])
     wrong = most["units"] > neck["units"]
@@ -124,6 +142,10 @@ def activation(knowers: Optional[int], acting_before: Optional[int], acting_afte
     """Item 7. Everyone knows the job; nobody moves until one starts; then they follow."""
     if None in (knowers, acting_before, acting_after_start):
         return {"verdict": VOID}
+    bad = nu.problems(("knowers", knowers, 0), ("acting_before", acting_before, 0),
+                      ("acting_after_start", acting_after_start, 0))
+    if bad:
+        return {"verdict": VOID, "invalid": bad}
     stalled = knowers > 0 and acting_before == 0
     followed = acting_after_start > acting_before
     v = ("ACTIVATION_THRESHOLD: knowledge present, action held until a start"
@@ -141,14 +163,9 @@ def capacity(rated: Optional[float], used: Optional[float], baseline_measured_on
     if rated is None or used is None:
         return {"verdict": VOID}
     # GPT WO-REVIEW981 break 1: a physical denominator must be a finite positive number and usage finite, >= 0
-    bad = []
-    for name, val in (("rated", rated), ("used", used)):
-        if isinstance(val, bool) or not isinstance(val, (int, float)) or val != val or val in (float("inf"), float("-inf")):
-            bad.append(f"{name} is not a finite number: {val!r}")
-    if not bad and rated <= 0:
-        bad.append(f"rated capacity must be > 0, got {rated}")
-    if not bad and used < 0:
-        bad.append(f"used must be >= 0, got {used}")
+    bad = nu.problems(("rated", rated, 0), ("used", used, 0))
+    if not bad and (rated == 0 or nu.problem(used / rated)):
+        bad.append(f"rated capacity must be > 0 and used / rated a usable number, got {nu.show(used)} / {nu.show(rated)}")
     if bad:
         return {"verdict": VOID, "invalid": bad}
     frac = used / rated
@@ -201,7 +218,13 @@ def selection_basis(criteria: List[dict]) -> dict:
 
 
 def encoder_loss(signal_channels: List[str], format_channels: List[str]) -> dict:
-    """Item 11. Tacit knowledge: what the body holds minus what the format can carry stays in the body."""
+    """Item 11. Tacit knowledge: what the body holds minus what the format can carry stays in the body.
+    No signal channels listed = VOID, not lossless (Vibe WO-REVIEW-FR5, PR 981). An empty format list is an answer
+    (this format carries none of them); None is unfilled."""
+    if not signal_channels or format_channels is None:
+        return {"carried": [], "dropped": [], "verdict": VOID,
+                "why": "no signal channels listed" if not signal_channels else "format channels not stated",
+                "note": "nothing listed is nothing checked; it does not show the format is lossless"}
     carried = [c for c in signal_channels if c in format_channels]
     dropped = [c for c in signal_channels if c not in format_channels]
     return {"carried": carried, "dropped": dropped,
@@ -211,7 +234,11 @@ def encoder_loss(signal_channels: List[str], format_channels: List[str]) -> dict
 
 def split_clusters(facts: List[dict], link_written: Optional[bool]) -> dict:
     """Item 12. facts: [{claim, cluster}] that are physically coupled. If they live in different text clusters
-    and nobody wrote the link, a text-trained reader holds them apart ('relational' = coupling, not social)."""
+    and nobody wrote the link, a text-trained reader holds them apart ('relational' = coupling, not social).
+    Fewer than two facts = VOID: there is nothing to link, so nothing is shown linked (Vibe WO-REVIEW-FR5, PR 981)."""
+    if len(facts or []) < 2:
+        return {"clusters": sorted({f["cluster"] for f in facts or []}), "verdict": VOID,
+                "why": f"{len(facts or [])} fact(s) listed; a coupling needs at least two"}
     clusters = {f["cluster"] for f in facts}
     if link_written is None:
         v = VOID

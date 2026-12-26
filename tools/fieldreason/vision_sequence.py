@@ -33,6 +33,7 @@ import math
 from datetime import date
 from typing import Dict, List, Optional
 
+import numeric as nu
 import scene_scan as ss
 
 VOID = "VOID"
@@ -57,8 +58,8 @@ KIND_MAP = {"gate": "gate_leaf", "gate_leaf": "gate_leaf", "post": "post", "hing
 def axis_angle_deg(polygon: List[List[float]]) -> Optional[float]:
     """Principal-axis angle of a polygon's points from image vertical, degrees (+ = top leans right).
     Image y grows downward. None for fewer than 3 points or a degenerate shape."""
-    if not polygon or len(polygon) < 3:
-        return None
+    if not polygon or len(polygon) < 3 or any(nu.problem(v) or abs(v) > 1e9 for p in polygon for v in p[:2]):
+        return None  # a coordinate that is no number, or no pixel position, gives no axis
     n = len(polygon)
     mx = sum(p[0] for p in polygon) / n
     my = sum(p[1] for p in polygon) / n
@@ -75,12 +76,19 @@ def axis_angle_deg(polygon: List[List[float]]) -> Optional[float]:
 
 
 def cosine(a: List[float], b: List[float]) -> Optional[float]:
-    if not a or not b or len(a) != len(b):
+    if not a or not b or len(a) != len(b) or any(nu.problem(x) or abs(x) > 1e100 for x in (*a, *b)):
         return None
     na, nb = math.sqrt(sum(x * x for x in a)), math.sqrt(sum(x * x for x in b))
-    if na == 0 or nb == 0:
+    if na * nb == 0:
         return None
     return sum(x * y for x, y in zip(a, b)) / (na * nb)
+
+
+def _day(capture: dict) -> Optional[date]:
+    try:
+        return date.fromisoformat(capture.get("date"))
+    except (TypeError, ValueError):
+        return None
 
 
 def _model(o: dict) -> str:
@@ -141,22 +149,41 @@ def run_capture(capture: dict) -> dict:
 
 
 def match_rates(a: dict, b: dict) -> List[dict]:
-    """Same part across two captures (S4 similarity) -> lean change per year. Unmatched or unknown -> VOID."""
+    """Same part across two captures (S4 similarity) -> lean change per year. Unmatched or unknown -> VOID, with the
+    reason in note. Every part of either capture gets a row: a part that is gone from one capture is itself something
+    to look at, not something to drop (Vibe WO-REVIEW-FR5, PR 988). a and b are places in the call, not times: which
+    capture is earlier is said only when both dates show it (GPT WO-REVIEW981 note 6)."""
     out = []
-    try:
-        years = (date.fromisoformat(b["date"]) - date.fromisoformat(a["date"])).days / 365.25
-    except (TypeError, ValueError):
-        years = None
-    for pid, pb in b["parts"].items():
-        pa = a["parts"].get(pid)
-        sim = cosine(pa.get("embedding"), pb.get("embedding")) if pa else None
+    da, db = _day(a), _day(b)
+    days = (db - da).days if da and db else None
+
+    def only_in(name: str, day: Optional[date]) -> str:
+        if not days:
+            return f"only in capture {name} (date {day or VOID}): no match, no rate; the dates don't show which capture came first"
+        when = "earlier" if (name == "a") == (days > 0) else "later"
+        return f"only in the {when} capture ({name}, {day}): no match, no rate"
+
+    for pid in list(b["parts"]) + [p for p in a["parts"] if p not in b["parts"]]:
+        pa, pb = a["parts"].get(pid), b["parts"].get(pid)
+        sim = cosine(pa.get("embedding"), pb.get("embedding")) if pa and pb else None
+        lean_a, lean_b = (nu.number((p or {}).get("lean_deg")) for p in (pa, pb))
         row = {"part": pid, "similarity": VOID if sim is None else round(sim, 3), "rate_deg_per_year": VOID}
-        if sim is not None and sim >= MATCH_MIN and years and years > 0 \
-                and isinstance(pa.get("lean_deg"), (int, float)) and isinstance(pb.get("lean_deg"), (int, float)):
-            row["rate_deg_per_year"] = round((pb["lean_deg"] - pa["lean_deg"]) / years, 3)
-            row["from"], row["to"] = pa["lean_deg"], pb["lean_deg"]
-        elif sim is not None and sim < MATCH_MIN:
+        if pa is None or pb is None:
+            row["note"] = only_in("b", db) if pa is None else only_in("a", da)
+        elif sim is None:
+            row["note"] = "no usable S4 features for both captures: match unknown"
+        elif sim < MATCH_MIN:
             row["note"] = "below match floor: may not be the same part"
+        elif days is None:
+            row["note"] = "a capture date is missing or unreadable: no rate"
+        elif days <= 0:
+            row["note"] = ("same date on both captures: no rate" if days == 0 else
+                           "capture b is dated before capture a: no rate; give the earlier capture first")
+        elif lean_a is None or lean_b is None:
+            row["note"] = "lean not measured in both captures: no rate"
+        else:
+            row["rate_deg_per_year"] = round((lean_b - lean_a) / (days / 365.25), 3)
+            row["from"], row["to"] = lean_a, lean_b
         out.append(row)
     return out
 
