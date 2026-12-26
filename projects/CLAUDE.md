@@ -82,6 +82,9 @@ shelter, materials, weather, or community infrastructure.
   Bidirectional Geometric Energy Theory framework and onboarding.
 - `diy-power-trailer.md` — Portable microgrid for rural/emergency use.
 - `europe-energy.md` — Geometric energy grid for renewable fluctuations.
+- `cold-weather-battery-box/` — One homemade box that keeps lithium batteries warm
+  enough to charge: wax, wool, foil, clay and a heating pad. *Says up top what was
+  tested and what wasn't. Not a recipe yet.*
 
 **Water infrastructure** — Start here for flood defense, water management:
 - `delta.md` — Dutch Delta Works framework.
