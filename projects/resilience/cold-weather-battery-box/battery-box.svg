@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 718" font-family="DejaVu Sans, Verdana, Arial, sans-serif" role="img" aria-label="Cross-section of the battery box. The heating pad has its own battery, inside the box with the main one. Panels and pad both pass through one heat trip that opens both at once. Inside, from outside in: clay, tin foil with fork holes, wax, oil-soaked cardboard, battery.">
+<rect width="400" height="718" fill="#fbf8f1"/>
+<text x="200" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Cold-weather battery box</text>
+<text x="200" y="43" text-anchor="middle" font-size="11" fill="#555">winter · dark edge = the box · dashed or ? = blank</text>
+<!-- inputs -->
+<path d="M95 94 V112" stroke="#2b6cb0" stroke-width="4"/>
+<rect x="35" y="54" width="120" height="40" rx="6" fill="#dbeafe" stroke="#2b6cb0" stroke-width="2"/>
+<text x="95" y="79" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a3f6b">PANELS</text>
+<text x="275" y="71" text-anchor="middle" font-size="12" font-weight="bold" fill="#7d2318">The pad has its own</text>
+<text x="275" y="87" text-anchor="middle" font-size="12" font-weight="bold" fill="#7d2318">battery and its own fuse</text>
+<!-- trip bar -->
+<rect x="25" y="112" width="350" height="54" rx="8" fill="#222"/>
+<g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M95 118 V124 M95 160 V152 L82 131"/><path d="M312 160 V148 L336 128 M352 160 V146"/></g>
+<text x="202" y="135" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">OVER 105 °F: HEAT</text>
+<text x="202" y="152" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">SENSORS OPEN BOTH</text>
+<!-- box -->
+<rect x="8" y="176" width="384" height="354" rx="10" fill="#d9a184" stroke="#3a3a3a" stroke-width="4"/>
+<text x="204" y="191" text-anchor="middle" font-size="11" font-weight="bold" fill="#4a2010">CLAY: raw + crushed terracotta</text>
+<rect x="25" y="200" width="350" height="308" rx="8" fill="#e6e6ea" stroke="#8b8f96" stroke-width="6"/>
+<rect x="25" y="200" width="350" height="308" rx="8" fill="none" stroke="#d9a184" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="0 16"/>
+<text x="204" y="218" text-anchor="middle" font-size="11" fill="#444">tin foil with fork holes</text>
+<rect x="42" y="226" width="290" height="268" rx="8" fill="#f6c667" stroke="#a9741a" stroke-width="2"/>
+<text x="200" y="247" text-anchor="middle" font-size="14" font-weight="bold" fill="#5c3b06">WAX: melts on clear days</text>
+<text x="200" y="263" text-anchor="middle" font-size="11" fill="#5c3b06">beeswax + paraffin, held in wool</text>
+<rect x="72" y="274" width="230" height="198" rx="6" fill="#cfa77a" stroke="#6f4a22" stroke-width="2"/>
+<text x="190" y="293" text-anchor="middle" font-size="13" font-weight="bold" fill="#3e2710">CARDBOARD</text>
+<text x="190" y="308" text-anchor="middle" font-size="11" fill="#3e2710">soaked in coconut oil</text>
+<!-- wires -->
+<path d="M95 166 V360 H112" fill="none" stroke="#2b6cb0" stroke-width="4"/>
+<path d="M95 360 V418 H249 V406" fill="none" stroke="#2b6cb0" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M288 345 H312 V166" fill="none" stroke="#c0392b" stroke-width="4"/>
+<path d="M352 166 V240" fill="none" stroke="#c0392b" stroke-width="4"/>
+<!-- batteries -->
+<rect x="112" y="320" width="88" height="84" rx="5" fill="#2f5d50" stroke="#17332b" stroke-width="2"/>
+<text x="156" y="356" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">MAIN</text>
+<text x="156" y="373" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">BATTERIES</text>
+<text x="156" y="390" text-anchor="middle" font-size="11" fill="#fff">BMS on each</text>
+<rect x="118" y="312" width="76" height="17" rx="3" fill="#222" stroke="#fff"/>
+<text x="156" y="324" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">heat sensors</text>
+<rect x="210" y="320" width="78" height="84" rx="5" fill="#fde2dd" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="249" y="342" text-anchor="middle" font-size="13" font-weight="bold" fill="#7d2318">PAD'S</text>
+<text x="249" y="358" text-anchor="middle" font-size="13" font-weight="bold" fill="#7d2318">BATTERY</text>
+<text x="249" y="374" text-anchor="middle" font-size="11" fill="#7d2318">own BMS</text>
+<text x="249" y="390" text-anchor="middle" font-size="10" fill="#7d2318">in here, spot ?</text>
+<text x="187" y="440" text-anchor="middle" font-size="11" fill="#3e2710">wax never touches</text>
+<text x="187" y="455" text-anchor="middle" font-size="11" fill="#3e2710">the main batteries</text>
+<!-- pad strip -->
+<rect x="342" y="240" width="20" height="240" rx="4" fill="#fde2dd" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/>
+<text transform="translate(356 360) rotate(-90)" text-anchor="middle" font-size="11" fill="#7d2318">heating pad, set for 38 °F · spot ?</text>
+<!-- sensors -->
+<rect x="25" y="542" width="350" height="48" rx="8" fill="#e7f3ec" stroke="#2f7d5b" stroke-width="2"/>
+<text x="200" y="561" text-anchor="middle" font-size="13" font-weight="bold" fill="#17513a">CO2: CUTS POWER + SOLAR, LOUD ALARM</text>
+<text x="200" y="579" text-anchor="middle" font-size="11" fill="#17513a">alarm tested · all sensors come before the pad</text>
+<!-- cold -->
+<rect x="25" y="600" width="350" height="48" rx="8" fill="#e3eefb" stroke="#2b6cb0" stroke-width="2"/>
+<text x="200" y="619" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a3f6b">TOO COLD: SOLAR UNPLUGGED BY HAND</text>
+<text x="200" y="637" text-anchor="middle" font-size="11" fill="#1a3f6b">works to -20 · other test: 4+ days no sun, 5 to 44 °F</text>
+<rect x="25" y="658" width="350" height="48" rx="8" fill="#fff1d6" stroke="#b45309" stroke-width="2"/>
+<text x="200" y="677" text-anchor="middle" font-size="13" font-weight="bold" fill="#7a3a05">TO SETTLE: HOW LOW THE WAX MELTS</text>
+<text x="200" y="695" text-anchor="middle" font-size="12" fill="#7a3a05">the beeswax is there to bring it down</text>
+</svg>
