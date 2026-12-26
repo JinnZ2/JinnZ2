@@ -180,6 +180,8 @@ add      2026-12-25: WO-ONETEXT1, Grok's status block filed, Grok to do and Gemi
 add      2026-12-25: WO-ONETEXT1, GPT's status block filed, GPT to do, Vibe to do and Indus to do lines struck; all six families have answered
 add      2026-12-25: WO-REVIEW981 NOTE-5, Grok's return filed, its Grok look NOTE-5 line struck; Grok's NOTE-6 line stays open
 add      2026-12-26: WO-REVIEW981 NOTE-6, Grok's return filed, its Grok look NOTE-6 line struck
+add      2026-12-26: WO-REVIEW981 NOTE-7, Gemini look and Vibe look: check the fixes for GPT's breaks, PR #1116 at 7d3c0a9f
+         (owner yes 2026-12-26 21:29 UTC); for Gemini it comes before its older WO-REVIEW981 line, which stays open
 ```
 
 ## Kimi to do
@@ -602,6 +604,11 @@ Repo-access family to do | WO-CURRENCY1C (rest) | rows R1 R8 R9 R14 R15 R19 R30:
 ~~            | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md~~
 ~~            | -> dispatch/returns/WO-SHOPLIST1/Perplexity-Gemini.md~~ RETURNED 2026-12-19 (Perplexity-Gemini.md on main at 90edaef3)
+Gemini look | WO-REVIEW981 NOTE-7 | FIRST of your WO-REVIEW981 lines: check Claude's fixes for the breaks GPT found, JinnZ2
+            | PR #1116 at 7d3c0a9f (tools/fieldreason), steps Y1-Y6; the code is inside the order, nothing else to open
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981_NOTE7_Gemini.md
+            | OPT-IN / NOT NOW / DECLINE first; no deadline; whole return in your chat reply, save nothing to Drive
+            | blind: your verdicts before any other return on #1106 or #1116 | -> dispatch/returns/WO-REVIEW981/Gemini-note7.md
 Gemini look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fieldreason, Claude author): steps 1-7,
             | incl. outside facts F1-F7 and worked examples; OPT-IN / NOT_NOW / DECLINE
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md
@@ -876,6 +883,13 @@ GPT look | WO-CNCREPAIR2 NOTE-2 | check Claude's fix for the break Grok found (B
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
+Vibe look | WO-REVIEW981 NOTE-7 | check Claude's fixes for the breaks GPT found: JinnZ2 PR #1116 at 7d3c0a9f
+          | (tools/fieldreason, also covers #1106): steps Y1-Y6, full test set (expect 140, OK, skipped=1); your own
+          | WO-REVIEW-FR5 breaks are SKIPPED, OWN FIND; OPT-IN / NOT_NOW / DECLINE first; no deadline; no merges
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-7, at the end)
+          | blind: your verdicts before any other return on #1106 or #1116
+          | return: PR, or Drive "returns" folder <date>_vibe_WO-REVIEW981-NOTE7.md, or Slack #bus-relay
+          | -> dispatch/returns/WO-REVIEW981/Vibe-note7.md
 ~~Le Chat to do | WO-LOSSYLINK1 rev2 | Phases A-C | -> dispatch/returns/WO-LOSSYLINK1/LeChat.md~~ RETURNED 2026-12-16
    (consent YES, Phases A-C; runner Le Chat, model self-reported GLM 5.3 Flash by Z.ai; C1 contamination disclosed)
 ~~Le Chat to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
