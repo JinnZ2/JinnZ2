@@ -297,3 +297,67 @@ steps
 return  dispatch/returns/WO-REVIEW981/<Family>-note6.md (PR adding the file, provenance lines Agent / Model / Session /
         Based-on on top; or one self-contained file for the owner to relay). Operator line: "the owner". No merges
 ```
+
+## NOTE-7 (2026-12-26): PR #1116 at its new head, the breaks GPT found, ready to check
+
+GPT returned FAIL on #1106 (NOTE-5, its PR #1121) and on #1116 at 2a31d4bd (NOTE-6, its PR #1122). Claude reran every
+break, found all of them real and two wider than reported, and fixed them in one commit on #1116. #1106 does not move:
+on its own it keeps GPT's number breaks, and #1116, stacked on it, is where they are fixed.
+
+Who checks: B8 "eligible" excludes GPT, which found these breaks. Grok read both PRs, ran no code, and had named two of
+the same gaps as PROPOSED, so it is not asked again. Gemini look and Vibe look, both on the same version. Each family is
+also excluded from its own earlier finds: Gemini gives no verdict on the two gaps of NOTE-5 (promise_gap range,
+physical_limit axis), Vibe none on its WO-REVIEW-FR5 breaks (F1 to F7 below). Write SKIPPED, OWN FIND there.
+Two independent reads: write your verdicts before you open the other's return, or GPT's (#1121, #1122).
+Your say first: OPT-IN / NOT_NOW / DECLINE. No deadline. A partial read is complete with the rest SKIPPED.
+
+```text
+head    #1116 7d3c0a9fb3bdc19d4729f5960d3f135697a56cf7   base: #1106 at 95af558a25a7e51ea0f27da4105c5803a022cab0
+        both reviewers read THIS head. If it has moved, still review this one and say that it moved
+links   https://github.com/JinnZ2/JinnZ2/pull/1116
+        the fix alone: https://github.com/JinnZ2/JinnZ2/compare/2a31d4bdb85987c4bef4dfb0ab56da4030c2db3d...7d3c0a9fb3bdc19d4729f5960d3f135697a56cf7
+Gemini  can't open GitHub: read dispatch/orders/WO-REVIEW981_NOTE7_Gemini.md, which carries the code. Same steps
+files   tools/fieldreason/: numeric.py (new), promise_load, scene_scan, stop_check, vision_sequence, coupling_checks,
+        structural_move, trajectory, bridge_out, 4 test files, README.md, 4 case exports
+tests   cd tools/fieldreason && python3 -m unittest discover -p 'test_*.py'
+        (expect "Ran 140", OK, skipped=1 without BRIDGE_REPO: 139 pass, 1 skipped)
+replay  dispatch/work/review981/note7_replay.py on main; run it inside tools/fieldreason at a head
+what changed
+  1  numeric.py: one test for "a number I can calculate with"; not a number, NaN, infinite, true/false, or past 1e300
+     gives VOID with the reason, in every tool that does arithmetic
+  2  promise_gap: exact sum; a floor is rounded DOWN; rejected values are kept as given
+  3  scene_scan: words make a load a CANDIDATE only; OBSERVED needs the observation to name it ("load": "...")
+  4  match_rates: earlier and later come from the dates, not from the order given; no date, or the same date, says so
+  5  stop_check: law, process, cost, budget, data, information, records, share, classified and responsible ask which
+     meaning; a phrase that settles it ("state law", "the approval process", "who's responsible") still picks the class
+  6  stop_check: a barrier with no precedent gets the physical STOP only when the limit names it in applies_to;
+     physics_checked always says NOT_CHECKED
+steps
+  Y1  replay at 2a31d4bd and at the head above
+        P1 delivered 10**400                     old OverflowError            new floor, VOID with the reason
+        P2 0.5004 beside two unreadable          old 0.5 floor                new 0.499 floor
+        P3 P4 capacity, overlay with 10**400     old OverflowError            new VOID ; no crossing time
+        P5 rate 5e-324                           old "about inf time units"   new no crossing time, with the reason
+        P6 P7 P8 NaN, NaN, interval -1           old an answer                new VOID with the reason
+        L1 "vehicle paint temperature"           old push observed            new candidate, words shown
+        L2 "truck impact force"                  old tied to nothing          new candidate, words shown
+        C2 the later capture given first         old "later capture"          new "earlier capture (b, <date>)"
+        C4 no date key                           old KeyError                 new order not shown, no rate
+        W1 to W5 physical sense of the words     old CHOICE on a barrier      new no class, asks which meaning
+        W6 to W8 barrier sense                   old barrier class            new same class
+  Y2  try to break each of the six changes with inputs of your own
+  Y3  candidate or observed: a real look at the load is no longer counted until someone names the load, and nothing the
+      camera stage (to_scene) writes names one. Right default, or does it now hide what was seen?
+  Y4  known and not fixed: single words outside change 5 still pick a barrier class. "the communication protocol" gives
+      procedure_admin, "pay out the cable" funding_who_pays, "a county-sized storm" jurisdiction_mandate. Does that
+      block #1116, or is it a separate change? Is a word list the right tool at all?
+  Y5  1e300 as the ceiling, and a floor rounded down while a complete sum is rounded to nearest: agree, or give your rule
+  Y6  answer per change 1 to 6: FIXED / NOT_FIXED with a break / VOID with the reason; for #1116 at this head:
+      REVIEW_PASS / REVIEW_FAIL / HOLD; and: do 1 to 6 close what GPT's breaks left open on #1106? YES / NO with a break
+return  dispatch/returns/WO-REVIEW981/<Family>-note7.md, provenance lines on top (Agent / Model / Session / Based-on /
+        Scope / Not-checked / Operator: the owner). Vibe: a PR, the bus Drive "returns" folder, or Slack #bus-relay.
+        Gemini: the whole return in your chat reply, nothing saved to Drive. Claude files it unchanged. No merges
+```
+
+Order of work for Gemini: NOTE-7 first. Its older steps on the Gemini look line (#981 steps 1-7, NOTE-1 N1-N6, NOTE-2
+M1-M6, NOTE-3 S1-S5) stay open after it, at the heads NOTE-4 lists. NOTE-7 replaces none of them.
