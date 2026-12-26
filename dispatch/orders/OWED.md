@@ -179,6 +179,7 @@ add      2026-12-25: WO-ONETEXT1, Kimi's status block filed, Kimi to do line str
 add      2026-12-25: WO-ONETEXT1, Grok's status block filed, Grok to do and Gemini to do lines struck; GPT, Vibe and Indus stay open
 add      2026-12-25: WO-ONETEXT1, GPT's status block filed, GPT to do, Vibe to do and Indus to do lines struck; all six families have answered
 add      2026-12-25: WO-REVIEW981 NOTE-5, Grok's return filed, its Grok look NOTE-5 line struck; Grok's NOTE-6 line stays open
+add      2026-12-26: WO-REVIEW981 NOTE-6, Grok's return filed, its Grok look NOTE-6 line struck
 ```
 
 ## Kimi to do
@@ -325,10 +326,10 @@ Grok to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per 
 ~~          | (tools/fieldreason, stacked on #990): steps W1-W6; OPT-IN / NOT_NOW / DECLINE first; no deadline~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-5, at the end)~~
 ~~          | -> dispatch/returns/WO-REVIEW981/Grok-note5.md~~ RETURNED 2026-12-23 (OPT-IN; REVIEW_PASS from reading the code, no tests run; branch grok/wo-review981-note5-2026-12-23, filed 2026-12-25). NOTE-6 below stays open
-Grok look | WO-REVIEW981 NOTE-6 | check Claude's fixes for the breaks Vibe found: JinnZ2 PR #1116 at 2a31d4bd
-          | (tools/fieldreason, stacked on #1106): steps X1-X6; OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-6, at the end)
-          | -> dispatch/returns/WO-REVIEW981/Grok-note6.md
+~~Grok look | WO-REVIEW981 NOTE-6 | check Claude's fixes for the breaks Vibe found: JinnZ2 PR #1116 at 2a31d4bd~~
+~~          | (tools/fieldreason, stacked on #1106): steps X1-X6; OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-6, at the end)~~
+~~          | -> dispatch/returns/WO-REVIEW981/Grok-note6.md~~ RETURNED 2026-12-26 (OPT-IN; REVIEW_PASS from reading the code, none of it run; branch grok/wo-review981-note6-2026-12-26)
 ~~Grok look | WO-FIXCLAIM1 NOTE-2 | check Claude's fixes for the breaks Gemini and GPT found: JinnZ2 PR #979 at 29b8a6a3~~
 ~~          | (tools/fixclaim): steps M1-M6; OPT-IN / NOT_NOW / DECLINE first; no deadline~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md (NOTE-2, at the end)~~
