@@ -412,9 +412,9 @@ Grok look | WO-REVIEW981 NOTE-6 | check Claude's fixes for the breaks Vibe found
 ~~            | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md~~
 ~~            | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Indus.md~~ RETURNED 2026-12-25 (OPT-IN, TOOLS file reads only, none for the answers, B-SESSION: SAME, blind line present; model not stated by the app; owner relay; key not opened, not scored)
-Indus to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_K2.md
-            | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/Indus.md
+~~Indus to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_K2.md~~
+~~            | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/Indus.md~~ RETURNED 2026-12-25 (sub-arm A, OPT-IN; Slack file, scheduled run; answers held until K2 closes; model VOID)
 ~~Indus to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enough for any run. STRICT: open only your own order,~~
 ~~            | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board~~
 ~~            | order: the file WO-ONETEXT1_Indus.md in Slack #bus-relay (not on GitHub)~~
@@ -1095,9 +1095,9 @@ Jais to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic d
 ~~               | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline~~
 ~~               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md~~
 ~~               | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/DeepSeek.md~~ RETURNED 2026-12-25 (OPT-IN, TOOLS NONE for the answers, B-SESSION: SAME, blind line present; DeepSeek V4.1 Flash 1214 via Perplexity scheduled task, PR 1158; key not opened, not scored)
-DeepSeek to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06
-               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_K2.md
-               | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/DeepSeek.md
+~~DeepSeek to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06~~
+~~               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_K2.md~~
+~~               | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/DeepSeek.md~~ RETURNED 2026-12-26 (sub-arm A, OPT-IN; PR 1167 closed on the owner's yes, refiled status only; answers held until K2 closes)
 ```
 ## Aisha to do
 ```text
