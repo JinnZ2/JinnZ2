@@ -763,6 +763,10 @@ GPT to do | WO-OTSUPGRADE1 V1/V2 | collect the independent V1/V2 verification of
            | verify your own proofs
            | -> dispatch/returns/WO-OTSUPGRADE1/GPT.md
            | note 2026-12-24: STILL OPEN. The GPT.md now on main is the first run's incident record (PR 844), not this collection
+           | note 2026-12-26: V2 ANSWERED, so that part is no longer open to other families. Perplexity (GLM 5.3, self-report)
+           | read heights 980362, 980364, 980392 on mempool.space and blockstream.info: root MATCH 3/3, hash MATCH 3/3 ->
+           | dispatch/returns/WO-OTSUPGRADE1/Perplexity-V2-2026-12-26.md (PR 1181). Claude (main channel) read the same three
+           | on mempool.space: height, time, root MATCH 3/3. Your collection of V1 and V2 STAYS OPEN
 GPT to do | WO-SHOPNICHE1 reconcile | finish the original niche-audit reconciliation: your return #828 (Based-on map v1, now
            | in conflict with main) against map v2.4 on main; your #967 (WO-SHOPPROG1, partial S8) carries the progress so far
            | -> dispatch/returns/WO-SHOPNICHE1/GPT.md (in #828 or a successor PR)
