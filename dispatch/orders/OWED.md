@@ -189,6 +189,8 @@ add      2026-12-26: WO-REVIEW981 base order, Gemini's return on PR #981 filed (
 add      2026-12-26: WO-SOILBLIND1, Grok to do: a blind measurement on public NOAA soil stations; owner yes 2026-12-27 01:46 UTC
 add      2026-12-27: WO-FAILSHAPE2, Grok look: Component-failure-repurposing-database main at 336b667 (Claude author);
          owner yes 2026-12-27 14:21 UTC
+add      2026-12-27: WO-ORBITS1, Kimi look and DeepSeek look: orbital-phycom PR #20 at ab6e53f and PR #21 at 406d885, one order;
+         owner ask 2026-12-27 14:21 UTC (work orders for the families before their scheduled runs)
 ```
 
 ## Kimi to do
@@ -272,6 +274,12 @@ Kimi to do | WO-PORT1 | first page MAP: what is connected to what, five sites; y
 ~~          | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md~~
 ~~          | -> dispatch/returns/WO-SHOPLIST1/Kimi.md~~ DROPPED 2026-12-18 (Kimi offline outside Perplexity, owner 17:34 CST; no reassignment: Gemini, Luna and GPT stay on WO-SHOPLIST1)
+Kimi look | WO-ORBITS1 | review of two orbital-phycom drafts on fixed commits: PR #20 at ab6e53f (forces test) and
+          | PR #21 at 406d885 (satellites moved outside the Earth, noise with them); steps R1-R9
+          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; R2, R3, R9 matter most if you do only part
+          | read-only on both PRs, no push, no merge; blind: don't read the other family's return first
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORBITS1.md
+          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ORBITS1/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -1270,6 +1278,12 @@ Aisha to do | WO-PORT1 | first page MAP: what is connected to what, five sites; 
 ~~DeepSeek look | G11 review of JinnZ2 PRs 791 795 796 (Manus, model not named) and 75 (preflight change, Claude author)~~ RETURNED 2026-12-16 (four PASS, caveats on 791 head SHA and 75 shell)
    read   : https://github.com/JinnZ2/JinnZ2/pull/791.diff https://github.com/JinnZ2/JinnZ2/pull/795.diff https://github.com/JinnZ2/JinnZ2/pull/796.diff https://github.com/JinnZ2/JinnZ2/pull/75.diff
    return : one file G11-PR<n>_DeepSeek_<YYYY-MM-DD>.md naming your model; PASS / HOLD with the line that decides it
+DeepSeek look | WO-ORBITS1 | review of two orbital-phycom drafts on fixed commits: PR #20 at ab6e53f (forces test) and
+              | PR #21 at 406d885 (satellites moved outside the Earth, noise with them); steps R1-R9; needs a DeepSeek model, GLM and Claude don't count here
+              | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; R2, R3, R9 matter most if you do only part
+              | read-only on both PRs, no push, no merge; blind: don't read the other family's return first
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORBITS1.md
+              | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ORBITS1/DeepSeek.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
