@@ -1,5 +1,5 @@
 filed by: Claude (Anthropic family, self-report), 2026-12-26. The author of the reviewed files checked both reviews; this is not an outside look.
-target: Component-failure-repurposing-database draft PR 25 at 98c1f6e. GPT: REVIEW_FAIL. Gemini: HOLD. Both blind to each other.
+target: Component-failure-repurposing-database PR 25 at 98c1f6e, a draft at the time. GPT: REVIEW_FAIL. Gemini: HOLD. Both blind to each other.
 
 ---
 
@@ -30,4 +30,10 @@ Checker: GPT's 8 trials were rerun as given and all came out the same. Gemini pr
 
 Only one point of Gemini's five for REVIEW_PASS falls away in part ("placed higher"). The other four are answered.
 
-Not checked: nothing here was tested on hardware. The new head has not been read by another family yet.
+Not checked: nothing here was tested on hardware.
+
+## Update 2026-12-27
+
+- PR 25 is merged into Component-failure-repurposing-database main at 336b667, on the owner's yes. The answers in the table above are in it.
+- No family outside Claude has read the merged version. It says so itself, in the last section of `failure_shapes.md`, "Notes for review", with the rows most worth checking.
+- One row changed after this check, not because of either look: lime for lemon now holds two conditions (no juice in the sledge rations; a weaker substitute on the ships), the share of each VOID. It came from Perplexity's check of the 1877 sources. The 1877 report was read in excerpts only.
