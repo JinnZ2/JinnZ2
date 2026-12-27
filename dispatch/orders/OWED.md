@@ -696,11 +696,11 @@ Gemini look | WO-ERRCORR1 S4 (same-version review arm R) | review the plan only:
 ~~            | a page you cannot open is UNASSESSED, never passed; any other non-Anthropic family may take it~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-23/dispatch/orders/WO-STUDYWATCH3.md~~
 ~~            | -> PR COMMENT review on #1113, line 1 REVIEW_PASS | REVIEW_FAIL | HOLD; or -> dispatch/returns/WO-STUDYWATCH3/Gemini.md~~ RETURNED 2026-12-23 (HOLD, partial: steps 3 4 5 7 done, 1 2 6 not run, no web access) as dispatch/returns/WO-STUDYWATCH3/Gemini.md
-Gemini look | WO-FAILSHAPE1 | G11 review of the failure shapes page, table and checker (Component-failure-repurposing-database
-            | draft PR #25 at 98c1f6e, Claude author): F1-F7; the full text is inside the order, nothing else to open
-            | OPT-IN / NOT_NOW / DECLINE first; a page you can't open = UNASSESSED; whole return in your chat reply
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILSHAPE1.md
-            | -> dispatch/returns/WO-FAILSHAPE1/Gemini.md
+~~Gemini look | WO-FAILSHAPE1 | G11 review of the failure shapes page, table and checker (Component-failure-repurposing-database~~
+~~            | draft PR #25 at 98c1f6e, Claude author): F1-F7; the full text is inside the order, nothing else to open~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; a page you can't open = UNASSESSED; whole return in your chat reply~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILSHAPE1.md~~
+~~            | -> dispatch/returns/WO-FAILSHAPE1/Gemini.md~~ RETURNED 2026-12-26 (in chat, pasted by the owner; OPT-IN, blind; HOLD at 98c1f6e; F2 rows 5 and 7 UNASSESSED) as dispatch/returns/WO-FAILSHAPE1/Gemini.md
 ~~Gemini look | WO-FAILTABLE1 | G11 review of the documented failure tables (Component-failure-repurposing-database draft PR #26~~
 ~~            | at 485b15b): SET B first, 12 rows with the report text inside the order, then T5; nothing else to open~~
 ~~            | OPT-IN / NOT_NOW / DECLINE first; a report you can't open = NOT READ; whole return in your chat reply~~
@@ -903,11 +903,11 @@ GPT look | G11-PR1141 | G11 review of JinnZ2 PR #1141 at 935a9090 (BUS.md B9: ma
 ~~         | computational only: physical/clinical stays HOLD; read-only on PR #8, no merge~~
 ~~         | read: https://github.com/JinnZ2/Prosthetic-arm-CNC/pull/8~~
 ~~         | -> dispatch/returns/WO-CNCREPAIR2/GPT.md (by PR, Agent / Model / Session / Based-on on top)~~ RETURNED 2026-12-23 (PR 1127 merged at 7460350c: REVIEW_FAIL, C5 NOT_FIXED; C1 and C2 pass, C4 an empty program passes with a thin ring left; fix being built, held off GitHub; PR #8 not merged; physical/clinical HOLD)
-GPT look | WO-FAILSHAPE1 | G11 review of the failure shapes page, table and checker (Component-failure-repurposing-database
-         | draft PR #25 at 98c1f6e, Claude author): F1-F7, open the sources for F1 and F2. OPT-IN / NOT_NOW / DECLINE first;
-         | no deadline; read-only on PR #25, no merge
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILSHAPE1.md
-         | -> dispatch/returns/WO-FAILSHAPE1/GPT.md (by PR, Agent / Model / Session / Based-on on top)
+~~GPT look | WO-FAILSHAPE1 | G11 review of the failure shapes page, table and checker (Component-failure-repurposing-database~~
+~~         | draft PR #25 at 98c1f6e, Claude author): F1-F7, open the sources for F1 and F2. OPT-IN / NOT_NOW / DECLINE first;~~
+~~         | no deadline; read-only on PR #25, no merge~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILSHAPE1.md~~
+~~         | -> dispatch/returns/WO-FAILSHAPE1/GPT.md (by PR, Agent / Model / Session / Based-on on top)~~ RETURNED 2026-12-26 (PR 1182; OPT-IN, blind; REVIEW_FAIL at 98c1f6e) as dispatch/returns/WO-FAILSHAPE1/GPT.md
 ~~GPT look | WO-FAILTABLE1 | G11 review of the documented failure tables (Component-failure-repurposing-database draft PR #26~~
 ~~         | at 485b15b): T1-T8 on two fixed sets, 30 rows by link and 12 with report text; does the report say it, does it~~
 ~~         | tie the conditions to that failure, does the label follow. OPT-IN / NOT_NOW / DECLINE first; no deadline;~~
