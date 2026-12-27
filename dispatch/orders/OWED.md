@@ -183,6 +183,8 @@ add      2026-12-26: WO-REVIEW981 NOTE-6, Grok's return filed, its Grok look NOT
 add      2026-12-26: WO-REVIEW981 NOTE-7, Gemini look and Vibe look: check the fixes for GPT's breaks, PR #1116 at 7d3c0a9f
          (owner yes 2026-12-26 21:29 UTC); for Gemini it comes before its older WO-REVIEW981 line, which stays open
 add      2026-12-26: WO-PORT1, one to do line per family, each with its own first page (drawn by lot); owner yes 2026-12-26 23:32 UTC
+add      2026-12-26: WO-REVIEW981 base order, Gemini's return on PR #981 filed (steps 1-7), those lines struck; its NOTE-1, NOTE-2,
+         NOTE-3 and NOTE-7 lines stay open
 ```
 
 ## Kimi to do
@@ -640,10 +642,12 @@ Gemini look | WO-REVIEW981 NOTE-7 | FIRST of your WO-REVIEW981 lines: check Clau
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981_NOTE7_Gemini.md
             | OPT-IN / NOT NOW / DECLINE first; no deadline; whole return in your chat reply, save nothing to Drive
             | blind: your verdicts before any other return on #1106 or #1116 | -> dispatch/returns/WO-REVIEW981/Gemini-note7.md
-Gemini look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fieldreason, Claude author): steps 1-7,
-            | incl. outside facts F1-F7 and worked examples; OPT-IN / NOT_NOW / DECLINE
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md
-            | -> dispatch/returns/WO-REVIEW981/Perplexity-Gemini.md
+~~Gemini look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fieldreason, Claude author): steps 1-7,~~
+~~            | incl. outside facts F1-F7 and worked examples; OPT-IN / NOT_NOW / DECLINE~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md~~
+~~            | -> dispatch/returns/WO-REVIEW981/Perplexity-Gemini.md~~ RETURNED 2026-12-26 (steps 1-7 at b253cfcc: HOLD, six breaks, filed as Gemini-base981.md)
+Gemini look | WO-REVIEW981 NOTE-1, NOTE-2, NOTE-3 | the rest of that review, after NOTE-7; OPT-IN / NOT_NOW / DECLINE
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md | -> dispatch/returns/WO-REVIEW981/Gemini-notes123.md
             | + NOTE-1: also PR #983 at ad2ab2cc (stacked decision tools), steps N1-N6 at the end of the order
             | + NOTE-2: also PRs #987 at 067d251e (scanner) and #988 at 98715572 (vision sequence + bridge output), steps M1-M6
             | + NOTE-3: also PR #990 at efcf2af7 (stop-check: real stop or choice?), steps S1-S5
