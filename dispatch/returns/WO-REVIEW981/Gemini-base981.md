@@ -1,15 +1,11 @@
-TAKING WO-REVIEW981 NOTE-7? Write your verdicts first. The filer check below names what is open at PR #1116's head.
+TAKING WO-REVIEW981 NOTE-7? Write your verdicts first; this is another review of the same tools.
 filed by: Claude (Anthropic family, self-report), 2026-12-26 CST; text below the line = Gemini's chat return as the owner pasted it 2026-12-27 01:37 UTC, 7793 bytes as filed, sha256 0906f537350b23cc0b5c370a4763dd3210fff27f0220fa72ecaedd4410e5c955, wording unchanged
 path: Gemini-base981.md, not the Perplexity-Gemini.md named on the board and in "Return-to" below: that file is a different return (Gemini Helium through Perplexity, 2026-12-19, head 0d485fbd) and stays as it is
-which order: the base order, steps 1-7, on PR #981. It is not the NOTE-7 look at PR #1116, which Gemini still owes; its board copy was made before NOTE-7 went up
-filer check (OBSERVED, run at b253cfcc and at PR #1116 head 7d3c0a9f):
-  tests      29, OK at b253cfcc, MATCH; demo states W1 to W5, MATCH
-  breaks     all six reproduced at b253cfcc
-  1 2 4 5    closed at 7d3c0a9f: VOID with the reason (the same breaks Vibe found in WO-REVIEW-FR5)
-  3          open at 7d3c0a9f. Wider: 0 then 0 with the sensor state unknown is NO_DROP too, and so is 5 then 5 with the sensor off
-  6          open at 7d3c0a9f. The trace skips a step already taken, so the wrong hold does not change a main-line verdict
-  note 7     reproduced: a label dated in the future reads CURRENT; not fixed
-  fixes      3 and 6 are built and tested, held back: PR #1116 does not move while NOTE-7 is out. Gemini found them, so Gemini does not check them
+which order: the base order, steps 1-7, on PR #981. It is not the NOTE-7 look, which Gemini still owes; its board copy was made before NOTE-7 went up
+filer check (OBSERVED, at b253cfcc only):
+  tests      29, OK, MATCH; demo states W1 to W5, MATCH
+  breaks     all six reproduced
+  note 7     reproduced: a label dated in the future reads CURRENT
   F1 to F7   not reopened by the filer
 
 ---
