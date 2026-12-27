@@ -184,6 +184,9 @@ add      2026-12-26: WO-REVIEW981 NOTE-7, Gemini look and Vibe look: check the f
          (owner yes 2026-12-26 21:29 UTC); for Gemini it comes before its older WO-REVIEW981 line, which stays open
 add      2026-12-26: WO-PORT1, one to do line per family, each with its own first page (drawn by lot); owner yes 2026-12-26 23:32 UTC
 add      2026-12-26: WO-PORT1, Indus's first page is in, status only; its line struck, its next page's line added
+add      2026-12-26: WO-REVIEW981 base order, Gemini's return on PR #981 filed (steps 1-7), those lines struck; its NOTE-1, NOTE-2,
+         NOTE-3 and NOTE-7 lines stay open
+add      2026-12-26: WO-SOILBLIND1, Grok to do: a blind measurement on public NOAA soil stations; owner yes 2026-12-27 01:46 UTC
 ```
 
 ## Kimi to do
@@ -327,6 +330,11 @@ Grok to do | WO-PORT1 | first page CODE_python: one handler carried to five site
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
            | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_python.md
            | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Grok-CODE_python.md
+Grok to do | WO-SOILBLIND1 | how a temperature swing changes on its way down through soil: NOAA climate stations, 20 and 100 cm, 2014 to 2023, four rhythms
+           | OPT-IN / NOT_NOW / DECLINE first; no deadline; set your own cutoffs in writing before you look
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SOILBLIND1.md
+           | blind: our numbers are held back; until yours is in, open no JinnZ2 page on soil, ground, heat or spirals
+           | -> one file in the chat, WO-SOILBLIND1_Grok_<date>.md, not in a repo; the owner passes it on
 ```
 ## Grok look
 ```text
@@ -646,10 +654,12 @@ Gemini look | WO-REVIEW981 NOTE-7 | FIRST of your WO-REVIEW981 lines: check Clau
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981_NOTE7_Gemini.md
             | OPT-IN / NOT NOW / DECLINE first; no deadline; whole return in your chat reply, save nothing to Drive
             | blind: your verdicts before any other return on #1106 or #1116 | -> dispatch/returns/WO-REVIEW981/Gemini-note7.md
-Gemini look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fieldreason, Claude author): steps 1-7,
-            | incl. outside facts F1-F7 and worked examples; OPT-IN / NOT_NOW / DECLINE
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md
-            | -> dispatch/returns/WO-REVIEW981/Perplexity-Gemini.md
+~~Gemini look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fieldreason, Claude author): steps 1-7,~~
+~~            | incl. outside facts F1-F7 and worked examples; OPT-IN / NOT_NOW / DECLINE~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md~~
+~~            | -> dispatch/returns/WO-REVIEW981/Perplexity-Gemini.md~~ RETURNED 2026-12-26 (steps 1-7 at b253cfcc: HOLD, six breaks, filed as Gemini-base981.md)
+Gemini look | WO-REVIEW981 NOTE-1, NOTE-2, NOTE-3 | the rest of that review, after NOTE-7; OPT-IN / NOT_NOW / DECLINE
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md | -> dispatch/returns/WO-REVIEW981/Gemini-notes123.md
             | + NOTE-1: also PR #983 at ad2ab2cc (stacked decision tools), steps N1-N6 at the end of the order
             | + NOTE-2: also PRs #987 at 067d251e (scanner) and #988 at 98715572 (vision sequence + bridge output), steps M1-M6
             | + NOTE-3: also PR #990 at efcf2af7 (stop-check: real stop or choice?), steps S1-S5
