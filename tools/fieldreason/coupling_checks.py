@@ -96,12 +96,18 @@ def quiet_sensor(reports_before: Optional[float], reports_now: Optional[float],
     bad = nu.problems(("reports_before", reports_before, 0), ("reports_now", reports_now, 0))
     if bad:
         return {"verdict": VOID, "invalid": bad}
+    # The sensor is asked about before the counts are compared: 0 then 0 from a dead sensor was NO_DROP
+    # (Gemini WO-REVIEW981 base return, break 3)
+    if sensor_still_reporting is False:
+        if reports_now == 0:
+            return {"verdict": "SENSOR_OFFLINE: silence carries no information about conditions"}
+        return {"verdict": "SENSOR_OFFLINE: the reports counted came in before it stopped; nothing is known since"}
+    if sensor_still_reporting is None and reports_now == 0:
+        return {"verdict": "AMBIGUOUS_SILENCE: sensor state VOID; do not read as 'all fine'"}
     if reports_now >= reports_before:
         return {"verdict": "NO_DROP"}
     if sensor_still_reporting is True:
         return {"verdict": "DROP_WITH_SENSOR_ON: may be real improvement; check at the floor"}
-    if sensor_still_reporting is False:
-        return {"verdict": "SENSOR_OFFLINE: silence carries no information about conditions"}
     return {"verdict": "AMBIGUOUS_SILENCE: sensor state VOID; do not read as 'all fine'"}
 
 

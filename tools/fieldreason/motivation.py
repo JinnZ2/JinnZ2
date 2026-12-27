@@ -104,7 +104,9 @@ def visible_steps(process: Process, actor: Actor) -> List[str]:
 
 def apply_segmentation(process: Process, actor: Actor) -> Process:
     """Mark steps outside the actor's box as not known (DERIVED rule: a box sees only itself).
-    Returns a new Process; a step already marked known stays known only if visible."""
+    Returns a new Process; a step already marked known stays known only if visible. A step already taken keeps
+    taken=True and gets no hold: the box hides it from this actor, it did not hold it
+    (Gemini WO-REVIEW981 base return, break 6)."""
     vis = set(visible_steps(process, actor))
     out = []
     for s in process.steps:
@@ -113,7 +115,7 @@ def apply_segmentation(process: Process, actor: Actor) -> Process:
             d["known_by_actor"] = False
             if d.get("taken") is None:
                 d["taken"] = False
-            if d.get("held_by") is None:
+            if d.get("held_by") is None and d["taken"] is False:
                 d["held_by"] = "step_not_visible"
         out.append(Step(**d))
     return Process(process.name, process.goes_toward, out)

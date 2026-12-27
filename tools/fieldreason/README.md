@@ -15,7 +15,7 @@ record with a small check each for the rest.
 FILES
   motivation.py           item 1: motivation as a verb (N1..N4 trace + reading audit)
   coupling_checks.py      items 2-12: shared record + one check function each
-  test_fieldreason.py     32 tests
+  test_fieldreason.py     37 tests
   cases/items_2026-12-19.json               shared record, exported (test keeps it current)
   cases/motivation_worked_2026-12-19.json   motivation worked cases W1-W5
 

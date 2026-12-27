@@ -233,5 +233,36 @@ class VibeFR5EmptyInputs(unittest.TestCase):
             self.assertIn("names no link", r["why"])
 
 
+class GeminiBase981(unittest.TestCase):
+    """Gemini's WO-REVIEW981 return on PR 981 at b253cfcc: breaks 3 and 6 were still open at 7d3c0a9f."""
+
+    def test_dead_sensor_at_zero_is_offline_not_no_drop(self):
+        for before, now in ((0, 0), (0, 0.0), (5, 0), (5, 5), (1, 2), (5, 3)):
+            v = cc.quiet_sensor(before, now, False)["verdict"]
+            self.assertTrue(v.startswith("SENSOR_OFFLINE"), (before, now, v))
+
+    def test_silence_with_sensor_state_unknown_is_ambiguous(self):
+        self.assertTrue(cc.quiet_sensor(0, 0, None)["verdict"].startswith("AMBIGUOUS"))
+
+    def test_sensor_known_on_or_reports_arriving_still_compare(self):
+        self.assertEqual(cc.quiet_sensor(0, 0, True)["verdict"], "NO_DROP")
+        self.assertEqual(cc.quiet_sensor(5, 5, None)["verdict"], "NO_DROP")
+        self.assertTrue(cc.quiet_sensor(5, 3, None)["verdict"].startswith("AMBIGUOUS"))
+
+    def _segment(self, known, taken, held=None):
+        p = mo.Process("p", "g", [mo.Step("a", "do a", box="B", known_by_actor=known, taken=taken, held_by=held)])
+        s = mo.apply_segmentation(p, mo.Actor("x", "human", knows_process=True, box="A")).steps[0]
+        return s.known_by_actor, s.taken, s.held_by
+
+    def test_a_taken_step_in_another_box_is_not_held(self):
+        for known in (True, False, None):
+            self.assertEqual(self._segment(known, True), (False, True, None))
+
+    def test_a_step_not_taken_in_another_box_is_still_held_by_the_box(self):
+        self.assertEqual(self._segment(True, None), (False, False, "step_not_visible"))
+        self.assertEqual(self._segment(True, False), (False, False, "step_not_visible"))
+        self.assertEqual(self._segment(True, False, "resource_missing"), (False, False, "resource_missing"))
+
+
 if __name__ == "__main__":
     unittest.main()
