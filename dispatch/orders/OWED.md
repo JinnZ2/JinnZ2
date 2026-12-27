@@ -192,6 +192,10 @@ add      2026-12-27: WO-FAILSHAPE2, Grok look: Component-failure-repurposing-dat
 add      2026-12-27: WO-FAILSHAPE2, Grok's short-run return filed, its Grok look line struck; five rows have had no look at this version
 add      2026-12-27: WO-ORBITS1, Kimi look and DeepSeek look: orbital-phycom PR #20 at ab6e53f and PR #21 at 406d885, one order;
          owner ask 2026-12-27 14:21 UTC (work orders for the families before their scheduled runs)
+add      2026-12-27: WO-FORGETTING1, Kimi to do, DeepSeek to do and Indus to do: two studies each on whether an old skill is gone
+         or dormant after new training; owner yes 2026-12-27 17:02 UTC
+add      2026-12-27: WO-FORGETTING1 version 2, same address: two lines added to the form, STOPPED and PROOF; the three to-do lines
+         stay open; a return on version 1 counts; owner yes 2026-12-27 17:14 UTC
 ```
 
 ## Kimi to do
@@ -254,6 +258,12 @@ Kimi to do | WO-PORT1 | first page MAP: what is connected to what, five sites; y
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
            | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md
            | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Kimi-MAP.md
+Kimi to do | WO-FORGETTING1 | read two studies (A and B) and fill one short form for each: when a model gets worse at an old
+          | skill, is the skill gone or dormant? OPT-IN / NOT_NOW / DECLINE first; no deadline
+          | blind: don't read another family's return on it before yours is in
+          | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md
+          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORGETTING1/Kimi.md
 ```
 ## Kimi look
 ~~Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;~~
@@ -396,7 +406,7 @@ Grok to do | WO-SOILBLIND1 | how a temperature swing changes on its way down thr
 ~~          | read first and what to leave closed until your return is in: open the order before anything else.~~
 ~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; read-only on that repository~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILSHAPE2.md~~
-~~          | -> dispatch/returns/WO-FAILSHAPE2/Grok.md on a pushed branch grok/wo-failshape2-<date>: no PR needed, Claude picks it up~~ RETURNED 2026-12-27 (OPT-IN, blind; REVIEW_PASS on a short run: 3 of 8 rows, one of them UNASSESSED on its quotes; 5 rows NOT DONE) as dispatch/returns/WO-FAILSHAPE2/Grok.md
+~~          | -> dispatch/returns/WO-FAILSHAPE2/Grok.md on a pushed branch grok/wo-failshape2-<date>: no PR needed, Claude picks it up~~ RETURNED 2026-12-27 (OPT-IN, blind; REVIEW_PASS on a short run. Not a pass on the page: Lime for lemon UNASSESSED, five rows NOT DONE) as dispatch/returns/WO-FAILSHAPE2/Grok.md
 ```
 ## Indus to do
 ```text
@@ -469,6 +479,12 @@ Indus to do | WO-PORT1 | next page, any or none: CODE_cobol, one handler carried
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
             | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_cobol.md
             | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Indus-CODE_cobol.md
+Indus to do | WO-FORGETTING1 | read two studies (C and A) and fill one short form for each: when a model gets worse at an old
+            | skill, is the skill gone or dormant? OPT-IN / NOT_NOW / DECLINE first; no deadline
+            | blind: don't read another family's return on it before yours is in
+            | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md
+            | return: Slack #bus-relay, whole, first line "WO-FORGETTING1 Indus" | -> dispatch/returns/WO-FORGETTING1/Indus.md
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
@@ -1206,6 +1222,12 @@ DeepSeek to do | WO-PORT1 | first page CODE_cobol: one handler carried to five s
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
                | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_cobol.md
                | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/DeepSeek-CODE_cobol.md
+DeepSeek to do | WO-FORGETTING1 | read two studies (B and C) and fill one short form for each: when a model gets worse at an old
+              | skill, is the skill gone or dormant? Needs a DeepSeek model. OPT-IN / NOT_NOW / DECLINE first; no deadline
+              | blind: don't read another family's return on it before yours is in
+              | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md
+              | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORGETTING1/DeepSeek.md
 ```
 ## Aisha to do
 ```text

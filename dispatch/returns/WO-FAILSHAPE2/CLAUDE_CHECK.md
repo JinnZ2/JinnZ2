@@ -5,7 +5,11 @@ target: Grok.md in this folder (sha256 d374723a1d9045d2ce179de90634910720a3390ff
 
 # How far Grok's pass reaches
 
-It covers the events in 2 of 8 rows, and the checker. It is not a pass on the page as a whole: 5 rows are NOT DONE, and the third row's sources were not read.
+This is not a pass on the page. The order says a source that was not opened is UNASSESSED, never passed.
+
+- Covered: the events in 2 of 8 rows, and the checker.
+- UNASSESSED: Lime for lemon, because the text of the 1877 report was not read.
+- NOT DONE: the other five rows.
 
 | part | Grok | at the source | result |
 |---|---|---|---|
