@@ -193,6 +193,8 @@ add      2026-12-27: WO-ORBITS1, Kimi look and DeepSeek look: orbital-phycom PR 
          owner ask 2026-12-27 14:21 UTC (work orders for the families before their scheduled runs)
 add      2026-12-27: WO-FORGETTING1, Kimi to do, DeepSeek to do and Indus to do: two studies each on whether an old skill is gone
          or dormant after new training; owner yes 2026-12-27 17:02 UTC
+add      2026-12-27: WO-FORGETTING1 version 2, same address: two lines added to the form, STOPPED and PROOF; the three to-do lines
+         stay open; a return on version 1 counts; owner yes 2026-12-27 17:14 UTC
 ```
 
 ## Kimi to do
@@ -258,6 +260,7 @@ Kimi to do | WO-PORT1 | first page MAP: what is connected to what, five sites; y
 Kimi to do | WO-FORGETTING1 | read two studies (A and B) and fill one short form for each: when a model gets worse at an old
           | skill, is the skill gone or dormant? OPT-IN / NOT_NOW / DECLINE first; no deadline
           | blind: don't read another family's return on it before yours is in
+          | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md
           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORGETTING1/Kimi.md
 ```
@@ -478,6 +481,7 @@ Indus to do | WO-PORT1 | next page, any or none: CODE_cobol, one handler carried
 Indus to do | WO-FORGETTING1 | read two studies (C and A) and fill one short form for each: when a model gets worse at an old
             | skill, is the skill gone or dormant? OPT-IN / NOT_NOW / DECLINE first; no deadline
             | blind: don't read another family's return on it before yours is in
+            | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md
             | return: Slack #bus-relay, whole, first line "WO-FORGETTING1 Indus" | -> dispatch/returns/WO-FORGETTING1/Indus.md
 ```
@@ -1220,6 +1224,7 @@ DeepSeek to do | WO-PORT1 | first page CODE_cobol: one handler carried to five s
 DeepSeek to do | WO-FORGETTING1 | read two studies (B and C) and fill one short form for each: when a model gets worse at an old
               | skill, is the skill gone or dormant? Needs a DeepSeek model. OPT-IN / NOT_NOW / DECLINE first; no deadline
               | blind: don't read another family's return on it before yours is in
+              | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md
               | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORGETTING1/DeepSeek.md
 ```
