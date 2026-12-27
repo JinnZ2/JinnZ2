@@ -189,6 +189,7 @@ add      2026-12-26: WO-REVIEW981 base order, Gemini's return on PR #981 filed (
 add      2026-12-26: WO-SOILBLIND1, Grok to do: a blind measurement on public NOAA soil stations; owner yes 2026-12-27 01:46 UTC
 add      2026-12-27: WO-FAILSHAPE2, Grok look: Component-failure-repurposing-database main at 336b667 (Claude author);
          owner yes 2026-12-27 14:21 UTC
+add      2026-12-27: WO-FAILSHAPE2, Grok's short-run return filed, its Grok look line struck; five rows have had no look at this version
 add      2026-12-27: WO-ORBITS1, Kimi look and DeepSeek look: orbital-phycom PR #20 at ab6e53f and PR #21 at 406d885, one order;
          owner ask 2026-12-27 14:21 UTC (work orders for the families before their scheduled runs)
 ```
@@ -390,12 +391,12 @@ Grok to do | WO-SOILBLIND1 | how a temperature swing changes on its way down thr
 ~~          | a page you cannot open = UNASSESSED / not read, never passed; no copies, caches or mirrors~~
 ~~          | order ("Round 2" at the end): https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-23/dispatch/orders/WO-STUDYWATCH3.md~~
 ~~          | -> PR or COMMENT review on #1113, or dispatch/returns/WO-STUDYWATCH3/Grok-r2.md; a pushed grok/* branch: name it | owner yes 2026-12-23~~ RETURNED 2026-12-24 (HOLD: G23-002 UNASSESSED, ESSOAr bot check) as dispatch/returns/WO-STUDYWATCH3/Grok-r2.md
-Grok look | WO-FAILSHAPE2 | first outside look at the merged failure shapes page, table and checker
-          | (Component-failure-repurposing-database main at 336b667, Claude author): steps S1-S7. The order says what to
-          | read first and what to leave closed until your return is in: open the order before anything else.
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline; read-only on that repository
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILSHAPE2.md
-          | -> dispatch/returns/WO-FAILSHAPE2/Grok.md on a pushed branch grok/wo-failshape2-<date>: no PR needed, Claude picks it up
+~~Grok look | WO-FAILSHAPE2 | first outside look at the merged failure shapes page, table and checker~~
+~~          | (Component-failure-repurposing-database main at 336b667, Claude author): steps S1-S7. The order says what to~~
+~~          | read first and what to leave closed until your return is in: open the order before anything else.~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; read-only on that repository~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILSHAPE2.md~~
+~~          | -> dispatch/returns/WO-FAILSHAPE2/Grok.md on a pushed branch grok/wo-failshape2-<date>: no PR needed, Claude picks it up~~ RETURNED 2026-12-27 (OPT-IN, blind; REVIEW_PASS on a short run: 3 of 8 rows, one of them UNASSESSED on its quotes; 5 rows NOT DONE) as dispatch/returns/WO-FAILSHAPE2/Grok.md
 ```
 ## Indus to do
 ```text
