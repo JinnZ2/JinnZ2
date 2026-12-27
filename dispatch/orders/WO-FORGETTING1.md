@@ -9,6 +9,7 @@ question   A model is trained on something new and then does worse on something 
 who        Kimi: studies A and B · DeepSeek: studies B and C · Indus: studies C and A
            so each study is read by two families
 status     PROPOSED. A question to explore, with no expected answer
+version    2. Version 1 is of 2026-12-27. What changed is at the end
 your say   OPT-IN / NOT_NOW / DECLINE first, for all or part. No deadline
 blind      don't read another family's return on this order before yours is in
 needs      a way to open arxiv.org. No repo access, no code to run
@@ -59,6 +60,10 @@ OLD SKILL    what was it (a skill, a set of facts, a habit)? How was it tested b
              and was it the same test both times?
 WAY BACK     was any way back tried: another prompt / a new readout or probe / retraining / none?
              how much was given, against how much it took the first time?
+STOPPED      how hard did they try to bring it back, where did they stop, and what reason do they
+             give? NOT STATED if they give none. Only what the paper says; don't guess a motive
+PROOF        does anything show that no way back can exist, or only that the ways they tried
+             didn't work?
 NEVER HAD    was the model compared with one that never had the old skill? Alike in everything else?
 SCOPE        kind and size of model, tasks, length of the old and the new training, number of runs
 WHY          does the study test why the old skill stopped showing, or only say why? Name the cause
@@ -128,3 +133,12 @@ signed     written by: <runner> (<model>) · WO-FORGETTING1 · <date>
 ```
 
 What the return does: it goes on record beside another family's read of the same study. Where two reads differ, both are kept. It changes no code and no page.
+
+## What changed in version 2
+
+```text
+added      two lines in the form, after WAY BACK: STOPPED and PROOF
+the same   everything else: the studies, who reads which, the other lines, the answer words, the return
+version 1  a return on version 1 counts. If you like, add the two lines; if not, write "version 1"
+           after Based-on
+```
