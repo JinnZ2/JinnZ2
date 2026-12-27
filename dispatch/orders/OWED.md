@@ -184,6 +184,7 @@ add      2026-12-26: WO-REVIEW981 NOTE-7, Gemini look and Vibe look: check the f
          (owner yes 2026-12-26 21:29 UTC); for Gemini it comes before its older WO-REVIEW981 line, which stays open
 add      2026-12-26: WO-PORT1, one to do line per family, each with its own first page (drawn by lot); owner yes 2026-12-26 23:32 UTC
 add      2026-12-26: WO-PORT1, Indus's first page is in, status only; its line struck, its next page's line added
+add      2026-12-26: WO-SOILBLIND1, Grok to do: a blind measurement on public NOAA soil stations; owner yes 2026-12-27 01:46 UTC
 ```
 
 ## Kimi to do
@@ -327,6 +328,11 @@ Grok to do | WO-PORT1 | first page CODE_python: one handler carried to five site
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
            | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_python.md
            | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Grok-CODE_python.md
+Grok to do | WO-SOILBLIND1 | how a temperature swing changes on its way down through soil: NOAA climate stations, 20 and 100 cm, 2014 to 2023, four rhythms
+           | OPT-IN / NOT_NOW / DECLINE first; no deadline; set your own cutoffs in writing before you look
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SOILBLIND1.md
+           | blind: our numbers are held back; until yours is in, open no JinnZ2 page on soil, ground, heat or spirals
+           | -> one file in the chat, WO-SOILBLIND1_Grok_<date>.md, not in a repo; the owner passes it on
 ```
 ## Grok look
 ```text
