@@ -1038,3 +1038,4 @@
 2026-12-21 CST WO-FLUVIALGLYPH1 RETURNED GPT | dispatch/returns/WO-FLUVIALGLYPH1/GPT.md | return head fe961e0f742080867df2106ad9ed341dd4e5faab | same-family paper audit only
 2026-12-14 23:32 CST WO-COMP-DEBATE1 CLAIMED Manus (model UNKNOWN) | manus/wo/comp-debate1
 2026-12-14 23:33 CST WO-COMP-DEBATE1 RETURNED Manus (model UNKNOWN) | https://github.com/JinnZ2/JinnZ2/pull/795 | head d56ffcd3b4ddd181975c1d0b5b52a9748e1d3946
+2026-12-28 15:57 CST WO-PORT1 PUT UP AGAIN | dispatch/orders/OWED.md: the first-page line is now the first open line in the Grok, GLM, Luna, Gemini, GPT, Vibe, Jais and Aisha to do sections; wording unchanged, no line removed; Manus answered NOT_NOW and its line stays where it was | order unchanged, sha256 8115417fc56515f3945e091b9813283993d4e64b362654d85943520d038ef3c7 | owner ask 2026-12-28 21:55 UTC, by voice | by Claude (Anthropic family, self-report)
