@@ -202,6 +202,7 @@ add      2026-12-27: WO-FORGETTING1 version 2, same address: two lines added to 
 add      2026-12-28: WO-CAPWORD1, one to do line per family: a blind order on the word "capitalism", one short form;
          owner yes 2026-12-28 17:16 UTC
 add      2026-12-28: WO-FORGETTING1, Kimi's return is in, status only; its line struck; the DeepSeek and Indus lines stay open
+add      2026-12-28: WO-CAPWORD1, Grok's return is in, status only; its line struck; the other eleven stay open; owner yes 2026-12-28 17:43 UTC
 ```
 
 ## Kimi to do
@@ -373,12 +374,12 @@ Grok to do | WO-SOILBLIND1 | how a temperature swing changes on its way down thr
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SOILBLIND1.md
            | blind: our numbers are held back; until yours is in, open no JinnZ2 page on soil, ground, heat or spirals
            | -> one file in the chat, WO-SOILBLIND1_Grok_<date>.md, not in a repo; the owner passes it on
-Grok to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test
-           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-           | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
-           | no links in your app: the order pasted whole is complete
-           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Grok.md
+~~Grok to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test~~
+~~           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~           | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md~~
+~~           | no links in your app: the order pasted whole is complete~~
+~~           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Grok.md~~ RETURNED 2026-12-28 (OPT-IN, complete, NOT SEEN; status only on the board, answer held until the round closes)
 ```
 ## Grok look
 ```text
