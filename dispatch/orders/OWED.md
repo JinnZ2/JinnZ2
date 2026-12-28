@@ -206,6 +206,8 @@ add      2026-12-28: WO-CAPWORD1, Grok's return is in, status only; its line str
 add      2026-12-28: WO-REVIEW981 NOTE-1, NOTE-2 and NOTE-3, Gemini's return filed, those lines struck; its NOTE-7 line stays open
 add      2026-12-28: WO-SCOPESWITCH1, one to do line per family: a blind order on what a tool prints when a fact is missing, one short form;
          owner yes 2026-12-28 19:09 UTC
+add      2026-12-28: WO-FORESTGAPS1, Kimi look and Grok look, blind to each other: Simulators PR #395 at ee50b8ff (Claude author),
+         what the six undecided directions of the forest study are missing; owner yes 2026-12-28 19:18 UTC (voice)
 add      2026-12-28: WO-MANDALA34R1, first outside look at Mandala-Computing PR 34 (edge-4 3-SAT runs, Claude author):
          Grok to do (rerun), Kimi look (code claims), DeepSeek look (October ETH claims), Indus to do (cost units);
          the owner asked for review orders on PR 34, 2026-12-28
@@ -333,6 +335,12 @@ Kimi look | WO-ORBITS1 | review of two orbital-phycom drafts on fixed commits: P
           | read-only on both PRs, no push, no merge; blind: don't read the other family's return first
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORBITS1.md
           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ORBITS1/Kimi.md
+Kimi look | WO-FORESTGAPS1 | what are the six undecided directions in the forest study missing? Simulators PR #395 at
+          | ee50b8ff (Claude author): steps S1-S8. Do S1 before you open the author's answers: open the order first.
+          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only there; S1, S2, S8 matter most
+          | blind: don't read the other family's return first
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORESTGAPS1.md
+          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORESTGAPS1/Kimi.md
 Kimi look | WO-MANDALA34R1 part R-B | do the dated notes describe the code? Mandala-Computing PR 34 at 791a5bd9 (Claude author):
           | five statements B1-B5 about the SAT projection, the dead-data correction, the rings and the ring step budget
           | HOLDS / BREAKS / CANNOT TELL each, with the file and line you read; repo read only, no clone needed
@@ -478,6 +486,12 @@ Grok to do | WO-MANDALA34G1 | the open gaps around edge 4: seven parts, take one
 ~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; read-only on that repository~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILSHAPE2.md~~
 ~~          | -> dispatch/returns/WO-FAILSHAPE2/Grok.md on a pushed branch grok/wo-failshape2-<date>: no PR needed, Claude picks it up~~ RETURNED 2026-12-27 (OPT-IN, blind; REVIEW_PASS on a short run. Not a pass on the page: Lime for lemon UNASSESSED, five rows NOT DONE) as dispatch/returns/WO-FAILSHAPE2/Grok.md
+Grok look | WO-FORESTGAPS1 | what are the six undecided directions in the forest study missing? Simulators PR #395 at
+          | ee50b8ff (Claude author): steps S1-S8. Do S1 before you open the author's answers: open the order first.
+          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only there; S1, S2, S8 matter most
+          | blind: don't read the other family's return first
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORESTGAPS1.md
+          | -> dispatch/returns/WO-FORESTGAPS1/Grok.md on a pushed branch grok/wo-forestgaps1-<date>: no PR needed
 ```
 ## Indus to do
 ```text
