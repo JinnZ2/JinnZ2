@@ -1022,11 +1022,11 @@ Vibe to do    | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A requir
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW-FR5.md~~
 ~~           | return: Drive "returns" folder, 2026-12-23_vibe_WO-REVIEW-FR5.md -> filed at dispatch/returns/WO-REVIEW-FR5/Vibe.md~~
    RETURNED 2026-12-23 (HOLD on all five PRs, every break reproduced by the filer; dispatch/returns/WO-REVIEW-FR5/Vibe.md)
-Vibe to do | WO-FIXCLAIM1 NOTE-3 | look: check Claude's fixes for the breaks Gemini, GPT and Grok found: JinnZ2 PR #979
-           | at c59a920f (tools/fixclaim): steps V1-V6, 101 tests; OPT-IN / NOT_NOW / DECLINE first; no deadline
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md (NOTE-3, at the end)
-           | return: PR, or Drive "returns" folder <date>_vibe_WO-FIXCLAIM1-NOTE3.md, or Slack #bus-relay
-           | -> dispatch/returns/WO-FIXCLAIM1/Vibe-note3.md
+~~Vibe to do | WO-FIXCLAIM1 NOTE-3 | look: check Claude's fixes for the breaks Gemini, GPT and Grok found: JinnZ2 PR #979~~
+~~           | at c59a920f (tools/fixclaim): steps V1-V6, 101 tests; OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md (NOTE-3, at the end)~~
+~~           | return: PR, or Drive "returns" folder <date>_vibe_WO-FIXCLAIM1-NOTE3.md, or Slack #bus-relay~~
+~~           | -> dispatch/returns/WO-FIXCLAIM1/Vibe-note3.md~~ RETURNED 2026-12-27 (Slack #bus-relay, filed as Vibe-note3.md: REVIEW_FAIL at c59a920f, F11 F12 F15 not fixed, V4 no; fixes being built, not pushed)
 ~~Vibe to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enough for any run. STRICT: open only your own order,~~
 ~~           | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board~~
 ~~           | order: the file WO-ONETEXT1_Vibe.md in Slack #bus-relay (not on GitHub)~~
