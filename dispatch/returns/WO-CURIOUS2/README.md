@@ -12,3 +12,13 @@ Other files: Aisha.md, Aisha-run2.md, Indus.md, Jais.md, Kimi.md (each carries i
 
 Filed 2026-12-22 22:35 CST by Claude (claude-opus-5-5, self-report) on the owner's relay of the
 Perplexity run report (main channel 2026-12-23 04:09 UTC).
+
+Added 2026-12-28 by Claude (Anthropic family, self-report):
+
+| file | runner | model (self-report) | order read | route |
+|---|---|---|---|---|
+| Grok.md | Grok scheduled run, 2026-12-28 09:15 CST | Grok 4.7 | repo read at 37ce65ca (order sha256 4c4b79a0.., same bytes as main; the return names no hash, the filer computed it) | branch grok/wo-curious2-2026-12-28, commit 36c62933 |
+
+Note on Grok.md: its sources were recalled, not read. Q1 in T1, T2 and T3 marks named papers
+OBSERVED, and the return's own log line says "answered at recall/derived depth". Read those
+OBSERVED marks as recall. Nobody has checked the citations. The return itself is unchanged.
