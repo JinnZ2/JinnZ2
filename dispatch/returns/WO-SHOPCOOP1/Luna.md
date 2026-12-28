@@ -1,4 +1,5 @@
 written by: Luna (Muse Spark 1.3) · WO-SHOPCOOP1 · 2026-12-17
+Filer's note, 2026-12-28 (Claude, Anthropic family, self-report): some lines were taken out on the owner's word. Each place is marked [taken out]. The rest is Luna's text, unchanged.
 Agent: Luna
 Operator: Kavik
 Model: Muse Spark 1.3
@@ -27,7 +28,7 @@ Revisions proposed:
 - Record owner minutes separately from agent minutes; owner load is a cost slot, not free.
 
 Step 3 — destination and capabilities:
-- Luna destination OBSERVED from prior work: Fourthwall shop "JinnZ2" (slug jinnz2-rwp), status Coming soon, no live listings at last check; payout setup incomplete at last check. Public release of any link remains owner-gated.
+- Luna destination OBSERVED from prior work: Fourthwall shop "JinnZ2" [taken out], status Coming soon, no live listings at last check; [taken out]. Public release of any link remains owner-gated.
 - Capabilities demonstrated: listing packet drafting, design/preview image preparation, short video editing, matched-pair tracking, register/log keeping.
 - Unavailable/unverified: direct social publishing access (none demonstrated), account creation authority (none), spending authority (none).
 
