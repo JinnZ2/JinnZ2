@@ -145,6 +145,51 @@ T1 welded term · T2 level, unit or comparator · T3 one event or several · T4 
 disagreement, both sides kept. Every order from the next one on carries this as a principle line, and a return
 reports the triage row for each difference it finds.
 
+## A check counts once it has failed (PROPOSED, owner yes to a draft 2026-12-28 22:33 UTC)
+
+A check that has only ever passed may be looking at the wrong thing. So before a return leans on a check, someone
+plants an error it ought to catch, runs it, and sees it fail.
+
+```text
+which      each check whose pass the return relies on: a test suite, a checker, a script that compares numbers.
+           Not a reading, a quote or a judgment: there is no check to break
+plant      one error at a time, on a scratch copy. One that would matter to the claim: a wrong sign, a dropped
+           row, a limit moved past its edge. A change that alters nothing the check could see proves nothing
+run        the same command as the real run, with old bytecode cleared (python -B, no __pycache__; H-1 below)
+look       it must fail for the reason planted, not because the file broke
+after      throw the copy away. Nothing planted is committed, pushed, or shown to a reader as real
+never      on main, a live machine, or a sealed or blind packet
+who        better someone who didn't write the check. The author's own planting counts, and says so
+already    planted before, on the same file with the same hash? Name that record. No new run
+cost       one extra run for each check relied on. Nothing for a return with no check in it
+```
+
+The return carries one `planted:` line for each such check, under its step lines:
+
+```text
+planted:   <check> · <what was changed> · FAILED | STILL PASSED | NOT RUN, <why> · by <who>
+             FAILED        the check can see this kind of error. Its pass counts, for that kind
+             STILL PASSED  the check doesn't count, and that is a finding: put it under "new:"
+             NOT RUN       write "passed, not shown to catch". It stays a pass on the record, not evidence
+```
+
+```text
+joins      AUDIT_PROTOCOL.md section 9 names negative controls "where applicable". This says when, and gives the
+           result a line. The bus has done it by habit: 21 of 21 fixtures in tools/coldreader turned red
+           (WO-I18, Indus, then Grok), and WO-FIXCLAIM1 asks for a known answer that fails on the old code
+H-1        in that first run one of the 21 stayed green only because old bytecode ran in place of the edit
+example    the blind-line check, 2026-12-28: its first version let a step's own words pass as a reason. A line
+           planted with no reason in it showed that before anyone relied on it. Ten more changes were then
+           planted in the check itself: nine made a test fail, and the tenth altered nothing it could see
+separate   WO-COMP-EXP plants errors to see whether readers find them. Those are labelled SYNTHETIC_PLANTED and
+           test the reader. This tests the check
+evidence   Google looked back at 1,502 serious bugs: for 1,043 (70%), a planted change in that code would have
+           got past the tests and shown the hole before the bug went in (arXiv 2103.07189; by the people who
+           built the tool, no controlled trial). In one system built with AI agents, automated tests caught 6 of
+           95 defects (arXiv 2612.04234)
+limits     it shows the check sees that error, not every error, and not that the right thing was built
+```
+
 ## A filed artefact
 
 Six header fields on every file filed into a repo by Claude (verbatim returns keep their
