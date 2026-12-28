@@ -1,0 +1,164 @@
+{
+ "id": "ST-BASELANES",
+ "title": "Base lanes: exactness, carry cost, sevens and fives",
+ "opened": "2026-12-22",
+ "updated": "2026-12-22",
+ "repos": [
+  "JinnZ2/JinnZ2",
+  "JinnZ2/explorative-math"
+ ],
+ "provenance": {
+  "originator": "the owner (voice 2026-12-22)",
+  "formalizer": [
+   "Luna"
+  ],
+  "sources": [
+   {
+    "drive": "1HSh390gT9h67KkMvDNQqU87KIOQf7zT2",
+    "name": "2026-12-22_luna_base-jump-minimal_v1.py",
+    "sha256": "de9b511da9f9cf4bef0d78d4a117c67961a989cd9361a3058b4a5fea88c8f129"
+   },
+   {
+    "drive": "1xzJAarGkqk6H3kYPA0myS21e5tzH-WNq",
+    "name": "2026-12-22_luna_flip-base12-test_v1.py",
+    "sha256": "bf2f78a28b393d06618c991a29c06b6572e20f4d9fe11c9695e4f81db907f8a6"
+   },
+   {
+    "drive": "1nE5R9DEqPeQa1sKtJaxzZBI6Vln3Dtn_",
+    "name": "2026-12-22_luna_sevens-fives-gaps-note_v1.md",
+    "read_depth": "FULL_TEXT"
+   }
+  ]
+ },
+ "function": "carry a value in the lane where the operation is exact or cheapest in its own ledger; switch lanes only when the gain pays the conversion",
+ "elements": [
+  {
+   "id": "c1",
+   "state": "CANDIDATE",
+   "tag": "DERIVED",
+   "text": "p/q terminates in base b exactly when the primes of q are a subset of the primes of b; 1/7 is exact in none of bases 2, 10, 12, 16, 60",
+   "scope": "positional finite expansions of exact rationals",
+   "evidence": "tools/drive/2026-12-22/2026-12-22_luna_base-jump-minimal_v1.py exit 0 (Claude rerun); standard number-theory result",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [
+    {
+     "family": "Claude",
+     "verdict": "RERUN_MATCH"
+    }
+   ],
+   "runner": "Luna",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "primes(q) not subset of primes(b)",
+   "falsifier": "a finite base-b digit string equal to 1/7 for b in {2,10,12,16,60}"
+  },
+  {
+   "id": "c2",
+   "state": "CANDIDATE",
+   "tag": "OBSERVED",
+   "text": "Converting once at the lane boundary: 0 per-element conversions vs 360 when converting per element",
+   "scope": "the flip-base12 test workload; op counts, not timed",
+   "evidence": "tools/drive/2026-12-22/2026-12-22_luna_flip-base12-test_v1.py exit 0 with base_shift_tool sibling",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [
+    {
+     "family": "Claude",
+     "verdict": "RERUN_MATCH"
+    }
+   ],
+   "runner": "Luna",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "VOID",
+   "falsifier": "VOID"
+  },
+  {
+   "id": "e1",
+   "state": "EXPLORING",
+   "tag": "PROPOSED",
+   "text": "Sevens: is there a shadow shape the lanes are not seeing, an inverse or a sideways view (owner question)",
+   "scope": "VOID",
+   "evidence": "VOID",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [],
+   "runner": "VOID",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "VOID",
+   "falsifier": "VOID"
+  },
+  {
+   "id": "g1",
+   "state": "GAP",
+   "tag": "UNKNOWN",
+   "text": "What sits in the gaps where no lane carries sevens; human-interface choice of base vs something else",
+   "scope": "VOID",
+   "evidence": "VOID",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [],
+   "runner": "VOID",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "VOID",
+   "falsifier": "VOID"
+  },
+  {
+   "id": "e2",
+   "state": "EXPLORING",
+   "tag": "PROPOSED",
+   "text": "Fives produce different kinds of qualities (owner's words); quality set UNKNOWN",
+   "scope": "VOID",
+   "evidence": "VOID",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [],
+   "runner": "VOID",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "VOID",
+   "falsifier": "VOID"
+  },
+  {
+   "id": "g2",
+   "state": "GAP",
+   "tag": "UNKNOWN",
+   "text": "2D -> 3D -> 4D -> 5D lift: sentence cut off in transcript; completion UNKNOWN",
+   "scope": "VOID",
+   "evidence": "VOID",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [],
+   "runner": "VOID",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "VOID",
+   "falsifier": "VOID"
+  },
+  {
+   "id": "p1",
+   "state": "PARKED",
+   "tag": "PROPOSED",
+   "text": "First real workload for lane switching: owner's call",
+   "scope": "VOID",
+   "evidence": "VOID",
+   "gap_link": "VOID",
+   "register_id": "VOID",
+   "review": [],
+   "runner": "VOID",
+   "wo": "VOID",
+   "claim_id": "VOID",
+   "predicate": "VOID",
+   "falsifier": "VOID"
+  }
+ ],
+ "work_orders": [],
+ "claim_table": [],
+ "void": [
+  "circle read-back verdict (not recorded)",
+  "joules"
+ ]
+}

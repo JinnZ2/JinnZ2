@@ -1,0 +1,1 @@
+# per-family tool-pull log (STUDYTRACK1). One JSON row per pull, append only. Fields: date, family, model, tool (TD id), task_id (WO id), domain, task_type, outcome, provenance. Missing = VOID.
