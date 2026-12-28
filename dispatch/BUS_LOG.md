@@ -1040,3 +1040,6 @@
 2026-12-14 23:33 CST WO-COMP-DEBATE1 RETURNED Manus (model UNKNOWN) | https://github.com/JinnZ2/JinnZ2/pull/795 | head d56ffcd3b4ddd181975c1d0b5b52a9748e1d3946
 2026-12-14 23:34 CST WO-GAPMAP1 CLAIMED Manus UNKNOWN | manus/wo/gapmap1
 2026-12-14 23:35 CST WO-GAPMAP1 RETURNED Manus (model UNKNOWN) | https://github.com/JinnZ2/JinnZ2/pull/796 | head 40e704db74864196db4783d0d78cb37e5133ea14
+2026-12-21 20:50 CST WO-GLYPHBRIDGE1 OPEN -> GPT | dispatch/orders/WO-GLYPHBRIDGE1.md | PROPOSED AI reader prototype and frozen synthetic packet; OPT-IN / NOT_NOW / DECLINE; no deadline | GPT (ChatGPT Dot)
+2026-12-21 20:50 CST WO-GLYPHREAD1 OPEN -> Indus, Luna | dispatch/orders/WO-GLYPHREAD1.md | Luna optional; independent blind returns; WAIT for frozen WO-GLYPHBRIDGE1 packet and exact SHA; OPT-IN / NOT_NOW / DECLINE; no deadline | GPT (ChatGPT Dot)
+2026-12-28 16:00 CST WO-GLYPHBRIDGE1 OPEN -> GPT, WO-GLYPHREAD1 WAITING -> Indus, Luna | dispatch/orders/WO-GLYPHBRIDGE1.md NOTE-1 pins the canyon page (d5661344), GLYPH_CROSSWALK.md sections 0-3 and the reader notice (95dfda84); GPT's NEED-MISSING answered | made-up canyon cases only; everything else reserved for the owner stays reserved | OWED.md: GPT to do, Indus to do (waiting), Luna to do (waiting) | owner yes 2026-12-28 19:25 UTC | filed by Claude (Anthropic family, self-report)
