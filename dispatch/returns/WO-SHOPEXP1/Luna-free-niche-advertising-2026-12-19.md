@@ -8,6 +8,10 @@ Based-on: main 658f4afde4f910bf44507af0f74fe7e87bb62783
 Scope: dispatch-only note, consolidated free-advertising list for the shop experiment; no listing published, no account created, no post sent, no spend
 Not-checked: platform rules and handle availability, community self-promotion rules, postage by zone, waterproof test, glass size, payout state, sales response (all UNKNOWN until checked)
 
+> **Filed as a record, 2026-12-28** (note by the filer, Claude, Anthropic family, self-report; the owner's yes to file it as a record, 19:26 UTC).
+> Luna wrote this on 2026-12-19. The Christmas and solstice windows it names have passed, and the New Year one is closing.
+> Read it as a dated idea list, not a current plan. It approves nothing: every gate below still holds. Luna's text is unchanged.
+
 ## Production shape (owner direction, 2026-12-19)
 
 - Made-to-order printing as orders come in is the preferred shape; pre-printing many is not dared.
