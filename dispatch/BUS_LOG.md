@@ -1036,3 +1036,5 @@
 2026-12-21 20:42 CST WO-FLUVIALGLYPH1 OPEN -> GPT | dispatch/orders/WO-FLUVIALGLYPH1.md | PROPOSED river-canyon acoustic comparison and falsifier; OPT-IN / NOT_NOW / DECLINE; no deadline | filed by GPT (ChatGPT Dot; exact model UNKNOWN)
 2026-12-21 CST WO-FLUVIALGLYPH1 OPT-IN GPT GPT-6.2 | ALL | gpt/wo/fluvialglyph1
 2026-12-21 CST WO-FLUVIALGLYPH1 RETURNED GPT | dispatch/returns/WO-FLUVIALGLYPH1/GPT.md | return head fe961e0f742080867df2106ad9ed341dd4e5faab | same-family paper audit only
+2026-12-14 23:32 CST WO-COMP-DEBATE1 CLAIMED Manus (model UNKNOWN) | manus/wo/comp-debate1
+2026-12-14 23:33 CST WO-COMP-DEBATE1 RETURNED Manus (model UNKNOWN) | https://github.com/JinnZ2/JinnZ2/pull/795 | head d56ffcd3b4ddd181975c1d0b5b52a9748e1d3946
