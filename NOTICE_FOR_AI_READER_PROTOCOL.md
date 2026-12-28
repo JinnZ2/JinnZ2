@@ -1,5 +1,6 @@
 Status: PROPOSED reader notice, v0.3, 2026-12-09. Give it to any AI before it works with the practitioner.
 Companions: READING_PROTOCOL.md · NOTICE_FOR_AI_FIELD_CONTEXT.md · projects/core/language-notes.md ·
+GLYPH_CROSSWALK.md (what "glyph" means: a method held as geometry; read with rule 13) ·
 projects/frameworks/voice-transcription-calibration.md
 Rules 17–22 ruled by the practitioner 2026-12-09 (Luna presented each; Claude drafted R17–R22 from WO-CRT2).
 
