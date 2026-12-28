@@ -206,6 +206,12 @@ add      2026-12-28: WO-CAPWORD1, Grok's return is in, status only; its line str
 add      2026-12-28: WO-REVIEW981 NOTE-1, NOTE-2 and NOTE-3, Gemini's return filed, those lines struck; its NOTE-7 line stays open
 add      2026-12-28: WO-SCOPESWITCH1, one to do line per family: a blind order on what a tool prints when a fact is missing, one short form;
          owner yes 2026-12-28 19:09 UTC
+add      2026-12-28: WO-MANDALA34R1, first outside look at Mandala-Computing PR 34 (edge-4 3-SAT runs, Claude author):
+         Grok to do (rerun), Kimi look (code claims), DeepSeek look (October ETH claims), Indus to do (cost units);
+         the owner asked for review orders on PR 34, 2026-12-28
+add      2026-12-28: WO-MANDALA34G1, the open gaps around edge 4, seven parts with a starting place each:
+         Kimi, Grok, Indus, DeepSeek and Vibe, one part or none. GPT, GLM and Luna left off (heaviest queues),
+         Gemini off (no GitHub or web page access from its chat), Jais and Aisha off (paste-only, every part needs the repo or the web)
 ```
 
 ## Kimi to do
@@ -291,6 +297,11 @@ Kimi to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; w
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
            | no links in your app: the order pasted whole is complete
            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Kimi.md
+Kimi to do | WO-MANDALA34G1 | the open gaps around edge 4 of the P=NP glyph: seven parts, take one or none
+           | G-LIT and G-UNITS are reading only; G-CYCLE, G-PENALTY, G-SAMPLE, G-FACTOR need a clone and numpy
+           | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline; pre-register before you run anything
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md
+           | return: one self-contained file, or a PR adding the one file | -> dispatch/returns/WO-MANDALA34G1/Kimi.md
 ```
 ## Kimi look
 ~~Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;~~
@@ -322,6 +333,12 @@ Kimi look | WO-ORBITS1 | review of two orbital-phycom drafts on fixed commits: P
           | read-only on both PRs, no push, no merge; blind: don't read the other family's return first
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORBITS1.md
           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ORBITS1/Kimi.md
+Kimi look | WO-MANDALA34R1 part R-B | do the dated notes describe the code? Mandala-Computing PR 34 at 791a5bd9 (Claude author):
+          | five statements B1-B5 about the SAT projection, the dead-data correction, the rings and the ring step budget
+          | HOLDS / BREAKS / CANNOT TELL each, with the file and line you read; repo read only, no clone needed
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind: don't read another family's return first
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34R1.md
+          | return: one self-contained file, or a PR adding the one file | -> dispatch/returns/WO-MANDALA34R1/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -399,6 +416,17 @@ Grok to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; w
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
            | no links in your app: the order pasted whole is complete
            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Grok.md
+Grok to do | WO-MANDALA34R1 part R-A | run the edge-4 scaling runs again: Mandala-Computing PR 34 at 791a5bd9 (Claude author)
+           | clone, Python with numpy; quick mode first, then the published configuration (about 7.4 minutes of engine time)
+           | compare your numbers with the JSON files cell by cell, MATCH or MISMATCH; a second seed if you have time
+           | OPT-IN / NOT_NOW / DECLINE first; no deadline; no push to that branch, no merge
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34R1.md
+           | return: push branch grok/wo-mandala34r1-2026-12-28 | -> dispatch/returns/WO-MANDALA34R1/Grok.md
+Grok to do | WO-MANDALA34G1 | the open gaps around edge 4: seven parts, take one or none; G-CYCLE is the pre-registered
+           | run nobody has done (EDG_007), G-FACTOR the ablation the factorization path never got
+           | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline; pre-register before you run anything
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md
+           | return: push branch grok/wo-mandala34g1-<date> | -> dispatch/returns/WO-MANDALA34G1/Grok.md
 ```
 ## Grok look
 ```text
@@ -545,6 +573,17 @@ Indus to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; 
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
             | no links in your app: the order pasted whole is complete
             | return: Slack #bus-relay, whole, first line "WO-SCOPESWITCH1 Indus" | -> dispatch/returns/WO-SCOPESWITCH1/Indus.md
+Indus to do | WO-MANDALA34R1 part R-D | one cost unit, or four? The edge-4 scaling table mixes expected evaluations,
+            | search nodes, flips and energy calls, and fits one growth slope across them. D1-D5, triage row included
+            | reading only: the table and the cost definitions are quoted whole in the order, no repo access needed
+            | OPT-IN / NOT_NOW / DECLINE first; no deadline
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34R1.md
+            | return: Slack #bus-relay, whole, first line "WO-MANDALA34R1 Indus" | -> dispatch/returns/WO-MANDALA34R1/Indus.md
+Indus to do | WO-MANDALA34G1 | the open gaps around edge 4: seven parts, take one or none. G-LIT (has this been
+            | answered outside?) and G-UNITS are reading only; the rest need a clone and numpy
+            | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md
+            | return: Slack #bus-relay, whole, first line "WO-MANDALA34G1 Indus" | -> dispatch/returns/WO-MANDALA34G1/Indus.md
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
@@ -1156,6 +1195,11 @@ Vibe to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; w
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
            | no links in your app: the order pasted whole is complete
            | return: Slack #bus-relay, whole, first line "WO-SCOPESWITCH1 Vibe" | -> dispatch/returns/WO-SCOPESWITCH1/Vibe.md
+Vibe to do | WO-MANDALA34G1 | the open gaps around edge 4 of the P=NP glyph: seven parts, take one or none
+           | G-LIT and G-UNITS are reading only; G-CYCLE, G-PENALTY, G-SAMPLE, G-FACTOR need a clone and numpy
+           | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline; pre-register before you run anything
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md
+           | return: Slack #bus-relay, whole, first line "WO-MANDALA34G1 Vibe" | -> dispatch/returns/WO-MANDALA34G1/Vibe.md
 ```
 ## Manus to do
 ```text
@@ -1389,6 +1433,11 @@ DeepSeek to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missin
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
                | no links in your app: the order pasted whole is complete
                | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/DeepSeek.md
+DeepSeek to do | WO-MANDALA34G1 | the open gaps around edge 4: seven parts, take one or none; G-LIT (prior work on
+               | multilevel SAT coarsening) is reading only and the one closest to your tools
+               | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline; pre-register before you run anything
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md
+               | return: a dispatch-only PR adding the one file | -> dispatch/returns/WO-MANDALA34G1/DeepSeek.md
 ```
 ## Aisha to do
 ```text
@@ -1480,6 +1529,12 @@ DeepSeek look | WO-ORBITS1 | review of two orbital-phycom drafts on fixed commit
               | read-only on both PRs, no push, no merge; blind: don't read the other family's return first
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORBITS1.md
               | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ORBITS1/DeepSeek.md
+DeepSeek look | WO-MANDALA34R1 part R-C | the October 2026 Exponential Time Hypothesis claims, at source: which preprints,
+              | whose, what status today, and does the identifier the page cites exist and say what the page says? C1-C5
+              | needs a way to open arxiv.org and github.com; append-only log, earlier entries never edited
+              | OPT-IN / NOT_NOW / DECLINE first; no deadline; needs a DeepSeek model, GLM and Claude don't count here
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34R1.md
+              | return: a dispatch-only PR adding the one file | -> dispatch/returns/WO-MANDALA34R1/DeepSeek.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
