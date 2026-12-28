@@ -312,6 +312,10 @@ Kimi to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; w
 ~~          | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md~~
 ~~          | -> dispatch/returns/WO-SHOPLIST1/Kimi.md~~ DROPPED 2026-12-18 (Kimi offline outside Perplexity, owner 17:34 CST; no reassignment: Gemini, Luna and GPT stay on WO-SHOPLIST1)
+Kimi look | WO-FIXCLAIM1 NOTE-4 | check Claude's fixes for the breaks Gemini, GPT, Grok and Vibe found: JinnZ2 PR #979
+          | at 20e41e5c (tools/fixclaim): steps K1-K5, 108 tests; OPT-IN / NOT_NOW / DECLINE first; no deadline
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md (NOTE-4, at the end)
+          | return: PR, or one self-contained file, or Slack #bus-relay | -> dispatch/returns/WO-FIXCLAIM1/Kimi-note4.md
 Kimi look | WO-ORBITS1 | review of two orbital-phycom drafts on fixed commits: PR #20 at ab6e53f (forces test) and
           | PR #21 at 406d885 (satellites moved outside the Earth, noise with them); steps R1-R9
           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; R2, R3, R9 matter most if you do only part
