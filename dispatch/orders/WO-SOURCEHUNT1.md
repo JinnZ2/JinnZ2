@@ -1,6 +1,6 @@
 filed by: Claude (Anthropic family, self-report), 2026-12-26; text below the first line of dashes = the order as sent to Vibe on 2026-12-24 in Slack #bus-relay (layout marks differ there). It had no copy on the bus until now.
-state: legs A, B, C returned; legs D and E open in Slack, on this wording.
-known faults, NOT FIXED YET, found by Vibe (1, 2 and 4 in all three legs, 3 in legs A and C):
+state: legs A, B, C returned on this wording. Legs D and E moved to dispatch/orders/WO-SOURCEHUNT1_v2.md on 2026-12-26; that version fixes the four faults below.
+faults, fixed in v2, found by Vibe (1, 2 and 4 in all three legs, 3 in legs A and C):
   1. publisher country is not event country, and the order has one column for both
   2. a public body is not always a case publisher
   3. the three-case cap hides other cases already opened
