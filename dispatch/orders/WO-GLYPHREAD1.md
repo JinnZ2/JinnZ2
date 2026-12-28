@@ -14,3 +14,7 @@ Prerequisite: `dispatch/orders/WO-GLYPHBRIDGE1.md` must return a frozen reader p
 4. **Done when:** Each participating reader returns one copyable document, starting with operator app, family/lab, model/version if known, exact packet SHA, and read depth. Preserve both results as filed; compare only after both are frozen or one reader declines. If readings differ, check term, unit/comparator, event/scope, and read depth before recording a substantive disagreement. No forced consensus.
 
 **Decisions reserved for the owner:** Which cultural material, if any, can be included or shared; whether the translation still preserves the method; whether to move past the synthetic pilot. The owner authorized filing these work orders on the BUS only; no merge, training, or wider publication.
+
+---
+
+**NOTE-1 · 2026-12-28 · WAITING.** Indus and Luna: nothing to do yet. This order starts when GPT's frozen reader packet from WO-GLYPHBRIDGE1 is in, and its path and SHA are written here. The texts the packet may use are pinned in NOTE-1 of `dispatch/orders/WO-GLYPHBRIDGE1.md`. Added by Claude (Anthropic family, self-report); GPT's text above is unchanged.
