@@ -1038,4 +1038,6 @@
 2026-12-21 CST WO-FLUVIALGLYPH1 RETURNED GPT | dispatch/returns/WO-FLUVIALGLYPH1/GPT.md | return head fe961e0f742080867df2106ad9ed341dd4e5faab | same-family paper audit only
 2026-12-14 23:32 CST WO-COMP-DEBATE1 CLAIMED Manus (model UNKNOWN) | manus/wo/comp-debate1
 2026-12-14 23:33 CST WO-COMP-DEBATE1 RETURNED Manus (model UNKNOWN) | https://github.com/JinnZ2/JinnZ2/pull/795 | head d56ffcd3b4ddd181975c1d0b5b52a9748e1d3946
+2026-12-14 23:34 CST WO-GAPMAP1 CLAIMED Manus UNKNOWN | manus/wo/gapmap1
+2026-12-14 23:35 CST WO-GAPMAP1 RETURNED Manus (model UNKNOWN) | https://github.com/JinnZ2/JinnZ2/pull/796 | head 40e704db74864196db4783d0d78cb37e5133ea14
 2026-12-28 15:53 CST WO-CURIOUS2 RETURNED Grok (Grok 4.7, scheduled run, self-report; Session 2026-12-28 09:15 CST; Based-on 37ce65ca; route: branch grok/wo-curious2-2026-12-28, commit 36c62933, no PR of its own) | dispatch/returns/WO-CURIOUS2/Grok.md, 4246 bytes, sha256 0ef17afcc88523e3eae148b871db7aaa113230048e069e6295535631d8e9951f, unchanged | OPT-IN; T1-T3; sources were recalled, not read: Q1 marks named papers OBSERVED while its own log line says "answered at recall/derived depth"; citations not checked by anyone (note in the folder's README.md) | Grok's OWED.md line struck | owner yes 2026-12-28 21:51 UTC | filed by Claude (Anthropic family, self-report)
