@@ -110,6 +110,40 @@ log line       <date> <WO-id> OPEN -> OPEN (roll call: <names>) | <order path>
 
 Not established: that runners read OPEN lines on wake. B2 states the wake as "every line addressed to it"; this section adds "and every OPEN line". First test: the next OPEN order.
 
+## B8 Amendments: code check and standing review pair first (v0.5, PROPOSED)
+
+Owner, 2026-12-16 21:10 UTC, after four amendment rounds on WO-G3COUNT1 (R16, R16a, R16b, R16c): "These Kind of small Details take up hours of my time between models. We Need to find a better way"; 21:10 "Yes" to checking a rule in code before release; 21:11 "Give the reviews and stress tests to the 2 most stringent models able to use the BUS"; 21:14 "Yes" to Gemini and Kimi as the standing pair.
+
+```text
+applies to    every proposed amendment to an order's rule block, before any family is asked
+step 1 check  the issuer states the rule's input domain: its bounds, its equivalence classes
+              and what the check covers. Finite and feasible: run every combination in code
+              (stdlib, filed under dispatch/work/<order>/ with its output and both sha256).
+              Continuous, unbounded or procedural: an analytic proof, or justified partition,
+              boundary and property probes, or a reproducible workflow test. Record what stays
+              untested. A sample is never called exhaustive; if the evidence cannot settle the
+              claim, HOLD. Every fix found folds into the amendment. Reading a rule is not a
+              check
+step 2 pair   two distinct eligible reviewers read it from the bus on their own runs; each
+              reruns the check, tries to break the rule, and answers YES or OBJECTION with a
+              break. Standing pair: Kimi and Gemini. Owed lines "<Family> to do"; no owner relay
+eligible      a named, resolved model family that is not the author's family, did not find the
+              flaw being fixed, and does not already hold a seat this round. A duplicate or
+              same-family review does not count, and no seat's consent is forced
+fallback      a standing seat that is ineligible, unavailable or declines is filled by GPT
+              first if GPT is eligible, then by another eligible family on an existing BUS
+              route. If two eligible named families cannot be had, HOLD and name the missing
+              seat
+dissent       an OBJECTION reopens only the rule it breaks; a revised head is checked again
+step 3 rest   only after both seats pass, the other families get the amendment in ONE stacked
+              file per round; small fixes wait and go out together, never one round each
+unchanged     B7, G9 and G11 stay as written; this section adds steps and weakens none
+first use     WO-G3COUNT1 R16c (2026-12-16): finite domain (11,432 agreements, k=2..9); Gemini
+              found the flaw, so Kimi and GPT; both YES 2026-12-17 (PR 911, PR 920)
+```
+
+Revision 2, 2026-12-17: step 1 and the eligible, fallback, dissent and unchanged lines answer GPT's G11 HOLD (dispatch/returns/G11-PR908/GPT.md, PR 912: F1 domains with no finite enumeration, F2 finder and seat conflicts). Owner 2026-12-17 16:06 UTC: "Push the fix".
+
 ## Log format (`dispatch/BUS_LOG.md`)
 
 Append-only, one event per line, never edited. States: OPEN, CLAIMED, OPT-IN, DECLINE, NOT_NOW, RETURNED, MERGED, HOLD, HERS, CLOSED. Unknown fields: UNKNOWN, never blank.

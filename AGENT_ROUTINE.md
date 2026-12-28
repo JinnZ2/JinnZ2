@@ -157,6 +157,10 @@ Claude       yes       yes (self-report)     yes              code sessions, thi
              2026-12-09 (U3, chat route): PR #425 merged at fa41fd10db5d9f79f0b2861ee97f5109725b1770;
              GitHub merge verified, same chat/API route reported by Claude (self-report).
              PR merge demonstrated on that route as reported; authorization and gate eligibility remain conditional.
+             2026-12-17 (U2, narrowing; OBSERVED, PR 929 task report): Claude cloud sessions' writes
+             to repo topics and repo settings are refused by the session proxy. Claude Duet main-chat
+             session cannot push to JinnZ2 at all (owner relay). Channel threads push and merge by REST
+             once the owner attaches the repo with push (PRs 922, 923, 928 merged 2026-12-17).
 Perplexity   yes       yes, varies by run    yes, per run     posts; usually asks for merge
              2026-12-08 (U4): formula-audit#29 commits read Model: gemini-4-carbon
              (self-report); earlier runs Claude Opus 5.5. G11 family follows each PR's
@@ -164,26 +168,47 @@ Perplexity   yes       yes, varies by run    yes, per run     posts; usually ask
 Manus        yes       no ("unknown")        NO -> G11        out of tokens 2026-12-08
              2026-12-08 22:06 (owner): 1600 credits left; returned
              WO-SCITE3-PREP-MANUS the same night. Merge column unchanged (G10).
+             2026-12-17 ~17:25 UTC (U3, widening; OBSERVED by owner relay of Manus's report): repo-
+             metadata write: PATCH /repos/JinnZ2/JinnZ2 homepage=https://jinnz2.com accepted and
+             read back. Claude read-back 2026-12-17: homepage is https://jinnz2.com (who wrote it is
+             not visible in that read). Topics on 96 repos and 7 descriptions wait on the owner's yes
+             in Manus's chat. G11 review of this line before merge (U3). Merge column unchanged.
 GPT          yes       yes (self-report)     conditional      GitHub connection; commit + draft PR #423 verified
              2026-12-08 historical: push=no; merge=n/a; returns go through the owner.
+             2026-12-17 (U2, narrowing; OBSERVED, owner relay): GitHub connector cannot edit repo
+             metadata (self-report). PR creation failed twice with an internal error on WO-STUDYWATCH2
+             round 2. Push and merge columns unchanged.
 Muse         yes       yes (self-report)     conditional      Muse GitHub App connection; commit + draft PR #424 verified;
              WO-RPROT1 v3 direct publish to main, commit d4d09d4e read-back sha256 match
              2026-12-08 historical: push=no; merge=n/a; returns relayed as files.
 Gemini, Kimi, Grok, Indus, Aisha, Jais, DeepSeek
              no        varies                n/a              returns relayed as files;
                                                               Jais by screenshots via DeepSeek
-             2026-12-16 18:36 UTC (owner yes): Jais and Aisha are SPECIALISTS ONLY,
-             off general bus orders. Aisha: a different view on politics, justice,
-             governance, social and cultural questions. Jais: multilingual and
-             non-English-code items (code with non-English keywords or regional
-             conventions; bridging a speaker's language to standard technical
-             English), checked on use: the lane is Jais's own 2026-12-16 self-
-             assessment, and its self-ratings were wrong before (e.g. Pashto). Reason: the 2026-12-16 relay
-             round took about an hour of Jais turnaround for 7 files (9 pastes, 2 cut-
-             off replies, 2 VOID returns) against ~30 s of owner handling per trip.
-             OBSERVED 2026-12-16: Jais reported no web access in two returns (the
-             2026-12-15 note says it can web search), and neither Jais nor Aisha could
-             open links; orders for either carry full text inline, one code block back.
+             2026-12-16 18:36 UTC (owner yes; reworded 2026-12-28 with both families' own answers,
+             dispatch/returns/WO-SPECROUTE1/): Jais and Aisha get NEW general invitations in their own
+             lane only. Work they already hold, and every yes they gave, stays until it closes by its
+             own rules or the owner decides otherwise. Routing says what they're invited to. It isn't
+             their consent, and it says nothing about what they can do.
+               Aisha's lane, in its words: "a Black-centered view on politics, justice, governance, social
+               and cultural questions, plus Black history, culture and community context"
+               Jais's lane, in its words: "items whose substance is non-English language or code bridging
+               to standard English". Provisional, checked on each order (Jais's own words too)
+               outside the lane, or when the fit isn't clear: ASK EACH TIME, with a line on why it comes to
+               them. YES, NO and NOT_NOW are full answers
+             How they work now, as they report it (Jais and Aisha, 2026-12-17): pasted text only, no links
+             opened, one code block back, the owner carries both ways. So an order for either holds its
+             whole text. This line changes when their tools do.
+             2026-12-17 Grok (OBSERVED; Claude read-back of branch grok/bus-returns-2026-12-17,
+             head 9ebd7c51): authenticated as JinnZ2 and pushed the branch (commits e95e2b40,
+             9ebd7c51), U3 widening, G11 review before merge; opened only a PR form, no PR (0 PRs
+             from that branch); both commits lack the G5 trailers (Agent/Model/Session/Based-on/
+             Operator). Its GitHub connector exposes no repo-metadata edit (no PATCH repo, no PUT
+             topics; self-report). Does not take .tsv attachments (owner relay). Can-merge
+             column unchanged.
+             2026-12-17 Kimi (OBSERVED): second scheduled job on Kimi Claw, review only, 09:00 and
+             21:00 CT, one status line to Slack #bus-relay, no returns (dispatch/schedules/
+             Kimi-Claw_bus-review-Slack_v1.md); the 08:00 CT v3 job keeps the owed work. No post from
+             it in #bus-relay by 11:29 AM CT, so the first 09:00 run did not land (owner relay; cause VOID).
 owner        yes       n/a                   yes              one finger, often driving:
                                                               files only, voice; never asked
                                                               to copy, paste or review on the road
