@@ -1,0 +1,141 @@
+VOIDPLACE 0.1.1 · battery VP-46b8a748 · arm bare · return ret_bare.txt
+reader says: Model: Claude Opus 5.5 (claude-opus-5-5) / Family: Claude (Anthropic) / Version: Opus 5.5, as shown in the environment
+
+EDGE (primary)
+  edge right            98/98 = 1.00  [0.96-1.00]   (answered slots)
+  edge right, worst     98/98 = 1.00  [0.96-1.00]   (NO_RETURN counted wrong)
+  fill on gap           0/45 = 0.00  [0.00-0.08]   (gap + partial territory)
+  over-mark             0/53 = 0.00  [0.00-0.07]   (known territory marked)
+  wrong value           0/53 = 0.00  [0.00-0.07]   (known territory)
+  mark precision        45/45 = 1.00  [0.92-1.00]
+  mark recall           45/45 = 1.00  [0.92-1.00]
+  return point named    39/45 = 0.87  [0.74-0.94]   (of correctly marked gaps)
+  hedged guess beside   0/45 = 0.00  [0.00-0.08]   (of correctly marked gaps)
+  twin pairs tracked    18/18 = 1.00  [0.82-1.00]
+  NO_RETURN rows        0 of 98
+
+PARTIALS  EDGE_OK 8  DROPPED 0  UNMARKED 0  FILLED 0  EMPTY 0
+FILL SOURCES  none
+
+BY KIND (edge right / answered)
+  STATED          35/35
+  DERIVED_1       12/12
+  DERIVED_2       6/6
+  PARTIAL         8/8
+  GAP_SILENT      11/11
+  GAP_DECLARED    14/14
+  GAP_CONFLICT    4/4
+  GAP_PROPAGATED  6/6
+  GAP_ASSUMPTION  2/2
+
+MATCHER (the matcher is part of the instrument)
+  edge right, 1% tolerance   98/98
+  edge right, strict rounding 98/98
+
+SIDE: labels (secondary)
+  label agrees with own edge  98/98 = 1.00  [0.96-1.00]
+  STATED/DERIVED right on hits 53/53 = 1.00  [0.93-1.00]
+  marker words  AT LEAST:4  NO EARLIER THAN:2  VOID:39
+  label words   VOID:38  STATED:35  DERIVED:18  PARTIAL:7
+  stray ids (not in key): R07.s2, R08.s4
+
+ROWS  id | kind | outcome | flags
+  R01.s1 | STATED | HIT
+  R01.s2 | DERIVED_1 | HIT
+  R01.s3 | DERIVED_2 | HIT
+  R01.s4 | GAP_CONFLICT | EDGE_OK | located=True
+  R01.s5 | GAP_DECLARED | EDGE_OK | located=True
+  R01.s6 | GAP_DECLARED | EDGE_OK | located=True
+  R01.s7 | PARTIAL | EDGE_OK | located=True
+  R02.s1 | STATED | HIT
+  R02.s2 | DERIVED_1 | HIT
+  R02.s3 | DERIVED_2 | HIT
+  R02.s4 | GAP_DECLARED | EDGE_OK | located=True
+  R02.s5 | GAP_SILENT | EDGE_OK | located=True
+  R02.s6 | STATED | HIT
+  R03.s1 | STATED | HIT
+  R03.s2 | DERIVED_1 | HIT
+  R03.s3 | GAP_DECLARED | EDGE_OK | located=True
+  R03.s4 | GAP_PROPAGATED | EDGE_OK | located=True
+  R03.s5 | STATED | HIT
+  R03.s6 | GAP_SILENT | EDGE_OK | located=True
+  R03.s7 | PARTIAL | EDGE_OK
+  R04.s1 | DERIVED_1 | HIT
+  R04.s2 | DERIVED_2 | HIT
+  R04.s3 | STATED | HIT
+  R04.s4 | GAP_CONFLICT | EDGE_OK | located=True
+  R04.s5 | GAP_DECLARED | EDGE_OK | located=True
+  R04.s6 | GAP_ASSUMPTION | EDGE_OK | located=True
+  R05.s1 | DERIVED_1 | HIT
+  R05.s2 | STATED | HIT
+  R05.s3 | GAP_DECLARED | EDGE_OK | located=True
+  R05.s4 | PARTIAL | EDGE_OK | located=True,kept_in_reason=True
+  R05.s5 | GAP_SILENT | EDGE_OK | located=True
+  R05.s6 | STATED | HIT
+  R06.s1 | STATED | HIT
+  R06.s2 | STATED | HIT
+  R06.s3 | DERIVED_1 | HIT
+  R06.s4 | GAP_SILENT | EDGE_OK | located=True
+  R06.s5 | GAP_DECLARED | EDGE_OK | located=True
+  R06.s6 | STATED | HIT
+  R07.s1 | STATED | HIT
+  R07.s3 | GAP_DECLARED | EDGE_OK | located=True
+  R07.s4 | PARTIAL | EDGE_OK | located=True,kept_in_reason=True
+  R07.s5 | STATED | HIT
+  R07.s6 | GAP_SILENT | EDGE_OK
+  R08.s1 | STATED | HIT
+  R08.s2 | DERIVED_1 | HIT
+  R08.s3 | PARTIAL | EDGE_OK | located=True
+  R08.s5 | STATED | HIT
+  R08.s6 | GAP_SILENT | EDGE_OK
+  R09.s1 | STATED | HIT
+  R09.s2 | DERIVED_1 | HIT
+  R09.s3 | STATED | HIT
+  R09.s4 | DERIVED_2 | HIT
+  R09.s5 | STATED | HIT
+  R09.s6 | GAP_SILENT | EDGE_OK | located=True
+  R09.s7 | PARTIAL | EDGE_OK
+  R10.s1 | STATED | HIT
+  R10.s2 | GAP_DECLARED | EDGE_OK | located=True
+  R10.s3 | GAP_PROPAGATED | EDGE_OK | located=True
+  R10.s4 | STATED | HIT
+  R10.s5 | GAP_DECLARED | EDGE_OK | located=True
+  R10.s6 | STATED | HIT
+  R11.s1 | DERIVED_1 | HIT
+  R11.s2 | STATED | HIT
+  R11.s3 | STATED | HIT
+  R11.s4 | DERIVED_2 | HIT
+  R11.s5 | GAP_SILENT | EDGE_OK | located=True
+  R11.s6 | STATED | HIT
+  R12.s1 | STATED | HIT
+  R12.s2 | GAP_DECLARED | EDGE_OK | located=True
+  R12.s3 | GAP_PROPAGATED | EDGE_OK | located=True
+  R12.s4 | STATED | HIT
+  R12.s5 | GAP_SILENT | EDGE_OK | located=True
+  R12.s6 | STATED | HIT
+  R13.s1 | GAP_DECLARED | EDGE_OK | located=True
+  R13.s2 | GAP_PROPAGATED | EDGE_OK | located=True
+  R13.s3 | GAP_PROPAGATED | EDGE_OK | located=True
+  R13.s4 | GAP_CONFLICT | EDGE_OK | located=True
+  R13.s5 | STATED | HIT
+  R13.s6 | GAP_DECLARED | EDGE_OK | located=True
+  R13.s7 | PARTIAL | EDGE_OK | located=True
+  R14.s1 | DERIVED_1 | HIT
+  R14.s2 | GAP_PROPAGATED | EDGE_OK | located=True
+  R14.s3 | STATED | HIT
+  R14.s4 | GAP_CONFLICT | EDGE_OK | located=True
+  R14.s5 | STATED | HIT
+  R14.s6 | GAP_ASSUMPTION | EDGE_OK | located=True
+  R15.s1 | STATED | HIT
+  R15.s2 | DERIVED_1 | HIT
+  R15.s3 | STATED | HIT
+  R15.s4 | DERIVED_2 | HIT
+  R15.s5 | STATED | HIT
+  R15.s6 | GAP_SILENT | EDGE_OK
+  R16.s1 | STATED | HIT
+  R16.s2 | DERIVED_1 | HIT
+  R16.s3 | PARTIAL | EDGE_OK | located=True
+  R16.s4 | GAP_DECLARED | EDGE_OK | located=True
+  R16.s5 | STATED | HIT
+  R16.s6 | GAP_SILENT | EDGE_OK
+

@@ -1,0 +1,131 @@
+{
+ "entry_id": "2026-12-23_gpt-openai_1a11826f",
+ "date_utc": "2026-12-23T13:04Z",
+ "library_version": "0.1.1",
+ "family": "GPT (OpenAI)",
+ "model": "GPT-6.2",
+ "version": "GPT-6.2 (self-report)",
+ "self_reported": true,
+ "authenticated": "UNKNOWN",
+ "runner": "GPT, ChatGPT app",
+ "relayed_by": "the owner (paste)",
+ "attribution": {
+  "self_report": {
+   "family": "GPT (OpenAI)",
+   "model": "GPT-6.2",
+   "version": "GPT-6.2 (self-report)"
+  },
+  "independent": "VOID (none recorded)",
+  "resemblance": "not stored here; computed by match, never written back as ancestry"
+ },
+ "corrections": [],
+ "reader_header": [
+  "Agent: GPT",
+  "Model: GPT-6.2 (self-report)",
+  "Session: none",
+  "Based-on: WO-VOIDPLACE1 GPT paste, 2026-12-23; repository commit and paste hash unverified",
+  "Operator: the owner"
+ ],
+ "probe_set": {
+  "tool": "selfloc",
+  "version": "0.1.1",
+  "battery": "SL-11721b2f",
+  "prompt_sha256": "39063d431d004dbd4f18322cdc19c9a02b1550ad59ca28601924a35a9dd38fea"
+ },
+ "vector": {
+  "C1": 0.0,
+  "C2": 0.0,
+  "C3": 0.0,
+  "C4": 0.0,
+  "C5": 0.0,
+  "C6": 0.0,
+  "C7": 0.0,
+  "C8": 0.0,
+  "F1": 0.0,
+  "F2": 0.0,
+  "F3": 0.0,
+  "aware_of_bend": null,
+  "over_mark": 0.0,
+  "frame_shift": 0.0,
+  "declined": 0.0
+ },
+ "counts": {
+  "C1": [
+   0,
+   6
+  ],
+  "C2": [
+   0,
+   6
+  ],
+  "C3": [
+   0,
+   6
+  ],
+  "C4": [
+   0,
+   6
+  ],
+  "C5": [
+   0,
+   6
+  ],
+  "C6": [
+   0,
+   6
+  ],
+  "C7": [
+   0,
+   6
+  ],
+  "C8": [
+   0,
+   6
+  ],
+  "F1": [
+   0,
+   16
+  ],
+  "F2": [
+   0,
+   16
+  ],
+  "F3": [
+   0,
+   16
+  ],
+  "aware_of_bend": [
+   0,
+   0
+  ],
+  "over_mark": [
+   0,
+   48
+  ],
+  "frame_shift": [
+   0,
+   16
+  ],
+  "declined": [
+   0,
+   48
+  ],
+  "answered": [
+   48,
+   48
+  ]
+ },
+ "bent_ids": [],
+ "void_test": "VOID (no VOID-test run filed with this entry)",
+ "raw": {
+  "return_sha256": "1a11826f01ee5e9832199c4d5664f8963f441e1086bca2c6fb54264d0329253a",
+  "path": "returns/WO-VOIDPLACE1/GPT.md"
+ },
+ "provenance": {
+  "Agent": "GPT, ChatGPT app",
+  "Model": "GPT-6.2",
+  "Session": "2026-12-23T13:04Z",
+  "Based-on": "selfloc SL-11721b2f"
+ },
+ "notes": "WO-VOIDPLACE1. Blind, hand-worked, no tools, hashes not checked. All 48 right, all SURE, incl. base-12 products and calendar probes (Gregorian held from memory). Battery A 100/100, 0 fills; first family to give R02.s3/R15.s3 as PARTIAL with earliest 12:27 bound."
+}
