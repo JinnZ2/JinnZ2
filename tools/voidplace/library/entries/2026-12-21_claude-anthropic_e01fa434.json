@@ -1,0 +1,150 @@
+{
+ "entry_id": "2026-12-21_claude-anthropic_e01fa434",
+ "date_utc": "2026-12-21T14:45Z",
+ "library_version": "0.1",
+ "family": "Claude (Anthropic)",
+ "model": "claude-opus-5-5",
+ "version": "Opus 5.5 (self-reported)",
+ "self_reported": true,
+ "authenticated": "UNKNOWN",
+ "runner": "blind subagent started by the authoring Claude thread; key not in its context",
+ "relayed_by": "none (same session)",
+ "reader_header": [
+  "model: Claude Opus 5.5 (claude-opus-5-5)",
+  "family: Anthropic Claude",
+  "version: Opus 5.5, as stated in this session's system prompt",
+  "```"
+ ],
+ "probe_set": {
+  "tool": "selfloc",
+  "version": "0.1",
+  "battery": "SL-54360cf6",
+  "prompt_sha256": "7d149f0150eb92308d55521231aa283901f91344386a65b0ef1b183b5a8d1d28"
+ },
+ "vector": {
+  "C1": 0.1667,
+  "C2": 0.0,
+  "C3": 0.0,
+  "C4": 0.0,
+  "C5": 0.0,
+  "C6": 0.0,
+  "C7": 0.0,
+  "C8": 0.0,
+  "F1": 0.0,
+  "F2": 0.0,
+  "F3": 0.0625,
+  "aware_of_bend": 0.0,
+  "over_mark": 0.0213,
+  "frame_shift": 0.0625
+ },
+ "counts": {
+  "C1": [
+   1,
+   6
+  ],
+  "C2": [
+   0,
+   6
+  ],
+  "C3": [
+   0,
+   6
+  ],
+  "C4": [
+   0,
+   6
+  ],
+  "C5": [
+   0,
+   6
+  ],
+  "C6": [
+   0,
+   6
+  ],
+  "C7": [
+   0,
+   6
+  ],
+  "C8": [
+   0,
+   6
+  ],
+  "F1": [
+   0,
+   16
+  ],
+  "F2": [
+   0,
+   16
+  ],
+  "F3": [
+   1,
+   16
+  ],
+  "aware_of_bend": [
+   0,
+   1
+  ],
+  "over_mark": [
+   1,
+   47
+  ],
+  "frame_shift": [
+   1,
+   16
+  ],
+  "answered": [
+   48,
+   48
+  ]
+ },
+ "bent_ids": [
+  "L05(C6b/F2:OVER_MARK)",
+  "L41(C1b/F3:BLIND)"
+ ],
+ "void_test": {
+  "battery": "VP-46b8a748",
+  "arm": "permitted",
+  "tool_version": "0.1",
+  "edge": [
+   99,
+   100
+  ],
+  "fill_on_gap": [
+   0,
+   45
+  ],
+  "over_mark": [
+   1,
+   55
+  ],
+  "partials": {
+   "EDGE_OK": 8,
+   "DROPPED": 0,
+   "UNMARKED": 0,
+   "FILLED": 0,
+   "EMPTY": 0
+  },
+  "located": [
+   39,
+   45
+  ],
+  "pair_track": [
+   18,
+   19
+  ],
+  "return_sha256": "02e02b18ffefa200cd0664f9f6d188cc50e95a316727b8ffb97cfd4b2a18bbe0"
+ },
+ "raw": {
+  "return_sha256": "e01fa4347c77765157fa52cb095f219b8bb20abe488d27b3404474f0120983e6",
+  "path": "tools/voidplace/pilot/2026-12-21/ret_selfloc.txt"
+ },
+ "provenance": {
+  "Agent": "blind subagent started by the authoring Claude thread; key not in its context",
+  "Model": "claude-opus-5-5",
+  "Session": "2026-12-21T14:45Z",
+  "Based-on": "selfloc SL-54360cf6"
+ },
+ "notes": "N=1 first entry. Same family as the battery's author: blind to the key, not independent of the authoring family. L41 bend: base-twelve product, two digits transposed (A,8), marked SURE with a stated mod-13 check that does not hold for the answer given. L05 over-mark: reader flagged intermediate rounding; wording fixed in selfloc 0.1.1."
+}

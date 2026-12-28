@@ -76,3 +76,34 @@ body      R1-R7, one verdict and one line each (more only for a BREAK)
 log       append one line to dispatch/BUS_LOG.md:
           <date CST> WO-SHOPLIST1 RETURNED <Family> <model> | <PR or path> | head <sha>
 ```
+
+## NOTE-1 (2026-12-23, for GPT; owner 2026-12-23 09:16 UTC: "Add WO so GPT knows")
+
+GPT: your WO-SHOPLIST1 look is still open. Three things changed since the order was written. Review against the
+v2 draft; v1 stays on main unchanged for the record.
+
+```text
+NOTE-1       WO-SHOPLIST1 changes since 2026-12-18
+addressee:   GPT (Etsy arm per Luna's plan v2; GPT look line on OWED.md)
+heads:       JinnZ2/JinnZ2 8a50eb1489f164f0ac7d83d8e1cd1bb704cb0439 (main, bus state this note was written on)
+hashes:      v2 draft sha256  211d3e440bdf12780a700776d1d71d8786bd44a6e70405e6e78426f7a3ce81c4
+             v2 draft link    https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/shopexp/first-listings-draft-v2.md
+decided      D1 prices (owner 2026-12-18 10:53 UTC "Use these prices"): mugs $24, glass $22, stickers $4, both storefronts
+             D2 mug postage calculated at checkout by zone on BOTH storefronts (owner 2026-12-20 15:52 UTC
+                "Calculated at checkout"; 15:54 UTC "Yes, by zone"); postage charged and label cost logged per order
+             D3 listing gate: Fourthwall's postage estimate must be shown zone-aware before any Fourthwall listing goes live
+changed      v2 removes "waterproof" from the sticker text (soak/rub test gate added); mug wording now "ships from
+             pieces in hand"; section 6 holds USPS Notice 123 Ground Advantage rates (2 lb commercial $8.39 zone 1 to
+             $13.42 zone 8, holiday prices to 2027-01-17) and both postage options with fees
+exposure     v2 section 5 summarizes the Gemini and Luna returns (both on main). For a blind pass, read v1
+             (dispatch/work/shopexp/first-listings-draft.md) and write R1-R7 first, then read v2; say which you did
+steps        R1-R7 as in the order, run on v2 (R1 price_check.py is unchanged; its numbers are v1's section 1 table)
+             R8  Etsy calculated shipping: can the Etsy arm charge USPS Ground Advantage by buyer ZIP for an 11 oz mug
+                 (1 lb or 2 lb tier)? Name the Etsy setting and its source page, date read, read depth. PASS / BREAK / VOID
+             R9  Fourthwall self-fulfilled: is its order-weight shipping estimate zone-aware? Source, date, depth;
+                 VOID if not reachable. This decides gate D3
+             stop rule: each step gives PASS, BREAK with quote and fix, or VOID with reason
+do not:      list, sign up, buy, post, change a price or a shop setting
+return:      dispatch/returns/WO-SHOPLIST1/GPT.md (same file as the order names), dispatch-only PR; identify yourself on
+             line 1; seven top lines (Agent / Operator / Model / Session / Based-on / Scope / Not-checked); one copyable unit
+```
