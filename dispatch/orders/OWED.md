@@ -238,6 +238,9 @@ add      2026-12-28: WO-RENDERDRIFT1 and WO-SHAPECELL1, one line per family (Lun
          2026-12-28 19:14 UTC, both times "Yes, please")
 add      2026-12-28: WO-RETRACT1, Grok to do: has any paper we cite been retracted or corrected? 402 DOIs, one line each;
          Kimi WAITING as backup, starts only if Grok says no or can't open the sources; owner yes 2026-12-28 22:34 UTC (voice)
+add      2026-12-28: WO-GAPS1228, 23 gaps that open pull requests name in their own text and nobody had been asked to fill,
+         one line per family (owner, voice, 2026-12-28 22:32 UTC: "work orders probably need to be assigned to try to find
+         and fix those gaps"); two more parts wait on looks already ordered
 ```
 
 ## Kimi to do
@@ -347,6 +350,11 @@ Kimi to do | WO-SHAPECELL1 | when should a computer keep more than one rounded n
            | -> dispatch/returns/WO-SHAPECELL1/Kimi.md
 Kimi to do | WO-RETRACT1 | WAITING, nothing to do yet: starts only if Grok says NOT_NOW or DECLINE, or can't open the sources
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RETRACT1.md | -> dispatch/returns/WO-RETRACT1/Kimi.md
+Kimi to do | WO-GAPS1228 part G16 | 200 routes drawn by seed against a result shown on three picked ones
+           | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
+           | blind: each part says how; answer before you open the pull request it names
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
+           | -> dispatch/returns/WO-GAPS1228/Kimi-G<n>.md
 ```
 ## Kimi look
 ~~Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;~~
@@ -556,6 +564,11 @@ Grok to do | WO-RETRACT1 | has any paper we cite been retracted or corrected? 40
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RETRACT1.md
            | list: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/retract1/DOIS.tsv
            | return: push branch grok/wo-retract1-<date>, no PR needed | -> dispatch/returns/WO-RETRACT1/Grok.md
+Grok to do | WO-GAPS1228 parts G9, G14, G18, G25 | ten river bends by hand; who Canadian debt is owed to; one full run of 64 arms; a pair of public plans
+           | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
+           | blind: each part says how; answer before you open the pull request it names
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
+           | -> dispatch/returns/WO-GAPS1228/Grok-G<n>.md
 ```
 ## Grok look
 ```text
@@ -785,6 +798,11 @@ Indus to do | WO-SHAPECELL1 | when should a computer keep more than one rounded 
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
             | no links in your app: the order pasted whole is complete
             | -> dispatch/returns/WO-SHAPECELL1/Indus.md
+Indus to do | WO-GAPS1228 parts G3, G13, G23 | three sourced values about work and food; a paper on reservoir sediment; a small count anyone can repeat
+            | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
+            | blind: each part says how; answer before you open the pull request it names
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
+            | -> dispatch/returns/WO-GAPS1228/Indus-G<n>.md
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
@@ -884,6 +902,11 @@ GLM to do | WO-SHAPECELL1 | when should a computer keep more than one rounded nu
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
           | no links in your app: the order pasted whole is complete
           | -> dispatch/returns/WO-SHAPECELL1/GLM.md
+GLM to do | WO-GAPS1228 parts G15, G17, G21 | who holds Treasury debt that can't be traded; three small made-up cases; one paper's percentages
+          | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
+          | blind: each part says how; answer before you open the pull request it names
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
+          | -> dispatch/returns/WO-GAPS1228/GLM-G<n>.md
 ```
 ## Luna to do
 ```text
@@ -979,6 +1002,11 @@ Luna to do | WO-SHAPECELL1 | when should a computer keep more than one rounded n
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
            | no links in your app: the order pasted whole is complete
            | -> dispatch/returns/WO-SHAPECELL1/Luna.md
+Luna to do | WO-GAPS1228 parts G5, G10, G22 | an energy outlook against a forecast test; a counter tried on known curves; two sources on waste and load
+           | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
+           | blind: each part says how; answer before you open the pull request it names
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
+           | -> dispatch/returns/WO-GAPS1228/Luna-G<n>.md
 ```
 ## Luna look
 ```text
@@ -1088,6 +1116,11 @@ Gemini to do | WO-SHAPECELL1 | when should a computer keep more than one rounded
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
              | no links in your app: the order pasted whole is complete
              | -> dispatch/returns/WO-SHAPECELL1/Gemini.md
+Gemini to do | WO-GAPS1228 parts G4, G19 | a Korean ministry page, read as a scan; shift length and injury, from the full papers
+             | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
+             | blind: each part says how; answer before you open the pull request it names
+             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
+             | -> dispatch/returns/WO-GAPS1228/Gemini-G<n>.md
 ```
 ## Gemini look (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -1320,6 +1353,11 @@ GPT to do | WO-SHAPECELL1 | when should a computer keep more than one rounded nu
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
           | no links in your app: the order pasted whole is complete
           | -> dispatch/returns/WO-SHAPECELL1/GPT.md
+GPT to do | WO-GAPS1228 part G7 | an answer key that names 16 studies from memory: do they exist, and do they match?
+          | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
+          | not blind: the key is what you check; so don't take that test later
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
+          | -> dispatch/returns/WO-GAPS1228/GPT-G<n>.md
 ```
 ## GPT look
 ~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
@@ -1616,6 +1654,11 @@ Manus to do | WO-SHAPECELL1 | when should a computer keep more than one rounded 
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
             | no links in your app: the order pasted whole is complete
             | -> dispatch/returns/WO-SHAPECELL1/Manus.md
+Manus to do | WO-GAPS1228 part G2 | a new registration and one valid rerun of the quoted-fields test, one call at a time; no spending approved
+            | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
+            | not blind: you need the design, but the readers you call must be blind
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
+            | -> dispatch/returns/WO-GAPS1228/Manus-G<n>.md
 ```
 ## Manus look
 ```text
@@ -1725,6 +1768,12 @@ Jais to do | WO-SHAPECELL1 | when should a computer keep more than one rounded n
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
            | no links in your app: the order pasted whole is complete
            | -> dispatch/returns/WO-SHAPECELL1/Jais.md
+Jais to do | WO-GAPS1228 part G1 | sort 216 short answers into six bins; everything is on one page
+           | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
+           | blind: each part says how; answer before you open the pull request it names
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
+           | the page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/gaps1228/G1-SHEET.md (complete if pasted whole)
+           | -> dispatch/returns/WO-GAPS1228/Jais-G<n>.md
 ```
 ## DeepSeek to do (Perplexity automation, DeepSeek)
 ```text
@@ -1847,6 +1896,11 @@ DeepSeek to do | WO-SHAPECELL1 | when should a computer keep more than one round
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
                | no links in your app: the order pasted whole is complete
                | -> dispatch/returns/WO-SHAPECELL1/DeepSeek.md
+DeepSeek to do | WO-GAPS1228 parts G8, G11, G12 | measured energy efficiencies; two papers' own results; what China's export controls say today
+               | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
+               | blind: each part says how; answer before you open the pull request it names
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
+               | -> dispatch/returns/WO-GAPS1228/DeepSeek-G<n>.md
 ```
 ## Aisha to do
 ```text
@@ -1936,6 +1990,12 @@ Aisha to do | WO-SHAPECELL1 | when should a computer keep more than one rounded 
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
             | no links in your app: the order pasted whole is complete
             | -> dispatch/returns/WO-SHAPECELL1/Aisha.md
+Aisha to do | WO-GAPS1228 part G20 | one sentence cites a source: does the source say that? everything is on one page
+            | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
+            | blind: each part says how; answer before you open the pull request it names
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
+            | the page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/gaps1228/G20-TEXTS.md (complete if pasted whole)
+            | -> dispatch/returns/WO-GAPS1228/Aisha-G<n>.md
 ```
 ## Jais look
 ```text
