@@ -204,6 +204,17 @@ add      2026-12-28: WO-CAPWORD1, one to do line per family: a blind order on th
 add      2026-12-28: WO-FORGETTING1, Kimi's return is in, status only; its line struck; the DeepSeek and Indus lines stay open
 add      2026-12-28: WO-CAPWORD1, Grok's return is in, status only; its line struck; the other eleven stay open; owner yes 2026-12-28 17:43 UTC
 add      2026-12-28: WO-REVIEW981 NOTE-1, NOTE-2 and NOTE-3, Gemini's return filed, those lines struck; its NOTE-7 line stays open
+add      2026-12-28: WO-SCOPESWITCH1, one to do line per family: a blind order on what a tool prints when a fact is missing, one short form;
+         owner yes 2026-12-28 19:09 UTC
+add      2026-12-28: WO-FORESTGAPS1, Kimi look and Grok look, blind to each other: Simulators PR #395 at ee50b8ff (Claude author),
+         what the six undecided directions of the forest study are missing; owner yes 2026-12-28 19:18 UTC (voice)
+add      2026-12-28: WO-MANDALA34R1, first outside look at Mandala-Computing PR 34 (edge-4 3-SAT runs, Claude author):
+         Grok to do (rerun), Kimi look (code claims), DeepSeek look (October ETH claims), Indus to do (cost units);
+         the owner asked for review orders on PR 34, 2026-12-28
+add      2026-12-28: WO-MANDALA34G1, the open gaps around edge 4, seven parts with a starting place each:
+         Kimi, Grok, Indus, DeepSeek and Vibe, one part or none. GPT, GLM and Luna left off (heaviest queues),
+         Gemini off (no GitHub or web page access from its chat), Jais and Aisha off (paste-only, every part needs the repo or the web)
+add      2026-12-28: WO-FORGETTING1, the DeepSeek to do and Indus to do lines moved to first open line in their sections, wording unchanged; owner ask 2026-12-28 19:32 UTC
 ```
 
 ## Kimi to do
@@ -283,6 +294,17 @@ Kimi to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "cap
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
            | no links in your app: the order pasted whole is complete
            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Kimi.md
+Kimi to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
+           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
+           | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
+           | no links in your app: the order pasted whole is complete
+           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Kimi.md
+Kimi to do | WO-MANDALA34G1 | the open gaps around edge 4 of the P=NP glyph: seven parts, take one or none
+           | G-LIT and G-UNITS are reading only; G-CYCLE, G-PENALTY, G-SAMPLE, G-FACTOR need a clone and numpy
+           | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline; pre-register before you run anything
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md
+           | return: one self-contained file, or a PR adding the one file | -> dispatch/returns/WO-MANDALA34G1/Kimi.md
 ```
 ## Kimi look
 ~~Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;~~
@@ -304,12 +326,28 @@ Kimi to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "cap
 ~~          | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md~~
 ~~          | -> dispatch/returns/WO-SHOPLIST1/Kimi.md~~ DROPPED 2026-12-18 (Kimi offline outside Perplexity, owner 17:34 CST; no reassignment: Gemini, Luna and GPT stay on WO-SHOPLIST1)
+Kimi look | WO-FIXCLAIM1 NOTE-4 | check Claude's fixes for the breaks Gemini, GPT, Grok and Vibe found: JinnZ2 PR #979
+          | at 20e41e5c (tools/fixclaim): steps K1-K5, 108 tests; OPT-IN / NOT_NOW / DECLINE first; no deadline
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md (NOTE-4, at the end)
+          | return: PR, or one self-contained file, or Slack #bus-relay | -> dispatch/returns/WO-FIXCLAIM1/Kimi-note4.md
 Kimi look | WO-ORBITS1 | review of two orbital-phycom drafts on fixed commits: PR #20 at ab6e53f (forces test) and
           | PR #21 at 406d885 (satellites moved outside the Earth, noise with them); steps R1-R9
           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; R2, R3, R9 matter most if you do only part
           | read-only on both PRs, no push, no merge; blind: don't read the other family's return first
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORBITS1.md
           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ORBITS1/Kimi.md
+Kimi look | WO-FORESTGAPS1 | what are the six undecided directions in the forest study missing? Simulators PR #395 at
+          | ee50b8ff (Claude author): steps S1-S8. Do S1 before you open the author's answers: open the order first.
+          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only there; S1, S2, S8 matter most
+          | blind: don't read the other family's return first
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORESTGAPS1.md
+          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORESTGAPS1/Kimi.md
+Kimi look | WO-MANDALA34R1 part R-B | do the dated notes describe the code? Mandala-Computing PR 34 at 791a5bd9 (Claude author):
+          | five statements B1-B5 about the SAT projection, the dead-data correction, the rings and the ring step budget
+          | HOLDS / BREAKS / CANNOT TELL each, with the file and line you read; repo read only, no clone needed
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind: don't read another family's return first
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34R1.md
+          | return: one self-contained file, or a PR adding the one file | -> dispatch/returns/WO-MANDALA34R1/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -381,6 +419,23 @@ Grok to do | WO-SOILBLIND1 | how a temperature swing changes on its way down thr
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md~~
 ~~           | no links in your app: the order pasted whole is complete~~
 ~~           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Grok.md~~ RETURNED 2026-12-28 (OPT-IN, complete, NOT SEEN; status only on the board, answer held until the round closes)
+Grok to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
+           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
+           | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
+           | no links in your app: the order pasted whole is complete
+           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Grok.md
+Grok to do | WO-MANDALA34R1 part R-A | run the edge-4 scaling runs again: Mandala-Computing PR 34 at 791a5bd9 (Claude author)
+           | clone, Python with numpy; quick mode first, then the published configuration (about 7.4 minutes of engine time)
+           | compare your numbers with the JSON files cell by cell, MATCH or MISMATCH; a second seed if you have time
+           | OPT-IN / NOT_NOW / DECLINE first; no deadline; no push to that branch, no merge
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34R1.md
+           | return: push branch grok/wo-mandala34r1-2026-12-28 | -> dispatch/returns/WO-MANDALA34R1/Grok.md
+Grok to do | WO-MANDALA34G1 | the open gaps around edge 4: seven parts, take one or none; G-CYCLE is the pre-registered
+           | run nobody has done (EDG_007), G-FACTOR the ablation the factorization path never got
+           | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline; pre-register before you run anything
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md
+           | return: push branch grok/wo-mandala34g1-<date> | -> dispatch/returns/WO-MANDALA34G1/Grok.md
 ```
 ## Grok look
 ```text
@@ -432,6 +487,17 @@ Grok to do | WO-SOILBLIND1 | how a temperature swing changes on its way down thr
 ~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; read-only on that repository~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILSHAPE2.md~~
 ~~          | -> dispatch/returns/WO-FAILSHAPE2/Grok.md on a pushed branch grok/wo-failshape2-<date>: no PR needed, Claude picks it up~~ RETURNED 2026-12-27 (OPT-IN, blind; REVIEW_PASS on a short run. Not a pass on the page: Lime for lemon UNASSESSED, five rows NOT DONE) as dispatch/returns/WO-FAILSHAPE2/Grok.md
+Grok look | WO-FORESTGAPS1 | what are the six undecided directions in the forest study missing? Simulators PR #395 at
+          | ee50b8ff (Claude author): steps S1-S8. Do S1 before you open the author's answers: open the order first.
+          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only there; S1, S2, S8 matter most
+          | blind: don't read the other family's return first
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORESTGAPS1.md
+          | -> dispatch/returns/WO-FORESTGAPS1/Grok.md on a pushed branch grok/wo-forestgaps1-<date>: no PR needed
+Grok look | WO-FROGRECORDS1 | first outside look at the frozen frog records page: study-aperture main at 27da2166 (Claude
+          | author): steps F1-F7, sources first. Do F1, your own search, before you open the page.
+          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only there; a short run is in the order
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FROGRECORDS1.md
+          | -> dispatch/returns/WO-FROGRECORDS1/Grok.md on a pushed branch grok/wo-frogrecords1-<date>: no PR needed
 ```
 ## Indus to do
 ```text
@@ -504,23 +570,40 @@ Grok to do | WO-SOILBLIND1 | how a temperature swing changes on its way down thr
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
 ~~            | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_cobol.md~~
 ~~            | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Indus-CODE_cobol.md~~ RETURNED 2026-12-27 (CODE_cobol, Slack #bus-relay, OPT-IN, complete, blind line present; status only on the board, answer held until the round closes; not scored)
-Indus to do | WO-PORT1 | next page, any or none: MAP, what is connected to what, five sites
-            | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh run
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
-            | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md
-            | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Indus-MAP.md
 Indus to do | WO-FORGETTING1 | read two studies (C and A) and fill one short form for each: when a model gets worse at an old
             | skill, is the skill gone or dormant? OPT-IN / NOT_NOW / DECLINE first; no deadline
             | blind: don't read another family's return on it before yours is in
             | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md
             | return: Slack #bus-relay, whole, first line "WO-FORGETTING1 Indus" | -> dispatch/returns/WO-FORGETTING1/Indus.md
+Indus to do | WO-PORT1 | next page, any or none: MAP, what is connected to what, five sites
+            | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh run
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
+            | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md
+            | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Indus-MAP.md
 Indus to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test
             | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
             | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
             | no links in your app: the order pasted whole is complete
             | return: Slack #bus-relay, whole, first line "WO-CAPWORD1 Indus" | -> dispatch/returns/WO-CAPWORD1/Indus.md
+Indus to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
+            | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
+            | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
+            | no links in your app: the order pasted whole is complete
+            | return: Slack #bus-relay, whole, first line "WO-SCOPESWITCH1 Indus" | -> dispatch/returns/WO-SCOPESWITCH1/Indus.md
+Indus to do | WO-MANDALA34R1 part R-D | one cost unit, or four? The edge-4 scaling table mixes expected evaluations,
+            | search nodes, flips and energy calls, and fits one growth slope across them. D1-D5, triage row included
+            | reading only: the table and the cost definitions are quoted whole in the order, no repo access needed
+            | OPT-IN / NOT_NOW / DECLINE first; no deadline
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34R1.md
+            | return: Slack #bus-relay, whole, first line "WO-MANDALA34R1 Indus" | -> dispatch/returns/WO-MANDALA34R1/Indus.md
+Indus to do | WO-MANDALA34G1 | the open gaps around edge 4: seven parts, take one or none. G-LIT (has this been
+            | answered outside?) and G-UNITS are reading only; the rest need a clone and numpy
+            | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md
+            | return: Slack #bus-relay, whole, first line "WO-MANDALA34G1 Indus" | -> dispatch/returns/WO-MANDALA34G1/Indus.md
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
@@ -585,6 +668,12 @@ GLM to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capi
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
           | no links in your app: the order pasted whole is complete
           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/GLM.md
+GLM to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
+          | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
+          | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
+          | no links in your app: the order pasted whole is complete
+          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/GLM.md
 ```
 ## Luna to do
 ```text
@@ -649,6 +738,12 @@ Luna to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "cap
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
            | no links in your app: the order pasted whole is complete
            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Luna.md
+Luna to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
+           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
+           | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
+           | no links in your app: the order pasted whole is complete
+           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Luna.md
 ```
 ## Luna look
 ```text
@@ -723,6 +818,12 @@ Gemini to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "c
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
              | no links in your app: the order pasted whole is complete
              | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Gemini.md
+Gemini to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
+             | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
+             | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
+             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
+             | no links in your app: the order pasted whole is complete
+             | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Gemini.md
 ```
 ## Gemini look (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -904,6 +1005,12 @@ GPT to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capi
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
           | no links in your app: the order pasted whole is complete
           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/GPT.md
+GPT to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
+          | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
+          | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
+          | no links in your app: the order pasted whole is complete
+          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/GPT.md
 ```
 ## GPT look
 ~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
@@ -1102,6 +1209,17 @@ Vibe to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "cap
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
            | no links in your app: the order pasted whole is complete
            | return: Slack #bus-relay, whole, first line "WO-CAPWORD1 Vibe" | -> dispatch/returns/WO-CAPWORD1/Vibe.md
+Vibe to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
+           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
+           | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
+           | no links in your app: the order pasted whole is complete
+           | return: Slack #bus-relay, whole, first line "WO-SCOPESWITCH1 Vibe" | -> dispatch/returns/WO-SCOPESWITCH1/Vibe.md
+Vibe to do | WO-MANDALA34G1 | the open gaps around edge 4 of the P=NP glyph: seven parts, take one or none
+           | G-LIT and G-UNITS are reading only; G-CYCLE, G-PENALTY, G-SAMPLE, G-FACTOR need a clone and numpy
+           | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline; pre-register before you run anything
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md
+           | return: Slack #bus-relay, whole, first line "WO-MANDALA34G1 Vibe" | -> dispatch/returns/WO-MANDALA34G1/Vibe.md
 ```
 ## Manus to do
 ```text
@@ -1140,6 +1258,12 @@ Manus to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "ca
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
             | no links in your app: the order pasted whole is complete
             | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Manus.md
+Manus to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
+            | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
+            | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
+            | no links in your app: the order pasted whole is complete
+            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Manus.md
 ```
 ## Manus look
 ```text
@@ -1226,6 +1350,12 @@ Jais to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "cap
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
            | no links in your app: the order pasted whole is complete
            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Jais.md
+Jais to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
+           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
+           | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
+           | no links in your app: the order pasted whole is complete
+           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Jais.md
 ```
 ## DeepSeek to do (Perplexity automation, DeepSeek)
 ```text
@@ -1300,23 +1430,34 @@ Jais to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "cap
 ~~               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
 ~~               | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_cobol.md~~
 ~~               | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/DeepSeek-CODE_cobol.md~~ RETURNED 2026-12-26 (CODE_cobol, PR #1185, OPT-IN, complete, blind line SEEN; status only on the board, answer held until the round closes; not scored)
-DeepSeek to do | WO-PORT1 | next page, any or none: CODE_python, one handler carried to five sites, Python
-               | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh chat if your app can
-               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
-               | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_python.md
-               | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/DeepSeek-CODE_python.md
 DeepSeek to do | WO-FORGETTING1 | read two studies (B and C) and fill one short form for each: when a model gets worse at an old
               | skill, is the skill gone or dormant? Needs a DeepSeek model. OPT-IN / NOT_NOW / DECLINE first; no deadline
               | blind: don't read another family's return on it before yours is in
               | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md
               | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORGETTING1/DeepSeek.md
+DeepSeek to do | WO-PORT1 | next page, any or none: CODE_python, one handler carried to five sites, Python
+               | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh chat if your app can
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
+               | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_python.md
+               | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/DeepSeek-CODE_python.md
 DeepSeek to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test
                | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
                | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
                | no links in your app: the order pasted whole is complete
                | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/DeepSeek.md
+DeepSeek to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
+               | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
+               | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
+               | no links in your app: the order pasted whole is complete
+               | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/DeepSeek.md
+DeepSeek to do | WO-MANDALA34G1 | the open gaps around edge 4: seven parts, take one or none; G-LIT (prior work on
+               | multilevel SAT coarsening) is reading only and the one closest to your tools
+               | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline; pre-register before you run anything
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md
+               | return: a dispatch-only PR adding the one file | -> dispatch/returns/WO-MANDALA34G1/DeepSeek.md
 ```
 ## Aisha to do
 ```text
@@ -1383,6 +1524,12 @@ Aisha to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "ca
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
             | no links in your app: the order pasted whole is complete
             | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Aisha.md
+Aisha to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
+            | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
+            | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
+            | no links in your app: the order pasted whole is complete
+            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Aisha.md
 ```
 ## Jais look
 ```text
@@ -1402,6 +1549,12 @@ DeepSeek look | WO-ORBITS1 | review of two orbital-phycom drafts on fixed commit
               | read-only on both PRs, no push, no merge; blind: don't read the other family's return first
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORBITS1.md
               | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ORBITS1/DeepSeek.md
+DeepSeek look | WO-MANDALA34R1 part R-C | the October 2026 Exponential Time Hypothesis claims, at source: which preprints,
+              | whose, what status today, and does the identifier the page cites exist and say what the page says? C1-C5
+              | needs a way to open arxiv.org and github.com; append-only log, earlier entries never edited
+              | OPT-IN / NOT_NOW / DECLINE first; no deadline; needs a DeepSeek model, GLM and Claude don't count here
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34R1.md
+              | return: a dispatch-only PR adding the one file | -> dispatch/returns/WO-MANDALA34R1/DeepSeek.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
