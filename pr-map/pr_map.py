@@ -12,6 +12,7 @@ FLOW   snapshot.json (OBSERVED by machine: open, base branch, conflict, checks, 
 HOLD   repo, pr, what (short label), seq (1 = first in the way), kind (see KINDS), needs, owed_by,
        order (work order id, or NONE), held_by ["Repo#n", ...] when another PR goes first,
        point (same word on several PRs = one act clears them all), tag OBSERVED|DERIVED, source,
+       stops (false on a GAP = a question the PR's own text leaves open; counted apart, never a narrow point),
        gap_ref (id in the gap map, or VOID), head (7 letters, the commit it was read at), as_of,
        blind (true = another reader must not open it yet: listed without a link. With kind BLIND also
        without what it belongs to; fill the hold in once every look on it is back)
@@ -94,11 +95,13 @@ def fetch(owner):
             break
         page += 1
     items = [i for i in items if not i["title"].startswith("pr-map:")]   # the pages' own pull requests
+    had = api(f"search/issues?q=user:{owner}+is:pr+is:merged+is:public+in:title+%22pr-map%22&per_page=100")["items"]
+    pages = sorted({i["repository_url"].rsplit("/", 1)[1] for i in had if i["title"].startswith("pr-map:")})   # repos that carry a page
     refs = [(i["repository_url"].rsplit("/", 1)[1], i["number"], owner) for i in items]
     with cf.ThreadPoolExecutor(8) as ex:
         rows = [x for x in ex.map(one, refs) if x]
     snap = dict(owner=owner, read_at=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-                counted=r["total_count"], prs=sorted(rows, key=lambda x: (x["repo"].lower(), x["pr"])))
+                counted=r["total_count"], pages=pages, prs=sorted(rows, key=lambda x: (x["repo"].lower(), x["pr"])))
     json.dump(snap, open(P("snapshot.json"), "w"), indent=1)
     print(f"{len(rows)} open PRs read, {sum('unread' in x for x in rows)} unread")
 
@@ -144,7 +147,7 @@ def analyse(snap, holds):
     chain = {k: reach(k, by) | {k} for k in by}
     for k in by:
         for h in by[k]:
-            if h["kind"] == "PR":
+            if h["kind"] == "PR" or h.get("stops") is False:
                 continue
             pid = (h.get("point") or k, h["seq"], h["kind"])
             p = pts.setdefault(pid, dict(kind=h["kind"], needs=h["needs"], owed_by=h["owed_by"], order=h["order"],
@@ -247,7 +250,7 @@ def tally(a, scope=None):
     for k in a["by"]:
         if scope and k.split("#")[0] != scope:
             continue
-        hs = [h for q in a["chain"][k] for h in a["by"][q] if h["kind"] != "PR"]
+        hs = [h for q in a["chain"][k] for h in a["by"][q] if h["kind"] != "PR" and h.get("stops") is not False]
         for kd in {h["kind"] for h in hs}:
             c[kd] += 1
         for kd, o in {(h["kind"], w) for h in hs for w in re.split(r", | and | or ", who(h["owed_by"]))}:
@@ -312,7 +315,9 @@ LEGEND = """**How to read it.** In the bars a pull request counts once under eac
 
 `MERGE` = nothing was found missing: it goes in on the evidence, by any agent that holds the [merge gates](https://github.com/JinnZ2/JinnZ2/blob/main/AGENT_ROUTINE.md). `DECISION` = a yes or no from the one named.
 
-Knowledge and gap holds point at the [gap map](https://github.com/JinnZ2/JinnZ2/blob/main/dispatch/GAP_MAP_2026-12-10.md) by id; `VOID` there means the gap has no entry yet.
+`GAP` on a row = a question the pull request's own text leaves open, with the family asked and the order. These are counted apart from the bars, because no order says a gap stops the merge.
+
+Knowledge holds point at the [gap map](https://github.com/JinnZ2/JinnZ2/blob/main/dispatch/GAP_MAP_2026-12-10.md) by id; `VOID` there means the gap has no entry yet.
 """
 
 
@@ -320,7 +325,7 @@ def page(a, snap, repo=None):
     keys = [k for k in a["by"] if not repo or k.split("#")[0] == repo]
     keys.sort(key=lambda k: (k.split("#")[0].lower(), int(k.split("#")[1])))
     c, own, orders = tally(a, repo)
-    top = max(c.values())
+    top = max(c.values(), default=1)
     pts = [p for p in a["points"] if len(p["waits"]) > 1 and (not repo or any(q.split("#")[0] == repo for q in p["waits"]))]
     title = f"# {repo}: what holds up the open pull requests" if repo else "# What holds up the open pull requests"
     L = [title, "", f"Read {snap['read_at']}. **Out of date as soon as anything merges.**", "",
@@ -330,12 +335,15 @@ def page(a, snap, repo=None):
          "Each repo's page comes out as `repos/<repo>.md`; it goes in that repo as `pr-map/README.md`.", "",
          *([] if not repo else ["All repos on one page: [ALL.md](https://github.com/JinnZ2/JinnZ2/blob/main/pr-map/ALL.md).", ""]), "```text"]
     L.append(f"{len(keys)} OPEN" + ("" if repo else f" · {len({k.split('#')[0] for k in keys})} REPOS"))
-    L += ["", "WAITING ON, HERE OR UP THE CHAIN"]
+    L += ["", "WAITING ON, HERE OR UP THE CHAIN"] if keys else ["", "nothing waits here"]
     for kd in KINDS:
         if c[kd]:
             L.append(f"{kd:<9} {bar(c[kd], top):<12} {c[kd]:>3}")
             if not repo and kd in ("REVIEW", "FIX", "PIECE", "DECISION"):
                 L += [f"          {x}" for x in wrap(" · ".join(f"{w} {n}".replace(" ", "\u00a0") for w, n in own[kd].most_common(7)), WIDTH - 10)]
+    gaps = [k for k in keys if any(h.get("stops") is False for h in a["by"][k])]
+    if gaps:
+        L += ["", f"{'OPEN GAPS':<9} {bar(len(gaps), top):<12} {len(gaps):>3}", "          named in their own text, counted apart"]
     if orders and not repo:
         L += ["", f"{sum(orders.values())} LOOKS OWED IN ALL"] + [f"  {n:>3}  {w}" for w, n in orders.most_common()]
     L += ["```", ""]
@@ -351,7 +359,7 @@ def page(a, snap, repo=None):
             ck, _, _ = tally(a, r)
             L.append(f"{n:>3} {short(r)[:22]:<22} " + " ".join(f"{k[:3]}{v}" for k, v in ck.most_common()))
         L += ["```", "", "REV review, FIX repair, PIE missing piece, DEC yes or no, MER ready to merge, KNO knowledge. A PR can count under two.", ""]
-    L += [LEGEND, "## Every open pull request", ""] + table(a, keys, repo) + [""]
+    L += [LEGEND, "## Every open pull request", ""] + (table(a, keys, repo) if keys else ["None at the read time."]) + [""]
     if a["gone"] and not repo:
         L += ["Closed since the holds were read: " + ", ".join(a["gone"]) + ".", ""]
     return "\n".join(L)
@@ -372,7 +380,7 @@ def build():
         sys.exit("bad hold lines:\n" + "\n".join(a["bad"]))
     os.makedirs(P("repos"), exist_ok=True)
     open(P("ALL.md"), "w", encoding="utf-8").write(page(a, snap))
-    for r in sorted({k.split("#")[0] for k in a["by"]}):
+    for r in sorted({k.split("#")[0] for k in a["by"]} | set(snap.get("pages") or [])):   # a repo with none left gets an empty page
         open(P("repos", r + ".md"), "w", encoding="utf-8").write(page(a, snap, r))
     c, own, orders = tally(a)
     print(len(a["by"]), "open;", dict(c), dict(orders))
@@ -407,6 +415,8 @@ def selftest():
     T.append(("closed PR dropped", a["gone"] == ["a#50"]))
     T.append(("root of a chain", [r[0] for r in roots("b#3", a["by"])] == ["a#1"]))
     T.append(("a chain counts its far hold", tally(a)[0]["REVIEW"] == 6 and tally(a, "b")[0] == {"REVIEW": 1}))
+    g = analyse(dict(snap, prs=[pr(1)]), [hold(1, "FIX"), hold(1, "GAP", seq=2, stops=False)])
+    T.append(("a named gap is counted apart", tally(g)[0] == {"FIX": 1} and len(g["points"]) == 1))
     loop = analyse(dict(snap, prs=[pr(1), pr(2)]), [hold(1, "PR", by=["a#2"]), hold(2, "PR", by=["a#1"])])
     T.append(("a loop ends", reach("a#1", loop["by"]) == {"a#2"}))
     T.append(("bad kind refused", bool(analyse(snap, [hold(1, "MAYBE")])["bad"])))
@@ -414,6 +424,7 @@ def selftest():
     T.append(("a hint while a look is out is caught", len(tips(analyse(dict(snap, prs=[pr(1)]), look))) == 1))
     T.append(("the tool's own name is no hint", not tips(analyse(dict(snap, prs=[pr(1)]), [hold(1, "REVIEW", what="fix-claim audit tool")]))))
     a["owner"] = "o"
+    T.append(("a repo with none left gets a page", "0 OPEN" in page(a, snap, "z") and "None at" in page(a, snap, "z")))
     txt = page(a, snap)
     T.append(("fits a phone", all(len(l) <= WIDTH + 2 for b in txt.split("```text")[1:] for l in b.split("```")[0].split("\n"))))
     for n, ok in T:
