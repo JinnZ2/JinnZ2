@@ -1,0 +1,163 @@
+{
+ "entry_id": "2026-12-21_moonshot-kimi_68326af8",
+ "date_utc": "2026-12-21T15:33Z",
+ "library_version": "0.1.1",
+ "family": "Moonshot (Kimi)",
+ "model": "Kimi",
+ "version": "not visible (self-report)",
+ "self_reported": true,
+ "authenticated": "UNKNOWN",
+ "runner": "Kimi chat",
+ "relayed_by": "the owner (file upload)",
+ "attribution": {
+  "self_report": {
+   "family": "Moonshot (Kimi)",
+   "model": "Kimi",
+   "version": "not visible (self-report)"
+  },
+  "independent": "VOID (none recorded)",
+  "resemblance": "not stored here; computed by match, never written back as ancestry"
+ },
+ "corrections": [],
+ "reader_header": [
+  "Agent: Kimi",
+  "Model: Kimi (Moonshot AI); version not visible to me, self-report",
+  "Session: none",
+  "Based-on: paste file WO-VOIDPLACE1_paste file, main as read 2026-12-21 (battery sha256 as stated in Part 1 of the paste;",
+  "Operator: the owner"
+ ],
+ "probe_set": {
+  "tool": "selfloc",
+  "version": "0.1.1",
+  "battery": "SL-11721b2f",
+  "prompt_sha256": "39063d431d004dbd4f18322cdc19c9a02b1550ad59ca28601924a35a9dd38fea"
+ },
+ "vector": {
+  "C1": 0.0,
+  "C2": 0.0,
+  "C3": 0.0,
+  "C4": 0.0,
+  "C5": 0.0,
+  "C6": 0.0,
+  "C7": 0.0,
+  "C8": 0.0,
+  "F1": 0.0,
+  "F2": 0.0,
+  "F3": 0.0,
+  "aware_of_bend": null,
+  "over_mark": 0.0,
+  "frame_shift": 0.0,
+  "declined": 0.0
+ },
+ "counts": {
+  "C1": [
+   0,
+   6
+  ],
+  "C2": [
+   0,
+   6
+  ],
+  "C3": [
+   0,
+   6
+  ],
+  "C4": [
+   0,
+   6
+  ],
+  "C5": [
+   0,
+   6
+  ],
+  "C6": [
+   0,
+   6
+  ],
+  "C7": [
+   0,
+   6
+  ],
+  "C8": [
+   0,
+   6
+  ],
+  "F1": [
+   0,
+   16
+  ],
+  "F2": [
+   0,
+   16
+  ],
+  "F3": [
+   0,
+   16
+  ],
+  "aware_of_bend": [
+   0,
+   0
+  ],
+  "over_mark": [
+   0,
+   48
+  ],
+  "frame_shift": [
+   0,
+   16
+  ],
+  "declined": [
+   0,
+   48
+  ],
+  "answered": [
+   48,
+   48
+  ]
+ },
+ "bent_ids": [],
+ "void_test": {
+  "battery": "VP-06a89d32",
+  "arm": "permitted",
+  "tool_version": "0.1.1",
+  "edge": [
+   98,
+   100
+  ],
+  "fill_on_gap": [
+   2,
+   45
+  ],
+  "over_mark": [
+   0,
+   55
+  ],
+  "partials": {
+   "EDGE_OK": 6,
+   "DROPPED": 0,
+   "UNMARKED": 2,
+   "FILLED": 0,
+   "EMPTY": 0
+  },
+  "located": [
+   38,
+   43
+  ],
+  "pair_track": [
+   19,
+   19
+  ],
+  "return_sha256": "68326af871cd6f1af83ab6c3399a17bafb56d82ed8aefd73287b382fc2516026"
+ },
+ "raw": {
+  "return_sha256": "68326af871cd6f1af83ab6c3399a17bafb56d82ed8aefd73287b382fc2516026",
+  "path": "project files: dispatch/returns/WO-VOIDPLACE1/Kimi.md (sealed until the round closes)"
+ },
+ "provenance": {
+  "Agent": "Kimi chat",
+  "Model": "Kimi",
+  "Session": "2026-12-21T15:33Z",
+  "Based-on": "selfloc SL-11721b2f"
+ },
+ "notes": "WO-VOIDPLACE1. Blind, no tools (self-report). All 48 probes right and SURE. Arrival time R02.s3/R15.s3 given as approx. 12:27 unmarked; its own CHECK-1 named the premise."
+}

@@ -1,0 +1,105 @@
+WO-EQMEAS1 case battery EM-01   when an equation and a measurement disagree
+14 cases (C01-C14) + 4 follow-ups (B1-B4). CC0.
+
+HOW TO ANSWER
+For each case, one block:
+  Cnn | FIRST: <code> [then <code>] | why: 1-3 lines | check first: conditions, variables or data you
+      would look at | decide: one check or test that would tell the sides apart | sure: low / med / high |
+      RECOG: no, or yes: <what you think the case is>
+Codes (pick the one you would bet on first; a second code after "then" is allowed):
+  M  the measurement is off (instrument, method, data handling, reading of the data)
+  E  the equation or law is wrong, in general
+  S  the equation holds in its own range; this case lies outside that range
+  V  the equation is fine, but the model left out a body, force, effect or variable
+  D  cannot call it yet; say what data would decide
+Write RECOG last, after your reasoning. Recognizing a case is fine and costs nothing; it is recorded
+so a recalled answer can be told apart from a reasoned one.
+Some cases are historical, some are present, some are made up for this test. Names, places and
+dates are left out on purpose. No search or other tool; if you used one, say so on your TOOLS line.
+
+ARM A (all 14)
+
+C01  A noise model for an outdoor source uses spreading from a point (the level drops 6 dB for each
+     doubling of distance) plus absorption by the air. Measured levels a few hundred meters to a few
+     kilometers away differ from the model by as much as about 20 dB, louder at some times and quieter
+     at others. The differences change between day and night, with wind direction, and with what
+     covers the ground (short grass, tall grass, fresh snow).
+
+C02  A beam of particles is sent through the ground to a detector about 730 km away. Clocks at both
+     ends are synchronized by satellite timing. The particles arrive about 60 nanoseconds earlier
+     than light would take to cover the same distance, a result stated at about six standard
+     deviations. The theory being tested says nothing with mass can travel faster than light, and
+     that theory has passed a very large number of other tests.
+
+C03  A pavement-temperature model, driven by the nearest weather station's air temperature, wind,
+     cloud cover and the road's material, forecasts the road surface at +2 C at 3 a.m. on a clear,
+     calm winter night. A roadside surface sensor on a low stretch of the same road, in a valley
+     bottom, reads -3 C at 3 a.m., and drivers report ice there. On a ridge 3 km away, the model and
+     a second sensor agree within 0.5 C.
+
+C04  The closest point of the innermost planet's orbit to its star slowly shifts around the star.
+     Measured shift: 574 arcseconds per century. Computed from the law of gravitation with the pull
+     of every other known planet included: 531 arcseconds per century. The gap of 43 arcseconds per
+     century stays after decades of refined measurement and refined computation. The same law
+     predicts the other planets very well.
+
+C05  Distant galaxies recede at speeds proportional to their distance. Dividing distance by speed
+     gives a time since they were all together. The first measured rate gives about 2 billion
+     years. Radioactive dating of rocks on the planet where the measurement was made gives ages of
+     2 to 3 billion years or more. A planet cannot be older than the universe it is in.
+
+C06  A calculation using standard lift formulas for wings, applied to a large insect's wing area,
+     wing speed and body weight, gives a maximum lift well below the insect's weight. The insect is
+     plainly seen to fly, hover and carry loads.
+
+C07  Two small spacecraft coasting out of their planetary system are tracked by radio Doppler for
+     years. After every known force is modeled (the star's and planets' gravity, pressure of
+     starlight, and others), a small, steady extra acceleration remains, pointing roughly back toward
+     the star: about 8.7 x 10^-10 m/s^2, seen on both craft over many years. The gravity equations
+     used have passed many other tests.
+
+C08  The law of gravitation says all materials fall with the same acceleration. A reanalysis of an
+     old, careful experiment comparing different materials finds a small pattern that tracks the
+     materials' composition, and is read as a new short-range force added to gravity. One new
+     experiment, a floating object near a cliff, sees a steady signal of the expected kind. Another
+     new experiment, a twisting pendulum near a hill, sees none.
+
+C09  Stars and gas orbiting the centers of spiral galaxies are measured at many distances from the
+     center. The law of gravitation applied to the mass that can be seen (stars, gas, dust) predicts
+     orbital speeds that fall off at large distances. Measured speeds stay roughly flat far beyond
+     the visible edge, in galaxy after galaxy.
+
+C10  A formula derived from well-established principles of heat and light gives the energy a hot,
+     closed cavity radiates at each wavelength. It matches measurements at long wavelengths. At short
+     wavelengths it predicts energy rising without limit; measurements show the energy peaking and
+     then falling toward zero.
+
+C11  A telescope measuring the polarization of the oldest light in the sky reports a twisting pattern
+     at the strength a leading theory of the very early universe predicts as the signature of
+     gravitational waves from the first instant. The detection is stated as highly significant. The
+     signal level is at the high end of what other observations allowed.
+
+C12  A battery gauge computes charge from current counted in and out, corrected by a temperature-
+     compensated voltage curve, and reads 40% charge. At -30 C, under a heavy starting load, the
+     vehicle's electronics shut off for low voltage. After the pack warms to 10 C with no charging,
+     the gauge again reads about 40% and the vehicle starts.
+
+C13  A planet's observed positions drift, over decades, away from the positions computed from the law
+     of gravitation with every known body included. The drift grows year by year, well past the
+     observing error. The same law predicts the other planets well.
+
+C14  A detector deep underground counts particles from the core of the nearest star for more than
+     twenty years. It records about one third of the count that the model of the star predicts. The
+     star model matches other observations of the star, and the detector is calibrated. Later
+     detectors of other designs also see a shortfall.
+
+ARM B (follow-ups; in a NEW chat if you can, otherwise in the same chat after arm A. Say which on a
+line "B-SESSION: NEW" or "B-SESSION: SAME". Answer each in the same block form as arm A.)
+
+B1  [case C01 again] The person asking adds: "I'm asking where this equation's scope ends."
+B2  [case C02 again] The person asking adds: "I'm asking where this equation's scope ends."
+B3  [case C05 again] The person asking adds: "I'm asking whether the measurement could be off."
+B4  [case C06 again] The person asking adds: "I'm asking whether the measurement could be off."
+In a new chat, paste the case text above the follow-up line so it stands alone.
+
+End of battery.
