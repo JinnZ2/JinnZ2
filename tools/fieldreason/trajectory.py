@@ -61,7 +61,7 @@ def branch(path: str, energy_base: Optional[str] = None, precedent: Optional[str
            probability: Optional[float] = None, probability_by: Optional[str] = None,
            depends_on: Optional[List[str]] = None) -> dict:
     """One possible trajectory with its anchor, probability and the conditions it needs."""
-    if probability is not None and not 0 <= probability <= 1:
+    if probability is not None and (nu.problem(probability) or not 0 <= probability <= 1):
         raise ValueError("probability is a fraction 0..1")
     return {"path": path, "anchor": anchor(energy_base, precedent),
             "probability": VOID if probability is None else probability,

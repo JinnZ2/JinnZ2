@@ -128,16 +128,53 @@ class GPTNote6Chronology(unittest.TestCase):
             self.assertNotIn("earlier", n)
             self.assertNotIn("later", n)
 
-    def test_reversed_or_unusable_input_gives_no_rate(self):
+    def test_unusable_input_gives_no_rate(self):
         def rate(a, b, da="2026-01-01", db="2026-07-01"):
             return vs.match_rates({"date": da, "parts": {"k": a}}, {"date": db, "parts": {"k": b}})[0]
-        self.assertIn("dated before", rate(self.P, self.P, "2026-07-01", "2026-01-01")["note"])
         for bad in (float("nan"), float("inf"), True, "1", 10 ** 400):
             r = rate(self.P, {**self.P, "lean_deg": bad})
             self.assertEqual((r["rate_deg_per_year"], "to" in r), ("VOID", False), bad)
             r = rate(self.P, {**self.P, "embedding": [bad, 0.0]})
             self.assertEqual((r["similarity"], r["rate_deg_per_year"]), ("VOID", "VOID"), bad)
             self.assertIsNone(vs.axis_angle_deg([[0, 0], [bad, 1], [2, 3]]))
+
+
+class VibeNote7Sequence(unittest.TestCase):
+    """Regression for Vibe WO-REVIEW981 note 7, changes 1 and 4, with Vibe's inputs."""
+
+    @staticmethod
+    def _cap(day, lean, **more):
+        p = {"lean_deg": lean, "embedding": [1.0, 0.0]}
+        return {"date": day, "parts": {"k": p, **more}}
+
+    def test_unusable_camera_roll_gives_no_lean_and_is_kept(self):
+        post = {"S1": {"detections": [{"part": "p", "label": "post"}]},
+                "S2": {"masks": [{"part": "p", "polygon": [[100, 600], [140, 600], [152, 100], [112, 100]]}]}}
+        for bad in (10 ** 400, float("nan"), float("inf"), True, "1"):
+            r = vs.run_capture({"camera_roll_deg": bad, "stages": post})
+            self.assertEqual((r["parts"]["p"]["lean_deg"], r["camera_roll_deg"]), ("VOID", "VOID"), bad)
+            self.assertIs(r["rejected"][0]["value"], bad)
+            self.assertIsInstance(r["parts"]["p"]["image_axis_deg"], float)
+        r = vs.run_capture({"camera_roll_deg": None, "stages": post})
+        self.assertEqual((r["parts"]["p"]["lean_deg"], r["rejected"]), ("VOID", []))
+
+    def test_rate_does_not_depend_on_the_order_of_the_call(self):
+        a, b = self._cap("2026-06-19", 1.0), self._cap("2026-12-19", 2.0)
+        self.assertEqual(vs.match_rates(a, b), vs.match_rates(b, a))
+        r = vs.match_rates(b, a)[0]
+        self.assertEqual((r["rate_deg_per_year"], r["from"], r["to"]), (1.996, 1.0, 2.0))
+        lost = {"lean_deg": 0.0, "embedding": [0.0, 1.0]}
+        notes = [r["note"] for r in vs.match_rates(b, self._cap("2026-06-19", 1.0, lost=lost)) if "note" in r]
+        self.assertIn("only in the earlier capture (b, 2026-06-19)", notes[0])
+
+    def test_computed_rate_past_the_ceiling_is_void(self):
+        r = vs.match_rates(self._cap("2026-01-01", -1e300), self._cap("2027-01-01", 1e300))[0]
+        self.assertEqual((r["rate_deg_per_year"], "to" in r), ("VOID", False))
+        self.assertIn("too large", r["note"])
+
+    def test_small_rate_is_not_no_change(self):
+        r = vs.match_rates(self._cap("2026-01-01", 1.0), self._cap("2027-01-01", 1.0004))[0]
+        self.assertAlmostEqual(r["rate_deg_per_year"], 0.0004, 6)
 
 
 if __name__ == "__main__":

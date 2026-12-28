@@ -3,6 +3,7 @@
   {
    "date": "2026-06-19",
    "camera_roll_deg": 0.0,
+   "rejected": [],
    "stage_log": [
     {
      "stage": "S1",
@@ -100,6 +101,7 @@
   {
    "date": "2026-12-19",
    "camera_roll_deg": 0.0,
+   "rejected": [],
    "stage_log": [
     {
      "stage": "S1",

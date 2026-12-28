@@ -1,5 +1,5 @@
-Status: PROPOSED. Built and tested 2026-12-19 (32 tests for items 1-12; 37 for the decision tools; 17 for the scanner; 13 for the vision sequence; 7 for the bridge output; 14 for the cab case, hand checks, climate and operator read; 20 for the stop check; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
-fixed 2026-12-19). Read by GPT (WO-REVIEW981, REVIEW_FAIL on all five PRs, eight breaks, all reproduced with GPT's inputs and fixed 2026-12-19, each with a regression test; GPT's remaining scope still open). Fix check by Grok (2026-12-19) and Gemini (2026-12-23): all eight FIXED; Gemini's two side findings, promise_gap range and stop_check physical limit, fixed 2026-12-23 with regression tests and not yet read by another family. Read by Vibe (WO-REVIEW-FR5, 2026-12-23, HOLD on all five PRs): every break reproduced and fixed 2026-12-23 with regression tests. Those fixes read by GPT (WO-REVIEW981 notes 5 and 6, 2026-12-23, REVIEW_FAIL: 981, 983 and 990 fixed; 987 and 988 not; new breaks in the arithmetic, the load words and the capture order): every break reproduced and fixed with regression tests. Same two notes read by Grok (2026-12-23 and 2026-12-26, REVIEW_PASS from reading the code, no tests run; it named process, law and cost as two-sense words still open, and overlapping load words as a possible mis-tie, both covered by these fixes). These last fixes are not yet read by another family; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
+Status: PROPOSED. Built and tested 2026-12-19 (37 tests for items 1-12; 43 for the decision tools; 17 for the scanner; 17 for the vision sequence; 7 for the bridge output; 14 for the cab case, hand checks, climate and operator read; 20 for the stop check; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
+fixed 2026-12-19). Read by GPT (WO-REVIEW981, REVIEW_FAIL on all five PRs, eight breaks, all reproduced with GPT's inputs and fixed 2026-12-19, each with a regression test; GPT's remaining scope still open). Fix check by Grok (2026-12-19) and Gemini (2026-12-23): all eight FIXED; Gemini's two side findings, promise_gap range and stop_check physical limit, fixed 2026-12-23 with regression tests and not yet read by another family. Read by Vibe (WO-REVIEW-FR5, 2026-12-23, HOLD on all five PRs): every break reproduced and fixed 2026-12-23 with regression tests. Those fixes read by GPT (WO-REVIEW981 notes 5 and 6, 2026-12-23, REVIEW_FAIL: 981, 983 and 990 fixed; 987 and 988 not; new breaks in the arithmetic, the load words and the capture order): every break reproduced and fixed with regression tests. Same two notes read by Grok (2026-12-23 and 2026-12-26, REVIEW_PASS from reading the code, no tests run; it named process, law and cost as two-sense words still open, and overlapping load words as a possible mis-tie, both covered by these fixes). These fixes read by Vibe (WO-REVIEW981 note 7, 2026-12-27, REVIEW_FAIL: load words, two-sense words and the named limit fixed; numbers, kept values and the capture order not): every break it named reproduced and fixed with regression tests; its point that a word list alone cannot settle a word's meaning stays open. These last fixes are not yet read by another family; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
 written by: Claude (Anthropic family) · fieldreason · 2026-12-19 · co-authored, CC0
 source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received). Owner request,
 13:57 UTC: "if you look through this conversation and pull out the things that AIs should know, we could make
@@ -126,14 +126,15 @@ FILES
                        time_constant() for knowledge that leaves before it can move
   promise_load.py      promise_gap(): an unbacked promise widens a gap that is itself a load;
                        delivered_fraction must be a finite number in 0..1 and backing True/False, else VOID with
-                       the reason (raw value kept in "rejected") and the gap is a floor, rounded down so it never
-                       shows more than is known: one bad number never cancels another promise's gap;
+                       the reason (the value as given kept in "rejected") and the gap is a floor; the sum is exact and
+                       not rounded, so it shows neither more than is known nor zero for a small gap: one bad number never cancels another promise's gap;
                        no promises listed is VOID, not BACKED;
                        gradient(): a flow runs down a difference, motive NOT_REQUIRED (her correction)
   combine.py           one decision record, any subset of tools (these + the item 1-12 set), cross-links
   numeric.py           what counts as a usable number, shared by every tool here (finite int or float, not true/false,
-                       within 1e300); anything else is VOID with its reason and the raw value
-  test_decision_tools.py   37 tests
+                       within 1e300); anything else is VOID with its reason and the value, whole;
+                       a small result that is not zero never reads as zero
+  test_decision_tools.py   43 tests
   cases/decision_tools_2026-12-19.json   worked cases + the combined school demo
 
 RUN
@@ -220,7 +221,7 @@ readable by you."
 FILES
   vision_sequence.py        stage contracts, adapters for each model kind's JSON, geometry, cross-capture rates,
                             to_scene() -> the scanner's scene record
-  test_vision_sequence.py   13 tests
+  test_vision_sequence.py   17 tests
   cases/gate_vision_sequence_2026-12-19.json   gate example (model outputs HAND-MADE, ILLUSTRATIVE)
 
 ORDER (model names are examples of a kind; no weights, no downloads, models run elsewhere)
@@ -235,7 +236,9 @@ ORDER (model names are examples of a kind; no weights, no downloads, models run 
 DERIVED
   outline axis from image vertical (principal axis of the polygon)
   lean = axis - camera roll, upright parts only; no roll -> lean VOID
-  rate = lean change per year for a part matched across two dated captures (similarity >= 0.80, PROPOSED floor)
+  rate = lean change per year for a part matched across two dated captures (similarity >= 0.80, PROPOSED floor),
+         from the earlier date to the later one, whichever capture was given first; a camera roll that is no usable
+         number is listed in "rejected" and gives no lean
   every part of either capture gets a row; a part seen in only one, or any other missing rate, is VOID with its reason; earlier and later are said only when both dates show it, never from the order of the call
 
 GATE EXAMPLE (all model outputs ILLUSTRATIVE)

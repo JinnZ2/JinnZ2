@@ -67,7 +67,7 @@ def run(record: dict, only=None) -> dict:
             continue
         try:
             results[name] = fn(**record[name])
-        except TypeError as e:  # wrong or missing arguments: report, never guess
+        except (TypeError, ValueError) as e:  # wrong, missing or unreadable arguments: report, never guess
             errors[name] = f"VOID: bad input ({e})"
     links = []
     t, m, p, mot = (results.get(k) for k in ("trajectory", "rank_moves", "promise_gap", "motivation"))

@@ -186,7 +186,7 @@ def capacity(rated: Optional[float], used: Optional[float], baseline_measured_on
             flags.append("BASELINE_LOCK_IN: the next role is written around the worn-down reading")
         elif baseline_measured_on_underloaded is None:
             flags.append("VOID: was the baseline measured on the underloaded unit?")
-    return {"rated": rated, "used": used, "fraction": round(frac, 3),
+    return {"rated": rated, "used": used, "fraction": nu.shown(frac),
             "threshold": UNDERLOAD_FRACTION, "flags": flags or ["IN_RANGE"]}
 
 
@@ -202,10 +202,13 @@ def label_revision(label: str, label_revised: Optional[date], contents_changed: 
             flags.append("STALE: contents changed after the label was revised (same name, new process)")
         elif contents_changed is None:
             flags.append("VOID: date of the last process or curriculum change")
-        if interval_days is not None and (today - label_revised).days > interval_days:
-            flags.append("OUT_OF_INTERVAL: past its recheck interval")
-        elif interval_days is None:
+        bad = [] if interval_days is None else nu.problems(("interval_days", interval_days, 0))
+        if interval_days is None:
             flags.append("NO_INTERVAL: nothing triggers a recheck")
+        elif bad:  # NaN and 10**400 used to read as CURRENT, true as one day (Vibe WO-REVIEW981 note 7)
+            flags.append(f"VOID: {bad[0]}")
+        elif (today - label_revised).days > interval_days:
+            flags.append("OUT_OF_INTERVAL: past its recheck interval")
     return {"label": label, "flags": flags or ["CURRENT"]}
 
 

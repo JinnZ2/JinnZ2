@@ -264,10 +264,10 @@ class GPTNote5Numbers(unittest.TestCase):
 
     def test_floor_never_shows_more_than_is_known(self):
         r = pl.promise_gap([self._p("a", []), self._p("b", {}), self._p("c", 0.5004)])
-        self.assertEqual((r["gap_units"], r["gap_units_is"], r["gap_unknown"]), (0.499, "floor", ["a", "b"]))
+        self.assertEqual((r["gap_units"], r["gap_units_is"], r["gap_unknown"]), (0.4996, "floor", ["a", "b"]))
         for n in range(0, 10001, 7):  # every step of 0.0007 across 0..1, against exact integer arithmetic
             g = pl.promise_gap([self._p("a", None), self._p("c", n / 10000)])["gap_units"]
-            self.assertEqual(round(g * 1000), (10000 - n) // 10, n)
+            self.assertEqual(g, (10000 - n) / 10000, n)
 
     def test_decimal_fractions_are_read_as_written(self):
         self.assertEqual(pl.promise_gap([self._p("a", None), self._p("c", 0.1)])["gap_units"], 0.9)
@@ -276,8 +276,8 @@ class GPTNote5Numbers(unittest.TestCase):
 
     def test_raw_value_is_kept_for_reconciling(self):
         self.assertEqual(pl.promise_gap([self._p("a", 1.5), self._p("b", 0.5, "yes")])["rejected"],
-                         [{"promise": "a", "field": "delivered_fraction", "value": "1.5"},
-                          {"promise": "b", "field": "backed_by_structure", "value": "'yes'"}])
+                         [{"promise": "a", "field": "delivered_fraction", "value": 1.5},
+                          {"promise": "b", "field": "backed_by_structure", "value": "yes"}])
 
     def test_sibling_tools_give_void_not_an_exception(self):
         import coupling_checks as cc
@@ -287,6 +287,58 @@ class GPTNote5Numbers(unittest.TestCase):
                       cc.activation(bad, 0, 1, None),
                       cc.redundancy_layer([{"name": "a", "units": bad}, {"name": "b", "units": 1}])):
                 self.assertEqual((r["verdict"], bool(r["invalid"])), ("VOID", True), bad)
+
+
+class VibeNote7Numbers(unittest.TestCase):
+    """Regression for Vibe WO-REVIEW981 note 7, changes 1 and 2, with Vibe's inputs, and the same hole beside them."""
+
+    @staticmethod
+    def _gap(*delivered):
+        return pl.promise_gap([{"promise": str(i), "backed_by_structure": False, "delivered_fraction": d, "outlet": "x"}
+                               for i, d in enumerate(delivered)])
+
+    def test_rejected_value_is_whole_and_keeps_its_type(self):
+        for bad in (1.5, "a" * 51, 10 ** 400, [1, 2], True):
+            r = self._gap(bad)
+            self.assertEqual((type(r["rejected"][0]["value"]), r["rejected"][0]["value"]), (type(bad), bad))
+            self.assertIn(repr(bad), r["void"][0])
+        big = self._gap(10 ** 5000)  # past Python's print limit: text, but every digit is there
+        self.assertEqual(int(big["rejected"][0]["value"], 16), 10 ** 5000)
+
+    def test_a_gap_that_is_there_never_reads_zero(self):
+        for d, gap in ((0.9995, 0.0005), (0.9985, 0.0015), (0.99999, 0.00001), (1, 0.0)):
+            r = self._gap(d)
+            self.assertEqual((r["gap_units"], r["gap_units_is"]), (gap, "complete"), d)
+        self.assertEqual((self._gap(0.9991, None)["gap_units"], self._gap(1, None)["gap_units"]), (0.0009, 0.0))
+
+    def test_other_small_results_do_not_read_zero(self):
+        import coupling_checks as cc
+        import scene_scan as ss
+        self.assertEqual(sm.time_constant(1, 1.001)["verdict"], "SLACK 0.001 years")
+        self.assertEqual(cc.capacity(1000, 0.4, None)["fraction"], 0.0004)
+        self.assertEqual((cc.capacity(1000, 0, None)["fraction"], cc.capacity(800, 100, None)["fraction"]), (0.0, 0.125))
+        line = ss.mandate_overlay([{"variable": "v", "rate": 1000, "current": 0}], [{"id": "R", "variable": "v", "limit": 1}])
+        self.assertIn("in about 0.001 ", line[0]["line"])
+
+    def test_interval_is_a_usable_number_or_void(self):
+        import coupling_checks as cc
+        from datetime import date
+        day = lambda i: cc.label_revision("x", date(2026, 1, 1), date(2025, 1, 1), i, date(2026, 1, 2))["flags"]
+        for bad in (True, float("nan"), 10 ** 400, "30", -5, [30]):
+            self.assertTrue(day(bad)[0].startswith("VOID: interval_days"), bad)
+        self.assertEqual((day(30), day(0)), (["CURRENT"], ["OUT_OF_INTERVAL: past its recheck interval"]))
+
+    def test_a_level_is_a_number_on_the_ladder(self):
+        for bad in ({"level": True}, {"level": []}, {"level": 10 ** 400}, {"level": 0}, {"cost": []}, {"cost": True}):
+            r = sm.rank_moves([{"move": "m", "level": 5, "cost": "low", **bad}])
+            self.assertEqual((r["ranked"], r["void"]), ([], ["m"]), bad)
+
+    def test_probability_and_dates_through_the_combinator(self):
+        for bad in (True, "0.5", float("nan"), 10 ** 400, 1.5):
+            with self.assertRaises(ValueError):
+                tr.branch("p", probability=bad)
+        r = cb.run({"label_revision": {"label": "x", "label_revised": "soon"}})
+        self.assertTrue(r["errors"]["label_revision"].startswith("VOID"))
 
 
 if __name__ == "__main__":

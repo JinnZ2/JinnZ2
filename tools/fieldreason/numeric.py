@@ -12,12 +12,30 @@ BIGGEST = 1e300  # headroom, so a sum or difference of two accepted numbers stay
 
 
 def show(v) -> str:
-    """The raw value as text for a VOID line, cut short. Never raises (repr of a very long int does)."""
+    """The raw value as text for a VOID line, whole: a line cut short loses what was given (Vibe WO-REVIEW981 note 7).
+    Never raises: repr of a very long int does, so that one is written in hex, which has no length limit."""
     try:
-        s = repr(v)
+        return repr(v)
     except (ValueError, RecursionError):
-        s = f"<{type(v).__name__}, too long to print>"
-    return s if len(s) <= 40 else s[:28] + f"...({len(s)} characters)"
+        return hex(v) if isinstance(v, int) else f"<{type(v).__name__}, cannot be printed>"
+
+
+def given(v):
+    """v itself, for a "rejected" list. Only an int too long to print is turned into text (hex, whole), so that the
+    result can still be written out as JSON."""
+    try:
+        repr(v)
+    except ValueError:
+        return show(v)
+    except RecursionError:
+        pass
+    return v
+
+
+def shown(x, places: int = 3) -> float:
+    """x rounded for reading. A value that is not zero never reads as zero: it keeps 3 significant digits instead."""
+    r = round(x, places)
+    return r if r or not x else float(f"{x:.3g}")
 
 
 def problem(v) -> Optional[str]:

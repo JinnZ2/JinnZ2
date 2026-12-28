@@ -238,7 +238,7 @@ def mandate_overlay(trends: List[dict], requirements: List[dict]) -> List[dict]:
             if eta is not None and nu.problem(eta):
                 msg = f"{rq['id']}: the rate on {t['variable']} is too small to give a crossing time"
             elif eta is not None and eta > 0:
-                eta = round(eta, 2)
+                eta = nu.shown(eta, 2)
                 msg = (f"possible future conflict with {rq['id']} if the trend holds: reaches {lim} {rq.get('unit', '')}"
                        f" in about {eta} {t.get('rate_per', 'time units')}")
             elif rate == 0 and cur is not None:
@@ -264,7 +264,7 @@ def scan(scene: dict, requirements: Optional[List[dict]] = None) -> dict:
                       t.get("energy_base"), t.get("precedent"), t.get("probability"),
                       t.get("probability_by"), t.get("depends_on"))
         trends.append({**b, "component": t.get("component"), "variable": t.get("variable"),
-                       "rate": t.get("rate", VOID) if t.get("rate") is not None else VOID})
+                       "rate": nu.given(t["rate"]) if t.get("rate") is not None else VOID})
     op = operator_read(scene)
     return {"scene": scene.get("scene", VOID), "source": scene.get("source", VOID),
             "environment": scene.get("environment", VOID), "problems": validate_scene(scene),

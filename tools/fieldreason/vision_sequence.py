@@ -117,7 +117,10 @@ def run_capture(capture: dict) -> dict:
                                 "kind": KIND_MAP.get(d.get("label"), VOID),
                                 "box": d.get("box", VOID), "detect_score": d.get("score", VOID),
                                 "detect_model": _model(st["S1"])}
-    roll = capture.get("camera_roll_deg")
+    raw_roll, rejected = capture.get("camera_roll_deg"), []
+    roll = nu.number(raw_roll)
+    if raw_roll is not None and roll is None:  # 10**400 raised, NaN and true gave a lean (Vibe WO-REVIEW981 note 7)
+        rejected.append({"field": "camera_roll_deg", "value": nu.given(raw_roll), "why": nu.problem(raw_roll)})
     if "S2" in ran:
         for m in st["S2"].get("masks", []):
             p = parts.get(m["part"])
@@ -145,22 +148,25 @@ def run_capture(capture: dict) -> dict:
                 parts[lb["part"]]["vlm_words"] = {"kind": lb.get("kind", VOID), "material": lb.get("material", VOID),
                                                   "model": _model(st["S5"]), "weight": "low (words, not measurement)"}
     return {"date": capture.get("date", VOID), "camera_roll_deg": VOID if roll is None else roll,
-            "stage_log": log, "parts": parts}
+            "rejected": rejected, "stage_log": log, "parts": parts}
 
 
 def match_rates(a: dict, b: dict) -> List[dict]:
     """Same part across two captures (S4 similarity) -> lean change per year. Unmatched or unknown -> VOID, with the
     reason in note. Every part of either capture gets a row: a part that is gone from one capture is itself something
     to look at, not something to drop (Vibe WO-REVIEW-FR5, PR 988). a and b are places in the call, not times: which
-    capture is earlier is said only when both dates show it (GPT WO-REVIEW981 note 6)."""
+    capture is earlier is said only when both dates show it (GPT WO-REVIEW981 note 6), and the rate always runs from the
+    earlier date to the later one, whichever was given first (Vibe WO-REVIEW981 note 7)."""
     out = []
-    da, db = _day(a), _day(b)
+    da, db, na, nb = _day(a), _day(b), "a", "b"
+    if da and db and db < da:
+        a, b, da, db, na, nb = b, a, db, da, nb, na
     days = (db - da).days if da and db else None
 
     def only_in(name: str, day: Optional[date]) -> str:
         if not days:
             return f"only in capture {name} (date {day or VOID}): no match, no rate; the dates don't show which capture came first"
-        when = "earlier" if (name == "a") == (days > 0) else "later"
+        when = "earlier" if name == na else "later"
         return f"only in the {when} capture ({name}, {day}): no match, no rate"
 
     for pid in list(b["parts"]) + [p for p in a["parts"] if p not in b["parts"]]:
@@ -169,21 +175,24 @@ def match_rates(a: dict, b: dict) -> List[dict]:
         lean_a, lean_b = (nu.number((p or {}).get("lean_deg")) for p in (pa, pb))
         row = {"part": pid, "similarity": VOID if sim is None else round(sim, 3), "rate_deg_per_year": VOID}
         if pa is None or pb is None:
-            row["note"] = only_in("b", db) if pa is None else only_in("a", da)
+            row["note"] = only_in(nb, db) if pa is None else only_in(na, da)
         elif sim is None:
             row["note"] = "no usable S4 features for both captures: match unknown"
         elif sim < MATCH_MIN:
             row["note"] = "below match floor: may not be the same part"
         elif days is None:
             row["note"] = "a capture date is missing or unreadable: no rate"
-        elif days <= 0:
-            row["note"] = ("same date on both captures: no rate" if days == 0 else
-                           "capture b is dated before capture a: no rate; give the earlier capture first")
+        elif days == 0:
+            row["note"] = "same date on both captures: no rate"
         elif lean_a is None or lean_b is None:
             row["note"] = "lean not measured in both captures: no rate"
         else:
-            row["rate_deg_per_year"] = round((lean_b - lean_a) / (days / 365.25), 3)
-            row["from"], row["to"] = lean_a, lean_b
+            rate = (lean_b - lean_a) / (days / 365.25)
+            if nu.problem(rate):  # the result has the same ceiling as the inputs
+                row["note"] = f"rate {nu.problem(rate)}: no rate"
+            else:
+                row["rate_deg_per_year"] = nu.shown(rate)
+                row["from"], row["to"] = lean_a, lean_b
         out.append(row)
     return out
 

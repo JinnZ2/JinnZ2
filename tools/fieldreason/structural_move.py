@@ -48,17 +48,23 @@ COST = {"low": 0, "medium": 1, "high": 2}
 STRUCTURAL = {10, 9, 8, 7, 6}
 
 
+def _placed(c: dict) -> bool:
+    """A level on the ladder and a known cost. true is not level 1, and a list is no level (Vibe WO-REVIEW981 note 7)."""
+    return (nu.problem(c.get("level")) is None and c["level"] in MEADOWS
+            and isinstance(c.get("cost"), str) and c["cost"] in COST)
+
+
 def rank_moves(candidates: List[dict]) -> dict:
     """candidates in the order proposed: [{move, level: 1..12|None, cost: low|medium|high|None,
     removes_hazard_at_source: bool|None}]"""
-    void = [c["move"] for c in candidates if c.get("level") not in MEADOWS or c.get("cost") not in COST]
-    known = [c for c in candidates if c.get("level") in MEADOWS and c.get("cost") in COST]
+    void = [c["move"] for c in candidates if not _placed(c)]
+    known = [c for c in candidates if _placed(c)]
     ranked = sorted(known, key=lambda c: (c["level"], COST[c["cost"]]))
     flags = []
     first = candidates[0] if candidates else None
     # from ranked, not from proposal order: "first" here means highest leverage (Vibe WO-REVIEW-FR5, PR 983)
     small = [c for c in ranked if c["level"] in STRUCTURAL and c["cost"] == "low"]
-    if first and first.get("level") in (12, 11) and small:
+    if first and nu.number(first.get("level")) in (12, 11) and small:
         flags.append("PROGRAM_FIRST: the first proposal pushes on numbers while a low-cost structural move exists: "
                      + small[0]["move"])
     for c in known:
@@ -81,7 +87,7 @@ def time_constant(transfer_years: Optional[float], window_years: Optional[float]
     if transfer_years >= window_years:
         v = "WINDOW_CLOSING: transfer takes as long as the window left; start date is the lever"
     else:
-        v = f"SLACK {round(window_years - transfer_years, 2)} years"
+        v = f"SLACK {nu.shown(window_years - transfer_years, 2)} years"
     return {"transfer_years": transfer_years, "window_years": window_years, "verdict": v}
 
 

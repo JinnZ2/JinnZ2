@@ -23,7 +23,6 @@ RULE (DERIVED)
 usage:  python3 promise_load.py    worked cases
 """
 import json
-import math
 from fractions import Fraction
 from typing import List, Optional
 
@@ -61,11 +60,11 @@ def promise_gap(promises: List[dict]) -> dict:
         b, d = p.get("backed_by_structure"), p.get("delivered_fraction")
         if d is not None and _fraction_problem(d):  # Gemini WO-REVIEW981 note 4: 1.5 gave gap -0.5, "complete"
             void.append(f"'{p['promise']}': delivered_fraction {_fraction_problem(d)}")
-            rejected.append({"promise": p["promise"], "field": "delivered_fraction", "value": nu.show(d)})
+            rejected.append({"promise": p["promise"], "field": "delivered_fraction", "value": nu.given(d)})
             d = None
         if b is not None and not isinstance(b, bool):  # "VOID" or text used to pass as backed
             void.append(f"'{p['promise']}': backed_by_structure is not True or False: {nu.show(b)}")
-            rejected.append({"promise": p["promise"], "field": "backed_by_structure", "value": nu.show(b)})
+            rejected.append({"promise": p["promise"], "field": "backed_by_structure", "value": nu.given(b)})
             b = None
         if b is None:
             void.append(f"'{p['promise']}': is structural work behind it?")
@@ -84,12 +83,13 @@ def promise_gap(promises: List[dict]) -> dict:
             void.append(f"'{p['promise']}': where is the unmet pressure going?")
     v = ("UNBACKED_LOAD: each unbacked promise widens the gap; pressure goes somewhere"
          if unbacked else (VOID if void else "BACKED"))
-    # a floor is rounded down: 0.4996 shown as 0.5 would claim more than is known (GPT WO-REVIEW981 note 5)
-    shown = math.floor(load * 1000) / 1000 if unknown else float(round(load, 3))
+    # The exact sum, not rounded: 0.4996 shown as 0.5 claimed more than is known (GPT WO-REVIEW981 note 5), and 0.0005
+    # shown as 0.0 hid a gap that is there (Vibe WO-REVIEW981 note 7).
+    shown = float(load)
     return {"verdict": v, "unbacked": unbacked, "gap_units": shown,
             "gap_units_is": "floor" if unknown else "complete", "gap_unknown": unknown, "void": void,
-            "rejected": rejected,  # raw values kept, so a unit error or a surplus can be reconciled
-            "note": "gap_units shown to 3 places, a floor rounded down; it is the sum of undelivered fractions of unbacked promises with known delivery; a count, "
+            "rejected": rejected,  # the values as given, not as text, so a unit error or a surplus can be reconciled
+            "note": "gap_units is the exact sum, not rounded: the sum of undelivered fractions of unbacked promises with known delivery; a count, "
                     "not a forecast; promises with unknown delivery or unknown backing (not fully delivered) "
                     "are listed in gap_unknown, not guessed, and make gap_units a floor"}
 
