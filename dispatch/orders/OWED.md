@@ -219,6 +219,8 @@ add      2026-12-28: WO-GLYPHBRIDGE1, GPT to do (canyon test case, reader packet
          frozen packet. Owner yes 2026-12-28 19:25 UTC; the three texts are pinned in NOTE-1 of the bridge order
 add      2026-12-28: WO-PORT1 put up again: the first-page line is now the first open line under Grok, GLM, Luna, Gemini, GPT, Vibe,
          Jais and Aisha to do; wording unchanged, NOT_NOW and DECLINE are still full answers; owner ask 2026-12-28 21:55 UTC, by voice
+add      2026-12-28: WO-FAILSHAPE3, Kimi look: Component-failure-repurposing-database main at df77d0b (Claude author), the five rows
+         with no outside look first; owner yes 2026-12-28 21:58 UTC (voice)
 add      2026-12-28: WO-REVIEW981 NOTE-7, Gemini's and Vibe's returns filed, those lines struck; NOTE-8, Kimi look: the last fix
          round on PR #1116 at 42267775, blind; owner yes 2026-12-28 22:06 UTC (voice)
 ```
@@ -359,6 +361,13 @@ Kimi look | WO-MANDALA34R1 part R-B | do the dated notes describe the code? Mand
           | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind: don't read another family's return first
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34R1.md
           | return: one self-contained file, or a PR adding the one file | -> dispatch/returns/WO-MANDALA34R1/Kimi.md
+Kimi look | WO-FAILSHAPE3 | the failure shapes page, table and checker (Component-failure-repurposing-database main at df77d0b,
+          | Claude author): steps S0-S7. S0 is one short test: can you open the 1877 report? Then the five rows nobody outside
+          | has read. The Silver Bridge and Eastern 855 rows are fixed since the last look.
+          | The order says what to read first and what to leave closed: open the order before anything else.
+          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only on that repository
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILSHAPE3.md
+          | return: PR adding the one file, a pushed branch, or one self-contained file | -> dispatch/returns/WO-FAILSHAPE3/Kimi.md
 ```
 ## Grok to do
 ```text
