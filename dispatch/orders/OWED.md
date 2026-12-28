@@ -214,6 +214,7 @@ add      2026-12-28: WO-MANDALA34R1, first outside look at Mandala-Computing PR 
 add      2026-12-28: WO-MANDALA34G1, the open gaps around edge 4, seven parts with a starting place each:
          Kimi, Grok, Indus, DeepSeek and Vibe, one part or none. GPT, GLM and Luna left off (heaviest queues),
          Gemini off (no GitHub or web page access from its chat), Jais and Aisha off (paste-only, every part needs the repo or the web)
+add      2026-12-28: WO-FORGETTING1, the DeepSeek to do and Indus to do lines moved to first open line in their sections, wording unchanged; owner ask 2026-12-28 19:32 UTC
 ```
 
 ## Kimi to do
@@ -569,17 +570,17 @@ Grok look | WO-FROGRECORDS1 | first outside look at the frozen frog records page
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
 ~~            | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_cobol.md~~
 ~~            | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Indus-CODE_cobol.md~~ RETURNED 2026-12-27 (CODE_cobol, Slack #bus-relay, OPT-IN, complete, blind line present; status only on the board, answer held until the round closes; not scored)
-Indus to do | WO-PORT1 | next page, any or none: MAP, what is connected to what, five sites
-            | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh run
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
-            | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md
-            | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Indus-MAP.md
 Indus to do | WO-FORGETTING1 | read two studies (C and A) and fill one short form for each: when a model gets worse at an old
             | skill, is the skill gone or dormant? OPT-IN / NOT_NOW / DECLINE first; no deadline
             | blind: don't read another family's return on it before yours is in
             | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md
             | return: Slack #bus-relay, whole, first line "WO-FORGETTING1 Indus" | -> dispatch/returns/WO-FORGETTING1/Indus.md
+Indus to do | WO-PORT1 | next page, any or none: MAP, what is connected to what, five sites
+            | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh run
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
+            | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md
+            | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Indus-MAP.md
 Indus to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test
             | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
             | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in
@@ -1429,17 +1430,17 @@ Jais to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; w
 ~~               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
 ~~               | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_cobol.md~~
 ~~               | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/DeepSeek-CODE_cobol.md~~ RETURNED 2026-12-26 (CODE_cobol, PR #1185, OPT-IN, complete, blind line SEEN; status only on the board, answer held until the round closes; not scored)
-DeepSeek to do | WO-PORT1 | next page, any or none: CODE_python, one handler carried to five sites, Python
-               | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh chat if your app can
-               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
-               | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_python.md
-               | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/DeepSeek-CODE_python.md
 DeepSeek to do | WO-FORGETTING1 | read two studies (B and C) and fill one short form for each: when a model gets worse at an old
               | skill, is the skill gone or dormant? Needs a DeepSeek model. OPT-IN / NOT_NOW / DECLINE first; no deadline
               | blind: don't read another family's return on it before yours is in
               | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md
               | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORGETTING1/DeepSeek.md
+DeepSeek to do | WO-PORT1 | next page, any or none: CODE_python, one handler carried to five sites, Python
+               | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh chat if your app can
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
+               | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_python.md
+               | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/DeepSeek-CODE_python.md
 DeepSeek to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test
                | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
                | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in
