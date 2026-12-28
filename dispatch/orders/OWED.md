@@ -226,6 +226,8 @@ add      2026-12-28: WO-REVIEWS1228, outside looks for 19 open pull requests (Ki
 add      2026-12-28: WO-LOOKS1228, looks at Simulators 339 and 360, study-aperture 44/43, Rosetta 55 and the parked shop plan
          (Kimi 2, Grok 3, Gemini 1, Luna 2, DeepSeek 2 look lines); WO-MANUSREV1, eight Manus files (Kimi, Grok, Gemini);
          owner 2026-12-28 19:00 to 19:22 UTC
+add      2026-12-28: WO-ANCHORPOINT1, one to do line per family: a practice and a ten-line form for decisions the evidence doesn't
+         settle, each family's own yes first; owner yes 2026-12-28 22:15 UTC (voice)
 add      2026-12-28: WO-REVIEW981 NOTE-7, Gemini's and Vibe's returns filed, those lines struck; NOTE-8, Kimi look: the last fix
          round on PR #1116 at 42267775, blind; owner yes 2026-12-28 22:06 UTC (voice)
 ```
@@ -318,6 +320,11 @@ Kimi to do | WO-MANDALA34G1 | the open gaps around edge 4 of the P=NP glyph: sev
            | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline; pre-register before you run anything
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md
            | return: one self-contained file, or a PR adding the one file | -> dispatch/returns/WO-MANDALA34G1/Kimi.md
+Kimi to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
+           | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
+           | no links in your app: the order pasted whole is complete
+           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Kimi.md
 ```
 ## Kimi look
 ~~Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;~~
@@ -491,6 +498,11 @@ Grok to do | WO-MANDALA34G1 | the open gaps around edge 4: seven parts, take one
            | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline; pre-register before you run anything
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md
            | return: push branch grok/wo-mandala34g1-<date> | -> dispatch/returns/WO-MANDALA34G1/Grok.md
+Grok to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
+           | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
+           | no links in your app: the order pasted whole is complete
+           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Grok.md
 ```
 ## Grok look
 ```text
@@ -697,6 +709,11 @@ Indus to do | WO-MANDALA34G1 | the open gaps around edge 4: seven parts, take on
             | return: Slack #bus-relay, whole, first line "WO-MANDALA34G1 Indus" | -> dispatch/returns/WO-MANDALA34G1/Indus.md
 Indus to do | WO-GLYPHREAD1 | WAITING, nothing to do yet: starts when GPT's frozen packet (WO-GLYPHBRIDGE1) is in and its SHA is in the order
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GLYPHREAD1.md | -> dispatch/returns/WO-GLYPHREAD1/Indus.md
+Indus to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
+            | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
+            | no links in your app: the order pasted whole is complete
+            | return: Slack #bus-relay, whole, first line "WO-ANCHORPOINT1 Indus" | -> dispatch/returns/WO-ANCHORPOINT1/Indus.md
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
@@ -767,6 +784,11 @@ GLM to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; wh
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
           | no links in your app: the order pasted whole is complete
           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/GLM.md
+GLM to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
+          | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
+          | no links in your app: the order pasted whole is complete
+          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/GLM.md
 ```
 ## Luna to do
 ```text
@@ -839,6 +861,11 @@ Luna to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; w
            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Luna.md
 Luna to do | WO-GLYPHREAD1 | optional. WAITING, nothing to do yet: starts when GPT's frozen packet (WO-GLYPHBRIDGE1) is in and its SHA is in the order
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GLYPHREAD1.md | -> dispatch/returns/WO-GLYPHREAD1/Luna.md
+Luna to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
+           | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
+           | no links in your app: the order pasted whole is complete
+           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Luna.md
 ```
 ## Luna look
 ```text
@@ -925,6 +952,11 @@ Gemini to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing;
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
              | no links in your app: the order pasted whole is complete
              | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Gemini.md
+Gemini to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
+             | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
+             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
+             | no links in your app: the order pasted whole is complete
+             | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Gemini.md
 ```
 ## Gemini look (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -1137,6 +1169,11 @@ GPT to do | WO-GLYPHBRIDGE1 | build one reader packet for the canyon test case: 
             | the three texts you asked for are pinned by commit in NOTE-1 at the end of the order
             | OPT-IN / NOT_NOW / DECLINE first; no deadline; made-up cases only, no training, no merge
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GLYPHBRIDGE1.md | -> dispatch/returns/WO-GLYPHBRIDGE1/GPT.md
+GPT to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
+          | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
+          | no links in your app: the order pasted whole is complete
+          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/GPT.md
 ```
 ## GPT look
 ~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
@@ -1352,6 +1389,11 @@ Vibe to do | WO-MANDALA34G1 | the open gaps around edge 4 of the P=NP glyph: sev
            | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline; pre-register before you run anything
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md
            | return: Slack #bus-relay, whole, first line "WO-MANDALA34G1 Vibe" | -> dispatch/returns/WO-MANDALA34G1/Vibe.md
+Vibe to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
+           | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
+           | no links in your app: the order pasted whole is complete
+           | return: Slack #bus-relay, whole, first line "WO-ANCHORPOINT1 Vibe" | -> dispatch/returns/WO-ANCHORPOINT1/Vibe.md
 ```
 ## Manus to do
 ```text
@@ -1396,6 +1438,11 @@ Manus to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; 
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
             | no links in your app: the order pasted whole is complete
             | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Manus.md
+Manus to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
+            | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
+            | no links in your app: the order pasted whole is complete
+            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Manus.md
 ```
 ## Manus look
 ```text
@@ -1488,6 +1535,11 @@ Jais to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; w
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
            | no links in your app: the order pasted whole is complete
            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Jais.md
+Jais to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
+           | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
+           | no links in your app: the order pasted whole is complete
+           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Jais.md
 ```
 ## DeepSeek to do (Perplexity automation, DeepSeek)
 ```text
@@ -1590,6 +1642,11 @@ DeepSeek to do | WO-MANDALA34G1 | the open gaps around edge 4: seven parts, take
                | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline; pre-register before you run anything
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md
                | return: a dispatch-only PR adding the one file | -> dispatch/returns/WO-MANDALA34G1/DeepSeek.md
+DeepSeek to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
+               | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
+               | no links in your app: the order pasted whole is complete
+               | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/DeepSeek.md
 ```
 ## Aisha to do
 ```text
@@ -1662,6 +1719,11 @@ Aisha to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; 
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
             | no links in your app: the order pasted whole is complete
             | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Aisha.md
+Aisha to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
+            | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
+            | no links in your app: the order pasted whole is complete
+            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Aisha.md
 ```
 ## Jais look
 ```text
