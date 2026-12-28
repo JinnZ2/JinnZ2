@@ -1,0 +1,37 @@
+{
+  "unit_id": "r1-04",
+  "rows": [
+    {
+      "repo": "JinnZ2/Geometric-manifold-",
+      "pr": 40,
+      "state_reviewed": "NEEDS_USER remains NEEDS_USER; current OPEN, non-draft, no merge ordered; reader completion is not readiness or approval.",
+      "head_sha": "9362db87ea70b4fd61c73588d787a1396326ccb8",
+      "base_sha": "a440c1205a9b59a9ddc1cb7fa8fff06da1eb777b",
+      "changes": "Adds seven hash-pinned Markdown source records: original/re-fetch HF observations, GPT-review response, original and regenerated PC responses, Kimi's spec review, and Claude's check; no existing file changed.",
+      "depends_on": "Semantic source context from #39's packet and #38's spec/matrix; #38 section 13 also cites this review/check. Not Git-stacked. The register's #23 citation dependency is unconfirmed; #23 already merged at 601a48c2cc2407af6f5dad3a0189b49c87e4a9b4.",
+      "paired_pr": "None; #39 and #38 are distinct companions, not mirrors.",
+      "owner_decision": "Authorize filing the seven records as-is while preserving canonical/regenerated differences, or continue the no-merge hold? Identify the exact #23 citation intended by the register.",
+      "newer_supersedes": "Scoped no confirmed superseder of this filing on live main 82b5e1ee2012eab3c56b2438f292343e52c38d09 or inspected newer PRs #41/#42/#66/#67/#68. #38 section 13 adopts recommendations, not replacement source records.",
+      "evidence_urls": [
+        "https://github.com/JinnZ2/Geometric-manifold-/pull/40",
+        "https://github.com/JinnZ2/Geometric-manifold-/commit/9362db87ea70b4fd61c73588d787a1396326ccb8",
+        "https://github.com/JinnZ2/Geometric-manifold-/commit/a440c1205a9b59a9ddc1cb7fa8fff06da1eb777b",
+        "https://github.com/JinnZ2/Geometric-manifold-/commit/82b5e1ee2012eab3c56b2438f292343e52c38d09",
+        "https://github.com/JinnZ2/Geometric-manifold-/compare/a440c1205a9b59a9ddc1cb7fa8fff06da1eb777b...82b5e1ee2012eab3c56b2438f292343e52c38d09",
+        "https://github.com/JinnZ2/Geometric-manifold-/pull/39",
+        "https://github.com/JinnZ2/Geometric-manifold-/pull/38",
+        "https://github.com/JinnZ2/Geometric-manifold-/pull/23",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/3caa44903d602e264d945e6647a1f97e42185d46/docs/research/deviations/PLANTED_DEFECT_SPEC.md",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/def7d48973d61cc5002651f2be62b055ea78aee5/docs/research/tool-selection-vs-deepening/kimi_2026-11-20/NOURISHMENT.md",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/9362db87ea70b4fd61c73588d787a1396326ccb8/docs/research/review2-harness-run/REVIEW_RESPONSE_2026-11-21_perplexity_kimi.md",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/9362db87ea70b4fd61c73588d787a1396326ccb8/docs/research/review2-harness-run/REVIEW_RESPONSE_2026-11-21_perplexity_kimi_REGEN.md",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/9362db87ea70b4fd61c73588d787a1396326ccb8/docs/research/review2-harness-run/CHECK_2026-11-21_chat-claude_on_kimi_delivery.md",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/82b5e1ee2012eab3c56b2438f292343e52c38d09/experiments/results/EXP-SDM-03/results.md",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/82b5e1ee2012eab3c56b2438f292343e52c38d09/audit/number-provenance-2026-12-01/README.md"
+      ]
+    }
+  ],
+  "report_path": "/home/ubuntu/wo_2026_12_02/items/r1-04/REPORT.md",
+  "results_path": "/home/ubuntu/wo_2026_12_02/items/r1-04/RESULT.json",
+  "notes": "Read-only completion; no GitHub or tracked-repository changes. Model: unknown. Session: https://manus.im/app/7CHpscabHrc1asY69WMNwg. Rechecked approximately 2026-12-02T17:22Z. base_sha preserves the current original PR REST base.sha and GraphQL baseRefOid a440c1205a9b59a9ddc1cb7fa8fff06da1eb777b; independently queried live main and origin/main are 82b5e1ee2012eab3c56b2438f292343e52c38d09, 12 commits ahead. Both values are retained explicitly. Seven frozen GitHub file hashes match the PR body; original zip not independently available. #39 head def7d48973d61cc5002651f2be62b055ea78aee5 and #38 head 3caa44903d602e264d945e6647a1f97e42185d46 are distinct semantic companions with zero exact changed-path overlap. #38 section 13 already cites and adopts #40 review recommendations; the claimed #23 dependency was not located, and #23 is merged. Shared preflight returned HOLD for 12-commit lag and missing six provenance trailers on all three original commits, plus a branch-naming note; nothing repaired. Scientific claims and hosted model identities were not reverified. Evidence saved under the assigned evidence directory; clean distinct clone at geometric-manifold-readonly/. NEEDS_USER remains undecided."
+}

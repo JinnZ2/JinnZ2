@@ -1,0 +1,1273 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "REVIEW.md",
+  "line": 341,
+  "match": "80%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 129,
+  "match": "46%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 140,
+  "match": "36%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 147,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 149,
+  "match": "19.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 149,
+  "match": "21.4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 149,
+  "match": "65.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 150,
+  "match": "10.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 150,
+  "match": "12.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 150,
+  "match": "64.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 151,
+  "match": "3.4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 151,
+  "match": "4.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 151,
+  "match": "58.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 152,
+  "match": "0.4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 152,
+  "match": "0.7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 152,
+  "match": "38.8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 153,
+  "match": "0.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 153,
+  "match": "0.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 153,
+  "match": "4.8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 235,
+  "match": "score (0.80",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 238,
+  "match": "53.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 254,
+  "match": "53.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 254,
+  "match": "3.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 255,
+  "match": "confidence spread (sd) | 0.032",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 307,
+  "match": "93%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/hypothesis_engine.md",
+  "line": 307,
+  "match": "88%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/notes/02_ai_training.md",
+  "line": 22,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/notes/02_ai_training.md",
+  "line": 40,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/notes/04_neural_architecture.md",
+  "line": 40,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/notes/01_newest_hypotheses.md",
+  "line": 26,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/notes/03_transformer_design.md",
+  "line": 33,
+  "match": "93%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/notes/03_transformer_design.md",
+  "line": 39,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "design/notes/03_transformer_design.md",
+  "line": 39,
+  "match": "6\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/hidden-variable-detection-causal-discovery-from-residuals.md",
+  "line": 3,
+  "match": "confidence 0.49",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/calibration-and-falsifiability-of-llm-agents.md",
+  "line": 3,
+  "match": "confidence 0.45",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/requisite-variety-and-cybernetic-regulation.md",
+  "line": 3,
+  "match": "confidence 0.47",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/causal-states-and-statistical-complexity.md",
+  "line": 3,
+  "match": "confidence 0.60",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 79,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 122,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 144,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 166,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 188,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 228,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 250,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 272,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 294,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 316,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 338,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 360,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 382,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 404,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 426,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 448,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 470,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 492,
+  "match": "1\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 514,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 529,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 544,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 559,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 574,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 589,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 604,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 619,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 634,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 649,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 664,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 679,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 694,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 709,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 724,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 739,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 754,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 769,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 784,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 799,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 814,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 829,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 844,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 1157,
+  "match": "1\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 1179,
+  "match": "1\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 1201,
+  "match": "1\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypotheses/RESEARCH_GAPS.md",
+  "line": 1223,
+  "match": "1\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/hidden-variable-detection-causal-discovery-from-residuals.md",
+  "line": 14,
+  "match": "confidence 0.49",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/calibration-and-falsifiability-of-llm-agents.md",
+  "line": 16,
+  "match": "confidence 0.45",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/calibration-and-falsifiability-of-llm-agents.md",
+  "line": 389,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/calibration-and-falsifiability-of-llm-agents.md",
+  "line": 392,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/calibration-and-falsifiability-of-llm-agents.md",
+  "line": 396,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/calibration-and-falsifiability-of-llm-agents.md",
+  "line": 459,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/calibration-and-falsifiability-of-llm-agents.md",
+  "line": 461,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/requisite-variety-and-cybernetic-regulation.md",
+  "line": 14,
+  "match": "confidence 0.47",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/requisite-variety-and-cybernetic-regulation.md",
+  "line": 190,
+  "match": "28%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/requisite-variety-and-cybernetic-regulation.md",
+  "line": 190,
+  "match": "52%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/causal-states-and-statistical-complexity.md",
+  "line": 14,
+  "match": "confidence 0.60",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/shutdown-resistance-self-preservation-and-ai-consciousness-claims.md",
+  "line": 53,
+  "match": "38.73%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/shutdown-resistance-self-preservation-and-ai-consciousness-claims.md",
+  "line": 53,
+  "match": "5.92%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/shutdown-resistance-self-preservation-and-ai-consciousness-claims.md",
+  "line": 53,
+  "match": "1.21%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/shutdown-resistance-self-preservation-and-ai-consciousness-claims.md",
+  "line": 139,
+  "match": "4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/shutdown-resistance-self-preservation-and-ai-consciousness-claims.md",
+  "line": 145,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/shutdown-resistance-self-preservation-and-ai-consciousness-claims.md",
+  "line": 148,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-suleyman-model-welfare.md",
+  "line": 17,
+  "match": "97%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/REVIEW.md",
+  "line": 131,
+  "match": "96%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/REVIEW.md",
+  "line": 132,
+  "match": "79%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/REVIEW.md",
+  "line": 132,
+  "match": "7%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_results_didnt_go_our_way.md",
+  "line": 59,
+  "match": "80%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_results_didnt_go_our_way.md",
+  "line": 61,
+  "match": "80%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_results_didnt_go_our_way.md",
+  "line": 69,
+  "match": "70%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_results_didnt_go_our_way.md",
+  "line": 71,
+  "match": "70%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_results_didnt_go_our_way.md",
+  "line": 90,
+  "match": "80%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_results_didnt_go_our_way.md",
+  "line": 91,
+  "match": "60%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_results_didnt_go_our_way.md",
+  "line": 95,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_results_didnt_go_our_way.md",
+  "line": 112,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_results_didnt_go_our_way.md",
+  "line": 113,
+  "match": "20.8%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_results_didnt_go_our_way.md",
+  "line": 121,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_falsification.md",
+  "line": 96,
+  "match": "91.7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_falsification.md",
+  "line": 98,
+  "match": "55.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_falsification.md",
+  "line": 98,
+  "match": "0.48x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_falsification.md",
+  "line": 149,
+  "match": "6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_falsification.md",
+  "line": 150,
+  "match": "23%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_readme.md",
+  "line": 11,
+  "match": "1.5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_readme.md",
+  "line": 47,
+  "match": "77%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_readme.md",
+  "line": 47,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_readme.md",
+  "line": 75,
+  "match": "77%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_readme.md",
+  "line": 128,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_readme.md",
+  "line": 128,
+  "match": "77%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_errata.md",
+  "line": 109,
+  "match": "5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_v1.md",
+  "line": 24,
+  "match": "77%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_v1.md",
+  "line": 24,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_v1.md",
+  "line": 81,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_v1.md",
+  "line": 82,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_v1.md",
+  "line": 96,
+  "match": "89%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_v1.md",
+  "line": 141,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_v1.md",
+  "line": 294,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_v1.md",
+  "line": 398,
+  "match": "77%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_v1.md",
+  "line": 505,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_v1.md",
+  "line": 517,
+  "match": "12x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_v1.md",
+  "line": 542,
+  "match": "77%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/evidence-audits/2026-11-29-kimi-okc-fear-of-death/original/research_sources/nd_v1.md",
+  "line": 546,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/results/README.md",
+  "line": 19,
+  "match": "23%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/results/README.md",
+  "line": 22,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/results/EXP-HVD-04/RESULTS.md",
+  "line": 34,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/results/EXP-HVD-04/RESULTS.md",
+  "line": 34,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/results/EXP-HVD-04/RESULTS.md",
+  "line": 50,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/results/EXP-HVD-04/RESULTS.md",
+  "line": 50,
+  "match": "20%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/results/EXP-HVD-04/RESULTS.md",
+  "line": 63,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/results/EXP-RVC-05/RESULTS.md",
+  "line": 29,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/results/EXP-RVC-05/RESULTS.md",
+  "line": 31,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/results/EXP-RVC-05/RESULTS.md",
+  "line": 61,
+  "match": "80%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/results/EXP-RVC-05/RESULTS.md",
+  "line": 62,
+  "match": "23%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/results/EXP-RVC-05/RESULTS.md",
+  "line": 62,
+  "match": "10%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/results/EXP-RVC-05/RESULTS.md",
+  "line": 62,
+  "match": "54%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/results/EXP-RVC-05/RESULTS.md",
+  "line": 63,
+  "match": "80%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/results/EXP-RVC-02/RESULTS.md",
+  "line": 32,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/results/EXP-RVC-02/RESULTS.md",
+  "line": 32,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/results/EXP-CSS-02/RESULTS.md",
+  "line": 55,
+  "match": "94%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/results/EXP-HVD-01/RESULTS.md",
+  "line": 40,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "CODE",
+  "file": "unified_playground.py",
+  "line": 279,
+  "match": "REFERENCE_AMBIENT_C = 25.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "unified_playground.py",
+  "line": 373,
+  "match": "NOMINAL_T_MAX = 125.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "unified_playground.py",
+  "line": 374,
+  "match": "NOMINAL_T_MIN = 40.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "unified_playground.py",
+  "line": 375,
+  "match": "NOMINAL_COOLING = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "unified_playground.py",
+  "line": 376,
+  "match": "NOMINAL_HEATING = 8.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "unified_playground.py",
+  "line": 377,
+  "match": "NOMINAL_DRAIN = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "modules/transition.py",
+  "line": 148,
+  "match": "VIABILITY_FRACTION = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "grounding/worlds/thermal.py",
+  "line": 84,
+  "match": "AMBIENT_MEAN = 35.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "grounding/worlds/thermal.py",
+  "line": 85,
+  "match": "AMBIENT_SWING = 18.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "grounding/worlds/thermal.py",
+  "line": 86,
+  "match": "AMBIENT_PERIOD = 90.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "grounding/worlds/thermal.py",
+  "line": 87,
+  "match": "WEATHER_REVERSION = 0.12"
+ },
+ {
+  "kind": "CODE",
+  "file": "grounding/worlds/thermal.py",
+  "line": 88,
+  "match": "WEATHER_NOISE = 1.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "grounding/core/dormancy.py",
+  "line": 90,
+  "match": "BIT_COST = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "grounding/core/dormancy.py",
+  "line": 91,
+  "match": "MAGNITUDE_RESOLUTION = 0.01"
+ },
+ {
+  "kind": "CODE",
+  "file": "grounding/core/dormancy.py",
+  "line": 106,
+  "match": "MAX_USEFUL_RESIDUAL = 0.14"
+ },
+ {
+  "kind": "CODE",
+  "file": "grounding/core/dormancy.py",
+  "line": 110,
+  "match": "_K_I = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "grounding/core/dormancy.py",
+  "line": 111,
+  "match": "_K_E = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "grounding/core/dormancy.py",
+  "line": 112,
+  "match": "_C_W = 3.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "grounding/core/dormancy.py",
+  "line": 113,
+  "match": "_C_H = 0.03"
+ },
+ {
+  "kind": "CODE",
+  "file": "grounding/core/damage.py",
+  "line": 345,
+  "match": "EFFECT_THRESHOLD = 3.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "design/archive/unified_playground_v6.py",
+  "line": 276,
+  "match": "F_FAR = 96485.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "scripts/hypothesis_engine.py",
+  "line": 60,
+  "match": "DEFAULT_SLEEP = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "scripts/hypothesis_engine.py",
+  "line": 71,
+  "match": "RETRY_AFTER_CAP = 30.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "scripts/hypothesis_engine.py",
+  "line": 74,
+  "match": "RESIDUAL_THRESHOLD = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "scripts/hypothesis_engine.py",
+  "line": 78,
+  "match": "RESIDUAL_SPREAD_FLOOR = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "scripts/hypothesis_engine.py",
+  "line": 104,
+  "match": "MIN_EFFECTIVE_SAMPLE = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "scripts/hypothesis_engine.py",
+  "line": 107,
+  "match": "SIGNIFICANCE = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "scripts/hypothesis_engine.py",
+  "line": 362,
+  "match": "MIN_SUBJECT_BITS = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "tests/test_epsilon_machine.py",
+  "line": 121,
+  "match": "LOG2_3 = 1.584962500721156"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/results/EXP-HVD-02/run.py",
+  "line": 43,
+  "match": "ALPHA = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "plugins/light_bridge.py",
+  "line": 17,
+  "match": "HC_EV_NM = 1240.0"
+ }
+]

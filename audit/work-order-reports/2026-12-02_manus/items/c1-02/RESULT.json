@@ -1,0 +1,19 @@
+{
+  "repo": "JinnZ2/thermodynamic-accountability-framework",
+  "pr": 88,
+  "work_order": "WO-C1",
+  "outcome": "RESOLUTION_DRAFT",
+  "base_sha": "b7132c3b0b23f70830f7cf09cf81c08fb6003949",
+  "head_sha": "c9dd2329513ac5b36b227a7b328cbf25d9ac6949",
+  "merge_base_sha": "30038f3bbd049558c2e10558776b2f4f7806fb7c",
+  "carrying_commit_sha": "VOID",
+  "new_branch": "manus/conflict/thermodynamic-accountability-framework-88-20261202",
+  "new_pr_url": "https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/101",
+  "new_head_sha": "3da1d06c11b09538098567514175c95ff5ef5439",
+  "conflicting_paths": ["CLAUDE.md"],
+  "report_path": "/home/ubuntu/wo_2026_12_02/items/c1-02/REPORT.md",
+  "results_path": "/home/ubuntu/wo_2026_12_02/items/c1-02/RESULT.json",
+  "check_status": "PASS: byte-preservation, all 630 other existing main files unchanged, source hashes, no conflict markers, diff whitespace, staged paste check with no changed Python, final-head fallback preflight, replacement merge-tree exit 0. GitHub new draft MERGEABLE/CLEAN. HOLD: final-head CI NOT_REPORTED (0 check runs, 0 status contexts, no new-branch workflow runs; combined status pending), and owner approval required for CLAUDE.md under G9. No merge attempted.",
+  "notes": "Original https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/88 remains OPEN with unchanged head. Main lacks the exact clone-refspec note; carrying commit VOID. Actual merge-tree shows only CLAUDE.md, where main adds #82 follow-up and original adds 15-line clone guidance. New canonical content is exactly frozen main plus the original 460-byte suffix; named suffix and manifest are under docs/conflict_review/pr_88_20261202/. Exact full sources and both complete diffs preserved in assigned evidence/. Claim commit 4a29e69348cdb0eb384e3e9af94ed33e6c5600cc was pushed and draft opened before integration. Original PR-reported base SHA 953f1a820c51253bbbb1b30a6215fce26fbc404b differs from verified current main b7132c3b0b23f70830f7cf09cf81c08fb6003949; both recorded. Frozen source URLs: https://github.com/JinnZ2/thermodynamic-accountability-framework/blob/30038f3bbd049558c2e10558776b2f4f7806fb7c/CLAUDE.md ; https://github.com/JinnZ2/thermodynamic-accountability-framework/blob/b7132c3b0b23f70830f7cf09cf81c08fb6003949/CLAUDE.md ; https://github.com/JinnZ2/thermodynamic-accountability-framework/blob/c9dd2329513ac5b36b227a7b328cbf25d9ac6949/CLAUDE.md . Open overlaps #83, #87, #88 named; canonical semantic choices VOID. Final resync unchanged; scoped changed content reread; clean working tree. Model unknown. No original edits, closing, merging, force push, license change, existing-file deletion or central-register edit.",
+  "not_checked": "Whole-repository/runtime behavior; unrelated main-side implementation semantics (full main diff retained, changed-path inventory and complete shared-path diffs reviewed); reproducing the original first-push tracking-ref failure claim; why CI was not reported; owner approval."
+}

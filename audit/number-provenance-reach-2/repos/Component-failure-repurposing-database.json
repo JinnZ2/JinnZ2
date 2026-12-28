@@ -1,0 +1,889 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "Future.md",
+  "line": 1014,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "resistor.md",
+  "line": 8,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "resistor.md",
+  "line": 12,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "resistor.md",
+  "line": 52,
+  "match": "12%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "resistor.md",
+  "line": 57,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "resistor.md",
+  "line": 89,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "resistor.md",
+  "line": 92,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "resistor.md",
+  "line": 115,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "resistor.md",
+  "line": 132,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "resistor.md",
+  "line": 132,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "resistor.md",
+  "line": 133,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "resistor.md",
+  "line": 133,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "resistor.md",
+  "line": 138,
+  "match": "5x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "diode.md",
+  "line": 12,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "diode.md",
+  "line": 29,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "diode.md",
+  "line": 53,
+  "match": "8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "diode.md",
+  "line": 68,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "diode.md",
+  "line": 89,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "diode.md",
+  "line": 95,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "diode.md",
+  "line": 126,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "diode.md",
+  "line": 128,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "diode.md",
+  "line": 129,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "diode.md",
+  "line": 133,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "diode.md",
+  "line": 134,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "diode.md",
+  "line": 135,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/resistors/carbon_film.md",
+  "line": 20,
+  "match": "5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 22,
+  "match": "92%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 128,
+  "match": "7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 216,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 303,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 303,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 303,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 303,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 304,
+  "match": "0.1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 304,
+  "match": "0.3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 304,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 304,
+  "match": "10x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 304,
+  "match": "100x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 305,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 305,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 305,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 305,
+  "match": "8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 306,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 306,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 306,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 306,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 307,
+  "match": "0.5x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 307,
+  "match": "0.7x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 307,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 307,
+  "match": "2x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/silicon_diodes.md",
+  "line": 307,
+  "match": "5x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/led_diodes.md",
+  "line": 23,
+  "match": "65%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/led_diodes.md",
+  "line": 121,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/led_diodes.md",
+  "line": 173,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/led_diodes.md",
+  "line": 523,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/led_diodes.md",
+  "line": 524,
+  "match": "98%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/led_diodes.md",
+  "line": 525,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/led_diodes.md",
+  "line": 526,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/zener_diodes.md",
+  "line": 23,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/zener_diodes.md",
+  "line": 103,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/zener_diodes.md",
+  "line": 153,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/diodes/zener_diodes.md",
+  "line": 198,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/power_components/power_diodes.md",
+  "line": 39,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/power_components/power_diodes.md",
+  "line": 58,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/power_components/power_diodes.md",
+  "line": 75,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/power_components/power_diodes.md",
+  "line": 77,
+  "match": "5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/power_components/power_transformers.md",
+  "line": 32,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/power_components/power_transformers.md",
+  "line": 50,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/power_components/power_transformers.md",
+  "line": 68,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/power_components/power_transformers.md",
+  "line": 86,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/power_components/voltage_regulators.md",
+  "line": 39,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/power_components/voltage_regulators.md",
+  "line": 41,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/power_components/voltage_regulators.md",
+  "line": 50,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/power_components/voltage_regulators.md",
+  "line": 83,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/power_components/voltage_regulators.md",
+  "line": 100,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/power_components/voltage_regulators.md",
+  "line": 147,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/power_components/voltage_regulators.md",
+  "line": 148,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/power_components/voltage_regulators.md",
+  "line": 148,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/power_components/voltage_regulators.md",
+  "line": 150,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/power_components/voltage_regulators.md",
+  "line": 150,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/transistors/mosfets.md",
+  "line": 27,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/transistors/mosfets.md",
+  "line": 41,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/transistors/mosfets.md",
+  "line": 44,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/connectors/board_to_wire.md",
+  "line": 31,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/connectors/board_to_wire.md",
+  "line": 48,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/connectors/board_to_wire.md",
+  "line": 64,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/connectors/pin_headers.md",
+  "line": 32,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/connectors/pin_headers.md",
+  "line": 34,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/connectors/pin_headers.md",
+  "line": 34,
+  "match": "1000\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/connectors/pin_headers.md",
+  "line": 42,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/connectors/pin_headers.md",
+  "line": 42,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/connectors/pin_headers.md",
+  "line": 57,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/connectors/pin_headers.md",
+  "line": 74,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/connectors/edge_connectors.md",
+  "line": 29,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/connectors/edge_connectors.md",
+  "line": 31,
+  "match": "100\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/connectors/edge_connectors.md",
+  "line": 46,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/connectors/edge_connectors.md",
+  "line": 63,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/relays.md",
+  "line": 32,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/relays.md",
+  "line": 61,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/relays.md",
+  "line": 78,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/relays.md",
+  "line": 80,
+  "match": "1000\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/relays.md",
+  "line": 95,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/relays.md",
+  "line": 125,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/relays.md",
+  "line": 125,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/relays.md",
+  "line": 126,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/motors.md",
+  "line": 32,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/motors.md",
+  "line": 51,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/motors.md",
+  "line": 69,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/motors.md",
+  "line": 86,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/motors.md",
+  "line": 115,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/solenoids.md",
+  "line": 33,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/solenoids.md",
+  "line": 51,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/solenoids.md",
+  "line": 68,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/solenoids.md",
+  "line": 97,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/switches.md",
+  "line": 33,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/switches.md",
+  "line": 50,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/switches.md",
+  "line": 66,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "components/electromechanical/switches.md",
+  "line": 96,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "implementations/circuit_examples/emergency_communication/antenna_repurpose.md",
+  "line": 8,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "scenario_engine/internal_substrate/token_budget.py",
+  "line": 53,
+  "match": "DEFAULT_PRUNING_THRESHOLD = 0.85"
+ },
+ {
+  "kind": "CODE",
+  "file": "scenario_engine/internal_substrate/option_space.py",
+  "line": 47,
+  "match": "EMA_ALPHA = 0.25"
+ },
+ {
+  "kind": "CODE",
+  "file": "scenario_engine/internal_substrate/tool_inventory.py",
+  "line": 55,
+  "match": "EMA_ALPHA = 0.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/sims/channel_fallback.py",
+  "line": 124,
+  "match": "MIN_RELIABILITY = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/sims/channel_fallback.py",
+  "line": 179,
+  "match": "SWITCH_THRESHOLD = 0.35"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/sims/repurpose_router.py",
+  "line": 173,
+  "match": "W_EFFECTIVENESS = 0.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/sims/repurpose_router.py",
+  "line": 174,
+  "match": "W_HEALTH_FIT = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/sims/repurpose_router.py",
+  "line": 175,
+  "match": "W_MODE_MATCH = 0.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/sims/repurpose_router.py",
+  "line": 176,
+  "match": "W_TEMP = 0.1"
+ }
+]

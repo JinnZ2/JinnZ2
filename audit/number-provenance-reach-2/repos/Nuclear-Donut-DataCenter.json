@@ -1,0 +1,624 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 5,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 7,
+  "match": "40x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 8,
+  "match": "10x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 9,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 10,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 16,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 17,
+  "match": "10x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 18,
+  "match": "2x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 19,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 20,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 26,
+  "match": "36x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 27,
+  "match": "18x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 28,
+  "match": "12x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 29,
+  "match": "20x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 30,
+  "match": "6x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 31,
+  "match": "12x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 38,
+  "match": "4x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 39,
+  "match": "12x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 40,
+  "match": "4x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 41,
+  "match": "2x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 47,
+  "match": "8x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 48,
+  "match": "10x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 49,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 50,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 56,
+  "match": "50x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 57,
+  "match": "15x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 58,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 59,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "1MWDataCenterBOMSim.md",
+  "line": 88,
+  "match": "2x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Heat-dissipation-prototype.md",
+  "line": 29,
+  "match": "5x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Heat-dissipation-prototype.md",
+  "line": 51,
+  "match": "4x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Heat-dissipation-prototype.md",
+  "line": 92,
+  "match": "6x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Heat-dissipation-prototype.md",
+  "line": 164,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Heat-dissipation-prototype.md",
+  "line": 164,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Heat-dissipation-prototype.md",
+  "line": 165,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Heat-dissipation-prototype.md",
+  "line": 167,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Heat-dissipation-prototype.md",
+  "line": 174,
+  "match": "6x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Heat-dissipation-prototype.md",
+  "line": 175,
+  "match": "4x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Heat-dissipation-prototype.md",
+  "line": 182,
+  "match": "6x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Thermoacoustic-harvesting.md",
+  "line": 160,
+  "match": "24%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Thermoacoustic-harvesting.md",
+  "line": 206,
+  "match": "12x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Thermoacoustic-harvesting.md",
+  "line": 207,
+  "match": "20x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Thermoacoustic-harvesting.md",
+  "line": 208,
+  "match": "8x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Design-concept.md",
+  "line": 83,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Design-concept.md",
+  "line": 92,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Design-concept.md",
+  "line": 92,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Design-concept.md",
+  "line": 93,
+  "match": "5x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 23,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 37,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 5,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 86,
+  "match": "12%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Wiring-control-rules.md",
+  "line": 58,
+  "match": "4x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Prototype-build-list.md",
+  "line": 7,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Prototype-build-list.md",
+  "line": 8,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Prototype-build-list.md",
+  "line": 9,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Prototype-build-list.md",
+  "line": 10,
+  "match": "6x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Prototype-build-list.md",
+  "line": 27,
+  "match": "6x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Prototype-build-list.md",
+  "line": 39,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Prototype-build-list.md",
+  "line": 45,
+  "match": "4x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Prototype-build-list.md",
+  "line": 56,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Prototype-build-list.md",
+  "line": 57,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Prototype-build-list.md",
+  "line": 59,
+  "match": "1x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Remediation-toolkit.md",
+  "line": 16,
+  "match": "1000x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Remediation-toolkit.md",
+  "line": 47,
+  "match": "100x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Remediation-toolkit.md",
+  "line": 60,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Remediation-toolkit.md",
+  "line": 75,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Remediation-toolkit.md",
+  "line": 100,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Remediation-toolkit.md",
+  "line": 108,
+  "match": "500%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Remediation-toolkit.md",
+  "line": 130,
+  "match": "100x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Remediation-toolkit.md",
+  "line": 145,
+  "match": "500%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Remediation-toolkit.md",
+  "line": 258,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Remediation-toolkit.md",
+  "line": 266,
+  "match": "100x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Remediation-toolkit.md",
+  "line": 274,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Remediation-toolkit.md",
+  "line": 326,
+  "match": "500%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Remediation-toolkit.md",
+  "line": 335,
+  "match": "99.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Remediation-toolkit.md",
+  "line": 362,
+  "match": "10x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Remediation-toolkit.md",
+  "line": 378,
+  "match": "200%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Remediation-toolkit.md",
+  "line": 398,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Remediation-toolkit.md",
+  "line": 399,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Remediation-toolkit.md",
+  "line": 455,
+  "match": "1000x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Controller-overview.md",
+  "line": 16,
+  "match": "6x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Controller-overview.md",
+  "line": 23,
+  "match": "4x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "harmonic_sim.py",
+  "line": 34,
+  "match": "C_SOUND = 343.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "harmonic_sim.py",
+  "line": 35,
+  "match": "RHO_AIR = 1.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "harmonic_sim.py",
+  "line": 37,
+  "match": "P_ATM = 101325.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "water_sim.py",
+  "line": 61,
+  "match": "WATER_COST_PER_1000GAL = 5.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "water_sim.py",
+  "line": 93,
+  "match": "WATER_DENSITY = 998.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "water_sim.py",
+  "line": 94,
+  "match": "LATENT_HEAT_EVAP = 2260000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "water_sim.py",
+  "line": 96,
+  "match": "RHO_AIR = 1.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "CISSR/cissr_sim.py",
+  "line": 31,
+  "match": "MAX_HEALABLE_CRACK_MM = 0.4"
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "kind": "CODE",
+  "file": "Bits/animal-lattice.py",
+  "line": 40,
+  "match": "BASELINE_AC = 0.5927"
+ },
+ {
+  "kind": "CODE",
+  "file": "Bits/animal-lattice.py",
+  "line": 46,
+  "match": "ALPHA_OLD = 0.139"
+ },
+ {
+  "kind": "CODE",
+  "file": "Bits/animal-lattice.py",
+  "line": 47,
+  "match": "ALPHA_NEW = 0.875"
+ }
+]

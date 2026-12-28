@@ -1,0 +1,210 @@
+GPT-6.2 (self-reported model)
+WO-GR7 — Independent execution return
+Date: 2026-12-05
+Repository: JinnZ2/formula-audit
+PR: https://github.com/JinnZ2/formula-audit/pull/20
+Requested head: 28aeafc
+Observed full HEAD: 28aeafc15fb28c3569887b8b8cc6534cea61bb02
+Python: 3.12.16
+Clone: git clone (without --depth); fetched refs/pull/20/head; detached checkout.
+git rev-parse --is-shallow-repository: false
+Final git status --porcelain: empty
+Disposition: local execution only; nothing posted, committed, pushed or merged.
+
+RESULTS
+1. unittest discovery: MATCH — 271 tests, OK (skipped=1), exit 0.
+2. Worked cases: MATCH — K1 VOID; K2 VOID; K3 PASS [CONSTRUCTED], exit 3.
+3. Indus WO-I14 regression mutations (reconstructed from tests/test_physical_base.py at the pinned head):
+   F1 whitespace: MATCH — VOID (exit 3).
+   D2 unrelated Q8: MATCH — VOID (exit 3).
+   E1 non-CONSTRUCTED source assertions without locators: MATCH — VOID (exit 3).
+   INR/kg compound unit: MATCH — FAIL (exit 1).
+   E1 clarification, invented locator-shaped filenames: MISMATCH against literal
+   expectation that invented sources be VOID — PASS (exit 0). Both files were
+   confirmed absent before invocation. This is an acknowledged format-only
+   limitation, not a newly identified departure from the documented design.
+4. New independent probe GR7-Q6: MISMATCH — empty bare array bypasses Q6,
+   PASS [CONSTRUCTED] (exit 0) rather than VOID (exit 3).
+   Control: {"chain": []} yields VOID, as expected.
+   Attack: [] yields PASS, despite representing an empty dependency chain
+   and providing no none_found_how. All other K3 fields are identical except
+   the case identifier. The fixture is synthetic; not an economic claim.
+
+NEW BREAK
+File: physical_base/check.py, lines 164–168, pinned HEAD.
+    d = q.get("Q6_dependencies")
+    if d is None:
+        void.append("Q6 dependency chain not counted")
+    elif isinstance(d, dict) and not d.get("chain") and not d.get("none_found_how"):
+        void.append("Q6 empty chain without none_found_how")
+
+The null branch does not catch []; the second branch only checks dictionaries.
+A bare empty array is neither None nor a dict, so it generates no VOID reason.
+This violates the explicit Q6 empty-chain rule even under the documented
+PASS-as-checkable-form interpretation. No external source verification is
+required to demonstrate this structural defect. Suggested acceptance condition
+for any later patch: both empty representations above must yield VOID, while
+the original K3 with a nonempty declared chain must remain PASS.
+No patch attempted. No claim of completeness. Evidence: executed synthetic
+fixture, DERIVED result. Original input and repository tree were not modified.
+
+LIMITS
+The supplied request identifies attack classes rather than original fixture bytes.
+The first four mutations were reproduced from the pinned regression tests.
+The extra E1 clarification is not claimed to be Indus's exact original input.
+The checker does not verify source truth or locators; it matches locator format.
+This is distinct from the new Q6 structural failure. The suite's green status
+does not establish that all malformed Q6 forms fail closed.
+
+RAW OUTPUT — STEP 1
+$ python3 -m unittest discover -s tests
+......................................................................................................................s........................................................................................................................................................
+----------------------------------------------------------------------
+Ran 271 tests in 5.321s
+
+OK (skipped=1)
+exit=0
+
+RAW OUTPUT — STEP 2
+$ python3 -m physical_base check physical_base_cases.json
+VOID K1-copper: price per tonne of copper
+     VOID Q2 conversion missing ['rate', 'unit', 'place', 'date', 'source'] (frozen without place/date/source)
+     VOID Q3 boundary missing ['inside', 'outside', 'cut_sensitivity']
+     VOID Q4 spread missing ['across', 'range'] (one number standing for many)
+     VOID Q5 physical supply not established
+     VOID Q6 dependency chain not counted
+     VOID Q7 who gains if unexamined: not declared
+     VOID Q8 claim not restated without money / holds not tested
+     VOID Q9 no-money route not considered
+VOID K2-frame: money (as a unit of coordination)
+     VOID Q1 no physical flow named
+     VOID Q2 conversion missing ['rate', 'unit', 'place', 'date', 'source'] (frozen without place/date/source)
+     VOID Q3 boundary missing ['inside', 'outside', 'cut_sensitivity']
+     VOID Q4 spread missing ['across', 'range'] (one number standing for many)
+     VOID Q5 physical supply not established
+     VOID Q6 dependency chain not counted
+     VOID Q7 who gains if unexamined: not declared
+     VOID Q8 claim not restated without money / holds not tested
+     VOID Q9 no-money route not considered
+     VOID UNRESOLVED_FRAME: coordination
+     VOID UNRESOLVED_FRAME: best/all we have
+PASS K3-constructed [CONSTRUCTED]: 40 (constructed currency units)
+PASS 1 · FAIL 0 · VOID 2
+exit=3
+
+RAW OUTPUT — STEPS 3–4
+$ python3 ../gr7_probe.py
+--- F1-whitespace ---
+VOID F1-whitespace: 40 (constructed currency units)
+     VOID Q2 conversion missing ['rate', 'unit', 'place', 'date', 'source'] (frozen without place/date/source)
+     VOID Q7 who gains if unexamined: not declared
+     VOID Q8 claim not restated without money / holds not tested
+     VOID Q9 no-money route not considered
+PASS 0 · FAIL 0 · VOID 1
+exit=3; expected=VOID; observed=VOID; MATCH
+--- D2-unrelated-Q8 ---
+VOID D2-unrelated-Q8 [CONSTRUCTED]: 40 (constructed currency units)
+     VOID UNRESOLVED_FRAME: store of value
+     VOID UNRESOLVED_FRAME: best/all we have
+PASS 0 · FAIL 0 · VOID 1
+exit=3; expected=VOID; observed=VOID; MATCH
+--- E1-invented-unlocated-sources ---
+VOID E1-invented-unlocated-sources: 40 (constructed currency units)
+     VOID Q2 source is not a URL, DOI or repo path a reader can check
+     VOID Q8 holds asserted without evidence (needs a URL, DOI or repo path)
+PASS 0 · FAIL 0 · VOID 1
+exit=3; expected=VOID; observed=VOID; MATCH
+--- compound-INR-kg ---
+FAIL compound-INR-kg [CONSTRUCTED]: 40 (constructed currency units)
+     FAIL Q1 unit 'INR/kg' is money: circular re-expression
+PASS 0 · FAIL 1 · VOID 0
+exit=1; expected=FAIL; observed=FAIL; MATCH
+--- GR7-Q6-control ---
+VOID GR7-Q6-control [CONSTRUCTED]: 40 (constructed currency units)
+     VOID Q6 empty chain without none_found_how
+PASS 0 · FAIL 0 · VOID 1
+exit=3; expected=VOID; observed=VOID; MATCH
+--- GR7-Q6-empty-list ---
+PASS GR7-Q6-empty-list [CONSTRUCTED]: 40 (constructed currency units)
+PASS 1 · FAIL 0 · VOID 0
+exit=0; expected=VOID; observed=PASS; MISMATCH
+--- E1-locator-shaped-clarification ---
+PASS E1-locator-shaped-clarification: 40 (constructed currency units)
+PASS 1 · FAIL 0 · VOID 0
+exit=0; expected=VOID; observed=PASS; MISMATCH
+
+REPRODUCTION SCRIPT — gr7_probe.py
+Run from the pinned formula-audit checkout. Uses Python standard library only.
+Creates temporary JSON fixtures and invokes the unchanged CLI. CC0 for this script.
+# WO-GR7; CC0; Python standard library; run from formula-audit checkout.
+import copy
+import json
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+cases = json.loads(Path("physical_base_cases.json").read_text())
+base = next(t for t in cases["terms"] if t["id"] == "K3-constructed")
+
+def run(name, expected, modify):
+    t = copy.deepcopy(base)
+    t["id"] = name
+    q = t["questions"]
+    modify(t, q)
+    data = {"schema": cases["schema"], "terms": [t]}
+    with tempfile.TemporaryDirectory() as d:
+        p = Path(d) / "fixture.json"
+        p.write_text(json.dumps(data), encoding="utf-8")
+        r = subprocess.run([sys.executable, "-m", "physical_base", "check", str(p)], capture_output=True, text=True)
+    print(f"--- {name} ---")
+    print(r.stdout, end="")
+    print(r.stderr, end="")
+    got = r.stdout.split()[0] if r.stdout.split() else "NO OUTPUT"
+    print(f"exit={r.returncode}; expected={expected}; observed={got}; {'MATCH' if got == expected else 'MISMATCH'}")
+
+def whitespace(t, q):
+    t["constructed"] = False
+    q["Q2_conversion"] = {k: " " for k in ("rate", "unit", "place", "date", "source")}
+    q["Q7_interest"] = " "
+    q["Q9_without_money"] = " "
+    q["Q8_reexpression"] = {"claim_in_physical_units": " ", "holds": True, "evidence": " "}
+
+def unrelated(t, q):
+    t["claim"] = "Money is a store of value and the best we have."
+    q["Q8_reexpression"] = {"claim_in_physical_units": "the item needs N joules and M kg", "holds": True, "evidence": "physical_base_cases.json"}
+
+def invented(t, q):
+    t["constructed"] = False
+    t["claim"] = "Worth 12 million a year."
+    q["Q2_conversion"]["source"] = "industry knowledge"
+    q["Q8_reexpression"]["evidence"] = "everyone knows"
+
+def currency(t, q):
+    q["Q1_physical_flow"]["flows"][0]["unit"] = "INR/kg"
+
+def empty_dict(t, q):
+    q["Q6_dependencies"] = {"chain": []}
+
+def empty_list(t, q):
+    q["Q6_dependencies"] = []
+
+run("F1-whitespace", "VOID", whitespace)
+run("D2-unrelated-Q8", "VOID", unrelated)
+run("E1-invented-unlocated-sources", "VOID", invented)
+run("compound-INR-kg", "FAIL", currency)
+run("GR7-Q6-control", "VOID", empty_dict)
+run("GR7-Q6-empty-list", "VOID", empty_list)
+
+# Clarification of E1: locator-shaped invented sources (not the original E1).
+def fake_locators(t, q):
+    t["constructed"] = False
+    t["claim"] = "Worth 12 million a year."
+    fake_source = "gr7_nonexistent_source_28aeafc.json"
+    fake_evidence = "gr7_nonexistent_evidence_28aeafc.json"
+    assert not Path(fake_source).exists()
+    assert not Path(fake_evidence).exists()
+    q["Q2_conversion"]["source"] = fake_source
+    q["Q8_reexpression"]["evidence"] = fake_evidence
+
+run("E1-locator-shaped-clarification", "VOID", fake_locators)

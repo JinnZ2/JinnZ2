@@ -1,0 +1,16 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "Memory.md",
+  "line": 145,
+  "match": "88%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Memory.md",
+  "line": 223,
+  "match": "42.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

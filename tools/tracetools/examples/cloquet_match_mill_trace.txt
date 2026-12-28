@@ -1,0 +1,115 @@
+RECORD-DEVIATION TRACE  CASE-cloquet-match-mill   (jinnz2/record_trace/1)
+observed   The plant's comp room used white and red phosphorus, and comp was made in house because phosphorus was not delivered to northern Minnesota.
+channel    worker · observer long-serving comp-room / QC / maintenance worker at the plant; account carried by the owner · conditions plant floor, comp room, decades before the 2017 closing; voice account 2026-12-14
+scope      facility Diamond Match plant, Cloquet | industry match and woodenware manufacture | place Cloquet, Minnesota | time 1912 onward to the 2017 closing and after
+status     CONSISTENT · open slots 7 · GAP and VOID are open questions, never disproof and never support
+
+DEFAULT CLAIM  "white phosphorus ended in 1912"  -> CLAIM_EXCEEDS_STATUTE (DERIVED from 0a: 37 Stat. 81 (1912), White Phosphorus Match Act)
+  wp-match-manufacture         act says TAXED           manufacture of white-phosphorus matches, 2 cents per 100 (from 1912)
+  wp-substance                 act says NOT_PROHIBITED  white phosphorus itself (from not covered)
+  wp-industrial-use            act says NOT_PROHIBITED  industrial use of white phosphorus (from not covered)
+  records against the claim: 0b, 0d
+  reader rule: 1912 = a tax plus a trade ban on one product (poisonous white-phosphorus match heads). It is not an end date for white phosphorus in US match making or industry.
+
+LOGISTICS  input white phosphorus (upstream of phosphorus sesquisulfide comp) -> site Cloquet, Minnesota  (town-centre coordinates, approximate; plant gates differ by a few km)
+  Monsanto                           Columbia, TN             1315 km    817 mi   1936-86
+  Victor / Stauffer                  Mt Pleasant, TN          1319 km    820 mi   1937-91
+  Hooker / Occidental                Columbia, TN             1315 km    817 mi   1951-91
+  Monsanto                           Soda Springs, ID         1575 km    979 mi   VOID
+  FMC                                Pocatello, ID            1629 km   1012 mi   VOID
+  ERCO                               Canada (site VOID)       VOID km   VOID mi   from 1896
+  nearest documented producer: Monsanto, 1315 km great-circle (DERIVED)
+  road distance: VOID (great-circle only; road distance is longer and is not computed)
+  rule [DOCUMENTED] white phosphorus ships water-covered; the special 30-gallon drum may go by private or contract motor carrier only (49 CFR 173.188)
+  forcing claim: OBSERVED (node 1): transport was judged unsafe, so comp was made in house. GAP: no refusal letter or carrier record found.
+  DERIVED distances from DOCUMENTED producer sites; the tool sets no threshold and does not assert cause: whether transport forced in-house manufacture stays with the tagged entries
+
+FIELD SENSORS  (closest to the physical event; they see it before a report or a price does)
+  1. fs1   GAP       comp-room, QC and maintenance workforce (a role; no names)  at the comp room and the match line
+        closest to: the comp mix and the line, as made
+        sees: which phosphorus forms and mixes were used; how mixes were tuned to each splint wood; the year premade comp failed; the change-down of the line
+        no direct reading yet · fill by: direct questions to the comp-room and maintenance workforce
+        note: relayed workforce readings are already in the OBSERVED entries; no direct reading taken for this trace yet
+
+LAYERS
+- statute  (governing statute text (the act's own words, not a summary))  DOCUMENTED=1
+    0a       DOCUMENTED White Phosphorus Match Act, 1912: a tax of 2 cents per 100 white-phosphorus matches; import ban from 1913-01-01; export ban from 1914-01-01. Manufacture taxed and registered.
+                   source: 37 Stat. 81 (1912), White Phosphorus Match Act
+- regulatory  (regulatory filings)  DOCUMENTED=3 GAP=1
+    0b       DOCUMENTED BLS Bulletin 405 (1926; field study 1925): white phosphorus still in US use: 3 fireworks plants, 71 workers in phosphorus processes, 14 necrosis cases (2 fatal); 12 rat-paste plants; about 1,006 tons US use at the 1918 armistice. No post-1912 figures for match making (volume: thin for that sector).
+                   source: https://fraser.stlouisfed.org/title/phosphorus-necrosis-manufacture-fireworks-preparation-phosphorus-4028/fulltext
+    0e       DOCUMENTED DEA listed red and white phosphorus as List I chemicals in 2001; still regulated.
+                   source: 21 CFR 1310.02
+    3.1      DOCUMENTED Federal hazmat packaging registrations M5266 (Diamond Brands, 1997) and M5604 (Jarden Home Brands, 2005). OSHA citation 2000-02-01, $25,000, Serious, Repeated.
+                   source: PHMSA approvals M5266, M5604; OSHA citation via Violation Tracker
+    3.2      GAP        EPA toxic release filings, state Tier II files, fire pre-plans and fire crew training records: not online.
+                   searched: public web · fill by: state emergency response commission; local fire department
+- trade  (trade, import and export records)  OBSERVED=1 DOCUMENTED=3 DERIVED=1 GAP=2
+    4.2      DOCUMENTED Earlier trade-relief case TA-W-56,067 (certified 2004-12-29): increased reliance on imported woodenware, matches included.
+                   source: https://www.dol.gov/agencies/eta/tradeact/petitioners/petitions/taw?num=56067
+    5.2      DOCUMENTED Trade-relief case TA-W-93,017, filed 2017-07-14, certified 2017-10-25: the successor-in-interest acquired from a foreign country articles like Diamond matches and toothpicks.
+                   source: https://www.dol.gov/agencies/eta/tradeact/petitioners/petitions/taw?num=93017
+    5.3      GAP        The country is in the case file, not on the public page.
+                   searched: DOL public petition page · fill by: a FOIA request to DOL/ETA
+    6.1      OBSERVED   At the closing, everything was being shipped to India.
+                   channel: worker · observer: plant workforce
+    6.2      DOCUMENTED 2024-26 import records: Diamond matches enter the US from Chile and Colombia. India-to-US match shipments 2022-25 exist with buyer names masked.
+                   source: https://www.volza.com/p/safety-match/export/export-from-india/cod-united-states/
+    6.3      DERIVED    Nothing found contradicts 6. A source change after 2017 fits both records.
+                   from: 6.1, 6.2
+    6.4      GAP        2017-21 import rows; export of the machinery; the Indian operator.
+                   searched: free import-record pages · fill by: paid trade data (consignee Royal Oak, 2017-19); Indian import data for used machinery (HS 8479, 8465)
+- ownership  (ownership and trademark chain)  DOCUMENTED=1
+    5.1      DOCUMENTED Newell Brands sold the Diamond brand to Royal Oak Enterprises, which did not take the plant (May 2017). Trademark records show DIAMOND moving from the Newell subsidiary to Royal Oak (~2018).
+                   source: https://www.mprnews.org/story/2017/05/02/countrys-last-matchstick-factory-to-close-incloquet; https://trademarks.justia.com/779/80/diamond-77980788.html
+- labor  (labor and union records)  OBSERVED=1 DOCUMENTED=1
+    4.1      OBSERVED   Workers gave up pension, benefits and health insurance on a promise that the plant would stay.
+                   channel: worker · observer: plant workforce
+    4.3      DOCUMENTED 2017: the union was first told 4-6 more months of operation, then official word of closure July 28 - Aug 11; 85 jobs (union local president, public radio, June-July 2017).
+                   source: https://www.marketplace.org/story/2017/07/14/wood-city-cloquet-minnesota-hopes-keep-its-identity-after-last-matchstick
+- press_community  (local press and community effect)  OBSERVED=1 DOCUMENTED=1 GAP=1
+    8.1      OBSERVED   After the closing the town declined.
+                   channel: field · observer: the owner or the plant workforce (the worked case does not split them)
+    8.2      DOCUMENTED Context, 2017: Cloquet about 12,000 people; paper mill down from about 1,050 jobs (2002) to about 685 (2017); ceiling-tile plant cut over the years; Minnesota wood-products jobs down more than 30% in ten years.
+                   source: https://www.mprnews.org/story/2017/06/19/cloquet-hopes-to-keep-identity-after-countrys-last-matchstick-factory-closes
+    8.3      GAP        Post-2017 city data (tax base, population, business closures).
+                   searched: public web · fill by: city and county records
+- practice_knowledge  (holders of oral or practice knowledge)  OBSERVED=4 DOCUMENTED=2 GAP=2
+    0c       DOCUMENTED Strike-anywhere heads carry phosphorus sesquisulfide (P4S3), made by reacting white phosphorus with sulfur; every sesquisulfide line depends on white phosphorus upstream.
+                   source: https://en.wikipedia.org/wiki/Phosphorus_sesquisulfide
+    0f       OBSERVED   The comp room used white and red phosphorus; patents, powders, mixtures and ratios were reviewed in house.
+                   channel: worker · observer: comp-room / QC / maintenance workforce
+    2.1      OBSERVED   One year the plant bought premade comp; the match heads failed on the local wood.
+                   channel: worker · observer: comp-room / QC / maintenance workforce
+    2.2      OBSERVED   Comp mixes were tuned to each splint wood; one reason comp had to be made in house.
+                   channel: worker · observer: comp-room / QC / maintenance workforce
+    2.3      DOCUMENTED Splint wood: white birch, about 20,000 cords a year (1960); aspen about 80% of the stick by 2012. Head adhesion depends on wax uptake by the wood.
+                   source: US4208189; manufacturer safety data sheets (Jarden 2012/2015)
+    2.4      GAP        No record of the failed year or of per-species formulas.
+                   searched: patents; public web · fill by: the comp-room workforce
+    7.1      OBSERVED   The line went to crews with chemistry but no mechanical knowledge (spray film, chemistry contacting the machines). Maintenance, hood and runnability knowledge was never written down. The workforce did not train the replacement.
+                   channel: worker · observer: comp-room / QC / maintenance workforce
+    7.2      GAP        No published record of lubricants or maintenance practice for match machinery around chlorate and phosphorus dust. Nearest: a French fireworks press accident (ARIA 22844, 1993) after which the operator re-checked lubricating oil viscosity.
+                   searched: public web; ARIA accident database · fill by: the comp-room / maintenance workforce
+- logistics  (supply distance and transport rules)  OBSERVED=1 DOCUMENTED=2 GAP=1
+    0d       DOCUMENTED US white-phosphorus furnaces ran for decades after 1912: Monsanto Columbia TN (1936-86); Victor / Stauffer Mt Pleasant TN (1937-91); Hooker / Occidental Columbia TN (1951-91); Monsanto Soda Springs ID; FMC Pocatello ID. ERCO in Canada from 1896.
+                   source: worked case 0d (producer list; that file names no primary URL for it, so the primary source is VOID)
+    1.1      OBSERVED   No phosphorus deliveries to northern Minnesota: transport was judged unsafe, so comp was made in house.
+                   channel: worker · observer: comp-room / QC / maintenance workforce
+    1.2      DOCUMENTED Every US white-phosphorus plant sat in Tennessee or Idaho; Canadian output went east or by sea. White phosphorus ships water-covered; the special 30-gallon drum may go by private or contract motor carrier only.
+                   source: worked case 0d; 49 CFR 173.188
+    1.3      GAP        No refusal letter or carrier record found.
+                   searched: public web; federal hazmat records · fill by: plant purchasing records; producer customer lists
+
+CHAIN
+  0   DOCUMENTED DOCUMENTED DOCUMENTED DOCUMENTED DOCUMENTED OBSERVED CONSISTENT  correct the default: white phosphorus ended in 1912
+  1   OBSERVED DOCUMENTED GAP                      CONSISTENT  no phosphorus deliveries; comp made in house
+  2   OBSERVED OBSERVED DOCUMENTED GAP             CONSISTENT  premade comp failed; comp tuned to the splint wood
+  3   DOCUMENTED GAP                               CONSISTENT  hazmat registrations and safety record
+  4   OBSERVED DOCUMENTED DOCUMENTED               NOT_CONTRADICTED  terms given up; trade relief; closing notice
+  5   DOCUMENTED DOCUMENTED GAP                    NOT_CONTRADICTED  brand sold; successor sources abroad
+  6   OBSERVED DOCUMENTED DERIVED GAP              CONSISTENT  shipped to India; current import origin
+  7   OBSERVED GAP                                 NOT_CONTRADICTED  process and maintenance knowledge not transferred
+  8   OBSERVED DOCUMENTED GAP                      CONSISTENT  the town after the closing
+
+CHECK  OK

@@ -1,0 +1,51 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 37,
+  "match": "0.7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 37,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 39,
+  "match": "0.7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 159,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 159,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 159,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 159,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

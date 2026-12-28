@@ -1,0 +1,2097 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "Technical-equations.md",
+  "line": 13,
+  "match": "0.5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Technical-equations.md",
+  "line": 26,
+  "match": "34.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Technical-equations.md",
+  "line": 72,
+  "match": "73%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Technical-equations.md",
+  "line": 128,
+  "match": "20 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Technical-equations.md",
+  "line": 128,
+  "match": "20 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 99,
+  "match": "340%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REFERENCES.md",
+  "line": 319,
+  "match": "50\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Energy/Octahedral-AI.md",
+  "line": 11,
+  "match": "42.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Energy/Octahedral-AI.md",
+  "line": 12,
+  "match": "52.3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Energy/Octahedral-AI.md",
+  "line": 18,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Energy/Octahedral-AI.md",
+  "line": 19,
+  "match": "4.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Energy/Octahedral-AI.md",
+  "line": 144,
+  "match": "18%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Energy/Octahedral-AI.md",
+  "line": 145,
+  "match": "39%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Energy/Octahedral-AI.md",
+  "line": 180,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Energy/Octahedral-AI.md",
+  "line": 205,
+  "match": "4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Energy/Octahedral-AI.md",
+  "line": 313,
+  "match": "42.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Energy/Octahedral-AI.md",
+  "line": 313,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Energy/Octahedral-AI.md",
+  "line": 313,
+  "match": "41.7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Energy/Octahedral-AI.md",
+  "line": 314,
+  "match": "52.3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Energy/Octahedral-AI.md",
+  "line": 314,
+  "match": "4.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Energy/Octahedral-AI.md",
+  "line": 314,
+  "match": "48.3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Energy/AI-dev.md",
+  "line": 10,
+  "match": "10x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Energy/AI-dev.md",
+  "line": 22,
+  "match": "27%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest-platform.md",
+  "line": 181,
+  "match": "8\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest-platform.md",
+  "line": 554,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest-platform.md",
+  "line": 555,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest-platform.md",
+  "line": 713,
+  "match": "22%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest-platform.md",
+  "line": 848,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest-platform.md",
+  "line": 849,
+  "match": "92%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest-platform.md",
+  "line": 850,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest-platform.md",
+  "line": 864,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest-platform.md",
+  "line": 866,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest-platform.md",
+  "line": 867,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest-platform.md",
+  "line": 901,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest-platform.md",
+  "line": 910,
+  "match": "22%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest-platform.md",
+  "line": 911,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest-platform.md",
+  "line": 912,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Ocean-rise.md",
+  "line": 312,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Ocean-rise.md",
+  "line": 337,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Energy-analysis.md",
+  "line": 19,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Energy-analysis.md",
+  "line": 158,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Concerns-and-solutions.md",
+  "line": 56,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Concerns-and-solutions.md",
+  "line": 56,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Concerns-and-solutions.md",
+  "line": 57,
+  "match": "99.95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Concerns-and-solutions.md",
+  "line": 126,
+  "match": "99.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest.md",
+  "line": 59,
+  "match": "8x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest.md",
+  "line": 320,
+  "match": "18%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest.md",
+  "line": 479,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest.md",
+  "line": 480,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest.md",
+  "line": 481,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest.md",
+  "line": 483,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest.md",
+  "line": 488,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Forest.md",
+  "line": 496,
+  "match": "18%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Implementation.md",
+  "line": 42,
+  "match": "5x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Ocean-platform.md",
+  "line": 38,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Ocean-platform.md",
+  "line": 109,
+  "match": "500%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Ocean-platform.md",
+  "line": 161,
+  "match": "5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Ocean-platform.md",
+  "line": 271,
+  "match": "99.99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Ocean-platform.md",
+  "line": 272,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Ocean-platform.md",
+  "line": 400,
+  "match": "500%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Ocean-platform.md",
+  "line": 476,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Electromagnetic-energy-harvesting/Ocean-platform.md",
+  "line": 476,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/physics.md",
+  "line": 50,
+  "match": "3\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/physics.md",
+  "line": 51,
+  "match": "8\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/physics.md",
+  "line": 135,
+  "match": "29\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/physics.md",
+  "line": 141,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/physics.md",
+  "line": 142,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/physics.md",
+  "line": 226,
+  "match": "28\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/physics.md",
+  "line": 262,
+  "match": "6\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/Landfill-energy.md",
+  "line": 257,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/Landfill-energy.md",
+  "line": 426,
+  "match": "500%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/Landfill-energy.md",
+  "line": 428,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/Problems.md",
+  "line": 68,
+  "match": "7\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/Problems.md",
+  "line": 149,
+  "match": "28\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/Problems.md",
+  "line": 299,
+  "match": "8\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/Mechanical-specs.md",
+  "line": 117,
+  "match": "0.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/Microplastics.md",
+  "line": 50,
+  "match": "2.8\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/Microplastics.md",
+  "line": 77,
+  "match": "98%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/Microplastics.md",
+  "line": 78,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/Microplastics.md",
+  "line": 130,
+  "match": "20\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/Microplastics.md",
+  "line": 165,
+  "match": "4\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/Microplastics.md",
+  "line": 168,
+  "match": "150%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/Microplastics.md",
+  "line": 174,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/Microplastics.md",
+  "line": 175,
+  "match": "500%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/Microplastics.md",
+  "line": 176,
+  "match": "7\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/Microplastics.md",
+  "line": 177,
+  "match": "300%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/concept.md",
+  "line": 12,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/concept.md",
+  "line": 56,
+  "match": "7\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/concept.md",
+  "line": 73,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/concept.md",
+  "line": 80,
+  "match": "3\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/concept.md",
+  "line": 80,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/concept.md",
+  "line": 86,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/concept.md",
+  "line": 86,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/concept.md",
+  "line": 86,
+  "match": "5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/concept.md",
+  "line": 86,
+  "match": "25\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/concept.md",
+  "line": 143,
+  "match": "1000\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/concept.md",
+  "line": 149,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/concept.md",
+  "line": 157,
+  "match": "8\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/README.md",
+  "line": 7,
+  "match": "8\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/README.md",
+  "line": 49,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Waste-management/README.md",
+  "line": 69,
+  "match": "8\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "data/tech_implementation.md",
+  "line": 13,
+  "match": "7 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "data/Economic-projections.md",
+  "line": 47,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "data/Economic-projections.md",
+  "line": 69,
+  "match": "3\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "data/Economic-projections.md",
+  "line": 83,
+  "match": "0.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "data/Economic-projections.md",
+  "line": 103,
+  "match": "69%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "data/Economic-projections.md",
+  "line": 104,
+  "match": "340%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "data/Economic-projections.md",
+  "line": 104,
+  "match": "111%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "data/Economic-projections.md",
+  "line": 105,
+  "match": "117%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "data/Economic-projections.md",
+  "line": 113,
+  "match": "8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "data/manufacturing.md",
+  "line": 9,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "data/manufacturing.md",
+  "line": 10,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Manufacturing/bio-electronic-circuit-manufacturing.md",
+  "line": 69,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Manufacturing/bio-electronic-circuit-manufacturing.md",
+  "line": 80,
+  "match": "99.9999%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Manufacturing/bio-electronic-circuit-manufacturing.md",
+  "line": 125,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Manufacturing/bio-electronic-circuit-manufacturing.md",
+  "line": 159,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Manufacturing/bio-electronic-circuit-manufacturing.md",
+  "line": 160,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Manufacturing/bio-electronic-circuit-manufacturing.md",
+  "line": 162,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Manufacturing/bio-electronic-circuit-manufacturing.md",
+  "line": 228,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Manufacturing/bio-electronic-circuit-manufacturing.md",
+  "line": 230,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Manufacturing/bio-electronic-circuit-manufacturing.md",
+  "line": 305,
+  "match": "99.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Manufacturing/bio-electronic-circuit-manufacturing.md",
+  "line": 340,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Manufacturing/bio-electronic-circuit-manufacturing.md",
+  "line": 367,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Manufacturing/bio-electronic-circuit-manufacturing.md",
+  "line": 378,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Infrastructure/underground-bio-tunnel-specs.md",
+  "line": 85,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Infrastructure/underground-bio-tunnel-specs.md",
+  "line": 88,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Infrastructure/underground-bio-tunnel-specs.md",
+  "line": 91,
+  "match": "99.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Infrastructure/underground-bio-tunnel-specs.md",
+  "line": 151,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Infrastructure/underground-bio-tunnel-specs.md",
+  "line": 201,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Infrastructure/underground-bio-tunnel-specs.md",
+  "line": 268,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Infrastructure/underground-bio-tunnel-specs.md",
+  "line": 301,
+  "match": "2.5x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Infrastructure/underground-bio-tunnel-specs.md",
+  "line": 335,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/Infrastructure/underground-bio-tunnel-specs.md",
+  "line": 350,
+  "match": "65%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/dual-system/integration/protocols/infrastructure/integration-protocol.md",
+  "line": 453,
+  "match": "50x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/dual-system/integration/protocols/infrastructure/integration-protocol.md",
+  "line": 458,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/dual-system/integration/protocols/infrastructure/integration-protocol.md",
+  "line": 463,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/dual-system/integration/protocols/infrastructure/integration-protocol.md",
+  "line": 497,
+  "match": "230%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/dual-system/integration/protocols/self-healing/healing-protocol.md",
+  "line": 44,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/dual-system/integration/protocols/self-healing/healing-protocol.md",
+  "line": 46,
+  "match": "0.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/dual-system/integration/protocols/self-healing/healing-protocol.md",
+  "line": 136,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/dual-system/integration/protocols/self-healing/healing-protocol.md",
+  "line": 257,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/dual-system/integration/protocols/self-healing/healing-protocol.md",
+  "line": 259,
+  "match": "99.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/dual-system/integration/protocols/self-healing/healing-protocol.md",
+  "line": 266,
+  "match": "99.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/dual-system/integration/protocols/self-healing/healing-protocol.md",
+  "line": 270,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/dual-system/integration/protocols/self-healing/healing-protocol.md",
+  "line": 275,
+  "match": "0.01%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/dual-system/integration/protocols/self-healing/healing-protocol.md",
+  "line": 278,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/dual-system/integration/protocols/self-healing/healing-protocol.md",
+  "line": 453,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/dual-system/integration/protocols/self-healing/healing-protocol.md",
+  "line": 454,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/dual-system/integration/protocols/self-healing/healing-protocol.md",
+  "line": 465,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/dual-system/integration/protocols/self-healing/healing-protocol.md",
+  "line": 470,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Regional-bio-grid/dual-system/integration/protocols/self-healing/healing-protocol.md",
+  "line": 477,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AMOC/AI-spec.md",
+  "line": 26,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AMOC/AI-spec.md",
+  "line": 294,
+  "match": "99.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AMOC/AI-spec.md",
+  "line": 295,
+  "match": "99.99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AMOC/AI-spec.md",
+  "line": 296,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AMOC/AI-spec.md",
+  "line": 297,
+  "match": "99.999%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AMOC/Community-deployment.md",
+  "line": 242,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AMOC/Community-deployment.md",
+  "line": 499,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AMOC/Community-deployment.md",
+  "line": 506,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AMOC/Community-deployment.md",
+  "line": 513,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AMOC/Community-deployment.md",
+  "line": 616,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AMOC/Community-deployment.md",
+  "line": 914,
+  "match": "5x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AMOC/AMOC-transition.md",
+  "line": 102,
+  "match": "8\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AMOC/AMOC-transition.md",
+  "line": 129,
+  "match": "2.3\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AMOC/AMOC-transition.md",
+  "line": 136,
+  "match": "2.7\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AMOC/AMOC-transition.md",
+  "line": 143,
+  "match": "3.5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AMOC/AMOC-transition.md",
+  "line": 150,
+  "match": "5.8\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Duluth-superior-feasibility.md",
+  "line": 82,
+  "match": "87%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Duluth-superior-feasibility.md",
+  "line": 82,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/risk_assessment.md",
+  "line": 45,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/risk_assessment.md",
+  "line": 47,
+  "match": "117%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/risk_assessment.md",
+  "line": 67,
+  "match": "72%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/risk_assessment.md",
+  "line": 74,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/risk_assessment.md",
+  "line": 76,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/risk_assessment.md",
+  "line": 76,
+  "match": "2.8X",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Economic_Impact.md",
+  "line": 12,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Economic_Impact.md",
+  "line": 12,
+  "match": "200\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Economic_Impact.md",
+  "line": 27,
+  "match": "4.5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Economic_Impact.md",
+  "line": 30,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Economic_Impact.md",
+  "line": 44,
+  "match": "7 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Economic_Impact.md",
+  "line": 44,
+  "match": "25\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Economic_Impact.md",
+  "line": 75,
+  "match": "3\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Economic_Impact.md",
+  "line": 89,
+  "match": "0.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Economic_Impact.md",
+  "line": 89,
+  "match": "99.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Economic_Impact.md",
+  "line": 108,
+  "match": "69%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Economic_Impact.md",
+  "line": 109,
+  "match": "340%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Economic_Impact.md",
+  "line": 109,
+  "match": "111%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Economic_Impact.md",
+  "line": 110,
+  "match": "117%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Economic_Impact.md",
+  "line": 118,
+  "match": "8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/International_Export_Strategy.md",
+  "line": 117,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Implementation_Timeline.md",
+  "line": 65,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Implementation_Timeline.md",
+  "line": 66,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Implementation_Timeline.md",
+  "line": 68,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Superior-Michigan-expansion.md",
+  "line": 41,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/DESIGN_REVISION_2026.md",
+  "line": 24,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/DESIGN_REVISION_2026.md",
+  "line": 25,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/DESIGN_REVISION_2026.md",
+  "line": 37,
+  "match": "23%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/DESIGN_REVISION_2026.md",
+  "line": 48,
+  "match": "240\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/DESIGN_REVISION_2026.md",
+  "line": 48,
+  "match": "14\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/DESIGN_REVISION_2026.md",
+  "line": 49,
+  "match": "6\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/DESIGN_REVISION_2026.md",
+  "line": 49,
+  "match": "1.9\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/DESIGN_REVISION_2026.md",
+  "line": 73,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/DESIGN_REVISION_2026.md",
+  "line": 94,
+  "match": "4.5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/DESIGN_REVISION_2026.md",
+  "line": 130,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/DESIGN_REVISION_2026.md",
+  "line": 183,
+  "match": "4\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/DESIGN_REVISION_2026.md",
+  "line": 210,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/FullHex.md",
+  "line": 27,
+  "match": "49%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/FullHex.md",
+  "line": 28,
+  "match": "19%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/3D_Energy_City_Volumetric_Implementation.md",
+  "line": 82,
+  "match": "150%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/3D_Energy_City_Volumetric_Implementation.md",
+  "line": 84,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Technical-feasibility.md",
+  "line": 11,
+  "match": "7 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Technical-feasibility.md",
+  "line": 12,
+  "match": "98%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Technical-feasibility.md",
+  "line": 13,
+  "match": "500 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Technical-feasibility.md",
+  "line": 14,
+  "match": "25\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Technical-feasibility.md",
+  "line": 83,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Technical-feasibility.md",
+  "line": 83,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 82,
+  "match": "34.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 83,
+  "match": "24.4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 83,
+  "match": "58.4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 83,
+  "match": "91.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 84,
+  "match": "17%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 89,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 103,
+  "match": "34.85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 104,
+  "match": "24.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 133,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 152,
+  "match": "7 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 153,
+  "match": "25\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 203,
+  "match": "69%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 204,
+  "match": "340%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 204,
+  "match": "111%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 205,
+  "match": "117%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 207,
+  "match": "69%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 209,
+  "match": "111%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 215,
+  "match": "8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 226,
+  "match": "340%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 238,
+  "match": "3\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 251,
+  "match": "0.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 282,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 348,
+  "match": "500\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 447,
+  "match": "50\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 470,
+  "match": "87.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 471,
+  "match": "73%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 474,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 484,
+  "match": "32%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCIENCE_UPDATE_2026.md",
+  "line": 491,
+  "match": "32%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Northwoods_Bridge_Strategy.md",
+  "line": 141,
+  "match": "0.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Northwoods_Bridge_Strategy.md",
+  "line": 146,
+  "match": "340%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Northwoods_Bridge_Strategy.md",
+  "line": 148,
+  "match": "117%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Northwoods_Bridge_Strategy.md",
+  "line": 148,
+  "match": "340%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Northwoods_Bridge_Strategy.md",
+  "line": 149,
+  "match": "111%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/3D_Energy_City_Equations.md",
+  "line": 9,
+  "match": "0.5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/3D_Energy_City_Equations.md",
+  "line": 25,
+  "match": "0.5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Blueprint/Universal-problem-solving.md",
+  "line": 18,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Blueprint/Universal-problem-solving.md",
+  "line": 18,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Blueprint/Universal-problem-solving.md",
+  "line": 119,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Blueprint/Universal-problem-solving.md",
+  "line": 122,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Blueprint/Universal-problem-solving.md",
+  "line": 123,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Blueprint/Universal-problem-solving.md",
+  "line": 129,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Blueprint/Universal-problem-solving.md",
+  "line": 213,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Blueprint/Ultra-compressed.md",
+  "line": 57,
+  "match": "5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Math.md",
+  "line": 720,
+  "match": "efficiency (`\u03b7_pv`)**: 0.18",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 112,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 114,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 141,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 179,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 180,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 308,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 345,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 395,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 396,
+  "match": "0.25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 398,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 639,
+  "match": "99.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 640,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 641,
+  "match": "98%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 642,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 722,
+  "match": "4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 723,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 762,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 763,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 764,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 765,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 766,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 849,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 850,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Engineering.md",
+  "line": 852,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Desert-energy.md",
+  "line": 278,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Desert-energy.md",
+  "line": 279,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Desert-energy.md",
+  "line": 280,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Desert-energy.md",
+  "line": 281,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Desert-energy.md",
+  "line": 282,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Desert-energy.md",
+  "line": 589,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Desert-energy.md",
+  "line": 833,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Desert-energy.md",
+  "line": 841,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Desert-energy.md",
+  "line": 842,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Desertification/Desert-energy.md",
+  "line": 843,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/contamination/contamination_sim.py",
+  "line": 47,
+  "match": "SI_BETA_STABILIZATION = 0.55"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/contamination/contamination_sim.py",
+  "line": 60,
+  "match": "AL_BASE_IACS = 61.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/contamination/contamination_sim.py",
+  "line": 61,
+  "match": "IACS_STERILISE_THRESH = 40.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/contamination/contamination_sim.py",
+  "line": 66,
+  "match": "PB_FDA_LIMIT_PPM = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/materials-durability/degradation.py",
+  "line": 37,
+  "match": "_DAMAGE_SCALE = 0.005"
+ }
+]

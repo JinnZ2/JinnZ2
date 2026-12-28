@@ -1,0 +1,122 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "docs/PATTERN_SOURCES.md",
+  "line": 68,
+  "match": "101.6 x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/PATTERN_SOURCES.md",
+  "line": 68,
+  "match": "4.000 x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/PATTERN_SOURCES.md",
+  "line": 69,
+  "match": "100.0 x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/PATTERN_SOURCES.md",
+  "line": 72,
+  "match": "225.7 x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/PATTERN_SOURCES.md",
+  "line": 93,
+  "match": "101.60 x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/PATTERN_SOURCES.md",
+  "line": 94,
+  "match": "100.00 x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "pattern_vision/preprocessor.py",
+  "line": 43,
+  "match": "LOW_SHARPNESS_THRESHOLD = 15.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "pattern_output/pdf_writer.py",
+  "line": 56,
+  "match": "REG_MARK_SIZE = 12.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "pattern_output/svg_writer.py",
+  "line": 38,
+  "match": "PX_PER_INCH = 96.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "pattern_output/svg_writer.py",
+  "line": 39,
+  "match": "MM_PER_INCH = 25.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "pattern_output/svg_writer.py",
+  "line": 44,
+  "match": "BOUNDARY_WIDTH = 1.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "pattern_output/svg_writer.py",
+  "line": 46,
+  "match": "SEAM_LINE_WIDTH = 0.75"
+ },
+ {
+  "kind": "CODE",
+  "file": "pattern_output/svg_writer.py",
+  "line": 48,
+  "match": "GRAIN_LINE_WIDTH = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "pattern_output/svg_writer.py",
+  "line": 50,
+  "match": "FOLD_LINE_WIDTH = 1.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "pattern_output/svg_writer.py",
+  "line": 54,
+  "match": "NOTCH_SIZE_PX = 6.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "pattern_output/svg_writer.py",
+  "line": 56,
+  "match": "DART_WIDTH = 0.75"
+ },
+ {
+  "kind": "CODE",
+  "file": "pattern_output/svg_writer.py",
+  "line": 59,
+  "match": "LS_LINE_WIDTH = 0.75"
+ },
+ {
+  "kind": "CODE",
+  "file": "pattern_geometry/encoder.py",
+  "line": 43,
+  "match": "COORDINATE_SCALE = 0.01"
+ },
+ {
+  "kind": "CODE",
+  "file": "tools/import_svg_patterns.py",
+  "line": 65,
+  "match": "DEFAULT_MIN_AREA = 1.0"
+ }
+]

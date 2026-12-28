@@ -1,0 +1,44 @@
+[
+ {
+  "kind": "CODE",
+  "file": "examples/example_shadow_study.py",
+  "line": 41,
+  "match": "LATITUDE = 14.735"
+ },
+ {
+  "kind": "CODE",
+  "file": "examples/example_shadow_study.py",
+  "line": 42,
+  "match": "LONGITUDE = 75.13"
+ },
+ {
+  "kind": "CODE",
+  "file": "examples/example_shadow_study.py",
+  "line": 53,
+  "match": "OBJECT_HEIGHT_M = 1.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "examples/example_shadow_study.py",
+  "line": 64,
+  "match": "MIRAGE_LAYER_M = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "examples/example_shadow_study.py",
+  "line": 65,
+  "match": "MIRAGE_COEFF = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "examples/example_shadow_study.py",
+  "line": 69,
+  "match": "EARTH_RADIUS_M = 6371000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "examples/example_shadow_study.py",
+  "line": 79,
+  "match": "GROUND_SCALE_FACTOR = 200.0"
+ }
+]

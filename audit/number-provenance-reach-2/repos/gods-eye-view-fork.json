@@ -1,0 +1,219 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2410,
+  "match": "8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2410,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2412,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2412,
+  "match": "7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2412,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2412,
+  "match": "11%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2457,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2458,
+  "match": "49%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2460,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2461,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2467,
+  "match": "7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2467,
+  "match": "16%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2472,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2472,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2472,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2472,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2477,
+  "match": "4 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2483,
+  "match": "11%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2483,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2483,
+  "match": "8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2483,
+  "match": "11%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2483,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/CURRENT-STATE.md",
+  "line": 2484,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/PERFORMANCE.md",
+  "line": 4,
+  "match": "1440 x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/PERFORMANCE.md",
+  "line": 17,
+  "match": "1440 x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/PERFORMANCE.md",
+  "line": 70,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/PERFORMANCE.md",
+  "line": 71,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/PERFORMANCE.md",
+  "line": 72,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/PERFORMANCE.md",
+  "line": 76,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/PERFORMANCE.md",
+  "line": 76,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/PERFORMANCE.md",
+  "line": 76,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

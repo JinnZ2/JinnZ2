@@ -1,0 +1,29 @@
+RETURN, Kimi, WO-GR11, 2026-12-06
+ • Model name: Kimi K3 (Moonshot AI). No finer version string is exposed to me and I will not invent one.
+ • formula-audit PR #20 checked out at 7004d74fb69ab0d64f5de1f5f5a09b7defe8039e (full clone).
+ • JinnZ2 PR #88 checked out at ebcf291fbbd8f4d8423b8d9751f4a8b32f96c229 (full clone).
+ • Nothing posted, nothing pushed. Break files were written under /tmp/scratch/wo-gr11, never committed; both clones are clean at their heads.
+PART 1 — formula-audit #20 at 7004d74
+step	expected	got	verdict
+python3 -m unittest discover -s tests	299 OK, 1 skipped	Ran 299 tests · OK (skipped=1), exit 0	MATCH
+python3 -m physical_base check physical_base_cases.json	PASS 1 · FAIL 0 · VOID 2	PASS 1 · FAIL 0 · VOID 2, exit 3	MATCH
+Indus WO-I16 N1 — five regime slots = "ab", term cites a source	VOID	VOID — Q2 values not found in the held source: [rate, monetary_policy, exchange_rate, accounting, banking_regulation, governance]	MATCH
+Indus WO-I16 N2 — README.md as held copy of a URL it mentions	VOID	VOID — Q2 source not held in the repo (evidence/ only)	MATCH
+Control check: both break files were also run at 1d0ac11 (Indus's commit) — both PASS there, exactly reproducing Indus's two breaks. So the fixes at f2d6e27, not some artifact of my replica, are what changed the verdict.
+New break — N3, circular held copy, and it passes. I put the record's own values into a saved copy without that copy being the source: evidence/gr11_circular.txt, authored by me after the record existed, containing the cited URL plus the rate and all five regime values copied out of the record, and nothing from the page the URL names. The copy exists, hashes, sits in evidence/, carries the locator string, and every _not_found value is found in it. Verdict: PASS, exit 0. MISMATCH. The gate now verifies containment, not provenance: a copy written from the record satisfies every check written so far. This is the open class check.py's own notice admits — it cannot tell an invented copy from a real source. That closes no fix; it names the standing limit.
+PART 2 — JinnZ2 #88 at ebcf291, CASE_2026-12-05_data_hygiene_cost.md
+The seven lines marked (WO-I16) — six of six marked corrections hold against the filed sources:
+1. Work orders 13 (line 49): the list counts 13 with WO-GR8 taken once; a return is filed for every order (GR8 Grok recorded pasted-only in 2026-12-05b_INDEX). Holds.
+2. Gate numbers (lines 57-62): all reproduce in git — 9 commits at 1d0ac11; git diff --shortstat origin/main..1d0ac11 = 10 files, 1064 insertions; summed per commit = 1149 (the method note is accurate); check.py 177 → 348 lines; tests 17 → 45; suite 265 → 293 (both rerun here); at f2d6e27: 10 commits, check.py 403, tests 51, suite 299 (rerun). Holds.
+3. Coercion (line 86): Kimi WO-K7-2 "Final classification" carries verbatim "Not established; original labour pricing remains VOID. Do not infer it." plus the VOID row on a common causal boundary; Indus WO-K7-2 line 139 "coercion is unpriced" and line 169 "Any attempt to price coercion inside a TFP index: not found." Exact lines, exact quotes. Holds.
+4. Infant/neonatal (lines 96-97): GPT WO-G6 extract line 117 = "57.8 [C]" MEASURED (N=1,989); lines 129-141 = "152.2 [C] MODELED" with the 300-350 range labelled infant. Holds.
+5. Convict labour (lines 121-124): G6 line 229 carries convict labor 1877-1879, the April 2026 resumption, and verbatim "it does not itself establish a private lease contract for the tunnel." Holds.
+6. Insured (lines 128-131): both quoted openings exist verbatim in 2026-12-05_gpt_WO-H1-H1_The_gap_measured.docx. Holds — the quoted-opening locator survives either paragraph count, which was the point of the fix.
+Doesn't hold — the header's own arithmetic. Line 14 says "All 7 are corrected below, each marked (WO-I16)". Only 6 marks exist in the file (lines 49, 57-62, 86, 97, 123, 129). The seventh WO-I16 finding — the "9 commits" count — was withdrawn by Indus as Indus's own miscount, so there is nothing to correct and no mark. "7 corrected" overstates by one; the count that reproduces is 6 corrected, 1 withdrawn. The header's category list has the same looseness: Indus's filed return lists one wrong locator (line 81) plus one unusable .docx locator (line 110), not "two wrong locators". This is the same failure class the note documents — a count circulating without its rule.
+"Which cost came from what" table — every row is backed by a filed return:
+ • dropped slots: Kimi K6 R1-R6 and K7 1-4 zips, Indus K7 cover + 4, Aisha A1/A1b, GPT G6 docx + extract, GPT H1 H1-H6 — all filed; Aisha's corrections of Claude's defaults are in 2026-12-05_aisha_WO-A1b.md and restated in 2026-12-05b_INDEX.
+ • access: Indus's quotes "My four K7 files are all [R]" and "Fogel and Engerman, Baptist, Blackmon, Hurley — all [NC] or blocked" are in 2026-12-05_indus_notes-after-WO-I16.txt; the EC PDF (HTTP 403, BLOCKED) is in Kimi WO-K7-4; David et al. "not read [NC]" in Indus WO-K7-2's source table.
+ • setup: three SHA256SUMS files for the three batches; Grok WO-GR8 recorded pasted-only in INDEX-b; the 411-tests partial clone in Kimi WO-K5's CARD.md diff (attributed to Grok per Indus's notes); the near-miss Grok witness in Indus WO-GR4 and the notes.
+ • gate design: "a linter, never a validator" traces to 2026-12-05_indus_notes-after-WO-I16.txt ("Worth deciding explicitly that the gate is a linter and can never be a validator"); seven rounds holds.
+One count in the table doesn't reproduce cleanly: "16 bypasses." That number holds only under an unstated convention — Grok's chain-None/a-string pair counted as one entry, and I14's "notice claimed more than code" counted as a bypass. Indus's own WO-I16 union list enumerates them as two (8a/8b) and reaches 17 distinct breaks. As written the table has 16 entries; as Indus counts them, 17. The counting rule is not stated — the same defect Indus flagged on the work-orders line.
+Miigwech — the relay's yours.

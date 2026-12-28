@@ -1,0 +1,23 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "CNC-build.md",
+  "line": 73,
+  "match": "1605 x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CNC-build.md",
+  "line": 74,
+  "match": "1605 x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CNC-build.md",
+  "line": 75,
+  "match": "1204 x",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

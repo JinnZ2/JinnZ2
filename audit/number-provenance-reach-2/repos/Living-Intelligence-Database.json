@@ -1,0 +1,370 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "REVIEW.md",
+  "line": 5,
+  "match": "score:** 0.834",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REVIEW.md",
+  "line": 179,
+  "match": "score 0.20",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REVIEW.md",
+  "line": 483,
+  "match": "efficiency_factor\": 0.97",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REVIEW.md",
+  "line": 495,
+  "match": "efficiency_factor: 0.97",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "training/03_contribution.md",
+  "line": 131,
+  "match": "94%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "training/reading_paths/symbiosis.md",
+  "line": 21,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "training/reading_paths/teachers.md",
+  "line": 44,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/LID_translation_loss_ledger_2026-11-24.md",
+  "line": 272,
+  "match": "15%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/LID_translation_loss_ledger_2026-11-24.md",
+  "line": 272,
+  "match": "25%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/LID_translation_loss_ledger_2026-11-24.md",
+  "line": 272,
+  "match": "40%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/LID_execution_results_2026-11-24.md",
+  "line": 136,
+  "match": "27.4%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/LID_execution_results_2026-11-24.md",
+  "line": 136,
+  "match": "88.6%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/LID_execution_results_2026-11-24.md",
+  "line": 137,
+  "match": "92%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/LID_execution_results_2026-11-24.md",
+  "line": 137,
+  "match": "86%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/LID_execution_results_2026-11-24.md",
+  "line": 137,
+  "match": "77%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/LID_execution_results_2026-11-24.md",
+  "line": 137,
+  "match": "72%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/LID_execution_results_2026-11-24.md",
+  "line": 137,
+  "match": "21%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/LID_execution_results_2026-11-24.md",
+  "line": 138,
+  "match": "27.4%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/LID_execution_results_2026-11-24.md",
+  "line": 138,
+  "match": "74%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/LID_recheck_against_main_2026-11-24.md",
+  "line": 45,
+  "match": "120 \u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 41,
+  "match": "40%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 88,
+  "match": "20%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 88,
+  "match": "20%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 89,
+  "match": "1.5\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 89,
+  "match": "1.5\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 91,
+  "match": "20%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 91,
+  "match": "20%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 91,
+  "match": "80%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 92,
+  "match": "80%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 92,
+  "match": "20%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 92,
+  "match": "80%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 93,
+  "match": "80%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 93,
+  "match": "80%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 95,
+  "match": "25%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 95,
+  "match": "25%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 96,
+  "match": "30%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 96,
+  "match": "30%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 97,
+  "match": "70%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 97,
+  "match": "70%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 98,
+  "match": "50%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 98,
+  "match": "50%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 99,
+  "match": "5\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 99,
+  "match": "5\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 100,
+  "match": "100\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 100,
+  "match": "100\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 101,
+  "match": "50%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "audit/2026-11-24/deviation/LID_deviation_extraction_2026-11-24.md",
+  "line": 101,
+  "match": "50%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/GROUNDING_LAYERS.md",
+  "line": 60,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/loop_topology_findings.md",
+  "line": 61,
+  "match": "93%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "intake/weekly/2026-11-24/machine_reading_2026-11-27/MACHINE_READING.md",
+  "line": 64,
+  "match": "27%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "sanctuary/perturbation_boosted_coherence.py",
+  "line": 49,
+  "match": "C0 = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "sanctuary/coherence_playground.py",
+  "line": 77,
+  "match": "FIT_SLOPE = 25.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "scripts/export_examples.py",
+  "line": 26,
+  "match": "HOLDOUT_FRACTION = 0.2"
+ }
+]

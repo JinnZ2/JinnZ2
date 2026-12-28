@@ -1,0 +1,18 @@
+ok  K1 cube, 3D turns + shuffled order -> PASS | measured SAME: distance-preserving bijection found
+ok  K2 cube scaled x3.7 and moved -> PASS | measured SAME: distance-preserving bijection found
+ok  K3 cube vs octahedron (duals) -> PASS | measured DIFFERENT: n differs: 8 vs 6
+ok  K4 tesseract, turns in xw and yz planes -> PASS | measured SAME: distance-preserving bijection found
+ok  K5 tesseract vs 16-cell (duals) -> PASS | measured DIFFERENT: n differs: 16 vs 8
+ok  K6 cube vs same cube embedded in 4D -> PASS | measured SAME: distance-preserving bijection found
+ok  K7 triangle vs its mirror image -> PASS | measured SAME: distance-preserving bijection found
+ok  K8 tesseract vs cube -> PASS | measured DIFFERENT: n differs: 16 vs 8
+ok  A1 homometric pair: same distance multiset, not congruent -> PASS (want PASS) | measured DIFFERENT: per-point distance profiles differ (multiset matched)
+ok  A2 cube with one corner nudged 1e-4 -> PASS (want PASS) | measured DIFFERENT: pairwise-distance multiset differs
+ok  A3 cube with one corner nudged 1e-13 (below TOL) -> PASS (want PASS) | measured SAME: distance-preserving bijection found
+ok  A4 duplicate vertex -> PASS (want PASS) | measured DIFFERENT: n differs: 8 vs 9
+ok  A5 all points coincide -> NOT_EVALUABLE (want NOT_EVALUABLE) | input refused: all points coincide
+ok  A6 chirality asked -> NOT_EVALUABLE (want NOT_EVALUABLE) | chirality test not built: mirror images read SAME [SCOPE]
+ok  A7 ragged coordinates -> NOT_EVALUABLE (want NOT_EVALUABLE) | input refused: points must be equal-length coordinate lists
+ok  A8 unknown key -> NOT_EVALUABLE (want NOT_EVALUABLE) | unknown keys refused: ['colour']
+queries: cube neighbours of corner 0: [1, 2, 4] opposite: 7 | tesseract neighbours of 0: [1, 2, 4, 8] opposite: 15
+checks: 16   failed: 0

@@ -1,0 +1,170 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "docs/LITERATURE.md",
+  "line": 66,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/LITERATURE.md",
+  "line": 67,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/LITERATURE.md",
+  "line": 130,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/LITERATURE.md",
+  "line": 136,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/LITERATURE.md",
+  "line": 138,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/AUDIT_02.md",
+  "line": 55,
+  "match": "12.5x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/AUDIT_02.md",
+  "line": 197,
+  "match": "12.5x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/SCHEMAS.md",
+  "line": 138,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/AUDIT_10.md",
+  "line": 278,
+  "match": "2%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/AUDIT_03.md",
+  "line": 49,
+  "match": "15%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/AUDIT_03.md",
+  "line": 71,
+  "match": "35%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/AUDIT_03.md",
+  "line": 117,
+  "match": "30%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/AUDIT_03.md",
+  "line": 125,
+  "match": "30%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/AUDIT_03.md",
+  "line": 150,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/AUDIT_03.md",
+  "line": 151,
+  "match": "15%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/AUDIT_01.md",
+  "line": 95,
+  "match": "17x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/AUDIT_01.md",
+  "line": 96,
+  "match": "27x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/AUDIT_21.md",
+  "line": 69,
+  "match": "score (0.05",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "CODE",
+  "file": "term_audit/schema.py",
+  "line": 138,
+  "match": "PASS_SCORE = 0.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "thermodynamics/exergy.py",
+  "line": 42,
+  "match": "DEFAULT_T0_KELVIN = 298.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "social_cascade/signatures.py",
+  "line": 78,
+  "match": "BASELINE_DEATHS_OF_DESPAIR = 48.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "social_cascade/signatures.py",
+  "line": 79,
+  "match": "BASELINE_VIOLENT_CRIME = 400.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "social_cascade/signatures.py",
+  "line": 80,
+  "match": "BASELINE_PROPERTY_CRIME = 2100.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "social_cascade/signatures.py",
+  "line": 81,
+  "match": "BASELINE_PROBLEM_GAMBLING_PCT = 1.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "social_cascade/signatures.py",
+  "line": 88,
+  "match": "RURAL_COHORT_MULTIPLIER = 2.0"
+ }
+]

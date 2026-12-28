@@ -1,0 +1,21 @@
+== Geometric-to-Binary-Computational-Bridge/.claims: 26 lines, 26 parse to 8 fields
+   values not in table: 0  rate=0 bounds=0 cond=0 rel=0 fail=0 meas=0
+   bin: 1066 bytes / 41 = 26 records, remainder 0; id set equal: True; order equal: True
+== JinnZ2/.claims: 5 lines, 5 parse to 8 fields
+   values not in table: 0  rate=0 bounds=0 cond=0 rel=0 fail=0 meas=0
+   bin: 85 bytes / 17 = 5 records, remainder 0; id set equal: True; order equal: True
+== experiments/.claims: 19 lines, 19 parse to 8 fields
+   values not in table: 0  rate=0 bounds=0 cond=0 rel=0 fail=0 meas=0
+   bin: 779 bytes / 41 = 19 records, remainder 0; id set equal: True; order equal: True
+== Regenerative-intelligence-core/.claims: 11 lines, 11 parse to 8 fields
+   values not in table: 0  rate=0 bounds=0 cond=0 rel=0 fail=0 meas=0
+   bin: 187 bytes / 17 = 11 records, remainder 0; id set equal: True; order equal: True
+   table ids == line ids: True
+== Mandala-Computing/mandala.claims: 12 lines, 11 parse to 8 fields
+   FIELD COUNT line 1: 10 fields: 'energy_min|dE/dt=-J*sin(|si-sj|*pi/4)^2|cell_pair,metropolis,T>0|J>0,T'
+   values not in table: 0  rate=0 bounds=0 cond=0 rel=0 fail=0 meas=0
+== earth-systems-physics/cascade_engine.claims: 77 lines, 77 parse to 8 fields
+   values not in table: 77  rate=0 bounds=77 cond=0 rel=0 fail=0 meas=0
+     bounds: ['bl_n_e', 'bl_B_surface', 'bl_E_surface', 'bl_freq_range'] ...
+== geometric-to-binary/.claims: 90 lines, 90 parse to 8 fields
+   values not in table: 0  rate=0 bounds=0 cond=0 rel=0 fail=0 meas=0

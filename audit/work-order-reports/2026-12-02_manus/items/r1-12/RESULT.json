@@ -1,0 +1,38 @@
+{
+  "unit_id": "r1-12",
+  "rows": [
+    {
+      "repo": "JinnZ2/thermodynamic-accountability-framework",
+      "pr": 99,
+      "state_reviewed": "NEEDS_USER; currently OPEN, non-draft, unmerged. Reader completion is not readiness, adoption or approval.",
+      "head_sha": "49d9cc738892b692a7af14f3b8c88338fc545520",
+      "base_sha": "aaf5e1f1479ea777af8815eda04883f5483d52c7",
+      "changes": "Registers and records structured-entry v2: 30 new MAIN items plus 6 non-decision v1 error items, three runs per arm, sampling/keys, outputs/logs and both scorings. Corrected MAIN RECOMMEND: U 21/30 vs S 25/30, b=4/c=0, p=0.125, zero WRONG items; no DRT enforcement implemented.",
+      "depends_on": "Merged #98 verifier/draft (merge aaf5e1f1479ea777af8815eda04883f5483d52c7), #97 v1 scorer/error data (merge 9b54614b1769638a93d8a16e0b8c25f0d4b0b131), #95 read-depth quotes and #96 source hashes. No pending stacked prerequisite. Full quote-based reproduction requires absent frozen source texts. Current main is b7132c3b0b23f70830f7cf09cf81c08fb6003949, four commits newer than PR metadata base, with no scoped path overlap.",
+      "paired_pr": "None; #97/#98 are antecedents, not mirrored companions.",
+      "owner_decision": "Accept the documented post-registration scorer correction and corrected RECOMMEND result, authorizing optional structured-entry documentation/flag-only with no cap, or retain as experimental pending further evidence? Claimed thread approval of the run is not independently visible on GitHub and is not adoption/merge approval.",
+      "newer_supersedes": "Scoped no confirmed superseder. Refreshed current main b7132c3b0b23f70830f7cf09cf81c08fb6003949 and newer merged #100 add audit pointers/number-provenance sidecars, not a replacement or rerun of v2; no newer PR beyond #100 appeared in the current full inventory.",
+      "evidence_urls": [
+        "https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/99",
+        "https://github.com/JinnZ2/thermodynamic-accountability-framework/commit/49d9cc738892b692a7af14f3b8c88338fc545520",
+        "https://github.com/JinnZ2/thermodynamic-accountability-framework/commit/9ca880a6fd5bc3f1bf86a2e22726ab71bc163dbd",
+        "https://github.com/JinnZ2/thermodynamic-accountability-framework/commit/aaf5e1f1479ea777af8815eda04883f5483d52c7",
+        "https://github.com/JinnZ2/thermodynamic-accountability-framework/blob/49d9cc738892b692a7af14f3b8c88338fc545520/docs/audits_2026_11/structured_entry_v2/PREREGISTRATION.md",
+        "https://github.com/JinnZ2/thermodynamic-accountability-framework/blob/49d9cc738892b692a7af14f3b8c88338fc545520/docs/audits_2026_11/structured_entry_v2/RESULTS.md",
+        "https://github.com/JinnZ2/thermodynamic-accountability-framework/blob/49d9cc738892b692a7af14f3b8c88338fc545520/docs/audits_2026_11/structured_entry_v2/score.py",
+        "https://github.com/JinnZ2/thermodynamic-accountability-framework/blob/49d9cc738892b692a7af14f3b8c88338fc545520/docs/audits_2026_11/scope_carry/source_text_sha256.txt",
+        "https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/95",
+        "https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/96",
+        "https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/97",
+        "https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/98",
+        "https://github.com/JinnZ2/thermodynamic-accountability-framework/pull/100",
+        "https://github.com/JinnZ2/thermodynamic-accountability-framework/commit/b7132c3b0b23f70830f7cf09cf81c08fb6003949",
+        "https://github.com/JinnZ2/thermodynamic-accountability-framework/compare/aaf5e1f1479ea777af8815eda04883f5483d52c7...b7132c3b0b23f70830f7cf09cf81c08fb6003949",
+        "https://github.com/JinnZ2/thermodynamic-accountability-framework/actions/runs/46424289167/job/141867135023"
+      ]
+    }
+  ],
+  "report_path": "/home/ubuntu/wo_2026_12_02/items/r1-12/REPORT.md",
+  "results_path": "/home/ubuntu/wo_2026_12_02/items/r1-12/RESULT.json",
+  "notes": "Read-only unit completed; NEEDS_USER remains. No GitHub or tracked-repository changes. Model: unknown; Session: https://manus.im/app/7CHpscabHrc1asY69WMNwg. Important SHA distinction: row base_sha is the current PR metadata baseRefOid/REST base.sha aaf5e1f1479ea777af8815eda04883f5483d52c7; current main branch tip is separately b7132c3b0b23f70830f7cf09cf81c08fb6003949. All changed files matched gh-frozen contents; saved-score arithmetic and all U outputs checked. Score/verifier selftests pass 17/17 and 18/18, but full S quote-based rescoring is blocked by missing frozen source extracts. Registered score.py hash differs at head by the documented correction; both scorings and original Git commit are retained. Fallback preflight HOLD: four newer main commits and missing provenance trailers on both original commits; no repair attempted. Evidence and failed first local script attempt preserved under this item only. Report contains five fields, provenance, reasoning slots, current state and sources."
+}

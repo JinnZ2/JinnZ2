@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "REVIEW.md",
+  "line": 274,
+  "match": "70%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "REVIEW.md",
+  "line": 286,
+  "match": "70%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "BridgeOrganize.md",
+  "line": 360,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/FINDINGS.md",
+  "line": 16,
+  "match": "58.6%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/FINDINGS.md",
+  "line": 17,
+  "match": "95.1%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/FINDINGS.md",
+  "line": 44,
+  "match": "79%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/FINDINGS.md",
+  "line": 44,
+  "match": "64%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/FINDINGS.md",
+  "line": 44,
+  "match": "75%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/FINDINGS.md",
+  "line": 52,
+  "match": "75%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/FINDINGS.md",
+  "line": 98,
+  "match": "1%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/FINDINGS.md",
+  "line": 99,
+  "match": "3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments/FINDINGS.md",
+  "line": 117,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "equations/F12.md",
+  "line": 4,
+  "match": "3 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

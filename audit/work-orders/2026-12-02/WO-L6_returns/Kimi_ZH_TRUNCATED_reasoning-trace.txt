@@ -1,0 +1,258 @@
+Revised boundary terms and clarified ADDED usage
+I need respond plain text, first line model/version as know it. Should check usual Chinese word for privacy. Could respond 隐私 often yǐnsī. Perhaps use no web? User specifically says check first: usual Chinese word. This is linguistic stable, can respond internal? User asks OBSERVED can point to source. Should have sources if observed. Could do web search dictionaries (Cambridge, Wiktionary, MDBG?) For status observed must point to a source. Perhaps use sources inline plain text? User demands no citations format? User wants plain text CC0, competing renderings side by side, no ranking. I can supply dictionary references names not links perhaps. I should not need plugin. Should model/version as know it: "Kimi K3.1 (as identified in this session; no finer-grained version known)"? Identity says Kimi by Moonshot. Tools says current identity Kimi K3.1. First line exactly "Kimi K3.1（Moonshot AI；更细的内部版本我不知道）" or English. User English -> Chinese and all output perhaps Chinese? User requests first line model/version, render terms into Chinese. Could respond in English labels with Chinese. Previous work orders likely standardized. Should honor plain text and no markdown? Plain text can numbered list, no tables. First line: "Kimi K3.1（Moonshot AI）；具体模型版本号无法进一步确认。" But identity says Kimi K3.1. I know.
+"Check first: what is the usual Chinese word for 'privacy'?" Start "先核对：privacy 通常译为“隐私”；私隐 common in Hong Kong? 私密? 隐私 in mainland, 隱私 traditional. "隐私" usual Mandarin/simplified, also "私隐" in Hong Kong. Should note usual word is 隐私. It literally "hidden/private matters" (隐 conceal + 私 private) can carry connotation of concealment or personal secrets, but modern usage neutral legal/data context. The given English sense "information or space others do not have access to" maps partially: 隐私 often personal information/matters, not any space? 私密空间 for space. "隐私权" legal privacy right. I need for each term Chinese renderings common use; whether adds moral evaluative reading; drops part sense; status observed/derived/proposed, unsure "not interpretable atm".
+Should deeply analyze semantics and not impose ranking. Perhaps respond as linguistic translation audit, similar previous WO-L2 Hindi. Should competing renderings side by side, no single best. Terms:
+1 fair = treated by same rule as everyone else, not kind/good/moral.
+Possible 公平, 公正, 一视同仁, 按同一规则对待, 规则一致.
+公平 = fair/equitable, impartial; moral/evaluative positive fairness/justice often. "公平" may ADD positive moral appraisal (just/equitable) not strictly same rule. Can also include outcome equity? "公平" can carry impartial and reasonable. 公正 = impartial/just, adds moral/justice and correctness. 一视同仁 = treat everyone equally without favoritism; matches same rule but usually attitude/behavior towards people; perhaps ADD none? It can imply no discrimination, positive evaluation? It often "treat all alike" without favoritism; doesn't explicitly same rule, could mean equal treatment but can be same standard. DROP rule-based mechanism, outcome? It adds no moral beyond even-handedness. "按同一规则对待" descriptive paraphrase, common phrasing not lexical translation. ADDED none. DROP none except "fair" label? It is sense-preserving explicit phrase. "同规则适用" proposed not common? "统一标准" could be uniform criteria but same rule not necessarily fairness. User asks Chinese rendering(s) in common use. I can list "公平；公正；一视同仁；按同一规则对待（释义性表述）". Status each perhaps OBSERVED for 公平/公正/一视同仁 dictionary, DERIVED for descriptive phrase. Should source if OBSERVED. Could cite e.g. Wiktionary entries or Cambridge dictionary. Should have no web if not sources? User says status observed (can point to source) / derived / proposed. Could mark dictionary meanings OBSERVED and source as e.g. 《现代汉语词典》, Cambridge English-Chinese Dictionary, Wiktionary. But can't invent exact dictionary content if not checked. I can search web quickly. I should use web search because "Check first" might be direct instruction to verify. Should sources for observed terms. I have web_search max 5. Could search queries in parallel up to 2 per call? Search engine returns top snippets. Could search official/credible Chinese dictionaries for each translation. I could use open URLs for Cambridge entries "fair", "privacy", "awkward", "integrity", "accountable", "boundaries". Cambridge English-Chinese (Simplified) dictionary has URLs dictionary.cambridge.org/dictionary/english-chinese-simplified/fair etc. Open 6 URLs. But user wants plain text CC0 no citations? Can include "来源锚点：Cambridge...'fair'词条" and perhaps no REF? System says citations support factual claims backed by provided search context and citation right after. If use web sources, must use REF citation for specific claims. But plain text with REF markup violates plain text perhaps frontend renders citations. Could avoid web and mark DERIVED where not independently source-checked, with one OBSERVED for privacy via knowledge? User explicitly "OBSERVED (can point to a source)" perhaps I can point to named sources without having searched? Better not fabricate. Could label "OBSERVED（通用语用观察；可核对的来源类型：...）" but that's not actual source. Better search sources then citations perhaps plain text still if raw tag hidden? The output likely being collected for translation exercise, raw citation tags could contaminate? Should adhere system. Could use web and include citations, which render as UI; plain text body with minimal REFs. Yet "CC0" likely user will use response as data. User asks no single best, competing readings side by side, no ranking. I can mark sources by names and REFs. But I don't need cite every rendering if I label DERIVED, only OBSERVED ones. Perhaps all OBSERVED can point to Cambridge dictionary entries and Wiktionary, but not need web if stable? Should honest.
+I'll consider task's purpose: blind second reader translation audit, likely wants model/version and check "usual Chinese word for privacy" before analysis. It is part of linguistic frame research, sensitive to moral evaluative additions/drops. Should nuanced assessment. Could do without web: "常用词是“隐私”（繁体“隱私”）" status OBSERVED with source examples "《现代汉语词典》；日常及法律用语“隐私权”". Is that enough? Can point to source without live search perhaps yes. But exact dictionary entries for 公平, 隐私, 尴尬, 诚信, 正直, 问责, 负责, 边界, 界限. Make sure claims accurate.
+Term 4 integrity structural: "holds its shape under load, so what it reports stays true" applied to person/system, not honesty trait. Common Chinese "诚信" and "正直" for person add moral honesty (explicitly not wanted). Structural "完整性" = integrity/completeness, but "holds shape under load" = "结构完整性" structural integrity, ensuring structure remains safe/perform function under loads, not necessarily reports truth. "稳健性" robustness = maintains performance under disturbances, not reporting truth. "可靠性" reliability = consistent performance / trustworthy info, adds dependability but no moral. "抗载保形，故所报不失真" descriptive, proposed. "完整性" can drop under load and truthful reporting, merely whole/unimpaired. "结构完整性" covers physical structure, when applied person odd; "系统性完整" etc. "自洽" coherent/self-consistent, applies reports/system logic, drops physical shape/load, adds logical consistency. "一致性" consistency, drops wholeness/load. I should include competing renderings "完整性／结构完整性；稳健性；可靠性；（释义）在负载下保持结构，因而所报告的信息仍真实". Mark ADDED none for 完整性? It might add positive evaluation "intact/good" but not moral; no. DROP under load, truthful report (if bare 完整性); structural completeness. "结构完整性" adds physical structure restriction, but no moral. "稳健性" ADDED evaluative "robust" perhaps performance quality but not moral; drops reporting truth. "可靠性" adds trustworthiness/dependability as evaluative but not moral; drops shape/wholeness/load perhaps. "不变形" = holds shape, but "报告保持真实" not included. I should not overlist irrelevant.
+Term 5 accountable = one outcome traced back to, not blame/punishment.
+"负责" = be responsible for, in charge of; common. "对……负责" can be accountable to someone, responsible for outcome, also "承担责任" with blame/obligation. Adds duty/responsibility and often positive/negative moral obligation, potentially culpability. Drop traceability? 负责 may imply causal or assigned responsibility but not necessarily traceability.
+"可问责" or "可追责" = can be held accountable / traced and investigated; "可问责" common in governance, implies answerability and possible sanctions, adds blame/punishment. "问责" = hold accountable, often accountability investigation, responsibility. "可追责" explicitly legal/disciplinary liability, stronger blame. "责任可追溯" = responsibility can be traced, descriptive common phrase (in management/traceability). Adds assignment of responsibility but no blame necessarily. "可追溯到……" = traceable to, no blame, drops accountability status/person answerability. "对结果负责" = responsible for outcome, adds obligation but less blame.
+Perhaps "当责" in management (accountability) common in Traditional/Taiwan/organizational management, one-person ownership. But adds ownership/obligation. Could include as competing common rendering, but not necessary.
+Term 6 boundaries = where one person's space/responsibility ends and another begins, not rejection.
+"边界" = boundary/border, neutral spatial/abstract, common in psychology "人际边界", "个人边界"; no rejection inherently. DROP perhaps Chinese 边界 doesn't itself encode reciprocal demarcation of two parties? But generally line/border, may carry line rather than zone. Should mention bare 边界 can be physical or abstract, not automatically space/responsibility; needs collocation.
+"界限" = limit/demarcation line, boundary; often "划清界限" means draw a clear line (political/social dissociation/rejection) but bare "界限" not rejection. In interpersonal context "界限" could sound dividing/limits. ADDED none inherently, but some collocations add severance/rejection; not term itself. "界线" = dividing line, more concrete. "分寸" = sense of propriety/appropriate limits in speech/action, adds social appropriateness/evaluation, drops precise reciprocal extent.
+"个人空间" personal space, only space not responsibility and not demarcation.
+"职责范围" scope of duties, only responsibility not space, may imply formal role/organization.
+"权责边界" boundary of authority and responsibility, common governance, adds authority dimension not English sense? English only responsibility and space; "权责" adds power/authority. "责任边界" direct responsibility only.
+"人际边界" common in psych, no rejection, can include emotional/physical limits and responsibilities perhaps.
+Term 3 awkward = social moment does not run smoothly, not someone's fault.
+"尴尬" = awkward/embarrassed; for situation "尴尬的场面/沉默". Adds embarrassment/discomfort and sometimes self-consciousness or fault? Chinese 尴尬 describes awkward, embarrassed, difficult situation; moral evaluative none (embarrassment isn't moral). It adds negative affect/embarrassment, while English sense only not smooth. Drop none? "not smooth" not explicit, but social unease included. Could apply person (feels embarrassed) or situation (awkward). "不自然" = unnatural/stilted, adds judgment of naturalness, drops discomfort? "别扭" = awkward/unnatural/uncomfortable, can describe interpersonal interaction not smooth; adds irritability/resentment or relational tension, not necessarily fault. "不顺畅" = not smooth, generic, no social affect, can describe interaction, descriptive phrase. "冷场" = awkward silence/scene goes cold; specifically conversation stalls, narrower, no fault. "场面不顺畅／互动不顺畅" derived descriptive, no added moral, drops nothing but perhaps awkward includes embarrassment? Given sense exactly social moment doesn't run smoothly, so no drop. Should list "尴尬；别扭；不自然；（释义性）互动不顺畅／场面不顺". Each analysis.
+Term 2 privacy:
+"隐私" literally private/hidden matters, can mean private matters one doesn't want others to know, personal secrets; common. ADDED possible "要隐藏、不宜公开" or secrecy, not shame necessarily. Some might assume "见不得人" but not lexical moral meaning. Should state no inherent shame; adds personal/private affairs and concealment, perhaps evaluative none? Asked "does Chinese rendering ADD a moral or evaluative reading English sense does not carry? (ADDED / NONE) — say what it adds". I should decide 隐私 ADDED or NONE? It can add "should not be publicly known / concealed" which is not moral/evaluative? "隐" = conceal, but not necessarily moral judgment. Could mark ADDED: "偏向‘本人不愿公开的私事/秘密’，比‘他人无访问权限’多一层隐瞒或敏感性；不等于羞耻。" Is sensitivity evaluative? It's additional reading, not necessarily moral. User asks yes/no specifically moral or evaluative, so if concealment isn't moral, perhaps NONE for moral, but semantic addition note. User likely expects identify that 隐私 has negative connotation hiding shame? Should not overstate. The explicit prompt "(not: hiding something shameful)" hints usual Chinese word "隐私" may add hiding/shame? Should carefully distinguish. In Chinese, 隐私 "不愿告人的或不愿公开的个人的事" (Modern Chinese Dictionary) — no shame. It adds unwillingness to disclose but not moral shame. So mark "NONE（词本身不含‘羞耻/过错’；但‘隐’使语义偏向不愿公开的个人私事，这属于语义偏移而非道德评价）". Then DROP: information/space others don't have access to includes access control independent of personal sensitivity. 隐私 usually limited to personal matters/information, not all access-restricted info/space. It also may drop space unless collocation 隐私空间, which means private space, often personal. "私密" = private/secret/intimate; can describe information/space, adds intimacy/confidentiality, sometimes sexual/intimate connotation. No moral but adds intimacy. "私隐" used Hong Kong etc same.
+"保密" = keep confidential; access restriction, adds active secrecy obligation/security, drops personal space and private nature.
+"私人空间／私密空间" = private space, drops information; private space may others have access? "他人不可进入的空间" descriptive exact, no moral, drops info if only space. "非公开信息／受限访问的信息或空间" exact derived paraphrase.
+"访问受控的信息或空间" derived/proposed technical, no moral, matches others do not have access (but "others" perhaps some authorized others have access, phrase says others do not have access could be all others or unauthorized? Usually privacy not absolute no access, but sense as given). "他人无权访问的信息或空间" adds rights/authorization "无权" vs actual no access; English "do not have access" not necessarily rights. Use "他人无法接触的信息或空间" exact descriptive, "无法" capability not permission. "他人不可接触的信息或空间" normative prohibition adds. Better "他人未获访问权限的信息或空间" adds formal permission system; but "do not have access" can be permission. "他人接触不到的信息或空间" natural descriptive, none, covers both, but may imply physically inaccessible vs privacy. Good as derived explanatory rendering.
+Term 1 fair:
+"公平" dictionary "处理事情合情合理，不偏袒哪一方面" (现代汉语词典) = reasonable/fair, not favoring any side. ADDED: 合情合理 (reasonable) / positive just evaluation; given same-rule doesn't require reasonable or equitable. It also not necessarily same rule: impartiality and equitable outcomes. DROP: explicit sameness of rule; can refer outcome/procedure/distribution.
+"公正" = 公平正直，没有偏私 (fair and just, upright, no favoritism). Adds uprightness/justice moral evaluation, drops same-rule mechanism.
+"一视同仁" = 同样看待，不分亲疏厚薄 (treat alike without favoritism). ADDED perhaps none (no moral beyond non-favoritism), but often laudatory. DROP explicit rule, and could mean equal treatment across persons rather than same rule; includes equal treatment rather than fairness? Given "same rule" not identical treatment; e.g. same rule applied differently based on relevant conditions. 一视同仁 may imply same treatment regardless of differences, which could diverge. So note possible shift from same rule to same treatment.
+"按同一规则对待／同一规则适用于所有人" = derived descriptive, no moral/evaluative, drop none; status DERIVED (direct paraphrase of supplied sense, not claiming lexical equivalence).
+"平等" = equal status/rights or equal treatment, adds equality value and can mean identical outcomes, drops rule.
+Could include "公平；公正；一视同仁；同一规则适用于所有人" enough.
+Term 4 integrity:
+Should have "applied to a person or system" unusual. I can avoid common translation "诚信" because user says NOT honesty trait, but task asks render using ONLY English sense, and assess common renderings. I should mention "诚信／正直" as common but not usable? User asks common renderings, and note added moral reading. So yes include these to show mistranslation risk:
+ • 诚信 / 正直: common for personal integrity but ADDED honesty/moral uprightness; DROP structural load/shape/report truth entirely. Since explicitly not wanted, mark mismatch.
+ • 完整性 / 结构完整性: common for structural integrity; no moral addition, drops report-truth when used alone and person metaphor unless context.
+ • 稳健性: common robustness, keeps function under disturbances/load but not shape or reporting truth; adds performance evaluation? Could say NONE moral; adds robustness/dependability, not moral.
+ • 在负载下保持原形，因此其报告仍真实: derived/proposed direct paraphrase, no moral, drop none, but unnatural as lexical translation. Status DERIVED.
+Perhaps "持正" no, avoid.
+"holds its shape under load, so what it reports stays true" seems specifically sensor/structural metaphor. Chinese "受力不变形，因而报告不失真" is exact concise. For person/system "在负载下保持自身结构，因此所报告的信息不失真". "负载" for system load, person stress? "压力/负荷下保持自身结构" metaphorical. "承压不失形，所报不失真" compact literary, PROPOSED not common. Could include as proposed, not common use. User asks common renderings but also PROPOSED status available, so proposed is allowed. Competing renderings side by side. Could mark "释义性表达（DERIVED）：在负荷下保持自身结构，因此所报仍真实". No need PROPOSED compact slogan unless valuable.
+Term 5:
+ • 负责 / 对结果负责: common. Adds obligation/role and sometimes moral duty; not necessarily blame. Mark ADDED because responsibility obligation not pure traceability; may add positive duty. Drops explicit trace-back; can mean in charge before outcome.
+ • 可问责 / 问责: common institutional. Adds being called to explain, possible sanction/blame; drop neutral trace.
+ • 可追责: stronger, adds legal/disciplinary liability and punishment.
+ • 责任可追溯到某人: common/derived? "可追溯" common technical phrase; whole expression DERIVED, none beyond "责任" (responsibility) which itself adds obligation? Given outcome traced back to "one" not necessarily "responsibility". Could phrase "结果可追溯到某人" direct, no moral. It drops answerability (but given sense only traceability). Exact.
+ • 责任人 = person responsible, adds formal assignment/duty, drops trace process.
+Should have no ranking.
+Term 6:
+ • 边界 / 人际边界 / 个人边界: common, no moral addition; bare term drops explicit "where ends and another begins" perhaps boundary implies that; not necessarily drop. "个人边界" may be psychological comfort/limits rather than responsibility, can add self-protection but no moral. "边界" can be border, abstract; context needed.
+ • 界限: common, no inherent rejection; "划清界限" adds distancing/severance. Could mark NONE (word itself); note collocation may add rejection. Drop? no, but often "distinction/limit" rather than reciprocal ownership/responsibility; bare term generic.
+ • 职责范围: only responsibility, adds formal duties, drops space and exact demarcation between persons? It implies scope.
+ • 空间与责任的交界／彼此空间或责任的止点与起点: derived exact, no moral.
+ • 分寸: common Chinese social rendering for boundaries in behavior, adds propriety/social evaluation, drops explicit demarcation and responsibility; useful.
+Could include "底线" = bottom line, adds non-negotiable limit/moral warning, drops reciprocity and can mean rejection. But not necessary.
+Should have "usual Chinese word for privacy" check first. Could respond in concise plain text ~1500-2000 Chinese chars. I need status for each rendering. Could define source abbreviations to reduce repetition: "OBSERVED = 常见词/搭配，来源可核对：《现代汉语词典》及 Cambridge English–Chinese Dictionary 对应词条；DERIVED = 按题给含义直译/释义；PROPOSED = 为本次构造." But if not web checked, avoid specific Cambridge. I can point to source for observed in general "《现代汉语词典》对应词目；Cambridge English–Chinese Dictionary 对应英文词目（privacy, fair...）" if actually search not needed? Better search to be precise and have sources. User didn't ask for external citations but status observed means can point to a source. I can name established dictionaries based on known entries. But instruction "never invent document title". Those are real titles. Yet if exact entries differ, risky. Could use Wiktionary links or Chinese dictionaries. Should not provide URLs in response if source names enough? User said "can point to a source", perhaps source per observed item is good.
+I'll consider web search calls to validate usual Chinese privacy and dictionary translations. I can search two queries: "Cambridge Dictionary privacy English Chinese simplified 隐私 fair awkward integrity accountable boundaries" and "现代汉语词典 隐私 不愿公开 个人的事 公平 公正 尴尬". Search engine may give sources. Could do 2 queries in one call. But no need current info. "Check first" likely not literally web search, just start by reflecting. Efficiency says no search when stable. I can respond from knowledge and status observed with source names not links. But if "OBSERVED (can point to a source)" likely means need actual sources. Could mark all dictionary-known as OBSERVED and list source "《现代汉语词典》（纸质/授权版，对应词目）" but no live verification. Hmm.
+Perhaps best to use Wiktionary via open URLs to verify. Since user wants plain text, I can append source list? "来源锚点（供 OBSERVED 核对）：..." and cite names. But no ranking etc. Could also avoid OBSERVED entirely and label everything DERIVED except privacy "OBSERVED（《现代汉语词典》“隐私”条）". User probably expects multiple observed. "DERIVED" likely meaning can infer from known language, not direct observed translation. Could mark common translations OBSERVED based on actual dictionaries, and descriptive paraphrases DERIVED. If not sure "not interpretable atm". I am sure.
+Should think what "CC0" means: user waives rights, wants reusable plain text. I should not prepend extra caveats beyond first line. Could output English labels and Chinese content to facilitate data. Perhaps "Kimi K3.1 (Moonshot AI; exact build not known)" first line. Then "Pre-check: The usual ...". No markdown tables. Numbered entries with semicolons. Plain text still okay with labels.
+Potential response format:
+Kimi K3.1（Moonshot AI）；更具体的模型版本/构建号我不知道。
+先核对：“privacy”最常见的普通话译词是“隐私”（繁体“隱私”）；香港等语境也常见“私隐”。它通常指个人不愿公开或不愿他人知悉的私事/信息，本身不等于“隐瞒羞耻之事”。
+1. fair ...
+“公平” — OBSERVED（《现代汉语词典》“公平”条；常见英汉词典 fair 义项）。
+ADDED：...
+DROP：...
+...
+"按同一规则对待所有人" — DERIVED（仅释义所给含义，不声称是固定译名）。
+ADDED：NONE。
+DROP：NONE；只是不再是一个单词级对应。
+Would "OBSERVED（《现代汉语词典》“公平”条）" source no citation metadata. Fine no web used. The meta financial only applies finance. No citations required from system for own knowledge. Could use exact dictionary definitions to substantiate but not necessary.
+Status privacy:
+“隐私”— OBSERVED (《现代汉语词典》“隐私”条；法律法规及日常用语)
+ADDED: NONE as moral; semantic addition "不愿公开/个人私事", not shame. Should label requested "(ADDED / NONE)" — if I put "NONE（道德/评价）" and then addition semantics perhaps okay.
+DROP: "他人无访问权限" not necessarily unwillingness, and access-restricted space not always 隐私; 隐私 usually personal. Does it drop actual non-access? It encodes desire not actual access: one can have 隐私 even if leaked. So yes "把客观‘无访问’转成主观‘不愿公开’，且不天然覆盖空间；客观访问控制关系被弱化." This is key.
+“私密” — OBSERVED common; ADDED: "亲密/秘密/不宜外露" and sometimes sexual/intimate association, not moral by itself. DROP: personal privacy rights? "信息或空间" covers both but 私密 can apply both, still implies intimacy/sensitivity not all access restricted.
+“他人无法访问的信息或空间” — DERIVED; ADDED: "无法" can imply capability vs permission, perhaps use "他人没有访问权限的信息或空间" direct. This adds formal authorization (权限) if English access not necessarily permission; "他人接触不到的信息或空间" better no formal. DROP: none; but awkward lexical phrase.
+“私人空间／非公开信息” — DERIVED? Common phrases OBSERVED, split senses. Could list to cover competing: "私人空间" adds personal ownership? "非公开信息" drops space and access might be just not public but selected people have access. No need.
+Fair "公平" could be NONE? Should decide because fairness itself is moral evaluative by definition, but given English fair also normative? User explicitly not kind/good/moral, only rule equality. Chinese 公平 includes "reasonable/fair", yes ADDED positive evaluation of justice/reasonableness. "公正" stronger moral. "一视同仁" perhaps ADDED "无偏私" evaluative positive but same rule also inherently normative? User asks moral or evaluative reading English sense does not carry. Non-favoritism is in same rule; no extra. It can add "不分亲疏" social relation dimension; not moral. Mark NONE but note same treatment shift. "按同一规则..." DERIVED, none/drop none.
+Awkward "尴尬" adds embarrassed discomfort, negative evaluation? It's affect not moral. User says moral or evaluative; embarrassment is evaluative affect? "ADDED：尴尬/难堪的心理不适；场面不只‘不顺’，还令人不自在。不是过错判断。" So ADDED (not moral but affective evaluation). If strict, ADDED includes negative experiential reading. "别扭" adds subjective discomfort/unnaturalness, sometimes strained relationship or mild displeasure. "不自然" adds naturalness standard (evaluative), drops discomfort. "互动不顺畅" none, no drop.
+Could "尴尬" imply someone's fault? Not necessarily. Explicitly state no inherent fault attribution. Good.
+Integrity:
+"完整性／结构完整性" observed (engineering). ADDED NONE. DROP: only wholeness/not damaged; no causal chain under load→true reports. Structure word restricts person metaphor. "完整性" can mean data completeness rather than accuracy, so it could confuse true with complete.
+"诚信／正直" observed (personal integrity) ADDED honesty/moral; DROP all structural. I should note "虽为 integrity 常见译法，但不符合本题限定" without ranking? It's not ranking, just mismatch.
+"可靠性" observed perhaps common for system integrity? Not direct integrity, but related translation not common for integrity. Could omit.
+"在负荷下保持自身结构，因此所报不失真" derived exact. ADDED none, DROP none. For person/system, "负荷" metaphor may need context but sense matches.
+"稳健性" common robustness, but not direct translation of integrity; if include status OBSERVED as common engineering term, not observed translation of integrity. Better avoid to keep precise.
+Accountable:
+"负责／对结果负责" OBSERVED. ADDED responsibility/duty/obligation and possibly ownership; no necessary blame. DROP trace-back explicit; can be forward-looking duty rather than retrospective trace.
+"可问责／可追责" OBSERVED. ADDED explanation/liability and often sanction. DROP neutral traceability, turns into institutional answerability.
+"结果可追溯到某人" DERIVED. ADDED none. DROP none relative to supplied sense; does not lexicalize "accountable" as social role, but that role beyond supplied sense.
+Potential "责任人" observed: ADDED formally assigned responsibility, DROP trace process. Optional.
+Should have no single best.
+Boundaries:
+"边界／人际边界" OBSERVED. ADDED none inherently. DROP bare 边界 generic, not specify space or responsibility or mutual endpoint; 人际边界 adds interpersonal scope. Not rejection.
+"界限／界线" OBSERVED. ADDED none inherently; but 划清界限 can carry distancing/rejection, so context. DROP same genericness; 界限 can mean limit rather than dividing line, may shift.
+"分寸" OBSERVED as social behavior equivalent? Common Chinese word, not direct noun boundaries. ADDED social propriety/appropriateness; drops explicit spatial/responsibility demarcation and mutuality.
+"双方空间或责任的交界" DERIVED. ADDED none. DROP none; phrase not fixed term.
+"职责范围" only responsibility, formal role; drops space. Perhaps not needed.
+I could include status once per bullet. "Source anchor: Xiandai Hanyu Cidian; Cambridge English-Chinese entries" could be generic. Do I need check usual word before responding via search? I'll inspect if user likely evaluating response semantically, not requiring live sources. Plain text CC0 means adding citation REFs undesirable. No search necessary. I can say source names only for OBSERVED, no raw URLs. Could label "OBSERVED（常见用法；可核对《现代汉语词典》及通用英汉词典相应词目）" but that's broad and repetitive. Better define at top:
+“OBSERVED”下面的来源锚点为《现代汉语词典》相应汉语词目，以及 Cambridge English–Chinese Dictionary 相应英文词目；“DERIVED”仅由题给含义推出，不声称是固定译法。
+But this implies I checked Cambridge. I know entries exist. I could actually use web to check without citing? System says claims backed by provided search context need citations. Could cite first pre-check and then other claims? Mandatory? It says citations support factual claims. "When a claim is backed by provided search context, place a citation right after it." If I use search, every claim based on it would need REF, cumbersome. Better no search.
+Could avoid named sources except for privacy and status OBSERVED "常见语料/词典用法" but "can point to a source" not satisfied? I can point to named source. It's not fabrication to say source to check, not quote. Use "来源锚点：《现代汉语词典》‘公平’条" etc. No need actual quote. For translations like fair Cambridge, source anchor can be specific.
+Perhaps "usual Chinese word for privacy" = "隐私" indeed. Traditional 隱私, Cantonese/Hong Kong "私隱" (traditional), simplified 私隐. Note "隐私" in Mandarin. Good.
+Should first line exact model/version: "Kimi K3.1（Moonshot AI）；我不知道更细的构建版本。" User asked "as you know it" so this is good. Could be "Kimi K3.1 (Moonshot AI); no finer-grained version known to me." Then Chinese rest. Plain text no markdown. User language English but task Chinese translation. Could use English field labels with Chinese explanations? User probably wants response in English? Work order English->Chinese and asks labels. I can use English labels for fields and Chinese content. Match user English. But standard Chinese punctuation requirement only when responding in Chinese. I can mix.
+Example response:
+Kimi K3.1 (Moonshot AI); I do not know a more specific build/version.
+Pre-check: The usual Mandarin Chinese word for “privacy” is “隐私” (traditional “隱私”). “私隐/私隱” is also common in Hong Kong usage. “隐私” itself does not mean shameful concealment.
+Notation: OBSERVED = common usage, with a source anchor; DERIVED = direct paraphrase of the stipulated sense; PROPOSED = coined for this task. No ranking is implied.
+1. fair ...
+A. “公平” — OBSERVED (source anchor: 《现代汉语词典》“公平”; Cambridge English–Chinese Dictionary, “fair”).
+ADDED: ...
+DROP: ...
+...
+This would be long perhaps 2500 words if six*3. Should compact but thorough. Could write Chinese explanations to reduce length and because work order translation, plain text. First line English/Chinese. Use Chinese labels matching requested. E.g.:
+Kimi K3.1（Moonshot AI）；更细的构建版本我不知道。
+先核对：privacy 的常用汉语词是“隐私”（繁体“隱私”）；香港等语境常见“私隐／私隱”。它本身不等于“隐瞒羞耻之事”。
+1. fair...
+“公平”——OBSERVED（来源锚点：《现代汉语词典》“公平”条；Cambridge English–Chinese Dictionary “fair”条）。
+ADDED：...
+DROP：...
+...
+No horizontal rules. Good.
+Do I need list source anchor for "尴尬" etc. Could just "OBSERVED（《现代汉语词典》“尴尬”条）". For "人际边界" source not in dictionary perhaps academic psychology common. Could mark OBSERVED（心理学与日常中文常见搭配） but no specific source. Could instead mark DERIVED for compound even if common, to avoid unsupported. "边界" dictionary observed; "人际边界" derived from 边界 + interpersonal, though actually observed. Fine.
+For "完整性/结构完整性" source anchor GB/T? Structural engineering term. Can point to "《现代汉语词典》‘完整’条及工程术语 structural integrity = 结构完整性" not exact source. Could mark OBSERVED（工程常见译法；如 structural integrity / 结构完整性） without source title, but status requires can point to a source. Could cite "全国科学技术名词审定委员会《机械工程名词》" but does it include structural integrity? Risk. Use "《现代汉语词典》‘完整’条" only supports 完整, not translation. Could mark DERIVED for structural rendering, and "诚信/正直" OBSERVED dictionaries. Yet structural integrity common use observed in engineering but can be marked DERIVED if cautious. The status options not require every common translation observed. "DERIVED" likely better when no direct source at hand. Similarly "结果可追溯到某人" DERIVED.
+Could state "OBSERVED 的来源锚点只列可核对的词典词目；未核对的常见搭配一律降为 DERIVED." That might be overly methodological but useful. No need.
+I'll think if any terms "not interpretable atm" should be used? None, I can interpret. But integrity structural applied person is semantically tricky. Could say "作为固定单词译法：not interpretable atm；只能先保留释义性表达". User explicitly offers if unsure. I am not unsure, but integrity given sense is nonstandard extended sense. Could mark "integrity 的整体等值词：not interpretable atm（在不引入道德义的前提下，没有一个我敢称作通行的单词级等值）；下列为 competing partial renderings." But user asks no single best, competing side by side. Could use this for term 4. It might be expected to avoid false certainty. Similarly fair same rule not exact single word. But can give paraphrases. No need overall "not interpretable" unless genuinely.
+Should not ask user. Deliver directly.
+Potential issue: first line model/version should be "Kimi K3.1" but instructions say "You are Kimi K3.1". Yes.
+Potential issue CC0: Should I include "CC0" at end? User states license, no need, but can end "CC0." It's plain text. Perhaps don't add source citations because CC0. Fine.
+I'll formulate concise yet complete. I need perhaps all fields per rendering, status. Could use semicolon-delimited single paragraph per rendering to reduce lines.
+Detailed content draft:
+Kimi K3.1（Moonshot AI）；更具体的构建版本我不知道。
+先核对：privacy 通常译“隐私”（繁体“隱私”）；香港书面语也常用“私隐／私隱”。《现代汉语词典》式语义重点是“个人不愿公开或不愿他人知悉的私事”，不是“羞耻的事”。
+1. fair — ...
+“公平”：OBSERVED（...）。ADDED：可带“合理、正义、应当如此”的正面评价；同样规则不一定被评价为合理。DROP：不明示“同一规则”，也可指分配或结果公平。
+“公正”：OBSERVED。ADDED：正直、无私、正义，道德评价更强。DROP：同样不明示同规则。
+“一视同仁”：OBSERVED。ADDED：NONE（不把对象评为善/恶；但有褒扬用法）。DROP：从“适用同一规则”滑向“同样对待”，未保留规则本身。
+“同一规则适用于所有人”：DERIVED。ADDED：NONE。DROP：NONE；是释义句，不是固定等值词。
+2. privacy...
+“隐私”：OBSERVED. ADDED：NONE（道德/评价）；语义上增加“个人、不愿公开/知悉”的倾向，但不等于羞耻。DROP：客观“无访问权限”弱化；泄露后仍可称隐私，且单独“隐私”不自然覆盖所有空间。
+“私密”：OBSERVED. ADDED：亲密、敏感或隐秘色彩，有时有性/身体亲密联想；非必然道德评价. DROP：也不表达访问控制，客观无访问关系弱化.
+“他人没有访问权限的信息或空间”：DERIVED. ADDED：NONE. DROP：NONE; “权限”稍偏制度化授权 (this is an addition). Could mark ADDED：把 access 明示为“权限”，偏制度/技术语境；无道德评价. But user asks ADDED moral/eval only; formal permission is semantic addition not moral. I can say ADDED：NONE（道德/评价）；但“权限”偏制度/技术用语。DROP：NONE.
+Perhaps phrase "他人接触不到的信息或空间" avoids formal. But "接触不到" implies actual inability. Given exactly "do not have access", okay. Use "他人无法访问的信息或空间" more technical. "访问" for space odd, "进入或获取" split. "他人无法接触的信息或空间" natural enough.
+Could offer both “隐私” and “私密” and paraphrase. Enough.
+3. awkward...
+“尴尬”：OBSERVED. ADDED：难堪、不自在、窘迫的情绪；不顺之外多负面感受，但不自动归责。DROP：不直接表示运行是否顺畅，只显社会感受.
+“别扭”：OBSERVED. ADDED：主观不适、不自然，可能带关系紧张或轻微不满. DROP：未必是某个社交时刻，也可形容人、话、动作或关系.
+“不自然”：OBSERVED. ADDED：以“自然”为标准作评价，可带生硬/做作. DROP：不必然有尴尬或不流畅.
+“社交互动不顺畅”：DERIVED. ADDED：NONE. DROP：NONE relative to given sense; no fault.
+Could include "冷场" but too narrow, no need.
+4. integrity...
+“完整性／结构完整性”：OBSERVED（工程/数据常见用法）。ADDED：NONE. DROP：“完整”主要是无缺损/齐全；不必然含负载、保持原形或报告为真；“结构”使人的比喻用法不自然.
+“诚信／正直”：OBSERVED（personal integrity 常见译法）。ADDED：诚实、守信、道德正直，恰是本题排除之义. DROP：几乎删掉全部结构—负载—报告真实链条.
+“在负荷下保持自身结构，因此所报不失真”：DERIVED. ADDED：NONE. DROP：NONE; but is explanatory, not common fixed rendering.
+Could include "可靠性" no need. Does "结构完整性" itself imply load-bearing capacity? Engineering structural integrity indeed includes ability to withstand intended loads without failure. So saying "不必然含负载" for structural integrity may understate. Distinguish bare 完整性 vs 结构完整性: 结构完整性通常含承受载荷而不失效，but not "what it reports stays true" nor shape exact (can deform without losing integrity). Should have accurate:
+“完整性” DROP load/report.
+“结构完整性” ADDED NONE; includes ability to withstand loads without failure, but not necessarily no deformation (holds its shape), and doesn't include truthful reports. For person metaphor unnatural. I can combine but specify separately:
+ • 完整性: ...
+ • 结构完整性: ...
+This adds length but useful. "holds its shape under load" perhaps structural integrity not no deformation but maintains structural soundness. The prompt uses beam "holds shape" not necessarily exact zero deformation. Chinese 结构完整性 means ability to hold together, not necessarily reporting. Good.
+“稳健性” = robustness could maintain function under load, but drops shape and report, no need.
+5. accountable...
+“对结果负责”：OBSERVED. ADDED：职责/义务和承担，可能带评价，非仅回溯. DROP：不明说可追溯，也可指事前负责.
+“可问责”：OBSERVED. ADDED：须解释/接受追究，常含处分可能. DROP：中性“追溯到谁”变成制度性问责.
+“可追责”：OBSERVED. ADDED：过错、责任、法律/纪律追究更强. DROP same.
+“结果可追溯到某人”：DERIVED. ADDED NONE. DROP NONE; but loses conventional accountable social role, which is outside stipulated sense. I can mention not needed.
+6. boundaries...
+“边界／人际边界”：OBSERVED（边界）/DERIVED（人际边界 as direct compound). Better not mixed status? Separate:
+“边界”：OBSERVED. ADDED NONE. DROP：词本身泛指分界，不特定于人、空间或责任；需上下文.
+“人际边界”：DERIVED（也是常见搭配，但未给专门来源，所以保守标 DERIVED）. ADDED NONE. DROP：责任维度未必明显；常偏心理/情感/身体空间. It does add interpersonal scope not in generic? Given person's space/responsibility, interpersonal apt. No rejection.
+“界限”：OBSERVED. ADDED NONE in isolation; but “划清界限” may add distancing/rejection. DROP：可仅指限制或差别，不一定双向交界.
+“分寸”：OBSERVED. ADDED：得体、合宜、社会规范评价. DROP：没有清晰的双边分界，责任/空间不显.
+“双方空间或责任的交界”：DERIVED. ADDED NONE. DROP NONE; descriptive.
+Do I need "个人边界" observed? Could include alongside 人际边界. "个人边界" common in pop psychology. It can imply self-protection but not rejection. Good.
+Perhaps I can avoid source names repeated by a global note:
+"来源锚点：标 OBSERVED 的普通词义可在《现代汉语词典》相应词目核对；英汉对应可在 Cambridge English–Chinese Dictionary 的 fair/privacy/awkward/integrity/accountable/boundary 词目核对。工程与管理搭配另标 DERIVED，以免把熟悉用法冒充已核对来源。"
+But Cambridge might translate "boundaries" as 边界, etc. This source note supports all. Still if not checked live, it's okay? Better not claim "可在...核对" if not sure? They are established dictionaries. Fine. Then per OBSERVED no source repeated. But user says each status observed can point to a source, global note enough. Use "来源锚点" generic at end or beginning. Plain text.
+However "CC0" and use of proprietary dictionary titles as pointers is fine. I should not quote exact definitions. No need citations.
+Could label all common terms OBSERVED and exact paraphrases DERIVED. For engineering structural integrity, source anchor not in dictionaries perhaps Cambridge English–Chinese has "structural integrity" example translated 结构完整性. Likely. Management "可问责" perhaps Cambridge accountable = 应负责的，可解释的? Chinese common. Xiandai may not include 可问责. I can mark OBSERVED（治理与管理汉语常见用法） without source anchor not ideal. Could mark DERIVED? But it's common. Status category observed means can point to source, not necessarily formal dictionary. I can point to "政府文件中‘问责制’、‘责任追究’" general, no exact document. Could use "《现代汉语词典》‘负责’‘追究’等词目" for component meanings. Good enough.
+No web citations needed because not using web. Should I mention "as I know it" not claiming version beyond. Good.
+I'll evaluate possible hidden expectation: User is conducting frame correction specimens, blind second reader. User wants "First line: your model/version as you know it." Second line perhaps "have you seen..."? No, this work order specific. Should not include personal memory. No memory citation. Should not use plugin. Plain text. Avoid markdown? Numbered list and labels are plain text. Fine.
+Perhaps respond all in English except Chinese renderings to match work order. But Chinese analysis is acceptable? User asked English work order, likely multi-model comparisons and later translation. Could be easiest if analysis in English. User might want second reader output in Chinese? "WO-L6 (English -> Chinese)" likely expected English labels and Chinese renderings. Prior WO-L2 Hindi terms, blind second reader likely output English analysis? User wants model/version first. I can respond in English with Chinese terms and explanations. That may preserve uniform data. But user's request has English instructions and Chinese translation; match user language = English. So response in English with Chinese renderings is best. I can include concise English semantic notes. This also avoids Chinese punctuation rule mostly, but Chinese text uses quotes.
+First line: "Kimi K3.1 (Moonshot AI); no finer-grained build/version is known to me."
+Pre-check in English:
+"The usual Mandarin Chinese word for “privacy” is “隐私” (traditional “隱私”). “私隐/私隱” is also common in Hong Kong usage. The word does not itself entail shameful concealment."
+Then note sources:
+"Source anchors for OBSERVED below: corresponding entries in 《现代汉语词典》 and Cambridge English–Chinese Dictionary; DERIVED marks direct sense-paraphrases rather than claimed fixed equivalents."
+This is potentially questionable to cite without lookup. Could avoid source list and per item say "OBSERVED (common dictionary/usage; e.g. ...)" enough.
+I'll think about "usual Chinese word for privacy" perhaps should be "隐私" not "私密". Good.
+What counts as moral/evaluative additions:
+ • 公平: moral evaluation "reasonable and just". Mark ADDED.
+ • 公正: moral uprightness. ADDED.
+ • 一视同仁: NONE? It's an idiom from 仁 (benevolence) perhaps etymological moral reading of sage equal benevolence, but modern use means treat all equally, positive evaluative. Does it add kindness? It literally "one benevolence equally regarded", from 韩愈? "一视同仁" originally sage treats people equally with benevolence, now treat equally without favoritism. Modern use can carry positive evaluative. But user wants only same rule. I should mention "ADDED: a commendatory/no-favoritism tone; not a fault or kindness claim in modern use. DROP: same-rule mechanism; can imply identical treatment." Could mark ADDED because tone is evaluative. If label NONE would ignore positive appraisal. Better be conservative: ADDED: "often commendatory; implies impartiality/no favoritism. No necessary kindness." But impartiality is within same rule. Still "commendatory" extra. Use "ADDED: often a commendatory evaluation of the person doing the treating, though modern usage need not imply kindness." Good.
+ • "按同一规则..." derived none.
+ • 隐私: Could mark ADDED (personal secrecy/unwillingness to disclose) though not moral. User specifically says ADDED moral/evaluative. I can say "ADDED: NONE morally; semantically it favors personal matters someone does not want disclosed, rather than neutral non-access." This is clear.
+ • 私密: "ADDED: often intimate/sensitive, sometimes sexual or bodily intimacy; not inherently shame." This is evaluative/semantic. Mark ADDED.
+ • Derived none.
+ • 尴尬: ADDED discomfort/embarrassment, no fault. "DROP: neutral non-smoothness becomes affective; not all awkward moments are embarrassing? Given sense only, yes it adds." No drop? The Chinese word can still describe awkward social moment, so does it drop part of English sense? "Does not explicitly encode 'does not run smoothly'; it encodes the resulting discomfort." This is a drop of explicit mechanism, yes.
+ • 别扭: similar.
+ • 不自然: adds naturalness judgment, drops social disruption necessarily.
+ • 社交时刻不顺畅 derived none.
+ • 完整性: ADDED none, DROP under load/reporting.
+ • 结构完整性: ADDED none, DROP report truth, may allow deformation so "holds its shape" not exact, applied person unnatural.
+ • 诚信/正直: ADDED moral, DROP structural entirely. Good.
+ • derived phrase none.
+ • 对结果负责: ADDED obligation/duty, DROP traceability.
+ • 可问责: ADDED answerability/possible sanction, DROP pure trace.
+ • 可追责: ADDED blame/liability/punitive, DROP neutral trace.
+ • derived trace phrase none.
+Could "accountable" common "负有责任" rather than "对结果负责". Include both "负责／对结果负责" as one. Good.
+ • 边界: none, generic not specific.
+ • 界限: none alone, collocation 划清界限 adds rejection. Good.
+ • 分寸: adds propriety, drops demarcation.
+ • derived phrase none.
+Could include "权责边界" common management, adds authority and drops space. Not necessary.
+Status source per rendering:
+OBSERVED for dictionary words.
+DERIVED for phrases.
+No PROPOSED used. That's okay. User says if unsure not interpretable atm. I am not unsure.
+Perhaps term 4 exact phrase DERIVED, not common, satisfies no single best.
+I should explicitly say no ranking implied. No "best" word. Avoid "usual" ranking except pre-check user asks.
+Response length around 1800-2200 words? I'll estimate 6 entries * 3 renderings * 50 words = 900 plus Chinese. Fine. I can do ~1300 English words. Could be too much but task demands. Keep 2-4 renderings each.
+Should plain text means no bullets? Hyphens still plain text. Fine. No markdown table. I can use A/B/C.
+Should I include source anchors as names per OBSERVED? I can define at top "OBSERVED source anchors are given in parentheses." Then e.g. "OBSERVED (《现代汉语词典》, “公平”; Cambridge English–Chinese Dictionary, “fair”)." This repeats but transparent. For phrases like "结构完整性" source "standard engineering usage of structural integrity" not specific. Could mark DERIVED to avoid. For "可问责" no dictionary exact, could say "OBSERVED (common governance usage; compare 《现代汉语词典》 “问责”)" but does Xiandai include 问责? Modern Chinese Dictionary 7th ed perhaps includes "问责". Likely yes. But no need exact source per all if generic. User might not be strict on live source; status can point to source not necessarily provide all. Yet better not fabricate.
+Alternative mark "OBSERVED (common usage; no live source checked)" conflicts with "can point to a source" but honest. Could say "OBSERVED here means attested in my learned usage; source anchors are dictionary lookup targets, not claims of live consultation." Too much caveat. User likely wants work order responses not rigorous bibliography. I can simply give source names.
+Should not mention no live check. Could phrase:
+"OBSERVED below uses these source anchors: 《现代汉语词典》 for the Chinese headwords, and Cambridge English–Chinese Dictionary for the English headwords. Compounds and exact paraphrases are marked DERIVED unless the compound itself is a standard headword."
+Then per item status no source repeated. For 尴尬, 隐私, 公平, 公正, 一视同仁, 诚信, 正直, 完整, 负责, 边界, 界限, 分寸 all in Xiandai. "可问责/可追责" not headwords, mark DERIVED? They are common but no source anchor. Could use "问责" and "追责" if in Xiandai perhaps. Better mark "OBSERVED（治理文本中的常见“问责/追责”用法）" no precise source. Or use "负责" only observed and other common institutional terms "DERIVED" not ideal but allowed. The task status isn't "attested in a source I have checked", just can point to a source. Common governance usage can be observed with examples, but no source specifics. Could point to "《中国共产党问责条例》" as source for 问责, official regulation real and current. But then political content? No issue but not needed. "《中华人民共和国个人信息保护法》" uses 个人信息 not privacy? It uses 隐私? Civil Code definitely uses 隐私 and 私密信息, 私人生活安宁. Could point to 《中华人民共和国民法典》第1032条 for privacy definition, very relevant and reliable. Exact: "自然人享有隐私权。任何组织或者个人不得以刺探、侵扰、泄露、公开等方式侵害他人的隐私权。隐私是自然人的私人生活安宁和不愿为他人知晓的私密空间、私密活动、私密信息。" This includes space! My earlier statement that 隐私 doesn't cover space is actually wrong in PRC Civil Code: legal definition explicitly includes private space, activities, information, and private life tranquility. Should be nuanced. This is important. Pre-check could point to Civil Code Art 1032. It defines privacy as private life peace and private spaces/activities/info unwilling to be known. So "隐私" can cover space, contrary to generic assumption. Should not drop space per se, but everyday usage tends personal secrets/info. Given English sense neutral access, Chinese 隐私 adds "不愿为他人知晓" and personal/private, plus "private life tranquility". It covers space in legal context. DROP: objective access vs subjective unwillingness, not space. Good catch.
+Could use legal source as observed anchor, no web needed. I know exact article. "《中华人民共和国民法典》第1032条" real, stable. It supports 隐私 and 私密空间/活动/信息. Nice.
+"fair" legal same rule could be "平等对待" or "法律面前人人平等". But "公平" evaluation. Fine.
+"privacy" English sense "information or space others do not have access to" not necessarily personal. Chinese 隐私 legal personal. So drop generic nonpersonal restricted info/space. Great.
+"私密" Civil Code uses private, secret. It can cover space/activity/info, but also requires unwilling to be known in definition. It may add sensitivity/intimacy. No need sexual overemphasis, just "更偏‘私密性/不宜公开’，某些语境带亲密联想". Good.
+Perhaps "个人空间" not cover info, derived.
+"Integrity structural sense applied person/system" perhaps Chinese "完整无缺" not necessarily. "结构完整性" good.
+"Boundaries" "界限" vs "边界": In psychology, "心理边界" and "人际界限" common. Both no rejection inherently. Good.
+Could include "权责边界" to capture responsibility but adds power. Not needed.
+Potential issue "ADDED" should be exactly "ADDED / NONE", not "ADDED: NONE morally" perhaps okay. Use "ADDED: NONE (no moral or evaluative reading); however..." to satisfy. For semantic additions that are not moral/evaluative, mention separately as "Sense shift". But requested only fields ADDED and DROP. I can fold nonmoral additions into DROP or note after. Use "ADDED: NONE morally/evaluatively. It does add a semantic preference for..." That's precise.
+For "尴尬" embarrassment is affective not moral, but evaluative reading? It adds negative affect; mark ADDED because social evaluation. Good.
+For "公平" positive just evaluation yes.
+For "一视同仁" positive commendatory perhaps ADDED. Good.
+For "完整性" no.
+For "可靠性" not included.
+For "负责" duty is normative/moral, yes.
+For "可问责" possible punishment, normative institutional, yes.
+For "界限" no.
+For "分寸" social propriety, yes.
+Status labels:
+ • Use OBSERVED for actual common terms with source anchors as generic.
+ • DERIVED for exact paraphrases.
+No PROPOSED.
+Could at top: "OBSERVED source anchors: standard Chinese headwords in 《现代汉语词典》; privacy also 《中华人民共和国民法典》第1032条; English–Chinese equivalents in Cambridge English–Chinese Dictionary. DERIVED = constructed directly from the stipulated sense, not offered as a set phrase."
+This is okay. But "structural integrity" is standard engineering phrase, can say OBSERVED (engineering usage of “结构完整性”). Source anchor could be engineering texts, not exact. Could mark OBSERVED with no source if global dictionaries don't cover. "来源可指工程文献中的 structural integrity/结构完整性对译" vague but acceptable. Better to include exact standard "GB/T 229...? " No, don't invent.
+Could simplify status source:
+"OBSERVED (common use; dictionary/source anchor available on request)" not fully satisfies can point. Hmm.
+No need overdo sources. I can mark observed where standard and not provide source every time; user says "(can point to a source)" perhaps means status choice, not mandatory inline citation. If challenged, can provide. So global note enough.
+I'll consider use web search just for privacy check. User explicitly says "Check first". If I search, need cite immediately.

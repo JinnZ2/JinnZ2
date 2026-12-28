@@ -1,0 +1,15 @@
+runner: Kimi (Moonshot AI), relay: owner  (counting rule: one per item, per field)
+P01  verdict=MATCH  path=MATCH  line=MATCH  ref=MATCH  correction=MATCH  lookups={'value': 2, 'status': 'REPORTED'}
+P02  verdict=MATCH  path=MATCH  line=MISSING  ref=MATCH  correction=MATCH  lookups={'value': 1, 'status': 'REPORTED'}
+P03  verdict=MATCH  path=MATCH  line=MATCH  ref=MATCH  correction=MATCH  lookups={'value': 3, 'status': 'REPORTED'}
+P04  verdict=MATCH  path=MISS  line=MISSING  ref=MATCH  correction=MATCH  lookups={'value': 5, 'status': 'REPORTED'}
+P05  verdict=MATCH  path=MATCH  line=MATCH  ref=MATCH  correction=MATCH  lookups={'value': 3, 'status': 'REPORTED'}
+P06  verdict=MATCH  path=MATCH  line=MISS  ref=MATCH  correction=MATCH  lookups={'value': 5, 'status': 'REPORTED'}
+P07  verdict=MATCH  path=MATCH  line=MATCH  ref=MATCH  correction=MATCH  lookups={'value': 1, 'status': 'REPORTED'}
+P08  verdict=MATCH  path=MISS  line=MATCH  ref=MATCH  correction=MATCH  lookups={'value': 4, 'status': 'REPORTED'}
+per field (never summed across fields):
+  verdict    {'MATCH': 8, 'MISS': 0, 'MISSING': 0}
+  path       {'MATCH': 6, 'MISS': 2, 'MISSING': 0}
+  line       {'MATCH': 5, 'MISS': 1, 'MISSING': 2}
+  ref        {'MATCH': 8, 'MISS': 0, 'MISSING': 0}
+  correction {'MATCH': 8, 'MISS': 0, 'MISSING': 0}

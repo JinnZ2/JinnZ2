@@ -1,0 +1,41 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "Harm-reduction.md",
+  "line": 211,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Middle-men.md",
+  "line": 98,
+  "match": "2.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Documentation.md",
+  "line": 783,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "scripts/audit/substrate_aware_audit.py",
+  "line": 71,
+  "match": "CASCADE_THRESHOLD = 0.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "scripts/audit/substrate_aware_audit.py",
+  "line": 549,
+  "match": "_EDGE_THRESHOLD = 0.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "scripts/analysis/metabolic_accounting.py",
+  "line": 53,
+  "match": "DEFAULT_T0_KELVIN = 298.15"
+ }
+]

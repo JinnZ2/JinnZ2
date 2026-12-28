@@ -1,0 +1,34 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Can LLMs Introspect? A Reality Check",
+  "pub_type": "EMPIRICAL",
+  "citation": "arXiv:2605.26242v2. Shashwat Singh, Tal Linzen, Shauli Ravfogel. v1 published 2026-05-25, v2 updated 2026-08-21. Comment: Accepted at COLM 2026.",
+  "materials": "arXiv Atom API abstract and citation metadata only. PDF not read.",
+  "decision_context": "WO-NEWSTUDY1 step 3. Claim support left UNDETERMINED at abstract depth.",
+  "sources": [
+    {
+      "id": "SRC",
+      "location": "https://arxiv.org/abs/2605.26242",
+      "depth": "ABSTRACT",
+      "abstract_text": "Can large language models detect and report their own internal states? A number of recent studies have argued that they can. Drawing on lessons from human metacognition research, we argue that this conclusion may be premature. We identify two conditions that a paradigm needs to meet in order to establish introspection. First, the test needs to require privileged access: it should not be solvable using cues available in the input. Second, it needs to require second-order computation: second-order, meta-representations of first-order, task-related representations. This condition cannot be satisfied by task performance alone: it requires designs under which second-order and first-order accounts make divergent predictions. We re-examine two paradigms that have been used to argue for model introspection in light of these conditions. In the first, models must predict labels derived from their own hidden states; we find that classifiers that can only access the input match the models' in-context predictions, indicating that the original results do not demonstrate privileged access to internal representations. In the second paradigm, models must detect whether their internal states have been tampered with; we find they cannot reliably distinguish such interventions from manipulations of the input, suggesting that their success reflects generic anomaly detection rather than sensitivity to internal interventions in particular. We conclude that current evidence is insufficient to establish metacognitive monitoring in LLMs."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Second, it needs to require second-order computation: second-order, meta-representations of first-order, task-related representations.",
+      "evidence_location": "abstract, arXiv:2605.26242v2",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "SRC",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

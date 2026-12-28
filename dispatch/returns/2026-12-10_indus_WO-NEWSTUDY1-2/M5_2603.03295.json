@@ -1,0 +1,37 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Language Model Goal Selection Differs from Humans' in a Self-Directed Learning Task",
+  "pub_type": "EMPIRICAL",
+  "citation": "arXiv:2603.03295v3 (Gaia Molinaro, Dave August, Danielle Perszyk, Anne G. E. Collins; v1 2026-02-06, v3 2026-10-16); NeurIPS 2026 poster page",
+  "materials": "arXiv abstract page via the arXiv API; NeurIPS 2026 virtual poster page (abstract + schedule); no PDF, no full text",
+  "decision_context": "WO-NEWSTUDY2 M5: controlled human/model divergence in goal selection, offered to explorative-math DIVERGENCE_LOG.md",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2603.03295",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Across five models (GPT-5, Gemini 2.5 Pro, Claude Sonnet 4.5, Qwen3 32B, and Centaur), we find substantial divergence from human behavior.",
+      "evidence_location": "Abstract, sentence 4 (arXiv API abstract text, 2026-12-10)",
+      "support": "UNDETERMINED",
+      "grade": "UNMEASURED",
+      "falsifiers": "a replication on the same task in which most of the five models reproduce the human goal-selection pattern",
+      "label": "OBSERVED",
+      "source": "https://arxiv.org/abs/2603.03295",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

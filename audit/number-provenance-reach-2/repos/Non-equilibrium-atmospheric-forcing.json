@@ -1,0 +1,630 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "SPECIES.md",
+  "line": 83,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SPECIES.md",
+  "line": 84,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SPECIES.md",
+  "line": 162,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SPECIES.md",
+  "line": 162,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "RESEARCH_LOG.md",
+  "line": 91,
+  "match": "10.0\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "RESEARCH_LOG.md",
+  "line": 92,
+  "match": "3.4\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "RESEARCH_LOG.md",
+  "line": 93,
+  "match": "2.9\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "RESEARCH_LOG.md",
+  "line": 94,
+  "match": "2.8\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "RESEARCH_LOG.md",
+  "line": 130,
+  "match": "30\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "RESEARCH_LOG.md",
+  "line": 170,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "RESEARCH_LOG.md",
+  "line": 173,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "RESEARCH_LOG.md",
+  "line": 176,
+  "match": "5.2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "RESEARCH_LOG.md",
+  "line": 178,
+  "match": "2 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "RESEARCH_LOG.md",
+  "line": 180,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "RESEARCH_LOG.md",
+  "line": 181,
+  "match": "6.4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "RESEARCH_LOG.md",
+  "line": 206,
+  "match": "1.60\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "RESEARCH_LOG.md",
+  "line": 719,
+  "match": "6\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "RESEARCH_LOG.md",
+  "line": 878,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "RESEARCH_LOG.md",
+  "line": 891,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "RESEARCH_LOG.md",
+  "line": 892,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 24,
+  "match": "8.99 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 53,
+  "match": "25 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 53,
+  "match": "2 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 54,
+  "match": "1.2 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 59,
+  "match": "3 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 87,
+  "match": "10 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 88,
+  "match": "1.67 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 115,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 121,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 156,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 180,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 196,
+  "match": "100\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 264,
+  "match": "2.5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 265,
+  "match": "150%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 328,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 330,
+  "match": "1.2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 331,
+  "match": "1.35\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 348,
+  "match": "6\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 420,
+  "match": "2.5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 434,
+  "match": "9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 436,
+  "match": "55%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 436,
+  "match": "7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Coupling-Physics.md",
+  "line": 453,
+  "match": "1000\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "FAQ.md",
+  "line": 51,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 37,
+  "match": "100\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 39,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 73,
+  "match": "1.2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 73,
+  "match": "3\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 74,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 112,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 112,
+  "match": "3\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 188,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 188,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 188,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 190,
+  "match": "2.5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 190,
+  "match": "1.2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 191,
+  "match": "5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 191,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 389,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 389,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 89,
+  "match": "1.60x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 91,
+  "match": "10x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 91,
+  "match": "40x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAIM_AUDIT.md",
+  "line": 27,
+  "match": "18\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAIM_AUDIT.md",
+  "line": 28,
+  "match": "15 %",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAIM_AUDIT.md",
+  "line": 64,
+  "match": "26\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAIM_AUDIT.md",
+  "line": 123,
+  "match": "15 %",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "STRUCTURAL_LIMITS.md",
+  "line": 153,
+  "match": "1.60\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "STRUCTURAL_LIMITS.md",
+  "line": 211,
+  "match": "100\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "STRUCTURAL_LIMITS.md",
+  "line": 243,
+  "match": "15 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "DEEP_TIME.md",
+  "line": 39,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "DEEP_TIME.md",
+  "line": 40,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "DEEP_TIME.md",
+  "line": 73,
+  "match": "100\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "DEEP_TIME.md",
+  "line": 78,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "DEEP_TIME.md",
+  "line": 116,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "DEEP_TIME.md",
+  "line": 119,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "Structural-audit.py",
+  "line": 33,
+  "match": "RHO_AL2O3 = 3950.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Structural-audit.py",
+  "line": 34,
+  "match": "R_EARTH = 6371000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Structural-audit.py",
+  "line": 36,
+  "match": "PERCOLATION_PHI = 0.29"
+ },
+ {
+  "kind": "CODE",
+  "file": "Geomagnetic-dynamics.py",
+  "line": 53,
+  "match": "SAA_CENTER_LON_2020 = 45.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Geomagnetic-dynamics.py",
+  "line": 54,
+  "match": "SAA_CENTER_LAT_2020 = 25.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Geomagnetic-dynamics.py",
+  "line": 55,
+  "match": "SAA_DRIFT_RATE_LON = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "Geomagnetic-dynamics.py",
+  "line": 56,
+  "match": "SAA_DRIFT_RATE_LAT = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "Geomagnetic-dynamics.py",
+  "line": 63,
+  "match": "JERK_MEAN_INTERVAL_YR = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Geomagnetic-dynamics.py",
+  "line": 64,
+  "match": "JERK_AMPLITUDE_NT_YR2 = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Accumulation-with-coupling.py",
+  "line": 36,
+  "match": "SOLAR_ACTIVITY_INDEX = 1.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "Orbital-coupling.py",
+  "line": 152,
+  "match": "M_EARTH = 5.972e+24"
+ },
+ {
+  "kind": "CODE",
+  "file": "Orbital-coupling.py",
+  "line": 153,
+  "match": "R_EARTH = 6371000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Orbital-coupling.py",
+  "line": 154,
+  "match": "MOON_DISTANCE = 384400000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Chemical-interactions.py",
+  "line": 36,
+  "match": "O3_COLUMN_BASELINE_DU = 300.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Chemical-interactions.py",
+  "line": 40,
+  "match": "AL2O3_DENSITY = 3950.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "Chemical-interactions.py",
+  "line": 56,
+  "match": "SO2_ENHANCEMENT_FACTOR = 2.5"
+ }
+]

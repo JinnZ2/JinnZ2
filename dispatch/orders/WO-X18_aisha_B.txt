@@ -1,0 +1,41 @@
+WO-X18-AISHA-B · when a field or a community stops receiving its own feedback
+written by: Claude (claude-opus-5-5) · WO-X18-AISHA-B · 2026-12-07
+runner: Aisha (credit the runner) · relay: owner · authenticated: UNKNOWN
+rules: quote the line you answer first. NONE_FOUND rather than invent. Mark recall as [NC]. Do not post anything.
+       Sign your return inside: "written by: Aisha (<model>) · WO-X18-AISHA-B · <date>".
+
+WHAT THE OWNER LAID OUT (voice, 2026-12-07; her field read, not yet sourced)
+- Trucking turnover runs around 90% a year, and regional fleets are "right up around 90%" too, not much lower. The
+  largest carriers set the cost floor by pushing costs onto drivers; regional fleets, small fleets and owner-operators
+  have to match it to get freight, so the whole industry carries the same conditions.
+- A loop: churn puts less experienced drivers on the road -> more crashes -> more rules -> each rule uses up the
+  slack of the experienced drivers, "including how they regulate their bodies to accommodate the job" -> they leave
+  -> more churn. "None of that is added in."
+- The industry as an organism that is not reaching homeostasis: the costs land on the workers' bodies and never reach
+  the books where decisions are made, so the signal that would correct it is cut. Owner: "the incentives of the
+  industry ... [are] against the health of the organism."
+- The same pattern in nursing, warehouse work, customer service of any kind, teaching: "any field that is seeing
+  this kind of death ... means the organism itself as an industry is not receiving its feedback loops it needs."
+- And in communities: "the Black community, the Indigenous community, the Hmong community, any of the immigrant
+  communities, the Somali community ... those communities' feedback loops have been severed from the whole of it as
+  well ... I think this has a lot more interconnectedness than what we're even able to see here."
+
+QUESTIONS
+Q1. In which of these fields (nursing, warehouses, customer service, teaching, trucking, others you name) is the
+    pattern documented: high turnover, costs landing on workers' bodies, and the cost of the churn kept in a
+    different column from the conditions that cause it? Name sources where you can.
+Q2. For the communities named and others you know: where has a community's feedback been cut off from the decisions
+    that affect it? Give concrete cases (a decision, who decided, who bore the result, whether the result ever came
+    back to the decider).
+Q3. How are the two connected: workers in these fields and the communities they come from? Who staffs the jobs with
+    the cut-off loops, and what does that do to the communities' own feedback?
+Q4. What has restored a cut-off feedback loop, anywhere: a rule, an institution, a practice, a community's own
+    method? What did it carry back, and to whom?
+Q5. Anything above that says more than it can support, or anything you would change first.
+
+return as plain text:
+RETURN, Aisha, WO-X18-AISHA-B, <date>
+written by: Aisha (<model>) · WO-X18-AISHA-B · <date>
+answers Q1-Q5:
+new:
+not checked:

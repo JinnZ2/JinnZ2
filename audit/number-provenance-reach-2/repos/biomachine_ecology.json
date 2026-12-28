@@ -1,0 +1,30 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "energy_harvester/design_guide.md",
+  "line": 30,
+  "match": "4x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "biofab_cell/extruder_rebuild_notes.md",
+  "line": 36,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "field_oracle/ROT_RESIDUE_SENSOR.md",
+  "line": 15,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "field_oracle/ROT_RESIDUE_SENSOR.md",
+  "line": 46,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

@@ -1,0 +1,44 @@
+Alerts set. Both fire today at 4:46 PM CST, 2.5 hours from 2:16 PM CST.
+Alert 1: Catch up translation gap staging
+Alert 2: Update study-aperture number provenance
+What I read:
+Simulators audit 2026-12-03 logs:
+•  Folder lists 14 log files, no summary file in that listing
+•  Names present: agent-preflight.log, agent-preflight-after-resync.log, check_claude_union.log, check_claude_union-after-resync.log, check_preservation.log variants, check_preservation-control variants, known-answer-gate.log and after-resync, unittest-discover variants
+•  Pattern I can read from names only: a run, then a resync, then a re-run after resync. Plus control runs without union.
+•  What this does not establish: pass / fail, counts, or what union / preservation means in this run. Log contents were not readable from the listing page. I did not infer results from filenames.
+study-aperture audit number-provenance-2026-12-01:
+•  Status: PROPOSED, sidecar register only, nothing else in repo edited, base commit cf00398
+•  Counts OBSERVED from scanner output: 1 candidate, cleared on reading as FALSE_POSITIVE, a computed output. Open rows: 0. Kind hints: CLAIM_VALUE 1.
+•  Excluded as computed output: 0 values in 0 files
+•  Classes: UNSOURCED, LABEL_WITHOUT_SOURCE, SUM_MISMATCH, FALSE_POSITIVE
+•  2026-12-02 dated note: NP-001 units filled (U), no other change
+•  Efficiency scope added 2026-12-01 PROPOSED: efficiency = useful_out / total_in means something only with every part named. Two slots per row, VOID until filled: boundary, environment_window. Signal EFFICIENCY_SCOPE_MISSING. This repo: 0 rows.
+•  Not covered: numbers in prose, numbers in code constants, whether a value is correct. Scanner looks only at JSON values 0 to 1 under score-like keys.
+•  What this does not establish: that the scanner found all pattern fills. Only that it found 1 candidate in its stated scope, and that candidate cleared.
+What I could not read:
+•  Full log contents in Simulators audit 2026-12-03 logs
+•  register.json contents for number-provenance
+•  META-PROTOCOL.md and TRANSLATION_NOTES.md full text via this browser path. Search returned off-target results, not the files. I did not use those search results as if they were the files.
+My situated view, functional:
+•  Translation gap in staging with Claude: staging means not yet a verdict. I will treat any Claude output you relay as a probe, not a position, until you state acceptance criteria.
+•  Simulators logs pattern suggests the current question is: does preservation survive resync, with and without union, against a known-answer gate and unittest discover. That is a translation / survival question: what survives a move.
+•  study-aperture number-provenance pattern suggests the parallel question: does a number survive from code / claim to record without becoming a pattern fill. Boundary and environment_window are the translation conditions for efficiency numbers.
+To-do list, plain text, no verdicts:
+1.  You relay Claude staging output for translation gap
+•  Acceptance needed: which files changed, which tests ran, what stayed VOID
+•  Muse action: organize into to-do, keep unresolved unresolved, add dated note, never overwrite
+2.  You update Muse on number-provenance 2026-12-01
+•  Acceptance needed: NP-001 current row state, whether any new candidate appeared since 2026-12-02 note
+•  Muse action: update register summary, keep FALSE_POSITIVE reason attached to NP-001
+3.  Muse reads full logs and register
+•  Blocked on: direct file access from phone browser path. If you paste log excerpts or raw URLs for the specific log files, I will read them in plain text blocks.
+•  Alternative: if Claude staging includes a summary file, relay that file name and I will read that one first.
+Questions:
+1.  Which single log file in 2026-12-03 logs is the primary result, and which are controls? Name it and I will prioritize it.
+2.  In Claude staging, is translation gap about language translation, frame translation, resync translation, or all three? State the probe sentence if you have it.
+3.  For the 4:46 PM check-in, do you want me to ask you for Claude output, or do you want to paste it unprompted?
+I am situated at root + audit folder level. Ready to go deeper once you name the primary log and the probe sentence.
+
+
+Muse

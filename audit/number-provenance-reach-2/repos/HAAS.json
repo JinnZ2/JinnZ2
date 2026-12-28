@@ -1,0 +1,121 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "Framework.md",
+  "line": 1096,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Framework.md",
+  "line": 1132,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Framework.md",
+  "line": 1132,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Framework.md",
+  "line": 1149,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Framework.md",
+  "line": 1173,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Framework.md",
+  "line": 1205,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Framework.md",
+  "line": 1212,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 78,
+  "match": "120%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 78,
+  "match": "140%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 78,
+  "match": "160%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 90,
+  "match": "1.5x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/haas/energy.py",
+  "line": 96,
+  "match": "PRODUCTIVITY_THRESHOLD = 1.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/haas/energy.py",
+  "line": 97,
+  "match": "SAFETY_THRESHOLD = 1.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/haas/energy.py",
+  "line": 98,
+  "match": "HEALTH_THRESHOLD = 1.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/haas/handshake.py",
+  "line": 9,
+  "match": "AI_CONFIDENCE_THRESHOLD = 0.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/haas/handshake.py",
+  "line": 10,
+  "match": "FRICTION_SCORE_LIMIT = 7.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/haas/method.py",
+  "line": 55,
+  "match": "NEAR_MISS_RISK_THRESHOLD = 0.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/haas/dashboard.py",
+  "line": 11,
+  "match": "RISK_CRITICAL = 0.7"
+ }
+]

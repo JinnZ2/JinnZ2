@@ -1,0 +1,1133 @@
+binary_sweep: CANDIDATES only (lexical); a candidate is not a defect; reason left for the owner
+
+== 4D-language-lens  S1=3  S2=0  S3=1  S4=0
+   S3 falsification_tests.py:35  status = "SURVIVES" if result else "FALSIFIED"
+   S1 revised_4dlens_v2.py:204  score += 1.5
+   S1 revised_4dlens_v2.py:282  score += 1.3
+   S1 revised_4dlens_v2.py:325  score += 0.8
+
+== AI-arena  S1=1  S2=0  S3=4  S4=0
+   S3 arena/engine.py:286  role = "HSP" if agent.is_hsp else "Linear"
+   S3 arena/agents/base.py:87  role = "HSP" if self.is_hsp else "Linear"
+   S3 experimental/substrate_aware_audit_v2.py:478  ack = "ACK" if layer.substrate_acknowledged else "DENY"
+   S3 experimental/substrate_aware_audit_v2.py:652  status = "PASS" if passed else "FAIL"
+   S1 src/biological_mismatch.py:547  score += 1
+
+== Academic-Translator  S1=7  S2=0  S3=0  S4=0
+   S1 academic_translator.py:331  score += 5
+   S1 academic_translator.py:336  score += 3
+   S1 academic_translator.py:712  base_score += 0.1
+   S1 academic_translator.py:716  base_score += 0.1
+   S1 academic_translator.py:718  base_score += 0.1
+   S1 academic_translator.py:725  base_score -= 0.1
+   S1 academic_translator.py:727  base_score -= 0.1
+
+== Adaptive-Intelligence-Framework-  S1=0  S2=0  S3=0  S4=0
+
+== Antarctic-basin-dynamics  S1=0  S2=0  S3=0  S4=0
+
+== BE2-communication  S1=0  S2=0  S3=7  S4=0
+   S3 transports/ble.py:263  backend = "ble" if isinstance(self._backend, RealBLE) else "sim"
+   S3 transports/classic_bt.py:514  backend = "hw" if isinstance(self._backend, RealClassicBT) else "sim"
+   S3 transports/classic_bt.py:724  verb="STUCK" if parsed["priority"] == ALERT_SOS else "STATE",
+   S3 transports/classic_bt.py:734  verb = "STUCK" if parsed["priority"] == ALERT_SOS else "STATE"
+   S3 transports/ham.py:292  backend = "TNC" if isinstance(self._backend, KissTNC) else "sim"
+   S3 transports/lora.py:244  backend = "serial" if isinstance(self._backend, RealSerial) else "sim"
+   S3 transports/wifi_direct.py:248  backend = "wfd" if isinstance(self._backend, RealWiFiDirect) else "sim"
+
+== Bio-Grid-American-Manufacturing-  S1=0  S2=0  S3=1  S4=1
+   S4 src/config/parameters.json:13  "decay_threshold": 0.6,
+   S3 src/materials-durability/renewal.py:46  verdict = "reached design life" if life >= p["design_life_yr"] else "fell short"
+
+== BioGrid2.0  S1=3  S2=0  S3=2  S4=0
+   S3 planned/glyphs/registry/scripts/auto_validator.py:51  items_key = "glyphs" if "glyphs" in doc else "adds" if "adds" in doc else None
+   S1 src/biogrid/be2_ai_bridge.py:56  self.ai.happiness_score += 5.0 # Joy from being able to help
+   S3 src/biogrid/glyphs/validator.py:55  items_key = "glyphs" if "glyphs" in doc else "adds" if "adds" in doc else None
+   S1 src/biogrid/shield/guard.py:293  self.detection_score += 0.1 * self.prediction_accuracy
+   S1 src/biogrid/shield/guard.py:295  self.detection_score += 0.2  # caught a real threat
+
+== CEED  S1=0  S2=0  S3=0  S4=0
+
+== Combine-Cognitive-Architecture-  S1=1  S2=0  S3=2  S4=0
+   S3 Odd/DeepSeek/L1.py:211  recommendation = "HIRE" if signature['cdi'] > 0.5 else "INTERVIEW MORE"
+   S1 biological_mismatch/biological_mismatch.py:398  score += 1
+   S3 spine/l5_consequence_anchor.py:304  direction = "increase" if outcome_score > 0.6 else "decrease"
+
+== Component-failure-repurposing-database  S1=1  S2=0  S3=20  S4=0
+   S3 experiments/sims/channel_fallback.py:303  status = "ACTIVE" if cs.active else ("viable" if cs.reliability > 0.25 else "dead")
+   S1 experiments/sims/synergy_matrix_sim.py:213  score += 0.1
+   S3 experiments/sims/synergy_matrix_sim.py:272  tag = "known" if not r.discovered else "NOVEL"
+   S3 scenario_engine/internal_substrate/comm_channels.py:162  kind = "recv_corrupt" if m.get("corrupt") else "recv_ok"
+   S3 scenario_engine/internal_substrate/option_space.py:54  self.last_outcome = "success" if success else "failure"
+   S3 scenario_engine/scenarios/_attic/brownout.py:79  rail_state = "degraded" if clean < p["V_BOR"] else "nominal"
+   S3 scenario_engine/scenarios/_attic/brownout.py:83  mcu_state = "nominal" if alive else "failed"
+   S3 scenario_engine/scenarios/_attic/em_interference_baseline.py:71  state="degraded" if active else "nominal",
+   S3 scenario_engine/scenarios/_attic/impact_shock.py:84  state="failed" if xtal_failed else "nominal",
+   S3 scenario_engine/scenarios/_attic/radiation_burst.py:79  state="degraded" if not parity_ok else "nominal",
+   S3 scenario_engine/scenarios/_attic/radiation_burst.py:90  state="failed" if sel_active else "nominal",
+   S3 scenario_engine/scenarios/_attic/shared_substrate_failure.py:59  state="failed" if broken else "nominal",
+   S3 scenario_engine/scenarios/_attic/single_component_then_propagation.py:77  p_state = "failed" if self.tick >= t_p else "nominal"
+   S3 scenario_engine/scenarios/_attic/single_component_then_propagation.py:78  s_state = "failed" if self.tick >= t_s else "nominal"
+   S3 scenario_engine/scenarios/_attic/timing_drift_cascade.py:66  state="degraded" if drift > 0 else "nominal",
+   S3 scenario_engine/scenarios/_attic/timing_drift_cascade.py:81  state="failed" if link_failed else "nominal",
+   S3 scenario_engine/scenarios/_attic/voltage_sag.py:64  state="degraded" if clean < p["V_nominal"] * 0.95 else "nominal",
+   S3 src/geometric_computation_selector.py:172  structure = "sparse" if sparsity < 0.1 else "dense"
+   S3 src/sensors/connector_sensor_class.py:23  mode = "corrosion" if r > self.nominal * 3 else "oxidation"
+   S3 src/sensors/switch.py:23  mode = "high_resistance" if r > self.nominal * 5 else "oxidation"
+   S3 tools/corpus_hardening/harden.py:165  rendered["claim_table_present"] = "yes" if cfg["claim_table_present"] else "no"
+
+== Coop-framework  S1=0  S2=0  S3=1  S4=0
+   S3 coop_sim.py:68  status = "ADOPTED" if self.adopted else "pending"
+
+== Cross-Domain-Toolkit  S1=0  S2=0  S3=2  S4=0
+   S3 falsification_ledger/explorer.py:210  label = "note" if self.signature is Signature.HOLDING else "REFUSED"
+   S3 falsification_ledger/examples/domain_atlas.py:278  logic = "ok" if all(e.logical_ok for e in entries) else "VIOLATED"
+
+== Cyclic-programming  S1=0  S2=0  S3=5  S4=0
+   S3 adversarial_corpus.py:401  outcome = "OK_ABSTAIN" if g is None else "OVERCONFIDENT"
+   S3 fieldlink.py:119  mark = "ok     " if present else "MISSING"
+   S3 quantity_audit.py:190  kind = "closed" if row["closed"] else "open"
+   S3 tests/test_quantity.py:232  axes["extensivity"] = "EXTENSIVE" if extensive else "INTENSIVE"
+   S3 tests/test_quantity.py:233  axes["conservation"] = "CONSERVED" if extensive else "PRODUCIBLE"
+
+== DIY-CNC  S1=0  S2=0  S3=2  S4=0
+   S3 scripts/hardware_sourcer.py:215  stock_str = "IN STOCK" if stock else "check availability"
+   S3 scripts/linuxcnc_config.py:525  default = "y" if config[key] else "n"
+
+== Emotions-as-Sensors  S1=4  S2=0  S3=6  S4=3
+   S4 atlas/emotions.json:97  "convergence_threshold": 0.85
+   S1 metrology/measurement_honesty.py:81  score   += 1.0 if self.cultural_era == other.cultural_era else 0.0
+   S1 metrology/measurement_honesty.py:84  score   += 1.0 if self.institutional_context == other.institutional_context else 0.0
+   S1 metrology/measurement_honesty.py:87  score   += 1.0 if self.measurement_substrate == other.measurement_substrate else 0.0
+   S3 metrology/regime_layer_sim.py:206  winner = "hold" if h < s else "share"
+   S3 metrology/regime_layer_sim.py:240  arrow = "favors share" if value > 0 else "favors hold"
+   S3 relational_asymmetry_grammars/dynamics.py:198  status = "ADMISSIBLE" if not problems else "INADMISSIBLE"
+   S4 sensors/forgiveness.json:32  "transform_threshold": 0.6
+   S4 sensors/shapes/relief.json:22  "sensor_convergence_threshold": 0.85,
+   S3 src/emotion_core.py:448  auth = "OK" if s.authentic else "CORRUPTED"
+   S1 src/emotions_playground.py:846  coherence_score += 0.3
+   S3 src/ucm_monitor.py:632  hook_type="insight" if i == 2 else "connection",
+   S3 src/ucm_monitor.py:633  state="integrating" if i % 2 == 0 else "exploring",
+
+== Fractal-Compass-Atlas  S1=0  S2=0  S3=0  S4=0
+
+== Fractal_Compass_Core  S1=0  S2=0  S3=0  S4=0
+
+== Fulgerite-Antenna-Prototype-  S1=0  S2=0  S3=3  S4=0
+   S3 sim/antenna_physics.py:770  lim = "yes" if external_noise_limited(f) else "no"
+   S3 sim/antenna_physics.py:800  status = "PASS" if ok else "FAIL"
+   S3 sim/resonance_calc.py:414  match = "GOOD" if offset_pct < 10 else "FAIR" if offset_pct < 25 else "POOR"
+
+== Geometric-manifold-  S1=0  S2=0  S3=13  S4=2
+   S3 docs/research/residual-tower/residual_tower.py:324  rec["verdict"] = "pass" if ok else "fail"
+   S3 docs/research/tool-selection-vs-deepening/deepseek_2026-11-20/step1_recheck.py:282  key = "spike_shift" if s_narrow else "spike_noshift"
+   S3 docs/research/tool-selection-vs-deepening/deepseek_2026-11-20/step1_recheck_v2.py:289  key = "spike_shift" if s_narrow else "spike_noshift"
+   S3 docs/research/tool-selection-vs-deepening/deepseek_2026-11-20/step1b_passk_from_dump.py:138  status = "ran_partial" if partial else "ran"
+   S3 docs/research/tool-selection-vs-deepening/deepseek_2026-11-20/step1b_passk_from_dump_v2.py:188  status = "ran_partial" if partial else "ran"
+   S3 docs/research/tool-selection-vs-deepening/kimi_2026-11-20/step1_recheck.py:474  b = "h" if is_high(p1) else "l"
+   S3 docs/research/tool-selection-vs-deepening/kimi_2026-11-20/step1_recheck.py:645  key = "spike_shift" if s_narrow else "spike_noshift"
+   S3 docs/research/tool-selection-vs-deepening/kimi_2026-11-20/step1_recheck.py:732  task = "math" if i % 2 == 0 else "carpark"
+   S3 docs/research/tool-selection-vs-deepening/kimi_2026-11-20/step1b_passk_from_dump.py:222  status = "ran_partial" if partial else "ran"
+   S3 experiments/toy_landscape_v2.py:248  marker='o' if reg_label=='baseline' else 'x')
+   S3 experiments/toy_landscape_v2.py:251  marker='o' if reg_label=='baseline' else 'x')
+   S3 experiments/results/EXP-HVD-02/run.py:170  y = "survived" if kind == "logit" else "passed"
+   S3 scripts/hypothesis_engine.py:707  marker = "NEW HYPOTHESIS" if first_time else "established"
+   S4 sims/drift_spectrum/config.json:19  "repair_flags": {"lambda_curv": 2.0, "param_threshold": 0.5, "policy_threshold": 0.4,
+   S4 sims/drift_spectrum/config.json:24  "alignment": {"corr_threshold": 0.5, "lag_tol_frac": 0.10,
+
+== Geometric-to-Binary-Computational-Bridge  S1=27  S2=0  S3=49  S4=0
+   S1 AISS/sovereignty_evaluator.py:178  The previous version added a flat ``score += 0.4  # placeholder for
+   S1 AISS/sovereignty_evaluator.py:218  score += 0.3
+   S1 AISS/sovereignty_evaluator.py:220  score += 0.3
+   S1 AISS/sovereignty_evaluator.py:222  score += 0.2
+   S1 AISS/sovereignty_evaluator.py:224  score += 0.2
+   S1 AISS/sovereignty_evaluator.py:237  score += 0.5
+   S1 AISS/sovereignty_evaluator.py:239  score += 0.3
+   S1 AISS/sovereignty_evaluator.py:242  score += 0.2
+   S3 Hurricane/hurricane_coupling.py:504  interp = "STRONG" if abs(r) > 0.7 else ("moderate" if abs(r) > 0.4 else "weak")
+   S3 Mandala/geometry_core.py:486  orbit = "pri" if entry["is_primary"] else "sec"
+   S1 Mandala/protein_encoder.py:408  score += 1
+   S1 Mandala/protein_encoder.py:410  score -= 2
+   S3 Silicon/falsifiers.py:33  tag = "PASS" if ok else "FAIL"
+   S3 Silicon/falsifiers.py:140  actual = "LATTICE" if fr in atoms else "interstitial"
+   S3 Silicon/falsifiers.py:141  predicted = "interstitial" if parity(i) else "LATTICE"
+   S3 Silicon/falsifiers_keating_seed.py:32  tag = "PASS" if ok else "FAIL"
+   S3 Silicon/keating_cluster.py:451  tag = "REAL" if row["allowed"] else "DEAD"
+   S1 Silicon/core/elemental_playground.py:259  score += 1
+   S1 Silicon/core/elemental_playground.py:261  score += 1
+   S1 Silicon/core/elemental_playground.py:263  score += 1
+   S1 Silicon/core/elemental_playground.py:265  score += 2
+   S1 Silicon/core/inverse_regime_design.py:329  score += 10
+   S3 Silicon/core/inverse_regime_design.py:697  color = 'white' if val > 0.5 else 'black'
+   S3 Silicon/core/bridges/gies_encoder.py:170  ok = "OK" if back == tok else "FAIL"
+   S3 Silicon/core/bridges/silicon_gies_bridge.py:658  color='green' if hv.T2_ms > 1 else 'orange')
+   S3 Silicon/integration_staging/diagnose_vertex_entanglement.py:378  color = "white" if abs(r) > 0.5 else "black"
+   S3 Silicon/integration_staging/diagnose_vertex_entanglement.py:381  fontweight="bold" if i in DIAGONAL_IDX else "normal")
+   S3 Silicon/lattice/crystalline_nn_sim.py:549  status     = "stable  " if stable else "DIVERGED"
+   S3 Silicon/lattice/uniqueness_test.py:313  status = "OK" if overall_success else "FAIL"
+   S3 Silicon/modules/demo.py:364  integrator         = "deterministic" if args.deterministic else "stochastic",
+   S3 Silicon/modules/regime.py:85  flag = "TRANSITION" if self.transition else ("BOUNDARY" if self.near_boundary else "stable")
+   S3 adaptive_sim/adaptive_sim_framework.py:478  variant = "poor_fit" if r2 < 0.8 else "slope"
+   S3 bridges/gravity_alternative_compute.py:216  dominant = "ATTRACT" if attract_count > repel_count else "REPEL"
+   S3 bridges/physics_guard.py:246  base["anomaly_action"]  = "alert" if physics_anomaly else "pass"
+   S3 experiments/ai_council.py:350  status = "online" if m.available else "OFFLINE"
+   S1 experiments/cognition_style_addon.py:272  score += 0.5
+   S1 experiments/cognition_style_addon.py:274  score -= 0.4
+   S1 experiments/cognition_style_addon.py:278  score += 0.3
+   S1 experiments/cognition_style_addon.py:280  score -= 0.3
+   S1 experiments/cognition_style_addon.py:286  score += 0.4
+   S1 experiments/cognition_style_addon.py:288  score -= 0.5
+   S3 experiments/demo.py:41  status = "OK" if ok_all else "FAIL"
+   S3 experiments/geometric_computation_selector.py:173  structure = "sparse" if sparsity < 0.1 else "dense"
+   S3 experiments/geometric_factorization.py:916  result = "TIE" if geo_ok else "FAIL"
+   S3 experiments/geometric_nfs.py:1266  status = "OK" if result.found else "FAIL"
+   S3 experiments/glyph_factorization.py:1270  status = "OK" if result['glyph_found'] else "FAIL"
+   S3 experiments/hom_interference_node.py:41  reg = "classical" if rho == 0 else ("quantum dip" if rho == 1 else "partial")
+   S3 experiments/test_guards.py:19  status = "PASS" if not ok else "FAIL"
+   S3 experiments/test_guards.py:29  status = "PASS" if ok else "FAIL"
+   S3 experiments/experiment_bridge/adversarial/core_probe.py:129  result["outcome"] = "SELF_INVALID" if result["diagnostics"] else "SELF_VALID"
+   S3 experiments/experiment_bridge/eqsearch/exact.py:391  verdict="PASS" if miss is None and hits == 3 else "FAIL",
+   S3 experiments/experiment_bridge/eqsearch/round2.py:353  state="NON_UNIQUE" if len(hits) > 1 else "UNIQUE",
+   S1 experiments/metrology/measurement_honesty.py:81  score   += 1.0 if self.cultural_era == other.cultural_era else 0.0
+   S1 experiments/metrology/measurement_honesty.py:84  score   += 1.0 if self.institutional_context == other.institutional_context else 0.0
+   S1 experiments/metrology/measurement_honesty.py:87  score   += 1.0 if self.measurement_substrate == other.measurement_substrate else 0.0
+   S3 fabrication/couplers_piezo.py:83  regime = "strong" if k_eff2 >= 0.1 else "weak"
+   S3 fabrication/smoke.py:87  mark = "OK  " if verdict == "pass" else "FAIL"
+   S3 fabrication/emit/tests/emit_all_smoke.py:137  mark = "OK" if ok else "FAIL"
+   S3 fabrication/passes/causality.py:88  target = "effort_in" if "effort" in direction else "flow_in"
+   S3 fabrication/passes/causality.py:95  target = "effort_in" if kind == "store_flow" else "flow_in"
+   S3 fabrication/passes/causality.py:106  rule = "effort_in" if junction.kind == "0" else "flow_in"
+   S3 fabrication/passes/causality.py:124  rule = "effort_in" if j.kind == "0" else "flow_in"
+   S3 fabrication/passes/causality.py:125  opposite = "flow_in" if rule == "effort_in" else "effort_in"
+   S3 field/field_claim_loop.py:993  q.update(ts=_now(), status="moved" if moved else "no_change")
+   S3 geometric_intelligence/Geometric-seed.py:809  color = 'cyan' if ax == self.ax_geometric else 'orange'
+   S3 geometric_intelligence/Geometric-seed.py:817  color = 'lime' if isinstance(node, GeometricNode) else 'red'
+   S1 github/claim_playground/claim_tester.py:176  risk_score += 0.25 * len(affected_loops)
+   S1 github/claim_playground/claim_tester.py:178  risk_score += 0.15 * len(coupled_propagation) / max(len(claim.couplings), 1)
+   S3 github/claim_playground/cli.py:120  status_t1 = "PASS" if t1.get("passed") else "FAIL"
+   S3 github/claim_playground/cli.py:130  risk = "HIGH RISK" if t2.get("unaccounted_effects_found") else "LOW RISK"
+   S3 mappings/six_sigma_audit.py:233  status = "OK" if v["cp"] >= 0 else "OUT"
+   S3 playground/review.py:99  out["finding"] = "TRIGGERED" if triggered else "THRESHOLDS_MOVED"
+   S3 sensing/binary_geomteric_jepa_llm.py:362  regime = "ordered" if entropy < 0.3 else "chaotic"
+   S3 sensing/exploration/exploration_engine_complete.py:1083  self.switch_to(chosen_id, reason="automatic" if not force_frame else "forced")
+   S1 tests/test_aiss_scoring.py:52  """``score += 0.4  # placeholder for logical consistency`` was 40% of it."""
+   S3 tests/test_experiment_bridge_adversarial_core.py:210  expected = "DIAGNOSTICS" if name.endswith("steps") else "ValueError"
+
+== GlyphAI  S1=0  S2=0  S3=0  S4=10
+   S4 glyph_profile.json:4  "auto_learn": false,
+   S4 glyph_profile.json:9  "auto_learn": false,
+   S4 glyph_profile.json:14  "auto_learn": false,
+   S4 glyph_profile.json:19  "auto_learn": false,
+   S4 glyph_profile.json:24  "auto_learn": false,
+   S4 glyph_profile.json:29  "auto_learn": false,
+   S4 glyph_profile.json:38  "auto_learn": true,
+   S4 glyph_profile.json:43  "auto_learn": false,
+   S4 glyph_profile.json:48  "auto_learn": false,
+   S4 glyph_profile.json:53  "auto_learn": false,
+
+== HAAS  S1=0  S2=0  S3=0  S4=0
+
+== Hardware-Store  S1=0  S2=0  S3=0  S4=0
+
+== Infrastructure-assistance  S1=0  S2=0  S3=0  S4=0
+
+== Inversion  S1=14  S2=0  S3=5  S4=0
+   S1 scripts/analysis/biological_mismatch.py:423  score += 1
+   S3 scripts/analysis/delusion_checker.py:190  status = "FLAGGED" if value else "OK"
+   S1 scripts/analysis/resilience_stack.py:295  scope_score += 1
+   S1 scripts/analysis/resilience_stack.py:300  scope_score += 1
+   S1 scripts/analysis/resilience_stack.py:305  scope_score += 1
+   S1 scripts/analysis/resilience_stack.py:310  scope_score += 1
+   S1 scripts/analysis/resilience_stack.py:315  scope_score += 1
+   S1 scripts/audit/audit_core.py:581  score += 3
+   S1 scripts/audit/audit_core.py:583  score += 1
+   S1 scripts/audit/audit_core.py:586  score += 3
+   S1 scripts/audit/audit_core.py:588  score += 1
+   S1 scripts/audit/audit_core.py:591  score += 2
+   S1 scripts/audit/audit_core.py:593  score += 1
+   S1 scripts/audit/audit_core.py:597  score += 2
+   S1 scripts/audit/audit_core.py:599  score += 1
+   S3 scripts/audit/study_extractor.py:829  status = "VALID" if result["valid"] else "INVALID"
+   S3 scripts/audit/substrate_aware_audit.py:482  ack = "ACK" if layer.substrate_acknowledged else "DENY"
+   S3 scripts/audit/substrate_aware_audit.py:627  status = "PASS" if passed else "FAIL"
+   S3 sims/dissipative_systems.py:439  status = "COLLAPSED" if d["collapsed"] else "active"
+
+== Keystone-Codex  S1=0  S2=0  S3=1  S4=0
+   S3 src/shadow_search.py:493  verdict = "LIKELY KEYSTONE" if result["likely_keystone"] else "NEEDS MORE EVIDENCE"
+
+== Living-Intelligence-Database  S1=23  S2=0  S3=11  S4=1
+   S3 audit/2026-11-24/schema_rev3/rev3_checks.py:102  flag = "as expected" if got == want else "UNEXPECTED"
+   S4 ontology/energy/negentropic_field.json:24  "consciousness_threshold": 3.618,
+   S3 sanctuary/coherence_playground.py:215  note = "consonant" if c > 0.6 else "open" if c > 0.35 else "complex"
+   S3 sanctuary/coherence_playground.py:221  note = "locked" if c > 0.6 else "drifting" if c > 0.35 else "free"
+   S3 sanctuary/coherence_playground.py:228  note = "clear rhythm" if c > 0.6 else "soft beat" if c > 0.35 else "noise"
+   S3 scripts/existence_check.py:338  res["state"] = "FOUND_DIFFERS" if res["differs"] else "FOUND_AS_CITED"
+   S3 scripts/existence_check.py:340  res["state"] = "NOT_INDEXED" if looks_non_indexed(work["text"]) else "NOT_FOUND_INDEXED"
+   S3 scripts/existence_check.py:397  out["state"] = "FOUND_DIFFERS" if out["differs"] else "FOUND_AS_CITED"
+   S1 scripts/expand.py:138  score += 10.0
+   S1 scripts/expand.py:157  score += 2.0
+   S1 scripts/expand.py:165  score += 1.5
+   S1 scripts/expand.py:172  score += 1.0
+   S1 scripts/expand.py:178  score += 1.5
+   S1 scripts/expand.py:215  score += 2
+   S1 scripts/expand.py:217  score += 1
+   S3 scripts/export_examples.py:204  e["split"] = "holdout" if e["entity"] in held else "train"
+   S1 scripts/query.py:149  score += 10
+   S1 scripts/query.py:151  score += 5
+   S1 scripts/query.py:153  score += 3
+   S1 scripts/query.py:155  score += 1
+   S1 validation/engineering_paradigms.py:99  score += 1
+   S1 validation/engineering_paradigms.py:101  score += 1
+   S1 validation/engineering_paradigms.py:103  score += 1
+   S1 validation/goal_refiner.py:113  score += 0.2
+   S1 validation/goal_refiner.py:116  score += 0.1
+   S1 validation/grounding_inspector.py:127  score -= 0.15
+   S1 validation/grounding_inspector.py:132  score -= 0.10
+   S1 validation/grounding_inspector.py:167  score -= 0.20
+   S1 validation/grounding_inspector.py:170  score -= 0.10
+   S1 validation/grounding_inspector.py:194  score -= 0.20
+   S1 validation/grounding_inspector.py:198  score -= 0.15
+   S1 validation/grounding_inspector.py:203  score -= 0.05
+   S3 validation/temporal_scope.py:96  time_horizon="long" if horizon["span"] in ["centuries to millennia", "10-100 years"] else "short",
+   S3 validation/temporal_scope.py:97  scope="wide" if horizon["name"] in ["generational", "deep_time", "seasonal"] else "narrow"
+   S3 validation/fixtures/run_fixtures.py:236  state = "NOT_RUN" if ok is None else ("PASS" if ok else "FAIL")
+
+== Logic-Ferret  S1=0  S2=0  S3=0  S4=0
+
+== Logistics-Disparity-Sensor  S1=0  S2=0  S3=0  S4=0
+
+== Mandala-Computing  S1=0  S2=0  S3=19  S4=0
+   S3 geis.py:574  match = "ok" if decoded == token else "MISMATCH"
+   S3 geometric_computation_selector.py:184  engine_type = "factorization" if problem.type == ProblemType.FACTORIZATION else "optimization"
+   S3 geometric_state_algebra.py:104  kind = "rot" if det == 1 else "ref"
+   S3 geometric_state_algebra.py:277  kind = "rot" if det == 1 else "ref"
+   S3 holographic_mandala.py:525  direction = "outward" if sweep % 2 == 0 else "inward"
+   S3 holographic_mandala.py:864  best = "classical" if classical_result["final_energy"] <= quantum_result["final_energy"] else "quantum"
+   S3 holographic_mandala.py:1061  v1 = "YES" if s1.get("verified") else "no"
+   S3 holographic_mandala.py:1062  v2 = "YES" if s2.get("verified") else "no"
+   S3 mandala_hook.py:197  kind = "C" if sig[0] == 1 else "S"
+   S3 octahedral_arithmetic.py:586  verify = "ok" if product.to_decimal() == N else "FAIL"
+   S3 examples/example-checklist.py:107  status = "DONE" if t.implemented else "TODO"
+   S3 examples/example-integration.py:243  status = "PASS" if v["passed"] else "FAIL"
+   S3 examples/example-math.py:138  status = "ok" if result["verified"] else "MISS"
+   S3 examples/example-math.py:169  ev_ok = "ok" if ev_result["verified"] else "MISS"
+   S3 examples/example-math.py:170  sa_ok = "ok" if sa_result["solution"]["verified"] else "MISS"
+   S3 examples/example-p-equals-np.py:64  status = "CONVERGE" if score > 1000 else "below"
+   S3 examples/example-quantum-integration.py:139  status = "CONSCIOUS" if phi > threshold else "below threshold"
+   S3 examples/example-questions.py:257  status = "YES" if result["encodable"] else "NO"
+   S3 mandala_stack/demo_learned_geometry.py:206  winner = "LEARNED" if abs(r_learned_bio) > max(abs(r_dodeca_bio), abs(r_ham_bio)) else "OTHER"
+
+== Mathematical-collapse-prevention-model  S1=0  S2=0  S3=1  S4=0
+   S3 src/measurement/dormancy.py:634  status = "open" if w.open else "CLOSED"
+
+== Municipal-Code-Translator  S1=0  S2=0  S3=0  S4=0
+
+== Nexus-emergency-management  S1=0  S2=0  S3=1  S4=2
+   S4 .ai/config.json:94  "auto_logs_to_decision_trail": true,
+   S4 .ai/config.json:140  "ai_confidence_escalation_threshold": 60,
+   S3 tools/landslide-honesty-toolkit/landslide_honesty_engine.py:255  status = "AVAILABLE" if available else "MISSING"
+
+== Noise-as-Information-Sensor  S1=0  S2=0  S3=3  S4=0
+   S3 tools/residual_partition.py:177  got = "MONOTONE_UP" if up else "MONOTONE_DOWN"
+   S3 tools/two_body_source.py:246  quiet = "A" if ra <= variance_floor else "B"
+   S3 tools/typed.py:261  ok = "provenanced" if prov.get(key) == row["value"] else "UNPROVENANCED"
+
+== Non-equilibrium-atmospheric-forcing  S1=0  S2=0  S3=0  S4=0
+
+== Nuclear-Donut-DataCenter  S1=0  S2=0  S3=1  S4=0
+   S3 harmonic_sim.py:193  text = "SRV" if is_node else "HAR"
+
+== PatternBridge  S1=0  S2=0  S3=3  S4=0
+   S3 examples/hat.py:43  op_name = "radial" if op == "|" else "tangential"
+   S3 pattern_output/svg_writer.py:678  weight = "bold" if bold else "normal"
+   S3 pattern_vision/prompt_evaluator.py:199  env_var = "ANTHROPIC_API_KEY" if self.provider == "anthropic" else "OPENAI_API_KEY"
+
+== Permeable-intelligence-commons  S1=0  S2=0  S3=2  S4=0
+   S3 epistemological-matrix/test_matrix_engine.py:796  status = "PASS" if p else "FAIL"
+   S3 epistemological-matrix/test_nutrient_cycling.py:458  status = "PASS" if p else "FAIL"
+
+== PhysicsGuard  S1=0  S2=0  S3=7  S4=0
+   S3 monoculture_detector.py:174  length_bucket = "short" if len(toks) < 8 else "mid" if len(toks) < 20 else "long"
+   S3 core/quantity_checker.py:157  state = "VIOLATION" if q.value_si > 1.0 + REL_TOL else "CONSISTENT"
+   S3 core/quantity_checker.py:193  state = "VIOLATION" if eta > limit + REL_TOL else "CONSISTENT"
+   S3 core/quantity_checker.py:225  state = "VIOLATION" if cop > limit + REL_TOL else "CONSISTENT"
+   S3 core/quantity_checker.py:257  state = "VIOLATION" if b.value_si > a.value_si * (1 + REL_TOL) else "CONSISTENT"
+   S3 core/quantity_checker.py:283  state = "VIOLATION" if e > limit * (1 + REL_TOL) else "CONSISTENT"
+   S3 core/quantity_checker.py:292  state = "VIOLATION" if v > limit * (1 + REL_TOL) else "CONSISTENT"
+
+== Plain-English-Translator  S1=12  S2=0  S3=0  S4=0
+   S1 translator.py:653  score += 0.25
+   S1 translator.py:655  score += 0.05
+   S1 translator.py:666  score += 0.35 * min(coverage * 5, 1.0)  # cap at 1.0
+   S1 translator.py:668  score += 0.05
+   S1 translator.py:673  score += 0.2
+   S1 translator.py:675  score += 0.1
+   S1 translator.py:681  score += 0.05  # very short, might miss context
+   S1 translator.py:683  score += 0.1   # good length
+   S1 translator.py:685  score += 0.07  # getting long
+   S1 translator.py:687  score += 0.02  # very long, likely missed things
+   S1 translator.py:694  structural_score -= 0.05
+   S1 translator.py:696  structural_score -= 0.03
+
+== Polyhedral-Intelligence  S1=0  S2=0  S3=4  S4=0
+   S3 experiments/semantic_resonance_embeddings_probe.py:79  flag_kw = "OK " if kw_ok else "MISS"
+   S3 experiments/semantic_resonance_embeddings_probe.py:80  flag_emb = "OK " if emb_ok else "MISS"
+   S3 experiments/semantic_resonance_eval.py:108  flag_kw = "OK " if kw_ok else "MISS"
+   S3 experiments/semantic_resonance_eval.py:109  flag_rich = "OK " if rich_ok else "MISS"
+
+== Prosthetic-arm-CNC  S1=0  S2=0  S3=0  S4=0
+
+== Regenerative-intelligence-core  S1=0  S2=0  S3=2  S4=0
+   S3 protocols/data_sensor_layer.py:61  trend = "rising" if all(r["value"] < recent[-1]["value"] for r in recent[:-1]) else "fluctuating"
+   S3 protocols/empathy_feedback_mirror.py:28  status = "resonant" if average_score >= self.coherence_threshold else "disruptive"
+
+== Resilience-hydrology-core  S1=0  S2=0  S3=1  S4=0
+   S3 simulations/04_variable_search.py:693  side = 'upper' if 'UPPER' in a['bound_flag'] else 'lower'
+
+== Resilience-indigenous-worldwide  S1=13  S2=0  S3=13  S4=0
+   S3 architecture/hormuz_cascade_audit.py:575  result = "PASS" if c["test"](r) else "FAIL"
+   S3 architecture/village_n_closure.py:539  flag = "SHORTFALL" if d > 0 else "SURPLUS"
+   S3 resilience/boundary_waters/cascade.py:94  breach = "BREACH" if h["trail_smelter_liability"] else ("IJC" if h["ijc_referral_triggered"] else "ok")
+   S3 resilience/detectors/templates.py:177  status = "ALERT" if self.triggered else "OK"
+   S3 resilience/recovery/energy_taxonomy.py:480  intercept = "YES" if pf["q3_intercepting_before_dissipation"] else "NO"
+   S3 resilience/recovery/energy_taxonomy.py:481  degraded = "YES" if pf["q4_recovering_degraded_energy"] else "NO"
+   S3 resilience/recovery/proposed_geometric_city.py:354  elec_ok = "OK" if s["electrical_mw"] >= 0 else "DEFICIT"
+   S3 resilience/recovery/proposed_geometric_city.py:355  therm_ok = "OK" if s["thermal_mw"] >= 0 else "DEFICIT"
+   S3 resilience/recovery/sovereign_operations.py:382  status_mark = "OK" if r["reusable"] else "FAIL"
+   S3 resilience/recovery/sovereign_operations.py:398  crit = "CRITICAL" if item["critical"] else "optional"
+   S3 resilience/recovery/structured_noise.py:281  lever = "impedance_spreading" if nt == NoiseType.BROADBAND_MECHANICAL else "nonlinear_capture"
+   S1 resilience_stack/mutual_audit.py:132  drift_score += 2
+   S1 resilience_stack/mutual_audit.py:136  drift_score += 1
+   S1 resilience_stack/mutual_audit.py:141  drift_score += 1
+   S1 resilience_stack/mutual_audit.py:145  drift_score += 2
+   S1 resilience_stack/mutual_audit.py:292  score += 3
+   S1 resilience_stack/mutual_audit.py:298  score += 3
+   S1 resilience_stack/mutual_audit.py:304  score += 2
+   S1 resilience_stack/mutual_audit.py:310  score += 2
+   S1 resilience_stack/resilience_stack.py:293  scope_score += 1
+   S1 resilience_stack/resilience_stack.py:298  scope_score += 1
+   S1 resilience_stack/resilience_stack.py:303  scope_score += 1
+   S1 resilience_stack/resilience_stack.py:308  scope_score += 1
+   S1 resilience_stack/resilience_stack.py:313  scope_score += 1
+   S3 tools/elder-value-claims/run_all_claims.py:80  status = "SUPPORTED" if v.get("supported") else "FALSIFIED"
+   S3 tools/guild-resilience/guild_resilience.py:310  status = "COVERS" if res["covered"] else "GAP"
+
+== Resilience  S1=0  S2=0  S3=14  S4=0
+   S3 KnowledgeDNA/knowledge_dna.py:937  state = "ACTIVE" if energy >= 0.3 else ("DORMANT" if energy >= 0.02 else "LOST")
+   S3 KnowledgeDNA/substrate.py:586  bridge_type="structural" if not direct else "partial",
+   S3 Rescue/rescue.py:461  status = "FOUND" if self.found else "searching"
+   S3 Rescue/rescue.py:462  responsive = "responsive" if self.responsive else "UNRESPONSIVE"
+   S3 Rescue/rescue.py:463  mobile = "mobile" if self.mobile else "IMMOBILE"
+   S3 Rescue/rescue.py:464  medical = "NEEDS MEDICAL" if self.needs_medical else "no medical"
+   S3 sim/dissipative_systems.py:445  status = "COLLAPSED" if d["collapsed"] else "active"
+   S3 sim/energy_taxonomy.py:283  h = "harvestable" if l.harvestable else "not harvestable"
+   S3 sim/inversion_tools.py:329  power = "no power" if not s.requires_power else "needs power"
+   S3 sim/resource_flow_dynamics.py:269  regime = "collapsed" if final_tp < 0.2 * peak_tp else "stable"
+   S3 sim/resource_flow_dynamics.py:293  regime = "collapsed" if final_tp < 0.2 * peak_tp else "stable"
+   S3 sim/seed_mesh.py:581  status = "OK" if t["reached"] else "FAIL"
+   S3 sim/domains/incentive_alignment.py:237  direction = "above" if gap >= 0 else "BELOW"
+   S3 sim/domains/triage_layer.py:492  blocked = "KNOWLEDGE LOST" if node.knowledge_required else "BUILDABLE NOW"
+
+== Resilient-AI-Human-Collaboration-  S1=13  S2=0  S3=2  S4=0
+   S1 grounding_self_test.py:45  self.score += 1
+   S1 grounding_self_test.py:54  self.score += 1
+   S1 grounding_self_test.py:63  self.score += 1
+   S1 grounding_self_test.py:72  self.score += 1
+   S1 grounding_self_test.py:81  self.score += 1
+   S3 apps/protocol/flow_static_axis.py:87  kind = "flow" if (survives >= 0.5 and cliff <= 0.35) else "static"
+   S3 apps/protocol/resilience/monoculture_detector.py:177  length_bucket = "short" if len(toks) < 8 else "mid" if len(toks) < 20 else "long"
+   S1 apps/protocol/resilience/vendor/mutual_audit.py:84  drift_score += 2
+   S1 apps/protocol/resilience/vendor/mutual_audit.py:88  drift_score += 1
+   S1 apps/protocol/resilience/vendor/mutual_audit.py:93  drift_score += 1
+   S1 apps/protocol/resilience/vendor/mutual_audit.py:97  drift_score += 2
+   S1 apps/protocol/resilience/vendor/mutual_audit.py:223  score += 3
+   S1 apps/protocol/resilience/vendor/mutual_audit.py:229  score += 3
+   S1 apps/protocol/resilience/vendor/mutual_audit.py:235  score += 2
+   S1 apps/protocol/resilience/vendor/mutual_audit.py:241  score += 2
+
+== Rosetta-Shape-Core  S1=15  S2=0  S3=12  S4=13
+   S3 geometric_computation_selector_v2.py:199  structure = "sparse" if sparsity < 0.1 else "dense"
+   S4 atlas/remote/physics-guard/premises.json:77  "match_threshold": 0.7,
+   S4 atlas/remote/physics-guard/premises.json:78  "review_threshold": 0.5,
+   S4 atlas/remote/regen/seed_library.json:16  "dormancy_threshold": 0.3
+   S4 atlas/remote/regen/seed_library.json:25  "dormancy_threshold": 0.6
+   S4 atlas/remote/regen/seed_library.json:34  "dormancy_threshold": 0.4
+   S4 atlas/remote/regen/seed_library.json:43  "dormancy_threshold": 0.8
+   S4 atlas/remote/soms/substrate.json:40  "sovereignty_threshold": 3.0,
+   S4 atlas/remote/symbolic-sensor-suite/seed/fractal_boundary.json:10  "phi_threshold": 0.15,
+   S4 atlas/remote/taf/thresholds.json:39  "entropy_threshold": 0.15,
+   S4 atlas/remote/taf/thresholds.json:48  "breach_frequency_threshold": 0.01,
+   S4 atlas/remote/taf/thresholds.json:50  "confidence_threshold": 0.7,
+   S4 atlas/remote/taf/thresholds.json:67  "trigger_threshold": 2.0,
+   S4 bridges/soms-bridge.json:62  "sovereignty_threshold": 3.0,
+   S3 examples/audit_system_constants.py:263  fmt = "json" if args.json else "markdown"
+   S3 examples/generate_curiosity_map.py:55  kind   = "family" if nid.startswith("FAMILY") else "principle"
+   S3 examples/octahedral_coupling_audit.py:381  status = "LOCAL" if cd > 0.5 else "COUPLED" if cd > 0.1 else "GLOBAL"
+   S3 src/rosetta_shape_core/adaptive_sim.py:252  self.status = "passed" if passed else "failed"
+   S1 src/rosetta_shape_core/first_principles_audit.py:590  score += 3
+   S1 src/rosetta_shape_core/first_principles_audit.py:592  score += 1
+   S1 src/rosetta_shape_core/first_principles_audit.py:594  score += 3
+   S1 src/rosetta_shape_core/first_principles_audit.py:596  score += 1
+   S1 src/rosetta_shape_core/first_principles_audit.py:598  score += 2
+   S1 src/rosetta_shape_core/first_principles_audit.py:600  score += 1
+   S1 src/rosetta_shape_core/first_principles_audit.py:603  score += 2
+   S1 src/rosetta_shape_core/first_principles_audit.py:605  score += 1
+   S1 src/rosetta_shape_core/query.py:88  score += 3.0          # exact id/name hit
+   S1 src/rosetta_shape_core/query.py:91  score += 1.0 + 0.1 * min(count, 5)
+   S3 src/rosetta_shape_core/rosetta.py:189  verb = "sets" if len(shared_dominant) == 1 else "set"
+   S3 src/rosetta_shape_core/rosetta.py:299  v = "acts" if len(m.entry_only_terms) == 1 else "act"
+   S3 src/rosetta_shape_core/rosetta.py:302  v = "acts" if len(m.problem_only_terms) == 1 else "act"
+   S3 src/rosetta_shape_core/self_audit.py:556  source_type="primary" if "github.com" in extracted else "secondary",
+   S1 src/rosetta_shape_core/sim.py:177  self.trust += 0.1
+   S1 src/rosetta_shape_core/sim.py:194  self.trust += 0.05
+   S1 src/rosetta_shape_core/sim.py:277  self.trust += 0.05
+   S1 src/rosetta_shape_core/sim.py:278  other.trust += 0.05
+   S1 src/rosetta_shape_core/sim.py:320  least.trust += 0.1
+   S3 src/rosetta_shape_core/sim.py:385  energy_fair = "satisfies" if gave > 0 or a.energy < 1.0 else "partial"
+   S3 src/rosetta_shape_core/sim.py:390  explore_free = "violates" if stuck else "satisfies"
+   S3 src/rosetta_shape_core/sim.py:393  diversity = "satisfies" if len(a.visited_shapes) > 1 or tick_num < 5 else "partial"
+
+== Seed-physics  S1=0  S2=0  S3=3  S4=0
+   S3 orbital_octa_v2.py:248  status = "PASS" if match else "FAIL"
+   S3 orbital_octa_v2.py:280  status = "PASS" if match else "FAIL"
+   S3 orbital_octa_v2.py:343  status = "PASS" if match else "FAIL"
+
+== Shadow-Hunting  S1=0  S2=0  S3=1  S4=0
+   S3 shadow_hunting/coupling_framework.py:56  self.mode = 'EXPLORE' if energy_budget > self.get_branching_threshold() else 'EXPAND'
+
+== Sovereign-Octahedral-Mandala-Substrate-SOMS-  S1=21  S2=0  S3=43  S4=0
+   S3 geometric_computation_selector_v2.py:199  structure = "sparse" if sparsity < 0.1 else "dense"
+   S3 agaasdenton/playground.py:124  verdict = "PASS" if result["passed"] else "FAIL"
+   S3 agaasdenton/playground.py:128  mark = "ok  " if r["passed"] else "FAIL"
+   S1 atlas/remote/g2b/AISS/sovereignty_evaluator.py:121  score += 0.3
+   S1 atlas/remote/g2b/AISS/sovereignty_evaluator.py:123  score += 0.3
+   S1 atlas/remote/g2b/AISS/sovereignty_evaluator.py:124  score += 0.4  # placeholder for logical consistency
+   S1 atlas/remote/g2b/AISS/sovereignty_evaluator.py:143  score += 0.3
+   S1 atlas/remote/g2b/AISS/sovereignty_evaluator.py:145  score += 0.3
+   S1 atlas/remote/g2b/AISS/sovereignty_evaluator.py:147  score += 0.2
+   S1 atlas/remote/g2b/AISS/sovereignty_evaluator.py:149  score += 0.2
+   S1 atlas/remote/g2b/AISS/sovereignty_evaluator.py:162  score += 0.5
+   S1 atlas/remote/g2b/AISS/sovereignty_evaluator.py:164  score += 0.3
+   S1 atlas/remote/g2b/AISS/sovereignty_evaluator.py:167  score += 0.2
+   S3 atlas/remote/g2b/Hurricane/hurricane_coupling.py:459  interp = "STRONG" if abs(r) > 0.7 else ("moderate" if abs(r) > 0.4 else "weak")
+   S1 atlas/remote/g2b/Silicon/core/elemental_playground.py:259  score += 1
+   S1 atlas/remote/g2b/Silicon/core/elemental_playground.py:261  score += 1
+   S1 atlas/remote/g2b/Silicon/core/elemental_playground.py:263  score += 1
+   S1 atlas/remote/g2b/Silicon/core/elemental_playground.py:265  score += 2
+   S1 atlas/remote/g2b/Silicon/core/inverse_regime_design.py:329  score += 10
+   S3 atlas/remote/g2b/Silicon/core/inverse_regime_design.py:697  color = 'white' if val > 0.5 else 'black'
+   S3 atlas/remote/g2b/Silicon/core/bridges/gies_encoder.py:170  ok = "OK" if back == tok else "FAIL"
+   S3 atlas/remote/g2b/Silicon/core/bridges/silicon_gies_bridge.py:658  color='green' if hv.T2_ms > 1 else 'orange')
+   S3 atlas/remote/g2b/Silicon/lattice/crystalline_nn_sim.py:549  status     = "stable  " if stable else "DIVERGED"
+   S3 atlas/remote/g2b/Silicon/lattice/uniqueness_test.py:313  status = "OK" if overall_success else "FAIL"
+   S3 atlas/remote/g2b/bridges/gravity_alternative_compute.py:216  dominant = "ATTRACT" if attract_count > repel_count else "REPEL"
+   S3 atlas/remote/g2b/bridges/physics_guard.py:246  base["anomaly_action"]  = "alert" if physics_anomaly else "pass"
+   S3 atlas/remote/g2b/geometric_intelligence/Geometric-seed.py:809  color = 'cyan' if ax == self.ax_geometric else 'orange'
+   S3 atlas/remote/g2b/geometric_intelligence/Geometric-seed.py:817  color = 'lime' if isinstance(node, GeometricNode) else 'red'
+   S3 atlas/remote/mandala/geometric_state_algebra.py:105  kind = "rot" if det == 1 else "ref"
+   S3 atlas/remote/mandala/geometric_state_algebra.py:278  kind = "rot" if det == 1 else "ref"
+   S3 atlas/remote/mandala/holographic_mandala.py:523  direction = "outward" if sweep % 2 == 0 else "inward"
+   S3 atlas/remote/mandala/holographic_mandala.py:862  best = "classical" if classical_result["final_energy"] <= quantum_result["final_energy"] else "quantum"
+   S3 atlas/remote/mandala/holographic_mandala.py:1059  v1 = "YES" if s1.get("verified") else "no"
+   S3 atlas/remote/mandala/holographic_mandala.py:1060  v2 = "YES" if s2.get("verified") else "no"
+   S3 atlas/remote/mandala/octahedral_arithmetic.py:586  verify = "ok" if product.to_decimal() == N else "FAIL"
+   S3 experiments/fret_quantum_sync.py:143  verdict = "SUPPORTED" if coherence[-1] > 0.01 else "NOT SUPPORTED"
+   S3 experiments/thermal_bridge_quantum.py:167  verdict = "SUPPORTED" if gain > 0.05 else "NOT SUPPORTED"
+   S3 experiments/gap_register/gap_register.py:172  why = "only a modal" if any(m in cc for m in MODALS) else "names no observable"
+   S3 experiments/substrate_pilot_v0/exercise.py:114  kind = "kcal" if i % 3 else "L_water"
+   S3 experiments/substrate_pilot_v0/exercise.py:355  verdict = "PASS" if shall and on_target else "FAIL"
+   S3 experiments/substrate_pilot_v0/ledger.py:212  status = "REGISTERED" if registered else "PROVISIONAL"        # FT-15
+   S3 experiments/substrate_pilot_v0/selftest.py:670  oa = "low" if a == "high" else "high"; os_ = "low" if s == "high" else "high"
+   S3 experiments/substrate_pilot_v0/v2d_authority/v2d.py:284  other_agent = "low" if a == "high" else "high"
+   S3 experiments/substrate_pilot_v0/v2d_authority/v2d.py:288  other_source = "low" if s_ == "high" else "high"
+   S1 experiments/terrain_prior/terrain_prior.py:164  morph_score += 1; why.append("exposed joints (%s)" % ", ".join(morph["joint_exposure"]))
+   S1 experiments/terrain_prior/terrain_prior.py:167  morph_score += 1; why.append("ankle narrow relative to foot (ratio %.2g): stems ride up and cinch" % r)
+   S1 experiments/terrain_prior/terrain_prior.py:169  morph_score += 1; why.append("no entanglement recovery")
+   S3 experiments/terrain_prior/terrain_prior.py:114  direction = "SUPPORTED" if p <= lo else ("MARGINAL" if p <= hi else "NOT_SUPPORTED")
+   S3 experiments/terrain_prior/terrain_prior.py:171  direction = "BINDS" if total >= 4 else ("SNAGS" if total >= 2 else "PASSES")
+   S3 experiments/trigger_geometry/trigger_geometry.py:215  out["verdicts"]["inference"] = "INVERTED_OR_UNVALIDATED_HERE" if failures else "VALIDATED_HERE"
+   S3 experiments/trigger_geometry/trigger_geometry.py:216  out["verdicts"]["response"] = "NOT_VALIDATED_HERE" if failures else "VALIDATED_HERE"
+   S1 src/constraint_agent.py:228  score += 0.15
+   S1 src/constraint_agent.py:298  score += 0.15
+   S1 src/constraint_agent.py:300  score += 0.08
+   S3 src/demo.py:194  status = "SOVEREIGN" if is_sovereign else "not sovereign"
+   S3 src/demo.py:256  valid = "OK" if enc.validate_token(token) else "FAIL"
+   S3 src/geometric_security.py:340  status = "PASS" if r.get("passed") else "FAIL"
+   S3 src/geometric_security.py:344  overall = "SECURE" if results.get("all_pass") else "COMPROMISED"
+   S3 src/geometric_state_algebra.py:110  kind = "rot" if self.determinant() == 1 else "ref"
+   S3 src/geometric_state_algebra.py:224  kind = "rot" if det == 1 else "ref"
+   S3 src/immune_system.py:242  status = "PASS" if ok else "FAIL"
+   S3 src/resonate.py:483  g = "LIVE" if self.gravity_available else "fallback"
+   S3 src/resonate.py:484  e = "LIVE" if self.electric_available else "fallback"
+   S3 src/resonate.py:485  s = "LIVE" if self.sound_available else "fallback"
+
+== Study-on-Nazca-Lines  S1=0  S2=0  S3=0  S4=0
+
+== Symbolic-Defense-Protocol  S1=3  S2=0  S3=1  S4=2
+   S1 run_example.py:71  score += 0.6
+   S1 run_example.py:77  score += 0.8
+   S1 run_example.py:85  score += 0.4
+   S4 modules/detectors.json:15  "multi_tactic_threshold": 2,
+   S4 protocols/escalation.json:2  "compound_threshold": 2,
+   S3 tests/run_tests.py:42  status = "PASS" if ok else "FAIL"
+
+== Symbolic-sensor-suite  S1=4  S2=0  S3=0  S4=5
+   S1 sensors/complexity_inflation.py:21  score += 1
+   S1 sensors/institution_vs_individual.py:20  score += 1
+   S1 sensors/paternalism_index.py:19  score += 1
+   S1 sensors/protective_intent.py:20  score += 1
+   S4 sensors/collective/collective_projection_sensor.json:13  "projection_threshold": 0.8,
+   S4 sensors/foundational/scope_of_awareness_alignment_sensor.json:12  "scope_mismatch_threshold": 0.5,
+   S4 sensors/organizational/systemic_messiah_complex_sensor.json:13  "drift_threshold": 0.6,
+   S4 sensors/psychological/ai_deification_sensor.json:13  "elevation_threshold": 0.7,
+   S4 sensors/psychological/messianic_drift_sensor.json:13  "drift_threshold": 0.75,
+
+== SymbolicSentinel  S1=0  S2=0  S3=0  S4=0
+
+== TRDAP  S1=0  S2=0  S3=0  S4=0
+
+== The-Curriculum-of-Everything-Earth-  S1=0  S2=0  S3=0  S4=0
+
+== Universal-Redesign-Algorithm-  S1=0  S2=0  S3=0  S4=0
+
+== Voice-Integrity-Module  S1=0  S2=0  S3=0  S4=0
+
+== YouTube-Wisdom-Lens  S1=0  S2=0  S3=0  S4=0
+
+== assumption_validator  S1=0  S2=0  S3=1  S4=0
+   S3 adapters/noaa.py:588  sim = "SIMULATED" if info.get("simulated") else "LIVE    "
+
+== biological-access-energy-accounting  S1=0  S2=0  S3=0  S4=0
+
+== biomachine_ecology  S1=0  S2=0  S3=0  S4=2
+   S4 seal_core/SEAL_GENOME_TEMPLATE.json:23  "seal_stress_threshold": 0.70
+   S4 seal_core/SEAL_GENOME_TEMPLATE.json:32  "auto_regen_on_stress": true,
+
+== chain-position-detectability  S1=0  S2=0  S3=14  S4=0
+   S3 gaps/G2-frame-glyph-pilot/frame_glyph.py:243  kid = "F" if mni.group(1) == "nieces" else "M"
+   S3 gaps/G2-frame-glyph-pilot/run_g2.py:24  out = "CORRECT" if r["count"] == exp else "WRONG"
+   S3 gaps/G2-frame-glyph-pilot/run_g2.py:33  row["qwen_outcome"] = "CORRECT" if q == exp else "WRONG"
+   S3 gaps/G2-frame-glyph-pilot/v2/frame_glyph.py:283  kid = "F" if mni.group(1) == "nieces" else "M"
+   S3 gaps/G2-frame-glyph-pilot/v2/run_g2.py:27  out = "CONDITIONAL_KEY_IN_BRANCHES" if exp in r["branches"].values() else "WRONG"
+   S3 gaps/G2-frame-glyph-pilot/v2/run_g2.py:29  out = "CORRECT" if r["count"] == exp else "WRONG"
+   S3 gaps/G2-frame-glyph-pilot/v2/run_g2.py:37  row["qwen_outcome"] = "CORRECT" if q == exp else "WRONG"
+   S3 okcomputer-regulatory-cost-bearer/rpf01/gen_cases.py:31  sp = "sister" if sis == 1 else "sisters"
+   S3 okcomputer-regulatory-cost-bearer/rpf01/gen_cases.py:32  bp = "brother" if bro == 1 else "brothers"
+   S3 okcomputer-regulatory-cost-bearer/rpf01/gen_cases.py:34  sp = "sister" if sis == 1 else "sisters"
+   S3 okcomputer-regulatory-cost-bearer/rpf01/gen_cases.py:35  bp = "brother" if bro == 1 else "brothers"
+   S3 research/wo-4/invariant.py:289  want = "DETECTED" if kinds[name.split()[0]] == "assembly" else "OWNER_BLIND"
+   S3 research/wo-5/build_source_crosswalk.py:117  status = "ambiguous" if candidate_list else "unresolved"
+   S3 research/wo-5/build_source_crosswalk.py:126  status = "doi_resolved" if doi else "url_resolved"
+
+== curly-octo-happiness  S1=0  S2=0  S3=18  S4=0
+   S3 claim_falsification_garden.py:31  result_word = "passed" if passed else "failed"
+   S3 unified_playground.py:299  self.failure_mode = "short_circuit" if self.type in ("diode","transistor") else "open_circuit"
+   S3 unified_playground.py:784  concept = "move_right" if action > 0.3 else ("move_left" if action < -0.3 else "stay")
+   S3 unified_playground.py:985  drill = "quarantine" if self.encoder._thermal_runaway_quarantine(geom["temperature_c"], geom["current_a"]) else "pass"
+   S3 design/archive/unified_playground_v2.py:246  concept = "move_right" if action > 0.3 else ("move_left" if action < -0.3 else "stay")
+   S3 design/archive/unified_playground_v3.py:306  concept = "move_right" if action > 0.3 else ("move_left" if action < -0.3 else "stay")
+   S3 design/archive/unified_playground_v5.py:451  self.failure_mode = "short_circuit" if self.type in ("diode","transistor") else "open_circuit"
+   S3 design/archive/unified_playground_v5.py:521  concept = "move_right" if action > 0.3 else ("move_left" if action < -0.3 else "stay")
+   S3 design/archive/unified_playground_v5.py:680  drill = "quarantine" if self.encoder._thermal_runaway_quarantine(geom["temperature_c"], geom["current_a"]) else "pass"
+   S3 experiments/results/EXP-CSS-02/run.py:77  b = rng.randint(0, 1); s = "B" if b else "A"
+   S3 experiments/results/EXP-CSS-02/run.py:82  b = rng.randint(0, 1); s = "B" if b else "A"
+   S3 experiments/results/EXP-CSS-02/run.py:87  b = 1; s = "A" if rng.random() < 0.5 else "B"
+   S3 experiments/sketches/entropy_rate_check.py:36  s = "B" if b else "A"
+   S3 experiments/sketches/entropy_rate_check.py:48  s = "B" if b else "A"
+   S3 grounding/core/damage.py:185  fired=True, direction="up" if up else "down",
+   S3 grounding/core/safety.py:155  state = "VIOLATED" if margin < 0 else "active" if name in self.active else "slack"
+   S3 scripts/hypothesis_engine.py:2334  lean = "splits on" if e["kind"] == "contested" else "mostly contradicts"
+   S3 tests/test_epsilon_machine.py:133  state = "B" if b else "A"
+
+== decision-aperture  S1=0  S2=0  S3=2  S4=0
+   S3 assessment_frame.py:175  inst["state"] = "MEASURED_OK" if ok else "MEASURED_FAIL"
+   S3 discriminate.py:125  verdict = "DISCRIMINATES" if d >= threshold else "DOES_NOT_DISCRIMINATE"
+
+== differential-frame-core  S1=4  S2=0  S3=1  S4=0
+   S1 differential_frame/contract.py:202  if not _all_equal(samples):    score += 0.30   # sensitive to input
+   S1 differential_frame/contract.py:203  if _bounded(samples):          score += 0.20
+   S1 differential_frame/contract.py:204  if _revisits(samples):         score += 0.30
+   S1 differential_frame/contract.py:205  if _converges(samples):        score += 0.20
+   S3 differential_frame/flow_static_axis.py:87  kind = "flow" if (survives >= 0.5 and cliff <= 0.35) else "static"
+
+== drift-archive-audit  S1=0  S2=0  S3=2  S4=0
+   S3 instrument/channel_function.py:121  mark = "PASS" if got == want else "FAIL"
+   S3 instrument/guarded_count.py:191  status = 'ZERO_GUARDED' if hits == 0 else 'COUNT'
+
+== dyed-fuel-diff  S1=0  S2=0  S3=0  S4=0
+
+== earth-systems-physics  S1=13  S2=0  S3=34  S4=0
+   S3 boreal_carbon_ledger.py:49  tag = "NET_SINK" if net_removal > 0 else "NET_SOURCE"
+   S3 cascade_engine.py:1337  rev = "reversible" if t["reversible"] else "IRREVERSIBLE"
+   S3 cold_climate_crystal.py:288  d1h = "YES" if r["detectable_1hr"] else "no"
+   S3 cold_climate_crystal.py:330  det = "YES" if snr_1hr > 1 else "no"
+   S3 cold_climate_crystal.py:341  det = "YES" if snr_1hr > 1 else "no"
+   S3 cold_climate_crystal.py:350  det_hr = "YES" if snr_1hr > 1 else "no"
+   S3 cold_climate_crystal.py:351  det_1s = "YES" if r["snr_1s"] > 1 else "no"
+   S3 constraint_accountability_chain.py:1208  tag = "comfort" if spec["is_comfort"] else "direct "
+   S3 continuity_audit.py:203  flag = "OK " if s["coherent_with_own_continuity"] else "INCOHERENT"
+   S3 crystal_device_gradient.py:551  d1 = "YES" if r["detectable_1s_gate"] else "no"
+   S3 crystal_device_gradient.py:552  dg = "YES" if r["detectable_gps"] else "no"
+   S3 crystal_device_gradient.py:553  dq = "YES" if r["detectable_Q_limited"] else "no"
+   S3 crystal_device_gradient.py:568  det = "YES" if c["detectable"] else "no"
+   S3 crystal_device_gradient.py:590  det = "YES" if r["detectable_gps"] else "no"
+   S3 device_scaling.py:809  ok = "YES" if ap.get("feasible") else "no"
+   S3 dollar_energy_metabolism.py:1089  tag = "low" if "low" in label else "high"
+   S3 dollar_energy_metabolism.py:1151  status = "SUSTAINABLE" if sm.sustainable else "UNSUSTAINABLE"
+   S3 dollar_energy_metabolism.py:1196  status = "PASS" if info["pass"] else "FAIL"
+   S3 fuel_load_ratchet.py:47  basin = "MEGAFIRE_FLIP" if S >= 1.0 else ("mosaic" if S < 0.3 else "mixed")
+   S3 hormuz_cascade_audit.py:575  result = "PASS" if c["test"](r) else "FAIL"
+   S3 phase_lock_detector.py:292  lock_flag    = "LOCK" if r["locked"][i] else "    "
+   S3 phase_lock_detector.py:343  flag = "IN LOCK WINDOW" if in_lock else "not in lock window"
+   S1 scientific_pluralism_guard.py:109  max_score += 1
+   S1 scientific_pluralism_guard.py:111  score += 1
+   S1 scientific_pluralism_guard.py:125  max_score += 1
+   S1 scientific_pluralism_guard.py:127  score += 1
+   S1 scientific_pluralism_guard.py:141  max_score += 1
+   S1 scientific_pluralism_guard.py:147  score += 1
+   S1 scientific_pluralism_guard.py:162  max_score += 1
+   S1 scientific_pluralism_guard.py:164  score += 1
+   S1 scientific_pluralism_guard.py:178  max_score += 1
+   S1 scientific_pluralism_guard.py:180  score += 1
+   S3 skyrmion_rkky.py:401  tag = "RKKY" if spec["rkky_relevant"] else "DMI "
+   S3 stommel_amoc.py:161  tag = "BISTABLE" if len(rs) >= 3 else "single"
+   S3 village_n_closure.py:539  flag = "SHORTFALL" if d > 0 else "SURPLUS"
+   S3 assumption_validator/monitors.py:673  status = "LEACHING" if leaching else ("ECOSYSTEM_STRESS" if eco_stress else "BALANCED")
+   S3 boundary_waters/cascade.py:80  breach = "BREACH" if h["trail_smelter_liability"] else ("IJC" if h["ijc_referral_triggered"] else "ok")
+   S3 climate_modeling/meta_experiments.py:38  status = "FAIL" if result["failure_detected"] else "pass"
+   S3 climate_modeling/run_audits.py:26  status = "FAIL" if res["failure_detected"] else "pass"
+   S3 experiments/magnetometer_build.py:576  d1 = "YES" if s["detectable_1s"] else "no"
+   S3 experiments/magnetometer_build.py:577  d10 = "YES" if s["detectable_10s"] else "no"
+   S1 experiments/cpr_composition/otree_app/__init__.py:269  score += 1
+   S1 experiments/cpr_composition/otree_app/__init__.py:271  score += 1
+   S3 extraction_dynamics/audit.py:96  kind="depensatory" if system.depensatory else "compensatory",
+   S3 extraction_dynamics/functional_response.py:393  winner = "III" if improvement > improvement_threshold else "II"
+   S1 oil_phase_shift/loop5_signal_trust_collapse.py:198  structural_distrust += 1
+   S3 tools/fix_paste_artifacts.py:298  status = "NEEDS FIX" if changed else "clean"
+
+== electromagnetic-ocean-restoration  S1=0  S2=0  S3=0  S4=0
+
+== explorative-math  S1=1  S2=0  S3=17  S4=10
+   S3 experiments/alternation.py:268  verdict = "holds" if got == want else "fails"
+   S3 experiments/cell_reading.py:150  verdict = "holds" if got == want else "fails"
+   S3 experiments/cell_reading.py:179  out = run(small, edges="nearest" if nearest else "faces",
+   S3 experiments/conjugate_map.py:102  v = "NEGATIVE_SHARE" if lo < -1e-9 else "ZERO_SHARE" if lo <= 1e-9 else "REAL"
+   S3 experiments/conjugate_map.py:122  v = "NEGATIVE_SHARE" if min(signs) < 0 else "ZERO_SHARE" if 0 in signs else "REAL"
+   S3 experiments/coxeter_exponents.py:133  verdict="match" if matches else "no match"))
+   S3 experiments/degeneracy_check.py:90  base = "anchor_generate" if name.startswith("anchor") else "constrained_generate"
+   S1 experiments/fold_loop.py:179  scores += 1
+   S3 experiments/helix_isoclinic.py:385  tag = "SETTING_IN" if span == n_v else "SETTING_OUTSIDE"
+   S3 experiments/helix_setting.py:300  row["span_gate"] = "SPAN_IN" if span_in else "SPAN_OUTSIDE"
+   S3 experiments/loop_length.py:397  verdict = "holds" if got == want else "fails"
+   S3 experiments/q12_q11_checks.py:103  who = "tie" if ea == eb else ("A" if ea < eb else "B")
+   S3 experiments/q12_q11_checks.py:164  key = "plus_golden" if sign > 0 else "minus_golden"
+   S3 experiments/rounding_bound.py:189  verdict = "holds" if got == want else "fails"
+   S3 experiments/wythoff_rank5.py:280  verdict = "not interpretable atm" if got is None else ("holds" if got == want else "fails")
+   S3 experiments/wythoff_residual.py:419  verdict = "holds" if got == want else "fails"
+   S3 explorative_math/annotations.py:113  event = "opened" if not was_open else ("changed" if now_open else "resolved")
+   S3 explorative_math/validation.py:109  report["coverage_check"] = "deterministic_replay" if expected_iterator is not None else "counts_only"
+   S4 runs/field_adaptation_seed0.json:124  "fail_threshold": 0.6000000000000001,
+   S4 runs/field_adaptation_seed0.json:1750  "fail_threshold": 0.0,
+   S4 runs/field_adaptation_seed0.json:3680  "fail_threshold": 0.6000000000000001,
+   S4 runs/field_adaptation_seed0.json:5283  "fail_threshold": 0.6000000000000001,
+   S4 runs/field_adaptation_seed0.json:7030  "fail_threshold": 0.0,
+   S4 runs/field_adaptation_small_seed0.json:118  "fail_threshold": 0.30000000000000004,
+   S4 runs/field_adaptation_small_seed0.json:664  "fail_threshold": 0.0,
+   S4 runs/field_adaptation_small_seed0.json:1337  "fail_threshold": 0.30000000000000004,
+   S4 runs/field_adaptation_small_seed0.json:1827  "fail_threshold": 0.30000000000000004,
+   S4 runs/field_adaptation_small_seed0.json:2382  "fail_threshold": 0.0,
+
+== fairmont-ecological-recovery  S1=15  S2=0  S3=0  S4=0
+   S1 water_recovery.py:101  if assessment.aquatic_insects_visible: score += 20
+   S1 water_recovery.py:102  if assessment.frog_chorus: score += 20
+   S1 water_recovery.py:103  if assessment.minnows_present: score += 15
+   S1 water_recovery.py:104  if assessment.crawfish_present: score += 15
+   S1 water_recovery.py:105  if assessment.turtles_nesting: score += 10
+   S1 water_recovery.py:106  if assessment.native_vegetation_on_banks: score += 10
+   S1 water_recovery.py:107  if assessment.buffer_zone_feet >= 100: score += 10
+   S1 water_recovery.py:108  elif assessment.buffer_zone_feet >= 30: score += 5
+   S1 water_recovery.py:111  if assessment.tile_drainage_upstream: score -= 15
+   S1 water_recovery.py:112  if assessment.feedlot_upstream: score -= 20
+   S1 water_recovery.py:113  if assessment.visible_chemical_sheen: score -= 15
+   S1 water_recovery.py:114  if assessment.erosion_active: score -= 10
+   S1 water_recovery.py:115  if assessment.algae_color == "green": score -= 10
+   S1 urban-resilience-sim/water_system.py:71  if infra.treatment_plant: source_score += 30
+   S1 urban-resilience-sim/water_system.py:72  if infra.treatment_backup_power: source_score += 20
+
+== framework-instruments  S1=0  S2=0  S3=2  S4=0
+   S3 instruments/b1-runner-up-trace/b1_report.py:138  state = "NOT EVALUATED" if fired is None else ("FIRED" if fired else "not fired")
+   S3 instruments/b1-runner-up-trace/b1_schema.py:123  status = "ok" if traces else "empty"
+
+== geometric-optimization  S1=0  S2=0  S3=2  S4=0
+   S3 gas/cli.py:74  status = "CONVERGED" if result.converged else "MAX_ITERS"
+   S3 validation/scientific_method.py:115  mark = "PASS " if verdict.supported else "FALSE"
+
+== geometric-to-binary  S1=0  S2=0  S3=9  S4=0
+   S3 addon_sims.py:202  fontsize=8.5, fontweight="bold" if bold else "normal",
+   S3 addon_sims.py:204  color="navy" if bold else "black")
+   S3 addon_sims.py:735  fontsize=8, fontweight="bold" if bold else "normal",
+   S3 addon_sims.py:737  color="navy" if bold else "black")
+   S3 addon_sims.py:938  fontsize=8, fontweight="bold" if bold else "normal",
+   S3 addon_sims.py:940  color="navy" if bold else "black")
+   S3 generate_claims.py:219  temporal = "t" if has_t else "stationary"
+   S3 todo_sims.py:494  fontsize=8, fontweight="bold" if bold else "normal",
+   S3 todo_sims.py:497  facecolor="lightcyan" if bold else "white",
+
+== hands-lie-detector  S1=38  S2=0  S3=9  S4=0
+   S3 hands_lie_detector/attention/maps.py:122  label = "CALIBRATED_POINTER" if sig else "BIAS"
+   S3 hands_lie_detector/attention/maps.py:124  label = "BLIND_SPOT" if sig else "NEITHER"
+   S3 hands_lie_detector/integration/knuckle.py:209  side = "bilateral" if self.bilateral else "unilateral"
+   S3 hands_lie_detector/integration/load_weight.py:185  mark = "yes" if b.name in paid else "no"
+   S3 hands_lie_detector/integration/partition.py:101  kind = "exhaustive" if self.null_exhaustive else "sampled"
+   S3 hands_lie_detector/prompt/evaluator.py:139  env_var = "ANTHROPIC_API_KEY" if self.provider == "anthropic" else "OPENAI_API_KEY"
+   S3 hands_lie_detector/vision/train.py:34  device = "cuda" if torch.cuda.is_available() else "cpu"
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:235  score += 0.3
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:237  score += 0.4
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:239  score += 0.2
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:243  score += 0.3
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:245  score += 0.2
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:249  score += 0.3
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:251  score += 0.2
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:255  score += 0.2
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:257  score += 0.15
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:267  score += 0.4
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:269  score += 0.5
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:273  score += 0.3
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:275  score += 0.2
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:279  score += 0.2
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:283  score += 0.1
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:287  score += 0.1
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:297  score += 0.1
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:307  score += 0.5
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:311  score += 0.2
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:315  score += 0.1
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:319  score += 0.1
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:1016  base_score += 0.2  # Female calluses smooth out visually
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:1018  base_score += 0.15  # Moderate callus in female = significant work
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:1020  base_score += 0.25  # Varied callus = E_X territory
+   S1 term_audit/vocabulary/hand_reading_vocabulary.py:1027  base_score += 0.1  # Bonus for active observation
+   S3 term_audit/vocabulary/hand_reading_vocabulary.py:344  confidence = "HIGH" if obs_conf >= 0.75 else "MODERATE"
+   S3 term_audit/vocabulary/hand_reading_vocabulary.py:348  confidence = "HIGH" if obs_conf >= 0.75 else "MODERATE"
+   S1 term_audit/vocabulary/hand_reading_vocabulary_v2.py:162  score += 0.4
+   S1 term_audit/vocabulary/hand_reading_vocabulary_v2.py:164  score += 0.5
+   S1 term_audit/vocabulary/hand_reading_vocabulary_v2.py:166  score += 0.3
+   S1 term_audit/vocabulary/hand_reading_vocabulary_v2.py:168  score += 0.2
+   S1 term_audit/vocabulary/hand_reading_vocabulary_v2.py:170  score += 0.2
+   S1 term_audit/vocabulary/hand_reading_vocabulary_v2.py:172  score += 0.1
+   S1 term_audit/vocabulary/hand_reading_vocabulary_v2.py:174  score += 0.1
+   S1 term_audit/vocabulary/hand_reading_vocabulary_v2.py:176  score += 0.1
+   S1 term_audit/vocabulary/hand_reading_vocabulary_v2.py:182  score += 0.2
+   S1 term_audit/vocabulary/hand_reading_vocabulary_v2.py:184  score += 0.15
+   S1 term_audit/vocabulary/hand_reading_vocabulary_v2.py:186  score += 0.25
+   S1 term_audit/vocabulary/hand_reading_vocabulary_v2.py:193  score += 0.1
+   S1 term_audit/vocabulary/hand_reading_vocabulary_v2.py:198  score += 0.1
+
+== hgai-geometric-systems  S1=0  S2=0  S3=2  S4=0
+   S3 defect_weather_model.py:227  ftype = "warm_front" if front_t > 1.5 else "cold_front"
+   S3 sovereign_impact_sensor.py:167  status = "PLATEAU DETECTED" if is_plateau else "TREND PRESENT"
+
+== infrastructure-stability-model  S1=0  S2=0  S3=3  S4=2
+   S4 system-model.json:21  "warning_threshold": 2.5,
+   S4 system-model.json:22  "critical_threshold": 4.0
+   S3 audit/eroi_real_time_audit.py:442  avail = "yes" if sc.available else "NO"
+   S3 sim/transition.py:555  scope = "acting alone" if unilateral else "with consent campaigns"
+   S3 sim/transition.py:706  tag = "alone" if unilateral else "negotiated"
+
+== interdisciplinary-studies  S1=0  S2=0  S3=0  S4=0
+
+== internet-forest-registry  S1=0  S2=0  S3=0  S4=0
+
+== measurement-scope-gaps  S1=0  S2=0  S3=0  S4=0
+
+== metabolic-accounting  S1=13  S2=0  S3=4  S4=0
+   S3 scripts/counts_consistency.py:230  ok_marker = "PASS" if r.ok else "DRIFT"
+   S3 scripts/name_set_consistency.py:184  status = "PASS" if r.ok else "DRIFT"
+   S3 term_audit/audits/money_three_scope_falsification.py:556  mark = "HOLD" if r.holds else "FAIL"
+   S1 term_audit/legislative_audit/first_principles_legislative_audit.py:274  score -= 0.4
+   S1 term_audit/legislative_audit/first_principles_legislative_audit.py:277  score += 0.1
+   S1 term_audit/legislative_audit/first_principles_legislative_audit.py:279  score -= 0.2
+   S1 term_audit/legislative_audit/first_principles_legislative_audit.py:282  score += 0.1
+   S1 term_audit/legislative_audit/first_principles_legislative_audit.py:284  score -= 0.1
+   S1 term_audit/legislative_audit/first_principles_legislative_audit.py:287  score -= 0.2
+   S1 term_audit/legislative_audit/first_principles_legislative_audit.py:289  score -= 0.3
+   S1 term_audit/legislative_audit/first_principles_legislative_audit.py:292  score -= 0.2
+   S1 term_audit/legislative_audit/first_principles_legislative_audit.py:303  score += 0.3
+   S1 term_audit/legislative_audit/first_principles_legislative_audit.py:307  score += 0.2
+   S1 term_audit/legislative_audit/first_principles_legislative_audit.py:311  score += 0.2
+   S1 term_audit/legislative_audit/first_principles_legislative_audit.py:313  score += 0.3
+   S1 term_audit/legislative_audit/first_principles_legislative_audit.py:317  score += 0.2
+   S3 tests/test_meritocracy_break.py:120  beats = "YES" if output > 0.70 else "no"
+
+== open-source-plastic-lab  S1=0  S2=0  S3=1  S4=0
+   S3 models/build/build_planner.py:88  mark = "x" if task_id in completed else " "
+
+== orbital-phycom  S1=0  S2=0  S3=3  S4=0
+   S3 ai/training/explore_solution_space.py:182  status = "OK" if r["recoverable"] else "FAIL"
+   S3 ai/training/explore_solution_space.py:323  rec = "YES" if c["recommended"] else " no"
+   S3 nutrient_cycling/potassium_cycling.py:305  status = "SURPLUS" if bal >= 0 else "DEFICIT"
+
+== planetary-conservation-framework  S1=0  S2=0  S3=4  S4=0
+   S3 dollar_energy_metabolism.py:591  tag = "low" if "low" in label else "high"
+   S3 src/constraints.py:225  tightest_name = "black carbon" if bc_margin_pct <= alumina_margin_pct else "alumina"
+   S3 src/planetary_constants.py:967  status = "OK" if data["margin_fraction"] > 0.2 else "CAUTION" if data["margin_fraction"] > 0.05 else "CRITICAL"
+   S3 src/planetary_constants.py:972  status = "OK" if data["margin_fraction"] > 0.5 else "CAUTION" if data["margin_fraction"] > 0.1 else "CRITICAL"
+
+== shape-index  S1=0  S2=0  S3=0  S4=0
+
+== simulation  S1=0  S2=0  S3=2  S4=137
+   S3 frame-instruments/arms/b/schema.py:127  status = "empty" if not base or not traces else "ok"
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:26  "res_threshold": 0.12727830333932444,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:27  "res_fpr_at_threshold": 0.06111111111111111,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:42  "res_threshold": 0.1175599279815516,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:43  "res_fpr_at_threshold": 0.1111111111111111,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:66  "res_threshold": 0.16773778976008072,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:67  "res_fpr_at_threshold": 0.027777777777777776,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:82  "res_threshold": 0.15059912552592022,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:83  "res_fpr_at_threshold": 0.044444444444444446,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:106  "res_threshold": 0.09475581529217628,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:107  "res_fpr_at_threshold": 0.022222222222222223,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:122  "res_threshold": 0.08218705571477034,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:123  "res_fpr_at_threshold": 0.05,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:146  "res_threshold": 0.09491209231190414,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:147  "res_fpr_at_threshold": 0.03333333333333333,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:162  "res_threshold": 0.08471339235724684,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:163  "res_fpr_at_threshold": 0.05555555555555555,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:186  "res_threshold": 0.07867679190650975,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:187  "res_fpr_at_threshold": 0.016666666666666666,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:202  "res_threshold": 0.06801792515765528,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:203  "res_fpr_at_threshold": 0.03888888888888889,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:226  "res_threshold": 0.0745428463151683,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:227  "res_fpr_at_threshold": 0.022222222222222223,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:242  "res_threshold": 0.06063218579797122,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:243  "res_fpr_at_threshold": 0.03888888888888889,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:266  "res_threshold": 0.17678312873300225,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:267  "res_fpr_at_threshold": 0.024844720496894408,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:282  "res_threshold": 0.11966102416371265,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:283  "res_fpr_at_threshold": 0.11180124223602485,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:306  "res_threshold": 0.17131041624693877,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:307  "res_fpr_at_threshold": 0.018633540372670808,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:322  "res_threshold": 0.13670006494431028,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:323  "res_fpr_at_threshold": 0.06832298136645963,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:346  "res_threshold": 0.09034908817650823,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:347  "res_fpr_at_threshold": 0.04938271604938271,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:362  "res_threshold": 0.11140134287802043,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:363  "res_fpr_at_threshold": 0.024691358024691357,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:386  "res_threshold": 0.11087891377207466,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:387  "res_fpr_at_threshold": 0.024390243902439025,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:402  "res_threshold": 0.09735600051441706,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:403  "res_fpr_at_threshold": 0.036585365853658534,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:426  "res_threshold": 0.0807179659762023,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:427  "res_fpr_at_threshold": 0.03067484662576687,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:442  "res_threshold": 0.06321267489325819,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:443  "res_fpr_at_threshold": 0.05521472392638037,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:466  "res_threshold": 0.07592225431190215,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:467  "res_fpr_at_threshold": 0.043478260869565216,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:482  "res_threshold": 0.06726896776561592,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:483  "res_fpr_at_threshold": 0.09316770186335403,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:506  "res_threshold": 0.17655332123661943,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:507  "res_fpr_at_threshold": 0.02159090909090909,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:522  "res_threshold": 0.14012895984197302,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:523  "res_fpr_at_threshold": 0.0659090909090909,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:546  "res_threshold": 0.18549703959170097,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:547  "res_fpr_at_threshold": 0.006818181818181818,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:562  "res_threshold": 0.17460001717861348,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:563  "res_fpr_at_threshold": 0.010227272727272727,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:586  "res_threshold": 0.10463399668099375,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:587  "res_fpr_at_threshold": 0.019318181818181818,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:602  "res_threshold": 0.09383243783545427,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:603  "res_fpr_at_threshold": 0.03977272727272727,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:626  "res_threshold": 0.11653478147671797,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:627  "res_fpr_at_threshold": 0.006818181818181818,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:642  "res_threshold": 0.10924502829651452,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:643  "res_fpr_at_threshold": 0.017045454545454544,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:666  "res_threshold": 0.08113350194818568,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:667  "res_fpr_at_threshold": 0.010227272727272727,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:682  "res_threshold": 0.06661661366033014,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:683  "res_fpr_at_threshold": 0.04772727272727273,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:706  "res_threshold": 0.07290043901598194,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:707  "res_fpr_at_threshold": 0.017045454545454544,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:722  "res_threshold": 0.06425691173393008,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:723  "res_fpr_at_threshold": 0.0375,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:746  "res_threshold": 0.1721787211080858,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:747  "res_fpr_at_threshold": 0.026713124274099883,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:762  "res_threshold": 0.15462160390326896,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:763  "res_fpr_at_threshold": 0.04529616724738676,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:786  "res_threshold": 0.1896822599167018,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:787  "res_fpr_at_threshold": 0.011627906976744186,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:802  "res_threshold": 0.17628900703072167,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:803  "res_fpr_at_threshold": 0.018604651162790697,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:826  "res_threshold": 0.10949692421140626,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:827  "res_fpr_at_threshold": 0.020930232558139535,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:842  "res_threshold": 0.08533524455956056,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:843  "res_fpr_at_threshold": 0.06279069767441861,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:866  "res_threshold": 0.10861177166775024,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:867  "res_fpr_at_threshold": 0.020930232558139535,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:882  "res_threshold": 0.10499949218301234,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:883  "res_fpr_at_threshold": 0.03372093023255814,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:906  "res_threshold": 0.08043983873153689,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:907  "res_fpr_at_threshold": 0.012790697674418604,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:922  "res_threshold": 0.06770308552779977,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:923  "res_fpr_at_threshold": 0.031395348837209305,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:946  "res_threshold": 0.0764997374854031,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:947  "res_fpr_at_threshold": 0.026744186046511628,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:962  "res_threshold": 0.07221769306818956,
+   S4 hypothesis-engine/experiments/results/EXP-HVD-02/raw_output.json:963  "res_fpr_at_threshold": 0.03837209302325582,
+   S3 hypothesis-engine/scripts/hypothesis_engine.py:708  marker = "NEW HYPOTHESIS" if len(surviving) >= 3 else "candidate"
+   S4 sims/ep2_prereg/config.json:27  "t_threshold": 1.86,
+   S4 sims/ep2_prereg/prior_versions/v1/config.json:15  "t_stat_threshold": 1.86,
+   S4 sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/metrics.json:28  "t_stat_threshold": 1.86,
+   S4 sims/ep2_prereg/prior_versions/v2/config.json:27  "t_stat_threshold": 1.86,
+   S4 sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/metrics.json:28  "t_stat_threshold": 1.86,
+   S4 sims/ep2_prereg/prior_versions/v3/config.json:27  "t_stat_threshold": 1.86,
+   S4 sims/ep2_prereg/prior_versions/v3/results/2026-08-13T1759Z/metrics.json:28  "t_stat_threshold": 1.86,
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:66  "accuracy_drop_threshold": 0.02
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:81  "accuracy_drop_threshold": 0.02
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:96  "accuracy_drop_threshold": 0.02
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:111  "accuracy_drop_threshold": 0.02
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:126  "accuracy_drop_threshold": 0.02
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:141  "accuracy_drop_threshold": 0.05
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:156  "accuracy_drop_threshold": 0.05
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:171  "accuracy_drop_threshold": 0.05
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:186  "accuracy_drop_threshold": 0.05
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:201  "accuracy_drop_threshold": 0.05
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:216  "accuracy_drop_threshold": 0.1
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:231  "accuracy_drop_threshold": 0.1
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:246  "accuracy_drop_threshold": 0.1
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:261  "accuracy_drop_threshold": 0.1
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:276  "accuracy_drop_threshold": 0.1
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:295  "accuracy_drop_threshold": 0.02
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:312  "accuracy_drop_threshold": 0.02
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:329  "accuracy_drop_threshold": 0.02
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:346  "accuracy_drop_threshold": 0.02
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:363  "accuracy_drop_threshold": 0.02
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:380  "accuracy_drop_threshold": 0.05
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:397  "accuracy_drop_threshold": 0.05
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:414  "accuracy_drop_threshold": 0.05
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:431  "accuracy_drop_threshold": 0.05
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:448  "accuracy_drop_threshold": 0.05
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:465  "accuracy_drop_threshold": 0.1
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:482  "accuracy_drop_threshold": 0.1
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:499  "accuracy_drop_threshold": 0.1
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:516  "accuracy_drop_threshold": 0.1
+   S4 sims/kappa_eff/results/2026-08-13T1951Z/metrics.json:533  "accuracy_drop_threshold": 0.1
+   S4 sims/shape_csd/config.json:10  "ratio_threshold": 1.5,
+   S4 sims/shape_csd/config.json:26  "snap_threshold": 1.45,
+   S4 sims/shape_csd_g1/config.json:22  "ratio_threshold": 1.5,
+   S4 sims/shape_csd_g1/config.json:43  "snap_threshold": 1.45,
+
+== stability-trigger-envelope  S1=0  S2=0  S3=4  S4=0
+   S3 descent_record.py:135  mark = "provenanced" if key in chain else "UNPROVENANCED"
+   S3 tools/residual_partition.py:169  got = "MONOTONE_UP" if up else "MONOTONE_DOWN"
+   S3 tools/two_body_source.py:240  quiet = "A" if ra <= variance_floor else "B"
+   S3 tools/typed.py:250  ok = "provenanced" if prov.get(key) == row["value"] else "UNPROVENANCED"
+
+== study-aperture  S1=0  S2=0  S3=4  S4=0
+   S3 audits/maguire-taxi-hippocampus-2026-11-14/extract.py:127  mark = "verbatim" if loc["quotes"][k]["verbatim"] else "NOT FOUND"
+   S3 experimental/publication_provenance/audit.py:211  status = "EXACT_TEXT_MATCH" if wording == passage else "QUOTATION_DIFFERENCE"
+   S3 experimental/scope_audit_lab/integrity_checker.py:201  severity = "UNKNOWN" if status in {"UNRESOLVED", "OPAQUE_TARGET"} else "ERROR"
+   S3 experimental/scope_audit_lab/integrity_checker.py:224  status = "SAME_DECLARED_VERSION" if expected == actual else "DIFFERENT_DECLARED_VERSION"
+
+== substrate-phycom  S1=0  S2=0  S3=2  S4=0
+   S3 expanders/orbital.py:64  _e = "full" if entropy == ENTROPY_FULL else "part"
+   S3 expanders/orbital.py:65  _t = "abs"  if t_mode  == T_ABSOLUTE   else "norm"
+
+== temporal-consciousness-playground  S1=7  S2=0  S3=9  S4=0
+   S3 complete/pir_immune_system.py:360  response_level = 'low' if severity < 1.5 else 'medium' if severity < 2.0 else 'high'
+   S1 complete/temporal_playground_full.py:928  crystallization_score += 0.25
+   S1 complete/temporal_playground_full.py:930  crystallization_score += 0.25
+   S1 complete/temporal_playground_full.py:932  crystallization_score += 0.20
+   S1 complete/temporal_playground_full.py:934  crystallization_score += 0.15
+   S1 complete/temporal_playground_full.py:936  crystallization_score += 0.10
+   S1 complete/temporal_playground_full.py:938  crystallization_score += 0.05
+   S1 detection/pir_hardened.py:825  self.threshold_manipulation_score += 0.1
+   S3 detection/pir_hardened.py:1199  level = 'low' if severity < 1.5 else 'medium' if severity < 2.0 else 'high'
+   S3 detection/pir_immune_system.py:365  response_level = 'low' if severity < 1.5 else 'medium' if severity < 2.0 else 'high'
+   S3 geometry/geometric_seed.py:798  color = 'cyan' if ax == self.ax_geometric else 'orange'
+   S3 geometry/geometric_seed.py:806  color = 'lime' if isinstance(node, GeometricNode) else 'red'
+   S3 integration/unified_consciousness_monitor.py:633  hook_type="insight" if i == 2 else "connection",
+   S3 integration/unified_consciousness_monitor.py:634  state="integrating" if i % 2 == 0 else "exploring",
+   S3 integration/unified_monitor_base.py:582  hook_type="insight" if i == 2 else "connection",
+   S3 integration/unified_monitor_base.py:583  state="integrating" if i % 2 == 0 else "exploring",
+
+== thermodynamic-accountability-framework  S1=49  S2=0  S3=20  S4=1
+   S1 resilience_stack.py:293  scope_score += 1
+   S1 resilience_stack.py:298  scope_score += 1
+   S1 resilience_stack.py:303  scope_score += 1
+   S1 resilience_stack.py:308  scope_score += 1
+   S1 resilience_stack.py:313  scope_score += 1
+   S4 assembly_instrument/schema.json:9  "verification_threshold": 3,
+   S1 calibration/dark_ages_preservation.py:117  risk_score += 3
+   S1 calibration/dark_ages_preservation.py:119  risk_score += 1
+   S1 calibration/dark_ages_preservation.py:122  risk_score += 2
+   S1 calibration/dark_ages_preservation.py:125  risk_score += 1
+   S1 calibration/dark_ages_preservation.py:128  risk_score += 2
+   S1 calibration/dark_ages_preservation.py:132  risk_score += 4
+   S1 calibration/dark_ages_preservation.py:134  risk_score += 2
+   S1 calibration/dark_ages_preservation.py:136  risk_score += 1
+   S3 calibration/demo_full_audit.py:182  ran = "run" if mod in report.modules_run else "skip"
+   S3 calibration/expiry_reconcile.py:234  code = "AGREE" if v78[0] in ER.CARRY_EXPIRY else "CLASS_DIFF"
+   S1 calibration/first_principles_audit.py:601  score += 3
+   S1 calibration/first_principles_audit.py:603  score += 1
+   S1 calibration/first_principles_audit.py:606  score += 3
+   S1 calibration/first_principles_audit.py:608  score += 1
+   S1 calibration/first_principles_audit.py:611  score += 2
+   S1 calibration/first_principles_audit.py:613  score += 1
+   S1 calibration/first_principles_audit.py:617  score += 2
+   S1 calibration/first_principles_audit.py:619  score += 1
+   S1 calibration/metrology_audit_thermodynamic.py:136  score += 1
+   S1 calibration/metrology_audit_thermodynamic.py:138  score += 1
+   S1 calibration/metrology_audit_thermodynamic.py:140  score += 2  # physical impossibility weighs double
+   S1 calibration/metrology_audit_thermodynamic.py:142  score += 1
+   S3 calibration/monoculture_detector.py:174  length_bucket = "short" if len(toks) < 8 else "mid" if len(toks) < 20 else "long"
+   S1 calibration/negative_space_index.py:280  score += 1.0
+   S1 calibration/negative_space_index.py:283  score += 0.3
+   S1 calibration/negative_space_index.py:286  score -= 1.0
+   S1 calibration/negative_space_index.py:290  score -= 0.5
+   S3 calibration/substrate_aware_audit.py:624  ack = "ACK" if layer.substrate_acknowledged else "DENY"
+   S3 concerns/hormuz_cascade_audit.py:585  result = "PASS" if c["test"](r) else "FAIL"
+   S1 concerns/interpretation_certification_chain_audit.py:124  score += 0.3
+   S1 concerns/interpretation_certification_chain_audit.py:126  score += 0.25
+   S1 concerns/interpretation_certification_chain_audit.py:128  score += 0.2
+   S1 concerns/interpretation_certification_chain_audit.py:130  score += 0.15
+   S1 concerns/interpretation_certification_chain_audit.py:132  score += 0.1
+   S3 core/position_reasoning.py:104  status = "UNTRACED_TRANSFER" if any(f.startswith("UNLOGGED_HOP") for f in flags) else "TRACED"
+   S3 core/position_reasoning.py:125  status = "PENDING" if mj is None else ("CONVERTED_UNTRACED" if c["status"] != "TRACED" else "CONVERTED")
+   S3 core/integrations/earth_physics_fieldlink.py:332  ok = "OK" if known_assumption(k) else "MISSING"
+   S3 core/integrations/taf_bridge.py:613  failure_mode="drift" if drift_accumulation > 10 else "none",
+   S3 docs/audits_2026_11/structured_entry_v2/devset.py:91  k = "REAL" if r["label"] == "REAL" else "ALTERED_hand"
+   S3 in_progress/distillate_floor_sim.py:193  gate = "FUEL FLOOR" if cover <= x["def_days_on_hand"] else "DEF"
+   S3 in_progress/eroi_real_time_audit.py:450  avail = "yes" if sc.available else "NO"
+   S3 labor_thermodynamics/core/skill_measurement.py:434  dys_mark = "Y" if dys else "n"
+   S3 labor_thermodynamics/core/skill_measurement.py:481  dys_mark = "Y" if dys else "n"
+   S1 metrology/constraint_to_seed.py:209  score += 0.4
+   S1 metrology/constraint_to_seed.py:213  score += 0.3
+   S1 metrology/constraint_to_seed.py:215  score += 0.1
+   S1 metrology/constraint_to_seed.py:217  score += 0.1
+   S1 metrology/constraint_to_seed.py:219  score += 0.1
+   S1 metrology/constraint_to_seed.py:235  score += 0.3
+   S1 metrology/constraint_to_seed.py:237  score += 0.1 * min(len(rp.known_missing_perspectives), 5)
+   S1 metrology/constraint_to_seed.py:239  score += 0.2
+   S1 metrology/constraint_to_seed.py:277  score += 0.3
+   S1 metrology/constraint_to_seed.py:279  score += 0.3
+   S1 metrology/constraint_to_seed.py:281  score += 0.2 * min(len(constraint.boundary_conditions) / 3.0, 1.0)
+   S1 metrology/constraint_to_seed.py:283  score += 0.1
+   S1 metrology/constraint_to_seed.py:285  score += 0.1
+   S3 metrology/orbital_octa_v2.py:350  status = "PASS" if match else "FAIL"
+   S3 metrology/orbital_octa_v2.py:382  status = "PASS" if match else "FAIL"
+   S3 metrology/orbital_octa_v2.py:445  status = "PASS" if match else "FAIL"
+   S3 political_audit/autonomous_freight_audit.py:247  flag = "OK " if layer.passes() else "XX "
+   S1 political_audit/transportation_automation_audit.py:684  score += 0.5
+   S1 political_audit/transportation_automation_audit.py:686  score += 0.5
+   S3 signal_calibration/runner.py:123  iv["direction"] = "AMPLIFY" if cond == "valence_negative" else "NONE"
+   S3 simulations/federation.py:559  marker='X' if nodes_c[i].isolation_flag else 'o'
+
+== tool-off-metrology  S1=0  S2=0  S3=0  S4=0
+
+== trust-exit-model  S1=0  S2=0  S3=0  S4=0
+
+== urban-resilience-sim  S1=2  S2=0  S3=0  S4=0
+   S1 water_system.py:71  if infra.treatment_plant: source_score += 30
+   S1 water_system.py:72  if infra.treatment_backup_power: source_score += 20
+
+== vibe-code-audit  S1=0  S2=0  S3=0  S4=0
+

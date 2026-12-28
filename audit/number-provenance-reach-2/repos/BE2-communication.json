@@ -1,0 +1,8 @@
+[
+ {
+  "kind": "CODE",
+  "file": "transports/classic_bt.py",
+  "line": 101,
+  "match": "SOS_REPEAT_INTERVAL = 1.0"
+ }
+]

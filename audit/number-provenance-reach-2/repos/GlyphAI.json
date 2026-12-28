@@ -1,0 +1,57 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "jibbelink_format.md",
+  "line": 22,
+  "match": "confidence\": 0.92",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "web_fetch.py",
+  "line": 34,
+  "match": "DEFAULT_TIMEOUT = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "web_fetch.py",
+  "line": 35,
+  "match": "DEFAULT_MIN_INTERVAL = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "recommendation_engine.py",
+  "line": 20,
+  "match": "HIGH_SEVERITY = 0.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "recommendation_engine.py",
+  "line": 22,
+  "match": "REJECT_TOLERANCE = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "recommendation_engine.py",
+  "line": 26,
+  "match": "GEO_SAVINGS_RATIO = 0.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "recommendation_engine.py",
+  "line": 28,
+  "match": "DIY_VIABILITY_FLOOR = 0.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "recommendation_engine.py",
+  "line": 29,
+  "match": "DIY_PRICE_FLOOR = 15.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "geo_price_analyzer.py",
+  "line": 8,
+  "match": "DEFAULT_DELIVERY_FEASIBILITY = 1.0"
+ }
+]

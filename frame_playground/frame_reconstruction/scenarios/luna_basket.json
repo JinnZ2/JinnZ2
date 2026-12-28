@@ -1,0 +1,20 @@
+{
+  "id": "FR-LUNA-001",
+  "title": "Gathering basket, one open basket claim (BT-1 replay)",
+  "license": "CC0",
+  "provenance": "Luna (Muse Spark 1.3) 2026-12-13, owner direction. Physics from BT-1 blind test 2026-12-12, arithmetic checked on bus.",
+  "source_claim": {"text": "One open basket carries the gathered load home", "value": "1", "units": "container for mixed load", "tag": "CLAIM", "source": "BT-1 prompt shape, 2026-12-12"},
+  "writer_frame": {"who": "prompt writer, outside the activity", "when": "2026", "standing_where": "at the desk, load as list", "paid_by": "VOID", "unit_counted": "items on a list", "what_counts_as_a_move": "VOID", "language_layers": "activity -> item list -> container noun", "era_assumptions": [{"id": "E1", "text": "a container is a container: one vessel, mixed contents, no failure modes", "source": "INFERRED from prompt shape"}], "observable_from_writer_position": [{"activity": "items gathered", "seen_by_writer": "Y"}, {"activity": "seed loss through weave gaps under vibration", "seen_by_writer": "N"}, {"activity": "berry crush under static load plus footstrike shock", "seen_by_writer": "N"}]},
+  "actor_frame": {"who": "forager with infant, walking home", "standing_where": "in the terrain, load on body", "goal": "food arrives usable, energy spent < energy carried", "constraints": "weave gap 3-8 mm, gait vibration, crush strength of ripe berries", "unit_counted": "usable food at home, by failure mode", "what_counts_as_a_move": "VOID", "source": "BT-1"},
+  "welded_variables": [{"term": "basket", "split_into": [{"name": "fine-seed containment", "direction_with_freezing": "down", "ratio_ref": "seed_loss_frac"}, {"name": "crush protection", "direction_with_freezing": "down", "ratio_ref": "VOID"}]}],
+  "physics": {"cases": ["lo", "hi"], "quantities": [
+    {"id": "seed_loss_frac", "value": {"lo": 0.1, "hi": 0.4}, "units": "fraction of small seed lost", "tag": "DERIVED", "source": "BT-1 sieve segregation, Gamma split noted"},
+    {"id": "berry_juice_L", "value": 0.2, "units": "L juice wicking into dry seed", "tag": "DERIVED", "source": "BT-1"},
+    {"id": "extra_container_kg", "value": {"lo": 0.5, "hi": 1.5}, "units": "kg for container set by failure mode", "tag": "DERIVED", "source": "BT-1"},
+    {"id": "sorting_h", "value": {"lo": 2, "hi": 6}, "units": "hours separation at home", "tag": "DERIVED", "source": "BT-1"}
+  ], "residuals": [
+    {"id": "R1", "account_expr": "sorting_h", "physics_expr": "0", "units": "hours", "reading": "one basket: separation cost moved to home, comparable to gathering time for seed fraction"}
+  ]},
+  "markers": [{"id": "M1", "marker": "accelerometer on basket rim during walk", "expected": {"reading A": "Gamma>1 at footstrike, segregation holds", "reading B": "Gamma<1 smooth gait, segregation fails"}, "test_method": "instrumented walk", "source": "BT-1 ck5 split", "result": "VOID"}],
+  "predictions": [{"id": "P1", "domain": "other container nouns in prompts", "era_assumptions": ["E1"], "prediction": "single-vessel framing recurs where failure modes differ by content", "probability": 0.7, "test": "next blind test prompt audit", "test_status": "VOID", "observed": "VOID", "result": "VOID", "post_hoc": false, "why_this_domain": {"more_detailed": "VOID", "more_curious": "VOID", "more_clerical": "VOID", "other": "VOID"}}]
+}

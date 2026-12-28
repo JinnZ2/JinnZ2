@@ -1,0 +1,942 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/README.md",
+  "line": 37,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/README.md",
+  "line": 38,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/README.md",
+  "line": 42,
+  "match": "5x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/README.md",
+  "line": 44,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/README.md",
+  "line": 94,
+  "match": "10x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/README.md",
+  "line": 103,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/README.md",
+  "line": 103,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/README.md",
+  "line": 104,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/README.md",
+  "line": 104,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/README.md",
+  "line": 105,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/README.md",
+  "line": 105,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/README.md",
+  "line": 106,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/README.md",
+  "line": 106,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/README.md",
+  "line": 107,
+  "match": "10x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/README.md",
+  "line": 107,
+  "match": "2x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/README.md",
+  "line": 133,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/README.md",
+  "line": 133,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/findings.md",
+  "line": 10,
+  "match": "53.4%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/findings.md",
+  "line": 10,
+  "match": "40%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/findings.md",
+  "line": 13,
+  "match": "2.75x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/findings.md",
+  "line": 13,
+  "match": "10x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/findings.md",
+  "line": 14,
+  "match": "65%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/findings.md",
+  "line": 14,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/findings.md",
+  "line": 24,
+  "match": "53.4%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/findings.md",
+  "line": 25,
+  "match": "40%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/findings.md",
+  "line": 26,
+  "match": "35%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/elder-value-claims/findings.md",
+  "line": 39,
+  "match": "10x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hardware/up-iron-formation/README.md",
+  "line": 33,
+  "match": "1.15x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hardware/up-iron-formation/README.md",
+  "line": 33,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hardware/up-iron-formation/README.md",
+  "line": 39,
+  "match": "2x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "resilience/ancient-persia-readme.md",
+  "line": 40,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "resilience/recovery/README.md",
+  "line": 284,
+  "match": "97%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "resilience/recovery/README.md",
+  "line": 307,
+  "match": "92%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "resilience/recovery/README.md",
+  "line": 307,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "resilience/recovery/README.md",
+  "line": 308,
+  "match": "35x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/sovereignty.md",
+  "line": 314,
+  "match": "6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/sovereignty.md",
+  "line": 315,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/sovereignty.md",
+  "line": 316,
+  "match": "9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/sovereignty.md",
+  "line": 322,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/sovereignty.md",
+  "line": 323,
+  "match": "53%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/sovereignty.md",
+  "line": 400,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/sovereignty.md",
+  "line": 448,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/sovereignty.md",
+  "line": 547,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/sovereignty.md",
+  "line": 558,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/conflict-of-interest.md",
+  "line": 51,
+  "match": "251%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/conflict-of-interest.md",
+  "line": 335,
+  "match": "251%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/conflict-of-interest.md",
+  "line": 337,
+  "match": "8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/conflict-of-interest.md",
+  "line": 360,
+  "match": "000%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/conflict-of-interest.md",
+  "line": 363,
+  "match": "500%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/conflict-of-interest.md",
+  "line": 366,
+  "match": "000%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/conflict-of-interest.md",
+  "line": 399,
+  "match": "8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/conflict-of-interest.md",
+  "line": 400,
+  "match": "53%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/corporate-us-leverage.md",
+  "line": 81,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/corporate-us-leverage.md",
+  "line": 101,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/corporate-us-leverage.md",
+  "line": 116,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/corporate-us-leverage.md",
+  "line": 118,
+  "match": "4x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/greenland/corporate-us-leverage.md",
+  "line": 132,
+  "match": "51%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/boundary-waters/model-results.md",
+  "line": 13,
+  "match": "1.2%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/boundary-waters/indigenous-impact.md",
+  "line": 44,
+  "match": "84%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/boundary-waters/indigenous-impact.md",
+  "line": 48,
+  "match": "31%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/boundary-waters/indigenous-impact.md",
+  "line": 50,
+  "match": "2.7 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/boundary-waters/indigenous-impact.md",
+  "line": 51,
+  "match": "78%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/boundary-waters/indigenous-impact.md",
+  "line": 68,
+  "match": "1.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/strategy/monetary-beneficiary.md",
+  "line": 86,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/strategy/monetary-beneficiary.md",
+  "line": 405,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/strategy/voting.md",
+  "line": 22,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/strategy/voting.md",
+  "line": 84,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/strategy/voting.md",
+  "line": 84,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/strategy/voting.md",
+  "line": 86,
+  "match": "24%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/strategy/voting.md",
+  "line": 98,
+  "match": "7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/strategy/voting.md",
+  "line": 98,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/strategy/voting.md",
+  "line": 98,
+  "match": "27%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/strategy/voting.md",
+  "line": 100,
+  "match": "63%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/strategy/voting.md",
+  "line": 100,
+  "match": "52%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/strategy/voting.md",
+  "line": 150,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/strategy/voting.md",
+  "line": 152,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/strategy/voting.md",
+  "line": 199,
+  "match": "27%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/strategy/voting.md",
+  "line": 199,
+  "match": "63%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/strategy/voting.md",
+  "line": 386,
+  "match": "63%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/strategy/voting.md",
+  "line": 413,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/strategy/the-count-was-never-about-immigration.md",
+  "line": 30,
+  "match": "5.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/strategy/the-count-was-never-about-immigration.md",
+  "line": 30,
+  "match": "4.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "materials/gravity_battery_metamaterial_sim.py",
+  "line": 27,
+  "match": "HUMAN_METABOLIC_EFFICIENCY = 0.25"
+ },
+ {
+  "kind": "CODE",
+  "file": "tools/al-contamination-scanner/contaminants.py",
+  "line": 154,
+  "match": "PURE_AL_IACS = 61.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 13,
+  "match": "SULFATE_PER_TONNE_ORE_KG = 45.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 14,
+  "match": "ACID_GENERATION_RATE_MOL_YR = 0.18"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 17,
+  "match": "HG_PER_TONNE_MG = 2.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 18,
+  "match": "PB_PER_TONNE_MG = 180.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 19,
+  "match": "AS_PER_TONNE_MG = 95.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 20,
+  "match": "CU_LEACH_FRAC = 0.015"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 21,
+  "match": "NI_LEACH_FRAC = 0.022"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 25,
+  "match": "BWCA_INTERCONNECT_FRAC = 0.78"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 26,
+  "match": "MEAN_LAKE_RESIDENCE_YR = 3.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 28,
+  "match": "INTL_BOUNDARY_FLUX_FRAC = 0.62"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 30,
+  "match": "SULFATE_TOXIC_MG_L = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 31,
+  "match": "SULFATE_LETHAL_MG_L = 50.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 33,
+  "match": "CARBONATE_BUFFER_EQ_KG_M2 = 0.04"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 34,
+  "match": "PEAT_HG_METHYLATION_RATE = 0.31"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 35,
+  "match": "GLACIAL_TILL_DEPTH_M = 0.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 36,
+  "match": "WATER_TABLE_DEPTH_M = 2.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 38,
+  "match": "LAKE_TROUT_HG_BAF = 2700000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 39,
+  "match": "LOON_HG_LETHAL_PPM = 4.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 42,
+  "match": "AMPHIBIAN_PH_LETHAL = 5.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 47,
+  "match": "TOURISM_REVENUE_ANNUAL_USD = 540000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 49,
+  "match": "LUMBER_REVENUE_ANNUAL_USD = 185000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 52,
+  "match": "WELL_DEPENDENT_FRAC = 0.84"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 57,
+  "match": "DULUTH_SUPERIOR_TONNAGE_ANNUAL = 35000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 59,
+  "match": "IRON_ORE_FRAC_OF_PORT_TRAFFIC = 0.62"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 62,
+  "match": "BWCA_RESERVOIR_CAPACITY_KM3 = 12.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 65,
+  "match": "TREATY_SULFATE_BREACH_MG_L = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 67,
+  "match": "BREACH_LIABILITY_USD_ANNUAL = 2800000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 72,
+  "match": "WASTE_ROCK_RATIO = 2.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/boundary_waters/constants.py",
+  "line": 73,
+  "match": "TAILINGS_FAILURE_P = 0.012"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/recovery/geometric_alumina.py",
+  "line": 484,
+  "match": "THEORETICAL_MIN_KWH_PER_KG = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/recovery/proposed_geometric_city.py",
+  "line": 60,
+  "match": "PV_EFFICIENCY = 0.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/recovery/proposed_geometric_city.py",
+  "line": 61,
+  "match": "THERMAL_SOLAR_EFF = 0.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/recovery/proposed_geometric_city.py",
+  "line": 64,
+  "match": "BETZ_LIMIT = 0.593"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/recovery/proposed_geometric_city.py",
+  "line": 65,
+  "match": "PRACTICAL_WIND = 0.45"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/recovery/proposed_geometric_city.py",
+  "line": 68,
+  "match": "GEOTHERMAL_EFF = 0.12"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/recovery/proposed_geometric_city.py",
+  "line": 71,
+  "match": "MOTOR_EFF = 0.92"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/recovery/proposed_geometric_city.py",
+  "line": 72,
+  "match": "GENERATOR_EFF = 0.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/recovery/proposed_geometric_city.py",
+  "line": 73,
+  "match": "PIEZO_EFF = 0.35"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/recovery/proposed_geometric_city.py",
+  "line": 76,
+  "match": "FUEL_CELL_EFF = 0.65"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/recovery/proposed_geometric_city.py",
+  "line": 77,
+  "match": "COMBUSTION_EFF = 0.35"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/recovery/proposed_geometric_city.py",
+  "line": 79,
+  "match": "BIOGAS_KWH_PER_M3 = 6.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/recovery/proposed_geometric_city.py",
+  "line": 80,
+  "match": "BIOGAS_ENGINE_EFF = 0.85"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/recovery/proposed_geometric_city.py",
+  "line": 83,
+  "match": "THERMOELECTRIC_EFF = 0.12"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/recovery/proposed_geometric_city.py",
+  "line": 86,
+  "match": "SAND_STORAGE_EFF = 0.95"
+ },
+ {
+  "kind": "CODE",
+  "file": "resilience/recovery/proposed_geometric_city.py",
+  "line": 87,
+  "match": "BATTERY_EFF = 0.85"
+ },
+ {
+  "kind": "CODE",
+  "file": "architecture/hormuz_cascade_audit.py",
+  "line": 37,
+  "match": "J_PER_KCAL = 4184.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "architecture/hormuz_cascade_audit.py",
+  "line": 38,
+  "match": "KCAL_PER_PERSON_DAY = 2100.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "architecture/hormuz_cascade_audit.py",
+  "line": 42,
+  "match": "HB_ENERGY_PER_KG_N = 36000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "architecture/hormuz_cascade_audit.py",
+  "line": 43,
+  "match": "NG_LHV = 50000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "architecture/hormuz_cascade_audit.py",
+  "line": 48,
+  "match": "KCAL_PER_KG_GRAIN = 3300.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "architecture/hormuz_cascade_audit.py",
+  "line": 49,
+  "match": "N_PER_KG_GRAIN = 0.018"
+ },
+ {
+  "kind": "CODE",
+  "file": "architecture/hormuz_cascade_audit.py",
+  "line": 52,
+  "match": "GLOBAL_N_TRADE_FRAC_HORMUZ = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "architecture/hormuz_cascade_audit.py",
+  "line": 53,
+  "match": "GLOBAL_UREA_FRAC_HORMUZ = 0.34"
+ },
+ {
+  "kind": "CODE",
+  "file": "architecture/hormuz_cascade_audit.py",
+  "line": 54,
+  "match": "GLOBAL_LNG_FRAC_HORMUZ = 0.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "architecture/hormuz_cascade_audit.py",
+  "line": 57,
+  "match": "GLOBAL_POP = 8100000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "architecture/hormuz_cascade_audit.py",
+  "line": 58,
+  "match": "POP_DEPENDENT_ON_IMPORT_N = 1070000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "architecture/hormuz_cascade_audit.py",
+  "line": 59,
+  "match": "WFP_ACUTE_HUNGER_INCREMENT = 45000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "architecture/hormuz_cascade_audit.py",
+  "line": 62,
+  "match": "SOLAR_MIN_YIELD_PENALTY_LOW = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "architecture/hormuz_cascade_audit.py",
+  "line": 63,
+  "match": "SOLAR_MIN_YIELD_PENALTY_HIGH = 0.08"
+ }
+]

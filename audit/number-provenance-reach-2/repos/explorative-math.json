@@ -1,0 +1,141 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "docs/adversarial_probes_2026-11-18.md",
+  "line": 92,
+  "match": "15 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/fold_shape.py",
+  "line": 67,
+  "match": "STEP0 = 30.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/fold_shape.py",
+  "line": 69,
+  "match": "SNAP_TRY = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/fold_shape.py",
+  "line": 71,
+  "match": "SEP_DEG = 3.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/corkscrew6.py",
+  "line": 46,
+  "match": "ALPHA = 36.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/field_adaptation.py",
+  "line": 45,
+  "match": "ALPHA = 0.01"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/field_adaptation.py",
+  "line": 46,
+  "match": "SATURATION = 1.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/field_adaptation.py",
+  "line": 48,
+  "match": "RATE = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/field_adaptation.py",
+  "line": 49,
+  "match": "FAIL_FRACTION = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/field_response.py",
+  "line": 37,
+  "match": "RATE = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/simplex_4d.py",
+  "line": 34,
+  "match": "LOG_BELOW = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/min_stretch_flag.py",
+  "line": 34,
+  "match": "FACTOR = 3.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/near_orthogonality.py",
+  "line": 23,
+  "match": "BAND = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/constrained_generate.py",
+  "line": 54,
+  "match": "STEP0 = 30.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/dual_partner.py",
+  "line": 50,
+  "match": "TIE_DEG = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/layered_pursuit.py",
+  "line": 48,
+  "match": "STEP0 = 30.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/fold_loop.py",
+  "line": 70,
+  "match": "STEP0 = 30.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/fold_loop.py",
+  "line": 72,
+  "match": "SNAP_TRY = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/fold_loop.py",
+  "line": 74,
+  "match": "SEP_DEG = 3.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/anchor_generate.py",
+  "line": 52,
+  "match": "STEP0 = 30.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/ancestry.py",
+  "line": 39,
+  "match": "MATCH_DEG = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/ancestry.py",
+  "line": 40,
+  "match": "DEPTH_CLASS_DEG = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "experiments/corkscrew.py",
+  "line": 47,
+  "match": "ALPHA = 36.0"
+ }
+]

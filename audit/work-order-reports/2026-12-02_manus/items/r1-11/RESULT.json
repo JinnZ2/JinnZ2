@@ -1,0 +1,35 @@
+{
+  "unit_id": "r1-11",
+  "rows": [
+    {
+      "repo": "JinnZ2/study-aperture",
+      "pr": 36,
+      "state_reviewed": "NEEDS_USER remains NEEDS_USER; OPEN, non-draft, unmerged; GitHub CLEAN/MERGEABLE; no comments or submitted reviews; body says No merge requested. Reader-complete only, not readiness or approval.",
+      "head_sha": "3cb35b1f45ce99443311776ccaf1964c426c6782",
+      "base_sha": "03bd2014cd20c0db501c42a811ac599cdd733e0e",
+      "changes": "Docs only: adds verbatim-marked PROPOSED explain_then_do.md (explain/do comparison, gap questions, routing/redo; no runs, all measures VOID) and design_note_2026-11-16.md (DEGRADED, self-reference/typed slots, unverified Lojban, oral-transmission tags), plus README links. No code or Card 07 change.",
+      "depends_on": "No named prerequisite PR or stack; base ref main. Design/voice/navigation source records are invoked without frozen locations and remain unverified. Draft #29 overlaps README only, not a functional prerequisite. Current main is e7b0bb5b9b8956e629427cebe69f49e28b8bcd19, 14 newer commits than the reported PR base; present-day preflight HOLD requires resync/README reconciliation and routine provenance before any future submission.",
+      "paired_pr": "None identified or declared; #29 is README overlap, not a mirrored pair.",
+      "owner_decision": "Should study-aperture be the home for these docs-only PROPOSED records, or should they remain held pending another home? No adoption, execution or merge authorization is recorded; the register's not-chosen-yet home remains unresolved in reviewed GitHub evidence.",
+      "newer_supersedes": "Scoped no confirmed superseder in current main e7b0bb5b9b8956e629427cebe69f49e28b8bcd19, newer repository PRs #37–#42, or #29's README overlap. #40, merged at b404463a61a3262b28ecc4760c9f9aa6474e67a2, is a different instrument-activation/continuation contract and carries neither the explain/do protocol nor the slot/tag note.",
+      "evidence_urls": [
+        "https://github.com/JinnZ2/study-aperture/pull/36",
+        "https://github.com/JinnZ2/study-aperture/pull/36/files",
+        "https://github.com/JinnZ2/study-aperture/commit/3cb35b1f45ce99443311776ccaf1964c426c6782",
+        "https://github.com/JinnZ2/study-aperture/commit/03bd2014cd20c0db501c42a811ac599cdd733e0e",
+        "https://github.com/JinnZ2/study-aperture/commit/e7b0bb5b9b8956e629427cebe69f49e28b8bcd19",
+        "https://github.com/JinnZ2/study-aperture/blob/3cb35b1f45ce99443311776ccaf1964c426c6782/protocols/explain_then_do.md",
+        "https://github.com/JinnZ2/study-aperture/blob/3cb35b1f45ce99443311776ccaf1964c426c6782/protocols/design_note_2026-11-16.md",
+        "https://github.com/JinnZ2/study-aperture/blob/e7b0bb5b9b8956e629427cebe69f49e28b8bcd19/CLAUDE.md",
+        "https://github.com/JinnZ2/study-aperture/blob/e7b0bb5b9b8956e629427cebe69f49e28b8bcd19/cards/07_READ_CEILING.md",
+        "https://github.com/JinnZ2/study-aperture/compare/03bd2014cd20c0db501c42a811ac599cdd733e0e...e7b0bb5b9b8956e629427cebe69f49e28b8bcd19",
+        "https://github.com/JinnZ2/study-aperture/pull/40",
+        "https://github.com/JinnZ2/study-aperture/pull/29",
+        "https://github.com/JinnZ2/study-aperture/actions/runs/43975315919"
+      ]
+    }
+  ],
+  "report_path": "/home/ubuntu/wo_2026_12_02/items/r1-11/REPORT.md",
+  "results_path": "/home/ubuntu/wo_2026_12_02/items/r1-11/RESULT.json",
+  "notes": "Read-only review completed around 2026-12-02T17:23Z through authenticated gh; no browser, GitHub mutation, tracked-content edit or central-register edit. Agent Manus; Model unknown; Session https://manus.im/app/7CHpscabHrc1asY69WMNwg. Both REST and GraphQL report original PR base 03bd2014cd20c0db501c42a811ac599cdd733e0e, distinct from independently verified current main e7b0bb5b9b8956e629427cebe69f49e28b8bcd19; both are preserved. Final resync confirmed unchanged PR head/base/body/diff and main tip. Read current and head CLAUDE.md, reading protocol, scoped README changes and Card 07; no AGENTS.md, CONTRIBUTING* or extra scoped rules found. Fallback preflight against the unchanged detached PR snapshot returned HOLD: 14 commits behind, README changed on both sides, missing six routine trailers; naming and #29 overlap are notes. Historical original-head CI is successful, not proof of protocol effectiveness or current-main integration. No local test suite or protocol trial run. Original source bytes, design narrative, Lojban and cross-repository adoption remain unverified. Evidence, including preserved failed Card 07 filename lookup, is under the assigned evidence directory; isolated clone/worktree are clean. NEEDS_USER is retained and no owner decision is made."
+}

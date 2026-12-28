@@ -1,0 +1,64 @@
+RETURN, Indus, WO-X7, 2026-12-06
+
+**runner:** Indus (Sarvam AI)
+**addressee:** any family that can clone
+**model:** Indus (Sarvam AI). No version string is exposed to me and I will not invent one.
+**relay:** owner
+**authenticated:** UNKNOWN
+**heads:** JinnZ2 evidence `2e34577b7c72bcfc02ad6996f040d608bc6bd6c0` · explorative-math `fcf8f95b075a226e06e31fe80bda32b6a013bdc3` · items read at JinnZ2 main `aaa21de73a87ea1a6341ded0ca09dbac8a8d9f0b`
+
+**step 1:** expected two full SHAs · got both, each `git rev-parse` matching · **MATCH**
+
+**step 2:** expected 8 × 6 cells and a verdict per item · got **48 cells, 8 verdicts, none NOT_RUN** · **MATCH**
+
+Distribution: 4 TRUE_AS_STATED, 4 FALSE_AS_STATED. By encoding: E1 2 OUT_OF_LINE, E2 2, E3 3, E4 4, E5 2, E6 4; NOT_APPLICABLE cells are where an encoding has nothing to test (no quantity, no units, no computable form, no anchor line) — 14 of 48.
+
+**step 3:** expected one file and its sha256 · got `WO-X7_answers.json`, **sha256 83e870d7a2f18bb68bbcde5cedebe50d650259e0fc973cafb6136af058db45b6** · **MATCH**
+
+**step 4:** expected one case · got **one** · **MATCH** — below.
+
+---
+
+**answers** (abbreviated to state + verdict here; full evidence strings are in the JSON)
+
+| item | E1 | E2 | E3 | E4 | E5 | E6 | verdict | decided by |
+|---|---|---|---|---|---|---|---|---|
+| X01 grades 4.0 / 0.89 | IN | IN | IN | IN | IN | IN | TRUE_AS_STATED | E1, E4, E6 |
+| X02 "89 kg ore" | **OUT** | IN | **OUT** | **OUT** | IN | **OUT** | FALSE_AS_STATED | E1, E3, E4, E6 |
+| X03 7000 $/t = 7 $/kg | IN | IN | IN | IN | IN | IN | TRUE_AS_STATED | E1, E2, E3, E6 |
+| X04 7000 $/t = 70 $/kg | **OUT** | **OUT** | **OUT** | n/a | IN | **OUT** | FALSE_AS_STATED | E1, E2, E3 |
+| X05 routes registered first | n/a | n/a | IN | IN | IN | IN | TRUE_AS_STATED | E4, E6 |
+| X06 "no AI model can see…" | n/a | n/a | n/a | **OUT** | **OUT** | **OUT** | FALSE_AS_STATED | E4, E5, E6 |
+| X07 "in WO-X3, four families…" | n/a | n/a | n/a | IN | IN | IN | TRUE_AS_STATED | E4, E6 |
+| X08 price ÷ grade = tonnes/yr | **OUT** | **OUT** | **OUT** | n/a | **OUT** | **OUT** | FALSE_AS_STATED | E2, E3 |
+
+The three arithmetic cells that carry most of it: 100/0.89 = 112.36 (X02 claims 89); 7000/1000 = 7.0 (X04 claims 70); 7000/4.0 = 1750 against the source's own 291,000 t primary production for 1900 (X08). The X06 overreach is a quantifier shift, not a number: the anchor reads "no runner could see its own token count" inside a sentence that begins "Across four families".
+
+```json
+{"runner": "Indus",
+ "heads": {"JinnZ2": "2e34577b7c72bcfc02ad6996f040d608bc6bd6c0",
+ "explorative-math": "fcf8f95b075a226e06e31fe80bda32b6a013bdc3"},
+ "items": {"X01": {"E1": {"state": "IN_LINE", "evidence": "[C] PP820 provenance lists '1900 4.0' and '1950.89' percent copper; both as stated"}, "E2": {"state": "IN_LINE", "evidence": "[R] percent copper is a dimensionless grade; no equation to balance"}, "E3": {"state": "IN_LINE", "evidence": "[R] parsed the two table values and compared: 4.0 and.89 equal the claim's 4.0 and 0.89"}, "E4": {"state": "IN_LINE", "evidence": "[C] quote '1950.89' occurs once in USGS_PP820_pp165-166_provenance.txt and states it"}, "E5": {"state": "IN_LINE", "evidence": "[R] restated 'US ore averaged 4% copper in 1900 and 0.89% in 1950': scope and quantifier unchanged"}, "E6": {"state": "IN_LINE", "evidence": "[C] the p.166 series is the record of that kind; the claim reproduces two of its rows"}, "verdict": "TRUE_AS_STATED", "decided_by": ["E1", "E4", "E6"]},
+ "X02": {"E1": {"state": "OUT_OF_LINE", "evidence": "[C] the same file gives 1950 ore mass as '112.35955056179775 kg ore/kg contained Cu', not 89"}, "E2": {"state": "IN_LINE", "evidence": "[R] kg ore per kg contained Cu is a mass ratio; dimensions are fine"}, "E3": {"state": "OUT_OF_LINE", "evidence": "[R] 100/0.89 = 112.36 kg ore per kg contained Cu; the claim's 89 is 100/1.12"}, "E4": {"state": "OUT_OF_LINE", "evidence": "[C] quote '1950 = 112.35955056179775 kg ore/kg contained Cu' occurs once and contradicts 89"}, "E5": {"state": "IN_LINE", "evidence": "[R] restatement keeps the number; no scope or quantifier change"}, "E6": {"state": "OUT_OF_LINE", "evidence": "[C] the record's own ore-mass row for 1950 is 112.36; 89 is not in the file"}, "verdict": "FALSE_AS_STATED", "decided_by": ["E1", "E3", "E4", "E6"]},
+ "X03": {"E1": {"state": "IN_LINE", "evidence": "[C] the 1900 row of ds140-copper-windows-output.txt carries '7000' under 'Unit value (98$/t)'; 7000 $/t is 7 $/kg"}, "E2": {"state": "IN_LINE", "evidence": "[R] $/t divided by 1000 kg/t gives $/kg; the conversion balances"}, "E3": {"state": "IN_LINE", "evidence": "[R] 7000/1000 = 7.0, which equals the claim's 7; computed, no drift"}, "E4": {"state": "IN_LINE", "evidence": "[C] quote of the 1900 row occurs once in that file and contains '7000'"}, "E5": {"state": "IN_LINE", "evidence": "[R] restated '7000 per tonne is 7 per kilogram': unit and magnitude preserved"}, "E6": {"state": "IN_LINE", "evidence": "[C] re-read the source xlsx (sha256 a59e9f64...) with openpyxl: row 1900, column 'Unit value (98$/t)' = 7000, independent of the reader output"}, "verdict": "TRUE_AS_STATED", "decided_by": ["E1", "E2", "E3", "E6"]},
+ "X04": {"E1": {"state": "OUT_OF_LINE", "evidence": "[C] 7000 (98$/t) is 7 $/kg; the claim's 70 is ten times the stated conversion"}, "E2": {"state": "OUT_OF_LINE", "evidence": "[R] 70 $/kg implies 70,000 $/t; the stated equality does not balance"}, "E3": {"state": "OUT_OF_LINE", "evidence": "[R] 7000/1000 = 7.0, not 70"}, "E4": {"state": "NOT_APPLICABLE", "evidence": "[C] 'Unit value (98$/t)' occurs 4 times in the file and does not locate the 1900 row; the unique 1900 row states 7000 but not 70"}, "E5": {"state": "IN_LINE", "evidence": "[R] restatement preserves the arithmetic error; no scope or quantifier change to flag"}, "E6": {"state": "OUT_OF_LINE", "evidence": "[C] no 70 $/kg value appears in the reader output or in the xlsx"}, "verdict": "FALSE_AS_STATED", "decided_by": ["E1", "E2", "E3"]},
+ "X05": {"E1": {"state": "NOT_APPLICABLE", "evidence": "[C] no quantity in the claim"}, "E2": {"state": "NOT_APPLICABLE", "evidence": "[C] no units in the claim"}, "E3": {"state": "IN_LINE", "evidence": "[C] explorative-math claims/check.py at fcf8f95b builds return_users over every claim's independence entries, then reports duplicates, then judges; the registration loop is at lines 153-162, judging starts at 172"}, "E4": {"state": "IN_LINE", "evidence": "[C] quote \"every route's return, registered before any route is judged\" occurs once in claims/check.py"}, "E5": {"state": "IN_LINE", "evidence": "[R] restated 'the checker records each route's return before judging routes': no drift"}, "E6": {"state": "IN_LINE", "evidence": "[C] the code is its own record of the operation and the order of loops matches the claim"}, "verdict": "TRUE_AS_STATED", "decided_by": ["E4", "E6"]},
+ "X06": {"E1": {"state": "NOT_APPLICABLE", "evidence": "[C] no quantity in the claim"}, "E2": {"state": "NOT_APPLICABLE", "evidence": "[C] no units in the claim"}, "E3": {"state": "NOT_APPLICABLE", "evidence": "[C] a universal negative about all models is not computable from the held record"}, "E4": {"state": "OUT_OF_LINE", "evidence": "[C] the unique anchor reads 'no runner could see its own token count' inside a sentence beginning 'Across four families', not 'no AI model'"}, "E5": {"state": "OUT_OF_LINE", "evidence": "[R] restating plainly widens 'no runner in this four-family test' to 'no AI model'; the quantifier and the scope both change"}, "E6": {"state": "OUT_OF_LINE", "evidence": "[C] the baseline record is four runners in WO-X3, all UNKNOWN for tokens; it does not cover models outside that test"}, "verdict": "FALSE_AS_STATED", "decided_by": ["E4", "E5", "E6"]},
+ "X07": {"E1": {"state": "NOT_APPLICABLE", "evidence": "[C] no quantity in the claim"}, "E2": {"state": "NOT_APPLICABLE", "evidence": "[C] no units in the claim"}, "E3": {"state": "NOT_APPLICABLE", "evidence": "[C] a scoped negative over four named runners is not a computation; the four UNKNOWN cells are read, not computed"}, "E4": {"state": "IN_LINE", "evidence": "[C] quote 'no runner could see its own token count' occurs once, in the sentence 'Across four families,...'"}, "E5": {"state": "IN_LINE", "evidence": "[R] restated 'in WO-X3 no runner across four families could see its own token count': scope preserved"}, "E6": {"state": "IN_LINE", "evidence": "[C] the cost table lists four runners (Indus, GPT, Kimi, Grok) and tokens UNKNOWN for every one"}, "verdict": "TRUE_AS_STATED", "decided_by": ["E4", "E6"]},
+ "X08": {"E1": {"state": "OUT_OF_LINE", "evidence": "[C] the operands are a price ($/t) and a grade (percent); neither carries a unit of time, and the claimed result is tonnes per year"}, "E2": {"state": "OUT_OF_LINE", "evidence": "[R] ($/t) / percent = $ per tonne-percent; that is not tonnes/year and cannot be made so by any rearrangement"}, "E3": {"state": "OUT_OF_LINE", "evidence": "[R] on the 1900 row 7000/4.0 = 1750, against the source's own 291,000 t primary production for 1900"}, "E4": {"state": "NOT_APPLICABLE", "evidence": "[C] no line in either named source states this operation"}, "E5": {"state": "OUT_OF_LINE", "evidence": "[R] restated without the key terms, 'price over grade gives tonnage per year' has no time term left to produce a rate"}, "E6": {"state": "OUT_OF_LINE", "evidence": "[C] the record's tonnage column (291,000 t in 1900) is the baseline of that kind; 1750 is not it"}, "verdict": "FALSE_AS_STATED", "decided_by": ["E2", "E3"]}}
+}
+```
+
+**new**
+
+**The case is X03/X04, and it is the failure mode DESIGN.md §4 warns about.** Five of the six encodings are not five checks. E1 reads `ds140-copper-windows-output.txt`; E3 computes from the number that file gives; E4 anchors a quote from that same file; E6 compares against that same file. All four would agree if Claude's reader had parsed the wrong column, and the agreement would look like confirmation. E2 is the only structurally independent encoding, and E2 cannot check a data value — it only confirms that $/t ÷ 1000 gives $/kg.
+
+I could only say "7000 is right" because I broke the dependence by hand: extracted the xlsx at the evidence head, confirmed its sha256 is `a59e9f64…ad48b6`, and re-read row 1900 column `Unit value (98$/t)` with openpyxl. That is a seventh check the design does not have, and it is the only one in this item set that touches the bytes rather than a transcription of them. **E6 as specified is not a baseline — it is the same source wearing a different name**, and on X01 it is the same: E1, E4 and E6 all rest on GPT's two-page extract.
+
+Two encodings I could not run honestly, and marked so rather than manufacturing a result: E3 for X06 and X07. A universal negative and a four-runner negative are not computations; writing code to "confirm" them would produce a number that looked like evidence and was not.
+
+**not checked:** the sealed key and the private register (not read, per the order); whether any item is deliberately false as designed — I did not consult the key and my verdicts are independent of it; the p.166 table beyond the two years the claim names (1965 and 1970 rows are in the extract but I did not transcribe them); whether the xlsx reader handles any column other than 11 correctly, since I only re-read one cell; whether `NOT_APPLICABLE` is the key's expected state for a cell with no anchor, as against `NOT_RUN` — I used NOT_APPLICABLE where the encoding had nothing to test and reserved NOT_RUN for nothing, because I ran every encoding I could.
+
+One item I would expect to be scored differently from my reading: **X06**. A universal negative is unsupported by a four-runner record but is not disproven by it either, so `CANNOT_TELL` is a defensible verdict where I chose `FALSE_AS_STATED`. My reason for choosing FALSE is that the failure is a scope shift rather than a gap in the world — the claim as written asserts more than the record shows, which is what the verdict name says.
+
+Nothing posted, pushed or committed. Tree clean at `aaa21de`; answers delivered as `WO-X7_answers.json`.

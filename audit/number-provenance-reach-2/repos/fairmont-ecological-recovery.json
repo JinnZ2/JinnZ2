@@ -1,0 +1,134 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 44,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 45,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 46,
+  "match": "4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 91,
+  "match": "2.4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "METROLOGY_AUDIT.md",
+  "line": 95,
+  "match": "2.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "METROLOGY_AUDIT.md",
+  "line": 108,
+  "match": "2.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "METROLOGY_AUDIT.md",
+  "line": 110,
+  "match": "1.2%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "METROLOGY_AUDIT.md",
+  "line": 110,
+  "match": "3.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "METROLOGY_AUDIT.md",
+  "line": 111,
+  "match": "12%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "METROLOGY_AUDIT.md",
+  "line": 111,
+  "match": "1.2%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "METROLOGY_AUDIT.md",
+  "line": 111,
+  "match": "45%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "METROLOGY_AUDIT.md",
+  "line": 112,
+  "match": "3.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "CODE",
+  "file": "soil_metrology.py",
+  "line": 285,
+  "match": "LICENSE_CONFIDENCE_THRESHOLD = 0.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "soil_metrology.py",
+  "line": 485,
+  "match": "MIR_CLAY_SATURATION_PCT = 35.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "soil_metrology.py",
+  "line": 486,
+  "match": "SUBSOIL_FRAME_FLOOR_CM = 30.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "soil_metrology.py",
+  "line": 487,
+  "match": "RESPIRATION_FLOOR = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "soil_metrology.py",
+  "line": 488,
+  "match": "LEGACY_SOC_FLOOR_PCT = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "soil_metrology.py",
+  "line": 500,
+  "match": "COMPACTION_LIMIT_MPA = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "soil_metrology.py",
+  "line": 501,
+  "match": "FB_RATIO_FLOOR = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "soil_metrology.py",
+  "line": 502,
+  "match": "NON_VIABILITY_RECOVERY_YEARS = 20.0"
+ }
+]

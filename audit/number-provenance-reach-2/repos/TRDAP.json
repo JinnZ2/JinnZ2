@@ -1,0 +1,155 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 83,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 85,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 86,
+  "match": "7x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 363,
+  "match": "5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 995,
+  "match": "5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 1666,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "stranded-bible/scrap-build-guide.md",
+  "line": 2681,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "seed-protocol/seed-protocol-design.md",
+  "line": 14,
+  "match": "5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "seed-protocol/seed-protocol-design.md",
+  "line": 57,
+  "match": "5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed-protocol/seed-protocol-v3.py",
+  "line": 24,
+  "match": "COMM_RANGE = 200.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed-protocol/seed-protocol-v3.py",
+  "line": 25,
+  "match": "SEED_DRIFT = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed-protocol/seed-protocol-v3.py",
+  "line": 26,
+  "match": "POS_DRIFT = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed-protocol/seed-protocol-v3.py",
+  "line": 29,
+  "match": "PACKET_LOSS = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed-protocol/seed-protocol-v3.py",
+  "line": 30,
+  "match": "JITTER = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed-protocol/seed-protocol-v2-sim.py",
+  "line": 18,
+  "match": "COMM_RANGE = 200.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed-protocol/seed-protocol-v2-sim.py",
+  "line": 21,
+  "match": "SEED_DRIFT = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed-protocol/seed-protocol-v2-sim.py",
+  "line": 22,
+  "match": "POS_DRIFT = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed-protocol/seed-protocol-v2-udp-mesh.py",
+  "line": 24,
+  "match": "COMM_RANGE = 200.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed-protocol/seed-protocol-v2-udp-mesh.py",
+  "line": 25,
+  "match": "SEED_DRIFT = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed-protocol/seed-protocol-v2-udp-mesh.py",
+  "line": 26,
+  "match": "POS_DRIFT = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed-protocol/seed-protocol-v4.py",
+  "line": 27,
+  "match": "COMM_RANGE = 200.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed-protocol/seed-protocol-v4.py",
+  "line": 28,
+  "match": "SEED_DRIFT = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed-protocol/seed-protocol-v4.py",
+  "line": 29,
+  "match": "POS_DRIFT = 5.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "seed-protocol/seed-protocol-v4.py",
+  "line": 32,
+  "match": "JITTER = 0.05"
+ }
+]

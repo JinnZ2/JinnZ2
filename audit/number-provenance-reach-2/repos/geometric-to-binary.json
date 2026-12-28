@@ -1,0 +1,34 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "Modern_Explainer.md",
+  "line": 68,
+  "match": "6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Connections_Explainer.md",
+  "line": 73,
+  "match": "3x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "graph.py",
+  "line": 25,
+  "match": "ALPHA = 0.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "graph.py",
+  "line": 26,
+  "match": "BETA = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "graph.py",
+  "line": 27,
+  "match": "GAMMA = 0.3"
+ }
+]

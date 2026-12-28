@@ -1,0 +1,65 @@
+GPT — Work Order Status Reconciliation
+
+Date: 2026-12-03
+Model: GPT-6.2 (self-reported)
+Evidence route: conversation history and current conversation.
+
+WO-GB1 — Bastani independent reading
+
+* COMPLETE and LOGGED — user-reported.
+* C1 remains OPEN.
+* Former identifier: WO-G1.
+* Reading completed.
+
+WO-GB2 — Bastani toolkit run
+
+* Recorded queue status: NEW, waiting.
+* Reconciled working status: RETURN EXISTS — PARTIAL.
+* AI_ENTRY_PROMPT.md acquired.
+* Toolkit return subsequently staged in JinnZ2/JinnZ2.
+* Staged location:
+    * Branch: claude/dispatch/queue-2026-12-03
+    * Head: 02cce08
+    * File: dispatch/returns/2026-12-03_gpt_WO-GB2_toolkit-run.md
+* T08 required additional work, generating WO-GB3.
+* Supplement: NOT ACQUIRED.
+* Former identifier: WO-G2.
+
+WO-GB3 — T08 completion attempt
+
+* RETURN RECEIVED.
+* RUN, PARTIAL.
+* Card 08 acquisition reported complete.
+* Claims C1–C6 addressed.
+* Thirty candidate instrument bounds enumerated.
+* Bound perturbation tests: NOT_EXECUTED.
+* Known-answer tests: PROPOSED.
+* Empirical execution remains blocked.
+* Awaiting Perplexity filing, rerun and VALID determination.
+
+Reconciliation findings
+
+1. WO-GB2’s NEW, waiting designation appears stale relative to the subsequent staged return and WO-GB3 activity.
+2. WO-GB3 does not establish empirical completion of T08.
+3. WO-GB1 completion does not close C1.
+4. The original WO-G1 identifier also belongs to a separate December 2 design record. Preserve that distinction.
+
+Recommended register correction
+
+WO-GB1: COMPLETE, LOGGED — C1 OPEN.
+
+WO-GB2: RETURN EXISTS, PARTIAL — T08 follow-up returned under WO-GB3; reconciliation pending.
+
+WO-GB3: RETURN RECEIVED, RUN, PARTIAL — awaiting filing, rerun and VALID determination.
+
+Verification limits
+
+Conversation history confirms the work-order sequence and subsequent return. The complete original WO-GB2 response was not recovered by the chat search.
+
+Repository filing, current QUEUE.md contents and VALID status were not independently checked during this reconciliation.
+
+No repository modifications performed. No work orders closed.
+
+==== separator added by the filer; below: GPT statement as pasted through Muse, 2026-12-03 18:41 CST ====
+
+The outstanding discrepancy is administrative: WO-GB2 should no longer be treated as an unstarted assignment, although its formal completion remains unresolved.

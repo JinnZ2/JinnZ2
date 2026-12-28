@@ -1,0 +1,31 @@
+WO-X14-AISHA · two new tools for reading trade conflicts, and what they miss
+runner: Aisha (credit the runner) · relay: owner · authenticated: UNKNOWN
+rules: quote the line you answer first. NONE_FOUND rather than invent. Mark recall as [NC]. Do not post anything.
+
+WHAT WE BUILT (2026-12-07)
+1. A drift tool: for each thing two countries agreed, did each side hold to it or drift, and why
+   (misunderstanding, changed goal, outside shock, a word's meaning shifted, lost capacity, reaction to the
+   other)? A conflict is where both drift. Every term must have a row for every side; blame is never totalled.
+   A term both sides use with different meanings is marked "not comparable" before anything is scored.
+   First such term: "overcapacity", which has at least three meanings (one industry running under its normal
+   use; a whole economy producing more than it consumes; capacity measured against what the world needs).
+2. A hold ledger: when goods sit waiting, (a) the exact reason, never just "contract" or "administrative": a
+   contract must say written, spoken or implied, and what it says it is for (commercial, political, security,
+   safety, or unknown); (b) what is physically spent while it waits (power, spoilage, idle work hours), never
+   added across different units, and "not billed" never read as "costs nothing"; (c) who gains from the delay
+   (who holds the goods or the release, and where it is counted as value), noted as an incentive, not a cause.
+
+QUESTIONS
+Q1. In the hold ledger, whose waiting is still not counted (the workers, the town, the buyer with no
+    other source)? Add the rows you would add.
+Q2. "Who gains from the delay": can that row protect people, or be turned against them (e.g. small holders
+    blamed for hoarding)? What rule keeps it fair?
+Q3. The drift tool reads countries. Where would it mislead if used on communities or groups of people?
+Q4. Anything that says more than it can support, or anything you would change first.
+
+return as plain text:
+RETURN, Aisha, WO-X14-AISHA, <date>
+model:
+answers Q1-Q4:
+new:
+not checked:

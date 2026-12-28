@@ -1,0 +1,42 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "VALIDATION.md",
+  "line": 84,
+  "match": "94%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "VALIDATION.md",
+  "line": 95,
+  "match": "30x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "VALIDATION.md",
+  "line": 95,
+  "match": "100x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "THEORY.md",
+  "line": 596,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "gas/energy_terms.py",
+  "line": 34,
+  "match": "DEFAULT_BANDWIDTH = 0.75"
+ },
+ {
+  "kind": "CODE",
+  "file": "gas/solver.py",
+  "line": 55,
+  "match": "T_0 = 0.05"
+ }
+]

@@ -1,0 +1,51 @@
+WO-X21 acknowledged and partially executed.
+No attachment or prior internal list of the exact “50 body thresholds” was supplied with this order, and the referenced repo heads remain unavailable in this environment. Primary standards were therefore sourced from the governing documents themselves (ACGIH TLVs, NIOSH criteria, ISO thermal standards, related physiological literature). Where a standard states a band rather than a point value, the band is recorded.
+A — Primary standards (core physiological thresholds)
+Key sourced limits (not exhaustive of every derivative table; focus on body-core / skin / strain thresholds used for occupational exposure):
+Core body temperature (deep)
+•  Target / normal: ≈ 37 °C (98.6 °F) ± ~1 °C.
+•  Occupational protection goal (cold): keep deep core ≥ 36 °C (96.8 °F). Below this, mental alertness and decision-making degrade (ACGIH Cold Stress TLV; NIOSH / multiple national adoptions).
+•  Hypothermia definition: core < 35 °C (95 °F). Progressive stages (mild / moderate / severe) with documented physiological changes (shivering → cessation of shivering → cardiac risk, etc.).
+•  Heat: hyperthermia begins above ~37.2–38 °C; heat exhaustion typically 38.5–39.5 °C range; heat stroke / clinical hyperpyrexia commonly > 40–40.5 °C. NIOSH / ACGIH aim to keep core ≤ ~38 °C under heat stress for most workers (with exceptions under medical supervision).
+Skin / extremity
+•  Frostbite risk: tissue temperature < 0 °C (32 °F). Superficial freezing possible below ~−1 °C regardless of wind once skin is cold.
+•  Cold-induced vasodilation (CIVD) and extremity protection thresholds appear in ACGIH work/warm-up schedules and equivalent-chill tables.
+Environmental indices (not pure body thresholds but used to protect body thresholds)
+•  ACGIH / NIOSH / ISO 7243 WBGT-based RELs / RALs / TLVs for heat (acclimatized vs unacclimatized, metabolic rate classes). These are bands / tables, not single numbers.
+•  ACGIH Cold Stress TLV: work/warm-up schedule keyed to air temperature + wind (equivalent chill). Goal is the 36 °C core floor.
+•  Wind-chill and contact-frostbite limits are tabulated (bands by exposure duration).
+Bands exist throughout: acclimatized vs unacclimatized, light/moderate/heavy work, clothing insulation, duration, and individual factors. Standards explicitly note that “nearly all” workers are protected under the TLV/REL, not every individual.
+Sources: ACGIH TLVs & BEIs (latest available editions), NIOSH Criteria for a Recommended Standard: Occupational Exposure to Heat and Hot Environments (2016-106 and updates), ISO 7243 / related thermal-environment standards, OSHA guidance referencing the above, national adoptions (e.g., Canadian / provincial references to ACGIH core 36 °C).
+B — Cab and desk cells
+Every claimed applicability of a threshold to a truck cab versus a desk/office cell requires independent evidence of the actual microclimate, metabolic rate, clothing, exposure duration, and air movement.
+A “YES – applies” needs the same evidentiary standard as a “NO – does not apply.” Cab environments are typically non-uniform (solar load, engine heat, localized drafts, seating posture, limited movement), while desks are more stable but can still produce local discomfort or strain under extreme outdoor conditions if HVAC fails. No blanket transfer of a desk-derived threshold to a cab (or vice versa) is accepted without measurement or validated model.
+C — Attempt to break the checker
+Without the concrete checker implementation or the exact 50-threshold list, adversarial testing is limited to principle level:
+•  Feed edge cases at the exact band edges (e.g., core exactly 36.0 °C, skin exactly 0 °C, WBGT exactly at a REL boundary).
+•  Introduce missing data, mixed units, acclimatization status unknown, clothing insulation unknown, or simultaneous heat + cold (rare but possible in transition).
+•  Test for silent coercion of a band into a point value or of a VOID into a default. Any checker that collapses a published band or treats missing individual factors as average will fail under these inputs. Full executable break requires the checker code or the precise list.
+D — Wrong classes and double counts
+Common failure modes observed in thermal-threshold literature and standards application:
+•  Conflating air temperature with core temperature or with wind-chill.
+•  Treating WBGT limits as universal body thresholds rather than environmental screening values.
+•  Double-counting acclimatization or clothing insulation.
+•  Applying unacclimatized limits to experienced cold-route drivers (or the reverse).
+•  Counting the same physiological event under both “hypothermia risk” and “performance decrement” without clear separation. Audit rule: each threshold must map to one primary physiological quantity and one primary standard citation; secondary derived limits must be labeled as such.
+E — Published data on inter-individual variation
+Substantial and well-documented.
+•  Body mass / surface-area ratio, subcutaneous fat, and muscle mass produce large differences in cooling/heating rates.
+•  Sex differences: women often show stronger vasoconstriction and higher relative insulation but may shiver at lower core temperatures; men typically higher absolute heat production.
+•  Age: older adults reduced shivering capacity, blunted vasoconstriction, lower BAT activity.
+•  Genetic: ~20 % of people lack α-actinin-3 (ACTN3 R577X); associated with higher proportion of slow-twitch fibers and superior cold resilience / more efficient heat generation.
+•  Population / ancestry differences in shivering threshold, CIVD response, and non-shivering thermogenesis (BAT). Cold-acclimatized groups (e.g., certain northern pastoralists) show reduced extremity vasoconstriction and higher CIVD incidence versus temperate-climate controls under the same exposure.
+•  Fitness, prior acclimatization, medications, and hydration further widen the range.
+Standards themselves acknowledge that TLVs protect “nearly all,” not every individual; the tails of the distribution remain at higher risk. Primary literature: reviews on human cold vulnerability and variability, ACTN3 studies, population cold-adaptation comparisons, BAT/NST variation studies.
+F — Call-off rates by weather and route coverage
+Quantitative public series specific to U.S. regional/LTL or grocery delivery routes under extreme cold/heat are sparse in open sources.
+•  Extreme heat has been shown (high-frequency driver data, non-U.S. study) to reduce labor supply and increase risky driving; behavioral adaptation (schedule shifting) and firm-level heat subsidies attenuate the effect.
+•  Cold/weather refusals are protected under STAA when conditions are actually unsafe at the time of refusal; forecast alone is insufficient.
+•  Industry practice for covering empty routes: relief drivers, extra board, load reassignment, or delayed departure. Winter absenteeism is routinely higher from the combination of weather, illness, and school closures; fleets plan for it with cross-training and on-call capacity. Exact call-off percentages by temperature band for the owner’s routes remain VOID / not retrieved in this run.
+Delivery status
+Expectations written first. Primary standards and variation literature sourced. Full 50-threshold extraction, complete cab/desk matrix audit, executable checker break, and quantitative U.S. call-off series require either the internal list/repo or additional primary data pulls.
+A structured return file can be generated on request with the exact format of WO-X20 (return.md + expectations.md + source excerpts + SHA256SUMS).
+State any specific threshold list, checker artifact, or cab/desk matrix that should be treated as PRIMARY_TEXT and the audit will be re-run against it.

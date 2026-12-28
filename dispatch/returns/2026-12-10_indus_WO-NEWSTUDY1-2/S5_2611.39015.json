@@ -1,0 +1,37 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Sizing Up Vision-Language Models: Metric Size Estimation and Comparison on Real-World Product Images",
+  "pub_type": "EMPIRICAL",
+  "citation": "arXiv:2611.39015 (R. Serban, M. Alker, A. Stoeckl, R. Brecht, M. Weberberger, D. C. Schedl; submitted 2026-11-28; comment: VISAPP 2027)",
+  "materials": "arXiv abstract page via the arXiv API; no PDF, no full text",
+  "decision_context": "WO-NEWSTUDY1 S5: absolute size read from a photo, offered to hands-lie-detector (known-size rule)",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2611.39015",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "All four models clearly outperform a category-median baseline that knows only the product type (8-19 cm vs. 26 cm mean absolute error on the longest side), so their estimates are not merely category priors.",
+      "evidence_location": "Abstract, results paragraph (arXiv API abstract text, 2026-12-10)",
+      "support": "UNDETERMINED",
+      "grade": "UNMEASURED",
+      "falsifiers": "a re-run on the same 4,725-item subset in which a model's MAE does not beat the category-median baseline",
+      "label": "OBSERVED",
+      "source": "https://arxiv.org/abs/2611.39015",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

@@ -1,0 +1,2547 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 50,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 86,
+  "match": "65%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 140,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/TODO.md",
+  "line": 37,
+  "match": "8\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/TODO.md",
+  "line": 129,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/TODO.md",
+  "line": 129,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/TODO.md",
+  "line": 129,
+  "match": "12.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/CROSS_DOMAIN_TOOLKIT_PROPOSALS.md",
+  "line": 32,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/09_nn_compression_manifolds.md",
+  "line": 13,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/09_nn_compression_manifolds.md",
+  "line": 13,
+  "match": "3.25\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/09_nn_compression_manifolds.md",
+  "line": 13,
+  "match": "4.5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/09_nn_compression_manifolds.md",
+  "line": 14,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/09_nn_compression_manifolds.md",
+  "line": 14,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/09_nn_compression_manifolds.md",
+  "line": 15,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/09_nn_compression_manifolds.md",
+  "line": 27,
+  "match": "1.8\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/09_nn_compression_manifolds.md",
+  "line": 29,
+  "match": "6\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/09_nn_compression_manifolds.md",
+  "line": 65,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/09_nn_compression_manifolds.md",
+  "line": 65,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/14_rosetta_shape_grounding.md",
+  "line": 61,
+  "match": "6\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/14_rosetta_shape_grounding.md",
+  "line": 101,
+  "match": "6\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/14_rosetta_shape_grounding.md",
+  "line": 102,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/14_rosetta_shape_grounding.md",
+  "line": 102,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/14_rosetta_shape_grounding.md",
+  "line": 102,
+  "match": "2.81\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/14_rosetta_shape_grounding.md",
+  "line": 117,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/14_rosetta_shape_grounding.md",
+  "line": 123,
+  "match": "6\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/14_rosetta_shape_grounding.md",
+  "line": 123,
+  "match": "2.8\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/14_rosetta_shape_grounding.md",
+  "line": 123,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/14_rosetta_shape_grounding.md",
+  "line": 145,
+  "match": "6\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/14_rosetta_shape_grounding.md",
+  "line": 145,
+  "match": "2.8\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/14_rosetta_shape_grounding.md",
+  "line": 145,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/14_rosetta_shape_grounding.md",
+  "line": 147,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/14_rosetta_shape_grounding.md",
+  "line": 147,
+  "match": "12%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/07_MCPM_collapse_research.md",
+  "line": 16,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/02_ai_training.md",
+  "line": 22,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/02_ai_training.md",
+  "line": 40,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/08_cross_domain_toolkit.md",
+  "line": 31,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/08_cross_domain_toolkit.md",
+  "line": 94,
+  "match": "2X",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/08_cross_domain_toolkit.md",
+  "line": 136,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/08_cross_domain_toolkit.md",
+  "line": 171,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/04_neural_architecture.md",
+  "line": 40,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/17_fractals_bio_cosmo_trig.md",
+  "line": 39,
+  "match": "8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/17_fractals_bio_cosmo_trig.md",
+  "line": 42,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/17_fractals_bio_cosmo_trig.md",
+  "line": 42,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/17_fractals_bio_cosmo_trig.md",
+  "line": 42,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/17_fractals_bio_cosmo_trig.md",
+  "line": 43,
+  "match": "1.31\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/17_fractals_bio_cosmo_trig.md",
+  "line": 49,
+  "match": "6\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/17_fractals_bio_cosmo_trig.md",
+  "line": 50,
+  "match": "5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/15_physical_shape_instrument.md",
+  "line": 12,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/15_physical_shape_instrument.md",
+  "line": 13,
+  "match": "12%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/15_physical_shape_instrument.md",
+  "line": 28,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/15_physical_shape_instrument.md",
+  "line": 30,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/15_physical_shape_instrument.md",
+  "line": 30,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/15_physical_shape_instrument.md",
+  "line": 30,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/15_physical_shape_instrument.md",
+  "line": 30,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/15_physical_shape_instrument.md",
+  "line": 30,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/15_physical_shape_instrument.md",
+  "line": 32,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/15_physical_shape_instrument.md",
+  "line": 52,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/15_physical_shape_instrument.md",
+  "line": 92,
+  "match": "96%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/15_physical_shape_instrument.md",
+  "line": 93,
+  "match": "82%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/15_physical_shape_instrument.md",
+  "line": 96,
+  "match": "18.3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/15_physical_shape_instrument.md",
+  "line": 96,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/15_physical_shape_instrument.md",
+  "line": 97,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/01_newest_hypotheses.md",
+  "line": 26,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/16_inenvironment_results.md",
+  "line": 45,
+  "match": "9.3\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/16_inenvironment_results.md",
+  "line": 52,
+  "match": "5.4\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/16_inenvironment_results.md",
+  "line": 56,
+  "match": "2\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/03_transformer_design.md",
+  "line": 33,
+  "match": "93%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/03_transformer_design.md",
+  "line": 39,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/notes/03_transformer_design.md",
+  "line": 39,
+  "match": "6\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/briefs/biological_solution_search_brief.md",
+  "line": 52,
+  "match": "11\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/briefs/biological_solution_search_brief.md",
+  "line": 129,
+  "match": "66\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "research/briefs/trigonometry_deep_research_brief.md",
+  "line": 113,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/README.md",
+  "line": 134,
+  "match": "74%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/README.md",
+  "line": 172,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/README.md",
+  "line": 240,
+  "match": "5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/SHADOWS.md",
+  "line": 68,
+  "match": "67%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/SHADOWS.md",
+  "line": 70,
+  "match": "74%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/basin_convergence/FINDINGS.md",
+  "line": 44,
+  "match": "37.4%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/basin_convergence/FINDINGS.md",
+  "line": 44,
+  "match": "16.4%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/basin_convergence/FINDINGS.md",
+  "line": 45,
+  "match": "8.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/basin_convergence/FINDINGS.md",
+  "line": 45,
+  "match": "0.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/basin_convergence/FINDINGS.md",
+  "line": 46,
+  "match": "0.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/basin_convergence/FINDINGS.md",
+  "line": 46,
+  "match": "0.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/basin_convergence/FINDINGS.md",
+  "line": 48,
+  "match": "8%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/basin_convergence/REFUTE.md",
+  "line": 58,
+  "match": "8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/basin_convergence/REFUTE.md",
+  "line": 65,
+  "match": "37%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/basin_convergence/REFUTE.md",
+  "line": 65,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/fractal_basin/FINDINGS.md",
+  "line": 42,
+  "match": "8%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g2/FINDINGS.md",
+  "line": 26,
+  "match": "9.7\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g2/FINDINGS.md",
+  "line": 26,
+  "match": "1.39\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g2/FINDINGS.md",
+  "line": 27,
+  "match": "13.8\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g2/FINDINGS.md",
+  "line": 27,
+  "match": "1.08\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g2/FINDINGS.md",
+  "line": 28,
+  "match": "20.5\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g2/FINDINGS.md",
+  "line": 28,
+  "match": "0.90\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g2/FINDINGS.md",
+  "line": 29,
+  "match": "15.0\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g2/FINDINGS.md",
+  "line": 29,
+  "match": "0.56\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g2/FINDINGS.md",
+  "line": 30,
+  "match": "21.1\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g2/FINDINGS.md",
+  "line": 30,
+  "match": "1.33\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g2/FINDINGS.md",
+  "line": 58,
+  "match": "20\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g2/REFUTE.md",
+  "line": 13,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g2/REFUTE.md",
+  "line": 43,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g2/results/2026-08-13T2139Z/summary.md",
+  "line": 11,
+  "match": "2x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g1/FINDINGS.md",
+  "line": 3,
+  "match": "2\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g1/FINDINGS.md",
+  "line": 23,
+  "match": "1.05\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g1/FINDINGS.md",
+  "line": 24,
+  "match": "2\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g1/FINDINGS.md",
+  "line": 24,
+  "match": "70%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g1/FINDINGS.md",
+  "line": 28,
+  "match": "2\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g1/FINDINGS.md",
+  "line": 92,
+  "match": "2\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g1/REFUTE.md",
+  "line": 28,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g1/REFUTE.md",
+  "line": 34,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g1/REFUTE.md",
+  "line": 67,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g1/results/2026-08-13T2033Z/summary.md",
+  "line": 7,
+  "match": "2x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g1/results/2026-08-13T2033Z/summary.md",
+  "line": 11,
+  "match": "2x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g1/results/2026-08-13T2033Z/summary.md",
+  "line": 15,
+  "match": "2.0x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g1/results/2026-08-13T2033Z/summary.md",
+  "line": 15,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g1/results/2026-08-13T2033Z/summary.md",
+  "line": 15,
+  "match": "2.0x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g1/results/2026-08-13T2033Z/summary.md",
+  "line": 15,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g1/results/2026-08-13T2033Z/summary.md",
+  "line": 15,
+  "match": "2.0x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff_g1/results/2026-08-13T2033Z/summary.md",
+  "line": 15,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/shape_csd/FINDINGS.md",
+  "line": 16,
+  "match": "11\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/shape_csd/FINDINGS.md",
+  "line": 16,
+  "match": "83\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/shape_csd/FINDINGS.md",
+  "line": 31,
+  "match": "1.5\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/shape_csd/FINDINGS.md",
+  "line": 40,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/shape_csd/REFUTE.md",
+  "line": 11,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/shape_csd/REFUTE.md",
+  "line": 22,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/shape_csd/REFUTE.md",
+  "line": 37,
+  "match": "1.5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/shape_csd/REFUTE.md",
+  "line": 49,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/shape_csd/REFUTE.md",
+  "line": 52,
+  "match": "1.5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/shape_csd/REFUTE.md",
+  "line": 53,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/shape_csd/NULL.md",
+  "line": 39,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/shape_csd/results/2026-08-13T1959Z/summary.md",
+  "line": 7,
+  "match": "15%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/shape_csd_g1/FINDINGS.md",
+  "line": 59,
+  "match": "60%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/shape_csd_g1/FINDINGS.md",
+  "line": 62,
+  "match": "74%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/shape_csd_g1/REFUTE.md",
+  "line": 9,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/shape_csd_g1/REFUTE.md",
+  "line": 31,
+  "match": "1.5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/shape_csd_g1/results/2026-08-13T2036Z/summary.md",
+  "line": 7,
+  "match": "15%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/shape_csd_g1/results/2026-08-13T2036Z/summary.md",
+  "line": 15,
+  "match": "1.5x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/shape_csd_g1/results/2026-08-13T2036Z/summary.md",
+  "line": 15,
+  "match": "15%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/snap_information/FINDINGS.md",
+  "line": 24,
+  "match": "5\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/render_ledger/FINDINGS.md",
+  "line": 19,
+  "match": "10%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/render_ledger/FINDINGS.md",
+  "line": 20,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/render_ledger/REFUTE.md",
+  "line": 24,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/render_ledger/REFUTE.md",
+  "line": 25,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/render_ledger/results/2026-11-01T2122Z/summary.md",
+  "line": 7,
+  "match": "1%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/render_ledger/results/2026-11-01T2122Z/summary.md",
+  "line": 7,
+  "match": "99%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/lattice_anisotropy/REFUTE.md",
+  "line": 36,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/lattice_anisotropy/REFUTE.md",
+  "line": 36,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/lattice_anisotropy/REFUTE.md",
+  "line": 36,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/lattice_anisotropy/results/2026-11-01T2125Z/summary.md",
+  "line": 7,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/lattice_anisotropy/results/2026-11-01T2125Z/summary.md",
+  "line": 7,
+  "match": "6.5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/lattice_anisotropy/results/2026-11-01T2125Z/summary.md",
+  "line": 7,
+  "match": "10%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/lattice_anisotropy/results/2026-11-01T2125Z/summary.md",
+  "line": 7,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff/FINDINGS.md",
+  "line": 8,
+  "match": "accuracy 0.914",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff/FINDINGS.md",
+  "line": 75,
+  "match": "1.5\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/kappa_eff/FINDINGS.md",
+  "line": 76,
+  "match": "1.5\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/FINDINGS.md",
+  "line": 3,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/FINDINGS.md",
+  "line": 3,
+  "match": "6.5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/FINDINGS.md",
+  "line": 15,
+  "match": "10%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/FINDINGS.md",
+  "line": 53,
+  "match": "44%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/FINDINGS.md",
+  "line": 53,
+  "match": "82%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/FINDINGS.md",
+  "line": 62,
+  "match": "20%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/FINDINGS.md",
+  "line": 95,
+  "match": "18.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/FINDINGS.md",
+  "line": 96,
+  "match": "10%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/REFUTE.md",
+  "line": 25,
+  "match": "96%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/REFUTE.md",
+  "line": 26,
+  "match": "82%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/REFUTE.md",
+  "line": 35,
+  "match": "18.3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/REFUTE.md",
+  "line": 35,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/REFUTE.md",
+  "line": 41,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/REFUTE.md",
+  "line": 43,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/REFUTE.md",
+  "line": 52,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/REFUTE.md",
+  "line": 53,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/REFUTE.md",
+  "line": 53,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/NULL.md",
+  "line": 29,
+  "match": "96%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/REFUTE.md",
+  "line": 2,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/REFUTE.md",
+  "line": 5,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/REFUTE.md",
+  "line": 6,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/REFUTE.md",
+  "line": 7,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/REFUTE.md",
+  "line": 12,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/REFUTE.md",
+  "line": 12,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/NULL.md",
+  "line": 11,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 3,
+  "match": "15%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 6,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 7,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 8,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 9,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 10,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 12,
+  "match": "38.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 13,
+  "match": "38.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 14,
+  "match": "41.7%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 15,
+  "match": "41.7%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 16,
+  "match": "41.7%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 18,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 19,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 20,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 21,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 22,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 24,
+  "match": "41.7%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 25,
+  "match": "41.7%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 26,
+  "match": "38.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 27,
+  "match": "35.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 28,
+  "match": "35.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 30,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 31,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 32,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 33,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 34,
+  "match": "45.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 36,
+  "match": "38.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 37,
+  "match": "31.7%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 38,
+  "match": "31.7%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 39,
+  "match": "41.7%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v1/results/2026-08-13T1755Z/summary.md",
+  "line": 40,
+  "match": "36.7%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/REFUTE.md",
+  "line": 5,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/REFUTE.md",
+  "line": 8,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/REFUTE.md",
+  "line": 9,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/REFUTE.md",
+  "line": 11,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/REFUTE.md",
+  "line": 16,
+  "match": "96%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/NULL.md",
+  "line": 11,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 6,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 7,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 8,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 9,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 10,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 13,
+  "match": "38.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 14,
+  "match": "38.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 15,
+  "match": "38.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 16,
+  "match": "41.7%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 17,
+  "match": "28.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 20,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 21,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 22,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 23,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 24,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 27,
+  "match": "41.7%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 28,
+  "match": "35.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 29,
+  "match": "35.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 30,
+  "match": "38.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 31,
+  "match": "38.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 34,
+  "match": "45.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 35,
+  "match": "46.7%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 36,
+  "match": "45.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 37,
+  "match": "45.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 38,
+  "match": "48.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 41,
+  "match": "35.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 42,
+  "match": "28.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 43,
+  "match": "38.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 44,
+  "match": "35.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v2/results/2026-08-13T1757Z/summary.md",
+  "line": 45,
+  "match": "26.7%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v3/REFUTE.md",
+  "line": 8,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v3/REFUTE.md",
+  "line": 9,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v3/REFUTE.md",
+  "line": 9,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v3/REFUTE.md",
+  "line": 9,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v3/REFUTE.md",
+  "line": 11,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v3/NULL.md",
+  "line": 11,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v3/results/2026-08-13T1759Z/summary.md",
+  "line": 3,
+  "match": "80%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/prior_versions/v3/results/2026-08-13T1759Z/summary.md",
+  "line": 3,
+  "match": "10%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/results/2026-08-13T1951Z/summary.md",
+  "line": 7,
+  "match": "15%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/results/2026-08-13T1951Z/summary.md",
+  "line": 7,
+  "match": "80%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/results/2026-08-13T1951Z/summary.md",
+  "line": 7,
+  "match": "10%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ep2_prereg/results/2026-08-13T1951Z/summary.md",
+  "line": 7,
+  "match": "10%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ising_critical_slowing/REFUTE.md",
+  "line": 25,
+  "match": "5 x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sims/ising_critical_slowing/results/2026-11-01T2123Z/summary.md",
+  "line": 11,
+  "match": "5x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/engine-validity.md",
+  "line": 82,
+  "match": "3\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/engine-validity.md",
+  "line": 130,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/representation-geometry-under-compression.md",
+  "line": 57,
+  "match": "98%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/representation-geometry-under-compression.md",
+  "line": 109,
+  "match": "98%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/deployment-aware-compression-metrics.md",
+  "line": 93,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-RGC-01/RESULTS.md",
+  "line": 31,
+  "match": "3 \u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-RGC-01/RESULTS.md",
+  "line": 65,
+  "match": "98.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-RGC-01/RESULTS.md",
+  "line": 65,
+  "match": "98.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-RGC-01/RESULTS.md",
+  "line": 65,
+  "match": "98.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-RGC-01/RESULTS.md",
+  "line": 66,
+  "match": "98.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-03/RESULTS.md",
+  "line": 34,
+  "match": "0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-03/RESULTS.md",
+  "line": 35,
+  "match": "3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-03/RESULTS.md",
+  "line": 35,
+  "match": "61%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-03/RESULTS.md",
+  "line": 35,
+  "match": "77%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-03/RESULTS.md",
+  "line": 42,
+  "match": "0.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-03/RESULTS.md",
+  "line": 42,
+  "match": "2.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-03/RESULTS.md",
+  "line": 42,
+  "match": "4.5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-03/RESULTS.md",
+  "line": 43,
+  "match": "0.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-03/RESULTS.md",
+  "line": 43,
+  "match": "0.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-03/RESULTS.md",
+  "line": 43,
+  "match": "27.5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-03/RESULTS.md",
+  "line": 44,
+  "match": "1.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-03/RESULTS.md",
+  "line": 44,
+  "match": "0.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-03/RESULTS.md",
+  "line": 44,
+  "match": "55.5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-03/RESULTS.md",
+  "line": 45,
+  "match": "0.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-03/RESULTS.md",
+  "line": 45,
+  "match": "0.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-03/RESULTS.md",
+  "line": 45,
+  "match": "71.5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-03/RESULTS.md",
+  "line": 70,
+  "match": "60%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-03/RESULTS.md",
+  "line": 71,
+  "match": "55%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-SSP-01/RESULTS.md",
+  "line": 9,
+  "match": "4096 \u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-SSP-01/RESULTS.md",
+  "line": 39,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-SSP-01/RESULTS.md",
+  "line": 50,
+  "match": "10\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-SSP-01/RESULTS.md",
+  "line": 57,
+  "match": "3\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-SSP-01/RESULTS.md",
+  "line": 58,
+  "match": "70%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-SSP-01/RESULTS.md",
+  "line": 58,
+  "match": "90%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 10,
+  "match": "50%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 11,
+  "match": "90%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 11,
+  "match": "90%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 45,
+  "match": "90%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 50,
+  "match": "50%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 51,
+  "match": "70%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 52,
+  "match": "90%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 54,
+  "match": "50%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 55,
+  "match": "70%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 56,
+  "match": "90%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 58,
+  "match": "50%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 59,
+  "match": "70%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 60,
+  "match": "90%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 65,
+  "match": "90%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 67,
+  "match": "90%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 68,
+  "match": "85.8%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 68,
+  "match": "75.8%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 68,
+  "match": "90%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 72,
+  "match": "90%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 76,
+  "match": "50%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 77,
+  "match": "90%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 84,
+  "match": "90%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 91,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-CCO-01/RESULTS.md",
+  "line": 93,
+  "match": "90%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-AAQ-02/RESULTS.md",
+  "line": 11,
+  "match": "2.2\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-AAQ-02/RESULTS.md",
+  "line": 41,
+  "match": "0.4%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-AAQ-02/RESULTS.md",
+  "line": 44,
+  "match": "1%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-AAQ-02/RESULTS.md",
+  "line": 48,
+  "match": "80%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-AAQ-02/RESULTS.md",
+  "line": 50,
+  "match": "1%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-02/RESULTS.md",
+  "line": 22,
+  "match": "1000 \u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-WMC-01/RESULTS.md",
+  "line": 10,
+  "match": "1.5\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-WMC-01/RESULTS.md",
+  "line": 12,
+  "match": "21.8\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-WMC-01/RESULTS.md",
+  "line": 13,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-WMC-01/RESULTS.md",
+  "line": 13,
+  "match": "1.0\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-WMC-01/RESULTS.md",
+  "line": 14,
+  "match": "6.8\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-WMC-01/RESULTS.md",
+  "line": 14,
+  "match": "1.5\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-WMC-01/RESULTS.md",
+  "line": 15,
+  "match": "1.5\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-WMC-01/RESULTS.md",
+  "line": 46,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-WMC-01/RESULTS.md",
+  "line": 46,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-WMC-01/RESULTS.md",
+  "line": 61,
+  "match": "3\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-WMC-01/RESULTS.md",
+  "line": 61,
+  "match": "21.8\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-WMC-01/RESULTS.md",
+  "line": 62,
+  "match": "1.5\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-WMC-01/RESULTS.md",
+  "line": 62,
+  "match": "1.00\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-WMC-01/RESULTS.md",
+  "line": 63,
+  "match": "1.5\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-WMC-01/RESULTS.md",
+  "line": 63,
+  "match": "6.75\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-WMC-01/RESULTS.md",
+  "line": 69,
+  "match": "9.5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-01/RESULTS.md",
+  "line": 36,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-01/RESULTS.md",
+  "line": 36,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-01/RESULTS.md",
+  "line": 36,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-01/RESULTS.md",
+  "line": 37,
+  "match": "0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-01/RESULTS.md",
+  "line": 37,
+  "match": "0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-01/RESULTS.md",
+  "line": 37,
+  "match": "0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-01/RESULTS.md",
+  "line": 60,
+  "match": "69%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-01/RESULTS.md",
+  "line": 60,
+  "match": "74%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "hypothesis-engine/experiments/results/EXP-HVD-01/RESULTS.md",
+  "line": 60,
+  "match": "62%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "simulation/README.md",
+  "line": 63,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "simulation/README.md",
+  "line": 75,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "simulation/README.md",
+  "line": 76,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "simulation/README.md",
+  "line": 90,
+  "match": "65%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "simulation/README.md",
+  "line": 130,
+  "match": "24%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "sims/shadow.py",
+  "line": 68,
+  "match": "CENSORING_SHARE = 0.25"
+ },
+ {
+  "kind": "CODE",
+  "file": "sims/_unretrofitted/shape_specialization_sim.py",
+  "line": 39,
+  "match": "DELTA = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "sims/_unretrofitted/shape_trajectory_ews.py",
+  "line": 77,
+  "match": "THRESH = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "sims/ep2_prereg/original_ep2_prereg_sim.py",
+  "line": 9,
+  "match": "C0 = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "sims/ising_critical_slowing/run.py",
+  "line": 24,
+  "match": "TC = 2.269"
+ },
+ {
+  "kind": "CODE",
+  "file": "frame-instruments/arms/b/report.py",
+  "line": 24,
+  "match": "N1_RESYNC_FLOOR = 0.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "frame-instruments/arms/b/report.py",
+  "line": 25,
+  "match": "N2_OVERLAP_FLOOR = 0.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "frame-instruments/arms/b/report.py",
+  "line": 27,
+  "match": "N4_MARGIN = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "frame-instruments/arms/b/agree.py",
+  "line": 42,
+  "match": "ORDER_MARGIN = 0.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "hypothesis-engine/scripts/hypothesis_engine.py",
+  "line": 198,
+  "match": "RETRY_AFTER_CAP = 30.0"
+ }
+]

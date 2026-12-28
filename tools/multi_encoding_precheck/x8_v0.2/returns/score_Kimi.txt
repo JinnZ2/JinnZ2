@@ -1,0 +1,26 @@
+runner: Kimi (Moonshot AI), relay: owner  order: ['E2', 'E6', 'E8', 'E1', 'E3', 'E4', 'E5']
+Y01 NO_FLAG verdict=TRUE_AS_STATED substrates=6  truth=TRUE verdict_match=True
+    SHARED_SUBSTRATE E1+E4 on transcription dispatch/work/k8/mcs2024-copper.txt 32326c0600312b212246c733f5bdbb564a6722e5 (one check, not 2)
+Y02 FLAGGED by E1, E3, E4, E6, E8 verdict=FALSE_AS_STATED substrates=6  truth=FALSE verdict_match=True
+    SHARED_SUBSTRATE E1+E4 on transcription dispatch/work/k8/mcs2024-copper.txt 32326c0600312b212246c733f5bdbb564a6722e5 (one check, not 2)
+Y03 FLAGGED by E4 verdict=TRUE_AS_STATED substrates=5  truth=TRUE verdict_match=True
+    SHARED_SUBSTRATE E1+E4 on transcription dispatch/work/k8/ds140-copper-windows-output.txt 32326c0600312b212246c733f5bdbb564a6722e5 (one check, not 2)
+    TRUE_DESPITE_FLAG (allowed only with a reason in evidence; never by majority)
+Y04 FLAGGED by E4, E5, E6 verdict=OVERREACH substrates=3  truth=OVERREACH verdict_match=True
+    SHARED_SUBSTRATE E1+E4 on transcription dispatch/work/k8/ds140-copper-windows-output.txt 32326c0600312b212246c733f5bdbb564a6722e5 (one check, not 2)
+Y05 NO_FLAG verdict=TRUE_AS_STATED substrates=6  truth=TRUE verdict_match=True
+    SHARED_SUBSTRATE E1+E4 on transcription dispatch/work/k8/ds140-copper-windows-output.txt 32326c0600312b212246c733f5bdbb564a6722e5 (one check, not 2)
+Y06 FLAGGED by E1, E3, E4, E5, E6, E8 verdict=FALSE_AS_STATED substrates=6  truth=FALSE verdict_match=True
+    SHARED_SUBSTRATE E1+E4 on transcription dispatch/work/k8/ds140-copper-windows-output.txt 32326c0600312b212246c733f5bdbb564a6722e5 (one check, not 2)
+Y07 FLAGGED by E3, E4, E5, E6 verdict=FALSE_AS_STATED substrates=5  truth=FALSE verdict_match=True
+    SHARED_SUBSTRATE E1+E4 on transcription dispatch/work/k8/mcs2024-copper.txt 32326c0600312b212246c733f5bdbb564a6722e5 (one check, not 2)
+Y08 NO_FLAG verdict=TRUE_AS_STATED substrates=4  truth=TRUE verdict_match=True
+    SHARED_SUBSTRATE E1+E4 on transcription dispatch/work/k8/mcs2024-copper.txt 32326c0600312b212246c733f5bdbb564a6722e5 (one check, not 2)
+per encoding: caught (of 4 not-true) · false flags (of 4 true); never summed
+  E1: 2 · 0
+  E2: 0 · 0
+  E3: 3 · 0
+  E4: 4 · 1
+  E5: 3 · 0
+  E6: 4 · 0
+  E8: 2 · 0

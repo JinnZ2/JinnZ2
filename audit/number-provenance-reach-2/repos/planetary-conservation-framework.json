@@ -1,0 +1,235 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 50,
+  "match": "0.01%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 224,
+  "match": "53%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 228,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 229,
+  "match": "87%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CONSTRAINT_ANALYSIS.md",
+  "line": 126,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CONSTRAINT_ANALYSIS.md",
+  "line": 127,
+  "match": "450x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CONSTRAINT_ANALYSIS.md",
+  "line": 159,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CONSTRAINT_ANALYSIS.md",
+  "line": 169,
+  "match": "9.5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CONSTRAINT_ANALYSIS.md",
+  "line": 170,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CONSTRAINT_ANALYSIS.md",
+  "line": 170,
+  "match": "9.5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CONSTRAINT_ANALYSIS.md",
+  "line": 171,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CONSTRAINT_ANALYSIS.md",
+  "line": 203,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CONSTRAINT_ANALYSIS.md",
+  "line": 204,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CONSTRAINT_ANALYSIS.md",
+  "line": 217,
+  "match": "8.04 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CONSTRAINT_ANALYSIS.md",
+  "line": 224,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CONSTRAINT_ANALYSIS.md",
+  "line": 282,
+  "match": "0.01%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CONSTRAINT_ANALYSIS.md",
+  "line": 585,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "atomic_accounting.py",
+  "line": 26,
+  "match": "THERMO_MIN_LEO_MJ_KG = 32.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "atomic_accounting.py",
+  "line": 29,
+  "match": "PRACTICAL_LEO_MJ_KG = 65.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/constraints.py",
+  "line": 101,
+  "match": "NATURAL_ESCAPE_KG_PER_YEAR = 95000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/constraints.py",
+  "line": 102,
+  "match": "MAX_ANTHROPOGENIC_ADDITION_KG = 950000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/constraints.py",
+  "line": 107,
+  "match": "H2O_FRACTION_METHANE_LOX = 0.39"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/constraints.py",
+  "line": 108,
+  "match": "H2O_FRACTION_KEROSENE_LOX = 0.39"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/constraints.py",
+  "line": 109,
+  "match": "H2O_FRACTION_HYDROGEN_LOX = 0.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/constraints.py",
+  "line": 110,
+  "match": "H2O_FRACTION_SOLID = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/constraints.py",
+  "line": 188,
+  "match": "MESOSPHERIC_CEILING_KG = 500000000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/constraints.py",
+  "line": 258,
+  "match": "EARTH_I = 8.04e+37"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/constraints.py",
+  "line": 260,
+  "match": "LEO_REFERENCE_RADIUS_M = 6771000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/constraints.py",
+  "line": 495,
+  "match": "CONTRACTION_RATE_KM_PER_DECADE = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/constraints.py",
+  "line": 497,
+  "match": "REVERSAL_THRESHOLD_W_PER_M2 = 0.005"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/constraints.py",
+  "line": 498,
+  "match": "BC_RESIDENCE_TIME_YEARS = 4.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/constraints.py",
+  "line": 503,
+  "match": "BACKGROUND_EEI_W_PER_M2 = 1.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/constants.py",
+  "line": 52,
+  "match": "HYDROGEN_ESCAPE_ANNUAL_KG = 95000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/constants.py",
+  "line": 105,
+  "match": "METHANE_CO2_FACTOR = 2.75"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/constants.py",
+  "line": 106,
+  "match": "METHANE_H2O_FACTOR = 2.25"
+ },
+ {
+  "kind": "CODE",
+  "file": "src/constants.py",
+  "line": 196,
+  "match": "MESOSPHERIC_INJECTION_CEILING_KG = 500000000000.0"
+ }
+]

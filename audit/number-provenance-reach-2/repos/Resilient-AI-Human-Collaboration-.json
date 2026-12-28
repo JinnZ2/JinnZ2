@@ -1,0 +1,79 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "docs/continuity-protocol.md",
+  "line": 7,
+  "match": "10x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/philosophy/Organize.md",
+  "line": 1677,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/philosophy/Organize.md",
+  "line": 1686,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/philosophy/Organize.md",
+  "line": 1725,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/philosophy/Organize.md",
+  "line": 1773,
+  "match": "efficiency = 0.85",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/philosophy/Organize.md",
+  "line": 2245,
+  "match": "efficiency=0.85",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/philosophy/Organize.md",
+  "line": 2312,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/philosophy/Organize.md",
+  "line": 2568,
+  "match": "2x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/philosophy/Organize.md",
+  "line": 2797,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/philosophy/Organize.md",
+  "line": 2797,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/philosophy/STACK.md",
+  "line": 63,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

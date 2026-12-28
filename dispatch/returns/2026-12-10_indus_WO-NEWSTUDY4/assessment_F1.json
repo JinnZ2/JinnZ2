@@ -1,0 +1,35 @@
+{
+  "schema": "study-aperture/2",
+  "title": "\u00c9valuer et att\u00e9nuer les diff\u00e9rences de performance des GML pour les t\u00e2ches de g\u00e9n\u00e9ration de textes fran\u00e7ais et anglais",
+  "pub_type": "EMPIRICAL",
+  "citation": "TALN 2026, paper 42, talnarchives.atala.org/TALN/TALN-2026/42.html (Actes de CORIA-TALN 2026)",
+  "materials": "R\u00e9sum\u00e9 and author list read from the TALN archives page, 2026-12-11 (talnarchives.atala.org is outside this sandbox's egress allowlist; read through a page-text extraction). PDF not read. The page text as read carries no venue or date line.",
+  "decision_context": "WO-NEWSTUDY4 intake: record one quoted claim per study at the depth the runner actually read, in the source language, for a cross-family check. Assessment only; no judgement of the study's validity.",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://talnarchives.atala.org/TALN/TALN-2026/42.html",
+      "depth": "ABSTRACT",
+      "basis": "abstract read from the source page on 2026-12-11; language as published",
+      "abstract_text": "Les grands mod\u00e8les de langue (GML) sont g\u00e9n\u00e9ralement entra\u00een\u00e9s sur des donn\u00e9es linguistiquement d\u00e9s\u00e9quilibr\u00e9es, ce qui m\u00e8ne \u00e0 de meilleures performances en anglais que dans d'autres langues. Dans cet article, nous construisons manuellement un ensemble de 104 requ\u00eates (appari\u00e9es en anglais et en fran\u00e7ais) portant sur des sujets li\u00e9s \u00e0 la s\u00e9curit\u00e9 et \u00e0 la r\u00e9glementation, dans des contextes canadiens. Les requ\u00eates sont associ\u00e9es \u00e0 des r\u00e9ponses de r\u00e9f\u00e9rence extraites manuellement de sources fiables. Une annotation humaine des r\u00e9ponses de trois GML r\u00e9v\u00e8le que les r\u00e9ponses en fran\u00e7ais souffrent d'un d\u00e9ficit de pr\u00e9cision factuelle, comparativement aux r\u00e9ponses en anglais. L'utilisation de la traduction automatique permet d'att\u00e9nuer cet \u00e9cart de performance, mais n'est pas toujours une solution acceptable."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Une annotation humaine des r\u00e9ponses de trois GML r\u00e9v\u00e8le que les r\u00e9ponses en fran\u00e7ais souffrent d'un d\u00e9ficit de pr\u00e9cision factuelle, comparativement aux r\u00e9ponses en anglais.",
+      "evidence_location": "R\u00e9sum\u00e9, sentence 4 (TALN 2026 paper 42)",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

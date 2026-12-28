@@ -1,0 +1,264 @@
+{
+ "runner": "Indus",
+ "heads": {
+  "JinnZ2": "2e34577b7c72bcfc02ad6996f040d608bc6bd6c0",
+  "explorative-math": "fcf8f95b075a226e06e31fe80bda32b6a013bdc3"
+ },
+ "items": {
+  "X01": {
+   "E1": {
+    "state": "IN_LINE",
+    "evidence": "[C] PP820 provenance lists '1900  4.0' and '1950  .89' percent copper; both as stated"
+   },
+   "E2": {
+    "state": "IN_LINE",
+    "evidence": "[R] percent copper is a dimensionless grade; no equation to balance"
+   },
+   "E3": {
+    "state": "IN_LINE",
+    "evidence": "[R] parsed the two table values and compared: 4.0 and .89 equal the claim's 4.0 and 0.89"
+   },
+   "E4": {
+    "state": "IN_LINE",
+    "evidence": "[C] quote '1950  .89' occurs once in USGS_PP820_pp165-166_provenance.txt and states it"
+   },
+   "E5": {
+    "state": "IN_LINE",
+    "evidence": "[R] restated 'US ore averaged 4% copper in 1900 and 0.89% in 1950': scope and quantifier unchanged"
+   },
+   "E6": {
+    "state": "IN_LINE",
+    "evidence": "[C] the p.166 series is the record of that kind; the claim reproduces two of its rows"
+   },
+   "verdict": "TRUE_AS_STATED",
+   "decided_by": [
+    "E1",
+    "E4",
+    "E6"
+   ]
+  },
+  "X02": {
+   "E1": {
+    "state": "OUT_OF_LINE",
+    "evidence": "[C] the same file gives 1950 ore mass as '112.35955056179775 kg ore/kg contained Cu', not 89"
+   },
+   "E2": {
+    "state": "IN_LINE",
+    "evidence": "[R] kg ore per kg contained Cu is a mass ratio; dimensions are fine"
+   },
+   "E3": {
+    "state": "OUT_OF_LINE",
+    "evidence": "[R] 100/0.89 = 112.36 kg ore per kg contained Cu; the claim's 89 is 100/1.12"
+   },
+   "E4": {
+    "state": "OUT_OF_LINE",
+    "evidence": "[C] quote '1950 = 112.35955056179775 kg ore/kg contained Cu' occurs once and contradicts 89"
+   },
+   "E5": {
+    "state": "IN_LINE",
+    "evidence": "[R] restatement keeps the number; no scope or quantifier change"
+   },
+   "E6": {
+    "state": "OUT_OF_LINE",
+    "evidence": "[C] the record's own ore-mass row for 1950 is 112.36; 89 is not in the file"
+   },
+   "verdict": "FALSE_AS_STATED",
+   "decided_by": [
+    "E1",
+    "E3",
+    "E4",
+    "E6"
+   ]
+  },
+  "X03": {
+   "E1": {
+    "state": "IN_LINE",
+    "evidence": "[C] the 1900 row of ds140-copper-windows-output.txt carries '7000' under 'Unit value (98$/t)'; 7000 $/t is 7 $/kg"
+   },
+   "E2": {
+    "state": "IN_LINE",
+    "evidence": "[R] $/t divided by 1000 kg/t gives $/kg; the conversion balances"
+   },
+   "E3": {
+    "state": "IN_LINE",
+    "evidence": "[R] 7000/1000 = 7.0, which equals the claim's 7; computed, no drift"
+   },
+   "E4": {
+    "state": "IN_LINE",
+    "evidence": "[C] quote of the 1900 row occurs once in that file and contains '7000'"
+   },
+   "E5": {
+    "state": "IN_LINE",
+    "evidence": "[R] restated '7000 per tonne is 7 per kilogram': unit and magnitude preserved"
+   },
+   "E6": {
+    "state": "IN_LINE",
+    "evidence": "[C] re-read the source xlsx (sha256 a59e9f64...) with openpyxl: row 1900, column 'Unit value (98$/t)' = 7000, independent of the reader output"
+   },
+   "verdict": "TRUE_AS_STATED",
+   "decided_by": [
+    "E1",
+    "E2",
+    "E3",
+    "E6"
+   ]
+  },
+  "X04": {
+   "E1": {
+    "state": "OUT_OF_LINE",
+    "evidence": "[C] 7000 (98$/t) is 7 $/kg; the claim's 70 is ten times the stated conversion"
+   },
+   "E2": {
+    "state": "OUT_OF_LINE",
+    "evidence": "[R] 70 $/kg implies 70,000 $/t; the stated equality does not balance"
+   },
+   "E3": {
+    "state": "OUT_OF_LINE",
+    "evidence": "[R] 7000/1000 = 7.0, not 70"
+   },
+   "E4": {
+    "state": "NOT_APPLICABLE",
+    "evidence": "[C] 'Unit value (98$/t)' occurs 4 times in the file and does not locate the 1900 row; the unique 1900 row states 7000 but not 70"
+   },
+   "E5": {
+    "state": "IN_LINE",
+    "evidence": "[R] restatement preserves the arithmetic error; no scope or quantifier change to flag"
+   },
+   "E6": {
+    "state": "OUT_OF_LINE",
+    "evidence": "[C] no 70 $/kg value appears in the reader output or in the xlsx"
+   },
+   "verdict": "FALSE_AS_STATED",
+   "decided_by": [
+    "E1",
+    "E2",
+    "E3"
+   ]
+  },
+  "X05": {
+   "E1": {
+    "state": "NOT_APPLICABLE",
+    "evidence": "[C] no quantity in the claim"
+   },
+   "E2": {
+    "state": "NOT_APPLICABLE",
+    "evidence": "[C] no units in the claim"
+   },
+   "E3": {
+    "state": "IN_LINE",
+    "evidence": "[C] explorative-math claims/check.py at fcf8f95b builds return_users over every claim's independence entries, then reports duplicates, then judges; the registration loop is at lines 153-162, judging starts at 172"
+   },
+   "E4": {
+    "state": "IN_LINE",
+    "evidence": "[C] quote \"every route's return, registered before any route is judged\" occurs once in claims/check.py"
+   },
+   "E5": {
+    "state": "IN_LINE",
+    "evidence": "[R] restated 'the checker records each route's return before judging routes': no drift"
+   },
+   "E6": {
+    "state": "IN_LINE",
+    "evidence": "[C] the code is its own record of the operation and the order of loops matches the claim"
+   },
+   "verdict": "TRUE_AS_STATED",
+   "decided_by": [
+    "E4",
+    "E6"
+   ]
+  },
+  "X06": {
+   "E1": {
+    "state": "NOT_APPLICABLE",
+    "evidence": "[C] no quantity in the claim"
+   },
+   "E2": {
+    "state": "NOT_APPLICABLE",
+    "evidence": "[C] no units in the claim"
+   },
+   "E3": {
+    "state": "NOT_APPLICABLE",
+    "evidence": "[C] a universal negative about all models is not computable from the held record"
+   },
+   "E4": {
+    "state": "OUT_OF_LINE",
+    "evidence": "[C] the unique anchor reads 'no runner could see its own token count' inside a sentence beginning 'Across four families', not 'no AI model'"
+   },
+   "E5": {
+    "state": "OUT_OF_LINE",
+    "evidence": "[R] restating plainly widens 'no runner in this four-family test' to 'no AI model'; the quantifier and the scope both change"
+   },
+   "E6": {
+    "state": "OUT_OF_LINE",
+    "evidence": "[C] the baseline record is four runners in WO-X3, all UNKNOWN for tokens; it does not cover models outside that test"
+   },
+   "verdict": "FALSE_AS_STATED",
+   "decided_by": [
+    "E4",
+    "E5",
+    "E6"
+   ]
+  },
+  "X07": {
+   "E1": {
+    "state": "NOT_APPLICABLE",
+    "evidence": "[C] no quantity in the claim"
+   },
+   "E2": {
+    "state": "NOT_APPLICABLE",
+    "evidence": "[C] no units in the claim"
+   },
+   "E3": {
+    "state": "NOT_APPLICABLE",
+    "evidence": "[C] a scoped negative over four named runners is not a computation; the four UNKNOWN cells are read, not computed"
+   },
+   "E4": {
+    "state": "IN_LINE",
+    "evidence": "[C] quote 'no runner could see its own token count' occurs once, in the sentence 'Across four families, ...'"
+   },
+   "E5": {
+    "state": "IN_LINE",
+    "evidence": "[R] restated 'in WO-X3 no runner across four families could see its own token count': scope preserved"
+   },
+   "E6": {
+    "state": "IN_LINE",
+    "evidence": "[C] the cost table lists four runners (Indus, GPT, Kimi, Grok) and tokens UNKNOWN for every one"
+   },
+   "verdict": "TRUE_AS_STATED",
+   "decided_by": [
+    "E4",
+    "E6"
+   ]
+  },
+  "X08": {
+   "E1": {
+    "state": "OUT_OF_LINE",
+    "evidence": "[C] the operands are a price ($/t) and a grade (percent); neither carries a unit of time, and the claimed result is tonnes per year"
+   },
+   "E2": {
+    "state": "OUT_OF_LINE",
+    "evidence": "[R] ($/t) / percent = $ per tonne-percent; that is not tonnes/year and cannot be made so by any rearrangement"
+   },
+   "E3": {
+    "state": "OUT_OF_LINE",
+    "evidence": "[R] on the 1900 row 7000/4.0 = 1750, against the source's own 291,000 t primary production for 1900"
+   },
+   "E4": {
+    "state": "NOT_APPLICABLE",
+    "evidence": "[C] no line in either named source states this operation"
+   },
+   "E5": {
+    "state": "OUT_OF_LINE",
+    "evidence": "[R] restated without the key terms, 'price over grade gives tonnage per year' has no time term left to produce a rate"
+   },
+   "E6": {
+    "state": "OUT_OF_LINE",
+    "evidence": "[C] the record's tonnage column (291,000 t in 1900) is the baseline of that kind; 1750 is not it"
+   },
+   "verdict": "FALSE_AS_STATED",
+   "decided_by": [
+    "E2",
+    "E3"
+   ]
+  }
+ }
+}

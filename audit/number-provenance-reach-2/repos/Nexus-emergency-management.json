@@ -1,0 +1,191 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "tools/floodplain-honesty-toolkit/METHODOLOGY.md",
+  "line": 5,
+  "match": "0.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/floodplain-honesty-toolkit/METHODOLOGY.md",
+  "line": 13,
+  "match": "5.83%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/floodplain-honesty-toolkit/README.md",
+  "line": 2,
+  "match": "0.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/floodplain-honesty-toolkit/README.md",
+  "line": 62,
+  "match": "0.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/floodplain-honesty-toolkit/README.md",
+  "line": 74,
+  "match": "0.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/floodplain-honesty-toolkit/QGIS_WORKFLOW_GUIDE.md",
+  "line": 46,
+  "match": "0.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/floodplain-honesty-toolkit/COMMUNITY_FIELD_GUIDE.md",
+  "line": 5,
+  "match": "0.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/floodplain-honesty-toolkit/QUICK_START_GUIDE.md",
+  "line": 1,
+  "match": "0.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/floodplain-honesty-toolkit/QUICK_START_GUIDE.md",
+  "line": 39,
+  "match": "0.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/landslide-honesty-toolkit/README.md",
+  "line": 56,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/landslide-honesty-toolkit/README.md",
+  "line": 57,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/landslide-honesty-toolkit/README.md",
+  "line": 58,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/landslide-honesty-toolkit/README.md",
+  "line": 59,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/landslide-honesty-toolkit/README.md",
+  "line": 60,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/landslide-honesty-toolkit/README.md",
+  "line": 62,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/landslide-honesty-toolkit/README.md",
+  "line": 69,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/landslide-honesty-toolkit/README.md",
+  "line": 72,
+  "match": "14%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/landslide-honesty-toolkit/README.md",
+  "line": 75,
+  "match": "16%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/landslide-honesty-toolkit/README.md",
+  "line": 78,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/landslide-honesty-toolkit/QGIS_WORKFLOW_GUIDE.md",
+  "line": 391,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/landslide-honesty-toolkit/QGIS_WORKFLOW_GUIDE.md",
+  "line": 391,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/landslide-honesty-toolkit/QGIS_WORKFLOW_GUIDE.md",
+  "line": 392,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/landslide-honesty-toolkit/QGIS_WORKFLOW_GUIDE.md",
+  "line": 393,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/landslide-honesty-toolkit/QGIS_WORKFLOW_GUIDE.md",
+  "line": 603,
+  "match": "1.6x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "offline/RUNBOOK.md",
+  "line": 54,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "offline/RUNBOOK.md",
+  "line": 56,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "offline/RUNBOOK.md",
+  "line": 75,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

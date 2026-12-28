@@ -1,6 +1,6 @@
 {
   "repository": "JinnZ2/Symbolic-sensor-suite",
-  "status": "DRAFT — PROPOSED, awaiting originator check",
+  "status": "DRAFT — PROPOSED; originator check done 2026-12-12",
   "prepared_at": "2026-12-02T00:03:09.758132+00:00",
   "protocol": "v0.1 PROPOSED §3",
   "baseline": {
@@ -53,7 +53,7 @@
   "specifications": {
     "status": "PARTIAL",
     "observed": "declarations above; per-sensor JSON schemas: stability.schema.json, symbolic_vulnerability_index.schema.json, ai_self_assessment_ext.schema.json",
-    "mathematical_specs": "not located as a separate artifact — VOID"
+    "mathematical_specs": "not located as a separate artifact; may exist offline, not reachable (originator, 2026-12-12)"
   },
   "dependencies": {
     "requirements_txt": "# No dependencies yet",
@@ -164,15 +164,17 @@
     "pusher_identity": "\"Jinn2Z\" is the originator under a swapped git name: same author email as JinnZ2 commits; GitHub links those commits to the JinnZ2 account (checked on 22 biomachine_ecology commits, 2025-09-18). Originator, 2026-12-02, verbatim: \"in the early days some agents swapped them a few times. I tried to manually correct but i missed i guess.\" Seen 2025-09-02 to 2025-09-18. History not rewritten."
   },
   "original_reviewer_instructions": {
-    "status": "VOID — to be supplied"
+    "status": "VOID — missing, confirmed",
+    "basis": "originator, 2026-12-12: \"Missing is correct.\""
   },
   "independent_retention": {
-    "status": "OPEN — requires originator",
+    "status": "HELD by the originator, outside GitHub",
     "what": "baseline SHA + MANIFEST sha256 held outside GitHub (e.g. local server), with date",
     "values": {
       "baseline": "44d8184bc7a8f4c4b933c4b6901833d8089fb136",
       "manifest_sha256": "f7273e065dcf586016f0a84de6ca941c25612339e9967101441b1b2fb67c7477"
-    }
+    },
+    "basis": "originator check 2026-12-12: a file with the baseline commit and the MANIFEST.json sha256; not seen by this audit"
   },
   "anchor_resilience": {
     "accidental_modification": "NOT_TESTED",
@@ -191,5 +193,15 @@
     "relationships": "NOT_TESTED",
     "enabling_conditions": "NOT_TESTED"
   },
-  "code_executed": false
+  "code_executed": false,
+  "originator_check": {
+    "when": "answered 2026-12-12 by voice, recorded on this packet's pull request 2026-12-13, written in here 2026-12-28 by Claude (Anthropic family, self-report)",
+    "baseline": "accepted: \"That sounds right. I have no way of checking it.\" So the originator is not an independent check of it",
+    "quotes": "confirmed: \"Yes.\"",
+    "reviewer_instructions": "\"Missing is correct.\"",
+    "mathematical_specification": "\"Maybe somewhere on my computers with no way to access it or get to it on a file somewhere, but that's it.\" May exist offline, not reachable",
+    "independent_retention": "held outside GitHub",
+    "test_execution": "approved, as an automated daily run in each repository. As recorded 2026-12-13: Python 3.9, 3.11, 3.13 and 3.15, first run passed. Not read again on 2026-12-28",
+    "origin": "made in ChatGPT: \"Correct.\" Pasted-in specs made in ChatGPT first: \"That's my guess\" (a guess, not confirmed). Unlicense line written by a model: \"Correct.\""
+  }
 }

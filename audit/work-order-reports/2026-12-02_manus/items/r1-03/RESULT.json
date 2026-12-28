@@ -1,0 +1,33 @@
+{
+  "unit_id": "r1-03",
+  "rows": [
+    {
+      "repo": "JinnZ2/Geometric-manifold-",
+      "pr": 39,
+      "state_reviewed": "NEEDS_USER — OPEN, non-draft, unmerged; explicit no-merge order remains undecided. Read-only completion is not readiness or approval.",
+      "head_sha": "def7d48973d61cc5002651f2be62b055ea78aee5",
+      "base_sha": "a440c1205a9b59a9ddc1cb7fa8fff06da1eb777b",
+      "changes": "Adds nine source files: five Kimi tool-selection lineage files, a Kimi REVIEW-2 report/exposure/separate 36-row snapshot, and chat Claude’s self-test record. Four commits, 2171 added lines, no existing base file changed.",
+      "depends_on": "Existing main’s DeepSeek lineage and pinned residual-audit/tower/harness artifacts provide context. #38 cites these sources; #40 adds distinct follow-up evidence, not a Git-stack prerequisite. Register’s #23 dependency is unconfirmed: #23 was merged before these filings and does not cite their filenames.",
+      "paired_pr": "None. #40 is a complementary non-mirrored filing: seven different filenames, no changed-path intersection, neither head contains the other.",
+      "owner_decision": "Should #39 remain held under its explicit no-merge order, or should its separate source filing now be authorized? If authorized later, should the citation sequence with #38/#40 be addressed by an explicit owner order?",
+      "newer_supersedes": "Scoped no confirmed superseder. Current main 82b5e1ee2012eab3c56b2438f292343e52c38d09 lacks all nine added paths; newer #40/#41/#42/#66/#67/#68 do not replace this source packet. #40 head 9362db87ea70b4fd61c73588d787a1396326ccb8 adds follow-up evidence, not supersession.",
+      "evidence_urls": [
+        "https://github.com/JinnZ2/Geometric-manifold-/pull/39",
+        "https://github.com/JinnZ2/Geometric-manifold-/commit/def7d48973d61cc5002651f2be62b055ea78aee5",
+        "https://github.com/JinnZ2/Geometric-manifold-/commit/a440c1205a9b59a9ddc1cb7fa8fff06da1eb777b",
+        "https://github.com/JinnZ2/Geometric-manifold-/commit/82b5e1ee2012eab3c56b2438f292343e52c38d09",
+        "https://github.com/JinnZ2/Geometric-manifold-/compare/82b5e1ee2012eab3c56b2438f292343e52c38d09...def7d48973d61cc5002651f2be62b055ea78aee5",
+        "https://github.com/JinnZ2/Geometric-manifold-/tree/def7d48973d61cc5002651f2be62b055ea78aee5/docs/research/review2-harness-run",
+        "https://github.com/JinnZ2/Geometric-manifold-/pull/40",
+        "https://github.com/JinnZ2/Geometric-manifold-/commit/9362db87ea70b4fd61c73588d787a1396326ccb8",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/3caa44903d602e264d945e6647a1f97e42185d46/docs/research/deviations/DEVIATIONS_2026-11-21.md",
+        "https://github.com/JinnZ2/Geometric-manifold-/pull/23",
+        "https://github.com/JinnZ2/Geometric-manifold-/commit/601a48c2cc2407af6f5dad3a0189b49c87e4a9b4"
+      ]
+    }
+  ],
+  "report_path": "/home/ubuntu/wo_2026_12_02/items/r1-03/REPORT.md",
+  "results_path": "/home/ubuntu/wo_2026_12_02/items/r1-03/RESULT.json",
+  "notes": "Read-only; no GitHub or tracked-file edits, no commits/branches/PR actions, no central-register changes. Model: unknown. Final reviewed state at 2026-12-02T17:22:56Z. IMPORTANT: both REST and GraphQL report PR39 base a440c1205a9b59a9ddc1cb7fa8fff06da1eb777b while actual current main is 82b5e1ee2012eab3c56b2438f292343e52c38d09; compare is 4 ahead/12 behind. Body says three commits, live commits are four. Actual cited-source dependency found in #38, not already-merged #23; leave the register discrepancy unresolved for parent/owner. #40 is companion only, not a second unit or mirrored row. Required fallback preflight returned HOLD for G1 twelve commits behind and G5 missing routine trailers on all four original commits, with old naming warning; no repair authorized. Its review-pr39 overlap warning is the same-head local evidence ref, not a separate claim. Eight body-published file hashes matched; original owner zip and source-reported runs/identities were not independently verified. Report and raw gh/full-diff evidence saved in assigned directory. NEEDS_USER remains NEEDS_USER."
+}

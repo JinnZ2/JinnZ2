@@ -1,0 +1,16 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "OPEN.md",
+  "line": 124,
+  "match": "score 0.50",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CANDIDATES.md",
+  "line": 46,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

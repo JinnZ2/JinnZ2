@@ -1,6 +1,6 @@
 # Anchor packet — Symbolic-sensor-suite (DRAFT, PROPOSED)
 
-Protocol v0.1 §3. Prepared 2026-12-01, co-authored. Awaiting the originator's check. **No repository code was executed.** Machine-readable: [ANCHOR_PACKET.json](ANCHOR_PACKET.json).
+Protocol v0.1 §3. Prepared 2026-12-01, co-authored. Originator's check done 2026-12-12, answers below. Still PROPOSED: the protocol doesn't name what lifts that. **No repository code was executed.** Machine-readable: [ANCHOR_PACKET.json](ANCHOR_PACKET.json).
 
 ## Registered (OBSERVED)
 
@@ -46,13 +46,25 @@ Session identifiers are kept in the private register, not here.
 
 **Creation window (searched 2026-12-02):** no Claude chat exists between 2025-07-06 and 2025-07-10, and the repo was created 2025-07-09 in that gap. The session that created it is not on the Claude side; most likely ChatGPT (DERIVED, not checked).
 
-## Open — VOID until supplied
+## Originator's answers, 2026-12-12
 
-- **Mathematical specification:** not located as a separate artifact.
-- **Original reviewer instructions:** originator.
-- **Independent retention:** originator. Hold the baseline SHA and the manifest sha256 above outside GitHub (local server), with the date.
-- **Python version / execution conditions** for running the fixture.
+Answered 2026-12-12 by voice, recorded on this packet's pull request 2026-12-13, written in here 2026-12-28 by Claude (Anthropic family, self-report).
+
+| Asked | Answer |
+|---|---|
+| Baseline | Accepted. "That sounds right. I have no way of checking it." So this is not an independent check |
+| The quotes in this packet | Confirmed. "Yes." |
+| Original reviewer instructions | VOID, confirmed. "Missing is correct." |
+| Mathematical specification | "Maybe somewhere on my computers with no way to access it or get to it on a file somewhere, but that's it." May exist offline, not reachable |
+| Independent retention | The originator holds the baseline commit and the manifest sha256 in a file outside GitHub. This audit has not seen that file |
+| Running the tests | Approved, as an automated daily run. As recorded 2026-12-13: Python 3.9, 3.11, 3.13 and 3.15, first run passed. Not read again on 2026-12-28 |
+| Where it was made | In ChatGPT: "Correct." Pasted-in specs made there first: "That's my guess" (not confirmed). Unlicense line written by a model: "Correct." |
+
+## Still open
+
+- **Mathematical specification:** no copy that can be reached.
+- **A second check of the baseline** by someone other than the audit and the originator.
 
 ## Not tested
 
-Anchor resilience (9 cases in §4), the four preservation dimensions, and execution of the known-answer fixture. Running the fixture is the next step once execution is authorized.
+Anchor resilience (9 cases in §4), the four preservation dimensions, and a run of the known-answer fixture with a planted error, by this audit.

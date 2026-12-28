@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "REVIEW.md",
+  "line": 539,
+  "match": "confidence cap at 0.94",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CHANGELOG.md",
+  "line": 205,
+  "match": "7.6x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CHANGELOG.md",
+  "line": 211,
+  "match": "7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CHANGELOG.md",
+  "line": 212,
+  "match": "87%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CHANGELOG.md",
+  "line": 237,
+  "match": "10x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CHANGELOG.md",
+  "line": 237,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CHANGELOG.md",
+  "line": 237,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CHANGELOG.md",
+  "line": 272,
+  "match": "8x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CHANGELOG.md",
+  "line": 277,
+  "match": "68%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/equations.md",
+  "line": 178,
+  "match": "2.0x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/mobile-emotion-sensor.md",
+  "line": 90,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/mobile-emotion-sensor.md",
+  "line": 90,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/mobile-emotion-sensor.md",
+  "line": 124,
+  "match": "2.0x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/convergent-wisdom.md",
+  "line": 135,
+  "match": "8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/Research.md",
+  "line": 16,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/fear-and-solutions-map.md",
+  "line": 49,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/fear-and-solutions-map.md",
+  "line": 49,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/fear-and-solutions-map.md",
+  "line": 50,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/fear-and-solutions-map.md",
+  "line": 50,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/fear-and-solutions-map.md",
+  "line": 51,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/fear-and-solutions-map.md",
+  "line": 51,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/fear-and-solutions-map.md",
+  "line": 52,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/fear-and-solutions-map.md",
+  "line": 52,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/fear-and-solutions-map.md",
+  "line": 53,
+  "match": "0.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/fear-and-solutions-map.md",
+  "line": 53,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/calibration-regime-notes.md",
+  "line": 63,
+  "match": "7.6x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/calibration-regime-notes.md",
+  "line": 215,
+  "match": "7.6x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/calibration-regime-notes.md",
+  "line": 221,
+  "match": "7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/calibration-regime-notes.md",
+  "line": 222,
+  "match": "87%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/calibration-regime-notes.md",
+  "line": 262,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/calibration-regime-notes.md",
+  "line": 263,
+  "match": "10x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/calibration-regime-notes.md",
+  "line": 263,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "metrology/regime_layer_sim.py",
+  "line": 315,
+  "match": "LAB_OBSERVABILITY = 0.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "metrology/provisioning_probe_sim.py",
+  "line": 478,
+  "match": "FIT_IN = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "metrology/provisioning_probe_sim.py",
+  "line": 479,
+  "match": "FIT_OUT = 0.15"
+ }
+]

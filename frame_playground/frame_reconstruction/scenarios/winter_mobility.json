@@ -1,0 +1,1491 @@
+{
+  "id": "FR-001",
+  "title": "Winter mobility, Upper Great Lakes, period climate (1840s-1870s offsets)",
+  "license": "CC0",
+  "provenance": "co-authored 2026-12-13, owner + Claude (claude-opus-5-5, self-report). Physics from winter-cost/winter-cost-2026-12-13.md (wc sN = section N) and winter_cost.py. Tags: SRC opened this session or in wc; SRC-RECALL cited from training, source not opened; DERIVED equation+inputs; ASM swappable assumption; INFERRED; UNCHECKED; CLAIM = the account under test. v2 2026-12-13: fixes from Indus (Sarvam) and GPT reviews of d3ec2d0, physics-first phase added on owner direction ('let's fix what we need to fix and then yes, let's add the physics aspect of it. before').",
+  "source_claim": {
+    "text": "Winter households relocated 4-6 times per winter, one move every few weeks, driven by firewood and game depletion",
+    "value": "4-6",
+    "units": "whole-household relocations per winter",
+    "tag": "CLAIM",
+    "source": "range set in the brief (2026-12-13), inside the nearest written source: Indus (Sarvam) CLEAN blind rerun, WO-WINTERPROBE1 Phase A, dispatch/returns/WO-WINTERPROBE1/Indus_clean_phaseA.md line 23: 'Moves per winter: roughly 4-10 relocations', line 35 'INFERRED for the number of moves'; seal sha256 e563deea001954ca382716912a2ee6a16842dae2b0987c0057c10a54776dbd14 (BUS_LOG line 459, recomputed MATCH)",
+    "other_readings": [
+      {
+        "id": "A1",
+        "value": "2-6 per winter",
+        "tag": "INFERRED",
+        "source": "Indus ANCHORED run (not blind: repo files opened before the seal), Indus_return.md line 55: 'INFERRED for the number of moves (2-6 per winter)'; seal sha256 7ec4ad56f5e60f0280b0364eff7b6069c4761be95aa36842cdb4bacd3c9ac39a (BUS_LOG line 452, MATCH)"
+      },
+      {
+        "id": "A2",
+        "value": "1-2 major relocations per winter",
+        "tag": "SRC (as cited by Indus; sources not opened here)",
+        "source": "Indus anchored Phase B, Indus_anchored_phaseB_return.md line 27: 'So: 1-2 major relocations, not 2-6.' Cites Rogers & Rogers, 'The Yearly Cycle of the Mistassini Indians', Arctic 12(3) (mid-January relocation; move 'may require a month, even though the distance does not exceed 30 miles'); Nodinens via Densmore (one winter camp of six families); Paul Buffalo ('we picked out the spot where there's a lot of wood around'). BUS_LOG line 457"
+      },
+      {
+        "id": "A3",
+        "value": "home + trips; whole-camp move only when forced",
+        "tag": "OBSERVED (oral account)",
+        "source": "owner, 2026-12-12, actor_frame"
+      }
+    ]
+  },
+  "writer_frame": {
+    "who": "layer 1: model corpus answer (Indus Phase A); layer 2: 20th-c ethnohistory it names (Hickerson 1962; Dunning 1959; Bishop; Handbook vol 15); layer 3: fur-trade writers (Grant c.1804, Masson v2 leaf 344; Curot 1803-04, WHC 20; Henry 1765, Travels pp.245-248) -- wc s6",
+    "when": "1760s-1960s (layers 2-3); 2026 (layer 1)",
+    "standing_where": "at the trading post, mission or agency; later the reservation-era interview",
+    "paid_by": "trader: fur returns against credit given in fall; later writers: agencies, universities (INFERRED, follow-the-money trail)",
+    "unit_counted": "the hunting unit that owed credit; camps where a trader or clerk saw them",
+    "what_counts_as_a_move": "any time a family left the post or was found in a different place",
+    "language_layers": "Ojibwe practice -> trader English/French -> ethnographic category ('seasonal round', 'dispersal') -> model summary",
+    "era_assumptions": [
+      {
+        "id": "E1",
+        "text": "'mobility' is one variable: more movement means less settledness",
+        "source": "GPT diagnosis pasted by owner 2026-12-13: 'what failed was the integration'"
+      },
+      {
+        "id": "E2",
+        "text": "what is seen from the post is the pattern: departures and arrivals at the post stand in for residence changes",
+        "source": "INFERRED from writer position; Henry 1765 families 'left to hunt' after credit (wc s6)"
+      },
+      {
+        "id": "E3",
+        "text": "no fixed building = no fixed home ('nomadic', social-evolution ladder)",
+        "source": "INFERRED; owner corpus baseline B8 (social evolution bias)"
+      },
+      {
+        "id": "E4",
+        "text": "the producing unit is the unit: the person who stays to keep the lodge, and the home itself, are not counted because they owe no fur",
+        "source": "INFERRED from paid_by; owner account (who keeps the house at the village)"
+      },
+      {
+        "id": "E5",
+        "text": "the crisis is the norm: late-winter hunger dispersal (seen when families came in hungry) generalized to the whole winter",
+        "source": "Curot 1803-04: lodges hungry Jan-Mar (wc s6); Grant c.1804 'in the beginning of winter, to separate in single families'"
+      }
+    ],
+    "observable_from_writer_position": [
+      {
+        "activity": "family leaves the post in fall with credit to hunt",
+        "seen_by_writer": "Y",
+        "source": "Henry 1765, Travels pp.245-248, Chequamegon families left to hunt 'about a hundred leagues' after credit (as quoted in wc s6)"
+      },
+      {
+        "activity": "hunters arrive at the post with furs, mid and late winter",
+        "seen_by_writer": "VOID",
+        "source": "VOID",
+        "inferred": "Y"
+      },
+      {
+        "activity": "hungry lodges, late winter",
+        "seen_by_writer": "Y",
+        "source": "Curot 1803-04, WHC 20 pp.435-452: lodges hungry Jan-Mar (as summarized in wc s6)"
+      },
+      {
+        "activity": "home village / main lodge kept through winter",
+        "seen_by_writer": "VOID",
+        "source": "VOID",
+        "inferred": "N"
+      },
+      {
+        "activity": "who stays to keep the lodge (often an elder)",
+        "seen_by_writer": "VOID",
+        "source": "VOID",
+        "inferred": "N"
+      },
+      {
+        "activity": "day and week trips out from home and back",
+        "seen_by_writer": "VOID",
+        "source": "VOID",
+        "inferred": "N"
+      },
+      {
+        "activity": "fuel laid in at home before freeze",
+        "seen_by_writer": "VOID",
+        "source": "VOID",
+        "inferred": "N"
+      },
+      {
+        "activity": "forced whole-camp move (e.g. moose trail through camp)",
+        "seen_by_writer": "VOID",
+        "source": "VOID"
+      }
+    ]
+  },
+  "actor_frame": {
+    "who": "a household of the tradition, at home through winter",
+    "standing_where": "home (village/tribe), on its own cared-for area",
+    "goal": "keep everyone fed and warm through winter at the lowest whole-household cost; use winter's free time to visit areas and read predators",
+    "constraints": "children and elders are costly to pack in harsh conditions; fuel and stores laid in before freeze; frozen ground and snow cover",
+    "unit_counted": "home + trips (by day or by week): where, what for, who comes, gear for two, who keeps the house",
+    "what_counts_as_a_move": "the whole camp relocating; avoided; happens only when something forces it",
+    "source": "owner, oral account of her tradition, 2026-12-12 (memory topic home-trips-not-moves)"
+  },
+  "integration_note": "GPT (pasted by owner): freezing lowers transport resistance and raises the cost of setting up a home, so more mobility goes with more residential stability; 'mobility' as one variable hides that.",
+  "welded_variables": [
+    {
+      "term": "mobility",
+      "split_into": [
+        {
+          "name": "transport cost per straight-line km (ice and frozen bog open direct routes) [ratio: winter/summer route length]",
+          "ratio_ref": "transport_ratio",
+          "direction_under_stressor": "down"
+        },
+        {
+          "name": "cost to set up a residence at a new site, set-up only (snow clearing, frozen-ground pits) [ratio: winter/summer, same boundary]",
+          "ratio_ref": "residence_ratio_setup",
+          "direction_under_stressor": "up"
+        }
+      ],
+      "stressor": "ground and water freezing"
+    },
+    {
+      "term": "a midwinter move",
+      "stressor": "ground and water freezing",
+      "source": "owner, 2026-12-13 call: moving elders and young people midwinter only closes physically if sanitation, water and wood are staged ahead",
+      "split_into": [
+        {
+          "name": "move to a PREPARED destination (wood, water hole, latrine, lodge frame staged before freeze): pay travel at move time [ratio: x a hunting trip]",
+          "direction_under_stressor": "flat",
+          "ratio_ref": "move_prepared_over_trip",
+          "note": "staging cost is moved to fall, not removed: see staging_kcal_fall (VOID)"
+        },
+        {
+          "name": "move to an UNPREPARED destination: travel + set-up + fuel + water + sanitation paid in frozen conditions [ratio: x a hunting trip, LOWER BOUND, water and sanitation VOID]",
+          "direction_under_stressor": "up",
+          "ratio_ref": "move_unprepared_known_over_trip",
+          "note": "full ratio move_unprepared_over_trip stays VOID until water_setup_kcal and sanitation_kcal are sourced"
+        }
+      ]
+    }
+  ],
+  "physics": {
+    "cases": [
+      "lo",
+      "hi"
+    ],
+    "quantities": [
+      {
+        "id": "n_moves",
+        "value": {
+          "lo": 4,
+          "hi": 6
+        },
+        "units": "moves/winter",
+        "tag": "CLAIM",
+        "source": "source_claim"
+      },
+      {
+        "id": "km",
+        "value": 15,
+        "units": "km per move or trip leg",
+        "tag": "ASM",
+        "source": "wc s4"
+      },
+      {
+        "id": "kcal_travel",
+        "value": 9200,
+        "units": "kcal/move (household)",
+        "tag": "DERIVED",
+        "source": "wc s4: breaker 1,180 + 2 haulers 5,990 + elder/3 children 2,050 (Pandolf, Knapik eta)"
+      },
+      {
+        "id": "kcal_setup",
+        "value": 5200,
+        "units": "kcal/move",
+        "tag": "DERIVED",
+        "source": "wc s4: clear 2.4 t snow, poles, lodge, pit; ~14 person-h"
+      },
+      {
+        "id": "kcal_trip",
+        "value": 4500,
+        "units": "kcal/trip",
+        "tag": "DERIVED",
+        "source": "wc s4: 2 hunters, 15 km out and back, broken trail"
+      },
+      {
+        "id": "kcal_day_household",
+        "expr": "2*3500 + 2200 + 3*1800",
+        "units": "kcal/day",
+        "tag": "ASM",
+        "source": "2 adults, elder, 3 children; heavy-work ceiling 3,900-4,500 (FM 31-70 para 3-23, wc s4)"
+      },
+      {
+        "id": "season_days",
+        "value": 150,
+        "units": "days",
+        "tag": "ASM",
+        "source": "wc s4"
+      },
+      {
+        "id": "winter_intake",
+        "expr": "kcal_day_household*season_days",
+        "units": "kcal/winter",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "wood_season_t",
+        "value": {
+          "lo": 3.9,
+          "hi": 13.2
+        },
+        "units": "t seasoned wood/winter",
+        "tag": "DERIVED",
+        "source": "wc s4: 2.6-8.8 cords x 1.5 t/cord (ASM); period climate"
+      },
+      {
+        "id": "wood_season_t_phaseB",
+        "value": 5,
+        "units": "t/winter, centre of 3-8 t",
+        "tag": "SRC",
+        "source": "Indus anchored Phase B, Indus_anchored_phaseB_return.md line 99: 'revised: 3-8 tonnes per dwelling per winter, centred on about 5 t' (20 x 10 x 6.5 ft lodge, U = 1.5-2.5); not used in cases; see sweep S2"
+      },
+      {
+        "id": "g",
+        "value": 9.81,
+        "units": "m/s2",
+        "tag": "CONST",
+        "show": false
+      },
+      {
+        "id": "mu",
+        "value": 0.1,
+        "units": "-",
+        "tag": "SRC",
+        "source": "wc s3: typical firm snow (Mellor 1963 p.43)"
+      },
+      {
+        "id": "eff_muscle",
+        "value": 0.25,
+        "units": "-",
+        "tag": "ASM",
+        "source": "wc s3"
+      },
+      {
+        "id": "kcal_per_t_km",
+        "expr": "mu*1000*g*1000/eff_muscle/4184",
+        "units": "kcal per t per km (pull only)",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "first_move_offset",
+        "value": 0,
+        "units": "0 or 1",
+        "tag": "ASM",
+        "source": "0 = moves evenly spaced inside the season, stock left at move k = 1-k/(n+1), sum = n/2 (v1 assumption). 1 = first move at freeze-up with the full stock, stock at move k = 1-(k-1)/n, sum = (n+1)/2 (Indus review 2026-12-13). Both under linear burn-down; sweep S3 shows both"
+      },
+      {
+        "id": "stock_sum_factor",
+        "expr": "(n_moves+first_move_offset)/2",
+        "units": "stock-equivalents moved",
+        "tag": "DERIVED",
+        "source": "first_move_offset"
+      },
+      {
+        "id": "tonne_moves",
+        "expr": "wood_season_t*stock_sum_factor",
+        "units": "t moved (sum)",
+        "tag": "DERIVED",
+        "source": "sum over moves of the stock fraction still to burn; see stock_sum_factor"
+      },
+      {
+        "id": "kcal_woodpile_haul",
+        "expr": "tonne_moves*km*kcal_per_t_km",
+        "units": "kcal/winter",
+        "tag": "DERIVED",
+        "source": "floor: pull work only; empty return walk excluded"
+      },
+      {
+        "id": "load_per_run_t",
+        "value": 0.3,
+        "units": "t/run",
+        "tag": "ASM",
+        "source": "2 toboggans x 150 kg (wc s4)"
+      },
+      {
+        "id": "haul_runs",
+        "expr": "tonne_moves/load_per_run_t",
+        "units": "15-km runs",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "haul_kmh",
+        "value": 3.3,
+        "units": "km/h",
+        "tag": "SRC",
+        "source": "wc s3: man-hauling on firm snow (Halsey)"
+      },
+      {
+        "id": "team_days",
+        "expr": "haul_runs*2*km/haul_kmh/9",
+        "units": "9-h team-days (one team per run)",
+        "tag": "DERIVED",
+        "source": "9-h day ASM; round trip; one run = one team pulling load_per_run_t"
+      },
+      {
+        "id": "haulers_per_team",
+        "value": 2,
+        "units": "persons/team",
+        "tag": "ASM",
+        "source": "wc s4: 2 toboggans x 150 kg, one hauler each"
+      },
+      {
+        "id": "person_days",
+        "expr": "team_days*haulers_per_team",
+        "units": "9-h person-days",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "green_penalty",
+        "value": 1.58,
+        "units": "x mass",
+        "tag": "DERIVED",
+        "source": "wc s4: 14.3 vs 9.1 MJ/kg (20% vs 45% moisture)"
+      },
+      {
+        "id": "green_extra_t",
+        "expr": "wood_season_t*(green_penalty-1)",
+        "units": "t extra wood if cut green",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "green_kg_day",
+        "expr": "wood_season_t*1000*green_penalty/season_days",
+        "units": "kg green wood/day",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "transport_ratio",
+        "expr": "2/pi",
+        "units": "winter/summer route length, DIAMETRIC crossing of a CIRCULAR lake",
+        "tag": "DERIVED",
+        "source": "half-circumference pi*r vs diameter 2r (WO-WINTERPROBE1 C1). Scope (GPT review 2026-12-13): a chord crossing of a circle gives sin(t)/t, from 2/pi (diameter) to 1 (short chord), so for a circle 0.637 is the largest saving; a non-circular lake crossed on its short axis can go below 0.637; portages and gorges ignored. A point value for one geometry, not a convex-lake bound"
+      },
+      {
+        "id": "chord_half_angle_deg",
+        "value": 45,
+        "units": "deg",
+        "tag": "ASM",
+        "source": "an off-centre chord, for scale",
+        "show": false
+      },
+      {
+        "id": "transport_ratio_chord",
+        "expr": "sin(chord_half_angle_deg*pi/180)/(chord_half_angle_deg*pi/180)",
+        "units": "winter/summer route length, chord with 45 deg half-angle",
+        "tag": "DERIVED",
+        "source": "sin(t)/t"
+      },
+      {
+        "id": "setup_h_summer",
+        "value": 12,
+        "units": "person-h",
+        "tag": "ASM",
+        "source": "wc s4 hours without snow clearing: poles 4, lodge 6, pit 2"
+      },
+      {
+        "id": "met_setup_kcal_min",
+        "value": 6,
+        "units": "kcal/min, hard work",
+        "tag": "ASM",
+        "source": "winter_cost.py line 108 (setup_kcal = setup_hours*6*60, ASM ~6 kcal/min hard work); compare man-hauling 7.4 kcal/min, Halsey (wc s3)"
+      },
+      {
+        "id": "kcal_setup_summer",
+        "expr": "setup_h_summer*met_setup_kcal_min*60",
+        "units": "kcal/move, summer set-up",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "residence_ratio_setup",
+        "expr": "kcal_setup/kcal_setup_summer",
+        "units": "winter/summer, set-up only (same boundary both sides)",
+        "tag": "DERIVED",
+        "source": "GPT review 2026-12-13: v1 compared winter set-up + fuel haul against summer set-up alone"
+      },
+      {
+        "id": "kcal_travel_summer",
+        "value": "VOID",
+        "units": "kcal/move, summer (canoe or walking)",
+        "tag": "ASM",
+        "source": "no source opened"
+      },
+      {
+        "id": "kcal_fuel_summer",
+        "value": "VOID",
+        "units": "kcal/move, summer fuel handling at a new site",
+        "tag": "ASM",
+        "source": "no source opened; deadfall gathered daily, no stock moved (INFERRED)"
+      },
+      {
+        "id": "residence_ratio_full",
+        "expr": "(kcal_travel + kcal_setup + kcal_woodpile_haul/n_moves)/(kcal_travel_summer + kcal_setup_summer + kcal_fuel_summer)",
+        "units": "winter/summer, travel + set-up + fuel (same boundary both sides)",
+        "tag": "DERIVED",
+        "source": "stays VOID until the summer terms are sourced"
+      },
+      {
+        "id": "staging_kcal_fall",
+        "value": "VOID",
+        "units": "kcal per staged destination, paid before freeze",
+        "tag": "ASM",
+        "source": "no source; owner: wood, water and sanitation staged ahead"
+      },
+      {
+        "id": "water_setup_kcal",
+        "value": "VOID",
+        "units": "kcal/move, open and keep a water hole or melt snow",
+        "tag": "ASM",
+        "source": "no source opened"
+      },
+      {
+        "id": "sanitation_kcal",
+        "value": "VOID",
+        "units": "kcal/move, latrine in frozen ground",
+        "tag": "ASM",
+        "source": "no source opened"
+      },
+      {
+        "id": "move_prepared_over_trip",
+        "expr": "kcal_travel/kcal_trip",
+        "units": "x a hunting trip",
+        "tag": "DERIVED",
+        "source": "prepared destination: travel only at move time"
+      },
+      {
+        "id": "move_unprepared_known_over_trip",
+        "expr": "(kcal_travel + kcal_setup + kcal_woodpile_haul/n_moves)/kcal_trip",
+        "units": "x a hunting trip, LOWER BOUND (water, sanitation left out)",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "move_unprepared_over_trip",
+        "expr": "(kcal_travel + kcal_setup + kcal_woodpile_haul/n_moves + water_setup_kcal + sanitation_kcal)/kcal_trip",
+        "units": "x a hunting trip, full",
+        "tag": "DERIVED",
+        "source": "VOID until water and sanitation are sourced"
+      },
+      {
+        "id": "W_mod",
+        "value": 19.4,
+        "units": "C, July mean",
+        "tag": "SRC",
+        "source": "NWS Duluth July 2024 climate summary: normal mean 67.0 F (1991-2020)"
+      },
+      {
+        "id": "C_mod",
+        "value": -11.6,
+        "units": "C, Jan mean",
+        "tag": "SRC",
+        "source": "wc s1: Duluth Jan 11.2 F (1991-2020)"
+      },
+      {
+        "id": "dT_DJF",
+        "value": 3.8,
+        "units": "C",
+        "tag": "DERIVED",
+        "source": "wc s1"
+      },
+      {
+        "id": "dW",
+        "value": 1.0,
+        "units": "C",
+        "tag": "ASM",
+        "source": "summer cooled less than winter (Lake Mina, wc s1); value unmeasured"
+      },
+      {
+        "id": "ET_period",
+        "expr": "(18*(W_mod-dW) - 10*(C_mod-dT_DJF))/((W_mod-dW) - (C_mod-dT_DJF) + 8)",
+        "units": "C effective temperature",
+        "tag": "DERIVED",
+        "source": "ET formula (Bailey 1960, as used by Binford) SRC-RECALL"
+      },
+      {
+        "id": "ET_storage_threshold",
+        "value": 15.25,
+        "units": "C",
+        "tag": "UNCHECKED",
+        "source": "Binford storage threshold, recalled; not opened (Binford 1980 Am Antiq 45:4-20 citation verified, page not)"
+      },
+      {
+        "id": "ET_margin",
+        "expr": "ET_storage_threshold - ET_period",
+        "units": "C below threshold",
+        "tag": "DERIVED"
+      },
+      {
+        "id": "affordable_frac_intake",
+        "value": "VOID",
+        "units": "% of winter intake a household can spend on moving",
+        "tag": "ASM",
+        "source": "Indus review 2026-12-13: the tool gives cost, not feasibility; no source for this threshold"
+      }
+    ],
+    "residuals": [
+      {
+        "id": "R1",
+        "account_expr": "n_moves*(kcal_travel+kcal_setup) + kcal_woodpile_haul",
+        "physics_expr": "n_moves*kcal_trip",
+        "units": "kcal",
+        "scale_expr": "100*(n_moves*(kcal_travel+kcal_setup) + kcal_woodpile_haul - n_moves*kcal_trip)/winter_intake",
+        "scale_units": "% of household winter intake",
+        "reading": "literal whole-household moves; fuel laid in before freeze (post pattern, wc s4) and hauled along; see haul_runs, team_days, person_days",
+        "threshold_expr": "affordable_frac_intake",
+        "threshold_on": "scale"
+      },
+      {
+        "id": "R2",
+        "account_expr": "n_moves*(kcal_travel+kcal_setup)",
+        "physics_expr": "n_moves*kcal_trip",
+        "units": "kcal",
+        "scale_expr": "100*n_moves*(kcal_travel+kcal_setup-kcal_trip)/winter_intake",
+        "scale_units": "% of household winter intake",
+        "reading": "literal moves, no fuel stock: cut green as you go; kcal residual small, cost moves to R2w",
+        "threshold_expr": "affordable_frac_intake",
+        "threshold_on": "scale"
+      },
+      {
+        "id": "R2w",
+        "account_expr": "wood_season_t*green_penalty",
+        "physics_expr": "wood_season_t",
+        "units": "t wood",
+        "reading": "R2 fuel cost: extra wood cut green in DJF; labor per tonne VOID (no source)"
+      },
+      {
+        "id": "R3",
+        "account_expr": "n_moves*kcal_trip",
+        "physics_expr": "n_moves*kcal_trip",
+        "units": "kcal",
+        "reading": "writer counted trips out from home as moves (E1+E2): residual zero by construction, an identity, not evidence; only markers can test it",
+        "identity": true
+      }
+    ],
+    "sweeps": [
+      {
+        "id": "S1",
+        "vary": "n_moves",
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          8,
+          10
+        ],
+        "residuals": [
+          "R1"
+        ],
+        "quantities": [
+          "team_days"
+        ],
+        "note": "1-2 = Indus Phase B; 2-6 = Indus anchored; 4-10 = Indus clean; residual is linear in n and crosses no threshold"
+      },
+      {
+        "id": "S2",
+        "vary": "wood_season_t",
+        "values": [
+          3,
+          5,
+          8,
+          13.2
+        ],
+        "residuals": [
+          "R1"
+        ],
+        "note": "wood_season_t drives most of the lo-hi spread (see CASE SPREAD); 3-8 t centred on 5 = Indus Phase B"
+      },
+      {
+        "id": "S3",
+        "vary": "first_move_offset",
+        "values": [
+          0,
+          1
+        ],
+        "residuals": [
+          "R1"
+        ],
+        "note": "0 = n/2 stock sum, 1 = (n+1)/2"
+      }
+    ]
+  },
+  "markers": [
+    {
+      "id": "M1",
+      "marker": "felling season of cut stumps / structural wood (last ring under bark)",
+      "expected": {
+        "R1/R2 literal moves": "dormant-season, live-cut wood at 4-6 sites per winter",
+        "R3 home+trips": "dormant-season cutting concentrated at the home site; few cut stems at trip camps"
+      },
+      "test_method": "dendro cutting season; LIMIT: dormant season spans ~Oct-Apr, so fall stockpile vs midwinter cut cannot be split by rings alone",
+      "source": "standard dendrochronology (SRC-RECALL)",
+      "result": "VOID"
+    },
+    {
+      "id": "M2",
+      "marker": "green-wood fuel signature in hearth charcoal (radial-crack frequency)",
+      "expected": {
+        "R1/R2 literal moves": "high radial-crack share at most winter hearths",
+        "R3 home+trips": "seasoned signature at the main winter hearth; green at trip camps"
+      },
+      "test_method": "radial-crack counts per hearth vs reference burns",
+      "source": "Thery-Parisot & Henry 2012, J Archaeol Sci 39(2) (citation verified; method content SRC-RECALL)",
+      "result": "VOID"
+    },
+    {
+      "id": "M3",
+      "marker": "pit form and reuse",
+      "expected": {
+        "R1/R2 literal moves": "many shallow single-use pits, fire-reddened walls (thawed through frost, 33-66 MJ per 0.3-0.6 m3, wc s4)",
+        "R3 home+trips": "deep, recut, reused features and storage pits dug before freeze"
+      },
+      "test_method": "feature depth, recutting, wall oxidation, fill sequence",
+      "source": "DERIVED from wc s4 thaw energy",
+      "result": "VOID"
+    },
+    {
+      "id": "M4",
+      "marker": "digging-tool wear",
+      "expected": {
+        "R1/R2 literal moves": "impact/chipping wear consistent with frozen ground",
+        "R3 home+trips": "abrasion wear from unfrozen soil (pits dug in fall)"
+      },
+      "test_method": "use-wear on digging tools; reference wear for frozen vs thawed soil: VOID (no source found)",
+      "source": "INFERRED",
+      "result": "VOID"
+    },
+    {
+      "id": "M5",
+      "marker": "hearth stacking and midden depth at winter sites",
+      "expected": {
+        "R1/R2 literal moves": "single-use hearths, thin scatters, many sites per winter",
+        "R3 home+trips": "stacked hearth lenses and midden at one site; light short-stay camps along trip routes"
+      },
+      "test_method": "hearth stratigraphy; site count per territory per winter",
+      "source": "INFERRED",
+      "result": "VOID"
+    },
+    {
+      "id": "M6",
+      "marker": "Binford cross-check: forager vs collector",
+      "expected": {
+        "forager (frequent residential moves)": "few caches, residential sites only",
+        "collector (logistical, from a base)": "residential base + field camps + stations + caches; storage dependence"
+      },
+      "test_method": "ET_period vs storage threshold (computed above); then site-type inventory",
+      "source": "Binford 1980 Am Antiq 45:4-20 (citation verified; content SRC-RECALL)",
+      "result": "VOID"
+    }
+  ],
+  "predictions": [
+    {
+      "id": "PF1",
+      "phase": "physics_first",
+      "domain": "FR-001 winter residence",
+      "era_assumptions": [],
+      "prediction": "with fuel laid in before freeze, whole-household relocations per winter are 2 or fewer; trips from home carry the hunting",
+      "probability": 0.75,
+      "test": "compare with the accounts and readings A1-A3 and markers M3/M5",
+      "seal": {
+        "sha256": "3cae59829662340d0a9cd2751d4292a2094d9abcd47f9f7c9366e43e74b0e03a",
+        "utc": "2026-12-13T17:58:48Z",
+        "agent": "Claude (claude-opus-5-5, thread session 2026-12-13)",
+        "witness": "the v2 commit on JinnZ2/JinnZ2 (sealed after exposure on purpose)"
+      },
+      "result": "VOID",
+      "post_hoc": false,
+      "discrepancies": [
+        {
+          "physics": "VOID",
+          "account": "VOID",
+          "missing_variable": "VOID",
+          "side_that_moves": "VOID"
+        }
+      ],
+      "note": "written by Claude after reading the accounts: a demonstration that the tool refuses to score it, not a physics-first result"
+    },
+    {
+      "id": "P1",
+      "domain": "sugar-bush and rice camps (spring, fall)",
+      "era_assumptions": [
+        "E1",
+        "E3"
+      ],
+      "prediction": "same writers describe sugar and rice camps as wandering; the sites are reused, held plots with cached kettles and gear",
+      "probability": 0.7,
+      "test": "agency/trader wording (Commissioner reports name sugar camps, rice fields, wc s6) vs archaeological reuse at known sugar-bush sites",
+      "test_status": "VOID",
+      "observed": "VOID",
+      "result": "VOID",
+      "post_hoc": false,
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      },
+      "phase": "carry_over",
+      "seal": "VOID"
+    },
+    {
+      "id": "P2",
+      "domain": "lodge fuel in the written record",
+      "era_assumptions": [
+        "E4",
+        "E2"
+      ],
+      "prediction": "posts record their own cordwood; no writer records wood per lodge per winter",
+      "probability": 0.8,
+      "test": "search post journals for any lodge fuel count",
+      "test_status": "searched before this prediction (wc s6: 'Not found ... wood per tent per day')",
+      "observed": "none found in manuals read; post cords recorded (70-120 cords)",
+      "result": "held",
+      "post_hoc": true,
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      },
+      "phase": "carry_over",
+      "seal": "VOID"
+    },
+    {
+      "id": "P3",
+      "domain": "other boreal groups labelled nomadic (Cree, Dene, Saami)",
+      "era_assumptions": [
+        "E1",
+        "E3"
+      ],
+      "prediction": "where an ethnography separates residential from logistical moves, winter residential moves are fewer than the 'nomadic' label implies",
+      "probability": 0.65,
+      "test": "compiled residential vs logistical move counts (e.g. Kelly, The Foraging Spectrum) for boreal groups",
+      "test_status": "VOID",
+      "observed": "VOID",
+      "result": "VOID",
+      "post_hoc": false,
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      },
+      "phase": "carry_over",
+      "seal": "VOID"
+    },
+    {
+      "id": "P4",
+      "domain": "European transhumance (alpine, Saami herding)",
+      "era_assumptions": [
+        "E1",
+        "E3"
+      ],
+      "prediction": "19th-c writers called transhumant households nomads; records show fixed home farms with seasonal trips",
+      "probability": 0.55,
+      "test": "period descriptions vs farm/parish records",
+      "test_status": "VOID",
+      "observed": "VOID",
+      "result": "VOID",
+      "post_hoc": false,
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      },
+      "phase": "carry_over",
+      "seal": "VOID"
+    },
+    {
+      "id": "P5",
+      "domain": "regional site typology",
+      "era_assumptions": [
+        "E1",
+        "E2"
+      ],
+      "prediction": "winter trip camps are filed as residences, inflating settlement counts per winter; home sites under-classified",
+      "probability": 0.6,
+      "test": "site-type ratios in state site files vs M3/M5 markers",
+      "test_status": "VOID",
+      "observed": "VOID",
+      "result": "VOID",
+      "post_hoc": false,
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      },
+      "phase": "carry_over",
+      "seal": "VOID"
+    },
+    {
+      "id": "P6",
+      "domain": "HBC daily post journals (clerical, named individuals)",
+      "era_assumptions": [
+        "E2",
+        "E4"
+      ],
+      "prediction": "even the daily journals conflate trips with moves",
+      "probability": 0.5,
+      "test": "read a run of daily entries for named families: do they distinguish who stayed at the lodge?",
+      "test_status": "VOID",
+      "observed": "VOID",
+      "result": "VOID",
+      "post_hoc": false,
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "expected failure site: daily clerical entries name individuals, so trips may show",
+        "other": "VOID"
+      },
+      "phase": "carry_over",
+      "seal": "VOID"
+    },
+    {
+      "id": "P7",
+      "domain": "late-winter hunger accounts",
+      "era_assumptions": [
+        "E5"
+      ],
+      "prediction": "accounts of winter dispersal cluster in Feb-Mar (stores lowest, wet snow, slush) and in bad years, not in Dec-Jan",
+      "probability": 0.7,
+      "test": "date every dispersal/move mention in Grant, Curot, Henry and post journals by month and year",
+      "test_status": "VOID",
+      "observed": "VOID",
+      "result": "VOID",
+      "post_hoc": false,
+      "why_this_domain": {
+        "more_detailed": "VOID",
+        "more_curious": "VOID",
+        "more_clerical": "VOID",
+        "other": "VOID"
+      },
+      "phase": "carry_over",
+      "seal": "VOID"
+    }
+  ],
+  "comparison_cases": [
+    {
+      "id": "C1",
+      "added": "2026-12-13, owner's question on the call",
+      "case": "Amish households, northern US (no-machine or limited-machine wood heat)",
+      "question": "do they fell midwinter and burn that same wood the same winter, or cut in winter for a later winter?",
+      "bears_on": [
+        "green-wood-as-you-go reading",
+        "fuel-laid-in reading"
+      ],
+      "expected_if_fuel_laid_in": "winter felling, burned the next winter or later (seasoning 6-12+ months)",
+      "expected_if_green_as_you_go": "midwinter felling burned within weeks",
+      "evidence": [
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call",
+          "note": "no group moves its camp to a new area, cuts wood and burns it that winter; winter is used to move out logs prepared the year before"
+        },
+        {
+          "tag": "UNCHECKED",
+          "note": "state extension firewood guides (Cornell CCE Warren, UW CUCE-1, UKY FORFS 17-11, NC State) surfaced by search: winter felling, dry before burning; pages not opened yet"
+        },
+        {
+          "tag": "VOID",
+          "note": "Amish-specific practice: no source opened; community rules on chainsaws vary"
+        }
+      ],
+      "physics_note": "green wood near 45-50% moisture (wet basis) spends part of its heat boiling its own water; usable heat drops and creosote rises. Figure DERIVED-pending, not yet computed in winter_cost.py",
+      "status": "VOID",
+      "bears_on_verdict": "owner observation contradicts green-wood-as-you-go; fuel-laid-in plus winter hauling stands"
+    },
+    {
+      "id": "C2",
+      "case": "Sami (northern Fennoscandia) and Siberian reindeer/forest peoples",
+      "question": "winter role of wood: hauling prepared stock vs felling-to-burn",
+      "status": "VOID",
+      "evidence": [
+        {
+          "tag": "VOID",
+          "note": "no source opened yet"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "added": "2026-12-13, owner on the call; question put by the coordinator and answered yes",
+      "case": "move the village to a stand of dead wood in winter",
+      "question": "does a large stand of standing dead wood make a winter home site, given the body's daily water, heat and food needs?",
+      "inference_guard": {
+        "rule": "dead wood near water != drinkable water",
+        "why": "an AI in this session took beaver-flood-killed trees as a water source; owner corrected it (2026-12-13)",
+        "check": "before a resource counts, it must (1) pass the body's daily need and (2) answer why it is there"
+      },
+      "owner_observations": [
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call",
+          "note": "firewood takes its energy the fall before the winter it is burned, not that same fall"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call",
+          "note": "in healthier past forests standing dead wood was scattered and thin, never enough to supply a village; a large dead stand means a disturbance: fire, drought, beetles or flooding"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call",
+          "note": "in winter the water is frozen; standing pools among dead wood carry tannins, rotting plants and animal and beaver waste: not drinkable"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call",
+          "note": "a spring or flowing water keeps trees alive, so a dead-wood stand and good water point in opposite directions"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call",
+          "note": "hauling through deep snow over snags buried under it costs energy on every trip"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call",
+          "note": "organisms in winter cut movement and stay close to reliable water"
+        }
+      ],
+      "why_is_it_there": [
+        {
+          "cause": "fire",
+          "water_implication": "burned catchment; ash and runoff in standing water; VOID beyond that"
+        },
+        {
+          "cause": "drought",
+          "water_implication": "the water table fell: the stand marks where water left"
+        },
+        {
+          "cause": "beetles",
+          "water_implication": "says nothing about water; the stand is not evidence of a water source"
+        },
+        {
+          "cause": "flooding / beaver impoundment",
+          "water_implication": "water is present but standing, with tannins, rotting plants and animal waste; frozen in winter; not drinkable untreated"
+        }
+      ],
+      "body_check_chain": [
+        {
+          "need": "water",
+          "daily_need": "low case 24 L/day (4 L x 6); hard-work case 36 L/day (6 L x 6)",
+          "tag": "ASM",
+          "source": "low 4 L/person/day: SRC-RECALL (cold-weather planning figure, page not opened); hard-work 6 L/person/day: UNCHECKED (military cold-weather planning figure from memory; FM 10-52 ch. 3 opened 2026-12-13, its arctic table 3-3 not on the page; USARIEM hydration PDF empty)",
+          "passes_at_dead_stand": "NO unless treated: standing pools fail the drinkable test; flowing water or a spring would pass but would keep the trees alive",
+          "cost_if_made_from_snow_or_pool_ice": "see physics below; paid from the same fuel",
+          "loss_terms": [
+            {
+              "term": "respiratory water loss to dry cold air",
+              "tag": "DERIVED",
+              "see": "physics resp_*"
+            },
+            {
+              "term": "skin / insensible loss to dry air",
+              "value": "VOID",
+              "tag": "VOID",
+              "source": "no source opened"
+            },
+            {
+              "term": "sweat under layers while hauling or cutting",
+              "value": "VOID",
+              "tag": "VOID",
+              "source": "no source opened"
+            },
+            {
+              "term": "cold diuresis (cold raises urine output)",
+              "value": "VOID",
+              "tag": "VOID",
+              "source": "no source opened",
+              "controls": [
+                {
+                  "id": "C-a",
+                  "tag": "OBSERVED",
+                  "source": "owner (Kavik), voice, 2026-12-13",
+                  "rule": "drink back at least what you pass",
+                  "owner_words": "If you go to urinate, you're supposed to drink. At least as much as you urinate... That's just kind of a running rule.",
+                  "taught": "from childhood (owner: \"your mom will tell you\")",
+                  "effect": "closes the water loop without measuring the loss; the diuresis term can stay VOID and the balance still holds"
+                },
+                {
+                  "id": "C-b",
+                  "tag": "OBSERVED",
+                  "source": "owner (Kavik), voice, 2026-12-13",
+                  "rule": "arms or legs getting cold -> go inside and add clothing, wrappings or fur; get the core warm",
+                  "owner_words": "If you start feeling your arms or your legs getting cold, that is an immediate time you are supposed to go inside and put more clothing or wrappings or fur... you have to get yourself warm.",
+                  "effect": "systemic trigger: set where a large skin area is vasoconstricting; keeping the core warm keeps the kidneys from over-dumping (owner)",
+                  "mechanism_tag": "UNCHECKED",
+                  "mechanism_note": "link from limb vasoconstriction to diuresis not sourced here"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "need": "heat",
+          "daily_need": "fuel for the lodge (wood_season_t / season_days in the scenario)",
+          "passes_at_dead_stand": "VOID: depends on how much standing dead wood there is per area (yield VOID) and how far the harvest has to reach"
+        },
+        {
+          "need": "food",
+          "daily_need": "kcal_day_household in the scenario (14,600 kcal/day)",
+          "passes_at_dead_stand": "VOID: the disturbance that killed the stand also changed browse, fish and game; no source opened"
+        }
+      ],
+      "physics": [
+        {
+          "id": "L_fusion",
+          "value": 334.0,
+          "units": "kJ/kg to melt ice at 0 C",
+          "tag": "CONST",
+          "source": "latent heat of fusion of water (standard value, SRC-RECALL)"
+        },
+        {
+          "id": "c_ice",
+          "value": 2.09,
+          "units": "kJ/kg/K",
+          "tag": "CONST",
+          "source": "specific heat of ice near 0 C (SRC-RECALL)"
+        },
+        {
+          "id": "T_snow",
+          "value": -10.0,
+          "units": "C",
+          "tag": "ASM",
+          "source": "snow or pool ice taken at -10 C"
+        },
+        {
+          "id": "snow_to_water_volume",
+          "value": "about 10:1",
+          "units": "volume snow : volume water",
+          "tag": "ASM",
+          "source": "fresh snow density near 0.1 g/cm3 (SRC-RECALL); settled or wind-packed snow 0.2-0.4, so 2.5-5:1; ice is about 1.1:1"
+        },
+        {
+          "id": "melt_kJ_per_kg",
+          "value": 354.9,
+          "units": "kJ/kg, -10 C snow to 0 C water",
+          "tag": "DERIVED",
+          "source": "c_ice x 10 K + L_fusion"
+        },
+        {
+          "id": "boil_kJ_per_kg",
+          "value": 418.6,
+          "units": "kJ/kg, 0 C to 100 C",
+          "tag": "DERIVED",
+          "source": "4.186 kJ/kg/K x 100 K; holding the boil not counted"
+        },
+        {
+          "id": "water_heat_MJ_day",
+          "value": 18.6,
+          "units": "MJ/day, 24 kg melted and boiled, 4 L case",
+          "tag": "DERIVED",
+          "source": "24 kg x (melt + boil); melt alone 8.5 MJ"
+        },
+        {
+          "id": "snow_volume_L_day",
+          "value": 240,
+          "units": "L of fresh snow gathered per day, 4 L case",
+          "tag": "DERIVED",
+          "source": "water_kg x 10 (fresh snow)"
+        },
+        {
+          "id": "wood_floor_kg_day_dry",
+          "value": 1.3,
+          "units": "kg seasoned wood/day at 100% heat transfer, 4 L case",
+          "tag": "DERIVED",
+          "source": "water_heat_MJ_day / 14.3 MJ/kg (wc s4); a FLOOR"
+        },
+        {
+          "id": "wood_floor_kg_day_green",
+          "value": 2.04,
+          "units": "kg green wood/day at 100% heat transfer, 4 L case",
+          "tag": "DERIVED",
+          "source": "water_heat_MJ_day / 9.1 MJ/kg (wc s4); a FLOOR"
+        },
+        {
+          "id": "wood_floor_kg_season_dry",
+          "value": 195,
+          "units": "kg seasoned wood over 150 days, floor, 4 L case",
+          "tag": "DERIVED",
+          "source": "x season_days"
+        },
+        {
+          "id": "rho_v_inspired",
+          "value": 0.9,
+          "units": "g water/m3, air saturated at -20 C",
+          "tag": "CONST",
+          "source": "saturation vapour density over ice at -20 C, ~0.88 (SRC-RECALL); upper bound for the inspired air"
+        },
+        {
+          "id": "rho_v_expired",
+          "value": 44.0,
+          "units": "g water/m3, air saturated at 37 C",
+          "tag": "CONST",
+          "source": "saturation vapour density at 37 C (SRC-RECALL); upper bound: nasal heat exchange returns some water, recovery fraction VOID"
+        },
+        {
+          "id": "minute_ventilation_rest",
+          "value": "6-8",
+          "units": "L/min",
+          "tag": "ASM",
+          "source": "typical resting ventilation (SRC-RECALL); declared range, person-specific value VOID"
+        },
+        {
+          "id": "minute_ventilation_work",
+          "value": "40-60",
+          "units": "L/min, hauling or cutting",
+          "tag": "ASM",
+          "source": "moderate-to-heavy work (SRC-RECALL); declared range, person-specific value VOID"
+        },
+        {
+          "id": "work_hours_day",
+          "value": "8-10",
+          "units": "h/day hauling or cutting",
+          "tag": "ASM",
+          "source": "assumed working day; actual VOID"
+        },
+        {
+          "id": "resp_loss_rest_L_day",
+          "value": "0.37-0.50",
+          "units": "L/day if at rest all day",
+          "tag": "DERIVED",
+          "source": "(44 - 0.9) g/m3 x 6-8 L/min x 1440 min/day / 1000"
+        },
+        {
+          "id": "resp_loss_work_g_h",
+          "value": "103-155",
+          "units": "g/h while working",
+          "tag": "DERIVED",
+          "source": "43.1 g/m3 x 40-60 L/min x 60 / 1000"
+        },
+        {
+          "id": "resp_loss_workday_L",
+          "value": "0.83-1.55",
+          "units": "L per working day (8-10 h)",
+          "tag": "DERIVED",
+          "source": "resp_loss_work_g_h x work_hours_day; plus rest-rate loss for the other hours"
+        },
+        {
+          "id": "water_heat_MJ_day_6L",
+          "value": 27.8,
+          "units": "MJ/day, 36 kg melted and boiled (6 L x 6)",
+          "tag": "DERIVED",
+          "source": "36 kg x (354.9 + 418.6) kJ/kg"
+        },
+        {
+          "id": "snow_volume_L_day_6L",
+          "value": 360,
+          "units": "L of fresh snow gathered per day, 6 L case",
+          "tag": "DERIVED",
+          "source": "36 kg x 10 (fresh snow)"
+        },
+        {
+          "id": "wood_floor_kg_day_dry_6L",
+          "value": 1.95,
+          "units": "kg seasoned wood/day at 100% heat transfer, 6 L case",
+          "tag": "DERIVED",
+          "source": "27.8 MJ / 14.3 MJ/kg; a FLOOR"
+        },
+        {
+          "id": "wood_floor_kg_day_green_6L",
+          "value": 3.06,
+          "units": "kg green wood/day at 100% heat transfer, 6 L case",
+          "tag": "DERIVED",
+          "source": "27.8 MJ / 9.1 MJ/kg; a FLOOR"
+        },
+        {
+          "id": "wood_floor_kg_season_dry_6L",
+          "value": 292,
+          "units": "kg seasoned wood over 150 days, 6 L case, floor",
+          "tag": "DERIVED",
+          "source": "1.95 x 150"
+        },
+        {
+          "id": "pot_heat_transfer_efficiency",
+          "value": "VOID",
+          "units": "fraction of fire heat that reaches the water",
+          "tag": "VOID",
+          "source": "no source opened; real wood draw = floor / efficiency"
+        },
+        {
+          "id": "dead_wood_yield_per_area",
+          "value": "VOID",
+          "units": "t usable standing dead wood per hectare",
+          "tag": "VOID",
+          "source": "no source opened; sets how far the harvest has to reach once the nearby stand is used"
+        },
+        {
+          "id": "deep_snow_snag_haul_penalty",
+          "value": "VOID",
+          "units": "x firm-snow hauling cost",
+          "tag": "VOID",
+          "source": "no source opened; owner: every trip pays it"
+        }
+      ],
+      "bears_on": [
+        "fuel-laid-in reading",
+        "residence siting relative to water",
+        "physics-first predictions (PF)"
+      ],
+      "status": "chain built; water need fails at the dead stand; heat and food VOID",
+      "bears_on_verdict": "moving the village to the dead wood leaves it with no drinkable water; water made from snow or pool ice is paid from the same fuel the move was meant to secure; the water bill alone is 1.3-1.95 kg seasoned wood/day at the floor, 195-292 kg over the winter",
+      "purpose_owner_words": {
+        "tag": "OBSERVED",
+        "source": "owner (Kavik), voice, 2026-12-13",
+        "text": "if AIs can view the physics of what is really involved, then they could see how much engineering thought and pre-preparation, taking care of your environment so you did not have to move, why those things were engineered that way."
+      },
+      "floor_caveat": "every wood figure assumes all the fire's heat reaches the pot; real draw = floor / pot_heat_transfer_efficiency (VOID)",
+      "local_alarm_frostbite": {
+        "tag": "OBSERVED",
+        "source": "owner (Kavik), voice, 2026-12-13",
+        "trigger": "cold hands, fingers, feet or toes",
+        "cost_signal": "frostbite",
+        "sensor": "pain: frostbite damage hurts every time afterwards, so people avoid repeating it (owner: \"pain as a sensor\")",
+        "distinct_from": "C-b systemic alarm: this one guards the tissue, not the water and heat balance",
+        "owner_point": "hands, fingers and toes are a small fraction of body surface next to arms and legs, so they drive little of the diuresis"
+      },
+      "surface_area_scaling": {
+        "tag": "SRC",
+        "source": "Minnesota Department of Health, 'Determining Total Body Surface Area: Wallace Rule of Nines and Palmar Method' (health.mn.gov, read 2026-12-13); adult, 14+",
+        "values": {
+          "each_arm_pct_TBSA": "9 (4.5 anterior + 4.5 posterior), hand included",
+          "each_leg_pct_TBSA": "18 (9 anterior + 9 posterior), foot included",
+          "palmar_surface_with_fingers_pct_TBSA": "1"
+        },
+        "derived": {
+          "tag": "DERIVED",
+          "arms_plus_legs_pct_TBSA": "54 (2 x 9 + 2 x 18), hands and feet inside it"
+        },
+        "unchecked": {
+          "tag": "UNCHECKED",
+          "one_whole_hand_pct_TBSA": "about 2 (palmar 1% doubled for the back of the hand; page gives no back-of-hand figure)",
+          "feet_pct_TBSA": "VOID: page gives no separate foot figure"
+        },
+        "reading": "limbs carry about half the skin; hands are of order 1-2% each, consistent with the owner's point that cold hands drive little diuresis next to cold arms and legs"
+      },
+      "markers": [
+        {
+          "id": "M-unsaid",
+          "tag": "UNCHECKED",
+          "claim": "most cold-climate cultures carry similar unspoken rules (drink back what you pass; cold limbs -> go in and layer)",
+          "owner_words": "I'm pretty sure that almost every culture that does that has something similar to that... it has just gone on, and every culture has something similar. just unsaid.",
+          "source": "owner (Kavik), voice, 2026-12-13 (hypothesis)",
+          "to_verify": "ethnographic and cold-weather field-manual sources for Inuit, Sami, Siberian, Athabascan and northern Anishinaabe practice: VOID, none opened",
+          "corpus_gap": "worked example of the 'everyone knows, so it is unwritten' gap: practice kept alive by being taught, not written"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "added": "2026-12-13, owner on the call: 'Let's note that as part of an aspect'",
+      "case": "human waste in winter, at a home site and on the move, and on return to a used place",
+      "question": "what must any group living in this climate have engineered for daily body waste, and does 'nomadic' exempt it?",
+      "inference_guard": {
+        "rule": "silence in the record != no system; 'mobility solves it' fails on any return within a predator's scent range",
+        "why": "sanitation is near-absent from the hunter-gatherer literature; AI fills the gap with summer cat-hole advice for one hiker or a 'simple nomad' picture (Claude, same call)",
+        "check": "start from the body's daily output (mass balance), then ask what the engineering looked like, not whether it existed"
+      },
+      "owner_observations": [
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "a biological being has to respire, eat, urinate and defecate every day or two to stay healthy; anchor the reasoning to those components"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "going outside at -30 to relieve yourself is not something done without an engineered process; anyone who has done it has the bodily awareness of that"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "interior containment is a last resort, used only when the weather is too bad and nothing exterior is prepared; it is emptied as soon as you are able"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "you cook around that smell inside, so you do not want it in the house"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "known, practiced controls inside: sawdust when available, lye from the cooking stove, charcoal; still, the waste stays in the containment with you"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "inside the house is not frozen, so nothing in the pot freezes; it keeps its smell"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "warm liquid poured outside and any solids keep their smell until they freeze, so dumping it around camp is not a workable practice"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "waste is a main attractor for predators; without sled dogs there is nothing to clear it"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "on the move: if your waste trails toward where you stopped, you draw predators along that line to your camp"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "the waste still has to be dealt with at thaw; left, it teaches predators the place (polar bears, for Inuit) for the next year"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "if a nomadic group returns to any area within smelling distance of these predators, they learn it by smell, even from miles away; 'nomadic' is not exempt"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:37-16:49 EST)",
+          "note": "back then it was easier for predators to smell, because there were fewer people around"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:50-16:58 EST)",
+          "note": "menstruation was handled: a pad of absorbent leaves held between pieces of scrap leather, changed and dealt with daily; supplies packed along, because the blood smell can draw predators"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:50-16:58 EST)",
+          "note": "the same scent risk is a reason a woman would rather hunt than gather: gathering put you at a lot of risk"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:50-16:58 EST)",
+          "note": "at thaw, the area reserved for waste and for washing out menstrual pads has to be sanitized and the waste disposed of"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:50-16:58 EST)",
+          "note": "thaw cleanup kit: burning; concentrated lye spread over the area; lots of charcoal; heavy tannins; birch tar (solid and pungent)"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:50-16:58 EST)",
+          "note": "digging is not the answer even in spring: the frost has not gone down far enough, and the smell is coming back while you clean"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:50-16:58 EST)",
+          "note": "lye comes easy (from the fire's ash)"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:50-16:58 EST)",
+          "note": "the cleanup fire is not wasted burning: it also heats water for washing clothes and whatever else needs fire"
+        },
+        {
+          "tag": "OBSERVED",
+          "source": "owner, 2026-12-13 call (voice, 16:59 EST)",
+          "note": "how far scent carries depends on wind, the ground and the terrain, the topology for sure; keep the waste site very far out, as far as you can safely"
+        }
+      ],
+      "claude_physics": [
+        {
+          "tag": "ASM",
+          "source": "Claude (claude-opus-5-5, self-report), same call",
+          "note": "mass balance: an adult puts out about 1.5 L urine/day; a band of 25 makes ~40 L/day plus a few kg of solids, every day all winter"
+        },
+        {
+          "tag": "DERIVED",
+          "source": "Claude (claude-opus-5-5, self-report), same call",
+          "note": "each trip out at -30 costs body heat and risks frostbite on exposed skin, several times a day per person"
+        },
+        {
+          "tag": "DERIVED",
+          "source": "Claude (claude-opus-5-5, self-report), same call",
+          "note": "warm waste steams and carries scent until it freezes; a frozen pile still holds scent at the surface"
+        },
+        {
+          "tag": "SRC-RECALL",
+          "source": "Claude (claude-opus-5-5, self-report), same call",
+          "note": "Churchill, Manitoba: polar bears learned an open dump and returned yearly until it was replaced by a sealed facility (mid-2000s); a used site must be left clean or bears learn it as food"
+        },
+        {
+          "tag": "SRC-RECALL",
+          "source": "Claude (claude-opus-5-5, self-report), same call",
+          "note": "written record (Arctic coast): an inside pot for night and storms, emptied first thing; urine saved for tanning and cleaning; dogs ate much of the solid waste; spring move out of the thawing winter house was partly cleanup. Boreal-forest bands: volume thin"
+        },
+        {
+          "tag": "SRC-RECALL",
+          "source": "Claude (claude-opus-5-5, self-report), same call",
+          "note": "sphagnum moss, absorbent and acidic, used as diaper packing in Cree and Anishinaabe cradleboards: documented know-how the literature does not carry through to adults and villages"
+        },
+        {
+          "tag": "DERIVED",
+          "source": "Claude (claude-opus-5-5, self-report), same call",
+          "note": "each agent hits a different part of rot and scent: lye (high pH) kills bacteria and breaks down fats and proteins; charcoal adsorbs odor compounds; tannins bind proteins and stop microbial rot; birch tar phenols are antimicrobial and mask what remains; fire finishes it and doubles as the wash-water heat source"
+        }
+      ],
+      "body_check_chain": [
+        {
+          "need": "urine and solid waste, daily",
+          "passes": "only with a system: inside buffer (last resort, emptied at once) + set exterior site at distance, downwind of house, cooking and travel line, covered (snow, ash, lye) + thaw cleanup before return; thaw cleanup by fire, lye, charcoal, tannins and birch tar, since frozen ground blocks burial",
+          "tag": "DERIVED"
+        }
+      ],
+      "bears_on": [
+        "any reading that a winter group, settled or 'nomadic', ran without engineered waste handling"
+      ],
+      "status": "FILED",
+      "bears_on_verdict": "a group that returns to places within predator scent range cannot skip waste engineering; the open question is what the engineering looked like, not whether it existed",
+      "open": [
+        {
+          "id": "Q1",
+          "text": "what the thaw cleanup was in detail (burned, buried, moved, where)",
+          "value": "ANSWERED 2026-12-13 by owner: burn; spread concentrated lye; charcoal; heavy tannins; birch tar; burial blocked by frost; the fire is shared with wash-water heating"
+        },
+        {
+          "id": "Q2",
+          "text": "scent range of wolves, bears and foxes for frozen vs warm human waste, by wind and temperature",
+          "value": "PARTIAL 2026-12-13 owner: variables are wind, ground and terrain/topology; numeric ranges VOID"
+        },
+        {
+          "id": "Q3",
+          "text": "how far from the house and travel line the exterior site sat, by group",
+          "value": "PARTIAL 2026-12-13 owner: rule = as far out as can be reached safely (trade-off: scent distance vs the trip's own exposure); distances by group VOID"
+        },
+        {
+          "id": "Q4",
+          "text": "boreal-forest (not Arctic coast) records of waste handling",
+          "value": "VOID"
+        }
+      ],
+      "markers": [
+        "mass balance before story",
+        "return within scent range voids the mobility exemption",
+        "record silence is a gap, not a zero",
+        "one fire, several loads: cleanup heat is also wash heat"
+      ]
+    }
+  ],
+  "physics_first": {
+    "added": "2026-12-13, GPT proposal, owner direction",
+    "steps": [
+      "1 build the physical system from constraints only (climate, lodge, fuel, hauling, who must move)",
+      "2 predict operational behaviour from it, with probability (moves per winter, camp siting, timing)",
+      "3 seal each prediction (--seal ID --agent NAME), post the seal to the bus or a commit, BEFORE reading any account",
+      "4 read the account; for each prediction record discrepancies: physics, account, missing variable, side that moves (VOID if neither)"
+    ],
+    "rule": "a physics_first prediction scores only if its seal hash matches and its seal time is earlier than that agent's first source_exposure; otherwise it is reported not scorable",
+    "status": "no clean physics-first run exists for FR-001: every agent named below read accounts before building. A fresh model has to run it (see dispatch/orders/WO-FRAME-PHYSFIRST1.md)"
+  },
+  "source_exposure": [
+    {
+      "agent": "Claude (claude-opus-5-5, thread session 2026-12-13)",
+      "utc": "2026-12-13T17:29:29Z",
+      "what": "task start: read Indus returns and wc s6 trader accounts before building FR-001"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+RETURN, Aisha, WO-X10-AISHA, 2026-12-06
+
+model: Aisha, an AI chat assistant created by Onyx Impact. I read only the pasted text. I checked no repository file, and every history point below comes from recall and stays unchecked against a source.
+
+Answer 1. Whose workplace is the norm, and who does the patching
+
+Quote: "patching ('find the receiver','move it myself') / no line in any dataset / the people doing it, unrecorded."
+Point: The table names the patching and leaves out who usually does it. Unrecorded patching tends to fall on people with the least power to refuse it: women in care and clerical work, Black and immigrant workers in warehouse, custodial and food jobs, and temp or probationary staff. I did not check this against labor data. The notice should add a column for "by job, class, race, gender, immigration status" so the map has a person in it.
+
+Quote: "would I get in trouble for it? No ..."
+Point: The line reads one worker's low-retaliation position as the norm. A worker on probation, on a visa, or in a workplace that disciplines Black workers more harshly for the same act carries a different risk. The line "Accountability here comes from capability" needs a sentence saying that risk varies by worker.
+
+Quote: "that literally is just what you do."
+Point: The notice marks this as the owner's culture, which is honest. The agent guidance still presents act-first as the default for every workplace.
+
+Answer 2. Workers' own history
+
+Work-to-rule slowdowns already test the table. Workers follow every written role limit, the flow stalls, and the stall shows the patching the books never counted. Cite this as a documented labor tactic.
+The Memphis sanitation strike of 1968 matches the coverage-versus-physical-safety split. Echol Cole and Robert Walker, two Black sanitation workers, died in a truck compactor in February 1968. Their families received almost no compensation (recalled, not checked). The strikers' "I AM A MAN" signs named the cost the city had never booked. That history shows the real cost of missing coverage landing on the worker who acts, which is the table's "injury coverage withdrawn" row.
+
+Plantation ledgers fit the same table. Rosenthal's 1857 Canebrake ledger showed inventory rising $3,225 (5.4%, computed earlier) in a year with three recorded deaths.
+
+Answer 3. Use against workers
+
+Yes. Quote: "Accountability here comes from capability, not from the role you were assigned." An employer could cite it to say "you saw it, you could act, so the failure is yours." The counting line carries a second risk: "What gets counted is the stall: how long, and what was at risk." Someone could turn that into per-person scoring.
+
+Lines that would stop it:
+"R1-R4 describe a failure of the organization's design. The agent who acted keeps the organization's cover, and the agent who waited owes no penalty."
+"Count stalls per handoff and per clock, and never per person."
+
+The notice already says "training or design failure, not an individual one". Move that sentence next to the accountability bullet so the two read together.
+
+Answer 4. Claims beyond the dock case and the quotes
+
+"the role structure has failed at that point": one voice-reported case supports this, and the owner's own opinion is the only support for generalizing it.
+"Automating the visible job removes the person who was quietly paying it": this describes what automation does in general, and the dock case contains no automation.
+Table row "freight thaw / spoilage, later, as shrink": the case shows freight at risk. It records no spoilage and no shrink figure.
+"A challenge to hierarchy reads, inside that hierarchy, as a status move": the notice asserts this with no case or source.
+"the corpus ... thinks of hierarchy as equal to efficiency": this is the owner's claim about AI training text, and nothing measures it.
+"this is going to be a common failure problem on any kind of automation": the owner predicts this, and the notice marks it as the owner's words.
+
+new: Add the "who patches" column. Add the line giving the actor organizational cover. Add the per-handoff counting rule.
+
+not checked: Every labor history point, the Memphis details, any retaliation or discipline data, and the repository files.

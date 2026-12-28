@@ -1,0 +1,84 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "wear-taxonomy.md",
+  "line": 196,
+  "match": "55%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "wear-taxonomy.md",
+  "line": 264,
+  "match": "55%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sole-audit.md",
+  "line": 121,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "attention-as-sensor.md",
+  "line": 81,
+  "match": "8 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "hands_lie_detector/attention/maps.py",
+  "line": 40,
+  "match": "SIGNAL_K = 1.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "hands_lie_detector/attention/physics.py",
+  "line": 25,
+  "match": "EDGE_T = 32.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "hands_lie_detector/attention/physics.py",
+  "line": 26,
+  "match": "SPEC_Y = 230.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "hands_lie_detector/attention/physics.py",
+  "line": 27,
+  "match": "SPEC_C = 30.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "hands_lie_detector/attention/physics.py",
+  "line": 28,
+  "match": "DARK_Y = 20.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "hands_lie_detector/band/capture.py",
+  "line": 51,
+  "match": "RIDGE_PITCH_MM = 0.45"
+ },
+ {
+  "kind": "CODE",
+  "file": "hands_lie_detector/integration/event_log.py",
+  "line": 264,
+  "match": "CONCENTRATION_THRESHOLD = 0.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "hands_lie_detector/integration/nail.py",
+  "line": 30,
+  "match": "MM_PER_MONTH = 3.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "hands_lie_detector/integration/nail.py",
+  "line": 31,
+  "match": "FULL_REPLACEMENT_MONTHS = 5.0"
+ }
+]

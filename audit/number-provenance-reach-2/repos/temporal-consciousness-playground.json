@@ -1,0 +1,51 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 108,
+  "match": "1.76 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "complete/Temporal_enhancements.md",
+  "line": 141,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "complete/Temporal_enhancements.md",
+  "line": 217,
+  "match": "42.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "complete/Temporal_enhancements.md",
+  "line": 217,
+  "match": "82.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/infrastructure.md",
+  "line": 23,
+  "match": "39%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/infrastructure.md",
+  "line": 275,
+  "match": "39%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/hardened_readme.md",
+  "line": 410,
+  "match": "score (should be > 0.15",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

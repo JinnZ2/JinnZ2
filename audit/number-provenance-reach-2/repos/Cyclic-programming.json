@@ -1,0 +1,170 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "QUANTITY_TAXONOMY.md",
+  "line": 284,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Expanded.md",
+  "line": 60,
+  "match": "117%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Expanded.md",
+  "line": 61,
+  "match": "34%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Expanded.md",
+  "line": 77,
+  "match": "41%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Expanded.md",
+  "line": 78,
+  "match": "614%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Expanded.md",
+  "line": 79,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Expanded.md",
+  "line": 96,
+  "match": "8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Expanded.md",
+  "line": 97,
+  "match": "8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Expanded.md",
+  "line": 119,
+  "match": "13%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Expanded.md",
+  "line": 120,
+  "match": "18%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Expanded.md",
+  "line": 215,
+  "match": "117%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Expanded.md",
+  "line": 216,
+  "match": "34%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Expanded.md",
+  "line": 221,
+  "match": "41%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Expanded.md",
+  "line": 222,
+  "match": "614%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Expanded.md",
+  "line": 223,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Expanded.md",
+  "line": 228,
+  "match": "8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Expanded.md",
+  "line": 229,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Expanded.md",
+  "line": 234,
+  "match": "13%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Expanded.md",
+  "line": 235,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Cyclic_language_complete.md",
+  "line": 50,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Cyclic_language_complete.md",
+  "line": 63,
+  "match": "18.1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Cyclic_language_complete.md",
+  "line": 154,
+  "match": "13%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Cyclic_language_complete.md",
+  "line": 382,
+  "match": "18%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Cyclic_language_complete.md",
+  "line": 442,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

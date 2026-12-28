@@ -1,0 +1,27 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "docs/FALSIFICATION_LOG.md",
+  "line": 118,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "cases.py",
+  "line": 38,
+  "match": "RATE_HZ = 50.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "test/singularfunnelpitchfork.py",
+  "line": 30,
+  "match": "MU_SADDLE = 1.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "tools/two_body_source.py",
+  "line": 477,
+  "match": "PERIOD_SAMPLES = 40.0"
+ }
+]

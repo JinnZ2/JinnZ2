@@ -1,0 +1,8 @@
+[
+ {
+  "kind": "CODE",
+  "file": "differential_frame/validators.py",
+  "line": 29,
+  "match": "LIGHT_TOKEN_WEIGHT = 0.25"
+ }
+]

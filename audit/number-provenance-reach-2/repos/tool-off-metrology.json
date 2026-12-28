@@ -1,0 +1,44 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "unnamed-instruments.md",
+  "line": 470,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "unnamed-instruments.md",
+  "line": 474,
+  "match": "63%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "unnamed-instruments.md",
+  "line": 474,
+  "match": "34%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments.md",
+  "line": 445,
+  "match": "4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments.md",
+  "line": 445,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "experiments.md",
+  "line": 741,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

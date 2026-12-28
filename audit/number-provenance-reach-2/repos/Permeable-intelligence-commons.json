@@ -1,0 +1,73 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "Executive-summary.md",
+  "line": 574,
+  "match": "Score: 0.92",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "epistemological-matrix/README.md",
+  "line": 335,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "epistemological-matrix/README.md",
+  "line": 336,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "epistemological-matrix/README.md",
+  "line": 337,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "epistemological-matrix/README.md",
+  "line": 338,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "resonance_engine.py",
+  "line": 13,
+  "match": "ENTROPY_THRESHOLD = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "resonance_engine.py",
+  "line": 15,
+  "match": "NOISE_NORMALIZATION_DIVISOR = 10.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "epistemological-matrix/nutrient_cycling.py",
+  "line": 253,
+  "match": "K2O_TO_K_FACTOR = 0.83"
+ },
+ {
+  "kind": "CODE",
+  "file": "epistemological-matrix/matrix_engine.py",
+  "line": 34,
+  "match": "METAPHOR_ENTROPY_WEIGHT = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "epistemological-matrix/matrix_engine.py",
+  "line": 37,
+  "match": "SIGNAL_CLARITY_THRESHOLD = 0.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "epistemological-matrix/matrix_engine.py",
+  "line": 45,
+  "match": "SATURATION_STEEPNESS = 6.0"
+ }
+]

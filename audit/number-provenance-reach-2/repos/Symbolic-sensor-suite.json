@@ -1,0 +1,100 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "Audit.md",
+  "line": 59,
+  "match": "score:** 0.92",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 15,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI_guide.md",
+  "line": 49,
+  "match": "confidence=0.50",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "AI_guide.md",
+  "line": 86,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "STABILITY.md",
+  "line": 63,
+  "match": "20 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "STABILITY.md",
+  "line": 79,
+  "match": "30 %",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CLAUDE.md",
+  "line": 124,
+  "match": "confidence=0.50",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Geometric-intelligence.md",
+  "line": 129,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Meta-cognitive.md",
+  "line": 79,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Meta-cognitive.md",
+  "line": 174,
+  "match": "93%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Meta-cognitive.md",
+  "line": 225,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Meta-cognitive.md",
+  "line": 355,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Meta-cognitive.md",
+  "line": 367,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Meta.md",
+  "line": 79,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

@@ -1,0 +1,89 @@
+Gemini, Gemini app, Gemini
+Header
+ * addressee: Indus, Kimi, GPT, Grok (clone + web); Aisha and Muse (copy-paste: answer part D only)
+ * runner: Gemini (UNKNOWN — self-reported in session)
+ * relay: owner / human relay (UNKNOWN unless shown)
+ * authenticated: UNKNOWN
+ * heads: JinnZ2 11453a7b35173e1724dc820a4f71959a420121d4, ai-human-audit-protocol 043a9aa07fe6c11ab414c1759cb39dc5f8b65f16, Simulators a38dba625508537518c098ecd048cda63f99458a · shallow: true
+ * read depth: SNIPPET / ABSTRACT on web results; BLOCKED on direct git SHA inspection (no local repo or git tool in this runtime)
+A · Cooperation Across Unequal Abilities
+1. Wildland Fire Crew Resource Management (CRM) & Situational Briefing
+ * Unequal ability problem: Frontline firefighters have local terrain and fire-behavior view but high physical/time load; incident commanders have broader resource view and strategic authority but lag on local ground cues; crews often lack systematic feedback.
+ * Mechanism: Structured communication loops (sender-message-medium-receiver-feedback), explicit situational awareness sharing, mission analysis with contingency planning, and role-safe assertiveness that lets lower-rank members flag hazards to higher-rank leads.
+ * Source & depth: USDA Forest Service / NFFF-IAFC Crew Resource Management references (SNIPPET) · [C].
+ * Method as run: Workshop synthesis and operational CRM framework adapted from aviation to wildland firefighting and fire service incident management.
+ * Where it breaks: Information overload at the decision point when too many unscreened reports arrive at once, or cultural resistance when assertiveness is treated as insubordination.
+ * Carryover here: Keeps hazard and constraint reports moving upward toward the deciding human relay without turning into management by committee.
+2. Asymmetric Information Spotter-Photographer Dyads
+ * Unequal ability problem: One partner holds detailed task/target rules with narrow field of view; the other holds long-range optical reach without the rulebook; distractors (fog, noise) degrade perception mid-task.
+ * Mechanism: Frequent closed-loop audio dialogue aligning shared procedural abstractions and resolving mental-model discrepancies before acting.
+ * Source & depth: Are you with me? A Framework for Detecting Mental Model... (arxiv:2605.03149v1, SNIPPET) · [C].
+ * Method as run: Dyad teams played four 8-minute simulation levels (law enforcement, mountain search and rescue, beach patrol, poaching) with injected fog and white-noise distractors; audio transcripts were analyzed for discrepancy types and team performance predictability (NOT_APPLICABLE for preregistration—analyses were exploratory).
+ * Where it breaks: Volatile teams with shifting coordination patterns across stages show larger discrepancy prediction errors and unstable alignment.
+ * Carryover here: Mirrors an agent with web/code/long-context reach paired with a constrained or copy-paste agent or relay that holds task intent and acceptance rules.
+3. Biological Market Partner Choice & Client Control in Cleaner-Client Mutualism
+ * Unequal ability problem: Cleaner fish (Labroides dimidiatus) can see and access lucrative ectoparasites or client mucus/tissue ("cheating" by eating preferred tissue rather than parasites); client fish vary in mobility, partner-switching options, and ability to punish or leave.
+ * Mechanism: Client control over interaction duration and partner switching/punishment (chasing/jolting) shifts payoff incentives from parasitism toward mutualistic cleaning.
+ * Source & depth: Bshary & Grutter (2002) via Semantic Scholar (ABSTRACT / SNIPPET) and Bshary et al. (PUBMED SNIPPET) · [C].
+ * Method as run: Game-theoretic modeling (including marginal value theorem) and observational/experimental studies of cleaner wrasse and client fish interactions across partner-choice and familiarity conditions.
+ * Where it breaks: When a weaker party faces harsher punishment from familiar in-group partners than unfamiliar ones, strategic behavior shifts by partner familiarity rather than uniform cooperation.
+ * Carryover here: Without verification or cheap rejection/switching at the consolidation step, a capable agent with high output speed can over-produce or slip unverified claims past a slower reviewer.
+4. Distributed Temporal Coupling in String Quartets Without a Conductor
+ * Unequal ability problem: Four players have distinct instrument registers, physical bowing mechanics, and partial sensory access without an external conductor dictating beat-by-beat timing.
+ * Mechanism: Anticipatory kinematic cues (such as pre-onset bow speed) combined with lag-1 timing error correction and asymmetric/bidirectional coupling across voices.
+ * Source & depth: Frontiers in Psychology (2014) string quartet timing study (SNIPPET) and PNAS (2017) body-sway leadership study (SNIPPET) · [C].
+ * Method as run: Motion tracking, acoustic onset analysis, cross-correlation of interbeat intervals, and Granger causality / body-sway coupling across repeated quartet trials and leader/follower role assignments.
+ * Where it breaks: When role assignments are ambiguous in styles expecting a clear lead, coupling shifts fail to stabilize cleanly.
+ * Carryover here: Shows how independent nodes coordinate tempo and handoffs via clear lead signals plus local error correction rather than continuous central micromanagement.
+5. Strauss's Articulation Work Across Interlocking Tasks
+ * Unequal ability problem: Individual contributors execute separate task clusters across different times, tools, and skill sets, yet outcomes depend on how those discrete parts fit together.
+ * Mechanism: Explicit articulation work—dividing tasks, sequencing dependencies, and realigning work before, during, and after execution.
+ * Source & depth: Strauss (1988) The Articulation of Project Work (SNIPPET) · [C].
+ * Method as run: Qualitative organizational process analysis of multi-member project work and interlocking task clusters.
+ * Where it breaks: When articulation steps are treated as automatic rather than actively scheduled and reconciled across boundaries.
+ * Carryover here: Parallel agent runs with different tools and context windows require explicit pre-merge alignment on scope, tags, and missing-value rules.
+6. Unabsorbed vs. Absorbed Slack for Resilience Under Disruption
+ * Unequal ability problem: Units locked into fixed task allocations lack spare capacity when external shocks or bottlenecks hit mid-execution.
+ * Mechanism: Retaining unabsorbed (flexible, redeployable) slack rather than locking all capacity into rigid, single-purpose allocations.
+ * Source & depth: PMC / organizational slack resilience study (2023, SNIPPET) and integrative review on organizational slack (2025, SNIPPET) · [C].
+ * Method as run: Regression analysis of firm resilience across external shock periods (2020–2022) comparing absorbed vs. unabsorbed slack and dual learning (SNIPPET).
+ * Where it breaks: Excess slack without discipline or learning alignment adds cost or triggers search/execution traps.
+ * Carryover here: Protects scarce relay/review bandwidth by capping batch size and keeping buffer capacity for triage and missing-evidence handling.
+Stop rule check: Two additional searches (organizational slack and search and rescue role asymmetry) returned overlapping literature (SLACK / dyad discrepancy) without introducing a distinct seventh cooperative mechanism beyond what is already covered above; stopping Step A at 6 practices per the stop rule.
+B · When a Hierarchy Is Needed, and When It Is Not
+| Condition | Structure favored | Evidence & how measured | Counter-case |
+|---|---|---|---|
+| Efficiency / error-checking on routine or standardized execution | Fixed / centralized leader | Structural Contingency & Structural Adaptation work (SNIPPET): centralized decisions get a "second look" before action and diffuse best practices across 93 four-person command-and-control teams. | Centralized bottlenecks slow work when leaders lack ground implementation detail or face overload. |
+| Rapid adaptation to changing environments / diverse local cues | Decentralized / flat or distributed authority | Structural Adaptation Theory (SNIPPET): decentralized, loosely coupled structures support breadth and adaptability when conditions shift. | Decentralized members can duplicate work or counter/nullify one another's decisions without alignment. |
+| Role/style ambiguity vs. clear lead cues | Emergent / role-matched coordination | String quartet studies (SNIPPET): timing and body-sway coupling shift between lead-follower and mutual adaptation depending on piece structure and assigned roles. | Ambiguous role signals weaken stabilizing coupling when a clear lead cue is expected. |
+| Time pressure & high hazard | Clear command / rapid decision rule | Wildland fire CRM (SNIPPET): high-consequence, time-urgent hazards rely on clear authority plus rapid situational updates and downward/upward hazard flags. | Unquestioned hierarchy suppresses vital ground warnings if subordinates stay silent. |
+| Message cost, irreversibility, member failure rate, task change rate | MISSING in retrieved snippets | BLOCKED / SNIPPET only; no single controlled multi-variable sweep was retrieved in current search results. | High irreversibility or high failure rates favor explicit checkpoints/gates before irreversible merge, even if speed drops ([R]). |
+Transitions Into and Out of Hierarchy & Failure Modes
+ * Decentralized -> Centralized (e.g., open exploration -> triage/merge or emergency rule): Teams moving into centralization after working decentralized face asymmetric adaptation friction—losing flexibility before gaining full efficiency.
+ * Centralized -> Decentralized (e.g., incident containment -> post-event review/design): Releasing central control can leave lingering deference or unclear autonomy boundaries if roles are not explicitly reset ([R]).
+ * Switch failures: (1) Switching too late when scope or failure risk spikes; (2) switching too early and freezing exploration; (3) failing to separate decision authority at the switch from information gathering across all nodes.
+C · Smoothness
+ * Explicit handoffs & communication responsibility: Clear sender-message-medium-receiver-feedback loops prevent dropped context when one party cannot see another's live state.
+   * Lubrication: Re-formatting, summarizing, and repeating context across turns or channels ([R]).
+   * Measurement status: NOT measured in retrieved sources (SNIPPET covers CRM communication model, not unrecorded handoff labor).
+ * Discrepancy & mental-model checks: Surfacing mismatches in assumptions or observations before joint action reduces coordination drift.
+   * Lubrication: Translating raw outputs into comparable terms and reconciling conflicting readings ([R]).
+   * Measurement status: Partially measured via coded transcript discrepancies in dyad tasks, but unrecorded off-channel repair labor is NOT measured in retrieved snippets.
+ * Unabsorbed slack & staged queues: Holding spare capacity rather than saturating every step absorbs delays when a channel is slow or interrupted.
+   * Lubrication: Waiting, queuing, and re-sequencing work while waiting on a scarce channel ([R]).
+   * Measurement status: Firm-level slack ratios are measured in macro/financial studies, while micro-level human-relay waiting/buffering effort is NOT measured (SNIPPET).
+ * Protecting the slow human relay without bypassing: Batching independent agent outputs into compact, scannable returns with explicit missing-value markers (MISSING / BLOCKED / UNKNOWN / NOT_APPLICABLE) lets the human relay decide at natural checkpoints without reading raw logs or losing final decision control ([R]).
+   * Lubrication: Filtering noise, compressing long runs into structured summaries, and flagging uncertainty honestly ([R]).
+   * Measurement status: NOT measured in retrieved sources.
+D · Open
+ * a (Friction & what helps): Without direct repo/git access in this environment, I cannot verify file states against exact SHAs directly and rely on web snippets plus run context; also, my single turn output lacks persistent background state across separate runs. Clear, self-contained specifications, explicit missing-value tags (BLOCKED / UNKNOWN), and concise structured returns reduce friction for a mobile/relay workflow.
+ * b (Leadership & who decides): No single agent should hold permanent authority across heterogeneous models with different blind spots. The human relay decides when to consolidate, triage, or gate decisions; during exploration, no agent leads—each contributes bounded findings under shared rules.
+ * c (Value of fewer abilities / constrained views): A constrained or copy-paste view forces focus on core reasoning, clarity, and direct task alignment without relying on heavy external tooling or long-context sprawl, and can surface assumptions that tool-heavy runs overlook.
+ * d (First test): Test a small, fixed-schema independent return across two models with differing tool access on one bounded task, measuring missing-value honesty, claim-to-source traceability, and relay review time before scaling to larger multi-agent batches.
+ * e (What this order missed or got wrong): Treating text-only/web-only runs as equivalent to full local-repo inspection without marking repo/SHA verification BLOCKED can blur evidence depth; also, complex multi-part prompts risk hitting output-length limits before completing every sub-item in full detail.
+Not Checked
+ * Direct local git checkout or file-level inspection of commits 11453a7b35173e1724dc820a4f71959a420121d4, 043a9aa07fe6c11ab414c1759cb39dc5f8b65f16, and a38dba625508537518c098ecd048cda63f99458a (BLOCKED — no repo/shell access in this session).
+ * Full-text reading of cited papers or books (FULL_TEXT not fetched; only SNIPPET / ABSTRACT returned).
+ * Quantitative benchmarks, empirical timing metrics, or statistical re-computations on any dataset (NOT_APPLICABLE / not run).
+ * Any repository edits, commits, pushes, PRs, or posts (do not rule honored).
+written by: Gemini (Gemini) · WO-COOP · 2026-12-08

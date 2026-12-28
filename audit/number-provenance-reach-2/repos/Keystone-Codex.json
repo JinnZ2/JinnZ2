@@ -1,0 +1,37 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 162,
+  "match": "score is 0.70",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 164,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "UNKNOWNS.md",
+  "line": 139,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "UNKNOWNS.md",
+  "line": 163,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SYSTEMS_ANALOGY.md",
+  "line": 53,
+  "match": "99.999%",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

@@ -1,0 +1,401 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "Resilience/The-line-redesign.md",
+  "line": 146,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Resilience/The-line-redesign.md",
+  "line": 193,
+  "match": "71x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Resilience/The-line-redesign.md",
+  "line": 194,
+  "match": "30x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Resilience/The-line-redesign.md",
+  "line": 196,
+  "match": "5.5x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Resilience/The-line-redesign.md",
+  "line": 197,
+  "match": "6x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Resilience/The-line-redesign.md",
+  "line": 429,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Resilience/The-line-redesign.md",
+  "line": 592,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Resilience/The-line-redesign.md",
+  "line": 598,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Resilience/The-line-redesign.md",
+  "line": 599,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Resilience/The-line-redesign.md",
+  "line": 600,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Resilience/The-line-redesign.md",
+  "line": 805,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Resilience/The-line-redesign.md",
+  "line": 816,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Resilience/The-line-redesign.md",
+  "line": 1083,
+  "match": "440\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Resilience/The-line-redesign.md",
+  "line": 1084,
+  "match": "5.6\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Resilience/The-line-redesign.md",
+  "line": 1085,
+  "match": "9\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/VALIDITY.md",
+  "line": 67,
+  "match": "160%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/LFFractals.md",
+  "line": 70,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/LFFractals.md",
+  "line": 140,
+  "match": "7\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/LFFractals.md",
+  "line": 146,
+  "match": "4\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/LFFractals.md",
+  "line": 148,
+  "match": "4\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/LFFractals.md",
+  "line": 280,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/LFFractals.md",
+  "line": 300,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/LFFractals.md",
+  "line": 301,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/LFFractals.md",
+  "line": 302,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/LFFractals.md",
+  "line": 309,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/LFFractals.md",
+  "line": 310,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/LFFractals.md",
+  "line": 311,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/LFFractals.md",
+  "line": 318,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/LFFractals.md",
+  "line": 319,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/LFFractals.md",
+  "line": 320,
+  "match": "2\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/RFFractal.md",
+  "line": 37,
+  "match": "0.2 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/RFFractal.md",
+  "line": 41,
+  "match": "3\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/RFFractal.md",
+  "line": 47,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/LightFractal.md",
+  "line": 42,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/Fractal energy.md",
+  "line": 10,
+  "match": "confidence 0.87",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/Fractal energy.md",
+  "line": 66,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/Fractal energy.md",
+  "line": 165,
+  "match": "0.2 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/Fractal energy.md",
+  "line": 178,
+  "match": "3\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/Fractal energy.md",
+  "line": 188,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/CHANGELOG.md",
+  "line": 18,
+  "match": "confidence 0.85",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/CHANGELOG.md",
+  "line": 29,
+  "match": "confidence 0.92",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Experiments/CHANGELOG.md",
+  "line": 41,
+  "match": "confidence 0.87",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/Quantum/Quantum-glyphs.md",
+  "line": 64,
+  "match": "92%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/sensors/AI/Continuity.Resonance-draft.md",
+  "line": 81,
+  "match": "10x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/sensors/AI/capsule/CHANGELOG.md",
+  "line": 18,
+  "match": "confidence 0.85",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/sensors/AI/capsule/CHANGELOG.md",
+  "line": 29,
+  "match": "confidence 0.92",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/sensors/AI/AI/schemas/SYSTEMS_ANALOGY.md",
+  "line": 53,
+  "match": "99.999%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/sensors/AI/AI/modes/Projects/WorkingEquations.md",
+  "line": 227,
+  "match": "efficiency (empirical, 0.01",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/sensors/AI/AI/modes/Projects/HSIS.md",
+  "line": 143,
+  "match": "62%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "planned/sensors/AI/AI/modes/Projects/PGI.md",
+  "line": 59,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/integration/Technical-validation.md",
+  "line": 258,
+  "match": "32%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/Alignment.md",
+  "line": 451,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/Alignment.md",
+  "line": 485,
+  "match": "86%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/blueprint/BioIntelligenceSeed.md",
+  "line": 22,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/blueprint/BioIntelligenceSeed.md",
+  "line": 22,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/blueprint/BioIntelligenceSeed.md",
+  "line": 87,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/blueprint/BioIntelligenceSeed.md",
+  "line": 90,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

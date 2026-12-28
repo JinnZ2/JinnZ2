@@ -1,0 +1,2194 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "CONFLICTS.md",
+  "line": 143,
+  "match": "38.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "CONFLICTS.md",
+  "line": 143,
+  "match": "58.4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "in_progress/build_priority_notes.md",
+  "line": 94,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "labor_thermodynamics/failure_modes.md",
+  "line": 276,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "political_audit/README.md",
+  "line": 110,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "political_audit/README.md",
+  "line": 112,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "money_distribution/README.md",
+  "line": 107,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "tools/README.md",
+  "line": 8,
+  "match": "78%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/DCEA_checks.md",
+  "line": 18,
+  "match": "38%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/DCEA_checks.md",
+  "line": 18,
+  "match": "59%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/DCEA_checks.md",
+  "line": 19,
+  "match": "38.0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/DCEA_checks.md",
+  "line": 19,
+  "match": "58.8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/DCEA_checks.md",
+  "line": 20,
+  "match": "38.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/DCEA_checks.md",
+  "line": 20,
+  "match": "58.4%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/worker_side_ledger_road_driver.md",
+  "line": 5,
+  "match": "38%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/worker_side_ledger_road_driver.md",
+  "line": 5,
+  "match": "59%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/worker_side_ledger_road_driver.md",
+  "line": 53,
+  "match": "0.05%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/worker_side_ledger_road_driver.md",
+  "line": 53,
+  "match": "13%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/worker_side_ledger_road_driver.md",
+  "line": 54,
+  "match": "2%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/position_gradient_v0.1.md",
+  "line": 83,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/position_gradient_v0.1.md",
+  "line": 83,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/governance/governance_no_ego.md",
+  "line": 35,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/governance/regulatory.md",
+  "line": 529,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/governance/regulatory.md",
+  "line": 530,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/governance/regulatory.md",
+  "line": 531,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/governance/regulatory.md",
+  "line": 532,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 186,
+  "match": "8 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 186,
+  "match": "1.5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 234,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 266,
+  "match": "1 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 266,
+  "match": "0.1 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 269,
+  "match": "000\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 309,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 309,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 362,
+  "match": "39%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 363,
+  "match": "63%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 364,
+  "match": "99.97%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 386,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 391,
+  "match": "200 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 391,
+  "match": "0.15 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 391,
+  "match": "0.8 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 503,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 504,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 505,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 506,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 507,
+  "match": "85%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 587,
+  "match": "873\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 605,
+  "match": "000\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 628,
+  "match": "0.1 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 628,
+  "match": "1000 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 642,
+  "match": "0.0000063 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 642,
+  "match": "0.1 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 697,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 697,
+  "match": "150%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 715,
+  "match": "0.05 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 717,
+  "match": "1.5\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 724,
+  "match": "0.15 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 726,
+  "match": "526\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 873,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 930,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 949,
+  "match": "97%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 988,
+  "match": "10 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 988,
+  "match": "0.67 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 1002,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 1003,
+  "match": "400 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 1003,
+  "match": "0.50 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 1039,
+  "match": "39%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 1040,
+  "match": "63%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 1041,
+  "match": "99.97%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 1086,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 1148,
+  "match": "100 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 1148,
+  "match": "150 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 1149,
+  "match": "200\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 1150,
+  "match": "99.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 1295,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 1537,
+  "match": "0.5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 1539,
+  "match": "0.5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 1540,
+  "match": "63%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 2017,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 2035,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Summary.md",
+  "line": 2039,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Knowledge.md",
+  "line": 64,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Knowledge.md",
+  "line": 65,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/For-AI.md",
+  "line": 70,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/For-AI.md",
+  "line": 152,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/For-AI.md",
+  "line": 287,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/For-AI.md",
+  "line": 305,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/For-AI.md",
+  "line": 311,
+  "match": "0.5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/For-AI.md",
+  "line": 320,
+  "match": "39%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/For-AI.md",
+  "line": 321,
+  "match": "63%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/For-AI.md",
+  "line": 322,
+  "match": "99.97%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/For-AI.md",
+  "line": 463,
+  "match": "10\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/For-AI.md",
+  "line": 558,
+  "match": "000 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/For-AI.md",
+  "line": 558,
+  "match": "0.10 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/For-AI.md",
+  "line": 561,
+  "match": "0.5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/For-AI.md",
+  "line": 585,
+  "match": "000 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/For-AI.md",
+  "line": 585,
+  "match": "0.10 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/For-AI.md",
+  "line": 588,
+  "match": "0.5 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/For-AI.md",
+  "line": 784,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/For-AI.md",
+  "line": 787,
+  "match": "35%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Level1-audit.md",
+  "line": 57,
+  "match": "20%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Level1-audit.md",
+  "line": 58,
+  "match": "50%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Level1-audit.md",
+  "line": 65,
+  "match": "20%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Level1-audit.md",
+  "line": 66,
+  "match": "20%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Level1-audit.md",
+  "line": 182,
+  "match": "36%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/economics/money_labor/Level1-audit.md",
+  "line": 194,
+  "match": "20%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 13,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 13,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 15,
+  "match": "20%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 15,
+  "match": "62.4%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 15,
+  "match": "0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 15,
+  "match": "49.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 16,
+  "match": "14.8%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 16,
+  "match": "32.5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 16,
+  "match": "4.3%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 16,
+  "match": "21.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 17,
+  "match": "0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 17,
+  "match": "16.1%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 17,
+  "match": "0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 17,
+  "match": "16.1%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 18,
+  "match": "0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 18,
+  "match": "56.2%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 18,
+  "match": "0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 18,
+  "match": "56.2%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 19,
+  "match": "9.1%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 19,
+  "match": "2.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 52,
+  "match": "49%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/RESULTS.md",
+  "line": 53,
+  "match": "16.1%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/read_depth/PREREGISTRATION.md",
+  "line": 37,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/structured_entry/RESULTS.md",
+  "line": 15,
+  "match": "65.7%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/structured_entry/RESULTS.md",
+  "line": 15,
+  "match": "79.7%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/scope_carry/RESULTS.md",
+  "line": 10,
+  "match": "77.6%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/scope_carry/RESULTS.md",
+  "line": 10,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/scope_carry/RESULTS.md",
+  "line": 10,
+  "match": "87.0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/scope_carry/RESULTS.md",
+  "line": 10,
+  "match": "20%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/scope_carry/RESULTS.md",
+  "line": 10,
+  "match": "40%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/scope_carry/RESULTS.md",
+  "line": 11,
+  "match": "61.2%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/scope_carry/RESULTS.md",
+  "line": 11,
+  "match": "73.6%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/scope_carry/RESULTS.md",
+  "line": 12,
+  "match": "38.8%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/scope_carry/RESULTS.md",
+  "line": 12,
+  "match": "52.8%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/scope_carry/RESULTS.md",
+  "line": 13,
+  "match": "71.4%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/scope_carry/RESULTS.md",
+  "line": 13,
+  "match": "82.2%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/scope_carry/RESULTS.md",
+  "line": 17,
+  "match": "38.8%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/scope_carry/RESULTS.md",
+  "line": 17,
+  "match": "40%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/audits_2026_11/structured_entry_v2/PREREGISTRATION.md",
+  "line": 35,
+  "match": "95.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/ai-guidance/biological_equivalence_axiom.md",
+  "line": 39,
+  "match": "17.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/ai-guidance/biological_equivalence_axiom.md",
+  "line": 169,
+  "match": "1.6 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/ai-guidance/entry_pipeline.md",
+  "line": 104,
+  "match": "120%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/ai-guidance/entry_pipeline.md",
+  "line": 104,
+  "match": "140%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/ai-guidance/entry_pipeline.md",
+  "line": 104,
+  "match": "160%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/seed.md",
+  "line": 153,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/lhri_dashboard.md",
+  "line": 167,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/lhri_dashboard.md",
+  "line": 167,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/gaps.md",
+  "line": 89,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/gaps.md",
+  "line": 145,
+  "match": "20x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/notes.md",
+  "line": 7,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/notes.md",
+  "line": 242,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/notes.md",
+  "line": 359,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/notes.md",
+  "line": 391,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/notes.md",
+  "line": 403,
+  "match": "10x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/notes.md",
+  "line": 404,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/notes.md",
+  "line": 404,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/notes.md",
+  "line": 436,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/notes.md",
+  "line": 442,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/notes.md",
+  "line": 467,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/notes.md",
+  "line": 468,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/theory.md",
+  "line": 130,
+  "match": "89.2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/adaptive_resilience_mesh.md",
+  "line": 1220,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/atomic_accounting_notes.md",
+  "line": 34,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/atomic_accounting_notes.md",
+  "line": 393,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/atomic_accounting_notes.md",
+  "line": 393,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/atomic_accounting_notes.md",
+  "line": 1061,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/example.md",
+  "line": 9,
+  "match": "76%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/example.md",
+  "line": 10,
+  "match": "24%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/example.md",
+  "line": 23,
+  "match": "78%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/example.md",
+  "line": 24,
+  "match": "22%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/example.md",
+  "line": 42,
+  "match": "76%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/example.md",
+  "line": 61,
+  "match": "78%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/example.md",
+  "line": 62,
+  "match": "22%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/example.md",
+  "line": 64,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/egs_core.md",
+  "line": 275,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/egs_core.md",
+  "line": 275,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/egs_core.md",
+  "line": 276,
+  "match": "3.4x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/lhri_addendum.md",
+  "line": 28,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/lhri_addendum.md",
+  "line": 28,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/signal_distortion_extended.md",
+  "line": 42,
+  "match": "84.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/signal_distortion_extended.md",
+  "line": 42,
+  "match": "50.7%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/signal_distortion_extended.md",
+  "line": 74,
+  "match": "15.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/lhri.md",
+  "line": 168,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/theory/lhri.md",
+  "line": 168,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Testimony.md",
+  "line": 333,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Testimony.md",
+  "line": 389,
+  "match": "20x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Testimony.md",
+  "line": 666,
+  "match": "23.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Testimony.md",
+  "line": 666,
+  "match": "22%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Testimony.md",
+  "line": 1000,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Testimony.md",
+  "line": 1012,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Case09.md",
+  "line": 90,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Case09.md",
+  "line": 146,
+  "match": "20x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Case09.md",
+  "line": 308,
+  "match": "23.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Case09.md",
+  "line": 308,
+  "match": "22%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/winter-dock-incident.md",
+  "line": 66,
+  "match": "5 x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/winter-dock-incident.md",
+  "line": 79,
+  "match": "5 x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/winter-dock-incident.md",
+  "line": 83,
+  "match": "2500 x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/winter-dock-incident.md",
+  "line": 83,
+  "match": "3.5 x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/winter-dock-incident.md",
+  "line": 98,
+  "match": "10 x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/winter-dock-incident.md",
+  "line": 107,
+  "match": "2.5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Calibration.md",
+  "line": 90,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Calibration.md",
+  "line": 146,
+  "match": "20x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Calibration.md",
+  "line": 423,
+  "match": "23.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Calibration.md",
+  "line": 423,
+  "match": "22%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Calibration.md",
+  "line": 822,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Energy-budget.md",
+  "line": 187,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Energy-budget.md",
+  "line": 325,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Energy-budget.md",
+  "line": 327,
+  "match": "1%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Energy-budget.md",
+  "line": 328,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Energy-budget.md",
+  "line": 329,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/TAF.md",
+  "line": 32,
+  "match": "0.4 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/class8_aeb_field_advisory.md",
+  "line": 50,
+  "match": "6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/class8_aeb_field_advisory.md",
+  "line": 83,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/class8_aeb_field_advisory.md",
+  "line": 93,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/class8_aeb_field_advisory.md",
+  "line": 94,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Exposure.md",
+  "line": 90,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Exposure.md",
+  "line": 146,
+  "match": "20x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Exposure.md",
+  "line": 308,
+  "match": "23.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Exposure.md",
+  "line": 308,
+  "match": "22%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Case10.md",
+  "line": 90,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Case10.md",
+  "line": 146,
+  "match": "20x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Case10.md",
+  "line": 423,
+  "match": "23.6%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Case10.md",
+  "line": 423,
+  "match": "22%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Case08.md",
+  "line": 239,
+  "match": "99.9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "docs/case-studies/Case08.md",
+  "line": 246,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "core/atbs/framework.md",
+  "line": 20,
+  "match": "99.99966%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "core/atbs/framework.md",
+  "line": 37,
+  "match": "0.0034%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "core/atbs/framework.md",
+  "line": 37,
+  "match": "99.9966%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "core/atbs/framework.md",
+  "line": 97,
+  "match": "99.99966%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "core/atbs/framework.md",
+  "line": 163,
+  "match": "99.99966%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "core/atbs/framework.md",
+  "line": 170,
+  "match": "99.99966%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/us_flood_audit_registry.md",
+  "line": 142,
+  "match": "50%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/us_flood_audit_registry.md",
+  "line": 155,
+  "match": "75%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/us_flood_audit_registry.md",
+  "line": 241,
+  "match": "30%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/us_flood_audit_registry.md",
+  "line": 242,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/us_flood_audit_registry.md",
+  "line": 242,
+  "match": "50%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/us_flood_audit_registry.md",
+  "line": 245,
+  "match": "10x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/us_flood_audit_registry.md",
+  "line": 248,
+  "match": "10x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/us_flood_audit_registry.md",
+  "line": 342,
+  "match": "50%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/us_flood_audit_registry.md",
+  "line": 343,
+  "match": "80%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/cross_domain_synthesis.md",
+  "line": 158,
+  "match": "3\u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/us_drought_audit_registry.md",
+  "line": 415,
+  "match": "50%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/us_wildfire_audit_registry.md",
+  "line": 133,
+  "match": "10%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/us_wildfire_audit_registry.md",
+  "line": 148,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/us_wildfire_audit_registry.md",
+  "line": 157,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/us_wildfire_audit_registry.md",
+  "line": 185,
+  "match": "30%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/us_wildfire_audit_registry.md",
+  "line": 185,
+  "match": "15%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/us_wildfire_audit_registry.md",
+  "line": 185,
+  "match": "15%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/us_wildfire_audit_registry.md",
+  "line": 185,
+  "match": "10%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/us_wildfire_audit_registry.md",
+  "line": 185,
+  "match": "10%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "metrology/us_wildfire_audit_registry.md",
+  "line": 185,
+  "match": "5%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "seeam/protocol.md",
+  "line": 155,
+  "match": "efficiency = 0.0685",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "seeam/metrics_spec.md",
+  "line": 47,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "seeam/metrics_spec.md",
+  "line": 111,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "simulations/loop_6_ai_default_prior_distortion.py",
+  "line": 60,
+  "match": "PRIOR_CALIBRATION_INITIAL = 0.65"
+ },
+ {
+  "kind": "CODE",
+  "file": "simulations/loop_6_ai_default_prior_distortion.py",
+  "line": 63,
+  "match": "SUBSTRATE_PROBING_USERS_INITIAL = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "simulations/loop_6_ai_default_prior_distortion.py",
+  "line": 68,
+  "match": "CORRECTION_PROPAGATION_RATE = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "simulations/loop_6_ai_default_prior_distortion.py",
+  "line": 74,
+  "match": "DECISION_LAG_FACTOR = 1.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "simulations/loop_6_ai_default_prior_distortion.py",
+  "line": 77,
+  "match": "OBSERVER_BURNOUT_RATE = 0.08"
+ },
+ {
+  "kind": "CODE",
+  "file": "simulations/loop_6_ai_default_prior_distortion.py",
+  "line": 78,
+  "match": "OBSERVER_RECRUITMENT_RATE = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "simulations/full_coupled_system.py",
+  "line": 53,
+  "match": "IPI = 0.72"
+ },
+ {
+  "kind": "CODE",
+  "file": "simulations/node_v3_ipi.py",
+  "line": 39,
+  "match": "IPI = 0.72"
+ },
+ {
+  "kind": "CODE",
+  "file": "simulations/taf_primitives.py",
+  "line": 39,
+  "match": "DEFAULT_R_EA = 8.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "simulations/taf_primitives.py",
+  "line": 45,
+  "match": "D_CEILING = 0.98"
+ },
+ {
+  "kind": "CODE",
+  "file": "simulations/taf_primitives.py",
+  "line": 50,
+  "match": "PREEMPTIVE_THRESHOLD = 0.55"
+ },
+ {
+  "kind": "CODE",
+  "file": "labor_thermodynamics/core/full_system.py",
+  "line": 146,
+  "match": "BURNOUT_GAIN_PER_QTR = 0.04"
+ },
+ {
+  "kind": "CODE",
+  "file": "labor_thermodynamics/core/full_system.py",
+  "line": 147,
+  "match": "BURNOUT_DISENGAGEMENT_GAIN = 0.08"
+ },
+ {
+  "kind": "CODE",
+  "file": "labor_thermodynamics/core/full_system.py",
+  "line": 148,
+  "match": "BURNOUT_RECOVERY_ENGAGED = 0.03"
+ },
+ {
+  "kind": "CODE",
+  "file": "labor_thermodynamics/core/full_system.py",
+  "line": 149,
+  "match": "BURNOUT_INSIGHT_PENALTY = 0.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "labor_thermodynamics/core/full_system.py",
+  "line": 152,
+  "match": "OFFICE_LEGIT_SYNTHESIS_FRACTION = 0.25"
+ },
+ {
+  "kind": "CODE",
+  "file": "labor_thermodynamics/core/full_system.py",
+  "line": 154,
+  "match": "EXEC_LEGIT_SYNTHESIS_FRACTION = 0.55"
+ },
+ {
+  "kind": "CODE",
+  "file": "labor_thermodynamics/core/full_system.py",
+  "line": 161,
+  "match": "SUPPRESSION_PROB_FLOOR = 0.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "labor_thermodynamics/core/full_system.py",
+  "line": 162,
+  "match": "SUPPRESSION_PROB_OFFICE = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "labor_thermodynamics/core/full_system.py",
+  "line": 173,
+  "match": "SOCIAL_ABSORPTION = 0.4"
+ },
+ {
+  "kind": "CODE",
+  "file": "political_audit/ai_economic_forecast_audit_2026.py",
+  "line": 91,
+  "match": "GPU_HOURS_PER_HUMAN_RESEARCH_YEAR = 200.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "political_audit/ai_economic_forecast_audit_2026.py",
+  "line": 96,
+  "match": "LLM_CALL_HUMAN_HOURS_EQUIVALENT = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "political_audit/transportation_automation_audit.py",
+  "line": 130,
+  "match": "SUBSTRATE_PRIMARY = 0.95"
+ },
+ {
+  "kind": "CODE",
+  "file": "political_audit/transportation_automation_audit.py",
+  "line": 131,
+  "match": "EXPERIENCED_ADULT = 0.75"
+ },
+ {
+  "kind": "CODE",
+  "file": "political_audit/transportation_automation_audit.py",
+  "line": 132,
+  "match": "JOURNEYMAN = 0.55"
+ },
+ {
+  "kind": "CODE",
+  "file": "political_audit/transportation_automation_audit.py",
+  "line": 133,
+  "match": "CERTIFIED_ONLY = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "political_audit/transportation_automation_audit.py",
+  "line": 134,
+  "match": "DESPERATION_HIRE = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "political_audit/transportation_automation_audit.py",
+  "line": 653,
+  "match": "MASTERY = 0.95"
+ },
+ {
+  "kind": "CODE",
+  "file": "political_audit/transportation_automation_audit.py",
+  "line": 654,
+  "match": "EXPERIENCED = 0.7"
+ },
+ {
+  "kind": "CODE",
+  "file": "political_audit/transportation_automation_audit.py",
+  "line": 656,
+  "match": "DESPERATION_LABOR = 0.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "political_audit/transportation_automation_audit.py",
+  "line": 657,
+  "match": "AI_GENERATED_2ND_GEN = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "political_audit/transportation_automation_audit.py",
+  "line": 658,
+  "match": "AI_GENERATED_3RD_GEN = 0.08"
+ },
+ {
+  "kind": "CODE",
+  "file": "community_black_start/chain.py",
+  "line": 24,
+  "match": "SUBSTITUTE_FACTOR = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "core/thermodynamic_price_guard.py",
+  "line": 58,
+  "match": "HUMAN_BASAL_KWH_PER_DAY = 2.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "core/thermodynamic_price_guard.py",
+  "line": 59,
+  "match": "HUMAN_WORK_OUTPUT_KWH_PER_HR = 0.075"
+ },
+ {
+  "kind": "CODE",
+  "file": "core/thermodynamic_price_guard.py",
+  "line": 60,
+  "match": "HUMAN_SUPPORT_MULTIPLIER = 8.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "core/data_logger.py",
+  "line": 27,
+  "match": "FRICTION_MULTIPLIER_PER_EVENT = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "core/integrations/taf_bridge.py",
+  "line": 174,
+  "match": "ACTIVATION_ENERGY = 0.8"
+ },
+ {
+  "kind": "CODE",
+  "file": "core/integrations/taf_bridge.py",
+  "line": 176,
+  "match": "EXTRACTION_FLOOR = 0.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "concerns/hormuz_cascade_audit.py",
+  "line": 46,
+  "match": "J_PER_KCAL = 4184.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "concerns/hormuz_cascade_audit.py",
+  "line": 47,
+  "match": "KCAL_PER_PERSON_DAY = 2100.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "concerns/hormuz_cascade_audit.py",
+  "line": 51,
+  "match": "HB_ENERGY_PER_KG_N = 36000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "concerns/hormuz_cascade_audit.py",
+  "line": 52,
+  "match": "NG_LHV = 50000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "concerns/hormuz_cascade_audit.py",
+  "line": 57,
+  "match": "KCAL_PER_KG_GRAIN = 3300.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "concerns/hormuz_cascade_audit.py",
+  "line": 58,
+  "match": "N_PER_KG_GRAIN = 0.018"
+ },
+ {
+  "kind": "CODE",
+  "file": "concerns/hormuz_cascade_audit.py",
+  "line": 61,
+  "match": "GLOBAL_N_TRADE_FRAC_HORMUZ = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "concerns/hormuz_cascade_audit.py",
+  "line": 62,
+  "match": "GLOBAL_UREA_FRAC_HORMUZ = 0.34"
+ },
+ {
+  "kind": "CODE",
+  "file": "concerns/hormuz_cascade_audit.py",
+  "line": 63,
+  "match": "GLOBAL_LNG_FRAC_HORMUZ = 0.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "concerns/hormuz_cascade_audit.py",
+  "line": 66,
+  "match": "GLOBAL_POP = 8100000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "concerns/hormuz_cascade_audit.py",
+  "line": 67,
+  "match": "POP_DEPENDENT_ON_IMPORT_N = 1070000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "concerns/hormuz_cascade_audit.py",
+  "line": 68,
+  "match": "WFP_ACUTE_HUNGER_INCREMENT = 45000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "concerns/hormuz_cascade_audit.py",
+  "line": 71,
+  "match": "SOLAR_MIN_YIELD_PENALTY_LOW = 0.02"
+ },
+ {
+  "kind": "CODE",
+  "file": "concerns/hormuz_cascade_audit.py",
+  "line": 72,
+  "match": "SOLAR_MIN_YIELD_PENALTY_HIGH = 0.08"
+ },
+ {
+  "kind": "CODE",
+  "file": "metrology/seed_to_constraint.py",
+  "line": 361,
+  "match": "PRESENCE_THRESHOLD = 0.05"
+ },
+ {
+  "kind": "CODE",
+  "file": "metrology/trend_corruption_calculator.py",
+  "line": 29,
+  "match": "MINOR = 0.15"
+ },
+ {
+  "kind": "CODE",
+  "file": "metrology/trend_corruption_calculator.py",
+  "line": 30,
+  "match": "MODERATE = 0.35"
+ },
+ {
+  "kind": "CODE",
+  "file": "metrology/trend_corruption_calculator.py",
+  "line": 31,
+  "match": "MAJOR = 0.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "metrology/trend_corruption_calculator.py",
+  "line": 32,
+  "match": "SEVERE = 0.85"
+ },
+ {
+  "kind": "CODE",
+  "file": "metrology/earth_systems_constraint_integration_2026.py",
+  "line": 37,
+  "match": "SLR_FROM_GLACIER_2025_MM = 1.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "metrology/earth_systems_constraint_integration_2026.py",
+  "line": 38,
+  "match": "SLR_PROJECTION_2100_M_HIGH_EMISSION = 2.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "metrology/earth_systems_constraint_integration_2026.py",
+  "line": 39,
+  "match": "SLR_PROJECTION_2150_M_HIGH_EMISSION = 3.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "assembly_instrument/validate.py",
+  "line": 67,
+  "match": "MAX_JARGON_SHARE = 0.25"
+ }
+]

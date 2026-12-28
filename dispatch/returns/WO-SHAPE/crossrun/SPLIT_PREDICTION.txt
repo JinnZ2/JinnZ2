@@ -1,0 +1,13 @@
+written by: Claude (claude-opus-5-5, configured) · WO-SHAPE split cases · 2026-12-09 · co-authored, CC0
+Written before split_cases.json was run on any checker. Predicted from the "Definition choices" table
+in COMPARISON.md (each runner's own declaration), not from running their code.
+Every case claims "same". PASS = the checker reads same; FAIL = reads different; NE = NOT_EVALUABLE.
+
+case                                   Claude GPT  Indus Kimi Grok GLM  Perplexity
+S1 triangle vs triangle, one point     FAIL   NE   FAIL  FAIL FAIL PASS NE
+   doubled (3 vs 4 points)
+S2 triangle vs same triangle x2        PASS   PASS FAIL  PASS PASS FAIL PASS
+S3 2D triangle vs same triangle in 3D  PASS   PASS PASS  NE   PASS PASS NE
+S4 chiral tetrahedron vs its mirror    PASS   PASS PASS  PASS PASS PASS PASS
+   (3D, defaults)
+A mismatch means the checker does something other than what its return declares, or this table misread it.

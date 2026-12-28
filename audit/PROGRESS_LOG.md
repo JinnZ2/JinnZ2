@@ -25,3 +25,11 @@ Dated note, 2026-12-01: originator statement, verbatim: "There was no workorder 
 Dated note, 2026-12-01 (refines the note above): originator, verbatim: "Early repos were from early Models just through Chat and their Code. My instruction was per Voice." Early work orders existed as spoken instruction to early models in chat; the models wrote the code. Written order: none. Spoken order: UNRESOLVED unless session transcripts survive.
 
 Dated note, 2026-12-01: originator, verbatim: "Yours and GPT". The spoken work-order sessions for early repositories are held in Claude and ChatGPT chat histories. Vendor-held; not independent retention until exported. Symbolic-sensor-suite's producing session not yet located.
+
+## 2026-12-01 — number provenance, second reach
+
+Prose percentages, multipliers and 0–1 scores without a citation marker, and UPPER_CASE float constants without a provenance comment, scanned in all public repositories. Totals {'PROSE:REPORTED_RESULT': 1096, 'PROSE:CLAIM_OR_DESIGN': 5350, 'CODE:CONSTANT': 1643}. Posted as one index (`audit/number-provenance-reach-2/`), not per-repository pull requests. Spot check: mixed precision; counts are an upper bound. No repository edited, no stage changed.
+
+## 2026-12-28 — originator's answers written into the Symbolic-sensor-suite packet
+
+The originator answered all seven questions by voice on 2026-12-12; until today they stood only in the pull request and BUS_LOG. Now in: baselines accepted but not independently checkable by the originator, quotes confirmed, reviewer instructions missing (VOID, confirmed), retention held outside GitHub, test runs approved. Mathematical specification: may exist offline, not reachable. Phase unchanged. No repository code executed for this. Written by Claude (Anthropic family, self-report).

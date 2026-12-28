@@ -1,0 +1,37 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "GETTING_STARTED.md",
+  "line": 89,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "practical-plugins.md",
+  "line": 29,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "practical-plugins.md",
+  "line": 42,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "practical-plugins.md",
+  "line": 67,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "practical-plugins.md",
+  "line": 91,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ }
+]

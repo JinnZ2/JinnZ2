@@ -1,0 +1,1343 @@
+[
+ {
+  "kind": "PROSE",
+  "file": "Field-manual.md",
+  "line": 151,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Field-manual.md",
+  "line": 158,
+  "match": "4x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 116,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 180,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 181,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 356,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 357,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 358,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 434,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 435,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 436,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 437,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 450,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 507,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 544,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 545,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 546,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 548,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 580,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 706,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 1747,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 1747,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 1779,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 2563,
+  "match": "4X",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 2803,
+  "match": "8x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Urban_food_resilience.md",
+  "line": 2900,
+  "match": "8X",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 139,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 355,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "README.md",
+  "line": 538,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GPU.md",
+  "line": 194,
+  "match": "100x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GPU.md",
+  "line": 263,
+  "match": "97%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Fix.md",
+  "line": 844,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Fix.md",
+  "line": 848,
+  "match": "92%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Fix.md",
+  "line": 857,
+  "match": "92%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Fix.md",
+  "line": 857,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Fix.md",
+  "line": 858,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Fix.md",
+  "line": 858,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Fix.md",
+  "line": 859,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Fix.md",
+  "line": 859,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Fix.md",
+  "line": 860,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Fix.md",
+  "line": 860,
+  "match": "0%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Fix.md",
+  "line": 927,
+  "match": "35x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Calories_and_water.md",
+  "line": 69,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Calories_and_water.md",
+  "line": 85,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Calories_and_water.md",
+  "line": 233,
+  "match": "10x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Calories_and_water.md",
+  "line": 241,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "nutrient-cascade.md",
+  "line": 55,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Sovereign.md",
+  "line": 230,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Sovereign.md",
+  "line": 397,
+  "match": "2x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Sovereign.md",
+  "line": 495,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Sovereign.md",
+  "line": 634,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Models/Physics-First-AI.md",
+  "line": 87,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GoatHerd/README.md",
+  "line": 58,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GoatHerd/README.md",
+  "line": 73,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "GoatHerd/README.md",
+  "line": 73,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/suburban_tax_flow.md",
+  "line": 1,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/suburban_tax_flow.md",
+  "line": 4,
+  "match": "45%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/suburban_tax_flow.md",
+  "line": 4,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/suburban_tax_flow.md",
+  "line": 4,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/suburban_tax_flow.md",
+  "line": 7,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/suburban_tax_flow.md",
+  "line": 9,
+  "match": "25%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/suburban_tax_flow.md",
+  "line": 12,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/suburban_tax_flow.md",
+  "line": 12,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/suburban_tax_flow.md",
+  "line": 12,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/suburban_tax_flow.md",
+  "line": 14,
+  "match": "15%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/suburban_tax_flow.md",
+  "line": 17,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/suburban_tax_flow.md",
+  "line": 19,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/suburban_tax_flow.md",
+  "line": 21,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/suburban_tax_flow.md",
+  "line": 23,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/suburban_tax_flow.md",
+  "line": 26,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/suburban_tax_flow.md",
+  "line": 32,
+  "match": "24%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/suburban_tax_flow.md",
+  "line": 32,
+  "match": "76%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/suburban_tax_flow.md",
+  "line": 42,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/madison_austin_comparison.md",
+  "line": 15,
+  "match": "800 \u00d7",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/madison_austin_comparison.md",
+  "line": 16,
+  "match": "650%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/madison_austin_comparison.md",
+  "line": 25,
+  "match": "900%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/madison_austin_comparison.md",
+  "line": 26,
+  "match": "000%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/madison_austin_comparison.md",
+  "line": 31,
+  "match": "94%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/madison_austin_comparison.md",
+  "line": 47,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/madison_austin_comparison.md",
+  "line": 68,
+  "match": "0.01%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/madison_austin_comparison.md",
+  "line": 71,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/madison_austin_comparison.md",
+  "line": 78,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/madison_austin_comparison.md",
+  "line": 84,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/madison_austin_comparison.md",
+  "line": 101,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/madison_austin_comparison.md",
+  "line": 103,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/madison_austin_comparison.md",
+  "line": 103,
+  "match": "95%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/Charter.md",
+  "line": 382,
+  "match": "500%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/Charter.md",
+  "line": 382,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/Charter.md",
+  "line": 392,
+  "match": "1.5x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/datacenter_net0.md",
+  "line": 6,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/datacenter_net0.md",
+  "line": 7,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/datacenter_net0.md",
+  "line": 7,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/datacenter_net0.md",
+  "line": 10,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/datacenter_net0.md",
+  "line": 11,
+  "match": "500%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/datacenter_net0.md",
+  "line": 12,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/datacenter_net0.md",
+  "line": 12,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/datacenter_net0.md",
+  "line": 12,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/datacenter_net0.md",
+  "line": 20,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/datacenter_net0.md",
+  "line": 21,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/datacenter_net0.md",
+  "line": 22,
+  "match": "2%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/datacenter_net0.md",
+  "line": 23,
+  "match": "5%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/datacenter_net0.md",
+  "line": 24,
+  "match": "8%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/datacenter_net0.md",
+  "line": 30,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/datacenter_net0.md",
+  "line": 53,
+  "match": "9%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/datacenter_net0.md",
+  "line": 64,
+  "match": "99%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/datacenter_net0.md",
+  "line": 68,
+  "match": "12%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "sim/docs/prayer_index.md",
+  "line": 136,
+  "match": "0.01%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 129,
+  "match": "000\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 131,
+  "match": "500\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 132,
+  "match": "000\u00d7",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 416,
+  "match": "30%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 417,
+  "match": "15%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 419,
+  "match": "40%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 420,
+  "match": "20%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 461,
+  "match": "0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 461,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 462,
+  "match": "0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 462,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 463,
+  "match": "90%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 463,
+  "match": "99.9999%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 464,
+  "match": "95%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 464,
+  "match": "99.9999%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 466,
+  "match": "0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 466,
+  "match": "100%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 534,
+  "match": "0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 541,
+  "match": "0%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 639,
+  "match": "1009 x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 640,
+  "match": "1009 x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 641,
+  "match": "1009 x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 642,
+  "match": "1033 x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 643,
+  "match": "2027 x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 644,
+  "match": "2053 x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 645,
+  "match": "2063 x",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 672,
+  "match": "0.001%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 672,
+  "match": "0.012%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 673,
+  "match": "20%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 673,
+  "match": "20%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 674,
+  "match": "40%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 674,
+  "match": "85%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 675,
+  "match": "10%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 675,
+  "match": "80%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 676,
+  "match": "70%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/Six-Sigma-audit.md",
+  "line": 676,
+  "match": "90%",
+  "hint": "REPORTED_RESULT"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/README.md",
+  "line": 9,
+  "match": "97%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/README.md",
+  "line": 364,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/README.md",
+  "line": 386,
+  "match": "48%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/examples/notes-raw.md",
+  "line": 194,
+  "match": "100x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "octahedral-nfs/examples/notes-raw.md",
+  "line": 263,
+  "match": "97%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Dashboard/Routing-resilience.md",
+  "line": 125,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Dashboard/Routing-resilience.md",
+  "line": 175,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Dashboard/Routing-resilience.md",
+  "line": 275,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Dashboard/Routing-resilience.md",
+  "line": 299,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Dashboard/Routing-ops.md",
+  "line": 219,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Dashboard/Routing-ops.md",
+  "line": 224,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Rescue/README.md",
+  "line": 43,
+  "match": "90%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Rescue/README.md",
+  "line": 43,
+  "match": "40%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Rescue/README.md",
+  "line": 43,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Rescue/README.md",
+  "line": 44,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Rescue/README.md",
+  "line": 44,
+  "match": "60%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Rescue/README.md",
+  "line": 44,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Rescue/README.md",
+  "line": 45,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Rescue/README.md",
+  "line": 45,
+  "match": "50%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Rescue/README.md",
+  "line": 45,
+  "match": "70%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Rescue/README.md",
+  "line": 46,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Rescue/README.md",
+  "line": 46,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Rescue/README.md",
+  "line": 46,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Rescue/README.md",
+  "line": 47,
+  "match": "80%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Rescue/README.md",
+  "line": 47,
+  "match": "30%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Rescue/README.md",
+  "line": 47,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "Rescue/README.md",
+  "line": 87,
+  "match": "100%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SAR/README.md",
+  "line": 48,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SAR/README.md",
+  "line": 160,
+  "match": "3%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SAR/DEPLOYMENT_GUIDE.md",
+  "line": 18,
+  "match": "20%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SAR/DEPLOYMENT_GUIDE.md",
+  "line": 190,
+  "match": "2x",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SAR/DEPLOYMENT_GUIDE.md",
+  "line": 228,
+  "match": "10%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SAR/SeaFrost/README.md",
+  "line": 85,
+  "match": "75%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "PROSE",
+  "file": "SAR/SeaFrost/README.md",
+  "line": 194,
+  "match": "83%",
+  "hint": "CLAIM_OR_DESIGN"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/crisis_geology.py",
+  "line": 87,
+  "match": "ROOT_POTENTIAL = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/crisis_geology.py",
+  "line": 92,
+  "match": "SCHUMANN_FREQ = 7.83"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/crisis_geology.py",
+  "line": 100,
+  "match": "QUARTZ_MODULUS = 50000000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/crisis_geology.py",
+  "line": 103,
+  "match": "ROCK_THERMAL_CAP = 2500000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/crisis_geology.py",
+  "line": 104,
+  "match": "PRESSURE_GRADIENT = 27000000.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/energy_games.py",
+  "line": 48,
+  "match": "PHI2 = 0.3819660113"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/cities/coupling.py",
+  "line": 40,
+  "match": "MINOR = 0.1"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/cities/coupling.py",
+  "line": 41,
+  "match": "MODERATE = 0.3"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/cities/coupling.py",
+  "line": 42,
+  "match": "MAJOR = 0.6"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/cities/coupling.py",
+  "line": 43,
+  "match": "EXTREME = 0.9"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/domains/soil_regeneration.py",
+  "line": 42,
+  "match": "PHI2 = 0.3819660113"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/domains/soil_regeneration.py",
+  "line": 53,
+  "match": "NMN_BASELINE_DEPTH_CM = 45.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/domains/soil_regeneration.py",
+  "line": 54,
+  "match": "NMN_NATIVE_DEPTH_CM = 28.0"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/domains/soil_regeneration.py",
+  "line": 55,
+  "match": "NMN_PH_MANAGED = 5.2"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/domains/soil_regeneration.py",
+  "line": 56,
+  "match": "NMN_ORGANIC_MATTER_MANAGED = 6.5"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/domains/soil_regeneration.py",
+  "line": 57,
+  "match": "NMN_MYCORRHIZAL_MANAGED = 0.85"
+ },
+ {
+  "kind": "CODE",
+  "file": "sim/domains/soil_regeneration.py",
+  "line": 58,
+  "match": "NMN_KNOWLEDGE_DECAY_RATE = 0.08"
+ }
+]
