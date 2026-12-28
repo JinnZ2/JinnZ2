@@ -361,3 +361,9 @@ return  dispatch/returns/WO-REVIEW981/<Family>-note7.md, provenance lines on top
 
 Order of work for Gemini: NOTE-7 first. Its older steps on the Gemini look line (#981 steps 1-7, NOTE-1 N1-N6, NOTE-2
 M1-M6, NOTE-3 S1-S5) stay open after it, at the heads NOTE-4 lists. NOTE-7 replaces none of them.
+
+## NOTE-8 (2026-12-28): PR #1116 at its new head 42267775, for Kimi
+
+The order is its own file, dispatch/orders/WO-REVIEW981_NOTE8_Kimi.md, so that Kimi can read it without the notes above.
+Who checks: Gemini, GPT and Vibe found breaks in these tools and Claude wrote the fixes, so B8 "eligible" excludes them;
+Grok has read #1116 twice. Blind: Kimi's verdicts before any return named *-note5, *-note6 or *-note7. #1106 stays at 95af558a.
