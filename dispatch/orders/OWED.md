@@ -236,6 +236,8 @@ add      2026-12-28: WO-CORROSION87 (Kimi look: read the raindrop corrosion pape
          "have somebody pull it up and review and find that information"
 add      2026-12-28: WO-RENDERDRIFT1 and WO-SHAPECELL1, one line per family (Luna's two question sets, blind; owner, voice,
          2026-12-28 19:14 UTC, both times "Yes, please")
+add      2026-12-28: WO-RETRACT1, Grok to do: has any paper we cite been retracted or corrected? 402 DOIs, one line each;
+         Kimi WAITING as backup, starts only if Grok says no or can't open the sources; owner yes 2026-12-28 22:34 UTC (voice)
 ```
 
 ## Kimi to do
@@ -343,6 +345,8 @@ Kimi to do | WO-SHAPECELL1 | when should a computer keep more than one rounded n
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
            | no links in your app: the order pasted whole is complete
            | -> dispatch/returns/WO-SHAPECELL1/Kimi.md
+Kimi to do | WO-RETRACT1 | WAITING, nothing to do yet: starts only if Grok says NOT_NOW or DECLINE, or can't open the sources
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RETRACT1.md | -> dispatch/returns/WO-RETRACT1/Kimi.md
 ```
 ## Kimi look
 ~~Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;~~
@@ -545,6 +549,13 @@ Grok to do | WO-SHAPECELL1 | when should a computer keep more than one rounded n
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
            | no links in your app: the order pasted whole is complete
            | -> dispatch/returns/WO-SHAPECELL1/Grok.md
+Grok to do | WO-RETRACT1 | has any paper we cite been retracted or corrected? 402 DOIs, one line each: RETRACTED, CORRECTED,
+           | CLEAR or NOT CHECKED, with the source and the date. Rows 1 to 309 first; any part is a full return
+           | OPT-IN / NOT_NOW / DECLINE first; no deadline; can't open the sources? say so, and Kimi takes it
+           | blind: no expected result is given; don't open a JinnZ2 page to see what it says about a paper
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RETRACT1.md
+           | list: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/retract1/DOIS.tsv
+           | return: push branch grok/wo-retract1-<date>, no PR needed | -> dispatch/returns/WO-RETRACT1/Grok.md
 ```
 ## Grok look
 ```text
