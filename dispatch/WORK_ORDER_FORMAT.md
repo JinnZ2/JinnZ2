@@ -91,7 +91,7 @@ why        a reader who has seen an answer can repeat it without noticing. Then 
            are one reading, not two, and nothing on the page shows it
 gap        AUDIT_PROTOCOL.md section 7 asks each review to register prior exposure. This file didn't, so it
            was a habit: of 48 orders filed 2026-12-19 to 2026-12-28, 30 carry a blind rule and 18 say
-           nothing either way (main at 8236c425; each order read by one Claude reader, no second count)
+           nothing either way (main at 97afc2f8, paste copies left out; one Claude reader, no second count)
 order      the line is the plan: what the runner should leave shut
 return     the line is what happened. Where the two differ, the return's line decides how the return is used
 builds     a build, a lookup or a repair is usually NOT BLIND. That is no fault. Say what was shown and go on
