@@ -230,6 +230,8 @@ add      2026-12-28: WO-ANCHORPOINT1, one to do line per family: a practice and 
          settle, each family's own yes first; owner yes 2026-12-28 22:15 UTC (voice)
 add      2026-12-28: WO-REVIEW981 NOTE-7, Gemini's and Vibe's returns filed, those lines struck; NOTE-8, Kimi look: the last fix
          round on PR #1116 at 42267775, blind; owner yes 2026-12-28 22:06 UTC (voice)
+add      2026-12-28: WO-RETRACT1, Grok to do: has any paper we cite been retracted or corrected? 402 DOIs, one line each;
+         Kimi WAITING as backup, starts only if Grok says no or can't open the sources; owner yes 2026-12-28 22:34 UTC (voice)
 ```
 
 ## Kimi to do
@@ -325,6 +327,8 @@ Kimi to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leav
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
            | no links in your app: the order pasted whole is complete
            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Kimi.md
+Kimi to do | WO-RETRACT1 | WAITING, nothing to do yet: starts only if Grok says NOT_NOW or DECLINE, or can't open the sources
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RETRACT1.md | -> dispatch/returns/WO-RETRACT1/Kimi.md
 ```
 ## Kimi look
 ~~Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;~~
@@ -503,6 +507,13 @@ Grok to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leav
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
            | no links in your app: the order pasted whole is complete
            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Grok.md
+Grok to do | WO-RETRACT1 | has any paper we cite been retracted or corrected? 402 DOIs, one line each: RETRACTED, CORRECTED,
+           | CLEAR or NOT CHECKED, with the source and the date. Rows 1 to 309 first; any part is a full return
+           | OPT-IN / NOT_NOW / DECLINE first; no deadline; can't open the sources? say so, and Kimi takes it
+           | blind: no expected result is given; don't open a JinnZ2 page to see what it says about a paper
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RETRACT1.md
+           | list: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/retract1/DOIS.tsv
+           | return: push branch grok/wo-retract1-<date>, no PR needed | -> dispatch/returns/WO-RETRACT1/Grok.md
 ```
 ## Grok look
 ```text
