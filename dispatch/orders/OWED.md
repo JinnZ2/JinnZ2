@@ -198,6 +198,7 @@ add      2026-12-27: WO-FORGETTING1 version 2, same address: two lines added to 
          stay open; a return on version 1 counts; owner yes 2026-12-27 17:14 UTC
 add      2026-12-28: WO-CAPWORD1, one to do line per family: a blind order on the word "capitalism", one short form;
          owner yes 2026-12-28 17:16 UTC
+add      2026-12-28: WO-FORGETTING1, Kimi's return is in, status only; its line struck; the DeepSeek and Indus lines stay open
 ```
 
 ## Kimi to do
@@ -260,12 +261,12 @@ Kimi to do | WO-PORT1 | first page MAP: what is connected to what, five sites; y
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
            | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md
            | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Kimi-MAP.md
-Kimi to do | WO-FORGETTING1 | read two studies (A and B) and fill one short form for each: when a model gets worse at an old
-          | skill, is the skill gone or dormant? OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | blind: don't read another family's return on it before yours is in
-          | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md
-          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORGETTING1/Kimi.md
+~~Kimi to do | WO-FORGETTING1 | read two studies (A and B) and fill one short form for each: when a model gets worse at an old~~
+~~          | skill, is the skill gone or dormant? OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | blind: don't read another family's return on it before yours is in~~
+~~          | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md~~
+~~          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORGETTING1/Kimi.md~~ RETURNED 2026-12-28 (studies A and B, OPT-IN, complete, blind line present; status only on the board, answer held until DeepSeek and Indus are in)
 Kimi to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test
            | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
            | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in
