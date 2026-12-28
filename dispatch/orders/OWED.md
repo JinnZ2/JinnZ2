@@ -241,6 +241,8 @@ add      2026-12-28: WO-RETRACT1, Grok to do: has any paper we cite been retract
 add      2026-12-28: WO-GAPS1228, 23 gaps that open pull requests name in their own text and nobody had been asked to fill,
          one line per family (owner, voice, 2026-12-28 22:32 UTC: "work orders probably need to be assigned to try to find
          and fix those gaps"); two more parts wait on looks already ordered
+add      2026-12-28: WO-REVIEW1222, Kimi look and Gemini look, blind to each other: three draft rules on JinnZ2 PR #1222
+         at 757a80f4 (Claude author), each with its own result; owner's rule on review orders
 ```
 
 ## Kimi to do
@@ -448,6 +450,12 @@ Kimi look | WO-MANUSREV1 | outside review of eight Manus files, on main as place
 Kimi look | WO-MISSING1228 part M7 | same clone note as WO-REVIEWS1228 part accountability-101, in orbital-phycom PR 6 (41a236c3) and vibe-code-audit PR 3 (2f9167c4): one extra line in that return
           | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind as in that part
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-accountability-101.md
+Kimi look | WO-REVIEW1222 | three draft rules on JinnZ2 PR #1222 at 757a80f4 (Claude author), each with its own result:
+          | A the blind line, B the planted error, C drawing lots; one part is a full return
+          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only, no merge
+          | blind: don't read the other family's return first; not blind to the drafts, checking them is the work
+          | after WO-REVIEW981 NOTE-8, which holds up more work
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW1222.md | -> dispatch/returns/WO-REVIEW1222/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -1218,6 +1226,12 @@ Gemini look | WO-LOOKS1228 part L3 | Rosetta-Shape-Core PR 55 at d6d477ae: does 
 Gemini look | WO-MANUSREV1 | outside review of eight Manus files, on main as placeholders: parts 1, 2, 3a
             | OPT-IN / NOT_NOW / DECLINE first; no deadline | texts: dispatch/work/manusrev1/PACKET.md
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANUSREV1.md | -> dispatch/returns/WO-MANUSREV1/Gemini.md
+Gemini look | WO-REVIEW1222 | three draft rules on JinnZ2 PR #1222 at 757a80f4 (Claude author), each with its own result:
+            | A the blind line, B the planted error, C drawing lots; one part is a full return
+            | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only, no merge
+            | blind: don't read the other family's return first; not blind to the drafts, checking them is the work
+            | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW1222_Gemini.md
+            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-REVIEW1222/Gemini.md
 ```
 ## GPT to do
 ```text
