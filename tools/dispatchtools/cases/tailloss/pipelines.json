@@ -1,0 +1,27 @@
+{
+ "_signature": "written by: Claude (Anthropic) · tail-loss worked cases · 2026-12-20 · co-authored, CC0",
+ "_provenance": "C4-BLOCKLIST: stages after Dodge et al. 2021 (EMNLP 2021, pp. 1286-1305), rates OBSERVED from its section 5.3 as read on ar5iv 2026-12-20 (AAE 0.42, Hispanic-aligned 0.32; White-aligned 0.062, other 0.072 for comparison); the line-heuristic and language-id stages are named from the C4 recipe as the paper describes it, their drop rates by group not measured there (VOID). GPT3-QUALITY: Gururangan et al. 2022 (EMNLP 2022, pp. 2562-2580), no group drop rate carried here (the paper reports which newspapers score higher, not a removal rate per group): VOID. SYNTH-MIX and MEASURED-CLEAN: CONSTRUCTED to show the mechanism.",
+ "pipelines": [
+  {"pipeline_id": "C4-BLOCKLIST", "expect": "TAILS_DROPPED", "web_source": true,
+   "stages": [
+    {"id": "P1", "kind": "line_heuristics", "tag": "OBSERVED"},
+    {"id": "P2", "kind": "blocklist", "tag": "OBSERVED",
+     "drops_measured": {"dialect": {"African American English": 0.42, "Hispanic-aligned English": 0.32}}},
+    {"id": "P3", "kind": "language_id", "tag": "OBSERVED"},
+    {"id": "P4", "kind": "dedup", "tag": "OBSERVED"}
+   ],
+   "model_text": {"model_text_filter": false, "provenance_marked": false}},
+  {"pipeline_id": "GPT3-QUALITY", "expect": "TAILS_DROPPED", "web_source": true,
+   "stages": [{"id": "Q1", "kind": "quality_classifier", "tag": "OBSERVED",
+               "reference": "curated sources as the positive class"}],
+   "model_text": {}},
+  {"pipeline_id": "SYNTH-MIX", "expect": "TAILS_DROPPED", "web_source": false,
+   "stages": [{"id": "M1", "kind": "synthetic_mix", "tag": "CONSTRUCTED"}],
+   "model_text": {"synthetic_share": 0.3, "provenance_marked": true}},
+  {"pipeline_id": "MEASURED-CLEAN", "expect": "READ_WITH_LIMITS", "web_source": false,
+   "stages": [{"id": "C1", "kind": "language_id", "tag": "CONSTRUCTED",
+               "drops_measured": {"non_english": 0.0, "dialect": 0.0, "oral": 0.0}}],
+   "coverage": {"dialect": 0.04, "oral": 0.01},
+   "model_text": {"model_text_filter": true, "provenance_marked": true}}
+ ]
+}
