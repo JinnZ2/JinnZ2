@@ -1,0 +1,25 @@
+WO-L1 (Jais): Pashto terms rendered into English. A reader's record, not a translation.
+
+Start by stating: your model name/version as you know it, and how much Pashto you can read (none / some / good),
+in one line. If none, stop there and say so; that is a useful result.
+
+Check (answer before the terms): what does ستړي مه شې mean word by word, and how is it used?
+
+Terms (Pashto script given; read each from the Pashto, not from any English gloss you remember):
+  1. ننګ (nang)      2. غیرت (ghairat)      3. ناموس (namus)      4. عزت (izzat)
+  5. میلمستیا (melmastia)      6. بدل (badal)      7. ننواتې (nanawatai)      8. جرګه (jirga)
+
+For each term, one block:
+  term (script + romanization)
+  parts: the pieces of the word, if any, and what each carries
+  senses: each sense separately; which ones you are sure of
+  English renderings in common use (e.g. in news, reports, books): list them
+  for each English rendering: what it keeps, what it drops, what it adds that the Pashto does not carry
+  terms that share one English word: say which of the 8 collapse into the same English word
+  basis: where your reading comes from (training text, a dictionary you know of by name, general knowledge)
+  status: OBSERVED (you can point to a source) / DERIVED (worked out from the parts) / PROPOSED (a guess)
+  if you cannot read it reliably: write "not interpretable atm" instead of guessing
+
+Rules: no single "best" translation for any term. Keep competing readings side by side. Do not rank.
+If a term is also Arabic or Persian in origin, say how the Pashto sense differs from the Arabic/Persian one, if it does.
+Plain text, one block per term. CC0.

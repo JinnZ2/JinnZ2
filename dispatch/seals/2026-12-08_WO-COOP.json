@@ -1,0 +1,19 @@
+{
+ "seal": "WO-COOP",
+ "sealed_at": "2026-12-08 (America/Chicago), before WO-COOP was sent",
+ "sealed_by": "Claude (claude-opus-5-5, configured)",
+ "held_in": "independent-audit-private-register, audit/pathfinding/sealed/WO-COOP/ at commit 55de467c92f17416cc707bba26665ea7672de2e9 (private)",
+ "what": "Claude's own answer to WO-COOP parts A-D. No source fetched; all [NC]. Contamination: the sealer wrote the order.",
+ "open_when": "every WO-COOP return is in; then: python3 tools/sealed_build/seal.py verify dispatch/seals/2026-12-08_WO-COOP.json <dir>",
+ "manifest": {
+  "files": [
+   {
+    "path": "RETURN.md",
+    "sha256": "aaa3e9e468c95c549ac0e4cb349c6ac168dabff53bcb276bbc246b0a6a8897fb",
+    "bytes": 6125
+   }
+  ],
+  "digest": "68b6f061be4308a26aa99f5ac574c3e69a76acbf870b84889d5874f7a70e456e",
+  "rule": "digest = sha256 of '<sha256>  <path>\\n' per file, sorted by path"
+ }
+}

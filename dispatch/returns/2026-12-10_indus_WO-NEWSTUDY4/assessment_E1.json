@@ -1,0 +1,35 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification",
+  "pub_type": "EMPIRICAL",
+  "citation": "arXiv:2612.14537v1 (submitted 2026-12-09)",
+  "materials": "arXiv abstract page metadata and abstract via export.arxiv.org API, 2026-12-11. Full text not read.",
+  "decision_context": "WO-NEWSTUDY4 intake: record one quoted claim per study at the depth the runner actually read, in the source language, for a cross-family check. Assessment only; no judgement of the study's validity.",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2612.14537",
+      "depth": "ABSTRACT",
+      "basis": "abstract read from the source page on 2026-12-11; language as published",
+      "abstract_text": "As AI-assisted writing becomes common, checking whether cited sources truly support scientific claims is increasingly important. Existing tools can detect non-existent references, but they do not address claim-source mismatch when citations are real but misused. We benchmark citation-grounded claim verification with two settings: standard retrieval-augmented generation (RAG) and an agentic RAG variant with iterative tool-based retrieval. Across three datasets (FEVER, MMLongBench, and the scientific Error Detection dataset) and four LLMs, performance drops substantially with task complexity. Agentic retrieval is not universally better than standard RAG: with Gemma-4 31B the former is consistently better, but with Qwen3.6-35B-A3B and GPT-OSS 120B it is only better on the two more complex datasets. GPT 5.4-mini degrades except on Error Detection. Increasing retrieval depth does not reliably improve Macro-F1 on the harder datasets, indicating that quantity of evidence alone is not the limiting factor; distinguishing retrieval quality from evidence interpretation requires oracle-evidence experiments that we leave to future work. Overall, robust citation verification requires reliable retrieval, strict output control, and model-specific agent design."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Increasing retrieval depth does not reliably improve Macro-F1 on the harder datasets, indicating that quantity of evidence alone is not the limiting factor",
+      "evidence_location": "abstract, sentence 6 (arXiv:2612.14537v1)",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

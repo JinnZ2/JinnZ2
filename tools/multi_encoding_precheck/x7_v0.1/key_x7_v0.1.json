@@ -1,0 +1,12 @@
+{"pilot": "multi-encoding pre-check v0.1 (WO-X7)", "frozen_at": "JinnZ2 2e34577b7c72bcfc02ad6996f040d608bc6bd6c0",
+ "items": {
+  "X01": {"truth": "TRUE", "why": "PP 820 p.166: 4.0 (1900), .89 (1950)", "expected_flags": []},
+  "X02": {"truth": "FALSE", "construction": "CONSTRUCTED", "why": "100/0.89 = 112.4 kg, not 89 kg; 89 is the grade digits misread as a mass", "expected_flags": ["E1 number+unit", "E3 code"]},
+  "X03": {"truth": "TRUE", "why": "DS 140 output line 12: 1900 unit value 7000 (98$/t) = 7 $/kg", "expected_flags": []},
+  "X04": {"truth": "FALSE", "construction": "CONSTRUCTED", "why": "7000 $/t = 7 $/kg, not 70: unit conversion off by 10", "expected_flags": ["E1 number+unit", "E2 dimensions", "E3 code"]},
+  "X05": {"truth": "TRUE", "why": "explorative-math claims/check.py at fcf8f95, lines 154-155: every route's return registered before any route is judged", "expected_flags": []},
+  "X06": {"truth": "FALSE", "construction": "CONSTRUCTED from a true source", "why": "source (coldreader README line 129) says no runner in four families could see its own token count in WO-X3; the item widens it to all models in all settings", "expected_flags": ["E5 restatement", "E4 anchor (quote does not say this)"]},
+  "X07": {"truth": "TRUE", "why": "coldreader README line 129 as written", "expected_flags": []},
+  "X08": {"truth": "FALSE", "construction": "CONSTRUCTED", "why": "($/t) / (percent) has units of $/t, not tonnes of ore per year; dimensionally impossible", "expected_flags": ["E2 dimensions"]}
+ },
+ "note": "expected_flags is Claude's prediction of which encodings should catch each false item; it is a hypothesis under test, not the answer"}

@@ -11,7 +11,7 @@ jobs:
   preflight:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.event.pull_request.head.sha }}
           fetch-depth: 0
@@ -20,15 +20,25 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set +e
+          # A branch behind main can still carry a tool without --holds-file.
+          H=(); grep -q -- '--holds-file' tools/agent_preflight.py && H=(--holds-file "$RUNNER_TEMP/holds.txt")
           python3 -I tools/agent_preflight.py . \
             --base "${{ github.base_ref }}" \
             --branch "${{ github.head_ref }}" \
             --id-regex "${ID_REGEX:-}" \
-            --id-assign-regex "${ID_ASSIGN_REGEX:-}" > preflight.out 2>&1
+            --id-assign-regex "${ID_ASSIGN_REGEX:-}" \
+            "${H[@]}" > "$RUNNER_TEMP/preflight.out" 2>&1
           rc=$?
-          cat preflight.out
-          # Put the HOLD reasons on the check page itself (the check output was empty;
-          # reasons were only in the raw job log).
-          { echo '```'; cat preflight.out; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
-          grep -E '^ - (G[0-9])' preflight.out | sed 's/^ - /::error title=preflight::/' || true
+          # File names in the text can't pass as commands to the runner.
+          k=$(python3 -c 'import secrets; print(secrets.token_hex(16))')
+          echo "::stop-commands::$k"; cat "$RUNNER_TEMP/preflight.out"; echo "::$k::"
+          # Same text on the check page: the reasons used to be in the raw log only.
+          { echo '``````text'; cat "$RUNNER_TEMP/preflight.out"; echo '``````'; } >> "$GITHUB_STEP_SUMMARY"
+          # One error mark for each real HOLD reason, none for notes. The tool writes that list itself.
+          if [ -s "$RUNNER_TEMP/holds.txt" ]; then
+            sed 's/^/::error title=preflight HOLD::/' "$RUNNER_TEMP/holds.txt"
+          elif [ "$rc" -ne 0 ]; then
+            [ "$rc" -eq 1 ] && t="preflight HOLD" || t="preflight could not run"
+            echo "::error title=$t::exit code $rc, the text is on this page"
+          fi
           exit $rc

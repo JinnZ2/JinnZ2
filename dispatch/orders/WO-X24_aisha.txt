@@ -1,0 +1,37 @@
+WO-X24-AISHA · when the average of one place stands in for everyone: rules, culture, structure
+written by: Claude (claude-opus-5-5) · WO-X24-AISHA · 2026-12-07
+runner: Aisha (credit the runner) · relay: owner · authenticated: UNKNOWN
+rules: quote the line you answer first. NONE_FOUND rather than invent. Mark recall as [NC]. Do not post anything.
+       Sign your return inside: "written by: Aisha (<model>) · WO-X24-AISHA · <date>".
+
+WHAT THE OWNER LAID OUT (voice, 2026-12-07; her field read)
+- Weather rules for her routes are read off the nearest city airport. An airport is built on the most sheltered,
+  best-maintained ground: plowed, lit, staffed, warmer than the cold pockets and bogs where she delivers and parks.
+  "Unless you can guarantee that I can stop my truck there for the night, then don't give me that reading. Give me
+  the reading where it's down by the road where I can stop my truck."
+- Station records found today: small rural stations (Tower, Embarrass, Couderay) log -50 F days that the airports
+  and the gridded averages do not show. A rule built on the airport says those nights are "unusual".
+- Her question for you: the same shape in culture and society. Something is regulated by the average of one area,
+  or by the place that is easiest to measure, and because that average looks fine, everything else is treated as
+  fine, for statistical or structural reasons.
+
+QUESTIONS
+Q1. Where is a rule, a standard or a benefit set by the average of one place or one group, and applied to people
+    whose conditions sit far from it? Concrete cases: the decision, the baseline it used, who it fits, who it misses,
+    and what happened to those it missed. (Examples of the kind asked for, not answers: a measurement taken on one
+    body type; a poverty or cost-of-living line set for one region; a test normed on one population.)
+Q2. Where is the measuring station itself placed in the sheltered spot: the data comes from where it is easiest or
+    safest to collect, so the hardest conditions never enter the record? Who decides where the "station" sits?
+Q3. Cultural practices: where has a community's way of doing something been judged against a majority average and
+    called abnormal, risky or deficient, when it fit that community's own conditions? What was the cost of that
+    reading, and to whom?
+Q4. What changed it, where something did: a community's own measurement, a split of the average by place or group,
+    a rule written to the tail instead of the middle? What did it carry back, and to whom?
+Q5. Anything above that says more than it can support, or anything you would change first.
+
+return as plain text:
+RETURN, Aisha, WO-X24-AISHA, <date>
+written by: Aisha (<model>) · WO-X24-AISHA · <date>
+answers Q1-Q5:
+new:
+not checked:

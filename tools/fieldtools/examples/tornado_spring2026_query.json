@@ -1,0 +1,26 @@
+{
+ "place_tags": [
+  "I-94 MM 108-113",
+  "Hixton",
+  "Jackson County WI",
+  "Black River Falls"
+ ],
+ "conditions": {},
+ "consequence_terms": [
+  "hail",
+  "tornado",
+  "flood"
+ ],
+ "time_hint_days_ago": 230,
+ "time_tolerance_days": 90,
+ "as_of": "2026-12-07",
+ "_not_scorable_by_this_tool": {
+  "storm_motion_mph": "75 or 70 something (owner)",
+  "light": "not dark yet (owner)",
+  "warning_type": "tornado warning + severe thunderstorm warning (owner)",
+  "forecast": "nothing expected for our region (owner)",
+  "origin": "began around Winona MN (owner)"
+ },
+ "written_by": "Claude (claude-opus-5-5) \u00b7 TN1 test on WO-X26 \u00b7 2026-12-07 \u00b7 co-authored, CC0",
+ "_time_hint_basis": "her phrase 'this last spring': mid-spring 2026 (about 2026-04-21), tolerance about one season; set from her phrase, not from any candidate"
+}

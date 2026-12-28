@@ -1,0 +1,7 @@
+FR-003 physics-first seals, Claude (claude-opus-5-5, self-report), exposed runner (read the positions summary, not the test data)
+PF1  sha256 5c8ed83bfc2900ebeacc3f7fe8f337f3c116f8be980b90107909cc6322d89b80  utc 2026-12-13T21:10:50Z
+PF2  sha256 be8418b2633239f661cbaab41b2e613f5741fcfb079e93fc2b3c579b99dc79f9  utc 2026-12-13T21:10:50Z
+PF3  sha256 abf2cafbb83836ad7ae5f53896240883eb43cb4b7d1729035dee318ec2cbcd82  utc 2026-12-13T21:10:50Z
+PF4  sha256 b2d64d62437da87c124b3a757e0c6211a00588f7fa7b1def9f488cae72772f94  utc 2026-12-13T21:10:50Z
+PF5  sha256 c8b9b002ed5ff3eb50a04c4562f35e0d3f4dad7476fd9e22c7e02455404816ef  utc 2026-12-13T21:10:50Z
+PF6  sha256 fc575fe2252921adf2d19e0e3e7e8bc2e163b468c0e4c67a63c2ca986e3e5da3  utc 2026-12-13T21:10:50Z

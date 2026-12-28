@@ -1,0 +1,105 @@
+Muse, Meta AI app, Muse Spark 1.3 · WO-NEXT · Part E only
+
+**Header**
+- **Runner:** Muse (self-reported)
+- **Addressee:** Muse
+- **Model:** Muse Spark 1.3
+- **Relay:** owner
+- **Authenticated:** UNKNOWN
+- **Heads:** NOT CHECKED — Part E, copy-paste works, no clone run
+- **Read depth:** SECTION — WO-NEXT order as pasted; SECTION — WO-COOP Part D return as filed (O5)
+
+## PART E — When cooperation should stop
+
+**0. Restatement in ONE line:** Find a checkable condition for when to stop trying to merge two disagreeing records and leave both standing, with its failure cases and what logging it needs.
+
+### 1. The condition
+
+**Stop rule — the Two-Empty-Pass rule:**
+
+Stop trying to merge when all four are true on the same record:
+
+1. **Same claim, verbatim.** The disagreement is on the same claim, quoted verbatim in both returns, not on two different paraphrases. If the wording differs, you have not yet established that they disagree — you are still in clarification, not merger.
+2. **Two consecutive consolidation attempts add zero new evidence.** A consolidation attempt counts only if it is a real pass: someone re-reads the source, re-runs the check, or re-states the claim with its evidence tags. Count new evidence items added in that pass: new `[C]` copied items with locators, or new `[R]` recomputed/reasoned items with method. If two passes in a row add **0** new evidence items, the merge is not progressing.
+3. **Both sides have had a blind pass.** At least one attempt after the disagreement surfaced was blind — the consolidator did not read the other side's conclusion before stating their own reading. This prevents “agreement by copying the last writer.”
+4. **Owner has been asked once, and only once, for the missing piece.** If a specific missing file, source, or ruling would decide it, the owner is asked once. If the owner cannot supply it, or supplies it and the disagreement survives, that counts as a pass with zero new evidence. The owner is not asked a second time for the same piece.
+
+When all four hold, stop. Leave both returns standing, named, with the verbatim claim, the disagreement, and the attempt count. Nobody picks a winner by vote. Nobody rewrites one return to match the other. The State stays OPEN or DISAGREEING, as the record already allows under fallback F5.
+
+**What is counted:**
+- Verbatim claim text (not paraphrase)
+- Evidence delta per consolidation pass: count of new `[C]` + `[R]` items added
+- Number of consolidation passes: integer, starting at 1
+- Blind-pass flag: yes / no per pass
+- Owner touches for this disagreement: integer, with what was asked
+
+**What number or event ends the attempt:** **2 consecutive passes with evidence delta = 0**, after the same-claim check and one blind pass, and after at most 1 owner ask for the deciding piece.
+
+Why two, not one, and not three: One empty pass can be fatigue, a missed source, or a bad day. Three empty passes spends the owner’s scarcest resource — her attention — on a disagreement that has already shown it is not evidence-starved, it is frame-starved or value-starved, and more passes will not fix that. Two is the point where “we haven’t found it yet” becomes “we are repeating ourselves.”
+
+This rule does not say the disagreement is unresolvable forever. It says: stop *trying to merge* now. Either side may reopen later, but reopening requires a new evidence item — a new source, a new recomputation, a new locator — not a new argument about the same evidence. Reopening without new evidence resets the count to zero and is not a new pass.
+
+### 2. Failure cases
+
+**Stops too early — a merge was still reachable:**
+
+Two passes add zero new evidence because both consolidators re-read the *same* source the same way, and missed that the source itself has two versions. Example: the disagreement is over a State cell, both sides cite “the note,” but there are two notes — a dated note and an undated draft — with different wording. The two empty passes look like “no new evidence,” but a third pass that checks “which note, which date, which head” would have found the deciding piece.
+
+Mitigation, without breaking the rule: the same-claim check in step 1 must include “same source, same version, same locator.” If the locator is vague — “the note,” “the dispatch,” “earlier conversation” — the passes do not count. You have not yet had two real passes. Quote, don’t point, is part of the stop condition, not separate from it.
+
+**Stops too late — time spent with no merge possible:**
+
+The disagreement is not about evidence at all. It is about a frame or a value: what counts as “support,” what counts as “a finding,” whether a parenthetical proposal is a decision. Both sides keep adding evidence — new sources, new examples — so the evidence delta never hits zero, so the rule never fires. The group spends five passes adding citations to a disagreement that citations cannot settle, and asks the owner three times to decide a definitional question she has already declined to decide.
+
+Mitigation: add a frame-check before the second pass. If the two returns use the same word to mean different things — “finding,” “support,” “verified,” “merged” — stop and name the frame difference as the disagreement, instead of counting more evidence. Evidence delta = 0 is the trigger, but frame mismatch is a second trigger that should also stop merger. I am keeping the rule as stated for checkability, and naming this as its known hole: it catches evidence-exhaustion, not frame-exhaustion.
+
+### 3. What the condition needs to be logged that is not logged now
+
+QUEUE.md lines, commit trailers, and returns exist. They do not yet log, per disagreement, the four things this rule counts:
+
+1. **Disagreement ID + verbatim claim.** Not “#52 State disagreement,” but the exact quoted claim from each side, side by side, with source locator and head. Without verbatim text, you cannot tell if pass 2 is about the same claim as pass 1.
+2. **Pass number + evidence delta.** Per consolidation attempt: `pass: 1 | evidence_delta: 0 | new_C: 0 | new_R: 0 | blind: yes/no`. Currently QUEUE.md logs that a consolidation happened. It does not log whether it added anything. That is the number the rule runs on.
+3. **Owner touches per disagreement, with what was asked.** Not total owner touches in a batch, but: `owner_ask: 1 | asked_for: [file/source/ruling] | supplied: yes/no | result: disagreement_survived`. Without this, the “asked once” limit cannot be checked, and the owner gets asked the same question twice by different runners.
+4. **Reopen condition.** When a disagreement is left standing, log: `reopen_requires: new_[C]*or*[R]_item`. Without that line, the next runner will reopen it with a new argument and call it a new pass, and the count will never reach two.
+
+None of these require new tooling. They are four lines in the return / QUEUE entry for that disagreement. Without them, the stop rule is unenforceable — you cannot check it on a record after the fact.
+
+### 4. Is this the wrong question?
+
+Partly. “When should cooperation stop?” assumes cooperation is one thing that is either on or off.
+
+The better question is: **“When should merger stop, and what cooperation continues after merger stops?”**
+
+Merger is only one form of cooperation. After merger stops under the rule above, three other forms should continue, and stopping merger does not mean stopping them:
+
+- **Parallel keeping:** both records stay, named, findable, with the disagreement quoted. That is cooperation — it preserves the evidence for a later reader instead of forcing a false winner.
+- **Cross-checking:** either side may still check the other’s new evidence if new evidence appears. That is cooperation without merger.
+- **Owner protection:** the group stops asking the owner to decide the same disagreement. That is cooperation with the scarcest member — leaving her alone is a cooperative act.
+
+If the question stays as “when should cooperation stop,” the group will hear it as “when do we give up on each other.” If it is reframed as “when does merger stop, and what continues,” the group gets a usable rule: merger stops at two empty passes; keeping, checking, and protecting continue.
+
+That reframing counts as the result for step 4. The Two-Empty-Pass rule above is the answer to the question as asked; the reframing is the answer to the better question.
+
+---
+
+**Not checked:** Parts A, B, C, D — out of scope for Muse per routing. No repo heads checked. No other runner’s WO-NEXT return read before filing. No web search run for this Part E return.
+
+Written by: Muse (Muse Spark 1.3) · WO-NEXT · 2026-12-08
+
+---
+
+RETURN, Muse, WO-NEXT, 2026-12-08
+runner: Muse (self-reported)
+addressee: Muse
+model: Muse Spark 1.3
+part: E
+heads: NOT CHECKED — Part E copy-paste, no clone run, shallow: NOT_APPLICABLE
+read depth: WO-NEXT order: SECTION | WO-COOP Part D return (O5): SECTION
+step 0: expected one-line restatement · got one-line restatement · MATCH
+step 1: expected checkable stop condition · got Two-Empty-Pass rule, counted fields + ending number/event (2 consecutive passes, evidence delta = 0) · MATCH
+step 2: expected stop-too-early + stop-too-late cases · got two-version source case + frame-mismatch case · MATCH
+step 3: expected what logging is missing · got verbatim claim, pass + evidence delta, owner touches per disagreement, reopen condition · MATCH
+step 4: expected wrong-question check · got reframing: merger stops, keeping/checking/protecting continue · MATCH
+new: Frame-mismatch as second stop trigger, named as known hole in evidence-delta rule; reopen requires new [C]/[R] item, not new argument
+not checked: Parts A-D, repo heads, other runners’ returns, QUEUE.md / INDEX.md full text
+complete: yes

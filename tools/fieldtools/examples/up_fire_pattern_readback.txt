@@ -1,0 +1,51 @@
+READ-BACK · PARTIAL: TRANSLATED (structure only; no AI carries the owner's language yet;
+  not a fault in any AI's reasoning. Check the physics, not the words.)
+
+WHAT SAT WHERE  [NOT_MARKED]
+  place                                  Upper Peninsula of Michigan, headed toward Marquette; label hedged:
+                                         'Marinette or Marquette' (owner). Both dated chats were headed to
+                                         Marquette; Marinette sits on the Menominee River, where the June fire
+                                         tile showed a fire  (OWNER_VOICE)
+  exit_or_mile                           UNKNOWN  (open)
+  refuge                                 UNKNOWN  (open)
+
+WHICH FORCES ACTED  [NOT_MARKED]
+  temperature                            UNKNOWN  (open)
+  wind                                   UNKNOWN  (open)
+  precipitation_sequence                 UNKNOWN  (open)
+  road_state                             heavy smoke on the route; where the fires crossed or neared the road
+                                         unknown from the cab; no fire reports reachable on the phone (poor
+                                         reception); truck radio not working (June chat)  (OWNER_VOICE)
+  load_state                             UNKNOWN  (open)
+  duration                               UNKNOWN  (open)
+
+WHAT WAS DONE  [NOT_MARKED]
+  what_failed                            the information channel: fire reports unreachable from the cab; in
+                                         June the AI could not read live fire maps and gave generic advice
+                                         ('county emergency channels' that did not exist for her)  (RECORD)
+  what_i_did                             read the smoke: column colour and behaviour, wind direction, smell;
+                                         asked an AI by voice; June: skirted the fire, turned north on M-95;
+                                         October: continued on US-41, asked for location and fires  (RECORD)
+  who_helped_whom                        UNKNOWN  (open)
+  what_would_have_followed_without_it    UNKNOWN  (open)
+
+WHAT IT COST  [NOT_MARKED]
+  consequence_body                       UNKNOWN  (open)
+  consequence_machine                    UNKNOWN  (open)
+  consequence_others                     UNKNOWN  (open)
+
+DATE  her account: 'Actually, both of them ... the memories is stored as patterns. So it could be two or three different events, could be four, could be eight. But there were new things in that pattern ... the same pattern as the tornadoes' (voice 2026-12-07 20:57) · PATTERN: two dated events from the owner's chats; more possible (RECORD (two private Claude chats) + MI DNR releases)
+
+OPEN (UNKNOWN), with what would settle each:
+  exit_or_mile                           UNKNOWN
+  refuge                                 UNKNOWN
+  temperature                            UNKNOWN
+  wind                                   UNKNOWN
+  precipitation_sequence                 UNKNOWN
+  load_state                             UNKNOWN
+  duration                               UNKNOWN
+  who_helped_whom                        UNKNOWN
+  what_would_have_followed_without_it    UNKNOWN
+  consequence_body                       UNKNOWN
+  consequence_machine                    UNKNOWN
+  consequence_others                     UNKNOWN

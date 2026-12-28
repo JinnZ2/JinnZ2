@@ -1,0 +1,37 @@
+{
+  "schema": "study-aperture/2",
+  "title": "On maximum volume polytopes inscribed in the sphere",
+  "pub_type": "THEORETICAL",
+  "citation": "arXiv:2611.10777 (Steven Hoehner; submitted 2026-11-07; 69 pages)",
+  "materials": "arXiv abstract page via the arXiv API; no PDF, no full text",
+  "decision_context": "WO-NEWSTUDY2 M2: S^2 maximum-volume polytopes, companion lane to explorative-math R4 (S^3 ten-vertex)",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2611.10777",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Wimmer had already determined this configuration and its optimality within its own combinatorial type.",
+      "evidence_location": "Abstract, final third, on the thirty-two-vertex pentakis dodecahedron (arXiv API abstract text; S^2 written as sphere, 2026-12-10)",
+      "support": "UNDETERMINED",
+      "grade": "UNMEASURED",
+      "falsifiers": "a source showing Wimmer did not treat the thirty-two-vertex pentakis dodecahedron",
+      "label": "OBSERVED",
+      "source": "https://arxiv.org/abs/2611.10777",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

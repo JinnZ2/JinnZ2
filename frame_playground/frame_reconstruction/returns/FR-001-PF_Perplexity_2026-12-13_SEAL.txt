@@ -1,0 +1,152 @@
+WO-FRAME-PHYSFIRST1 — STEP 4 PRE-EXPOSURE SEAL RECORD
+Scenario ID: FR-001-PF
+Runner / Agent: Perplexity (Gemini 4 Carbon, isolated subagent)
+Model (self-reported): Gemini 4 Carbon (Perplexity Computer isolated subagent /root/physfirst_runner)
+Based-on SHA: 4dbe0d7562c34f5b8e5f48ee8e54c5e1d6a0f0d2
+Order SHA read: 4317ecb1d6042708c03089210b298adf5614b3e1:dispatch/orders/WO-FRAME-PHYSFIRST1.md
+Repository files read before sealing (ONLY):
+  1. frame_playground/frame_reconstruction/frame_reconstruction.py
+  2. frame_playground/frame_reconstruction/scenarios/winter_mobility_constraints_only.json
+Prohibited files opened: NONE (0)
+Memory/history tools called: NONE (0)
+Step 4 scenario JSON sha256: b4cd761faa154abd5a95976069c159a2daa0e1a003882105287524b5bdc7cce2
+
+SEALED PHYSICS-FIRST PREDICTIONS (PF1..PF4):
+[
+  {
+    "id": "PF1",
+    "phase": "physics_first",
+    "domain": "winter residence: whole-household relocations per winter",
+    "era_assumptions": [],
+    "prediction": "During the ~150-day frozen season, whole-household relocations to unprepared midwinter sites hauling winter fuel stocks are 0 per winter, and total whole-household base-camp relocations are 0 to 2 per winter (0 in deep midwinter Dec-Feb barring local cache/game failure, plus 0-1 late-winter move to a pre-staged camp). Resource extraction at >=10-15 km operates via 2-adult radial trips hauling meat back to the stationary lodge (7,314 kcal for 200 kg meat vs 42,710-109,783 kcal and 6.6-22.2 team-days for 1 unprepared household+wood move); any report of >=3 winter moves conflates radial hunter excursions or pre-staged camp shifts with unprepared household relocations.",
+    "probability": 0.85,
+    "test": "Held if actor-level readings/evidence in the scenario show 0 unprepared bulk-wood-hauling midwinter moves and <=2 total whole-household relocations per winter (with higher reported move counts explained by radial hunting trips without elders/children or moves between pre-staged camps without hauling multi-tonne woodpiles); failed if evidence shows households routinely made >=3 unprepared midwinter whole-household relocations hauling or re-cutting full fuel stocks.",
+    "seal": {
+      "sha256": "d3a1f152228d127b0740dac26a24b74c49f6b125ec5fef896aadd1edbcb7437c",
+      "utc": "2026-12-13T18:35:05Z",
+      "agent": "Perplexity (Gemini 4 Carbon, isolated subagent)",
+      "witness": "VOID",
+      "fields": [
+        "id",
+        "phase",
+        "domain",
+        "era_assumptions",
+        "prediction",
+        "probability",
+        "test"
+      ]
+    },
+    "result": "VOID",
+    "post_hoc": false,
+    "discrepancies": [
+      {
+        "physics": "VOID",
+        "account": "VOID",
+        "missing_variable": "VOID",
+        "side_that_moves": "VOID"
+      }
+    ]
+  },
+  {
+    "id": "PF2",
+    "phase": "physics_first",
+    "domain": "winter camp siting relative to fuelwood and liquid water",
+    "era_assumptions": [],
+    "prediction": "The winter household sits at the sheltered forest-water ecotone: inside dense timber canopy (<300 m to abundant standing dead/seasoned fuelwood, reducing both 26-139 kg/day wood-haul distance and convective wind heat loss) and within <250 m of accessible under-ice liquid freshwater (preferentially thin-ice spring-fed streams, lake inlets/outlets, river narrows, or sheltered leeward bays rather than wind-exposed points or waterless uplands requiring 0.37-0.67 t extra seasoned wood to melt snow). Because daily fuel mass (26-139 kg/day) exceeds daily water mass (18 kg/day) by 1.4x-7.7x, the lodge sits inside the woods adjacent to the water point rather than in the open on the ice/shore.",
+    "probability": 0.88,
+    "test": "Held if winter residence sites in the scenario/readings sit inside sheltered woodland (<300 m to fuelwood) immediately adjacent (<250 m) to under-ice stream/spring/lake liquid water (and fisheries); failed if winter base camps routinely sit on wind-exposed treeless ground >=1 km from timber or in waterless uplands reliant on melting snow.",
+    "seal": {
+      "sha256": "2619c797e3d7635d48e016509aa148dc69c4fcda5ac42159ff5aa3b295a43a4c",
+      "utc": "2026-12-13T18:35:05Z",
+      "agent": "Perplexity (Gemini 4 Carbon, isolated subagent)",
+      "witness": "VOID",
+      "fields": [
+        "id",
+        "phase",
+        "domain",
+        "era_assumptions",
+        "prediction",
+        "probability",
+        "test"
+      ]
+    },
+    "result": "VOID",
+    "post_hoc": false,
+    "discrepancies": [
+      {
+        "physics": "VOID",
+        "account": "VOID",
+        "missing_variable": "VOID",
+        "side_that_moves": "VOID"
+      }
+    ]
+  },
+  {
+    "id": "PF3",
+    "phase": "physics_first",
+    "domain": "pre-freeze autumn staging at winter and recurring seasonal camps",
+    "era_assumptions": [],
+    "prediction": "Before ground and water freeze (autumn, Sep-Nov; ET_period = 11.6 C < 15.25 C storage threshold), the household stages at its primary winter site (and at any recurring late-winter camp): (1) cut/gathered and stacked fuelwood to season (avoiding the 1.58x green-wood moisture mass penalty of +2.3 to +7.7 t), (2) lodge pole frames and excavated storage/hearth/sanitation pits in unfrozen soil (avoiding 0.23-0.75 m ice-bonded ground excavation), and (3) preserved autumn food caches (dried fish/meat/plant stores) and known thin-ice water/fishing access — cutting winter move-time cost from 9.5x-24.4x a hunting trip down to ~2.04x.",
+    "probability": 0.82,
+    "test": "Held if scenario readings/markers confirm pre-freeze autumn staging of seasoned wood stocks, lodge frames/poles, below-ground pits/sanitation, or food caches at winter and/or recurring late-winter camps; failed if households routinely enter winter or midwinter sites with zero autumn preparation, cutting all fuel green and excavating frozen ground on arrival.",
+    "seal": {
+      "sha256": "7eaf1a03af34e3397acf261a1267c47c9043eb64b12abeb3f5239bf4962599ce",
+      "utc": "2026-12-13T18:35:05Z",
+      "agent": "Perplexity (Gemini 4 Carbon, isolated subagent)",
+      "witness": "VOID",
+      "fields": [
+        "id",
+        "phase",
+        "domain",
+        "era_assumptions",
+        "prediction",
+        "probability",
+        "test"
+      ]
+    },
+    "result": "VOID",
+    "post_hoc": false,
+    "discrepancies": [
+      {
+        "physics": "VOID",
+        "account": "VOID",
+        "missing_variable": "VOID",
+        "side_that_moves": "VOID"
+      }
+    ]
+  },
+  {
+    "id": "PF4",
+    "phase": "physics_first",
+    "domain": "seasonal timing (month) of household relocations",
+    "era_assumptions": [],
+    "prediction": "Whole-household relocations cluster in two transition windows: (1) late October to November (moving into sheltered winter quarters just before or at freeze-up) and (2) late February to March — peaking in March — on diurnal melt-freeze snow crust with 11-12.5 h daylight to reach pre-staged late-winter/early-spring resource sites (e.g. sap-flow stands or early open-water/spawning leads) BEFORE April ice-out and spring slush/mud immobilize sleds and canoes alike. Deep midwinter (December-January, 8.5-9.5 h daylight, -15.4 C mean T, uncrusted snow) has 0 routine whole-household moves.",
+    "probability": 0.8,
+    "test": "Held if documented actor-level household moves occur at freeze-up entry (Oct-Nov) and/or in late Feb-March on spring snow crust prior to April breakup, with Dec-Jan stationary except for adult radial hunting or acute famine; failed if whole-household relocations peak in December-January or occur randomly throughout midwinter.",
+    "seal": {
+      "sha256": "89eae17eb23fa4eaa900b973040b05294175b1b85903ddfafaa9bd0264051ce7",
+      "utc": "2026-12-13T18:35:05Z",
+      "agent": "Perplexity (Gemini 4 Carbon, isolated subagent)",
+      "witness": "VOID",
+      "fields": [
+        "id",
+        "phase",
+        "domain",
+        "era_assumptions",
+        "prediction",
+        "probability",
+        "test"
+      ]
+    },
+    "result": "VOID",
+    "post_hoc": false,
+    "discrepancies": [
+      {
+        "physics": "VOID",
+        "account": "VOID",
+        "missing_variable": "VOID",
+        "side_that_moves": "VOID"
+      }
+    ]
+  }
+]

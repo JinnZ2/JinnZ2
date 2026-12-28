@@ -1,0 +1,611 @@
+{
+ "schema": "jinnz2/record_trace/1",
+ "id": "CASE-MIDWEST-DIESEL-2026",
+ "deviation": {
+  "observed": "Midwest diesel is short in physical barrels after the September 2026 refinery outage, and the shortage is held in place by demand that cannot switch fuels and by stored stock that has to be cycled; price is not the measure of it.",
+  "channel": "field",
+  "observer": "owner (field reading)",
+  "conditions": "live voice session 2026-12-14, reading a reader's (Claude's) first-pass explanation against field knowledge"
+ },
+ "scope": {
+  "facility": "Midwest (PADD 2) distillate supply system",
+  "industry": "petroleum refining and fuel distribution",
+  "place": "US Midwest (PADD 2)",
+  "time": "2026-06 to 2026-10"
+ },
+ "measurand": {
+  "quantity": "physical distillate fuel oil in storage in PADD 2, thousand barrels, week by week",
+  "not": [
+   "retail or rack price",
+   "futures",
+   "crude oil stocks",
+   "national totals"
+  ],
+  "basis": [
+   "L1.1",
+   "L1.3",
+   "L1.5"
+  ]
+ },
+ "corrections": [
+  {
+   "id": "c1",
+   "kind": "reader_default",
+   "by": "Claude (first-pass reader), 2026-12-14",
+   "reader_claim": "When diesel is short, demand eases because users switch to natural gas or other fuels.",
+   "correction": "Off-road and mobile equipment cannot switch fuels without a full powertrain overhaul, and the parts for that do not exist; short-run demand is fixed.",
+   "basis": "L5.1",
+   "rule": "Before assuming demand bends, check whether the user of the fuel can switch at all on the timescale asked."
+  },
+  {
+   "id": "c2",
+   "kind": "reader_default",
+   "by": "Claude (first-pass reader), 2026-12-14",
+   "reader_claim": "Backup-generator and on-site tanks are a one-time fill; once full they draw nothing.",
+   "correction": "Stored diesel goes bad even with treatment, so it is cycled: stored stock is a hidden, continuing flow, not a one-time fill.",
+   "basis": "L6.1",
+   "rule": "Treat perishable stored stock as a flow: draw per year = stored volume / turnover time."
+  },
+  {
+   "id": "c3",
+   "kind": "figure",
+   "by": "re-check at source, 2026-12-14",
+   "reader_claim": "PADD 2 distillate stocks about 28.8 million barrels in late August.",
+   "correction": "28,790 thousand barrels is the week ending 2026-09-11, the week before the outage, not late August.",
+   "basis": "L1.1"
+  },
+  {
+   "id": "c4",
+   "kind": "figure",
+   "by": "re-check at source, 2026-12-14",
+   "reader_claim": "Midwest refineries running above 100% at the time of the outage.",
+   "correction": "Above 100% in June (100.6) and July (100.9) by the monthly series; the September figure was not in the copy read.",
+   "basis": "L2.6"
+  },
+  {
+   "id": "c5",
+   "kind": "figure",
+   "by": "re-check at source, 2026-12-14",
+   "reader_claim": "Gulf deferrals at Motiva Port Arthur, the CITGO Lake Charles coker and PBF Chalmette; craft labor tight from LNG and petrochemical construction.",
+   "correction": "PBF Chalmette confirmed, and PBF also deferred Toledo, which is inside PADD 2; Motiva Port Arthur and a CITGO coker deferral to 2027 were not found; the reason given in 2026 sources is margins, and the labor tie was found only in a 2016 analysis.",
+   "basis": "L3.1"
+  },
+  {
+   "id": "c6",
+   "kind": "figure",
+   "by": "re-check at source, 2026-12-14",
+   "reader_claim": "ULSD and biodiesel blends keep about 6 to 12 months untreated, 1 to 2 years treated.",
+   "correction": "The source read says oxidation can start in as little as 2 months and many blends keep under a year; it gives no figure for treated fuel, so the treated range is a GAP.",
+   "basis": "L6.2"
+  }
+ ],
+ "stock_flow": {
+  "item": "diesel held in backup-generator and on-site tanks across the Midwest",
+  "volume": {
+   "value": "VOID",
+   "unit": "bbl",
+   "tag": "GAP",
+   "fill_by": [
+    "state Tier II emergency inventories (diesel above reporting thresholds)",
+    "hospital, utility and data-center emergency-power records",
+    "fuel distributors' delivery records"
+   ]
+  },
+  "turnover": [
+   {
+    "label": "untreated",
+    "min_years": 0.17,
+    "max_years": 1.0,
+    "tag": "DOCUMENTED",
+    "basis": "L6.2"
+   },
+   {
+    "label": "treated",
+    "min_years": "VOID",
+    "max_years": "VOID",
+    "tag": "GAP",
+    "basis": "L6.3"
+   }
+  ],
+  "basis": [
+   "L6.1",
+   "L6.2",
+   "L6.6"
+  ],
+  "parts": [
+   {
+    "part": "one-time fill",
+    "tag": "context",
+    "text": "the first fill of each tank; happens once"
+   },
+   {
+    "part": "turnover draw",
+    "tag": "DERIVED",
+    "text": "about tank volume / turnover (treatment) cycle, every year, for as long as the tank is kept full (rows above)"
+   },
+   {
+    "part": "refills after events",
+    "tag": "VOID",
+    "text": "after an outage or storm many sites refill at once, when roads and terminals are weakest; size VOID"
+   }
+  ]
+ },
+ "nodes": [
+  {
+   "node": "L1",
+   "title": "measurand: physical barrels, not price",
+   "entries": [
+    {
+     "id": "L1.1",
+     "layer": "regulatory",
+     "tag": "DOCUMENTED",
+     "relation": "supports",
+     "text": "PADD 2 distillate stocks: 28,790 (week ending 09-11), 27,200 (09-18), 25,937 (09-25), 26,205 (10-02), 25,688 (10-09), 25,264 (10-16) thousand barrels.",
+     "values": {
+      "2026-09-11": 28790,
+      "2026-09-18": 27200,
+      "2026-09-25": 25937,
+      "2026-10-02": 26205,
+      "2026-10-09": 25688,
+      "2026-10-16": 25264
+     },
+     "source": "EIA, Weekly Stocks of Distillate Fuel Oil, Midwest (PADD 2), thousand barrels, eia.gov/dnav/pet/pet_stoc_wstk_a_EPD0_SAE_mbbl_w.htm (copy retrieved 2026-10-27, read 2026-12-14)"
+    },
+    {
+     "id": "L1.2",
+     "layer": "regulatory",
+     "tag": "DERIVED",
+     "relation": "supports",
+     "text": "Draws of 1,590 and 1,263 thousand barrels in the two weeks after the outage; a 2,853 thousand-barrel (9.9%) fall from 09-11 to 09-25.",
+     "from": [
+      "L1.1"
+     ]
+    },
+    {
+     "id": "L1.3",
+     "layer": "practice_knowledge",
+     "tag": "OBSERVED",
+     "relation": "context",
+     "text": "\"price can be completely disconnected from supply demand\"; and \"your corpus data pulls so hard against the physics of it.\"",
+     "channel": "field",
+     "observer": "owner (field reading; drives Midwest routes)"
+    },
+    {
+     "id": "L1.4",
+     "layer": "regulatory",
+     "tag": "VOID",
+     "text": "VOID: stocks as days of PADD 2 demand",
+     "fill_by": [
+      "EIA Petroleum Supply Monthly, product supplied by PADD"
+     ]
+    },
+    {
+     "id": "L1.5",
+     "layer": "practice_knowledge",
+     "tag": "OBSERVED",
+     "relation": "context",
+     "text": "Price hides a squeeze: in a squeeze, diesel is rationed by contract to priority buyers first and the posted price lags, so terminal allocation, lifting caps and longer truck waits come before price.",
+     "channel": "field",
+     "observer": "owner (field reading; drives Midwest routes)"
+    },
+    {
+     "id": "L1.6",
+     "layer": "practice_knowledge",
+     "tag": "OBSERVED",
+     "relation": "context",
+     "text": "Drivers at the rack see the pre-markers before any report: which products are out, a limit of one load per order, a grade down to a single tank. Each tells how much supply is really there.",
+     "channel": "field",
+     "observer": "owner (field reading; drives Midwest routes)"
+    },
+    {
+     "id": "L1.7",
+     "layer": "logistics",
+     "tag": "VOID",
+     "text": "VOID: terminal allocation, lifting-limit and outage notices across the Midwest, Sept to Oct 2026",
+     "fill_by": [
+      "rack and delivery drivers (field sensor fs1)",
+      "terminal allocation notices",
+      "fuel jobbers and distributors"
+     ]
+    }
+   ]
+  },
+  {
+   "node": "L2",
+   "title": "the outage and the slack it met",
+   "entries": [
+    {
+     "id": "L2.1",
+     "layer": "press_community",
+     "tag": "DOCUMENTED",
+     "relation": "supports",
+     "text": "Joliet refinery (264,000 bpd): site power lost about 3:30 p.m. CT Sunday 2026-09-13, restored about 7 p.m.; plant-wide shutdown; the safety flare was triggered. Neither report mentions a fire.",
+     "source": [
+      "Reuters via KFGO, 2026-09-14 (kfgo.com/2026/09/14/exxon-mobil-shuts-down-joliet-refinery-after-power-outage/)",
+      "Inspenet, 2026-09-18 (also gives the operator's 275,000 bpd current-configuration figure)"
+     ]
+    },
+    {
+     "id": "L2.2",
+     "layer": "press_community",
+     "tag": "DOCUMENTED",
+     "relation": "context",
+     "source_kind": "secondary",
+     "text": "Headline: the operator reported flood water overwhelmed a pump at the refinery (no detail in the body read).",
+     "source": "Newsquawk headline, 2026-09-17 18:48 UTC"
+    },
+    {
+     "id": "L2.3",
+     "layer": "press_community",
+     "tag": "DOCUMENTED",
+     "relation": "context",
+     "text": "Operator said the refinery was back in service (article dated 2026-09-28; the rest is paywalled).",
+     "source": "QCintel, 2026-09-28"
+    },
+    {
+     "id": "L2.4",
+     "layer": "regulatory",
+     "tag": "DOCUMENTED",
+     "relation": "context",
+     "text": "PADD 2 refiner operable capacity 4,283 thousand bpd (calendar day), weeks 08-21 to 09-25.",
+     "source": "EIA Weekly Inputs & Utilization, eia.gov/dnav/pet/pet_pnp_wiup_a_(na)_yrl_mbblpd_w.htm (copy retrieved 2026-10-07)"
+    },
+    {
+     "id": "L2.5",
+     "layer": "regulatory",
+     "tag": "DERIVED",
+     "relation": "context",
+     "text": "264 / 4,283 = 6.2% of PADD 2 operable capacity went offline at once.",
+     "from": [
+      "L2.1",
+      "L2.4"
+     ]
+    },
+    {
+     "id": "L2.6",
+     "layer": "regulatory",
+     "tag": "DOCUMENTED",
+     "relation": "supports",
+     "text": "PADD 2 utilization of operable capacity, 2026: June 100.6%, July 100.9% (no spare capacity to absorb a loss).",
+     "source": "EIA monthly series MOPUEP22 (copy retrieved 2026-10-25)"
+    },
+    {
+     "id": "L2.7",
+     "layer": "regulatory",
+     "tag": "GAP",
+     "text": "PADD 2 utilization for August and September 2026",
+     "searched": [
+      "EIA monthly MOPUEP22 (blank after July in the copy read)",
+      "EIA weekly utilization table (copy read starts 10-30)",
+      "EIA weekly highlights 2026-09-10 (national only)"
+     ],
+     "fill_by": [
+      "EIA Petroleum Supply Monthly, September issue",
+      "EIA weekly archive tables"
+     ]
+    }
+   ]
+  },
+  {
+   "node": "L3",
+   "title": "limits on restart and on spare capacity",
+   "entries": [
+    {
+     "id": "L3.1",
+     "layer": "press_community",
+     "tag": "DOCUMENTED",
+     "relation": "context",
+     "text": "PBF deferred turnaround work at Chalmette (Louisiana) and Toledo (Ohio, inside PADD 2) to 2027, citing near-record margins and tight product supply.",
+     "source": "Dow Jones via iTiger, 2026-07-31"
+    },
+    {
+     "id": "L3.2",
+     "layer": "press_community",
+     "tag": "DOCUMENTED",
+     "relation": "context",
+     "text": "Planned work at 10 crude units at 7 US refineries moved from fall 2026 to fall 2027; reason given: strong margins. Refineries not named in the page read.",
+     "source": "Industrial Info Resources, 2026-09-17 (article 362613)"
+    },
+    {
+     "id": "L3.3",
+     "layer": "press_community",
+     "tag": "DOCUMENTED",
+     "relation": "context",
+     "text": "Citgo Lake Charles pushed a Q4 2025 turnaround into 2026; deferred work is described as postponed, not dropped.",
+     "source": "BIC Magazine, 2026-05-04"
+    },
+    {
+     "id": "L3.4",
+     "layer": "press_community",
+     "tag": "GAP",
+     "text": "Motiva Port Arthur deferral, and a CITGO Lake Charles coker deferral to 2027",
+     "searched": [
+      "IIR 2026-09-17",
+      "iTiger/Dow Jones 2026-07-31",
+      "BIC 2026-05-04"
+     ],
+     "fill_by": [
+      "IIR plant pages",
+      "operator statements and earnings calls"
+     ]
+    },
+    {
+     "id": "L3.5",
+     "layer": "labor",
+     "tag": "GAP",
+     "text": "Craft labor tightness in 2026 from LNG and petrochemical construction (found only in a 2016 Reuters analysis via Oil & Gas 360; BIC 2026 is silent on labor)",
+     "searched": [
+      "web search 2026-12-14",
+      "BIC 2026-05-04",
+      "Oil & Gas 360 2016-12-29"
+     ],
+     "fill_by": [
+      "building-trades unions on the Gulf Coast",
+      "turnaround contractors",
+      "the workforce (OBSERVED channel)"
+     ]
+    },
+    {
+     "id": "L3.6",
+     "layer": "practice_knowledge",
+     "tag": "VOID",
+     "text": "VOID: parts and equipment lead times for a refinery restart after flooding",
+     "fill_by": [
+      "refinery maintenance crews",
+      "pump and electrical equipment suppliers"
+     ]
+    }
+   ]
+  },
+  {
+   "node": "L4",
+   "title": "edge flows into the region",
+   "entries": [
+    {
+     "id": "L4.1",
+     "layer": "trade",
+     "tag": "DOCUMENTED",
+     "relation": "context",
+     "text": "PADD 2 distillate imports, thousand bpd, 2026: Jan 23, Feb 9, Mar 8, Apr 13, May 18, Jun 14 (2025 months 7 to 18). A dip in Feb and Mar, back up by May.",
+     "source": "EIA monthly series MDIIMP22 (copy retrieved 2026-09-22)"
+    },
+    {
+     "id": "L4.2",
+     "layer": "trade",
+     "tag": "DERIVED",
+     "relation": "context",
+     "text": "The largest 2026 import month (23 thousand bpd) is 8.7% of the 264 thousand bpd that went offline: imports cannot cover the loss.",
+     "from": [
+      "L4.1",
+      "L2.1"
+     ]
+    },
+    {
+     "id": "L4.3",
+     "layer": "trade",
+     "tag": "VOID",
+     "text": "VOID: share of those imports from Canada; PADD 2 distillate exports",
+     "fill_by": [
+      "EIA company-level import data",
+      "Statistics Canada trade data"
+     ]
+    },
+    {
+     "id": "L4.4",
+     "layer": "logistics",
+     "tag": "VOID",
+     "text": "VOID: rail, barge and pipeline movements of distillate into PADD 2 during the outage",
+     "fill_by": [
+      "EIA movements by pipeline, tanker, barge and rail (monthly)",
+      "carriers and terminal operators"
+     ]
+    }
+   ]
+  },
+  {
+   "node": "L5",
+   "title": "demand that cannot switch",
+   "entries": [
+    {
+     "id": "L5.1",
+     "layer": "practice_knowledge",
+     "tag": "OBSERVED",
+     "relation": "supports",
+     "text": "Off-road and mobile equipment cannot switch fuels without a full powertrain overhaul, and the parts for that do not exist; short-run demand is fixed.",
+     "channel": "field",
+     "observer": "owner (field reading; drives Midwest routes)"
+    },
+    {
+     "id": "L5.2",
+     "layer": "regulatory",
+     "tag": "VOID",
+     "text": "VOID: PADD 2 off-road and farm distillate use by sector",
+     "fill_by": [
+      "EIA Fuel Oil and Kerosene Sales (annual, by state and end use)"
+     ]
+    }
+   ]
+  },
+  {
+   "node": "L6",
+   "title": "stored stock is a hidden flow",
+   "entries": [
+    {
+     "id": "L6.1",
+     "layer": "practice_knowledge",
+     "tag": "OBSERVED",
+     "relation": "supports",
+     "text": "\"think about how long diesel needs to sit before it goes bad, even with treatment. So they're obviously cycling through that.\"",
+     "channel": "field",
+     "observer": "owner (field reading; drives Midwest routes)"
+    },
+    {
+     "id": "L6.2",
+     "layer": "practice_knowledge",
+     "tag": "DOCUMENTED",
+     "relation": "supports",
+     "text": "Fuel can start to oxidise in as little as 2 months; many blends keep under a year; biodiesel blends fairly stable up to 6 months at 20 C, degraded after 6 months at 25 C and after 4 at 30 C; stabilizers recommended, no treated shelf life given.",
+     "source": "Donaldson technical article, Diesel Fuel Doesn't Last Forever (donaldson.com/en/resources/technical-articles/fuel-degradation/)"
+    },
+    {
+     "id": "L6.3",
+     "layer": "practice_knowledge",
+     "tag": "GAP",
+     "text": "Shelf life and turnover of treated diesel in storage",
+     "searched": [
+      "Donaldson technical article",
+      "web search 2026-12-14"
+     ],
+     "fill_by": [
+      "ASTM D975 storage guidance",
+      "emergency-generator maintenance standards",
+      "fuel suppliers and tank-service crews"
+     ]
+    },
+    {
+     "id": "L6.4",
+     "layer": "regulatory",
+     "tag": "GAP",
+     "text": "Total diesel held in backup-generator tanks across the Midwest (no regional total found)",
+     "fill_by": [
+      "state Tier II emergency inventories",
+      "utilities, hospitals, data centers",
+      "fuel distributors' delivery records"
+     ],
+     "searched": [
+      "web search 2026-12-14: backup-generator diesel storage, regional or Midwest totals (sizing guides and site worksheets only)"
+     ]
+    },
+    {
+     "id": "L6.5",
+     "layer": "practice_knowledge",
+     "tag": "DERIVED",
+     "relation": "supports",
+     "text": "Untreated, every stored tank-volume is drawn at least once a year, and up to about 6 times a year where fuel oxidises as early as 2 months: the stored stock is a standing demand, not a one-time fill.",
+     "from": [
+      "L6.1",
+      "L6.2"
+     ]
+    },
+    {
+     "id": "L6.6",
+     "layer": "practice_knowledge",
+     "tag": "OBSERVED",
+     "relation": "supports",
+     "text": "\"you go to start a diesel engine and the diesel's been sitting too long and you suffer those consequences immediately.\"",
+     "channel": "field",
+     "observer": "owner (field reading; drives Midwest routes)"
+    },
+    {
+     "id": "L6.7",
+     "layer": "practice_knowledge",
+     "tag": "VOID",
+     "text": "VOID: failures at the point of use from fuel that sat too long (no-starts at backup sites). The record follows fuel to the point of sale; at the point of use it is dark.",
+     "fill_by": [
+      "site maintenance and generator test logs",
+      "tank-service and fuel-polishing crews"
+     ]
+    }
+   ]
+  },
+  {
+   "node": "open",
+   "title": "layers not looked at for this case",
+   "entries": [
+    {
+     "id": "st.1",
+     "layer": "statute",
+     "tag": "VOID",
+     "text": "VOID: fuel-quality and emergency-reserve law (e.g. waivers issued during the outage)",
+     "fill_by": [
+      "EPA fuel waiver notices",
+      "state emergency declarations"
+     ]
+    },
+    {
+     "id": "ow.1",
+     "layer": "ownership",
+     "tag": "VOID",
+     "text": "VOID: ownership of PADD 2 refineries and terminals",
+     "fill_by": [
+      "corporate filings",
+      "EIA refinery capacity report"
+     ]
+    }
+   ]
+  }
+ ],
+ "field_sensors": [
+  {
+   "id": "fs1",
+   "who": "drivers who load at the rack and deliver to sites (a role; no carriers named)",
+   "stands_at": "the terminal rack and the delivery sites",
+   "sees": [
+    "which products are out",
+    "a limit of one load per order",
+    "a grade down to a single tank",
+    "allocation to priority buyers",
+    "longer truck waits",
+    "stale fuel at the site"
+   ],
+   "tag": "GAP",
+   "basis": "L1.6",
+   "fill_by": [
+    "ask drivers who load at Midwest racks what they saw, Sept to Oct 2026",
+    "driver forums and trade groups (OBSERVED channel)"
+   ],
+   "note": "owner, voice 2026-12-14: \"mark that as a possible sensor to use. Try to find the people that are delivering directly to it and see what is really happening on the ground.\"",
+   "closeness": 1,
+   "event": "supply: whether the barrels are physically there at the rack and the site"
+  },
+  {
+   "id": "fs2",
+   "closeness": 2,
+   "who": "quality-control and testing staff: refinery product-testing labs and independent fuel-testing facilities (a role; no labs named)",
+   "stands_at": "refinery output and the fuel samples sent in for testing",
+   "event": "product quality: what the refinery is putting out and what stored fuel has become",
+   "sees": [
+    "off-spec batches",
+    "rising water or microbial counts",
+    "cloud point and cold-flow failures",
+    "blend changes"
+   ],
+   "tag": "GAP",
+   "basis": "L6.2",
+   "fill_by": [
+    "ask refinery and terminal lab staff and independent fuel-testing labs what they saw, Sept to Oct 2026",
+    "fuel-quality trade groups (OBSERVED channel)"
+   ],
+   "note": "owner, voice 2026-12-14: \"Other good sensors would be anybody in a quality control industry for testing... the output of their products.\" Ranked 2 for supply, one step before the rack; for product quality they stand closest. Owner, same call: \"how off the mark have they been told to increase that flexibility, recently... what is the percentage of batches that are off versus the percentage of batches that used to be right on... that's a good marker indicator.\"",
+   "reads": [
+    {
+     "measure": "accepted tolerance band: have testing staff been told to accept a wider band recently, and when",
+     "kind": "tolerance",
+     "tag": "GAP",
+     "baseline": {
+      "value": "VOID",
+      "when": "VOID"
+     },
+     "now": {
+      "value": "VOID",
+      "when": "VOID"
+     }
+    },
+    {
+     "measure": "off-spec rate: share of batches off spec now, against the share that used to come out right on spec",
+     "kind": "rate",
+     "tag": "GAP",
+     "baseline": {
+      "value": "VOID",
+      "when": "VOID"
+     },
+     "now": {
+      "value": "VOID",
+      "when": "VOID"
+     }
+    }
+   ],
+   "drift_rule": "a rising off-spec rate alongside a widened tolerance means the official pass rate hides the drift"
+  }
+ ]
+}

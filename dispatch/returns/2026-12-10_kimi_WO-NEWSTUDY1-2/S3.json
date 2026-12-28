@@ -1,0 +1,28 @@
+{
+  "schema": "study-aperture/2",
+  "title": "From Self-Report to Judgment: Instability and Interpretive Disagreement in Language Models' Consciousness Claims",
+  "pub_type": "EMPIRICAL",
+  "citation": "DOI 10.5281/zenodo.24296564",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "SRC1",
+      "location": "https://zenodo.org/records/24296564 (also api/records/24296565)",
+      "depth": "ABSTRACT",
+      "detail": "Zenodo record page + API JSON: title, creator, affiliation, date, version, description; PDF not downloaded"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Using 840 elicited responses across three model endpoints, 40 items, and seven experimental conditions, the study investigates how model responses vary under changes in prompting and framing.",
+      "evidence_location": "Zenodo description, verbatim quote",
+      "support": "UNDETERMINED"
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

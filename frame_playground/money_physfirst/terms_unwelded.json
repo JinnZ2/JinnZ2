@@ -1,0 +1,108 @@
+{
+  "id": "FR-003-TERMS",
+  "title": "Money terms unwelded: each term split into its physical and accounting parts",
+  "license": "CC0",
+  "provenance": "co-authored 2026-12-13, owner + Claude (claude-opus-5-5, self-report). Built from the comparison doc 'Money, debt, liquidity and innovation: positions compared' (2026-12-13, 17 positions P1-P17) and training recall where tagged SRC-RECALL. Source pages not re-opened for this file.",
+  "dims": {
+    "CUR": "currency stock (own unit of account)",
+    "CUR/T": "currency flow per time",
+    "1/T": "rate per time (dimension time^-1)",
+    "T": "time (s; quoted in days or years)",
+    "M": "mass (kg; by material)",
+    "M/unit": "mass per unit of account or per coin",
+    "E": "energy or exergy (J)",
+    "E/unit": "energy per unit of output",
+    "E/T": "energy flow (W)",
+    "H": "labor-hours",
+    "BL": "body load (kcal/day per person; injury, mortality, lifespan)",
+    "REG": "regeneration rate of a living or renewing stock (kg/yr or J/yr, bounded by carrying capacity)",
+    "DIMLESS": "ratio with no physical dimension (index, share)",
+    "ORD": "ordinal ranking only: no unit, cannot be summed",
+    "LAW": "legal or administrative status: no physical dimension"
+  },
+  "physical_dims": ["T", "M", "M/unit", "E", "E/unit", "E/T", "H", "BL", "REG"],
+  "rule": "a part is physical only if its dim is in physical_dims. A term whose parts carry 2 or more dims with no stated conversion is WELDED-INCOMPATIBLE: an argument that slides between its parts changes units without saying so.",
+  "terms": [
+    {"term": "inflation",
+     "parts": [
+       {"part": "money-stock growth (cause in the monetarist and Austrian reading)", "dim": "CUR/T", "unit": "currency/yr", "welded_by": ["P8", "P1"], "tag": "DERIVED"},
+       {"part": "price-index rise (symptom; what CPI measures and central banks target)", "dim": "1/T", "unit": "index points/yr, dimensionless rate", "welded_by": ["P2", "P7", "P5"], "tag": "DERIVED"},
+       {"part": "physical anchor per unit falls (silver per denarius; gold per dollar before 1971)", "dim": "M/unit", "unit": "g Ag per coin; oz Au per $", "welded_by": ["P17", "P3"], "tag": "OBSERVED", "note": "P17 fineness 93.5% (64-68) to ~5% (Gallienus), per the doc's cited page, which itself cites no source"},
+       {"part": "physical input scarcity raises cost per unit output (MMT's real-resource limit, cost-push)", "dim": "E/unit", "unit": "J or kg input per unit output", "welded_by": ["P7", "P14"], "tag": "DERIVED"},
+       {"part": "seller behaviour ('greed') named as cause", "dim": "ORD", "unit": "none", "welded_by": ["P17"], "tag": "OBSERVED", "note": "Diocletian's edict preamble, per the doc (Fordham sourcebook)"}
+     ]},
+    {"term": "liquidity",
+     "parts": [
+       {"part": "funding liquidity: cash on hand vs 30-day stressed outflow", "dim": "CUR", "unit": "currency over a 30-day window", "welded_by": ["P4"], "tag": "OBSERVED"},
+       {"part": "market liquidity: time to convert an asset to cash at small price impact", "dim": "T", "unit": "s to sale; % price impact", "welded_by": ["P6", "P4"], "tag": "DERIVED", "note": "dim is time, but the clock measures the claim's sale, not any physical process"},
+       {"part": "money supply ('adding liquidity')", "dim": "CUR", "unit": "currency stock", "welded_by": ["P2"], "tag": "DERIVED"},
+       {"part": "capacity to start building now: materials, energy, skilled labor-hours available", "dim": "M", "unit": "kg on hand, J available, h of skill", "welded_by": [], "tag": "OBSERVED", "note": "the owner's referent on the call, as recorded in the comparison doc; no position among P1-P17 uses it"}
+     ]},
+    {"term": "money",
+     "parts": [
+       {"part": "commodity: a mass of metal", "dim": "M", "unit": "g Au or Ag", "welded_by": ["P8", "P3", "P17"], "tag": "OBSERVED"},
+       {"part": "bank credit created by lending", "dim": "CUR", "unit": "currency", "welded_by": ["P2"], "tag": "OBSERVED"},
+       {"part": "state IOU accepted for taxes", "dim": "LAW", "unit": "none; a legal discharge right", "welded_by": ["P7", "P9"], "tag": "OBSERVED"},
+       {"part": "unit of account for debts", "dim": "CUR", "unit": "currency", "welded_by": ["P9"], "tag": "OBSERVED"},
+       {"part": "non-transferable energy claim that expires", "dim": "E", "unit": "J (P16 named no unit)", "welded_by": ["P16"], "tag": "OBSERVED"}
+     ]},
+    {"term": "debt",
+     "parts": [
+       {"part": "legal claim stock", "dim": "CUR", "unit": "currency", "welded_by": ["P2", "P5", "P6", "P9"], "tag": "DERIVED"},
+       {"part": "debt service flow (interest + principal)", "dim": "CUR/T", "unit": "currency/yr", "welded_by": ["P5"], "tag": "DERIVED"},
+       {"part": "claim on future production: the labor and exergy that must be delivered to settle it", "dim": "H", "unit": "future labor-hours + J", "welded_by": ["P1"], "tag": "DERIVED", "note": "P1 names 'future real wealth'; no position states the unit"},
+       {"part": "creditor's financial asset (mirror of a deficit)", "dim": "CUR", "unit": "currency", "welded_by": ["P7"], "tag": "OBSERVED"},
+       {"part": "burden ratio to output", "dim": "DIMLESS", "unit": "debt/GDP", "welded_by": ["P5"], "tag": "OBSERVED"}
+     ]},
+    {"term": "interest",
+     "parts": [
+       {"part": "compound growth of a claim, no ceiling", "dim": "1/T", "unit": "1/yr, exponential", "welded_by": ["P1"], "tag": "OBSERVED"},
+       {"part": "price of time preference", "dim": "ORD", "unit": "none measured ('natural rate')", "welded_by": ["P8"], "tag": "OBSERVED"},
+       {"part": "administered policy rate", "dim": "1/T", "unit": "1/yr, set by decision", "welded_by": ["P2", "P7"], "tag": "OBSERVED"},
+       {"part": "physical counterpart: regeneration of a living stock, logistic, capped by carrying capacity", "dim": "REG", "unit": "kg/yr, bounded", "welded_by": [], "tag": "DERIVED", "note": "named so the incompatibility is visible: exponential with no cap vs logistic with a cap; no position measures it"}
+     ]},
+    {"term": "value",
+     "parts": [
+       {"part": "exchange value (price)", "dim": "CUR", "unit": "currency per item", "welded_by": ["P10", "P11", "P6"], "tag": "OBSERVED"},
+       {"part": "physical goods made with energy, which wear out", "dim": "E", "unit": "J embodied; kg", "welded_by": ["P1"], "tag": "OBSERVED"},
+       {"part": "subjective preference ranked by time preference", "dim": "ORD", "unit": "none", "welded_by": ["P8"], "tag": "OBSERVED"},
+       {"part": "low-entropy stock", "dim": "E", "unit": "J exergy", "welded_by": ["P14"], "tag": "OBSERVED"},
+       {"part": "use: the function delivered (heat held, load carried, food grown)", "dim": "E/unit", "unit": "task-specific physical unit", "welded_by": [], "tag": "DERIVED"}
+     ]},
+    {"term": "wealth",
+     "parts": [
+       {"part": "stock of claims ('virtual wealth')", "dim": "CUR", "unit": "currency", "welded_by": ["P1", "P10", "P11"], "tag": "OBSERVED"},
+       {"part": "stock of physical goods and low-entropy matter", "dim": "M", "unit": "kg; J exergy", "welded_by": ["P1", "P14", "P15"], "tag": "OBSERVED"},
+       {"part": "capacity to regenerate (soil, forest, herd, skilled people)", "dim": "REG", "unit": "kg/yr; trained people/yr", "welded_by": [], "tag": "DERIVED"}
+     ]},
+    {"term": "capital",
+     "parts": [
+       {"part": "financial capital", "dim": "CUR", "unit": "currency", "welded_by": ["P10", "P11"], "tag": "DERIVED"},
+       {"part": "physical capital: equipment, installed power", "dim": "M", "unit": "kg of equipment; kW installed", "welded_by": [], "tag": "DERIVED", "note": "the comparison doc proposes this re-run for P10/P11; neither measures it"},
+       {"part": "natural capital: a stock with a regeneration rate", "dim": "REG", "unit": "kg standing + kg/yr", "welded_by": ["P15"], "tag": "DERIVED"},
+       {"part": "skill held in people", "dim": "H", "unit": "h of trained practice", "welded_by": [], "tag": "DERIVED"}
+     ],
+     "note": "Money-measured capital depends on the interest rate used to value it (Cambridge capital controversy, Robinson and Sraffa): the measure is internal to the system it measures. SRC-RECALL, source not opened."},
+    {"term": "growth",
+     "parts": [
+       {"part": "real GDP growth (money flow deflated by a price index, so welded to 'inflation' part 2)", "dim": "1/T", "unit": "1/yr of deflated currency", "welded_by": ["P5"], "tag": "DERIVED", "note": "counts depletion as output (doc)"},
+       {"part": "physical throughput growth", "dim": "E/T", "unit": "J/yr growth of primary energy; kg/yr materials", "welded_by": ["P1", "P15"], "tag": "DERIVED"},
+       {"part": "net change of living stocks", "dim": "REG", "unit": "kg/yr", "welded_by": [], "tag": "DERIVED"},
+       {"part": "capability: more function per joule", "dim": "E/unit", "unit": "J per unit task (falling)", "welded_by": [], "tag": "DERIVED"}
+     ]},
+    {"term": "productivity",
+     "parts": [
+       {"part": "money output per labor-hour", "dim": "CUR", "unit": "currency/h", "welded_by": ["P10", "P11"], "tag": "DERIVED"},
+       {"part": "physical output per labor-hour", "dim": "M", "unit": "kg or task per h", "welded_by": [], "tag": "DERIVED"},
+       {"part": "exergy input per unit output (substitution of fuel for labor)", "dim": "E/unit", "unit": "J per unit output", "welded_by": [], "tag": "DERIVED", "note": "a fall in h per unit with a rise in J per unit is displacement, not a free gain: the second law asks where the energy went"},
+       {"part": "body load per unit output (injury, fatigue, lifespan)", "dim": "BL", "unit": "kcal/day per worker; injuries per 10^6 h", "welded_by": [], "tag": "DERIVED"}
+     ]},
+    {"term": "efficiency",
+     "parts": [
+       {"part": "exergy efficiency: useful work out / exergy in", "dim": "DIMLESS", "unit": "J/J (physical ratio)", "welded_by": ["P14", "P16"], "tag": "DERIVED", "physical_ratio": true},
+       {"part": "cost efficiency: currency out / currency in", "dim": "DIMLESS", "unit": "currency/currency", "welded_by": ["P10", "P11", "P12"], "tag": "DERIVED"},
+       {"part": "allocative (Pareto) efficiency", "dim": "ORD", "unit": "none", "welded_by": ["P8", "P11"], "tag": "DERIVED", "note": "P11 assumes paid-out capital reallocates efficiently (doc)"},
+       {"part": "where the displaced load went: energy, labor, body load, waste moved out of the boundary", "dim": "E", "unit": "J, h, BL, kg waste outside the boundary", "welded_by": [], "tag": "DERIVED", "note": "required by the owner's efficiency rule; no position reports it"}
+     ]}
+  ]
+}

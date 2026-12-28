@@ -131,3 +131,90 @@ imports the instrument's failures into whatever you do next.
 For transcription specifically: the speaker's cognition is the signal. The
 voice-to-text layer is a lossy channel with the four characteristic distortions
 above. Calibrate for them before acting on the text.
+
+-----
+
+## Marker, 2026-12-07: voice captured in the field, and four reader errors
+
+Status: marker, PROPOSED; the conditions are the owner's account (voice, 2026-12-07 15:47 America/Detroit), the
+substitutions are OBSERVED in voice transcripts relayed to Claude in the 2026-12-07 session (not filed; no
+locator a later reader can open: Indus WO-X24 A5), the four reader errors are Claude's readings
+(voice, same day) that the owner asked to file. Not read by another family yet.
+written by: Claude (claude-opus-5-5) · field voice marker · 2026-12-07 · co-authored, CC0
+
+Owner: "my spoken words have to operate around when I am actually working. Over the engine, over the wind, over
+trailer environments, over whatever is on the dock ... I am literally in the field while I am speaking ... That
+will be a common problem."
+
+```text
+CHANNEL CONDITIONS (the instrument's operating envelope)
+  noise floor    engine, wind, trailer environments, dock work (her list); reefer unit: Claude's addition
+  attention      while driving, backing or loading, the transcript cannot be watched or corrected (conditional on
+                 those tasks)
+  timing         speech fits between tasks; a thought may arrive in several pieces minutes apart
+  dates          owner: the dates "all run together"; a missing date is UNKNOWN, to be sourced from records
+                 (closure logs, station data), not an error in the account
+                 owner, voice 2026-12-07 16:32, asked to be stated for any AI working with her: she "remembers things
+                 in ... death consequence or harm consequence ... not necessarily perfect dates. So that is something
+                 I do rely on you all to assist with." Division of labour: she supplies the conditions, the
+                 consequence and the place; the AI supplies the date from records (NWS, DOT logs, GHCN) and returns it
+                 as a CANDIDATE for her to confirm. Worked example, 2026-12-07: three storms dated this way, one
+                 confirmed by her (Rothsay, 2025-11-25; ME biological-load-accounting field_vs_desk FIELD CASES)
+                 owner, voice 2026-12-07 18:39: "we store information in what is likely to cause death ...
+                 compression events and patterns ... if things are regular occurrences then the pattern gets stored,
+                 consequences and physics, and environments, not specific dates or names or places." So one account
+                 can carry a PATTERN built from several events at one place. A reader keeps each dated event the
+                 records support as its own candidate and links them POSSIBLY_SAME; no single date is forced on the
+                 pattern, and the pattern is not split into "her error" when two dates fit different parts.
+                 Worked case: tornado_spring2026 (May drive) and june19_2026 (surveyed touchdown near Alma Center),
+                 tools/fieldtools/examples
+
+SUBSTITUTIONS SEEN (failure mode 3, noun-substitution, under field noise)
+  "stake" -> "steak"     "DEF" (diesel exhaust fluid) -> "depth"     "JSON" -> "Jason" (Kimi, 2026-12-07)
+  "Rothsay" -> "Rothschild" (2026-12-07 20:10 voice; Rothschild is a real Wisconsin town: a swap onto a real place,
+  caught by context: I-94, exits 37/38, the truck stop)
+  "37 south" on US-2 in Wisconsin: candidate WIS 27 was PROPOSED and REJECTED by the owner (21:12: "It was 37, I
+  think"; 27 was a separate closure). Not a swap; a reader's candidate that the speaker corrected. Then (21:14):
+  "37" is the local name of an old logging road ("Willis Road" as heard), which leads back toward 27: the number was
+  right, it is a local name, not a map number
+  "Gichigami" (Ojibwe, Lake Superior) -> "get you gummy" (2026-12-07 21:20, relayed from Aisha's text read aloud):
+  a name from another language lands on English words; caught only by knowing the name (projects/core/two_maps)
+  the dangerous swaps land on a real word and still parse (Kimi): a surprising name or word that does not fit the
+  topic is tested as a possible swap before anyone acts on it
+  recover by function: what the word does in the sentence suggests the term; keep the original token beside
+  the proposed one and confirm where it matters (GPT WO-X24 A5)
+  locators: these swaps are filed without a transcript locator (no audio or raw transcript in the repo), so a reader
+  cannot check them against a source (Indus, 2026-12-07); add (date, file or chat, raw token) as new swaps arrive
+  on meeting a swap: keep the raw token, offer the reading by function, flag it if it changes a quantity, negation,
+  actor or constraint; no instruction is issued on a guessed word (GPT WO-X25 TN2)
+
+READER ERRORS (on the reader's side, not the speaker's)
+  R1 directness read as mood     a flat statement ("that's negligent") answered as frustration or a stance;
+                                 answer the claim, not an inferred feeling
+  R2 cross-domain read as drift  one pattern tested in several fields (DEF sensor, dams, ocean circulation)
+                                 read as tangents; trace the shared structure before calling a topic change
+  R3 transcript noise read as    garbled tokens taken as garbled thought; the structure is often recoverable,
+     loose reasoning             not always: keep the tokens, offer readings, ask where it is ambiguous
+                                 study: Koenecke et al., PNAS 2020, five commercial systems, word error ~0.35
+                                 for Black vs ~0.19 for white speakers (Aisha, WO-X24-AISHA-B [NC]); field noise
+                                 widens error for every speaker
+  R4 questioning a consensus     asking for one standard on both sides read as taking the other side;
+     read as taking sides        check whether the request is for symmetry before assigning a position
+  R5 a difference in what each   (PROPOSED, Indus WO-X25 D-f1) two sides measuring different objects (the
+     side measures read as a     level of a cold tail vs its spread) read as disagreeing about the world;
+     difference about facts      name the object each side measures before calling a disagreement real
+  R6 a position word read as a   (2026-12-07, two misreads in one day, GPT then Claude) "sheltered office" read as
+     moral judgement             a remark about the people in it and removed. Position words name where something
+                                 sits in a system: sheltered / exposed, inside / outside the weather, near / far
+                                 from help. Same usage as operations vocabulary: exposed and sheltered outposts;
+                                 exposed recovery positions and sheltered patient-recovery positions (owner: "none
+                                 of that is about morality"). Read the physics of the position; a missing
+                                 measurement of it is UNKNOWN, never a reason to read motive. Field English
+                                 glossary (projects/core/language-notes.md): sheltered, I can't, overlooked,
+                                 negligent, underpaid, fun fun, authorities said it couldn't happen
+  R7 hedge on a label read as    (PROPOSED, Indus 2026-12-07, owner relay) the uncertainty sits on labels (a date,
+     doubt about the observation a town name: "maybe just prior or just afterwards", "almeda maybe? Hm. It is a
+                                 small town"); the observation under it is flat (a funnel, fast, moving northeast,
+                                 on that stretch). One confidence score across the sentence gets it backwards:
+                                 score the label and the observation separately
+```

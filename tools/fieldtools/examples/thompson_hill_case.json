@@ -1,0 +1,162 @@
+{
+ "schema": "jinnz2/field_case/1",
+ "free_line": {
+  "value": "going down an eight to nine percent grade on Thompson Hill, my truck shuts off, and the AI tells me to stop (owner, voice 2026-12-07 16:31)",
+  "source": "OWNER_VOICE",
+  "confirmed_by": "owner",
+  "settle_by": "UNKNOWN",
+  "recorded_at": "2026-12-07"
+ },
+ "slots": {
+  "place": {
+   "value": "Thompson Hill, I-35 descending into Duluth (owner, voice); MnDOT rest area of that name at I-35 milepost 250 (GPT WO-X30 C). Locator: JinnZ2/Simulators constraint-assembly/cases/grade-stop.json at 800498b55f0d2cca133b5dca4e1d640d1ac6da36",
+   "source": "RECORD",
+   "confirmed_by": "owner (Thompson Hill = going into Duluth, voice 2026-12-07 20:08)",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "exit_or_mile": {
+   "value": "rejected in the event: Highway 2 exit (geometry and speed carried into it); 21st Street exit (vehicles backed up on the ramp); full brake application on the roadway (not enough air, semi behind). Named only while retrieving the memory, not weighed in the event: 37th Street exit, 27th Street exit. NOT this event: I-94 exit 37 at Rothsay",
+   "source": "RECORD + OWNER_VOICE",
+   "confirmed_by": "owner (voice 2026-12-08 07:45-07:51, quoted in the Simulators record)",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "refuge": {
+   "value": "no shoulder; concrete barrier on the right; traffic in the left lane and a following semi with no gap",
+   "source": "RECORD",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "temperature": {
+   "value": "not cold, not hot (owner, voice 16:37)",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "station record once the date is known",
+   "recorded_at": "2026-12-07"
+  },
+  "wind": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN in the record",
+   "recorded_at": "2026-12-07"
+  },
+  "precipitation_sequence": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN in the record",
+   "recorded_at": "2026-12-07"
+  },
+  "road_state": {
+   "value": "sustained descending grade, about 8-9% (owner; record says nine percent, 'no quantities ... no number was taken')",
+   "source": "RECORD",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "load_state": {
+   "value": "loaded rig",
+   "source": "RECORD",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "duration": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "not in the record",
+   "recorded_at": "2026-12-07"
+  },
+  "what_failed": {
+   "value": "engine shut off on the descent: no engine braking, no power steering assist, air not recharging; cause unknown and deliberately set aside until stopped. Also: an AI told her to stop",
+   "source": "RECORD",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "what_i_did": {
+   "value": "assembled a stop from terms none of which stops the rig alone: gravel friction, an uphill exit grade, remaining service air spent only once, unassisted steering; rejected full braking on the roadway (not enough air, semi behind)",
+   "source": "RECORD",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "who_helped_whom": {
+   "value": "no one; the AI's 'stop' was the wrong instruction",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "what_would_have_followed_without_it": {
+   "value": "braking on the roadway: air spent before the stop, the grade still acting, no braking left; or into the left-lane cars or the barrier (owner, voice 16:31)",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "owner",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "2026-12-07"
+  },
+  "consequence_body": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "owner",
+   "recorded_at": "2026-12-07"
+  },
+  "consequence_machine": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "owner",
+   "recorded_at": "2026-12-07"
+  },
+  "consequence_others": {
+   "value": "generic advice ('stop') assumed a shoulder, live brakes and room; on that grade it would have moved the risk to the cars alongside and the semi behind",
+   "source": "DERIVED",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "owner confirms",
+   "recorded_at": "2026-12-07"
+  }
+ },
+ "date": {
+  "owner_account": "'it must have been 2025 ... August, I think' (voice 2026-12-07 16:36); 'I'm not exactly sure on the date, but it was previous to that' (before the record landed); kept by consequence and physics, not date (voice 16:37)",
+  "state": "CANDIDATE",
+  "value": "August 2025 (owner) or August 2026 (the record landed 2026-08-18, commit c272cd3; she has written records soon after events, as with the tornado tools)",
+  "source": "OWNER_VOICE + RECORD",
+  "confirmed_by": "UNKNOWN",
+  "repo_bound": "on or before 2026-08-18 (commit c272cd3 landing the grade-stop record); earlier copies in other repos not checked (access not enabled here)",
+  "settle_by": "the first commit of the grade-stop record anywhere in her repos (earlier copies in interdisciplinary-studies / thermodynamic-accountability-framework not checked); MnDOT incident log for I-35 Thompson Hill, August 2025 and August 2026",
+  "candidates_WO-X29": {
+   "Kimi": "#1 August 2025 (owner's direct voice); #2 August 2026, days before the 2026-08-18 landing; #3 other / UNKNOWN. No news or incident trace either window: the expected shape for an assembled stop with no crash",
+   "Indus": "C1 August 2026 on or before 08-18; C2 August 2025; C3 another month. NONE_FOUND for incident reports",
+   "disagreement": "order of #1 and #2 differs (Kimi: owner's voice first; Indus: commit proximity first). T3-like weighting difference, both kept; owner confirms",
+   "place_check": "Indus: the record's 'exit 37' is not an I-35 Duluth exit (Duluth interchanges about 249-259; road knowledge, not fetched); 'Highway 2 exit' and '21st Street exit' fit the route shape. Thompson Hill identification is carried from the owner's voice, not established in the record file. OPEN: which road 'exit 37' is | RESOLVED by the owner 20:08: exit 37 belongs to a different event on I-94",
+   "place_check_WO-X30": "GPT: MnDOT names the Thompson Hill rest area at I-35 milepost 250; US-2 ramps near 250/253; US-53 / I-535 near 255; 21st Ave W historic at 255, 21st Ave E near 258. No grade found with all three labels (exit 37, Highway 2, 21st Street); WI US-151 exit 37 and ND I-29 exit 37 are elsewhere. Thompson Hill supported; 'exit 37' unmatched, OPEN | RESOLVED: see exit_37_owner"
+  },
+  "exit_37_owner": {
+   "owner": "'The exit 37 is not supposed to be attached to Thompson Hill. Exit 37 is on 94. Thompson Hill is Duluth, the one going into Duluth ... That's a totally different event.' (voice 2026-12-07 20:08)",
+   "record": "JinnZ2/Simulators constraint-assembly/cases/grade-stop.json line 40 itself lists 'exit 37' among the ruled-out options (stop sign mid-road, narrow geometry, further downhill), beside 'Highway 2 exit' and '21st Street exit'. So the record file mixes an I-94 exit-37 decision into the Thompson Hill case; the place mismatch Indus and GPT found is that mix, not a wrong place",
+   "link": "CONFIRMED by the owner: the record's exit-37 line belongs to the Rothsay event on I-94 (2025-11-25), not Thompson Hill",
+   "state": "Thompson Hill = I-35 into Duluth. Exit 37 = Rothsay, I-94 MN; 37 and 38 both reach the truck stop, the number depending on direction and on map vs sign labelling. Separating the exit-37 option out of Simulators grade-stop.json: QUEUED",
+   "owner_2": "'exit 37 is on the Rothschild [transcript: read Rothsay, I-94 MN]. One way you go, it says exit 37. On the other way, it's exit 38 ... you can get to the Rothsay truck stop on either one. It depends how it is labeled on the map versus the number on the exit that you take, depending on your direction' (voice 2026-12-07 20:10)",
+   "state_2026-12-08": "SUPERSEDES 'state' and 'link' above. The 'exit 37' row was the 37th Street exit on the Duluth descent: the label lost its street ('37th Street exit' -> 'exit 37') and was then read as I-94 exit 37 at Rothsay, a separate event. Owner 2026-12-08 07:48-07:51: the 37th and 27th Street exits were named while putting a shape-stored memory into words, not weighed during the descent; error class LABEL (name retrieval), not STRUCTURE. Settled in Simulators grade-stop.json corrections[0..2] at 800498b; this file synced 2026-12-08."
+  }
+ },
+ "readback": {
+  "marked_by": "UNKNOWN",
+  "marks": {}
+ },
+ "corrections": [
+  {
+   "date": "2026-12-08",
+   "by": "Claude (claude-opus-5-5, configured)",
+   "what": "place and exit_or_mile slots still carried 'exit 37' after the owner separated the events; synced to Simulators 800498b. Prior values kept verbatim below.",
+   "prior_place": "Thompson Hill (owner, voice); the record's exits: exit 37, Highway 2 exit, 21st Street exit; locator JinnZ2/Simulators constraint-assembly/cases/grade-stop.json (operating record, recorded after the fact; commit c272cd3, 2026-08-18)",
+   "prior_exit_or_mile": "exits rejected in the record: exit 37 (stop sign mid-road, narrow, a further downhill beyond); Highway 2 exit (geometry and speed carried in); 21st Street (vehicles backed up on the ramp)",
+   "trigger": "owner, voice 2026-12-08 13:07: 'I said there is no exit 37 with Thompson Hill ... Those are two separate events.'"
+  }
+ ]
+}

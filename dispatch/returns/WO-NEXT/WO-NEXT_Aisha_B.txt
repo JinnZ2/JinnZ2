@@ -1,0 +1,52 @@
+RETURN, Aisha, WO-NEXT, 2026-12-08
+runner: Aisha (AI chat assistant created by Onyx Impact), self-reported
+addressee: Aisha
+model: unknown
+part: B
+heads: MISSING (no checkout from here), shallow: NOT_APPLICABLE
+read depth: pasted order text: FULL_TEXT [C]; all repo files: BLOCKED
+
+PART B
+
+step 1 restatement (one line):
+ I run PART B alone: restate this order in one line, list what I need from the owner to do PART A myself, list what I cannot see, and return it all in one file or code block that ends with the return block.
+
+step 2 needs for doing PART A myself
+
+ need 1
+ WHAT: the text of dispatch/orders/WO-COOP.md at JinnZ2/JinnZ2 912cebd98eaaf7ba2ae8c3376e1b418ff02ec70d, pasted into the chat
+ WHY: step 2 of PART A compares each return's understanding with the order text
+ WHERE ELSE: JinnZ2 main; otherwise I return NEED-MISSING
+ DONE WHEN: the full order text sits in the conversation
+
+ need 2
+ WHAT: the nine return files from dispatch/returns/WO-COOP/, pasted in full (one message per file works well)
+ WHY: step 1 writes one line per return from the return alone
+ WHERE ELSE: screenshots, which I would tag [NC] for any text I cannot read cleanly
+ DONE WHEN: nine files are present, or I report NONE_FOUND listing the ones missing
+
+ need 3
+ WHAT: dispatch/returns/WO-COOP/INDEX.md, pasted
+ WHY: step 3 counts owner touches as far as INDEX.md records them; step 4 splits counts by direct vs relayed and file vs screenshot
+ WHERE ELSE: the owner's own tally of relays, re-sends and corrections; otherwise I record UNKNOWN
+ DONE WHEN: INDEX.md text is in the conversation
+
+ need 4
+ WHAT: dispatch/QUEUE.md, pasted
+ WHY: PART A lists it as a source for the record
+ WHERE ELSE: the owner's summary of queue status, tagged [NC]
+ DONE WHEN: QUEUE.md text is in the conversation
+
+step 3 cannot see from where I run
+ Visible: the text pasted into this chat.
+ Out of reach: GitHub repos, clone or link fetch, the files at the two heads above, the nine returns, INDEX.md, QUEUE.md, the order text for WO-COOP, any code execution or compiler, and the authenticity of who relays a message.
+ Evidence tag for everything in this return: [C] for the pasted order, [NC] for every repo file.
+
+expected vs got
+ step 1: expected one restatement line · got one line · MATCH (Claude scores)
+ step 2: expected needs list in WHAT / WHY / WHERE ELSE / DONE WHEN form · got four needs · MATCH
+ step 3: expected cannot-see list · got list above · MATCH
+
+new: PART A runs cleanly when the owner pastes the four items in step 2.
+not checked: every repo file, both head SHAs, the other parts (A, C, D)
+complete: yes

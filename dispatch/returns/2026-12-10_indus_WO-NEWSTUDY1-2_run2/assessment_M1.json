@@ -1,0 +1,35 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Convex Polytopes with Regular 2-Faces: Infinite Families and Finitely Many Exceptions",
+  "pub_type": "THEORETICAL",
+  "citation": "arXiv:2612.03237v2 (v1 2026-12-02, v2 2026-12-07)",
+  "materials": "arXiv abstract page metadata and abstract via export.arxiv.org API, 2026-12-11. Full text and ancillary files not read.",
+  "decision_context": "WO-NEWSTUDY intake: record one quoted claim per study at the depth the runner actually read, for a cross-family check. Assessment only; no judgement of the study's validity.",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/abs/2612.03237",
+      "depth": "ABSTRACT",
+      "basis": "abstract and citation metadata read from the source page on 2026-12-11",
+      "abstract_text": "Gr\u00fcnbaum and Johnson proved that if a convex regular-faced polyhedron has a face with more than ten sides, it must be a prism or an antiprism, and only finitely many convex regular-faced polyhedra lie outside these two infinite families. We extend this large-face theorem to convex polytopes with regular 2-faces in every dimension $d\\ge3$. A polygonal face with sufficiently many sides forces the polytope to be a polygon product or a two-level twisted polygon product, with a threshold depending only on $d$. Both constructions build a $d$-polytope from a convex regular-faced polytope of dimension $d-2$. In each dimension, iterating the constructions gives a finite list of infinite families, and only finitely many convex regular-faced polytopes lie outside these families. In dimension 4 we give an independent geometric proof of the previously reported three-family classification for large faces. In dimension 5 we list the 120 infinite families explicitly."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "In dimension 5 we list the 120 infinite families explicitly.",
+      "evidence_location": "abstract, final sentence (arXiv:2612.03237v2)",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

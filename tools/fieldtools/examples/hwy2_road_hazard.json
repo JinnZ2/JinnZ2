@@ -1,0 +1,39 @@
+{
+ "schema": "jinnz2/road_hazard/1",
+ "case_ref": "examples/hwy2_detour_case.json (owner voice 2026-12-07 21:0x-22:51; records WO-X35 Kimi)",
+ "note": "Mile mode: miles are counted from the first 'bridge out' sign on US-2, because the case gives the sign's distances and no mile markers. Date and time of the drive: UNKNOWN (owner: 'a few days ago', 'super early in the morning'), so as_of is UNKNOWN and no ages are computed. Only what the case holds is entered; every other slot is left out and reads UNKNOWN.",
+ "as_of": "UNKNOWN",
+ "route": {
+  "name": "US-2, Wisconsin, between Ashland and Iron River (owner, 21:12); miles from the first sign",
+  "points": [
+   {"mile": 0, "name": "first sign: 'bridge is out in nine miles', detour '37 south' posted"},
+   {"mile": 9, "name": "bridge out, per the sign"}
+  ]
+ },
+ "position": {"mile": 0},
+ "direction": 1,
+ "rig": {"length_ft": 80, "length_source": "owner voice 2026-12-07 (TN18 'about 80 ft nose to tail'); no filed record (WO-X28 D: UNVERIFIED, not wrong)"},
+ "speed_mph": 65,
+ "speed_source": "owner voice (TN15: governed at 65)",
+ "hazards": [
+  {"id": "sign-1", "key": "bridge-9mi", "kind": "bridge_out", "source": "SIGN", "mile": 9, "status": "BRIDGE_OUT",
+   "observed_at": "UNKNOWN",
+   "text": "sign on US-2: 'bridge is out in nine miles'; detour posted '37 south' (owner: 37, not 27; '37' is the locals' name for an old logging road, ~ Willis Road, UNCONFIRMED spelling)"},
+  {"id": "nav-phone", "key": "bridge-9mi", "kind": "bridge_out", "source": "NAV", "mile": 9, "status": "OPEN",
+   "text": "phone navigation carried no closure (owner: 'none of the GPSs are up to date')"},
+  {"id": "nav-tablet", "key": "bridge-9mi", "kind": "bridge_out", "source": "NAV", "mile": 9, "status": "OPEN",
+   "text": "tablet navigation carried no closure"},
+  {"id": "sign-2", "key": "bridge-2mi-second-road", "kind": "bridge_out", "source": "SIGN", "status": "BRIDGE_OUT",
+   "text": "second sign, on the road the phone routed toward US 53: 'bridge is out in two miles'; not on this US-2 line, so its mile here is UNKNOWN. Records: no second bridge with a posted detour found for December 2026 (WO-X35 Kimi, NONE_FOUND); US 2 over North Fish Creek finished July 2026"},
+  {"id": "wisdot-2026-11-25", "key": "wis27-sandy-run-creek", "kind": "closure", "source": "RECORD", "status": "CLOSED",
+   "scheduled_end_text": "late November (WisDOT NW Region update 2026-11-25)",
+   "text": "WIS 27 closed at Sandy Run Creek, south of US 2, Douglas County, Aug 3 to 'late November'; detour via Bayfield County N, County A and US 2. Owner: '27 South was one of them that was shut, but that wasn't [it]'. Off this US-2 line: mile UNKNOWN"}
+ ],
+ "turnarounds": [],
+ "nav_instructions": [
+  {"id": "tablet-left", "device": "tablet", "instruction": "turn left onto a side road", "trailer_geometry": "cannot",
+   "why": "owner: 'would have put my trailer quite literally into a gully'; also a turnaround and loops through a residential area"},
+  {"id": "phone-right-53", "device": "phone", "instruction": "route right, over to US 53", "trailer_geometry": "UNKNOWN",
+   "why": "led toward the second closure (sign: bridge out in two miles)"}
+ ]
+}

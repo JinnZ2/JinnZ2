@@ -1,0 +1,74 @@
+Fetched PR #333 at head `44f6a5d` (open, one file, +187). Verified the page's own claims where I could: I re-hashed the ed25519 key blob independently and got `+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU` — the page's line and fingerprint agree. The kex/host-key table is correct, and the VOID section is better practice than most pages of this kind. The failures are concentrated in the *verification* it recommends, not the crypto.
+
+## 1. Short-window push: pinned ed25519 + `StrictHostKeyChecking yes`
+
+**What it stops.** A network attacker impersonating github.com:22, and a stolen session key (pinning is classical but the session is hybrid). That part holds. — OBSERVED
+
+**Q1-R1. The push path runs code before ssh does.** `.git/hooks/pre-push` and `.git/config` are not covered by any check the page recommends, and both execute with your agent in scope. I built it: commit id unchanged, `git status --short` empty, planted `evil.py` present, and on `git push` the hook ran. A fresh clone carries no hooks, so the precondition is a copy you did not clone yourself — USB, message, zip, "here's my repo folder". — OBSERVED
+*Fix:* before the first push on a handed copy: `ls -la.git/hooks | grep -v '\.sample'` and `git config --local --list`; or push with `git -c core.hooksPath=/dev/null push`. Add that block to the page.
+
+**Q1-R2. `core.sshCommand` / `url.*.insteadOf` in repo-local config.** Either one redirects the push to a host that is not github.com, so the github.com pin never applies. — DERIVED (config semantics; I did not execute the redirect)
+*Fix:* same check as R1; `git push` with `-c core.sshCommand=ssh` on a handed copy.
+
+**Q1-R3. `ssh_config` is first-match-wins.** A `Host *` block above the page's block that sets `StrictHostKeyChecking no` wins, and the page's block silently does nothing. — DERIVED
+*Fix:* say "put this block at the top of `~/.ssh/config`; the first value ssh reads is the one it uses."
+
+**Q1-R4. The pin is only as good as the moment it is written.** The page says "on a trusted network", which is exactly the judgement a worker on a hotspot cannot make. Pin on a hostile network and every future push goes to that host. — DERIVED
+*Fix:* one line — "if you cannot say why the network is trusted, pin from the page's published fingerprint over a different connection, or wait."
+
+**Q1-R5.** Agent forwarding plus R2 uses the key on the attacker's host. — DERIVED. *Fix:* `ForwardAgent no` in the same block.
+
+## 2. Copy verification by commit id / sha256
+
+**The commit id itself is sound.** Matching a *published* 40-character id needs a SHA-1 second preimage; SHAttered-class attacks are chosen-prefix collisions between two messages the attacker controls, not a match to a fixed published hash. — DERIVED
+
+**Q2-H1. "empty `git status --short` = no local edits" is false.** `.git/info/exclude` is local metadata: it is not tracked, so it does not change the commit id, and it hides planted files. I demonstrated it — correct commit id, empty status, planted file present. — OBSERVED
+*Fix:* `git status --porcelain --ignored` (shows ignored and untracked), or the stronger check below.
+
+**Q2-H2. Nothing checks `.git/` itself** — hooks, config, exclude. See Q1-R1. — OBSERVED
+
+**Q2-H3. The comparison channel is unguarded.** The page says compare against `github.com/JinnZ2/<repo>/commits` but never says: type the URL yourself, look at the owner name character by character, and never accept a certificate warning. On the hostile hotspot this section is written for, a lookalike owner or a TLS-intercepted page supplies whatever id the attacker wants. — DERIVED
+
+**Q2-H4. Single-file `sha256sum` with no stated source for the expected hash.** A user will take the expected value from the same place they got the file. — DERIVED
+
+**Best fix for section 2, and it is short:** "If you did not clone it yourself, verify the *tree*, not the folder." `git -C dir rev-parse HEAD` **and** `git -C dir status --porcelain --ignored` **and** `git -C dir config --local --list` **and** `ls.git/hooks`. Or the honest alternative: delete `.git` and re-clone.
+
+## 3. `python3 -I` from a repo-only folder
+
+**Q3-E1. The claim is version-dependent and the page does not say so.** On 3.12 I confirmed `-I` implies `-E -P -s`, the script folder is not on `sys.path`, and a planted `json.py` next to the tool does not run. Without `-I` it does ("PLANTED json.py RAN"). `-P` arrived in 3.11; on 3.10 and older `-I` does not remove the script folder, so the page's sentence is false there. — OBSERVED on 3.12; DERIVED for ≤3.10
+*Fix:* "`-I` removes the script's folder from the import path only on Python 3.11+. Check `python3 -V` first."
+
+**Q3-E2. `-I` is not a sandbox.** The script can `import ctypes`, spawn processes, write anywhere and open sockets. The page does not claim otherwise, but a reader who has just been told "run it with -I" may infer it. — DERIVED
+*Fix:* one sentence: "`-I` isolates Python's *environment*, not the script. It is not a sandbox."
+
+**Q3-E3. The folder that matters is the script's folder, and in a hostile copy that folder is inside the repository.** "Run from a folder that holds only the repository" does not help; the planted module sits beside the tool. — OBSERVED (mechanism) 
+*Fix:* replace with "check the folder the script lives in for files you did not expect."
+
+**Q3-E4. `python3 -m` prepends the working directory on ≤3.10** — and the corpus's own instruction is `python3 -m unittest discover`. — DERIVED
+
+**Q3-E5.** The repo as shipped has exactly one stdlib-name collision: `energy_english/orchestrator/backends/http.py`. Harmless as a package module, a shadow if someone runs a script from that directory. Nothing booby-trapped at root. — OBSERVED
+
+## 4. OpenSSH post-quantum defaults
+
+GitHub.com offers **two** hybrids today: `sntrup761x25519-sha512` (and its `@openssh.com` name) since 17 September 2025, and `mlkem768x25519-sha256` since 14 October 2026; the US region of GHE.com is excluded because only FIPS-approved cryptography is allowed there. On the client side, `sntrup761x25519-sha512` has been the OpenSSH default since 9.0 and `mlkem768x25519-sha256` since 10.0, with 10.1 adding a warning when a non-PQ exchange is negotiated.,,,
+
+So the page's version numbers are right and its "not checked here" can now be filled in with those two names and dates. Two things to add: there are **no** post-quantum host keys or user keys — the section 3 pin is a classical ed25519 key, which is why pinning `HostKeyAlgorithms ssh-ed25519` costs nothing in PQ terms (the page's own table implies this; say it outright). And `diffie-hellman-group-exchange-sha256` plus the SHA-1 `ssh-rsa` signature type are due to be removed on 2027-01-13, which will break old clients — worth a dated line. 
+
+## 5. Ways this page can hurt someone who follows it exactly
+
+**Q5-L1. The pin command fails silently on a fresh device.** If `~/.ssh` does not exist — common on a new Termux install or a phone app before its first connection — `echo … >> ~/.ssh/known_hosts` exits 1, writes nothing, and the page has no `mkdir`. Combined with `StrictHostKeyChecking yes`, the user then cannot push at all and has no error they will understand. — OBSERVED (exit 1, no file)
+*Fix:* `mkdir -p ~/.ssh && chmod 700 ~/.ssh` before the echo, and a "if the push is refused with `Host key verification failed`, run this" line.
+
+**Q5-L2. No recovery path for a legitimate host-key change.** GitHub rotates keys rarely; when it does, `StrictHostKeyChecking yes` fails hard and the page only says "stop, do not type yes". — DERIVED
+*Fix:* "if GitHub publishes a new key and you have confirmed it from a different network, delete the old line by hand and re-add."
+
+**Q5-L3. `ServerAliveInterval 15` / `CountMax 2` = a 30-second cutoff.** On one bar, a large push dies repeatedly and git restarts the transfer each time; a user may conclude their repo is broken. The "a dropped connection loses nothing" line is true about *commits* and misleading about *pushes*. — DERIVED
+
+**Q5-L4. The verification needs the network the audience does not have.** The page opens with "nothing here needs a network connection after you download" and then requires comparing against github.com/commits. A fully offline user cannot do section 2 at all. — OBSERVED (internal contradiction)
+*Fix:* "save the commit id — and a screenshot of the commits page — while you have reception, and carry it with the copy."
+
+**Q5-L5. Three false-confidences, all already covered above:** empty status (H1), the `-I` sentence (E1), and a single-file hash with no stated source (H4).
+
+## Not checked
+
+No `ssh` binary in this sandbox and port 22 is outside the egress allowlist, so **I did not observe** GitHub's negotiated kex — section 4 is from published sources, not from a connection. I did not test Termux, Working Copy, Pythonista or any iOS app; did not run an interpreter older than 3.12 (the `-P` boundary is from the docs); did not execute the `core.sshCommand` redirect (R2) or a TLS-interception scenario; did not verify GitHub's SHA-1 collision detection claim or the "CC0 on every repository" claim; did not test a host-key rotation. PR #333 is open and unmerged as I read it, so this is a review of the proposal, not of `main`.
