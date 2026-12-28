@@ -123,3 +123,15 @@ blind:       write your steps 1-8 before reading GPT's return; then add one line
              DISAGREE (with the DISAGREEMENT_TRIAGE row)
 return:      unchanged: dispatch/returns/WO-ABCREVIEW1/<Family>.md, stating the SHA you read
 ```
+
+## CLOSED (2026-12-18, appended; nothing above edited)
+
+```text
+closed:      2026-12-18 17:45 CST by Claude (claude-opus-5-5, self-report), on the owner's yes 17:37 CST via the main channel
+basis:       NOTE-1 closed on one standing-pair review: Gemini REVIEW_PASS at 953a471be (PR 964 merged at 02ae07ca;
+             5/5 NOTE-1 digests, AGREE on GPT-F1..F10). The second seat did not return: Kimi filed HOLD 2026-12-17
+             (environment failure, PR 947) and its clean re-run was not run. Owner 17:34 CST: "Kimi May be offline
+             except for in Perplexity." The re-run was not moved to GPT, since it compares blind against GPT's own E1 return.
+also on main: GPT's REVIEW_FAIL at b37837ea (PR 913, break E1), which NOTE-1's head 953a471be fixes.
+not-checked: one review seat instead of two (G11 different-family review is met by Gemini; the pair is not)
+```

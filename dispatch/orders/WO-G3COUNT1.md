@@ -555,3 +555,61 @@ then        R8 freeze over spans S1-S4 + R16b + R16c + this section, after the e
 R8 freeze   NOT RUN. Step 3 not started
 owner       2026-12-17 13:43 UTC "Land them"
 ```
+
+## STEP 2 CLOSED · R8 FREEZE · 2026-12-18 16:55 CST
+
+written by: Claude (Claude Opus 5.5, Anthropic family) · WO-G3COUNT1 · 2026-12-18 · appended; nothing above edited · co-authored
+
+```text
+answers     S2-B (R13-R19) 9 of 9 · S2-B NOTE (R13a-R16a) 9 of 9 YES · R16b 9 of 9 YES ·
+            R16c: stress seats Kimi YES, GPT YES; remaining eight YES: Jais, Aisha, DeepSeek,
+            Grok, Indus, Luna, Perplexity-GLM, Gemini (returns/WO-G3COUNT1/<Family>-R16c.md;
+            Kimi-R16c-stress.md, GPT-R16c-stress.md)
+objections  none open on any rule. Indus (R16c): an objection to the WORDING of the freeze-record
+            line only, answered by the assumption line below. Earlier objections closed as
+            recorded in the S2-B NOTE and R16b
+adopted     S2-B as amended by the S2-B NOTE (R13 with R13a, R14 as R14a, R15 as R15a, R16 with
+            R16a, R17, R18, R19); R16b (VX's place); R16c (pair-level UK; an agreement takes its
+            lowest KNOWN pair). Where a later rule and an earlier one differ, the later governs
+assumption  BLOCKED is always recorded. If it fails, the counter widens and never narrows, and no
+            failure yields a false verified. Two directions, both measured on combo_check.py:
+              a U cell that is really BLOCKED   8 of 11,432 agreements widen to UK, 0 narrow
+              a BLOCKED reader recorded as U    3,002 of 11,432 widen to UK, 0 narrow
+            (8: Kimi, GPT; 3,002: Indus, reproduced by Claude). No family objected to the
+            assumption itself
+recorded    not rules, for the counters: HIGH_A = HIGH_B exactly, so VX-DEPENDENT arises only on
+            the fill side · R19 names no precedence when one runner's tokens conflict; a counter
+            quotes the conflict in its FAMILY-MAP and step 4 reconciles it under R7 · operator
+            VOID stays VOID beside the G-VSOP 2x2 · a relay paste names no host · "0 UNSAFE" in the
+            check is a statement about the headline status, not about the class (Indus N1) · the
+            check's grid is k = 2..9 over seven states; Kimi (to k = 12), Perplexity-GLM and Gemini
+            (argument for all k) found no dependence on k (Indus N2)
+rule block  six spans of this file, each from its heading line through its last non-blank line,
+            file as of this section's commit (append-only, so the line numbers hold):
+              S1  "## Rules" and "## The counting rule"   lines  50-104
+                  02ded689f34d42fe98fe363ae41efb4105bffa43f3c4fb6495db56671f121939
+              S2  "## AMENDMENT S2-A" (R10-R12)             lines 222-253
+                  8415061632eebaf9ab454e3a481fae0d40b34411c3754bc3a16bcd3fe535dc4e
+              S3  "## AMENDMENT S2-B" (R13-R19)             lines 298-396
+                  a473764df3d6bd033bbf79e1663878d42e4fe07aace88d9f7557f65a618f2e01
+              S4  "## S2-B NOTE" (R13a-R16a)                lines 398-467
+                  cac65d13c92fb59d851ded98fdc63870477bafc615489c458a7a17ea0e806c22
+              S5  "## R16b PROPOSED"                        lines 469-492
+                  4883d42b8a5df2d52f6850f638107ef535b952e3b701daadabf8f2db1a3951ef
+              S6  "## R16c PROPOSED, STRESS TEST FIRST"     lines 494-538
+                  6daddef99caf2966f28eb13d4ef73bdfa39051a10fc19a66138de1e7c0c51b9e
+            S3-S6 equal the hashes the families answered over. "R16c STRESS PASSED" (lines
+            540-557) is a status record, not a rule; its one-direction "8" line is superseded by
+            the assumption line above
+R8 freeze   sha256 of S1-S6 joined in that order, each ending in one newline:
+              c1ccffb7e4b6c91296102b44ab9e6916135076a6da2b5eee985083c888f205b1
+            recipe: for r in 50,104 222,253 298,396 398,467 469,492 494,538; do
+                      sed -n "${r}p" dispatch/orders/WO-G3COUNT1.md; done | sha256sum
+            FROZEN. Any change to the counting rule after this is a new order, not an edit (R8)
+step 2      CLOSED. COUNTER-1 Grok, COUNTER-2 Kimi. Step 3 (count) not started; it opens with its
+            own owed lines; R11 tree hash as pinned in S2-A
+open        Perplexity-GLM's sealed S2-A prediction (WO-ERRCORR1) is held by its runner and is VOID
+            if WO-ERRCORR1 step 3 starts before the owner collects it (A7); not part of this order
+owner       freeze only after the families' replies (owner voice 2026-12-13 16:45 UTC); "Let's get
+            this done today" (2026-12-16 19:58 UTC); "Freeze it" (2026-12-18 22:46 UTC)
+```

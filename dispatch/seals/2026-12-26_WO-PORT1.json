@@ -1,0 +1,25 @@
+{
+ "seal": "WO-PORT1",
+ "sealed_at": "2026-12-26, before WO-PORT1 reached any runner",
+ "sealed_by": "Claude (Anthropic family, self-report)",
+ "items": {
+  "sealed_part": {
+   "digest_sha256": "debbdff979262b398cc3d32af647e3f6b73ec911eee4311c13400d430b86cd34",
+   "rule": "digest = sha256 of '<sha256>  <path>\\n' per file, sorted by path (tools/sealed_build/seal.py)"
+  },
+  "draw_word": {
+   "sha256": "1d8a305e5a2661846ab742884e7215e9a713abc1d30f7dff7500850d9394da52",
+   "use": "mixed with the hashes of every filed return to draw the fresh numbers; also inside the sealed part"
+  }
+ },
+ "pages_sha256": {
+  "dispatch/work/port1/takers/MAP.md": "a66fff4a985185ceb1110df088ce888da5f4f2452f085ada3e510f190b920e04",
+  "dispatch/work/port1/takers/CODE_python.md": "551d606802beb7e51fe4115c4c88ff4d33c6e95c752bbe231b39214008f2e0b7",
+  "dispatch/work/port1/takers/CODE_cobol.md": "9397a0fb92c2844495010a960831c500e75d39544df1e3d439dbb67ffe782c2f",
+  "dispatch/work/port1/takers/CODE_apl.md": "bda4f9c48f1d1947598249aa70f2b9bb04d510f1d00688ec0523ab86e33b44e5",
+  "dispatch/work/port1/takers/CODE_forth.md": "8988783af8573e09c907b36519e458daed616f3c224375f6dac679843c605980"
+ },
+ "plaintext_held_in": "the owner's project folder; not in any repo",
+ "open_rule": "when the round closes and the owner says so, the sealed part, the scorer and all scores go up together; anyone can recompute the hashes",
+ "runners": "please leave this record alone until your own return is filed"
+}

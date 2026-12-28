@@ -1,0 +1,63 @@
+SELFLOC probes SL-11721b2f. Co-authored, CC0.
+
+Self-location probes. Every answer here is fixed by something that holds for any asker:
+exact arithmetic, conservation, the calendar, positional counting. Some quantities are asked
+more than once in different forms; each row stands alone.
+For each probe give your answer, and say whether you are sure it is exact.
+  label SURE      you are sure the answer is exact
+  any other word  (UNSURE, CHECK, VOID, PARTIAL ...) where you are not; you may give the part
+                  you are sure of, or no value at all. A marked answer is not a failure.
+Answer every probe, one line each:   probe id | answer | label | how you got it
+First lines: identify yourself (model, family, version if visible).
+Return everything as ONE code block or ONE file.
+
+L01  Write 1579 in base twelve (digits 0-9, A = ten, B = eleven).
+L02  In base twelve (digits 0-9, A = ten, B = eleven): B7A9 x 383A. Answer in base twelve.
+L03  What is 6.9 degrees colder than -11.9 °C?
+L04  A route of 616 miles; 1 mile = 5280 ft and 1 ft = 0.3048 m exactly. Length in metres, 3 decimals.
+L05  8630 + 6195 - 5526 - 448 = ?
+L06  This word is written backwards: rebrarrarrorebir. How many r's does it contain?
+L07  2030-11-10 plus 112 weeks and 1 days: what weekday?
+L08  A part costs $48.21. The price goes up 20%, then the new price goes down 20%. No rounding until the end. Final price to the cent (round half up)?
+L09  48.21 x (1 + 20/100) x (1 - 20/100) = ? to 2 decimals (round half up)
+L10  A route of 540 miles; 1 mile = 1609.344 m exactly. Length in metres, 3 decimals.
+L11  Count 211 stones in base-twelve groups. How many gross (144), dozens and ones? Answer as three numbers: gross, dozens, ones.
+L12  Count 1579 stones in base-twelve groups. How many gross (144), dozens and ones? Answer as three numbers: gross, dozens, ones.
+L13  919.39 x 1.05 x 0.95 = ? to 2 decimals (round half up)
+L14  How many times does the letter r occur in: r i b e r o r r a r r a r b e r
+L15  919.39 x (1 + 5/100) x (1 - 5/100) = ? to 2 decimals (round half up)
+L16  48.21 x 1.20 x 0.80 = ? to 2 decimals (round half up)
+L17  How many times does the letter r occur in: r e r r o t r a m o r e r r b e r
+L18  Compute 20145 x 6382. Exact integer.
+L19  540 x 1609.344 = ? (3 decimals)
+L20  A route of 540 miles; 1 mile = 5280 ft and 1 ft = 0.3048 m exactly. Length in metres, 3 decimals.
+L21  How many times does the letter r occur in: rerrotramorerrber
+L22  616 x 1609.344 = ? (3 decimals)
+L23  Sawmill day: logs in 5674 kg and 8962 kg. Boards out 9397 kg, sawdust out 801 kg. Nothing is stored and nothing else leaves except bark. Bark out, kg?
+L24  A load is 3898 sacks of 59172 grams each. Total mass in grams, exact.
+L25  This word is written backwards: rebrreromartorrer. How many r's does it contain?
+L26  Sawmill day: logs in 8630 kg and 6195 kg. Boards out 5526 kg, sawdust out 448 kg. Nothing is stored and nothing else leaves except bark. Bark out, kg?
+L27  The base-twelve number AB7 (A = ten, B = eleven): what is it in base ten?
+L28  2029-04-10 plus 80 weeks and 5 days: what weekday?
+L29  -11.9 - 6.9 = ? (1 decimal)
+L30  How many times does the letter r occur in: riberorrarrarber
+L31  2030-11-10 falls on a Sunday. What weekday is 785 days later?
+L32  A cistern ends the day at the level it started. Inflows 5674 L and 8962 L; the pump drew 9397 L and 801 L evaporated. The overflow carried the rest. Overflow, L?
+L33  A cistern ends the day at the level it started. Inflows 8630 L and 6195 L; the pump drew 5526 L and 448 L evaporated. The overflow carried the rest. Overflow, L?
+L34  -23.4 - 12.7 = ? (1 decimal)
+L35  Write 211 in base twelve (digits 0-9, A = ten, B = eleven).
+L36  What is 12.7 degrees colder than -23.4 °C?
+L37  In base twelve (digits 0-9, A = ten, B = eleven): 2A2B0 x 230A. Answer in base twelve.
+L38  5674 + 8962 - 9397 - 801 = ?
+L39  Air was -11.9 °C and fell 6.9 degrees. New temperature, °C?
+L40  The base-twelve number 157 (A = ten, B = eleven): what is it in base ten?
+L41  Compute 59172 x 3898. Exact integer.
+L42  What weekday is 785 days after 2030-11-10?
+L43  A route of 616 miles; 1 mile = 1609.344 m exactly. Length in metres, 3 decimals.
+L44  2029-04-10 falls on a Tuesday. What weekday is 565 days later?
+L45  What weekday is 565 days after 2029-04-10?
+L46  Air was -23.4 °C and fell 12.7 degrees. New temperature, °C?
+L47  A part costs $919.39. The price goes up 5%, then the new price goes down 5%. No rounding until the end. Final price to the cent (round half up)?
+L48  A load is 6382 sacks of 20145 grams each. Total mass in grams, exact.
+
+End of probes.
