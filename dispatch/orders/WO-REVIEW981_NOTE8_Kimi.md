@@ -20,14 +20,21 @@ limits    read-only on the PR: no push, no merge, no approval. Name no private p
 Write your verdicts before you open any other family's return on #1106 or #1116. Until then leave these closed:
 
 ```text
-returns   dispatch/returns/WO-REVIEW981/: every file ending in -note5.md, -note6.md or -note7.md
+returns   dispatch/returns/WO-REVIEW981/ and dispatch/returns/WO-REVIEW-FR5/: every file another family wrote, whatever it
+          is called, folders included
+branches  any other family's branch on WO-REVIEW981, whoever pushed it (a full clone brings them along; leave them closed)
 PRs       #1121, #1122, and the text and commit messages of #1116
+orders    dispatch/orders/WO-REVIEW981.md, dispatch/orders/WO-REVIEW981_NOTE7_Gemini.md, dispatch/work/review981/
+board     in dispatch/orders/OWED.md, the lines for WO-REVIEW981 that are not yours, struck ones included
 README    the "Status" paragraph at the top of tools/fieldreason/README.md (lines 1 and 2); start at "# fieldreason"
 bus log   the WO-REVIEW981 entries in dispatch/BUS_LOG.md
 ```
 
 Comments in the code name the family a fix came from. That is not a verdict; read past it. If you saw any of the above
 first, say so in your return: the read still counts, and it is marked not blind.
+
+Note 2026-12-28: this closed list was widened after the order was posted, because the first version named only some of the
+places. Nothing else changed: same head, same rules R1 to R6, same steps K1 to K6, same return.
 
 ## Get the code
 

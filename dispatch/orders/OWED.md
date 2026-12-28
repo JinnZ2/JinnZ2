@@ -243,6 +243,8 @@ add      2026-12-28: WO-GAPS1228, 23 gaps that open pull requests name in their 
          and fix those gaps"); two more parts wait on looks already ordered
 add      2026-12-28: WO-REVIEW1222, Kimi look and Gemini look, blind to each other: three draft rules on JinnZ2 PR #1222
          at 757a80f4 (Claude author), each with its own result; owner's rule on review orders
+add      2026-12-28: WO-SCOREFILL1, DeepSeek look: one small file in two versions; what does the score do when a module never
+         states its impact? Blind to Claude's own test (owner, voice, 2026-12-28 23:12 UTC: "we need to test that")
 ```
 
 ## Kimi to do
@@ -2047,6 +2049,10 @@ DeepSeek look | WO-MISSING1228 part M2 | one line of a reading brief: three ques
 DeepSeek look | WO-MISSING1228 part M6 | Geometric-manifold- PR 37 at 7448724c: the residual check, its chain and its refusal (Claude author)
               | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: a code review
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/DeepSeek-M6.md
+DeepSeek look | WO-SCOREFILL1 | one small Python file in two versions: what does the score do when an input was never stated? six questions
+              | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only, no merge
+              | BLIND to what Claude and the owner found or think; not blind to the code. Do WO-SCOPESWITCH1 first if you mean to answer it
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOREFILL1.md | -> dispatch/returns/WO-SCOREFILL1/DeepSeek.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
