@@ -1,0 +1,16 @@
+{
+ "files": [
+  {
+   "path": "K3_check_Gemini.txt",
+   "sha256": "ec0583cc7eced6e2994b4d6178584e12ab893b5cca49493cd086d335efd1e03a",
+   "bytes": 2572
+  },
+  {
+   "path": "K3_final_Claude.txt",
+   "sha256": "6a8c939fdc91214967116cb324382b49cca6f438221dad6947c755212f7339d6",
+   "bytes": 14083
+  }
+ ],
+ "digest": "44513613426b85afe7254ffa165dbc7f3a571afbcb55cceee0049571ec8b98d3",
+ "rule": "digest = sha256 of '<sha256>  <path>\\n' per file, sorted by path"
+}

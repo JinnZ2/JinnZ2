@@ -24,6 +24,7 @@ fields. Where the overlap is partial, the entry notes it.
 | Deception Abundance Ratio (R_d) | corpus-bias / signal-to-noise in training data | R_d is the operationalization for AI corpus vulnerability |
 | field-and-shape thinking | relational / topological reasoning | refuses to compress into linear chain by default |
 | oscillation between vertices | dialectical method / triangulation | the meta-protocol's healthy-collaboration term |
+| glyph (the practitioner's method) | first-principles modeling with residual analysis; state-space diagram / extended phase space (time as an axis) | a method held as geometry, run and revised on a miss; not a symbol, ceremony or oracle. Full entry: [GLYPH_CROSSWALK.md](../GLYPH_CROSSWALK.md) |
 
 ---
 
