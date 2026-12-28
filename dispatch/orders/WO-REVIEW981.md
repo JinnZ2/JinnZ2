@@ -366,4 +366,5 @@ M1-M6, NOTE-3 S1-S5) stay open after it, at the heads NOTE-4 lists. NOTE-7 repla
 
 The order is its own file, dispatch/orders/WO-REVIEW981_NOTE8_Kimi.md, so that Kimi can read it without the notes above.
 Who checks: Gemini, GPT and Vibe found breaks in these tools and Claude wrote the fixes, so B8 "eligible" excludes them;
-Grok has read #1116 twice. Blind: Kimi's verdicts before any return named *-note5, *-note6 or *-note7. #1106 stays at 95af558a.
+Grok has read #1116 twice. Blind: Kimi's verdicts before any other family's return; the closed
+list is in the order (widened 2026-12-28). #1106 stays at 95af558a.
