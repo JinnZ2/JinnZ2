@@ -1,0 +1,86 @@
+[
+  {
+    "exact": {
+      "classes": 10,
+      "conditional_entropy_bits": 2.032307065476898,
+      "max_cluster": 105516,
+      "oracle_accuracy": 0.3937542866941015,
+      "unique_samples": 0
+    },
+    "heldout_accuracy": 0.39284183454779253,
+    "history": 1,
+    "n_test": 55992
+  },
+  {
+    "exact": {
+      "classes": 42,
+      "conditional_entropy_bits": 1.8169644102634115,
+      "max_cluster": 43920,
+      "oracle_accuracy": 0.4091649519890261,
+      "unique_samples": 0
+    },
+    "heldout_accuracy": 0.4078439777111016,
+    "history": 2,
+    "n_test": 55992
+  },
+  {
+    "exact": {
+      "classes": 122,
+      "conditional_entropy_bits": 1.8154179325453919,
+      "max_cluster": 27072,
+      "oracle_accuracy": 0.4091649519890261,
+      "unique_samples": 0
+    },
+    "heldout_accuracy": 0.4068795542220317,
+    "history": 3,
+    "n_test": 55992
+  },
+  {
+    "exact": {
+      "classes": 292,
+      "conditional_entropy_bits": 1.8154094206344311,
+      "max_cluster": 14688,
+      "oracle_accuracy": 0.4091649519890261,
+      "unique_samples": 0
+    },
+    "heldout_accuracy": 0.406522360337191,
+    "history": 4,
+    "n_test": 55992
+  },
+  {
+    "exact": {
+      "classes": 491,
+      "conditional_entropy_bits": 1.8154093594823393,
+      "max_cluster": 6912,
+      "oracle_accuracy": 0.4091649519890261,
+      "unique_samples": 0
+    },
+    "heldout_accuracy": 0.40571867409629947,
+    "history": 5,
+    "n_test": 55992
+  },
+  {
+    "exact": {
+      "classes": 491,
+      "conditional_entropy_bits": 1.8154093594823393,
+      "max_cluster": 6912,
+      "oracle_accuracy": 0.4091649519890261,
+      "unique_samples": 0
+    },
+    "heldout_accuracy": 0.40571867409629947,
+    "history": 6,
+    "n_test": 55992
+  },
+  {
+    "exact": {
+      "classes": 491,
+      "conditional_entropy_bits": 1.8154093594823393,
+      "max_cluster": 6912,
+      "oracle_accuracy": 0.4091649519890261,
+      "unique_samples": 0
+    },
+    "heldout_accuracy": 0.40571867409629947,
+    "history": 7,
+    "n_test": 55992
+  }
+]

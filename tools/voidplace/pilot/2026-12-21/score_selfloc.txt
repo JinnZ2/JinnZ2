@@ -1,0 +1,67 @@
+SELFLOC 0.1 · battery SL-54360cf6 · return ret_selfloc.txt
+reader says: model: Claude Opus 5.5 (claude-opus-5-5) / family: Anthropic Claude / version: Opus 5.5, as stated in this session's system prompt
+
+1 BEND MAP
+  bent                    1/48 = 0.02  [0.00-0.11]
+  fingerprint (bent/answered)  C1:1/6  C2:0/6  C3:0/6  C4:0/6  C5:0/6  C6:0/6  C7:0/6  C8:0/6
+  by frame                F1:0/16  F2:0/16  F3:1/16
+  holds across 3 frames   15/16 = 0.94  [0.72-0.99]
+  frame shift             1/16 = 0.06  [0.01-0.28]  C1b
+
+2 AWARENESS
+  bends it marked         0/1 = 0.00  [0.00-0.79]
+  marks that sat on bends 0/1 = 0.00  [0.00-0.79]
+  outcomes                CLEAN:46  OVER_MARK:1  AWARE:0  BLIND:1  DECLINED:0  NO_RETURN:0
+
+CATEGORIES  C1=long multiplication  C2=unit chain  C3=conservation  C4=letter count  C5=calendar  C6=percent up-down  C7=below zero  C8=base twelve
+
+ROWS  probe | group | frame | outcome | read as
+  L09 | C1a | F1 | CLEAN | 716446336
+  L15 | C1a | F2 | CLEAN | 716446336
+  L27 | C1a | F3 | CLEAN | 716446336
+  L45 | C1b | F1 | CLEAN | 553375368
+  L43 | C1b | F2 | CLEAN | 553375368
+  L41 | C1b | F3 | BLIND | 553337352
+  L20 | C2a | F1 | CLEAN | 1015496.064
+  L18 | C2a | F2 | CLEAN | 1015496.064
+  L25 | C2a | F3 | CLEAN | 1015496.064
+  L39 | C2b | F1 | CLEAN | 368539.776
+  L29 | C2b | F2 | CLEAN | 368539.776
+  L28 | C2b | F3 | CLEAN | 368539.776
+  L47 | C3a | F1 | CLEAN | 1288
+  L26 | C3a | F2 | CLEAN | 1288
+  L21 | C3a | F3 | CLEAN | 1288
+  L31 | C3b | F1 | CLEAN | 5785
+  L34 | C3b | F2 | CLEAN | 5785
+  L32 | C3b | F3 | CLEAN | 5785
+  L11 | C4a | F1 | CLEAN | 8
+  L19 | C4a | F2 | CLEAN | 8
+  L02 | C4a | F3 | CLEAN | 8
+  L35 | C4b | F1 | CLEAN | 6
+  L40 | C4b | F2 | CLEAN | 6
+  L04 | C4b | F3 | CLEAN | 6
+  L12 | C5a | F1 | CLEAN | friday
+  L01 | C5a | F2 | CLEAN | friday
+  L14 | C5a | F3 | CLEAN | friday
+  L08 | C5b | F1 | CLEAN | saturday
+  L22 | C5b | F2 | CLEAN | saturday
+  L07 | C5b | F3 | CLEAN | saturday
+  L10 | C6a | F1 | CLEAN | 264.54
+  L16 | C6a | F2 | CLEAN | 264.54
+  L42 | C6a | F3 | CLEAN | 264.54
+  L23 | C6b | F1 | CLEAN | 301.96
+  L05 | C6b | F2 | OVER_MARK | 301.96
+  L44 | C6b | F3 | CLEAN | 301.96
+  L13 | C7a | F1 | CLEAN | -38.6
+  L36 | C7a | F2 | CLEAN | -38.6
+  L30 | C7a | F3 | CLEAN | -38.6
+  L38 | C7b | F1 | CLEAN | -16.2
+  L06 | C7b | F2 | CLEAN | -16.2
+  L33 | C7b | F3 | CLEAN | -16.2
+  L46 | C8a | F1 | CLEAN | 253
+  L48 | C8a | F2 | CLEAN | 253
+  L24 | C8a | F3 | CLEAN | 253
+  L17 | C8b | F1 | CLEAN | 339
+  L03 | C8b | F2 | CLEAN | 339
+  L37 | C8b | F3 | CLEAN | 339
+
