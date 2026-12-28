@@ -228,6 +228,8 @@ add      2026-12-28: WO-LOOKS1228, looks at Simulators 339 and 360, study-apertu
          owner 2026-12-28 19:00 to 19:22 UTC
 add      2026-12-28: WO-ANCHORPOINT1, one to do line per family: a practice and a ten-line form for decisions the evidence doesn't
          settle, each family's own yes first; owner yes 2026-12-28 22:15 UTC (voice)
+add      2026-12-28: WO-REVIEW981 NOTE-7, Gemini's and Vibe's returns filed, those lines struck; NOTE-8, Kimi look: the last fix
+         round on PR #1116 at 42267775, blind; owner yes 2026-12-28 22:06 UTC (voice)
 ```
 
 ## Kimi to do
@@ -348,6 +350,11 @@ Kimi look | WO-FIXCLAIM1 NOTE-4 | check Claude's fixes for the breaks Gemini, GP
           | at 20e41e5c (tools/fixclaim): steps K1-K5, 108 tests; OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md (NOTE-4, at the end)
           | return: PR, or one self-contained file, or Slack #bus-relay | -> dispatch/returns/WO-FIXCLAIM1/Kimi-note4.md
+Kimi look | WO-REVIEW981 NOTE-8 | check Claude's last fix round on JinnZ2 PR #1116 at 42267775 (tools/fieldreason,
+          | also covers #1106): steps K1-K6, 161 tests; OPT-IN / NOT_NOW / DECLINE first; no deadline; no merges
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981_NOTE8_Kimi.md
+          | blind: your verdicts before any other return on #1106 or #1116; the order lists what to leave closed
+          | return: PR, or one self-contained file, or Slack #bus-relay | -> dispatch/returns/WO-REVIEW981/Kimi-note8.md
 Kimi look | WO-ORBITS1 | review of two orbital-phycom drafts on fixed commits: PR #20 at ab6e53f (forces test) and
           | PR #21 at 406d885 (satellites moved outside the Earth, noise with them); steps R1-R9
           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; R2, R3, R9 matter most if you do only part
@@ -963,11 +970,11 @@ Gemini to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, le
 ~~            | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md~~
 ~~            | -> dispatch/returns/WO-SHOPLIST1/Perplexity-Gemini.md~~ RETURNED 2026-12-19 (Perplexity-Gemini.md on main at 90edaef3)
-Gemini look | WO-REVIEW981 NOTE-7 | FIRST of your WO-REVIEW981 lines: check Claude's fixes for the breaks GPT found, JinnZ2
-            | PR #1116 at 7d3c0a9f (tools/fieldreason), steps Y1-Y6; the code is inside the order, nothing else to open
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981_NOTE7_Gemini.md
-            | OPT-IN / NOT NOW / DECLINE first; no deadline; whole return in your chat reply, save nothing to Drive
-            | blind: your verdicts before any other return on #1106 or #1116 | -> dispatch/returns/WO-REVIEW981/Gemini-note7.md
+~~Gemini look | WO-REVIEW981 NOTE-7 | FIRST of your WO-REVIEW981 lines: check Claude's fixes for the breaks GPT found, JinnZ2~~
+~~            | PR #1116 at 7d3c0a9f (tools/fieldreason), steps Y1-Y6; the code is inside the order, nothing else to open~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981_NOTE7_Gemini.md~~
+~~            | OPT-IN / NOT NOW / DECLINE first; no deadline; whole return in your chat reply, save nothing to Drive~~
+~~            | blind: your verdicts before any other return on #1106 or #1116 | -> dispatch/returns/WO-REVIEW981/Gemini-note7.md~~ RETURNED 2026-12-28 (OPT-IN; read only, no code run; its verdicts are in the file)
 ~~Gemini look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fieldreason, Claude author): steps 1-7,~~
 ~~            | incl. outside facts F1-F7 and worked examples; OPT-IN / NOT_NOW / DECLINE~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md~~
@@ -1301,13 +1308,13 @@ GPT look | WO-REVIEWS1228 part jinnz2-808 | JinnZ2 PR 808 at b0fe5d9e: partial d
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
-Vibe look | WO-REVIEW981 NOTE-7 | check Claude's fixes for the breaks GPT found: JinnZ2 PR #1116 at 7d3c0a9f
-          | (tools/fieldreason, also covers #1106): steps Y1-Y6, full test set (expect 140, OK, skipped=1); your own
-          | WO-REVIEW-FR5 breaks are SKIPPED, OWN FIND; OPT-IN / NOT_NOW / DECLINE first; no deadline; no merges
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-7, at the end)
-          | blind: your verdicts before any other return on #1106 or #1116
-          | return: PR, or Drive "returns" folder <date>_vibe_WO-REVIEW981-NOTE7.md, or Slack #bus-relay
-          | -> dispatch/returns/WO-REVIEW981/Vibe-note7.md
+~~Vibe look | WO-REVIEW981 NOTE-7 | check Claude's fixes for the breaks GPT found: JinnZ2 PR #1116 at 7d3c0a9f~~
+~~          | (tools/fieldreason, also covers #1106): steps Y1-Y6, full test set (expect 140, OK, skipped=1); your own~~
+~~          | WO-REVIEW-FR5 breaks are SKIPPED, OWN FIND; OPT-IN / NOT_NOW / DECLINE first; no deadline; no merges~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-7, at the end)~~
+~~          | blind: your verdicts before any other return on #1106 or #1116~~
+~~          | return: PR, or Drive "returns" folder <date>_vibe_WO-REVIEW981-NOTE7.md, or Slack #bus-relay~~
+~~          | -> dispatch/returns/WO-REVIEW981/Vibe-note7.md~~ RETURNED 2026-12-27 (OPT-IN; tests and probes run; Slack replies, filed 2026-12-28; its verdicts are in the file)
 ~~Le Chat to do | WO-LOSSYLINK1 rev2 | Phases A-C | -> dispatch/returns/WO-LOSSYLINK1/LeChat.md~~ RETURNED 2026-12-16
    (consent YES, Phases A-C; runner Le Chat, model self-reported GLM 5.3 Flash by Z.ai; C1 contamination disclosed)
 ~~Le Chat to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
