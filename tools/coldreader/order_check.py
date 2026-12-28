@@ -24,11 +24,13 @@ SHORT_SHA = re.compile(r"\b[0-9a-f]{7,39}\b")
 INHERITED = re.compile(r"\b(rules?\s+as\s+(WO-\S+|before|above|usual)|as\s+before|per\s+prior|"
                        r"same\s+rules\s+as|as\s+in\s+WO-\S+)", re.I)
 VAGUE_LIST = re.compile(r"\ball\s+(\d+\s+)?(listed|named|the)\s+(breaks|items|cases)\b", re.I)
+# where a blind line stops: the next line that is a numbered step or carries a step's result
+BLIND_END = re.compile(r"\n(?=\s*(?:\*\*)?(?:step\s*\d|\d+[a-z]?\s*[:.)])|[^\n]*\bexpected\b[^\n]*\bgot\b)", re.I)
 TAGS = {"[C]": "copied", "[R]": "recomputed", "[NC]": "not checked"}
 MISSING_STATES = {"MISSING", "BLOCKED", "UNKNOWN", "NOT_APPLICABLE", "NEED-MISSING", "VOID"}
 VERDICTS = {"MATCH", "MISMATCH"} | MISSING_STATES
-ORDER_FIELDS = ("runner", "needs", "heads", "rules", "steps", "do not", "return")
-RETURN_FIELDS = ("model", "heads", "not checked")
+ORDER_FIELDS = ("runner", "needs", "heads", "rules", "blind", "steps", "do not", "return")
+RETURN_FIELDS = ("model", "heads", "blind", "not checked")
 # near-synonyms that answer the same field (Indus WO-I18: "Model name:" read as missing)
 SYNONYMS = {"model name": "model", "models": "model", "head": "heads", "did not check": "not checked",
             "not checked yet": "not checked", "unchecked": "not checked"}
@@ -69,6 +71,25 @@ def _heads(field, what):
     return v
 
 
+def _blind(field, states):
+    """The blind line names a state in capitals (WORK_ORDER_FORMAT.md, "Blind, or say where it
+    isn't"); NOT BLIND and VOID say why. By-step lines separate their parts with '·' or ';'.
+    A result line ("step 1: expected ...") is not part of it: 'step' is no known key, so _fields
+    joins it on, and its words would pass as the reason (planted-line test, 2026-12-28)."""
+    field = BLIND_END.split(field)[0]
+    parts = re.split(r"\b(NOT BLIND|BLIND|VOID)\b", field)
+    found = parts[1::2]
+    v = []
+    if not found or any(x not in states for x in found):
+        v.append(f"BLIND_STATE: 'blind:' must say {' or '.join(states)}")
+    for state, after in zip(found, parts[2::2]):
+        why = re.split(r"[·;]", after)[0]
+        if state != "BLIND" and state in states and not re.search(r"[A-Za-z]{2}", why):
+            v.append(f"BLIND_REASON: {state} gives no reason: what was shown or seen first"
+                     + (", or why it can't be told" if state == "VOID" else ""))
+    return v
+
+
 def check_order(text):
     v = []
     if not re.search(r"\bWO-[A-Za-z0-9.]+", text):
@@ -79,6 +100,8 @@ def check_order(text):
             v.append(f"FIELD_MISSING: '{k}:' absent or empty")
     if f.get("heads") is not None:
         v += _heads(f["heads"], "to test")
+    if f.get("blind"):
+        v += _blind(f["blind"], ("BLIND", "NOT BLIND"))
     if INHERITED.search(text):
         v.append(f"INHERITED_RULE: '{INHERITED.search(text).group(0)}' points at rules the "
                  f"runner may not have; paste them")
@@ -114,6 +137,8 @@ def check_return(text, addressee=None):
                      f"synonym (the answer may be in prose; a reader must look)")
     if f.get("heads"):
         v += _heads(f["heads"], "checked out")
+    if f.get("blind"):
+        v += _blind(f["blind"], ("BLIND", "NOT BLIND", "VOID"))
     if "runner" not in f:
         v.append("RUNNER: no 'runner:' line; the RETURN line's name may be the addressee "
                  "copied (format: runner, addressee, relay, authenticated kept apart)")

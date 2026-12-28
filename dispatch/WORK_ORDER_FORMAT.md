@@ -26,6 +26,11 @@ rules:       every rule the order relies on, stated inline in one line each.
                [C] copied from the named source at the stated read depth
                [R] recomputed by the runner from stated inputs
                [NC] not checked, or sources conflict
+blind:       REQUIRED (2026-12-28). BLIND, or NOT BLIND with where and why; by step if the steps differ
+               BLIND      open no other return on this order before yours is in, and name
+                          anything else to leave shut (the author's own answers, a review)
+               NOT BLIND  what this order or its files already show the runner, and why
+             e.g. "S1 BLIND: search before you open the page · S2-S5 NOT BLIND: they check that page"
 steps:       numbered; each names its expected result; an open search step ("find one
              new break") names its stop rule: "expect a break, or NONE_FOUND with what
              was tried" (pilot run 1: two of Claude's own orders lacked it)
@@ -69,11 +74,38 @@ runner:      <who ran it, self-reported>
 addressee:   <who the order was sent to, if different>
 model:       <name as the runner states it; no invented version>
 heads:       <repo> <full SHA checked out>, shallow: true/false
+blind:       REQUIRED (2026-12-28). BLIND | NOT BLIND | VOID; by step if the steps differ
+               NOT BLIND  names what was seen before the answer was written: another return, the
+                          author's answer, a review, a board or log line, memory, an earlier run
+               VOID       can't tell, and why
 read depth:  per source: SNIPPET | ABSTRACT | SECTION | FULL_TEXT | BLOCKED
 step N:      expected <x> · got <y> · MATCH | MISMATCH
 new:         anything found outside the steps
 not checked: what this return did not look at
 ```
+
+## Blind, or say where it isn't (owner yes 2026-12-28 22:31 UTC)
+
+```text
+why        a reader who has seen an answer can repeat it without noticing. Then two returns that agree
+           are one reading, not two, and nothing on the page shows it
+gap        AUDIT_PROTOCOL.md section 7 asks each review to register prior exposure. This file didn't, so it
+           was a habit: of 48 orders filed 2026-12-19 to 2026-12-28, 30 carry a blind rule and 18 say
+           nothing either way (main at 8236c425; each order read by one Claude reader, no second count)
+order      the line is the plan: what the runner should leave shut
+return     the line is what happened. Where the two differ, the return's line decides how the return is used
+builds     a build, a lookup or a repair is usually NOT BLIND. That is no fault. Say what was shown and go on
+NOT BLIND  the return still counts for what it checked. It doesn't count as a separate reading of
+           the thing it had already seen
+ANCHORED   the mark on some earlier returns reads as NOT BLIND
+layouts    an order or return with its own layout still carries the line, beside Agent / Model / Session
+tip-offs   this bus is public. If saying why would show a runner what is being held back, write
+           "NOT BLIND: reason held until the round closes", and fill it in when it closes
+start      orders and returns written after this merges. Earlier ones keep their text; a line added to
+           one is a dated note at its end, taken from the record, VOID where the record doesn't show it
+```
+`tools/coldreader/order_check.py` reports a missing line, a line with no state, and a NOT BLIND or VOID with
+no reason. It reads the form only. It can't tell whether the line is true.
 
 ## Missing values (Kimi, cold-reader package 02, ninth invariant)
 
