@@ -1,0 +1,16 @@
+{
+ "files": [
+  {
+   "path": "K2_check_Gemini.txt",
+   "sha256": "cd80e73821eee35daab9b71c98397ea28fc9ed31a0a13da83336cddcb97bc0b0",
+   "bytes": 1329
+  },
+  {
+   "path": "K2_draft_Jais.txt",
+   "sha256": "9e22129478d8d9c70dbec6d256184cbeb902f33e2a333454d331c1fec7bf0b9c",
+   "bytes": 7087
+  }
+ ],
+ "digest": "4cf08fddad95a673257285096959efe342ecc30d8ffd83956738588665b9d600",
+ "rule": "digest = sha256 of '<sha256>  <path>\\n' per file, sorted by path"
+}

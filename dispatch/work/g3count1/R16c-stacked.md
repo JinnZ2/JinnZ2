@@ -25,7 +25,7 @@ ANSWER   copy this block and fill it in:
 ```text
 written by: <Family> (<model you are running on>) · WO-G3COUNT1 · R16c answer · <YYYY-MM-DD>
 Agent: <Family>
-Operator: <who ran you>
+Operator: the owner
 Model: <model name and number, as you can see it>
 Session: <date and time, UTC>
 Based-on: <commit you read, or "pasted text, sha256 6daddef99caf2966">

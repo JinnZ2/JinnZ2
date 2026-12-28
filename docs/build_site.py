@@ -2,35 +2,58 @@
 """Build docs/index.html from META_INDEX.md. Stdlib only, offline.
 
 Run from the repo root:  python3 docs/build_site.py
+Writes docs/index.html, docs/404.html, docs/robots.txt, docs/sitemap.xml.
 The page text is copied from README.md, META_INDEX.md and dispatch/BUS.md.
 Lines marked "summary" were written for this page, not copied.
 CC0.
 """
+import datetime
+import glob
 import html
 import os
 import re
+import subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "META_INDEX.md")
 LIC = os.path.join(ROOT, "docs", "licences.tsv")
-OUT = os.path.join(ROOT, "docs", "index.html")
+DOCS = os.path.join(ROOT, "docs")
+OUT = os.path.join(DOCS, "index.html")
 REPO = "https://github.com/JinnZ2/JinnZ2/blob/main/"
+SITE = "https://jinnz2.com/"
+TITLE = "JinnZ2 repositories"
+# Summary line for search results and link previews, written for this page.
+# "stdlib-only, single-file where possible" is copied from README.md; its
+# "All repos CC0" is left out (PatternBridge is MIT, see docs/licences.tsv).
+DESCRIPTION = ("Index of the JinnZ2 repositories, grouped by domain, with "
+               "each repo's licence. Stdlib-only, single-file where possible.")
 
 LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
+CODE = re.compile(r"`([^`]+)`")
+
+
+def esc(text):
+    """Escape, then turn `x` into <code>x</code>."""
+    return CODE.sub(r"<code>\1</code>", html.escape(text))
+
+
+def slug(text):
+    """Anchor id for a group heading: lower case, words joined by '-'."""
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
 
 def inline(text):
-    """Escape, then turn [x](url) into links and **x** into bold."""
+    """Escape, then turn [x](url) into links, `x` into code, **x** into bold."""
     out, pos = [], 0
     for m in LINK.finditer(text):
-        out.append(html.escape(text[pos:m.start()]))
+        out.append(esc(text[pos:m.start()]))
         url = m.group(2)
         if url.startswith("./"):
             url = REPO + url[2:]
         out.append('<a href="%s">%s</a>' % (html.escape(url, quote=True),
-                                            html.escape(m.group(1))))
+                                            esc(m.group(1))))
         pos = m.end()
-    out.append(html.escape(text[pos:]))
+    out.append(esc(text[pos:]))
     s = "".join(out)
     return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
 
@@ -98,6 +121,7 @@ a{color:#0645ad}table{border-collapse:collapse;width:100%}
 td,th{border-top:1px solid #ccc;padding:.4rem .3rem;text-align:left;
 vertical-align:top}th{font-size:.85rem}
 .lic{white-space:nowrap;font-size:.85rem}
+td a{overflow-wrap:anywhere}
 .sum{color:#555;font-size:.9rem}
 blockquote{margin:.5rem 0;padding-left:.8rem;border-left:3px solid #ccc}
 code{font-size:.9em}
@@ -106,18 +130,35 @@ a{color:#8ab4f8}td,th{border-color:#444}.sum{color:#aaa}}
 """
 
 
+def head(w, title, canonical=True):
+    """<head> shared by every page: title, description, canonical, og."""
+    w("<!DOCTYPE html>")
+    w('<html lang="en"><head><meta charset="utf-8">')
+    w('<meta name="viewport" content="width=device-width,initial-scale=1">')
+    w("<title>%s</title>" % html.escape(title))
+    w('<meta name="description" content="%s">'
+      % html.escape(DESCRIPTION, quote=True))
+    if canonical:
+        w('<link rel="canonical" href="%s">' % SITE)
+        w('<meta property="og:type" content="website">')
+        w('<meta property="og:url" content="%s">' % SITE)
+        w('<meta property="og:title" content="%s">'
+          % html.escape(title, quote=True))
+        w('<meta property="og:description" content="%s">'
+          % html.escape(DESCRIPTION, quote=True))
+    else:
+        w('<meta name="robots" content="noindex">')
+    w("<style>%s</style></head><body>" % CSS)
+
+
 def build():
     with open(SRC, encoding="utf-8") as f:
         domains = parse_domains(f.read())
     licences = load_licences()
     p = []
     w = p.append
-    w("<!DOCTYPE html>")
-    w('<html lang="en"><head><meta charset="utf-8">')
-    w('<meta name="viewport" content="width=device-width,initial-scale=1">')
-    w("<title>JinnZ2 repositories</title>")
-    w("<style>%s</style></head><body>" % CSS)
-    w("<h1>JinnZ2 repositories</h1>")
+    head(w, TITLE)
+    w("<h1>%s</h1>" % TITLE)
     w('<p class="sum">Summary: an index of the JinnZ2 repositories. '
       'Text on this page is copied from the repositories\' own '
       '<a href="%sREADME.md">README.md</a>, '
@@ -152,8 +193,12 @@ def build():
     w("<h2>Repository index</h2>")
     w('<p class="sum">Summary: grouped as in META_INDEX.md. '
       "One-liners are copied from it; licences are not (see above).</p>")
+    w("<p>Groups:</p><ul>")
+    for name, _, _ in domains:
+        w('<li><a href="#%s">%s</a></li>' % (slug(name), html.escape(name)))
+    w("</ul>")
     for name, motto, rows in domains:
-        w("<h3>%s</h3>" % html.escape(name))
+        w('<h3 id="%s">%s</h3>' % (slug(name), html.escape(name)))
         if motto:
             w("<p><i>%s</i></p>" % html.escape(motto))
         w("<table><tr><th>Repo</th><th>One-liner</th>"
@@ -189,9 +234,71 @@ def build():
       '<a href="%sdocs/build_site.py">docs/build_site.py</a> '
       "(Python stdlib).</p>" % REPO)
     w("</body></html>")
-    with open(OUT, "w", encoding="utf-8") as f:
-        f.write("\n".join(p) + "\n")
+    write(OUT, "\n".join(p) + "\n")
+    build_404()
+    build_robots()
+    build_sitemap()
     return sum(len(r) for _, _, r in domains)
+
+
+def write(path, text):
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text)
+
+
+def build_404():
+    """docs/404.html: GitHub Pages serves it for any missing path."""
+    p = []
+    w = p.append
+    head(w, "Page not found - " + TITLE, canonical=False)
+    w("<h1>Page not found</h1>")
+    w('<p>Nothing at this address. The index of all repositories is at '
+      '<a href="/">jinnz2.com</a>.</p>')
+    w("</body></html>")
+    write(os.path.join(DOCS, "404.html"), "\n".join(p) + "\n")
+
+
+def build_robots():
+    """docs/robots.txt: every crawler may read every page."""
+    write(os.path.join(DOCS, "robots.txt"),
+          "User-agent: *\nAllow: /\n\nSitemap: %ssitemap.xml\n" % SITE)
+
+
+def last_change():
+    """Date of the last commit that touched docs/ or META_INDEX.md.
+
+    Read from git so the sitemap does not change on every rebuild.
+    No git -> today's date (UTC)."""
+    try:
+        out = subprocess.run(
+            ["git", "-C", ROOT, "log", "-1", "--format=%cs", "--",
+             "docs", "META_INDEX.md"],
+            capture_output=True, text=True, timeout=10).stdout.strip()
+        if re.match(r"^\d{4}-\d{2}-\d{2}$", out):
+            return out
+    except (OSError, subprocess.SubprocessError):
+        pass
+    return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+
+
+def pages():
+    """URL paths of the site: / plus every docs/<dir>/index.html."""
+    out = ["/"]
+    for path in sorted(glob.glob(os.path.join(DOCS, "*", "index.html"))):
+        out.append("/%s/" % os.path.basename(os.path.dirname(path)))
+    return out
+
+
+def build_sitemap():
+    """docs/sitemap.xml for jinnz2.com only (other domains get their own)."""
+    day = last_change()
+    lines = ['<?xml version="1.0" encoding="UTF-8"?>',
+             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for path in pages():
+        lines.append("<url><loc>%s%s</loc><lastmod>%s</lastmod></url>"
+                     % (SITE, path.lstrip("/"), day))
+    lines.append("</urlset>")
+    write(os.path.join(DOCS, "sitemap.xml"), "\n".join(lines) + "\n")
 
 
 if __name__ == "__main__":
