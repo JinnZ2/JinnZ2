@@ -203,6 +203,7 @@ add      2026-12-28: WO-CAPWORD1, one to do line per family: a blind order on th
          owner yes 2026-12-28 17:16 UTC
 add      2026-12-28: WO-FORGETTING1, Kimi's return is in, status only; its line struck; the DeepSeek and Indus lines stay open
 add      2026-12-28: WO-CAPWORD1, Grok's return is in, status only; its line struck; the other eleven stay open; owner yes 2026-12-28 17:43 UTC
+add      2026-12-28: WO-REVIEW981 NOTE-1, NOTE-2 and NOTE-3, Gemini's return filed, those lines struck; its NOTE-7 line stays open
 ```
 
 ## Kimi to do
@@ -744,14 +745,14 @@ Gemini look | WO-REVIEW981 NOTE-7 | FIRST of your WO-REVIEW981 lines: check Clau
 ~~            | incl. outside facts F1-F7 and worked examples; OPT-IN / NOT_NOW / DECLINE~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md~~
 ~~            | -> dispatch/returns/WO-REVIEW981/Perplexity-Gemini.md~~ RETURNED 2026-12-26 (steps 1-7 at b253cfcc: HOLD, six breaks, filed as Gemini-base981.md)
-Gemini look | WO-REVIEW981 NOTE-1, NOTE-2, NOTE-3 | the rest of that review, after NOTE-7; OPT-IN / NOT_NOW / DECLINE
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md | -> dispatch/returns/WO-REVIEW981/Gemini-notes123.md
-            | + NOTE-1: also PR #983 at ad2ab2cc (stacked decision tools), steps N1-N6 at the end of the order
-            | + NOTE-2: also PRs #987 at 067d251e (scanner) and #988 at 98715572 (vision sequence + bridge output), steps M1-M6
-            | + NOTE-3: also PR #990 at efcf2af7 (stop-check: real stop or choice?), steps S1-S5
+~~Gemini look | WO-REVIEW981 NOTE-1, NOTE-2, NOTE-3 | the rest of that review, after NOTE-7; OPT-IN / NOT_NOW / DECLINE~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md | -> dispatch/returns/WO-REVIEW981/Gemini-notes123.md~~
+~~            | + NOTE-1: also PR #983 at ad2ab2cc (stacked decision tools), steps N1-N6 at the end of the order~~
+~~            | + NOTE-2: also PRs #987 at 067d251e (scanner) and #988 at 98715572 (vision sequence + bridge output), steps M1-M6~~
+~~            | + NOTE-3: also PR #990 at efcf2af7 (stop-check: real stop or choice?), steps S1-S5~~ RETURNED 2026-12-28 (OPT-IN, at the heads NOTE-4 lists: HOLD on #983 and #990, REVIEW_PASS on #987 #988, M6 VOID), filed as Gemini-notes123.md
 ~~            | + NOTE-4: check the fixes for GPT's eight breaks at the new heads, steps V1-V4~~
 ~~            |   -> dispatch/returns/WO-REVIEW981/Perplexity-Gemini-note4.md~~ RETURNED 2026-12-23 (all eight FIXED, REVIEW_PASS on #981 #983 #987 #988 #990, V1 VOID; Drive route) as dispatch/returns/WO-REVIEW981/Gemini-note4.md. The steps above (1-7, N1-N6, M1-M6, S1-S5) stay open
-            | + NOTE-4, second Gemini-family run (Perplexity route, PR 1016): REVIEW_PASS at #990 head 790e2984, filed 2026-12-24 as Perplexity-Gemini-note4.md; the open steps above stay open
+~~            | + NOTE-4, second Gemini-family run (Perplexity route, PR 1016): REVIEW_PASS at #990 head 790e2984, filed 2026-12-24 as Perplexity-Gemini-note4.md; the open steps above stay open~~
 ~~Gemini look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary, final, useful) against the four sources it names; E1-E5~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EROISTAGE1.md~~
 ~~            | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-EROISTAGE1/Gemini.md~~ RETURNED 2026-12-20 (PR 1007 merged at fbe515c7; OPT-IN; C-primary HOLDS, C-final HOLDS, C-useful DOES_NOT_HOLD)
