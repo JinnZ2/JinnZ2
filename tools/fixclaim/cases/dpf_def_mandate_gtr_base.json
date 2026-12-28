@@ -1,0 +1,202 @@
+[
+ {
+  "trace_id": "FC-DPFDEF-1/C1_pm_cut/base",
+  "schema_version": "GTR-0.1",
+  "kind": "fix_claim",
+  "subject_text": "PM cut 90% (0.1 -> 0.01 g/bhp-hr)",
+  "credit": "schema: Gemini LBT 1.0.0 (Perplexity automation); C1-C11 by Claude",
+  "origin": {
+   "observer_id": "FC-DPFDEF-1",
+   "observer_type": "rule",
+   "frame_context": "1,000 bhp-hr of engine work, class 8 die",
+   "timestamp_utc": null,
+   "pointer_kind": "path",
+   "pointer_value": "cases/dpf_def_mandate.json",
+   "pointer_sha256": "f97ae5d0a57a8c6386737f26892158c8731113bc5ea2807bb24cbb6d48fa3501"
+  },
+  "rule": {
+   "rule_id": "C1_pm_cut",
+   "set_by": "US EPA, final rule 66 FR 5002",
+   "set_at": "2001-01-18",
+   "dims_chosen_by": "claimant's count (claimant_counts false)",
+   "discretion_at_cut": "deterministic",
+   "quantity": "PM",
+   "unit": "g FU^-1",
+   "sides": "lower_only",
+   "tol_lo": 90.00000000000003,
+   "tol_hi": null,
+   "line_band": 0.0,
+   "boundary_assumption": "claimant's count of lines",
+   "discarded": [
+    {
+     "name": "prior_inuse_pm_above_std",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: pm_prior_inuse_excess"
+    },
+    {
+     "name": "inuse_pm_above_cert",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: pm_inuse_excess"
+    },
+    {
+     "name": "pgm_smelter_pm",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: catalyst_share, pm_per_g_pgm"
+    },
+    {
+     "name": "def_plant_pm",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: pm_upstream_def"
+    }
+   ]
+  },
+  "partition": {
+   "measured_lo": 90.00000000000003,
+   "measured_hi": 90.00000000000003,
+   "label_side": "inside",
+   "collision_notes": "whole-boundary ledger: UNRESOLVED",
+   "status": "inside",
+   "margin_lo": 0.0,
+   "margin_hi": 0.0
+  },
+  "hops": [],
+  "restored": [
+   {
+    "dimension": "prior_inuse_pm_above_std",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "inuse_pm_above_cert",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "pgm_smelter_pm",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "def_plant_pm",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   }
+  ],
+  "hop_count": 0,
+  "verdict": {
+   "grounded": true,
+   "unchecked_inheritance": false,
+   "verdict": "unresolved",
+   "flags": ""
+  }
+ },
+ {
+  "trace_id": "FC-DPFDEF-1/C2_nox_cut/base",
+  "schema_version": "GTR-0.1",
+  "kind": "fix_claim",
+  "subject_text": "NOx cut 95% (to 0.20 g/bhp-hr)",
+  "credit": "schema: Gemini LBT 1.0.0 (Perplexity automation); C1-C11 by Claude",
+  "origin": {
+   "observer_id": "FC-DPFDEF-1",
+   "observer_type": "rule",
+   "frame_context": "1,000 bhp-hr of engine work, class 8 die",
+   "timestamp_utc": null,
+   "pointer_kind": "path",
+   "pointer_value": "cases/dpf_def_mandate.json",
+   "pointer_sha256": "f97ae5d0a57a8c6386737f26892158c8731113bc5ea2807bb24cbb6d48fa3501"
+  },
+  "rule": {
+   "rule_id": "C2_nox_cut",
+   "set_by": "US EPA, final rule 66 FR 5002",
+   "set_at": "2001-01-18",
+   "dims_chosen_by": "claimant's count (claimant_counts false)",
+   "discretion_at_cut": "deterministic",
+   "quantity": "NOx",
+   "unit": "g FU^-1",
+   "sides": "lower_only",
+   "tol_lo": 3799.9999999999964,
+   "tol_hi": null,
+   "line_band": 0.0,
+   "boundary_assumption": "claimant's count of lines",
+   "discarded": [
+    {
+     "name": "prior_inuse_nox_above_std",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: nox_prior_inuse_excess"
+    },
+    {
+     "name": "inuse_nox_above_cert",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: nox_inuse_excess"
+    },
+    {
+     "name": "upstream_nox",
+     "effect_lo": null,
+     "effect_hi": null,
+     "tag": "void",
+     "source": "VOID: nox_upstream"
+    }
+   ]
+  },
+  "partition": {
+   "measured_lo": 3799.9999999999964,
+   "measured_hi": 3799.9999999999964,
+   "label_side": "inside",
+   "collision_notes": "whole-boundary ledger: UNRESOLVED",
+   "status": "inside",
+   "margin_lo": 0.0,
+   "margin_hi": 0.0
+  },
+  "hops": [],
+  "restored": [
+   {
+    "dimension": "prior_inuse_nox_above_std",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "inuse_nox_above_cert",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   },
+   {
+    "dimension": "upstream_nox",
+    "restored_lo": null,
+    "restored_hi": null,
+    "restored_status": "void",
+    "survives": "unresolved"
+   }
+  ],
+  "hop_count": 0,
+  "verdict": {
+   "grounded": true,
+   "unchecked_inheritance": false,
+   "verdict": "unresolved",
+   "flags": ""
+  }
+ }
+]

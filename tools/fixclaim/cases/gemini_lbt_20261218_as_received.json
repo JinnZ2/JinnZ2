@@ -1,0 +1,53 @@
+{
+  "trace_id": "LBT-20261218-0001",
+  "schema_version": "1.0.0",
+  "label_text": "non_compliant_deviation",
+  "origin": {
+    "observer_id": "annotator_04",
+    "observer_type": "human",
+    "frame_context": "standard_urban_route_baseline_v2",
+    "tolerance_window": "±15_minutes",
+    "timestamp_utc": "2026-12-18T18:45:00Z",
+    "raw_input_pointer": "sha256:9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"
+  },
+  "cut_predicate": {
+    "rule_id": "RULE-SCHED-03",
+    "criterion": "actual_arrival - scheduled_arrival > 15m",
+    "discretion_level": "deterministic",
+    "discarded_dimensions": [
+      "weather_severity",
+      "road_closure_status",
+      "remote_cellular_deadzone"
+    ],
+    "boundary_assumption": "assumes_usual_highway_network_conditions"
+  },
+  "partition": {
+    "status": "on_the_line",
+    "margin_value": "+16m",
+    "margin_unit": "minutes",
+    "collapsed_to": "inside",
+    "collision_notes": "Weather delay accounted for 14m; raw cut ignores weather dimension."
+  },
+  "propagation": {
+    "hop_count": 2,
+    "unchecked_inheritance": true,
+    "transform_log": [
+      {
+        "step": 1,
+        "agent_id": "upstream_summarizer_a",
+        "action": "renamed",
+        "from_label": "late_arrival_16m",
+        "to_label": "non_compliant_deviation",
+        "rechecked_raw_pointer": false
+      },
+      {
+        "step": 2,
+        "agent_id": "audit_router_b",
+        "action": "inherited",
+        "from_label": "non_compliant_deviation",
+        "to_label": "non_compliant_deviation",
+        "rechecked_raw_pointer": false
+      }
+    ]
+  }
+}
