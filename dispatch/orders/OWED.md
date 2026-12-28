@@ -245,6 +245,8 @@ add      2026-12-28: WO-REVIEW1222, Kimi look and Gemini look, blind to each oth
          at 757a80f4 (Claude author), each with its own result; owner's rule on review orders
 add      2026-12-28: WO-SCOREFILL1, DeepSeek look: one small file in two versions; what does the score do when a module never
          states its impact? Blind to Claude's own test (owner, voice, 2026-12-28 23:12 UTC: "we need to test that")
+add      2026-12-28: WO-RELOOK1228, second looks at two reworked pull requests: GPT look (PR 874), Gemini look (PR 75); and
+         WO-LIMITS-READ1 gets a taker's line, Indus to do: it was open to any family since 12-12 and stood under none
 ```
 
 ## Kimi to do
@@ -813,6 +815,10 @@ Indus to do | WO-GAPS1228 parts G3, G13, G23 | three sourced values about work a
             | blind: each part says how; answer before you open the pull request it names
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
             | -> dispatch/returns/WO-GAPS1228/Indus-G<n>.md
+Indus to do | WO-LIMITS-READ1 | read two early repos at fixed commits and list the limits they state or show; no code run
+            | OPT-IN / NOT_NOW / DECLINE first; one repo is a full return; no deadline
+            | BLIND: a fresh session; audit/anchors/ for both repos and JinnZ2 PR 51 stay closed until your list is sealed
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIMITS-READ1.md | -> dispatch/returns/WO-LIMITS-READ1/Indus.md
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
@@ -1164,11 +1170,11 @@ Gemini to do | WO-GAPS1228 parts G4, G19 | a Korean ministry page, read as a sca
 ~~Gemini look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary, final, useful) against the four sources it names; E1-E5~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EROISTAGE1.md~~
 ~~            | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-EROISTAGE1/Gemini.md~~ RETURNED 2026-12-20 (PR 1007 merged at fbe515c7; OPT-IN; C-primary HOLDS, C-final HOLDS, C-useful DOES_NOT_HOLD)
-Gemini look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool (tools/fixclaim/, PR #979, Claude author): S0-S4 only
-            | (S5 is built on your own LBT schema, so it goes to GPT alone)
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md
-            | until merged: the order file on the PR branch | -> dispatch/returns/WO-FIXCLAIM1/Perplexity-Gemini.md
-            | note 2026-12-24: two Gemini-family answers exist, neither on main: PR 1017 (Perplexity route) and PR 979 (direct chat); both use the path WO-FIXCLAIM1/Gemini.md, so one needs its own name when 979 lands. No new run needed
+~~Gemini look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool (tools/fixclaim/, PR #979, Claude author): S0-S4 only~~
+~~            | (S5 is built on your own LBT schema, so it goes to GPT alone)~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md~~
+~~            | until merged: the order file on the PR branch | -> dispatch/returns/WO-FIXCLAIM1/Perplexity-Gemini.md~~
+~~            | note 2026-12-24: two Gemini-family answers exist, neither on main: PR 1017 (Perplexity route) and PR 979 (direct chat); both use the path WO-FIXCLAIM1/Gemini.md, so one needs its own name when 979 lands. No new run needed~~ RETURNED 2026-12-20 (Perplexity route, PR 1017; filed 2026-12-28 as Perplexity-Gemini.md: 35/35 tests, one break, q_pow(x, 0))
 ~~Gemini look | WO-REASONCHECK1 | G11 review of the absence, baseline-drift and skipped-tool checks (tools/dispatchtools, main 9a9d1eac,~~
 ~~            | PR #1003, Claude author): R1-R6; OPT-IN / NOT_NOW / DECLINE first~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1.md~~
@@ -1234,6 +1240,10 @@ Gemini look | WO-REVIEW1222 | three draft rules on JinnZ2 PR #1222 at 757a80f4 (
             | blind: don't read the other family's return first; not blind to the drafts, checking them is the work
             | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW1222_Gemini.md
             | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-REVIEW1222/Gemini.md
+Gemini look | WO-RELOOK1228 part R2 | JinnZ2 PR 75 at 51587446: the check page marks real reasons only (Claude author); GPT and Kimi found the break
+            | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind to the break; leave dispatch/returns/G11-PR75/ closed
+            | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1228.md
+            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/G11-PR75/Gemini.md
 ```
 ## GPT to do
 ```text
@@ -1508,6 +1518,9 @@ GPT look | WO-REVIEWS1228 part jinnz2-808 | JinnZ2 PR 808 at b0fe5d9e: partial d
 GPT look | WO-MISSING1228 part M1 | JinnZ2 PR 66, build B of the check tool as patched (44e0d582): keep A, swap to B, or carry pieces; four PRs wait on it
          | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind to the code, blind to the other reader
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/GPT-M1.md
+GPT look | WO-RELOOK1228 part R1 | JinnZ2 PR 874 at 5553be54, round 2: Jais's and Aisha's lanes, reworded with their own answers (Claude author)
+         | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: it follows your own hold
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1228.md | -> dispatch/returns/G11-PR874/GPT-r2.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
