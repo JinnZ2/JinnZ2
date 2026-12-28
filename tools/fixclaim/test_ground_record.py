@@ -127,6 +127,27 @@ class NumbersAndPaths(unittest.TestCase):
     def _rec(self):
         return load(os.path.join(CASES, "gemini_lbt_20261218_fixed.json"))["record"]
 
+    def test_huge_integers_and_bad_hop_steps_refused(self):
+        """Vibe NOTE-3 F11: huge integers raised raw OverflowError; hop step True passed, NaN raised a raw
+        ValueError, 100 and huge integers made a record of the wrong length. Each fails at c59a920f."""
+        for path, v in ((("rule", "tol_lo"), 10 ** 400), (("partition", "measured_hi"), 10 ** 400)):
+            rec = self._rec()
+            rec[path[0]][path[1]] = v
+            with self.assertRaises(g.RecordError):
+                g.check(rec)
+        for st in (True, float("nan"), 100, 10 ** 400, 0, "1"):
+            rec = self._rec()
+            rec["hops"][0]["step"] = st
+            with self.assertRaises(g.RecordError, msg=repr(st)):
+                g.check(rec)
+            if st != 0:   # 0 fits the two-digit field; check() refuses it as a step
+                with self.assertRaises(g.RecordError, msg=repr(st)):
+                    g.encode(rec)
+        with self.assertRaises(g.RecordError):
+            g.enc_s(10 ** 400, "x")
+        rec = g.check(self._rec())
+        self.assertEqual(len(g.decode(g.encode(rec))["hops"]), len(rec["hops"]))   # well-formed: decodes whole
+
     def test_non_finite_numbers_refused(self):
         nan = float("nan")
         for path, v in ((("rule", "tol_lo"), nan), (("rule", "tol_hi"), float("inf")), (("rule", "line_band"), -1),

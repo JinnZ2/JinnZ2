@@ -370,9 +370,12 @@ class Rules(unittest.TestCase):
                          "HOLDS")
         self.assertEqual(claim(self._all_units("GBP", {"GBP": "energy"}))["overall"], "NOT_PHYSICAL")
 
-    def test_unknown_token_needs_a_mapping(self):
+    def test_unknown_token_gets_no_verdict(self):
+        """an unknown word asks; mapped by the case it is still the case's own word (Vibe NOTE-3 V4): no verdict."""
         self.assertEqual(claim(self._all_units("widget"))["overall"], "UNIT_UNMAPPED")
-        self.assertEqual(claim(self._all_units("widget", {"widget": "count of widgets"}))["overall"], "HOLDS")
+        self.assertEqual(claim(self._all_units("widget", {"widget": "count of widgets"}))["overall"],
+                         "UNIT_UNCONFIRMED")
+        self.assertEqual(claim(self._all_units("items"))["overall"], "HOLDS")   # the known count word scores
 
     def test_bad_unit_map_is_refused(self):
         case = base_case()
@@ -474,7 +477,7 @@ class Rules(unittest.TestCase):
         case = base_case()
         case["unit_map"] = {"widget": "thing"}
         self._refused(case, "BAD_UNIT_MAP")
-        self.assertEqual(claim(self._all_units("widget", {"widget": "count of widgets"}))["overall"], "HOLDS")
+        self.assertEqual(claim(self._all_units("pound", {"pound": "mass, lb"}))["overall"], "HOLDS")
 
     def test_ambiguous_piece_inside_a_compound_asks(self):
         """COP/h came out UNIT_UNMAPPED; the ambiguous piece now asks, and a map of the whole token answers."""
@@ -496,14 +499,73 @@ class Rules(unittest.TestCase):
         self.assertIn("NOT_SCORED (NOT_A_GAIN_CLAIM)", fca.report(out))
 
     def test_case_mapping_is_shown_beside_the_verdict(self):
-        """known limit (filer and coordinator, 2026-12-23): a word outside the currency tables mapped to a dimension
-        ('loonie': 'energy') still scores, since no word list is complete. The verdict now carries the mapping and
-        the flag UNIT_MAPPED_BY_CASE, so a reader sees what the HOLDS rests on."""
-        out = self._all_units("loonie", {"loonie": "energy"})
+        """an answer to a token the tool asked about scores, and the verdict carries the answer and the flag
+        UNIT_MAPPED_BY_CASE, so a reader sees what the HOLDS rests on."""
+        out = self._all_units("COP", {"COP": "dimensionless coefficient of performance"})
         self.assertEqual(claim(out)["overall"], "HOLDS")
         self.assertIn("UNIT_MAPPED_BY_CASE", codes(out))
-        self.assertIn("unit map     loonie = energy", fca.report(out))
+        self.assertIn("unit map     COP = dimensionless coefficient of performance", fca.report(out))
         self.assertNotIn("UNIT_MAPPED_BY_CASE", codes(run(base_case())))
+
+    # -- WO-FIXCLAIM1 Vibe NOTE-3 return (Slack #bus-relay 2026-12-27, filed in PR 1194); each fails at c59a920f
+    def test_mapped_unknown_word_gets_no_unqualified_verdict(self):
+        """V4: {'loonie': 'energy'} gave HOLDS with only a flag. The tool cannot check a word it does not know."""
+        out = self._all_units("loonie", {"loonie": "energy"})
+        self.assertEqual(claim(out)["overall"], "UNIT_UNCONFIRMED")
+        self.assertIn("UNIT_UNCONFIRMED", codes(out))
+        self.assertNotIn("HOLDS", fca.report(out))
+        self.assertEqual(claim(out)["chain"]["not_scored_because"], "UNIT_UNCONFIRMED")
+        self.assertIn("evidence_verdict", claim(out)["chain"])
+
+    def test_currency_code_in_a_mapped_or_glued_token_is_money(self):
+        """F12: lowercase xof / btc and glued kAED, AEDgal, BTCgal mapped to energy gave HOLDS."""
+        for u in ("xof", "btc", "kAED", "AEDgal", "BTCgal"):
+            self.assertEqual(claim(self._all_units(u, {u: "energy"}))["overall"], "NOT_PHYSICAL", u)
+        for u in ("kAED", "AEDgal", "BTCgal"):
+            self.assertEqual(claim(self._all_units(u))["overall"], "NOT_PHYSICAL", u)
+
+    def test_every_unicode_currency_sign_is_money(self):
+        """F12: 18 Unicode Sc signs (U+00A4, U+058F, U+FDFC, U+FFE6, U+1E2FF ...) mapped to energy gave HOLDS."""
+        import unicodedata
+        signs = [chr(c) for c in range(0x110000) if unicodedata.category(chr(c)) == "Sc"]
+        self.assertGreaterEqual(len(signs), 63)
+        for ch in signs:
+            self.assertTrue(fca.text_has_money(ch), hex(ord(ch)))
+        for ch in ("\u00a4", "\u058f", "\ufdfc", "\uffe6", "\U0001e2ff"):
+            self.assertEqual(claim(self._all_units(ch, {ch: "energy"}))["overall"], "NOT_PHYSICAL", hex(ord(ch)))
+
+    def test_huge_integers_are_a_clean_refusal(self):
+        """F11: a huge integer in a node range or a tolerance raised a raw OverflowError."""
+        case = base_case()
+        case["nodes"]["T"]["scope"]["room_F"]["claimed"] = [40, 10 ** 400]
+        self._refused(case, "BAD_NUMBER")
+        case = base_case()
+        case["terminal_tol"] = 10 ** 400
+        self._refused(case, "BAD_NUMBER")
+        case = base_case()
+        case["constants"]["saved"] = obs(10 ** 400, "MJ yr^-1")
+        self._refused(case, "BAD_NUMBER")
+
+    def test_finite_numbers_cannot_add_up_to_infinity(self):
+        """F11: two 1e308 removal lines gave a net of inf and HOLDS; a node range [-1e308, 1e308] gave HOLDS."""
+        case = base_case()
+        case["constants"]["saved"] = obs(1e308, "MJ yr^-1")
+        case["lines"].append(dict(case["lines"][0], id="use_heat_kept_2"))
+        self._refused(case, "BAD_NUMBER")
+        case = base_case()
+        case["nodes"]["T"]["scope"]["room_F"] = {"claimed": [-1e308, 1e308], "demonstrated": [-1e308, 1e308]}
+        self._refused(case, "BAD_INTERVAL")
+        with self.assertRaises(fca.AuditError):
+            fca.q_mul(fca.Q(1e200, 1e200, {}), fca.Q(1e200, 1e200, {}))
+
+    def test_unit_exponent_keeps_the_calc_limit(self):
+        """F15: 'MJ yr^999' scored though calc exponents stop at 12."""
+        case = base_case()
+        for k in case["constants"]:
+            case["constants"][k]["unit"] = "MJ yr^999"
+        case["measurands"]["E"]["unit"] = "MJ yr^999"
+        self._refused(case, "BAD_UNIT")
+        self.assertEqual(fca.parse_unit("MJ yr^-12"), {"MJ": 1, "yr": -12})
 
     def test_physical_units_still_score(self):
         for u in ("MJ", "kWh", "MMBtu", "J s^-1", "g bhphr^-1"):

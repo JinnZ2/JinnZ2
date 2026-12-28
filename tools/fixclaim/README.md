@@ -1,5 +1,5 @@
 Status: fix-claim audit (fix_claim_audit.py) and shared ground-trace record (ground_record.py, GTR) PROPOSED v0.1, built and
-tested 2026-12-19, fixes from Gemini's, GPT's and Grok's reviews 2026-12-23 (65 + 36 tests, stdlib unittest; worked cases: anti-idling rule, DPF + SCR/DEF mandate, Gemini's
+tested 2026-12-19, fixes from Gemini's, GPT's and Grok's reviews 2026-12-23 and Vibe's 2026-12-27 (71 + 37 tests, stdlib unittest; worked cases: anti-idling rule, DPF + SCR/DEF mandate, Gemini's
 label trace LBT-20261218-0001). Not established: use by another family. PROPOSED until a second
 family has audited it and run it on a fix of its own (dispatch/orders/WO-FIXCLAIM1.md).
 written by: Claude (claude-opus-5-5) · fix-claim audit · 2026-12-19 · co-authored, CC0
@@ -68,18 +68,21 @@ RULES THE TOOL ENFORCES (flag codes)
                           "pound" is read as mass and "cup" as volume, so write GBP or the sign
   claim                   a claim whose low end is <= 0 claims no gain: CLAIM_NOT_POSITIVE, verdict NOT_A_GAIN_CLAIM
   unit gate               a measurand in money (NOT_PHYSICAL), a unit with two readings such as COP, pound, ton
-                          (UNIT_AMBIGUOUS: it asks), a token with no physical dimension (UNIT_UNMAPPED), or a claim
-                          or line in another unit (UNIT_MISMATCH) gets no HOLDS / FALLS_SHORT / REVERSES; the chain is
-                          still printed. A case answers with "unit_map": {"token": "dimension in words"}; money cannot
-                          be mapped away. Known tokens: PHYSICAL_UNITS in fix_claim_audit.py (counts such as truck,
+                          (UNIT_AMBIGUOUS: it asks), a token with no physical dimension (UNIT_UNMAPPED), a word the
+                          case maps itself that the tool does not know (UNIT_UNCONFIRMED), or a claim or line in
+                          another unit (UNIT_MISMATCH) gets no HOLDS / FALLS_SHORT / REVERSES; the chain is still
+                          printed. A case answers an ambiguous token with "unit_map": {"token": "dimension in
+                          words"}; any other unit is written in known tokens; money cannot be mapped away. Known tokens: PHYSICAL_UNITS in fix_claim_audit.py (counts such as truck,
                           start, FU are physical denominators). A unit_map answer must start with a dimension name
                           (energy, mass, count, dimensionless ...); an answer that names money, and any ISO 4217 or
-                          crypto code, stays NOT_PHYSICAL. An ambiguous piece inside a compound token asks too.
+                          crypto code (glued in upper case, kAED, or as a piece of a mapped token, xof), and any
+                          Unicode currency sign, stays NOT_PHYSICAL. An ambiguous piece inside a compound token asks.
                           On a gated or no-gain claim the chain is still worked, but its verdict word is not printed:
                           CHAIN NOT_SCORED (<reason>), so the word HOLDS never appears on such a case
   numbers                 every typed number (constant value, lo, hi, scope ends, tolerances, calc literals and
                           results, GTR record numbers) must be a real, finite number: NaN, inf, null, true/false and
-                          strings stop the run (BAD_NUMBER / BAD_INTERVAL); exponents -12..12 only
+                          strings stop the run (BAD_NUMBER / BAD_INTERVAL), and so do integers too large for a
+                          float and sums or products that overflow; exponents -12..12 only, in calcs and in units
   shared variable         a constant used more than once in one calc: INTERVAL_DEPENDENCY (the interval holds the true
                           value but can be wider than exact, so a definite verdict may print UNRESOLVED)
   condition ranges        a node's claimed or demonstrated range with lo > hi stops the run (BAD_INTERVAL), as a
@@ -95,7 +98,7 @@ RUN
   python3 fix_claim_audit.py cases/anti_idling_rule.json            # base + every scenario
   python3 fix_claim_audit.py cases/dpf_def_mandate.json --scenario low_exhaust_temp_duty
   python3 fix_claim_audit.py cases/dpf_def_mandate.json --json
-  python3 -m unittest test_fix_claim_audit test_ground_record -v     # 35 + 30 tests (the COBOL one runs where cobc exists)
+  python3 -m unittest test_fix_claim_audit test_ground_record -v     # 71 + 37 tests (the COBOL one runs where cobc exists)
   python3 ground_record.py copybook > GTR.cpy                         # COBOL copybook from the one definition
   python3 ground_record.py lbt cases/gemini_lbt_20261218_as_received.json --effects cases/gemini_lbt_effects.json
   python3 ground_record.py fixclaim cases/anti_idling_rule.json       # each claim as a shared record
@@ -213,9 +216,23 @@ FIXES FROM REVIEW (WO-FIXCLAIM1; each with a known-answer test that fails at 0bd
                     word other than yes / no / void was read as unknown (now refused); tolerances outside 0..1;
                     exponents up to 12 only; a GTR path pointer could hash a file outside its base folder (now
                     POINTER_OUTSIDE_BASE, not grounded); GTR rule.sides outside its list
-  known limit       a word outside the currency tables, mapped by the case to a dimension ("loonie": "energy"),
-                    still scores: no word list is complete. The verdict then prints "unit map ..." and the flag
-                    UNIT_MAPPED_BY_CASE, so the reader sees what it rests on (open for review: should it ask instead)
+  F16 Vibe F11      huge integers (10**400) in a node range, a tolerance or a GTR number raised a raw OverflowError;
+                    two finite 1e308 lines summed to inf and printed HOLDS; a node range [-1e308, 1e308] gave a NaN gap
+                    and HOLDS; GTR hop steps True, NaN, 100 or huge went in (wrong record length or raw ValueError).
+                    Now every number is converted with an overflow check, every interval result must stay finite
+                    (BAD_NUMBER), a range too wide to compute is BAD_INTERVAL, and a hop step is a whole number 1-99
+                    (BAD_COUNT), checked in check() and in the codec
+  F17 Vibe F12      lowercase codes (xof, btc) and codes glued in upper case (kAED, AEDgal, BTCgal) mapped to energy
+                    gave HOLDS; 18 Unicode currency signs were missing (U+00A4, U+058F, U+FDFC, U+FFE6, U+1E2FF ...).
+                    Now every character Unicode puts in the currency-symbol category (Sc) is money, a code glued in
+                    upper case is money, and a code as a piece of a token the case maps is money (NOT_PHYSICAL)
+  F18 Vibe F15      the written limit "exponents up to 12" held in calcs but not units: MJ yr^999 scored. Units now
+                    keep the same -12..12 limit (BAD_UNIT)
+  F19 Vibe V4       closes the known limit put to Vibe: a word the tool does not know, mapped by the case ("loonie":
+                    "energy", "widget": "count"), now gives UNIT_UNCONFIRMED, no verdict, CHAIN NOT_SCORED (the
+                    chain's own result stays as evidence_verdict). A unit_map entry still answers a token the tool
+                    asked about (COP, pound, ton, cal), and that verdict prints "unit map ..." with
+                    UNIT_MAPPED_BY_CASE. To score, a case writes the unit in known units
   worked case       Gemini's S3 bunk curtain (cases/gemini_curtain_case_as_received.json): net 1.54 MJ/h vs claim 1.2,
                     HOLDS / HOLDS / HOLDS, no flags, as Gemini hand-traced it; a second family's fix that holds
 ```

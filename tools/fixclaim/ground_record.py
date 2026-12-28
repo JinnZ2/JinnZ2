@@ -236,11 +236,23 @@ def enc_x(v, w, enum, where):
     return s.ljust(w)
 
 
+def _finite(v, where):
+    """a finite int or float; Vibe NOTE-3 F11: an integer too large for a float raised a raw OverflowError."""
+    if isinstance(v, bool) or not isinstance(v, (int, float)):
+        raise RecordError("BAD_NUMBER %s=%r (a finite number or null)" % (where, v))
+    try:
+        f = float(v)
+    except OverflowError:
+        raise RecordError("BAD_NUMBER %s is an integer too large for a float" % where)
+    if not math.isfinite(f):
+        raise RecordError("BAD_NUMBER %s=%r (a finite number or null)" % (where, v))
+    return f
+
+
 def enc_s(v, where):
     if v is None:
         return " " * NUM_W
-    if isinstance(v, bool) or not isinstance(v, (int, float)) or not math.isfinite(v):
-        raise RecordError("BAD_NUMBER %s=%r (a finite number or null)" % (where, v))
+    _finite(v, where)
     n = int(round(abs(float(v)) * 100))
     if n >= 10 ** 11:
         raise RecordError("NUMBER_OVERFLOW %s=%r" % (where, v))
@@ -260,7 +272,10 @@ def encode(rec):
                 parts.append(enc_s(obj.get(name), where))
             elif kind == "n":
                 v = obj.get(name, 0) or 0
-                parts.append(str(int(v)).zfill(f[3]))
+                # Vibe NOTE-3 F11: True, NaN, 100 and huge integers went in and made a record of the wrong length
+                if isinstance(v, bool) or not isinstance(v, int) or not 0 <= v < 10 ** f[3]:
+                    raise RecordError("BAD_COUNT %s=%r (a whole number from 0 to %d)" % (where, v, 10 ** f[3] - 1))
+                parts.append(str(v).zfill(f[3]))
             elif kind == "yn":
                 v = obj.get(name)
                 parts.append(" " if v is None else ("Y" if v else "N"))
@@ -418,9 +433,7 @@ def check_pointer(o, base):
 def _num_or_none(v, where):
     if v is None:
         return None
-    if isinstance(v, bool) or not isinstance(v, (int, float)) or not math.isfinite(v):
-        raise RecordError("BAD_NUMBER %s=%r (a finite number or null)" % (where, v))
-    return float(v)
+    return _finite(v, where)
 
 
 def _validate_numbers(rec):
@@ -443,6 +456,15 @@ def _validate_numbers(rec):
             raise RecordError("BAD_INTERVAL discarded[%d] has one end only" % i)
         if el is not None and el > eh:
             raise RecordError("BAD_INTERVAL discarded[%d] [%g, %g] lo > hi" % (i, el, eh))
+    hops = rec.get("hops") or []
+    if len(hops) > 12:
+        raise RecordError("TOO_MANY_ROWS hops: %d > 12" % len(hops))
+    for i, h in enumerate(hops):
+        st = h.get("step")
+        # Vibe NOTE-3 F11: step True passed as 1, NaN raised a raw ValueError, 100 or a huge integer made a malformed
+        # record. A hop step is a whole number from 1 to 99 (two digits, HOP-STEP PIC 9(2))
+        if isinstance(st, bool) or not isinstance(st, int) or not 1 <= st <= 99:
+            raise RecordError("BAD_COUNT hops[%d].step=%r (a whole number from 1 to 99)" % (i, st))
 
 
 def check(rec, base=None):

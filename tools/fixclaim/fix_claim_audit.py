@@ -32,8 +32,9 @@ FLOW
                    REVERSES     net < 0 (the fix costs more of the measurand than it removes)
                    UNRESOLVED   more than one of the three is still possible; flip points named
                    NOT_A_GAIN_CLAIM  the claim's low end is <= 0, so it claims no gain (CLAIM_NOT_POSITIVE)
-                   NOT_PHYSICAL / UNIT_AMBIGUOUS / UNIT_UNMAPPED / UNIT_MISMATCH  the measurand is money, a unit
-                     with two readings, a token with no physical dimension (map it in "unit_map"), or a claim or
+                   NOT_PHYSICAL / UNIT_AMBIGUOUS / UNIT_UNMAPPED / UNIT_UNCONFIRMED / UNIT_MISMATCH  the
+                     measurand is money, a unit with two readings ("unit_map" answers which), a token with no
+                     physical dimension, a word the case itself maps that the tool cannot check, or a claim or
                      line in another unit: no HOLDS / FALLS_SHORT / REVERSES is printed, the chain still is
                  a VOID adds-line can only lower the net, a VOID removes-line can only raise it, so a missing
                  record never decides the verdict on its own; it only keeps outcomes open
@@ -62,6 +63,7 @@ import json
 import re
 import math
 import sys
+import unicodedata
 
 TAGS = ("OBSERVED", "DERIVED", "PROPOSED", "VOID")
 TAG_RANK = {"OBSERVED": 0, "DERIVED": 1, "PROPOSED": 2, "VOID": 3}
@@ -129,6 +131,8 @@ MONEY_SIGNS |= {chr(c) for c in range(0x20A0, 0x20C1)} | set("\u0e3f\uff04\uffe0
 DEFAULT_TERMINAL_TOL = 0.20
 DEFAULT_CHAIN_TOL = 0.15
 INF = float("inf")
+MAX_EXP = 12   # largest exponent, in a calc ("x ** 12") and in a unit ("yr^12")
+CURRENCY_CODES_LOWER = {c.lower() for c in CURRENCY_CODES}
 
 
 class AuditError(Exception):
@@ -148,6 +152,9 @@ def parse_unit(s):
                 e = int(exp)
             except ValueError:
                 raise AuditError("BAD_UNIT: %r: an exponent must be a whole number" % tok)
+            if abs(e) > MAX_EXP:
+                # Vibe NOTE-3 F15: 'MJ yr^999' scored; units keep the same -12..12 limit as calc exponents
+                raise AuditError("BAD_UNIT: %r: an exponent must be from -%d to %d" % (tok, MAX_EXP, MAX_EXP))
         else:
             name, e = tok, 1
         out[name] = out.get(name, 0) + e
@@ -175,7 +182,10 @@ def text_has_money(text):
     """money in free words or a unit token: a currency sign anywhere, a currency word or code (any case) as a
     piece, or an ISO 4217 / crypto code in upper case as a piece or glued to a unit ('kUSD', 'GBPgal')."""
     text = text or ""
-    if any(ch in MONEY_SIGNS for ch in text):
+    # Vibe NOTE-3 F12: 18 currency signs (U+00A4, U+058F, U+FDFC, U+FFE6, U+1E2FF ...) were missing from the list;
+    # every character Unicode puts in the currency-symbol category (Sc) counts now, the list stays for the
+    # full-width and small forms
+    if any(ch in MONEY_SIGNS or unicodedata.category(ch) == "Sc" for ch in text):
         return True
     for p in _pieces(text):
         if p.lower() in MONEY_TOKENS or p.upper() == p and p in CURRENCY_CODES:
@@ -194,9 +204,15 @@ def has_money(u):
 
 def finite_number(x, where):
     """a typed number must be a real, finite number: not NaN, not inf, not null, not a bool or a string."""
-    if isinstance(x, bool) or not isinstance(x, (int, float)) or not math.isfinite(x):
+    if isinstance(x, bool) or not isinstance(x, (int, float)):
         raise AuditError("BAD_NUMBER: %s is %r, not a finite number" % (where, x))
-    return float(x)
+    try:
+        f = float(x)      # Vibe NOTE-3 F11: an integer too large for a float raised a raw OverflowError
+    except OverflowError:
+        raise AuditError("BAD_NUMBER: %s is an integer too large for a float" % where)
+    if not math.isfinite(f):
+        raise AuditError("BAD_NUMBER: %s is %r, not a finite number" % (where, x))
+    return f
 
 
 def finite_pair(v, where):
@@ -212,12 +228,25 @@ MAP_DIMENSIONS = set(PHYSICAL_UNITS) | {"dimensionless"}
 
 
 def unit_status(u, unit_map=None):
-    """(gate, detail) for a parsed unit. gate: None (physical) | NOT_PHYSICAL (money) | UNIT_AMBIGUOUS | UNIT_UNMAPPED.
-    A unit_map entry maps a token the tool does not know, or answers an ambiguous one. It cannot map money away:
-    money in the token or in the answer stays NOT_PHYSICAL, and the answer must start with a named dimension."""
+    """(gate, detail) for a parsed unit. gate: None (physical) | NOT_PHYSICAL (money) | UNIT_AMBIGUOUS | UNIT_UNMAPPED
+    | UNIT_UNCONFIRMED (a word the tool does not know, mapped only by the case).
+    A unit_map entry answers an ambiguous token (COP, pound, ton, cal) and then the claim scores. Mapping a word the
+    tool does not know gives UNIT_UNCONFIRMED, not a verdict (Vibe NOTE-3 V4). It cannot map money away: money in
+    the token or in the answer stays NOT_PHYSICAL, and the answer must start with a named dimension."""
     unit_map = unit_map or {}
     if has_money(u):
         return "NOT_PHYSICAL", "money: %s" % unit_str(u)
+    for k in u:
+        if k in PHYSICAL_TOKENS:
+            continue
+        # Vibe NOTE-3 F12: a currency code glued in upper case ('kAED', 'AEDgal', 'BTCgal'), or a currency code in
+        # lower case as a piece of a token the case maps ('xof', 'btc'), may name money: no verdict
+        code = [c for c in CURRENCY_CODES if len(k) > len(c) and (k.startswith(c) or k.endswith(c))]
+        if not code and k in unit_map:
+            code = [p for p in _pieces(k) if p.lower() in CURRENCY_CODES_LOWER]
+        if code:
+            return "NOT_PHYSICAL", "%s may name money (currency code %s in it): write the unit in known units" % (
+                k, code[0].upper())
     for k in u:
         if k in unit_map and text_has_money(unit_map[k]):
             return "NOT_PHYSICAL", "unit_map answers %s with money: %r" % (k, unit_map[k])
@@ -228,7 +257,16 @@ def unit_status(u, unit_map=None):
     unk = [k for k in u if k not in unit_map and k not in PHYSICAL_TOKENS]
     if unk:
         hint = " (units are tokens with spaces and ^: write MJ h^-1, not MJ/h)" if any("/" in k for k in unk) else ""
-        return "UNIT_UNMAPPED", "no physical dimension for %s: map it in unit_map%s" % (", ".join(unk), hint)
+        return "UNIT_UNMAPPED", "no physical dimension for %s: write it in known units%s" % (", ".join(unk), hint)
+    # Vibe NOTE-3 V4: a word the tool does not know, mapped by the case to a dimension ('loonie': 'energy'), is the
+    # author's word only; the tool cannot check what it measures, so it gives no verdict. A unit_map entry still
+    # answers a token the tool asked about (COP, pound, ton, cal), because there the tool knows the readings.
+    own = [k for k in u if k in unit_map and k not in PHYSICAL_TOKENS
+           and not any(p.lower() in AMBIGUOUS_UNITS for p in _pieces(k))]
+    if own:
+        return "UNIT_UNCONFIRMED", "; ".join("%s is the case's own word, mapped to %r: the tool cannot check what it "
+                                             "measures; write it in known units for a verdict" % (k, unit_map[k])
+                                             for k in own)
     return None, ""
 
 
@@ -253,14 +291,21 @@ class Q:
         return "Q(%r, %r, %s%s)" % (self.lo, self.hi, unit_str(self.unit), ", VOID" if self.void else "")
 
 
+def _fin(q, op):
+    """Vibe NOTE-3 F11: two finite 1e308 lines summed to inf and printed HOLDS. Every interval result must be finite."""
+    if not q.void and not (math.isfinite(q.lo) and math.isfinite(q.hi)):
+        raise AuditError("BAD_NUMBER: %s gives [%s, %s], too large for a float" % (op, q.lo, q.hi))
+    return q
+
+
 def q_add(a, b, sign=1):
     if a.unit != b.unit:
         raise AuditError("UNIT_MISMATCH: %s %s %s" % (unit_str(a.unit), "+" if sign > 0 else "-", unit_str(b.unit)))
     if a.void or b.void:
         return Q(None, None, a.unit, True)
     if sign > 0:
-        return Q(a.lo + b.lo, a.hi + b.hi, a.unit)
-    return Q(a.lo - b.hi, a.hi - b.lo, a.unit)
+        return _fin(Q(a.lo + b.lo, a.hi + b.hi, a.unit), "a sum")
+    return _fin(Q(a.lo - b.hi, a.hi - b.lo, a.unit), "a difference")
 
 
 def q_mul(a, b):
@@ -268,7 +313,7 @@ def q_mul(a, b):
     if a.void or b.void:
         return Q(None, None, u, True)
     ps = [a.lo * b.lo, a.lo * b.hi, a.hi * b.lo, a.hi * b.hi]
-    return Q(min(ps), max(ps), u)
+    return _fin(Q(min(ps), max(ps), u), "a product")
 
 
 def q_div(a, b):
@@ -277,7 +322,7 @@ def q_div(a, b):
         return Q(None, None, u, True)
     if b.lo <= 0 <= b.hi:
         raise AuditError("DIVIDE_BY_INTERVAL_WITH_ZERO: [%g, %g]" % (b.lo, b.hi))
-    r = q_mul(a, Q(1.0 / b.hi, 1.0 / b.lo, {}))
+    r = q_mul(a, _fin(Q(1.0 / b.hi, 1.0 / b.lo, {}), "a quotient"))
     return Q(r.lo, r.hi, u)
 
 
@@ -287,7 +332,12 @@ def q_pow(a, n):
         return Q(None, None, u, True)
     if n < 0:
         return q_div(Q(1.0, 1.0, {}), q_pow(a, -n))
-    ends = [a.lo ** n, a.hi ** n]
+    try:
+        ends = [a.lo ** n, a.hi ** n]
+    except OverflowError:
+        raise AuditError("BAD_NUMBER: a power gives a number too large for a float")
+    if not all(math.isfinite(x) for x in ends):
+        raise AuditError("BAD_NUMBER: a power gives a number too large for a float")
     lo, hi = min(ends), max(ends)
     if n % 2 == 0 and a.lo < 0 < a.hi:
         lo = 0.0
@@ -317,7 +367,7 @@ def eval_calc(expr, lookup):
         if isinstance(n, ast.BinOp):
             if isinstance(n.op, ast.Pow):
                 if not (isinstance(n.right, ast.Constant) and isinstance(n.right.value, int)
-                        and not isinstance(n.right.value, bool) and abs(n.right.value) <= 12):
+                        and not isinstance(n.right.value, bool) and abs(n.right.value) <= MAX_EXP):
                     raise AuditError("BAD_CALC: exponent must be an integer literal from -12 to 12 in %r" % expr)
                 return q_pow(ev(n.left), n.right.value)
             a, b = ev(n.left), ev(n.right)
@@ -639,6 +689,10 @@ class Audit:
                 detail[var] = "claimed [%g, %g], demonstrated NONE (searched)" % (a, b)
                 continue
             c, d = finite_pair(dem, "node %s %s demonstrated" % (nid, var))
+            if not (math.isfinite(b - a) and math.isfinite(d - c)):
+                # Vibe NOTE-3 F11: [-1e308, 1e308] has a width of inf, the gap came out NaN and the chain HOLDS
+                raise AuditError("BAD_INTERVAL: node %s %s: a range is too wide to compute (its width overflows)"
+                                 % (nid, var))
             width = b - a
             ov = max(0.0, min(b, d) - max(a, c))
             if width <= 0:
@@ -804,12 +858,14 @@ class Audit:
             flips = []
             for row in led["void_adds"]:
                 for name, thr in (("to REVERSES", led["net"].lo), ("below the claim", led["net"].lo - cq.lo)):
+                    finite_number(thr, "flip threshold for %s" % row["id"])
                     if thr <= 0:
                         continue
                     f = self.flip(row["line"], thr) if "calc" in row["line"] else None
                     flips.append({"line": row["id"], "goal": name, "line_value": thr, "var_flip": f})
             for row in led["void_removes"]:
                 for name, thr in (("to non-negative", -led["net"].hi), ("up to the claim", cq.lo - led["net"].hi)):
+                    finite_number(thr, "flip threshold for %s" % row["id"])
                     if thr <= 0:
                         continue
                     f = self.flip(row["line"], thr) if "calc" in row["line"] else None
@@ -844,7 +900,8 @@ class Audit:
 
     @staticmethod
     def overall(lv, cv):
-        if lv in ("NOT_A_GAIN_CLAIM", "NOT_PHYSICAL", "UNIT_AMBIGUOUS", "UNIT_UNMAPPED", "UNIT_MISMATCH"):
+        if lv in ("NOT_A_GAIN_CLAIM", "NOT_PHYSICAL", "UNIT_AMBIGUOUS", "UNIT_UNMAPPED", "UNIT_UNCONFIRMED",
+                  "UNIT_MISMATCH"):
             return lv
         if lv in ("REVERSES", "FALLS_SHORT"):
             return lv
