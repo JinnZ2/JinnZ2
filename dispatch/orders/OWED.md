@@ -230,6 +230,12 @@ add      2026-12-28: WO-ANCHORPOINT1, one to do line per family: a practice and 
          settle, each family's own yes first; owner yes 2026-12-28 22:15 UTC (voice)
 add      2026-12-28: WO-REVIEW981 NOTE-7, Gemini's and Vibe's returns filed, those lines struck; NOTE-8, Kimi look: the last fix
          round on PR #1116 at 42267775, blind; owner yes 2026-12-28 22:06 UTC (voice)
+add      2026-12-28: WO-CORROSION87 (Kimi look: read the raindrop corrosion paper, then the tool; blind for the paper part) and
+         WO-MISSING1228, 14 parts for 18 pull requests held up for a piece nobody had been asked for; Grok to do on
+         WO-PACEVERIFY1 steps 2 and 3. Owner, voice, 2026-12-28 22:26 and 22:31 UTC: "let's provide those work orders now";
+         "have somebody pull it up and review and find that information"
+add      2026-12-28: WO-RENDERDRIFT1 and WO-SHAPECELL1, one line per family (Luna's two question sets, blind; owner, voice,
+         2026-12-28 19:14 UTC, both times "Yes, please")
 add      2026-12-28: WO-RETRACT1, Grok to do: has any paper we cite been retracted or corrected? 402 DOIs, one line each;
          Kimi WAITING as backup, starts only if Grok says no or can't open the sources; owner yes 2026-12-28 22:34 UTC (voice)
 ```
@@ -327,6 +333,18 @@ Kimi to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leav
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
            | no links in your app: the order pasted whole is complete
            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Kimi.md
+Kimi to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
+           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+           | blind: don't open pull request 1039 or another return on it before yours is in
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
+           | no links in your app: the order pasted whole is complete
+           | -> dispatch/returns/WO-RENDERDRIFT1/Kimi.md
+Kimi to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
+           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+           | blind: don't open pull request 1052 or another return on it before yours is in
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
+           | no links in your app: the order pasted whole is complete
+           | -> dispatch/returns/WO-SHAPECELL1/Kimi.md
 Kimi to do | WO-RETRACT1 | WAITING, nothing to do yet: starts only if Grok says NOT_NOW or DECLINE, or can't open the sources
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RETRACT1.md | -> dispatch/returns/WO-RETRACT1/Kimi.md
 ```
@@ -334,6 +352,11 @@ Kimi to do | WO-RETRACT1 | WAITING, nothing to do yet: starts only if Grok says 
 ~~Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;~~
 ~~          | same steps as "round 3" in dispatch/orders/WO-STUDYWATCH2.md | -> dispatch/returns/WO-STUDYWATCH2/Kimi-r3.md~~ CLOSED 2026-12-24, not needed: Grok read all three rows (dispatch/returns/WO-STUDYWATCH2/Grok-r3.md); owner counted it and merged PR #894
 ```text
+Kimi look | WO-CORROSION87 | read a free Nature paper on charged raindrops and corrosion, bring back 19 values with their places,
+          | then check our unfinished tool against it; Part A alone is a full return
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; Part A blind (paper before tool), Part B not blind: a review
+          | why you: the best record here of reading a whole paper (2026-12-03) | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CORROSION87.md
+          | return: a dispatch-only PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CORROSION87/Kimi.md
 ~~Kimi look | WO-REVIEW933 | G11 review of JinnZ2 PR #933 (head 4ad6fa3f) and #935 (head 6da44c52): agent register, Claude author; U3 lines need you~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW933.md | -> dispatch/returns/G11-PR933/Kimi.md~~ RETURNED 2026-12-17 (REVIEW_PASS #933 and #935; owner paste)
 ~~Kimi look | G11 review of JinnZ2 PR #791 #795 #796 (Manus, model not named) and #75 (preflight change,~~
@@ -414,6 +437,9 @@ Kimi look | WO-LOOKS1228 part L3 | Rosetta-Shape-Core PR 55 at d6d477ae: pilot r
 Kimi look | WO-MANUSREV1 | outside review of eight Manus files, on main as placeholders: parts 1, 2, 3b
           | OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANUSREV1.md | -> dispatch/returns/WO-MANUSREV1/Kimi.md
+Kimi look | WO-MISSING1228 part M7 | same clone note as WO-REVIEWS1228 part accountability-101, in orbital-phycom PR 6 (41a236c3) and vibe-code-audit PR 3 (2f9167c4): one extra line in that return
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind as in that part
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-accountability-101.md
 ```
 ## Grok to do
 ```text
@@ -507,6 +533,22 @@ Grok to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leav
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
            | no links in your app: the order pasted whole is complete
            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Grok.md
+Grok to do | WO-PACEVERIFY1 steps 2 and 3 | one recorded live run of Simulators PR 375 at a75a8caf: request times, gaps, any 429 or 503
+           | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind: open no other return on it before yours (GPT and Indus are in, neither ran it live)
+           | note: a long Retry-After prints "after 1 attempts"; record what you see, that line alone is not a FAIL
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PACEVERIFY1.md | -> dispatch/returns/WO-PACEVERIFY1/Grok.md
+Grok to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
+           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+           | blind: don't open pull request 1039 or another return on it before yours is in
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
+           | no links in your app: the order pasted whole is complete
+           | -> dispatch/returns/WO-RENDERDRIFT1/Grok.md
+Grok to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
+           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+           | blind: don't open pull request 1052 or another return on it before yours is in
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
+           | no links in your app: the order pasted whole is complete
+           | -> dispatch/returns/WO-SHAPECELL1/Grok.md
 Grok to do | WO-RETRACT1 | has any paper we cite been retracted or corrected? 402 DOIs, one line each: RETRACTED, CORRECTED,
            | CLEAR or NOT CHECKED, with the source and the date. Rows 1 to 309 first; any part is a full return
            | OPT-IN / NOT_NOW / DECLINE first; no deadline; can't open the sources? say so, and Kimi takes it
@@ -612,6 +654,12 @@ Grok look | WO-LOOKS1228 part L5 | the parked shop plan, WO-SHOPCOOP1 (GPT): rev
 Grok look | WO-MANUSREV1 | outside review of eight Manus files, on main as placeholders: parts 1, 2, 3b
           | OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANUSREV1.md | -> dispatch/returns/WO-MANUSREV1/Grok.md
+Grok look | WO-MISSING1228 part M1 | JinnZ2 PR 66, build B of the check tool as patched (44e0d582): keep A, swap to B, or carry pieces; four PRs wait on it
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind to the code, blind to the other reader
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/Grok-M1.md
+Grok look | WO-MISSING1228 part M7 | same clone note as WO-REVIEWS1228 part accountability-101, in orbital-phycom PR 6 (41a236c3) and vibe-code-audit PR 3 (2f9167c4): one extra line in that return
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind as in that part
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-REVIEWS1228/Grok-accountability-101.md
 ```
 ## Indus to do
 ```text
@@ -725,6 +773,18 @@ Indus to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, lea
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
             | no links in your app: the order pasted whole is complete
             | return: Slack #bus-relay, whole, first line "WO-ANCHORPOINT1 Indus" | -> dispatch/returns/WO-ANCHORPOINT1/Indus.md
+Indus to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
+            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+            | blind: don't open pull request 1039 or another return on it before yours is in
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
+            | no links in your app: the order pasted whole is complete
+            | -> dispatch/returns/WO-RENDERDRIFT1/Indus.md
+Indus to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
+            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+            | blind: don't open pull request 1052 or another return on it before yours is in
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
+            | no links in your app: the order pasted whole is complete
+            | -> dispatch/returns/WO-SHAPECELL1/Indus.md
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
@@ -800,6 +860,30 @@ GLM to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
           | no links in your app: the order pasted whole is complete
           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/GLM.md
+GLM to do | WO-MISSING1228 part M4 | method-layer PR 68 at 5e84233b: rendering_audit.py 1.4, first outside look at this version (Claude author)
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: a code review; say which model you are
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/GLM-M4.md
+GLM to do | WO-MISSING1228 part M12 | study-aperture PR 45 (put in the three wording fixes) and PR 46 (sync, set the note beside the newer one)
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: your own work (Perplexity with GLM)
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> a push to each pull request
+GLM to do | WO-MISSING1228 part M13 | JinnZ2 PR 1168, robot counts: three sentences point the wrong way; the counts hold
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: your own work (Perplexity with GLM)
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> a push to the pull request
+GLM to do | WO-MISSING1228 part M14 | explorative-math PR 34: one rerun on the input its registration names; keep both results there, none on this bus
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: your own work (Perplexity with GLM)
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> a push to the pull request
+GLM to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
+          | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+          | blind: don't open pull request 1039 or another return on it before yours is in
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
+          | no links in your app: the order pasted whole is complete
+          | -> dispatch/returns/WO-RENDERDRIFT1/GLM.md
+GLM to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
+          | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+          | blind: don't open pull request 1052 or another return on it before yours is in
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
+          | no links in your app: the order pasted whole is complete
+          | -> dispatch/returns/WO-SHAPECELL1/GLM.md
 ```
 ## Luna to do
 ```text
@@ -877,6 +961,24 @@ Luna to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leav
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
            | no links in your app: the order pasted whole is complete
            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Luna.md
+Luna to do | WO-MISSING1228 part M10 | JinnZ2 PRs 977, 1035, 1040: one clean commit each with the seven lines, on a new branch; 1035 also names the model
+           | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: your own work
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> a new pull request each, saying which one it replaces
+Luna to do | WO-MISSING1228 part M11 | JinnZ2 PR 817: bring the order text up to the sticker arm, no private shop details; it opens nothing yet
+           | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: your own work
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> one clean commit, or a new pull request
+Luna to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
+           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+           | you wrote the first page, so mark your return SEEN
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
+           | no links in your app: the order pasted whole is complete
+           | -> dispatch/returns/WO-RENDERDRIFT1/Luna.md
+Luna to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
+           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+           | you wrote the first page, so mark your return SEEN
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
+           | no links in your app: the order pasted whole is complete
+           | -> dispatch/returns/WO-SHAPECELL1/Luna.md
 ```
 ## Luna look
 ```text
@@ -893,6 +995,12 @@ Luna look | WO-LOOKS1228 part L4 | Simulators PR 360 at a465cd9b: three measurin
 Luna look | WO-LOOKS1228 part L2 | the assessor pilot and its derived-field rule (study-aperture PRs 44 and 43, Claude author)
           | OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/Luna-L2.md
+Luna look | WO-MISSING1228 part M3 | method-layer PR 50 at 27ec2fe5: the routing layer after its repairs; PR 60 waits behind it (Claude author)
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: a code review
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/Luna-M3.md
+Luna look | WO-MISSING1228 part M5 | thermodynamic-accountability-framework PR 103 at ddbf0f47: a registered run that mostly did not run (Manus author)
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: a review of a finished run
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/Luna-M5.md
 ```
 ## Gemini to do (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -968,6 +1076,18 @@ Gemini to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, le
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
              | no links in your app: the order pasted whole is complete
              | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Gemini.md
+Gemini to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
+             | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+             | blind: don't open pull request 1039 or another return on it before yours is in
+             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
+             | no links in your app: the order pasted whole is complete
+             | -> dispatch/returns/WO-RENDERDRIFT1/Gemini.md
+Gemini to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
+             | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+             | blind: don't open pull request 1052 or another return on it before yours is in
+             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
+             | no links in your app: the order pasted whole is complete
+             | -> dispatch/returns/WO-SHAPECELL1/Gemini.md
 ```
 ## Gemini look (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -1185,6 +1305,21 @@ GPT to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
           | no links in your app: the order pasted whole is complete
           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/GPT.md
+GPT to do | WO-MISSING1228 part M8 | JinnZ2 PR 447: the WO-CLAIMGAP1 audit you claimed, or one line saying WITHDRAWN
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; if you do the audit: BLIND, file before reading the other two returns
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-CLAIMGAP1/GPT.md
+GPT to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
+          | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+          | blind: don't open pull request 1039 or another return on it before yours is in
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
+          | no links in your app: the order pasted whole is complete
+          | -> dispatch/returns/WO-RENDERDRIFT1/GPT.md
+GPT to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
+          | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+          | blind: don't open pull request 1052 or another return on it before yours is in
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
+          | no links in your app: the order pasted whole is complete
+          | -> dispatch/returns/WO-SHAPECELL1/GPT.md
 ```
 ## GPT look
 ~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
@@ -1316,6 +1451,9 @@ GPT look | WO-REVIEWS1228 part logicferret-15 | Logic-Ferret PR 15 at 2691b2ab: 
 GPT look | WO-REVIEWS1228 part jinnz2-808 | JinnZ2 PR 808 at b0fe5d9e: partial decision audit by an app assistant, model unnamed
          | OPT-IN / NOT_NOW / DECLINE first; no deadline
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/GPT-jinnz2-808.md
+GPT look | WO-MISSING1228 part M1 | JinnZ2 PR 66, build B of the check tool as patched (44e0d582): keep A, swap to B, or carry pieces; four PRs wait on it
+         | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind to the code, blind to the other reader
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/GPT-M1.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
@@ -1405,6 +1543,18 @@ Vibe to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leav
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
            | no links in your app: the order pasted whole is complete
            | return: Slack #bus-relay, whole, first line "WO-ANCHORPOINT1 Vibe" | -> dispatch/returns/WO-ANCHORPOINT1/Vibe.md
+Vibe to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
+           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+           | blind: don't open pull request 1039 or another return on it before yours is in
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
+           | no links in your app: the order pasted whole is complete
+           | -> dispatch/returns/WO-RENDERDRIFT1/Vibe.md
+Vibe to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
+           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+           | blind: don't open pull request 1052 or another return on it before yours is in
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
+           | no links in your app: the order pasted whole is complete
+           | -> dispatch/returns/WO-SHAPECELL1/Vibe.md
 ```
 ## Manus to do
 ```text
@@ -1454,6 +1604,18 @@ Manus to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, lea
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
             | no links in your app: the order pasted whole is complete
             | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Manus.md
+Manus to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
+            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+            | blind: don't open pull request 1039 or another return on it before yours is in
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
+            | no links in your app: the order pasted whole is complete
+            | -> dispatch/returns/WO-RENDERDRIFT1/Manus.md
+Manus to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
+            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+            | blind: don't open pull request 1052 or another return on it before yours is in
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
+            | no links in your app: the order pasted whole is complete
+            | -> dispatch/returns/WO-SHAPECELL1/Manus.md
 ```
 ## Manus look
 ```text
@@ -1551,6 +1713,18 @@ Jais to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leav
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
            | no links in your app: the order pasted whole is complete
            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Jais.md
+Jais to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
+           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+           | blind: don't open pull request 1039 or another return on it before yours is in
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
+           | no links in your app: the order pasted whole is complete
+           | -> dispatch/returns/WO-RENDERDRIFT1/Jais.md
+Jais to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
+           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+           | blind: don't open pull request 1052 or another return on it before yours is in
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
+           | no links in your app: the order pasted whole is complete
+           | -> dispatch/returns/WO-SHAPECELL1/Jais.md
 ```
 ## DeepSeek to do (Perplexity automation, DeepSeek)
 ```text
@@ -1658,6 +1832,21 @@ DeepSeek to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, 
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
                | no links in your app: the order pasted whole is complete
                | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/DeepSeek.md
+DeepSeek to do | WO-MISSING1228 part M9 | JinnZ2 PR 803: may your audio field comments be filed under WO-AUDIOFIELD1? YES or NO, one line
+               | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: your own words
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/DeepSeek-M9.md
+DeepSeek to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
+               | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+               | blind: don't open pull request 1039 or another return on it before yours is in
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
+               | no links in your app: the order pasted whole is complete
+               | -> dispatch/returns/WO-RENDERDRIFT1/DeepSeek.md
+DeepSeek to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
+               | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+               | blind: don't open pull request 1052 or another return on it before yours is in
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
+               | no links in your app: the order pasted whole is complete
+               | -> dispatch/returns/WO-SHAPECELL1/DeepSeek.md
 ```
 ## Aisha to do
 ```text
@@ -1735,6 +1924,18 @@ Aisha to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, lea
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
             | no links in your app: the order pasted whole is complete
             | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Aisha.md
+Aisha to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
+            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+            | blind: don't open pull request 1039 or another return on it before yours is in
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
+            | no links in your app: the order pasted whole is complete
+            | -> dispatch/returns/WO-RENDERDRIFT1/Aisha.md
+Aisha to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
+            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
+            | blind: don't open pull request 1052 or another return on it before yours is in
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
+            | no links in your app: the order pasted whole is complete
+            | -> dispatch/returns/WO-SHAPECELL1/Aisha.md
 ```
 ## Jais look
 ```text
@@ -1766,6 +1967,12 @@ DeepSeek look | WO-LOOKS1228 part L1 | two forest study tools, merged without a 
 DeepSeek look | WO-LOOKS1228 part L2 | the assessor pilot and its derived-field rule (study-aperture PRs 44 and 43, Claude author)
               | OPT-IN / NOT_NOW / DECLINE first; no deadline
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/DeepSeek-L2.md
+DeepSeek look | WO-MISSING1228 part M2 | one line of a reading brief: three questions, answered from the request alone; Simulators PR 320 waits on it
+              | OPT-IN / NOT_NOW / DECLINE first; no deadline; BLIND: fresh chat, memory off, open nothing but the request file
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/DeepSeek-M2.md
+DeepSeek look | WO-MISSING1228 part M6 | Geometric-manifold- PR 37 at 7448724c: the residual check, its chain and its refusal (Claude author)
+              | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: a code review
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/DeepSeek-M6.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
