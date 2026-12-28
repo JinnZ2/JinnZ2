@@ -1,0 +1,28 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Assessing the carbon emissions and energy consumption of US hyperscale data centres",
+  "pub_type": "EMPIRICAL",
+  "citation": "DOI 10.1038/s41893-026-01985-7",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "SRC1",
+      "location": "https://doi.org/10.1038/s41893-026-01985-7",
+      "depth": "ABSTRACT",
+      "detail": "Nature page: dc metadata, JSON-LD, abstract; main content isAccessibleForFree=false (subscription-walled, attempt recorded)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The HDC electricity-weighted total-output carbon intensity was approximately 314 gCO2 kWh-1",
+      "evidence_location": "Nature abstract, verbatim quote; superscript flattened (gCO2 kWh-1)",
+      "support": "UNDETERMINED"
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

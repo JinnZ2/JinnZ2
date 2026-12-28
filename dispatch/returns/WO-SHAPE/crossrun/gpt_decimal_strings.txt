@@ -1,0 +1,12 @@
+{"runner": "GPT", "case": "C1_patterson_1d", "claim": "different", "mode": "exact", "verdict": "PASS", "why": "a vertex has no compatible distance profile"}
+{"runner": "GPT", "case": "C1_patterson_1d", "claim": "different", "mode": "approx", "verdict": "PASS", "why": "a vertex has no compatible distance profile"}
+{"runner": "GPT", "case": "C2_indus_pair_1d", "claim": "different", "mode": "exact", "verdict": "PASS", "why": "a vertex has no compatible distance profile"}
+{"runner": "GPT", "case": "C2_indus_pair_1d", "claim": "different", "mode": "approx", "verdict": "PASS", "why": "a vertex has no compatible distance profile"}
+{"runner": "GPT", "case": "C3_square_vs_pyramid", "claim": "different", "mode": "exact", "verdict": "PASS", "why": "affine ranks differ"}
+{"runner": "GPT", "case": "C3_square_vs_pyramid", "claim": "different", "mode": "approx", "verdict": "PASS", "why": "all compatible bijections exhausted"}
+{"runner": "GPT", "case": "C4_rook_vs_shrikhande_6d", "claim": "different", "mode": "exact", "verdict": "PASS", "why": "global edge multiset differs"}
+{"runner": "GPT", "case": "C4_rook_vs_shrikhande_6d", "claim": "different", "mode": "approx", "verdict": "PASS", "why": "all compatible bijections exhausted"}
+{"runner": "GPT", "case": "C5_rook_vs_rook_moved", "claim": "same", "mode": "exact", "verdict": "FAIL", "why": "global edge multiset differs"}
+{"runner": "GPT", "case": "C5_rook_vs_rook_moved", "claim": "same", "mode": "approx", "verdict": "PASS", "why": "all edges checked under witness"}
+{"runner": "GPT", "case": "C6_cube_moved_int", "claim": "same", "mode": "exact", "verdict": "PASS", "why": "all edges checked under witness"}
+{"runner": "GPT", "case": "C6_cube_moved_int", "claim": "same", "mode": "approx", "verdict": "PASS", "why": "all edges checked under witness"}

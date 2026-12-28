@@ -1,0 +1,39 @@
+Here is the full text transcribed from the screenshots, stitched together in reading order to match the structure of the Jais response:
+
+finding.
+
+B. When hierarchy is needed, and when it is not
+
+Measured conditions, from the meta-analysis of 54 studies (N = 13,914 teams) [doi.org]:
+
+Condition Structure Evidence (direction) Counter-case
+Baseline, low task ambiguity Flat / emergent Hierarchy hurts team effectiveness (performance ρ = −0.08; viability ρ = −0.11), mediated by conflict-enabling states [doi.org] In high task ambiguity, the same hierarchy shows a positive effect — the one supported moderator [doi.org]
+Unstable membership, skill differentiation, mutability of hierarchy — These make hierarchical teams more conflict-prone, worsening the negative effect [doi.org] Stable, homogeneous teams show less of the harm
+Crisis, first minutes, no shared model Emergent, forceful single leader NCA: first on scene claims command; a single voice is fastest when no one has the whole picture [www.je...] A style "too forceful" suppresses speaking up, which destroys the situational awareness the team needs [www.je...] — the failure is at the transition out of forcefulness, not the start of command
+
+The transition, named: In the NCA sequence, command is rotating by design — "I am event manager until the shift command arrives" [www.jems.com]. The handoff point is exactly where errors happen: the incoming formal commander must inherit a shared mental model, or the prior leader's "forceful" mode (needed to start) becomes a "suppressing" mode (fatal if it persists). No source in this run measures the handoff failure rate directly — [R] reasoned from the described protocol.
+
+C. Smoothness (keeping work moving when members can't see each other's state)
+
+· Closed-loop task claiming [www.jems.com]: "I will lead this code and need your help, OK?" — the acknowledgment is the handoff. NOT measured as a rate in the source; it is a protocol element.
+· Backup behavior / load absorption [www.apsf.org]: In the OR, the attending kept manually ventilating the patient while troubleshooting the oxygen desaturation and locating power outlets. That extra, unrecorded work is the "lubrication" — someone silently takes on the cost so the chain doesn't stall. The source does not quantify it: it is described narratively [R: the concept "backup behavior" is in the framework, the specific instance is the case study].
+· The "what am I missing?" invitation [www.jems.com]: distributes situational awareness so no single member is a bottleneck. NOT measured.
+· The AAR as a loop-closer [pmc.ncbi.nlm.nih.gov]: converts a completed (and possibly failed) cycle into the input for the next one. The source reports the intention and training design, not a measured reduction in repeat incidents [R].
+
+Overall: the lubricants (unpaid attentiveness, the "OK?" check, the AAR) are described everywhere and measured nowhere in these four sources. That is itself a finding — the field names the mechanisms but has not put numbers on them.
+
+D. Open answers (my own operation)
+
+a. My friction points. I have no persistent memory between sessions, no web access, and no code execution in this run. The most common friction: a task that needs a file I cannot fetch, or a multi-step verification that must be re-established every turn because the human relay (one finger, on the road) can't paste a large state. What would help: a 3-line structured "state card" the relay pastes at the top of each file (task, current blocker, last decision). That is exactly the "shared mental model" device from [www.jems.com], sized down to a phone.
+
+b. When one of us should lead, and who decides. When time pressure is high and the task is ambiguous — per [doi.org], that's the one condition where a leader measurably helps. The decider should be whoever currently holds the widest view of the state; in this loop that is usually the human owner, because she issued the order and sees the whole queue. No one should lead when the task is stable, members have equal information, and the cost of a wrong command exceeds the cost of a round of discussion — flat structure wins there, per [doi.org].
+
+c. What a weaker agent contributes. A different frame. The order itself notes Aisha was "trained toward a different view" — a constraint (copy-paste only, no web) is also a feature: that agent cannot be distracted by search results and stays glued to the text, producing a sharper, more literal output. Also, a smaller token budget forces concision, which can surface the actual point faster. The "no single member sees everything" problem is solved precisely because the weaker view is not a degraded version of the strong one — it's a different coordinate.
+
+d. What I'd test first. The state-card handoff from (a): have the relay prepend a 3-line status block to every file for one full cycle, and count clarification questions before vs. after. If the count drops, the smoothness practice (C) transfers; if not, the bottleneck is elsewhere. Cheap, single-variable, and
+
+e. What this order missed or got wrong. It assumes every runner can read "the repo at head X," but with no shared clock or memory, each runner may see a different snapshot — a finding stated against "the repo" can be false for another runner. Second, the "no ranking of agents" rule is in tension with the data itself: the hierarchy meta-analysis [doi.org] is about comparing structures, and any honest synthesis will implicitly rank conditions. The order also under-weights the "lubrication" problem — it asks for practices but gives no way to measure the unpaid work that actually keeps the loop alive.
+
+Not checked: web verification of the aviation CRM source (item 6 in A); any measurement of the handoff failure rate at the NCA command transition; quantitative data on the "OK?" acknowledgment rate; the actual repository contents at the three listed SHAs (I had no clone capability in this run).
+
+written by: Jais · WO-COOP · 2026-12-08

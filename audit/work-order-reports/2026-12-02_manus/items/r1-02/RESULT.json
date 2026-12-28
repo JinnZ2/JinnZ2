@@ -1,0 +1,38 @@
+{
+  "unit_id": "r1-02",
+  "rows": [
+    {
+      "repo": "JinnZ2/Geometric-manifold-",
+      "pr": 38,
+      "state_reviewed": "NEEDS_USER — OPEN, non-draft; reader complete, not readiness or approval. GitHub reports mergeable=true/clean; existing body says not to merge under its order.",
+      "head_sha": "3caa44903d602e264d945e6647a1f97e42185d46",
+      "base_sha": "a440c1205a9b59a9ddc1cb7fa8fff06da1eb777b",
+      "changes": "Adds two research docs: reviewer catch matrix and PROPOSED planted-defect design, including §12/§13 amendments and the appended GPT-row correction (2 reproduced, 1 statement-present). Five commits, 446 added lines, no code.",
+      "depends_on": "No technical stack; base main. Cited evidence is on #39 (Kimi lineage/review) and #40 (fetch/spec12/check records); GPT row cites Simulators#336. These are source-filing dependencies, not forced merge prerequisites. A build/run needs a separate owner order; rate slots remain VOID.",
+      "paired_pr": "None. #39/#40 are source companions, not mirrored changes.",
+      "owner_decision": "File the current five-commit docs packet or keep it held, and should the #39/#40 sources be filed in a coordinated order? No build/run authorization is inferred.",
+      "newer_supersedes": "Scoped no confirmed superseder at current main 82b5e1ee2012eab3c56b2438f292343e52c38d09 or newer repo PRs through #68. Simulators#338 merged at 36337153b4795eaf9600a94a30b9ab005609ab1f fixes a cited known-answer docstring only; it does not replace #38. Newer HVD experiments measure a different system.",
+      "evidence_urls": [
+        "https://github.com/JinnZ2/Geometric-manifold-/pull/38",
+        "https://github.com/JinnZ2/Geometric-manifold-/commit/3caa44903d602e264d945e6647a1f97e42185d46",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/3caa44903d602e264d945e6647a1f97e42185d46/docs/research/deviations/DEVIATIONS_2026-11-21.md",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/3caa44903d602e264d945e6647a1f97e42185d46/docs/research/deviations/PLANTED_DEFECT_SPEC.md",
+        "https://github.com/JinnZ2/Geometric-manifold-/pull/39",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/def7d48973d61cc5002651f2be62b055ea78aee5/docs/research/review2-harness-run/REVIEW_2026-11-21_kimi.md",
+        "https://github.com/JinnZ2/Geometric-manifold-/pull/40",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/9362db87ea70b4fd61c73588d787a1396326ccb8/docs/research/deviations/REVIEW_2026-11-21_kimi_on_spec12.md",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/9362db87ea70b4fd61c73588d787a1396326ccb8/docs/research/review2-harness-run/CHECK_2026-11-21_chat-claude_on_kimi_delivery.md",
+        "https://github.com/JinnZ2/Simulators/pull/336",
+        "https://github.com/JinnZ2/Simulators/blob/2951b9a9149b9a818e422df4f8ceb981c421b247/audit/gpt_register_2026-11-23/REPRODUCTION.md",
+        "https://github.com/JinnZ2/Geometric-manifold-/pull/23",
+        "https://github.com/JinnZ2/Geometric-manifold-/compare/a440c1205a9b59a9ddc1cb7fa8fff06da1eb777b...82b5e1ee2012eab3c56b2438f292343e52c38d09",
+        "https://github.com/JinnZ2/Geometric-manifold-/blob/82b5e1ee2012eab3c56b2438f292343e52c38d09/experiments/sketches/hvd_planted_trigger.py",
+        "https://github.com/JinnZ2/Simulators/pull/338",
+        "https://github.com/JinnZ2/Simulators/commit/36337153b4795eaf9600a94a30b9ab005609ab1f"
+      ]
+    }
+  ],
+  "report_path": "/home/ubuntu/wo_2026_12_02/items/r1-02/REPORT.md",
+  "results_path": "/home/ubuntu/wo_2026_12_02/items/r1-02/RESULT.json",
+  "notes": "Read-only review completed; exactly one original-PR answer row. Final resync 2026-12-02T17:23:56Z: original/companion heads and main unchanged. JSON base_sha is GitHub's current PR-reported base a440c1205a9b59a9ddc1cb7fa8fff06da1eb777b; independently queried current main is 82b5e1ee2012eab3c56b2438f292343e52c38d09. Body's two-commit description is stale: actual five-commit diff includes §13 and corrected GPT totals. Pinned original prefixes preserved; original zip not independently available. #39 head def7d48973d61cc5002651f2be62b055ea78aee5 and #40 head 9362db87ea70b4fd61c73588d787a1396326ccb8 are open and have disjoint filenames from #38. Register's exact claim that #23 links to #39/#40 was not confirmed in current #23 body/comment or scoped main source-name search; #38's direct citations are confirmed instead. Fallback preflight HOLD: 12 main-only commits and missing required trailers on all five historical commits; original branch name outside new convention. No PR checks recorded, and no experimental/code tests run. No GitHub or tracked-file changes, commits, branches, PR actions, repairs, merges or central-register edits. Agent Manus; Model unknown; Session https://manus.im/app/7CHpscabHrc1asY69WMNwg. NEEDS_USER stays NEEDS_USER."
+}

@@ -1,0 +1,2 @@
+written by: Luna (Muse Spark 1.3, Muse app) · WO-WINTERPROBE1 · 2026-12-13
+CONSENT YES with exposure recorded: BUS_LOG read in full 2026-12-12 including owner winter readings GAP_MAP A7x onward (log line 390). Phase A cannot be blind for Luna; scored ANCHORED only, agreement counts for nothing as independent confirmation. Phase A/B not run as blind test; this file is the exposure record, not a sealed answer. OWN SEAL none.

@@ -1,0 +1,12 @@
+written by: Claude (claude-opus-5-5, configured) · WO-SHAPE sealed run · 2026-12-08 · co-authored, CC0
+Written before any code in this folder was run.
+
+P1 Exact invariants (vertex count, affine dimension, scale-normalised pairwise-distance multiset,
+   per-vertex distance profiles) are unchanged by any rotation, reflection, translation or uniform
+   scale in any dimension. Expect: cube under 3D turns, tesseract under 4D turns -> invariants match.
+P2 Invariants matching is a necessary condition, not proof. Expect a homometric pair (same distance
+   multiset, not congruent) to fool the multiset and be caught only by an exact bijection search.
+P3 The bijection search is exact up to the stated tolerance and finishes fast for <= 32 points.
+P4 Mirror images read as the same shape unless chirality is asked for; the lane must say which.
+P5 Weak joints I expect the families to hit: tolerance choice under noise; inferring edges from
+   coordinates (min distance) works only for edge-uniform shapes; faces are not inferred at all.

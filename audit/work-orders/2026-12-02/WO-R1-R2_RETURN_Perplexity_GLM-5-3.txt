@@ -1,0 +1,306 @@
+WO-R1 / WO-R2 return: LID bee canonical adoption + merge; Simulators catalogue union + merge
+Date: 2026-12-03 (filed ~11:45 CST)
+Agent: Perplexity (Perplexity Computer). Model run as for this whole report:
+GLM 5.3 (Perplexity Computer, orchestrator model). Self-report; the runtime does
+not show it to the owner independently. Not a Claude model. Operator: Perplexity
+Computer (Perplexity app).
+
+CC0. One new file on a new branch off the dispatch branch tip 8c0a7f4; no
+existing file edited. Draft PR, no merge (not ordered for the return).
+
+Session: https://www.perplexity.ai/computer/tasks/2eeab17f-aaec-46a4-a31f-47c2eb0b2d15
+
+======================================================================
+WO-R1 — LID #38, bee canonical adoption
+======================================================================
+
+EVIDENCE VERIFIED (2026-12-03, before adoption)
+- Hales, T. C. "The Honeycomb Conjecture", Discrete Comput Geom 25:1-22
+  (2001). doi 10.1007/s004540010071, arXiv math/9906042. Springer record
+  and arXiv abstract checked: 2D perimeter result. No volume/wax ratio.
+- Fejes Toth, L. "What the bees know and what they do not know", Bull. AMS
+  70 (1964) 468-481. AMS contents page
+  https://community.ams.org/journals/bull/1964-70-04/ and article PDF
+  https://www.ams.org/journals/bull/1964-70-04/S0002-9904-1964-11155-1/S0002-9904-1964-11155-1.pdf
+  checked: a more economical 3D cell (two hexagons and two rhombi); the bee
+  cell is not volume-optimal. End page 481 verified.
+
+COMMITS (repo JinnZ2/Living-Intelligence-Database, branch of PR #38,
+manus/conflict/living-intelligence-database-25-20261202, on top of 9b6efd8)
+
+1) 4012fe1 — Adopt original-head bee.json and BE step 29bcd467 as canonical
+   - ontology/animal/bee.json adopted verbatim from
+     conflict-review/pr-25-2026-12-02/snapshots/original-head/
+     (new sha256 d56b63acffadc1d04bab9efaa30b87b43cb3b7f6e74c45f7b79cbb136fcc04fb;
+     prior main sha256 c7ab64502669fe038b07d541c7c0f6d4f0f5501b8f096eed308e7a952d37d2c9
+     stays in git history and the preservation snapshots).
+   - provenance/BE.json: step
+     29bcd4671a6661b3654ff92900676fd3b0745ec9704d61361473779f231e7def appended
+     (inputs 82b3eb8372a3528ecd8d9a7727a15218d883dab31cc46bbd64ac73dbafe0123d =
+     the wrong citation, d7edcf682f167b9c7b1fea102fd52c821ee78d80ab366078dfef9628f4c12dec
+     = Hales 2001; value 0.97; supersedes
+     36d6c752a8cd3b4b5028d0889311128673a3f7795f01ca78deea07fd70576bf2, which
+     stays — append-only per the registry revision rule).
+   - provenance/INDEX.json adopted verbatim (BE steps 7, declared_pre_run
+     6bd80a940612b95554ef276e6e86a9854668b19b).
+   - Hash-pinned original text untouched: registry/sources.json entries
+     present in main are an unchanged subset (verified; the PR branch also
+     registers new sources, which is allowed).
+
+2) 25dfac1 — WO-R1 sidecar notes
+   - audit/2026-12-03/WO-R1-bee-canonical-adoption.md (dated record).
+   - Item 2, WRONG_CITATION: sources entry 82b3eb83... is the string
+     "Hales (1999) 'Proof of the Honeycomb Conjecture', Discrete &
+     Computational Geometry 36:5-69". Recorded WRONG_CITATION; correct =
+     Hales 2001 DCG 25:1-22 (doi 10.1007/s004540010071; 1999 matches the
+     arXiv preprint year, not a journal issue). What "36:5-69" refers to was
+     NOT identified and is left unresolved. The hash-pinned entry is
+     unchanged; the note sits beside it.
+   - Item 3, NUMBER_PROVENANCE = NO_SOURCE (values stay, flags beside them):
+     core_attributes.efficiency_factor 0.97 (register row NP-O201 filled),
+     patterns[0].efficiency_factor 0.97 (NP-O202 filled; the second instance
+     of "efficiency_factor 0.97" in the file), and
+     attributes.hexagonal_cell_efficiency.value 0.97 (no register row;
+     flagged in the dated note — step 29bcd467's inputs do not support the
+     number). Basis: Hales 2001 has no volume/wax ratio; Fejes Toth 1964
+     supplies no 0.97 either. Flags are provenance flags, not corrections;
+     no value changed.
+   - audit/2026-12-03/checks/check_adoption.py + raw logs (see GATES).
+
+GATES (raw logs; also committed at audit/2026-12-03/logs/ in LID)
+
+Baseline before adoption (9b6efd8), python3 venv + jsonschema 4.26.0
+(system python lacks jsonschema; with it the pin lines read NOT_RUN):
+
+--- run_all-baseline-pre-adoption.log ---
+pin   PASS    v0.1 vs 0.1.0 as received (Kimi): 0 problem(s)
+pin   PASS    v0.2 vs 0.1.0 as received (Kimi): 0 problem(s)
+pin   PASS    v0.3 vs 0.1.0+status_history as received + status_history: 0 problem(s)
+pin   PASS    v0.4 vs 0.3.0 adopted, frozen copy: 0 problem(s)
+pin   PASS    v0.5 vs 0.4.0 adopted, frozen copy: 0 problem(s)
+pin   PASS    v0.6 vs 0.5.0 adopted: 0 problem(s)
+trace PASS    v0.1 historical (superseded by 0.2): stored findings reproduce: yes; ERROR 2   INFO 3; exit 1
+trace PASS    v0.2 historical (superseded by 0.3): stored findings reproduce: yes; ERROR 2   INFO 6; exit 1
+trace PASS    v0.3 historical (superseded by 0.4): stored findings reproduce: yes; ERROR 2   INFO 6; exit 1
+trace PASS    v0.4 historical (superseded by 0.5): stored findings reproduce: yes; ERROR 0   INFO 7; exit 0
+trace PASS    v0.5 historical (superseded by 0.6): stored findings reproduce: yes; ERROR 0   INFO 7; exit 0
+trace FAIL    v0.6 current: ERROR 1   INFO 7; exit 1; stored findings reproduce: NO
+shape PASS    exactly one current trace: 1
+lines: 13   failing: 1
+exit=1
+
+After adoption (4012fe1):
+
+--- run_all-after-adoption.log ---
+pin   PASS    v0.1 vs 0.1.0 as received (Kimi): 0 problem(s)
+pin   PASS    v0.2 vs 0.1.0 as received (Kimi): 0 problem(s)
+pin   PASS    v0.3 vs 0.1.0+status_history as received + status_history: 0 problem(s)
+pin   PASS    v0.4 vs 0.3.0 adopted, frozen copy: 0 problem(s)
+pin   PASS    v0.5 vs 0.4.0 adopted, frozen copy: 0 problem(s)
+pin   PASS    v0.6 vs 0.5.0 adopted: 0 problem(s)
+trace PASS    v0.1 historical (superseded by 0.2): stored findings reproduce: yes; ERROR 2   INFO 3; exit 1
+trace PASS    v0.2 historical (superseded by 0.3): stored findings reproduce: yes; ERROR 2   INFO 6; exit 1
+trace PASS    v0.3 historical (superseded by 0.4): stored findings reproduce: yes; ERROR 2   INFO 6; exit 1
+trace PASS    v0.4 historical (superseded by 0.5): stored findings reproduce: yes; ERROR 0   INFO 7; exit 0
+trace PASS    v0.5 historical (superseded by 0.6): stored findings reproduce: yes; ERROR 0   INFO 7; exit 0
+trace PASS    v0.6 current: ERROR 0   INFO 7; exit 0; stored findings reproduce: yes
+shape PASS    exactly one current trace: 1
+lines: 13   failing: 0
+exit=0
+
+GATE RESULT: PASS — exit 0, ERROR 0, 0 failing lines (order's criterion).
+
+--- provenance_chain-stale-after-adoption.log (tail) ---
+steps: 304   stale: 0   shape failures: 0
+exit=0
+
+--- provenance_chain-dups-after-adoption.log (tail) ---
+candidate groups: 11   strings in them: 24   merged: 0
+exit=0
+
+--- check_adoption.log ---
+PASS  canonical bee.json == original-head snapshot (adopted verbatim)
+PASS  canonical bee.json sha256 == d56b63ac... (PR #38 MANIFEST)
+PASS  BE.json: main's 6 steps unchanged as prefix of adopted 7
+PASS  BE.json: step 29bcd467 present
+PASS  BE.json: superseded step 36d6c752 stays
+PASS  BE.json: 29bcd467 supersedes 36d6c752
+PASS  BE.json: 29bcd467 inputs carry wrong citation + Hales 2001
+PASS  BE.json: snapshot original-head adopted verbatim
+PASS  INDEX.json == original-head snapshot
+PASS  registry/sources.json: main's entries are an unchanged subset (hash-pinned text untouched)
+PASS  reference/run_all.py exit 0, 0 failing lines
+
+lines: 13   failing: 0
+exit=0
+
+check_preservation.py note: its check 4 (canonical bee.json byte-identical
+to main) fails by design after the adoption; superseded by the owner order;
+the checker is dated evidence and was NOT edited; its invariants are
+re-checked by audit/2026-12-03/checks/check_adoption.py (above).
+
+ITEM 4 — confidence-envelope / schema mismatch (separate branch, both kept)
+
+Branch perplexity/confidence-envelope-projection-20261203 (off the PR #38
+head), commit f63a8ee, draft PR #39 (NOT merged; the order does not
+authorize merging it):
+- registry/confidence_records.json kept as-is (not in the diff).
+- registry/projections/confidence_records.schema-v0.4.0.json: schema-valid
+  projection (source minus counts/patterns/near_matches; retained keys
+  verbatim), deterministic generator +
+  --check reproducibility mode in
+  audit/2026-12-03/checks/make_confidence_projection.py.
+- Dated note: audit/2026-12-03/WO-R1-confidence-envelope.md.
+
+--- confidence-schema-validation.log ---
+ORIGINAL registry/confidence_records.json: INVALID (1 error(s))
+  - <root>: Additional properties are not allowed ('counts', 'near_matches', 'patterns' were unexpected)
+PROJECTION registry/projections/confidence_records.schema-v0.4.0.json: VALID (0 error(s))
+exit=0
+
+--- confidence-projection-reproducibility.log ---
+PASS  committed projection matches fresh derivation (dropped: ['counts', 'patterns', 'near_matches'])
+exit=0
+
+PR STATES (JinnZ2/Living-Intelligence-Database)
+- #38 "DRAFT: preserve both sides of #25; bee correction" — marked ready,
+  MERGED 2026-12-03T17:33:38Z as
+  fbeb6cc289ec7b3d7113828b087b60b0820a50da. Gate/provenance comment:
+  https://github.com/JinnZ2/Living-Intelligence-Database/pull/38#issuecomment-7386697823
+  Post-merge main re-checked: run_all exit 0, 13 lines, 0 failing.
+- #25 (original) — CLOSED as superseded, pointer comment to #38/fbeb6cc:
+  https://github.com/JinnZ2/Living-Intelligence-Database/pull/25
+- #39 (confidence envelope) — OPEN, DRAFT, unmerged:
+  https://github.com/JinnZ2/Living-Intelligence-Database/pull/39
+- Merge gates held: G1 (branch based on main tip 04e0a7d, current at merge),
+  G2 (no CI on LID PRs — sole workflow is schedule/manual; gates run
+  locally, logs above), G3 (#25 overlap named and reconciled by the owner's
+  own order), G4/G5 (IDs and provenance blocks in commits), G6 (append-only
+  revision rule kept), G7 (hash-boundary crossing done under the owner's
+  explicit order naming the files and step; superseded content retained; no
+  force-push), G8 (the canonical decision is the user's, made 2026-12-03),
+  G9 (no rules changed).
+
+======================================================================
+WO-R2 — Simulators #353, catalogue union
+======================================================================
+
+COMMITS (repo JinnZ2/Simulators, branch manus/conflict/simulators-249-20261202,
+on top of 5a09fca9)
+
+1) 977cb895 — CLAUDE.md catalogue union
+   - Item 1: every main entry kept in place, byte-unchanged; the original
+     #249 model-relay entry inserted AFTER main's entries (immediately
+     after the `tools/` entry, the last top-index entry, before the
+     `## Reconciliation and conventions` break) — per the order's placement
+     instruction, not at its original mid-list position.
+   - The original #249's other two CLAUDE.md lines
+     (optical-switching-constraint-chain and scope-audit-lab entries) are
+     part of the same union and were inserted at their original anchor
+     (immediately after `habitat-lag-dependency/`); they were NOT part of
+     the Git conflict. This is my reading of "catalogue union"; the
+     order's explicit placement instruction covers only the model-relay
+     entry. Both sides kept; inserted lines are the archived +3 verbatim.
+   - audit/2026-12-03/checks/check_claude_union.py (union invariants),
+     dated note audit/2026-12-03/WO-R2-claude-catalogue-union.md, raw logs.
+
+2) 3c2520b6 — resync merge of origin/main (61552371): G1 preflight HOLD
+   (branch 37 commits behind main; none of the 37 touch CLAUDE.md; the two
+   known-answer files differ only by #249's own additions).
+
+3) dfc3aa61 — post-resync raw gate logs + note update.
+
+GATES (raw logs; also committed at audit/2026-12-03/logs/ in Simulators)
+
+--- check_claude_union.log (pre-resync; identical post-resync) ---
+PASS  archived diff carries exactly 3 added CLAUDE.md lines
+PASS  CLAUDE.md vs main: only equal/insert opcodes (no deletion, no edit)
+PASS  inserted lines == the original +3 lines, verbatim
+PASS  model-relay sits immediately after main's last top-index entry (tools/)
+PASS  main's section break (blank line + ## Reconciliation) still follows, unchanged
+PASS  optical-switching entry immediately after habitat-lag-dependency
+PASS  scope-audit-lab entry immediately after optical-switching
+PASS  main's reg-uncertainty-registry entry follows unchanged
+PASS  no files deleted vs main
+PASS  model-relay entry present exactly once
+PASS  optical-switching entry present exactly once
+PASS  scope-audit-lab entry present exactly once
+
+lines: 12   failing: 0
+exit=0
+
+--- check_preservation.py, rerun as ordered ---
+With the union applied:
+VERDICT: FAIL   reason=
+exit=1
+(The failing assertion is the CLAUDE.md byte-identity with main, superseded
+by the owner's union decision; the checker is dated evidence and was NOT
+edited. The FAIL prints an empty reason because that assert carries no
+message.)
+Control, same tree with only the CLAUDE.md union reverted to main's version:
+VERDICT: PASS   checks=137 failed=0
+Scope: byte preservation, additive integration, unchanged canonical CLAUDE.md, no deletions, scoped Python compilation.
+Not checked: independent review, external citations, physical measurements, full repository correctness.
+exit=0
+Both runs repeated after the resync merge: identical results (FAIL with
+union / PASS 137/137 control).
+
+--- known-answer gate (tests/test_known_answer_gate.py), pre- and post-resync ---
+Ran 23 tests in ...s
+
+OK
+exit=0
+
+--- unittest discover tests (extra diligence, pre- and post-resync) ---
+204 tests, 8 failures, exit 1. Failure set IDENTICAL with and without the
+union (control run with CLAUDE.md stashed) — all 8 pre-exist on the branch
+head and are not caused by the union: test_compile_gate (2: files in
+blind-reader-void12/studies/packets, earth_economics double binds),
+test_fitness_bin_self_test (1: %-format bug), and 5 others listed in the
+full logs at audit/2026-12-03/logs/unittest-discover-tests.log. Named, not
+repaired (out of WO-R2 scope).
+
+--- agent_preflight.py (local, Manus's SAL/OSC id regexes) ---
+Before resync: HOLD (G1 behind origin/main by 37 commits; G3 overlap notes).
+After resync dfc3aa61:
+ - gates: G1=PASS, G3=PASS, G4=PASS, G5=PASS
+ - G2 CI, G6 repo rules, G7 destructive ops, G8 user decisions: checked by the agent, not here
+exit=0
+(G3 notes name open PRs #260, #249, #248 and the preflight-listed branches;
+all named in the PR #353 body and comment.)
+
+--- CI (order: must REPORT, not NOT_REPORTED) ---
+The repository has a pull_request-triggered agent-preflight workflow
+(.github/workflows/agent-preflight.yml). Pushing the commits and marking the
+PR ready both triggered it; all checks REPORT and are green:
+preflight     pass  23s  https://github.com/JinnZ2/Simulators/actions/runs/47165166377/job/144463131234
+simulator-smoke pass 16s  https://github.com/JinnZ2/Simulators/actions/runs/47164977995/job/144462466036
+grounding-layers pass 25s https://github.com/JinnZ2/Simulators/actions/runs/47164977995/job/144462466629
+
+PR STATES (JinnZ2/Simulators)
+- #353 "DRAFT: preserve both sides of #249; catalogue choice OPEN" — marked
+  ready, MERGED 2026-12-03T17:41:33Z as
+  f4efb0bc0c86718b80ee90700336693c191c8027. Gate/union record comment:
+  https://github.com/JinnZ2/Simulators/pull/353#issuecomment-7386893281
+- #249 (original) — CLOSED as superseded, pointer comment to #353/f4efb0bc:
+  https://github.com/JinnZ2/Simulators/pull/249
+- Merge gates held: G1 (resynced to main 61552371, re-checked), G2 (CI green,
+  reported above), G3 (overlaps #248/#249/#342/#260 and branches named in
+  the PR body and comment; later overlapping PRs resync after this merge),
+  G4 (no new IDs), G5 (provenance blocks in all three commits), G6, G7 (no
+  destructive operation), G8 (catalogue decision is the user's, made
+  2026-12-03). G9: the union edits CLAUDE.md, a rules file — done under
+  the owner's explicit order naming the entry and its placement; recorded
+  in the PR comment as the routine requires.
+
+======================================================================
+NOT CHECKED (both work orders)
+======================================================================
+- The 0.97 values are flagged unsourced, not validated; no claim they are
+  wrong. DCG 36:5-69 not identified (left unresolved).
+- Bee cell geometry not re-measured; the 81 LID confidence_records entries
+  not individually audited.
+- No independent semantic review of #249's content; the Simulators union is
+  a catalogue/text operation, not a scientific verdict.
+- The 8 pre-existing Simulators test failures named, not repaired.
+- LID PR #39 and this return PR are drafts, unmerged (not ordered).

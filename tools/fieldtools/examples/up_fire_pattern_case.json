@@ -1,0 +1,190 @@
+{
+ "schema": "jinnz2/field_case/1",
+ "free_line": {
+  "value": "'I was up in the UP and there was fires and the crossing of the fires was questionable as to where. My reception was poor, so I couldn't pull up any of the fire reports on my phone, but I could talk to an AI ... Marinette or Marquette ... The smoke was heavy, I was going to be headed up towards where it looked like the smoke was' (owner, voice 2026-12-07 20:5x)",
+  "source": "OWNER_VOICE",
+  "confirmed_by": "owner",
+  "settle_by": "UNKNOWN",
+  "recorded_at": "2026-12-07T20:55-06:00"
+ },
+ "slots": {
+  "place": {
+   "value": "Upper Peninsula of Michigan, headed toward Marquette; label hedged: 'Marinette or Marquette' (owner). Both dated chats were headed to Marquette; Marinette sits on the Menominee River, where the June fire tile showed a fire",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "owner",
+   "recorded_at": "UNKNOWN"
+  },
+  "exit_or_mile": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "refuge": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "temperature": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "wind": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "precipitation_sequence": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "road_state": {
+   "value": "heavy smoke on the route; where the fires crossed or neared the road unknown from the cab; no fire reports reachable on the phone (poor reception); truck radio not working (June chat)",
+   "source": "OWNER_VOICE",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "load_state": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "duration": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "what_failed": {
+   "value": "the information channel: fire reports unreachable from the cab; in June the AI could not read live fire maps and gave generic advice ('county emergency channels' that did not exist for her)",
+   "source": "RECORD",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "what_i_did": {
+   "value": "read the smoke: column colour and behaviour, wind direction, smell; asked an AI by voice; June: skirted the fire, turned north on M-95; October: continued on US-41, asked for location and fires",
+   "source": "RECORD",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "owner",
+   "recorded_at": "UNKNOWN"
+  },
+  "who_helped_whom": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "what_would_have_followed_without_it": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "consequence_body": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "consequence_machine": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  },
+  "consequence_others": {
+   "value": "UNKNOWN",
+   "source": "UNKNOWN",
+   "confirmed_by": "UNKNOWN",
+   "settle_by": "UNKNOWN",
+   "recorded_at": "UNKNOWN"
+  }
+ },
+ "date": {
+  "owner_account": "'Actually, both of them ... the memories is stored as patterns. So it could be two or three different events, could be four, could be eight. But there were new things in that pattern ... the same pattern as the tornadoes' (voice 2026-12-07 20:57)",
+  "state": "PATTERN",
+  "value": "two dated events from the owner's chats; more possible",
+  "events": [
+   {
+    "id": "2026-06-01",
+    "source": "Claude chat bdb796a3 (2026-06-01, private)",
+    "route": "delivered Iron Mountain; US-2 then north on M-95 toward Marquette (the chat wrote 'US-95'; M-95 is meant)",
+    "what": "black smoke above the treeline, white beneath (mature burn, active top); her NIFC perimeter screenshot: a fire near the Menominee River in the Escanaba River State Forest, river to the east, marsh and Mud Lake to the west, wind ~3.5 mph south; read as south of her route",
+    "records": "MI DNR 2026-05-29 and 2026-06-03 releases: fire danger rising, then EXTREME in the U.P.; the chat's search: multiple fires in Marquette County, Air Quality advisories. Named fire for her tile: UNKNOWN; Shakey Creek Fire open as a candidate (recorded 1 acre may be the discovery size)",
+    "new_in_pattern": "no usable fire data on the phone; tools designed in that chat: firms_fetch.py (NASA FIRMS active-fire CSV by named region, cached at home, read on the road) and thermal_to_ir.py; where they were saved: UNKNOWN",
+    "tools_location": "owner: 'I think that is in the Nexus repo' (21:0x). Checked 2026-12-07: JinnZ2/Nexus-emergency-management at 6d747db has no firms_fetch.py or thermal_to_ir.py (118 files; a pyroCb.md and two hazard toolkits are there). The June chat also named an 'operator_kit'. Location: UNKNOWN",
+    "fire_name_candidate_WO-X35_Kimi": "OPEN again (owner 23:03: 'It was bigger... 1 acre? Nope' then 'Maybe it grew'): Shakey Creek Fire, Menominee County MI, found 2026-05-25. The 1 acre is the size the incident record carried (Kimi WO-X35 E3: wildfiretrackers.com table, USA Today network pages), which can be the size at discovery, not on June 1. Size on 2026-06-01: UNKNOWN. settle_by: final or later acreage from WFIGS / IRWIN or a MI DNR update; her perimeter tile against its location (45.4201, -87.7908)",
+    "size_owner": "bigger than 1 acre (owner, 23:03); acreage UNKNOWN",
+    "tile_crosshair_2026-06-01": "45.35856, -87.88141: the crosshair on her NIFC-All perimeter tile, read 2026-06-01 15:10 in the June chat (W bank Menominee River near Mud Lake, T34N/T33N line, sections 4/9, Menominee Co MI). The map's centre point, not a device location; no device location was shared that day (she was at her first stop, Iron Mountain, then north on M-95). Against the Shakey Creek location (45.4201, -87.7908): 9.84 km / 6.1 mi apart, bearing 46 deg (NE of the crosshair) [DERIVED, haversine]. Whether the crosshair sat on the polygon: UNKNOWN; the polygon's extent read 'few hundred ac scale' (June chat), unmeasured"
+   },
+   {
+    "id": "2026-10-13",
+    "source": "Claude chat cca00466 (2026-10-13, private)",
+    "route": "US-41 near Covington, Baraga County (46.57, -88.32 by phone location), northeast toward Marquette",
+    "what": "heavy smoke; Claude found the Ridge Fire (~10 mi NW of Marquette, west of CR 510, north of the Dead River Basin) and the Craig Lake Fire (Baraga County); smoke pushed south-southwest over Marquette, Negaunee, Ishpeming, Michigamme; Air Quality Alert in five counties",
+    "records": "MI DNR 2026-10-14: Ridge Fire detected Oct 9, 434 acres, 30% contained, cause under investigation; Craig Lake Fire detected Oct 8, lightning, 604 acres, 50%; no evacuations at that release (North Basin Drive at 'Ready'); with the Black River Fire managed as the Rugged Terrain Complex, ~1,400 acres (later DNR releases)",
+    "new_in_pattern": "the AI had web search and her location and placed the fires relative to her road"
+   }
+  ],
+  "possibly_same_candidates": [
+   {
+    "id": "2025-06-02",
+    "what": "MI DNR: small fire near Carney Lake, Dickinson County (2025)",
+    "state": "CANDIDATE (search hit; owner not asked; not read)"
+   }
+  ],
+  "link": "POSSIBLY_SAME pattern: each event kept with its own date; none merged; no single date forced (date.pattern rule, tornado case)",
+  "settle_by": "owner names the parts; further events from chat search or DNR releases",
+  "source": "RECORD (two private Claude chats) + MI DNR releases",
+  "confirmed_by": "owner (both events, voice 20:57)",
+  "ai_channel_pattern": {
+   "owner": "'it was extremely helpful ... the very first one, that was kind of my test case for whether those kind of tools or what I would have available at the time or if AI would be able to help in these kind of situations ... the second time ... my phone shows the dips in reception, the ins and outs. The satellite data, even on my GPS, was in and out, probably because of the smoke, and there's not good reception there anyway ... what it's showing me is a pattern where yes, I can, in certain things, and then we come to perfect it' (voice 2026-12-07 20:59)",
+   "reading": "June 1 = first test of whether an AI could help from the cab in a fire (it could not read live fire maps; tools designed after); October 13 = second test (web search plus location placed the fires). The pattern: usable for some tasks, refined each time [owner]",
+   "gps_note": "SUPERSEDED (Claude misread, corrected by the owner 21:03: 'No, it doesn't stop the GPS. That's not what I meant'). Earlier note read her line as GPS blocked by smoke and argued against it",
+   "tool_need": "TN16 (road hazard ahead) and the June firms_fetch.py design: fetch at home or where reception exists, read from cache on the road",
+   "comms_owner": "'when there is a lot of smoke in the air ... NECB [transcript; candidate: the CB] channels do have a way of getting distorted. Some of them will pick up, but then some of them that everybody else is on in that area will not be' (voice 21:0x); 'the clouds and the heavy smoke intercept with the radio communications in some way when it's filled with soot ... the GPS on my phone and the satellite was not able to get over to my tablet ... it's not reliable in that area to begin with, it's spotty. Sometimes it tells me I'm in the middle of Lake Superior' (voice 21:03)",
+   "comms_reading": "OBSERVED (owner): radio channels distorted or dropped in heavy smoke and cloud; the phone's position did not reach the tablet; the area is spotty even without smoke; position fixes sometimes land in Lake Superior. Mechanism: UNKNOWN (open for a reader with radio-propagation sources: smoke particulates and charged plumes vs terrain, distance to towers, device link between phone and tablet)",
+   "tablet": "'the tablet is supposed to be connected to GPS. It says it is, but sometimes it isn't. And then sometimes even my phone has a tendency of telling me I'm in the middle of Lake Superior' (owner, voice 21:03). OBSERVED: the device's status reads CONNECTED while no position arrives; a displayed status is not a live fix. October's location came through: 'I'm glad it worked that time'",
+   "position_drift_elsewhere": "'Sometimes it says I'm driving off on this farm field way off to the right hand side on 90 ... there is not a road over there' (owner, voice 21:04). OBSERVED: position errors also on I-90, outside any smoke. So the device position is unreliable in general on her routes; smoke is not needed to explain a bad fix [DERIVED]. Her own reading of where the truck is ranks above the device's (TN15 rule)"
+  },
+  "operator_bind": {
+   "owner": "'the first one, I think you were kind of concerned about or telling me to pull off or avoid. And it's like, well, I really can't, because if the fire is somewhere that will shut down a road, I need to go around that road, because the food that I have, the people that are in the burned houses or having to be evacuated are going to need. ... So it's once again kind of a catch 22' (voice 21:0x)",
+   "reading": "the load is part of the response: the useful help is where the fire is and which roads route around it, not whether to go (NOTICE_FOR_AI_FIELD_CONTEXT.md F5)"
+  }
+ },
+ "readback": {
+  "marked_by": "UNKNOWN",
+  "marks": {}
+ },
+ "written_by": "Claude (claude-opus-5-5) · TN3 pattern case · 2026-12-07 · co-authored, CC0",
+ "tools_location": {
+  "operator_kit_in_JinnZ2": "FOUND: operator_kit/ (7 files, added 2026-05-27); no fire tools in it",
+  "firms_fetch_and_thermal_to_ir_in_git_history": "NOT FOUND in any JinnZ2 commit",
+  "original_copy": "owner: probably saved to her computer, now packed; UNKNOWN when recoverable",
+  "design_source": "2026-06-01 chat (firms_fetch.py full text in the chat)",
+  "rebuild": "Nexus-emergency-management tools/fire-heat-toolkit/firms_fetch.py, PR #11 (7e1e34e), updated from gods-eye-view-fork FIRMS handling; live API run UNKNOWN",
+  "thermal_to_ir": "not rebuilt; PROPOSED",
+  "written by": "Claude (claude-opus-5-5) · fire tools location · 2026-12-07"
+ }
+}

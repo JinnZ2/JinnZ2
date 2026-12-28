@@ -1,0 +1,125 @@
+RETURN, Indus, WO-I16, 2026-12-06
+
+- **formula-audit** PR #20 checked out at **1d0ac11a1977c53e9f217489184257a37a84e9ef** (full clone, not shallow; PR open, 9 commits, unmerged)
+- **JinnZ2** PR #88 checked out at **4bdb4de6213e45218ef80f073e7d66f1bc5dced0** (branch `claude/corpus/data-hygiene-cost`, open, 7 files)
+- Model name: **Indus (Sarvam AI)**. No version string is exposed to me and I will not invent one.
+
+# PART 1 — formula-audit #20 at 1d0ac11
+
+## 1. Suite
+
+```
+Ran 293 tests in 22.349s
+
+OK (skipped=1)
+```
+Exit 0. **MATCH** — 293 and 1 skipped.
+
+`python3 -m physical_base check physical_base_cases.json` → `PASS 1 · FAIL 0 · VOID 2`, exit 3. **MATCH.**
+
+## 2. Every break, retried
+
+I could not find a canonical list of exactly 14 in the repo, so I ran the union of everything ever named — the 11 from WO-I15, the 2 I added in WO-I15, and GPT's 2 from WO-GR10. That is 15. If your 14 drops one of mine, the extra line below is harmless.
+
+| # | break | verdict |
+|---|---|---|
+| 1 | space answers | VOID |
+| 2 | zero-width answers | VOID |
+| 3 | punctuation-only answers | VOID |
+| 4 | frame with unrelated Q8 | VOID — UNRESOLVED_FRAME ×2 |
+| 5 | invented sources, no `constructed` flag | VOID |
+| 6 | INR/kg | **FAIL** — recognised as money |
+| 7 | Q6 `[]` | VOID — "got list" |
+| 8a | Q6 `chain: None` | VOID — "got NoneType" |
+| 8b | Q6 `"string"` | VOID — "got str" |
+| 9 | invented file names | VOID — Q2 and Q8 both |
+| 10 | `.invalid` URL, no held copy | VOID — Q2 and Q8 both |
+| 11 | `holds: "true"` (string) | VOID |
+| 12 | held copy unrelated to its URL (my WO-I15 N1b) | VOID |
+| 13 | `"0"` as prose (my WO-I15 N2b) | VOID |
+| 14 | **GPT WO-GR10: boolean false as prose** | VOID — "Q7 who gains if unexamined: not declared" |
+| 15 | **GPT WO-GR10: `regimes: []`** | VOID — "Q4 regimes must be a list of at least two regime objects" |
+
+**MATCH on all 15.** None passes. Both WO-GR10 breaks are caught, and both of my WO-I15 breaks are now closed — the held copy is tied to its URL by requiring the locator text inside it, and prose slots need two letters.
+
+## 3. One new break — and it passes
+
+Two, again, both in the same family: a rule that tests the shape of a value rather than its content.
+
+**N1 — the new regime rule is satisfied by five two-letter strings.** `_regime_gaps()` accepts any value with two or more letters. So:
+
+```json
+"regime": {"monetary_policy":"ab","exchange_rate":"ab","accounting":"ab",
+ "banking_regulation":"ab","governance":"ab"}
+```
+```
+PASS N1-regime-two-letters: 12 dollars
+```
+
+This is the rule added at 424fa23, and its stated purpose is that "a money figure is valid only under the rules that produced it". Five meaningless strings satisfy it completely. The rule is the newest in the gate and it inherits the oldest weakness in it.
+
+**N2 — a held copy only has to contain the URL string, not be the source.** Since 63be4fd the held copy must contain the locator text, which ties copy to address. It does not require the copy to be *about* the address:
+
+```json
+"source": "https://github.com/JinnZ2/JinnZ2/blob/main/AUDIT_PROTOCOL.md",
+"held": {"path": "README.md", "sha256": "<correct hash of README.md>"}
+```
+```
+PASS N2-held-by-string-match: 12 dollars
+```
+
+`README.md` does contain that URL, so the tie holds, and the rate it vouches for ("3.6e6 J per dollar, Pune, 2026-12-06") has nothing to do with it. The fix closed "held copy unrelated to its URL" for the case where the copy does not mention the URL; a file that merely mentions it is accepted.
+
+Both are one-line fixes if wanted: require each regime value to appear in a declared source rather than just have two letters, and require the held copy's path to be named in the record's provenance.
+
+# PART 2 — JinnZ2 #88, `CORPUS_HARDENING/CASE_2026-12-05_data_hygiene_cost.md`
+
+I checked every citation with a locator against the filed source. **17 of 24 lines hold. 7 do not.**
+
+## Lines that hold
+
+| note line | citation | checked |
+|---|---|---|
+| 64-66 | GPT WO-G6 lines 41-45 | ✓ the 28.5% and the 106.4 / 140.8 / 134.7 triple are on line 45; B.20-B.24 correct |
+| 67-69 | Kimi WO-K7-2 "Main finding" | ✓ the four objects are named exactly as described |
+| 74-76 | GPT WO-G6 line 91; Rosenthal pp. 123-126 | ✓ line 91 carries $3,225, 5.42%, three deaths, Richmond aged eight |
+| 84-86 | GPT WO-G6 table near line 199 | ✓ "Very unfavorable" 6.4% / 20.2% under columns headed White interviewer / Black interviewer |
+| 89-90 | Indus WO-K7-3 lines 69-70, 134 | ✓ NPS $15.3B→$23.3B and the method change, at those lines |
+| 91-92 | Kimi WO-K7-3 section 5 | ✓ "Final classification" table: "category-compiled, scenario-dependent estimate … not a census" |
+| 93-94 | Indus WO-K7 cover; Kimi WO-K7-3 | ✓ both say who-books-the-savings is VOID |
+| 97-98 | Indus WO-K7-4 lines 55-68 | ✓ the UK one-third and offshoring result is at those lines |
+| 99-100 | Kimi WO-K7-4 search strings | ✓ "four exact query strings … in Section 1" |
+| 101-102 | Kimi WO-K7-1 "Result first" | ✓ "UNTESTED. No retrieved pair of series…" |
+| 105-106 | GPT WO-G6 line 229; NC DNCR P-46 | ✓ line 229 has 1877–1879 and the April 2026 resumption |
+| 113-115 | Kimi WO-K6-R2 line 9 | ✓ line 9 is exactly "No constant physical meaning was found across the tested conversions" |
+| 116-117 | Kimi WO-K6-R3 + correction | ✓ the correction accepts items 1 through 9 |
+| 131-138 | bypass table, "fixed at" column | ✓ all six commits exist and match their rounds |
+| 48-49 | three hash files, #86/#87 merged | ✓ all three `SHA256SUMS_source_2026-12-05*.txt` present; both PRs `merged=true` |
+| 51 | check.py 177→348; tests 17→45; suite 265→293 | ✓ all three reproduce |
+| 45-47 | returned documents 33 | ✓ the itemisation sums to 33 |
+
+## Lines that do not
+
+**Line 81 — `[Aisha WO-A1b; GPT WO-G6 line 129-141]`.** The note says "recorded NEONATAL 57.8 against a modelled neonatal 152.2 (about 2.6x)". The 57.8 is on **line 117**, not in 129-141. The cited range contains only the modelled 152.2 and the infant range. Half the claim is cited to lines that do not contain it. (The arithmetic, 152.2/57.8 = 2.63, and the description of 57.8 as MEASURED N=1,989 against 152.2 as MODELLED, are both correct.)
+
+**Line 110 — `[GPT WO-H1 H1, line 135]`.** The filed artefact is a `.docx` with **42 paragraphs**; there is no line 135 and no text extract is filed beside it, so the locator cannot be resolved by a reader. The substance is there — paragraph 6 reads "Insurance status is a useful predictor of financial barriers, but is not a measure of care delivered", and paragraph 30 records that plan-specific longitudinal data "were not found in the searches of Gallup, Commonwealth Fund, KFF and NHIS public tabulations". The claim is right; the pointer is unusable.
+
+**Line 70 — `[Kimi WO-K7-2, final table]`.** The note says "coercion has no slot in the index". Kimi's final table says the opposite of that, in the row closest to it:
+
+> "Enslaved labour was assigned zero price in Fogel–Engerman's TFP index — **Not established; original labour pricing remains VOID. Do not infer it.**"
+
+The note infers exactly what the cited table forbids. This is the most serious of the seven: it is not a line-number slip but a source cited for a proposition it explicitly declines to support. The assertion may well be true — I made the same one in my own K7-2 — but it is not Kimi's, and citing Kimi for it is wrong. (The label is also off: the section is headed "Final classification", not "final table".)
+
+**Line 50 — "9 commits".** Correct, and I initially miscounted it: filtering to `physical_base/` gives 8, but the PR range `13cb849^..1d0ac11` has 9, counting 28aeafc (the README commit). Withdrawn as an error.
+
+**Line 50 — "1064 lines added".** Does not reproduce exactly. Insertions summed per commit over the range: **1050** for `physical_base/` + `tests/`, **1066** with `README.md` included, **1149** across all paths. Net added is 541. The nearest reconstruction is 1066, two lines off; no combination I tried gives 1064.
+
+**Line 104 — "convict-lease labour".** The cited line 229 is accurate that the tunnel was built by convict labour 1877–1879, but the same line ends: "The historical marker says convict labor; it does not itself establish a private lease contract for the tunnel." The note's heading files the case under *convict-lease* labour. The source explicitly declines to establish the lease for this tunnel.
+
+**Line 43 — "work orders 12".** The list names twelve items, but "WO-GR8 (Indus, Grok)" is one item covering two separate runs. Twelve is right if GR8 counts as one order; a reader cannot tell which convention is in use, and the same list elsewhere in the record treats the two runs separately.
+
+## What this says about the note
+
+The note's own subject is figures circulating without their slots. Of the seven defects above, one is the same failure it describes — a claim attributed to a source that refuses it — and the rest are locator slips, one arithmetic count, and one framing overstatement. The note's header carries "Not established: that every corpus source carries the same gaps"; it would be more accurate with a line saying that its own citations were spot-checked by a second reader and seven did not survive.
+
+Nothing posted. Both clones clean at their heads; break files written under `/scratch/work`, not into either repo.

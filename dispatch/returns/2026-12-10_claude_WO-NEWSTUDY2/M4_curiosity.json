@@ -1,0 +1,36 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Borah, Ramchandar, Nair, Mihalcea: What Makes a Question Curious? (arXiv:2610.33950)",
+  "pub_type": "EMPIRICAL",
+  "citation": "UNDECLARED",
+  "materials": "UNDECLARED",
+  "decision_context": "UNDECLARED",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://arxiv.org/pdf/2610.33950",
+      "depth": "SNIPPET",
+      "detail": "PDF first page via search snippet; abstract page not fetched (rate limit)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "In this study, we refer to such epistemic question-asking as model curiosity",
+      "evidence_location": "abstract",
+      "support": "UNDETERMINED",
+      "label": "OBSERVED",
+      "source": "https://arxiv.org/pdf/2610.33950",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "SNIPPET"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

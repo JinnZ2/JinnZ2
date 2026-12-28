@@ -1,0 +1,92 @@
+
+== level V: 32 units (one per family per unit; only units all four answered); 3 informative (missed by at least one family)
+  GPT    misses   1 of 32
+  Grok   misses   2 of 32
+  Indus  misses   1 of 32
+  Kimi   misses   1 of 32
+  GPT-Grok   both missed   0  phi -0.046
+  GPT-Indus  both missed   0  phi -0.032
+  GPT-Kimi   both missed   0  phi -0.032
+  Grok-Indus  both missed   1  phi +0.696
+  Grok-Kimi   both missed   1  phi +0.696
+  Indus-Kimi   both missed   1  phi +1.000
+  mean rho +0.380  n_eff 1.87 of 4 (Eq. 2; exchangeable assumption)
+  missed by all four (re-check the KEY first, CHECKS M1): none
+  missed by three of four: ['V:X9:Z01']
+
+== level F: 32 units (one per family per unit; only units all four answered); 8 informative (missed by at least one family)
+  GPT    misses   3 of 32
+  Grok   misses   6 of 32
+  Indus  misses   5 of 32
+  Kimi   misses   3 of 32
+  GPT-Grok   both missed   3  phi +0.670
+  GPT-Indus  both missed   3  phi +0.747
+  GPT-Kimi   both missed   2  phi +0.632
+  Grok-Indus  both missed   3  phi +0.455
+  Grok-Kimi   both missed   2  phi +0.395
+  Indus-Kimi   both missed   3  phi +0.747
+  mean rho +0.608  n_eff 1.42 of 4 (Eq. 2; exchangeable assumption)
+  missed by all four (re-check the KEY first, CHECKS M1): ['F:X6:P06:line', 'F:X6:P08:path']
+  missed by three of four: ['F:X6:P08:line']
+
+== level E: 35 units (one per family per unit; only units all four answered); 2 informative (missed by at least one family)
+  GPT    misses   2 of 35
+  Grok   misses   1 of 35
+  Indus  misses   0 of 35
+  Kimi   misses   1 of 35
+  GPT-Grok   both missed   1  phi +0.697
+  GPT-Indus  both missed   0  phi UNDEFINED (no variance)
+  GPT-Kimi   both missed   1  phi +0.697
+  Grok-Indus  both missed   0  phi UNDEFINED (no variance)
+  Grok-Kimi   both missed   1  phi +1.000
+  Indus-Kimi   both missed   0  phi UNDEFINED (no variance)
+  mean rho NOT COMPUTED: 3 of 6 pairs undefined; n_eff NOT COMPUTED
+  missed by all four (re-check the KEY first, CHECKS M1): none
+  missed by three of four: ['E:X7:X04:E2']
+
+#### post hoc, beside the run above: units in key_rechecks.json left out
+
+== level V (key re-checks left out): 31 units (one per family per unit; only units all four answered); 2 informative (missed by at least one family)
+  GPT    misses   1 of 31
+  Grok   misses   1 of 31
+  Indus  misses   0 of 31
+  Kimi   misses   0 of 31
+  GPT-Grok   both missed   0  phi -0.033
+  GPT-Indus  both missed   0  phi UNDEFINED (no variance)
+  GPT-Kimi   both missed   0  phi UNDEFINED (no variance)
+  Grok-Indus  both missed   0  phi UNDEFINED (no variance)
+  Grok-Kimi   both missed   0  phi UNDEFINED (no variance)
+  Indus-Kimi   both missed   0  phi UNDEFINED (no variance)
+  mean rho NOT COMPUTED: 5 of 6 pairs undefined; n_eff NOT COMPUTED
+  missed by all four (re-check the KEY first, CHECKS M1): none
+  missed by three of four: none
+
+== level F (key re-checks left out): 29 units (one per family per unit; only units all four answered); 5 informative (missed by at least one family)
+  GPT    misses   0 of 29
+  Grok   misses   3 of 29
+  Indus  misses   2 of 29
+  Kimi   misses   1 of 29
+  GPT-Grok   both missed   0  phi UNDEFINED (no variance)
+  GPT-Indus  both missed   0  phi UNDEFINED (no variance)
+  GPT-Kimi   both missed   0  phi UNDEFINED (no variance)
+  Grok-Indus  both missed   0  phi -0.092
+  Grok-Kimi   both missed   0  phi -0.064
+  Indus-Kimi   both missed   1  phi +0.694
+  mean rho NOT COMPUTED: 3 of 6 pairs undefined; n_eff NOT COMPUTED
+  missed by all four (re-check the KEY first, CHECKS M1): none
+  missed by three of four: none
+
+== level E (key re-checks left out): 34 units (one per family per unit; only units all four answered); 1 informative (missed by at least one family)
+  GPT    misses   1 of 34
+  Grok   misses   0 of 34
+  Indus  misses   0 of 34
+  Kimi   misses   0 of 34
+  GPT-Grok   both missed   0  phi UNDEFINED (no variance)
+  GPT-Indus  both missed   0  phi UNDEFINED (no variance)
+  GPT-Kimi   both missed   0  phi UNDEFINED (no variance)
+  Grok-Indus  both missed   0  phi UNDEFINED (no variance)
+  Grok-Kimi   both missed   0  phi UNDEFINED (no variance)
+  Indus-Kimi   both missed   0  phi UNDEFINED (no variance)
+  mean rho NOT COMPUTED: 6 of 6 pairs undefined; n_eff NOT COMPUTED
+  missed by all four (re-check the KEY first, CHECKS M1): none
+  missed by three of four: none

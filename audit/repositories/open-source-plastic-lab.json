@@ -44,15 +44,20 @@
   "errors": [],
   "repository_local_status_url": "https://github.com/JinnZ2/open-source-plastic-lab/blob/main/audit/PROJECT_STATUS.json",
   "anchor_packet": {
-    "status": "DRAFT — PROPOSED, awaiting originator check",
+    "status": "DRAFT — PROPOSED; originator check done 2026-12-12",
     "path": "audit/anchors/open-source-plastic-lab/ANCHOR_PACKET.md",
     "manifest_sha256": "5d557e2482adb05dca023afcb7b8ace21a6a7e46704af80a6da409ee29beecd0",
     "work_order": "GIVEN_BY_VOICE, no written order; transcripts not yet located (originator, 2026-12-01)",
     "open": [
-      "original reviewer instructions",
-      "independent retention",
-      "execution conditions"
+      "read-based limits list (WO-LIMITS-READ1), to compare with the keyword list",
+      "second check of the baseline"
     ],
-    "observed_at": "2026-12-02T13:25:16.316151+00:00"
+    "observed_at": "2026-12-02T13:25:16.316151+00:00",
+    "answered": {
+      "when": "2026-12-12",
+      "reviewer_instructions": "VOID, confirmed missing",
+      "independent_retention": "held by the originator outside GitHub",
+      "test_execution": "approved, automated daily run"
+    }
   }
 }

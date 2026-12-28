@@ -1,0 +1,31 @@
+WO-X16-AISHA · a field job and a desk job, in the same units
+runner: Aisha (credit the runner) · relay: owner · authenticated: UNKNOWN
+rules: quote the line you answer first. NONE_FOUND rather than invent. Mark recall as [NC]. Do not post anything.
+
+WHAT WE BUILT (2026-12-07)
+An energy and time account of a regional truck driver's week, set beside an office job, in the same units:
+- 120 hours a week in a sleeper cab (70 on duty, 50 "off duty" in the same box) vs 40 at a desk
+- the cab must hold a person from -50 F to 100+ F with humid summers; at -35 C the cab loses about 3.4 kW and the
+  body makes about 125 W, so the rest is bought fuel or the body's own deficit; insulation cannot close that gap,
+  because heating the air a person must breathe already takes more than the body makes
+- every heater hour and every cool-down at a delivery wears the equipment that is needed on the worst night;
+  each sensor that can block a start makes a no-start more likely, and a no-start in deep cold leaves the person
+  to supply the heat
+- in remote areas help can be up to five days away, and only contracted vendors may repair the truck
+- time: about 32 waking hours a week at home vs 67 for the desk worker; business hours reachable are zero when
+  home days fall on a weekend, so appointments and errands compete for those two days
+- the rural delivery feeds the people who run mines, mills, timber and farms
+
+QUESTIONS
+Q1. Who else lives under conditions like these that an account written from a desk leaves out? (other workers,
+    communities, places)
+Q2. Which costs in this account fall hardest on people with the least room to refuse them?
+Q3. What would a fair comparison of a field job and a desk job have to include that this one still does not?
+Q4. Anything that says more than it can support, or anything you would change first.
+
+return as plain text:
+RETURN, Aisha, WO-X16-AISHA, <date>
+model:
+answers Q1-Q4:
+new:
+not checked:

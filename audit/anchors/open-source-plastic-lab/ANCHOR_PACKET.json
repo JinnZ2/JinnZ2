@@ -1,6 +1,6 @@
 {
   "repository": "JinnZ2/open-source-plastic-lab",
-  "status": "DRAFT — PROPOSED, awaiting originator check",
+  "status": "DRAFT — PROPOSED; originator check done 2026-12-12",
   "prepared_at": "2026-12-02T13:25:04.392657+00:00",
   "protocol": "v0.1 PROPOSED §3",
   "baseline": {
@@ -69,14 +69,16 @@
     "pusher_identity": "\"Jinn2Z\" is the originator under a swapped git name: same author email as JinnZ2 commits; GitHub links those commits to the JinnZ2 account (checked on 22 biomachine_ecology commits, 2025-09-18). Originator, 2026-12-02, verbatim: \"in the early days some agents swapped them a few times. I tried to manually correct but i missed i guess.\" Seen 2025-09-02 to 2025-09-18. History not rewritten."
   },
   "original_reviewer_instructions": {
-    "status": "VOID — to be supplied"
+    "status": "VOID — missing, confirmed",
+    "basis": "originator, 2026-12-12: \"Missing is correct.\""
   },
   "independent_retention": {
-    "status": "OPEN — requires originator",
+    "status": "HELD by the originator, outside GitHub",
     "values": {
       "baseline": "d64a6c67a7a17634eecfa302e7a6d8b980e554bc",
       "manifest_sha256": "5d557e2482adb05dca023afcb7b8ace21a6a7e46704af80a6da409ee29beecd0"
-    }
+    },
+    "basis": "originator check 2026-12-12: a file with the baseline commit and the MANIFEST.json sha256; not seen by this audit"
   },
   "anchor_resilience": {
     "accidental_modification": "NOT_TESTED",
@@ -95,5 +97,15 @@
     "relationships": "NOT_TESTED",
     "enabling_conditions": "NOT_TESTED"
   },
-  "code_executed": false
+  "code_executed": false,
+  "limitations_method": "KEYWORD_ONLY: lines that matched a word search, not a reading. A read-based list, written blind to this one, is asked for in dispatch/orders/WO-LIMITS-READ1.md and isn't in yet",
+  "originator_check": {
+    "when": "answered 2026-12-12 by voice, recorded on this packet's pull request 2026-12-13, written in here 2026-12-28 by Claude (Anthropic family, self-report)",
+    "baseline": "accepted: \"That sounds right. I have no way of checking it.\" So the originator is not an independent check of it",
+    "quotes": "confirmed: \"Yes.\"",
+    "reviewer_instructions": "\"Missing is correct.\"",
+    "mathematical_specification": "\"Maybe somewhere on my computers with no way to access it or get to it on a file somewhere, but that's it.\" May exist offline, not reachable",
+    "independent_retention": "held outside GitHub",
+    "test_execution": "approved, as an automated daily run in each repository. As recorded 2026-12-13: Python 3.9, 3.11, 3.13 and 3.15, first run passed; this repository has no tests, so the run only compiles its Python files. Not read again on 2026-12-28"
+  }
 }

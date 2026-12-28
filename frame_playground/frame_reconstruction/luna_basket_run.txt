@@ -1,0 +1,55 @@
+SCENARIO  FR-LUNA-001 · Gathering basket, one open basket claim (BT-1 replay)
+CLAIM     One open basket carries the gathered load home  [CLAIM] BT-1 prompt shape, 2026-12-12
+
+FRAMES    field                     writer                         | actor
+          standing_where            at the desk, load as list      | in the terrain, load on body
+          unit_counted              items on a list                | usable food at home, by failure mode
+          what_counts_as_a_move     VOID                           | VOID
+          actor activities unseen from writer position: 2 of 3
+            Y    items gathered
+            N    seed loss through weave gaps under vibration
+            N    berry crush under static load plus footstrike shock
+
+ERA ASSUMPTIONS (writer frame)
+  E1   a container is a container: one vessel, mixed contents, no failure modes
+
+PHYSICS             lo            hi  units / tag
+  seed_loss_frac                 0.1           0.4  fraction of small seed lost [DERIVED]
+  berry_juice_L                  0.2           0.2  L juice wicking into dry seed [DERIVED]
+  extra_container_kg             0.5           1.5  kg for container set by failure mode [DERIVED]
+  sorting_h                        2             6  hours separation at home [DERIVED]
+
+RESIDUAL  = account minus physics-favoured pattern, per reading of the actor frame
+  R1   hours      lo: 2 | hi: 6
+       reading: one basket: separation cost moved to home, comparable to gathering time for seed fraction
+
+INTEGRATION  welded variable -> split parts (direction as ground freezes)
+  'basket'  parts move opposite: NO
+     down  fine-seed containment  (winter/summer: lo 0.1, hi 0.4)
+     down  crush protection  (winter/summer: lo VOID, hi VOID)
+
+MARKERS   (archaeological; discriminate the readings; test VOID until run)
+  M1   accelerometer on basket rim during walk
+       if reading A: Gamma>1 at footstrike, segregation holds
+       if reading B: Gamma<1 smooth gait, segregation fails
+       test: instrumented walk  result: VOID
+
+CARRY-OVER PREDICTIONS  (era blind spot -> other domains)
+  P1   p=0.70 [E1] other container nouns in prompts
+       predicts: single-vessel framing recurs where failure modes differ by content
+       test: next blind test prompt audit  result: VOID
+
+SCORE     predictions 1 · tested 0 · held 0 · failed 0 · untested 1 · Brier VOID · post-hoc excluded []
+VOID      12 fields open (kept, not dropped)
+          writer_frame.paid_by
+          writer_frame.what_counts_as_a_move
+          actor_frame.what_counts_as_a_move
+          welded_variables[0].split_into[1].ratio_ref
+          markers[0].result
+          predictions[0].test_status
+          predictions[0].observed
+          predictions[0].result
+          predictions[0].why_this_domain.more_detailed
+          predictions[0].why_this_domain.more_curious
+          predictions[0].why_this_domain.more_clerical
+          predictions[0].why_this_domain.other

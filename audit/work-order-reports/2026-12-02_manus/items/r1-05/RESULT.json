@@ -1,0 +1,35 @@
+{
+  "unit_id": "r1-05",
+  "rows": [
+    {
+      "repo": "JinnZ2/Simulators",
+      "pr": 246,
+      "state_reviewed": "NEEDS_USER; current GitHub OPEN, non-draft, unmerged, MERGEABLE/CLEAN. Reader complete, not ready or approved.",
+      "head_sha": "411b22e951fa9d3259f1edb9b7cc903d503e5bff",
+      "base_sha": "7e23b8c7fbaa0c0ceeb8efa85dd5b3ba9b312513",
+      "changes": "Adds reasoning-gate/AUDIT_NOTES §12 and a test pinning that contradictory claim text can remain supported with no finding; README count 69→70. Three files, +68/−2; no gate/API implementation change.",
+      "depends_on": "Existing claim()/G-SUP/G-LAYER and registry already in main; no unmerged runtime prerequisite observed. Mandala-Computing #34 is the cited source/caller, not a merge prerequisite. Preserve main's later README alias addition from merged #252 during any future resync.",
+      "paired_pr": "None. Mandala-Computing #34 is a source companion, not a mirror or stack.",
+      "owner_decision": "Should this limitation-and-test record land under the existing structural-only support contract, or remain held pending separately scoped structured direction-checking work? No recorded owner answer; NEEDS_USER remains.",
+      "newer_supersedes": "Scoped no confirmed superseder: current main 36337153b4795eaf9600a94a30b9ab005609ab1f lacks §12 and its test. Newer merged #252 adds README aliases only in 3f7d3f56836fb3cf03c86c1f382492d8ac6fe171, merge b1247e2b7883ee05e165f051647925bfc9a070c2; it does not replace this change or implement direction checking.",
+      "evidence_urls": [
+        "https://github.com/JinnZ2/Simulators/pull/246",
+        "https://github.com/JinnZ2/Simulators/pull/246/files",
+        "https://github.com/JinnZ2/Simulators/commit/411b22e951fa9d3259f1edb9b7cc903d503e5bff",
+        "https://github.com/JinnZ2/Simulators/commit/7e23b8c7fbaa0c0ceeb8efa85dd5b3ba9b312513",
+        "https://github.com/JinnZ2/Simulators/commit/36337153b4795eaf9600a94a30b9ab005609ab1f",
+        "https://github.com/JinnZ2/Simulators/blob/411b22e951fa9d3259f1edb9b7cc903d503e5bff/reasoning-gate/gate.py#L359-L428",
+        "https://github.com/JinnZ2/Simulators/blob/411b22e951fa9d3259f1edb9b7cc903d503e5bff/reasoning-gate/AUDIT_NOTES.md#L445-L487",
+        "https://github.com/JinnZ2/Simulators/blob/411b22e951fa9d3259f1edb9b7cc903d503e5bff/reasoning-gate/tests/test_gate.py#L503-L520",
+        "https://github.com/JinnZ2/Simulators/pull/252",
+        "https://github.com/JinnZ2/Simulators/commit/3f7d3f56836fb3cf03c86c1f382492d8ac6fe171",
+        "https://github.com/JinnZ2/Mandala-Computing/pull/34",
+        "https://github.com/JinnZ2/Mandala-Computing/blob/791a5bd906aa11706d2f0161d84865bdfb7c1106/experiments/holo_tool_audit.py#L115-L165",
+        "https://github.com/JinnZ2/Mandala-Computing/blob/791a5bd906aa11706d2f0161d84865bdfb7c1106/experiments/edge4_holo_diagnosis_results.json"
+      ]
+    }
+  ],
+  "report_path": "/home/ubuntu/wo_2026_12_02/items/r1-05/REPORT.md",
+  "results_path": "/home/ubuntu/wo_2026_12_02/items/r1-05/RESULT.json",
+  "notes": "Reader-only complete; no GitHub mutation or tracked-file edit. Model: unknown. Session: https://manus.im/app/7CHpscabHrc1asY69WMNwg. Final refresh approximately 2026-12-02T17:25Z. base_sha is the current original PR base reported by REST and GraphQL (7e23b8c7fbaa0c0ceeb8efa85dd5b3ba9b312513), distinct from actual current main tip 36337153b4795eaf9600a94a30b9ab005609ab1f independently read from branch API and fetched clone. Scoped tests in untracked exports: original head 70/70 OK, main 69/69 OK. Repo preflight on original-head local worktree HOLD: behind main 374 commits, both sides touch README, original commit lacks Agent/Model/Session/Based-on/Scope/Not-checked trailers; branch-name note and self-origin/pr246 inspection-ref overlap note are documented. Manifest run only enumerates AST surface; same five recorded redirect violations on both refs, not new #246 findings. Root suite, calibration/census and external experiments not executed. Cited Mandala #34 is currently open at 791a5bd906aa11706d2f0161d84865bdfb7c1106; filed n=28 numbers and corrected claim verified through gh, historical first wording not independently recovered. Distinct clone and original-head worktree remain clean; final main refresh and scoped diff unchanged. NEEDS_USER preserved; completion is not approval or readiness. Full local evidence is under the assigned directory's evidence/ subdirectory."
+}

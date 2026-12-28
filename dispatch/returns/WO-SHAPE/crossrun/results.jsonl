@@ -1,0 +1,42 @@
+{"runner": "Claude", "case": "C1_patterson_1d", "claim": "different", "verdict": "PASS", "why": "measured DIFFERENT: per-point distance profiles differ (multiset matched)"}
+{"runner": "Claude", "case": "C2_indus_pair_1d", "claim": "different", "verdict": "PASS", "why": "measured DIFFERENT: per-point distance profiles differ (multiset matched)"}
+{"runner": "Claude", "case": "C3_square_vs_pyramid", "claim": "different", "verdict": "PASS", "why": "measured DIFFERENT: dim differs: 2 vs 3"}
+{"runner": "Claude", "case": "C4_rook_vs_shrikhande_6d", "claim": "different", "verdict": "PASS", "why": "measured DIFFERENT: invariants match but no distance-preserving bijection exists"}
+{"runner": "Claude", "case": "C5_rook_vs_rook_moved", "claim": "same", "verdict": "PASS", "why": "measured SAME: distance-preserving bijection found"}
+{"runner": "Claude", "case": "C6_cube_moved_int", "claim": "same", "verdict": "PASS", "why": "measured SAME: distance-preserving bijection found"}
+{"runner": "GPT", "case": "C1_patterson_1d", "claim": "different", "verdict": "PASS", "why": "mode=exact a vertex has no compatible distance profile"}
+{"runner": "GPT", "case": "C2_indus_pair_1d", "claim": "different", "verdict": "PASS", "why": "mode=exact a vertex has no compatible distance profile"}
+{"runner": "GPT", "case": "C3_square_vs_pyramid", "claim": "different", "verdict": "NOT_EVALUABLE", "why": "mode=approx coordinate must be integer, decimal, or rational string; not binary float/bool"}
+{"runner": "GPT", "case": "C4_rook_vs_shrikhande_6d", "claim": "different", "verdict": "NOT_EVALUABLE", "why": "mode=approx coordinate must be integer, decimal, or rational string; not binary float/bool"}
+{"runner": "GPT", "case": "C5_rook_vs_rook_moved", "claim": "same", "verdict": "NOT_EVALUABLE", "why": "mode=approx coordinate must be integer, decimal, or rational string; not binary float/bool"}
+{"runner": "GPT", "case": "C6_cube_moved_int", "claim": "same", "verdict": "PASS", "why": "mode=exact all edges checked under witness"}
+{"runner": "Indus", "case": "C1_patterson_1d", "claim": "different", "verdict": "PASS", "why": "per-point distance profiles differ: some point has a different multiset of distances to the rest of its set"}
+{"runner": "Indus", "case": "C2_indus_pair_1d", "claim": "different", "verdict": "PASS", "why": "per-point distance profiles differ: some point has a different multiset of distances to the rest of its set"}
+{"runner": "Indus", "case": "C3_square_vs_pyramid", "claim": "different", "verdict": "PASS", "why": "per-point distance profiles differ: some point has a different multiset of distances to the rest of its set"}
+{"runner": "Indus", "case": "C4_rook_vs_shrikhande_6d", "claim": "different", "verdict": "PASS", "why": "no isometry carries A onto B: every bijection consistent with the pairwise distances breaks on at least one Gram entry"}
+{"runner": "Indus", "case": "C5_rook_vs_rook_moved", "claim": "same", "verdict": "PASS", "why": "an isometry of R^6 carries A onto B; bijection found by exact Gram search"}
+{"runner": "Indus", "case": "C6_cube_moved_int", "claim": "same", "verdict": "PASS", "why": "an isometry of R^3 carries A onto B; bijection found by exact Gram search"}
+{"runner": "Kimi", "case": "C1_patterson_1d", "claim": "different", "verdict": "PASS", "why": "{'verdict': 'PASS', 'reason': 'per-point distance signatures differ: no isometry can map the distance profile of one set onto the other', 'congruent': False}"}
+{"runner": "Kimi", "case": "C2_indus_pair_1d", "claim": "different", "verdict": "PASS", "why": "{'verdict': 'PASS', 'reason': 'per-point distance signatures differ: no isometry can map the distance profile of one set onto the other', 'congruent': False}"}
+{"runner": "Kimi", "case": "C3_square_vs_pyramid", "claim": "different", "verdict": "PASS", "why": "{'verdict': 'PASS', 'reason': 'per-point distance signatures differ: no isometry can map the distance profile of one set onto the other', 'congruent': False}"}
+{"runner": "Kimi", "case": "C4_rook_vs_shrikhande_6d", "claim": "different", "verdict": "PASS", "why": "{'verdict': 'PASS', 'reason': 'no distance-preserving correspondence exists', 'congruent': False}"}
+{"runner": "Kimi", "case": "C5_rook_vs_rook_moved", "claim": "same", "verdict": "PASS", "why": "{'verdict': 'PASS', 'reason': 'verified correspondence: every pairwise squared distance matches', 'congruent': True}"}
+{"runner": "Kimi", "case": "C6_cube_moved_int", "claim": "same", "verdict": "PASS", "why": "{'verdict': 'PASS', 'reason': 'verified correspondence: every pairwise squared distance matches', 'congruent': True}"}
+{"runner": "Grok", "case": "C1_patterson_1d", "claim": "different", "verdict": "FAIL", "why": "signatures match; claim was different"}
+{"runner": "Grok", "case": "C2_indus_pair_1d", "claim": "different", "verdict": "FAIL", "why": "signatures match; claim was different"}
+{"runner": "Grok", "case": "C3_square_vs_pyramid", "claim": "different", "verdict": "FAIL", "why": "signatures match; claim was different"}
+{"runner": "Grok", "case": "C4_rook_vs_shrikhande_6d", "claim": "different", "verdict": "FAIL", "why": "signatures match; claim was different"}
+{"runner": "Grok", "case": "C5_rook_vs_rook_moved", "claim": "same", "verdict": "PASS", "why": "signatures match under similarity"}
+{"runner": "Grok", "case": "C6_cube_moved_int", "claim": "same", "verdict": "PASS", "why": "signatures match under similarity"}
+{"runner": "GLM", "case": "C1_patterson_1d", "claim": "different", "verdict": "PASS", "why": "per-point distance profiles differ (statistic 0, max deviation 9): no relabeling can fix that"}
+{"runner": "GLM", "case": "C2_indus_pair_1d", "claim": "different", "verdict": "PASS", "why": "per-point distance profiles differ (statistic 0, max deviation 3): no relabeling can fix that"}
+{"runner": "GLM", "case": "C3_square_vs_pyramid", "claim": "different", "verdict": "PASS", "why": "per-point distance profiles differ (statistic 1, max deviation 1): no relabeling can fix that"}
+{"runner": "GLM", "case": "C4_rook_vs_shrikhande_6d", "claim": "different", "verdict": "PASS", "why": "no relabeling aligns the pairwise inner products (search was exhaustive: 304 nodes): the shapes are not congruent"}
+{"runner": "GLM", "case": "C5_rook_vs_rook_moved", "claim": "same", "verdict": "PASS", "why": "congruent: matched under translation + orthogonal map + relabeling; mirrors allowed (16 nodes)"}
+{"runner": "GLM", "case": "C6_cube_moved_int", "claim": "same", "verdict": "PASS", "why": "congruent: matched under translation + orthogonal map + relabeling; mirrors allowed (8 nodes)"}
+{"runner": "Perplexity", "case": "C1_patterson_1d", "claim": "different", "verdict": "PASS", "why": "pairwise distance multiset differs (max normalized inner-product gap 4.839e-01 > 6.282e-07)"}
+{"runner": "Perplexity", "case": "C2_indus_pair_1d", "claim": "different", "verdict": "PASS", "why": "pairwise distance multiset differs (max normalized inner-product gap 4.196e-01 > 6.355e-07)"}
+{"runner": "Perplexity", "case": "C3_square_vs_pyramid", "claim": "different", "verdict": "PASS", "why": "intrinsic affine dimension differs (2 vs 3)"}
+{"runner": "Perplexity", "case": "C4_rook_vs_shrikhande_6d", "claim": "different", "verdict": "PASS", "why": "no O(6) alignment within tol=1.00e-07 (best_err=inf)"}
+{"runner": "Perplexity", "case": "C5_rook_vs_rook_moved", "claim": "same", "verdict": "PASS", "why": "O(6) similarity/isometry matched within tol=1.00e-07 (PROPER_AND_MIRROR, err=9.249e-16)"}
+{"runner": "Perplexity", "case": "C6_cube_moved_int", "claim": "same", "verdict": "PASS", "why": "O(3) similarity/isometry matched within tol=1.00e-07 (PROPER_AND_MIRROR, err=0.000e+00)"}

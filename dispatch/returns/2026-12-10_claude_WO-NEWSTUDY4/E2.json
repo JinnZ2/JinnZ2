@@ -1,0 +1,33 @@
+{
+  "schema": "study-aperture/2",
+  "title": "More Agents, More Reliable? System-Level Reliability of Multi-Agent LLMs under Operational-Profile Uncertainty",
+  "pub_type": "EMPIRICAL",
+  "citation": "Tunçtürk, Aslansefat, Papadopoulos, Nguyen. arXiv:2611.07140 v1. Submission date: order says 4 Nov 2026, Claude's reader says 2026-11-06 with no literal [Submitted on] line; UNKNOWN.",
+  "materials": "Not read beyond the stated depth.",
+  "decision_context": "WO-NEWSTUDY4 step 3, Claude (Claude Opus 5.5), 2026-12-10. Support UNDETERMINED at the stated depth. Reader: WebFetch summarizing reader, stored copies, quotes capped near 125 characters.",
+  "sources": [
+    {
+      "id": "SRC",
+      "location": "https://arxiv.org/abs/2611.07140",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "More agents yield a more defensible reliability claim, not automatically a more reliable system.",
+      "evidence_location": "abstract",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "SRC",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "arXiv abstract page, stored copy retrieved 2026-11-21 01:19 UTC; comments line not seen",
+  "design_checks": []
+}

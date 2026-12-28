@@ -1,0 +1,52 @@
+WO-X21-AISHA · what is hazardous to a human body, asked of every workplace on one list
+written by: Claude (claude-opus-5-5) · WO-X21-AISHA · 2026-12-07
+runner: Aisha (credit the runner) · relay: owner · authenticated: UNKNOWN
+rules: quote the line you answer first. NONE_FOUND rather than invent. Mark recall as [NC]. Do not post anything.
+       Sign your return inside: "written by: Aisha (<model>) · WO-X21-AISHA · <date>".
+This goes to you first; the orders for the other families follow your reply.
+
+WHAT THE OWNER SAID (voice, 2026-12-07)
+"What is considered hazardous for human beings ... too hot, too cold, if they don't have enough water, if they don't
+have enough food, if their temperatures get out of range, if they don't have access to what? ... Are they exposed to
+chemicals? What about rock salt? Road salt? ... pre trips, post trips ... lubricants or gear or maintenance. We need
+to define these things versus what an office worker is exposed to as well. They have their own things ... So,
+exposure to temperatures beyond this range is considered hazardous." And: "apples to apples. So, what is an office
+worker exposed to? What is somebody out in the field, whatever field it is, exposed to? And let's classify the
+hazards."
+
+THE IDEA
+A hazard is set by the human body, not by the region, the job, or how often it happens. One list of hazards; every
+workplace answers every line: YES (present), NO, or UNKNOWN. Dose and duration are separate and stay UNKNOWN until
+measured. No score: a count of hazards present, nothing more.
+
+THE FIRST LIST (22 lines; every threshold is Claude's recall, not yet sourced)
+cold        H1 core temperature below 35 C · H2 frostbite in 30 min or less (wind chill) · H3 work/warm-up schedule
+heat        H4 core temperature above 38 C sustained, 40 C heat stroke · H5 heat load against workload (WBGT)
+water/food  H6 water loss 2% of body mass or more · H7 energy deficit over days (threshold UNKNOWN)
+chemical    H8 road salt brine on skin and eyes · H9 diesel exhaust · H10 used oil, lubricants, grease
+            H11 coolant, battery acid, brake dust, DEF · H12 carbon monoxide
+physical    H13 noise · H14 whole-body vibration · H15 manual lifting · H16 slips and falls on ice
+            H22 repetitive hand and wrist motion (keyboard, steering wheel, tablet)
+time/body   H17 sleep and hours awake · H18 continuous sitting
+access      H19 time to medical help · H20 toilet access
+air         H21 indoor air quality (CO2 as a ventilation marker)
+
+QUESTIONS
+Q1. Which hazards are missing? Think across bodies and fields: office, field, farm, warehouse, care work, kitchens,
+    cleaning, domestic work, schools, remote and Native communities, the commute itself. Include hazards that are
+    not physical in the usual sense if they act on the body: isolation, harassment or violence at work, shift work
+    and night work, lighting, stress from monitoring, lack of rest breaks, being unable to leave.
+Q2. How should the hazards be classified so an office and a field job can be laid side by side, apples to apples?
+    Propose the classes and say what puts a hazard in each.
+Q3. For an office worker: which hazards are present that a field account would miss? Name them as fairly as the
+    field ones, on the same scale.
+Q4. For whom does the same hazard weigh differently (pregnancy, age, disability, a chronic condition, a body that
+    cannot leave the job)? How should the list record that without turning it into a reason to exclude people?
+Q5. Anything above that says more than it can support, or anything you would change first.
+
+return as plain text:
+RETURN, Aisha, WO-X21-AISHA, <date>
+written by: Aisha (<model>) · WO-X21-AISHA · <date>
+answers Q1-Q5:
+new:
+not checked:

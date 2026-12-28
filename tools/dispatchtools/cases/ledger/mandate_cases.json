@@ -1,0 +1,122 @@
+{
+ "_signature": "written by: Claude (Anthropic) · two-sided ledger worked cases · 2026-12-20 · co-authored, CC0",
+ "_provenance": "All four cases are shapes the owner named on the voice call 2026-12-20 (paraphrase as relayed by the main channel); quantities are VOID on purpose: nobody in this record has measured them. WOODSTOVE: a mandate of this shape, not a specific enacted law. NFPA 110 / NFPA 99 lines: OBSERVED from a trade article (csemag.com, 'The role of NFPA 110 and its interaction with other codes'), not from the NFPA texts, which were not read this pass. UMRA lines: OBSERVED from P.L. 104-4 as published on govinfo.gov (sec. 2, 421, 424), read 2026-12-20. Insurance scoring lines: PROPOSED (owner's point on the call), not checked against any insurer's form.",
+ "cases": [
+  {
+   "case_id": "WOODSTOVE-GRID", "expect": "ONE_SIDED", "kind": "mandate",
+   "claim": "electrify home heating and remove wood stoves and fireplaces (northern MN / WI)",
+   "counted": [
+    {"item": "wood-smoke emissions removed", "value": null, "unit": "VOID", "tag": "PROPOSED"},
+    {"item": "house fires from stoves removed", "value": null, "unit": "VOID", "tag": "PROPOSED"}
+   ],
+   "uncounted": {
+    "displaced": [
+     {"id": "D1", "measurand": "energy", "to": "generation and transmission for the heat load", "recoverable": true,
+      "quantity": null, "unit": "kWh per winter", "tag": "DERIVED", "why": "the heat still has to be made; it moved to the grid"},
+     {"id": "D2", "measurand": "energy", "to": "line and conversion losses", "recoverable": false,
+      "quantity": null, "unit": "kWh per winter", "tag": "DERIVED"}
+    ],
+    "free_infra": [
+     {"id": "F1", "provider": "neighbours with a stove", "function": "a warm house to go to in an outage",
+      "prevents": "cold injury and deaths during grid-down cold", "value": null, "claim_effect": "removes",
+      "tag": "PROPOSED"}
+    ],
+    "backups_removed": [
+     {"id": "B1", "backup": "wood stove or fireplace", "serves": "home heat", "hazard": "life-safety load lost when the grid fails",
+      "worst_condition": "-30 to -60 F with the grid down", "life_safety": true,
+      "guarantor": null, "liability": null, "affected_party": "household", "replacement_paid_by": "household",
+      "paths_left": 1, "design_standard": "utility_reliability", "tag": "PROPOSED",
+      "basis": "owner's rule on the call: stripping every redundancy makes the grid a single point of failure; residential service is built to utility reliability targets, not to a life-safety standard (PROPOSED, not checked against a utility's filings)"}
+    ],
+    "standards": [
+     {"id": "S1", "load": "hospital essential electrical system", "hazard": "life-safety load lost when the grid fails",
+      "life_safety": true, "backup_required": true,
+      "rule": "NFPA 110 Level 1 (failure could result in loss of life); NFPA 99 Type 10 for health care essential systems",
+      "tag": "OBSERVED", "source": "csemag.com, The role of NFPA 110 and its interaction with other codes"}
+    ],
+    "insurance": [
+     {"id": "I1", "hazard_pair": "home heat", "risk": "fire from a wood stove", "side": "kept backup", "scored": true, "tag": "PROPOSED"},
+     {"id": "I2", "hazard_pair": "home heat", "risk": "heat loss with the grid down at -30", "side": "removed backup", "scored": false, "tag": "PROPOSED"}
+    ],
+    "cost_counting": [
+     {"id": "C1", "rule": "Unfunded Mandates Reform Act 1995 (P.L. 104-4), federal mandates", "reaches_party": true,
+      "requires_payment": false, "tag": "OBSERVED", "source": "P.L. 104-4 sec. 421, 424",
+      "note": "private sector includes individuals; CBO states direct costs over $100M a year (inflation-adjusted); a statement of cost, not a duty to pay"},
+     {"id": "C2", "rule": "UMRA, applied to a state or local mandate", "reaches_party": false, "requires_payment": false,
+      "tag": "DERIVED", "source": "P.L. 104-4 sec. 421: Federal mandates are provisions in Federal legislation or regulations",
+      "note": "a state or county rule of this shape is outside the Act"}
+    ]
+   }
+  },
+  {
+   "case_id": "HEATED-DOCK", "expect": "ONE_SIDED", "kind": "productivity",
+   "claim": "heat the loading dock: workers are warmer and faster",
+   "counted": [{"item": "comfort and pace on the dock", "value": null, "unit": "VOID", "tag": "PROPOSED"}],
+   "uncounted": {
+    "displaced": [
+     {"id": "D1", "measurand": "energy", "to": "outdoor air at every door opening", "recoverable": false,
+      "quantity": null, "unit": "kWh per shift", "tag": "OBSERVED",
+      "why": "owner's correction on the call: the dock goes cold again when the door opens; the heat is lost, not moved"},
+     {"id": "D2", "measurand": "body_load", "to": "workers crossing between heated dock and -30 trailer and yard",
+      "recoverable": true, "quantity": null, "unit": "VOID", "tag": "PROPOSED",
+      "why": "acclimation mismatch: the body re-adapts on each crossing"},
+     {"id": "D3", "measurand": "material", "to": "condensation and ice at the door line and on cold freight",
+      "recoverable": null, "quantity": null, "unit": "VOID", "tag": "PROPOSED"}
+    ],
+    "free_infra": [], "backups_removed": [], "standards": [], "insurance": null, "cost_counting": []
+   }
+  },
+  {
+   "case_id": "RURAL-LODGE", "expect": "ONE_SIDED", "kind": "savings",
+   "claim": "the lodge provides no measurable public service; end its exemption and consolidate",
+   "counted": [
+    {"item": "revenue gained", "value": null, "unit": "USD", "tag": "PROPOSED"},
+    {"item": "public service provided by the lodge", "covers": "F1", "value": 0, "unit": "events", "tag": "PROPOSED"}
+   ],
+   "uncounted": {
+    "displaced": [
+     {"id": "D1", "measurand": "labour", "to": null, "quantity": null, "unit": "hours per year", "tag": "PROPOSED",
+      "why": "the upkeep the members did: who does it next is not named"}
+    ],
+    "free_infra": [
+     {"id": "F1", "provider": "lodge members", "function": "preventive community upkeep",
+      "prevents": "small failures turning into emergencies", "value": null, "claim_effect": "removes", "tag": "PROPOSED"}
+    ],
+    "backups_removed": [
+     {"id": "B1", "backup": "lodge hall as a warming and gathering point", "serves": "shelter in storms and outages",
+      "hazard": "no warm room in a storm", "worst_condition": "winter storm with roads closed", "life_safety": true, "risk_lands_on": "neighbours who used the hall",
+      "guarantor": null, "liability": null, "replacement_paid_by": null, "paths_left": null, "tag": "PROPOSED"}
+    ],
+    "standards": [], "insurance": [], "cost_counting": []
+   }
+  },
+  {
+   "case_id": "FIFO-CREWS", "expect": "ONE_SIDED", "kind": "savings",
+   "claim": "replace local workers with fly-in crews (FIFO, man camps): lower labour cost",
+   "counted": [{"item": "wage and benefit savings", "value": null, "unit": "USD per year", "tag": "PROPOSED"}],
+   "uncounted": {
+    "displaced": [
+     {"id": "D1", "measurand": "energy", "to": "fuel burned on flights and buses each rotation", "recoverable": false,
+      "quantity": null, "unit": "litres per rotation", "tag": "DERIVED"},
+     {"id": "D2", "measurand": "load", "to": "host town water, sewer, roads, clinic and policing", "recoverable": true,
+      "quantity": null, "unit": "VOID", "tag": "PROPOSED"},
+     {"id": "D3", "measurand": "body_load", "to": "crew members (rotation fatigue, time away)", "recoverable": true,
+      "quantity": null, "unit": "VOID", "tag": "PROPOSED"},
+     {"id": "D4", "measurand": "knowledge", "to": null, "quantity": null, "unit": "VOID", "tag": "PROPOSED",
+      "why": "local knowledge of the ground, roads and weather leaves with the local crew"}
+    ],
+    "free_infra": [
+     {"id": "F1", "provider": "local workers", "function": "volunteer fire, search and rescue, neighbour networks",
+      "prevents": "losses the town would otherwise pay for", "value": null, "claim_effect": "removes", "tag": "PROPOSED"}
+    ],
+    "backups_removed": [
+     {"id": "B1", "backup": "local crew that can reach the site when flights and roads close",
+      "serves": "repair and response in a storm", "risk_lands_on": "host town and site", "hazard": "site unreachable in a storm", "worst_condition": "storm, no flights",
+      "life_safety": null, "guarantor": null, "liability": null, "replacement_paid_by": null, "paths_left": null,
+      "tag": "PROPOSED"}
+    ],
+    "standards": [], "insurance": null, "cost_counting": []
+   }
+  }
+ ]
+}

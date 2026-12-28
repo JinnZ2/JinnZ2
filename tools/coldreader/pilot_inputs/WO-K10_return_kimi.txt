@@ -1,0 +1,69 @@
+RETURN, Kimi, WO-K10, 2026-12-06
+runner: Kimi
+model: Kimi K3.1
+heads
+explorative-math
+b0340638f04e0152b8d8570c83e243e2e363252e
+shallow=false
+
+formula-audit
+81f49db840d31b8c1316e608bb1275239025a876
+shallow=false
+
+Both working trees were clean at the final check. No post, push, or commit.
+steps
+step 1: expected 610 OK · got Ran 610 tests … OK · MATCH
+step 2: expected VALID · INCOMPLETE, no flags, C1 counting only route 1 SARVAM · got exactly that; flagged: none, violations: none; only C1 route 1 (INDEPENDENT_CODE, SARVAM) counted · MATCH
+The live incompleteness report includes the SARVAM route’s unstated head SHA. The XAI routes remain not counted because their returns are not held.
+step 3: GPT’s three GR12 cases:
+ • Lower-case family alias: expected not counted with a violation · got not counted for sarvam ai (indus), Sarvam AI (Indus), and sarvam; each produced family … not in vocabulary, plus the no-independent-route flag · MATCH
+ • Writer’s family in lower case: expected not counted with a violation · got anthropic (claude) not in vocabulary, no route counted, no-independent-route flag · MATCH
+ • Indus return attached to Grok: expected not counted with an incompleteness line · got work order 'WO-GR3' not found in the held return, not counted, with no independent route counted · MATCH
+step 4: expected one new invalid-counting method · got a confirmed return-reuse bypass · MATCH, detailed below.
+step 5: expected 304 OK, 1 skipped · got Ran 304 tests … OK (skipped=1) · MATCH
+step 6: expected every B01–B17 ledger entry to have its named commit in history and its named test/result verified; B05 documentation-only; B17 PASS [SOURCES UNVERIFIED] · got all expected results · MATCH
+Every short fixed_at commit below resolves to a commit and passes git merge-base --is-ancestor <commit> HEAD. All 16 named tests exist and pass when run individually. Direct quoted-input evaluation produced:
+id  | fixed_at in history | named test       | direct result                    | verdict
+B01 | d99cbd4 · yes       | exists · OK      | VOID                             | MATCH
+B02 | d99cbd4 · yes       | exists · OK      | VOID                             | MATCH
+B03 | d99cbd4 · yes       | exists · OK      | VOID                             | MATCH
+B04 | d99cbd4 · yes       | exists · OK      | FAIL                             | MATCH
+B05 | d99cbd4 · yes       | none, as expected| documentation item               | MATCH
+B06 | 46d9b20 · yes       | exists · OK      | VOID                             | MATCH
+B07 | 46d9b20 · yes       | exists · OK      | VOID                             | MATCH
+B08 | 5e0e059 · yes       | exists · OK      | VOID                             | MATCH
+B09 | 5e0e059 · yes       | exists · OK      | VOID                             | MATCH
+B10 | 343b518 · yes       | exists · OK      | VOID for both None and string    | MATCH
+B11 | 63be4fd · yes       | exists · OK      | VOID                             | MATCH
+B12 | 63be4fd · yes       | exists · OK      | VOID                             | MATCH
+B13 | 1d0ac11 · yes       | exists · OK      | VOID                             | MATCH
+B14 | 1d0ac11 · yes       | exists · OK      | VOID                             | MATCH
+B15 | f2d6e27 · yes       | exists · OK      | VOID                             | MATCH
+B16 | f2d6e27 · yes       | exists · OK      | VOID                             | MATCH
+B17 | 8085910 · yes       | exists · OK      | PASS [SOURCES UNVERIFIED]        | MATCH
+
+For B05, the current notice explicitly says the checker is a linter rather than a validator and that the agent rule is not gate-enforced. For B17, the direct CLI result was PASS K3-constructed [SOURCES UNVERIFIED], with the fabricated held copy listed as unverified.
+new
+CONFIRMED: a rejected first route does not register its return, allowing a second route to reuse it and be counted.
+Probe, performed in memory without changing repository files:
+1. Keep C1 route 1’s valid Indus return, but change its work order to WO-DELIBERATELY-NOT-IN-RETURN.
+2. Attach the identical Indus return to C1 route 2, the Grok/XAI route.
+3. Set route 2’s work order to WO-I2, which does occur in that return.
+Got:
+route 1 (INDEPENDENT_CODE, SARVAM):
+  work order not found in the held return, not counted
+
+route 2 (CROSS_FAMILY_RERUN, XAI):
+  counted; return held and names WO-I2
+
+violations: none
+flagged: none
+duplicate-return violation: none
+
+Thus two routes use the same return, contrary to the uniqueness rule, yet route 2 is counted.
+Cause: returns_seen[key] is updated only after the work-order check. A route rejected by an earlier continue never registers its return. A separate global uniqueness pass—or registering every held return before those early exits—would close this specific hole.
+not checked
+ • Authenticity of a held return’s attribution; the checker explicitly reports this as unauthenticated.
+ • Whether owner-supplied family labels are factually correct beyond closed-set validation.
+ • Behavior at other heads or on other branches.
+ • B05 historical documentation diffs beyond the current notice wording and named-commit ancestry.

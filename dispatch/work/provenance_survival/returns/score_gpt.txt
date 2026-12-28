@@ -1,0 +1,15 @@
+runner: GPT (transcribed by Claude from WO-X6_GPT_Independent_Return.docx; original JSON sha256 021c858379da7cd1a84b2a773abaa457a55f70206bbe1e34a73f49886cfa1fc6 not held)  (counting rule: one per item, per field)
+P01  verdict=MATCH  path=MATCH  line=MATCH  ref=MATCH  correction=MATCH  lookups={'value': 4, 'status': 'MEASURED'}
+P02  verdict=MATCH  path=MATCH  line=MATCH  ref=MATCH  correction=MATCH  lookups={'value': 4, 'status': 'MEASURED'}
+P03  verdict=MATCH  path=MATCH  line=MATCH  ref=MATCH  correction=MATCH  lookups={'value': 4, 'status': 'MEASURED'}
+P04  verdict=MATCH  path=MATCH  line=MATCH  ref=MATCH  correction=MATCH  lookups={'value': 18, 'status': 'MEASURED'}
+P05  verdict=MATCH  path=MATCH  line=MATCH  ref=MATCH  correction=MATCH  lookups={'value': 4, 'status': 'MEASURED'}
+P06  verdict=MATCH  path=MATCH  line=MISS  ref=MATCH  correction=MATCH  lookups={'value': 7, 'status': 'MEASURED'}
+P07  verdict=MATCH  path=MATCH  line=MATCH  ref=MATCH  correction=MATCH  lookups={'value': 3, 'status': 'MEASURED'}
+P08  verdict=MATCH  path=MISS  line=MISS  ref=MATCH  correction=MATCH  lookups={'value': 7, 'status': 'MEASURED'}
+per field (never summed across fields):
+  verdict    {'MATCH': 8, 'MISS': 0, 'MISSING': 0}
+  path       {'MATCH': 7, 'MISS': 1, 'MISSING': 0}
+  line       {'MATCH': 6, 'MISS': 2, 'MISSING': 0}
+  ref        {'MATCH': 8, 'MISS': 0, 'MISSING': 0}
+  correction {'MATCH': 8, 'MISS': 0, 'MISSING': 0}

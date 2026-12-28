@@ -1,0 +1,38 @@
+{
+  "schema": "study-aperture/2",
+  "title": "Superpolynomial graph diameter of simple polytopes",
+  "pub_type": "THEORETICAL",
+  "citation": "github.com/openai/math, preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf (Apache-2.0)",
+  "materials": "Repository README.md and CONTENTS.md read in full via raw.githubusercontent.com at main 231fff3d, 2026-12-11; lean/ComparatorChallenges/Hirsch.json read in full. The manuscript PDF (paper.pdf) was NOT read.",
+  "decision_context": "WO-NEWSTUDY intake: record one quoted claim per study at the depth the runner actually read, for a cross-family check. Assessment only; no judgement of the study's validity.",
+  "sources": [
+    {
+      "id": "S1",
+      "location": "https://github.com/openai/math/blob/main/CONTENTS.md",
+      "depth": "FULL_TEXT",
+      "detail": "README.md and CONTENTS.md in full; the manuscript PDF was not read",
+      "sections": [
+        "README.md",
+        "CONTENTS.md"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "We disprove the polynomial Hirsch conjecture. For every sufficiently large n, we construct a bounded simple rational polytope with exactly n facets whose graph diameter grows faster than every fixed power of n.",
+      "evidence_location": "CONTENTS.md, family-380 entry under the preprint title; n flattened from the repository's $`n`$ inline math",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "S1",
+          "depth": "FULL_TEXT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "UNDECLARED",
+  "design_checks": []
+}

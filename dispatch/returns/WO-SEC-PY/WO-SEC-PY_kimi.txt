@@ -1,0 +1,114 @@
+WO-SEC-PY RETURN · Kimi · 2026-12-08
+Agent: Kimi / Kimi agent / kimi-k3
+written by: Kimi (kimi-k3) · WO-SEC-PY · 2026-12-08
+
+Question: on Python 3.9 and 3.10, does `python3 -I script.py` keep the script's own folder
+off the import path? Run, not argued. Machine: Linux 6.18.62 x86_64 GNU/Linux.
+Test built exactly as ordered: t/json.py = print("PLANTED json.py RAN"); t/run.py =
+import sys; print("path0:", sys.path[0]); import json; print("json from:", json.__file__)
+All runs from /tmp/wosecpy with PYTHONPATH/PYTHONHOME unset.
+
+================ python3.9 ================
+Python 3.9.25 (main, Oct 31 2025, 23:00:23) [Clang 21.1.4]
+binary: /home/kimi/.local/bin/python3.9 -> uv python-build-standalone cpython-3.9.25-linux-x86_64-gnu
+--- 1) python3.9 t/run.py
+path0: /tmp/wosecpy/t
+PLANTED json.py RAN
+json from: /tmp/wosecpy/t/json.py
+--- 2) python3.9 -I t/run.py
+path0: /home/kimi/.local/share/uv/python/cpython-3.9-linux-x86_64-gnu/lib/python39.zip
+json from: /home/kimi/.local/share/uv/python/cpython-3.9-linux-x86_64-gnu/lib/python3.9/json/__init__.py
+--- 3) python3.9 -I -S t/run.py
+path0: /home/kimi/.local/share/uv/python/cpython-3.9-linux-x86_64-gnu/lib/python39.zip
+json from: /home/kimi/.local/share/uv/python/cpython-3.9-linux-x86_64-gnu/lib/python3.9/json/__init__.py
+--- 4) cd t && python3.9 -I run.py
+path0: /home/kimi/.local/share/uv/python/cpython-3.9-linux-x86_64-gnu/lib/python39.zip
+json from: /home/kimi/.local/share/uv/python/cpython-3.9-linux-x86_64-gnu/lib/python3.9/json/__init__.py
+-I blocks script folder: YES
+
+================ python3.10 ================
+Python 3.10.22 (main, Oct  9 2026, 15:21:30) [Clang 22.1.3]
+binary: /home/kimi/.local/bin/python3.10 -> uv python-build-standalone cpython-3.10.22-linux-x86_64-gnu
+--- 1) python3.10 t/run.py
+path0: /tmp/wosecpy/t
+PLANTED json.py RAN
+json from: /tmp/wosecpy/t/json.py
+--- 2) python3.10 -I t/run.py
+path0: /home/kimi/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python310.zip
+json from: /home/kimi/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/json/__init__.py
+--- 3) python3.10 -I -S t/run.py
+path0: /home/kimi/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python310.zip
+json from: /home/kimi/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/json/__init__.py
+--- 4) cd t && python3.10 -I run.py
+path0: /home/kimi/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python310.zip
+json from: /home/kimi/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/json/__init__.py
+-I blocks script folder: YES
+
+================ python3.11 (control) ================
+Python 3.11.2 (main, Oct  7 2026, 12:35:07) [GCC 12.2.0]
+binary: /usr/bin/python3.11 (Debian system)
+--- 1) python3.11 t/run.py
+path0: /tmp/wosecpy/t
+PLANTED json.py RAN
+json from: /tmp/wosecpy/t/json.py
+--- 2) python3.11 -I t/run.py
+path0: /usr/lib/python311.zip
+json from: /usr/lib/python3.11/json/__init__.py
+--- 3) python3.11 -I -S t/run.py
+path0: /usr/lib/python311.zip
+json from: /usr/lib/python3.11/json/__init__.py
+--- 4) cd t && python3.11 -I run.py
+path0: /usr/lib/python311.zip
+json from: /usr/lib/python3.11/json/__init__.py
+-I blocks script folder: YES
+
+================ python3.12 (control) ================
+Python 3.12.12 (main, Oct  9 2025, 22:40:06) [GCC 12.2.0]
+binary: /usr/local/bin/python3.12 (sandbox's main build)
+--- 1) python3.12 t/run.py
+path0: /tmp/wosecpy/t
+PLANTED json.py RAN
+json from: /tmp/wosecpy/t/json.py
+--- 2) python3.12 -I t/run.py
+path0: /usr/local/lib/python312.zip
+json from: /usr/local/lib/python3.12/json/__init__.py
+--- 3) python3.12 -I -S t/run.py
+path0: /usr/local/lib/python312.zip
+json from: /usr/local/lib/python3.12/json/__init__.py
+--- 4) cd t && python3.12 -I run.py
+path0: /usr/local/lib/python312.zip
+json from: /usr/local/lib/python3.12/json/__init__.py
+-I blocks script folder: YES
+
+Add-on run (supporting the surviving red-team item; not part of the ordered matrix):
+  python3.9  -I   -c "sys.path site-packages entries" -> ['.../lib/python3.9/site-packages']
+  python3.9  -I -S                                    -> []
+  python3.10 -I                                       -> ['.../lib/python3.10/site-packages']
+  python3.10 -I -S                                    -> []
+  python3.12 -I                                       -> ['/usr/local/lib/python3.12/site-packages']
+  python3.12 -I -S                                    -> []
+
+FINDINGS
+1. The instrument works: on every version, the baseline run (no -I) executes the planted
+   t/json.py (path0 = the script folder; json resolves to the planted file). So the test can
+   detect the difference it claims to detect.
+2. On 3.9.25 and 3.10.22, `python3 -I t/run.py` keeps the script's folder OFF sys.path
+   (path0 = the stdlib zip; json resolves to stdlib; the planted file never runs). The docs'
+   sentence - "in isolated mode sys.path contains neither the script's directory nor the
+   user's site-packages directory" - holds on 3.9 and 3.10 as written. The two reviewers
+   were wrong on this point; the docs were right.
+3. LOUD SELF-CORRECTION: my red-team item 3A on PR #333 claimed the opposite ("-I implies -P
+   only from 3.11, so on <=3.10 the planted json.py still loads despite -I"). That was a
+   doc-reading error on my part: -I has excluded the script directory since isolated mode
+   was introduced; what 3.11 added was -P as a SEPARATE flag, and -I was documented as
+   implying it. Item 3A is REFUTED by this run and should be struck from the red-team.
+4. What survives from the red-team, now run: -I does NOT remove the system site-packages
+   directory (3C) - a bad package installed there still imports under -I; only -S removes it.
+   The planted-sibling case on the page's exact audience is still real if a tool is run
+   WITHOUT -I (baseline runs above). -I bounding the interpreter but not the script (3B),
+   LD_PRELOAD (3D), and the iOS execution model (3E) were out of this order's scope and were
+   not re-tested here.
+
+Not run: no other Python versions; Windows/macOS; distro-patched builds other than the
+Debian system 3.11.2; the 3.9/3.10 builds were python-build-standalone (uv), not
+distro packages.

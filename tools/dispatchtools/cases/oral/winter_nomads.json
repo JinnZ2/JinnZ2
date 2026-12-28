@@ -1,0 +1,120 @@
+{
+ "_signature": "written by: Claude (claude-opus-5-5) · conditions-then-physics worked case · 2026-12-19 · co-authored, CC0",
+ "_provenance": "claim: the outside reading 'nomads in winter' as the owner named it on the voice call 2026-12-19. Owner's account: paraphrase as relayed by the main channel. Numbers: each carries its tag; the 9-month seasoning figure is PROPOSED (Claude, general firewood practice, not a measurement).",
+ "claims": [
+  {
+   "claim_id": "WINTER-NOMADS",
+   "expect": "FAILS_PHYSICS",
+   "claim": "people of the northern forest moved camp through the winter (winter nomads)",
+   "confidence": "stated",
+   "era": "the period the claim describes (VOID: the claim gives no dates)",
+   "place": "Upper Great Lakes forest",
+   "persisted": "many generations in the same winters (owner's account)",
+   "conditions_then": [
+    {
+     "var": "snow_state",
+     "value": "deep: drifts to the roof",
+     "tag": "OBSERVED",
+     "source": "owner, voice 2026-12-19: snow in her childhood, deeper than now (as relayed)",
+     "era": "then"
+    }
+   ],
+   "hypotheses": [
+    {
+     "id": "H1",
+     "is_claim": true,
+     "text": "camp moved through the winter; fuel cut in the fall or at each new camp",
+     "assumes": [
+      {
+       "var": "snow_state",
+       "state": [
+        "shallow or packed"
+       ],
+       "basis": "DERIVED by Claude: frequent winter moves with lodge, gear and fuel need shallow or packed snow"
+      }
+     ],
+     "inputs": {
+      "months_cut_to_burn": {
+       "value": 3,
+       "tag": "DERIVED",
+       "source": "cut in October, burned in January"
+      },
+      "seasoning_months_needed": {
+       "value": 9,
+       "tag": "PROPOSED",
+       "source": "owner: fall-cut wood is not dry by January (creosote, smoke); Claude: split firewood commonly needs 6-12 months in air and drying stalls when frozen"
+      },
+      "snow_depth_m": {
+       "value": "VOID",
+       "tag": "OBSERVED",
+       "source": "owner: drifts to the roof; no number given"
+      },
+      "dug_m": {
+       "value": "VOID"
+      },
+      "sleigh_clearance_m": {
+       "value": "VOID"
+      }
+     },
+     "checks": [
+      {
+       "id": "P1",
+       "what": "fuel dry before it is burned",
+       "have": "months_cut_to_burn",
+       "need": "seasoning_months_needed",
+       "cmp": ">=",
+       "units": "months"
+      },
+      {
+       "id": "P3",
+       "what": "spring stumps under sleigh clearance",
+       "have": "snow_depth_m - dug_m",
+       "need": "sleigh_clearance_m",
+       "cmp": "<=",
+       "units": "m"
+      }
+     ],
+     "story": "the outside account reads movement between sleeping places as no fixed home"
+    },
+    {
+     "id": "H2",
+     "is_claim": false,
+     "text": "a home base and several winter sites prepared a year ahead; trees stripped and left standing over a year; a group splits to a backup site",
+     "assumes": [
+      {
+       "var": "snow_state",
+       "state": [
+        "deep: drifts to the roof",
+        "shallow or packed"
+       ],
+       "basis": "the plan holds in deep or shallow snow"
+      }
+     ],
+     "inputs": {
+      "months_cut_to_burn": {
+       "value": 12,
+       "tag": "OBSERVED",
+       "source": "owner: stripped and left standing over a year before cutting"
+      },
+      "seasoning_months_needed": {
+       "value": 9,
+       "tag": "PROPOSED",
+       "source": "as H1"
+      }
+     },
+     "checks": [
+      {
+       "id": "P1",
+       "what": "fuel dry before it is burned",
+       "have": "months_cut_to_burn",
+       "need": "seasoning_months_needed",
+       "cmp": ">=",
+       "units": "months"
+      }
+     ],
+     "story": "trips out from a fixed home, not moves (see dispatch/orders/WO-WINTERPROBE1_coding-key_trips-not-moves.md)"
+    }
+   ]
+  }
+ ]
+}

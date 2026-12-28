@@ -961,11 +961,14 @@
     {
       "queue": 102,
       "repository": "study-aperture",
-      "state": "HELD",
-      "reason": "1 candidate; writes to study-aperture route through Perplexity",
+      "state": "REGISTER_MERGED",
+      "pr": 41,
+      "merge_commit": "97a1b4f04ec12bd2fb6edb68c18a7194eeb6798b",
       "counts": {
-        "UNSOURCED": 1
-      }
+        "FALSE_POSITIVE": 1
+      },
+      "note": "2026-12-02: was HELD (writes route through Perplexity). Posted verbatim by Perplexity as study-aperture#41, merged by the owner after CI on Python 3.11-3.14; base cf00398; only the two register files changed. Perplexity re-checked: value 1.0 at the stated path, covariance 12 labelled synthetic, compute_review.py regenerates results.json byte for byte -> FALSE_POSITIVE holds. Earlier HELD count UNSOURCED:1 was the pre-reading scanner class.",
+      "relayed_from": "Perplexity report pasted by the user, 2026-12-02; merge SHA verified via GitHub API"
     },
     {
       "queue": 103,

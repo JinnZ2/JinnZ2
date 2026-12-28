@@ -1,0 +1,33 @@
+{
+  "schema": "study-aperture/2",
+  "title": "KBS: A Korean Benchmark Suite for Foundation Model Evaluation",
+  "pub_type": "EMPIRICAL",
+  "citation": "So, Kim, Jung, Lee, et al. (16 authors). Proceedings of IJCNLP-AACL 2026, pp. 4388-4413, November 6-10, 2026. ACL Anthology 2026.aacl-long.198.",
+  "materials": "Not read beyond the stated depth.",
+  "decision_context": "WO-NEWSTUDY4 step 3, Claude (Claude Opus 5.5), 2026-12-10. Support UNDETERMINED at the stated depth. Reader: WebFetch summarizing reader, stored copies, quotes capped near 125 characters.",
+  "sources": [
+    {
+      "id": "SRC",
+      "location": "https://aclanthology.org/2026.aacl-long.198.pdf",
+      "depth": "ABSTRACT"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "These findings suggest that benchmark design involves more than selecting a task and reporting accuracy.",
+      "evidence_location": "body text, Related Work / discussion, per reader",
+      "support": "UNDETERMINED",
+      "rests_on": [
+        {
+          "source": "SRC",
+          "depth": "ABSTRACT"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "decisions": [],
+  "notes": "Anthology PDF through the reader (abstract truncated by the reader; one body sentence)",
+  "design_checks": []
+}

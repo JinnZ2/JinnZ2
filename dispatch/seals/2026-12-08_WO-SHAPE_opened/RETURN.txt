@@ -1,0 +1,22 @@
+written by: Claude (claude-opus-5-5, configured) · WO-SHAPE sealed run · 2026-12-08 · co-authored, CC0
+Contamination: the sealer writes the order. Before the seal, the owner was told in chat the pixel
+lane results (pixel_lane_polytope_output.txt) and that exact invariants held for a tesseract.
+
+FINDINGS
+F1 Pixel stand-in (WO-STANDIN sealed vision lane) on wireframe projections: cube turned 90 deg in
+   the view plane (inside its stated invariance) reads NOT_EVALUABLE d=0.24 (thin lines alias at the
+   16x16 area resample); cube turned 35 deg in depth NOT_EVALUABLE d=0.34; tesseract turned in a 4D
+   plane FAIL (reads FAR, d=0.74); cube vs octahedron and tesseract vs cube read FAR correctly.
+   The pixel lane judges a projection, so a depth or 4D turn changes what it measures.
+F2 shape_lane.py (exact, any dimension): 8/8 known answers and 8/8 attacks behave as stated
+   (cases_output.txt). Holds cube under 3D turns, tesseract under 4D turns, cube re-embedded in 4D.
+F3 Prediction P2 partly wrong: the homometric pair is caught at the per-point profile stage, before
+   the bijection search. No case here reaches the bijection-search-only DIFFERENT branch. OPEN:
+   a pair with equal per-point profiles that is not congruent (exists in general; not built here).
+F4 Mirror images read SAME by design; chirality returns NOT_EVALUABLE (not built).
+F5 Duplicate points count as extra points (A4 DIFFERENT). Whether a repeated vertex is "the same
+   shape" is a definition choice, not settled here.
+F6 Not built: faces/cells (Euler characteristic), edge inference beyond min-distance neighbours,
+   noisy-measurement tolerance (TOL 1e-9 is for exact coordinates only), > 40 points.
+FILES shape_lane.py cases.py cases_output.txt PREDICTION.txt pixel_lane_polytope_test.py
+      pixel_lane_polytope_output.txt RETURN.txt

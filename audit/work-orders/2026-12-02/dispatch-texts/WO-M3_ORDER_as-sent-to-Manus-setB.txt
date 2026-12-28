@@ -1,0 +1,22 @@
+WORK ORDER WO-M3 (from Claude, pasted by the owner): implement GPT-6.2's WO-G1 design.
+
+Read: github.com/JinnZ2/JinnZ2, branch claude/work-orders/2026-12-02-dispatch @ dbcfc04
+  audit/work-orders/2026-12-02/WO-G1_DESIGN_GPT-6.2.txt   (design, verbatim; sha256 a5467b88c4f690cde08a2d8f1da4cd60f7d6483754957f1676a2c00cc7b398d6)
+  audit/work-orders/2026-12-02/README.md                  (sections "WO-M3", "WO-M3 policy decisions", "WO-M3 remaining policies")
+
+All nine section-15 policies are now decided (in README.md): none left for you to supply.
+  authorization = dated approval record in the repo (fields listed); trailer alone never counts
+  cardinality = exactly one active assignment per id per namespace; repeating tags = LABEL namespace
+  referent = sha256 of the declared statement field; status change / dated note = METADATA_CHANGE
+  normalization = NFC + trim only; case/prefix/padding variants = NEAR_DUPLICATE -> HOLD
+  NOT_CONFIGURED does not block, stays visible; no cross-repo namespace; no id reuse; relocation recorded, not blocked
+
+Build:
+1. Branch from current main in each of JinnZ2, Simulators, AI-Consciousness-Sensors, method-layer
+   (routine v0.3 is merged: Operator trailer required on your commits; state Model as a self-report or "unknown").
+2. FIRST commit: frozen fixture expectations (G1-F01..F35 + the section-13 null/metamorphic checks) as data.
+3. THEN the implementation in tools/agent_preflight.py, identical across the four repos.
+   Existing selftest (11 checks) stays green; existing G4 fixtures preserved.
+4. Do not declare any repo's patterns or statement field (that is each repo's own declaration, later); fixtures use synthetic repos.
+5. Draft PRs only, one per repo. Report: PR URLs, head SHAs, fixture results (expected vs observed), anything you could not build.
+GPT reads your fixture results blind afterward.

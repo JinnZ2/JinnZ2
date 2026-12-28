@@ -1,0 +1,58 @@
+{
+  "unit_id": "r1-07-pair",
+  "rows": [
+    {
+      "repo": "JinnZ2/Simulators",
+      "pr": 329,
+      "state_reviewed": "NEEDS_USER",
+      "head_sha": "d56be76874b9f1bc22ee6778e33062738a8730e0",
+      "base_sha": "36337153b4795eaf9600a94a30b9ab005609ab1f",
+      "changes": "Adds one 275-line PROPOSED method doc, tools/density_vs_closure_sampling.md: separate CLOSURE and CROWDING readings, explore thin branches that close, mandatory crowding_basis, feasibility-boundary fields and an unrun holdout spec. No code; byte-identical to method-layer#36.",
+      "depends_on": "Based on main, not a PR stack; uses the existing forest-model-ledger anchor/RETURN brief and relational-playground L0 gate. Coordinated adoption depends on method-layer#36. Simulators#337/method-layer#37 are downstream NOT_FOR_MERGE skeletons pinning this head's document; #330 is a downstream consumer pinned to an older revision, not a prerequisite.",
+      "paired_pr": "JinnZ2/method-layer#36 (verified byte-identical; register says merge as a pair or not at all)",
+      "owner_decision": "Authorize landing both mirrored docs together as PROPOSED only, or keep both held pending tests of the atom-admission, crowding and holdout proposals? No approval found; instrument implementation remains a separate order.",
+      "newer_supersedes": "Scoped no confirmed superseder: document absent from current main at 36337153b4795eaf9600a94a30b9ab005609ab1f; newer PR file lists and relevant references do not replace it. #337 consumes its latest hash; #330 cites an older hash, not a replacement.",
+      "evidence_urls": [
+        "https://github.com/JinnZ2/Simulators/pull/329",
+        "https://github.com/JinnZ2/Simulators/pull/329/files",
+        "https://github.com/JinnZ2/Simulators/blob/d56be76874b9f1bc22ee6778e33062738a8730e0/tools/density_vs_closure_sampling.md",
+        "https://github.com/JinnZ2/Simulators/commit/36337153b4795eaf9600a94a30b9ab005609ab1f",
+        "https://github.com/JinnZ2/method-layer/pull/36",
+        "https://github.com/JinnZ2/Simulators/pull/337",
+        "https://github.com/JinnZ2/Simulators/blob/1dd22ca1f36a1b9032613c87713386ae97a4a45c/tools/sensor_coupling_skeleton.md",
+        "https://github.com/JinnZ2/method-layer/pull/37",
+        "https://github.com/JinnZ2/Simulators/pull/330",
+        "https://github.com/JinnZ2/Simulators/blob/c214387351987aaf3992a9bb0482e4e49a33d87b/forest-model-ledger/holdout/HOLDOUT_A.md",
+        "https://github.com/JinnZ2/Simulators/blob/36337153b4795eaf9600a94a30b9ab005609ab1f/forest-model-ledger/CLAUDE.md",
+        "https://github.com/JinnZ2/Simulators/blob/36337153b4795eaf9600a94a30b9ab005609ab1f/relational-playground/README.md"
+      ]
+    },
+    {
+      "repo": "JinnZ2/method-layer",
+      "pr": 36,
+      "state_reviewed": "NEEDS_USER",
+      "head_sha": "fb98459e841ea6815102d81741eefd1e47f86482",
+      "base_sha": "c69e1758927fd0f3b70db21661c3e8e3f3708cd2",
+      "changes": "Adds the same 275-line PROPOSED tools/density_vs_closure_sampling.md: separate CLOSURE and CROWDING, mandatory density-probe provenance, feasibility-boundary fields and untested selection/holdout rules. No implementation or corpus; byte-identical to Simulators#329.",
+      "depends_on": "Based on main, not a PR stack; imports method definitions by reference from Simulators' existing forest-model-ledger brief and relational-playground L0 gate. Coordinated adoption depends on Simulators#329. method-layer#37/Simulators#337 pin this latest document downstream and remain NOT_FOR_MERGE; they are not prerequisites.",
+      "paired_pr": "JinnZ2/Simulators#329 (verified byte-identical; register says merge as a pair or not at all)",
+      "owner_decision": "Authorize landing both mirrored docs together as PROPOSED only, or keep both held pending tests of the atom-admission, crowding and holdout proposals? No approval found; instrument implementation remains a separate order.",
+      "newer_supersedes": "Scoped no confirmed superseder: document absent from current main at c69e1758927fd0f3b70db21661c3e8e3f3708cd2; newer PR file lists and relevant references do not replace it. #37 is a downstream skeleton, not a superseding method document.",
+      "evidence_urls": [
+        "https://github.com/JinnZ2/method-layer/pull/36",
+        "https://github.com/JinnZ2/method-layer/pull/36/files",
+        "https://github.com/JinnZ2/method-layer/blob/fb98459e841ea6815102d81741eefd1e47f86482/tools/density_vs_closure_sampling.md",
+        "https://github.com/JinnZ2/method-layer/commit/c69e1758927fd0f3b70db21661c3e8e3f3708cd2",
+        "https://github.com/JinnZ2/Simulators/pull/329",
+        "https://github.com/JinnZ2/method-layer/pull/37",
+        "https://github.com/JinnZ2/method-layer/blob/a80a62aff05456cf5f9083ba75edbc45e72314a1/tools/sensor_coupling_skeleton.md",
+        "https://github.com/JinnZ2/Simulators/pull/337",
+        "https://github.com/JinnZ2/Simulators/blob/36337153b4795eaf9600a94a30b9ab005609ab1f/forest-model-ledger/CLAUDE.md",
+        "https://github.com/JinnZ2/Simulators/blob/36337153b4795eaf9600a94a30b9ab005609ab1f/relational-playground/README.md"
+      ]
+    }
+  ],
+  "report_path": "/home/ubuntu/wo_2026_12_02/items/r1-07-pair/REPORT.md",
+  "results_path": "/home/ubuntu/wo_2026_12_02/items/r1-07-pair/RESULT.json",
+  "notes": "Reader only; GitHub and tracked clones unchanged. Both originals currently OPEN/non-draft, zero comments and zero reviews; reader completion is not readiness or approval. base_sha records each current main branch tip verified via gh api commits/main and origin/main, not GitHub's older PR base snapshot. Those snapshots/merge bases are Simulators 9a118dfb46564275155da0711d19b3e057af4715 and method-layer 4636166350f46597b8566e225475ecc7412b18e9. Final heads, bodies and mains were unchanged on resync. Both full diffs and all seven corresponding revision bytes match; latest sha256 dbe1cd2e3912c1be917c80a3bf47d6c32d229662ad28d93fb15e9b61e4a8d8eb. Failed final-newline alignment revisions are preserved, not repaired. Each repository preflight was run on its untouched main clone and returned HOLD: on main: work belongs on a branch; this is an operational reader-context result, not an original-PR readiness assessment. Simulators manifest was enumerated statically; no simulator, holdout, suite or external paper validation performed. Agent: Manus; Model: unknown; Session: https://manus.im/app/7CHpscabHrc1asY69WMNwg."
+}

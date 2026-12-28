@@ -1,0 +1,15 @@
+WO-K10 · check explorative-math #25 and formula-audit #21
+runner: Kimi. Credit the return to whoever actually runs it.
+needs: clone
+heads: explorative-math b0340638f04e0152b8d8570c83e243e2e363252e
+formula-audit 81f49db840d31b8c1316e608bb1275239025a876
+rules: a route counts only if all of these hold: its family is one of ANTHROPIC, OPENAI, SARVAM, MOONSHOT, XAI, GOOGLE, DEEPSEEK, ZHIPU, MISTRAL, META; it isn't the writer's family (ANTHROPIC); its return is held in the repo, with a matching sha256; its work_order appears in that return's text; no other route uses the same return. Each family counts once.
+steps:
+1. explorative-math: run python3 -m unittest discover -s tests. Expect 610 OK.
+2. explorative-math: run python3 claims/check.py. Expect VALID · INCOMPLETE with no flags; C1 counts only route 1 (SARVAM).
+3. Repeat GPT's three GR12 cases and report MATCH or MISMATCH for each. All three should now come out not counted, with a violation or an incompleteness line.
+4. Find one new way to get a route counted when it shouldn't be.
+5. formula-audit: run python3 -m unittest discover -s tests. Expect 304 OK, 1 skipped.
+6. formula-audit physical_base/breaks.json: for each of B01-B17, check that the named test exists, that the named commit is in the history, and that the quoted input gives VOID or FAIL. B17 is the exception: it should PASS with [SOURCES UNVERIFIED]. B05 has no test (a documentation item).
+do not: post, push, or commit.
+return: RETURN, <runner>, WO-K10, <date> / model / heads / step 1..6: expected · got · MATCH/MISMATCH / new / not checked

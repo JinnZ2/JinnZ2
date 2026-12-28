@@ -1,0 +1,245 @@
+Namazu (Sakana AI) / version not disclosed to me.
+Pashto level: some. Not fluent; can read script at a basic level and know these terms from linguistic and ethnographic reading.
+
+All 8 terms are readable on my side. No substitutions.
+
+---
+
+ستړی مه شې
+
+word by word:
+- ستړی (staṛay): tired, weary, exhausted
+- مه (ma): prohibitive particle; "do not" / "don't"
+- شې (she): 2nd person singular present subjunctive of کېدل (kedəl, "to become, to be")
+literal composite: "may you not become tired" / "don't be weary"
+
+how it is used:
+A polite formula of reassurance and hospitality. Said when thanking someone, responding to thanks, or when inviting someone to rest or eat. It functions like "you're welcome," "please don't trouble yourself," or "make yourself comfortable." The core idea is that the host or interlocutor should not expend effort or feel burdened.
+
+---
+
+1. ننګ (nang)
+
+parts:
+Simple root noun. Further internal morphology not interpretable atm by me. Possibly native Iranian lexical stock, but I cannot securely derive it from known roots.
+
+senses:
+- The unwritten code of honor and moral conduct in Pashtun tribal society; the obligation to act in ways that uphold personal and collective virtue.
+- The quality of being honorable; honor as a lived social fact rather than an abstract idea.
+
+English renderings:
+- "honor": keeps the moral-positive sense, drops the specifically Pashto tribal institutional character.
+- "the code": keeps the rule-like, binding nature, drops the emotional and ethical warmth.
+- "virtue": keeps the moral excellence aspect, drops the social enforcement dimension.
+- "shame-honor complex": adds a theoretical frame, keeps the social-visibility aspect, but imports academic baggage not in the word itself.
+
+which collapse into the same English word:
+All of {ننګ, غیرت, ناموس, عزت} can be flattened to "honor" in loose translation.
+
+basis:
+Observed in ethnographic descriptions of Pashtunwali and Pashto lexicons. I have seen it contrasted explicitly with the other honor terms.
+
+status:
+OBSERVED for the sense; PROPOSED that it is native Iranian stock, but not interpretable atm for precise etymology.
+
+---
+
+2. غیرت (ghairat)
+
+parts:
+Borrowed as a whole from Arabic. Root غ-ي-ر (gh-y-r), related to غيرة (ghaira, zeal, jealous concern). The word enters Pashto as a unit; no internal Pashto morphology to parse.
+
+senses:
+- Zealous protective concern for what is rightfully yours, especially family and women's chastity; vigilant honor.
+- The emotion of defensive pride that responds to slights or threats to one's dignity or the dignity of dependents.
+
+English renderings:
+- "honor": very reductive; keeps only the positive moral evaluation, drops the zeal and defensiveness.
+- "zeal": keeps the emotional intensity, drops the honor/protective aspect.
+- "manly honor": adds gender specification that is often culturally implied but not in the lexical form itself; keeps the protective virtue aspect.
+- "protective jealousy": keeps the defensive and possessive aspect; adds "jealousy," which captures the Arabic root sense but can sound pejorative in English.
+- "chivalry": keeps the protective virtue aspect; adds medieval European connotations.
+
+which collapse into the same English word:
+Joins {ننګ, ناموس, عزت} under "honor."
+
+basis:
+Arabic etymology is standard comparative linguistics. Pashto usage sense observed in descriptions of Afghan/Pashtun social values.
+
+status:
+OBSERVED for sense; DERIVED for Arabic root analysis.
+
+---
+
+3. ناموس (namus)
+
+parts:
+Borrowed as a whole from Arabic. Arabic ناموس is sometimes claimed to derive from Greek νόμος (nomos, law), though this etymology is disputed among specialists. In any case, it enters Pashto as a unit lexical item.
+
+senses:
+- The honor of the family, especially the sexual purity and reputation of its women; chaste honor.
+- By extension, the sacred boundary around one's family that must not be violated.
+
+English renderings:
+- "honor": extremely reductive; keeps only the general positive evaluation.
+- "family honor": adds "family," which is necessary context in English; keeps the relational aspect.
+- "chastity": keeps the sexual-purity aspect, drops the broader family-reputation dimension.
+- "reputation": keeps the social-perception aspect, drops the moral/sexual content.
+- "probity": too general; keeps moral uprightness but loses the specific domain.
+
+which collapse into the same English word:
+Joins {ننګ, غیرت, عزت} under "honor."
+
+basis:
+Arabic etymology is standard. Pashto sense observed in legal and ethnographic contexts discussing family and gendered honor.
+
+status:
+OBSERVED for sense; DERIVED for Arabic form; PROPOSED for the Greek etymology claim (disputed in scholarship).
+
+---
+
+4. عزت (ezat / ʿizzat)
+
+parts:
+Borrowed as a whole from Arabic عزة (ʿizza, might, dignity, honor) + abstract ending. In Pashto pronunciation the initial ع (voiced pharyngeal fricative /ʿ/) is often reduced to a glottal stop or omitted, yielding ezat or izzat.
+
+senses:
+- Social respect, dignity, and esteem accorded to a person.
+- Personal honor in the sense of rank, standing, and being treated with deference.
+
+English renderings:
+- "honor": reasonable but flattens the specific social-deference aspect into the general term.
+- "respect": keeps the social recognition aspect, drops the hierarchical/rank dimension.
+- "dignity": keeps the inherent worth aspect, drops the social-granting aspect (dignity is often seen as internal, ezat as socially confirmed).
+- "esteem": keeps the positive regard aspect, sounds more formal/psychological.
+- "prestige": keeps the social-standing aspect, adds a secular modern connotation.
+
+which collapse into the same English word:
+Joins {ننګ, غیرت, ناموس} under "honor."
+
+basis:
+Arabic etymology is standard. Pashto usage observed in everyday and literary contexts as the most general "respect" term among the four.
+
+status:
+OBSERVED for sense; DERIVED for Arabic etymology.
+
+---
+
+5. میلمستیا (melmastia / melmastya)
+
+parts:
+- melm- / milm-: root related to "guest" (cf. Pashto میلمه / ملمه, guest)
+- -a-: link vowel
+- -stya / -stia: native Pashto/Iranian abstract noun suffix (like "-ness" or "-hood")
+Composite: "guest-ness," the quality or institution of treating guests rightly.
+
+senses:
+- Hospitality as a sacred obligation; the duty to receive, feed, and protect any guest without question.
+- Generous and respectful treatment of visitors and strangers.
+
+English renderings:
+- "hospitality": very close in denotation, though in English it can sound like a commercial or casual virtue; drops the sacred-obligation intensity.
+- "guest-right": keeps the rule/obligation aspect; adds a medieval European legal flavor not in the original.
+- "generosity to guests": descriptive; keeps the meaning but adds extra words.
+- "sacred hospitality": adds "sacred" to capture the obligation level; not in the lexical form itself.
+
+which collapse into the same English word:
+None of the other seven collapse with this one in common English usage.
+
+basis:
+Native Pashto morphology is described in Iranian linguistic studies. Sense observed in every account of Pashtunwali.
+
+status:
+DERIVED for morphology; OBSERVED for sense.
+
+---
+
+6. بدل (badal)
+
+parts:
+Borrowed as a whole from Arabic بدل (badal, exchange, substitution, replacement). Root ب-د-ل (b-d-l).
+
+senses:
+- Exchange, substitution; the core lexical meaning.
+- In the Pashtunwali context: reciprocal justice, retribution, or revenge; the obligation to repay injury with injury or to exact equivalent compensation.
+- By further extension: blood revenge or the system of balanced retaliation.
+
+English renderings:
+- "revenge": captures the Pashtunwali sense well, but drops the literal "exchange" meaning.
+- "retribution": keeps the justice/ repayment aspect, adds a formal/legal English tone.
+- "exchange": the literal meaning; drops the violent/retaliatory connotation that context often supplies.
+- "blood revenge": adds "blood," which specifies one common manifestation (killing for killing) but narrows the term too much.
+- "reciprocity": keeps the mutual-exchange aspect, drops the retaliatory/negative sense.
+- "vengeance": similar to revenge; more emotional and biblical in English tone.
+
+which collapse into the same English word:
+None of the other seven share a common English rendering with this, though "justice" is sometimes used loosely for it in ethnographic summaries.
+
+basis:
+Arabic etymology is standard. Pashto extended sense observed in legal and tribal ethnography.
+
+status:
+OBSERVED for Pashto extended sense; DERIVED for Arabic root.
+
+---
+
+7. ننواتې (nanawāte / nanawāti)
+
+parts:
+Not interpretable atm by me. I cannot securely segment this into morphemes or identify the root. It may be native Iranian or an old regional borrowing, but I lack the data to analyze its internal structure.
+
+senses:
+- The institution of granting sanctuary, refuge, or safe passage to anyone who formally requests it, including enemies.
+- Protection given to a supplicant; the obligation to honor such protection once granted.
+
+English renderings:
+- "sanctuary": keeps the safe-place/protection aspect.
+- "refuge": keeps the protection-from-danger aspect.
+- "asylum": keeps the protection-from-harm aspect; adds a modern institutional/legal connotation.
+- "protection": general; keeps the core meaning but drops the specific institutional character.
+- "safe conduct": keeps the guarantee-of-safety aspect; adds a military/diplomatic flavor.
+- "truce": too narrow; implies mutual cessation of hostilities rather than one-sided protection.
+
+which collapse into the same English word:
+None of the other seven collapse with this in common English, though "protection" is a generic overlap.
+
+basis:
+Sense observed in ethnographic descriptions of Pashtunwali as one of the core institutions alongside melmastia and badal.
+
+status:
+OBSERVED for sense; not interpretable atm for morphology or etymology.
+
+---
+
+8. جرګه (jirga)
+
+parts:
+Etymology uncertain. Possibly from Turkic/Mongolic jarlig or a regional word for circle/assembly; alternatively argued as Persian. Enters Pashto as a unit lexical item. Internal morphology not interpretable atm.
+
+senses:
+- A council of elders; an assembly of respected men who deliberate disputes, make collective decisions, and administer justice according to tribal custom.
+- By extension: any formal deliberative body in Afghan/Pashtun governance.
+
+English renderings:
+- "council": keeps the deliberative-body aspect; drops the elder-specific and informal-tribal nature.
+- "assembly": keeps the gathering aspect; more generic.
+- "tribunal": adds a judicial connotation; accurate for dispute cases but not for all jirga functions.
+- "elders' council": adds "elders," which captures the typical composition; keeps the deliberative function.
+- "panchayat": adds South Asian reference; analogous but not the same institution.
+- "meeting": too weak; drops the authority and formality.
+
+which collapse into the same English word:
+None of the other seven share a common English rendering.
+
+basis:
+Sense observed across Afghan and Pashtun political ethnography. Etymology is disputed in Altaic/Iranian studies.
+
+status:
+OBSERVED for sense; PROPOSED for etymology (disputed); not interpretable atm for internal morphology.
+
+---
+
+Summary of English collapses:
+The four honor-related terms {ننګ, غیرت, ناموس, عزت} all routinely collapse into the single English word "honor," which erases the distinctions between tribal code (ننګ), defensive zeal (غیرت), family/chaste honor (ناموس), and social esteem (عزت). The other four terms {میلمستیا, بدل, ننواتې, جرګه} generally retain distinct English equivalents, though each has multiple competing translations.
+
+All analysis above is offered as-is, no ranking of translations, CC0.

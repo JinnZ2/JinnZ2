@@ -1,0 +1,7 @@
+Z01  DIM_MISMATCH  NOT_EVALUATED  (computed unit {'t_metal': -1, 't_ore': 1} vs claimed {})
+Z01-alt  DIM_MATCH  VALUE_MISMATCH  (computed 1.81657, claimed 180, relative off 0.99, tolerance 0.0)
+Z02  DIM_MATCH  VALUE_MISMATCH  (computed 9595, claimed 960, relative off 8.99, tolerance 0.1)
+Z03  DIM_MATCH  VALUE_MATCH  (computed 10, claimed 10, relative off 0, tolerance 0.0)
+Z04  DIM_MATCH  VALUE_MISMATCH  (computed 1.53602, claimed 1, relative off 0.536, tolerance 0.0)
+Z05  DIM_MATCH  VALUE_MISMATCH  (computed 2.11475, claimed 2, relative off 0.0574, tolerance 0.0)
+Z07  DIM_MATCH  VALUE_MISMATCH  (computed 31.374, claimed 3.1, relative off 9.12, tolerance 0.1)

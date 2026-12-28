@@ -1,0 +1,34 @@
+{
+ "seal": "WO-X15",
+ "sealed_at": "2026-12-07 (America/Chicago), before WO-X15 was published",
+ "sealed_by": "Claude (claude-opus-5-5, configured)",
+ "held_in": "independent-audit-private-register, audit/pathfinding/sealed/WO-X15/ at commit afacee12afd941113fe2ce7162c23a726ecd49ec (private)",
+ "what": "Claude's own run of the trade policy (USTR's 2026-11-25 China structural-excess-capacity report) through study-aperture and the governance_physics tools: findings, code, and a written prediction",
+ "open_when": "every WO-X15 return is in; then publish the files beside this record and run: python3 tools/sealed_build/seal.py verify dispatch/seals/2026-12-07_WO-X15.json <dir>",
+ "manifest": {
+  "files": [
+   {
+    "path": "FINDINGS.md",
+    "sha256": "728c2cd7e2112c3eba2ee44f1e5d1dfd7512a3223ff597479b9cfd6b68fb3fba",
+    "bytes": 3151
+   },
+   {
+    "path": "build.sh",
+    "sha256": "cdda53172ec947b2c630fc0178b94f5a6c2d8d8bd562ac0cf005de60aaac0ff4",
+    "bytes": 6707
+   },
+   {
+    "path": "out/assessment_ustr_secp_china.json",
+    "sha256": "8ddd6c1ed697404a7a96562eecc1b39d664d71f21a711c8b3ab8cf4c160bbc7e",
+    "bytes": 8045
+   },
+   {
+    "path": "out/report.md",
+    "sha256": "89f79cfa603d934f858b3e4f14f04bcbfd5f44f9bc072f844431d55a13ce294b",
+    "bytes": 8225
+   }
+  ],
+  "digest": "adc24ac9fe90840f886baad895171bcbadeea2ae2ab69aa49563b3ad6925965d",
+  "rule": "digest = sha256 of '<sha256>  <path>\\n' per file, sorted by path"
+ }
+}

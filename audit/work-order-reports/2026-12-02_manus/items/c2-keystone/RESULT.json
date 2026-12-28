@@ -1,0 +1,19 @@
+{
+  "repo": "JinnZ2/Keystone-Codex",
+  "pr": 12,
+  "work_order": "WO-C2",
+  "outcome": "NOT_ESTABLISHED",
+  "base_sha": "0ab22fe76b32c450dd556356ebc63caf9e7ee1e7",
+  "head_sha": "8a539e70e249e0cda2f7c26080103161b5ba0970",
+  "merge_base_sha": "40ad71b698d16c7fa06bfe1630cda1d7aefab336",
+  "carrying_commit_sha": "VOID",
+  "new_branch": "VOID",
+  "new_pr_url": "VOID",
+  "new_head_sha": "VOID",
+  "conflicting_paths": [],
+  "report_path": "/home/ubuntu/wo_2026_12_02/items/c2-keystone/REPORT.md",
+  "results_path": "/home/ubuntu/wo_2026_12_02/items/c2-keystone/RESULT.json",
+  "check_status": "Original PR: Python 3.8 FAILURE at interpreter setup; 3.10/3.12 CANCELLED. Exact current main hosted CI: all three jobs SUCCESS, including genuine CPython 3.8.18 and 135 tests. Local exact seven-command CI sequence: PASS on genuine CPython 3.8.20, 3.10.22 and 3.12.3, 135 tests each, all exits 0. Fallback preflight: HOLD exit 1 solely because the unchanged read-only clone is on main; no proposal submitted.",
+  "notes": "Original failure https://github.com/JinnZ2/Keystone-Codex/actions/runs/43617313284: setup-python could not find Python 3.8 x64 for Ubuntu 26.04, before any Python command. Current main already carries runner pin https://github.com/JinnZ2/Keystone-Codex/pull/13 at 84fa7a0a1e584386d037885ba0d12ea9fc0fcb60. Exact current-main run https://github.com/JinnZ2/Keystone-Codex/actions/runs/46772038576 directly passes Python 3.8 on Ubuntu 24.04. The same failure on current main is not established, so conditional manus/ci/keystone-python310-20261202 was not created and no floor PR opened. Final resync confirmed tested main SHA unchanged and original https://github.com/JinnZ2/Keystone-Codex/pull/12 branch/head/body/commits/files/state unchanged; full original tree comparison exit 0 and clone clean. No edit, commit, push, merge, close or register modification. Model unknown; session https://manus.im/app/7CHpscabHrc1asY69WMNwg. Complete original/new diagnostics retained under this item's evidence/ and diagnostics/.",
+  "not_checked": "No whole-repository audit, docs-merit or merge decision, original branch update/check rerun, obsolete Ubuntu 26.04 setup emulation, new floor-change commit test, or independent lookup of supplied 2026-11-10 owner discussion. Original cancelled 3.10 job has no downloadable log (gh exit 1); its cancelled metadata and retrieval stderr retained. Local Ubuntu 24.04 aarch64 differs from hosted x64 and patch versions; hosted exact-main 3.8 log separately covers actual CI setup. No new proposal exists."
+}
