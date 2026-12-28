@@ -88,8 +88,26 @@ LOAD_TERMS = {
 }
 
 
+def _texts(v) -> tuple:
+    """(texts, what can't be read) for a field that takes one text or a list of texts. A scene record is JSON from a
+    person or a vision model, so the field can hold anything: a load given as a number raised TypeError, and one text
+    where a list was expected was read letter by letter (Gemini WO-REVIEW981 note 7)."""
+    if v is None:
+        return [], []
+    v = v if isinstance(v, (list, tuple)) else [v]
+    return [x for x in v if isinstance(x, str)], [x for x in v if not isinstance(x, str)]
+
+
+def _observations(c: dict) -> tuple:
+    """(observation records, what can't be read) of a component."""
+    v = c.get("observed")
+    v = [] if v is None else v if isinstance(v, (list, tuple)) else [v]
+    return [o for o in v if isinstance(o, dict)], [o for o in v if not isinstance(o, dict)]
+
+
 def _loads_of(c: dict) -> List[str]:
-    return list(c.get("loads") or LOADS.get(c.get("kind"), []))
+    kind = c.get("kind")
+    return _texts(c.get("loads"))[0] or list(LOADS.get(kind, []) if isinstance(kind, str) else [])
 
 
 def _load_words(load: str, text: str) -> List[str]:
@@ -103,12 +121,14 @@ def _load_words(load: str, text: str) -> List[str]:
 
 def _linked(o: dict) -> List[str]:
     """Loads an observation names outright (one text or a list). See _is_bound for "named none"."""
-    v = o.get("load")
-    return [] if v is None else [v] if isinstance(v, str) else list(v)
+    return _texts(o.get("load"))[0]
 
 
 def _is_bound(o: dict) -> bool:
-    return o.get("load") is not None
+    """True when the observation settles its loads: it names at least one, or says none with []. A load that is not
+    text settles nothing: it is listed as a problem and the words are read as if no load were given."""
+    named, unreadable = _texts(o.get("load"))
+    return bool(named) or (o.get("load") is not None and not unreadable)
 
 
 # OPERATOR READ: standing, required field on every scene record (owner's yes, voice 2026-12-19 16:03 UTC).
@@ -176,7 +196,16 @@ def validate_scene(scene: dict) -> List[str]:
         cid = c.get("id", "?")
         if not c.get("purpose"):
             problems.append(f"{cid}: purpose missing (what the part is for sets which loads matter)")
-        for o in c.get("observed", []):
+        observed, unreadable = _observations(c)
+        problems += [f"{cid}: observation is not a record: {nu.show(x)}" for x in unreadable]
+        for field in ("loads", "attached_to"):
+            problems += [f"{cid}: {field} takes text or a list of texts, got {nu.show(x)}" for x in _texts(c.get(field))[1]]
+        for o in observed:
+            if not isinstance(o.get("what"), str):
+                problems.append(f"{cid}: observation's 'what' is not text: {nu.show(o.get('what'))}")
+            for x in _texts(o.get("load"))[1]:
+                problems.append(f"{cid}: observation '{o.get('what')}' has a load that is not text: {nu.show(x)}; "
+                                f"name the load as text, or [] for none")
             if o.get("channel") not in CHANNELS:
                 problems.append(f"{cid}: observation '{o.get('what')}' has no valid channel")
             if not o.get("source"):
@@ -184,7 +213,7 @@ def validate_scene(scene: dict) -> List[str]:
             for ld in _linked(o):
                 if ld not in _loads_of(c):
                     problems.append(f"{cid}: observation '{o.get('what')}' names load '{ld}', not a load of this part")
-        for a in c.get("attached_to", []):
+        for a in _texts(c.get("attached_to"))[0]:
             if a not in ids:
                 problems.append(f"{cid}: attached_to '{a}' is not a component in the scene")
     for t in scene.get("trends", []):
@@ -195,28 +224,30 @@ def validate_scene(scene: dict) -> List[str]:
 
 def _assess_component(c: dict, by_id: dict) -> dict:
     loads = _loads_of(c)
-    observed = [{"what": o["what"], "value": o.get("value", VOID), "unit": o.get("unit", VOID),
-                 "channel": o.get("channel", VOID), "source": o.get("source", VOID)} for o in c.get("observed", [])]
+    records = _observations(c)[0]
+    what = [VOID if o.get("what") is None else o["what"] for o in records]
+    observed = [{"what": w, "value": o.get("value", VOID), "unit": o.get("unit", VOID),
+                 "channel": o.get("channel", VOID), "source": o.get("source", VOID)} for w, o in zip(what, records)]
     coupled = [{"to": a, "kind": by_id[a].get("kind", VOID) if a in by_id else VOID,
-                "carries": "load path: this part bears on or holds that part"} for a in c.get("attached_to", [])]
+                "carries": "load path: this part bears on or holds that part"} for a in _texts(c.get("attached_to"))[0]]
     to_assess, used = [], set()
     for ld in loads:
         named, candidates = [], []
-        for i, o in enumerate(c.get("observed", [])):
+        for i, o in enumerate(records):
             if _is_bound(o):  # words are read only when no load is named
                 if ld in _linked(o):
-                    named.append(o["what"])
+                    named.append(what[i])
                     used.add(i)
             else:
-                words = _load_words(ld, o["what"])
+                words = _load_words(ld, o["what"]) if isinstance(o.get("what"), str) else []
                 if words:
-                    candidates.append({"observation": o["what"], "words": words})
+                    candidates.append({"observation": what[i], "words": words})
                     used.add(i)
         status = OBSERVED if named else CANDIDATE if candidates else NOT_OBSERVED
         to_assess.append({"load": ld, "status": status, "observed_by": named, "candidates": candidates,
                           "rate": VOID, "degree": VOID,
                           "measure": "repeat the same measurement at two dates to get a rate"})
-    unmatched = [o["what"] for i, o in enumerate(c.get("observed", [])) if i not in used]
+    unmatched = [w for i, w in enumerate(what) if i not in used]
     return {"id": c.get("id"), "kind": c.get("kind", VOID), "material": c.get("material", VOID),
             "purpose": c.get("purpose", VOID), "age_years": c.get("age_years", VOID),
             "OBSERVED": observed, "COUPLED_TO": coupled, "TO_BE_ASSESSED": to_assess,

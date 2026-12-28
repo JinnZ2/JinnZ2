@@ -157,5 +157,59 @@ class GPTNote6Loads(unittest.TestCase):
             self.assertNotIn("reaches", out[0]["line"])
 
 
+class GeminiNote7Shapes(unittest.TestCase):
+    """Regression for Gemini WO-REVIEW981 note 7, change 3: a load that is not text raised TypeError in the scan and in
+    validate_scene. The same fields next to it (what, loads, attached_to, observed) took any shape too."""
+    WORDS = "truck impact"
+
+    def _scan(self, **more):
+        return VibeFR5Scanner._part("gate_leaf", {"what": self.WORDS, **more})
+
+    def _push(self, r):
+        return VibeFR5Scanner._load(r, "livestock or vehicle push")["status"]
+
+    def test_load_that_is_not_text_is_named_and_settles_nothing(self):
+        for bad in (3, 0, 1.5, float("nan"), True, False, {}, {"gravity (self weight)": 1}, [3], [None], [["frost"]]):
+            r = self._scan(load=bad)
+            self.assertEqual(self._push(r), ss.CANDIDATE, bad)
+            self.assertTrue(any("has a load that is not text" in p for p in r["problems"]), bad)
+            self.assertTrue(all(x["status"] != ss.OBSERVED for x in r["components"][0]["TO_BE_ASSESSED"]), bad)
+
+    def test_text_beside_an_unreadable_load_still_counts(self):
+        r = self._scan(load=["gravity (self weight)", 3])
+        self.assertEqual(VibeFR5Scanner._load(r, "gravity (self weight)")["status"], ss.OBSERVED)
+        self.assertEqual(len(r["problems"]), 1)
+
+    def test_none_and_empty_list_read_as_before(self):
+        self.assertEqual(self._push(self._scan(load=None)), ss.CANDIDATE)
+        r = self._scan(load=[])
+        self.assertEqual((self._push(r), r["problems"]), (ss.NOT_OBSERVED, []))
+
+    def test_what_that_is_not_text_is_kept_and_named(self):
+        for bad in (3, None, True):
+            r = VibeFR5Scanner._part("gate_leaf", {"what": bad})
+            kept = "VOID" if bad is None else bad
+            self.assertEqual(r["components"][0]["OBSERVED_NOT_TIED_TO_A_LOAD"], [kept])
+            self.assertTrue(any("'what' is not text" in p for p in r["problems"]), bad)
+
+    def test_one_text_is_one_entry_not_its_letters(self):
+        r = self._scan()["components"][0]
+        self.assertTrue(len(r["TO_BE_ASSESSED"]) > 1)
+        s = {"components": [{"id": "leaf", "kind": "gate_leaf", "purpose": "p", "loads": "impact", "attached_to": "post"},
+                            {"id": "post", "kind": "post", "purpose": "p"}]}
+        r = ss.scan(s)
+        self.assertEqual(r["problems"], [])
+        self.assertEqual([x["load"] for x in r["components"][0]["TO_BE_ASSESSED"]], ["impact"])
+        self.assertEqual([x["to"] for x in r["components"][0]["COUPLED_TO"]], ["post"])
+
+    def test_other_component_fields_never_raise(self):
+        for field in ("loads", "attached_to", "observed"):
+            for bad in (3, True, {"a": 1}, [3], "x"):
+                r = ss.scan({"components": [{"id": "a", "kind": "post", "purpose": "p", field: bad}]})
+                named = field == "loads" and bad == "x" or field == "observed" and bad == {"a": 1}
+                self.assertTrue(r["problems"] or named, (field, bad))
+        ss.scan({"components": [{"id": "a", "kind": ["post"], "purpose": "p", "observed": None, "attached_to": None}]})
+
+
 if __name__ == "__main__":
     unittest.main()

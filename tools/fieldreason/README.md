@@ -1,5 +1,5 @@
 Status: PROPOSED. Built and tested 2026-12-19 (37 tests for items 1-12; 43 for the decision tools; 17 for the scanner; 17 for the vision sequence; 7 for the bridge output; 14 for the cab case, hand checks, climate and operator read; 20 for the stop check; stdlib unittest). Read by Gemini (WO-REVIEW981, HOLD, five breaks, all
-fixed 2026-12-19). Read by GPT (WO-REVIEW981, REVIEW_FAIL on all five PRs, eight breaks, all reproduced with GPT's inputs and fixed 2026-12-19, each with a regression test; GPT's remaining scope still open). Fix check by Grok (2026-12-19) and Gemini (2026-12-23): all eight FIXED; Gemini's two side findings, promise_gap range and stop_check physical limit, fixed 2026-12-23 with regression tests and not yet read by another family. Read by Vibe (WO-REVIEW-FR5, 2026-12-23, HOLD on all five PRs): every break reproduced and fixed 2026-12-23 with regression tests. Those fixes read by GPT (WO-REVIEW981 notes 5 and 6, 2026-12-23, REVIEW_FAIL: 981, 983 and 990 fixed; 987 and 988 not; new breaks in the arithmetic, the load words and the capture order): every break reproduced and fixed with regression tests. Same two notes read by Grok (2026-12-23 and 2026-12-26, REVIEW_PASS from reading the code, no tests run; it named process, law and cost as two-sense words still open, and overlapping load words as a possible mis-tie, both covered by these fixes). These fixes read by Vibe (WO-REVIEW981 note 7, 2026-12-27, REVIEW_FAIL: load words, two-sense words and the named limit fixed; numbers, kept values and the capture order not): every break it named reproduced and fixed with regression tests; its point that a word list alone cannot settle a word's meaning stays open. These last fixes are not yet read by another family; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
+fixed 2026-12-19). Read by GPT (WO-REVIEW981, REVIEW_FAIL on all five PRs, eight breaks, all reproduced with GPT's inputs and fixed 2026-12-19, each with a regression test; GPT's remaining scope still open). Fix check by Grok (2026-12-19) and Gemini (2026-12-23): all eight FIXED; Gemini's two side findings, promise_gap range and stop_check physical limit, fixed 2026-12-23 with regression tests and not yet read by another family. Read by Vibe (WO-REVIEW-FR5, 2026-12-23, HOLD on all five PRs): every break reproduced and fixed 2026-12-23 with regression tests. Those fixes read by GPT (WO-REVIEW981 notes 5 and 6, 2026-12-23, REVIEW_FAIL: 981, 983 and 990 fixed; 987 and 988 not; new breaks in the arithmetic, the load words and the capture order): every break reproduced and fixed with regression tests. Same two notes read by Grok (2026-12-23 and 2026-12-26, REVIEW_PASS from reading the code, no tests run; it named process, law and cost as two-sense words still open, and overlapping load words as a possible mis-tie, both covered by these fixes). These fixes read by Vibe (WO-REVIEW981 note 7, 2026-12-27, REVIEW_FAIL: load words, two-sense words and the named limit fixed; numbers, kept values and the capture order not): every break it named reproduced and fixed with regression tests; its point that a word list alone cannot settle a word's meaning stays open. Same note read by Gemini (2026-12-28, REVIEW_PASS from reading the code, no tests run; it named a load that is not text, which raised in the scanner, and a probability of true): fixed with regression tests. These last fixes are not yet read by another family; not field-used. Every item stays PROPOSED until a second family audits it and runs it on a case of its own.
 written by: Claude (Anthropic family) · fieldreason · 2026-12-19 · co-authored, CC0
 source: owner, voice call 2026-12-19 13:00-13:58 UTC (speech recognition; words as received). Owner request,
 13:57 UTC: "if you look through this conversation and pull out the things that AIs should know, we could make
@@ -184,7 +184,7 @@ not judgments ... we can give the measurements."
 ```text
 FILES
   scene_scan.py        scan(scene, requirements=None) · validate_scene() · mandate_overlay() · SceneExtractor (interface)
-  test_scene_scan.py   17 tests
+  test_scene_scan.py   23 tests
   cases/gate_scan_2026-12-19.json   gate worked case
 
 FLOW
@@ -196,7 +196,8 @@ FLOW
   observation -> load: observed only when the observation names it ("load": "<load text>", or [] for none of them).
     Words in LOAD_TERMS (PROPOSED) make a candidate to confirm, with the observation and the words shown, so "vehicle
     paint temperature" is not read as a push and "vehicle push" is not lost;
-    what ties to no load is listed in OBSERVED_NOT_TIED_TO_A_LOAD. Duplicate or missing component ids are problems
+    what ties to no load is listed in OBSERVED_NOT_TIED_TO_A_LOAD. Duplicate or missing component ids are problems.
+    A load, loads, attached_to or what that is not text is a problem too, shown as given; it settles nothing
   trends ──▶ anchored trajectory (trajectory.branch)
   requirements (optional) ──▶ SUGGESTION "possible future conflict if trend holds"; never pass/fail
 
