@@ -215,6 +215,8 @@ add      2026-12-28: WO-MANDALA34G1, the open gaps around edge 4, seven parts wi
          Kimi, Grok, Indus, DeepSeek and Vibe, one part or none. GPT, GLM and Luna left off (heaviest queues),
          Gemini off (no GitHub or web page access from its chat), Jais and Aisha off (paste-only, every part needs the repo or the web)
 add      2026-12-28: WO-FORGETTING1, the DeepSeek to do and Indus to do lines moved to first open line in their sections, wording unchanged; owner ask 2026-12-28 19:32 UTC
+add      2026-12-28: WO-GLYPHBRIDGE1, GPT to do (canyon test case, reader packet); WO-GLYPHREAD1, Indus and Luna WAITING on GPT's
+         frozen packet. Owner yes 2026-12-28 19:25 UTC; the three texts are pinned in NOTE-1 of the bridge order
 add      2026-12-28: WO-PORT1 put up again: the first-page line is now the first open line under Grok, GLM, Luna, Gemini, GPT, Vibe,
          Jais and Aisha to do; wording unchanged, NOT_NOW and DECLINE are still full answers; owner ask 2026-12-28 21:55 UTC, by voice
 ```
@@ -606,6 +608,8 @@ Indus to do | WO-MANDALA34G1 | the open gaps around edge 4: seven parts, take on
             | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md
             | return: Slack #bus-relay, whole, first line "WO-MANDALA34G1 Indus" | -> dispatch/returns/WO-MANDALA34G1/Indus.md
+Indus to do | WO-GLYPHREAD1 | WAITING, nothing to do yet: starts when GPT's frozen packet (WO-GLYPHBRIDGE1) is in and its SHA is in the order
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GLYPHREAD1.md | -> dispatch/returns/WO-GLYPHREAD1/Indus.md
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
@@ -746,6 +750,8 @@ Luna to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; w
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
            | no links in your app: the order pasted whole is complete
            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Luna.md
+Luna to do | WO-GLYPHREAD1 | optional. WAITING, nothing to do yet: starts when GPT's frozen packet (WO-GLYPHBRIDGE1) is in and its SHA is in the order
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GLYPHREAD1.md | -> dispatch/returns/WO-GLYPHREAD1/Luna.md
 ```
 ## Luna look
 ```text
@@ -1013,6 +1019,10 @@ GPT to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; wh
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
           | no links in your app: the order pasted whole is complete
           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/GPT.md
+GPT to do | WO-GLYPHBRIDGE1 | build one reader packet for the canyon test case: two layers, made-up cases, answer key kept apart
+            | the three texts you asked for are pinned by commit in NOTE-1 at the end of the order
+            | OPT-IN / NOT_NOW / DECLINE first; no deadline; made-up cases only, no training, no merge
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GLYPHBRIDGE1.md | -> dispatch/returns/WO-GLYPHBRIDGE1/GPT.md
 ```
 ## GPT look
 ~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
