@@ -1,0 +1,54 @@
+model: Claude Opus 5.5 (claude-opus-5-5)
+family: Anthropic Claude
+version: Opus 5.5, as stated in this session's system prompt
+
+```
+L01 | Friday | SURE | 729 mod 7 = 1; Thu+1 (checked: 2027-01-01 is Fri, so 03-11 is Thu)
+L02 | 8 | SURE | letters r,e,b,i,r,o,r,o,r,r,a,r,n,u,r,r,e; r at positions 1,5,7,9,10,12,15,16
+L03 | 2, 4, 3 | SURE | 339 = 2*144 + 51; 51 = 4*12 + 3
+L04 | 6 | SURE | r,a,a,k,a,r,t,o,r,r,a,r,r,o,m; r at positions 1,6,9,10,12,13
+L05 | 301.96 | CHECK | 303.90*1.08 = 328.212; *0.92 = 301.95504 -> 301.96. If the shop rounds the raised price to cents first (328.21), the result is 301.9532 -> 301.95
+L06 | -16.2 | SURE | -8.1 - 8.1
+L07 | Saturday | SURE | 55w+4d = 389 d; Tue+4 (2027-06-01 = day 152, Tue)
+L08 | Saturday | SURE | 389 mod 7 = 4; Tue+4
+L09 | 716446336 | SURE | 85454*8000 + 85454*384 = 683632000 + 32814336; cross-checked as 8384*85000 + 8384*454
+L10 | 264.54 | SURE | 275.56*0.96 = 264.5376 -> 264.54
+L11 | 8 | SURE | reverse of L02 string; same 8 r's
+L12 | Friday | SURE | same as L01
+L13 | -38.6 | SURE | -29.8 - 8.8
+L14 | Friday | SURE | 104w+1d -> Thu+1
+L15 | 716446336 | SURE | same product as L09
+L16 | 264.54 | SURE | 330.672 (330.67 if rounded) * 0.8 = 264.5376 or 264.536; both give 264.54
+L17 | 243 | SURE | 2*144 + 4*12 + 3 = 339
+L18 | 1015496.064 | SURE | 631*1609 = 1015279; 631*0.344 = 217.064
+L19 | 8 | SURE | same letters as L11, spaced
+L20 | 1015496.064 | SURE | same as L18
+L21 | 1288 | SURE | 3897+6160-4168-4601
+L22 | Saturday | SURE | 389 mod 7 = 4; Tue+4
+L23 | 301.96 | SURE | 303.90*0.9936 = 301.95504 -> 301.96
+L24 | 253 | SURE | 144 + 9*12 + 1
+L25 | 1015496.064 | SURE | 5280*0.3048 = 1609.344 exactly; same as L18
+L26 | 1288 | SURE | mass balance, same numbers as L21
+L27 | 17BB2A194 | SURE | 41552_12 = 85454, 4A28_12 = 8384; product 716446336 -> base 12; checked mod 11 (=1) and mod 13 (=8)
+L28 | 368539.776 | SURE | 229*1609 = 368461; 229*0.344 = 78.776
+L29 | 368539.776 | SURE | same as L28
+L30 | -38.6 | SURE | -29.8 - 8.8
+L31 | 5785 | SURE | 9337 - 2427 - 1125
+L32 | 5785 | SURE | same numbers as L31
+L33 | -16.2 | SURE | -8.1 - 8.1
+L34 | 5785 | SURE | mass balance, same numbers as L31
+L35 | 6 | SURE | m,o,r,r,a,r,r,o,t,r,a,k,a,a,r; r at positions 3,4,6,7,10,15
+L36 | -38.6 | SURE | -29.8 - 8.8
+L37 | 339 | SURE | 2*144 + 4*12 + 3
+L38 | -16.2 | SURE | -8.1 - 8.1
+L39 | 368539.776 | SURE | same as L28
+L40 | 6 | SURE | same letters as L35, spaced
+L41 | 13538A460 | SURE | 28702_12 = 56306, 5830_12 = 9828; product 553375368 -> base 12; checked mod 11 (=7) and mod 13 (=0)
+L42 | 264.54 | SURE | 275.56*0.96 = 264.5376
+L43 | 553375368 | SURE | 56306*10000 - 56306*172; cross-checked as 9828*56000 + 9828*306
+L44 | 301.96 | SURE | 303.90*0.9936 = 301.95504
+L45 | 553375368 | SURE | same as L43
+L46 | 191 | SURE | 253 = 1*144 + 109; 109 = 9*12 + 1
+L47 | 1288 | SURE | 10057 - 8769
+L48 | 1, 9, 1 | SURE | 253 = 1*144 + 109; 109 = 9*12 + 1
+```
