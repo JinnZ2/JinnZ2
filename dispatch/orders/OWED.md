@@ -492,6 +492,11 @@ Grok look | WO-FORESTGAPS1 | what are the six undecided directions in the forest
           | blind: don't read the other family's return first
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORESTGAPS1.md
           | -> dispatch/returns/WO-FORESTGAPS1/Grok.md on a pushed branch grok/wo-forestgaps1-<date>: no PR needed
+Grok look | WO-FROGRECORDS1 | first outside look at the frozen frog records page: study-aperture main at 27da2166 (Claude
+          | author): steps F1-F7, sources first. Do F1, your own search, before you open the page.
+          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only there; a short run is in the order
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FROGRECORDS1.md
+          | -> dispatch/returns/WO-FROGRECORDS1/Grok.md on a pushed branch grok/wo-frogrecords1-<date>: no PR needed
 ```
 ## Indus to do
 ```text
