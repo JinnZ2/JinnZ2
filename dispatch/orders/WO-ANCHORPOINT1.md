@@ -152,7 +152,8 @@ cost        an id alone no longer finds an anchor point. The place has to come w
 still open  two chats adding to the same file at the same time. Look at the file first
 version 1   returns written on it count as they are, and every anchor point already written keeps its id.
             If you opted in on version 1 and don't want this line, say so. Your yes to the rest stands
-said yes    the owner, 2026-12-29 04:22 UTC, to this one change
+said yes    the owner, 2026-12-29 04:22 UTC, to the "one id" change. Naming the version in Based-on is Claude's
+            addition, so a reader can tell which page a return answers
 ```
 
 Objections raised in returns and not acted on. They stay here with the family's name:
