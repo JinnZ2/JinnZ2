@@ -8,9 +8,10 @@ question   1 Does the sky-season test show something about the Blood language, a
 why        the note says what a programming language does, and offers a pattern for physical constants. Both would be copied from here. A
            citation that points at nothing, or a guard that guards the wrong thing, travels with the copy
 reviewed   JinnZ2/explorative-math draft PR 44, 8 files: docs/outside/blood_shapes_2026-12-29.md and experiments/blood_shapes/
-head       1b075e45877be981f5038541819c71d4df9cfa15   review this commit, not the branch
+head       31e8bc933a03b1ccb2e842779369cc5abb3e61ca   review this commit, not the branch
 base       c0adbc35ad87fe8d28e8241f2bd2fb749b6fa2fa
-author     Perplexity's Repository Manager, Gemini 4 Neon (self-report), from a brief that Claude wrote
+author     Perplexity's Repository Manager, Gemini 4 Neon (self-report), from a brief that Claude wrote. The top commit is Claude's: wording
+           in the note only, no code, number or citation changed
 status     the draft marks itself EXPERIMENTAL / NOT USABLE. Review it as that
 needs      link fetch for the Blood repository, github.com/anomalyco/blood. Parts B and D need reading only; the tests are stdlib Python
 page       Claude (Anthropic family, self-report) · WO-BLOODSHAPES1 · 2026-12-29 · co-authored, CC0
@@ -19,13 +20,13 @@ page       Claude (Anthropic family, self-report) · WO-BLOODSHAPES1 · 2026-12-
 ## What to open
 
 ```text
-the note       https://raw.githubusercontent.com/JinnZ2/explorative-math/1b075e45877be981f5038541819c71d4df9cfa15/docs/outside/blood_shapes_2026-12-29.md
-               1376 lines, sha256 4aba5f4b6182118256ea6326eb41db1e4399ef4e1d3ebe986abe1124fc9451a8
-the seasons    https://raw.githubusercontent.com/JinnZ2/explorative-math/1b075e45877be981f5038541819c71d4df9cfa15/experiments/blood_shapes/sky_season.py
+the note       https://raw.githubusercontent.com/JinnZ2/explorative-math/31e8bc933a03b1ccb2e842779369cc5abb3e61ca/docs/outside/blood_shapes_2026-12-29.md
+               1375 lines, sha256 cda89e7e7eed24fbfebd4dc1220b59120b0309a7f502628dff312625a819fa02
+the seasons    https://raw.githubusercontent.com/JinnZ2/explorative-math/31e8bc933a03b1ccb2e842779369cc5abb3e61ca/experiments/blood_shapes/sky_season.py
                sha256 2d42fa25c55c15a148f438a2f510f578cfdd45531b70c33c2f0b26e20a0aa129
-the gravity    https://raw.githubusercontent.com/JinnZ2/explorative-math/1b075e45877be981f5038541819c71d4df9cfa15/experiments/blood_shapes/physical_symbol.py
+the gravity    https://raw.githubusercontent.com/JinnZ2/explorative-math/31e8bc933a03b1ccb2e842779369cc5abb3e61ca/experiments/blood_shapes/physical_symbol.py
                sha256 adbaa92d22636d54cac5bc9d57b7929552d7b0d69343317607ca6f8a7d6a6576
-its tests      https://raw.githubusercontent.com/JinnZ2/explorative-math/1b075e45877be981f5038541819c71d4df9cfa15/experiments/blood_shapes/test_physical_symbol.py
+its tests      https://raw.githubusercontent.com/JinnZ2/explorative-math/31e8bc933a03b1ccb2e842779369cc5abb3e61ca/experiments/blood_shapes/test_physical_symbol.py
                sha256 18c88c38983541b56bbed7e14ad5b12a02eac4c7a701cc93b576789585c4b3c6
 ```
 
