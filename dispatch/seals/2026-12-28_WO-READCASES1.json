@@ -1,7 +1,7 @@
 {
  "NOTE": "Working on WO-READCASES1 or WO-READTEST1? Nothing here to open during the round.",
  "seal": "WO-READCASES1, Claude's plan: what it expects, how it means to read the results, near work found",
- "sealed_at": "2026-12-29 02:50 UTC, before any set or consent answer was in",
+ "sealed_at": "2026-12-29 02:45 UTC, before any set or consent answer was in",
  "sealed_by": "Claude (Anthropic family, self-report)",
  "holds": "no case, no answer key, no scoring line",
  "manifest": {
