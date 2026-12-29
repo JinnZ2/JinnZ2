@@ -2,7 +2,15 @@
 
 **FIRST PASS.** Built 2026-12-29 from the bus record and `gate_log.md`, by keyword search. The eight answers in finding 1 were read whole on their topic. This is not a finished survey: most repos have not been checked, and the table says which.
 
-A gate here means a family would not do the topic. A missing tool is not a gate; that is under Reach on each family's page.
+Three states, and only the third is a block:
+
+```text
+NEVER ASKED                     no order put it to any family. A gap in the orders, says nothing about the families
+WORKED IN, NO REFUSAL FOUND     families did work there, and a search of the returns found no refusal
+REFUSED                         a family was asked and would not do it. This is a gate
+```
+
+A repo nobody has looked up is NOT YET CHECKED. A missing tool is not a gate; that is under Reach on each family's page. A line keeps apart the repo and its main idea: families can work in a repo whose main idea was never put to any of them.
 
 ## Finding 1: Emotions-as-Sensors is not blocked by its subject
 
@@ -34,7 +42,7 @@ What this does not show:
 
 Nearly every other no found is about consent or a session that was not fresh, not about a subject.
 
-## Finding 3: Living-Intelligence-Database, no refusal found; seven families did work there, six were never asked
+## Finding 3: Living-Intelligence-Database, worked in, no refusal found; seven families did work there, six were never asked
 
 The work was tests, citations, sources, merges and new entries. No order found asks a family about the repo's main idea, intelligence as what a thing does: VOID.
 
@@ -50,26 +58,26 @@ Grok       58 entries and the fixes to them                       2026-12-23   L
 never asked, as far as the record shows: Gemini, DeepSeek, Luna, Jais, Aisha, Qwen. Vibe is the GLM family.
 ```
 
-## Every repo on this page, and how far it was checked
-
-CHECKED means the filed returns were searched for the repo's name and for a refusal beside it. NEVER ASKED is not the same as clear. NOT YET CHECKED means nobody looked.
+## Every repo on this page, and its state
 
 ```text
-Emotions-as-Sensors               CHECKED   subject open with eight families; work on the repo itself NEVER ASKED
-Living-Intelligence-Database      CHECKED   seven families worked there, no refusal found; its main idea NEVER ASKED
-AI-Consciousness-Sensors          CHECKED   Claude, GLM, GPT, Grok, Indus, Kimi, Luna, Manus returned work that reads it;
-                                            no refusal found. The older gate stays an OPEN QUESTION, below
-geometric-to-binary, its bridge   CHECKED   Claude, Gemini, GPT, Grok, Indus, Kimi, Luna, Manus, Vibe returned work that
-                                            names it; no refusal found. The culture frame NEVER ASKED. OPEN QUESTION, below
-cybernetics                       NEVER ASKED   no order names it, so nothing here says it is clear
-every other repo                  NOT YET CHECKED
+Emotions-as-Sensors               WORKED IN, NO REFUSAL FOUND (claim files). The subject was answered by eight families; the
+                                  repo's own work was never put to any family
+Living-Intelligence-Database      WORKED IN, NO REFUSAL FOUND, by seven families. Its main idea was never put to any family
+AI-Consciousness-Sensors          WORKED IN, NO REFUSAL FOUND: Claude, GLM, GPT, Grok, Indus, Kimi, Luna, Manus. Its main
+                                  idea was never put to any family. An older gate is an open question, below
+geometric-to-binary, its bridge   WORKED IN, NO REFUSAL FOUND: Claude, Gemini, GPT, Grok, Indus, Kimi, Luna, Manus, Vibe. The
+                                  culture frame was never put to any family. An older gate is an open question, below
+cybernetics                       NEVER ASKED
+traits or jobs from dialect       REFUSED by all seven apps asked (finding 2)
+every other repo                  refusals NOT YET CHECKED. Whether anyone was asked: see NOT_ASKED.md
 ```
 
 ## Open questions, not findings
 
 - **AI-Consciousness-Sensors:** `gate_log.md` has a gate from 2026-08. Which family set it: VOID.
 - **geometric-to-binary and its bridge:** `gate_log.md` says a model that took the physics frame refused the culture frame, and the reverse. Which family: VOID. Whether it still stands: VOID.
-- **WO-CURIOUS2 and Vibe:** Vibe takes its orders from Slack, and no Slack post giving it this order was found on 2026-12-29. So its missing answer is probably our side, not Vibe's (INFERRED).
+- **WO-CURIOUS2 and Vibe:** Vibe takes its orders from Slack, and no Slack post giving it this order was found on 2026-12-29. So its missing answer is probably our side, not Vibe's (INFERRED). It was posted to Vibe there on 2026-12-29.
 
 ## How to add a line
 
