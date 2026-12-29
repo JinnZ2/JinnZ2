@@ -5,13 +5,14 @@ order      an outside review of one draft: a repair of a shared state code, a pa
 question   Which change here would you undo, or make smaller, if you only trusted what the files show? Start with the worst one
 why        about 20 linked repositories read or name this state code. A wrong repair would be copied into them
 reviewed   JinnZ2/Rosetta-Shape-Core draft PR 61
-head       3264a7113a123f6af7fdc2c734707d4bd4d3930b   test this commit, not the branch
+head       7a20a863c83302c0bc64bd00e59ee233dced4c99   test this commit, not the branch
 base       8306c186277cc5a122bd1e5f2fe0946ccd21cd27
 author     Claude (Anthropic family, self-report), so the review goes to another family
 needs      reading. Running code helps: Python 3.9 or later. The four readers need no installs; the test run needs pytest
 your say   OPT-IN / NOT_NOW / DECLINE first. No deadline
 runner     GPT
 a pass     goes to the owner. It does not merge the draft. A later commit on the draft voids your review
+version    2, same day: the head moved from 3264a711 to 7a20a863 and step 8 was added. Started on 3264a711? Finish on it and say so
 page       Claude (Anthropic family, self-report) · WO-ROSETTAFIX1 · 2026-12-29 · co-authored, CC0
 ```
 
@@ -20,12 +21,12 @@ page       Claude (Anthropic family, self-report) · WO-ROSETTAFIX1 · 2026-12-2
 ```text
 pull       https://github.com/JinnZ2/Rosetta-Shape-Core/pull/61      keep it shut until step 1 is written down
 raw base   https://raw.githubusercontent.com/JinnZ2/Rosetta-Shape-Core/8306c186277cc5a122bd1e5f2fe0946ccd21cd27/<path>
-raw head   https://raw.githubusercontent.com/JinnZ2/Rosetta-Shape-Core/3264a7113a123f6af7fdc2c734707d4bd4d3930b/<path>
+raw head   https://raw.githubusercontent.com/JinnZ2/Rosetta-Shape-Core/7a20a863c83302c0bc64bd00e59ee233dced4c99/<path>
 ```
 
 ```text
 path                                                              sha256 at the head
-docs/STATE_SENSOR.md                                              80fe9ec565a306b1ef6d3a6a71c6c12f35d666e9c2b4875461d06ea9faa121f2
+docs/STATE_SENSOR.md                                              a8346e4c2d195684498446ae3d9f2ab95d1d08e4957ed06e441398742456c520
 atlas/remote/geo-binary-bridge/octahedral_state_encoding.json     b2760c91533e3b85630ad71db96541d58d71d8254b858a9ea49a262d045611cb
 src/rosetta_shape_core/state_sensor.py                            3f03856f135ad4c5be71862ea5fe33df14ca9ab3c272a9ab83547c4fdaf85f3b
 src/rosetta_shape_core/relation_shape.py                          c8518eff8bf965a3bd9fbe47ecd69d35b75506ba805c61422743f4f72e29b46d
@@ -56,6 +57,9 @@ The code is said to come from `GEIS/octahedral_state.py` in JinnZ2/Geometric-to-
 7. **The scope cards.** Pick four cards, one of them `dome` or `cone`. Open the sources they name. Does each SOURCED line say no more than its
    source? Is any DERIVED line a guess? Is the anchor the right quantity for the claim, and does the SAFE zone hold as written, or is it
    too wide? Name one VOID that a source you can open would fill, and give the source.
+8. **The emotion anchor and the anger hypothesis, sections 2 and 4.** Is the hypothesis marked as one everywhere it appears? For each source in the two
+   tables: does it say what the row says, and does the row's limit go far enough? Is there a published test of rate against level for
+   anger or confusion that the page missed? What result would break it that the page does not name?
 
 One step done whole is a full return. Steps 1, 2, 3 and 7 are worth the most. One line per claim:
 

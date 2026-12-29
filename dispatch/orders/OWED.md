@@ -1715,7 +1715,7 @@ GPT to do | WO-MONOTILE1 | outside review of explorative-math PR 47 at a9d40df6:
           | blind: open the order first, and keep PR 47, its branch and its files closed until your part A is hashed
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MONOTILE1.md
           | -> explorative-math draft PR adding docs/reviews/monotile-pr47_GPT.md, or the same text as one file
-GPT to do | WO-ROSETTAFIX1 | outside review of Rosetta-Shape-Core PR 61 at 3264a711: do this repair of the 8-state code and its shape cards stand on their evidence?
+GPT to do | WO-ROSETTAFIX1 | outside review of Rosetta-Shape-Core PR 61 at 7a20a863: do this repair of the 8-state code and its shape cards stand on their evidence?
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
           | step 1 first, from the base files, with PR 61 shut · one step is a full return
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROSETTAFIX1.md
