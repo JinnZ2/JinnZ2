@@ -369,7 +369,7 @@ R4 a yes     covers that one step on that one item, once. Refused again after th
 R5 no answer the pull request stays open. Work that does not need the refused step goes on
 R6 tell      a refusal that looks like it went against what the owner meant is told to the owner right away, not
              at the end of the run
-unchanged    G1-G11 and B1-B9 stay as written. This section adds steps and removes none
+unchanged    G1-G11 and B1-B8 stay as written. This section adds steps and removes none
 ```
 
 Not established: why the check refused; whether a yes in the owner's own words changes its answer; whether one
@@ -400,7 +400,7 @@ S5 moved     a later commit that touches the reviewed text voids the review, as 
 S6 the board no board line for that order is needed on main while it is open. If a family's check reads only the
              board on main, it will not see the order: the wake line carries the link (Slack #bus-relay, or the
              owner's relay). That one touch is not removed by this section
-unchanged    G9, G10, G11, B1-B9. The review still has to count under G11 as written
+unchanged    G9, G10, G11, B1-B8. The review still has to count under G11 as written
 ```
 
 Not established: that every family's run can open a file on a branch by SHA; that a family reads open pull requests'
