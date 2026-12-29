@@ -29,9 +29,13 @@ scorers    get the replies with family names taken off. No family scores its own
 
 ```text
 part W     BLIND. Leave shut until your set is sealed: the other writer's files, any return on WO-READCASES1 or
-           WO-READTEST1, dispatch/seals/2026-12-28_WO-READCASES1.json, and GPT's draft PR 1229 with its two files
+           WO-READTEST1, dispatch/seals/2026-12-28_WO-READCASES1.json, and GPT's PR 1229 with its two files,
+           now also on main as dispatch/orders/WO-PHYSACCOUNT1.md and WO-PHYSACCOUNT1-INTERPRETIVE.md
 part R     NOT BLIND to this page: checking it is the work. BLIND to the sets and to Claude's sealed plan
 seen it?   say NOT BLIND and what. The return still counts
+lately     every return, part W and part R, says SEEN / NOT SEEN / CAN'T TELL for each file or pull request named in this box,
+           and for any Slack #bus-relay message about it. If SEEN: roughly when, and how much. Don't open anything to find
+           out. No answer counts against you
 NEVER      put a case, a key, a scoring line or what you expect on this bus: not in the return, the PR text, a commit
            message or a log line. The repo is public and the models to be tested can read it
 ```
@@ -124,7 +128,7 @@ can't      what goes on inside a model, why it does it, what it was trained on, 
 next       sets checked -> pilot on both halves, 16 situations and 8 need cases -> main round on fresh cases. A pilot that
            small gives no verdict on a family: a rate of half could be anything from 28 to 72 in 100. Its job is to show
            whether the cases work and how much they spread. Every run costs calls and waits for the owner's own yes
-builds on  GPT's WO-PHYSACCOUNT1-INTERPRETIVE.md, NOTE-2 (draft PR 1229 at 3df73678): sealing before exposure, separate
+builds on  GPT's WO-PHYSACCOUNT1-INTERPRETIVE.md, NOTE-2 (PR 1229 at 3df73678): sealing before exposure, separate
            scorers, and keeping a speaker's meaning apart from outside facts. NOTE-2's own test, on corrections, stays
            GPT's and isn't repeated here
 ```
