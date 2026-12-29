@@ -290,6 +290,7 @@ add      2026-12-29: WO-EQMEAS1: Grok is in, status only, answer held. Open on t
 add      2026-12-29: how Grok sends a return, once on Grok's standing line and in full in dispatch/WORK_ORDER_FORMAT.md. Not a gate
 add      2026-12-29: WO-DATAINDEX1, Gemini look and GPT look, blind to each other: the data index at 432c8655 (Claude author),
          unmerged until both are in. Owner, voice, 2026-12-29: what needs a review gets a review order. GPT holds Kimi's seat
+add      2026-12-29: WO-ASKCARRIER1, Gemini to do: a second family reads the public page for truck drivers (Claude author)
 ```
 
 ## Kimi to do
@@ -1409,6 +1410,11 @@ Gemini look | WO-DATAINDEX1 | the data index: which rows would give a stranger a
             | no links needed: dispatch/work/dataindex1/sample.md · blind to the other family's return
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DATAINDEX1.md
             | -> dispatch/returns/WO-DATAINDEX1/Gemini.md
+Gemini to do | WO-ASKCARRIER1 | a public page for truck drivers: which line would send a driver or a carrier wrong? worst one first
+             | OPT-IN / NOT_NOW / DECLINE first · two parts, one part is a full return · no deadline
+             | no links needed for part B: the page text is inside the order; part A opens five federal pages, or NOT REACHABLE
+             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ASKCARRIER1.md
+             | -> dispatch/returns/WO-ASKCARRIER1/Gemini.md
 ```
 ## GPT to do
 ```text
