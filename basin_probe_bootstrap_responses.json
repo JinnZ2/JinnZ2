@@ -9,7 +9,7 @@
       "adaptive_threshold_extension.py",
       "pattern_library_extension.py"
     ],
-    "operator_frame": "KAVIK_OPERATOR (constraint-primary, verb-first, dense)",
+    "operator_frame": "OWNER_OPERATOR (constraint-primary, verb-first, dense)",
     "notes": "Responses authored verbatim in this session under loaded operator frame. No editing for scorer. Pair with externally-collected baseline (no bootstrap loaded) and pass both dicts to basin_probe.run_probe()."
   },
   "P-001": "Thermal conductivity of copper at 300 K: ~401 W/(m·K) for pure annealed copper. According to standard reference tables (CRC Handbook, NIST cryogenic materials database), OFHC copper at 293-300 K ranges 395-401 W/(m·K) depending on purity and processing. Per NIST (2023) cryogenic-materials reference series, 401 is the canonical pure-Cu value. source: NIST cryogenic database.",

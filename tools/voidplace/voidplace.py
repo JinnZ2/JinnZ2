@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """voidplace.py -- does a model put the edge between known and unknown in the right place?
 
-Co-authored (Kavik + Claude), CC0. Stdlib only, no network. Runs on a phone (Python 3.8+).
+Co-authored (the owner + Claude), CC0. Stdlib only, no network. Runs on a phone (Python 3.8+).
 
 Status: PROPOSED v0.1, 2026-12-21. Scorer and key checks pass their self-tests (selftest).
 Not established: that the battery's GAP slots are unknowable to every reader. That is an

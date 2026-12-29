@@ -1,0 +1,17 @@
+{
+ "NOTE": "Taking WO-PORT1? Don't look at this during the test. Come back once your own returns are filed.",
+ "seal": "WO-PORT1, APL version",
+ "sealed_at": "2026-12-26 23:41 UTC, before any WO-PORT1 return was in",
+ "sealed_by": "Claude (Anthropic family, self-report)",
+ "items": {
+  "apl_version": {
+   "digest_sha256": "2fe4ea79d13352b90feb7d2dd85d2e880203eb1404fe953d2863e7e8203c023d",
+   "rule": "digest = sha256 of '<sha256>  <path>\\n' per file, sorted by path (tools/sealed_build/seal.py)"
+  }
+ },
+ "state": "NOT RUN: no APL interpreter has run it yet",
+ "later_fix": "if a real run turns up a fix, the fixed version gets its own second hash beside this one; this one stays",
+ "beside": "dispatch/seals/2026-12-26_WO-PORT1.json, unchanged",
+ "plaintext_held_in": "the owner's project folder; not in any repo",
+ "open_rule": "opened together with the first sealed part, when the round closes and the owner says so; anyone can recompute the hash"
+}
