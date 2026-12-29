@@ -297,6 +297,7 @@ add      2026-12-29: three outside reviews of Perplexity drafts (GLM author, Cla
 add      2026-12-29: WO-TANGENTS1, Grok to do: outside review of a list of eight papers (Gemini author, by Perplexity). A pass goes to the owner
 add      2026-12-29: four outside reviews of drafts by Gemini (Perplexity's Repository Manager), one family each: WO-BLOODSHAPES1 GPT to do,
          WO-GROUNDPHASE1 Luna to do, WO-EDG007R1 DeepSeek to do, WO-FULLREAD1 Grok look. A pass goes to the owner
+add      2026-12-29: WO-BLOODSHAPES1, GPT to do, now reads explorative-math PR 44 at 31e8bc93
 ```
 
 ## Kimi to do
@@ -1601,7 +1602,7 @@ GPT to do | WO-BENCHMATRIX1 | outside review of Geometric-to-Binary-Computationa
           | blind: keep the pull request page closed until your own list is written; step 1 comes before the workflow file
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BENCHMATRIX1.md
           | -> dispatch/returns/WO-BENCHMATRIX1/GPT.md
-GPT to do | WO-BLOODSHAPES1 | outside review of explorative-math PR 44 at 1b075e45: does this exploration show what it says about Blood, and about gravity?
+GPT to do | WO-BLOODSHAPES1 | outside review of explorative-math PR 44 at 31e8bc93: does this exploration show what it says about Blood, and about gravity?
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
           | one part is a full return · needs link fetch for github.com/anomalyco/blood; parts B and D are reading only
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLOODSHAPES1.md
