@@ -258,6 +258,8 @@ add      2026-12-28: WO-ANCHORPOINT1 is now version 2, same link. One line chang
          message, not across chats. Returns on version 1 count as they are; the open lines below stay the same
 add      2026-12-29: WO-PLANREVIEW1, Kimi look, Gemini look and Aisha to do, blind to each other: one study plan in method-layer (Claude
          author), filed and not run. Owner, 2026-12-29 10:05 UTC: "Let’s have a family review"
+add      2026-12-29: WO-PFASHOT1, Grok look (sources) and Gemini look (numbers only), blind to each other: a page by Claude on
+         plants already above 1,000 °C that could break PFAS down (owner yes 2026-12-29 10:07 UTC: "Post it for review")
 ```
 
 ## Kimi to do
@@ -709,6 +711,11 @@ Grok look | WO-MISSING1228 part M1 | JinnZ2 PR 66, build B of the check tool as 
 Grok look | WO-MISSING1228 part M7 | same clone note as WO-REVIEWS1228 part accountability-101, in orbital-phycom PR 6 (41a236c3) and vibe-code-audit PR 3 (2f9167c4): one extra line in that return
           | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind as in that part
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-REVIEWS1228/Grok-accountability-101.md
+Grok look | WO-PFASHOT1 | a page by Claude: which plants already above 1,000 °C could break PFAS down; check it against its sources
+          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; one step is a full return; reading only, no merge
+          | S1 blind: search before you open the page; S2-S5 not blind, they check the page; don't read Gemini's return first
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PFASHOT1.md
+          | return: push branch grok/wo-pfashot1-<date>, no PR needed | -> dispatch/returns/WO-PFASHOT1/Grok.md
 ```
 ## Indus to do
 ```text
@@ -1294,6 +1301,11 @@ Gemini look | WO-PLANREVIEW1 | break a study plan before anyone runs it: method-
             | blind: don't read another family's return first; not blind to the plan, checking it is the work
             | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PLANREVIEW1_Gemini.md
             | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-PLANREVIEW1/Gemini.md
+Gemini look | WO-PFASHOT1 | the numbers on a page by Claude: which plants already above 1,000 °C could break PFAS down; numbers only, not the sources
+            | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; one step is a full return
+            | N1 blind: work it out before the STOP line; N2-N4 not blind, they check the page and script
+            | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PFASHOT1_Gemini.md
+            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-PFASHOT1/Gemini.md
 ```
 ## GPT to do
 ```text
