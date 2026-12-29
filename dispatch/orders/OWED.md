@@ -279,6 +279,8 @@ add      2026-12-29: the "many" and "name" lines above, and one standing line on
 add      2026-12-29: WO-LIMITS-READ1: a second read by Indus is in, received only. Two reads of this order now exist, at two
          base commits; which one stands is open with Indus (dispatch/returns/WO-LIMITS-READ1/Indus-second-read.md)
 add      2026-12-29: WO-ORBITS1 is closed: both looks are in and up in full. WO-CAPWORD1: Gemini is in, status only
+add      2026-12-29: WO-ORBITS2, Kimi look and DeepSeek look, blind to each other: orbital-phycom PR #21 at 3579854, the
+         version with the fixes from WO-ORBITS1 (owner, voice, 2026-12-28 21:53 UTC). PR #20 has not moved
 ```
 
 ## Kimi to do
@@ -514,6 +516,12 @@ Kimi look | WO-PLANREVIEW1 | break a study plan before anyone runs it: method-la
           | OPT-IN / NOT_NOW / DECLINE first, for all or part; one part is a full return; no deadline; read-only, no merge
           | blind: don't read another family's return first; not blind to the plan, checking it is the work
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PLANREVIEW1.md | -> dispatch/returns/WO-PLANREVIEW1/Kimi.md
+Kimi look | WO-ORBITS2 | second look at orbital-phycom PR #21, now at 3579854 (Claude author): the version with the fixes for
+          | your WO-ORBITS1 points; steps S1-S7; only five commits are new
+          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; S1, S2, S7 matter most if you do only part
+          | read-only, no push, no merge; blind: don't read the other family's return first
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORBITS2.md
+          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ORBITS2/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -2253,6 +2261,12 @@ DeepSeek look | WO-REVIEWGAME1 | outside review of one public page, the intuitio
               | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; no push, no merge; needs a DeepSeek model, no other counts here
               | after any blind order you still mean to answer; BLIND to the other family's return, not blind to the page
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWGAME1.md | -> dispatch/returns/WO-REVIEWGAME1/DeepSeek.md
+DeepSeek look | WO-ORBITS2 | second look at orbital-phycom PR #21, now at 3579854 (Claude author): the version with the fixes for
+              | your WO-ORBITS1 points; steps S1-S7; only five commits are new; needs a DeepSeek model, GLM and Claude don't count here
+              | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; S1, S2, S7 matter most if you do only part
+              | read-only, no push, no merge; blind: don't read the other family's return first
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORBITS2.md
+              | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ORBITS2/DeepSeek.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
