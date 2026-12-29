@@ -37,6 +37,7 @@ clone     git clone https://github.com/JinnZ2/JinnZ2 && cd JinnZ2
           git checkout 249eafcb0800245c898348a60ecb67c8c8ee2e81
 one file  https://raw.githubusercontent.com/JinnZ2/JinnZ2/249eafcb0800245c898348a60ecb67c8c8ee2e81/tools/fieldreason/<name>
 the round https://github.com/JinnZ2/JinnZ2/compare/42267775112d25802d58158ef8b58d8b871fd6d7...249eafcb0800245c898348a60ecb67c8c8ee2e81.diff
+          (it starts with README.md, whose status line is on the closed list: begin at bridge_out.py)
 tests     cd tools/fieldreason && python3 -m unittest discover -p 'test_*.py'
           expect "Ran 177 tests", OK, skipped=1 without BRIDGE_REPO (176 pass, 1 skipped)
 no Python read the code and say "read only, no code run". That is a complete answer, and it is marked as a reading
