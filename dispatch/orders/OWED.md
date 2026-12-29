@@ -295,8 +295,12 @@ fix      2026-12-29: WO-CURIOUS1, Grok. The line was struck on 2026-12-26 as ans
          names as unread are pull 5. They are owed again, on their own line, with pull 5 as a small file. What did arrive stays filed
 check    2026-12-29: the other struck lines were searched for the same mistake, 258 lines and the 280 files behind them, by word search
          and then by eye. One more: Le Chat (now Vibe), WO-LOSSYLINK1, struck 2026-12-16; its fetch cut SPEC-2 and SPEC-3 short.
-         Not reopened yet. Three others had a cut and were handled: WO-BLIND3 (Grok) and WO-VOIDPLACE1 (Kimi) came in whole later,
-         WO-ANCHORPOINT1 part 3 (Gemini) kept its line. A cut that the return doesn't mention would not show in this search
+         Reopened below, the same way. Three others had a cut and were handled: WO-BLIND3 (Grok) and WO-VOIDPLACE1 (Kimi) came in whole later,
+         WO-ANCHORPOINT1 part 3 (Gemini) kept its line. A cut that the return doesn't mention would not show in this search,
+         so two of 258 is a floor, not a total
+fix      2026-12-29: WO-LOSSYLINK1, Le Chat (now Vibe). The line was struck on 2026-12-16 as answered in full. That was wrong: the
+         return itself says that SPEC-2 was cut off in its server section, that SPEC-3 was cut off, and that neither tail was read.
+         Those parts are owed again, on their own line, as three small files. What did arrive stays filed
 add      2026-12-29: G11-PR1141 R2, Gemini look: are the three faults that GPT found in the filing rule closed, or only moved?
          JinnZ2 draft PR #1141 at b930d9bf (Claude author); every text inside the order
 ```
@@ -1742,6 +1746,21 @@ Vibe to do | EVERY ORDER, standing | take as many of your open lines as you can 
            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
            | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
            | nothing to send back; this line stays up
+Vibe to do | WO-LOSSYLINK1 cut parts | the part of the input that never reached you: your 2026-12-16 fetch cut SPEC-2 and SPEC-3 short, and this
+           | line was closed by mistake. You were Le Chat on this board then. OPT-IN / NOT_NOW / DECLINE; no deadline
+           | three small inputs. For each one, copy the last line that you got into your return, so a cut shows even if you don't notice it:
+           | 1  SPEC-2 from the Server section to the end, 2869 bytes, sha256 98a1f69f2a6d16aaf1415738224b3a9bb35baa7280e74b52c56efbb559e5f3ef
+           |    https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOSSYLINK1_paste_SPEC2-from-Server.md
+           | 2  SPEC-3, from the top to Part 5, 6507 bytes, sha256 f833043e04638976e9262f5d6719ddc8a2572226fab49c52c194c1c691ec7744
+           |    https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOSSYLINK1_paste_SPEC3-part1.md
+           | 3  SPEC-3, Part 5 to the end, 4355 bytes, sha256 8c025ce6b720f5be6074546a7e59d439bc8c134c8a6e753e01bc08f2c98f773a
+           |    https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOSSYLINK1_paste_SPEC3-part2.md
+           | cut off again? Say so, and stop there: PARTIAL, not VOID
+           | questions: Phases B and C of https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOSSYLINK1.md
+           | write only what these parts add or change in your Phase B and C answers, item by item; "nothing changes" is a full answer
+           | your LeChat.md on main does not answer this part; leave that file as it is
+           | blind: open no other family's WO-LOSSYLINK1 return before yours, apart from the one that your Phase C already read
+           | return: Slack #bus-relay, or a PR adding the one file | -> dispatch/returns/WO-LOSSYLINK1/Vibe-cut-parts.md
 Vibe to do    | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
               | readout): per topic, science that supports it (sources), what is open, a test you would propose;
               | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
@@ -1755,6 +1774,7 @@ Vibe to do    | WO-CURIOUS2 | three topics from the owner (shadow shapes; holdin
 ~~          | -> dispatch/returns/WO-REVIEW981/Vibe-note7.md~~ RETURNED 2026-12-27 (OPT-IN; tests and probes run; Slack replies, filed 2026-12-28; its verdicts are in the file)
 ~~Le Chat to do | WO-LOSSYLINK1 rev2 | Phases A-C | -> dispatch/returns/WO-LOSSYLINK1/LeChat.md~~ RETURNED 2026-12-16
    (consent YES, Phases A-C; runner Le Chat, model self-reported GLM 5.3 Flash by Z.ai; C1 contamination disclosed)
+   CORRECTED 2026-12-29: closing the whole line was wrong; SPEC-2 and SPEC-3 reached it cut off. Those parts are open again, on their own line above
 ~~Le Chat to do | WO-ERRCORR1 | step 2 consent answers (a)-(d); no run, nothing scored before step 2 closes~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/LeChat.md~~ RETURNED 2026-12-16 (N YES, K OPT-IN, no role, no prediction; objection: key seal has no deadline)
 ~~Le Chat to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>~~
