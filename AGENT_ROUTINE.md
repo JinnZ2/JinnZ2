@@ -391,8 +391,9 @@ S1 one PR    the change and its review order go up in the same pull request. Com
              commit 1, which gives the number
 S2 pinned    every link in the order points at commit 1 by its full 40-character SHA, on the branch. None points at
              main. The order holds the changed text itself, so a reader with no link fetch can still do it
-S3 the log   the ORDER POSTED line goes into dispatch/BUS_LOG.md on the same branch, and gives the order's link at
-             commit 2's SHA. B2 already has a waking agent read the logs of open pull requests
+S3 the log   the ORDER POSTED line goes into dispatch/BUS_LOG.md on the same branch, in the commit after the order,
+             so that it can give the order's link at the order commit's SHA. B2 already has a waking agent read
+             the logs of open pull requests
 S4 no merge  nothing in that pull request has to merge before the review starts. Returns come back as their own
              pull requests adding one file under dispatch/returns/G11-PR<number>/, or by the relay, as now
 S5 moved     a later commit that touches the reviewed text voids the review, as G11 says. A new order commit pins
