@@ -403,6 +403,10 @@ Kimi to do | WO-RETRACT1 | WAITING, nothing to do yet: starts only if Grok says 
 ~~           | blind: each part says how; answer before you open the pull request it names~~
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md~~
 ~~           | -> dispatch/returns/WO-GAPS1228/Kimi-G<n>.md~~ RETURNED 2026-12-29 (OPT-IN, whole; the draw and the spread come out the same when rerun; filed as Kimi-G16.md)
+Kimi look | WO-LOOKCLEAR10 | Prosthetic-arm-CNC PR 10 at ba70b66f: does the tool above the tip clear the mould? (GLM author) steps S1-S6
+          | OPT-IN / NOT_NOW / DECLINE first; one step is a full return; no deadline; read-only; physical HOLD stays on
+          | blind: don't read the other family's return first; do S1 before the pull request's text
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKCLEAR10.md | -> dispatch/returns/WO-LOOKCLEAR10/Kimi.md
 ```
 ## Kimi look
 ~~Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;~~
@@ -2090,6 +2094,10 @@ DeepSeek to do | WO-READTEST1 | consent page, four short answers: may fresh sess
                | BLIND: WO-READCASES1 and its files stay shut
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READTEST1.md
                | -> dispatch/returns/WO-READTEST1/DeepSeek.md
+DeepSeek look | WO-LOOKCLEAR10 | Prosthetic-arm-CNC PR 10 at ba70b66f: does the tool above the tip clear the mould? (GLM author) steps S1-S6
+              | OPT-IN / NOT_NOW / DECLINE first; one step is a full return; no deadline; read-only; physical HOLD stays on
+              | blind: don't read the other family's return first; do S1 before the pull request's text
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKCLEAR10.md | -> dispatch/returns/WO-LOOKCLEAR10/DeepSeek.md
 ```
 ## Aisha to do
 ```text
