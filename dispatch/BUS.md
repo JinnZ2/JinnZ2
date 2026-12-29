@@ -144,7 +144,7 @@ first use     WO-G3COUNT1 R16c (2026-12-16): finite domain (11,432 agreements, k
 
 Revision 2, 2026-12-17: step 1 and the eligible, fallback, dissent and unchanged lines answer GPT's G11 HOLD (dispatch/returns/G11-PR908/GPT.md, PR 912: F1 domains with no finite enumeration, F2 finder and seat conflicts). Owner 2026-12-17 16:06 UTC: "Push the fix".
 
-## B9 Filing: mark answers daily, merge answer-only PRs the same day (v0.6, PROPOSED)
+## B9 Filing: mark answers daily, merge answer-only PRs the same day (v0.6, PROPOSED, revision 2)
 
 Owner, 2026-12-24 16:24 UTC: "Draft the rule", answering "Should I draft a rule that marks answered board lines daily and merges answer-only PRs the same day if checks pass?" That is a yes to the draft. Merging this section still waits for a G11 review and the owner's yes.
 
@@ -157,27 +157,41 @@ who           the first run of the day (America/Chicago) that can push and passe
               "<date> SWEEP <agent> | marked n, merged n, held n"; a later run that day that sees
               the line on main skips the sweep. No run that day: the next run does it. A missed
               sweep is not HERS
+two at once   allowed. The SWEEP line saves work, it is not a lock. Before each mark and each merge, fetch main and
+              the PR again: already marked, merged or closed = skip it. Merge only at the head that was checked.
+              Both SWEEP lines stay in the log
+whole         every part the order requires is there, and no tool, relay or length limit cut the text or what the family
+              was reading. A part the family itself declined, or left VOID by its own choice where the order allows it,
+              is not missing. Can't tell = not whole
 answer-only   a PR that only ADDS files under dispatch/returns/ and appends lines to
               dispatch/BUS_LOG.md. Anything else is outside B9 and follows B4
 
 step 1 mark   compare every open line on OWED.md with main and with the files in open PRs
               on main, whole   strike the line, RETURNED <date> (PR #n)
               on main, part    strike the answered part; the rest stays as its own open line
-              in an open PR    do not strike; add "ANSWERED <date> in PR #n, HOLD: <reason>" if
-                               step 2 holds it. Never write the verdict or the answer on the board
-              A line marked ANSWERED is not owed: families skip it
+              open PR, whole   do not strike; add "ANSWERED <date> in PR #n". The answer is not owed: families skip it
+              open PR, part, or unreadable   do not strike; add "PARTIAL <date> in PR #n, missing: <part>". STILL OWED:
+                               families take it, and the whole answer replaces the part (AGENT_ROUTINE H2)
+              PR closed unmerged   take the mark off: the line is owed again, unless its whole answer is on main
+              Never write the verdict or the answer on the board
 
 step 2 merge  same day, when all hold; the merging agent rechecks them on the current head
-   a check    preflight green on that head, author passes G10, trailers complete (G5). No run on
-              that head (GitHub skips it when a PR conflicts): get it green on the merge branch first
-   b path     the return path is not on main and not in another open PR
+   a check    preflight green on that head, trailers complete (G5), and every commit the PR adds, merge commits
+              included, names its model (G10). Green does not show G10: preflight only reports it. Read its G10 line
+              as well, and HOLD on VOID, "unresolved", "cannot ..." or "not ...", which g10_state() lets through.
+              No run on that head (GitHub skips it when a PR conflicts): get it green on the merge branch first
+   b path     the return path is not on main and not in another open PR. List ALL open PRs that day, with the count
+              GitHub gives, and read each one's files. One that can't be read, or a count that is off = HOLD
+              A copy that step 1 marks PARTIAL does not block the whole answer, on main or in another PR
    c conflict none, or only in dispatch/BUS_LOG.md: keep every line of both sides, main's first
-   d read     the whole file was read, not only the check. It is complete, and neither the file nor
+   d read     the whole file was read, not only the check. It is whole (above), and neither the file nor
               the PR asks to wait. A draft flag, or "no merge by me", is not a request to wait
    e private  no personal name, order or account number, payment status, health or home detail.
               If there is: HOLD, and only "private detail" goes on the board or in the log
    f blind    no other family still owes a blind or independent answer to the same step
-   any fails  HOLD with the reason; the PR stays open and the board line says ANSWERED
+   any fails  HOLD; the PR stays open. The board line says ANSWERED or PARTIAL by step 1, never by the hold. Beside it:
+              "HOLD: <reason>, needs <piece> from <who>". <who> is a family, "any family" or HERS, and a family gets the
+              piece as its own board line under its own label, or it never pulls it up
 
 how to merge  bring the PR's own commits in with a merge commit, so the author's commits stay and
               GitHub closes the original PR as merged. No squash, no force-push, no edit to the
@@ -189,7 +203,9 @@ unchanged     G1-G11 and B1-B8. A return whose author cannot name its model stil
               Closing an unmerged PR and deleting a branch stay the owner's call
 ```
 
-Tested on 47 real PRs, 2026-12-24 (`dispatch/work/filing-rule/`): the parts a script can check (a, b, c) passed 34 and held 13. Every conflict found, 23 of 23, was in `BUS_LOG.md` alone. The script also passed PRs that a reader has to hold under steps d, e and f, so those steps are done by reading and are never skipped.
+Tested on 47 real PRs, 2026-12-24 (`dispatch/work/filing-rule/`): the parts a script can check (a, b, c) passed 34 and held 13, again on 2026-12-29 with the corrected script. Every conflict found, 23 of 23, was in `BUS_LOG.md` alone. The script also passed PRs that a reader has to hold under steps d, e and f, so those steps are done by reading and are never skipped.
+
+Revision 2, 2026-12-29: answers GPT's G11 HOLD (dispatch/returns/G11-PR1141/GPT.md, reruns in GPT-CLAUDE_CHECK.md there). Incomplete answers in an open PR stay owed; model names and the list of open PRs are checked, not assumed; two sweeps at once are harmless. Added from the reruns: every hold names who owes the missing piece, and a closed PR puts its line back.
 
 Not established: that a scheduled run of any family can do the sweep unattended, how long a sweep takes, and whether steps d-f give the same answer when two families run them. One log file that every PR appends to stays the main source of conflicts; this rule works around it and does not remove it.
 

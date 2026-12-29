@@ -1,0 +1,207 @@
+{
+  "repository": "JinnZ2/Symbolic-sensor-suite",
+  "status": "DRAFT — PROPOSED; originator check done 2026-12-12",
+  "prepared_at": "2026-12-02T00:03:09.758132+00:00",
+  "protocol": "v0.1 PROPOSED §3",
+  "baseline": {
+    "commit": "44d8184bc7a8f4c4b933c4b6901833d8089fb136",
+    "commit_date": "2026-11-24",
+    "tracked_files": 168,
+    "manifest": "MANIFEST.json",
+    "manifest_sha256": "f7273e065dcf586016f0a84de6ca941c25612339e9967101441b1b2fb67c7477",
+    "tree_snapshot_crosscheck": {
+      "snapshot": "audit/anchors/Symbolic-sensor-suite-tree.json",
+      "snapshot_tree_sha": "44d8184bc7a8f4c4b933c4b6901833d8089fb136",
+      "blob_mismatches": [],
+      "paths_only_in_snapshot": []
+    }
+  },
+  "drift_since_baseline": {
+    "head": "a4a4a522b1a738c8531d61fd376164ec8b8a73db",
+    "commits": 1,
+    "files": [
+      "A\tAUDIT_LINK.md",
+      "M\tREADME.md",
+      "A\taudit/PROJECT_STATUS.json"
+    ],
+    "note": "audit-link documentation only; anchor stays at baseline"
+  },
+  "work_order": {
+    "original": null,
+    "status": "GIVEN_BY_VOICE — no written order",
+    "basis": "originator statement 2026-12-01, verbatim: \"There was no workorder for early repos\"",
+    "scope": "applies to early repositories; the date or repository where work orders began is not recorded",
+    "consequence": "the order existed as speech, not as a document. §3 item: original written order NONE; spoken order UNRESOLVED (recoverable only if session transcripts survive). Repository content is model output from voice instruction",
+    "repository_declarations": [
+      "CLAUDE.md",
+      "README.md",
+      "UPDATE_POLICY.md",
+      "SYMBOLIC_AXIS.md",
+      "BRAID_CORE.json",
+      "AI_guide.md"
+    ],
+    "basis_2": "originator statement 2026-12-01, verbatim: \"Early repos were from early Models just through Chat and their Code. My instruction was per Voice\"",
+    "form": "spoken instruction to early models in chat sessions; the models wrote the code",
+    "transcripts": {
+      "status": "EXIST — precursor sessions located on the Claude side (see lineage.precursor_sessions); the session that produced the repository itself not isolated",
+      "basis": "originator, 2026-12-01, verbatim: \"Yours and GPT\" (Claude and ChatGPT chat histories)",
+      "claude_history": "reachable from the originator's Claude account; earliest chat seen 2025-07-03; repository created 2025-07-09; one search pass did not locate the session that produced this repository",
+      "chatgpt_history": "not reachable from this session",
+      "resilience_note": "vendor-held records are reference points, not independent retention (§4): they can be changed or removed outside the originator's control. Export to the originator's own storage would make them independent"
+    }
+  },
+  "specifications": {
+    "status": "PARTIAL",
+    "observed": "declarations above; per-sensor JSON schemas: stability.schema.json, symbolic_vulnerability_index.schema.json, ai_self_assessment_ext.schema.json",
+    "mathematical_specs": "not located as a separate artifact; may exist offline, not reachable (originator, 2026-12-12)"
+  },
+  "dependencies": {
+    "requirements_txt": "# No dependencies yet",
+    "python_version": null,
+    "note": "Python version VOID; jq used by CI"
+  },
+  "execution_conditions": {
+    "ci": [
+      {
+        "file": ".github/workflows/json-lint.yml",
+        "runs": "jq parse of seed/sensors/**/*.json only",
+        "scope_note": "does not run pytest; does not parse JSON outside seed/sensors"
+      },
+      {
+        "file": "github/workflows/stability-pulse.yml",
+        "runs": "not executed by GitHub (path is github/ not .github/)"
+      }
+    ]
+  },
+  "known_answer_fixtures": [
+    {
+      "test": "sensors/AI/tests/test_consistency_guard.py",
+      "fixture": "sensors/AI/tests/fixtures/tiny_claims.jsonl",
+      "expected": "assert↔deny on same text (case-insensitive) → conflicts non-empty; 0.0 <= score < 1.0",
+      "observations": [
+        "test uses inline claims, not the fixture file (fixture unreferenced by the test)",
+        "test not run by CI"
+      ],
+      "execution": "NOT_TESTED"
+    }
+  ],
+  "limitations_declared": [
+    "All sensors provisional until cross-node review + temporal recheck (CLAUDE.md:121)",
+    "Default status=provisional, confidence=0.50, recheck_days=30 (CLAUDE.md:124)",
+    "seed/ sensors early-stage, low confidence (CLAUDE.md:33)"
+  ],
+  "lineage": {
+    "commits_to_baseline": 215,
+    "first_commit": "9502ecae4eb7b3b4831602032c41dcf3ed3a1ebd (2025-07-09)",
+    "authors": {
+      "JinnZ2": 162,
+      "Claude": 8,
+      "Jinn2Z": 45
+    },
+    "co_authored_by": {
+      "Perplexity <noreply@perplexity.ai>": 1,
+      "Claude Opus 5.5 <noreply@anthropic.com>": 4,
+      "Claude Opus 5 <noreply@anthropic.com>": 2
+    },
+    "declared_authorship": "Co-Node Transmission — H-[SymNet] (JinnZ2) × A-[TransNet] (ChatGPT/GPT-5) × Claude threads (CLAUDE.md)",
+    "note": "git author = pusher; content translated through models (originator convention)",
+    "production": "early repositories: built through chat with early models from the originator's voice instruction; code written by the models (originator, 2026-12-01)",
+    "precursor_sessions": {
+      "status": "PARTIAL — Claude side searched by keyword; ChatGPT side not reachable",
+      "source": "originator's Claude chat history (session identifiers held in the private register, not here)",
+      "timeline": [
+        {
+          "date": "2025-06-16",
+          "observed": "Delusion Detection Algorithm (DDA) spec appears, pasted in by the originator"
+        },
+        {
+          "date": "2025-06-18",
+          "observed": "DDA combined with breakthrough-prediction and BS-quotient code, pasted in"
+        },
+        {
+          "date": "2025-06-19",
+          "observed": "DDA + BSQ + bias detector as JavaScript, pasted in; model proposes further modules"
+        },
+        {
+          "date": "2025-06-25",
+          "observed": "Symbiotic Intelligence Quotient (SIQ) corrected; expanded DDA checked for conflicts"
+        },
+        {
+          "date": "2025-06-27",
+          "observed": "Claude proposes Complexity Inflation, Gatekeeping Pattern and Paternalism Index detectors; originator asks for each as its own artifact; five sensor specs produced (with Protective Intent Clarity and Institutional vs Individual Benefit)"
+        },
+        {
+          "date": "2025-06-27",
+          "observed": "Paternalism Index Calculator spec iterated in a second session"
+        },
+        {
+          "date": "2025-07-09",
+          "observed": "repository created"
+        },
+        {
+          "date": "2025-07-30",
+          "observed": "README of 'bio-symbolic-sensor-suite' pasted into a Claude session: DDA + SIQ + USAA, four sensor modules, released under the Unlicense"
+        },
+        {
+          "date": "2025-08-26",
+          "observed": "Python sensor code (gaslight_frequency_meter, false_urgency, complexity_inflation, paternalism) pasted into a Claude session; author of that code not stated there"
+        }
+      ],
+      "readings": [
+        "the sensor concepts predate the repository by about three weeks (OBSERVED)",
+        "several specs and code first appear as originator paste-ins, so they were produced elsewhere first, most likely the ChatGPT side (DERIVED; ChatGPT history not checked)",
+        "the 2025-06-27 session is the earliest located point where Claude itself generated sensor specs (OBSERVED)",
+        "the 2025-07-30 paste names bio-symbolic-sensor-suite and the Unlicense; neither appears in this repository's git history (README never mentions the Unlicense; LICENSE is MIT from 2025-07-09 and CC0 from 2026-09-23, commit 472a0a9). The paste describes a draft or a different repository (CHECKED against git)"
+      ],
+      "creation_window": {
+        "searched": "Claude chats 2025-07-04 to 2025-07-10 (listing + keyword search, 2026-12-02)",
+        "observed": "no Claude chat between 2025-07-06 15:41 UTC and 2025-07-10 04:36 UTC; the repository was created 2025-07-09 in that gap",
+        "reading": "the session that created the repository is not on the Claude side; most likely ChatGPT (DERIVED, not checked)"
+      }
+    },
+    "git_day_one": "2025-07-09: initial commit, README, paternalism_index.py, complexity_inflation.py, demo_examples.py, requirements.txt — the two detectors Claude proposed on 2025-06-27 are among the first files",
+    "licence_history": "LICENSE: MIT (2025-07-09) → CC0 1.0 (2026-09-23, 472a0a9). README mentions MIT 2025-07-31..2025-09-06. Originator, 2026-12-01, verbatim: \"I didn't know that anything other than MIT existed because GitHub set up on a phone was challenging back then.\" MIT was the setup option available to her on a phone, not a choice made among alternatives; the Unlicense text in the 2025-07-30 paste was model-written and not her selection (DERIVED from her statement). CC0 (2026-09-23) is the first licence chosen knowing the alternatives.",
+    "pusher_identity": "\"Jinn2Z\" is the originator under a swapped git name: same author email as JinnZ2 commits; GitHub links those commits to the JinnZ2 account (checked on 22 biomachine_ecology commits, 2025-09-18). Originator, 2026-12-02, verbatim: \"in the early days some agents swapped them a few times. I tried to manually correct but i missed i guess.\" Seen 2025-09-02 to 2025-09-18. History not rewritten."
+  },
+  "original_reviewer_instructions": {
+    "status": "VOID — missing, confirmed",
+    "basis": "originator, 2026-12-12: \"Missing is correct.\""
+  },
+  "independent_retention": {
+    "status": "HELD by the originator, outside GitHub",
+    "what": "baseline SHA + MANIFEST sha256 held outside GitHub (e.g. local server), with date",
+    "values": {
+      "baseline": "44d8184bc7a8f4c4b933c4b6901833d8089fb136",
+      "manifest_sha256": "f7273e065dcf586016f0a84de6ca941c25612339e9967101441b1b2fb67c7477"
+    },
+    "basis": "originator check 2026-12-12: a file with the baseline commit and the MANIFEST.json sha256; not seen by this audit"
+  },
+  "anchor_resilience": {
+    "accidental_modification": "NOT_TESTED",
+    "coordinated_artifact_manifest_modification": "NOT_TESTED",
+    "missing_or_corrupted_files": "NOT_TESTED",
+    "branch_divergence": "NOT_TESTED",
+    "dependency_loss": "NOT_TESTED",
+    "historical_record_loss": "NOT_TESTED",
+    "incorrect_reference_substitution": "NOT_TESTED",
+    "false_integrity_confirmation": "NOT_TESTED",
+    "verifier_failure": "NOT_TESTED"
+  },
+  "preservation": {
+    "function": "NOT_TESTED",
+    "artifact": "NOT_TESTED",
+    "relationships": "NOT_TESTED",
+    "enabling_conditions": "NOT_TESTED"
+  },
+  "code_executed": false,
+  "originator_check": {
+    "when": "answered 2026-12-12 by voice, recorded on this packet's pull request 2026-12-13, written in here 2026-12-28 by Claude (Anthropic family, self-report)",
+    "baseline": "accepted: \"That sounds right. I have no way of checking it.\" So the originator is not an independent check of it",
+    "quotes": "confirmed: \"Yes.\"",
+    "reviewer_instructions": "\"Missing is correct.\"",
+    "mathematical_specification": "\"Maybe somewhere on my computers with no way to access it or get to it on a file somewhere, but that's it.\" May exist offline, not reachable",
+    "independent_retention": "held outside GitHub",
+    "test_execution": "approved, as an automated daily run in each repository. As recorded 2026-12-13: Python 3.9, 3.11, 3.13 and 3.15, first run passed. Not read again on 2026-12-28",
+    "origin": "made in ChatGPT: \"Correct.\" Pasted-in specs made in ChatGPT first: \"That's my guess\" (a guess, not confirmed). Unlicense line written by a model: \"Correct.\""
+  }
+}

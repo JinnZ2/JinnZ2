@@ -1002,7 +1002,7 @@
       "prediction": "houses on a block edge, with a free wall facing open midden space, still have no ground-level doorway (packing alone would let them have one)",
       "probability": 0.75,
       "test": "plans of block-edge buildings: any blocked or open ground doorway on the free face",
-      "test_status": "tested (2026-12-13, Kavik's yes)",
+      "test_status": "tested (2026-12-13, the owner's yes)",
       "observed": "During 2001 on Mellaart's plans: in levels VII-VIA doors occur 'where doors connect the buildings to open spaces, or where a neighbouring roof is not present'; 'the outer circle consists of buildings that can be directly approached through the surrounding open spaces'; doors also in levels VIII, IV, III, II.",
       "result": "failed",
       "post_hoc": false,
@@ -1170,7 +1170,7 @@
       "prediction": "where houses stand more apart in late levels, roof entry still continues (packing is not the only cause)",
       "probability": 0.6,
       "test": "late-level building spacing vs entrance type",
-      "test_status": "tested (2026-12-13, Kavik's yes)",
+      "test_status": "tested (2026-12-13, the owner's yes)",
       "observed": "Marciniak 2019, TP Area: late multiroom houses (B.61, B.62) were entered 'no longer' through the roof but 'via door openings', with 'street-level exterior entrances', surrounded by passageways and courtyards. During 2001: from level V on 'open space becomes more dominant and streets appear'.",
       "result": "failed",
       "post_hoc": false,
@@ -1522,7 +1522,7 @@
         "held_by": [
           {
             "tag": "OBSERVED",
-            "who": "owner (Kavik)",
+            "who": "owner",
             "where": "2026-12-13 call",
             "what": "constructions in her tradition are entered from the top because of predators, the environment and insects below; analogous constructions, read from the field"
           },
@@ -1619,12 +1619,12 @@
           {
             "tag": "OBSERVED",
             "finding": "owner: in packed roofscapes loads move by rope lifts and roof-to-roof traverses, so the roofscape works as the street",
-            "source": "owner (Kavik), 2026-12-13 call"
+            "source": "owner, 2026-12-13 call"
           },
           {
             "tag": "OBSERVED",
             "finding": "owner: loads come in from above on a travois or inclined line, hauled once to an anchor height and lowered by gravity, each item set at its height; a ground door still needs every item lifted off the floor",
-            "source": "owner (Kavik), 2026-12-13 call"
+            "source": "owner, 2026-12-13 call"
           },
           {
             "tag": "UNCHECKED",
@@ -1754,7 +1754,7 @@
         "held_by": [
           {
             "tag": "OBSERVED",
-            "who": "owner (Kavik)",
+            "who": "owner",
             "where": "2026-12-13 call",
             "what": "two designs likely; young children not raised in the ground-door house; with the ladder raised, toddlers cannot get out or wander at night; fire is the one hazard left and children learn fast; no wild animal or insect wants to come in where there is fire or smoke"
           }

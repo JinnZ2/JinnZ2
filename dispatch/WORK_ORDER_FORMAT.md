@@ -43,6 +43,10 @@ if missing:  1 the exact file at the exact commit in the repo
              A guess, if made, is labelled GUESS with what it was guessed from
              (Muse's fallback ladder)
 do not:      post, push, commit (unless the order says otherwise)
+name:        never write the owner's name, neither the one they go by nor their legal first name, in any file, file
+             name, branch, commit, PR title, PR text, comment or board line. Where a credit is wanted, write JinnZ2.
+             The Operator line reads "Operator: the owner", word for word (owner, voice, 2026-12-29).
+             This line goes into every order from now on, and it holds for older orders too
 return:      the block below, filled in
 ```
 
@@ -73,6 +77,58 @@ read depth:  per source: SNIPPET | ABSTRACT | SECTION | FULL_TEXT | BLOCKED
 step N:      expected <x> · got <y> · MATCH | MISMATCH
 new:         anything found outside the steps
 not checked: what this return did not look at
+```
+
+## Sealing a return (amended 2026-12-29)
+
+Owner, voice, 2026-12-29: "Well, then let's probably do that", to a seal that covers the lines on top of a return as
+well as its body.
+
+```text
+covers       every byte from the A of "Agent:" to the end of the closing fence line of the body:
+             the Agent, Operator, Model, Session, Based-on, Return-to, Scope, Not-checked and Consent lines the return
+             has, in the order it prints them, any blank lines between, and the fenced body with both its fence lines
+line ends    LF. The newline at the end of the closing fence line is included
+left out     the seal line itself, with its own newline. A seal cannot cover itself. Print it after the closing fence;
+             if it stands higher up, take that one line out before hashing. Anything after the closing fence is not covered
+write        Seal (header + body, 2026-12-29 rule): <sha256>
+why          a seal over the body alone says nothing about the lines above it. A return with a wrong base commit kept a
+             good seal. Under this rule it fails its own seal
+from when    returns sealed from now on. A return sealed before stands under the rule it was sealed by, and its old seal
+             still verifies that way. Nothing already on main, and no earlier sealed file, fails because of this
+not a gate   no return is turned away for using the old way or for having no seal. Say which rule you used
+check it     one line, run on the saved return; the last fence line in the file closes the body:
+python3 -c "import re,sys,hashlib;b=open(sys.argv[1],'rb').read();a=b.index(b'Agent:');f=[m.end() for m in re.finditer(rb'(?m)^\x60{3}[^\n]*\n',b)];print(hashlib.sha256(re.sub(rb'(?m)^Seal[^\n]*\n',b'',b[a:f[-1]])).hexdigest())" FILE
+```
+
+## Grok's return steps (amended 2026-12-29)
+
+Owner, voice, 2026-12-29: "Is there any way to adjust that so that Grok gets clear directions as to what is needed and
+requested?" Every line on the board labelled "Grok to do" or "Grok look" carries these steps.
+
+```text
+0 check      an order is already answered if its return is on main or on any grok/ branch. On a branch only: don't answer
+             it again, open the pull request for that branch
+1 write      dispatch/returns/<order-id>/Grok.md, or the path that the line gives. The whole return in one file. Several
+             readings: one row each, with which one, where it is, the value and how sure. Not readable: VOID, with why
+2 lines      on top of the file: Agent, Operator, Model, Session, Based-on (40 characters), Return-to, Scope, Not-checked,
+             Consent. Then one fence with the whole answer. Its first two lines, every time:
+             Saw first: NONE, or each other return on this order that was seen before writing, and how much of it
+             Input: each file the order gives to answer from, with its sha256 as worked out in this run, or HASH_NOT_CHECKED,
+             or NO INPUT FILE. A hash copied from the order is not a check
+3 seal       under the closing fence, by "Sealing a return" above. Can't run code: write NOT COMPUTED, never a guess
+4 last       under the seal, and not covered by it:
+             Board-line: <the label and the order id, as on the board>
+             Route: branch <name>; pull request ASKED FOR, no answer yet   (step 7 changes this line if it won't open)
+5 push       one branch per order, from the newest main: grok/wo/<order-id>-<date>, small letters. No other file changes
+             the commit message ends with its own Agent, Operator, Model, Session, Based-on, Scope and Not-checked lines.
+             The check on a pull request reads them there, not in the file
+6 open       a pull request against main from that branch. It is open once its number can be read back
+7 can't      try twice, then write COULD NOT OPEN and the error on the Route line, push that to the same branch, and name the
+             branch in the last message of the run. That is a full return
+label        a line written for the board starts with the family's label. Without it no family picks the line up
+exception    an order that names its own route, or says no branch or no pull request, wins over these steps
+not a gate   no return is turned away for the older shape
 ```
 
 ## Missing values (Kimi, cold-reader package 02, ninth invariant)

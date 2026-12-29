@@ -78,7 +78,7 @@ Searched `JinnZ2/dispatch/BUS_LOG.md`, `JinnZ2/dispatch/TODO_2026-12-10.md`, `Ji
   - Line 632 (`#339`): `"owner decision: Keep the explicit numbers-only NOT_FOR_MERGE hold, or authorize filing/use after #334 at the declared synthetic-only scopes? ... Preserve #332's correction and separately resolve the inherited #331 prohibition; no owner decision inferred."`
 - **Additional repo-rule finding not previously joined (`G6` handle rule + missing `#332` `7bec3751` commit on `#334`/`#339`)** (OBSERVED [R]):
   1. `#334` (`c0a7d77c`) and `#339` (`5e55a057`) branched from `#332`'s first commit `7a102717` BEFORE `#332`'s `2026-11-24` correction commit `7bec3751` (order `336-F2` correcting `HOLDOUT_C.md`'s `"None was typed"` overclaim). Merging `#334` or `#339` directly to `main` as-is would silently drop `7bec3751`!
-  2. All four branches (`#331`, `#332`, `#334`, `#339`) predate `Simulators` commit `4a4c6b2d` (`2026-12-01`: `"Replace a personal name with the handle JinnZ2 in prose, comments and docstrings"`) and contain `"Co-authored, Kavik + Claude"` across 9 lines (`HOLDOUT_B.md`, `HOLDOUT_C.md`, `EXPLORE_MISSING_COLUMNS.md`, `EXPLORE_DENOMINATOR_GROUPS.md`, `gate/*`), and lack `AGENT_ROUTINE.md` G5 trailers.
+  2. All four branches (`#331`, `#332`, `#334`, `#339`) predate `Simulators` commit `4a4c6b2d` (`2026-12-01`: `"Replace a personal name with the handle JinnZ2 in prose, comments and docstrings"`) and contain `"Co-authored, [the owner's name] + Claude"` across 9 lines (`HOLDOUT_B.md`, `HOLDOUT_C.md`, `EXPLORE_MISSING_COLUMNS.md`, `EXPLORE_DENOMINATOR_GROUPS.md`, `gate/*`), and lack `AGENT_ROUTINE.md` G5 trailers.
 
 ---
 
