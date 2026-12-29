@@ -254,6 +254,8 @@ add      2026-12-28: WO-LIMITSCMP1, GPT look: two early repos, two lists of limi
          reading (Indus). Which works better? Owner, 2026-12-12: "We could test both and see which works best."
 add      2026-12-28: WO-ANCHORPOINT1, the returns of Gemini, Aisha, Jais and GPT are in and filed; their lines struck. Gemini's part 3 didn't arrive,
          so one short line stays open for it; the other families' lines stay open
+add      2026-12-28: WO-ANCHORPOINT1 is now version 2, same link. One line changed: an anchor point's number counts inside its own file or
+         message, not across chats. Returns on version 1 count as they are; the open lines below stay the same
 ```
 
 ## Kimi to do
