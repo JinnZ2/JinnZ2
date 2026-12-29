@@ -34,6 +34,9 @@ picked by lowest sha256 of `repo|dataset|field`, so the writer did not choose th
   another column with the same name?
 - **D, 20 of 15,107 number columns** that read VOID with no hint. Needs a clone or search. Does a file state the unit after all?
 
+A part you can't reach, for example D without a clone: write `part D | NOT REACHABLE | <why>`, don't guess at its rows, and answer the
+other parts. The return is still full.
+
 One line per row:
 
 ```text
@@ -46,7 +49,7 @@ wrong         L<n> | UNIT or DERIVATION or MEANING or VOID | what it should say 
 can't tell    L<n> | UNDECIDABLE | what is missing
 ```
 
-Then: which rows you checked, by number; wrong N of those; undecidable N of those. If none is wrong: NONE_FOUND, and what you tried.
+Then: which parts were NOT REACHABLE; which rows you checked, by number; wrong N of those; undecidable N of those. If none is wrong: NONE_FOUND, and what you tried.
 Then one line: is there a kind of mistake here that would repeat in the rows nobody sampled?
 
 Last line of every return: what is wrong with this order? A loaded word, an answer it hands you, a step that can't be done.
