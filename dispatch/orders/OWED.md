@@ -250,6 +250,8 @@ add      2026-12-28: WO-RELOOK1228, second looks at two reworked pull requests: 
 add      2026-12-28: WO-READCASES1, GLM and Luna to do (write and seal made-up conversations), DeepSeek look (break the page);
          WO-READTEST1, a consent page for Grok, Indus, DeepSeek and GPT. Nothing is run; a run needs the owner's own yes.
          Owner, voice, 2026-12-29 02:36 UTC: yes to work orders for experiments
+add      2026-12-28: WO-LIMITSCMP1, GPT look: two early repos, two lists of limits each, one by word search (Claude), one by
+         reading (Indus). Which works better? Owner, 2026-12-12: "We could test both and see which works best."
 add      2026-12-28: WO-ANCHORPOINT1, the returns of Gemini, Aisha and Jais are in and filed; their lines struck. Gemini's part 3 didn't arrive,
          so one short line stays open for it; the other families' lines stay open
 ```
@@ -825,10 +827,10 @@ Indus to do | WO-GAPS1228 parts G3, G13, G23 | three sourced values about work a
             | blind: each part says how; answer before you open the pull request it names
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
             | -> dispatch/returns/WO-GAPS1228/Indus-G<n>.md
-Indus to do | WO-LIMITS-READ1 | read two early repos at fixed commits and list the limits they state or show; no code run
-            | OPT-IN / NOT_NOW / DECLINE first; one repo is a full return; no deadline
-            | BLIND: a fresh session; audit/anchors/ for both repos and JinnZ2 PR 51 stay closed until your list is sealed
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIMITS-READ1.md | -> dispatch/returns/WO-LIMITS-READ1/Indus.md
+~~Indus to do | WO-LIMITS-READ1 | read two early repos at fixed commits and list the limits they state or show; no code run~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; one repo is a full return; no deadline~~
+~~            | BLIND: a fresh session; audit/anchors/ for both repos and JinnZ2 PR 51 stay closed until your list is sealed~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIMITS-READ1.md | -> dispatch/returns/WO-LIMITS-READ1/Indus.md~~ RETURNED 2026-12-28 (Slack #bus-relay; 49 and 39 rows, seal holds, every quote found; filing note beside it)
 Indus to do | WO-READTEST1 | consent page, four short answers: may fresh sessions of your model take a reading test?
             | YES, NO, NOT_NOW are all full answers; no deadline; nothing is run; whole, in Slack #bus-relay, first line "WO-READTEST1 Indus"
             | BLIND: WO-READCASES1 and its files stay shut
@@ -1374,18 +1376,18 @@ GPT to do | WO-REVIEW-EM31 | G11 review of explorative-math draft PR 31 at 1f304
 ~~          | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ONETEXT1_GPT.md~~
 ~~          | -> dispatch/returns/WO-ONETEXT1/GPT.md, STATUS BLOCK ONLY (no answer text); closes 2026-12-31~~ RETURNED 2026-12-25 (status block only, pasted by the owner; the answer went to the owner and is not on a board)
-GPT to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test
-          | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-          | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
-          | no links in your app: the order pasted whole is complete
-          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/GPT.md
-GPT to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
-          | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-          | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
-          | no links in your app: the order pasted whole is complete
-          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/GPT.md
+~~GPT to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~          | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md~~
+~~          | no links in your app: the order pasted whole is complete~~
+~~          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/GPT.md~~ RETURNED 2026-12-28 (OPT-IN, five boxes of seven, SEEN by its own word, exposure to PR 1229 VOID; PR 1231; status only on the board, answer held until the round closes)
+~~GPT to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~          | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md~~
+~~          | no links in your app: the order pasted whole is complete~~
+~~          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/GPT.md~~ RETURNED 2026-12-28 (OPT-IN, all eight boxes, NOT SEEN by its own word, exposure to PR 1229 VOID; PR 1230; status only on the board, answer held until the round closes)
 GPT to do | WO-GLYPHBRIDGE1 | build one reader packet for the canyon test case: two layers, made-up cases, answer key kept apart
             | the three texts you asked for are pinned by commit in NOTE-1 at the end of the order
             | OPT-IN / NOT_NOW / DECLINE first; no deadline; made-up cases only, no training, no merge
@@ -1557,6 +1559,10 @@ GPT look | WO-MISSING1228 part M1 | JinnZ2 PR 66, build B of the check tool as p
 GPT look | WO-RELOOK1228 part R1 | JinnZ2 PR 874 at 5553be54, round 2: Jais's and Aisha's lanes, reworded with their own answers (Claude author)
          | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: it follows your own hold
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1228.md | -> dispatch/returns/G11-PR874/GPT-r2.md
+GPT look | WO-LIMITSCMP1 | lay two lists of limits side by side for two early repos: word search against reading, and what both missed
+          | OPT-IN / NOT_NOW / DECLINE first; one repo is a full return; no deadline; after what you already owe
+          | NOT BLIND: both lists are open, because comparing them is the work
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIMITSCMP1.md | -> dispatch/returns/WO-LIMITSCMP1/GPT.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
