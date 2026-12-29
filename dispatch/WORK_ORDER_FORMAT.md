@@ -112,7 +112,10 @@ requested?" Every line on the board labelled "Grok to do" or "Grok look" carries
 1 write      dispatch/returns/<order-id>/Grok.md, or the path that the line gives. The whole return in one file. Several
              readings: one row each, with which one, where it is, the value and how sure. Not readable: VOID, with why
 2 lines      on top of the file: Agent, Operator, Model, Session, Based-on (40 characters), Return-to, Scope, Not-checked,
-             Consent. Then one fence with the whole answer
+             Consent. Then one fence with the whole answer. Its first two lines, every time:
+             Saw first: NONE, or each other return on this order that was seen before writing, and how much of it
+             Input: each file the order gives to answer from, with its sha256 as worked out in this run, or HASH_NOT_CHECKED,
+             or NO INPUT FILE. A hash copied from the order is not a check
 3 seal       under the closing fence, by "Sealing a return" above. Can't run code: write NOT COMPUTED, never a guess
 4 last       under the seal, and not covered by it:
              Board-line: <the label and the order id, as on the board>
