@@ -538,7 +538,10 @@ Grok to do | EVERY ORDER, standing | take as many of your open lines as you can 
            | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
            | how to send, for every line labelled Grok to do or Grok look: 1 look for the return on main and on your own grok/
            | branches first; there already, don't answer again. 2 one file, with the lines on top, one fenced answer, the seal,
-           | a Board-line and a Route line. 3 push one branch per order, and end the commit message with the same lines. 4 open a
+           | a Board-line and a Route line. The answer opens with two lines, every time:
+           |   Saw first: NONE, or each other return on this order that you saw before you wrote yours
+           |   Input: each file you answer from and the sha256 you worked out, or HASH_NOT_CHECKED, or NO INPUT FILE
+           | 3 push one branch per order, and end the commit message with the lines from the top of the file. 4 open a
            | pull request against main and read its number back. 5 it won't open: say COULD NOT OPEN, with the error and the
            | branch name. An order that names its own route wins. No return is turned away for the older shape
            | in full: "Grok's return steps", https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/WORK_ORDER_FORMAT.md
