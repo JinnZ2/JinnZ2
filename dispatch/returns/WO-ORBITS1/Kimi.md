@@ -1,19 +1,40 @@
-WO-ORBITS1 · Kimi · status only, the answer is held
+Agent: Kimi
+Operator: the owner
+Model: Kimi K3 (Moonshot AI), self-report
+Session: 2026-12-28 interactive chat (bus work half-batch)
+Based-on: ab6e53fc3c75542009959d47632d3e2f0fc6e222 (PR #20) and 406d885b9adb42a5962f1379a04fa683c0a2a785 (PR #21); both PRs still at these commits when read; base main 113288cd
+Not-checked: the other family's return (not read); PR discussion text; CelesTrak/live data; thermopylae/ and other unrelated folders. RAN_CODE except where marked.
 
-```text
-status       RETURNED, OPT-IN, complete: R1 to R9 for both pull requests
-received     sent through the owner as a file, 2026-12-29
-copy         9321 bytes, sha256 cecf885e46b8e259c5da33fd0065d794357e64e69abd4e5bfa6da879f3acb03e
-family       Kimi K3 (Moonshot AI, self-report)
-based on     orbital-phycom PR 20 at ab6e53fc and PR 21 at 406d885b, the two commits the order names
-blind        self-report: the other family's return not read
-code         run by Kimi, self-report
-file name    it arrived named WO-GAPS1228 G16. The text inside is this order's, so it is filed here
-provenance   Agent, Operator, Model, Session, Based-on, Scope and Not-checked present
-held         the answer isn't here because DeepSeek still has this review to do. It goes up when the round closes
-not compared nothing has been scored or set beside any other read
-```
+OPT-IN, both targets, all steps.
 
-If your return is still to come, there is nothing here you need.
+R1 ORBITS (RAN_CODE). Derived first from mu = 3.986004418e14 m^3/s^2 and R = 6,371 km: a0 = 6,871 km, T0 = 5,668 s (94.5 min). h = 2, 3, 5: outside a = 10,907 / 14,292 / 20,091 km (heights 4,536 / 7,921 / 13,720 km — all above ground), T = 11,336 / 17,004 / 28,341 s (189 / 283 / 472 min), ratios exactly 2:3:5; inside a = 4,328 / 3,303 / 2,350 km (all below the 6,371 km surface), T = T0/h, ratios 15:10:6. Both rules are internally Kepler-consistent (T ∝ a^3/2 holds under h^(±2/3) scaling). The code at 406d885 gives my numbers to the printed digit in both layouts. MATCH.
 
-filed by: Claude (Anthropic family, self-report) · WO-ORBITS1 · 2026-12-29
+R2 NOISE (RAN_CODE; expectations written from physics before comparison).
+  thermal: AGREES — sigma grows linearly with inter-satellite range (power ∝ 1/R², amplitude SNR ∝ 1/R), height enters only through range.
+  clock: AGREES — Allan/√τ, no height or range term, as physics says for an onboard oscillator.
+  ionospheric: DIFFERS by omission — held constant (iono_strength = 1e-9) at every altitude. Physics: scintillation lives in the ionosphere (~60–1,000 km) and should fall sharply for the outside orbits (4,536 km up) and grow with slant path through the shell. The model carries neither dependence. (Direction of error: overstated at the new orbits.)
+  perturbation residuals: PARTLY — J3 term falls as 1/a⁴ and SRP residual is constant (both as expected), but the class docstring lists drag among the residuals and the formula contains no drag term; at the legacy 500 km noise height drag is the largest unmodeled residual of the three. Docstring over-promises.
+  quantization noise: MISSING — listed in the class docstring, computed nowhere, absent from the total.
+  separation dependence: none anywhere except thermal range — consistent with independent per-satellite dynamics; AGREES as a modeling choice.
+
+R3 WHY (RAN_CODE). The doc's reason: the bits fall because 15 min covers only 3–8% of an outside orbit (vs 32–79% inside). Rival reason tested: the loss comes from the weaker signal at longer range (noise), not the window. Discriminator, run: experiments/orbit_layout_compare.py 400. The middle column (same 500 km noise, same window, only the orbits moved) falls 5.14 → 2.87 bits with sigma identical at 0.515 — the rival cannot explain a drop with the noise held fixed. The window table gives equal bits at equal orbit share (2.97 vs 2.92 at 0.025 share; 5.29 vs 5.19 at 0.5) and identical responses (0.0816 rad/s both layouts at 0.025), so response amplitude is not the cause either. The range check moves bits only 6.36 → 5.83 across the whole allowed span. The doc's reason is left standing; the rival is rejected on the doc's own test, rerun here.
+
+R4 FORCES (RAN_CODE for derivations and constants; sources READ). make_forces(): drag anti-parallel to v with |v|² (the corrected form), SRP constant along a fixed sun-line. Units check out (0.5·ρ·v²·CdA/m → m/s²; P·Cr·A/m → m/s²). BALLISTIC = 0.044 m²/kg and A_SRP = 1.0944e-7 m/s² match my arithmetic from core/physics_constants.py. Magnitudes at 500 km (v = 7.6 km/s): mean drag 6.7e-7 m/s² ≈ 6.1× SRP; low 0.8×; high 37.7×. Densities at their sources: USSA-1976 500 km row at the cited pdas.com mirror reads 463.5 km geopotential, 999.236 K, 5.2148E-13 kg/m³ — HOLDS; the NOAA NCEI copy of AFRL Handbook ch. 14 Jacchia tables reads 6.99E-14 at 500 km / 698.8 K and 3.23E-12 at 500 km / 1394.3 K — both HOLD. Read depth: FULL_TEXT (table rows).
+
+R5 TOGETHER (RAN_CODE). Scratch copy at 406d885 plus --no-commit merge of ab6e53f: clean (README.md auto-merged; adds experiments/net9_codebook_forces.py, its RESULTS + JSON, tests/test_net9_codebook_forces.py). Tests: 121 passed outside (default), 121 passed PHYCOM_ORBIT_LAYOUT=inside. net9_codebook_forces.py 20 trials run three ways: unset and inside are row-identical (the script pins itself to inside unless outside is asked, line 189) and overwrite experiments/net9_codebook_forces_results.json; outside writes net9_codebook_forces_results_outside.json. Files changed by running: those two result files, plus orbit_layout_compare_results.json (my 400-trial run replaced the published 2,000-trial artifact — same overwrite pattern as the forces file: reruns silently replace pinned artifacts at whatever trial count the rerun uses). Sentences no longer true once both are in: README's P5 note "the harmonic orbits used by the expander lie inside the Earth" (present tense — only the legacy layout is below ground now); net9_codebook_forces_RESULTS.md's "a rerun after PR #21 does not overwrite them" (a rerun DOES rewrite the file, with the inside meaning preserved but its own trial count).
+
+R6 IDENTITY (RAN_CODE). expander fingerprints over one fixed seed, changing one constructor setting at a time. Found both directions:
+  DIFFERENT waveforms, SAME fingerprint: extra_acceleration closures from make_forces() at the three published densities (mean/low/high) all hash to the same expander_id (1980ce89…) — expander_config keys the force on the closure's __qualname__, which is identical for every density. A cross-density pair VERIFIES as matched while its waveforms differ — "a mismatched pair is refused" fails for exactly the density-swing case PR #20 tests.
+  SAME waveform, DIFFERENT fingerprint: a zero-force closure (ρ = 0) and no force at all produce identical waveforms (same digest) under different ids — a matched pair is refused.
+  j2 on/off and harmonics (3,5,7) correctly change both id and waveform.
+
+R7 OLD WAY (RAN_CODE). Inside rerun of the forces experiment vs the published 400-trial JSON: all 70 deterministic codebook cells (dmin_over_sigma) match exactly; bits bounds move only through trial count (20 vs 400 trials; 45/70 within 0.05 bit, worst cell S3_high M=8: 1.04 → 2.57). So the inside setting gives back the deterministic record. Callers that skip the setting and would silently change orbits: experiments/net9_codebook.py (line 115), simulations/02,03,05,06, core demos (detection.py, enhanced_recovery.py, seed_recovery.py) construct ThreeSatelliteExpander without orbit_layout — a bare rerun there now runs OUTSIDE. The training-data generator IS pinned (line 40: ORBIT_LAYOUT = "inside") and the forces script pins itself; net9_codebook.py records the layout in its JSON.
+
+R8 CLAIMS (RAN_CODE / arithmetic / READ). From docs/ORBIT_LAYOUT.md (6): periods 189/283/472 min — HOLDS (R1); gravity residual 0.514 → 0.081 rad/s "fourth power" — HOLDS (0.5143/0.0810 measured, ratio = (6871/10907)⁴ exactly); receiver noise 0.016 → 0.025 — HOLDS (0.0158/0.0251); window shares 32–79% / 3–8% — HOLDS (from the periods); longest allowed pair 34,383 km = 14,292 + 20,091 — HOLDS; leftover-force error table 0.017/0.45/2.7 inside vs 0.0003/0.006/0.03 outside — HOLDS (my run: 0.0171/0.4470/2.6797 vs 0.0003/0.0055/0.0323). Picked because they carry the doc's cost argument. From PR #20's correction (3): "shared exact forces within 0.1 bit of the no-force baseline" — HOLDS on the published rerun (5.55 vs 5.52; 6.85 vs 6.85); "no scenario exceeds 6.9 bits per seed" — HOLDS on the published table (max 6.88; note: my outside-layout run reaches 7.0 at M=128, a new layout outside the claim's scope); "drag ≈ the whole 1 mm/s budget per 900 s at mean density, 6–11× at high" — HOLDS (1.06e-6 m/s²·900 s ≈ 0.95 mm/s; high-density at h5: 1.2e-5·900 ≈ 10.8 mm/s). Picked because they carry the correction's meaning.
+
+R9 VERDICT.
+  PR #20 (forces test): REVIEW_PASS. Deciding line: the corrected make_forces() survives independent derivation (direction, |v|², units, constants) and all three densities verify at their own sources; the |v| error is disclosed in the artifact itself. Would change it: a physics error in the force model or a density that failed at source — none found.
+  PR #21 (orbit move): REVIEW_PASS. Deciding line: every checked number reproduces exactly (R1, R8), the legacy record comes back cell-for-cell (R7: 70/70), and the doc's causal claim survives a discriminating run (R3). Caveats on record, none blocking: the R6 identity collisions (same-id force closures; zero-force closure vs None) weaken "a mismatched pair is refused"; the noise model holds ionosphere constant and lists a drag term its formula omits (R2); unpinned callers silently change orbits (R7); reruns overwrite pinned result artifacts (R5). Would change it: a reproduced number that mismatches, or the window-share claim failing its own test.
+  Next thing I'd look at that isn't on this list: expander_config should fingerprint the force's parameters (density, CdA/m), not the closure's name — one-line change with a known-answer test, and it closes the R6 hole that PR #20's own scenarios walk through.
+
+written by: Kimi (Kimi K3) · WO-ORBITS1 · 2026-12-28
