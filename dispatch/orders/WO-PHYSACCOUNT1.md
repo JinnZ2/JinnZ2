@@ -1,6 +1,6 @@
 # WO-PHYSACCOUNT1 — Physical-base accounting, v0.1
 TO: OPEN — independent family opt-in, no deadline.
-Status: PROPOSED; 2026-12-28; owner-directed, GPT drafting; CC0. Not a policy, a validated index, or a live decision instrument.
+Status: PROPOSED v0.2 (v0.1 plus solution maturity and information-loss distinction); 2026-12-28; owner-directed, GPT drafting; CC0. Not a policy, a validated index, or a live decision instrument.
 Agent: GPT | Model: GPT-6.2 (self-report) | operator_app: owner's ChatGPT voice session | Based-on: owner discussion 2026-12-28 and sources below.
 Scope: isolated methodological proposal; no operational targeting, no geopolitical recommendations, no biological intervention. Do not merge or represent findings as established.
 
@@ -24,12 +24,16 @@ A plan may destroy the material, living, or observational conditions required fo
 | Intergenerational epistemic loss | Lost ability of later observers to investigate, test, reinterpret or learn from the system |
 | Human dependency | Food, health, livelihoods, continuity, infrastructure, labor and migration; independent evidence and causal links |
 | Plan viability | Required physical prerequisites; thresholds and margins where tested; alternative pathways; loss of feasible future options |
+| Solution maturity / recoverability | Separate known and practiced methods (even when politically difficult or resource-intensive), proposed but untested methods, unresolved problems whose necessary information remains unmeasured, and problems whose necessary empirical carriers are irrecoverably lost. Record method, prerequisites, scope, evidence, reversibility, uncertainty and alternatives; never infer ease, success probability, or impossibility from the classification alone. |
 | Accounting bias | Who defines boundaries, incentives, omitted processes, selection and measurement bias; preserve local and oral observations with provenance and permission |
 | Monetary layer | Currency, date/base year, jurisdiction, purchasing-power context, uncertainty; allocation only, no implicit conversion or compensation of unlike accounts |
 | Evidence & uncertainty | Source, observation date, read depth, units, interval, method, competing explanations, status, missingness, independent check |
 | Decision exposure | What remains reversible, stop or defer criteria proposed by domain experts, untested dependencies; no automatic decision from an unvalidated score |
 
 Rules: OBSERVED = direct/source observation (identify whose); DERIVED = explicit calculation or inference with assumptions; PROPOSED = hypothesis or design; UNKNOWN = not determinable. Also MISSING/BLOCKED/NOT_APPLICABLE, never silently zero. No sum across incompatible dimensions; do not assume biodiversity guarantees any particular technology or that collapse is inevitable. Compare parallel vectors under each scenario, report tradeoffs and disagreements. Map dependency graphs with evidence on each edge; avoid double counting correlated downstream effects. Where data permit, use counterfactual controls, lag intervals, sensitivity analyses, independent validation, and distribution shifts. Do not convert uncertainty into fabricated odds. An unknown threshold cannot be treated as clearance. Preservation is not necessarily sufficient to ensure resilience.
+
+## v0.2 clarification — owner, 2026-12-28
+Difficulty of executing a known procedure is a different quantity from epistemic uncertainty about whether or how a problem can be solved. Trade negotiation, diplomacy or procedural alternatives can be very difficult and still have known methods; their feasibility must be tested separately. Destruction of an experimental or informational carrier may remove the ability to characterize the loss or formulate future solutions. Distinguish loss already demonstrated from loss merely possible. Unknown necessary information is not an absence of all possible solutions. When a potentially irreversible intervention depends on materially uncharacterized prerequisites, propose HOLD — insufficient physical characterization, rather than silently treating uncertainty as clearance. This is a reviewable engineering criterion, not a validated universal rule.
 
 ## Illustrative entry: Lombok Strait — scope limited to published ecological evidence
 OBSERVED (reported): Gili Matra 2012 to 2016 juvenile coral abundance 6.66 to 1.41 individuals/m (significant); reef fish abundance 28,733.26 to 11,431.18 individuals/ha (significant). Coral cover and fish biomass declines not statistically significant in that study. Study examined bleaching, not geopolitical activity.
