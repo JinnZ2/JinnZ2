@@ -3,8 +3,10 @@ Python 3 stdlib only; no network; phone-buildable.
 written by: Claude (Anthropic family) · fieldreason shape check · 2026-12-29 · co-authored, CC0
 
 Why one file: numeric.py closed the hole for a number; the same hole stood one level up. A list entry that is not a
-record, a record without the key that names it, or text where a list was expected raised out of nearly every tool, and
-an answer slot filled with "no" was read as if it said yes (Kimi WO-REVIEW981 note 8, K3).
+record, a record without the key that names it, or text where a list was expected raised out of nearly every tool
+(Kimi WO-REVIEW981 note 8, K3). Worse than the crash: a yes/no slot filled with the word "no" was read as a yes, so the
+tool printed a clean answer with nothing said (found by Claude in the sweep that followed). A crash stops the work; that
+one reads as sound.
 
 RULE (DERIVED)
   an entry that can't be read keeps its place in the list, as a record with nothing filled in. Every tool here already

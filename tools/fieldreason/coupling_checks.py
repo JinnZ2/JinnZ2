@@ -228,7 +228,8 @@ def label_revision(label: str, label_revised: Optional[date], contents_changed: 
                    interval_days: Optional[int], today: date) -> dict:
     """Item 9. A label speaks for its contents only from its revision date until the contents change or its
     interval runs out. No revision date = it says nothing about today.
-    A date after today has not happened: a label revised in 2030 used to read CURRENT (Kimi WO-REVIEW981 note 8, K5 c)."""
+    A date after today has not happened: a label revised in 2030 used to read CURRENT (Gemini
+    WO-REVIEW981 base return, note 7; Kimi note 8, K5 c, without having seen it)."""
     bad = []
     label_revised = _day(label_revised, "label_revised", bad)
     contents_changed = _day(contents_changed, "contents_changed", bad)

@@ -177,7 +177,8 @@ def trace(process: Process, actor: Actor) -> dict:
     side_hold = [x for x in side if x["seen"] is False]
 
     first_break = next((n["node"] for n in nodes if n["value"] is False), None)
-    if first_break is None and not side_hold and n4 is True:
+    # PRESENT needs every node answered: an unknown N1 or side link used to pass as PRESENT, so "no" in knows_process did too
+    if first_break is None and not side_hold and n4 is True and VOID not in [n["value"] for n in nodes]:
         state = "PRESENT"
     elif first_break is None and VOID in [n["value"] for n in nodes]:
         state = "VOID"

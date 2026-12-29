@@ -7,6 +7,7 @@ Two rules, checked by sweep and not by example (Kimi WO-REVIEW981 note 8, K3 and
 """
 import copy
 import json
+import re
 import unittest
 from datetime import date
 
@@ -30,6 +31,12 @@ def paths(o, at=()):
         yield at
     for k, v in (o.items() if isinstance(o, dict) else enumerate(o) if isinstance(o, list) else ()):
         yield from paths(v, at + (k,))
+
+
+def value_at(o, at):
+    for k in at:
+        o = o[k]
+    return o
 
 
 def changed(o, at, *value):
@@ -145,16 +152,31 @@ class EveryShape(unittest.TestCase):
                         self.assertTrue(ok, (name, at, v, r))
 
     def test_a_yes_no_slot_filled_with_no_is_not_a_yes(self):
-        slots = [("goal_envelope", ("couplings", 0, "inside")), ("decision_channel", ("floor_check_after",)),
-                 ("split_clusters", ("link_written",)), ("quiet_sensor", ("sensor_still_reporting",)),
-                 ("seeable", ("signals_before", 0, "observable_before")), ("trajectory", ("metric_is_gauge",)),
-                 ("motivation", ("process", "steps", 0, "taken"))]
-        for name, at in slots:
-            clean, kwargs = CLEAN[name]
-            for v in ("no", "false", 0, 1):
-                r = cb.TOOLS[name](**changed(kwargs, at, v))
-                self.assertNotEqual(word(r), clean, (name, v))
-                self.assertTrue(any("not true, false or null" in p for p in r.get("problems", []) + r.get("void", [])), (name, v))
+        """The one to read first. "no" in a yes/no slot used to print the clean answer with nothing said, which is worse
+        than a crash. Every such slot of every tool that has a clean answer, found by walking the record: the value is
+        named, and the clean answer may stand only where a real true and a real false both give it (nothing rests on it)."""
+        slots = rests = 0
+        for name, (clean, kwargs) in CLEAN.items():
+            fn = cb.TOOLS[name]
+            for at in paths(kwargs):
+                if not isinstance(value_at(kwargs, at), bool):
+                    continue
+                slots += 1
+                either = all(word(fn(**changed(kwargs, at, v))) == clean for v in (True, False))
+                rests += not either
+                for v in ("no", "No", "false", 0, 1):
+                    r = fn(**changed(kwargs, at, v))
+                    said = " | ".join(map(str, r.get("problems", []) + r.get("void", [])))
+                    self.assertRegex(said, rf"not (true, false or null|True or False): {re.escape(repr(v))}(?= |$)", (name, at, v))
+                    if not either:
+                        self.assertNotEqual(word(r), clean, (name, at, v))
+        self.assertEqual((slots, rests), (12, 10))  # a slot dropped from the records has to be noticed
+
+    def test_no_in_a_slot_that_only_adds_a_flag_is_named(self):
+        for name, kwargs in MORE.items():
+            for at in paths(kwargs):
+                if isinstance(value_at(kwargs, at), bool):
+                    self.assertIn("not true, false or null: 'no'", json.dumps(cb.TOOLS[name](**changed(kwargs, at, "no"))), (name, at))
 
     def test_the_input_is_not_changed(self):
         for name, (_, kwargs) in CLEAN.items():
