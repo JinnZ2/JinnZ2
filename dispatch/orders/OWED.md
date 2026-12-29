@@ -1735,6 +1735,12 @@ GPT look | WO-REVIEW981 NOTE-9 | can a yes/no slot filled with something that is
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981_NOTE9_GPT-Grok.md
          | OPT-IN / NOT_NOW / DECLINE; no deadline; return: PR, or one self-contained file, or Slack #bus-relay
          | blind: the closed list is in the order | -> dispatch/returns/WO-REVIEW981/GPT-note9.md
+GPT look | WO-GRADEINT1 | the interest slot is graded 1 to 5 now: does a gap of 2 log a disagreement where a reader would
+         | expect one, and does any old record or test break? explorative-math draft PR 45 at ac849a3f
+         | OPT-IN / NOT_NOW / DECLINE first · reading alone is a full return; running the tests needs a clone · no deadline
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GRADEINT1.md
+         | the scale is the owner's decision; the gap of 2 is Claude's proposal and is what the review is for
+         | -> dispatch/returns/WO-GRADEINT1/GPT.md
 GPT look | WO-DATAINDEX1 | the data index: which rows would give a stranger a wrong number? 106 rows in four parts; one part is a full return
          | OPT-IN / NOT_NOW / DECLINE first · start with part A, the 46 stated units · no deadline
          | no links needed: dispatch/work/dataindex1/sample.md · blind to the other family's return
