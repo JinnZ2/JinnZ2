@@ -1370,18 +1370,18 @@ GPT to do | WO-REVIEW-EM31 | G11 review of explorative-math draft PR 31 at 1f304
 ~~          | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ONETEXT1_GPT.md~~
 ~~          | -> dispatch/returns/WO-ONETEXT1/GPT.md, STATUS BLOCK ONLY (no answer text); closes 2026-12-31~~ RETURNED 2026-12-25 (status block only, pasted by the owner; the answer went to the owner and is not on a board)
-GPT to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test
-          | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-          | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
-          | no links in your app: the order pasted whole is complete
-          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/GPT.md
-GPT to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
-          | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-          | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
-          | no links in your app: the order pasted whole is complete
-          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/GPT.md
+~~GPT to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~          | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md~~
+~~          | no links in your app: the order pasted whole is complete~~
+~~          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/GPT.md~~ RETURNED 2026-12-28 (OPT-IN, five boxes of seven, SEEN by its own word, exposure to PR 1229 VOID; PR 1231; status only on the board, answer held until the round closes)
+~~GPT to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~          | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md~~
+~~          | no links in your app: the order pasted whole is complete~~
+~~          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/GPT.md~~ RETURNED 2026-12-28 (OPT-IN, all eight boxes, NOT SEEN by its own word, exposure to PR 1229 VOID; PR 1230; status only on the board, answer held until the round closes)
 GPT to do | WO-GLYPHBRIDGE1 | build one reader packet for the canyon test case: two layers, made-up cases, answer key kept apart
             | the three texts you asked for are pinned by commit in NOTE-1 at the end of the order
             | OPT-IN / NOT_NOW / DECLINE first; no deadline; made-up cases only, no training, no merge
