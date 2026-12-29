@@ -98,7 +98,7 @@
     "enabling_conditions": "NOT_TESTED"
   },
   "code_executed": false,
-  "limitations_method": "KEYWORD_ONLY: lines that matched a word search, not a reading. A read-based list, written blind to this one, is asked for in dispatch/orders/WO-LIMITS-READ1.md and isn't in yet",
+  "limitations_method": "KEYWORD_ONLY: lines that matched a word search, not a reading. A read-based list by Indus, who says it didn't open this one, is in dispatch/returns/WO-LIMITS-READ1/Indus.md; the comparison is asked for in dispatch/orders/WO-LIMITSCMP1.md",
   "originator_check": {
     "when": "answered 2026-12-12 by voice, recorded on this packet's pull request 2026-12-13, written in here 2026-12-28 by Claude (Anthropic family, self-report)",
     "baseline": "accepted: \"That sounds right. I have no way of checking it.\" So the originator is not an independent check of it",

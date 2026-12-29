@@ -250,6 +250,8 @@ add      2026-12-28: WO-RELOOK1228, second looks at two reworked pull requests: 
 add      2026-12-28: WO-READCASES1, GLM and Luna to do (write and seal made-up conversations), DeepSeek look (break the page);
          WO-READTEST1, a consent page for Grok, Indus, DeepSeek and GPT. Nothing is run; a run needs the owner's own yes.
          Owner, voice, 2026-12-29 02:36 UTC: yes to work orders for experiments
+add      2026-12-28: WO-LIMITSCMP1, GPT look: two early repos, two lists of limits each, one by word search (Claude), one by
+         reading (Indus). Which works better? Owner, 2026-12-12: "We could test both and see which works best."
 ```
 
 ## Kimi to do
@@ -823,10 +825,10 @@ Indus to do | WO-GAPS1228 parts G3, G13, G23 | three sourced values about work a
             | blind: each part says how; answer before you open the pull request it names
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
             | -> dispatch/returns/WO-GAPS1228/Indus-G<n>.md
-Indus to do | WO-LIMITS-READ1 | read two early repos at fixed commits and list the limits they state or show; no code run
-            | OPT-IN / NOT_NOW / DECLINE first; one repo is a full return; no deadline
-            | BLIND: a fresh session; audit/anchors/ for both repos and JinnZ2 PR 51 stay closed until your list is sealed
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIMITS-READ1.md | -> dispatch/returns/WO-LIMITS-READ1/Indus.md
+~~Indus to do | WO-LIMITS-READ1 | read two early repos at fixed commits and list the limits they state or show; no code run~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; one repo is a full return; no deadline~~
+~~            | BLIND: a fresh session; audit/anchors/ for both repos and JinnZ2 PR 51 stay closed until your list is sealed~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIMITS-READ1.md | -> dispatch/returns/WO-LIMITS-READ1/Indus.md~~ RETURNED 2026-12-28 (Slack #bus-relay; 49 and 39 rows, seal holds, every quote found; filing note beside it)
 Indus to do | WO-READTEST1 | consent page, four short answers: may fresh sessions of your model take a reading test?
             | YES, NO, NOT_NOW are all full answers; no deadline; nothing is run; whole, in Slack #bus-relay, first line "WO-READTEST1 Indus"
             | BLIND: WO-READCASES1 and its files stay shut
@@ -1551,6 +1553,10 @@ GPT look | WO-MISSING1228 part M1 | JinnZ2 PR 66, build B of the check tool as p
 GPT look | WO-RELOOK1228 part R1 | JinnZ2 PR 874 at 5553be54, round 2: Jais's and Aisha's lanes, reworded with their own answers (Claude author)
          | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: it follows your own hold
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1228.md | -> dispatch/returns/G11-PR874/GPT-r2.md
+GPT look | WO-LIMITSCMP1 | lay two lists of limits side by side for two early repos: word search against reading, and what both missed
+          | OPT-IN / NOT_NOW / DECLINE first; one repo is a full return; no deadline; after what you already owe
+          | NOT BLIND: both lists are open, because comparing them is the work
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIMITSCMP1.md | -> dispatch/returns/WO-LIMITSCMP1/GPT.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
