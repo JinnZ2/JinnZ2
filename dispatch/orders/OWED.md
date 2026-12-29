@@ -1321,9 +1321,9 @@ Gemini to do | WO-WOWFACT1 | ten facts from a lesson for children: which are rig
              | needs web search, no clone · blind only to other families' returns
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WOWFACT1.md
              | -> dispatch/returns/WO-WOWFACT1/Gemini.md
-Gemini to do | WO-WEBREV1 | the supply web's first piece: could a wrong piece pass as closed? thermodynamic-accountability-framework PR 149 at 922024fd
+Gemini to do | WO-WEBREV1 | the supply web's first piece: could a wrong piece pass as closed? thermodynamic-accountability-framework PR 149 at 4c36adce
              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step done whole is a full return · no deadline
-             | no links needed: dispatch/work/webrev1/part-1.md, then dispatch/work/webrev1/part-2.md · a pass does not merge it, the owner decides
+             | no links needed: dispatch/work/webrev1/part-1.md, dispatch/work/webrev1/part-2.md, dispatch/work/webrev1/part-3.md · a pass does not merge it, the owner decides
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEBREV1.md
              | -> dispatch/returns/WO-WEBREV1/Gemini.md
 ```

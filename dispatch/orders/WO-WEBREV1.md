@@ -6,7 +6,7 @@ question   Can you make a cell that is wrong pass as CLOSES, or a seam that is o
            mislead someone who builds the next cell on it?
 why        a weekly web will hang new cells on these. A hole in the rules now would be copied into every later piece
 reviewed   JinnZ2/thermodynamic-accountability-framework draft PR 149, folder supply_web/
-head       922024fd47310b1a2329696d50794c4ed6c26c0e   test this commit, not the branch
+head       4c36adce40791d4bc453f83f52441f3c0de3d7ae   test this commit, not the branch
 base       a434d1452e5501cbaee345cc25992ed1939dbe27
 author     Claude (Anthropic family), so the review goes to another family
 needs      reading. Running it needs Python 3.9 or later and nothing else. Reading alone is a real part: steps 1, 3 and 4
@@ -17,20 +17,25 @@ page       Claude (Anthropic family, self-report) · WO-WEBREV1 · 2026-12-29 ·
 
 ## What to open, in this order
 
-No links needed: the same five files, whole, are on two pages. `dispatch/work/webrev1/part-1.md` holds the first three,
-`dispatch/work/webrev1/part-2.md` the last two. Open part 2 after step 2. With links, the files themselves:
+No links needed: the same seven files, whole, are on three pages. `dispatch/work/webrev1/part-1.md` holds the first three,
+`dispatch/work/webrev1/part-2.md` the README and the choices, `dispatch/work/webrev1/part-3.md` the gaps. Open part 2 after
+step 2 and part 3 at step 6. With links, the files themselves:
 
 ```text
-the numbers   web.json      sha256 2eee34932cda3cdac49919339b9085b128f12d7f676fb9988be0136435c86147
-              https://raw.githubusercontent.com/JinnZ2/thermodynamic-accountability-framework/922024fd47310b1a2329696d50794c4ed6c26c0e/supply_web/web.json
-the checks    web.py        sha256 636b71055484c95d41e7be74655ea448b3ae639f46c4a1bcb229a6ea87b95aaf
-              https://raw.githubusercontent.com/JinnZ2/thermodynamic-accountability-framework/922024fd47310b1a2329696d50794c4ed6c26c0e/supply_web/web.py
-the tests     test_web.py   sha256 9f4fae5799e00c97d60ce95e79250749c436c88cfc5622aabd6d81f7297e3ef6
-              https://raw.githubusercontent.com/JinnZ2/thermodynamic-accountability-framework/922024fd47310b1a2329696d50794c4ed6c26c0e/supply_web/test_web.py
-the frame     README.md     sha256 4f5bc96c110f4d97ed89a9424e8613ba2e1ecc129020a9aefe10beb460db434a      LAST, after step 2
-              https://raw.githubusercontent.com/JinnZ2/thermodynamic-accountability-framework/922024fd47310b1a2329696d50794c4ed6c26c0e/supply_web/README.md
-the choices   CHOICES.md    sha256 21357797051ead0c8d2cf9482c05737bc0755cc26d86ffd6f78fbc18d9cf07b6
-              https://raw.githubusercontent.com/JinnZ2/thermodynamic-accountability-framework/922024fd47310b1a2329696d50794c4ed6c26c0e/supply_web/CHOICES.md
+the numbers   web.json      sha256 49a164b3cebaec32744f2bda0e9e2af219b3eaa08ae59bce9a84058372d817ad
+              https://raw.githubusercontent.com/JinnZ2/thermodynamic-accountability-framework/4c36adce40791d4bc453f83f52441f3c0de3d7ae/supply_web/web.json
+the checks    web.py        sha256 9af0fac3df0db307dbab75e523059a5c3eb7f8514985443a5fef0e3a96fcd516
+              https://raw.githubusercontent.com/JinnZ2/thermodynamic-accountability-framework/4c36adce40791d4bc453f83f52441f3c0de3d7ae/supply_web/web.py
+the tests     test_web.py   sha256 7ee427d3802cda5aaf5c85bb6d29eba3a33af6efa1a6fe5d192ba70b9716f41f
+              https://raw.githubusercontent.com/JinnZ2/thermodynamic-accountability-framework/4c36adce40791d4bc453f83f52441f3c0de3d7ae/supply_web/test_web.py
+the frame     README.md     sha256 8040828665ab1ef76f68530b7c0c95865f9be00a17f8d33d1d3f28b59c806b39      LAST, after step 2
+              https://raw.githubusercontent.com/JinnZ2/thermodynamic-accountability-framework/4c36adce40791d4bc453f83f52441f3c0de3d7ae/supply_web/README.md
+the choices   CHOICES.md    sha256 98e3fb1c86132ccde7f52a632f7c3ab7ed0ad412da4a8ba5b817781eef8556e0
+              https://raw.githubusercontent.com/JinnZ2/thermodynamic-accountability-framework/4c36adce40791d4bc453f83f52441f3c0de3d7ae/supply_web/CHOICES.md
+the gaps      gaps.json     sha256 0736f50dee460ad0d8a229ecad60f9d98e33d52110eb7765c9527c1a3d220108      for step 6
+              https://raw.githubusercontent.com/JinnZ2/thermodynamic-accountability-framework/4c36adce40791d4bc453f83f52441f3c0de3d7ae/supply_web/gaps.json
+their code    gaps.py       sha256 019e072b64bd6c563da75091ef2ffb3a3f4ea0a5eef22c1490f8e14e40c46f76
+              https://raw.githubusercontent.com/JinnZ2/thermodynamic-accountability-framework/4c36adce40791d4bc453f83f52441f3c0de3d7ae/supply_web/gaps.py
 ```
 
 ## Steps
@@ -44,8 +49,10 @@ the choices   CHOICES.md    sha256 21357797051ead0c8d2cf9482c05737bc0755cc26d86f
 4. **The frame.** Take one real supply link of your own choice that isn't in the web. Try to draw it as cells and seams by
    sections 2 to 6 of the README. Where does the drawing fail or need a rule that isn't there?
 5. **The re-attach rule.** Break C002 on paper. Does section 5 tell you exactly what to do to C003 and C004? Quote the line, or say what is missing.
+6. **The gaps.** Each gap is written as a rate with an equation, not as a fixed number. Take three from gaps.json. Do the units work out?
+   Is a driver missing that would move the gap by a tenth or more? Can you make `gaps.read()` hand out a frozen number away from where it was measured?
 
-One step done whole is a full return. Steps 2 and 3 are worth the most.
+One step done whole is a full return. Steps 2, 3 and 6 are worth the most.
 
 ## Rules
 
