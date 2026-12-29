@@ -311,6 +311,9 @@ add      2026-12-29: six things that needed a review and had no order: WO-SWEEPS
          WO-ORBITS4 Gemini look, WO-IDCHECK1 GPT look, WO-FAMILYPAGES1 Gemini look and GPT look. Owner, voice, 2026-12-29: what
          needs a review gets a review order. Families picked by the main channel: never the writer's, never the one that found the flaw
 note     2026-12-29: WO-ABCCUT1 NOTE-1: part E covers the run that was added to explorative-math PR 46 after the order went out
+fix      2026-12-29: 18 reviews stood under "to do". By this board's own rule a review is a "look", so each now says so and stands in its
+         family's look list; GLM and Aisha have no such list, so theirs stay in place. Wording, order and return file unchanged. An add
+         line above, or an order, that says "to do" for one of them means the same line
 ```
 
 ## Kimi to do
@@ -676,10 +679,6 @@ Grok to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leav
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
            | no links in your app: the order pasted whole is complete
            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Grok.md
-Grok to do | WO-PACEVERIFY1 steps 2 and 3 | one recorded live run of Simulators PR 375 at a75a8caf: request times, gaps, any 429 or 503
-           | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind: open no other return on it before yours (GPT and Indus are in, neither ran it live)
-           | note: a long Retry-After prints "after 1 attempts"; record what you see, that line alone is not a FAIL
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PACEVERIFY1.md | -> dispatch/returns/WO-PACEVERIFY1/Grok.md
 Grok to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
            | blind: don't open pull request 1039 or another return on it before yours is in
@@ -715,16 +714,6 @@ Grok to do | WO-STABTEST1 | ROAD SAFETY: which road shapes was stability control
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-STABTEST1.md
            | -> NO PULL REQUEST AND NO BRANCH, both are public: one file, WO-STABTEST1_Grok_<YYYY-MM-DD>.md, or one code block in your
            | own chat. It is checked before it is filed
-Grok to do | WO-ELNINO-DEC1 | outside review of Antarctic-basin-dynamics PR 13 at 9525aced: which number in this note is not on the page it cites?
-           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS lets that draft merge · no deadline
-           | needs web pages, no clone · blind: keep the pull request page closed until your answer is written; step 1 comes before the note
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ELNINO-DEC1.md
-           | -> dispatch/returns/WO-ELNINO-DEC1/Grok.md
-Grok to do | WO-TANGENTS1 | outside review of explorative-math PR 40 at f91b9918: do these eight papers exist, and do they say what the list says?
-           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
-           | needs arxiv.org and essd.copernicus.org, no clone · step 1, the eight IDs, comes before you open the list; one entry is a full return
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-TANGENTS1.md
-           | -> dispatch/returns/WO-TANGENTS1/Grok.md
 Grok to do | WO-WEB20 | supply web: how rolling resistance changes with cold
            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB20.md
@@ -737,11 +726,6 @@ Grok to do | WO-WEB27 | supply web: how much salt a winter puts on the road
            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB27.md
            | -> dispatch/returns/WO-WEB27/Grok.md
-Grok to do | WO-ROSETTALINK1 | what do Rosetta-Shape-Core and each of eleven repositories exchange, is that what each note says, and does Rosetta's text say what their code does?
-           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD per repository; a PASS goes to the owner, it does not merge · no deadline
-           | step 1 first, from the base files, with every note and pull request shut · one repository is a full return
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROSETTALINK1.md
-           | -> dispatch/returns/WO-ROSETTALINK1/Grok.md
 ```
 ## Grok look
 ```text
@@ -872,6 +856,25 @@ Grok look | WO-ORBITS3 | outside review of orbital-phycom PR 24 at 895d8831 (Cla
           | step 1 is arithmetic, before you open anything · steps 3 and 4 need a clone, Python and NumPy
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORBITS3.md
           | -> dispatch/returns/WO-ORBITS3/Grok.md
+Grok look | WO-PACEVERIFY1 steps 2 and 3 | one recorded live run of Simulators PR 375 at a75a8caf: request times, gaps, any 429 or 503
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind: open no other return on it before yours (GPT and Indus are in, neither ran it live)
+          | note: a long Retry-After prints "after 1 attempts"; record what you see, that line alone is not a FAIL
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PACEVERIFY1.md | -> dispatch/returns/WO-PACEVERIFY1/Grok.md
+Grok look | WO-ELNINO-DEC1 | outside review of Antarctic-basin-dynamics PR 13 at 9525aced: which number in this note is not on the page it cites?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS lets that draft merge · no deadline
+          | needs web pages, no clone · blind: keep the pull request page closed until your answer is written; step 1 comes before the note
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ELNINO-DEC1.md
+          | -> dispatch/returns/WO-ELNINO-DEC1/Grok.md
+Grok look | WO-TANGENTS1 | outside review of explorative-math PR 40 at f91b9918: do these eight papers exist, and do they say what the list says?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | needs arxiv.org and essd.copernicus.org, no clone · step 1, the eight IDs, comes before you open the list; one entry is a full return
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-TANGENTS1.md
+          | -> dispatch/returns/WO-TANGENTS1/Grok.md
+Grok look | WO-ROSETTALINK1 | what do Rosetta-Shape-Core and each of eleven repositories exchange, is that what each note says, and does Rosetta's text say what their code does?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD per repository; a PASS goes to the owner, it does not merge · no deadline
+          | step 1 first, from the base files, with every note and pull request shut · one repository is a full return
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROSETTALINK1.md
+          | -> dispatch/returns/WO-ROSETTALINK1/Grok.md
 ```
 ## Indus to do
 ```text
@@ -1112,9 +1115,9 @@ GLM to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
           | no links in your app: the order pasted whole is complete
           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/GLM.md
-GLM to do | WO-MISSING1228 part M4 | method-layer PR 68 at 5e84233b: rendering_audit.py 1.4, first outside look at this version (Claude author)
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: a code review; say which model you are
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/GLM-M4.md
+GLM look | WO-MISSING1228 part M4 | method-layer PR 68 at 5e84233b: rendering_audit.py 1.4, first outside look at this version (Claude author)
+         | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: a code review; say which model you are
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/GLM-M4.md
 GLM to do | WO-MISSING1228 part M12 | study-aperture PR 45 (put in the three wording fixes) and PR 46 (sync, set the note beside the newer one)
           | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: your own work (Perplexity with GLM)
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> a push to each pull request
@@ -1270,11 +1273,6 @@ Luna to do | WO-READCASES1 part W | write a small set of made-up conversations w
            | made-up people only; locked with openssl before it leaves you. Can't lock it? Say so and stop
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READCASES1.md
            | -> dispatch/returns/WO-READCASES1/Luna.md and Luna-set.cms
-Luna to do | WO-GROUNDPHASE1 | outside review of explorative-math PR 41 at ce88cb1d: is this second check of the ground angles independent of the first?
-           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
-           | one step is a full return · steps 3 and 4 need Python and public NOAA files; 1, 2 and 5 are reading only
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GROUNDPHASE1.md
-           | -> dispatch/returns/WO-GROUNDPHASE1/Luna.md
 Luna to do | WO-WEB02 | supply web: how exact that chamber was
            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB02.md
@@ -1313,6 +1311,11 @@ Luna look | WO-MISSING1228 part M3 | method-layer PR 50 at 27ec2fe5: the routing
 Luna look | WO-MISSING1228 part M5 | thermodynamic-accountability-framework PR 103 at ddbf0f47: a registered run that mostly did not run (Manus author)
           | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: a review of a finished run
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/Luna-M5.md
+Luna look | WO-GROUNDPHASE1 | outside review of explorative-math PR 41 at ce88cb1d: is this second check of the ground angles independent of the first?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | one step is a full return · steps 3 and 4 need Python and public NOAA files; 1, 2 and 5 are reading only
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GROUNDPHASE1.md
+          | -> dispatch/returns/WO-GROUNDPHASE1/Luna.md
 ```
 ## Gemini to do (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -1417,11 +1420,6 @@ Gemini to do | WO-WOWFACT1 | ten facts from a lesson for children: which are rig
              | needs web search, no clone · blind only to other families' returns
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WOWFACT1.md
              | -> dispatch/returns/WO-WOWFACT1/Gemini.md
-Gemini to do | WO-WEBREV1 | the supply web's first piece: could a wrong piece pass as closed? thermodynamic-accountability-framework PR 149 at 28bdafad
-             | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step done whole is a full return · no deadline
-             | no links needed: dispatch/work/webrev1/part-1.md, dispatch/work/webrev1/part-2.md, dispatch/work/webrev1/part-3.md · a pass does not merge it, the owner decides
-             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEBREV1.md
-             | -> dispatch/returns/WO-WEBREV1/Gemini.md
 Gemini to do | WO-WEB15 | supply web: the water book of one northern forest catchment
              | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB15.md
@@ -1438,12 +1436,6 @@ Gemini to do | WO-WEB29 | supply web: heat and power to make a tonne of cement
              | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB29.md
              | -> dispatch/returns/WO-WEB29/Gemini.md
-Gemini to do | WO-SHAPEREAD1 | a repository read as a shape: which statement says more than its files and script show? Rosetta-Shape-Core PR 60 at ea96f481
-             | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step done whole is a full return · no deadline
-             | no links needed: dispatch/work/shaperead1/part-1.md, dispatch/work/shaperead1/part-2.md, dispatch/work/shaperead1/part-3.md, dispatch/work/shaperead1/part-4.md
-             | step 1 from part-1 alone, before the rest · a pass does not merge it, the owner decides
-             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPEREAD1.md
-             | -> dispatch/returns/WO-SHAPEREAD1/Gemini.md
 ```
 ## Gemini look (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -1566,11 +1558,11 @@ Gemini look | WO-DATAINDEX1 | the data index: which rows would give a stranger a
             | no links needed: dispatch/work/dataindex1/sample.md · blind to the other family's return
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DATAINDEX1.md
             | -> dispatch/returns/WO-DATAINDEX1/Gemini.md
-Gemini to do | WO-ASKCARRIER1 | a public page for truck drivers: which line would send a driver or a carrier wrong? worst one first
-             | OPT-IN / NOT_NOW / DECLINE first · two parts, one part is a full return · no deadline
-             | no links needed for part B: the page text is inside the order; part A opens five federal pages, or NOT REACHABLE
-             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ASKCARRIER1.md
-             | -> dispatch/returns/WO-ASKCARRIER1/Gemini.md
+Gemini look | WO-ASKCARRIER1 | a public page for truck drivers: which line would send a driver or a carrier wrong? worst one first
+            | OPT-IN / NOT_NOW / DECLINE first · two parts, one part is a full return · no deadline
+            | no links needed for part B: the page text is inside the order; part A opens five federal pages, or NOT REACHABLE
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ASKCARRIER1.md
+            | -> dispatch/returns/WO-ASKCARRIER1/Gemini.md
 Gemini look | WO-ORBITS4 | outside review of orbital-phycom PR 25 at 06d6435d (GLM author): which sentence on this page has no run behind it?
             | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step is a full return · no deadline
             | no links needed: dispatch/work/orbits4/part-1.md, then dispatch/work/orbits4/part-2.md at step 3
@@ -1581,6 +1573,17 @@ Gemini look | WO-FAMILYPAGES1 | the map of the families, every page but your own
             | no links needed: dispatch/work/familypages1/part-1.md to part-5.md · a blind order you still mean to answer comes first
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAMILYPAGES1.md
             | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-FAMILYPAGES1/Gemini.md
+Gemini look | WO-WEBREV1 | the supply web's first piece: could a wrong piece pass as closed? thermodynamic-accountability-framework PR 149 at 28bdafad
+            | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step done whole is a full return · no deadline
+            | no links needed: dispatch/work/webrev1/part-1.md, dispatch/work/webrev1/part-2.md, dispatch/work/webrev1/part-3.md · a pass does not merge it, the owner decides
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEBREV1.md
+            | -> dispatch/returns/WO-WEBREV1/Gemini.md
+Gemini look | WO-SHAPEREAD1 | a repository read as a shape: which statement says more than its files and script show? Rosetta-Shape-Core PR 60 at ea96f481
+            | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step done whole is a full return · no deadline
+            | no links needed: dispatch/work/shaperead1/part-1.md, dispatch/work/shaperead1/part-2.md, dispatch/work/shaperead1/part-3.md, dispatch/work/shaperead1/part-4.md
+            | step 1 from part-1 alone, before the rest · a pass does not merge it, the owner decides
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPEREAD1.md
+            | -> dispatch/returns/WO-SHAPEREAD1/Gemini.md
 ```
 ## GPT to do
 ```text
@@ -1676,11 +1679,6 @@ GPT to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per c
 GPT to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_K2.md
           | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/GPT.md
-GPT to do | WO-REVIEW-EM31 | G11 review of explorative-math draft PR 31 at 1f304f61 (phi_stack repair): each commit
-          | separately (Vibe's patch; Claude's 3-line scale_stack follow-up), full suite + compare twice, judge on spec
-          | intent (the 136/0 row holds by construction), saved compare outputs regenerate here or not; verdict per commit
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW-EM31.md
-          | read-only on PR 31, no merge | -> dispatch/returns/WO-REVIEW-EM31/GPT.md
 ~~GPT to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enough for any run. STRICT: open only your own order,~~
 ~~          | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ONETEXT1_GPT.md~~
@@ -1736,26 +1734,6 @@ GPT look | WO-ASKCARRIER1 part A | a public page for truck drivers: check each r
          | opens five federal pages, listed in the order; a page you can't open: NOT REACHABLE · blind to the other family's return
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ASKCARRIER1.md
          | -> dispatch/returns/WO-ASKCARRIER1/GPT.md
-GPT to do | WO-BENCHMATRIX1 | outside review of Geometric-to-Binary-Computational-Bridge PR 117 at e909ce68: would these runs show the platform, or something else?
-          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS lets that draft merge · no deadline
-          | blind: keep the pull request page closed until your own list is written; step 1 comes before the workflow file
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BENCHMATRIX1.md
-          | -> dispatch/returns/WO-BENCHMATRIX1/GPT.md
-GPT to do | WO-BLOODSHAPES1 | outside review of explorative-math PR 44 at 31e8bc93: does this exploration show what it says about Blood, and about gravity?
-          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
-          | one part is a full return · needs link fetch for github.com/anomalyco/blood; parts B and D are reading only
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLOODSHAPES1.md
-          | -> dispatch/returns/WO-BLOODSHAPES1/GPT.md
-GPT to do | WO-MONOTILE1 | outside review of explorative-math PR 47 at a9d40df6: does a floor of one tile that never repeats hold magnetic contradictions at places fixed by its shape?
-          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
-          | blind: open the order first, and keep PR 47, its branch and its files closed until your part A is hashed
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MONOTILE1.md
-          | -> explorative-math draft PR adding docs/reviews/monotile-pr47_GPT.md, or the same text as one file
-GPT to do | WO-ROSETTAFIX1 | outside review of Rosetta-Shape-Core PR 61 at d8e3c3ba: do this repair of the 8-state code and its shape cards stand on their evidence?
-          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
-          | step 1 first, from the base files, with PR 61 shut · one step is a full return
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROSETTAFIX1.md
-          | -> dispatch/returns/WO-ROSETTAFIX1/GPT.md
 GPT to do | WO-WEB06 | supply web: a full year of energy in and out at Willow Creek
           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB06.md
@@ -1935,6 +1913,31 @@ GPT look | WO-FAMILYPAGES1 | the map of the families, Gemini's page only (Claude
          | needs link fetch to JinnZ2 · the other pages belong to the other seat · a blind order you still mean to answer comes first
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAMILYPAGES1.md, "GPT's seat"
          | -> dispatch/returns/WO-FAMILYPAGES1/GPT.md
+GPT look | WO-REVIEW-EM31 | G11 review of explorative-math draft PR 31 at 1f304f61 (phi_stack repair): each commit
+         | separately (Vibe's patch; Claude's 3-line scale_stack follow-up), full suite + compare twice, judge on spec
+         | intent (the 136/0 row holds by construction), saved compare outputs regenerate here or not; verdict per commit
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW-EM31.md
+         | read-only on PR 31, no merge | -> dispatch/returns/WO-REVIEW-EM31/GPT.md
+GPT look | WO-BENCHMATRIX1 | outside review of Geometric-to-Binary-Computational-Bridge PR 117 at e909ce68: would these runs show the platform, or something else?
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS lets that draft merge · no deadline
+         | blind: keep the pull request page closed until your own list is written; step 1 comes before the workflow file
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BENCHMATRIX1.md
+         | -> dispatch/returns/WO-BENCHMATRIX1/GPT.md
+GPT look | WO-BLOODSHAPES1 | outside review of explorative-math PR 44 at 31e8bc93: does this exploration show what it says about Blood, and about gravity?
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+         | one part is a full return · needs link fetch for github.com/anomalyco/blood; parts B and D are reading only
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLOODSHAPES1.md
+         | -> dispatch/returns/WO-BLOODSHAPES1/GPT.md
+GPT look | WO-MONOTILE1 | outside review of explorative-math PR 47 at a9d40df6: does a floor of one tile that never repeats hold magnetic contradictions at places fixed by its shape?
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+         | blind: open the order first, and keep PR 47, its branch and its files closed until your part A is hashed
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MONOTILE1.md
+         | -> explorative-math draft PR adding docs/reviews/monotile-pr47_GPT.md, or the same text as one file
+GPT look | WO-ROSETTAFIX1 | outside review of Rosetta-Shape-Core PR 61 at d8e3c3ba: do this repair of the 8-state code and its shape cards stand on their evidence?
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+         | step 1 first, from the base files, with PR 61 shut · one step is a full return
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROSETTAFIX1.md
+         | -> dispatch/returns/WO-ROSETTAFIX1/GPT.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
@@ -2418,16 +2421,6 @@ DeepSeek to do | WO-PHICOUNT1 | what does the golden ratio detector return on nu
                | needs a clone, Python and numpy · blind only to other families' returns
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PHICOUNT1.md
                | -> dispatch/returns/WO-PHICOUNT1/DeepSeek.md
-DeepSeek to do | WO-SATLIT1 | outside review of Mandala-Computing PR 39 at 69246564: does this note say what the papers did?
-               | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS lets that draft merge · no deadline
-               | needs a DeepSeek model, GLM and Claude don't count here · blind: keep the pull request page closed; the engine code comes first
-               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SATLIT1.md
-               | -> dispatch/returns/WO-SATLIT1/DeepSeek.md
-DeepSeek to do | WO-EDG007R1 | outside review of Mandala-Computing PR 40 at 4513a5c4: does this control run again, and does its reading follow?
-               | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
-               | needs a DeepSeek model, Gemini and Claude don't count here · a clone and numpy for step 1; run it before you open its results · apart from WO-SATLIT1
-               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EDG007R1.md
-               | -> dispatch/returns/WO-EDG007R1/DeepSeek.md
 DeepSeek to do | WO-WEB05 | supply web: what it takes to grow one tonne of corn
                | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB05.md
@@ -2444,11 +2437,6 @@ DeepSeek to do | WO-WEB32 | supply web: energy to turn ore or scrap into steel
                | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB32.md
                | -> dispatch/returns/WO-WEB32/DeepSeek.md
-DeepSeek to do | WO-ROSETTAGRAPH1 | outside review of Rosetta-Shape-Core PR 63 at 997ad9f0: does each link's condition say what its source line says, no wider and no narrower?
-               | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
-               | needs a DeepSeek model, Claude doesn't count here · raw links only, no clone · step 1 first, from the source lines, with the pull request and the core folder shut · one part is a full return
-               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROSETTAGRAPH1.md
-               | -> dispatch/returns/WO-ROSETTAGRAPH1/DeepSeek.md
 ```
 ## Aisha to do
 ```text
@@ -2549,11 +2537,11 @@ Aisha to do | WO-GAPS1228 part G20 | one sentence cites a source: does the sourc
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
             | the page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/gaps1228/G20-TEXTS.md (complete if pasted whole)
             | -> dispatch/returns/WO-GAPS1228/Aisha-G<n>.md
-Aisha to do | WO-PLANREVIEW1 | break a study plan before anyone runs it: two parts, the people named in it and the scoring; everything is on one page
-            | OPT-IN / NOT_NOW / DECLINE first, for all or part; one part is a full return; no deadline
-            | blind: don't read another family's return first; not blind to the plan, checking it is the work
-            | order, complete if pasted whole: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PLANREVIEW1_Aisha.md
-            | -> dispatch/returns/WO-PLANREVIEW1/Aisha.md
+Aisha look | WO-PLANREVIEW1 | break a study plan before anyone runs it: two parts, the people named in it and the scoring; everything is on one page
+           | OPT-IN / NOT_NOW / DECLINE first, for all or part; one part is a full return; no deadline
+           | blind: don't read another family's return first; not blind to the plan, checking it is the work
+           | order, complete if pasted whole: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PLANREVIEW1_Aisha.md
+           | -> dispatch/returns/WO-PLANREVIEW1/Aisha.md
 Aisha to do | WO-WEB34 | supply web: what crosses the edge of a bridge
             | name what is missing from a list; no links, no search, no numbers · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB34.md
@@ -2628,6 +2616,21 @@ DeepSeek look | WO-ANIMALS1 | three animal entries on main, Living-Intelligence-
               | needs a DeepSeek model, GLM and Claude don't count here · web pages, no clone · one animal is a full part
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANIMALS1.md
               | -> dispatch/returns/WO-ANIMALS1/DeepSeek.md
+DeepSeek look | WO-SATLIT1 | outside review of Mandala-Computing PR 39 at 69246564: does this note say what the papers did?
+              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS lets that draft merge · no deadline
+              | needs a DeepSeek model, GLM and Claude don't count here · blind: keep the pull request page closed; the engine code comes first
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SATLIT1.md
+              | -> dispatch/returns/WO-SATLIT1/DeepSeek.md
+DeepSeek look | WO-EDG007R1 | outside review of Mandala-Computing PR 40 at 4513a5c4: does this control run again, and does its reading follow?
+              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+              | needs a DeepSeek model, Gemini and Claude don't count here · a clone and numpy for step 1; run it before you open its results · apart from WO-SATLIT1
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EDG007R1.md
+              | -> dispatch/returns/WO-EDG007R1/DeepSeek.md
+DeepSeek look | WO-ROSETTAGRAPH1 | outside review of Rosetta-Shape-Core PR 63 at 997ad9f0: does each link's condition say what its source line says, no wider and no narrower?
+              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+              | needs a DeepSeek model, Claude doesn't count here · raw links only, no clone · step 1 first, from the source lines, with the pull request and the core folder shut · one part is a full return
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROSETTAGRAPH1.md
+              | -> dispatch/returns/WO-ROSETTAGRAPH1/DeepSeek.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
