@@ -166,4 +166,7 @@ Jais        the old anchor points have no home: nothing says where the log lives
 Jais        the order has no field for who authorized it, and by what channel that can be checked
 Jais        nothing says when an OPEN one is looked at again, settled or pruned
 GPT         "reopens when" doesn't tell a result that contradicts from a result nobody could observe (VOID)
+Kimi        "state" has no owner and no date to look again, so a choice nobody re-checks looks the same as a settled one
+            (close to Jais's last point)
+Kimi        no line for who objected at the time, and what they said
 ```
