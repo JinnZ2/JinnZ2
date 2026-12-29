@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: CC0-1.0
 """seal.py: seal a set of findings before others work, so the work can be compared after without convergence.
 
-Co-authored (Kavik + Claude). Stdlib only.
+Co-authored (the owner + Claude). Stdlib only.
 
 Owner, voice 2026-12-07: "write a file with the findings and code it, put it into a saved document or a saved
 file that's sealed, and then we give that out to uh, the family to code something similar and we come back and

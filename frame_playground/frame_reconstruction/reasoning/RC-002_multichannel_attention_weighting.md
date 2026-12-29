@@ -14,7 +14,7 @@ RETURN  (read first)
 id          RC-002
 version     0.2 (2026-12-13; ice section 2.7 and guard G8 added from the same call)
 status      proposed in a PR; not merged
-authorship  co-authored: owner (Kavik) states the method and the field observations;
+authorship  co-authored: owner states the method and the field observations;
             Claude (Duet thread session) encodes it; the translation lines are Claude's
 license     CC0
 tags        OBSERVED  = owner's field observation, verbatim (channel: voice call 2026-12-13,
@@ -297,7 +297,7 @@ gap                                scenarios/winter_mobility.json, marker M-unsa
   "name": "multi-channel attention weighting (not if-then rules)",
   "version": "0.2",
   "date": "2026-12-13",
-  "origin": "owner (Kavik), voice call 2026-12-13, while driving; encoded by Claude, co-authored",
+  "origin": "owner, voice call 2026-12-13, while driving; encoded by Claude, co-authored",
   "trigger": [
     "skilled practice about to be described as cue -> action rules",
     "practitioner says nothing to do while still reporting what they watch",

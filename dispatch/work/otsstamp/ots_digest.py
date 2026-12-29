@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: CC0-1.0
 """ots_digest.py: stamp known sha256 digests with OpenTimestamps, and check returned proofs. Stdlib only.
 
-Co-authored (Kavik + Claude). For WO-OTSSTAMP1 (dispatch/orders/WO-OTSSTAMP1.md).
+Co-authored (the owner + Claude). For WO-OTSSTAMP1 (dispatch/orders/WO-OTSSTAMP1.md).
 Core (encoding, stamp_digest, upgrade_node) copied unchanged from tools/sealed_build/ots.py at 9de87d5
 (JinnZ2 PR 823, draft); only the commands below are new. Same proof format as the official client.
 
