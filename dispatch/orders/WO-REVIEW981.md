@@ -368,3 +368,9 @@ The order is its own file, dispatch/orders/WO-REVIEW981_NOTE8_Kimi.md, so that K
 Who checks: Gemini, GPT and Vibe found breaks in these tools and Claude wrote the fixes, so B8 "eligible" excludes them;
 Grok has read #1116 twice. Blind: Kimi's verdicts before any other family's return; the closed
 list is in the order (widened 2026-12-28). #1106 stays at 95af558a.
+
+## NOTE-9 (2026-12-29): PR #1116 at its new head 249eafcb, for GPT and for Grok
+
+The order is its own file, dispatch/orders/WO-REVIEW981_NOTE9_GPT-Grok.md, so that both can read it without the notes above.
+Two families on the same version, answering separately, each with its verdicts written before it opens any other return on
+this review; the closed list is in the order. #1106 stays at 95af558a.
