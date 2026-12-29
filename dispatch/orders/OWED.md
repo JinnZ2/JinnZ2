@@ -290,6 +290,15 @@ add      2026-12-29: WO-EQMEAS1: Grok is in, status only, answer held. Open on t
 add      2026-12-29: how Grok sends a return, once on Grok's standing line and in full in dispatch/WORK_ORDER_FORMAT.md. Not a gate
 add      2026-12-29: WO-DATAINDEX1, Gemini look and GPT look, blind to each other: the data index at 432c8655 (Claude author),
          unmerged until both are in. Owner, voice, 2026-12-29: what needs a review gets a review order. GPT holds Kimi's seat
+fix      2026-12-29: WO-CURIOUS1, Grok. The line was struck on 2026-12-26 as answered in full. That was wrong: Grok's own return
+         says that its fetch of the input was cut off, and Claude wrote that down and closed the whole line anyway. The sections it
+         names as unread are pull 5. They are owed again, on their own line, with pull 5 as a small file. What did arrive stays filed
+check    2026-12-29: the other struck lines were searched for the same mistake, 258 lines and the 280 files behind them, by word search
+         and then by eye. One more: Le Chat (now Vibe), WO-LOSSYLINK1, struck 2026-12-16; its fetch cut SPEC-2 and SPEC-3 short.
+         Not reopened yet. Three others had a cut and were handled: WO-BLIND3 (Grok) and WO-VOIDPLACE1 (Kimi) came in whole later,
+         WO-ANCHORPOINT1 part 3 (Gemini) kept its line. A cut that the return doesn't mention would not show in this search
+add      2026-12-29: G11-PR1141 R2, Gemini look: are the three faults that GPT found in the filing rule closed, or only moved?
+         JinnZ2 draft PR #1141 at b930d9bf (Claude author); every text inside the order
 ```
 
 ## Kimi to do
@@ -583,7 +592,15 @@ Grok to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/so
 ~~Grok to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are~~
 ~~           | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline~~
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md~~
-~~           | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Grok.md~~ RETURNED 2026-12-24 (own branch grok/wo-curious1, no PR was open for it; OPT-IN, blind line present; 5 items, 2 CHECK lines; later sections VOID, its read was cut off)
+~~           | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Grok.md~~ RETURNED 2026-12-24 (own branch grok/wo-curious1, no PR was open for it; OPT-IN, blind line present; 5 items, 2 CHECK lines; later sections VOID, its read was cut off). CORRECTED 2026-12-29: only the part that reached Grok is answered; pull 5 is owed again, next line
+Grok to do | WO-CURIOUS1 pull 5 | the part of the input that never reached you: your 2026-12-24 fetch was cut off, and this line was
+           | closed by mistake. Same questions, pull 5 only. OPT-IN / NOT_NOW / DECLINE; "none of it" is a full answer; no deadline
+           | input, 5713 bytes, sha256 c844615b3bf7cd5ea75059be2f4d21bbc38aa2b6bf70403444c88117ac42fcb2:
+           | https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1_paste_Pull5.md
+           | cut off again? Write the last line that you got, and stop there: PARTIAL, not VOID
+           | questions: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md (C1 to C5)
+           | your Grok.md on main does not answer this part, so step 0 of the standing line doesn't skip it; leave that file as it is
+           | blind: open no other family's WO-CURIOUS1 return before yours | -> dispatch/returns/WO-CURIOUS1/Grok-pull5.md
 Grok to do | WO-CURRENCY1A | currency update, geometric cluster: rows R3 R11 R12 R13 R20 R21 R22 R23 R30 of
            | dispatch/work/currency/SWEEP_2026-12-21.md; S-moves first, one draft PR per target repo | -> dispatch/returns/WO-CURRENCY1A/Grok.md
 ~~Grok to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as~~
@@ -1409,6 +1426,13 @@ Gemini look | WO-DATAINDEX1 | the data index: which rows would give a stranger a
             | no links needed: dispatch/work/dataindex1/sample.md · blind to the other family's return
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DATAINDEX1.md
             | -> dispatch/returns/WO-DATAINDEX1/Gemini.md
+Gemini look | G11-PR1141 R2 | the filing rule: are the three faults GPT found closed, or only moved? JinnZ2 draft PR #1141 at b930d9bf (Claude author)
+            | OPT-IN / NOT_NOW / DECLINE first · part 1 before part 2 · one part is a full return · no deadline
+            | no links needed. One file holds it all, and you have nothing else to open: dispatch/orders/G11-PR1141-R2_Gemini.md
+            | in it: section B9 of the rule in full, five real cases, the three faults, the rule before and after, the check script
+            | before and after, the G10 code it uses, its 13 tests, and the questions
+            | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/G11-PR1141-R2_Gemini.md
+            | return: the way the top of your Drive copy says | -> dispatch/returns/G11-PR1141/Gemini-r2.md
 ```
 ## GPT to do
 ```text
