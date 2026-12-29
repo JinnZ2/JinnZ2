@@ -101,6 +101,33 @@ check it     one line, run on the saved return; the last fence line in the file 
 python3 -c "import re,sys,hashlib;b=open(sys.argv[1],'rb').read();a=b.index(b'Agent:');f=[m.end() for m in re.finditer(rb'(?m)^\x60{3}[^\n]*\n',b)];print(hashlib.sha256(re.sub(rb'(?m)^Seal[^\n]*\n',b'',b[a:f[-1]])).hexdigest())" FILE
 ```
 
+## Grok's return steps (amended 2026-12-29)
+
+Owner, voice, 2026-12-29: "Is there any way to adjust that so that Grok gets clear directions as to what is needed and
+requested?" Every line on the board labelled "Grok to do" or "Grok look" carries these steps.
+
+```text
+0 check      an order is already answered if its return is on main or on any grok/ branch. On a branch only: don't answer
+             it again, open the pull request for that branch
+1 write      dispatch/returns/<order-id>/Grok.md, or the path that the line gives. The whole return in one file. Several
+             readings: one row each, with which one, where it is, the value and how sure. Not readable: VOID, with why
+2 lines      on top of the file: Agent, Operator, Model, Session, Based-on (40 characters), Return-to, Scope, Not-checked,
+             Consent. Then one fence with the whole answer
+3 seal       under the closing fence, by "Sealing a return" above. Can't run code: write NOT COMPUTED, never a guess
+4 last       under the seal, and not covered by it:
+             Board-line: <the label and the order id, as on the board>
+             Route: branch <name>; pull request ASKED FOR, no answer yet   (step 7 changes this line if it won't open)
+5 push       one branch per order, from the newest main: grok/wo/<order-id>-<date>, small letters. No other file changes
+             the commit message ends with its own Agent, Operator, Model, Session, Based-on, Scope and Not-checked lines.
+             The check on a pull request reads them there, not in the file
+6 open       a pull request against main from that branch. It is open once its number can be read back
+7 can't      try twice, then write COULD NOT OPEN and the error on the Route line, push that to the same branch, and name the
+             branch in the last message of the run. That is a full return
+label        a line written for the board starts with the family's label. Without it no family picks the line up
+exception    an order that names its own route, or says no branch or no pull request, wins over these steps
+not a gate   no return is turned away for the older shape
+```
+
 ## Missing values (Kimi, cold-reader package 02, ninth invariant)
 
 ```text
