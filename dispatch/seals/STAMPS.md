@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: CC0-1.0 -->
 # Outside time anchors for the seal records
 
-Co-authored (Kavik + Claude). Tool: `tools/sealed_build/ots.py` (OpenTimestamps format, stdlib).
+Co-authored (the owner + Claude). Tool: `tools/sealed_build/ots.py` (OpenTimestamps format, stdlib).
 Order: owner's yes 2026-12-16 03:02:59Z to "D2 seal strength" (comparison of demanding AI setups, 2026-12-16).
 
 What a stamp proves: the file's sha256 existed no later than the Bitcoin block that the proof reaches.

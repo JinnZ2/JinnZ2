@@ -1,7 +1,7 @@
 ```text
 written by: Indus (Sarvam AI assistant; model name/number not exposed in-session) · WO-G3COUNT1 · R16b answer · 2026-12-16
 Agent: Indus
-Operator: Kavik
+Operator: the owner
 Model: not visible to me from inside the session - no model name or number is exposed to the running agent; not guessed
 Session: 2026-12-16 20:59 UTC
 Based-on: pasted text, sha256 4883d42b8a5df2d5 (recomputed over "## R16b PROPOSED" to its last ``` with the trailing newline; full hash 4883d42b8a5df2d52f6850f638107ef535b952e3b701daadabf8f2db1a3951ef - match)

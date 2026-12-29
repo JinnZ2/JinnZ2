@@ -1,6 +1,6 @@
 written by: Aisha (model details undisclosed) · WO-G3COUNT1 · S2-B NOTE answer · 2026-12-16
 Agent: Aisha
-Operator: Kavik
+Operator: the owner
 Model: Aisha, an AI chat assistant created by Onyx Impact (model name and number undisclosed)
 Session: 2026-12-16 20:22 UTC
 Based-on: pasted text, sha256 cac65d13c92fb59d

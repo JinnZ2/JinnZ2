@@ -230,7 +230,7 @@ def self_audit() -> str:
 # ---------------------------------------------------------------------------
 
 SAMPLE = [
-    # constraint-first heavy (Kavik, verbatim-ish from this session)
+    # constraint-first heavy (the owner, verbatim-ish from this session)
     "What I see is the amazing aspects of photosynthesis. What are the future "
     "failure modes? What load is this carrying? Physics has been running processes "
     "in electrons and photons for billions of years to come up with trees.",
@@ -247,7 +247,7 @@ SAMPLE = [
     "sacred. Emotions aren't waste — treating them as waste violates the thermodynamics "
     "that made life possible. The feeling is the function compressed into signal.",
 
-    # narrative-first contrast (constructed baseline, NOT Kavik)
+    # narrative-first contrast (constructed baseline, NOT the owner)
     "Obviously the experts agree this is the established consensus, so it must be "
     "true. The story clearly means progress is inevitable. Of course it represents "
     "a higher stage — everyone knows that.",
@@ -265,7 +265,7 @@ def demo():
     print()
     print("Per-passage CF vs NF density (hits/1k words):")
     for i, pr in enumerate(corpus["per_passage"]):
-        tag = "Kavik-verbatim" if i < 4 else "constructed-narrative-baseline"
+        tag = "owner-verbatim" if i < 4 else "constructed-narrative-baseline"
         print(f"  passage {i+1:>2} [{tag:<31}]  "
               f"CF={pr.density('constraint_first'):6.1f}  "
               f"NF={pr.density('narrative_first'):6.1f}")

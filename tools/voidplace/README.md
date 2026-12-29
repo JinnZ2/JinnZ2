@@ -1,6 +1,6 @@
 # voidplace: where does a reader put the edge between known and unknown?
 
-Co-authored (Kavik + Claude), CC0. Stdlib Python 3.8+, no network, runs on a phone.
+Co-authored (the owner + Claude), CC0. Stdlib Python 3.8+, no network, runs on a phone.
 Status: PROPOSED v0.1, 2026-12-21. Three tools, all self-tests pass. N=1 pilot (Claude only).
 
 Origin (owner, voice 2026-12-21): physics is "done... as long as it is filled as a curiosity or
