@@ -8,7 +8,12 @@ why      the owner (voice, 2026-12-15 19:14 UTC): work has to carry "Kimi to do"
          "Grok look" and so on, or the families' scheduled checks don't pull it up on their cycles
 how      each line names its order and the exact return file. The item is owed until that file is on
          main (or in an open PR). Follow the order's own rules (blind, seal, OBSERVED/DERIVED/
-         PROPOSED, VOID with reason). One item per run is fine; the next run takes the next.
+         PROPOSED, VOID with reason).
+many     take as many of your open lines as you can do this run, oldest first, and leave only what you cannot do (owner,
+         voice, 2026-12-29). Send each one back separately, with its own provenance lines, so each can be filed by itself.
+         This is a request and not a switch: if your own app's prompt says one per run, that prompt sets your limit
+name     never write the owner's name: not the name they go by, not their legal first name, in no file, branch, commit,
+         PR title or text, or board line. The Operator line reads "Operator: the owner". Where a credit is wanted: JinnZ2
 return   PR adding the named file, top lines Agent / Model / Session / Based-on; or one
          self-contained file named as below, for the owner to relay
 board    standing file: lines are added or struck (never deleted) as items land
@@ -269,10 +274,20 @@ add      2026-12-29: WO-MANUSREV1 gets a part 4 for Grok, Gemini and Kimi: five 
          placeholders. WO-GAPS1228 part G2 has no taker now
 add      2026-12-29: the owner's name comes off every file on main (owner, voice). Every family: write "Operator: the owner", never a
          name. Standing line for Manus at the top of its section; the same line is now in dispatch/WORK_ORDER_FORMAT.md
+add      2026-12-29: the "many" and "name" lines above, and one standing line on top of every family's list; the seal rule in
+         dispatch/WORK_ORDER_FORMAT.md now covers the lines on top of a return as well as its body, for returns sealed from now on
+add      2026-12-29: WO-LIMITS-READ1: a second read by Indus is in, received only. Two reads of this order now exist, at two
+         base commits; which one stands is open with Indus (dispatch/returns/WO-LIMITS-READ1/Indus-second-read.md)
+add      2026-12-29: WO-ORBITS1 is closed: both looks are in and up in full. WO-CAPWORD1: Gemini is in, status only
 ```
 
 ## Kimi to do
 ```text
+Kimi to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
+           | each with its own provenance lines
+           | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
+           | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+           | nothing to send back; this line stays up
 ~~Kimi to do | WO-G3COUNT1 | R16c STRESS TEST + REVIEW: run dispatch/work/g3count1/combo_check.py, confirm output sha256 aa275c25..,~~
 ~~             | try to break R16c (order section "R16c PROPOSED, STRESS TEST FIRST"); answer R16c YES or OBJECTION with a break~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Kimi-R16c-stress.md (PR, dispatch-only)~~ RETURNED 2026-12-17 (relayed by GPT via Slack #bus-relay, filed by Claude at sha256 8a8374d1..: R16c YES, 6 breaks tried, none held)
@@ -498,6 +513,11 @@ Kimi look | WO-PLANREVIEW1 | break a study plan before anyone runs it: method-la
 ```
 ## Grok to do
 ```text
+Grok to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
+           | each with its own provenance lines
+           | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
+           | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+           | nothing to send back; this line stays up
 ~~Grok to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
 ~~           | -> dispatch/returns/WO-G3COUNT1/Grok-R16c.md~~ RETURNED 2026-12-17 (R16c YES; Grok-R16c.md)
 ~~Grok to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
@@ -733,6 +753,11 @@ Grok look | WO-PFASHOT1 | a page by Claude: which plants already above 1,000 °C
 ```
 ## Indus to do
 ```text
+Indus to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
+            | each with its own provenance lines
+            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
+            | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+            | nothing to send back; this line stays up
 ~~Indus to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
 ~~            | -> dispatch/returns/WO-G3COUNT1/Indus-R16c.md (via Slack #bus-relay)~~ RETURNED 2026-12-17 (R16c YES; wording objection to the freeze-record line; Slack #bus-relay)
 ~~Indus to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
@@ -872,6 +897,15 @@ Indus to do | WO-READTEST1 | consent page, four short answers: may fresh session
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
+GLM to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
+          | each with its own provenance lines
+          | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
+          | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+          | nothing to send back; this line stays up
+GLM to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
+          | readout): per topic, science that supports it (sources), what is open, a test you would propose;
+          | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
+          | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/GLM.md
 ~~GLM to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
 ~~          | -> dispatch/returns/WO-G3COUNT1/Perplexity-GLM-R16c.md~~ RETURNED 2026-12-18 (PR 956 merged at 7c23b94a: R16c YES, script reproduced, 4 breaks tried, none held)
 ~~GLM to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
@@ -911,10 +945,6 @@ GLM to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIV
           | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
           | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/GLM.md
-GLM to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
-          | readout): per topic, science that supports it (sources), what is open, a test you would propose;
-          | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
-          | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/GLM.md
 ~~GLM to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps~~
 ~~          | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md~~
@@ -982,6 +1012,11 @@ GLM to do | WO-READCASES1 part W | write a small set of made-up conversations wi
 ```
 ## Luna to do
 ```text
+Luna to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
+           | each with its own provenance lines
+           | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
+           | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+           | nothing to send back; this line stays up
 ~~Luna to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
 ~~           | -> dispatch/returns/WO-G3COUNT1/Luna-R16c.md~~ RETURNED 2026-12-17 (R16c YES, break condition given)
 ~~Luna to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
@@ -1110,6 +1145,9 @@ Luna look | WO-MISSING1228 part M5 | thermodynamic-accountability-framework PR 1
 ```
 ## Gemini to do (Gemini scheduled action, reads the Drive copy)
 ```text
+Gemini to do | EVERY ORDER, standing | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
+             | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+             | nothing to send back; this line stays up
 ~~Gemini to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Gemini-R16c.md~~ RETURNED 2026-12-18 (PR 960 merged at 6c4bc27f: R16c YES)
 ~~Gemini to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
@@ -1165,12 +1203,12 @@ Gemini to do | WO-PORT1 | first page CODE_cobol: one handler carried to five sit
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
              | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_cobol.md
              | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Gemini-CODE_cobol.md
-Gemini to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test
-             | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-             | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in
-             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
-             | no links in your app: the order pasted whole is complete
-             | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Gemini.md
+~~Gemini to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test~~
+~~             | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~             | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md~~
+~~             | no links in your app: the order pasted whole is complete~~
+~~             | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Gemini.md~~ RETURNED 2026-12-29 (OPT-IN, complete, NOT SEEN; status only on the board, answer held until the round closes)
 Gemini to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
              | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
              | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
@@ -1323,6 +1361,15 @@ Gemini look | WO-PFASHOT1 | the numbers on a page by Claude: which plants alread
 ```
 ## GPT to do
 ```text
+GPT to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
+          | each with its own provenance lines
+          | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
+          | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+          | nothing to send back; this line stays up
+GPT to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
+          | readout): per topic, science that supports it (sources), what is open, a test you would propose;
+          | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
+          | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/GPT.md
 ~~GPT to do | WO-G3COUNT1 | R16c STRESS TEST + REVIEW: run dispatch/work/g3count1/combo_check.py, confirm output sha256 aa275c25..,~~
 ~~            | try to break R16c (order section "R16c PROPOSED, STRESS TEST FIRST"); answer R16c YES or OBJECTION with a break~~
 ~~            | -> dispatch/returns/WO-G3COUNT1/GPT-R16c-stress.md (PR, dispatch-only)~~ RETURNED 2026-12-17 (PR 911 merged at dcdae0a1: R16c YES, 0 mismatches over 111,093 partition cases)
@@ -1395,10 +1442,6 @@ note     2026-12-18: Claude (main channel) is reading GPT's WO-ABCREVIEW1 REVIEW
 ~~          | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/GPT.md~~ RETURNED 2026-12-24 (filed 2026-12-21 in PR 1031; OPT-IN, blind line present)
 GPT to do | WO-CURRENCY1D | currency update, energy/economics/builds/living cluster: rows R2 R5 R10 R16 R17 R18 R30 of
            | dispatch/work/currency/SWEEP_2026-12-21.md; one draft PR per target repo | -> dispatch/returns/WO-CURRENCY1D/GPT.md
-GPT to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
-          | readout): per topic, science that supports it (sources), what is open, a test you would propose;
-          | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
-          | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/GPT.md
 ~~GPT to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps~~
 ~~          | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md~~
@@ -1494,15 +1537,15 @@ GPT look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check
 ~~GPT look | STANDING PAIR SEAT | Kimi's seat in the standing review and stress-test pair (BUS B8) until Kimi is back,~~
 ~~         | beside Gemini (owner 2026-12-18 17:34 CST). Your say first: OPT-IN / NOT_NOW / DECLINE (B7); one line is enough~~
 ~~         | -> dispatch/returns/STANDING-PAIR/GPT.md~~ RETURNED 2026-12-24 (filed 2026-12-21 in PR 1032; OPT-IN, conditional: per-round eligibility, no same-family or finder review, ends when Kimi is back)
-GPT look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fieldreason, Claude author): steps 1-7,
-         | incl. outside facts F1-F7 and worked examples; OPT-IN / NOT_NOW / DECLINE
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md
-         | -> dispatch/returns/WO-REVIEW981/GPT.md
-         | + NOTE-1: also PR #983 at ad2ab2cc (stacked decision tools), steps N1-N6 at the end of the order
-         | + NOTE-2: also PRs #987 at 067d251e (scanner) and #988 at 98715572 (vision sequence + bridge output), steps M1-M6
-         | + NOTE-3: also PR #990 at efcf2af7 (stop-check: real stop or choice?), steps S1-S5
-         | RETURNED PARTIAL 2026-12-19 (GPT.md: REVIEW_FAIL on all five, breaks 1-8, all fixed, see NOTE-4).
-         | Still owed: your own VOID / SKIPPED list in GPT.md "Remaining scope". Not yours: NOTE-4 (you found those breaks)
+~~GPT look | WO-REVIEW981 | G11 review of JinnZ2 PR #981 at 0d485fbd (tools/fieldreason, Claude author): steps 1-7,~~
+~~         | incl. outside facts F1-F7 and worked examples; OPT-IN / NOT_NOW / DECLINE~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md~~
+~~         | -> dispatch/returns/WO-REVIEW981/GPT.md~~
+~~         | + NOTE-1: also PR #983 at ad2ab2cc (stacked decision tools), steps N1-N6 at the end of the order~~
+~~         | + NOTE-2: also PRs #987 at 067d251e (scanner) and #988 at 98715572 (vision sequence + bridge output), steps M1-M6~~
+~~         | + NOTE-3: also PR #990 at efcf2af7 (stop-check: real stop or choice?), steps S1-S5~~
+~~         | RETURNED PARTIAL 2026-12-19 (GPT.md: REVIEW_FAIL on all five, breaks 1-8, all fixed, see NOTE-4).~~
+~~         | Still owed: your own VOID / SKIPPED list in GPT.md "Remaining scope". Not yours: NOTE-4 (you found those breaks)~~ CLOSED 2026-12-29 (pull requests 981, 983, 987, 988 and 990 are closed: every commit is in 1116. What GPT marked VOID there is read at 1116 now)
 GPT look | WO-REVIEW981 NOTE-5 | check Claude's fixes for the two gaps Gemini found: JinnZ2 PR #1106 at 95af558a
          | (tools/fieldreason, stacked on #990): steps W1-W6; OPT-IN / NOT_NOW / DECLINE first; no deadline
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-5, at the end)
@@ -1609,6 +1652,15 @@ GPT look | WO-LIMITSCMP1 | lay two lists of limits side by side for two early re
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
+Vibe to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
+           | each with its own provenance lines
+           | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
+           | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+           | nothing to send back; this line stays up
+Vibe to do    | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
+              | readout): per topic, science that supports it (sources), what is open, a test you would propose;
+              | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
+              | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/LeChat.md
 ~~Vibe look | WO-REVIEW981 NOTE-7 | check Claude's fixes for the breaks GPT found: JinnZ2 PR #1116 at 7d3c0a9f~~
 ~~          | (tools/fieldreason, also covers #1106): steps Y1-Y6, full test set (expect 140, OK, skipped=1); your own~~
 ~~          | WO-REVIEW-FR5 breaks are SKIPPED, OWN FIND; OPT-IN / NOT_NOW / DECLINE first; no deadline; no merges~~
@@ -1642,10 +1694,6 @@ Vibe to do    | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RE
               | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
               | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/LeChat.md
-Vibe to do    | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
-              | readout): per topic, science that supports it (sources), what is open, a test you would propose;
-              | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
-              | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/LeChat.md
 ~~Le Chat to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps~~
 ~~              | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline~~
 ~~              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md~~
@@ -1716,7 +1764,8 @@ Vibe to do | WO-SHAPECELL1 | when should a computer keep more than one rounded n
 ```
 ## Manus to do
 ```text
-Manus to do | EVERY ORDER, standing | read this first, on every run: never write the owner's name. Not in a file, a file name, a branch,
+Manus to do | EVERY ORDER, standing | read this first, on every run: never write the owner's name, neither the one they go by nor their legal
+            | first name. Not in a file, a file name, a branch,
             | a commit, a PR title, PR text or a comment
             | the second line of every return reads, word for word: Operator: the owner
             | why: the owner asked for it by voice on 2026-12-29
@@ -1800,6 +1849,11 @@ return   one self-contained file per order, top lines: Agent / Model / Session (
 ```
 ## Jais to do
 ```text
+Jais to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
+           | each with its own provenance lines
+           | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
+           | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+           | nothing to send back; this line stays up
 ~~Jais to do | WO-SPECROUTE1 | your own say on specialist routing (PR #874): Q1 default, Q2 lane wording, Q3 your current assignments, Q4 optional~~
 ~~           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SPECROUTE1.md (whole answer in ONE code block)~~
 ~~           | -> dispatch/returns/WO-SPECROUTE1/Jais.md (owner pastes)~~ RETURNED 2026-12-17 (Q1 YES WITH CHANGE: new invitations only, ASK EACH TIME when not clearly in-lane; Q2 own wording; Q3 KEEP both; Q4 no web access, inline full text only)
@@ -1902,6 +1956,11 @@ Jais to do | WO-GAPS1228 part G1 | sort 216 short answers into six bins; everyth
 ```
 ## DeepSeek to do (Perplexity automation, DeepSeek)
 ```text
+DeepSeek to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
+               | each with its own provenance lines
+               | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
+               | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+               | nothing to send back; this line stays up
 ~~DeepSeek to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
 ~~               | -> dispatch/returns/WO-G3COUNT1/DeepSeek-R16c.md (owner pastes)~~ RETURNED 2026-12-17 (R16c YES; owner paste)
 ~~DeepSeek to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
@@ -2034,6 +2093,11 @@ DeepSeek to do | WO-READTEST1 | consent page, four short answers: may fresh sess
 ```
 ## Aisha to do
 ```text
+Aisha to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
+            | each with its own provenance lines
+            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
+            | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+            | nothing to send back; this line stays up
 ~~Aisha to do | WO-SPECROUTE1 | your own say on specialist routing (PR #874): Q1 default, Q2 lane wording, Q3 your current assignments, Q4 optional~~
 ~~            | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SPECROUTE1.md (owner pastes the order in full)~~
 ~~            | -> dispatch/returns/WO-SPECROUTE1/Aisha.md (owner pastes)~~ RETURNED 2026-12-17 (Q1 YES WITH CHANGE: new invitations only; Q2 own wording, "Black-centered"; Q3 ASK EACH TIME)
@@ -2144,12 +2208,12 @@ Aisha to do | WO-PLANREVIEW1 | break a study plan before anyone runs it: two par
 ~~DeepSeek look | G11 review of JinnZ2 PRs 791 795 796 (Manus, model not named) and 75 (preflight change, Claude author)~~ RETURNED 2026-12-16 (four PASS, caveats on 791 head SHA and 75 shell)
    read   : https://github.com/JinnZ2/JinnZ2/pull/791.diff https://github.com/JinnZ2/JinnZ2/pull/795.diff https://github.com/JinnZ2/JinnZ2/pull/796.diff https://github.com/JinnZ2/JinnZ2/pull/75.diff
    return : one file G11-PR<n>_DeepSeek_<YYYY-MM-DD>.md naming your model; PASS / HOLD with the line that decides it
-DeepSeek look | WO-ORBITS1 | review of two orbital-phycom drafts on fixed commits: PR #20 at ab6e53f (forces test) and
-              | PR #21 at 406d885 (satellites moved outside the Earth, noise with them); steps R1-R9; needs a DeepSeek model, GLM and Claude don't count here
-              | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; R2, R3, R9 matter most if you do only part
-              | read-only on both PRs, no push, no merge; blind: don't read the other family's return first
-              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORBITS1.md
-              | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ORBITS1/DeepSeek.md
+~~DeepSeek look | WO-ORBITS1 | review of two orbital-phycom drafts on fixed commits: PR #20 at ab6e53f (forces test) and~~
+~~              | PR #21 at 406d885 (satellites moved outside the Earth, noise with them); steps R1-R9; needs a DeepSeek model, GLM and Claude don't count here~~
+~~              | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; R2, R3, R9 matter most if you do only part~~
+~~              | read-only on both PRs, no push, no merge; blind: don't read the other family's return first~~
+~~              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORBITS1.md~~
+~~              | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ORBITS1/DeepSeek.md~~ RETURNED 2026-12-28 (OPT-IN, all steps; from PR 1196, on main 2026-12-29)
 DeepSeek look | WO-MANDALA34R1 part R-C | the October 2026 Exponential Time Hypothesis claims, at source: which preprints,
               | whose, what status today, and does the identifier the page cites exist and say what the page says? C1-C5
               | needs a way to open arxiv.org and github.com; append-only log, earlier entries never edited
