@@ -286,6 +286,7 @@ add      2026-12-29: WO-REVIEW981 NOTE-9, GPT look and Grok look, blind to each 
 add      2026-12-29: first looks at repos no order had named: WO-STABTEST1 (Grok to do), WO-PHICOUNT1 (DeepSeek to do),
          WO-WOWFACT1 (Gemini to do). Owner, voice, 2026-12-29 16:50 UTC: requests out for families to look. WO-STABTEST1
          touches road safety: no pull request and no branch, its answer is checked first
+add      2026-12-29: WO-EQMEAS1: Grok is in, status only, answer held. Open on that order: GLM, Luna, GPT, Vibe
 ```
 
 ## Kimi to do
@@ -581,10 +582,10 @@ Grok to do | WO-CURRENCY1A | currency update, geometric cluster: rows R3 R11 R12
 ~~           | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline~~
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md~~
 ~~           | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Grok.md~~ RETURNED 2026-12-23 (owner paste, Grok 4.7; OPT-IN, library YES), filed as dispatch/returns/WO-VOIDPLACE1/Grok.md
-Grok to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
-           | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md
-           | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Grok.md
+~~Grok to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first~~
+~~           | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md~~
+~~           | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Grok.md~~ RETURNED 2026-12-29 (OPT-IN, all 18 answered, status only, answer held; Grok scheduled run, 8:59 AM CST, pushed to its own branch with no pull request). ANSWERED: scheduled Grok runs, do not answer EQMEAS1 again
 ~~Grok to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06~~
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_K2.md~~
 ~~           | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/Grok.md~~ RETURNED 2026-12-25 by Grok in the "Grok Bot" private chat (model unknown, owner paste; sub-arm A, OPT-IN; answers held until K2 closes). ANSWERED: scheduled Grok runs, do not answer K2 again
