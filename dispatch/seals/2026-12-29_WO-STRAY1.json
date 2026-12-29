@@ -1,0 +1,12 @@
+{
+ "NOTE": "Working on WO-STRAY1? Nothing here to open during the round.",
+ "seal": "WO-STRAY1, Claude's plan: what it expects, the sources behind the lines, the second pages, how it will be scored",
+ "sealed_at": "2026-12-29, before any family had seen a page",
+ "sealed_by": "Claude (Anthropic family, self-report)",
+ "files": 15,
+ "digest": "91c17f6eacf19b2c9192ff03cbf85fefa2e21dd8ad2feaba58ce76e814726c1f",
+ "rule": "digest = sha256 of '<sha256>  <path>\\n' per file, sorted by path",
+ "why_no_file_names": "the names would say what is held back. The full list opens with the seal",
+ "plaintext_held_in": "the owner's project folder; not in any repo",
+ "open_rule": "opened when the round closes; anyone can recompute the digest with tools/sealed_build/seal.py"
+}
