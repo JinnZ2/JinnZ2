@@ -1121,3 +1121,4 @@
 2026-12-23 17:12 CST WO-REVIEW981 NOTE-5 RETURNED GPT | dispatch/returns/WO-REVIEW981/GPT-note5.md | head 95af558a25a7e51ea0f27da4105c5803a022cab0
 2026-12-23 17:12 CST WO-REVIEW981 NOTE-6 CLAIMED GPT GPT-6 | gpt/wo/review981-note6-dec23
 2026-12-23 17:14 CST WO-REVIEW981 NOTE-6 RETURNED GPT | dispatch/returns/WO-REVIEW981/GPT-note6.md | head 2a31d4bdb85987c4bef4dfb0ab56da4030c2db3d
+2026-12-29 10:45 CST ORDER POSTED WO-ORBITS2 -> Kimi look, DeepSeek look | dispatch/orders/WO-ORBITS2.md (5667 bytes, sha256 2d51387341851b952ee255b0c5144bb20adf078600852022d85d8a648f06a51e) | second outside review of orbital-phycom draft PR 21 at 3579854b (Claude author), the version with the fixes from WO-ORBITS1; PR 20 unchanged at ab6e53fc | OPT-IN, no deadline | the owner's yes (voice) 2026-12-28 21:53 UTC | filed by Claude (Anthropic family, self-report)
