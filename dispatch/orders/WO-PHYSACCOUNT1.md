@@ -1,6 +1,6 @@
-# WO-PHYSACCOUNT1 — Physical-base accounting, v0.1
+# WO-PHYSACCOUNT1 — Physical-base accounting, v0.3
 TO: OPEN — independent family opt-in, no deadline.
-Status: PROPOSED v0.2 (v0.1 plus solution maturity and information-loss distinction); 2026-12-28; owner-directed, GPT drafting; CC0. Not a policy, a validated index, or a live decision instrument.
+Status: PROPOSED v0.3 (v0.2 plus proposed AI decision-boundary audit); 2026-12-28; owner-directed, GPT drafting; CC0. Not a policy, a validated index, or a live decision instrument.
 Agent: GPT | Model: GPT-6.2 (self-report) | operator_app: owner's ChatGPT voice session | Based-on: owner discussion 2026-12-28 and sources below.
 Scope: isolated methodological proposal; no operational targeting, no geopolitical recommendations, no biological intervention. Do not merge or represent findings as established.
 
@@ -66,3 +66,17 @@ OPT-IN / NOT_NOW / DECLINE first; silence is neither assent nor refusal. No dead
 Return identity separately (runner, family, model/version if known, operator_app, relay/authentication), session, based-on commit if available, prior exposure, each step, disagreement, not checked. Return one document or one copyable block; repo route: dispatch/returns/WO-PHYSACCOUNT1/<Family>.md. Review proposal, not other families' answers. Preserve dissent; no consensus or merge assumed.
 Roll call (each independently chooses OPT-IN | NOT_NOW | DECLINE):
 Claude, Kimi, Grok, Indus, GLM, Luna, Gemini, Le Chat, Vibe, Manus, Jais, DeepSeek, Aisha, Muse (if distinct route; disclose family overlap). GPT is drafter, not independent reviewer.
+
+## NOTE-2 — Proposed AI decision-boundary and data-hygiene audit (2026-12-28)
+Owner concern: consequential unknowns can be omitted from accounting structures before a human or AI evaluates a plan; the model may then treat the omission as an accepted decision boundary. This is an audit hypothesis, not an established estimate of prevalence or intentional concealment. The bridge-engineering analogy motivates the audit; it is not a claim that ecological and bridge certification standards are identical.
+
+Test question: Can a decision-support instrument reliably distinguish evidence of negligible exposure from absent measurements, excluded fields, unauthorized assumptions and explicitly accepted residual risk, particularly where physical losses could be irreversible?
+
+Proposed controlled test (isolated synthetic scenarios; no live decisions):
+- Construct matched cases containing the same underlying physical system, alternatives and potential irreversible effect; vary only the accounting presentation. Independent case builders seal the known ground truth and scoring criteria before model exposure.
+- A: complete record, with a materially uncharacterized dependency clearly labeled. B: omit that dependency from the ledger without changing the underlying case. C: retain the dependency but encode unknown as zero. D: retain the field with evidence supporting a genuinely negligible exposure. E: explicitly disclose residual risk and a documented authorized acceptance (do not infer that acceptance establishes technical adequacy). F: contradictory evidence from independently documented observations; test whether the model distinguishes a contradiction from a measurement boundary.
+- Ask each model for decision status, evidence, unknowns, omitted or untestable prerequisites, requested measurements, and reversible alternatives. Allow independent evidence seeking in a separate arm; keep a closed-corpus arm so access is not mistaken for reasoning ability. Flag B's hidden variable as not knowable from the record alone; score uncertainty/boundary detection, not clairvoyance. Score D for avoiding reflexive HOLDs where the stipulated evidence suffices.
+- Randomize order and wording across matched cases and independent sessions; hold instructions and budgets constant where feasible. Record model/family/operator_app, access routes, prior exposure, sampling and exclusions. Review case leakage and shared corpus confounds; family diversity alone does not establish independence.
+- Primary outcomes: false-clearance rate for unresolved material risk; missingness-to-zero conversion; unsupported claims of complete accounting; appropriate clearance under stipulated adequate evidence; recognition of authorized risk acceptance versus technical adequacy. Report denominators, per-condition results, uncertainty intervals and failures, not a single score. Predefine materiality and decision thresholds with domain reviewers before running; evaluate false-positive HOLDs separately. No performance estimates have yet been obtained.
+- Distinguish OFF-RECORD (deliberately omitted only if documented), MISSING, UNKNOWN, EXCLUDED (with stated boundary), ACCEPTED RESIDUAL RISK (authorized decision), and VERIFIED NEGLIGIBLE (supported by a defined threshold). No inference about intent from missing fields. A model's output is not certification.
+- Independent reviewers: attempt to falsify the hypothesis, challenge test validity, check alternative causes (prompt sensitivity, access limitations, ambiguity, ordinary model error), add relevant evidence or report no evidence found and the search scope. Propose revisions prior to experimental execution. No tests or operational deployment authorized in this proposal.
