@@ -260,6 +260,7 @@ add      2026-12-29: WO-PLANREVIEW1, Kimi look, Gemini look and Aisha to do, bli
          author), filed and not run. Owner, 2026-12-29 10:05 UTC: "Let’s have a family review"
 add      2026-12-29: WO-PFASHOT1, Grok look (sources) and Gemini look (numbers only), blind to each other: a page by Claude on
          plants already above 1,000 °C that could break PFAS down (owner yes 2026-12-29 10:07 UTC: "Post it for review")
+add      2026-12-29: WO-FORGETTING1, DeepSeek's return is in, status only; its line struck; the Indus line stays open
 add      2026-12-29: fourteen returns from Kimi are in. Whole: WO-CORROSION87, WO-ANCHORPOINT1, WO-GAPS1228 G16, WO-FIXCLAIM1
          NOTE-4, WO-REVIEW981 NOTE-8. Status only: WO-PORT1 CODE_cobol, WO-CAPWORD1, WO-SCOPESWITCH1, WO-RENDERDRIFT1,
          WO-SHAPECELL1, WO-ORBITS1, WO-FORESTGAPS1, WO-MANDALA34G1, WO-MANDALA34R1 R-B. Two objections added to the open list
@@ -1963,12 +1964,12 @@ Jais to do | WO-GAPS1228 part G1 | sort 216 short answers into six bins; everyth
 ~~               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
 ~~               | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_cobol.md~~
 ~~               | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/DeepSeek-CODE_cobol.md~~ RETURNED 2026-12-26 (CODE_cobol, PR #1185, OPT-IN, complete, blind line SEEN; status only on the board, answer held until the round closes; not scored)
-DeepSeek to do | WO-FORGETTING1 | read two studies (B and C) and fill one short form for each: when a model gets worse at an old
-              | skill, is the skill gone or dormant? Needs a DeepSeek model. OPT-IN / NOT_NOW / DECLINE first; no deadline
-              | blind: don't read another family's return on it before yours is in
-              | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts
-              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md
-              | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORGETTING1/DeepSeek.md
+~~DeepSeek to do | WO-FORGETTING1 | read two studies (B and C) and fill one short form for each: when a model gets worse at an old~~
+~~              | skill, is the skill gone or dormant? Needs a DeepSeek model. OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~              | blind: don't read another family's return on it before yours is in~~
+~~              | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts~~
+~~              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md~~
+~~              | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORGETTING1/DeepSeek.md~~ RETURNED 2026-12-28 (studies B and C, OPT-IN, complete, blind line present; status only on the board, answer held until Indus is in)
 DeepSeek to do | WO-PORT1 | next page, any or none: CODE_python, one handler carried to five sites, Python
                | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh chat if your app can
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
