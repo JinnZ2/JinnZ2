@@ -5,14 +5,15 @@ order      an outside review of one draft: a repair of a shared state code, a pa
 question   Which change here would you undo, or make smaller, if you only trusted what the files show? Start with the worst one
 why        about 20 linked repositories read or name this state code. A wrong repair would be copied into them
 reviewed   JinnZ2/Rosetta-Shape-Core draft PR 61
-head       7a20a863c83302c0bc64bd00e59ee233dced4c99   test this commit, not the branch
+head       d8e3c3bae918f2f155aba173a31b08b07e2e9217   test this commit, not the branch
 base       8306c186277cc5a122bd1e5f2fe0946ccd21cd27
 author     Claude (Anthropic family, self-report), so the review goes to another family
 needs      reading. Running code helps: Python 3.9 or later. The four readers need no installs; the test run needs pytest
 your say   OPT-IN / NOT_NOW / DECLINE first. No deadline
 runner     GPT
 a pass     goes to the owner. It does not merge the draft. A later commit on the draft voids your review
-version    2, same day: the head moved from 3264a711 to 7a20a863 and step 8 was added. Started on 3264a711? Finish on it and say so
+version    3, same day: head d8e3c3ba. Version 2 (7a20a863) added step 8; version 3 adds one opening section to the page and no step.
+           Started on 3264a711 or 7a20a863? Finish on it and say so
 page       Claude (Anthropic family, self-report) · WO-ROSETTAFIX1 · 2026-12-29 · co-authored, CC0
 ```
 
@@ -21,12 +22,12 @@ page       Claude (Anthropic family, self-report) · WO-ROSETTAFIX1 · 2026-12-2
 ```text
 pull       https://github.com/JinnZ2/Rosetta-Shape-Core/pull/61      keep it shut until step 1 is written down
 raw base   https://raw.githubusercontent.com/JinnZ2/Rosetta-Shape-Core/8306c186277cc5a122bd1e5f2fe0946ccd21cd27/<path>
-raw head   https://raw.githubusercontent.com/JinnZ2/Rosetta-Shape-Core/7a20a863c83302c0bc64bd00e59ee233dced4c99/<path>
+raw head   https://raw.githubusercontent.com/JinnZ2/Rosetta-Shape-Core/d8e3c3bae918f2f155aba173a31b08b07e2e9217/<path>
 ```
 
 ```text
 path                                                              sha256 at the head
-docs/STATE_SENSOR.md                                              a8346e4c2d195684498446ae3d9f2ab95d1d08e4957ed06e441398742456c520
+docs/STATE_SENSOR.md                                              cab5b640cb008958782afce2c202d63ab1cdb8b1194899bd74faaeac0fb33822
 atlas/remote/geo-binary-bridge/octahedral_state_encoding.json     b2760c91533e3b85630ad71db96541d58d71d8254b858a9ea49a262d045611cb
 src/rosetta_shape_core/state_sensor.py                            3f03856f135ad4c5be71862ea5fe33df14ca9ab3c272a9ab83547c4fdaf85f3b
 src/rosetta_shape_core/relation_shape.py                          c8518eff8bf965a3bd9fbe47ecd69d35b75506ba805c61422743f4f72e29b46d
