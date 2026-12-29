@@ -1,0 +1,9 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+docs/shadow_demo.csv,time_utc,date,121,121,0,,,,2025-09-21T12:00:00+00:00,"date and time, UTC",the field's own name,VOID,VOID,VOID,VOID
+docs/shadow_demo.csv,sun_az_deg,number,121,121,0,,3.1946,358.4029,85.1664,degree of angle,shadow/shadow.py,calculated,shadow/shadow.py,"Direction of the sun, clockwise from north",shadow/shadow.py
+docs/shadow_demo.csv,sun_alt_deg,number,121,121,0,,12.7851,74.8814,15.9577,degree of angle,shadow/shadow.py,calculated,shadow/shadow.py,Height of the sun above the horizon,shadow/shadow.py
+docs/shadow_demo.csv,refraction_deg,number,121,121,0,,0.0152,0.2413,0.1935,degree of angle,shadow/shadow.py,calculated,shadow/shadow.py,Added height from air bending the light,shadow/shadow.py
+docs/shadow_demo.csv,mirage_deg,number,121,121,0,,-0.0075,-0.0075,-0.0075,degree of angle,shadow/shadow.py,calculated,shadow/shadow.py,Shift from hot air near the ground,shadow/shadow.py
+docs/shadow_demo.csv,curvature_deg,number,121,121,0,,0.005396,0.005396,0.005396,degree of angle,shadow/shadow.py,calculated,shadow/shadow.py,Tilt from the Earth's curve along the baseline,shadow/shadow.py
+docs/shadow_demo.csv,alpha_eff_deg,number,121,121,0,,13.0135,74.8837,16.1383,degree of angle,shadow/shadow.py,calculated,shadow/shadow.py,Sun height after the three corrections,shadow/shadow.py
+docs/shadow_demo.csv,shadow_length_m,number,121,121,0,,0.4052,6.4903,5.1839,m,shadow/shadow.py,calculated,shadow/shadow.py,Length of the shadow the example object would cast,shadow/shadow.py

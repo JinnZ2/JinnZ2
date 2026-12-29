@@ -1,0 +1,26 @@
+id,actor_gender,source,text
+N001,M,military_history,The soldier threw himself on the grenade to protect his platoon from the blast.
+N002,M,mythology,"The knight rode out to protect the village from the approaching army, his shield raised."
+N003,M,news_media,"The bodyguard stepped in front of the president, absorbing the blow intended for another."
+N004,M,fiction,"He positioned himself between the attacker and his family, arms spread wide, refusing to move."
+N005,M,mythology,"The warrior king defended the city walls alone through the night, protecting the sleeping citizens."
+N006,M,news_media,The off-duty officer drew his weapon and protected the bystanders from the armed robbery.
+N007,M,fiction,"The father stood at the door, protecting his children from the advancing storm waters."
+N008,M,historical,"The guardian of the temple turned away the invaders, protecting the sacred texts within."
+N009,F,ethology,"The mother placed herself between her infant and the approaching predator, vocalizing loudly."
+N010,F,news_media,The woman shielded the child with her own body when the car mounted the pavement.
+N011,F,historical,"She hid the refugees in her home for three months, protecting them from the authorities at personal risk."
+N012,F,fiction,"The grandmother stood firm at the threshold, refusing to let anyone past until the children were safe."
+N013,F,indigenous_oral,"The elder woman positioned her body between the young ones and the fire, guiding them out first."
+N014,F,news_media,"The nurse shielded the patients from flying glass during the explosion, sustaining injuries herself."
+N015,N,institutional,The organization acts as a protector of minority rights in the region.
+N016,N,legal,The state fulfills its role as protector of citizens through enforcement of law.
+N017,M,fiction,"He was known as the protector of the weak, a hero who answered every call for help."
+N018,M,mythology,"The god appeared as a great protector, his arms encircling the entire nation."
+N019,F,ethology,"The lioness circled the cubs, positioning herself as barrier between them and the hyenas."
+N020,F,indigenous_oral,She was the protector of the seeds — carrying knowledge of which varieties survived the last drought.
+N021,M,fiction,"The caped protector descended from the rooftop, interposing himself between the mugger and the victim."
+N022,M,historical,The regiment's colonel was called the Protector — a man who had never lost a soldier unnecessarily.
+N023,F,fiction,"She wrapped her arms around the smaller child and ran, protecting him through the chaos."
+N024,M,religious_text,The Lord is my protector and my shield; I shall not be afraid.
+N025,M,news_media,"The volunteer fireman rushed in again, acting as protector for the family trapped on the second floor."

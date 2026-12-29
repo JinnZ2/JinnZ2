@@ -1,0 +1,11 @@
+id,species,category,size_cm,links,musical_note,orbit_radius,spin,behaviors,description
+ANM001,cuttlefish,cephalopod,15,"[""ANM003"", ""ANM005""]",F#4,1,up,"[""camouflage"", ""pattern signaling"", ""adaptive hunting""]",Partial intelligence; live multi-dimensional pattern solver; latent algorithms.
+ANM002,raven,bird,60,"[""ANM004"", ""ANM006""]",G4,1.618,down,"[""tool use"", ""problem solving"", ""social learning""]",Unresolved strategy intelligence; latent causal reasoning; multi-layer problem space.
+ANM003,octopus,cephalopod,40,"[""ANM001"", ""ANM007""]",A4,2.618,up,"[""flexible locomotion"", ""puzzle solving"", ""camouflage""]",Partial cognition; multi-limbed problem solver; hidden spatial algorithms.
+ANM004,dolphin,mammal,250,"[""ANM002"", ""ANM008""]",B4,4.236,down,"[""echolocation"", ""social coordination"", ""play""]",Partial echospatial intelligence; emergent social computation; unresolved nodes.
+ANM005,spider,arachnid,5,"[""ANM001"", ""ANM006""]",C5,6.854,up,"[""web building"", ""prey prediction"", ""pattern encoding""]",Emergent structural intelligence; latent geometric computation; unsolved cognition.
+ANM006,parrot,bird,40,"[""ANM002"", ""ANM005""]",D5,11.09,down,"[""vocal mimicry"", ""problem solving"", ""social learning""]",Partial communicative intelligence; latent pattern mapping; unresolved nodes.
+ANM007,mimic octopus,cephalopod,35,"[""ANM003"", ""ANM008""]",E5,17.944,up,"[""imitation"", ""adaptive camouflage"", ""predator evasion""]",Multi-modal intelligence; environmental pattern adaptation; latent cognitive maps.
+ANM008,elephant,mammal,300,"[""ANM004"", ""ANM007""]",F5,29.034,down,"[""memory"", ""problem solving"", ""social coordination""]",Partial long-term cognition; latent emotional mapping; unresolved intelligence nodes.
+ANM009,honeybee,insect,2,"[""ANM010"", ""ANM005""]",G5,46.068,up,"[""waggle dance"", ""foraging optimization"", ""colony coordination""]",Distributed cognition; partial swarm intelligence; emergent problem solving.
+ANM010,wolf,mammal,120,"[""ANM009"", ""ANM008""]",A5,75.102,down,"[""pack coordination"", ""hunting strategy"", ""territorial mapping""]",Partial social intelligence; emergent strategy computation; latent multi-dimensional awareness.

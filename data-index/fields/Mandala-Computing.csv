@@ -1,0 +1,575 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+.fieldlink.json,fieldlink.schema_version,number,1,1,0,,3.0,3.0,3.0,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.direction,text,1,1,0,,,,bidirectional,VOID,VOID,VOID,VOID,+1 or -1,claim_validator.py:212
+.fieldlink.json,fieldlink.identity.repo,text,1,1,0,,,,https://github.com/JinnZ2/Mandala-Computing,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.identity.role,text,1,1,0,,,,sensors|protocols|shapes|hub,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.identity.entities_exported,list,1,1,0,,,,"[""SHAPE.OCTA"", ""CONST.PHI"", ""CAP.SEED_EXPANSION""",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.identity.mount_path,text,1,1,0,,,,atlas/remote/mandala/,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.links.outgoing[],group,7,7,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.links.incoming[],group,4,4,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sync.strategy,text,1,1,0,,,,pull_on_change,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sync.conflict_resolution,text,1,1,0,,,,source_wins,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sync.shared_entities,list,1,1,0,,,,"[""SHAPE.OCTA"", ""CONST.PHI"", ""CAP.SEED_EXPANSION""",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sync.last_synced,date,1,1,0,,,,2026-04-24,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.local_manifests,list,1,1,0,,,,"[""glyphs/**"", ""atlas/**"", ""protocols/**"", ""senso",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.glyph_routes.mandala_core,list,1,1,0,,,,"[""glyphs/mandala.json"", ""atlas/glyphs/mandala.js",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.glyph_routes.hub_integration,list,1,1,0,,,,"[""protocols/connect.json"", ""sensors/multi_layer.",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.multilingual_layers.lojban.summary,text,1,1,0,,,,ti mandala ke cmaci bilma cu selxi'a,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.multilingual_layers.lojban.notes,text,1,1,0,,,,Expresses fractal/mandala computing logic in Loj,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.multilingual_layers.ithkuil.summary,text,1,1,0,,,,Ŋalč'otölüx mandal-šolmaž-öx,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.multilingual_layers.ithkuil.notes,text,1,1,0,,,,Compressed Ithkuil phrasing for mandala-patterne,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.multilingual_layers.cuneiform.symbols,list,1,1,0,,,,"[""𒀭"", ""𒀸"", ""𒉽""]",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.multilingual_layers.cuneiform.map,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.metadata.author,text,1,1,0,,,,JinnZ v2,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.metadata.co_creation,list,1,1,0,,,,"[""ChatGPT"", ""Claude""]",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.metadata.version,number,1,1,0,,3.0,3.0,3.0,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.metadata.status,text,1,1,0,,,,active,VOID,VOID,VOID,VOID,"""rejected_here"" | ""untested"" | ""works_elsewhere?""",curiosity_engine.py:54
+.fieldlink.json,fieldlink.metadata.tags,list,1,1,0,,,,"[""mandala"", ""fractal"", ""glyph-hub"", ""language-la",VOID,VOID,VOID,VOID,VOID,VOID
+CLAIM_TABLE.json,rates,list,1,1,0,,,,"[""dS/dt=phi^depth*coupling"", ""dE/dt=-J*sin(|si-s",VOID,VOID,VOID,VOID,VOID,VOID
+CLAIM_TABLE.json,bounds,list,1,1,0,,,,"[""octahedral_lattice,8_states,0-7"", ""cell_pair,m",VOID,VOID,VOID,VOID,"dimension -> (low, high)",membrane.py:62
+CLAIM_TABLE.json,cond,list,1,1,0,,,,"[""phi>0"", ""depth>=1"", ""coupling>0"", ""J>0"", ""T>0""",VOID,VOID,VOID,VOID,VOID,VOID
+CLAIM_TABLE.json,rel,list,1,1,0,,,,"[""energy_min"", ""factor_reg"", ""oct_encode"", ""anne",VOID,VOID,VOID,VOID,VOID,VOID
+CLAIM_TABLE.json,fail,list,1,1,0,,,,"[""states<2"", ""coupling=0"", ""T=0_frozen"", ""discon",VOID,VOID,VOID,VOID,VOID,VOID
+CLAIM_TABLE.json,meas,list,1,1,0,,,,"[""cell_state_histogram"", ""energy_trace"", ""glyph_",VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,schema_name,text,1,1,0,,,,Fabrication_Pathway_Schema,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,cluster,text,1,1,0,,,,Operational-Systems,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,purpose,text,1,1,0,,,,Physical constraints for octahedral encoding in ,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,source,text,1,1,0,,,,https://github.com/JinnZ2/Geometric-to-Binary-Co,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].stage,text,7,7,0,,,,Substrate Preparation,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.purity_ppm,number,1,1,0,,1,1,1,ppm,the field's own name,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.surface_roughness_nm,number,1,1,0,,0.2,0.2,0.2,nm,the field's own name,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.defect_density_cm2,number,1,1,0,,1000,1000,1000,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.annealing_temp_C,number,1,1,0,,1100,1100,1100,degC,the field's own name,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.magnetic_field_T,number,1,1,0,,0.01,0.01,0.01,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.alignment_precision_deg,number,1,1,0,,0.02,0.02,0.02,degree of angle,the field's own name,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.sp3_bond_angle_deg,number,1,1,0,,109.47,109.47,109.47,degree of angle,the field's own name,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.dose_cm2_min,number,1,1,0,,1000000000000.0,1000000000000.0,1000000000000.0,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.dose_cm2_max,number,1,1,0,,100000000000000.0,100000000000000.0,100000000000000.0,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.energy_keV_min,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.energy_keV_max,number,1,1,0,,50,50,50,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.uniformity_pct_min,number,1,1,0,,98.5,98.5,98.5,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.coil_diameter_nm_min,number,1,1,0,,50,50,50,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.coil_diameter_nm_max,number,1,1,0,,200,200,200,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.turns_min,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.turns_max,number,1,1,0,,5,5,5,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.resistance_ohm_max,number,1,1,0,,2.0,2.0,2.0,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.pitch_nm,number,1,1,0,,10,10,10,nm,the field's own name,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.alignment_tolerance_nm,number,1,1,0,,1,1,1,nm,the field's own name,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.contact_resistance_ohm_max,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.temp_range_K_min,number,1,1,0,,77,77,77,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.temp_range_K_max,number,1,1,0,,400,400,400,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.strain_tolerance_pct,number,1,1,0,,0.02,0.02,0.02,percent,the field's own name,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.fault_recovery_cycles,number,1,1,0,,1000,1000,1000,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.bias_voltage_mV_min,number,1,1,0,,5,5,5,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.bias_voltage_mV_max,number,1,1,0,,15,15,15,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.transition_frequency_THz_min,number,1,1,0,,0.3,0.3,0.3,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.transition_frequency_THz_max,number,1,1,0,,5.0,5.0,5.0,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,fabrication_stages[].parameters.error_threshold_pct,number,1,1,0,,0.05,0.05,0.05,percent,the field's own name,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,performance_targets.switching_frequency_THz_min,number,1,1,0,,0.3,0.3,0.3,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,performance_targets.switching_frequency_THz_max,number,1,1,0,,5.0,5.0,5.0,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,performance_targets.energy_per_bit_aJ,number,1,1,0,,0.0006626,0.0006626,0.0006626,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,performance_targets.energy_per_bit_note,text,1,1,0,,,,h * 1 THz = 4.14 meV. Zeeman/phonon regime.,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,performance_targets.fault_recovery_rate_pct,number,1,1,0,,99.9,99.9,99.9,percent,the field's own name,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,physical_constants.h_Js,number,1,1,0,,6.626e-34,6.626e-34,6.626e-34,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,physical_constants.k_B_JK,number,1,1,0,,1.381e-23,1.381e-23,1.381e-23,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,physical_constants.e_C,number,1,1,0,,1.602e-19,1.602e-19,1.602e-19,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,physical_constants.phi,number,1,1,0,,1.618033988749895,1.618033988749895,1.618033988749895,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,physical_constants.sp3_angle_deg,number,1,1,0,,109.47,109.47,109.47,degree of angle,the field's own name,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,scaling_principle.invariant,text,1,1,0,,,,"Dimensional ratios between doping density, defec",VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,scaling_principle.lab_scale_mm2,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,scaling_principle.production_scale_um2,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,scaling_principle.note,text,1,1,0,,,,The physics doesn't care about absolute size — i,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,thermodynamic_bounds.landauer_limit_kT_per_bit,number,1,1,0,,0.693,0.693,0.693,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,thermodynamic_bounds.landauer_at_300K_aJ,number,1,1,0,,0.0287,0.0287,0.0287,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,thermodynamic_bounds.note,text,1,1,0,,,,No computation can erase a bit for less than kT*,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,thermodynamic_bounds.min_operating_temp_K,number,1,1,0,,77,77,77,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,thermodynamic_bounds.max_operating_temp_K,number,1,1,0,,400,400,400,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,thermodynamic_bounds.critical_insight,text,1,1,0,,,,Temperature range 77-400K defines the operationa,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,metadata.ported_from,text,1,1,0,,,,Geometric-to-Binary-Computational-Bridge/Silicon,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,metadata.ported_date,date,1,1,0,,,,2026-04-24,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,metadata.author,text,1,1,0,,,,JinnZ v2,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,metadata.co_creator,text,1,1,0,,,,GPT-5,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/fabrication_pathway.json,metadata.license,text,1,1,0,,,,CC0 1.0,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,schema,text,1,1,0,,,,mandala-computing/glyphs@1.0,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,description,text,1,1,0,,,,Glyph mappings for Mandala Computing. Each octah,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,rosetta_entity_map.description,text,1,1,0,,,,Maps Mandala concepts to Rosetta-Shape-Core enti,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,rosetta_entity_map.SHAPE.OCTA,text,1,1,0,,,,8-face octahedron — primary computational geomet,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,rosetta_entity_map.CONST.PHI,text,1,1,0,,,,Golden ratio 1.618... — Fibonacci eigenvalue sca,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,rosetta_entity_map.CAP.SEED_EXPANSION,text,1,1,0,,,,Bloom engine — fractal ring expansion capability,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,rosetta_entity_map.PROTO.MANDALA_COMPUTE,text,1,1,0,,,,mandala_compute_v1.0 — the computation protocol,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,octahedral_state_glyphs[].state,number,8,8,0,,0,7,0,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,octahedral_state_glyphs[].glyph,text,8,8,0,,,,octahedron.+x,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,octahedral_state_glyphs[].unicode,text,8,8,0,,,,⊕,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,octahedral_state_glyphs[].meaning,text,8,8,0,,,,Positive x-axis alignment,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,octahedral_state_glyphs[].rosetta_shape,text,8,8,0,,,,SHAPE.OCTA,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,problem_type_glyphs[].type,text,5,5,0,,,,FACTORIZATION,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,problem_type_glyphs[].glyph,text,5,5,0,,,,mandala.factor,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,problem_type_glyphs[].unicode,text,5,5,0,,,,∴,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,problem_type_glyphs[].meaning,text,5,5,0,,,,Decompose integer into prime factors via biparti,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,energy_glyphs.ground_state.glyph,text,1,1,0,,,,energy.ground,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,energy_glyphs.ground_state.unicode,text,1,1,0,,,,⏚,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,energy_glyphs.ground_state.meaning,text,1,1,0,,,,Minimum energy configuration — the solution,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,energy_glyphs.thermal.glyph,text,1,1,0,,,,energy.thermal,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,energy_glyphs.thermal.unicode,text,1,1,0,,,,♨,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,energy_glyphs.thermal.meaning,text,1,1,0,,,,Thermal fluctuation for Metropolis-Hastings expl,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,energy_glyphs.coupling.glyph,text,1,1,0,,,,energy.coupling,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,energy_glyphs.coupling.unicode,text,1,1,0,,,,↔,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,energy_glyphs.coupling.meaning,text,1,1,0,,,,Inter-cell coupling via FRET dipole interaction,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,energy_glyphs.annealing.glyph,text,1,1,0,,,,energy.anneal,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,energy_glyphs.annealing.unicode,text,1,1,0,,,,⤵,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,energy_glyphs.annealing.meaning,text,1,1,0,,,,Temperature descent schedule for convergence,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,structural_glyphs.fractal_ring.glyph,text,1,1,0,,,,structure.ring,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,structural_glyphs.fractal_ring.unicode,text,1,1,0,,,,◎,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,structural_glyphs.fractal_ring.meaning,text,1,1,0,,,,Concentric fractal ring at PHI-scaled depth,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,structural_glyphs.fractal_ring.rosetta_constant,text,1,1,0,,,,CONST.PHI,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,structural_glyphs.mandala_bloom.glyph,text,1,1,0,,,,structure.bloom,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,structural_glyphs.mandala_bloom.unicode,text,1,1,0,,,,❀,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,structural_glyphs.mandala_bloom.meaning,text,1,1,0,,,,Expansion of symbol core into nested fractal str,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,structural_glyphs.mandala_bloom.rosetta_capability,text,1,1,0,,,,CAP.SEED_EXPANSION,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,structural_glyphs.phi_ratio.glyph,text,1,1,0,,,,constant.phi,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,structural_glyphs.phi_ratio.unicode,text,1,1,0,,,,φ,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,structural_glyphs.phi_ratio.meaning,text,1,1,0,,,,Golden ratio 1.618... — fundamental scaling cons,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,structural_glyphs.phi_ratio.rosetta_id,text,1,1,0,,,,CONST.PHI,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,structural_glyphs.hilbert_8.glyph,text,1,1,0,,,,quantum.hilbert8,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,structural_glyphs.hilbert_8.unicode,text,1,1,0,,,,℗,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,structural_glyphs.hilbert_8.meaning,text,1,1,0,,,,8-dimensional Hilbert space for qubit-octit stat,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,cuneiform_layer.description,text,1,1,0,,,,Ancient symbolic mappings from .fieldlink.json m,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,cuneiform_layer.mappings[].symbol,text,3,3,0,,,,𒐁,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,cuneiform_layer.mappings[].glyph,text,3,3,0,,,,cuneiform.fractal,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,cuneiform_layer.mappings[].meaning,text,3,3,0,,,,Fractal/Mandala pattern,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,rosetta_translation.description,text,1,1,0,,,,How these glyphs map to Rosetta-Shape-Core conce,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,rosetta_translation.shape_to_glyph.vertex,text,1,1,0,,,,octahedral_state_glyphs[*] — 8 states map to SHA,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,rosetta_translation.shape_to_glyph.edge,text,1,1,0,,,,energy_glyphs.coupling — FRET dipole interaction,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,rosetta_translation.shape_to_glyph.face,text,1,1,0,,,,structural_glyphs.fractal_ring — PHI-scaled conc,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,rosetta_translation.shape_to_glyph.solid,text,1,1,0,,,,structural_glyphs.mandala_bloom — full fractal m,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,rosetta_translation.bridge_glyphs,list,1,1,0,,,,"[""🫀"", ""💞""]",VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,rosetta_translation.protocols,list,1,1,0,,,,"[""mandala_compute_v1.0""]",VOID,VOID,VOID,VOID,VOID,VOID
+atlas/glyphs/mandala.json,rosetta_translation.directionality,text,1,1,0,,,,bidirectional — Rosetta can read these glyphs an,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,schema,text,1,1,0,,,,mandala-computing/shapes@1.0,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,description,text,1,1,0,,,,Machine-readable geometric primitives for Mandal,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,constants.PHI,number,1,1,0,,1.618033988749895,1.618033988749895,1.618033988749895,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,constants.FRET_CUTOFF,number,1,1,0,,4.854101966249685,4.854101966249685,4.854101966249685,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,constants.OCTAHEDRAL_STATES,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,constants.COUPLING_EXPONENT,number,1,1,0,,6,6,6,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,octahedral_angles[].state,number,8,8,0,,0,7,0,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,octahedral_angles[].theta,number,8,8,0,,0.0,3.14159265,0.0,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,octahedral_angles[].phi_angle,number,8,8,0,,0.0,4.71238898,0.0,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,octahedral_angles[].label,text,8,8,0,,,,+x,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,fractal_ring_schema.description,text,1,1,0,,,,"At depth d, generate floor(PHI^(d+1)) cells at r",VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,fractal_ring_schema.formula.num_cells,text,1,1,0,,,,floor(PHI^(depth+1)),VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,fractal_ring_schema.formula.radius,text,1,1,0,,,,PHI^depth,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,fractal_ring_schema.formula.angle_i,text,1,1,0,,,,2*pi*i / num_cells,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,fractal_ring_schema.example_depths[].depth,number,5,5,0,,0,4,0,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,fractal_ring_schema.example_depths[].num_cells,number,5,5,0,,1,11,1,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,fractal_ring_schema.example_depths[].radius,number,5,5,0,,1.0,6.854,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,energy_model.coupling.formula,text,1,1,0,,,,J * sin(|s_i - s_j| * pi / 4)^2,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,energy_model.coupling.description,text,1,1,0,,,,Coupling energy between neighbor cells based on ,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,energy_model.fret.formula,text,1,1,0,,,,1 / r^6,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,energy_model.fret.cutoff,number,1,1,0,,4.854101966249685,4.854101966249685,4.854101966249685,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,energy_model.fret.description,text,1,1,0,,,,Dipole interaction strength decays as inverse si,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,energy_model.metropolis.accept_rule,text,1,1,0,,,,dE < 0 ? always : exp(-dE / T),VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,energy_model.metropolis.description,text,1,1,0,,,,Metropolis-Hastings acceptance criterion for sta,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,problem_types[].id,text,5,5,0,,,,FACTORIZATION,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,problem_types[].encoding,text,5,5,0,,,,bipartite_tensor,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,problem_types[].min_cells,text+number,5,5,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,quantum_extension.hilbert_dim,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,quantum_extension.state_label,text,1,1,0,,,,qubit-octit,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,quantum_extension.annealing_schedule,text,1,1,0,,,,H(t) = (1-s(t))*H_initial + s(t)*H_problem,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,quantum_extension.factorization_space,number,1,1,0,,64,64,64,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,quantum_extension.factorization_note,text,1,1,0,,,,Two-cell system: 8*8 = 64 dimensional Hilbert sp,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,rosetta_hooks.description,text,1,1,0,,,,Entry points for Rosetta-Shape-Core to translate,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,rosetta_hooks.entity_references.SHAPE.OCTA,text,1,1,0,,,,shapes/octahedron.json — 8 faces = 8 computation,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,rosetta_hooks.entity_references.CONST.PHI,text,1,1,0,,,,"data/math_constants.json — golden ratio, Fibonac",VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,rosetta_hooks.entity_references.CAP.SEED_EXPANSION,text,1,1,0,,,,Bloom engine capability — fractal ring expansion,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,rosetta_hooks.entity_references.PROTO.MANDALA_COMPUTE,text,1,1,0,,,,protocols/mandala-compute-protocol.md — full com,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,rosetta_hooks.shape_map.octahedron,text,1,1,0,,,,"SHAPE.OCTA — 8-face symmetric solid, maps to 8 c",VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,rosetta_hooks.shape_map.fractal_ring,text,1,1,0,,,,Nested concentric rings with CONST.PHI-scaled ra,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,rosetta_hooks.shape_map.coupling_edge,text,1,1,0,,,,"Weighted edge between neighbor cells, strength ~",VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,rosetta_hooks.bridge_entry,text,1,1,0,,,,bridges/rosetta-bridges.json — SHAPE.OCTA.comput,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,rosetta_hooks.protocol,text,1,1,0,,,,mandala_compute_v1.0,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,rosetta_hooks.export_formats,list,1,1,0,,,,"[""json"", ""python-dict""]",VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,rosetta_hooks.source_modules,list,1,1,0,,,,"[""mandala_computer.py"", ""quantum_mandala.py"", ""m",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,status,text,4,4,0,,,,MEASURED (seeded random 3-SAT),VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,date,date,4,4,0,,,,2026-10-27,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,budget_evals,number,4,4,0,,60000,100000,60000,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,steps_per_scale,number,1,1,0,,1000,1000,1000,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].n,number,23,23,0,,8,60,12,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].golden_depth,number,9,9,0,,4,6,4,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].solved.base,number,3,3,0,,2,7,7,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].solved.no_M4,number,3,3,0,,4,6,6,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].solved.no_M3,number,3,3,0,,2,7,7,m^3,the field's own name,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].solved.no_M3_M4,number,3,3,0,,4,7,7,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].solved.whole_anneal,number,3,3,0,,6,10,10,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].solved.plain,number,10,10,0,,4,20,10,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].first_hit_evals.base,list,3,3,0,,,,"[6004, 28027, 4022, 12016, null, 10025, null, 61",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].first_hit_evals.no_M4,list,3,3,0,,,,"[6004, 6025, 4012, 6013, null, 10027, null, 1200",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].first_hit_evals.no_M3,list,3,3,0,,,,"[6091, 12012, 4020, 12010, null, 10029, null, 61",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].first_hit_evals.no_M3_M4,list,3,3,0,,,,"[6097, 6475, 4010, 6007, 20017, 10021, null, 280",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].first_hit_evals.whole_anneal,list,3,3,0,,,,"[5, 1721, 188, 101, 10277, 1586, 530, 179, 377, ",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].first_hit_evals.plain,list,10,10,0,,,,"[122, 797, 77, 257, 971, 2336, 623, 98, 527, 214",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].objective[],group,30,30,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,interpretation,text,4,4,0,,,,unassigned,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,k,number,1,1,0,,20,20,20,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].solved.ml_random,number,14,14,0,,7,20,20,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].solved.ml_random_sign,number,7,7,0,,8,20,20,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].solved.ml_random_restart,number,7,7,0,,8,20,20,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].median_evals_solved.ml_random,number,14,14,0,,1867.0,33373,1867.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].median_evals_solved.ml_random_sign,number,7,7,0,,2000.5,31547.0,2000.5,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].median_evals_solved.ml_random_restart,number,7,7,0,,1867.0,32362.0,1867.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].first_hit_evals.ml_random,list,14,14,0,,,,"[2, 59, 1807, 74, 224, 1873, 2053, 2026, 1813, 2",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].first_hit_evals.ml_random_sign,list,7,7,0,,,,"[1840, 1855, 1804, 227, 2299, 1873, 2647, 2092, ",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].first_hit_evals.ml_random_restart,list,7,7,0,,,,"[2, 59, 1807, 74, 224, 1873, 2053, 2026, 1813, 2",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].tautologies_dropped_median.ml_random,number,7,7,0,,11.0,62.0,11.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].tautologies_dropped_median.ml_random_sign,number,7,7,0,,7.0,43.0,7.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].tautologies_dropped_median.ml_random_restart,number,7,7,0,,11.0,62.0,11.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].vcycles_median.ml_random,number,7,7,0,,1.0,5.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].vcycles_median.ml_random_sign,number,7,7,0,,1.0,5.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].vcycles_median.ml_random_restart,number,7,7,0,,1.0,5.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,control_reproduces_edg001,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,gate_claims[].text,text,4,4,0,,,,ml_random_sign - ml_random at n=60 = -1/20,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,gate_claims[].status,text,4,4,0,,,,supported,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,growth_log2_per_var.plain,number,1,1,0,,0.0952,0.0952,0.0952,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,growth_log2_per_var.ml_cooc,number,1,1,0,,0.0752,0.0752,0.0752,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,growth_log2_per_var.ml_random,number,1,1,0,,0.0682,0.0682,0.0682,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].solved.ml_cooc,number,7,7,0,,6,20,20,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].median_evals_solved.plain,number,7,7,0,,821.0,54053,821.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].median_evals_solved.ml_cooc,number,7,7,0,,1924.0,36028,1924.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].levels_median.ml_cooc,number,7,7,0,,2.0,5.0,2.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].levels_median.ml_random,number,7,7,0,,2.0,4.0,2.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].first_hit_evals.ml_cooc,list,7,7,0,,,,"[35, 176, 1807, 281, 5606, 2173, 2161, 2257, 188",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,expansion_verifies,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,gate_controls[].name,text,2,2,0,,,,"plain, n=12",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,gate_controls[].predicted,text,2,2,0,,,,>= 9/10,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,gate_controls[].observed,text,2,2,0,,,,20/20,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,gate_controls[].run,true/false,2,2,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,alpha,number,1,1,0,,4.26,4.26,4.26,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,sizes,list,1,1,0,,,,"[8, 12, 16, 20, 24, 28]",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,instances_per_size,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,holo_steps_per_scale,number,1,1,0,,1000,1000,1000,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].m,number,6,6,0,,34,119,34,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].instances,number,6,6,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].brute,list,6,5,1,,,,"[128.5, 42.833333333333336, 36.714285714285715, ",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].dpll,list,6,6,0,,,,"[15, 8, 15, 16, 25, 12, 8, 26, 8, 8]",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].walksat,list,6,6,0,,,,"[71, 6, 4, 34, 2, 9, 3, 9, 1, 3]",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].anneal,list,6,6,0,,,,"[20, 104, 76, 442, 492, 704, 78, 274, 900, 88]",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].holo_success,number,6,6,0,,1,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].holo_cost,list,6,6,0,,,,"[16009, 16009, 16009, 16009, 16009, 16009, 16009",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].holo_ladder,list,6,6,0,,,,"[6418, 1609, 6418, 22427, 1609, 1609, 1609, null",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].seconds,number,6,6,0,,15.0,153.7,15.0,s,the field's own name,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].summary.n,number,6,6,0,,8,28,8,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].summary.brute_median,number,6,5,1,null x1,68.53333333333333,2160702.1893939395,68.53333333333333,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].summary.dpll_median,number,6,6,0,,13.5,88.0,13.5,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].summary.walksat_median,number,6,6,0,,5.0,283.5,5.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].summary.walksat_solved,number,6,6,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].summary.anneal_median_solved,number,6,6,0,,189.0,11680,189.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].summary.anneal_solved,number,6,6,0,,7,10,10,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].summary.holo_solved,number,6,6,0,,1,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].summary.holo_cost_median,number,6,6,0,,16009.0,24013.0,16009.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].summary.holo_ladder_median_solved,number,6,6,0,,1609,88044,1609,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,rows[].summary.holo_ladder_solved,number,6,6,0,,1,9,9,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,growth_fits.brute_median.log2_slope_per_var,number,1,1,0,,0.941,0.941,0.941,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,growth_fits.brute_median.growth_base_per_var,number,1,1,0,,1.919,1.919,1.919,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,growth_fits.dpll_median.log2_slope_per_var,number,1,1,0,,0.134,0.134,0.134,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,growth_fits.dpll_median.growth_base_per_var,number,1,1,0,,1.097,1.097,1.097,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,growth_fits.walksat_median.log2_slope_per_var,number,1,1,0,,0.208,0.208,0.208,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,growth_fits.walksat_median.growth_base_per_var,number,1,1,0,,1.155,1.155,1.155,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,growth_fits.anneal_median_solved.log2_slope_per_var,number,1,1,0,,0.267,0.267,0.267,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,growth_fits.anneal_median_solved.growth_base_per_var,number,1,1,0,,1.203,1.203,1.203,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,growth_fits.holo_ladder_median_solved.log2_slope_per_var,number,1,1,0,,-0.007,-0.007,-0.007,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,growth_fits.holo_ladder_median_solved.growth_base_per_var,number,1,1,0,,0.995,0.995,0.995,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/*.json,scope,list,1,1,0,,,,"[""n <= 24: trends only, not asymptotics"", ""annea",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,sim_id,text,1,1,0,,,,EDG_006-MECHANISM,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,outcome,text,1,1,0,,,,CLOSED,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,strict,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,guards_schema,number,1,1,0,,1.0,1.0,1,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,declaration.question,text,1,1,0,,,,"with random blocks, does the multilevel gain sur",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,declaration.statistic,text,1,1,0,,,,"first-hit solved count per n (20 instances, budg",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,declaration.discriminates,text,1,1,0,,,,"each arm differs from ml_random by one switch, s",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,declaration.expected,text,1,1,0,,,,a switch CARRIES the gain if its arm solves >= 3,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,declaration.resolution[].name,text,1,1,0,,,,instances vs gap read,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,declaration.resolution[].instrument_scale,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,declaration.resolution[].feature_scale,number,1,1,0,,3.0,3.0,3.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,declaration.resolution[].margin,number,1,1,0,,2.0,2.0,2.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,declaration.resolution[].passes,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,declaration.resolution[].note,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,declaration.controls[].name,text,1,1,0,,,,ml_random rerun equals EDG_001 ml_random,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,declaration.controls[].predicted,text,1,1,0,,,,"identical first-hit evals, every n",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,declaration.controls[].observed,text,1,1,0,,,,identical,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,declaration.controls[].run,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,declaration.shares_input_with,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,declaration.declared_at,date,1,1,0,,,,2026-10-27T18:32:28,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,expected,text,1,1,0,,,,a switch CARRIES the gain if its arm solves >= 3,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,observed,text,1,1,0,,,,see edge4_mechanism_results.json,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,diverged,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,quantities.*.value,number,21,21,0,,7,20,20,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,quantities.*.layer,text,21,21,0,,,,generator,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,quantities.*.object_of,text,21,21,0,,,,"multilevel SAT solve on MandalaComputer (code), ",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,quantities.*.note,text,21,21,0,,,,out of 20,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,generator_level_quantities,list,1,1,0,,,,"[""ml_random_n12"", ""ml_random_n20"", ""ml_random_n2",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,voided_ratios,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,claims[].text,text,2,2,0,,,,ml_random_sign - ml_random at n=60 = -1/20,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,claims[].supported_by,list,2,2,0,,,,"[""ml_random_sign_n60"", ""ml_random_n60""]",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,claims[].scope,text,2,2,0,,,,generator,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,claims[].support_layers,list,2,2,0,,,,"[""generator""]",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,claims[].status,text,2,2,0,,,,supported,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,findings,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_mechanism_out/gate_EDG_006-MECHANISM.json,closed_at,date,1,1,0,,,,2026-10-27T18:43:36,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,sim_id,text,1,1,0,,,,EDG_001-MULTILEVEL,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,outcome,text,1,1,0,,,,CLOSED,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,strict,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,guards_schema,number,1,1,0,,1.0,1.0,1,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,declaration.question,text,1,1,0,,,,do clause-structure blocks plus a derived coarse,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,declaration.statistic,text,1,1,0,,,,first-hit solved count per n under one budget; m,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,declaration.discriminates,text,1,1,0,,,,ml_cooc and ml_random share every step except ho,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,declaration.expected,text,1,1,0,,,,if locality matters: ml_cooc solves >= 3/10 more,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,declaration.resolution[].name,text,1,1,0,,,,instances vs gap read,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,declaration.resolution[].instrument_scale,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,declaration.resolution[].feature_scale,number,1,1,0,,3.0,3.0,3.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,declaration.resolution[].margin,number,1,1,0,,2.0,2.0,2.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,declaration.resolution[].passes,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,declaration.resolution[].note,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,declaration.controls[].name,text,2,2,0,,,,"plain, n=12",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,declaration.controls[].predicted,text,2,2,0,,,,>= 9/10,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,declaration.controls[].observed,text,2,2,0,,,,20/20,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,declaration.controls[].run,true/false,2,2,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,declaration.shares_input_with,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,declaration.declared_at,date,1,1,0,,,,2026-10-27T17:58:51,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,expected,text,1,1,0,,,,if locality matters: ml_cooc solves >= 3/10 more,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,observed,text,1,1,0,,,,see edge4_multilevel_results.json,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,diverged,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,quantities.*.value,number,21,21,0,,4,20,20,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,quantities.*.layer,text,21,21,0,,,,generator,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,quantities.*.object_of,text,21,21,0,,,,"multilevel SAT solve on MandalaComputer (code), ",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,quantities.*.note,text,21,21,0,,,,out of 20,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,generator_level_quantities,list,1,1,0,,,,"[""ml_cooc_n12"", ""ml_cooc_n20"", ""ml_cooc_n28"", ""m",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,voided_ratios,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,claims[].text,text,2,2,0,,,,locality gap at n=60: ml_cooc - ml_random = +2/2,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,claims[].supported_by,list,2,2,0,,,,"[""ml_cooc_n60"", ""ml_random_n60""]",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,claims[].scope,text,2,2,0,,,,generator,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,claims[].support_layers,list,2,2,0,,,,"[""generator""]",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,claims[].status,text,2,2,0,,,,supported,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,findings,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/edge4_multilevel_out/gate_EDG_001-MULTILEVEL.json,closed_at,date,1,1,0,,,,2026-10-27T18:11:12,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,sim_id,text,2,2,0,,,,EDGE4-HOLO-DIAGNOSIS,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,outcome,text,2,2,0,,,,CLOSED,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,strict,true/false,2,2,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,guards_schema,number,2,2,0,,1.0,1.0,1,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,declaration.question,text,1,1,0,,,,which mechanism makes the holographic solver fai,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,declaration.statistic,text,1,1,0,,,,"first-hit success count per condition, same budg",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,declaration.discriminates,text,1,1,0,,,,each condition removes one mechanism; the condit,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,declaration.expected,text,1,1,0,,,,if the ring schedule (M2/M5) is the cause: whole,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,declaration.resolution[].name,text,1,1,0,,,,instances per size vs smallest gap read,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,declaration.resolution[].instrument_scale,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,declaration.resolution[].feature_scale,number,1,1,0,,3.0,3.0,3.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,declaration.resolution[].margin,number,1,1,0,,2.0,2.0,2.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,declaration.resolution[].passes,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,declaration.resolution[].note,text,1,1,0,,,,a gap of 3/10 or more is read; 1-2 is noise,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,declaration.controls[].name,text,2,2,0,,,,"plain anneal, n=20",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,declaration.controls[].predicted,text,2,2,0,,,,>= 8/10 (scaling run: 9/10),VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,declaration.controls[].observed,text,2,2,0,,,,10/10,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,declaration.controls[].run,true/false,2,2,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,declaration.shares_input_with,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,declaration.declared_at,date,1,1,0,,,,2026-10-27T17:49:07,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,expected,text,2,1,1,null x1,,,if the ring schedule (M2/M5) is the cause: whole,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,observed,text,2,1,1,null x1,,,see edge4_holo_diagnosis_results.json,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,diverged,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,quantities.*.value,number,18,18,0,,2,10,7,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,quantities.*.layer,text,18,18,0,,,,generator,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,quantities.*.object_of,text,18,18,0,,,,"HolographicMandala SAT solve (code), first-hit s",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,quantities.*.note,text,18,18,0,,,,out of 10 instances,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,generator_level_quantities,list,2,1,1,,,,"[""base_n12"", ""base_n20"", ""base_n28"", ""no_M3_M4_n",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,voided_ratios,always empty,2,0,2,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,claims[].text,text,2,2,0,,,,the ring-by-ring schedule is the dominant cause ,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,claims[].supported_by,list,2,2,0,,,,"[""base_n28"", ""whole_anneal_n28"", ""no_M4_n28"", ""n",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,claims[].scope,text,2,2,0,,,,generator,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,claims[].support_layers,list,2,2,0,,,,"[""generator""]",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,claims[].status,text,2,2,0,,,,supported,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,claims[].layer_note,text,1,1,0,,,,physical scope claim resting on generator-level ,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,findings[].guard,text,1,1,0,,,,G-LAYER,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,findings[].detail,text,1,1,0,,,,the holographic method cannot shorten SAT search,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,findings[].message,text,1,1,0,,,,[G-LAYER] untagged quantity: cannot be recorded,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,closed_at,date,1,1,0,,,,2026-10-27T17:49:07,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,denied_by,text,1,1,0,,,,G-PRE,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,detail,text,1,1,0,,,,pre() has not been called: nothing may run,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,message,text,1,1,0,,,,[G-PRE] no expected output recorded: divergence ,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,declaration,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,quantities,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,claims,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,findings,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,denied_at,date,1,1,0,,,,2026-10-27T17:49:07,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,date,date,1,1,0,,,,2026-10-27,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,status,text,1,1,0,,,,co-authored audit; interpretation per tool outpu,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,reasoning-gate.scaling_pre_denied,text,1,1,0,,,,[G-PRE] no expected output recorded: divergence ,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,reasoning-gate.scaling_mid_denied,text,1,1,0,,,,[G-PRE] no expected output recorded: divergence ,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,reasoning-gate.retro_ratio,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,reasoning-gate.retro_voided[].name,text,1,1,0,,,,holo_vs_anneal,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,reasoning-gate.retro_voided[].numerator,text,1,1,0,,,,holo_solved_n28,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,reasoning-gate.retro_voided[].numerator_object,text,1,1,0,,,,final state of a fixed-cost holographic run,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,reasoning-gate.retro_voided[].denominator,text,1,1,0,,,,anneal_solved_n28,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,reasoning-gate.retro_voided[].denominator_object,text,1,1,0,,,,trajectory of an annealing run (first hit),VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,reasoning-gate.diagnosis_claims[].text,text,2,2,0,,,,the ring-by-ring schedule is the dominant cause ,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,reasoning-gate.diagnosis_claims[].status,text,2,2,0,,,,supported,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,reasoning-gate.diagnosis_claims[].note,text,2,1,1,,,,physical scope claim resting on generator-level ,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,reasoning-gate.diagnosis_controls[].name,text,2,2,0,,,,"plain anneal, n=20",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,reasoning-gate.diagnosis_controls[].predicted,text,2,2,0,,,,>= 8/10 (scaling run: 9/10),VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,reasoning-gate.diagnosis_controls[].observed,text,2,2,0,,,,10/10,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,reasoning-gate.diagnosis_controls[].run,true/false,2,2,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,category-weld.weld_file,text,1,1,0,,,,experiments/holo_tool_audit_out/renormalization_,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,category-weld.score.term,text,1,1,0,,,,renormalization (holographic SAT solve),VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,category-weld.score.domain,text,1,1,0,,,,"Mandala-Computing holographic_mandala.py, SAT pa",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,category-weld.score.n_components,number,1,1,0,,5,5,5,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,category-weld.score.n_cases,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,category-weld.score.n_quantified,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,category-weld.score.n_unquantified,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,category-weld.score.max_spread,number,1,1,0,,54.94505494505494,54.94505494505494,54.94505494505494,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,category-weld.score.bias,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.case,text,1,1,0,,,,holographic-sat-solve,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.components_used,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.class_mix.invariant,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.class_mix.soft,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.invariant_count,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.consumable_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.soft_count,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.composition_present,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.single_sufficient_component,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.sufficiency_unknown,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.rejected_count,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.rejections_grounded,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.rejections_all_grounded,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.selection_not_assembly,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.consumables_destroyable_by_partial_use,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.relies_on_soft_term,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.diagnostic_known_at_action,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.diagnostic_deferred,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.budget_terms,list,1,1,0,,,,"[""energy evaluations"", ""steps per ring""]",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.source_class,text,1,1,0,,,,"measured - seeded random 3-SAT, this repo",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,constraint-assembly.open,list,1,1,0,,,,"[""a coarsener that merges variables by clause co",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,scope-bound-shapes.kadanoff_block_spin__vs__mandala_sat.verdict,text,1,1,0,,,,UNDECLARED_OVERLAP,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,scope-bound-shapes.kadanoff_block_spin__vs__mandala_sat.collisions,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,scope-bound-shapes.kadanoff_block_spin__vs__mandala_sat.undeclared_in_a,list,1,1,0,,,,"[""block membership by bloom depth (variable inde",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,scope-bound-shapes.kadanoff_block_spin__vs__mandala_sat.undeclared_in_b,list,1,1,0,,,,"[""block size"", ""blocks group interacting variabl",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,scope-bound-shapes.kadanoff_block_spin__vs__mandala_factorization.verdict,text,1,1,0,,,,UNDECLARED_OVERLAP,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,scope-bound-shapes.kadanoff_block_spin__vs__mandala_factorization.collisions,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,scope-bound-shapes.kadanoff_block_spin__vs__mandala_factorization.undeclared_in_a,list,1,1,0,,,,"[""block membership by bloom depth (variable inde",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,scope-bound-shapes.kadanoff_block_spin__vs__mandala_factorization.undeclared_in_b,list,1,1,0,,,,"[""block size"", ""blocks group interacting variabl",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,scope-bound-shapes.mandala_factorization__vs__mandala_sat.verdict,text,1,1,0,,,,UNDECLARED_OVERLAP,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,scope-bound-shapes.mandala_factorization__vs__mandala_sat.collisions,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,scope-bound-shapes.mandala_factorization__vs__mandala_sat.undeclared_in_a,list,1,1,0,,,,"[""entanglement decay"", ""holographic weight""]",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,scope-bound-shapes.mandala_factorization__vs__mandala_sat.undeclared_in_b,list,1,1,0,,,,"[""coarse problem derived from fine (decimation)""",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,scope-bound-shapes.infer_frozen_refusal.inferred,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,scope-bound-shapes.infer_frozen_refusal.state,text,1,1,0,,,,REFUSED_BY_CONSTRAINT,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,scope-bound-shapes.infer_frozen_refusal.would_have_returned,list,1,1,0,,,,"[""block size"", ""blocks group interacting variabl",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,scope-bound-shapes.infer_frozen_refusal.why,text,1,1,0,,,,"FROZEN entries are declared by the builder, not ",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,term,text,1,1,0,,,,renormalization (holographic SAT solve),VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,domain,text,1,1,0,,,,"Mandala-Computing holographic_mandala.py, SAT pa",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,tracked_by_label,text,1,1,0,,,,scale_level,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,note,text,1,1,0,,,,The solver is described as coarse-to-fine renorm,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,components[].id,text,5,5,0,,,,scale_level,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,components[].name,text,5,5,0,,,,ring index (bloom depth),VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,components[].unit,text,5,5,0,,,,ring,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,divergences[].id,text,2,2,0,,,,coarse-is-not-coarse,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,divergences[].note,text,2,2,0,,,,_project_problem builds _coarsened_clauses for S,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,divergences[].readings.scale_level,group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,divergences[].readings.coarse_problem,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/holo_tool_audit_out/*.json,divergences[].readings.proposal_share,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,schema,text,1,1,0,,,,mandala-computing/glyphs@1.0,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,description,text,1,1,0,,,,Glyph mappings for Mandala Computing. Each octah,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,rosetta_entity_map.description,text,1,1,0,,,,Maps Mandala concepts to Rosetta-Shape-Core enti,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,rosetta_entity_map.SHAPE.OCTA,text,1,1,0,,,,8-face octahedron — primary computational geomet,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,rosetta_entity_map.CONST.PHI,text,1,1,0,,,,Golden ratio 1.618... — Fibonacci eigenvalue sca,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,rosetta_entity_map.CAP.SEED_EXPANSION,text,1,1,0,,,,Bloom engine — fractal ring expansion capability,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,rosetta_entity_map.PROTO.MANDALA_COMPUTE,text,1,1,0,,,,mandala_compute_v1.0 — the computation protocol,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,octahedral_state_glyphs[].state,number,8,8,0,,0,7,0,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,octahedral_state_glyphs[].glyph,text,8,8,0,,,,octahedron.+x,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,octahedral_state_glyphs[].unicode,text,8,8,0,,,,⊕,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,octahedral_state_glyphs[].meaning,text,8,8,0,,,,Positive x-axis alignment,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,octahedral_state_glyphs[].rosetta_shape,text,8,8,0,,,,SHAPE.OCTA,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,problem_type_glyphs[].type,text,5,5,0,,,,FACTORIZATION,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,problem_type_glyphs[].glyph,text,5,5,0,,,,mandala.factor,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,problem_type_glyphs[].unicode,text,5,5,0,,,,∴,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,problem_type_glyphs[].meaning,text,5,5,0,,,,Decompose integer into prime factors via biparti,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,energy_glyphs.ground_state.glyph,text,1,1,0,,,,energy.ground,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,energy_glyphs.ground_state.unicode,text,1,1,0,,,,⏚,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,energy_glyphs.ground_state.meaning,text,1,1,0,,,,Minimum energy configuration — the solution,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,energy_glyphs.thermal.glyph,text,1,1,0,,,,energy.thermal,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,energy_glyphs.thermal.unicode,text,1,1,0,,,,♨,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,energy_glyphs.thermal.meaning,text,1,1,0,,,,Thermal fluctuation for Metropolis-Hastings expl,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,energy_glyphs.coupling.glyph,text,1,1,0,,,,energy.coupling,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,energy_glyphs.coupling.unicode,text,1,1,0,,,,↔,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,energy_glyphs.coupling.meaning,text,1,1,0,,,,Inter-cell coupling via FRET dipole interaction,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,energy_glyphs.annealing.glyph,text,1,1,0,,,,energy.anneal,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,energy_glyphs.annealing.unicode,text,1,1,0,,,,⤵,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,energy_glyphs.annealing.meaning,text,1,1,0,,,,Temperature descent schedule for convergence,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,structural_glyphs.fractal_ring.glyph,text,1,1,0,,,,structure.ring,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,structural_glyphs.fractal_ring.unicode,text,1,1,0,,,,◎,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,structural_glyphs.fractal_ring.meaning,text,1,1,0,,,,Concentric fractal ring at PHI-scaled depth,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,structural_glyphs.fractal_ring.rosetta_constant,text,1,1,0,,,,CONST.PHI,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,structural_glyphs.mandala_bloom.glyph,text,1,1,0,,,,structure.bloom,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,structural_glyphs.mandala_bloom.unicode,text,1,1,0,,,,❀,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,structural_glyphs.mandala_bloom.meaning,text,1,1,0,,,,Expansion of symbol core into nested fractal str,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,structural_glyphs.mandala_bloom.rosetta_capability,text,1,1,0,,,,CAP.SEED_EXPANSION,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,structural_glyphs.phi_ratio.glyph,text,1,1,0,,,,constant.phi,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,structural_glyphs.phi_ratio.unicode,text,1,1,0,,,,φ,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,structural_glyphs.phi_ratio.meaning,text,1,1,0,,,,Golden ratio 1.618... — fundamental scaling cons,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,structural_glyphs.phi_ratio.rosetta_id,text,1,1,0,,,,CONST.PHI,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,structural_glyphs.hilbert_8.glyph,text,1,1,0,,,,quantum.hilbert8,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,structural_glyphs.hilbert_8.unicode,text,1,1,0,,,,℗,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,structural_glyphs.hilbert_8.meaning,text,1,1,0,,,,8-dimensional Hilbert space for qubit-octit stat,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,cuneiform_layer.description,text,1,1,0,,,,Ancient symbolic mappings from .fieldlink.json m,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,cuneiform_layer.mappings[].symbol,text,3,3,0,,,,𒐁,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,cuneiform_layer.mappings[].glyph,text,3,3,0,,,,cuneiform.fractal,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,cuneiform_layer.mappings[].meaning,text,3,3,0,,,,Fractal/Mandala pattern,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,rosetta_translation.description,text,1,1,0,,,,How these glyphs map to Rosetta-Shape-Core conce,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,rosetta_translation.shape_to_glyph.vertex,text,1,1,0,,,,octahedral_state_glyphs[*] — 8 states map to SHA,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,rosetta_translation.shape_to_glyph.edge,text,1,1,0,,,,energy_glyphs.coupling — FRET dipole interaction,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,rosetta_translation.shape_to_glyph.face,text,1,1,0,,,,structural_glyphs.fractal_ring — PHI-scaled conc,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,rosetta_translation.shape_to_glyph.solid,text,1,1,0,,,,structural_glyphs.mandala_bloom — full fractal m,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,rosetta_translation.bridge_glyphs,list,1,1,0,,,,"[""🫀"", ""💞""]",VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,rosetta_translation.protocols,list,1,1,0,,,,"[""mandala_compute_v1.0""]",VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/mandala.json,rosetta_translation.directionality,text,1,1,0,,,,bidirectional — Rosetta can read these glyphs an,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,schema,text,1,1,0,,,,mandala-computing/protocol@1.0,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,description,text,1,1,0,,,,Fieldlink integration protocol. Defines how Mand,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,identity.repo,text,1,1,0,,,,Mandala-Computing,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,identity.owner,text,1,1,0,,,,JinnZ2,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,identity.role,text,1,1,0,,,,computation-engine,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,identity.capabilities,list,1,1,0,,,,"[""factorization"", ""sat"", ""tsp"", ""graph-coloring""",VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,exports.description,text,1,1,0,,,,Data and interfaces Mandala-Computing provides t,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,exports.endpoints[].path,text,3,3,0,,,,atlas/shapes.json,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,exports.endpoints[].type,text,3,3,0,,,,geometric-primitives,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,exports.endpoints[].description,text,3,3,0,,,,"Octahedral states, fractal ring schema, energy m",VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,imports.description,text,1,1,0,,,,Data Mandala-Computing can consume from ecosyste,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,imports.sources[].repo,text,4,4,0,,,,Rosetta-Shape-Core,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,imports.sources[].paths,list,1,1,0,,,,"[""shapes/octahedron.json"", ""bridges/rosetta-brid",VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,imports.sources[].entity_ids,list,1,1,0,,,,"[""SHAPE.OCTA"", ""CONST.PHI"", ""CAP.SEED_EXPANSION""",VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,imports.sources[].use,text,4,4,0,,,,"Shape-to-meaning translation, octahedral geometr",VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,imports.sources[].status,text,4,4,0,,,,active — Rosetta fieldlink v1.1 lists Mandala-Co,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,imports.sources[].expected_path,text,3,3,0,,,,mappings/*.json,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,handshake.description,text,1,1,0,,,,Protocol for establishing a fieldlink connection,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,handshake.steps,list,1,1,0,,,,"[""1. Consumer reads producer's protocols/connect",VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,handshake.schema_versioning,text,1,1,0,,,,"semver — major bump = breaking change, minor = a",VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,handshake.discovery,text,1,1,0,,,,Repos can be discovered via PROJECTS.md or .fiel,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,compatibility.min_fieldlink_version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,compatibility.formats,list,1,1,0,,,,"[""json""]",VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,compatibility.encoding,text,1,1,0,,,,utf-8,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,schema,text,1,1,0,,,,mandala-computing/sensors@1.0,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,description,text,1,1,0,,,,Sensor layer definitions for monitoring mandala ,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,sensors[].id,text,8,8,0,,,,energy.total,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,sensors[].type,text,8,8,0,,,,scalar,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,sensors[].unit,text,8,8,0,,,,dimensionless,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,sensors[].source,text,8,8,0,,,,MandalaComputer.compute_total_energy(),VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,sensors[].description,text,8,8,0,,,,Total system energy: sum of cell energies and co,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,sensors[].range.min,number,2,1,1,null x1,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,sensors[].range.max,number,2,1,1,null x1,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,sensors[].interpretation,text,8,8,0,,,,Lower is better. Ground state = solution found.,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,layers.description,text,1,1,0,,,,Sensors are organized into layers for different ,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,layers.classical,list,1,1,0,,,,"[""energy.total"", ""energy.delta"", ""temperature"", ",VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,layers.quantum,list,1,1,0,,,,"[""quantum.fidelity"", ""quantum.entanglement""]",VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,layers.structural,list,1,1,0,,,,"[""symmetry.octahedral"", ""coupling.network""]",VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,layers.diagnostic,list,1,1,0,,,,"[""energy.delta"", ""convergence.rate"", ""temperatur",VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,emit_format.description,text,1,1,0,,,,Standardized output format for sensor readings.,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,emit_format.example.sensor_id,text,1,1,0,,,,energy.total,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,emit_format.example.timestamp_step,number,1,1,0,,42,42,42,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,emit_format.example.value,number,1,1,0,,-3.14159,-3.14159,-3.14159,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,emit_format.example.metadata.num_cells,number,1,1,0,,11,11,11,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/multi_layer.json,emit_format.example.metadata.depth,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID

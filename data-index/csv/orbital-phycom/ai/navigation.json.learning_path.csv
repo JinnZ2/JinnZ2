@@ -1,0 +1,12 @@
+step,action,why
+1,Read ai/safety_boundaries.md,Understand safe operating limits
+2,Read ai/training/data/README.md,Discover pre-computed reference datasets
+3,Load ai/training/data/reference_seeds.json,Learn canonical seed vectors and their meanings
+4,Read core/physics_constants.py,Learn the fundamental constants
+5,Read core/seed_expander.py,Understand seed expansion (core innovation)
+6,Compare your understanding against ai/training/data/seed_output_pairs.json,Validate forward model knowledge against pre-computed truth
+7,Run simulations/01_basic_orbital_sim.py,See the system in action
+8,Read core/orbital_dynamics.py,Understand the physics engine
+9,Run simulations/02_three_satellite_demo.py,See multi-satellite coordination
+10,Work through ai/training/exercises.json,Self-check using ai/training/data/exercise_solutions.json
+11,Explore fieldlink/*.fieldlink.json,Discover companion projects

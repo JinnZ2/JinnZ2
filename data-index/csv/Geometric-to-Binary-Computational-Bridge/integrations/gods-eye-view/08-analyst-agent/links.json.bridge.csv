@@ -1,0 +1,7 @@
+path,role
+field/field_claim_loop.py,route() proposes ranked candidates with evidence; next_query() spends against a ledger; yield_rate() reports what the spend bought
+github/claim_playground/claim_tester.py,"T1 thermodynamic closure, T2 cascade exposure, T3 scale invariance, T4 ontology translation; CLI takes raw text"
+AISS/sovereignty_evaluator.py,weights_are_flat reported beside every score; verdict_is_weight_sensitive()
+playground/playground.py,null(): structure replaced by noise; broken(): a deliberately wrong version the checks must reject
+Kimchi/constraint_playground.py,metacognition narrates its reasoning geometry before each act; unknowns are first-class
+META-PROTOCOL.md,readings have outgoing edges; verdicts do not

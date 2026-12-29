@@ -1,0 +1,16 @@
+id,label,jaccard,reader_basis,key_slots_from,equal
+T01,UNDECIDED,0.0,READ_FROM_SOURCE,declared,false
+T02,ABSENT_AT_SENSITIVITY,0.0,READ_FROM_SOURCE,declared from the definition's three named slots,false
+T03,VOID,0.5,READ_FROM_SOURCE,code: cplay tokens.Token,false
+T04,ExpiryTrigger,1.0,READ_FROM_SOURCE,code: cplay tokens.ExpiryTrigger,true
+T05,ABSENT_AT_SENSITIVITY,1.0,READ_FROM_SOURCE,code: cplay tokens.absent_at_sensitivity signature,true
+T06,UNRESOLVED,0.0,READ_FROM_SOURCE,declared: verdict_branch_G inputs,false
+T07,VOID,0.0,READ_FROM_SOURCE,declared,false
+T08,CRASHED,0.125,READ_FROM_SOURCE,code: cplay axes.CoverageEntry (crash() fills it),false
+T09,UNKNOWN,0.167,READ_FROM_SOURCE,code: expiry_register.py EXPIRY_KEYS,false
+T10,GAP_INSTRUMENT_CRASH,1.0,READ_FROM_SOURCE,code: unified_audit.py lines 337-342,true
+T11,HOLDS,0.0,READ_FROM_SOURCE,declared,false
+T12,UNKNOWN,0.4,READ_FROM_SOURCE,declared: cplay tokens.unknown + ExpiryTrigger,false
+T13,OK,0.0,READ_FROM_SOURCE,declared: axes.reading OK carries no slot,false
+T14,CLOSED_WITHIN,1.0,READ_FROM_SOURCE,code: axes.reading CLOSED_WITHIN,true
+T15,expiry_condition,1.0,READ_FROM_SOURCE,code: expiry_register.py EXPIRY_KEYS,true

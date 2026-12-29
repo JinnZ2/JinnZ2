@@ -1,0 +1,8 @@
+path,role
+src/data/detectionCohort.js,"BoundedCohort: streaming deterministic reservoir, 256 cap, FNV-1a identity hash, priority then band then hash"
+src/data/labelArbiter.js,"allocateLayerQuotas(demand, capacity, strategy, layerWeights): elastic or weighted; 32 px cells"
+src/data/focusDeemphasis.js,focus target emphasis with tunable params; evidence clock seam for QA
+src/renderGovernor.js,"identity-keyed holds; continuous while any hold, idle otherwise; O(1) passive"
+src/overlays/worldOverlayAllocation.worker.mjs,allocation off the main thread
+scripts/track-regression.mjs,the tracked entity survived four regressions because the harness couples to per-frame position
+src/data/labelArbiterNull.test.mjs,"av-det-1: the null harness, ported to GEV 8be7b7b (altitude-curve weights), measured numbers in the header, both halves pinned"

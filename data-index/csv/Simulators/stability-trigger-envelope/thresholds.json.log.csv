@@ -1,0 +1,17 @@
+seq,date,key,value,unit,status,basis
+1,2026-09-24,analysis_pre_s,15.0,s,PLACEHOLDER,window opens this long before esp_event_ts; long enough to hold several reversals at 25-35 mph
+2,2026-09-24,analysis_post_s,5.0,s,PLACEHOLDER,window closes this long after esp_event_ts
+3,2026-09-24,trigger_halfwidth_s,1.0,s,PLACEHOLDER,half-width of the at-trigger window for 'trailer quiet at trigger timestamp' (WO T1)
+4,2026-09-24,cab_high_rms_dps,1.5,deg/s roll rate RMS,PLACEHOLDER,cab channel counts as oscillating at or above this
+5,2026-09-24,trailer_high_rms_dps,1.5,deg/s roll rate RMS,PLACEHOLDER,trailer channel counts as rolling at or above this (FALSIFIER A reads this channel)
+6,2026-09-24,amp_ratio_min,3.0,cab RMS / trailer RMS,PLACEHOLDER,WO sec.6 amplitude ratio; 'cab amplitude >> trailer' (WO T1)
+7,2026-09-24,phase_window_min_s,1.0,s,PLACEHOLDER,smallest trailer lag read as 'cab leads'; to be replaced by a fraction of the measured reversal period once road geometry is measured
+8,2026-09-24,phase_window_max_s,8.0,s,PLACEHOLDER,largest lag searched; WO T1 predicts ~one reversal
+9,2026-09-24,lead_corr_min,0.5,Pearson r of envelopes,PLACEHOLDER,"below this peak correlation the lead is UNRESOLVED, not assigned"
+10,2026-09-24,envelope_window_s,4.0,s,PLACEHOLDER,"moving-RMS window for the envelopes the lead is read from; envelopes, not raw signal, because a quasi-periodic signal has a lead ambiguous by whole periods"
+11,2026-09-24,grid_dt_s,0.05,s,PLACEHOLDER,common resampling grid for both channels
+12,2026-09-24,gap_max_s,0.5,s,PLACEHOLDER,a sample gap longer than this inside the window makes the run NOT_EVALUABLE
+13,2026-09-24,clock_misalign_max_s,0.5,s,PLACEHOLDER,sync-mark disagreement allowed between the two phones; held below phase_window_min_s so a clock offset cannot read as a lead
+14,2026-09-24,grade_pct_declared,"[0.0, 15.0]","% grade, [lo, hi]",PLACEHOLDER,grade range the thresholds above are declared for; WO sec.1 observed 9-13%
+15,2026-09-24,surfaces_declared,"[""dry"", ""wet""]",surface_state set,PLACEHOLDER,"snow/ice are V5 and are where margin is gone; the thresholds are not declared there, so those runs read OUT_OF_ENVELOPE (unassessed), never clear"
+16,2026-09-24,v2_bin_edges,"[1, 2, 3]",access roads to the drop,PLACEHOLDER,bins 0 | 1 | 2 | 3+ for relocation_tally; WO sec.3 reports drops with 1-2 access roads

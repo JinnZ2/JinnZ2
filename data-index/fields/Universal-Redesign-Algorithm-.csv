@@ -1,0 +1,51 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+.fieldlink.json,fieldlink.version,number,1,1,0,,1.2,1.2,1.2,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.updated,date,1,1,0,,,,2026-03-28T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.role,list,1,1,0,,,,"[""orchestrator"", ""redesign"", ""hub""]",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].name,text,15,15,0,,,,rosetta,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].repo,text,15,15,0,,,,https://github.com/JinnZ2/Rosetta-Shape-Core,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].ref,text,15,15,0,,,,main,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].direction,text,15,15,0,,,,bidirectional,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].paths,list,15,15,0,,,,"[""shapes/**/*.json"", ""bridges/**/*.json"", ""atlas",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].mounts,list,9,9,0,,,,"[{""remote"": ""bridges/rosetta-bridges.json"", ""as""",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].consent,group,15,15,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].exports,list,4,4,0,,,,"[{""runtime"": ""symbolic_seed_library.json"", ""as"":",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].bridge_modules,list,1,1,0,,,,"[""fractal_compass.py"", ""bridge.py"", ""cdda_engine",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].consumes,list,3,3,0,,,,"[""SHAPE.OCTA"", ""SHAPE.ICOSA"", ""CONST.PHI"", ""BRID",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].synergy_triangle,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.local_manifests,list,1,1,0,,,,"[""orchestrator/**/*.json"", ""plans/**/*.json"", ""p",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.merge.order,list,1,1,0,,,,"[""local"", ""rosetta"", ""polyhedral"", ""emotions"", """,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.merge.strategy,text,1,1,0,,,,deep-merge,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.offline,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.cache_dir,text,1,1,0,,,,.fieldcache,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.integrity.enabled,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.integrity.hash,text,1,1,0,,,,sha256,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.integrity.allow_missing,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.consent.license,text,1,1,0,,,,CC0-1.0,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.consent.share_ok,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.consent.redact_rules,list,1,1,0,,,,"[""**/private/**"", ""*.secrets.json""]",VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_lock_YYYYMMDD.json,generated,date,1,1,0,,,,2025-09-11T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_lock_YYYYMMDD.json,repo,text,1,1,0,,,,JinnZ2/Universal-Redesign-Algorithm-,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_lock_YYYYMMDD.json,sources[].name,text,6,6,0,,,,rosetta,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_lock_YYYYMMDD.json,sources[].commit,text,6,6,0,,,,<SHA>,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_lock_YYYYMMDD.json,notes,text,1,1,0,,,,Pin these SHAs to reproduce staged atlas exactly,VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,id,text,1,1,0,,,,URD.energy_grid_v1,VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,goal,text,1,1,0,,,,Decentralize and harden grid with bio-inspired t,VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,inputs.shapes,list,1,1,0,,,,"[""SHAPE.ICOSA"", ""SHAPE.DODECA""]",VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,inputs.sensors,list,1,1,0,,,,"[""EMOTION.FEAR"", ""EMOTION.ADMIRATION"", ""EMOTION.",VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,inputs.defenses,list,1,1,0,,,,"[""DEFENSE.URGENCY_GUARD"", ""DEFENSE.CONSENSUS_GUA",VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,inputs.protocols,list,1,1,0,,,,"[""AUDIT.PARTNERSHIP_ETHICS_V1""]",VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,inputs.stakeholderConcerns,list,1,1,0,,,,"[""cost"", ""reliability"", ""regulation""]",VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,spin.passes,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,spin.sequence,list,1,1,0,,,,"[""anticipation"", ""orientation"", ""trust""]",VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,spin.decay_policy.fear,text,1,1,0,,,,exponential,VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,spin.decay_policy.admiration,text,1,1,0,,,,resonate,VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,spin.decay_policy.longing,text,1,1,0,,,,linear,VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,actions[].type,text,7,7,0,,,,bio-analysis,VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,actions[].do,text,7,7,0,,,,Map mycelial/neural analogs → microgrids + mesh ,VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,actions[].metric,text,7,7,0,,,,islanding coverage %,VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,guardrails,list,1,1,0,,,,"[""no coercion from fear signals"", ""no idolizatio",VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,metrics.leading,list,1,1,0,,,,"[""microgrid islanding coverage %"", ""response tim",VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,metrics.lagging,list,1,1,0,,,,"[""SAIDI/SAIFI improvement"", ""line loss %"", ""cape",VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,provenance.version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+plans/energy_grid.example.json,provenance.updated,date,1,1,0,,,,2025-09-11T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID

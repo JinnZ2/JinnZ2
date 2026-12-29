@@ -1,0 +1,23 @@
+id,climate,baseline_source,verify,oig_verbatim_rows,oig_pages
+FT-01,variable,OIG-20-76,T+A,"[""1""]",[6]
+FT-02,variable,OIG-20-76,I+T,"[""C2""]",[7]
+FT-03,variable,OIG-20-76,T/E,"[""8a"", ""8b"", ""9""]","[11, ""11-12"", 11]"
+FT-04,variable,OIG-20-76,I+T,"[""2"", ""3""]","[12, 12]"
+FT-05,variable,OIG-20-76,A,"[""C1""]",[14]
+FT-06,variable,OIG-20-76,A,"[""11""]",[8]
+FT-07,variable,OIG-20-76,I+T,"[""7""]",[10]
+FT-08,variable,OIG-20-76,I+A,"[""10""]",[10]
+FT-09,stable,"2011 exercise AAR, pre-event",I+A,"[""5""]","[""4-5""]"
+FT-10,variable,OIG-20-76,I+D,"[""12"", ""C1""]","[15, 14]"
+FT-11,variable,OIG-20-76,T+A,"[""4"", ""C3""]","[19, 17]"
+FT-12,stable,"advance contract, pre-event",I+E,"[""6""]",[16]
+FT-13,variable,OIG-20-76 municipal survey,E+I,,
+FT-14,variable,OIG-20-76,E,"[""13""]",[1]
+FT-15,variable,Natural Hazards Center quick-response,E,,
+FT-16,variable,"OIG-20-76 findings 2, 3",T+A,"[""2"", ""C1""]","[12, 14]"
+FT-17,variable,OIG-20-76 (detection in months),T+A,"[""8a"", ""8b"", ""C2""]","[11, ""11-12"", 7]"
+FT-18,variable,none: no resolver existed,T,,
+V3,stable,design rule,T,,
+V4,variable,MIL-STD-882E logic applied at event,T,,
+V8,stable,"standing plan, post-event",I,,
+V11,variable,this rule,T+I,,

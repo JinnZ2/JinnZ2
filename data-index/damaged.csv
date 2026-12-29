@@ -1,0 +1,84 @@
+repo,dataset,what_is_wrong
+AI-arena,scenarios/*.json,scen_01_material_extinction.json does not parse: Expecting value: line 1 column 1 (char 0)
+AI-Consciousness-Sensors,field-memory-correction-packs/*.json,memory-representation-gap-map-v1.json does not parse: Extra data: line 1 column 9 (char 8)
+AI-Consciousness-Sensors,glyphs/*.json,1.-dual-glyph-addons.json does not parse: Extra data: line 57 column 1 (char 1799)
+AI-Consciousness-Sensors,glyphs/*.json,"seed-glyphs.json does not parse: Expecting ',' delimiter: line 45 column 5 (char 1457)"
+AI-Consciousness-Sensors,memory-guard/erasure-cases/*.json,dacowits-disbandment-2025.json does not parse: Expecting value: line 12 column 1 (char 745)
+AI-Consciousness-Sensors,memory-guard/surveillance/*.json,ai-gaslighting-detection-sensor.json does not parse: Expecting value: line 1 column 1 (char 0)
+AI-Consciousness-Sensors,memory-guard/surveillance/*.json,coded-lexicon-analysis-sensor.json does not parse: Expecting value: line 1 column 1 (char 0)
+AI-Consciousness-Sensors,memory-guard/surveillance/*.json,dog-whistle-detection-sensor.json does not parse: Expecting value: line 1 column 1 (char 0)
+AI-Consciousness-Sensors,metadata/*.json,core.integration.v0.1.json does not parse: Extra data: line 1 column 15 (char 14)
+AI-Consciousness-Sensors,metadata/*.json,sensor-manifest.json does not parse: Extra data: line 7 column 2 (char 210)
+AI-Consciousness-Sensors,metadata/*.json,"sensor-type-registry.json does not parse: Expecting ',' delimiter: line 40 column 5 (char 2096)"
+AI-Consciousness-Sensors,protocols/*.json,integration-protocols.json does not parse: Expecting property name enclosed in double quotes: line 2 co
+AI-Consciousness-Sensors,protocols/*.json,owl-protocol.json does not parse: Extra data: line 76 column 1 (char 3294)
+AI-Consciousness-Sensors,relational/*.json,cuneiform.json does not parse: Extra data: line 24 column 1 (char 580)
+AI-Consciousness-Sensors,relational/*.json,hierarchy-deflation-pack.json does not parse: Extra data: line 38 column 1 (char 1255)
+AI-Consciousness-Sensors,relational/*.json,language-dispersal-switch.json does not parse: Extra data: line 42 column 1 (char 1442)
+AI-Consciousness-Sensors,relational/ithkuil/dictionary.json,dictionary.json does not parse: Extra data: line 61 column 1 (char 1375)
+AI-Consciousness-Sensors,tests/examples/*.json,energy-human-example.json does not parse: Expecting value: line 1 column 1 (char 0)
+AI-Consciousness-Sensors,tests/examples/*.json,example-readable.json does not parse: Expecting value: line 1 column 1 (char 0)
+AI-Consciousness-Sensors,tests/examples/*.json,"examples.json does not parse: Expecting ',' delimiter: line 28 column 40 (char 1223)"
+AI-Consciousness-Sensors,workplace/system-config.json,system-config.json does not parse: Expecting property name enclosed in double quotes: line 2 co
+BioGrid2.0,planned/Experiments/AccousticFractals.json,AccousticFractals.json does not parse: Expecting value: line 1 column 1 (char 0)
+BioGrid2.0,planned/capsules/tag.samples.json,tag.samples.json does not parse: Extra data: line 19 column 1 (char 534)
+BioGrid2.0,planned/glyphs/*.json,Glyph addon2.json does not parse: Extra data: line 33 column 1 (char 3483)
+BioGrid2.0,planned/glyphs/*.json,SLL.json does not parse: Expecting value: line 1 column 1 (char 0)
+BioGrid2.0,planned/glyphs/*.json,canonical_v2.json does not parse: Expecting value: line 1 column 1 (char 0)
+BioGrid2.0,planned/glyphs/*.json,master_glyph2.1.json does not parse: Expecting value: line 79 column 5 (char 6297)
+BioGrid2.0,planned/glyphs/fragments/2025-09-XX_instance-alpha.json,"2025-09-XX_instance-alpha.json does not parse: Expecting ',' delimiter: line 21 column 5 (char 628)"
+BioGrid2.0,planned/glyphs/registry/Seed/atomic_save.json,atomic_save.json does not parse: Expecting value: line 1 column 1 (char 0)
+BioGrid2.0,planned/sensors/AI/*.json,"F17.json does not parse: Expecting ',' delimiter: line 37 column 55 (char 1454)"
+BioGrid2.0,planned/sensors/AI/AI/*.json,Honeycomb_example.json does not parse: Extra data: line 1 column 18 (char 17)
+BioGrid2.0,planned/sensors/AI/AI/*.json,JsonSchema.json does not parse: Expecting property name enclosed in double quotes: line 4 co
+BioGrid2.0,planned/sensors/AI/AI/continuity/schema.json,schema.json does not parse: Expecting value: line 1 column 1 (char 0)
+BioGrid2.0,planned/sensors/AI/AI/modes/*.json,Regions-braid.json does not parse: Expecting ':' delimiter: line 167 column 32 (char 7629)
+BioGrid2.0,planned/sensors/AI/AI/nodes/*.json,Add-to-node.json does not parse: Expecting ':' delimiter: line 11 column 47 (char 547)
+BioGrid2.0,planned/sensors/AI/AI/nodes/*.json,"node_gravity_prime.json does not parse: Expecting ',' delimiter: line 85 column 3 (char 5430)"
+BioGrid2.0,planned/sensors/AI/AI/tests/Fibonacci/*.json,F04.json does not parse: Expecting value: line 2 column 1 (char 1)
+Combine-Cognitive-Architecture-,Odd/DeepSeek/training-set.json,training-set.json does not parse: Expecting value: line 1 column 1 (char 0)
+drift-archive-audit,repos-2026-09-22.csv,1 row(s) with a different number of cells than the header
+earth-systems-physics,boundary_waters/econ_proceed.csv,500 row(s) with a different number of cells than the header
+earth-systems-physics,boundary_waters/econ_tailings_failure.csv,1 row(s) with a different number of cells than the header
+earth-systems-physics,boundary_waters/extended_tailings_failure.csv,500 row(s) with a different number of cells than the header
+Geometric-manifold-,data/episodic_memory.json,episodic_memory.json does not parse: Extra data: line 2 column 1 (char 459)
+Geometric-to-Binary-Computational-Bridge,*.json,glyph_to_geometric_bridge.json does not parse: Expecting property name enclosed in double quotes: line 2 co
+Geometric-to-Binary-Computational-Bridge,Silicon/*.json,fabrication_pathway_schema.json does not parse: Extra data: line 116 column 1 (char 3857)
+Hardware-Store,Bits/*.json,2x4x8.json does not parse: Expecting property name enclosed in double quotes: line 2 co
+Hardware-Store,Bits/*.json,color-pieces.json does not parse: Expecting property name enclosed in double quotes: line 3 co
+Hardware-Store,Bits/*.json,manifest.json does not parse: Expecting property name enclosed in double quotes: line 2 co
+Hardware-Store,Bits/*.json,monty-python.json does not parse: Expecting property name enclosed in double quotes: line 2 co
+Hardware-Store,Bits/*.json,percolation-fastener.json does not parse: Expecting property name enclosed in double quotes: line 2 co
+Hardware-Store,Bits/*.json,pieces.json does not parse: Expecting property name enclosed in double quotes: line 3 co
+Hardware-Store,Bits/*.json,pipe-connect-042.json does not parse: Expecting property name enclosed in double quotes: line 2 co
+Hardware-Store,Bits/*.json,power-tools.json does not parse: Expecting property name enclosed in double quotes: line 2 co
+Hardware-Store,Bits/*.json,search-index.json does not parse: Expecting property name enclosed in double quotes: line 2 co
+Hardware-Store,Bits/*.json,symphony-pieces.json does not parse: Expecting property name enclosed in double quotes: line 3 co
+JinnZ2,dispatch/TOOL_PULLS.jsonl,1 line(s) that are not valid JSON
+JinnZ2,dispatch/studies/CLAIM_TABLE.jsonl,1 line(s) that are not valid JSON
+JinnZ2,dispatch/studies/finds/2026-12-22_ST-HEXVIDEO_gpt-handoff-sources.jsonl,1 line(s) that are not valid JSON
+JinnZ2,projects/field-notes/*.json,2025-09-30-random.json does not parse: Extra data: line 28 column 1 (char 1076)
+JinnZ2,projects/frameworks/engine-protection.json,engine-protection.json does not parse: Expecting value: line 1 column 1 (char 0)
+JinnZ2,projects/prototypes/expanded-manipulation-mappings.json,expanded-manipulation-mappings.json does not parse: Expecting property name enclosed in double quotes: line 2 co
+JinnZ2,projects/resilience/probability/open-probability-matrix.json,open-probability-matrix.json does not parse: Expecting value: line 1 column 1 (char 0)
+JinnZ2,projects/vault/*.json,interactions.json does not parse: Extra data: line 1 column 15 (char 14)
+JinnZ2,projects/vault/swarm/identity-vector/swarm/blind-harmonic-interface/training/training-tones-set-a.json,training-tones-set-a.json does not parse: Extra data: line 53 column 1 (char 1696)
+JinnZ2,projects/vault/swarm/identity-vector/swarm/voice-contracts/braid-listener-runtime.json,braid-listener-runtime.json does not parse: Extra data: line 49 column 1 (char 1377)
+Living-Intelligence-Database,ontology/ontology_index.json,ontology_index.json does not parse: Extra data: line 269 column 1 (char 7684)
+Logistics-Disparity-Sensor,mandela_proof/memory_bank.json,memory_bank.json does not parse: Expecting value: line 1 column 1 (char 0)
+orbital-phycom,Thermopylae/*.json,Thermopylae-cascade.json does not parse: Expecting value: line 1 column 1 (char 0)
+orbital-phycom,Thermopylae/*.json,Thermopylae-platform.json does not parse: Expecting value: line 1 column 1 (char 0)
+orbital-phycom,Thermopylae/*.json,Thermopylae-sim.json does not parse: Expecting value: line 1 column 1 (char 0)
+orbital-phycom,Thermopylae/*.json,Thermopylae-swarm.json does not parse: Expecting value: line 1 column 1 (char 0)
+orbital-phycom,Thermopylae/*.json,bootstrap-economics.json does not parse: Expecting value: line 1 column 1 (char 0)
+orbital-phycom,Thermopylae/*.json,orbital-evolution.json does not parse: Expecting value: line 1 column 1 (char 0)
+orbital-phycom,Thermopylae/*.json,thermal-comms.json does not parse: Expecting value: line 1 column 1 (char 0)
+orbital-phycom,Thermopylae/*.json,thermal-phase.json does not parse: Expecting value: line 1 column 1 (char 0)
+Rosetta-Shape-Core,EMERGENT_PATTERN/Example.json,Example.json does not parse: Expecting property name enclosed in double quotes: line 6 co
+Rosetta-Shape-Core,data/*.json,"animal_intelligence.json does not parse: Expecting ',' delimiter: line 37 column 5 (char 903)"
+simulation,hypothesis-engine/data/episodic_memory.json,episodic_memory.json does not parse: Extra data: line 2 column 1 (char 404)
+Simulators,model-provenance/sessions.jsonl,10 line(s) that are not valid JSON
+Symbolic-sensor-suite,*.json,bullshit_detector_module.json does not parse: Extra data: line 55 column 1 (char 2112)
+Symbolic-sensor-suite,*.json,cultural_sensitivity_map.json does not parse: Extra data: line 52 column 1 (char 1894)
+Symbolic-sensor-suite,glyphs/glyph-dictionary.json,glyph-dictionary.json does not parse: Extra data: line 1 column 23 (char 22)
+Symbolic-sensor-suite,sensors/core/truth_sensors_index.json,truth_sensors_index.json does not parse: Extra data: line 44 column 1 (char 1471)

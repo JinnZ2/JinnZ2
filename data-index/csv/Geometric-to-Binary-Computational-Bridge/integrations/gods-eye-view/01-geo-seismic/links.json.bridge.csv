@@ -1,0 +1,6 @@
+path,role
+Hurricane/seismo_fetch.py,IRIS FDSN fetch of ground displacement + infrasound (needs obspy)
+Hurricane/bridges/seismo_encoder.py,"turbulent_dissipation_rate, ground_displacement_response, wind_speed_from_infrasound"
+field/field_claim_loop.py,"reading()/claim()/route(): the band claim and the four-way residual fork, calibrated on a Poisson clock"
+sensing/processing/anomaly_detector.py,"RollingBaseline: EWMA + Welford, Pi-Zero-sized, no numpy"
+bridges/pressure_encoder.py,"elastic_stress, hydrostatic_pressure: the physics helpers a depth band would Gray-code through"

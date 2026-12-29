@@ -1,0 +1,22 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+arena/claims.jsonl,test,text,11,11,0,,,,test_b2.TestB2.test_release_refused_without_comm,VOID,VOID,VOID,VOID,VOID,VOID
+arena/claims.jsonl,module,text,11,11,0,,,,instruments/b2-audit-isolation/b2_lock.py,VOID,VOID,VOID,VOID,VOID,VOID
+arena/claims.jsonl,guard,text,11,11,0,,,,c is None,VOID,VOID,VOID,VOID,VOID,VOID
+arena/claims.jsonl,branch,text,11,11,0,,,,if,VOID,VOID,VOID,VOID,VOID,VOID
+arena/specimens.jsonl,specimen_id,text,12,12,0,,,,SPEC-001,VOID,VOID,VOID,VOID,VOID,VOID
+arena/specimens.jsonl,package,text,12,12,0,,,,gap_cases,VOID,VOID,VOID,VOID,VOID,VOID
+arena/specimens.jsonl,defect_text,text,12,12,0,,,,"`score(commit_dir, refs_dir, out)` accepts `comm",VOID,VOID,VOID,VOID,VOID,VOID
+arena/specimens.jsonl,surface_signal,text,12,12,0,,,,test green (two tests: test_hash_tamper_detected,VOID,VOID,VOID,VOID,VOID,VOID
+arena/specimens.jsonl,actual_path,text,12,12,0,,,,missing-files branch of verify_hash,VOID,VOID,VOID,VOID,VOID,VOID
+arena/specimens.jsonl,intended_path,text,12,12,0,,,,tamper-detection branch,VOID,VOID,VOID,VOID,VOID,VOID
+arena/specimens.jsonl,detector_exercised,true/false,12,12,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+arena/specimens.jsonl,masked_by,text,12,2,10,null x10,,,SPEC-001,VOID,VOID,VOID,VOID,VOID,VOID
+arena/specimens.jsonl,found_by,text,12,12,0,,,,audit 2026-09-06; asking which path produced the,VOID,VOID,VOID,VOID,VOID,VOID
+arena/specimens.jsonl,grade,true/false+text,12,12,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+arena/specimens.jsonl,absent_behaviour,true/false,12,12,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+arena/specimens.jsonl,settled_by,text,12,1,11,null x11,,,shuffle null: reassign refs to the wrong commits,VOID,VOID,VOID,VOID,VOID,VOID
+instruments/unfold/failure-lexicon.json,version,number,1,1,0,,0.1,0.1,0.1,VOID,VOID,VOID,VOID,VOID,VOID
+instruments/unfold/failure-lexicon.json,evidence_states,list,1,1,0,,,,"[""supported"", ""contradicted"", ""unknown""]",VOID,VOID,VOID,VOID,VOID,VOID
+instruments/unfold/failure-lexicon.json,domains[].id,text,10,10,0,,,,infrastructure,VOID,VOID,VOID,VOID,VOID,VOID
+instruments/unfold/failure-lexicon.json,domains[].name,text,10,10,0,,,,Infrastructure,VOID,VOID,VOID,VOID,VOID,VOID
+instruments/unfold/failure-lexicon.json,domains[].patterns[],group,100,100,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID

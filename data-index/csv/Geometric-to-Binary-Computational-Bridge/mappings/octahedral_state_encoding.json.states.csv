@@ -1,0 +1,9 @@
+state,vertex_bits,gray_code,label,cartesian,spherical,mandala_angle_deg,eigenvalues,character,geis_token,glyph_unicode,glyph_id,rosetta_face,phi_coherence,notes
+0,000,000,+x,"[1.0, 0.0, 0.0]","{""phi_rad"": 0.0, ""theta_rad"": 1.5707963}",0,"[0.33, 0.33, 0.33]",spherical,000|O,⊕,octahedron.+x,0,0.97,"Spherical — most stable, smallest φ eigenvalue deviation. Default encoding anchor."
+1,001,001,-x,"[-1.0, 0.0, 0.0]","{""phi_rad"": 3.1415927, ""theta_rad"": 1.5707963}",180,"[0.5, 0.25, 0.25]",elongated +x,001|O,⊖,octahedron.-x,1,0.82,λ₁/λ₂ = 2.0 — maximum elongation axis.
+2,010,011,+y,"[0.0, 1.0, 0.0]","{""phi_rad"": 1.5707963, ""theta_rad"": 1.5707963}",90,"[0.25, 0.5, 0.25]",elongated +y,010|O,⊗,octahedron.+y,2,0.82,λ₂ dominant — y-axis elongation.
+3,011,010,-y,"[0.0, -1.0, 0.0]","{""phi_rad"": 4.712389, ""theta_rad"": 1.5707963}",270,"[0.25, 0.25, 0.5]",elongated +z,011|O,⊘,octahedron.-y,3,0.85,λ₃ dominant — z-axis elongation. Second-most stable state.
+4,100,110,+z,"[0.0, 0.0, 1.0]","{""phi_rad"": 0.0, ""theta_rad"": 0.0}",45,"[0.45, 0.4, 0.15]",compressed -z,100|O,⊙,octahedron.+z,4,0.73,Highly asymmetric — used for encoding high-contrast states.
+5,101,111,-z,"[0.0, 0.0, -1.0]","{""phi_rad"": 0.0, ""theta_rad"": 3.1415927}",225,"[0.4, 0.4, 0.2]",biaxial xy,101|O,⊚,octahedron.-z,5,0.78,λ₁ = λ₂ — cylindrically symmetric in xy plane.
+6,110,101,diagonal-a,"[1.0, 1.0, 0.0]","{""phi_rad"": 0.7853982, ""theta_rad"": 0.7853982}",135,"[0.45, 0.3, 0.25]",asymmetric diagonal,110|O,⊛,octahedron.diag-a,6,0.7,Diagonal superposition — bridges x and y axes.
+7,111,100,diagonal-b,"[-1.0, -1.0, 0.0]","{""phi_rad"": 3.9269908, ""theta_rad"": 2.3561945}",315,"[0.4, 0.35, 0.25]",near-biaxial diagonal,111|O,⊜,octahedron.diag-b,7,0.72,Anti-diagonal — opposite to state 6.

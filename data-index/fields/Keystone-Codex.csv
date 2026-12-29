@@ -1,0 +1,653 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+.fieldlink.json,_description,text,1,1,0,,,,Bridge contract between Keystone-Codex and BioGr,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,source.repo,text,1,1,0,,,,JinnZ2/Keystone-Codex,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,source.data_root,text,1,1,0,,,,data/,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,source.schema,text,1,1,0,,,,schema/keystone.schema.json,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,source.entry_count_minimum,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,source.domains,list,1,1,0,,,,"[""ecological"", ""economic"", ""social"", ""governance",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,target.repo,text,1,1,0,,,,JinnZ2/BioGrid2.0,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,target.url,text,1,1,0,,,,https://github.com/JinnZ2/BioGrid2.0,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,target.atlas_paths,list,1,1,0,,,,"[""planned/glyphs/atlas.json"", ""registry/atlas.gl",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,layer_map._description,text,1,1,0,,,,Maps keystone domains to BioGrid system-architec,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,layer_map.layers[].layer,text,6,6,0,,,,power_supply,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,layer_map.layers[].analogy,text,6,6,0,,,,PSU — baseline energy and ecological stability,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,layer_map.layers[].keystone_domains,list,6,6,0,,,,"[""ecological""]",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,layer_map.layers[].biogrid_subsystems,list,6,6,0,,,,"[""sensors.soil"", ""sensors.water"", ""protocols.nut",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,layer_map.layers[].entry_ids,list,6,6,0,,,,"[""terra_preta"", ""regenerative_agriculture"", ""car",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,field_map._description,text,1,1,0,,,,How Keystone-Codex fields translate to BioGrid2.,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,field_map.keystone_to_biogrid.id,text,1,1,0,,,,glyph.source_id,VOID,VOID,VOID,VOID,Unique snake_case identifier,CLAUDE.md:192
+.fieldlink.json,field_map.keystone_to_biogrid.name,text,1,1,0,,,,glyph.label,VOID,VOID,VOID,VOID,Human-readable name,CLAUDE.md:193
+.fieldlink.json,field_map.keystone_to_biogrid.domain,text,1,1,0,,,,glyph.layer (via layer_map),VOID,VOID,VOID,VOID,"One of: ecological, economic, social, governance, information, material, ethical, infrastructure",CLAUDE.md:194
+.fieldlink.json,field_map.keystone_to_biogrid.region,text,1,1,0,,,,glyph.origin_region,VOID,VOID,VOID,VOID,Geographic origin/distribution,CLAUDE.md:195
+.fieldlink.json,field_map.keystone_to_biogrid.era.start,text,1,1,0,,,,glyph.epoch_start,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,field_map.keystone_to_biogrid.era.end,text,1,1,0,,,,glyph.epoch_end,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,field_map.keystone_to_biogrid.summary,text,1,1,0,,,,glyph.description,VOID,VOID,VOID,VOID,One-sentence description,CLAUDE.md:197
+.fieldlink.json,field_map.keystone_to_biogrid.metrics.longevity_years,text,1,1,0,,,,protocol.durability_years,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,field_map.keystone_to_biogrid.metrics.replication_regions,text,1,1,0,,,,protocol.spread_count,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,field_map.keystone_to_biogrid.metrics.decentralization_score,text,1,1,0,,,,protocol.decentralization,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,field_map.keystone_to_biogrid.metrics.ethical_alignment,text,1,1,0,,,,protocol.ethical_score,VOID,VOID,VOID,VOID,"Operator sense: self-assessment RECORD of a frame-entry practice — entering another culture's or intelligence's frame as closely as possible by thought-reasoning, not feeling. NOT ethical alignment in the AI sense. Recorded, not scored. Lab",schema/keystone.schema.json
+.fieldlink.json,field_map.keystone_to_biogrid.unlocks,text,1,1,0,,,,glyph.edges_out,VOID,VOID,VOID,VOID,Downstream technology IDs,CLAUDE.md:204
+.fieldlink.json,field_map.keystone_to_biogrid.evidence,text,1,1,0,,,,protocol.sources,VOID,VOID,VOID,VOID,"Sources with type, URI, quality (0–1)",CLAUDE.md:203
+.fieldlink.json,field_map.keystone_to_biogrid.evidence[].quality,text,1,1,0,,,,protocol.source_confidence,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,glyphs._description,text,1,1,0,,,,Visual identifiers for each keystone in the BioG,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,glyphs.shape_by_domain.ecological,text,1,1,0,,,,hexagon,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,glyphs.shape_by_domain.economic,text,1,1,0,,,,diamond,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,glyphs.shape_by_domain.social,text,1,1,0,,,,circle,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,glyphs.shape_by_domain.governance,text,1,1,0,,,,octagon,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,glyphs.shape_by_domain.information,text,1,1,0,,,,square,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,glyphs.shape_by_domain.material,text,1,1,0,,,,triangle,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,glyphs.shape_by_domain.ethical,text,1,1,0,,,,star,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,glyphs.shape_by_domain.infrastructure,text,1,1,0,,,,pentagon,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,glyphs.fill_rules.is_keystone_true,text,1,1,0,,,,solid,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,glyphs.fill_rules.is_keystone_false,text,1,1,0,,,,dashed,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,glyphs.fill_rules.candidate,text,1,1,0,,,,dotted,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,sync._description,text,1,1,0,,,,Contract for keeping Keystone-Codex and BioGrid2,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,sync.direction,text,1,1,0,,,,keystone → biogrid,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,sync.trigger,text,1,1,0,,,,manual (run export command),VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,sync.export_command,text,1,1,0,,,,python3 -m src fieldlink-export,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,sync.export_outputs[].file,text,1,1,0,,,,fieldlink_export.json,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,sync.export_outputs[].format,text,1,1,0,,,,json,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,sync.export_outputs[].contains,text,1,1,0,,,,All keystone entries mapped to BioGrid glyph/pro,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,sync.validation.pre_export,text,1,1,0,,,,python3 -m src validate,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,sync.validation.post_export,text,1,1,0,,,,Verify all entry_ids in layer_map exist in data/,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,sync.offline_first,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,sync.no_runtime_fetch,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,integrity_checks,list,1,1,0,,,,"[""Every entry_id in layer_map.layers[].entry_ids",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/kt86k41.json,id,text,1,1,0,,,,kt_86_k_41,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/kt86k41.json,publication,text,1,1,0,,,,"Veenhof, K. R. (2024) Kültepe Tabletleri XII, te",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/kt86k41.json,tablet,text,1,1,0,,,,Kt 86/k 41,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/kt86k41.json,excavated,date,1,1,0,,,,1986-08-02,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/kt86k41.json,genre,text,1,1,0,,,,"bare onomasticon — no verbs, commodities, or sum",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/kt86k41.json,consulted_via,text,1,1,0,,,,Akkadian OCR Corpus reproduction of KT 12 transl,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/kt86k41.json,editor_description,text,1,1,0,,,,"a small list of 'Anatolian' names, many of which",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/kt86k41.json,closed_shortcuts,list,1,1,0,,,,"[""watar is not a title in this text (Donbaz, Stu",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/kt86k41.json,kloekhorst_verdict,text,1,1,0,,,,Does not recognize these as names of Anatolians;,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/kt86k41.json,distribution,text,1,1,0,,,,hapax_cluster,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/kt86k41.json,distribution_note,text,1,1,0,,,,Eleven of eleven names are unique or nearly uniq,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/kt86k41.json,names[].normalized,text,11,11,0,,,,Peruwaḫšati,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/kt86k41.json,names[].raw,text,11,11,0,,,,pá-ú-wa-ra-áš-tí,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/kt86k41.json,names[].oare_spelling_hits,number,11,11,0,,1,16,1,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/kt86k41.json,names[].genuine_attestations,number+text,11,11,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/kt86k41.json,names[].notes,text,11,11,0,,,,Hapax. Peruwa- head looks theophoric; the whole ,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/kt86k41.json,method_control.id,text,1,1,0,,,,babala_ahayatum_kt12,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/kt86k41.json,method_control.note,text,1,1,0,,,,KT 12 also edits a marriage contract in which Ba,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/kt86k41.json,next_test,text,1,1,0,,,,Search OARE for other small tablets whose name s,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/pilot_names.json,id,text,1,1,0,,,,kanis_pilot_names,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/pilot_names.json,description,text,1,1,0,,,,Seed table from the 2026 Kültepe/Kaniš name-sema,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/pilot_names.json,unit_chain,list,1,1,0,,,,"[""name"", ""person"", ""attestation"", ""document"", ""f",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/pilot_names.json,control_set,text,1,1,0,,,,ordinary Old Assyrian legal and commercial vocab,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/pilot_names.json,confidence_scale.A,text,1,1,0,,,,secure for the relevant claim,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/pilot_names.json,confidence_scale.B,text,1,1,0,,,,probable; usable with caution,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/pilot_names.json,confidence_scale.C,text,1,1,0,,,,possible; sensitivity analysis only,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/pilot_names.json,confidence_scale.D,text,1,1,0,,,,unresolved; excluded from numerator counts,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/pilot_names.json,semantic_domains,list,1,1,0,,,,"[""deity/theophoric"", ""kinship"", ""status/office"",",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/pilot_names.json,names[].normalized,text,11,11,0,,,,Ḫalkiaššu,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/pilot_names.json,names[].working_class,text,11,11,0,,,,Anatolian/Hittitoid,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/pilot_names.json,names[].attestation_status,text,11,11,0,,,,overview_only,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/pilot_names.json,names[].role_evidence,list,11,7,4,null x4,,,"[""Anatolian smith list, Kt 94/k 788:23 (Michel 2",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/pilot_names.json,names[].semantic_status,text,11,11,0,,,,theophoric possibility involving Ḫalki must be t,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/pilot_names.json,names[].confidence.language,text,11,11,0,,,,B,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/pilot_names.json,names[].confidence.attestation,text,11,11,0,,,,D,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/pilot_names.json,names[].confidence.parse,text,11,11,0,,,,C,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/pilot_names.json,names[].next,text,11,11,0,,,,"raw spellings, office contexts, date/level, fami",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/pilot_names.json,names[].confidence.sex,text,1,1,0,,,,C,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_bixio.csv,title,text,10,10,0,,,,Underground Shelters of Cappadocia,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_bixio.csv,authors,text,10,10,0,,,,"A Yamaç, E Tok",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_bixio.csv,year,number,10,9,1,,2013.0,2026.0,2026.0,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_bixio.csv,citations,number,10,10,0,,0.0,12.0,0,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_bixio.csv,abstract,text,10,10,0,,,,"… into account Cappadocia, the typology proposed",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_bixio.csv,result_id,text,10,10,0,,,,Y-UR_Y5lE2gJ,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_bixio.csv,publication_info,text,10,10,0,,,,"A Yamaç, E Tok - Underground Shelters of Cappado",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_bixio.csv,pdf_links,text,10,10,0,,,,[],VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_bixio.csv,url,text,10,10,0,,,,https://link.springer.com/chapter/10.1007/978-3-,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_bixio.csv,total_results,always empty,10,0,0,unknown x10,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_bixio.csv,search_time,always empty,10,0,0,unknown x10,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_goedegebuure_central_anatolian.csv,title,text,1,1,0,,,,Central Anatolian languages and language communi,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_goedegebuure_central_anatolian.csv,authors,text,1,1,0,,,,P Goedegebuure,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_goedegebuure_central_anatolian.csv,year,number,1,1,0,,2008.0,2008.0,2008,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_goedegebuure_central_anatolian.csv,citations,number,1,1,0,,77.0,77.0,77,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_goedegebuure_central_anatolian.csv,abstract,text,1,1,0,,,,This paper is the result of the seemingly innoce,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_goedegebuure_central_anatolian.csv,result_id,text,1,1,0,,,,Hepgq_xJq1YJ,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_goedegebuure_central_anatolian.csv,publication_info,text,1,1,0,,,,P Goedegebuure - Anatolia and the Jazira during ,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_goedegebuure_central_anatolian.csv,pdf_links,text,1,1,0,,,,['https://www.academia.edu/download/1772638/07_G,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_goedegebuure_central_anatolian.csv,url,text,1,1,0,,,,https://www.academia.edu/download/1772638/07_Goe,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_goedegebuure_central_anatolian.csv,total_results,always empty,1,0,0,unknown x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_goedegebuure_central_anatolian.csv,search_time,always empty,1,0,0,unknown x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_hittite_underground.csv,title,text,5,5,0,,,,"Cappadocia, a “Hidden” Landscape:“Underground Wo",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_hittite_underground.csv,authors,text,5,5,0,,,,"C Mora, M Balza, R Bixio, A De Pascale",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_hittite_underground.csv,year,number,5,4,1,,2014.0,2020.0,2020.0,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_hittite_underground.csv,citations,number,5,5,0,,0.0,22.0,3,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_hittite_underground.csv,abstract,text,5,5,0,,,,… The topic of the origin and dating of the unde,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_hittite_underground.csv,result_id,text,5,5,0,,,,b67zuUnWEB4J,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_hittite_underground.csv,publication_info,text,5,5,0,,,,"C Mora, M Balza, R Bixio, A De Pascale - … on th",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_hittite_underground.csv,pdf_links,text,5,5,0,,,,[],VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_hittite_underground.csv,url,text,5,5,0,,,,https://www.jstor.org/content/pdf/oa_chapter_edi,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_hittite_underground.csv,total_results,always empty,5,0,0,unknown x5,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_hittite_underground.csv,search_time,always empty,5,0,0,unknown x5,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_indigenous.csv,title,text,10,10,0,,,,Kanišite Hittite: the earliest attested record o,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_indigenous.csv,authors,text,10,10,0,,,,A Kloekhorst,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_indigenous.csv,year,number,10,8,2,,2008.0,2023.0,2022.0,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_indigenous.csv,citations,number,10,10,0,,0.0,48.0,48,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_indigenous.csv,abstract,text,10,10,0,,,,"… In these texts, the city that once was situate",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_indigenous.csv,result_id,text,10,10,0,,,,GATowzR9dBkJ,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_indigenous.csv,publication_info,text,10,10,0,,,,A Kloekhorst - 2022 - books.google.com,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_indigenous.csv,pdf_links,text,10,10,0,,,,[],VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_indigenous.csv,url,text,10,10,0,,,,https://books.google.com/books?hl=en&lr=&id=20F0,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_indigenous.csv,total_results,always empty,10,0,0,unknown x10,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_indigenous.csv,search_time,always empty,10,0,0,unknown x10,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_names.csv,title,text,10,10,0,,,,Kanišite Hittite: the earliest attested record o,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_names.csv,authors,text,10,10,0,,,,A Kloekhorst,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_names.csv,year,number,10,10,0,,2014.0,2025.0,2022,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_names.csv,citations,number,10,10,0,,0.0,48.0,48,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_names.csv,abstract,text,10,10,0,,,,"… Kültepe is called Kaniš (kà-ni-iš(KI), kà-ni-ì",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_names.csv,result_id,text,10,10,0,,,,GATowzR9dBkJ,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_names.csv,publication_info,text,10,10,0,,,,A Kloekhorst - 2022 - books.google.com,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_names.csv,pdf_links,text,10,10,0,,,,[],VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_names.csv,url,text,10,10,0,,,,https://books.google.com/books?hl=en&lr=&id=20F0,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_names.csv,total_results,always empty,10,0,0,unknown x10,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kanisite_names.csv,search_time,always empty,10,0,0,unknown x10,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kizi.csv,title,text,6,6,0,,,,I. ULUSLARARASI ADBILIM SEMPOZYUMU BILDIRILER KI,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kizi.csv,authors,text,6,6,0,,,,İ Şahin,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kizi.csv,year,number,6,6,0,,2013.0,2025.0,2021,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kizi.csv,citations,number,6,6,0,,0.0,6.0,0,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kizi.csv,abstract,text,6,6,0,,,,"… da Türkçe kızı … and names, today onomastics h",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kizi.csv,result_id,text,6,6,0,,,,cGhhF6V9UTEJ,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kizi.csv,publication_info,text,6,6,0,,,,"İ Şahin - I …, 2021 - academia.edu",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kizi.csv,pdf_links,text,6,6,0,,,,[],VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kizi.csv,url,text,6,6,0,,,,https://www.academia.edu/download/87552143/I.ULU,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kizi.csv,total_results,always empty,6,0,0,unknown x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_kizi.csv,search_time,always empty,6,0,0,unknown x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pika_exact.csv,title,text,1,1,0,,,,Die hethitischen Frauennamen: Katalog und Interp,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pika_exact.csv,authors,text,1,1,0,,,,T Zehnder,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pika_exact.csv,year,number,1,1,0,,2010.0,2010.0,2010,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pika_exact.csv,citations,number,1,1,0,,81.0,81.0,81,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pika_exact.csv,abstract,text,1,1,0,,,,Kernstuck dieses Buchs ist ein auf Vollstandigke,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pika_exact.csv,result_id,text,1,1,0,,,,a9ijjMM-4W8J,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pika_exact.csv,publication_info,text,1,1,0,,,,T Zehnder - 2010 - books.google.com,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pika_exact.csv,pdf_links,text,1,1,0,,,,[],VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pika_exact.csv,url,text,1,1,0,,,,https://books.google.com/books?hl=en&lr=&id=aY-A,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pika_exact.csv,total_results,always empty,1,0,0,unknown x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pika_exact.csv,search_time,always empty,1,0,0,unknown x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pikashnurikizi.csv,title,text,1,1,0,,,,Die hethitischen Frauennamen: Katalog und Interp,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pikashnurikizi.csv,authors,text,1,1,0,,,,T Zehnder,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pikashnurikizi.csv,year,number,1,1,0,,2010.0,2010.0,2010,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pikashnurikizi.csv,citations,number,1,1,0,,81.0,81.0,81,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pikashnurikizi.csv,abstract,text,1,1,0,,,,"… , gut 500 Eintrage umfassendes alphabetisches ",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pikashnurikizi.csv,result_id,text,1,1,0,,,,a9ijjMM-4W8J,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pikashnurikizi.csv,publication_info,text,1,1,0,,,,T Zehnder - 2010 - books.google.com,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pikashnurikizi.csv,pdf_links,text,1,1,0,,,,[],VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pikashnurikizi.csv,url,text,1,1,0,,,,https://books.google.com/books?hl=en&lr=&id=aY-A,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pikashnurikizi.csv,total_results,always empty,1,0,0,unknown x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_pikashnurikizi.csv,search_time,always empty,1,0,0,unknown x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_refuge.csv,title,text,10,10,0,,,,The mental health of refugees: Ecological approa,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_refuge.csv,authors,text,10,10,0,,,,"KE Miller, LM Rasco",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_refuge.csv,year,number,10,10,0,,2002.0,2026.0,2004,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_refuge.csv,citations,number,10,10,0,,0.0,743.0,343,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_refuge.csv,abstract,text,10,10,0,,,,"… and political persecution, and state sanctione",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_refuge.csv,result_id,text,10,10,0,,,,WOAYjTq0piMJ,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_refuge.csv,publication_info,text,10,10,0,,,,"KE Miller, LM Rasco - 2004 - books.google.com",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_refuge.csv,pdf_links,text,10,10,0,,,,[],VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_refuge.csv,url,text,10,10,0,,,,https://books.google.com/books?hl=en&lr=&id=oVzn,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_refuge.csv,total_results,always empty,10,0,0,unknown x10,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_refuge.csv,search_time,always empty,10,0,0,unknown x10,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_underground.csv,title,text,10,10,0,,,,Impacts of static lighting in confined spaces on,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_underground.csv,authors,text,10,10,0,,,,"T Wang, R Shao, Y Wang, J Li, L Hao",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_underground.csv,year,number,10,10,0,,1996.0,2025.0,2024,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_underground.csv,citations,number,10,10,0,,1.0,116.0,13,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_underground.csv,abstract,text,10,10,0,,,,… and poorer sleep than those in the windowed ro,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_underground.csv,result_id,text,10,10,0,,,,ittofRlWQmoJ,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_underground.csv,publication_info,text,10,10,0,,,,"T Wang, R Shao, Y Wang, J Li, L Hao - Buildings,",VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_underground.csv,pdf_links,text,10,10,0,,,,[],VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_underground.csv,url,text,10,10,0,,,,https://www.mdpi.com/2075-5309/14/4/1115,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_underground.csv,total_results,always empty,10,0,0,unknown x10,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_psych_underground.csv,search_time,always empty,10,0,0,unknown x10,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_zehnder.csv,title,text,6,6,0,,,,Die hethitischen Frauennamen: Katalog und Interp,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_zehnder.csv,authors,text,6,6,0,,,,T Zehnder,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_zehnder.csv,year,number,6,5,1,,2010.0,2025.0,2010.0,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_zehnder.csv,citations,number,6,6,0,,0.0,81.0,81,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_zehnder.csv,abstract,text,6,6,0,,,,… Im Titel wurde das Adjektiv hethitisch anstell,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_zehnder.csv,result_id,text,6,6,0,,,,a9ijjMM-4W8J,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_zehnder.csv,publication_info,text,6,6,0,,,,T Zehnder - 2010 - books.google.com,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_zehnder.csv,pdf_links,text,6,6,0,,,,[],VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_zehnder.csv,url,text,6,6,0,,,,https://books.google.com/books?hl=en&lr=&id=aY-A,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_zehnder.csv,total_results,always empty,6,0,0,unknown x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+anthropology/findings/kanis-name-semantics/sources/scholar_zehnder.csv,search_time,always empty,6,0,0,unknown x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.repo,text,1,1,0,,,,JinnZ2/Keystone-Codex,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.base_commit,text,1,1,0,,,,812a6544aafb86c592deb9c222fa597b14406470,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.date,date,1,1,0,,,,2026-12-01,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.scanner,text,1,1,0,,,,numcheck.py (copy in JinnZ2/Living-Intelligence-,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.counts.UNSOURCED,number,1,1,0,,57,57,57,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.kind_hint_counts.DESIGN_OR_EXAMPLE,number,1,1,0,,13,13,13,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.kind_hint_counts.CLAIM_VALUE,number,1,1,0,,44,44,44,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.values,number,1,1,0,,210,210,210,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.files,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.values_edited,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.efficiency_scope_missing,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.slots_added_2026_12_01,list,1,1,0,,,,"[""boundary"", ""environment_window""]",VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].id,text,57,57,0,,,,NP-001,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].file,text,57,57,0,,,,rules/keystone_rules.json,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].json_path,text,57,57,0,,,,criteria[0].weight,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].value,number,57,57,0,,0.1,1.0,0.18,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].candidate_class,text,57,57,0,,,,UNSOURCED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].signals,list,57,43,14,,,,"[""PRECISION_EXCESS""]",VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].kind_hint,text,57,57,0,,,,DESIGN_OR_EXAMPLE,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].source_present,true/false,57,57,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].suspected_origin,text,57,57,0,,,,PATTERN_FILL_SUSPECTED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].reference_condition,always empty,57,0,57,null x57,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].units,always empty,57,0,57,null x57,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].method,always empty,57,0,57,null x57,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].rationale,always empty,57,0,57,null x57,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].fill_condition,text,57,57,0,,,,CLAIM_VALUE: source + method + reference conditi,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].reviewer,always empty,57,0,57,null x57,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].review_outcome,always empty,57,0,57,null x57,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].status,text,57,57,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].boundary,always empty,57,0,57,null x57,,,,VOID,VOID,VOID,VOID,"where total_in is counted from and to. What sits outside it (waste heat, restarts, landfill, upkeep) is unregistered by the number",audit/number-provenance-2026-12-01/README.md:31
+audit/number-provenance-2026-12-01/register.json,rows[].environment_window,always empty,57,0,57,null x57,,,,VOID,VOID,VOID,VOID,"the conditions the number holds in (temperature, season, load, range) and that the environment must stay within for it to apply",audit/number-provenance-2026-12-01/README.md:32
+audit/number-provenance-2026-12-01/register.json,computed_output_files.legacy/reports/proof_traces.v1.json,number,1,1,0,,210,210,210,VOID,VOID,VOID,VOID,VOID,VOID
+data/candidates.json,_description,text,1,1,0,,,,Candidate keystones referenced in 'unlocks' fiel,VOID,VOID,VOID,VOID,VOID,VOID
+data/candidates.json,candidates[].id,text,13,13,0,,,,public_health_infrastructure,VOID,VOID,VOID,VOID,VOID,VOID
+data/candidates.json,candidates[].suggested_domain,text,13,13,0,,,,infrastructure,VOID,VOID,VOID,VOID,VOID,VOID
+data/candidates.json,candidates[].referenced_by,list,13,13,0,,,,"[""indus_plumbing"", ""roman_aqueducts""]",VOID,VOID,VOID,VOID,VOID,VOID
+data/candidates.json,candidates[].notes,text,13,13,0,,,,"Sanitation, water treatment, and disease prevent",VOID,VOID,VOID,VOID,VOID,VOID
+data/ecological/*.json,id,text,5,5,0,,,,carbon_sequestration,VOID,VOID,VOID,VOID,VOID,VOID
+data/ecological/*.json,name,text,5,5,0,,,,Carbon Sequestration Practices,VOID,VOID,VOID,VOID,VOID,VOID
+data/ecological/*.json,domain,text,5,5,0,,,,ecological,VOID,VOID,VOID,VOID,VOID,VOID
+data/ecological/*.json,region,text,5,5,0,,,,"Global (Amazonia, West Africa, East Asia, Northe",VOID,VOID,VOID,VOID,VOID,VOID
+data/ecological/*.json,era.start,number,5,5,0,,-7000,-1000,-7000,VOID,VOID,VOID,VOID,VOID,VOID
+data/ecological/*.json,era.end,number,5,5,0,,1500,2025,2025,VOID,VOID,VOID,VOID,VOID,VOID
+data/ecological/*.json,summary,text,5,5,0,,,,Deliberate and incidental practices that capture,VOID,VOID,VOID,VOID,VOID,VOID
+data/ecological/*.json,metrics.longevity_years,number,5,5,0,,500,9000,9000,yr,the field's own name,VOID,VOID,VOID,VOID
+data/ecological/*.json,metrics.replication_regions,number,5,5,0,,1,7,6,VOID,VOID,VOID,VOID,VOID,VOID
+data/ecological/*.json,metrics.decentralization_score,number,5,5,0,,0.8,0.9,0.85,VOID,VOID,VOID,VOID,VOID,VOID
+data/ecological/*.json,metrics.ethical_alignment,number,5,5,0,,0.65,0.95,0.9,VOID,VOID,VOID,VOID,"Operator sense: self-assessment RECORD of a frame-entry practice — entering another culture's or intelligence's frame as closely as possible by thought-reasoning, not feeling. NOT ethical alignment in the AI sense. Recorded, not scored. Lab",schema/keystone.schema.json
+data/ecological/*.json,claims[].id,text,14,14,0,,,,c1,VOID,VOID,VOID,VOID,VOID,VOID
+data/ecological/*.json,claims[].statement,text,14,14,0,,,,Terra preta soils in Amazonia sequester carbon f,VOID,VOID,VOID,VOID,VOID,VOID
+data/ecological/*.json,claims[].evidence_refs,list,14,14,0,,,,"[""e1"", ""e2""]",VOID,VOID,VOID,VOID,VOID,VOID
+data/ecological/*.json,evidence[].id,text,19,19,0,,,,e1,VOID,VOID,VOID,VOID,VOID,VOID
+data/ecological/*.json,evidence[].type,text,19,19,0,,,,radiocarbon_date,VOID,VOID,VOID,VOID,Evidence taxonomy. This enum is the single source of truth: src/validate.py derives VALID_EVIDENCE_TYPES from it and hypothesis H008 checks that every type listed here is actually used somewhere in the corpus. Documented in CITATIONS.md.,schema/keystone.schema.json
+data/ecological/*.json,evidence[].source,text,19,19,0,,,,Glaser et al. (2001) The 'Terra Preta' Phenomeno,VOID,VOID,VOID,VOID,VOID,VOID
+data/ecological/*.json,evidence[].uri,text,8,8,0,,,,doi:10.1007/s001140000193,VOID,VOID,VOID,VOID,VOID,VOID
+data/ecological/*.json,evidence[].quality,number,19,19,0,,0.7,0.9,0.9,VOID,VOID,VOID,VOID,VOID,VOID
+data/ecological/*.json,unlocks,list,5,5,0,,,,"[""climate_resilient_agriculture""]",VOID,VOID,VOID,VOID,Downstream families or keystones this entry enabled. Each target must resolve to another entry id or to a term in rules/lineage_terms.json.,schema/keystone.schema.json
+data/ecological/*.json,notes,text,5,5,0,,,,"Resolves 2 inbound links (terra_preta, regenerat",VOID,VOID,VOID,VOID,VOID,VOID
+data/ecological/*.json,longevity_basis,text,2,2,0,,,,"Persistence of the outcome, not continuous opera",VOID,VOID,VOID,VOID,"Required whenever metrics.longevity_years cannot be derived from era.end - era.start within 25%. States what the number actually measures — attested continuous operation, persistence after abandonment, or a conservative floor under a contes",schema/keystone.schema.json
+data/economic/*.json,id,text,6,6,0,,,,cooperative_banking,VOID,VOID,VOID,VOID,VOID,VOID
+data/economic/*.json,name,text,6,6,0,,,,Cooperative Banking (Credit Unions & Mutual Soci,VOID,VOID,VOID,VOID,VOID,VOID
+data/economic/*.json,domain,text,6,6,0,,,,economic,VOID,VOID,VOID,VOID,VOID,VOID
+data/economic/*.json,region,text,6,6,0,,,,"Global (Germany, Ireland, India, Canada, Kenya, ",VOID,VOID,VOID,VOID,VOID,VOID
+data/economic/*.json,era.start,number,6,6,0,,-1200,1976,1849,VOID,VOID,VOID,VOID,VOID,VOID
+data/economic/*.json,era.end,number,6,6,0,,1450,2025,2025,VOID,VOID,VOID,VOID,VOID,VOID
+data/economic/*.json,summary,text,6,6,0,,,,Member-owned financial institutions that pool sa,VOID,VOID,VOID,VOID,VOID,VOID
+data/economic/*.json,metrics.longevity_years,number,6,6,0,,49,3100,176,yr,the field's own name,VOID,VOID,VOID,VOID
+data/economic/*.json,metrics.replication_regions,number,6,6,0,,1,6,6,VOID,VOID,VOID,VOID,VOID,VOID
+data/economic/*.json,metrics.decentralization_score,number,6,6,0,,0.65,0.95,0.85,VOID,VOID,VOID,VOID,VOID,VOID
+data/economic/*.json,metrics.ethical_alignment,number,6,6,0,,0.5,0.85,0.8,VOID,VOID,VOID,VOID,"Operator sense: self-assessment RECORD of a frame-entry practice — entering another culture's or intelligence's frame as closely as possible by thought-reasoning, not feeling. NOT ethical alignment in the AI sense. Recorded, not scored. Lab",schema/keystone.schema.json
+data/economic/*.json,claims[].id,text,17,17,0,,,,c1,VOID,VOID,VOID,VOID,VOID,VOID
+data/economic/*.json,claims[].statement,text,17,17,0,,,,Raiffeisen's rural credit cooperatives (1864) an,VOID,VOID,VOID,VOID,VOID,VOID
+data/economic/*.json,claims[].evidence_refs,list,17,17,0,,,,"[""e1""]",VOID,VOID,VOID,VOID,VOID,VOID
+data/economic/*.json,evidence[].id,text,24,24,0,,,,e1,VOID,VOID,VOID,VOID,VOID,VOID
+data/economic/*.json,evidence[].type,text,24,24,0,,,,primary_text,VOID,VOID,VOID,VOID,Evidence taxonomy. This enum is the single source of truth: src/validate.py derives VALID_EVIDENCE_TYPES from it and hypothesis H008 checks that every type listed here is actually used somewhere in the corpus. Documented in CITATIONS.md.,schema/keystone.schema.json
+data/economic/*.json,evidence[].source,text,24,24,0,,,,Raiffeisen (1866) Die Darlehnskassen-Vereine (Th,VOID,VOID,VOID,VOID,VOID,VOID
+data/economic/*.json,evidence[].quality,number,24,24,0,,0.6,0.9,0.75,VOID,VOID,VOID,VOID,VOID,VOID
+data/economic/*.json,unlocks,list,6,6,0,,,,"[""community_insurance""]",VOID,VOID,VOID,VOID,Downstream families or keystones this entry enabled. Each target must resolve to another entry id or to a term in rules/lineage_terms.json.,schema/keystone.schema.json
+data/economic/*.json,notes,text,6,6,0,,,,"Resolves 4 inbound links (rotating_credit, micro",VOID,VOID,VOID,VOID,VOID,VOID
+data/economic/*.json,evidence[].uri,text,5,5,0,,,,doi:10.1017/CBO9780511563089,VOID,VOID,VOID,VOID,VOID,VOID
+data/economic/*.json,longevity_basis,text,1,1,0,,,,Conservative floor. Direct attestation runs from,VOID,VOID,VOID,VOID,"Required whenever metrics.longevity_years cannot be derived from era.end - era.start within 25%. States what the number actually measures — attested continuous operation, persistence after abandonment, or a conservative floor under a contes",schema/keystone.schema.json
+data/ethical/nunuku_covenant.json,id,text,1,1,0,,,,nunuku_covenant,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/nunuku_covenant.json,name,text,1,1,0,,,,Nunuku-whenua's Covenant (Moriori),VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/nunuku_covenant.json,domain,text,1,1,0,,,,ethical,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/nunuku_covenant.json,region,text,1,1,0,,,,Rēkohu / Chatham Islands,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/nunuku_covenant.json,era.start,number,1,1,0,,1500,1500,1500,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/nunuku_covenant.json,era.end,number,1,1,0,,1835,1835,1835,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/nunuku_covenant.json,summary,text,1,1,0,,,,"An absolute proscription on killing, adopted aft",VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/nunuku_covenant.json,metrics.longevity_years,number,1,1,0,,335,335,335,yr,the field's own name,VOID,VOID,VOID,VOID
+data/ethical/nunuku_covenant.json,metrics.replication_regions,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/nunuku_covenant.json,metrics.decentralization_score,number,1,1,0,,0.7,0.7,0.7,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/nunuku_covenant.json,metrics.ethical_alignment,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,"Operator sense: self-assessment RECORD of a frame-entry practice — entering another culture's or intelligence's frame as closely as possible by thought-reasoning, not feeling. NOT ethical alignment in the AI sense. Recorded, not scored. Lab",schema/keystone.schema.json
+data/ethical/nunuku_covenant.json,longevity_basis,text,1,1,0,,,,"Matches the era, but both ends carry uncertainty",VOID,VOID,VOID,VOID,"Required whenever metrics.longevity_years cannot be derived from era.end - era.start within 25%. States what the number actually measures — attested continuous operation, persistence after abandonment, or a conservative floor under a contes",schema/keystone.schema.json
+data/ethical/nunuku_covenant.json,claims[].id,text,4,4,0,,,,c1,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/nunuku_covenant.json,claims[].statement,text,4,4,0,,,,"Lethal violence was renounced as binding law, no",VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/nunuku_covenant.json,claims[].evidence_refs,list,4,4,0,,,,"[""e1"", ""e2"", ""e3""]",VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/nunuku_covenant.json,evidence[].id,text,4,4,0,,,,e1,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/nunuku_covenant.json,evidence[].type,text,4,4,0,,,,oral_tradition_encoded,VOID,VOID,VOID,VOID,Evidence taxonomy. This enum is the single source of truth: src/validate.py derives VALID_EVIDENCE_TYPES from it and hypothesis H008 checks that every type listed here is actually used somewhere in the corpus. Documented in CITATIONS.md.,schema/keystone.schema.json
+data/ethical/nunuku_covenant.json,evidence[].source,text,4,4,0,,,,Moriori accounts of Nunuku-whenua's proscription,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/nunuku_covenant.json,evidence[].quality,number,4,4,0,,0.7,0.8,0.8,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/nunuku_covenant.json,unlocks,list,1,1,0,,,,"[""binding_pacifism"", ""conflict_ritualization"", """,VOID,VOID,VOID,VOID,Downstream families or keystones this entry enabled. Each target must resolve to another entry id or to a term in rules/lineage_terms.json.,schema/keystone.schema.json
+data/ethical/nunuku_covenant.json,notes,text,1,1,0,,,,"Encoded with its failure mode stated as a claim,",VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/restorative_justice.json,id,text,1,1,0,,,,restorative_justice,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/restorative_justice.json,name,text,1,1,0,,,,Restorative Justice,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/restorative_justice.json,domain,text,1,1,0,,,,ethical,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/restorative_justice.json,region,text,1,1,0,,,,"Global (Indigenous traditions, New Zealand, Sout",VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/restorative_justice.json,era.start,number,1,1,0,,-500,-500,-500,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/restorative_justice.json,era.end,number,1,1,0,,2025,2025,2025,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/restorative_justice.json,summary,text,1,1,0,,,,Justice frameworks centred on repairing harm thr,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/restorative_justice.json,metrics.longevity_years,number,1,1,0,,2500,2500,2500,yr,the field's own name,VOID,VOID,VOID,VOID
+data/ethical/restorative_justice.json,metrics.replication_regions,number,1,1,0,,6,6,6,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/restorative_justice.json,metrics.decentralization_score,number,1,1,0,,0.85,0.85,0.85,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/restorative_justice.json,metrics.ethical_alignment,number,1,1,0,,0.95,0.95,0.95,VOID,VOID,VOID,VOID,"Operator sense: self-assessment RECORD of a frame-entry practice — entering another culture's or intelligence's frame as closely as possible by thought-reasoning, not feeling. NOT ethical alignment in the AI sense. Recorded, not scored. Lab",schema/keystone.schema.json
+data/ethical/restorative_justice.json,claims[].id,text,3,3,0,,,,c1,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/restorative_justice.json,claims[].statement,text,3,3,0,,,,Restorative justice reduces recidivism compared ,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/restorative_justice.json,claims[].evidence_refs,list,3,3,0,,,,"[""e1"", ""e2""]",VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/restorative_justice.json,evidence[].id,text,5,5,0,,,,e1,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/restorative_justice.json,evidence[].type,text,5,5,0,,,,peer_reviewed_study,VOID,VOID,VOID,VOID,Evidence taxonomy. This enum is the single source of truth: src/validate.py derives VALID_EVIDENCE_TYPES from it and hypothesis H008 checks that every type listed here is actually used somewhere in the corpus. Documented in CITATIONS.md.,schema/keystone.schema.json
+data/ethical/restorative_justice.json,evidence[].source,text,5,5,0,,,,Sherman & Strang (2007) Restorative Justice: The,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/restorative_justice.json,evidence[].quality,number,5,5,0,,0.7,0.9,0.85,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/restorative_justice.json,evidence[].uri,text,1,1,0,,,,doi:10.1177/0032885505276969,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/restorative_justice.json,unlocks,list,1,1,0,,,,"[""consensus_protocols"", ""communitarian_governanc",VOID,VOID,VOID,VOID,Downstream families or keystones this entry enabled. Each target must resolve to another entry id or to a term in rules/lineage_terms.json.,schema/keystone.schema.json
+data/ethical/restorative_justice.json,notes,text,1,1,0,,,,Rooted in Ubuntu philosophy and Indigenous peace,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/ubuntu_philosophy.json,id,text,1,1,0,,,,ubuntu_philosophy,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/ubuntu_philosophy.json,name,text,1,1,0,,,,Ubuntu (Relational Ethics),VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/ubuntu_philosophy.json,domain,text,1,1,0,,,,ethical,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/ubuntu_philosophy.json,region,text,1,1,0,,,,Sub-Saharan Africa,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/ubuntu_philosophy.json,era.start,number,1,1,0,,-500,-500,-500,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/ubuntu_philosophy.json,era.end,number,1,1,0,,2025,2025,2025,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/ubuntu_philosophy.json,summary,text,1,1,0,,,,Ethical framework rooted in communal personhood ,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/ubuntu_philosophy.json,metrics.longevity_years,number,1,1,0,,2500,2500,2500,yr,the field's own name,VOID,VOID,VOID,VOID
+data/ethical/ubuntu_philosophy.json,metrics.replication_regions,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/ubuntu_philosophy.json,metrics.decentralization_score,number,1,1,0,,0.95,0.95,0.95,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/ubuntu_philosophy.json,metrics.ethical_alignment,number,1,1,0,,0.95,0.95,0.95,VOID,VOID,VOID,VOID,"Operator sense: self-assessment RECORD of a frame-entry practice — entering another culture's or intelligence's frame as closely as possible by thought-reasoning, not feeling. NOT ethical alignment in the AI sense. Recorded, not scored. Lab",schema/keystone.schema.json
+data/ethical/ubuntu_philosophy.json,claims[].id,text,2,2,0,,,,c1,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/ubuntu_philosophy.json,claims[].statement,text,2,2,0,,,,Ubuntu ethics provided the philosophical basis f,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/ubuntu_philosophy.json,claims[].evidence_refs,list,2,2,0,,,,"[""e1""]",VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/ubuntu_philosophy.json,evidence[].id,text,3,3,0,,,,e1,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/ubuntu_philosophy.json,evidence[].type,text,3,3,0,,,,primary_text,VOID,VOID,VOID,VOID,Evidence taxonomy. This enum is the single source of truth: src/validate.py derives VALID_EVIDENCE_TYPES from it and hypothesis H008 checks that every type listed here is actually used somewhere in the corpus. Documented in CITATIONS.md.,schema/keystone.schema.json
+data/ethical/ubuntu_philosophy.json,evidence[].source,text,3,3,0,,,,Tutu (1999) No Future Without Forgiveness,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/ubuntu_philosophy.json,evidence[].quality,number,3,3,0,,0.65,0.85,0.8,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/ubuntu_philosophy.json,evidence[].uri,text,1,1,0,,,,doi:10.1111/j.1467-9760.2007.00280.x,VOID,VOID,VOID,VOID,VOID,VOID
+data/ethical/ubuntu_philosophy.json,unlocks,list,1,1,0,,,,"[""restorative_justice"", ""communitarian_governanc",VOID,VOID,VOID,VOID,Downstream families or keystones this entry enabled. Each target must resolve to another entry id or to a term in rules/lineage_terms.json.,schema/keystone.schema.json
+data/ethical/ubuntu_philosophy.json,notes,text,1,1,0,,,,Not merely a philosophy but an active social tec,VOID,VOID,VOID,VOID,VOID,VOID
+data/evaluator_claims.json,version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+data/evaluator_claims.json,note,text,1,1,0,,,,Empty on purpose. This register was created by t,VOID,VOID,VOID,VOID,VOID,VOID
+data/evaluator_claims.json,claims,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data/governance/*.json,id,text,4,4,0,,,,communitarian_governance,VOID,VOID,VOID,VOID,VOID,VOID
+data/governance/*.json,name,text,4,4,0,,,,Communitarian Governance Systems,VOID,VOID,VOID,VOID,VOID,VOID
+data/governance/*.json,domain,text,4,4,0,,,,governance,VOID,VOID,VOID,VOID,VOID,VOID
+data/governance/*.json,region,text,4,4,0,,,,"Global (Sub-Saharan Africa, Southeast Asia, Poly",VOID,VOID,VOID,VOID,VOID,VOID
+data/governance/*.json,era.start,number,4,4,0,,-2000,1200,-2000,VOID,VOID,VOID,VOID,VOID,VOID
+data/governance/*.json,era.end,number,4,4,0,,2025,2025,2025,VOID,VOID,VOID,VOID,VOID,VOID
+data/governance/*.json,summary,text,4,4,0,,,,Governance frameworks grounded in collective wel,VOID,VOID,VOID,VOID,VOID,VOID
+data/governance/*.json,metrics.longevity_years,number,4,4,0,,500,4000,4000,yr,the field's own name,VOID,VOID,VOID,VOID
+data/governance/*.json,metrics.replication_regions,number,4,4,0,,2,6,5,VOID,VOID,VOID,VOID,VOID,VOID
+data/governance/*.json,metrics.decentralization_score,number,4,4,0,,0.9,0.95,0.9,VOID,VOID,VOID,VOID,VOID,VOID
+data/governance/*.json,metrics.ethical_alignment,number,4,4,0,,0.8,0.9,0.9,VOID,VOID,VOID,VOID,"Operator sense: self-assessment RECORD of a frame-entry practice — entering another culture's or intelligence's frame as closely as possible by thought-reasoning, not feeling. NOT ethical alignment in the AI sense. Recorded, not scored. Lab",schema/keystone.schema.json
+data/governance/*.json,claims[].id,text,12,12,0,,,,c1,VOID,VOID,VOID,VOID,VOID,VOID
+data/governance/*.json,claims[].statement,text,12,12,0,,,,"Ubuntu-based governance in southern Africa, goto",VOID,VOID,VOID,VOID,VOID,VOID
+data/governance/*.json,claims[].evidence_refs,list,12,12,0,,,,"[""e1"", ""e2""]",VOID,VOID,VOID,VOID,VOID,VOID
+data/governance/*.json,evidence[].id,text,19,19,0,,,,e1,VOID,VOID,VOID,VOID,VOID,VOID
+data/governance/*.json,evidence[].type,text,19,19,0,,,,peer_reviewed_study,VOID,VOID,VOID,VOID,Evidence taxonomy. This enum is the single source of truth: src/validate.py derives VALID_EVIDENCE_TYPES from it and hypothesis H008 checks that every type listed here is actually used somewhere in the corpus. Documented in CITATIONS.md.,schema/keystone.schema.json
+data/governance/*.json,evidence[].source,text,19,19,0,,,,Gyekye (1997) Tradition and Modernity: Philosoph,VOID,VOID,VOID,VOID,VOID,VOID
+data/governance/*.json,evidence[].quality,number,19,19,0,,0.6,0.9,0.85,VOID,VOID,VOID,VOID,VOID,VOID
+data/governance/*.json,evidence[].uri,text,2,2,0,,,,doi:10.2307/2056525,VOID,VOID,VOID,VOID,VOID,VOID
+data/governance/*.json,unlocks,list,4,4,0,,,,"[""federalism_templates""]",VOID,VOID,VOID,VOID,Downstream families or keystones this entry enabled. Each target must resolve to another entry id or to a term in rules/lineage_terms.json.,schema/keystone.schema.json
+data/governance/*.json,notes,text,4,4,0,,,,"Resolves 3 inbound links (ubuntu_philosophy, res",VOID,VOID,VOID,VOID,VOID,VOID
+data/governance/*.json,longevity_basis,text,1,1,0,,,,"Conservative floor, not era span. The founding d",VOID,VOID,VOID,VOID,"Required whenever metrics.longevity_years cannot be derived from era.end - era.start within 25%. States what the number actually measures — attested continuous operation, persistence after abandonment, or a conservative floor under a contes",schema/keystone.schema.json
+data/information/*.json,id,text,12,12,0,,,,arabic_numerals,VOID,VOID,VOID,VOID,VOID,VOID
+data/information/*.json,name,text,12,12,0,,,,Positional Numeral System (Hindu-Arabic Numerals,VOID,VOID,VOID,VOID,VOID,VOID
+data/information/*.json,domain,text,12,12,0,,,,information,VOID,VOID,VOID,VOID,VOID,VOID
+data/information/*.json,region,text,12,12,0,,,,"India, Islamic Golden Age, Global",VOID,VOID,VOID,VOID,VOID,VOID
+data/information/*.json,era.start,number,12,12,0,,-50000,1200,500,VOID,VOID,VOID,VOID,VOID,VOID
+data/information/*.json,era.end,number,12,12,0,,-1710,2025,2025,VOID,VOID,VOID,VOID,VOID,VOID
+data/information/*.json,summary,text,12,12,0,,,,"Base-10 positional notation with zero, originati",VOID,VOID,VOID,VOID,VOID,VOID
+data/information/*.json,metrics.longevity_years,number,12,12,0,,260,52000,1525,yr,the field's own name,VOID,VOID,VOID,VOID
+data/information/*.json,metrics.replication_regions,number,12,12,0,,1,8,7,VOID,VOID,VOID,VOID,VOID,VOID
+data/information/*.json,metrics.decentralization_score,number,12,12,0,,0.5,0.95,0.7,VOID,VOID,VOID,VOID,VOID,VOID
+data/information/*.json,metrics.ethical_alignment,number,12,12,0,,0.5,0.9,0.6,VOID,VOID,VOID,VOID,"Operator sense: self-assessment RECORD of a frame-entry practice — entering another culture's or intelligence's frame as closely as possible by thought-reasoning, not feeling. NOT ethical alignment in the AI sense. Recorded, not scored. Lab",schema/keystone.schema.json
+data/information/*.json,claims[].id,text,38,38,0,,,,c1,VOID,VOID,VOID,VOID,VOID,VOID
+data/information/*.json,claims[].statement,text,38,38,0,,,,Positional notation with zero made arithmetic op,VOID,VOID,VOID,VOID,VOID,VOID
+data/information/*.json,claims[].evidence_refs,list,38,38,0,,,,"[""e1"", ""e2""]",VOID,VOID,VOID,VOID,VOID,VOID
+data/information/*.json,evidence[].id,text,65,65,0,,,,e1,VOID,VOID,VOID,VOID,VOID,VOID
+data/information/*.json,evidence[].type,text,65,65,0,,,,primary_text,VOID,VOID,VOID,VOID,Evidence taxonomy. This enum is the single source of truth: src/validate.py derives VALID_EVIDENCE_TYPES from it and hypothesis H008 checks that every type listed here is actually used somewhere in the corpus. Documented in CITATIONS.md.,schema/keystone.schema.json
+data/information/*.json,evidence[].source,text,65,65,0,,,,"Brahmagupta (628 CE) Brahmasphutasiddhanta, firs",VOID,VOID,VOID,VOID,VOID,VOID
+data/information/*.json,evidence[].quality,number,65,65,0,,0.6,0.9,0.8,VOID,VOID,VOID,VOID,VOID,VOID
+data/information/*.json,evidence[].uri,text,16,16,0,,,,doi:10.1515/9780691187952,VOID,VOID,VOID,VOID,VOID,VOID
+data/information/*.json,unlocks,list,12,12,0,,,,"[""resilient_accounting"", ""low_bandwidth_data""]",VOID,VOID,VOID,VOID,Downstream families or keystones this entry enabled. Each target must resolve to another entry id or to a term in rules/lineage_terms.json.,schema/keystone.schema.json
+data/information/*.json,notes,text,12,12,0,,,,A keystone information technology that crosses c,VOID,VOID,VOID,VOID,VOID,VOID
+data/infrastructure/*.json,id,text,5,5,0,,,,budj_bim,VOID,VOID,VOID,VOID,VOID,VOID
+data/infrastructure/*.json,name,text,5,5,0,,,,Budj Bim Eel Aquaculture (Gunditjmara),VOID,VOID,VOID,VOID,VOID,VOID
+data/infrastructure/*.json,domain,text,5,5,0,,,,infrastructure,VOID,VOID,VOID,VOID,VOID,VOID
+data/infrastructure/*.json,region,text,5,5,0,,,,"Western Victoria, Australia",VOID,VOID,VOID,VOID,VOID,VOID
+data/infrastructure/*.json,era.start,number,5,5,0,,-4650,780,-4650,VOID,VOID,VOID,VOID,VOID,VOID
+data/infrastructure/*.json,era.end,number,5,5,0,,-1700,2025,2025,VOID,VOID,VOID,VOID,VOID,VOID
+data/infrastructure/*.json,summary,text,5,5,0,,,,"Stone channels, weirs, and holding ponds cut int",VOID,VOID,VOID,VOID,VOID,VOID
+data/infrastructure/*.json,metrics.longevity_years,number,5,5,0,,600,6600,6600,yr,the field's own name,VOID,VOID,VOID,VOID
+data/infrastructure/*.json,metrics.replication_regions,number,5,5,0,,1,5,2,VOID,VOID,VOID,VOID,VOID,VOID
+data/infrastructure/*.json,metrics.decentralization_score,number,5,5,0,,0.4,0.85,0.85,VOID,VOID,VOID,VOID,VOID,VOID
+data/infrastructure/*.json,metrics.ethical_alignment,number,5,5,0,,0.6,0.9,0.9,VOID,VOID,VOID,VOID,"Operator sense: self-assessment RECORD of a frame-entry practice — entering another culture's or intelligence's frame as closely as possible by thought-reasoning, not feeling. NOT ethical alignment in the AI sense. Recorded, not scored. Lab",schema/keystone.schema.json
+data/infrastructure/*.json,claims[].id,text,15,15,0,,,,c1,VOID,VOID,VOID,VOID,VOID,VOID
+data/infrastructure/*.json,claims[].statement,text,15,15,0,,,,Water was engineered at landscape scale to farm ,VOID,VOID,VOID,VOID,VOID,VOID
+data/infrastructure/*.json,claims[].evidence_refs,list,15,15,0,,,,"[""e1"", ""e2"", ""e3""]",VOID,VOID,VOID,VOID,VOID,VOID
+data/infrastructure/*.json,evidence[].id,text,21,21,0,,,,e1,VOID,VOID,VOID,VOID,VOID,VOID
+data/infrastructure/*.json,evidence[].type,text,21,21,0,,,,radiocarbon_date,VOID,VOID,VOID,VOID,Evidence taxonomy. This enum is the single source of truth: src/validate.py derives VALID_EVIDENCE_TYPES from it and hypothesis H008 checks that every type listed here is actually used somewhere in the corpus. Documented in CITATIONS.md.,schema/keystone.schema.json
+data/infrastructure/*.json,evidence[].source,text,21,21,0,,,,"McNiven, I. J. et al. (2012) Dating Aboriginal s",VOID,VOID,VOID,VOID,VOID,VOID
+data/infrastructure/*.json,evidence[].quality,number,21,21,0,,0.7,0.9,0.9,VOID,VOID,VOID,VOID,VOID,VOID
+data/infrastructure/*.json,unlocks,list,5,5,0,,,,"[""managed_aquaculture"", ""landscape_engineering"",",VOID,VOID,VOID,VOID,Downstream families or keystones this entry enabled. Each target must resolve to another entry id or to a term in rules/lineage_terms.json.,schema/keystone.schema.json
+data/infrastructure/*.json,notes,text,5,5,0,,,,replication_regions=2 counts Baiame's Ngunnhu at,VOID,VOID,VOID,VOID,VOID,VOID
+data/infrastructure/*.json,evidence[].uri,text,6,6,0,,,,doi:10.1126/sciadv.adq1444,VOID,VOID,VOID,VOID,VOID,VOID
+data/infrastructure/*.json,longevity_basis,text,2,2,0,,,,Attested operational span of the mature complex ,VOID,VOID,VOID,VOID,"Required whenever metrics.longevity_years cannot be derived from era.end - era.start within 25%. States what the number actually measures — attested continuous operation, persistence after abandonment, or a conservative floor under a contes",schema/keystone.schema.json
+data/material/*.json,id,text,4,4,0,,,,damascus_steel,VOID,VOID,VOID,VOID,VOID,VOID
+data/material/*.json,name,text,4,4,0,,,,Damascus Steel (Wootz/Crucible Steel),VOID,VOID,VOID,VOID,VOID,VOID
+data/material/*.json,domain,text,4,4,0,,,,material,VOID,VOID,VOID,VOID,VOID,VOID
+data/material/*.json,region,text,4,4,0,,,,"India, Middle East, Central Asia",VOID,VOID,VOID,VOID,VOID,VOID
+data/material/*.json,era.start,number,4,4,0,,-1200,1797,-300,VOID,VOID,VOID,VOID,VOID,VOID
+data/material/*.json,era.end,number,4,4,0,,1750,2025,1750,VOID,VOID,VOID,VOID,VOID,VOID
+data/material/*.json,summary,text,4,4,0,,,,High-carbon crucible steel with distinctive wate,VOID,VOID,VOID,VOID,VOID,VOID
+data/material/*.json,metrics.longevity_years,number,4,4,0,,200,3200,2050,yr,the field's own name,VOID,VOID,VOID,VOID
+data/material/*.json,metrics.replication_regions,number,4,4,0,,3,6,3,VOID,VOID,VOID,VOID,VOID,VOID
+data/material/*.json,metrics.decentralization_score,number,4,4,0,,0.4,0.6,0.6,VOID,VOID,VOID,VOID,VOID,VOID
+data/material/*.json,metrics.ethical_alignment,number,4,4,0,,0.4,0.5,0.4,VOID,VOID,VOID,VOID,"Operator sense: self-assessment RECORD of a frame-entry practice — entering another culture's or intelligence's frame as closely as possible by thought-reasoning, not feeling. NOT ethical alignment in the AI sense. Recorded, not scored. Lab",schema/keystone.schema.json
+data/material/*.json,claims[].id,text,11,11,0,,,,c1,VOID,VOID,VOID,VOID,VOID,VOID
+data/material/*.json,claims[].statement,text,11,11,0,,,,Wootz steel ingots produced in southern India we,VOID,VOID,VOID,VOID,VOID,VOID
+data/material/*.json,claims[].evidence_refs,list,11,11,0,,,,"[""e1"", ""e2""]",VOID,VOID,VOID,VOID,VOID,VOID
+data/material/*.json,evidence[].id,text,16,16,0,,,,e1,VOID,VOID,VOID,VOID,VOID,VOID
+data/material/*.json,evidence[].type,text,16,16,0,,,,peer_reviewed_study,VOID,VOID,VOID,VOID,Evidence taxonomy. This enum is the single source of truth: src/validate.py derives VALID_EVIDENCE_TYPES from it and hypothesis H008 checks that every type listed here is actually used somewhere in the corpus. Documented in CITATIONS.md.,schema/keystone.schema.json
+data/material/*.json,evidence[].source,text,16,16,0,,,,Reibold et al. (2006) Carbon nanotubes in an anc,VOID,VOID,VOID,VOID,VOID,VOID
+data/material/*.json,evidence[].uri,text,5,5,0,,,,doi:10.1038/444286a,VOID,VOID,VOID,VOID,VOID,VOID
+data/material/*.json,evidence[].quality,number,16,16,0,,0.6,0.95,0.95,VOID,VOID,VOID,VOID,VOID,VOID
+data/material/*.json,unlocks,list,4,4,0,,,,"[""precision_engineering"", ""machine_tools_family""",VOID,VOID,VOID,VOID,Downstream families or keystones this entry enabled. Each target must resolve to another entry id or to a term in rules/lineage_terms.json.,schema/keystone.schema.json
+data/material/*.json,notes,text,4,4,0,,,,Creates a new resolved cross-link: damascus_stee,VOID,VOID,VOID,VOID,VOID,VOID
+data/shadow_catalogue.json,version,number,1,1,0,,1.4,1.4,1.4,VOID,VOID,VOID,VOID,VOID,VOID
+data/shadow_catalogue.json,description,text,1,1,0,,,,Shadow catalogue of keystone technology candidat,VOID,VOID,VOID,VOID,VOID,VOID
+data/shadow_catalogue.json,entries[].id,text,91,91,0,,,,terra_preta,VOID,VOID,VOID,VOID,VOID,VOID
+data/shadow_catalogue.json,entries[].name,text,91,91,0,,,,Terra Preta (Amazonian Dark Earth),VOID,VOID,VOID,VOID,VOID,VOID
+data/shadow_catalogue.json,entries[].domain,text,91,91,0,,,,ecological,VOID,VOID,VOID,VOID,VOID,VOID
+data/shadow_catalogue.json,entries[].region,text,91,91,0,,,,Amazon Basin,VOID,VOID,VOID,VOID,VOID,VOID
+data/shadow_catalogue.json,entries[].era.start,number,91,91,0,,-50000,2001,-1000,VOID,VOID,VOID,VOID,VOID,VOID
+data/shadow_catalogue.json,entries[].era.end,number,91,91,0,,-8000,2025,1500,VOID,VOID,VOID,VOID,VOID,VOID
+data/shadow_catalogue.json,entries[].description,text,91,91,0,,,,Engineered biochar-rich soils combining charcoal,VOID,VOID,VOID,VOID,VOID,VOID
+data/shadow_catalogue.json,entries[].status,text,91,91,0,,,,confirmed,VOID,VOID,VOID,VOID,VOID,VOID
+data/shadow_catalogue.json,entries[].tags,list,91,91,0,,,,"[""soil"", ""biochar"", ""regenerative"", ""carbon"", ""a",VOID,VOID,VOID,VOID,VOID,VOID
+data/shadow_catalogue.json,entries[].source_note,text,38,38,0,,,,Channels radiocarbon-dated to at least c. 6600 c,VOID,VOID,VOID,VOID,VOID,VOID
+data/social/*.json,id,text,5,5,0,,,,apprenticeship_systems,VOID,VOID,VOID,VOID,VOID,VOID
+data/social/*.json,name,text,5,5,0,,,,Apprenticeship and Knowledge Transmission System,VOID,VOID,VOID,VOID,VOID,VOID
+data/social/*.json,domain,text,5,5,0,,,,social,VOID,VOID,VOID,VOID,VOID,VOID
+data/social/*.json,region,text,5,5,0,,,,Global (every documented civilisation),VOID,VOID,VOID,VOID,VOID,VOID
+data/social/*.json,era.start,number,5,5,0,,-100000,1900,-50000,VOID,VOID,VOID,VOID,VOID,VOID
+data/social/*.json,era.end,number,5,5,0,,2025,2025,2025,VOID,VOID,VOID,VOID,VOID,VOID
+data/social/*.json,summary,text,5,5,0,,,,Structured person-to-person knowledge transfer —,VOID,VOID,VOID,VOID,VOID,VOID
+data/social/*.json,metrics.longevity_years,number,5,5,0,,125,100000,50000,yr,the field's own name,VOID,VOID,VOID,VOID
+data/social/*.json,metrics.replication_regions,number,5,5,0,,1,12,12,VOID,VOID,VOID,VOID,VOID,VOID
+data/social/*.json,metrics.decentralization_score,number,5,5,0,,0.9,1.0,0.95,VOID,VOID,VOID,VOID,VOID,VOID
+data/social/*.json,metrics.ethical_alignment,number,5,5,0,,0.8,0.9,0.85,VOID,VOID,VOID,VOID,"Operator sense: self-assessment RECORD of a frame-entry practice — entering another culture's or intelligence's frame as closely as possible by thought-reasoning, not feeling. NOT ethical alignment in the AI sense. Recorded, not scored. Lab",schema/keystone.schema.json
+data/social/*.json,claims[].id,text,14,14,0,,,,c1,VOID,VOID,VOID,VOID,VOID,VOID
+data/social/*.json,claims[].statement,text,14,14,0,,,,"Stone tool traditions (Acheulean, Levallois) sho",VOID,VOID,VOID,VOID,VOID,VOID
+data/social/*.json,claims[].evidence_refs,list,14,14,0,,,,"[""e1""]",VOID,VOID,VOID,VOID,VOID,VOID
+data/social/*.json,evidence[].id,text,18,18,0,,,,e1,VOID,VOID,VOID,VOID,VOID,VOID
+data/social/*.json,evidence[].type,text,18,18,0,,,,peer_reviewed_study,VOID,VOID,VOID,VOID,Evidence taxonomy. This enum is the single source of truth: src/validate.py derives VALID_EVIDENCE_TYPES from it and hypothesis H008 checks that every type listed here is actually used somewhere in the corpus. Documented in CITATIONS.md.,schema/keystone.schema.json
+data/social/*.json,evidence[].source,text,18,18,0,,,,Stout (2011) Stone Toolmaking and the Evolution ,VOID,VOID,VOID,VOID,VOID,VOID
+data/social/*.json,evidence[].uri,text,3,3,0,,,,doi:10.1098/rstb.2010.0369,VOID,VOID,VOID,VOID,VOID,VOID
+data/social/*.json,evidence[].quality,number,18,18,0,,0.7,0.9,0.9,VOID,VOID,VOID,VOID,VOID,VOID
+data/social/*.json,unlocks,list,5,5,0,,,,"[""social_safety_nets""]",VOID,VOID,VOID,VOID,Downstream families or keystones this entry enabled. Each target must resolve to another entry id or to a term in rules/lineage_terms.json.,schema/keystone.schema.json
+data/social/*.json,notes,text,5,5,0,,,,New social-domain entry. Teaching is the meta-te,VOID,VOID,VOID,VOID,VOID,VOID
+data/social/*.json,longevity_basis,text,1,1,0,,,,"Deliberately a floor, and knowingly too low. Dir",VOID,VOID,VOID,VOID,"Required whenever metrics.longevity_years cannot be derived from era.end - era.start within 25%. States what the number actually measures — attested continuous operation, persistence after abandonment, or a conservative floor under a contes",schema/keystone.schema.json
+hypotheses/*.json,id,text,12,12,0,,,,H-ARCH-1,VOID,VOID,VOID,VOID,"H001..H008 are the original numbered series. H-ARCH-n and H-BYPASS belong to the architecture layer, which was added beside the numbered series rather than renumbering it.",schema/hypothesis.schema.json
+hypotheses/*.json,statement,text,12,12,0,,,,The architecture layer is populated: most of the,VOID,VOID,VOID,VOID,"The claim, written so that a result can contradict it.",schema/hypothesis.schema.json
+hypotheses/*.json,rationale,text,12,12,0,,,,"SYSTEMS_ANALOGY.md's measurand is integration, a",VOID,VOID,VOID,VOID,Why this is worth testing — what breaks if the claim is false.,schema/hypothesis.schema.json
+hypotheses/*.json,prediction,text,12,12,0,,,,At most half the encoded entries have no layer_r,VOID,VOID,VOID,VOID,What the run must show for the claim to survive. Stated before the run.,schema/hypothesis.schema.json
+hypotheses/*.json,test.kind,text,12,12,0,,,,layer_role_coverage,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,test.params.max_undeclared_fraction,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,measures.target,text,5,5,0,,,,whether this corpus can be read as an architectu,VOID,VOID,VOID,VOID,What this is trying to measure.,schema/hypothesis.schema.json
+hypotheses/*.json,measures.rendering,text,5,5,0,,,,counting entries whose layer_role field is prese,VOID,VOID,VOID,VOID,"The specific method or claim that carries the attempt, and the thing a falsification lands on.",schema/hypothesis.schema.json
+hypotheses/*.json,measures.target_question,text,5,5,0,,,,"Can this corpus be read as an architecture, and ",VOID,VOID,VOID,VOID,"The target written as a question, for the unknowns register.",schema/hypothesis.schema.json
+hypotheses/*.json,measures.target_reached,true/false,5,5,0,,,,false,VOID,VOID,VOID,VOID,"True only when the test reaches the target itself and not merely its rendering. Default false. Setting it true suppresses the auto-raise, so it is a claim and belongs in revisions if it changes.",schema/hypothesis.schema.json
+hypotheses/*.json,status,text,12,12,0,,,,falsified,VOID,VOID,VOID,VOID,"Written by the engine on each run. 'open' means never run. 'no_data' means the test ran and could not reach a verdict — distinct from both other outcomes, and never counted as a pass.",schema/hypothesis.schema.json
+hypotheses/*.json,last_result.run,text,12,12,0,,,,run-007-anatolia-findings,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,last_result.passed,true/false,12,11,1,null x1,,,false,VOID,VOID,VOID,VOID,"true supported, false falsified, null no data.",schema/hypothesis.schema.json
+hypotheses/*.json,last_result.summary,text,12,12,0,,,,44/44 entries declare no layer_role (100%) — the,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,test.params,always empty,3,0,3,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,test.params.max_ceiling_fraction,number,2,2,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,test.params.min_spread,number,1,1,0,,0.2,0.2,0.2,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,test.params.min_systems,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,test.params.min_records,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,test.params.require_registry_row,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,revisions[].run,text,4,4,0,,,,run-004-merge-main,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,revisions[].was,text,4,4,0,,,,A keystone has exactly one identity: the id in d,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,revisions[].became,text,4,4,0,,,,Only the confirmed-row-implies-entry direction f,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,revisions[].because,text,4,4,0,,,,Merging main added 31 entries and a second regis,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,revisions,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,Edits made to the claim after a falsification. Append only; the ledger holds the runs that forced them.,schema/hypothesis.schema.json
+hypotheses/*.json,test.params.tolerance,number,2,2,0,,0.1,0.25,0.25,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,test.params.exempt_field,text,1,1,0,,,,longevity_basis,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,test.params.min_refs_per_claim,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,test.params.min_mean_quality,number,1,1,0,,0.7,0.7,0.7,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,test.params.min_entries_per_domain,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,test.params.min_score_spread,number,1,1,0,,0.2,0.2,0.2,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,test.params.trials,number,1,1,0,,300,300,300,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,test.params.alpha,number,1,1,0,,0.05,0.05,0.05,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,test.params.seed,number,1,1,0,,1618,1618,1618,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,test.params.direction,text,1,1,0,,,,indistinguishable,VOID,VOID,VOID,VOID,VOID,VOID
+hypotheses/*.json,measures.note,text,1,1,0,,,,Added retroactively when CLAUDE.md RULE 1 was wr,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,hypothesis,text,96,96,0,,,,H001,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,params,always empty,24,0,24,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,passed,true/false,96,92,4,null x4,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,rules_version,number,96,96,0,,1.0,1.1,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,run,text,98,98,0,,,,run-001-baseline,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,statement,text,96,96,0,,,,A keystone has exactly one identity: the id in d,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.mismatches,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,summary,text,96,96,0,,,,2 id mismatch(es) between catalogue and entries,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,test,text,96,96,0,,,,id_consistency,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.dangling,number,1,1,0,,15,15,15,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.total,number,14,14,0,,15,98,15,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,params.exempt_field,text,10,10,0,,,,longevity_basis,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,params.tolerance,number,20,20,0,,0.1,0.25,0.25,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.exempted,number,10,10,0,,0,3,0,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.incoherent,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,params.min_mean_quality,number,10,10,0,,0.7,0.7,0.7,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,params.min_refs_per_claim,number,10,10,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.mean_quality,number,10,10,0,,0.733,0.808,0.733,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,params.min_entries_per_domain,number,10,10,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.counts.ecological,number,10,10,0,,1,5,1,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.counts.economic,number,10,10,0,,0,6,0,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.counts.ethical,number,10,10,0,,0,3,0,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.counts.governance,number,10,10,0,,1,4,1,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.counts.information,number,10,10,0,,1,12,1,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.counts.infrastructure,number,10,10,0,,1,5,1,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.counts.material,number,10,10,0,,1,4,1,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.counts.social,number,10,10,0,,0,5,0,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,params.max_pass_fraction,number,3,3,0,,0.9,0.9,0.9,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,params.min_score_spread,number,10,10,0,,0.2,0.2,0.2,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.pass_fraction,number,3,3,0,,0.778,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.spread,number,14,14,0,,0.0,0.46,0.35,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,params.alpha,number,10,10,0,,0.05,0.05,0.05,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,params.seed,number,10,10,0,,1618,1618,1618,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,params.trials,number,10,10,0,,300,300,300,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.null_mean,number,10,10,0,,2229.2,11525.7,2229.2,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.observed,number,10,10,0,,2065,10084,2065,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.p,number,10,10,0,,0.8638,0.9834,0.8638,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.seed,number,10,10,0,,1618,1618,1618,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.trials,number,10,10,0,,300,300,300,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,params.declared_types,list,3,3,0,,,,"[""archaeological_record"", ""peer_reviewed_study"",",VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.undeclared,number,5,4,1,,42,44,42,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.unused,list,1,1,0,,,,"[""replication_record"", ""radiocarbon_date"", ""oral",VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.confirmed,number,9,9,0,,9,13,9,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.entries,number,9,9,0,,9,44,9,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.lineage_terms,number,9,9,0,,24,29,27,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,params.direction,text,9,9,0,,,,indistinguishable,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.direction,text,9,9,0,,,,indistinguishable,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats,always empty,9,0,9,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,params.require_registry_row,true/false,7,7,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.unindexed,number,7,7,0,,24,24,24,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,params.max_ceiling_fraction,number,11,11,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.ceiling_fraction,number,11,11,0,,0.295,1.0,0.325,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.inert,list,7,7,0,,,,"[""claim_coverage""]",VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,body,text,2,2,0,,,,U-H005-4 is resolved and stays resolved. Social ,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,concerns,text,2,2,0,,,,U-H005-4,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,date,date,2,2,0,,,,2026-09-22,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,id,text,2,2,0,,,,N-001,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,kind,text,2,2,0,,,,note,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,title,text,2,2,0,,,,Role is not category: what SYSTEMS_ANALOGY.md as,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,params.max_undeclared_fraction,number,4,4,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.by_role.BUS,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.by_role.CPU_MEMORY,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.by_role.FIRMWARE,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.by_role.IO,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.by_role.PERIPHERAL,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.by_role.PSU,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.declared,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.undeclared_fraction,number,4,4,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.unset,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,verdict,text,48,48,0,,,,falsified,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.evaluable,number,8,8,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.systems,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.unmet,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,params.min_spread,number,4,4,0,,0.2,0.2,0.2,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,params.min_systems,number,4,4,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,params.min_records,number,4,4,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.records,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/runs.jsonl,stats.usable,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+rules/keystone_rules.json,version,number,1,1,0,,1.1,1.1,1.1,VOID,VOID,VOID,VOID,VOID,VOID
+rules/keystone_rules.json,supersedes,text,1,1,0,,,,legacy/rules/keystone_rules.v1.json,VOID,VOID,VOID,VOID,VOID,VOID
+rules/keystone_rules.json,revision_note,text,1,1,0,,,,Revised after run-001-baseline falsified H006. U,VOID,VOID,VOID,VOID,VOID,VOID
+rules/keystone_rules.json,criteria[].name,text,7,7,0,,,,longevity,VOID,VOID,VOID,VOID,VOID,VOID
+rules/keystone_rules.json,criteria[].description,text,7,7,0,,,,>= 300 years durable or revivable; where the fig,VOID,VOID,VOID,VOID,VOID,VOID
+rules/keystone_rules.json,criteria[].threshold,number,7,7,0,,0.5,300,300,VOID,VOID,VOID,VOID,VOID,VOID
+rules/keystone_rules.json,criteria[].weight,number,7,7,0,,0.1,0.2,0.18,VOID,VOID,VOID,VOID,VOID,VOID
+rules/keystone_rules.json,pass_score,number,1,1,0,,0.7,0.7,0.7,VOID,VOID,VOID,VOID,VOID,VOID
+rules/lineage_terms.json,version,number,1,1,0,,1.1,1.1,1.1,VOID,VOID,VOID,VOID,VOID,VOID
+rules/lineage_terms.json,description,text,1,1,0,,,,Declared downstream technology families that an ,VOID,VOID,VOID,VOID,VOID,VOID
+rules/lineage_terms.json,terms[].id,text,29,29,0,,,,climate_resilient_agriculture,VOID,VOID,VOID,VOID,VOID,VOID
+rules/lineage_terms.json,terms[].name,text,29,29,0,,,,Climate-resilient agriculture,VOID,VOID,VOID,VOID,VOID,VOID
+rules/lineage_terms.json,terms[].domain,text,29,29,0,,,,ecological,VOID,VOID,VOID,VOID,VOID,VOID
+rules/lineage_terms.json,terms[].description,text,29,29,0,,,,Cultivation designed to hold yield through the v,VOID,VOID,VOID,VOID,VOID,VOID
+rules/lineage_terms.json,revision_note,text,1,1,0,,,,Nine terms removed in the merge with main: regen,VOID,VOID,VOID,VOID,VOID,VOID
+rules/term_table.json,schema_version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+rules/term_table.json,purpose,text,1,1,0,,,,Maps a term as it appears in this repository to ,VOID,VOID,VOID,VOID,VOID,VOID
+rules/term_table.json,not_a_scoring_input,text,1,1,0,,,,No criterion in rules/keystone_rules.json or leg,VOID,VOID,VOID,VOID,VOID,VOID
+rules/term_table.json,miss_class_values.NARROWER_REFERENT,text,1,1,0,,,,the term covers less of the same thing,VOID,VOID,VOID,VOID,VOID,VOID
+rules/term_table.json,miss_class_values.REMOVES_INTENDED_USE,text,1,1,0,,,,the term covers a different purpose; the overlap,VOID,VOID,VOID,VOID,VOID,VOID
+rules/term_table.json,miss_class_values.WRONG_FRAME,text,1,1,0,,,,the term is coherent and points into a different,VOID,VOID,VOID,VOID,VOID,VOID
+rules/term_table.json,rows[].repo_term,text,1,1,0,,,,ethical_alignment,VOID,VOID,VOID,VOID,VOID,VOID
+rules/term_table.json,rows[].operator_sense,text,1,1,0,,,,Operator sense: self-assessment RECORD of a fram,VOID,VOID,VOID,VOID,VOID,VOID
+rules/term_table.json,rows[].miss_class,text,1,1,0,,,,WRONG_FRAME,VOID,VOID,VOID,VOID,VOID,VOID
+rules/term_table.json,rows[].candidates[],group,4,4,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+rules/term_table.json,rows[].rejected_names,list,1,1,0,,,,"[""meditation"", ""experience""]",VOID,VOID,VOID,VOID,VOID,VOID
+rules/term_table.json,rows[].operator_fit,text,1,1,0,,,,UNSET,VOID,VOID,VOID,VOID,VOID,VOID
+systems/systems_analogy_named.json,id,text,1,1,0,,,,systems_analogy_named,VOID,VOID,VOID,VOID,VOID,VOID
+systems/systems_analogy_named.json,name,text,1,1,0,,,,The assembly SYSTEMS_ANALOGY.md names,VOID,VOID,VOID,VOID,VOID,VOID
+systems/systems_analogy_named.json,status,text,1,1,0,,,,illustrative,VOID,VOID,VOID,VOID,"illustrative: assembled to exercise the report, not a claim that these parts ever ran together. proposed: someone is arguing this is an assembly. attested: the assembly is evidenced.",schema/system.schema.json
+systems/systems_analogy_named.json,source,text,1,1,0,,,,"SYSTEMS_ANALOGY.md, section 'Architecture Map'",VOID,VOID,VOID,VOID,VOID,VOID
+systems/systems_analogy_named.json,summary,text,1,1,0,,,,The keystones that SYSTEMS_ANALOGY.md lists as e,VOID,VOID,VOID,VOID,VOID,VOID
+systems/systems_analogy_named.json,membership_rule,text,1,1,0,,,,Every keystone named as an example in the SYSTEM,VOID,VOID,VOID,VOID,"The stated rule by which membership was decided, so that the set is reproducible by someone else and is not a preference. Required: a system whose membership rule is unstated cannot be checked.",schema/system.schema.json
+systems/systems_analogy_named.json,members[].entry,text,11,11,0,,,,terra_preta,VOID,VOID,VOID,VOID,An entry id under data/<domain>/.,schema/system.schema.json
+systems/systems_analogy_named.json,members[].layer_role,text,11,11,0,,,,PSU,VOID,VOID,VOID,VOID,"The role this entry plays IN THIS SYSTEM. A role is relational, so the same entry can carry different roles in different assemblies. If the entry also declares layer_role, the two are compared and a disagreement is reported rather than reso",schema/system.schema.json
+systems/systems_analogy_named.json,members[].role_basis,text,11,11,0,,,,SYSTEMS_ANALOGY.md: 'Ecology = Power Supply (PSU,VOID,VOID,VOID,VOID,Required whenever layer_role is declared here. Where the role assignment came from. A role with no basis is a guess with a field around it.,schema/system.schema.json
+systems/systems_analogy_named.json,members[].runs_on,list,11,10,1,,,,"[""PSU""]",VOID,VOID,VOID,VOID,"Entry ids or layer_role tokens this member requires beneath it, in this system. Empty array declares that nothing sits beneath it. Absent declares nothing.",schema/system.schema.json
+systems/systems_analogy_named.json,members[].runs_on_basis,text,11,11,0,,,,The source places the PSU layer at the bottom of,VOID,VOID,VOID,VOID,Required whenever runs_on is declared here.,schema/system.schema.json
+systems/systems_analogy_named.json,joints,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,"Declared connections between two members. A joint is entry-to-entry. Layer-level dependency is carried by runs_on and is not a joint. An empty list is a finding, not a formality: it says the assembly has members and no declared connections ",schema/system.schema.json
+systems/systems_analogy_named.json,notes,text,1,1,0,,,,The joints list is empty and that is the finding,VOID,VOID,VOID,VOID,VOID,VOID
+unknowns/register.json,note,text,1,1,0,,,,Reconciled by src/falsify.py on each run. Entrie,VOID,VOID,VOID,VOID,VOID,VOID
+unknowns/register.json,unknowns[].id,text,35,35,0,,,,F1,VOID,VOID,VOID,VOID,VOID,VOID
+unknowns/register.json,unknowns[].question,text,35,35,0,,,,Where was the boundary cut that makes this one e,VOID,VOID,VOID,VOID,VOID,VOID
+unknowns/register.json,unknowns[].raised_by,text,35,35,0,,,,external-review,VOID,VOID,VOID,VOID,VOID,VOID
+unknowns/register.json,unknowns[].trigger,text,35,35,0,,,,Every entry is a node drawn around a piece of a ,VOID,VOID,VOID,VOID,VOID,VOID
+unknowns/register.json,unknowns[].first_seen,text,35,35,0,,,,run-006-architecture-layer,VOID,VOID,VOID,VOID,VOID,VOID
+unknowns/register.json,unknowns[].last_seen,text,35,35,0,,,,run-006-architecture-layer,VOID,VOID,VOID,VOID,VOID,VOID
+unknowns/register.json,unknowns[].status,text,35,35,0,,,,open,VOID,VOID,VOID,VOID,VOID,VOID
+unknowns/register.json,unknowns[].level,text,11,11,0,,,,frame,VOID,VOID,VOID,VOID,VOID,VOID
+unknowns/register.json,unknowns[].frame,text,9,9,0,,,,"external review 2026-09-22, read against SYSTEMS",VOID,VOID,VOID,VOID,VOID,VOID
+unknowns/register.json,unknowns[].pinned,true/false,21,21,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+unknowns/register.json,unknowns[].resolution,text,35,11,24,null x24,,,The encoded entry is canonical; the catalogue in,VOID,VOID,VOID,VOID,VOID,VOID
+unknowns/register.json,unknowns[].detail,text,10,10,0,,,,"replication carries 0.14 of the score, so this i",VOID,VOID,VOID,VOID,VOID,VOID
+unknowns/register.json,unknowns[].closed_in,text,11,11,0,,,,run-002-post-repair,VOID,VOID,VOID,VOID,VOID,VOID
+unknowns/register.json,unknowns[].rendering_of,text,1,1,0,,,,H007,VOID,VOID,VOID,VOID,VOID,VOID
+unknowns/register.json,unknowns[].note,text,1,1,0,,,,Marked rendering-level when CLAUDE.md RULE 1 was,VOID,VOID,VOID,VOID,VOID,VOID
+unknowns/register.json,unknowns[].target_of,text,1,1,0,,,,H007,VOID,VOID,VOID,VOID,VOID,VOID

@@ -1,0 +1,9 @@
+id,type,unit,source,description,range,interpretation
+energy.total,scalar,dimensionless,MandalaComputer.compute_total_energy(),Total system energy: sum of cell energies and coupling energies.,"{""max"": null, ""min"": null}",Lower is better. Ground state = solution found.
+energy.delta,scalar,dimensionless,relax_step() dE computation,Energy change from most recent state transition.,,Negative = system relaxing toward solution. Near-zero = converged.
+temperature,scalar,dimensionless,Metropolis-Hastings T parameter,Current temperature controlling exploration vs exploitation.,,High T = exploration. Low T = exploitation. Annealing decreases T over time.
+convergence.rate,scalar,energy/step,Computed from energy history,Rate of energy decrease over recent relaxation steps.,,Approaching zero = system is near equilibrium.
+symmetry.octahedral,distribution,count[8],Histogram of cell states 0-7,Distribution of octahedral states across all cells.,,Uniform = disordered. Peaked = ordered/solution-like.
+coupling.network,graph,adjacency with weights,Cell neighbor lists + FRET coupling strengths,Weighted graph of inter-cell coupling strengths.,,Strong edges = tightly coupled subsystems. Clusters = problem structure.
+quantum.fidelity,scalar,probability,QuantumMandalaComputer state overlap,Overlap between current quantum state and target ground state.,"{""max"": 1.0, ""min"": 0.0}",1.0 = perfect solution. Only available in quantum mode.
+quantum.entanglement,scalar,bits,Von Neumann entropy of reduced density matrix,Entanglement entropy between quantum cells.,,High = cells are quantum-correlated. Relevant for quantum advantage.

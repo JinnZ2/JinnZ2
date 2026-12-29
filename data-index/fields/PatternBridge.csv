@@ -1,0 +1,1280 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+data/hat/facing/mood_hood_band.png.json,has_fold_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/hat/facing/mood_hood_band.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/hat/facing/mood_hood_band.png.json,notch_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/hat/facing/mood_hood_band.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/hat/facing/mood_hood_band.png.json,source_url,text,1,1,0,,,,HoodTemplate.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/hat/facing/mood_hood_band.png.json,source_name,text,1,1,0,,,,moodfabrics,VOID,VOID,VOID,VOID,VOID,VOID
+data/hat/facing/mood_hood_band.png.json,license,text,1,1,0,,,,no copyright notice or terms in PDF; free patter,VOID,VOID,VOID,VOID,VOID,VOID
+data/hat/facing/mood_hood_band.png.json,attribution,text,1,1,0,,,,Mood Fabrics,VOID,VOID,VOID,VOID,VOID,VOID
+data/hat/facing/mood_hood_band.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/hat/facing/mood_hood_band.png.json,pattern_title,text,1,1,0,,,,Patterns by Mood hood template,VOID,VOID,VOID,VOID,VOID,VOID
+data/hat/side/mood_hood_main.png.json,has_fold_line,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/hat/side/mood_hood_main.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/hat/side/mood_hood_main.png.json,notch_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/hat/side/mood_hood_main.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/hat/side/mood_hood_main.png.json,source_url,text,1,1,0,,,,HoodTemplate.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/hat/side/mood_hood_main.png.json,source_name,text,1,1,0,,,,moodfabrics,VOID,VOID,VOID,VOID,VOID,VOID
+data/hat/side/mood_hood_main.png.json,license,text,1,1,0,,,,no copyright notice or terms in PDF; free patter,VOID,VOID,VOID,VOID,VOID,VOID
+data/hat/side/mood_hood_main.png.json,attribution,text,1,1,0,,,,Mood Fabrics,VOID,VOID,VOID,VOID,VOID,VOID
+data/hat/side/mood_hood_main.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/hat/side/mood_hood_main.png.json,pattern_title,text,1,1,0,,,,Patterns by Mood hood template,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/back/lantoki_jacket_back.png.json,has_fold_line,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/back/lantoki_jacket_back.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/back/lantoki_jacket_back.png.json,notch_count,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/back/lantoki_jacket_back.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/back/lantoki_jacket_back.png.json,source_url,text,1,1,0,,,,Patrones_A0.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/back/lantoki_jacket_back.png.json,source_name,text,1,1,0,,,,lantoki,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/back/lantoki_jacket_back.png.json,license,text,1,1,0,,,,free download from the Domestika blog; no stated,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/back/lantoki_jacket_back.png.json,attribution,text,1,1,0,,,,Mónica Martín Rivas / Lantoki x Domestika,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/back/lantoki_jacket_back.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/back/lantoki_jacket_back.png.json,pattern_title,text,1,1,0,,,,"Lantoki 'Chaqueta Worker Unisex', sizes XXS-5XL ",VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_collar.png.json,has_fold_line,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_collar.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_collar.png.json,notch_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_collar.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_collar.png.json,source_url,text,1,1,0,,,,Patrones_A0.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_collar.png.json,source_name,text,1,1,0,,,,lantoki,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_collar.png.json,license,text,1,1,0,,,,free download from the Domestika blog; no stated,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_collar.png.json,attribution,text,1,1,0,,,,Mónica Martín Rivas / Lantoki x Domestika,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_collar.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_collar.png.json,pattern_title,text,1,1,0,,,,"Lantoki 'Chaqueta Worker Unisex', sizes XXS-5XL ",VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_top_collar.png.json,has_fold_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_top_collar.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_top_collar.png.json,notch_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_top_collar.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_top_collar.png.json,source_url,text,1,1,0,,,,Patrones_A0.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_top_collar.png.json,source_name,text,1,1,0,,,,lantoki,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_top_collar.png.json,license,text,1,1,0,,,,free download from the Domestika blog; no stated,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_top_collar.png.json,attribution,text,1,1,0,,,,Mónica Martín Rivas / Lantoki x Domestika,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_top_collar.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/lantoki_jacket_top_collar.png.json,pattern_title,text,1,1,0,,,,"Lantoki 'Chaqueta Worker Unisex', sizes XXS-5XL ",VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/retro_wrap_collar.png.json,has_fold_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/retro_wrap_collar.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/retro_wrap_collar.png.json,notch_count,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/retro_wrap_collar.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/retro_wrap_collar.png.json,source_url,text,1,1,0,,,,butterickfreepatternretrowrap.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/retro_wrap_collar.png.json,source_name,text,1,1,0,,,,butterick,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/retro_wrap_collar.png.json,license,text,1,1,0,,,,"(c)2008 Butterick, The McCall Pattern Company - ",VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/retro_wrap_collar.png.json,attribution,text,1,1,0,,,,"Butterick, The McCall Pattern Company",VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/retro_wrap_collar.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/collar/retro_wrap_collar.png.json,pattern_title,text,1,1,0,,,,Butterick Retro Wrap (free project),VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_back_facing.png.json,has_fold_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_back_facing.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_back_facing.png.json,notch_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_back_facing.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_back_facing.png.json,source_url,text,1,1,0,,,,Patrones_A0.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_back_facing.png.json,source_name,text,1,1,0,,,,lantoki,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_back_facing.png.json,license,text,1,1,0,,,,free download from the Domestika blog; no stated,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_back_facing.png.json,attribution,text,1,1,0,,,,Mónica Martín Rivas / Lantoki x Domestika,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_back_facing.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_back_facing.png.json,pattern_title,text,1,1,0,,,,"Lantoki 'Chaqueta Worker Unisex', sizes XXS-5XL ",VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_front_facing.png.json,has_fold_line,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_front_facing.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_front_facing.png.json,notch_count,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_front_facing.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_front_facing.png.json,source_url,text,1,1,0,,,,Patrones_A0.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_front_facing.png.json,source_name,text,1,1,0,,,,lantoki,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_front_facing.png.json,license,text,1,1,0,,,,free download from the Domestika blog; no stated,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_front_facing.png.json,attribution,text,1,1,0,,,,Mónica Martín Rivas / Lantoki x Domestika,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_front_facing.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/facing/lantoki_jacket_front_facing.png.json,pattern_title,text,1,1,0,,,,"Lantoki 'Chaqueta Worker Unisex', sizes XXS-5XL ",VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/lantoki_jacket_front.png.json,has_fold_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/lantoki_jacket_front.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/lantoki_jacket_front.png.json,notch_count,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/lantoki_jacket_front.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/lantoki_jacket_front.png.json,source_url,text,1,1,0,,,,Patrones_A0.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/lantoki_jacket_front.png.json,source_name,text,1,1,0,,,,lantoki,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/lantoki_jacket_front.png.json,license,text,1,1,0,,,,free download from the Domestika blog; no stated,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/lantoki_jacket_front.png.json,attribution,text,1,1,0,,,,Mónica Martín Rivas / Lantoki x Domestika,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/lantoki_jacket_front.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/lantoki_jacket_front.png.json,pattern_title,text,1,1,0,,,,"Lantoki 'Chaqueta Worker Unisex', sizes XXS-5XL ",VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/retro_wrap_front_back.png.json,has_fold_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/retro_wrap_front_back.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/retro_wrap_front_back.png.json,notch_count,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/retro_wrap_front_back.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/retro_wrap_front_back.png.json,source_url,text,1,1,0,,,,butterickfreepatternretrowrap.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/retro_wrap_front_back.png.json,source_name,text,1,1,0,,,,butterick,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/retro_wrap_front_back.png.json,license,text,1,1,0,,,,"(c)2008 Butterick, The McCall Pattern Company - ",VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/retro_wrap_front_back.png.json,attribution,text,1,1,0,,,,"Butterick, The McCall Pattern Company",VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/retro_wrap_front_back.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/front/retro_wrap_front_back.png.json,pattern_title,text,1,1,0,,,,Butterick Retro Wrap (free project),VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/pocket/*.json,has_fold_line,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/pocket/*.json,has_grain_line,true/false,4,4,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/pocket/*.json,notch_count,number,4,4,0,,0,2,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/pocket/*.json,dart_count,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/pocket/*.json,source_url,text,4,4,0,,,,Patrones_A0.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/pocket/*.json,source_name,text,4,4,0,,,,lantoki,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/pocket/*.json,license,text,4,4,0,,,,free download from the Domestika blog; no stated,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/pocket/*.json,attribution,text,4,4,0,,,,Mónica Martín Rivas / Lantoki x Domestika,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/pocket/*.json,redistributable,true/false,4,4,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/pocket/*.json,pattern_title,text,4,4,0,,,,"Lantoki 'Chaqueta Worker Unisex', sizes XXS-5XL ",VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/sleeve/lantoki_jacket_sleeve.png.json,has_fold_line,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/sleeve/lantoki_jacket_sleeve.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/sleeve/lantoki_jacket_sleeve.png.json,notch_count,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/sleeve/lantoki_jacket_sleeve.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/sleeve/lantoki_jacket_sleeve.png.json,source_url,text,1,1,0,,,,Patrones_A0.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/sleeve/lantoki_jacket_sleeve.png.json,source_name,text,1,1,0,,,,lantoki,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/sleeve/lantoki_jacket_sleeve.png.json,license,text,1,1,0,,,,free download from the Domestika blog; no stated,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/sleeve/lantoki_jacket_sleeve.png.json,attribution,text,1,1,0,,,,Mónica Martín Rivas / Lantoki x Domestika,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/sleeve/lantoki_jacket_sleeve.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/jacket/sleeve/lantoki_jacket_sleeve.png.json,pattern_title,text,1,1,0,,,,"Lantoki 'Chaqueta Worker Unisex', sizes XXS-5XL ",VOID,VOID,VOID,VOID,VOID,VOID
+data/other/back/clutch_purse_back.png.json,has_fold_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/back/clutch_purse_back.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/back/clutch_purse_back.png.json,notch_count,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/back/clutch_purse_back.png.json,dart_count,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/back/clutch_purse_back.png.json,source_url,text,1,1,0,,,,clutch_purse.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/back/clutch_purse_back.png.json,source_name,text,1,1,0,,,,kwiksew,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/back/clutch_purse_back.png.json,license,text,1,1,0,,,,"(c)MMV (2005) Kwik Sew Pattern Co., Inc. - sampl",VOID,VOID,VOID,VOID,VOID,VOID
+data/other/back/clutch_purse_back.png.json,attribution,text,1,1,0,,,,"Kerstin Martensson / Kwik Sew Pattern Co., Inc.",VOID,VOID,VOID,VOID,VOID,VOID
+data/other/back/clutch_purse_back.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/back/clutch_purse_back.png.json,pattern_title,text,1,1,0,,,,"Kwik Sew 5001 Clutch Purse, sample pattern",VOID,VOID,VOID,VOID,VOID,VOID
+data/other/facing/cosmetic_bag_lining.png.json,has_fold_line,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/facing/cosmetic_bag_lining.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/facing/cosmetic_bag_lining.png.json,notch_count,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/facing/cosmetic_bag_lining.png.json,dart_count,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/facing/cosmetic_bag_lining.png.json,source_url,text,1,1,0,,,,mccallspatterncosmeticbag.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/facing/cosmetic_bag_lining.png.json,source_name,text,1,1,0,,,,mccalls,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/facing/cosmetic_bag_lining.png.json,license,text,1,1,0,,,,"(c)2007 The McCall Pattern Company, All rights r",VOID,VOID,VOID,VOID,VOID,VOID
+data/other/facing/cosmetic_bag_lining.png.json,attribution,text,1,1,0,,,,The McCall Pattern Company,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/facing/cosmetic_bag_lining.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/facing/cosmetic_bag_lining.png.json,pattern_title,text,1,1,0,,,,McCall's Cosmetic Bag (free project),VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/clutch_purse_front.png.json,has_fold_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/clutch_purse_front.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/clutch_purse_front.png.json,notch_count,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/clutch_purse_front.png.json,dart_count,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/clutch_purse_front.png.json,source_url,text,1,1,0,,,,clutch_purse.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/clutch_purse_front.png.json,source_name,text,1,1,0,,,,kwiksew,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/clutch_purse_front.png.json,license,text,1,1,0,,,,"(c)MMV (2005) Kwik Sew Pattern Co., Inc. - sampl",VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/clutch_purse_front.png.json,attribution,text,1,1,0,,,,"Kerstin Martensson / Kwik Sew Pattern Co., Inc.",VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/clutch_purse_front.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/clutch_purse_front.png.json,pattern_title,text,1,1,0,,,,"Kwik Sew 5001 Clutch Purse, sample pattern",VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/cosmetic_bag_front_back.png.json,has_fold_line,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/cosmetic_bag_front_back.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/cosmetic_bag_front_back.png.json,notch_count,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/cosmetic_bag_front_back.png.json,dart_count,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/cosmetic_bag_front_back.png.json,source_url,text,1,1,0,,,,mccallspatterncosmeticbag.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/cosmetic_bag_front_back.png.json,source_name,text,1,1,0,,,,mccalls,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/cosmetic_bag_front_back.png.json,license,text,1,1,0,,,,"(c)2007 The McCall Pattern Company, All rights r",VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/cosmetic_bag_front_back.png.json,attribution,text,1,1,0,,,,The McCall Pattern Company,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/cosmetic_bag_front_back.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/front/cosmetic_bag_front_back.png.json,pattern_title,text,1,1,0,,,,McCall's Cosmetic Bag (free project),VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_bottom.png.json,has_fold_line,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_bottom.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_bottom.png.json,notch_count,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_bottom.png.json,dart_count,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_bottom.png.json,source_url,text,1,1,0,,,,mccallspatterncosmeticbag.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_bottom.png.json,source_name,text,1,1,0,,,,mccalls,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_bottom.png.json,license,text,1,1,0,,,,"(c)2007 The McCall Pattern Company, All rights r",VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_bottom.png.json,attribution,text,1,1,0,,,,The McCall Pattern Company,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_bottom.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_bottom.png.json,pattern_title,text,1,1,0,,,,McCall's Cosmetic Bag (free project),VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_strap.png.json,has_fold_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_strap.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_strap.png.json,notch_count,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_strap.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_strap.png.json,source_url,text,1,1,0,,,,mccallspatterncosmeticbag.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_strap.png.json,source_name,text,1,1,0,,,,mccalls,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_strap.png.json,license,text,1,1,0,,,,"(c)2007 The McCall Pattern Company, All rights r",VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_strap.png.json,attribution,text,1,1,0,,,,The McCall Pattern Company,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_strap.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/other/other/cosmetic_bag_strap.png.json,pattern_title,text,1,1,0,,,,McCall's Cosmetic Bag (free project),VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/kids_pants_back.png.json,has_fold_line,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/kids_pants_back.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/kids_pants_back.png.json,notch_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/kids_pants_back.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/kids_pants_back.png.json,source_url,text,1,1,0,,,,KidsPantsPattern.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/kids_pants_back.png.json,source_name,text,1,1,0,,,,zunes_sewing_therapy,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/kids_pants_back.png.json,license,text,1,1,0,,,,no copyright notice or terms in PDF,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/kids_pants_back.png.json,attribution,text,1,1,0,,,,Zune's Sewing Therapy,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/kids_pants_back.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/kids_pants_back.png.json,pattern_title,text,1,1,0,,,,"Zune's Sewing Therapy Kids Pants, sizes 6M-5T",VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/lotus_legging_back.png.json,has_fold_line,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/lotus_legging_back.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/lotus_legging_back.png.json,notch_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/lotus_legging_back.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/lotus_legging_back.png.json,source_url,text,1,1,0,,,,MoodFabrics_MDF039_Lotus.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/lotus_legging_back.png.json,source_name,text,1,1,0,,,,moodfabrics,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/lotus_legging_back.png.json,license,text,1,1,0,,,,no copyright notice or terms in PDF; free patter,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/lotus_legging_back.png.json,attribution,text,1,1,0,,,,Mood Fabrics,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/lotus_legging_back.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/back/lotus_legging_back.png.json,pattern_title,text,1,1,0,,,,"Mood Fabrics MDF039 'The Lotus Legging', sizes 0",VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/front/*.json,has_fold_line,true/false,5,5,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/front/*.json,has_grain_line,true/false,5,5,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/front/*.json,notch_count,number,5,5,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/front/*.json,dart_count,number,5,5,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/front/*.json,source_url,text,5,5,0,,,,KidsPantsPattern.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/front/*.json,source_name,text,5,5,0,,,,zunes_sewing_therapy,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/front/*.json,license,text,5,5,0,,,,no copyright notice or terms in PDF,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/front/*.json,attribution,text,5,5,0,,,,Zune's Sewing Therapy,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/front/*.json,redistributable,true/false,5,5,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/front/*.json,pattern_title,text,5,5,0,,,,"Zune's Sewing Therapy Kids Pants, sizes 6M-5T",VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/waistband/lotus_legging_waistband.png.json,has_fold_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/waistband/lotus_legging_waistband.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/waistband/lotus_legging_waistband.png.json,notch_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/waistband/lotus_legging_waistband.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/waistband/lotus_legging_waistband.png.json,source_url,text,1,1,0,,,,MoodFabrics_MDF039_Lotus.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/waistband/lotus_legging_waistband.png.json,source_name,text,1,1,0,,,,moodfabrics,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/waistband/lotus_legging_waistband.png.json,license,text,1,1,0,,,,no copyright notice or terms in PDF; free patter,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/waistband/lotus_legging_waistband.png.json,attribution,text,1,1,0,,,,Mood Fabrics,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/waistband/lotus_legging_waistband.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/pants/waistband/lotus_legging_waistband.png.json,pattern_title,text,1,1,0,,,,"Mood Fabrics MDF039 'The Lotus Legging', sizes 0",VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_lower.png.json,has_fold_line,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_lower.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_lower.png.json,notch_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_lower.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_lower.png.json,source_url,text,1,1,0,,,,Fleece_Socks_Tutorial.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_lower.png.json,source_name,text,1,1,0,,,,fleece_socks_tutorial,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_lower.png.json,license,text,1,1,0,,,,no copyright notice in PDF; rightsholder unident,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_lower.png.json,attribution,always empty,1,0,0,unknown x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_lower.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_lower.png.json,pattern_title,text,1,1,0,,,,"Fleece Socks Tutorial, women's 6-11",VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_middle.png.json,has_fold_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_middle.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_middle.png.json,notch_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_middle.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_middle.png.json,source_url,text,1,1,0,,,,Fleece_Socks_Tutorial.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_middle.png.json,source_name,text,1,1,0,,,,fleece_socks_tutorial,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_middle.png.json,license,text,1,1,0,,,,no copyright notice in PDF; rightsholder unident,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_middle.png.json,attribution,always empty,1,0,0,unknown x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_middle.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_middle.png.json,pattern_title,text,1,1,0,,,,"Fleece Socks Tutorial, women's 6-11",VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_upper.png.json,has_fold_line,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_upper.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_upper.png.json,notch_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_upper.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_upper.png.json,source_url,text,1,1,0,,,,Fleece_Socks_Tutorial.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_upper.png.json,source_name,text,1,1,0,,,,fleece_socks_tutorial,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_upper.png.json,license,text,1,1,0,,,,no copyright notice in PDF; rightsholder unident,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_upper.png.json,attribution,always empty,1,0,0,unknown x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_upper.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/back/fleece_sock_sole_upper.png.json,pattern_title,text,1,1,0,,,,"Fleece Socks Tutorial, women's 6-11",VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_toe.png.json,has_fold_line,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_toe.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_toe.png.json,notch_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_toe.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_toe.png.json,source_url,text,1,1,0,,,,Fleece_Socks_Tutorial.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_toe.png.json,source_name,text,1,1,0,,,,fleece_socks_tutorial,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_toe.png.json,license,text,1,1,0,,,,no copyright notice in PDF; rightsholder unident,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_toe.png.json,attribution,always empty,1,0,0,unknown x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_toe.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_toe.png.json,pattern_title,text,1,1,0,,,,"Fleece Socks Tutorial, women's 6-11",VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_top.png.json,has_fold_line,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_top.png.json,has_grain_line,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_top.png.json,notch_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_top.png.json,dart_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_top.png.json,source_url,text,1,1,0,,,,Fleece_Socks_Tutorial.pdf,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_top.png.json,source_name,text,1,1,0,,,,fleece_socks_tutorial,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_top.png.json,license,text,1,1,0,,,,no copyright notice in PDF; rightsholder unident,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_top.png.json,attribution,always empty,1,0,0,unknown x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_top.png.json,redistributable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/sock/front/fleece_sock_upper_top.png.json,pattern_title,text,1,1,0,,,,"Fleece Socks Tutorial, women's 6-11",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,name,text,8,8,0,,,,LBSLEEVE,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,piece_number,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,cut_quantity,number,8,8,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,full_cut_quantity,number,8,8,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,garment_type,text,8,8,0,,,,dress,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,pattern_brand,text,8,8,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,pattern_id,text,8,8,0,,,,dress,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,size_label,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,units,text,8,8,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,boundary_points,list,8,8,0,,,,"[[-1.3123359580052492, 3.2808398950131226], [1.9",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,grain_line.start,list,8,8,0,,,,"[1.2904636920384949, -2.624671916010498]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,grain_line.end,list,8,8,0,,,,"[1.2904636920384949, 2.624671916010498]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,grain_line.angle_degrees,number,8,8,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,fold_line,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,notches,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,darts,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,seam_allowance,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,lengthen_shorten_lines,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,symmetry_detected,true/false,8,8,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,vision_scores,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,total_vision_score,number,8,8,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,band_label,text,8,8,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,target_measurements,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,ease_allowances,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,image_source,text,8,8,0,,,,garment-pattern-generator/dress.json#lbsleeve,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,image_quality_notes,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,computed.is_encodable,true/false,8,8,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,computed.is_cut_on_fold,true/false,8,8,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,computed.needs_better_image,true/false,8,8,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,computed.has_darts,true/false,8,8,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,computed.boundary_point_count,number,8,8,0,,15,41,15,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,computed.token_count,number,8,8,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,pattern_name,text,1,1,0,,,,dress,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,piece_count,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,total_cut_count,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,garment_types,list,1,1,0,,,,"[""dress""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,pieces[].name,text,8,8,0,,,,TOP_BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,pieces[].piece_number,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,pieces[].cut_quantity,number,8,8,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,pieces[].garment_type,text,8,8,0,,,,dress,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,pieces[].is_cut_on_fold,true/false,8,8,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,pieces[].boundary_points,number,8,8,0,,15,41,41,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,pieces[].tokens,number,8,8,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,pieces[].vision_score,number,8,8,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress/*.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,pattern_name,text,1,1,0,,,,dress_sleeveless,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,piece_count,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,total_cut_count,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,garment_types,list,1,1,0,,,,"[""dress""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,pieces[].name,text,4,4,0,,,,TOP_BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,pieces[].piece_number,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,pieces[].cut_quantity,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,pieces[].garment_type,text,4,4,0,,,,dress,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,pieces[].is_cut_on_fold,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,pieces[].boundary_points,number,4,4,0,,17,41,41,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,pieces[].tokens,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,pieces[].vision_score,number,4,4,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,name,text,4,4,0,,,,SKIRT_BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,piece_number,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,cut_quantity,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,full_cut_quantity,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,garment_type,text,4,4,0,,,,dress,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,pattern_brand,text,4,4,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,pattern_id,text,4,4,0,,,,dress_sleeveless,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,size_label,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,units,text,4,4,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,boundary_points,list,4,4,0,,,,"[[-13.12335958005249, 11.811023622047243], [-10.",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,grain_line.start,list,4,4,0,,,,"[0.0, -7.54593175853018]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,grain_line.end,list,4,4,0,,,,"[0.0, 10.826771653543304]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,grain_line.angle_degrees,number,4,4,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,fold_line,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,notches,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,darts,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,seam_allowance,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,lengthen_shorten_lines,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,symmetry_detected,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,vision_scores,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,total_vision_score,number,4,4,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,band_label,text,4,4,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,target_measurements,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,ease_allowances,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,image_source,text,4,4,0,,,,garment-pattern-generator/dress_sleeveless.json#,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,image_quality_notes,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,computed.is_encodable,true/false,4,4,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,computed.is_cut_on_fold,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,computed.needs_better_image,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,computed.has_darts,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,computed.boundary_point_count,number,4,4,0,,17,41,17,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/dress_sleeveless/*.json,computed.token_count,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,pattern_name,text,1,1,0,,,,wb_dress_sleeveless,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,piece_count,number,1,1,0,,6,6,6,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,total_cut_count,number,1,1,0,,6,6,6,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,garment_types,list,1,1,0,,,,"[""dress""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,pieces[].name,text,6,6,0,,,,TOP_BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,pieces[].piece_number,always empty,6,0,6,null x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,pieces[].cut_quantity,number,6,6,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,pieces[].garment_type,text,6,6,0,,,,dress,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,pieces[].is_cut_on_fold,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,pieces[].boundary_points,number,6,6,0,,4,41,41,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,pieces[].tokens,number,6,6,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,pieces[].vision_score,number,6,6,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,name,text,6,6,0,,,,SKIRT_BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,piece_number,always empty,6,0,6,null x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,cut_quantity,number,6,6,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,full_cut_quantity,number,6,6,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,garment_type,text,6,6,0,,,,dress,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,pattern_brand,text,6,6,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,pattern_id,text,6,6,0,,,,wb_dress_sleeveless,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,size_label,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,units,text,6,6,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,boundary_points,list,6,6,0,,,,"[[-13.12335958005249, 11.811023622047243], [13.1",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,grain_line.start,list,6,6,0,,,,"[0.0, -9.448818897637794]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,grain_line.end,list,6,6,0,,,,"[0.0, 9.448818897637794]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,grain_line.angle_degrees,number,6,6,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,fold_line,always empty,6,0,6,null x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,notches,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,darts,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,seam_allowance,always empty,6,0,6,null x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,lengthen_shorten_lines,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,symmetry_detected,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,vision_scores,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,total_vision_score,number,6,6,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,band_label,text,6,6,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,target_measurements,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,ease_allowances,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,image_source,text,6,6,0,,,,garment-pattern-generator/wb_dress_sleeveless.js,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,image_quality_notes,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,computed.is_encodable,true/false,6,6,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,computed.is_cut_on_fold,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,computed.needs_better_image,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,computed.has_darts,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,computed.boundary_point_count,number,6,6,0,,4,41,4,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/dress/wb_dress_sleeveless/*.json,computed.token_count,number,6,6,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,name,text,7,7,0,,,,BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,piece_number,always empty,7,0,7,null x7,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,cut_quantity,number,7,7,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,full_cut_quantity,number,7,7,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,garment_type,text,7,7,0,,,,jacket,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,pattern_brand,text,7,7,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,pattern_id,text,7,7,0,,,,jacket,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,size_label,always empty,7,0,7,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,units,text,7,7,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,boundary_points,list,7,7,0,,,,"[[-3.280839895013122, -7.70997375328084], [-2.73",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,grain_line.start,list,7,7,0,,,,"[0.0, -5.282152230971128]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,grain_line.end,list,7,7,0,,,,"[0.0, 14.14041994750656]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,grain_line.angle_degrees,number,7,7,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,fold_line,always empty,7,0,7,null x7,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,notches,always empty,7,0,7,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,darts,always empty,7,0,7,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,seam_allowance,always empty,7,0,7,null x7,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,lengthen_shorten_lines,always empty,7,0,7,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,symmetry_detected,true/false,7,7,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,vision_scores,always empty,7,0,7,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,total_vision_score,number,7,7,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,band_label,text,7,7,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,target_measurements,always empty,7,0,7,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,ease_allowances,always empty,7,0,7,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,image_source,text,7,7,0,,,,garment-pattern-generator/jacket.json#back,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,image_quality_notes,always empty,7,0,7,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,computed.is_encodable,true/false,7,7,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,computed.is_cut_on_fold,true/false,7,7,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,computed.needs_better_image,true/false,7,7,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,computed.has_darts,true/false,7,7,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,computed.boundary_point_count,number,7,7,0,,15,41,41,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,computed.token_count,number,7,7,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,pattern_name,text,1,1,0,,,,jacket,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,piece_count,number,1,1,0,,7,7,7,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,total_cut_count,number,1,1,0,,7,7,7,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,garment_types,list,1,1,0,,,,"[""jacket""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,pieces[].name,text,7,7,0,,,,LFSLEEVE,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,pieces[].piece_number,always empty,7,0,7,null x7,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,pieces[].cut_quantity,number,7,7,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,pieces[].garment_type,text,7,7,0,,,,jacket,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,pieces[].is_cut_on_fold,true/false,7,7,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,pieces[].boundary_points,number,7,7,0,,15,41,15,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,pieces[].tokens,number,7,7,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,pieces[].vision_score,number,7,7,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket/*.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,name,text,9,9,0,,,,BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,piece_number,always empty,9,0,9,null x9,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,cut_quantity,number,9,9,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,full_cut_quantity,number,9,9,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,garment_type,text,9,9,0,,,,jacket,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,pattern_brand,text,9,9,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,pattern_id,text,9,9,0,,,,jacket_hood,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,size_label,always empty,9,0,9,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,units,text,9,9,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,boundary_points,list,9,9,0,,,,"[[0.0, -6.66010498687664], [3.280839895013122, -",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,grain_line.start,list,9,9,0,,,,"[0.0, -5.282152230971128]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,grain_line.end,list,9,9,0,,,,"[0.0, 14.14041994750656]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,grain_line.angle_degrees,number,9,9,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,fold_line,always empty,9,0,9,null x9,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,notches,always empty,9,0,9,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,darts,always empty,9,0,9,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,seam_allowance,always empty,9,0,9,null x9,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,lengthen_shorten_lines,always empty,9,0,9,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,symmetry_detected,true/false,9,9,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,vision_scores,always empty,9,0,9,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,total_vision_score,number,9,9,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,band_label,text,9,9,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,target_measurements,always empty,9,0,9,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,ease_allowances,always empty,9,0,9,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,image_source,text,9,9,0,,,,garment-pattern-generator/jacket_hood.json#back,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,image_quality_notes,always empty,9,0,9,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,computed.is_encodable,true/false,9,9,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,computed.is_cut_on_fold,true/false,9,9,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,computed.needs_better_image,true/false,9,9,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,computed.has_darts,true/false,9,9,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,computed.boundary_point_count,number,9,9,0,,15,31,31,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,computed.token_count,number,9,9,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,pattern_name,text,1,1,0,,,,jacket_hood,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,piece_count,number,1,1,0,,9,9,9,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,total_cut_count,number,1,1,0,,9,9,9,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,garment_types,list,1,1,0,,,,"[""jacket""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,pieces[].name,text,9,9,0,,,,LFSLEEVE,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,pieces[].piece_number,always empty,9,0,9,null x9,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,pieces[].cut_quantity,number,9,9,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,pieces[].garment_type,text,9,9,0,,,,jacket,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,pieces[].is_cut_on_fold,true/false,9,9,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,pieces[].boundary_points,number,9,9,0,,15,31,15,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,pieces[].tokens,number,9,9,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,pieces[].vision_score,number,9,9,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood/*.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,name,text,5,5,0,,,,BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,piece_number,always empty,5,0,5,null x5,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,cut_quantity,number,5,5,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,full_cut_quantity,number,5,5,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,garment_type,text,5,5,0,,,,jacket,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,pattern_brand,text,5,5,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,pattern_id,text,5,5,0,,,,jacket_hood_sleeveless,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,size_label,always empty,5,0,5,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,units,text,5,5,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,boundary_points,list,5,5,0,,,,"[[0.0, -6.66010498687664], [3.280839895013122, -",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,grain_line.start,list,5,5,0,,,,"[0.0, -5.282152230971128]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,grain_line.end,list,5,5,0,,,,"[0.0, 14.14041994750656]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,grain_line.angle_degrees,number,5,5,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,fold_line,always empty,5,0,5,null x5,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,notches,always empty,5,0,5,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,darts,always empty,5,0,5,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,seam_allowance,always empty,5,0,5,null x5,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,lengthen_shorten_lines,always empty,5,0,5,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,symmetry_detected,true/false,5,5,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,vision_scores,always empty,5,0,5,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,total_vision_score,number,5,5,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,band_label,text,5,5,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,target_measurements,always empty,5,0,5,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,ease_allowances,always empty,5,0,5,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,image_source,text,5,5,0,,,,garment-pattern-generator/jacket_hood_sleeveless,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,image_quality_notes,always empty,5,0,5,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,computed.is_encodable,true/false,5,5,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,computed.is_cut_on_fold,true/false,5,5,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,computed.needs_better_image,true/false,5,5,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,computed.has_darts,true/false,5,5,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,computed.boundary_point_count,number,5,5,0,,16,31,31,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,computed.token_count,number,5,5,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,pattern_name,text,1,1,0,,,,jacket_hood_sleeveless,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,piece_count,number,1,1,0,,5,5,5,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,total_cut_count,number,1,1,0,,5,5,5,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,garment_types,list,1,1,0,,,,"[""jacket""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,pieces[].name,text,5,5,0,,,,BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,pieces[].piece_number,always empty,5,0,5,null x5,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,pieces[].cut_quantity,number,5,5,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,pieces[].garment_type,text,5,5,0,,,,jacket,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,pieces[].is_cut_on_fold,true/false,5,5,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,pieces[].boundary_points,number,5,5,0,,16,31,31,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,pieces[].tokens,number,5,5,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,pieces[].vision_score,number,5,5,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_hood_sleeveless/*.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,name,text,3,3,0,,,,BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,piece_number,always empty,3,0,3,null x3,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,cut_quantity,number,3,3,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,full_cut_quantity,number,3,3,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,garment_type,text,3,3,0,,,,jacket,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,pattern_brand,text,3,3,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,pattern_id,text,3,3,0,,,,jacket_sleeveless,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,size_label,always empty,3,0,3,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,units,text,3,3,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,boundary_points,list,3,3,0,,,,"[[-3.280839895013122, -7.70997375328084], [-2.73",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,grain_line.start,list,3,3,0,,,,"[0.0, -5.282152230971128]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,grain_line.end,list,3,3,0,,,,"[0.0, 14.14041994750656]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,grain_line.angle_degrees,number,3,3,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,fold_line,always empty,3,0,3,null x3,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,notches,always empty,3,0,3,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,darts,always empty,3,0,3,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,seam_allowance,always empty,3,0,3,null x3,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,lengthen_shorten_lines,always empty,3,0,3,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,symmetry_detected,true/false,3,3,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,vision_scores,always empty,3,0,3,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,total_vision_score,number,3,3,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,band_label,text,3,3,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,target_measurements,always empty,3,0,3,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,ease_allowances,always empty,3,0,3,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,image_source,text,3,3,0,,,,garment-pattern-generator/jacket_sleeveless.json,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,image_quality_notes,always empty,3,0,3,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,computed.is_encodable,true/false,3,3,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,computed.is_cut_on_fold,true/false,3,3,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,computed.needs_better_image,true/false,3,3,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,computed.has_darts,true/false,3,3,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,computed.boundary_point_count,number,3,3,0,,17,41,41,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,computed.token_count,number,3,3,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,pattern_name,text,1,1,0,,,,jacket_sleeveless,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,piece_count,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,total_cut_count,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,garment_types,list,1,1,0,,,,"[""jacket""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,pieces[].name,text,3,3,0,,,,BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,pieces[].piece_number,always empty,3,0,3,null x3,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,pieces[].cut_quantity,number,3,3,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,pieces[].garment_type,text,3,3,0,,,,jacket,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,pieces[].is_cut_on_fold,true/false,3,3,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,pieces[].boundary_points,number,3,3,0,,17,41,41,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,pieces[].tokens,number,3,3,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,pieces[].vision_score,number,3,3,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/jacket/jacket_sleeveless/*.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,name,text,10,10,0,,,,LBACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,piece_number,always empty,10,0,10,null x10,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,cut_quantity,number,10,10,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,full_cut_quantity,number,10,10,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,garment_type,text,10,10,0,,,,other,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,pattern_brand,text,10,10,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,pattern_id,text,10,10,0,,,,jumpsuit,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,size_label,always empty,10,0,10,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,units,text,10,10,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,boundary_points,list,10,10,0,,,,"[[8.531496062992126, 0.0], [0.0, -0.0], [-0.1804",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,grain_line.start,list,10,10,0,,,,"[5.938976377952756, 2.3622047244094486]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,grain_line.end,list,10,10,0,,,,"[5.938976377952756, 21.259842519685037]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,grain_line.angle_degrees,number,10,10,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,fold_line,always empty,10,0,10,null x10,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,notches,always empty,10,0,10,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,darts,always empty,10,0,10,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,seam_allowance,always empty,10,0,10,null x10,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,lengthen_shorten_lines,always empty,10,0,10,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,symmetry_detected,true/false,10,10,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,vision_scores,always empty,10,0,10,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,total_vision_score,number,10,10,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,band_label,text,10,10,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,target_measurements,always empty,10,0,10,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,ease_allowances,always empty,10,0,10,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,image_source,text,10,10,0,,,,garment-pattern-generator/jumpsuit.json#Lback,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,image_quality_notes,always empty,10,0,10,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,computed.is_encodable,true/false,10,10,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,computed.is_cut_on_fold,true/false,10,10,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,computed.needs_better_image,true/false,10,10,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,computed.has_darts,true/false,10,10,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,computed.boundary_point_count,number,10,10,0,,15,42,38,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,computed.token_count,number,10,10,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,pattern_name,text,1,1,0,,,,jumpsuit,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,piece_count,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,total_cut_count,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,garment_types,list,1,1,0,,,,"[""other""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,pieces[].name,text,10,10,0,,,,UP_BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,pieces[].piece_number,always empty,10,0,10,null x10,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,pieces[].cut_quantity,number,10,10,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,pieces[].garment_type,text,10,10,0,,,,other,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,pieces[].is_cut_on_fold,true/false,10,10,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,pieces[].boundary_points,number,10,10,0,,15,42,42,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,pieces[].tokens,number,10,10,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,pieces[].vision_score,number,10,10,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit/*.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,name,text,6,6,0,,,,LBACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,piece_number,always empty,6,0,6,null x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,cut_quantity,number,6,6,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,full_cut_quantity,number,6,6,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,garment_type,text,6,6,0,,,,other,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,pattern_brand,text,6,6,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,pattern_id,text,6,6,0,,,,jumpsuit_sleeveless,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,size_label,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,units,text,6,6,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,boundary_points,list,6,6,0,,,,"[[8.531496062992126, 0.0], [0.0, -0.0], [-0.1804",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,grain_line.start,list,6,6,0,,,,"[5.938976377952756, 2.3622047244094486]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,grain_line.end,list,6,6,0,,,,"[5.938976377952756, 21.259842519685037]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,grain_line.angle_degrees,number,6,6,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,fold_line,always empty,6,0,6,null x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,notches,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,darts,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,seam_allowance,always empty,6,0,6,null x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,lengthen_shorten_lines,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,symmetry_detected,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,vision_scores,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,total_vision_score,number,6,6,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,band_label,text,6,6,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,target_measurements,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,ease_allowances,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,image_source,text,6,6,0,,,,garment-pattern-generator/jumpsuit_sleeveless.js,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,image_quality_notes,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,computed.is_encodable,true/false,6,6,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,computed.is_cut_on_fold,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,computed.needs_better_image,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,computed.has_darts,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,computed.boundary_point_count,number,6,6,0,,32,42,38,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,computed.token_count,number,6,6,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,pattern_name,text,1,1,0,,,,jumpsuit_sleeveless,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,piece_count,number,1,1,0,,6,6,6,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,total_cut_count,number,1,1,0,,6,6,6,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,garment_types,list,1,1,0,,,,"[""other""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,pieces[].name,text,6,6,0,,,,UP_BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,pieces[].piece_number,always empty,6,0,6,null x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,pieces[].cut_quantity,number,6,6,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,pieces[].garment_type,text,6,6,0,,,,other,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,pieces[].is_cut_on_fold,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,pieces[].boundary_points,number,6,6,0,,32,42,42,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,pieces[].tokens,number,6,6,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,pieces[].vision_score,number,6,6,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/jumpsuit_sleeveless/*.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,name,text,8,8,0,,,,LBACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,piece_number,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,cut_quantity,number,8,8,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,full_cut_quantity,number,8,8,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,garment_type,text,8,8,0,,,,other,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,pattern_brand,text,8,8,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,pattern_id,text,8,8,0,,,,wb_jumpsuit_sleeveless,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,size_label,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,units,text,8,8,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,boundary_points,list,8,8,0,,,,"[[7.874015748031495, 0.0], [0.0, 0.0], [0.0, 23.",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,grain_line.start,list,8,8,0,,,,"[5.905511811023621, 2.3622047244094486]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,grain_line.end,list,8,8,0,,,,"[5.905511811023621, 21.259842519685037]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,grain_line.angle_degrees,number,8,8,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,fold_line,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,notches,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,darts,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,seam_allowance,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,lengthen_shorten_lines,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,symmetry_detected,true/false,8,8,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,vision_scores,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,total_vision_score,number,8,8,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,band_label,text,8,8,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,target_measurements,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,ease_allowances,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,image_source,text,8,8,0,,,,garment-pattern-generator/wb_jumpsuit_sleeveless,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,image_quality_notes,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,computed.is_encodable,true/false,8,8,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,computed.is_cut_on_fold,true/false,8,8,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,computed.needs_better_image,true/false,8,8,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,computed.has_darts,true/false,8,8,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,computed.boundary_point_count,number,8,8,0,,5,41,27,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,computed.token_count,number,8,8,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,pattern_name,text,1,1,0,,,,wb_jumpsuit_sleeveless,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,piece_count,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,total_cut_count,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,garment_types,list,1,1,0,,,,"[""other""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,pieces[].name,text,8,8,0,,,,LBACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,pieces[].piece_number,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,pieces[].cut_quantity,number,8,8,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,pieces[].garment_type,text,8,8,0,,,,other,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,pieces[].is_cut_on_fold,true/false,8,8,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,pieces[].boundary_points,number,8,8,0,,5,41,27,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,pieces[].tokens,number,8,8,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,pieces[].vision_score,number,8,8,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/other/wb_jumpsuit_sleeveless/*.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,name,text,4,4,0,,,,LBACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,piece_number,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,cut_quantity,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,full_cut_quantity,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,garment_type,text,4,4,0,,,,pants,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,pattern_brand,text,4,4,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,pattern_id,text,4,4,0,,,,pants_flare,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,size_label,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,units,text,4,4,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,boundary_points,list,4,4,0,,,,"[[9.842519685039369, 0.0], [0.0, -0.0], [-0.3729",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,grain_line.start,list,4,4,0,,,,"[6.279527559055118, 3.9370078740157477]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,grain_line.end,list,4,4,0,,,,"[6.279527559055118, 35.433070866141726]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,grain_line.angle_degrees,number,4,4,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,fold_line,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,notches,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,darts,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,seam_allowance,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,lengthen_shorten_lines,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,symmetry_detected,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,vision_scores,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,total_vision_score,number,4,4,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,band_label,text,4,4,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,target_measurements,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,ease_allowances,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,image_source,text,4,4,0,,,,garment-pattern-generator/pants_flare.json#Lback,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,image_quality_notes,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,computed.is_encodable,true/false,4,4,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,computed.is_cut_on_fold,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,computed.needs_better_image,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,computed.has_darts,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,computed.boundary_point_count,number,4,4,0,,40,40,40,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,computed.token_count,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,pattern_name,text,1,1,0,,,,pants_flare,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,piece_count,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,total_cut_count,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,garment_types,list,1,1,0,,,,"[""pants""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,pieces[].name,text,4,4,0,,,,LBACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,pieces[].piece_number,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,pieces[].cut_quantity,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,pieces[].garment_type,text,4,4,0,,,,pants,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,pieces[].is_cut_on_fold,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,pieces[].boundary_points,number,4,4,0,,40,40,40,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,pieces[].tokens,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,pieces[].vision_score,number,4,4,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare/*.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,name,text,4,4,0,,,,LBACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,piece_number,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,cut_quantity,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,full_cut_quantity,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,garment_type,text,4,4,0,,,,pants,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,pattern_brand,text,4,4,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,pattern_id,text,4,4,0,,,,pants_flare_TA_pose,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,size_label,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,units,text,4,4,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,boundary_points,list,4,4,0,,,,"[[9.842519685039369, 0.0], [0.0, -0.0], [-0.3729",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,grain_line.start,list,4,4,0,,,,"[6.279527559055118, 3.9370078740157477]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,grain_line.end,list,4,4,0,,,,"[6.279527559055118, 35.433070866141726]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,grain_line.angle_degrees,number,4,4,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,fold_line,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,notches,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,darts,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,seam_allowance,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,lengthen_shorten_lines,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,symmetry_detected,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,vision_scores,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,total_vision_score,number,4,4,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,band_label,text,4,4,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,target_measurements,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,ease_allowances,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,image_source,text,4,4,0,,,,garment-pattern-generator/pants_flare_TA_pose.js,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,image_quality_notes,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,computed.is_encodable,true/false,4,4,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,computed.is_cut_on_fold,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,computed.needs_better_image,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,computed.has_darts,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,computed.boundary_point_count,number,4,4,0,,40,40,40,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,computed.token_count,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,pattern_name,text,1,1,0,,,,pants_flare_TA_pose,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,piece_count,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,total_cut_count,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,garment_types,list,1,1,0,,,,"[""pants""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,pieces[].name,text,4,4,0,,,,LBACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,pieces[].piece_number,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,pieces[].cut_quantity,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,pieces[].garment_type,text,4,4,0,,,,pants,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,pieces[].is_cut_on_fold,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,pieces[].boundary_points,number,4,4,0,,40,40,40,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,pieces[].tokens,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,pieces[].vision_score,number,4,4,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_flare_TA_pose/*.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,name,text,4,4,0,,,,LBACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,piece_number,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,cut_quantity,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,full_cut_quantity,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,garment_type,text,4,4,0,,,,pants,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,pattern_brand,text,4,4,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,pattern_id,text,4,4,0,,,,pants_straight_sides,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,size_label,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,units,text,4,4,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,boundary_points,list,4,4,0,,,,"[[9.842519685039369, 0.0], [0.0, -0.0], [-0.3608",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,grain_line.start,list,4,4,0,,,,"[6.299212598425196, 2.3622047244094486]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,grain_line.end,list,4,4,0,,,,"[6.299212598425196, 21.259842519685037]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,grain_line.angle_degrees,number,4,4,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,fold_line,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,notches,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,darts,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,seam_allowance,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,lengthen_shorten_lines,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,symmetry_detected,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,vision_scores,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,total_vision_score,number,4,4,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,band_label,text,4,4,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,target_measurements,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,ease_allowances,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,image_source,text,4,4,0,,,,garment-pattern-generator/pants_straight_sides.j,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,image_quality_notes,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,computed.is_encodable,true/false,4,4,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,computed.is_cut_on_fold,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,computed.needs_better_image,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,computed.has_darts,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,computed.boundary_point_count,number,4,4,0,,38,38,38,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,computed.token_count,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,pattern_name,text,1,1,0,,,,pants_straight_sides,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,piece_count,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,total_cut_count,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,garment_types,list,1,1,0,,,,"[""pants""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,pieces[].name,text,4,4,0,,,,LBACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,pieces[].piece_number,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,pieces[].cut_quantity,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,pieces[].garment_type,text,4,4,0,,,,pants,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,pieces[].is_cut_on_fold,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,pieces[].boundary_points,number,4,4,0,,38,38,38,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,pieces[].tokens,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,pieces[].vision_score,number,4,4,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides/*.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,name,text,4,4,0,,,,LBACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,piece_number,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,cut_quantity,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,full_cut_quantity,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,garment_type,text,4,4,0,,,,pants,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,pattern_brand,text,4,4,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,pattern_id,text,4,4,0,,,,pants_straight_sides_TA_pose,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,size_label,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,units,text,4,4,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,boundary_points,list,4,4,0,,,,"[[9.842519685039369, 0.0], [0.0, -0.0], [-0.3608",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,grain_line.start,list,4,4,0,,,,"[6.299212598425196, 2.3622047244094486]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,grain_line.end,list,4,4,0,,,,"[6.299212598425196, 21.259842519685037]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,grain_line.angle_degrees,number,4,4,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,fold_line,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,notches,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,darts,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,seam_allowance,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,lengthen_shorten_lines,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,symmetry_detected,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,vision_scores,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,total_vision_score,number,4,4,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,band_label,text,4,4,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,target_measurements,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,ease_allowances,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,image_source,text,4,4,0,,,,garment-pattern-generator/pants_straight_sides_T,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,image_quality_notes,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,computed.is_encodable,true/false,4,4,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,computed.is_cut_on_fold,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,computed.needs_better_image,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,computed.has_darts,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,computed.boundary_point_count,number,4,4,0,,38,38,38,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,computed.token_count,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,pattern_name,text,1,1,0,,,,pants_straight_sides_TA_pose,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,piece_count,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,total_cut_count,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,garment_types,list,1,1,0,,,,"[""pants""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,pieces[].name,text,4,4,0,,,,LBACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,pieces[].piece_number,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,pieces[].cut_quantity,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,pieces[].garment_type,text,4,4,0,,,,pants,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,pieces[].is_cut_on_fold,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,pieces[].boundary_points,number,4,4,0,,38,38,38,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,pieces[].tokens,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,pieces[].vision_score,number,4,4,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/pants_straight_sides_TA_pose/*.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,name,text,6,6,0,,,,LBACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,piece_number,always empty,6,0,6,null x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,cut_quantity,number,6,6,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,full_cut_quantity,number,6,6,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,garment_type,text,6,6,0,,,,pants,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,pattern_brand,text,6,6,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,pattern_id,text,6,6,0,,,,wb_pants_straight,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,size_label,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,units,text,6,6,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,boundary_points,list,6,6,0,,,,"[[7.874015748031495, 0.0], [0.0, 0.0], [0.0, 23.",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,grain_line.start,list,6,6,0,,,,"[5.905511811023621, 2.3622047244094486]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,grain_line.end,list,6,6,0,,,,"[5.905511811023621, 21.259842519685037]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,grain_line.angle_degrees,number,6,6,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,fold_line,always empty,6,0,6,null x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,notches,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,darts,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,seam_allowance,always empty,6,0,6,null x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,lengthen_shorten_lines,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,symmetry_detected,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,vision_scores,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,total_vision_score,number,6,6,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,band_label,text,6,6,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,target_measurements,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,ease_allowances,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,image_source,text,6,6,0,,,,garment-pattern-generator/wb_pants_straight.json,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,image_quality_notes,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,computed.is_encodable,true/false,6,6,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,computed.is_cut_on_fold,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,computed.needs_better_image,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,computed.has_darts,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,computed.boundary_point_count,number,6,6,0,,5,27,27,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,computed.token_count,number,6,6,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,pattern_name,text,1,1,0,,,,wb_pants_straight,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,piece_count,number,1,1,0,,6,6,6,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,total_cut_count,number,1,1,0,,6,6,6,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,garment_types,list,1,1,0,,,,"[""pants""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,pieces[].name,text,6,6,0,,,,LBACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,pieces[].piece_number,always empty,6,0,6,null x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,pieces[].cut_quantity,number,6,6,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,pieces[].garment_type,text,6,6,0,,,,pants,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,pieces[].is_cut_on_fold,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,pieces[].boundary_points,number,6,6,0,,5,27,27,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,pieces[].tokens,number,6,6,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,pieces[].vision_score,number,6,6,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/pants/wb_pants_straight/*.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,name,text,1,1,0,,,,BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,piece_number,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,cut_quantity,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,full_cut_quantity,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,garment_type,text,1,1,0,,,,skirt,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,pattern_brand,text,1,1,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,pattern_id,text,1,1,0,,,,skirt_2_panels_smaller_front,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,size_label,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,units,text,1,1,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,boundary_points,list,1,1,0,,,,"[[-9.317585301837271, -11.811023622047243], [-7.",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,grain_line.start,list,1,1,0,,,,"[0.0, -9.299212598425195]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,grain_line.end,list,1,1,0,,,,"[0.0, 10.795275590551181]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,grain_line.angle_degrees,number,1,1,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,fold_line,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,notches,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,darts,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,seam_allowance,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,lengthen_shorten_lines,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,symmetry_detected,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,vision_scores,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,total_vision_score,number,1,1,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,band_label,text,1,1,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,target_measurements,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,ease_allowances,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,image_source,text,1,1,0,,,,garment-pattern-generator/skirt_2_panels_smaller,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,image_quality_notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,computed.is_encodable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,computed.is_cut_on_fold,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,computed.needs_better_image,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,computed.has_darts,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,computed.boundary_point_count,number,1,1,0,,28,28,28,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/back.json,computed.token_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,name,text,1,1,0,,,,FRONT,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,piece_number,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,cut_quantity,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,full_cut_quantity,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,garment_type,text,1,1,0,,,,skirt,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,pattern_brand,text,1,1,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,pattern_id,text,1,1,0,,,,skirt_2_panels_smaller_front,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,size_label,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,units,text,1,1,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,boundary_points,list,1,1,0,,,,"[[6.430446194225722, -11.811023622047243], [5.35",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,grain_line.start,list,1,1,0,,,,"[0.0, -9.32808398950131]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,grain_line.end,list,1,1,0,,,,"[0.0, 10.53543307086614]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,grain_line.angle_degrees,number,1,1,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,fold_line,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,notches,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,darts,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,seam_allowance,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,lengthen_shorten_lines,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,symmetry_detected,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,vision_scores,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,total_vision_score,number,1,1,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,band_label,text,1,1,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,target_measurements,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,ease_allowances,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,image_source,text,1,1,0,,,,garment-pattern-generator/skirt_2_panels_smaller,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,image_quality_notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,computed.is_encodable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,computed.is_cut_on_fold,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,computed.needs_better_image,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,computed.has_darts,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,computed.boundary_point_count,number,1,1,0,,28,28,28,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/front.json,computed.token_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/manifest.json,pattern_name,text,1,1,0,,,,skirt_2_panels_smaller_front,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/manifest.json,piece_count,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/manifest.json,total_cut_count,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/manifest.json,garment_types,list,1,1,0,,,,"[""skirt""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/manifest.json,pieces[].name,text,2,2,0,,,,FRONT,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/manifest.json,pieces[].piece_number,always empty,2,0,2,null x2,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/manifest.json,pieces[].cut_quantity,number,2,2,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/manifest.json,pieces[].garment_type,text,2,2,0,,,,skirt,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/manifest.json,pieces[].is_cut_on_fold,true/false,2,2,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/manifest.json,pieces[].boundary_points,number,2,2,0,,28,28,28,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/manifest.json,pieces[].tokens,number,2,2,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/manifest.json,pieces[].vision_score,number,2,2,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_2_panels_smaller_front/manifest.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,name,text,14,14,0,,,,BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,piece_number,always empty,14,0,14,null x14,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,cut_quantity,number,14,14,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,full_cut_quantity,number,14,14,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,garment_type,text,14,14,0,,,,skirt,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,pattern_brand,text,14,14,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,pattern_id,text,14,14,0,,,,skirt_2_panels,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,size_label,always empty,14,0,14,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,units,text,14,14,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,boundary_points,list,14,14,0,,,,"[[-13.110236220472439, 11.811023622047243], [-10",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,grain_line.start,list,14,14,0,,,,"[0.0, -9.31771653543307]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,grain_line.end,list,14,14,0,,,,"[0.0, 10.628740157480314]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,grain_line.angle_degrees,number,14,14,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,fold_line,always empty,14,0,14,null x14,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,notches,always empty,14,0,14,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,darts,always empty,14,0,14,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,seam_allowance,always empty,14,0,14,null x14,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,lengthen_shorten_lines,always empty,14,0,14,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,symmetry_detected,true/false,14,14,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,vision_scores,always empty,14,0,14,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,total_vision_score,number,14,14,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,band_label,text,14,14,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,target_measurements,always empty,14,0,14,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,ease_allowances,always empty,14,0,14,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,image_source,text,14,14,0,,,,garment-pattern-generator/skirt_2_panels.json#ba,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,image_quality_notes,always empty,14,0,14,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,computed.is_encodable,true/false,14,14,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,computed.is_cut_on_fold,true/false,14,14,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,computed.needs_better_image,true/false,14,14,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,computed.has_darts,true/false,14,14,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,computed.boundary_point_count,number,14,14,0,,28,28,28,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,computed.token_count,number,14,14,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,pattern_name,text,3,3,0,,,,skirt_2_panels,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,piece_count,number,3,3,0,,2,8,2,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,total_cut_count,number,3,3,0,,2,8,2,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,garment_types,list,3,3,0,,,,"[""skirt""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,pieces[].name,text,14,14,0,,,,FRONT,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,pieces[].piece_number,always empty,14,0,14,null x14,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,pieces[].cut_quantity,number,14,14,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,pieces[].garment_type,text,14,14,0,,,,skirt,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,pieces[].is_cut_on_fold,true/false,14,14,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,pieces[].boundary_points,number,14,14,0,,28,28,28,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,pieces[].tokens,number,14,14,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,pieces[].vision_score,number,14,14,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_N_panels/*.json,notes,always empty,3,0,3,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,name,text,4,4,0,,,,BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,piece_number,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,cut_quantity,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,full_cut_quantity,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,garment_type,text,4,4,0,,,,skirt,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,pattern_brand,text,4,4,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,pattern_id,text,4,4,0,,,,skirt_waistband,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,size_label,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,units,text,4,4,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,boundary_points,list,4,4,0,,,,"[[-13.12335958005249, 11.811023622047243], [13.1",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,grain_line.start,list,4,4,0,,,,"[0.0, -9.448818897637794]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,grain_line.end,list,4,4,0,,,,"[0.0, 9.448818897637794]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,grain_line.angle_degrees,number,4,4,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,fold_line,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,notches,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,darts,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,seam_allowance,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,lengthen_shorten_lines,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,symmetry_detected,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,vision_scores,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,total_vision_score,number,4,4,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,band_label,text,4,4,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,target_measurements,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,ease_allowances,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,image_source,text,4,4,0,,,,garment-pattern-generator/skirt_waistband.json#b,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,image_quality_notes,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,computed.is_encodable,true/false,4,4,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,computed.is_cut_on_fold,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,computed.needs_better_image,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,computed.has_darts,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,computed.boundary_point_count,number,4,4,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,computed.token_count,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,pattern_name,text,1,1,0,,,,skirt_waistband,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,piece_count,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,total_cut_count,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,garment_types,list,1,1,0,,,,"[""skirt""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,pieces[].name,text,4,4,0,,,,FRONT,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,pieces[].piece_number,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,pieces[].cut_quantity,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,pieces[].garment_type,text,4,4,0,,,,skirt,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,pieces[].is_cut_on_fold,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,pieces[].boundary_points,number,4,4,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,pieces[].tokens,number,4,4,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,pieces[].vision_score,number,4,4,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/skirt/skirt_waistband/*.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,name,text,6,6,0,,,,BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,piece_number,always empty,6,0,6,null x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,cut_quantity,number,6,6,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,full_cut_quantity,number,6,6,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,garment_type,text,6,6,0,,,,top,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,pattern_brand,text,6,6,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,pattern_id,text,6,6,0,,,,tee,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,size_label,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,units,text,6,6,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,boundary_points,list,6,6,0,,,,"[[-3.280839895013122, -7.70997375328084], [-2.73",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,grain_line.start,list,6,6,0,,,,"[0.0, -5.282152230971128]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,grain_line.end,list,6,6,0,,,,"[0.0, 14.14041994750656]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,grain_line.angle_degrees,number,6,6,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,fold_line,always empty,6,0,6,null x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,notches,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,darts,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,seam_allowance,always empty,6,0,6,null x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,lengthen_shorten_lines,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,symmetry_detected,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,vision_scores,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,total_vision_score,number,6,6,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,band_label,text,6,6,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,target_measurements,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,ease_allowances,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,image_source,text,6,6,0,,,,garment-pattern-generator/tee.json#back,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,image_quality_notes,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,computed.is_encodable,true/false,6,6,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,computed.is_cut_on_fold,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,computed.needs_better_image,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,computed.has_darts,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,computed.boundary_point_count,number,6,6,0,,15,41,41,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,computed.token_count,number,6,6,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,pattern_name,text,1,1,0,,,,tee,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,piece_count,number,1,1,0,,6,6,6,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,total_cut_count,number,1,1,0,,6,6,6,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,garment_types,list,1,1,0,,,,"[""top""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,pieces[].name,text,6,6,0,,,,LFSLEEVE,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,pieces[].piece_number,always empty,6,0,6,null x6,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,pieces[].cut_quantity,number,6,6,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,pieces[].garment_type,text,6,6,0,,,,top,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,pieces[].is_cut_on_fold,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,pieces[].boundary_points,number,6,6,0,,15,41,15,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,pieces[].tokens,number,6,6,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,pieces[].vision_score,number,6,6,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee/*.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,name,text,8,8,0,,,,BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,piece_number,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,cut_quantity,number,8,8,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,full_cut_quantity,number,8,8,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,garment_type,text,8,8,0,,,,top,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,pattern_brand,text,8,8,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,pattern_id,text,8,8,0,,,,tee_hood,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,size_label,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,units,text,8,8,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,boundary_points,list,8,8,0,,,,"[[0.0, -6.66010498687664], [3.280839895013122, -",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,grain_line.start,list,8,8,0,,,,"[0.0, -5.282152230971128]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,grain_line.end,list,8,8,0,,,,"[0.0, 14.14041994750656]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,grain_line.angle_degrees,number,8,8,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,fold_line,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,notches,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,darts,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,seam_allowance,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,lengthen_shorten_lines,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,symmetry_detected,true/false,8,8,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,vision_scores,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,total_vision_score,number,8,8,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,band_label,text,8,8,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,target_measurements,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,ease_allowances,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,image_source,text,8,8,0,,,,garment-pattern-generator/tee_hood.json#back,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,image_quality_notes,always empty,8,0,8,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,computed.is_encodable,true/false,8,8,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,computed.is_cut_on_fold,true/false,8,8,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,computed.needs_better_image,true/false,8,8,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,computed.has_darts,true/false,8,8,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,computed.boundary_point_count,number,8,8,0,,15,31,31,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,computed.token_count,number,8,8,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,pattern_name,text,1,1,0,,,,tee_hood,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,piece_count,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,total_cut_count,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,garment_types,list,1,1,0,,,,"[""top""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,pieces[].name,text,8,8,0,,,,LFSLEEVE,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,pieces[].piece_number,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,pieces[].cut_quantity,number,8,8,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,pieces[].garment_type,text,8,8,0,,,,top,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,pieces[].is_cut_on_fold,true/false,8,8,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,pieces[].boundary_points,number,8,8,0,,15,31,15,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,pieces[].tokens,number,8,8,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,pieces[].vision_score,number,8,8,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_hood/*.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,name,text,1,1,0,,,,BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,piece_number,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,cut_quantity,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,full_cut_quantity,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,garment_type,text,1,1,0,,,,top,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,pattern_brand,text,1,1,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,pattern_id,text,1,1,0,,,,tee_sleeveless,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,size_label,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,units,text,1,1,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,boundary_points,list,1,1,0,,,,"[[-3.280839895013122, -7.70997375328084], [-2.73",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,grain_line.start,list,1,1,0,,,,"[0.0, -5.282152230971128]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,grain_line.end,list,1,1,0,,,,"[0.0, 14.14041994750656]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,grain_line.angle_degrees,number,1,1,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,fold_line,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,notches,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,darts,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,seam_allowance,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,lengthen_shorten_lines,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,symmetry_detected,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,vision_scores,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,total_vision_score,number,1,1,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,band_label,text,1,1,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,target_measurements,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,ease_allowances,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,image_source,text,1,1,0,,,,garment-pattern-generator/tee_sleeveless.json#ba,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,image_quality_notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,computed.is_encodable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,computed.is_cut_on_fold,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,computed.needs_better_image,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,computed.has_darts,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,computed.boundary_point_count,number,1,1,0,,41,41,41,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/back.json,computed.token_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,name,text,1,1,0,,,,FRONT,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,piece_number,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,cut_quantity,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,full_cut_quantity,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,garment_type,text,1,1,0,,,,top,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,pattern_brand,text,1,1,0,,,,garment-pattern-generator,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,pattern_id,text,1,1,0,,,,tee_sleeveless,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,size_label,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,units,text,1,1,0,,,,inches,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,boundary_points,list,1,1,0,,,,"[[0.0, -2.7704870224555282], [-3.280839895013122",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,grain_line.start,list,1,1,0,,,,"[0.0, -4.935841353164188]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,grain_line.end,list,1,1,0,,,,"[0.0, 14.486730825313503]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,grain_line.angle_degrees,number,1,1,0,,90.0,90.0,90.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,fold_line,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,notches,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,darts,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,seam_allowance,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,lengthen_shorten_lines,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,symmetry_detected,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,vision_scores,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,total_vision_score,number,1,1,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,band_label,text,1,1,0,,,,Imported geometry - exact boundary from template,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,target_measurements,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,ease_allowances,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,image_source,text,1,1,0,,,,garment-pattern-generator/tee_sleeveless.json#fr,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,image_quality_notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,computed.is_encodable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,computed.is_cut_on_fold,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,computed.needs_better_image,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,computed.has_darts,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,computed.boundary_point_count,number,1,1,0,,31,31,31,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/front.json,computed.token_count,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/manifest.json,pattern_name,text,1,1,0,,,,tee_sleeveless,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/manifest.json,piece_count,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/manifest.json,total_cut_count,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/manifest.json,garment_types,list,1,1,0,,,,"[""top""]",VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/manifest.json,pieces[].name,text,2,2,0,,,,BACK,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/manifest.json,pieces[].piece_number,always empty,2,0,2,null x2,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/manifest.json,pieces[].cut_quantity,number,2,2,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/manifest.json,pieces[].garment_type,text,2,2,0,,,,top,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/manifest.json,pieces[].is_cut_on_fold,true/false,2,2,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/manifest.json,pieces[].boundary_points,number,2,2,0,,31,41,41,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/manifest.json,pieces[].tokens,number,2,2,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/manifest.json,pieces[].vision_score,number,2,2,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+data_geometry/top/tee_sleeveless/manifest.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID

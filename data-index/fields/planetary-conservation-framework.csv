@@ -1,0 +1,179 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+audit/number-provenance-2026-12-01/register.json,summary.repo,text,1,1,0,,,,JinnZ2/planetary-conservation-framework,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.base_commit,text,1,1,0,,,,399ae69b4e19ab6eeea4fa22a09485b48e39a9dd,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.date,date,1,1,0,,,,2026-12-01,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.scanner,text,1,1,0,,,,numcheck.py (copy in JinnZ2/Living-Intelligence-,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.counts.UNSOURCED,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.kind_hint_counts.DESIGN_OR_EXAMPLE,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.values,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.files,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.values_edited,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.efficiency_scope_missing,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.slots_added_2026_12_01,list,1,1,0,,,,"[""boundary"", ""environment_window""]",VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].id,text,8,8,0,,,,NP-001,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].file,text,8,8,0,,,,data/scenarios.json,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].json_path,text,8,8,0,,,,scenarios.current_baseline.launch_growth_rate,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].value,number,8,8,0,,0.0,0.95,0.1,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].candidate_class,text,8,8,0,,,,UNSOURCED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].signals,list,8,3,5,,,,"[""PRECISION_EXCESS""]",VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].kind_hint,text,8,8,0,,,,DESIGN_OR_EXAMPLE,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].source_present,true/false,8,8,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].suspected_origin,text,8,8,0,,,,PATTERN_FILL_SUSPECTED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].reference_condition,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].units,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].method,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].rationale,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].fill_condition,text,8,8,0,,,,CLAIM_VALUE: source + method + reference conditi,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].reviewer,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].review_outcome,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].status,text,8,8,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].boundary,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,"where total_in is counted from and to. What sits outside it (waste heat, restarts, landfill, upkeep) is unregistered by the number",audit/number-provenance-2026-12-01/README.md:31
+audit/number-provenance-2026-12-01/register.json,rows[].environment_window,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,"the conditions the number holds in (temperature, season, load, range) and that the environment must stay within for it to apply",audit/number-provenance-2026-12-01/README.md:32
+audit/number-provenance-2026-12-01/register.json,computed_output_files,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,metadata.framework_version,text,1,1,0,,,,0.1.0,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,metadata.last_updated,date,1,1,0,,,,2026-12-02,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,metadata.license,text,1,1,0,,,,CC0-1.0,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,metadata.notes,text,1,1,0,,,,Current state of all constraint parameters. Upda,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,orbital.total_mass_kg,number,1,1,0,,10000000.0,10000000.0,10000000.0,kg,the field's own name,VOID,VOID,VOID,VOID
+data/current_state.json,orbital.tracked_objects,number,1,1,0,,40000,40000,40000,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,orbital.estimated_objects_gt_1cm,number,1,1,0,,1000000,1000000,1000000,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,orbital.debris_mass_fraction,number,1,1,0,,0.1,0.1,0.1,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,orbital.kessler_threshold_leo_kg,number,1,1,0,,5000000.0,5000000.0,5000000.0,kg,the field's own name,VOID,VOID,VOID,VOID
+data/current_state.json,orbital.current_margin_pct,number,1,1,0,,80,80,80,percent,the field's own name,VOID,VOID,VOID,VOID
+data/current_state.json,orbital.source,text,1,1,0,,,,ESA Space Debris Office / US SSN,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,orbital.as_of,text,1,1,0,,,,2025-06,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,atmospheric.annual_bc_from_launches_kg,number,1,1,0,,5000,5000,5000,kg,the field's own name,VOID,VOID,VOID,VOID
+data/current_state.json,atmospheric.bc_ceiling_kg,number,1,1,0,,1000000,1000000,1000000,kg,the field's own name,VOID,VOID,VOID,VOID
+data/current_state.json,atmospheric.annual_alumina_from_launches_kg,number,1,1,0,,15000,15000,15000,kg,the field's own name,VOID,VOID,VOID,VOID
+data/current_state.json,atmospheric.alumina_ceiling_kg,number,1,1,0,,100000,100000,100000,kg,the field's own name,VOID,VOID,VOID,VOID
+data/current_state.json,atmospheric.thermospheric_contraction_trend_km_per_decade,number,1,1,0,,-2.0,-2.0,-2.0,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,atmospheric.source,text,1,1,0,,,,"Ross & Sheaffer 2014, Emmert 2015",VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,atmospheric.as_of,text,1,1,0,,,,2025-01,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,launch.global_annual_mass_to_orbit_kg,number,1,1,0,,1750000,1750000,1750000,kg,the field's own name,VOID,VOID,VOID,VOID
+data/current_state.json,launch.global_annual_launches,number,1,1,0,,250,250,250,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,launch.starship_operational,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,launch.max_realistic_cadence_20yr,number,1,1,0,,2000,2000,2000,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,launch.source,text,1,1,0,,,,Bryce Tech 2025,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,launch.as_of,text,1,1,0,,,,2025-12,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,minerals.rare_earth_production_kg_yr,number,1,1,0,,350000000,350000000,350000000,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,minerals.rare_earth_ceiling_kg_yr,number,1,1,0,,35000,35000,35000,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,minerals.gallium_production_kg_yr,number,1,1,0,,500000,500000,500000,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,minerals.gallium_ceiling_kg_yr,number,1,1,0,,50,50,50,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,minerals.indium_production_kg_yr,number,1,1,0,,900000,900000,900000,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,minerals.indium_ceiling_kg_yr,number,1,1,0,,90,90,90,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,minerals.ore_grade_decline_trend_pct_yr,number,1,1,0,,2.0,2.0,2.0,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,minerals.source,text,1,1,0,,,,USGS 2025,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,minerals.as_of,text,1,1,0,,,,2025-06,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,insurance.cyber_incident_surge_pct,number,1,1,0,,118,118,118,percent,the field's own name,VOID,VOID,VOID,VOID
+data/current_state.json,insurance.reinsurance_participation_drop_pct,number,1,1,0,,60,60,60,percent,the field's own name,VOID,VOID,VOID,VOID
+data/current_state.json,insurance.coverage_exclusion_expansion_pct,number,1,1,0,,30,30,30,percent,the field's own name,VOID,VOID,VOID,VOID
+data/current_state.json,insurance.market_status,text,1,1,0,,,,contracting,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,insurance.source,text,1,1,0,,,,Swiss Re / Munich Re 2025,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,insurance.as_of,text,1,1,0,,,,2025-08,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,hydrogen_escape.natural_rate_kg_per_year,number,1,1,0,,95000000.0,95000000.0,95000000.0,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,hydrogen_escape.max_anthropogenic_addition_kg,number,1,1,0,,950000,950000,950000,kg,the field's own name,VOID,VOID,VOID,VOID
+data/current_state.json,hydrogen_escape.current_anthropogenic_estimate_kg,number,1,1,0,,50000,50000,50000,kg,the field's own name,VOID,VOID,VOID,VOID
+data/current_state.json,hydrogen_escape.margin_pct,number,1,1,0,,94.7,94.7,94.7,percent,the field's own name,VOID,VOID,VOID,VOID
+data/current_state.json,hydrogen_escape.source,text,1,1,0,,,,Catling & Zahnle 2009,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,hydrogen_escape.as_of,text,1,1,0,,,,2024-01,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,earth_energy_imbalance.*,number+text,17,17,0,,0.1,2025,1.3,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,earth_energy_imbalance.*.ocean,number,1,1,0,,0.91,0.91,0.91,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,earth_energy_imbalance.*.land,number,1,1,0,,0.05,0.05,0.05,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,earth_energy_imbalance.*.ice,number,1,1,0,,0.03,0.03,0.03,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,earth_energy_imbalance.*.atmosphere,number,1,1,0,,0.01,0.01,0.01,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly._comment,text,1,1,0,,,,Monthly global surface air temperature records. ,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.baseline_period,text,1,1,0,,,,1850-1900,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.dataset,text,1,1,0,,,,ERA5 (Copernicus C3S / ECMWF),VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.status,text,1,1,0,,,,OFFICIAL,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.status_history,text,1,1,0,,,,PRELIMINARY (recorded 2026-12-02) -> OFFICIAL (2,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.superseded_preliminary,text,1,1,0,,,,"anomaly_c, anomaly_c_range_reported and source b",VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.anomaly_c,number,1,1,0,,2.05,2.05,2.05,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.anomaly_c_range_reported,list,1,1,0,,,,"[2.04, 2.05]",VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.first_month_on_record_at_or_above_2c,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.record_span,text,1,1,0,,,,"1,043 months since 1940",VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.prior_monthly_record_c,number,1,1,0,,1.77,1.77,1.77,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.prior_monthly_record_month,text,1,1,0,,,,2023-12,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.days_at_or_above_2c,number,1,1,0,,15,15,15,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.peak_daily_anomaly_c,number,1,1,0,,2.3,2.3,2.3,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.peak_daily_date,date,1,1,0,,,,2026-11-28,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.context,text,1,1,0,,,,record El Nino on top of the long-term trend; EN,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.not_a_paris_breach,text,1,1,0,,,,the Paris goal refers to a long-term average; on,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.source,text,1,1,0,,,,Preliminary ERA5 analyses reported 2026-12-01/02,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.official_c3s_value_c,number,1,1,0,,2.05,2.05,2.05,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.official_c3s_baseline,text,1,1,0,,,,estimated 1850-1900 pre-industrial average for t,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.official_c3s_value_vs_1991_2020_c,number,1,1,0,,1.16,1.16,1.16,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.official_c3s_bulletin_url,text,1,1,0,,,,https://climate.copernicus.eu/surface-air-temper,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.official_c3s_published,date,1,1,0,,,,2026-12-10,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.official_c3s_published_source,text,1,1,0,,,,date shown on https://climate.copernicus.eu/clim,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.official_minus_preliminary_c,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.official_recorded,date,1,1,0,,,,2026-12-10,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.prior_record_reconciliation,text,1,1,0,,,,RECONCILED 2026-12-10 (Claude): 1.77 C and 0.93 ,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.recorded,date,1,1,0,,,,2026-12-02,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_monthly.2026-11.supersede_when,text,1,1,0,,,,C3S publishes its November 2026 surface air temp,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_2025._comment,text,1,1,0,,,,"Mirrors src/planetary_constants.CLIMATE_2025, wh",VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_2025.report,text,1,1,0,,,,State of the Climate in 2025 (36th annual),VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_2025.publisher,text,1,1,0,,,,American Meteorological Society,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_2025.published,text,1,1,0,,,,2026-08,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_2025.citation,text,1,1,0,,,,"Bull. Amer. Meteor. Soc. Vol. 107, No. 8 (supple",VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_2025.co2_ppm,number,1,1,0,,425.6,425.6,425.6,ppm,the field's own name,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_2025.fossil_fuel_c_pg_per_yr,number,1,1,0,,10.3,10.3,10.3,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_2025.sea_level_mm_above_1993_baseline,number,1,1,0,,111.2,111.2,111.2,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_2025.sea_level_consecutive_record_years,number,1,1,0,,14,14,14,yr,the field's own name,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_2025.sea_level_rise_mm_per_yr_since_2005,number,1,1,0,,3.6,3.6,3.6,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_2025.slr_thermal_expansion_mm_yr,number,1,1,0,,1.6,1.6,1.6,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_2025.slr_ice_melt_mm_yr,number,1,1,0,,2.0,2.0,2.0,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_2025.ocean_heat_0_2000m_record_high,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_2025.marine_heatwave_surface_fraction,number,1,1,0,,0.87,0.87,0.87,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_2025.temperature_rank,text,1,1,0,,,,2nd or 3rd warmest on record,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_2025.warmest_without_el_nino,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_2025.unverified,list,1,1,0,,,,"[""greenhouse_gases.ch4"", ""greenhouse_gases.n2o"",",VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_2025.verification_note,text,1,1,0,,,,AMS primary domains were unreachable from the au,VOID,VOID,VOID,VOID,VOID,VOID
+data/current_state.json,observed_climate_2025.as_of,date,1,1,0,,,,2026-08-25,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.current_baseline.name,text,1,1,0,,,,Current Baseline (2026),VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.current_baseline.initial_launches_per_year,number,1,1,0,,250,250,250,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.current_baseline.launch_growth_rate,number,1,1,0,,0.1,0.1,0.1,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.current_baseline.max_launches_per_year,number,1,1,0,,500,500,500,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.current_baseline.propellant_type,text,1,1,0,,,,methane_lox,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.current_baseline.modules_deployed_per_year,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.current_baseline.deorbit_plan,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.current_baseline.recycling_rate,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.current_baseline.notes,text,1,1,0,,,,Current global launch rate with modest growth,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.aggressive_buildout.name,text,1,1,0,,,,Aggressive Space DC Buildout,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.aggressive_buildout.initial_launches_per_year,number,1,1,0,,500,500,500,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.aggressive_buildout.launch_growth_rate,number,1,1,0,,0.2,0.2,0.2,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.aggressive_buildout.max_launches_per_year,number,1,1,0,,5000,5000,5000,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.aggressive_buildout.propellant_type,text,1,1,0,,,,methane_lox,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.aggressive_buildout.modules_deployed_per_year,number,1,1,0,,5,5,5,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.aggressive_buildout.module_mass_kg,number,1,1,0,,700000,700000,700000,kg,the field's own name,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.aggressive_buildout.hardware_lifetime_years,number,1,1,0,,4,4,4,yr,the field's own name,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.aggressive_buildout.deorbit_plan,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.aggressive_buildout.active_debris_removal,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.aggressive_buildout.recycling_rate,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.aggressive_buildout.notes,text,1,1,0,,,,Industry announced plans with no conservation co,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.constrained_buildout.name,text,1,1,0,,,,Conservation-Constrained Buildout,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.constrained_buildout.initial_launches_per_year,number,1,1,0,,300,300,300,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.constrained_buildout.launch_growth_rate,number,1,1,0,,0.05,0.05,0.05,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.constrained_buildout.max_launches_per_year,number,1,1,0,,1000,1000,1000,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.constrained_buildout.propellant_type,text,1,1,0,,,,methane_lox,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.constrained_buildout.modules_deployed_per_year,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.constrained_buildout.module_mass_kg,number,1,1,0,,700000,700000,700000,kg,the field's own name,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.constrained_buildout.hardware_lifetime_years,number,1,1,0,,4,4,4,yr,the field's own name,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.constrained_buildout.deorbit_plan,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.constrained_buildout.active_debris_removal,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.constrained_buildout.deorbit_bond_funded,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.constrained_buildout.recycling_rate,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.constrained_buildout.notes,text,1,1,0,,,,Moderate growth with conservation compliance,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.compliant_future.name,text,1,1,0,,,,Fully Compliant (2060+ Tech),VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.compliant_future.initial_launches_per_year,number,1,1,0,,100,100,100,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.compliant_future.launch_growth_rate,number,1,1,0,,0.03,0.03,0.03,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.compliant_future.max_launches_per_year,number,1,1,0,,500,500,500,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.compliant_future.propellant_type,text,1,1,0,,,,electromagnetic,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.compliant_future.modules_deployed_per_year,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.compliant_future.module_mass_kg,number,1,1,0,,500000,500000,500000,kg,the field's own name,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.compliant_future.hardware_lifetime_years,number,1,1,0,,10,10,10,yr,the field's own name,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.compliant_future.deorbit_plan,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.compliant_future.active_debris_removal,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.compliant_future.deorbit_bond_funded,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.compliant_future.recycling_rate,number,1,1,0,,0.95,0.95,0.95,VOID,VOID,VOID,VOID,VOID,VOID
+data/scenarios.json,scenarios.compliant_future.notes,text,1,1,0,,,,"Non-combustion launch, closed-loop recycling, fu",VOID,VOID,VOID,VOID,VOID,VOID

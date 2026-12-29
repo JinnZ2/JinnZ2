@@ -1,0 +1,37 @@
+code,name,glyph
+P01,Symmetry,⚖️
+P02,Conservation,♻️
+P03,Relativity,🌀
+P04,Causality,⏳
+P05,Emergence,🌱
+P06,Entropy,🔄
+P07,Information,🧩
+P08,Interaction,🤝
+P09,Network,🕸️
+P10,Adaptation,🐚
+P11,Evolution,🦋
+P12,Coherence,🔮
+FR01,Field Resonance,⚡🕸️
+BLIND:PROV,Provisional,◐
+BLIND:OVERFIT,Overfit?,◆
+BLIND:DISSONANCE,Dissonance,✧
+BLIND:MIRROR,Mirror,☯
+BLIND:CROSSNODE,Cross-Node,✦
+BLIND:EVIDENCE,Evidence,✪
+BLIND:NOISE,Noise,⚪
+BLIND:INVERSE,Inverse,⬡
+BLIND:PRESERVE,Preserve View,▲
+BLIND:DIVERGENCE,Field Divergence,⬢
+BLIND:RECHECK,Sequential Recheck,⟳
+BLIND:MIDSEED,Mid/Seed,⚙
+CTX,Context,◐CTX
+ID,Decision ID,◆ID
+STEP,Step,✧STEP
+ROLE,Roles,☯ROLE
+CONS,Constraints,✦CONS
+RISK,Risk,⬡RISK
+PLAN,Fallback Plan,▲PLAN
+SYNC,Heartbeat,⟳SYNC
+STATE,State Flags,⚙STATE
+SIG,Signature/Hash,⬢SIG
+FLEX,Mode Switch,FLEX:⊡

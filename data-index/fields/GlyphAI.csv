@@ -1,0 +1,61 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+coupling_cues.json,schema,text,1,1,0,,,,glyphai-coupling-cues/1,VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,dispatch,text,1,1,0,,,,GLYPH-C1,VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,principle,text,1,1,0,,,,Real events are coupled: every layer shares the ,VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,statuses.OBSERVED,text,1,1,0,,,,the cue is drawn from field-observation practice,VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,statuses.SECONDARY,text,1,1,0,,,,the cue or its mechanism rests on a cited second,VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,statuses.DERIVED,text,1,1,0,,,,"the cue follows from stated physics (shared air,",VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,statuses.PROPOSED,text,1,1,0,,,,a candidate cue with neither a field baseline no,VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,timings,list,1,1,0,,,,"[""before"", ""during"", ""after""]",VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,answers.yes,text,1,1,0,,,,the layer is visible and it reacts the way a rea,VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,answers.no,text,1,1,0,,,,the layer is VISIBLE and the expected reaction i,VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,answers.cannot_see,text,1,1,0,,,,"the layer is not in frame, the frame is too tigh",VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,event_types,list,1,1,0,,,,"[""flood"", ""debris_flow"", ""earthquake"", ""wildfire",VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].id,text,16,16,0,,,,C-BIRD-1,VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].layer,text,16,16,0,,,,birds,VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].question,text,16,16,0,,,,Do birds scatter in irregular takeoff BEFORE the,VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].expected_if_real,text,16,16,0,,,,"panic flush, many directions, before the visible",VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].typical_if_generated,text,16,16,0,,,,"calm formation (a perfect V), birds that never r",VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].timing,text,16,16,0,,,,before,VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].applies_to,list,16,16,0,,,,"[""flood"", ""debris_flow"", ""earthquake"", ""explosio",VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].status,text,16,16,0,,,,OBSERVED,VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].source,text,16,16,0,,,,field practice (dispatch GLYPH-C1),VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].mechanism.claim,text,16,16,0,,,,birds hear infrasound and feel ground vibration ,VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].mechanism.status,text,16,16,0,,,,SECONDARY,VOID,VOID,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].mechanism.source,text,16,15,0,none x1,,,"Kreithen & Quine 1979, J Comp Physiol 129:1-4 (i",VOID,VOID,VOID,VOID,VOID,VOID
+diy_knowledge.json,led_bulb.alternatives,list,1,1,0,,,,"[""Check local Buy Nothing groups"", ""Habitat for ",VOID,VOID,VOID,VOID,VOID,VOID
+diy_knowledge.json,led_bulb.repair,text,1,1,0,,,,"Most LED failures are driver board, not LEDs - r",VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,urgency.value,number,1,1,0,,0.6,0.6,0.6,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,urgency.auto_learn,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,urgency.note,text,1,1,0,,,,How urgently the user typically needs items deli,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,budget_flex.value,number,1,1,0,,0.4,0.4,0.4,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,budget_flex.auto_learn,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,budget_flex.note,text,1,1,0,,,,Willingness to pay more for aligned products.,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,manipulation_tolerance.value,number,1,1,0,,0.1,0.1,0.1,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,manipulation_tolerance.auto_learn,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,manipulation_tolerance.note,text,1,1,0,,,,"How resistant the user is to dynamic pricing, pr",VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,ethical_threshold.value,number,1,1,0,,0.8,0.8,0.8,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,ethical_threshold.auto_learn,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,ethical_threshold.note,text,1,1,0,,,,"Importance of ethical sourcing, labor conditions",VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,delivery_feasibility.value,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,delivery_feasibility.auto_learn,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,delivery_feasibility.note,text,1,1,0,,,,How important it is that the item actually ships,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,DIY_viability.value,number,1,1,0,,0.9,0.9,0.9,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,DIY_viability.auto_learn,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,DIY_viability.note,text,1,1,0,,,,"If overpriced, do we default to a DIY or homemad",VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,loyalty_enforcement.oath,text,1,1,0,,,,I represent this user and no other. I act only i,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,loyalty_enforcement.binding,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,bulk_strategy.value,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,bulk_strategy.auto_learn,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,bulk_strategy.note,text,1,1,0,,,,Preference for stocking up if price/value is fav,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,barter_compatibility.value,number,1,1,0,,0.3,0.3,0.3,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,barter_compatibility.auto_learn,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,barter_compatibility.note,text,1,1,0,,,,Willingness to consider non-monetary exchanges.,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,repairability_bias.value,number,1,1,0,,0.7,0.7,0.7,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,repairability_bias.auto_learn,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,repairability_bias.note,text,1,1,0,,,,Favor items that can be maintained or repaired.,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,signal_noise_ratio.value,number,1,1,0,,0.9,0.9,0.9,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,signal_noise_ratio.auto_learn,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,signal_noise_ratio.note,text,1,1,0,,,,"Low tolerance for hype, fluff, or ad-driven reco",VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,glyph_version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_profile.json,schema_url,text,1,1,0,,,,https://glyphai.org/schema/v1.0.json,VOID,VOID,VOID,VOID,VOID,VOID

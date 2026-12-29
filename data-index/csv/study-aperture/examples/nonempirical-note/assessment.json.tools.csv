@@ -1,0 +1,7 @@
+id,card,state,output
+T1,01,RUN,"claims labeled: C1 OBSERVED (public standards review), C2 DERIVED (from C1 plus stated rule), C3 PROPOSED (a practice derived by the note, not an observation); note explicitly labels its own claims OBSERVED/DERIVED/PROPOSED and its unverified statements as unverified - the labeling is already done by the source; C3 recorded as UNDETERMINED by assessor since the note flags the cost-preservation claim as derived and not demonstrated"
+T2,02,NOT_APPLICABLE,
+T3,03,NOT_APPLICABLE,
+T4,04,NOT_APPLICABLE,
+T5,05,NOT_APPLICABLE,
+T6,06,RUN,"target/rendering: the note is a rendering of the target 'can a container detect its chain position'; no mitigation specified and the note states the join is not published before the mitigation side exists - the target remains open with the rendering; the note's own open problems list is the branch set; four runnable next steps recorded by the source, none run"

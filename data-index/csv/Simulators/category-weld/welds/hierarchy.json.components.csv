@@ -1,0 +1,6 @@
+id,name,unit
+nested_containment,nested containment,levels of enclosure (a is inside b is inside c)
+organizing_abstraction,organizing abstraction,"categories held by an observer for sorting information, count"
+imposed_ordering,imposed ordering with standing attached,"positions ranked, with differential claim on decisions or resources"
+ordering_origin,distance between where the ordering is established and where it is used,credentialing interval — time lag and scale gap from origin to point of use
+cut_rate,cut-generation rate,new internal distinctions required per unit time to maintain the ordering

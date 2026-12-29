@@ -1,0 +1,542 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+*.json,corpus_version,text,1,1,0,,,,0.1.0,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,license,text,3,3,0,,,,CC0,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,last_updated,date,1,1,0,,,,2026-05-11,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,description,text,6,6,0,,,,Unified falsifiable claims across the three subs,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,confidence_levels.high,text,1,1,0,,,,multiple independent lines of evidence,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,confidence_levels.moderate,text,1,1,0,,,,converging but partial evidence,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,confidence_levels.low,text,1,1,0,,,,"plausible mechanism, limited direct data",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].id,text,93,93,0,,,,P1_holocene_regime_baseline_drift,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].repo,text,14,14,0,,,,earth-systems-physics,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].module,text,93,93,0,,,,assumption_validator,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].statement,text,93,93,0,,,,Earth-systems equations used in current modeling,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].falsifier,text,34,34,0,,,,Earth-system measurements remain inside Holocene,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].confirmer,text,24,24,0,,,,"Documented drift in carbon, hydrology, magnetic,",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].confidence,text,19,19,0,,,,high,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,corpus,text,1,1,0,,,,substrate-aware-accounting,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,attribution,text,1,1,0,,,,"not required, appreciated",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,note,text,1,1,0,,,,Each claim is testable. 'falsifier' describes th,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,clusters.Diagnostics,text,1,1,0,,,,"invisible labor, comfort vs substrate energy, fa",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,clusters.System mapping,text,1,1,0,,,,"institutional claim vs action, temporal scope",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,clusters.Governance,text,1,1,0,,,,"scope-conditional regulations, charters, audit a",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,clusters.Energy/EROI,text,1,1,0,,,,"physics, prices, capital layer, low-capital alte",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,clusters.Validation,text,1,1,0,,,,stochastic comparison of architectures,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,modules,list,1,1,0,,,,"[""induced_incompetence_cascade"", ""failure_geomet",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].cluster,text,79,79,0,,,,Diagnostics,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].mechanism,text,5,5,0,,,,Refinery ceiling + middle distillate demand from,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,$schema,text,5,5,0,,,,https://json-schema.org/draft/2020-12/schema,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,$id,text,5,5,0,,,,infrastructure-stability-model/v1.1/intervention,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,title,text,5,5,0,,,,Infrastructure Stability Intervention Decision F,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,version,text,5,5,0,,,,1.1.0,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,core_principle,text,1,1,0,,,,"This is stability management under stress, not o",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_state_assessment.inputs_required,list,1,1,0,,,,"[""Phi"", ""C"", ""L_f_active"", ""kappa"", ""epsilon"", """,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_state_assessment.regime_classification.stable_surplus.condition,text,1,1,0,,,,Phi < 0.70,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_state_assessment.regime_classification.stable_surplus.recommended_mode,text,1,1,0,,,,capacity_building,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_state_assessment.regime_classification.stable_surplus.urgency,text,1,1,0,,,,low,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_state_assessment.regime_classification.stable_surplus.primary_levers,list,1,1,0,,,,"[""latent_node_activation"", ""training_pipeline_ex",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_state_assessment.regime_classification.marginal_high_sensitivity.condition,text,1,1,0,,,,0.70 <= Phi < 1.00,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_state_assessment.regime_classification.marginal_high_sensitivity.recommended_mode,text,1,1,0,,,,stabilization_priority,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_state_assessment.regime_classification.marginal_high_sensitivity.urgency,text,1,1,0,,,,high,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_state_assessment.regime_classification.marginal_high_sensitivity.note,text,1,1,0,,,,Most dangerous regime. Does not appear as crisis,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_state_assessment.regime_classification.marginal_high_sensitivity.primary_levers,list,1,1,0,,,,"[""immediate_latent_node_activation"", ""B_i_reduct",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_state_assessment.regime_classification.marginal_high_sensitivity.time_sensitivity,text,1,1,0,,,,interventions must begin within 6 months or corr,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_state_assessment.regime_classification.structural_decay.condition,text,1,1,0,,,,Phi >= 1.00,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_state_assessment.regime_classification.structural_decay.recommended_mode,text,1,1,0,,,,emergency_stabilization,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_state_assessment.regime_classification.structural_decay.urgency,text,1,1,0,,,,critical,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_state_assessment.regime_classification.structural_decay.primary_levers,list,1,1,0,,,,"[""all_levers_simultaneously"", ""complexity_growth",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_state_assessment.regime_classification.structural_decay.note,text,1,1,0,,,,Single-lever approaches will fail. Coupled multi,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.id,text,7,7,0,,,,L1,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.authority_tier,number,7,7,0,,0,3,0,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.authority_note,text,7,7,0,,,,"A crew, union local, or community can traverse p",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.effort_normalized,number,7,7,0,,0.15,0.8,0.25,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.effect_normalized,number,7,7,0,,0.4,0.9,0.9,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.reversibility,text,7,7,0,,,,low,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.reversibility_note,text,4,4,0,,,,A burned node does not un-burn. See ledger F-003,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.incumbent_state,text,7,7,0,,,,credential_broadcast_recruitment_through_HR_chan,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.target_state,text,7,7,0,,,,lateral_referral_from_trusted_hub_nodes,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.name,text,7,7,0,,,,latent_node_activation,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.description,text,7,7,0,,,,Identify and activate suppressed high-skill node,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.impact,text,7,7,0,,,,very_high,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.time_to_effect_months,list,7,7,0,,,,"[2, 8]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.time_constant,text,7,7,0,,,,fast,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.prerequisite,text,1,1,0,,,,L4_B_i_reduction,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.prerequisite_note,text,1,1,0,,,,B_i reduction must precede or co-occur. Activati,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L1a,text,1,1,0,,,,peer_network_traversal_from_trusted_hub_nodes,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L1b,text,1,1,0,,,,competency_demonstration_replacing_credential_su,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L1c,text,1,1,0,,,,low_commitment_bounded_entry_points,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L1d,text,1,1,0,,,,decision_authority_commensurate_with_skill_level,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L1e,text,1,1,0,,,,immediate_tangible_recognition_and_compensation_,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.failure_modes,list,1,1,0,,,,"[""broadcast_outreach_pattern_matches_to_prior_di",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.effect_on_model,text,7,7,0,,,,increases L_f_active via L_latent*p_engage chann,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L2a,text,1,1,0,,,,assign_to_high_kappa_coupling_interfaces,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L2b,text,1,1,0,,,,structured_mentor_pairing_with_multiple_younger_,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L2c,text,1,1,0,,,,cross_domain_hazard_recognition_transfer,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L2d,text,1,1,0,,,,retention_incentives_and_administrative_burden_r,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L2e,text,1,1,0,,,,safety_oversight_roles_not_pure_physical_load,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.temporal_note,text,1,1,0,,,,Creates temporal handoff window: older node cont,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L3a,text,1,1,0,,,,competency_challenge_exams_bypassing_degree_requ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L3b,text,1,1,0,,,,field_simulation_testing_administered_by_credibl,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L3c,text,1,1,0,,,,experience_credit_conversion_protocols,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L3d,text,1,1,0,,,,paid_apprenticeship_acceleration_tracks,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L3e,text,1,1,0,,,,liability_alignment_tied_to_demonstrated_perform,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.bifurcation_note,text,1,1,0,,,,Bifurcation diagram shows epsilon is primary con,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.phase_constraint,text,1,1,0,,,,MUST PRECEDE L1. This is not a preference. See r,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L4a,text,1,1,0,,,,direct_task_based_hazard_detection_scoring,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L4b,text,1,1,0,,,,anonymous_decentralized_safety_insight_reporting,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L4c,text,1,1,0,,,,peer_validated_recognition_independent_of_manage,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L4d,text,1,1,0,,,,short_feedback_loops_immediate_performance_confi,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L4e,text,1,1,0,,,,bypass_middle_layer_credit_capture_via_objective,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L5a,text,1,1,0,,,,maintenance_to_expansion_ratio_mandate,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L5b,text,1,1,0,,,,defer_high_complexity_projects_until_Phi_below_0,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L5c,text,1,1,0,,,,prioritize_optimization_of_existing_systems_over,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L5d,text,1,1,0,,,,stockpile_long_lead_precision_components_for_mai,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.note,text,3,3,0,,,,Not permanent. Once Phi drops below 0.7 and L_f_,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L6a,text,1,1,0,,,,regional_decision_authority_for_hazard_response,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L6b,text,1,1,0,,,,distributed_latent_node_placement_in_local_regio,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L6c,text,1,1,0,,,,local_mentorship_hubs_reducing_central_dependenc,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L6d,text,1,1,0,,,,redundancy_preservation_resisting_efficiency_opt,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L7a,text,1,1,0,,,,maintenance_reliability_metrics_in_compensation_,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L7b,text,1,1,0,,,,insurance_pricing_rewarding_competency_based_tra,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L7c,text,1,1,0,,,,physical_stress_reporting_tied_to_executive_deci,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,levers.*.sub_levers.L7d,text,1,1,0,,,,short_tau_signal_pipeline_from_field_to_decision,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.description,text,1,1,0,,,,The seven levers act on the physical-labor syste,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.why_this_layer_exists,text,1,1,0,,,,Ranking levers by impact and time constant impli,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.authority_tiers.0,text,1,1,0,,,,"No external consent. A crew, a community, a unio",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.authority_tiers.1,text,1,1,0,,,,"Site or crew-lead scope. Work assignment, sequen",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.authority_tiers.2,text,1,1,0,,,,"Firm, board, or municipal scope. Capital allocat",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.authority_tiers.3,text,1,1,0,,,,"State or federal scope. Statute, accreditation, ",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.governance.incumbent,text,1,1,0,,,,permission_before_response — local action requir,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.governance.target,text,1,1,0,,,,response_then_audit — local nodes respond within,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.governance.active_steps,list,1,1,0,,,,"[""declare_local_scope_explicitly"", ""instrument_t",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.governance.audit_modules,list,1,1,0,,,,"[""audit/biological_response_infrastructure.py"", ",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.governance.note,text,1,1,0,,,,The target is not the absence of central authori,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.regulatory.incumbent,text,1,1,0,,,,rule_applied_outside_declared_scope — regulation,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.regulatory.target,text,1,1,0,,,,scope_conditional_enforcement — every rule carri,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.regulatory.active_steps,list,1,1,0,,,,"[""record_first_principle_intent_for_each_binding",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.regulatory.audit_modules,list,1,1,0,,,,"[""audit/regulatory_scope_audit.py"", ""audit/timin",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.corporate.incumbent,text,1,1,0,,,,charter_as_permanent_grant — operating privilege,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.corporate.target,text,1,1,0,,,,charter_as_conditional_permission — operating pr,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.corporate.active_steps,list,1,1,0,,,,"[""write_down_the_implicit_charter_terms_already_",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.corporate.audit_modules,list,1,1,0,,,,"[""audit/corporate_charter_scope_audit.py""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.financial.incumbent,text,1,1,0,,,,tier_3_proxy_metrics_govern — capital allocation,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.financial.target,text,1,1,0,,,,tier_1_physical_metrics_route_directly_to_the_de,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.financial.active_steps,list,1,1,0,,,,"[""stand_up_the_physical_dashboard_beside_the_fin",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.financial.audit_modules,list,1,1,0,,,,"[""audit/harmonic_drain_audit.py"", ""audit/eroi_re",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.financial.sequencing_note,text,1,1,0,,,,Coupling compensation to a physical metric befor,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.labor.incumbent,text,1,1,0,,,,credential_as_gate — the ability to practice is ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.labor.target,text,1,1,0,,,,competency_as_gate_with_credential_as_one_eviden,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.labor.active_steps,list,1,1,0,,,,"[""build_the_parallel_competency_assessment_insid",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.labor.audit_modules,list,1,1,0,,,,"[""audit/induced_incompetence_cascade.py""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.substrate_states.labor.note,text,1,1,0,,,,The last step is deliberately last. A tier-3 ask,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.general_pattern,text,1,1,0,,,,Every substrate transition in this table has the,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.evidence_status,text,1,1,0,,,,untested,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,transition_layer.evidence_note,text,1,1,0,,,,"Every effort, effect, and authority-tier value i",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,lever_interaction_matrix.description,text,1,1,0,,,,Key coupling relationships between levers. Inter,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,lever_interaction_matrix.interactions[].pair,list,6,6,0,,,,"[""L1"", ""L4""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,lever_interaction_matrix.interactions[].type,text,6,6,0,,,,prerequisite,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,lever_interaction_matrix.interactions[].description,text,6,6,0,,,,L4 must precede L1. Reverse order causes re-supp,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,decision_tree.entry,text,1,1,0,,,,assess_current_Phi,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,decision_tree.nodes.assess_current_Phi.question,text,1,1,0,,,,What is current Phi?,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,decision_tree.nodes.assess_current_Phi.branches,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,decision_tree.nodes.stable_capacity_building_mode.primary_levers,list,1,1,0,,,,"[""L1"", ""L3""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,decision_tree.nodes.stable_capacity_building_mode.secondary_levers,list,1,1,0,,,,"[""L2"", ""L6""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,decision_tree.nodes.stable_capacity_building_mode.monitoring,text,1,1,0,,,,"track dPhi/dt — if positive and accelerating, es",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,decision_tree.nodes.marginal_stabilization_mode.immediate_actions,list,1,1,0,,,,"[""L4_now"", ""L5_now""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,decision_tree.nodes.marginal_stabilization_mode.short_actions,list,1,1,0,,,,"[""L1_after_L4_established"", ""L2_immediately""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,decision_tree.nodes.marginal_stabilization_mode.parallel,list,1,1,0,,,,"[""L3_initiate"", ""L6_plan""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,decision_tree.nodes.marginal_stabilization_mode.critical_check,text,1,1,0,,,,Is B_i assessed and reduction underway before L1,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,decision_tree.nodes.marginal_stabilization_mode.monitoring_interval,text,1,1,0,,,,monthly Phi tracking minimum,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,decision_tree.nodes.emergency_mode.all_levers,text,1,1,0,,,,simultaneously,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,decision_tree.nodes.emergency_mode.halt,text,1,1,0,,,,new_complexity_expansion,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,decision_tree.nodes.emergency_mode.prioritize,list,1,1,0,,,,"[""L2_immediate_deployment"", ""L4_and_L1_parallel""",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,decision_tree.nodes.emergency_mode.note,text,1,1,0,,,,Single-lever approaches will fail. Coupled deplo,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,monitoring_protocol.frequency.Phi,text,1,1,0,,,,monthly,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,monitoring_protocol.frequency.dPhi_dt,text,1,1,0,,,,monthly,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,monitoring_protocol.frequency.L_f_active_by_channel,text,1,1,0,,,,quarterly,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,monitoring_protocol.frequency.p_engage_cohort_mean,text,1,1,0,,,,quarterly,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,monitoring_protocol.frequency.kappa_proxy_metrics,text,1,1,0,,,,biannual,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,monitoring_protocol.frequency.B_i_field_survey,text,1,1,0,,,,biannual,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,monitoring_protocol.early_warning_signals,list,1,1,0,,,,"[""Phi_rising_3_consecutive_months"", ""L_f_trainin",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,monitoring_protocol.false_negative_risk,text,1,1,0,,,,Financial metrics will not show marginal regime ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,metadata.authors,list,4,4,0,,,,"[""JinnZ2"", ""Claude (Anthropic)""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,metadata.version,text,3,3,0,,,,1.0.0,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,metadata.license,text,4,4,0,,,,open,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,metadata.companion_schemas,list,3,3,0,,,,"[""system-model.json"", ""node-detection.json"", ""me",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,authors,list,1,1,0,,,,"[""JinnZ2"", ""Claude (Anthropic)""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,created,text,1,1,0,,,,2026-02,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,last_revised,date,1,1,0,,,,2026-08-21,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,theoretical_foundation.core_claim,text,1,1,0,,,,Civilization-scale infrastructure systems can be,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,theoretical_foundation.key_variables.Phi,text,1,1,0,,,,Maintenance burden ratio. Phi = Em/(E*L_f). NOT ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,theoretical_foundation.key_variables.L_f_active,text,1,1,0,,,,Effective field labor bandwidth. Two channels: t,VOID,VOID,VOID,VOID,effective skilled labor bandwidth — the real bottleneck,README.md:31
+*.json,theoretical_foundation.key_variables.p_engage,text,1,1,0,,,,Latent node activation probability. Sticky prior,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,theoretical_foundation.key_variables.R_i,text,1,1,0,,,,Hazard recognition capacity. Propagates across t,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,theoretical_foundation.key_variables.B_i,text,1,1,0,,,,Signal obstruction. Must be reduced before activ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,theoretical_foundation.key_variables.kappa,text,1,1,0,,,,System coupling. Ratchet behavior. Amplifies cas,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,theoretical_foundation.key_variables.epsilon,text,1,1,0,,,,Labor exclusion coefficient from credential gati,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,theoretical_foundation.key_insights[].insight,text,12,12,0,,,,Latent high-skill nodes exist in suppressed stat,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,theoretical_foundation.key_insights[].evidence_status,text,12,12,0,,,,untested,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,theoretical_foundation.key_insights[].note,text,5,5,0,,,,Time constants are asserted from operational fie,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,theoretical_foundation.key_insights[].ledger_entries,list,7,7,0,,,,"[""F-002"", ""F-003""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,theoretical_foundation.key_insights[].superseded_wording,text,3,3,0,,,,Inverse order creates re-suppression: confirmed ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,theoretical_foundation.key_insights[].conditional_on,text,2,2,0,,,,"leak_intensity in sim/network_sim.py, which is c",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.core_schemas.system_model.path,text,1,1,0,,,,system-model.json,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.core_schemas.system_model.description,text,1,1,0,,,,"Core state variables, parameters, system constra",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.core_schemas.system_model.primary_use,text,1,1,0,,,,System parameterization and simulation initializ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.core_schemas.node_detection_protocol.path,text,1,1,0,,,,node-detection.json,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.core_schemas.node_detection_protocol.description,text,1,1,0,,,,"Step-by-step protocol for identifying, assessing",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.core_schemas.node_detection_protocol.primary_use,text,1,1,0,,,,Field deployment by human coordinators or agent-,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.core_schemas.intervention_framework.path,text,1,1,0,,,,decision-framework.json,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.core_schemas.intervention_framework.description,text,1,1,0,,,,State-to-action decision framework. Seven levers,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.core_schemas.intervention_framework.primary_use,text,1,1,0,,,,"Decision support for coordinators, policy design",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.core_schemas.measurement_protocol.path,text,1,1,0,,,,measurement.json,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.core_schemas.measurement_protocol.description,text,1,1,0,,,,"Field-deployable physical metrics for Phi, L_f c",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.core_schemas.measurement_protocol.primary_use,text,1,1,0,,,,"Monitoring system design, dashboard construction",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.status_pages.open_pull_requests.path,text,1,1,0,,,,pr-map/README.md,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.status_pages.open_pull_requests.description,text,1,1,0,,,,"What holds up each open pull request here, made ",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.status_pages.open_pull_requests.primary_use,text,1,1,0,,,,"Finding which review, repair, decision or missin",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.method.falsification_protocol.path,text,1,1,0,,,,METHOD.md,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.method.falsification_protocol.description,text,1,1,0,,,,The hypothesize-run-result-revise-search-rerun l,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.method.falsification_protocol.primary_use,text,1,1,0,,,,Required reading before modifying any claim in t,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.method.falsification_ledger.path,text,1,1,0,,,,legacy/ledger.json,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.method.falsification_ledger.description,text,1,1,0,,,,Append-only record of every claim that has been ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.method.falsification_ledger.primary_use,text,1,1,0,,,,Determining what in this model is evidence and w,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.method.validator.path,text,1,1,0,,,,validate.py,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.method.validator.description,text,1,1,0,,,,Enforces the repository's own rules: JSON parses,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.method.validator.invocation,text,1,1,0,,,,python3 validate.py [--full],VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.method.validator.requires,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.method.validator.primary_use,text,1,1,0,,,,Run before committing any change to a schema or ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.simulation.ode_engine.path,text,1,1,0,,,,sim/sim.py,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.simulation.ode_engine.description,text,1,1,0,,,,Mean-field ODE integration of the 5-variable cou,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.simulation.ode_engine.invocation,text,1,1,0,,,,python3 sim/sim.py [core|sweep|handoff|shocks|en,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.simulation.ode_engine.requires,list,1,1,0,,,,"[""numpy"", ""scipy"", ""matplotlib""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.simulation.agent_based_engine.path,text,1,1,0,,,,sim/network_sim.py,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.simulation.agent_based_engine.description,text,1,1,0,,,,Agent-based simulation over a Watts-Strogatz tru,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.simulation.agent_based_engine.invocation,text,1,1,0,,,,python3 sim/network_sim.py [core|community|parti,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.simulation.agent_based_engine.requires,list,1,1,0,,,,"[""numpy"", ""matplotlib""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.simulation.transition_engine.path,text,1,1,0,,,,sim/transition.py,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.simulation.transition_engine.description,text,1,1,0,,,,Transition possibilities from the incumbent desi,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.simulation.transition_engine.invocation,text,1,1,0,,,,python3 sim/transition.py [all|actors|minimal|su,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.simulation.transition_engine.requires,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.simulation.transition_engine.requires_note,text,1,1,0,,,,"Stdlib only, deliberately — a reader without num",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.simulation.transition_engine.ledger_entries,list,1,1,0,,,,"[""F-009"", ""F-010"", ""F-011"", ""F-012""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.audit_modules.path,text,1,1,0,,,,audit/,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.audit_modules.count,number,1,1,0,,13,13,13,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.audit_modules.description,text,1,1,0,,,,"Independent, stdlib-only diagnostic modules. Eac",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.audit_modules.note,text,1,1,0,,,,Several are prose specifications in Python form ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.figures.path,text,1,1,0,,,,figures/,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.figures.description,text,1,1,0,,,,Generated output. Reproducible by rerunning the ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.figures.regenerate,text,1,1,0,,,,python3 sim/sim.py all && python3 sim/network_si,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.legacy.path,text,1,1,0,,,,legacy/,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,repository_map.legacy.description,text,1,1,0,,,,"Falsified, superseded, and orphaned artifacts. R",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,extension_roadmap[].item,text,16,16,0,,,,bifurcation_sweep: does the model exhibit thresh,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,extension_roadmap[].status,text,16,16,0,,,,pending,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,extension_roadmap[].rationale,text,8,8,0,,,,Ledger F-014. The entire threshold vocabulary of,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,extension_roadmap[].artifact,text,6,6,0,,,,sim/sim.py,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,extension_roadmap[].gap,text,3,3,0,,,,"Every effort, effect, and authority-tier value i",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,how_to_use.for_human_coordinators,text,1,1,0,,,,Start with node-detection.json. Run steps 1-4 be,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,how_to_use.for_ai_agents,text,1,1,0,,,,Parse system-model.json for state variable defin,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,how_to_use.for_researchers,text,1,1,0,,,,system-model.json contains the full ODE structur,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,how_to_use.for_policy_designers,text,1,1,0,,,,decision-framework.json lever_interaction_matrix,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,provenance.development_method,text,1,1,0,,,,Collaborative formalization from working convers,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,provenance.validation_status,text,1,1,0,,,,"Structurally simulated, empirically unparameteri",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,provenance.note,text,1,1,0,,,,This model was developed and distributed using i,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,measurement_philosophy.core_problem,text,1,1,0,,,,Financial metrics are a high-pass filter on phys,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,measurement_philosophy.solution,text,1,1,0,,,,Establish parallel physical measurement pipeline,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,measurement_philosophy.signal_hierarchy.tier_1_physical,text,1,1,0,,,,"Direct energy, material, labor flow measurements",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,measurement_philosophy.signal_hierarchy.tier_2_behavioral,text,1,1,0,,,,Field-observable behaviors: hazard detection rat,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,measurement_philosophy.signal_hierarchy.topological_blind_spot,text,1,1,0,,,,The tier hierarchy orders metrics by latency and,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,measurement_philosophy.signal_hierarchy.tier_3_proxy,text,1,1,0,,,,"Financial and administrative metrics. Slowest, m",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,phi_measurement.description,text,1,1,0,,,,Maintenance burden ratio Phi. Primary stability ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,phi_measurement.components.Em_proxy.description,text,1,1,0,,,,Maintenance energy cost proxy,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,phi_measurement.components.Em_proxy.direct_measures,list,1,1,0,,,,"[""maintenance_labor_hours_per_unit_output"", ""unp",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,phi_measurement.components.E_proxy.description,text,1,1,0,,,,Primary energy throughput proxy,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,phi_measurement.components.E_proxy.direct_measures,list,1,1,0,,,,"[""grid_capacity_factor_by_region"", ""transmission",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,phi_measurement.components.L_f_active_proxy.description,text,1,1,0,,,,Effective labor bandwidth proxy,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,phi_measurement.components.L_f_active_proxy.direct_measures,list,1,1,0,,,,"[""skilled_trade_vacancy_rate_by_specialty"", ""ave",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,phi_measurement.composite_phi_estimate,text,1,1,0,,,,Phi_proxy = (maintenance_backlog_growth_rate * u,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,L_f_channel_measurement.training_channel.metrics,list,1,1,0,,,,"[""apprenticeship_enrollment_and_completion_rates",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,L_f_channel_measurement.training_channel.time_constant,text,1,1,0,,,,3-7 years — lagging indicator,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,L_f_channel_measurement.latent_recovery_channel.metrics,list,1,1,0,,,,"[""p_engage_survey_in_target_populations_quarterl",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,L_f_channel_measurement.latent_recovery_channel.time_constant,text,1,1,0,,,,0.5-2 years — leading indicator if measured corr,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,L_f_channel_measurement.latent_recovery_channel.note,text,1,1,0,,,,Response rate by channel type directly measures ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,p_engage_measurement.description,text,1,1,0,,,,Engagement probability tracking across target po,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,p_engage_measurement.methods.direct,text,1,1,0,,,,Anonymous survey in target communities — willing,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,p_engage_measurement.methods.behavioral,text,1,1,0,,,,Response rate and quality by outreach channel,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,p_engage_measurement.methods.network,text,1,1,0,,,,Referral yield per activated node — measures tru,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,p_engage_measurement.stratification,text,1,1,0,,,,Stratify by: prior_institutional_rejection_histo,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,p_engage_measurement.warning_signal,text,1,1,0,,,,If p_engage_mean is not rising within 90 days of,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,R_i_measurement.description,text,1,1,0,,,,Hazard recognition capacity. Cannot be measured ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,R_i_measurement.field_methods.simulation_exercise.description,text,1,1,0,,,,Controlled scenario with embedded hazard signals,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,R_i_measurement.field_methods.simulation_exercise.metrics,list,1,1,0,,,,"[""detection_rate"", ""detection_latency"", ""false_p",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,R_i_measurement.field_methods.simulation_exercise.administration,text,1,1,0,,,,Must be administered by field-credible practitio,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,R_i_measurement.field_methods.incident_record_review.description,text,1,1,0,,,,Review near-miss reports and anomaly flagging hi,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,R_i_measurement.field_methods.incident_record_review.metrics,list,1,1,0,,,,"[""anomaly_detection_before_formal_alert_rate"", """,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,R_i_measurement.field_methods.peer_nomination.description,text,1,1,0,,,,Sociometric: who do coworkers consult in hazard ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,R_i_measurement.field_methods.peer_nomination.metrics,list,1,1,0,,,,"[""nomination_frequency"", ""nomination_cross_domai",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,R_i_measurement.propagation_tracking.description,text,1,1,0,,,,Measure R_i transfer from mentor to mentee nodes,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,R_i_measurement.propagation_tracking.metrics,list,1,1,0,,,,"[""mentee_R_i_at_baseline_3mo_6mo_12mo"", ""mentor_",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,R_i_measurement.propagation_tracking.expected_pattern,text,1,1,0,,,,"sigmoid: slow initial transfer, accelerating thr",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,B_i_measurement.description,text,1,1,0,,,,Signal obstruction factor. Requires anonymous or,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,B_i_measurement.methods,list,1,1,0,,,,"[""anonymous_hazard_insight_reporting_rate_vs_for",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,B_i_measurement.warning_signal,text,1,1,0,,,,If high_peer_rated_competence nodes are turning ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,kappa_measurement.description,text,1,1,0,,,,Coupling coefficient proxy. Measures cascade pot,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,kappa_measurement.proxies,list,1,1,0,,,,"[""failure_propagation_rate_when_incident_occurs""",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,early_warning_dashboard.description,text,1,1,0,,,,Minimum viable monitoring set for decision-layer,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,early_warning_dashboard.metrics[].metric,text,11,11,0,,,,maintenance_backlog_growth_rate,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,early_warning_dashboard.metrics[].frequency,text,11,11,0,,,,monthly,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,early_warning_dashboard.metrics[].warning_threshold,text,11,11,0,,,,positive_for_3_consecutive_months,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,early_warning_dashboard.metrics[].alarm_threshold,text,11,11,0,,,,>5pct_monthly_growth,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,early_warning_dashboard.metrics[].tier,number,5,5,0,,1,2,1,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,early_warning_dashboard.metrics[].rationale,text,5,5,0,,,,Ledger F-015. ENSO is the only common-mode drive,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,early_warning_dashboard.metrics[].ledger_ref,text,5,5,0,,,,F-015,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,early_warning_dashboard.metrics[].measurement_note,text,4,4,0,,,,Tier 1 because it is a direct physical observati,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,reporting_structure.field_to_decision_pipeline.description,text,1,1,0,,,,Physical field metrics must route directly to de,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,reporting_structure.field_to_decision_pipeline.tau_target_days,number,1,1,0,,30,30,30,d,the field's own name,VOID,VOID,VOID,VOID
+*.json,reporting_structure.field_to_decision_pipeline.bypass,text,1,1,0,,,,standard_quarterly_financial_reporting_cycle,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,reporting_structure.field_to_decision_pipeline.format,text,1,1,0,,,,physical_metric_dashboard_separate_from_financia,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,reporting_structure.false_negative_prevention,text,1,1,0,,,,Physical metrics and financial metrics must be c,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.node_id.type,text,1,1,0,,,,string,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.node_id.description,text,1,1,0,,,,Anonymous identifier,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.R_i.type,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.R_i.range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.R_i.description,text,1,1,0,,,,Hazard recognition capacity. Measured via behavi,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.R_i.measurement_proxies,list,1,1,0,,,,"[""anomaly_detection_before_formal_alerts"", ""patt",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.A_i.type,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.A_i.range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.A_i.description,text,1,1,0,,,,Adaptive learning rate. Self-directed skill acqu,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.A_i.measurement_proxies,list,1,1,0,,,,"[""seeks_manuals_outside_job_requirements"", ""cros",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.L_f_i.type,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.L_f_i.range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.L_f_i.description,text,1,1,0,,,,Baseline labor bandwidth. Physical and cognitive,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.L_f_i.components,list,1,1,0,,,,"[""experience_depth_years"", ""domain_breadth"", ""ph",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.p_engage_i.type,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.p_engage_i.range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.p_engage_i.description,text,1,1,0,,,,Current estimated engagement probability. Prior ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.p_engage_i.factors.reduces_p,list,1,1,0,,,,"[""prior_institutional_rejection"", ""credential_ba",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.p_engage_i.factors.increases_p,list,1,1,0,,,,"[""peer_referral_from_trusted_node"", ""demonstrate",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.p_engage_i.update_rule,text,1,1,0,,,,Bayesian: p_engage updates on demonstrated evide,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.B_i.type,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.B_i.range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.B_i.description,text,1,1,0,,,,Current obstruction factor in local context. Mus,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.cohort.type,text,1,1,0,,,,string,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.cohort.enum,list,1,1,0,,,,"[""older_high_R"", ""younger_high_A"", ""mid_balanced",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.cohort.description,text,1,1,0,,,,Cohort assignment for deployment optimization.,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.network_position.type,text,1,1,0,,,,object,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.network_position.properties.trust_centrality,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.network_position.properties.domain_primary,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.network_position.properties.domains_adjacent,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,node_attribute_schema.network_position.properties.known_latent_adjacents,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.description,text,7,7,0,,,,Identify environments with high prior probabilit,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.target_environments,list,1,1,0,,,,"[""electrical_maintenance_high_voltage"", ""heavy_m",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.rationale,text,1,1,0,,,,Survival-critical environments with continuous i,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.primary_signals[],group,5,5,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.graph_construction.node_attributes,list,1,1,0,,,,"[""R_i_estimate"", ""A_i_estimate"", ""L_f_i_estimate",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.graph_construction.edge_types,list,1,1,0,,,,"[""mentorship"", ""hazard_consultation"", ""peer_refe",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.graph_construction.hub_identification,text,1,1,0,,,,Nodes with high in-degree on hazard_consultation,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.latent_node_discovery,text,1,1,0,,,,Ask active high-R_i nodes: who else do you trust,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.B_i_indicators,list,1,1,0,,,,"[""prior_complaints_about_unrecognized_skill"", ""h",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.critical_rule,text,1,1,0,,,,"If B_i_estimate > 0.6 in current context, DO NOT",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.channel_priority.first,text,1,1,0,,,,trusted_peer_referral_lateral,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.channel_priority.second,text,1,1,0,,,,community_or_guild_connection,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.channel_priority.third,text,1,1,0,,,,direct_contact_via_demonstrated_difference,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.channel_priority.never,text,1,1,0,,,,HR_portal_credential_submission_broadcast_messag,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.message_structure.lead_with,text,1,1,0,,,,specific_demonstrated_competence_recognition,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.message_structure.offer,text,1,1,0,,,,low_commitment_bounded_demonstration,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.message_structure.avoid,list,1,1,0,,,,"[""vague_promises"", ""bureaucratic_application_pro",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.message_structure.include,text,1,1,0,,,,exit_option_control_retained_by_node,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.legibility_conditions,text,1,1,0,,,,The offering must be structurally legible as dif,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.placement_priority,text,1,1,0,,,,high_kappa_interfaces — where failure cascades a,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.tracking_metrics,list,1,1,0,,,,"[""hazard_detection_rate"", ""anomaly_response_time",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.feedback_loop,text,1,1,0,,,,Immediate performance validation raises p_engage,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.expansion_rule,text,1,1,0,,,,Each activated node is asked to identify adjacen,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detection_sequence.*.cascade_condition,text,1,1,0,,,,If trust network clustering coefficient gamma_t ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,cohort_deployment_strategy.older_high_R_nodes.priority,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,cohort_deployment_strategy.older_high_R_nodes.deployment,text,1,1,0,,,,immediate_safety_critical_roles_and_high_kappa_i,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,cohort_deployment_strategy.older_high_R_nodes.secondary_role,text,1,1,0,,,,mentor_hub_for_younger_nodes,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,cohort_deployment_strategy.older_high_R_nodes.R_i_propagation,text,1,1,0,,,,pair_with_N_younger_nodes_simultaneously,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,cohort_deployment_strategy.older_high_R_nodes.constraint,text,1,1,0,,,,do_not_supervise_like_trainee — decision_authori,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,cohort_deployment_strategy.older_high_R_nodes.temporal_role,text,1,1,0,,,,front_load_system_reliability_during_3_5yr_windo,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,cohort_deployment_strategy.younger_high_A_nodes.priority,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,cohort_deployment_strategy.younger_high_A_nodes.deployment,text,1,1,0,,,,paired_with_older_nodes_for_accelerated_ramp,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,cohort_deployment_strategy.younger_high_A_nodes.learning_curve,text,1,1,0,,,,"learning_curve(t, mentor_density) — sigmoid with",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,cohort_deployment_strategy.younger_high_A_nodes.cross_domain,text,1,1,0,,,,expose_to_multiple_domains_via_older_node_breadt,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,cohort_deployment_strategy.younger_high_A_nodes.temporal_role,text,1,1,0,,,,long_term_capacity_slope — rises as older nodes ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,cohort_deployment_strategy.temporal_handoff.description,text,1,1,0,,,,Critical window where older node contribution de,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,cohort_deployment_strategy.temporal_handoff.mitigation,text,1,1,0,,,,begin_younger_node_ramp_early_enough_that_curves,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,cohort_deployment_strategy.temporal_handoff.monitoring_metric,text,1,1,0,,,,L_f_old(t) + L_f_young(t) must not dip below Phi,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,model_class,text,1,1,0,,,,coupled_dynamic_system,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,time_horizon_years,list,1,1,0,,,,"[1, 3, 5, 10, 20]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,critical_window_years,list,1,1,0,,,,"[3, 5]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.C.symbol,text,1,1,0,,,,C,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.C.name,text,1,1,0,,,,system_complexity,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.C.description,text,1,1,0,,,,Dimensionless index of interdependence depth. In,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.C.domain,list,1,1,0,,,,"[0.1, 10.0]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.C.units,text,1,1,0,,,,dimensionless,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.C.dynamics,text,1,1,0,,,,dC/dt = a1*Y_bias - a2*S_weight,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.C.coupling,list,1,1,0,,,,"[""Em"", ""beta_eff""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.C.initial_condition_typical,number,1,1,0,,1.5,1.5,1.5,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.C.warning_threshold,number,1,1,0,,2.5,2.5,2.5,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.C.critical_threshold,number,1,1,0,,4.0,4.0,4.0,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.L_f_active.symbol,text,1,1,0,,,,L_f_active,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.L_f_active.name,text,1,1,0,,,,effective_field_labor_bandwidth,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.L_f_active.description,text,1,1,0,,,,Total activated skilled labor bandwidth. Sum of ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.L_f_active.domain,list,1,1,0,,,,"[0.01, 5.0]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.L_f_active.units,text,1,1,0,,,,normalized_labor_hours_per_year,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.L_f_active.decomposition.L_training,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.L_f_active.decomposition.L_latent_recovered,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.L_f_active.cohort_decomposition.older_nodes,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.L_f_active.cohort_decomposition.younger_nodes,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.p_engage.symbol,text,1,1,0,,,,p_engage_i,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.p_engage.name,text,1,1,0,,,,node_engagement_probability,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.p_engage.description,text,1,1,0,,,,Probability that latent high-skill node i respon,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.p_engage.domain,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.p_engage.units,text,1,1,0,,,,probability,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.p_engage.dynamics,text,1,1,0,,,,dp/dt = signal_eff*(1-p)/prior_dismissal - decay,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.p_engage.where.signal_eff,text,1,1,0,,,,sigFidelity * (1 + outreach_mode * gamma_t * k_a,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.p_engage.where.prior_dismissal,text,1,1,0,,,,resistance to belief update from past institutio,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.p_engage.where.decay,text,1,1,0,,,,ongoing erosion from inequality pressure I,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.p_engage.critical_insight,text,1,1,0,,,,Activation attempted while B_i (obstruction) is ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.p_engage.failure_mode,text,1,1,0,,,,institutional_theater_suppression,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.p_engage.failure_description,text,1,1,0,,,,High PR outreach with low fidelity or broadcast ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.R_i.symbol,text,1,1,0,,,,R_i,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.R_i.name,text,1,1,0,,,,hazard_recognition_capacity,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.R_i.description,text,1,1,0,,,,Per-node hazard detection and systemic awareness,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.R_i.domain,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.R_i.units,text,1,1,0,,,,dimensionless,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.R_i.propagation,text,1,1,0,,,,"R_j(t) += transfer_function(R_i, contact_time, e",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.R_i.deployment_principle,text,1,1,0,,,,Place high-R_i nodes at high-kappa interfaces wh,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.R_i.cross_domain,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.R_i.note,text,1,1,0,,,,R_i is domain-portable. An experienced lineman's,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.A_i.symbol,text,1,1,0,,,,A_i,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.A_i.name,text,1,1,0,,,,adaptive_learning_rate,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.A_i.description,text,1,1,0,,,,Node capacity for self-directed skill acquisitio,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.A_i.domain,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.A_i.units,text,1,1,0,,,,dimensionless,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.A_i.interaction,text,1,1,0,,,,High A_i combined with high R_i produces meta-sk,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.kappa.symbol,text,1,1,0,,,,kappa,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.kappa.name,text,1,1,0,,,,coupling_coefficient,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.kappa.description,text,1,1,0,,,,Degree of interdependence across regions and sec,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.kappa.domain,list,1,1,0,,,,"[0.01, 3.0]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.kappa.units,text,1,1,0,,,,dimensionless,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.kappa.dynamics,text,1,1,0,,,,dkappa/dt = c1*optimization_pressure - c2*decent,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.kappa.note,text,1,1,0,,,,Ratchet: dkappa/dt is positive under normal opti,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.kappa.interaction_with_beta,text,1,1,0,,,,beta_eff = beta0 + gamma*kappa — coupling increa,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.epsilon.symbol,text,1,1,0,,,,epsilon,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.epsilon.name,text,1,1,0,,,,labor_exclusion_coefficient,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.epsilon.description,text,1,1,0,,,,Fraction of potentially available labor excluded,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.epsilon.domain,list,1,1,0,,,,"[0.0, 0.99]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.epsilon.units,text,1,1,0,,,,dimensionless,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.epsilon.formula,text,1,1,0,,,,L_effective = L_total * (1 - epsilon),VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.epsilon.levers,list,1,1,0,,,,"[""competency_challenge_exams"", ""field_simulation",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.B_i.symbol,text,1,1,0,,,,B_i,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.B_i.name,text,1,1,0,,,,signal_obstruction_factor,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.B_i.description,text,1,1,0,,,,Suppression of latent node observability and con,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.B_i.domain,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.B_i.units,text,1,1,0,,,,dimensionless,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.B_i.formula,text,1,1,0,,,,L_f_effective = sum(S_i * p_engage_i * O_i * (1 ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.B_i.critical_constraint,text,1,1,0,,,,B_i reduction must precede activation outreach. ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.B_i.reduction_levers,list,1,1,0,,,,"[""direct_performance_measurement_bypassing_hiera",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.Phi.symbol,text,1,1,0,,,,Phi,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.Phi.name,text,1,1,0,,,,maintenance_burden_ratio,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.Phi.description,text,1,1,0,,,,Core stability metric. Ratio of maintenance ener,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.Phi.formula,text,1,1,0,,,,Phi = Em / (E * L_f_active),VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.Phi.where.Em,text,1,1,0,,,,alpha * C^beta_eff,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.Phi.where.beta_eff,text,1,1,0,,,,beta0 + gamma*kappa,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.Phi.where.E,text,1,1,0,,,,primary energy throughput (normalized),VOID,VOID,VOID,VOID,primary energy throughput,README.md:30
+*.json,state_variables.Phi.where.L_f_active,text,1,1,0,,,,L_training + L_latent*p_engage,VOID,VOID,VOID,VOID,effective skilled labor bandwidth — the real bottleneck,README.md:31
+*.json,state_variables.Phi.thresholds.stable_surplus,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.Phi.thresholds.marginal_high_sensitivity,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.Phi.thresholds.structural_decay,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.F.symbol,text,1,1,0,,,,F,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.F.name,text,1,1,0,,,,failure_cascade_probability_proxy,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.F.description,text,1,1,0,,,,System-level cascade risk. Product of coupling a,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.F.formula,text,1,1,0,,,,F = kappa * Phi,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.F.thresholds.low,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.F.thresholds.marginal,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,state_variables.F.thresholds.cascade,number,1,1,0,,1.5,1.5,1.5,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.thermodynamic.alpha.description,text,1,1,0,,,,Baseline maintenance energy coefficient,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.thermodynamic.alpha.typical,number,1,1,0,,0.3,0.3,0.3,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.thermodynamic.alpha.units,text,1,1,0,,,,dimensionless,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.thermodynamic.beta0.description,text,1,1,0,,,,Base maintenance energy exponent. beta>1 implies,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.thermodynamic.beta0.typical,number,1,1,0,,1.25,1.25,1.25,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.thermodynamic.beta0.range,list,1,1,0,,,,"[1.0, 1.8]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.thermodynamic.beta0.empirical_note,text,1,1,0,,,,West scaling work suggests 1.15-1.25 for metabol,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.thermodynamic.gamma.description,text,1,1,0,,,,Coupling-to-beta sensitivity. Higher kappa incre,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.thermodynamic.gamma.typical,number,1,1,0,,0.3,0.3,0.3,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.labor.b1.description,text,1,1,0,,,,Exclusion pressure on labor bandwidth,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.labor.b1.typical,number,1,1,0,,0.12,0.12,0.12,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.labor.b2.description,text,1,1,0,,,,Inequality pressure on labor bandwidth,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.labor.b2.typical,number,1,1,0,,0.08,0.08,0.08,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.labor.b3.description,text,1,1,0,,,,Training rate input to labor,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.labor.b3.typical,number,1,1,0,,0.1,0.1,0.1,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.complexity.a1.description,text,1,1,0,,,,Yield-bias driven complexity growth rate,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.complexity.a1.typical,number,1,1,0,,0.07,0.07,0.07,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.complexity.a2.description,text,1,1,0,,,,Stability-weight driven complexity reduction,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.complexity.a2.typical,number,1,1,0,,0.06,0.06,0.06,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.engagement.prior_dismissal.description,text,1,1,0,,,,Resistance coefficient for p_engage update. Enco,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.engagement.prior_dismissal.typical,number,1,1,0,,1.2,1.2,1.2,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.engagement.prior_dismissal.range,list,1,1,0,,,,"[0.3, 2.5]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.engagement.prior_dismissal.note,text,1,1,0,,,,Increases with each failed activation attempt. D,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.engagement.gamma_t.description,text,1,1,0,,,,Trust network clustering coefficient. High in ti,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.engagement.gamma_t.typical,number,1,1,0,,0.55,0.55,0.55,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.engagement.k_avg.description,text,1,1,0,,,,Average node degree in trust network.,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.engagement.k_avg.typical,number,1,1,0,,4.0,4.0,4.0,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.engagement.signal_fidelity.description,text,1,1,0,,,,Genuine vs theatrical signal quality. 0=pure bro,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.engagement.signal_fidelity.typical,number,1,1,0,,0.2,0.2,0.2,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.engagement.signal_fidelity.critical,text,1,1,0,,,,Primary lever. Low fidelity with high outreach e,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.engagement.outreach_mode.description,text,1,1,0,,,,"0=institutional broadcast, 1=lateral peer networ",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parameters.engagement.outreach_mode.typical,number,1,1,0,,0.2,0.2,0.2,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_constraints.energy_conservation,text,1,1,0,,,,Ep >= Em + En + losses,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_constraints.labor_conservation,text,1,1,0,,,,L_f_active = L_total*(1-epsilon) - degradation(I,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_constraints.complexity_maintenance_coupling,text,1,1,0,,,,Em = alpha * C^(beta0 + gamma*kappa),VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_constraints.surplus_condition,text,1,1,0,,,,Innovation requires E_surplus > En_threshold,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,system_constraints.cascade_condition,text,1,1,0,,,,Synchronization risk rises sharply when dPhi/dt ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,bifurcation.control_parameter,text,1,1,0,,,,Phi,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,bifurcation.critical_value,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,bifurcation.high_sensitivity_region,list,1,1,0,,,,"[0.7, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,bifurcation.status,text,1,1,0,,,,hypothesized,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,bifurcation.status_note,text,1,1,0,,,,This was asserted as a property of the model and,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,bifurcation.description,text,1,1,0,,,,"In high-sensitivity region, small parameter chan",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,bifurcation.tau_asymmetry,text,1,1,0,,,,Financial signals amplify upside faster than the,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,bifurcation.phi_is_not_sufficient,text,1,1,0,,,,"Phi is a ratio, and a falling Phi does not mean ",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.description,text,1,1,0,,,,ENSO as a common-mode driver on the physical ter,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.why_this_layer_exists,text,1,1,0,,,,Phi = Em/(E*L_f_active) treats its three physica,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.driver_properties.recurrence_years,list,1,1,0,,,,"[2, 7]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.driver_properties.typical_period_years,number,1,1,0,,4,4,4,yr,the field's own name,VOID,VOID,VOID,VOID
+*.json,climate_forcing.driver_properties.period_under_extreme_warming_years,list,1,1,0,,,,"[2, 3]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.driver_properties.period_note,text,1,1,0,,,,A 2026 study in npj Climate and Atmospheric Scie,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.driver_properties.arrival_statistics,text,1,1,0,,,,"Quasi-periodic, not Poisson. The events are not ",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.driver_properties.spatial_correlation,text,1,1,0,,,,Teleconnections couple impacts across widely sep,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.driver_properties.persistence_years,list,1,1,0,,,,"[5, 14]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.driver_properties.persistence_note,text,1,1,0,,,,"Callahan and Mankin (Science, 2023) find country",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.driver_properties.predictability_note,text,1,1,0,,,,Central Pacific ENSO becomes less predictable un,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.channels.Em_surge.symbol,text,1,1,0,,,,Em,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.channels.Em_surge.direction,text,1,1,0,,,,increase,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.channels.Em_surge.fraction_at_peak,number,1,1,0,,0.25,0.25,0.25,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.channels.Em_surge.mechanism,text,1,1,0,,,,"storm, flood and heat damage raising maintenance",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.channels.Em_surge.evidence,text,1,1,0,,,,The 1997-98 event is associated with roughly 36 ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.channels.Em_surge.status,text,1,1,0,,,,order_of_magnitude,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.channels.E_deficit.symbol,text,1,1,0,,,,E,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.channels.E_deficit.direction,text,1,1,0,,,,decrease,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.channels.E_deficit.fraction_at_peak,number,1,1,0,,0.08,0.08,0.08,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.channels.E_deficit.mechanism,text,1,1,0,,,,surface irradiance and hydrological deficits red,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.channels.E_deficit.evidence,text,1,1,0,,,,El Nino reduces surface solar irradiance with su,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.channels.E_deficit.status,text,1,1,0,,,,order_of_magnitude,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.channels.L_deficit.symbol,text,1,1,0,,,,L_f_active,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.channels.L_deficit.direction,text,1,1,0,,,,decrease,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.channels.L_deficit.fraction_at_peak,number,1,1,0,,0.06,0.06,0.06,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.channels.L_deficit.mechanism,text,1,1,0,,,,heat stress on outdoor and physical maintenance ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.channels.L_deficit.evidence,text,1,1,0,,,,The ILO projects 2.2 percent of global working h,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.channels.L_deficit.status,text,1,1,0,,,,order_of_magnitude,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.aggregation_warning,text,1,1,0,,,,Global aggregates cancel this signal. Hydropower,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,climate_forcing.model_status,text,1,1,0,,,,The channel fractions above are order-of-magnitu,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,intervention_priority_sequence.note,text,1,1,0,,,,Order of operations matters. These are not indep,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,intervention_priority_sequence.phase_1_immediate.timeframe_months,list,1,1,0,,,,"[0, 6]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,intervention_priority_sequence.phase_1_immediate.actions,list,1,1,0,,,,"[""reduce_B_i_before_activation_outreach"", ""ident",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,intervention_priority_sequence.phase_2_short.timeframe_months,list,1,1,0,,,,"[6, 18]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,intervention_priority_sequence.phase_2_short.actions,list,1,1,0,,,,"[""competency_first_validation_replacing_credenti",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,intervention_priority_sequence.phase_3_medium.timeframe_months,list,1,1,0,,,,"[18, 60]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,intervention_priority_sequence.phase_3_medium.actions,list,1,1,0,,,,"[""reduce_kappa_via_regional_decentralization"", """,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,metadata.created,text,1,1,0,,,,2026-02,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,metadata.repository_note,text,1,1,0,,,,Designed for anonymous open-source hosting. Post,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,metadata.extension_points,list,1,1,0,,,,"[""parameterize with real U.S. infrastructure dat",VOID,VOID,VOID,VOID,VOID,VOID

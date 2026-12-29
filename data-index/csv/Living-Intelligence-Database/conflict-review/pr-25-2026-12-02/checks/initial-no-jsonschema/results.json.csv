@@ -1,0 +1,16 @@
+check,command,environment,exit_code,status,log
+preservation,"[""python3"", ""conflict-review/pr-25-2026-12-02/check_preservation.py""]",VOID,0,PASS,/home/ubuntu/wo_2026_12_02/items/c1-01/checks/preservation.log
+reference_canonical,"[""python3"", ""audit/2026-11-24/reference/run_all.py""]",VOID,1,FAIL,/home/ubuntu/wo_2026_12_02/items/c1-01/checks/reference_canonical.log
+reference_named_alternate,"[""python3"", ""audit/2026-11-24/reference/run_all.py""]","{""LID_BEE"": ""/home/ubuntu/wo_2026_12_02/items/c1-01/repo/conflict-review/pr-25-2026-12-02/snapshots/original-head/ontology/animal/bee.json"", ""LID_ENTITY_FILE"": ""/home/ubuntu/wo_2026_12_02/items/c1-01/repo/conflict-review/pr-25-2026-12-02/snapshots/original-head/ontology/animal/bee.json""}",1,FAIL,/home/ubuntu/wo_2026_12_02/items/c1-01/checks/reference_named_alternate.log
+trace_selftest,"[""python3"", ""audit/2026-11-24/reference/trace_check.py"", ""--selftest""]",VOID,0,PASS,/home/ubuntu/wo_2026_12_02/items/c1-01/checks/trace_selftest.log
+cycles,"[""python3"", ""scripts/cycles_check.py""]",VOID,1,FAIL,/home/ubuntu/wo_2026_12_02/items/c1-01/checks/cycles.log
+cycles_selftest,"[""python3"", ""scripts/cycles_check.py"", ""--selftest""]",VOID,0,PASS,/home/ubuntu/wo_2026_12_02/items/c1-01/checks/cycles_selftest.log
+phase,"[""python3"", ""scripts/phase_check.py""]",VOID,1,FAIL,/home/ubuntu/wo_2026_12_02/items/c1-01/checks/phase.log
+phase_selftest,"[""python3"", ""scripts/phase_check.py"", ""--selftest""]",VOID,0,PASS,/home/ubuntu/wo_2026_12_02/items/c1-01/checks/phase_selftest.log
+process_form,"[""python3"", ""scripts/process_form.py""]",VOID,0,PASS,/home/ubuntu/wo_2026_12_02/items/c1-01/checks/process_form.log
+process_form_selftest,"[""python3"", ""scripts/process_form.py"", ""--selftest""]",VOID,0,PASS,/home/ubuntu/wo_2026_12_02/items/c1-01/checks/process_form_selftest.log
+pilot_check,"[""python3"", ""scripts/pilot_process_form.py"", ""--check""]",VOID,0,PASS,/home/ubuntu/wo_2026_12_02/items/c1-01/checks/pilot_check.log
+extraction_check,"[""python3"", ""scripts/extract_deviation.py"", ""--check""]",VOID,0,PASS,/home/ubuntu/wo_2026_12_02/items/c1-01/checks/extraction_check.log
+extraction_selftest,"[""python3"", ""scripts/extract_deviation.py"", ""--selftest""]",VOID,0,PASS,/home/ubuntu/wo_2026_12_02/items/c1-01/checks/extraction_selftest.log
+provenance_stale,"[""python3"", ""scripts/provenance_chain.py"", ""stale""]",VOID,0,PASS,/home/ubuntu/wo_2026_12_02/items/c1-01/checks/provenance_stale.log
+provenance_selftest,"[""python3"", ""scripts/provenance_chain.py"", ""--selftest""]",VOID,0,PASS,/home/ubuntu/wo_2026_12_02/items/c1-01/checks/provenance_selftest.log

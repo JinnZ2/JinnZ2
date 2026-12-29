@@ -1,0 +1,8 @@
+stage,parameters
+Substrate Preparation,"{""defect_density_cm2"": 1000, ""purity_ppm"": 1, ""surface_roughness_nm"": 0.2}"
+Tetrahedral Lattice Alignment,"{""alignment_precision_deg"": 0.02, ""annealing_temp_C"": 1100, ""magnetic_field_T"": 0.01, ""sp3_bond_angle_deg"": 109.47}"
+Selective Doping,"{""dose_cm2_max"": 100000000000000.0, ""dose_cm2_min"": 1000000000000.0, ""energy_keV_max"": 50, ""energy_keV_min"": 10, ""uniformity_pct_min"": 98.5}"
+Micro-Coil Deposition,"{""coil_diameter_nm_max"": 200, ""coil_diameter_nm_min"": 50, ""resistance_ohm_max"": 2.0, ""turns_max"": 5, ""turns_min"": 3}"
+Interconnect Formation,"{""alignment_tolerance_nm"": 1, ""contact_resistance_ohm_max"": 0.5, ""pitch_nm"": 10}"
+Thermal and Strain Validation,"{""fault_recovery_cycles"": 1000, ""strain_tolerance_pct"": 0.02, ""temp_range_K_max"": 400, ""temp_range_K_min"": 77}"
+Final Calibration,"{""bias_voltage_mV_max"": 15, ""bias_voltage_mV_min"": 5, ""error_threshold_pct"": 0.05, ""transition_frequency_THz_max"": 5.0, ""transition_frequency_THz_min"": 0.3}"

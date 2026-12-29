@@ -1,0 +1,10 @@
+file,bare,resolved,first_errors
+ontology/plant/mimosa.json,CRASH _WrappedReferencingError: Unresolvable: functional_intelligence.schema.json,OK,[]
+ontology/plant/mycelium.json,CRASH _WrappedReferencingError: Unresolvable: coordination.schema.json,OK,[]
+ontology/plant/quorum_biofilm.json,CRASH _WrappedReferencingError: Unresolvable: coordination.schema.json,OK,[]
+ontology/plant/slime_mold.json,CRASH _WrappedReferencingError: Unresolvable: coordination.schema.json,OK,[]
+ontology/plant/venus_flytrap.json,CRASH _WrappedReferencingError: Unresolvable: gate_sensing.schema.json,OK,[]
+ontology/social/ant_colony.json,CRASH _WrappedReferencingError: Unresolvable: coordination.schema.json,OK,[]
+ontology/social/council_pattern.json,CRASH _WrappedReferencingError: Unresolvable: coordination.schema.json,OK,[]
+ontology/social/honeybee_nest_site_selection.json,CRASH _WrappedReferencingError: Unresolvable: coordination.schema.json,OK,[]
+ontology/social/stone_art_ledger.json,CRASH _WrappedReferencingError: Unresolvable: coordination.schema.json,OK,[]

@@ -1,0 +1,6 @@
+branch_id,result_id,origin_domain,generator,predicted_divergence,discriminator,cost,status,suppression_cause,access_kind,predicts_elsewhere,instrument_history
+g_model,R1,recsys,gen g_model,div g_model,disc g_model,5.0,open,null,null,[],null
+h_catalog,R1,recsys,gen h_catalog,div h_catalog,disc h_catalog,1.0,open,prior,null,"[{""already_in_record"": ""unknown"", ""domain"": ""survey_methodology""}]",null
+m_matcher,R1,recsys,gen m_matcher,div m_matcher,disc m_matcher,0.5,open,access,no_vocabulary,"[{""already_in_record"": ""y"", ""domain"": ""metrology""}]",null
+contract,R1,recsys,gen contract,div contract,disc contract,2.0,eliminated,access,instrument_missing,"[{""already_in_record"": ""unknown"", ""domain"": ""form_design""}]","{""instrument_built_date"": ""2026"", ""question_askable_date"": ""1990""}"
+lone,R2,recsys,gen lone,div lone,disc lone,0.1,open,prior,null,[],"{""instrument_built_date"": ""2030"", ""question_askable_date"": ""2000""}"

@@ -1,0 +1,45 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+ledgers/self_audit.json,schema,text,1,1,0,,,,vca-audit-ledger/1,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,artifact,text,1,1,0,,,,/mnt/agents/output/vibe-code-audit-repo,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,order,list,1,1,0,,,,"[""T1_inventory"", ""T2_claim_reachability"", ""T3_do",VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T1_inventory.verdict,text,1,1,0,,,,RESOLVED,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T1_inventory.finding,text,1,1,0,,,,"files=4, entry_points=0, doc-named=8, phantom(do",VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T1_inventory.reason,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T1_inventory.confidence,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T2_claim_reachability.verdict,text,1,1,0,,,,RESOLVED,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T2_claim_reachability.finding,text,1,1,0,,,,"cited=17, code-connected=2, CLAIM_UNREACHABLE=['",VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T2_claim_reachability.reason,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T2_claim_reachability.confidence,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T3_doc_currency.verdict,text,1,1,0,,,,RESOLVED,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T3_doc_currency.finding,text,1,1,0,,,,"doc->file edges=31, STALE(unresolvable)=['a/b/c.",VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T3_doc_currency.reason,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T3_doc_currency.confidence,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T4_two_way.verdict,text,1,1,0,,,,RESOLVED,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T4_two_way.finding,text,1,1,0,,,,forward links with resolvable targets checked; t,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T4_two_way.reason,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T4_two_way.confidence,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T5_situation_declared.verdict,text,1,1,0,,,,RESOLVED,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T5_situation_declared.finding,text,1,1,0,,,,situation surface linked: 22 edge(s) naming situ,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T5_situation_declared.reason,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T5_situation_declared.confidence,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T6_absence_named.verdict,text,1,1,0,,,,RESOLVED,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T6_absence_named.finding,text,1,1,0,,,,no absence cells arose in this run; the refusal ,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T6_absence_named.reason,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/self_audit.json,entries.T6_absence_named.confidence,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+samples/self_scan.sample.json,schema,text,1,1,0,,,,vca-edge-ledger/1,VOID,VOID,VOID,VOID,VOID,VOID
+samples/self_scan.sample.json,base,text,1,1,0,,,,/tmp/claude-0/s/436905078779/scratchpad/fix/vibe,VOID,VOID,VOID,VOID,VOID,VOID
+samples/self_scan.sample.json,files,list,1,1,0,,,,"["".github/workflows/checks.yml"", ""AGENT_RULES.md",VOID,VOID,VOID,VOID,VOID,VOID
+samples/self_scan.sample.json,edges[].source,text,185,185,0,,,,AGENT_RULES.md,VOID,VOID,VOID,VOID,VOID,VOID
+samples/self_scan.sample.json,edges[].target,text,185,185,0,,,,https://github.com/JinnZ2/JinnZ2/blob/main/AGENT,VOID,VOID,VOID,VOID,VOID,VOID
+samples/self_scan.sample.json,edges[].kind,text,185,185,0,,,,url,VOID,VOID,VOID,VOID,VOID,VOID
+samples/self_scan.sample.json,edges[].line,number,185,185,0,,1,361,4,VOID,VOID,VOID,VOID,VOID,VOID
+samples/self_scan.sample.json,edges[].resolvable,true/false,185,158,27,null x27,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+samples/self_scan.sample.json,edges[].note,text,11,11,0,,,,v0.1 — PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+samples/self_scan.sample.json,counts.files,number,1,1,0,,17,17,17,VOID,VOID,VOID,VOID,VOID,VOID
+samples/self_scan.sample.json,counts.edges,number,1,1,0,,185,185,185,VOID,VOID,VOID,VOID,VOID,VOID
+samples/self_scan.sample.json,counts.by_kind.cites_claim,number,1,1,0,,27,27,27,VOID,VOID,VOID,VOID,VOID,VOID
+samples/self_scan.sample.json,counts.by_kind.command,number,1,1,0,,7,7,7,VOID,VOID,VOID,VOID,VOID,VOID
+samples/self_scan.sample.json,counts.by_kind.import,number,1,1,0,,24,24,24,VOID,VOID,VOID,VOID,VOID,VOID
+samples/self_scan.sample.json,counts.by_kind.md_link,number,1,1,0,,7,7,7,VOID,VOID,VOID,VOID,VOID,VOID
+samples/self_scan.sample.json,counts.by_kind.path_ref,number,1,1,0,,107,107,107,VOID,VOID,VOID,VOID,VOID,VOID
+samples/self_scan.sample.json,counts.by_kind.url,number,1,1,0,,13,13,13,VOID,VOID,VOID,VOID,VOID,VOID

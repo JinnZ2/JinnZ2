@@ -1,0 +1,13 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+.fieldlink.json,fieldlink.version,number,1,1,0,,1.1,1.1,1.1,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.role,list,1,1,0,,,,"[""cyclic interpreter"", ""energy accounting"", ""cas",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.provides,list,1,1,0,,,,"[""CyclicalInterpreter"", ""COBOLBridge"", ""harm.rea",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].name,text,2,2,0,,,,component-failure-db,VOID,VOID,VOID,VOID,"position on the board, e.g. ""rail_cap""",component_repurpose.py:25
+.fieldlink.json,fieldlink.sources[].repo,text,2,2,0,,,,https://github.com/JinnZ2/Component-failure-repu,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].ref,text,2,2,0,,,,main,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].paths,list,2,2,0,,,,"[""matrices/repurpose_effectiveness.csv""]",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].provides,list,2,2,0,,,,"[""component failure modes"", ""repurpose effective",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].consumed_by,list,2,1,1,,,,"[""repurpose_table.load_component_matrix"", ""compo",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].vendored,text,1,1,0,,,,vendor/component-failure-db,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.local_manifests,list,1,1,0,,,,"[""cyclic_interpreter.py"", ""harm.py"", ""simulator.",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.offline,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID

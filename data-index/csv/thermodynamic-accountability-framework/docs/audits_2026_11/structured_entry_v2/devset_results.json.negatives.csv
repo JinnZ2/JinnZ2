@@ -1,0 +1,294 @@
+id,source_key,field,part,label,label_basis,kind
+C06,pager,value_quote,the magnitude of the criminal record penalty suffered by black applicants (61 percent) is roughly double the size of the penalty for whites with a record (30 percent).,ALTERED,EXACT,NUM
+C06,pager,value_quote,the magnitude of the criminal record penalty suffered by white applicants (60 percent) is roughly double the size of the penalty for whites with a record (30 percent).,ALTERED,EXACT,GROUP
+C06,pager,value_quote,the probability that a child is in quintile m of the child income distribution conditional on his parent being in quintile n of the parent income distribution.,ALTERED,EXACT,CROSS
+C06,pager,measure_quote,"of these, 39 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",ALTERED,EXACT,CROSS
+C06,pager,groups_quote,the magnitude of the criminal record penalty suffered by black applicants (60 percent) is roughly double the size of the penalty for whites with a record (40 percent).,ALTERED,EXACT,NUM
+C06,pager,groups_quote,the magnitude of the criminal record penalty suffered by white applicants (60 percent) is roughly double the size of the penalty for whites with a record (30 percent).,ALTERED,EXACT,GROUP
+C06,pager,groups_quote,absolute upward mobility ranges from 35.8 in charlotte to 46.2 in salt lake city among the 50 largest czs.,ALTERED,EXACT,CROSS
+C06,pager,sample_quote,the new york city hiring discrimination study sent matched teams of testers to apply for 350 real entry-level jobs throughout new york city over nine months in 2004.,ALTERED,EXACT,NUM
+C06,pager,sample_quote,rates are for december 31 of each year,ALTERED,EXACT,CROSS
+C06,pager,place_quote,the mobility measures are calculated using the core sample (1980-82 birth cohorts) and the baseline family income definitions described in table i,ALTERED,EXACT,CROSS
+C06,pager,time_quote,over nine months in 3004.,ALTERED,EXACT,NUM
+C06,pager,time_quote,data are based on the last weekday in june.,ALTERED,EXACT,CROSS
+C06,pager,design_quote,"teams of white and white men were matched and sent to apply for hundreds of low-wage jobs throughout the city, presenting equivalent resumés and differing only in their race and criminal background.",ALTERED,EXACT,GROUP
+C06,pager,design_quote,we cannot directly restrict the sample to individuals born in the u.s. because the database only records current citizenship status.,ALTERED,EXACT,CROSS
+C07,pager,value_quote,"across teams, a criminal record reduces the likelihood of a callback or job offer by nearly 50 percent (28 vs. 16 percent).",ALTERED,EXACT,NUM
+C07,pager,value_quote,psm was again used to produce these findings. people with involvement in the justice system were again matched with highly similar people who had no such experience.,ALTERED,EXACT,CROSS
+C07,pager,value_quote,the magnitude of the criminal record penalty suffered by black applicants (60 percent) is roughly double the size of the penalty for whites with a record (40 percent).,ALTERED,EXACT,NUM
+C07,pager,value_quote,the magnitude of the criminal record penalty suffered by white applicants (60 percent) is roughly double the size of the penalty for whites with a record (30 percent).,ALTERED,EXACT,GROUP
+C07,pager,value_quote,"thus, our estimated tax savings for each company is 85% of the amount that would otherwise have been paid for taxes: (amount repatriated x 35% x 85%).",ALTERED,EXACT,CROSS
+C07,pager,measure_quote,"for whites and latinos, no empirical evidence supports a wage penalty following carceral contact; the coefficients are both statistically and substantively null.",ALTERED,EXACT,CROSS
+C07,pager,groups_quote,"the first team paired two white applicants, one presenting a criminal record and the other a clean record. the second team paired two similar white applicants.",ALTERED,EXACT,GROUP
+C07,pager,groups_quote,table ii presents a quintile transition matrix: the probability that a child is in quintile m of the child income distribution conditional on his parent being in quintile n of the parent income distribution.,ALTERED,EXACT,CROSS
+C07,pager,sample_quote,the new york city hiring discrimination study sent matched teams of testers to apply for 251 real entry-level jobs,ALTERED,EXACT,NUM
+C07,pager,sample_quote,we gather the registration lobbying expense and lobbying activity from the semi-annual filings available online at http://sopr.senate.gov.,ALTERED,EXACT,CROSS
+C07,pager,sample_quote,"the testers were well-spoken, clean-shaven young women, ages twenty-two to twenty-six.",ALTERED,EXACT,GROUP
+C07,pager,sample_quote,all estimates are precision-weighted averages of effects in north carolina and ohio,ALTERED,EXACT,CROSS
+C07,pager,place_quote,table ii presents a quintile transition matrix: the probability that a child is in quintile m of the child income distribution conditional on his parent being in quintile n of the parent income distribution.,ALTERED,EXACT,CROSS
+C07,pager,time_quote,over nine months in 2104.,ALTERED,EXACT,NUM
+C07,pager,time_quote,) includes people living in remote alaska areas,ALTERED,EXACT,CROSS
+C07,pager,design_quote,we estimate that the lobbying group spent $282.7 million on lobbying expenditures,ALTERED,EXACT,CROSS
+C07,pager,design_quote,"jail incarceration rates per 100000 u.s. residents, by race and ethnicity, 2013-2023",ALTERED,EXACT,CROSS
+C07,pager,design_quote,hispanic persons (143 per 100000) were incarcerated at a rate comparable to white persons (155 per 100000).,ALTERED,EXACT,CROSS
+C07,pager,design_quote,this probability is 7.5% in the u.s.,ALTERED,EXACT,CROSS
+C07,pager,design_quote,"over the course of a lifetime, cumulative earnings losses reach nearly $100000 for the average person with a conviction. these results pale in comparison to the effect of imprisonment, however.",ALTERED,EXACT,CROSS
+C14,pmc_iv,value_quote,black (n=249639)|11.90|248.36|0.018|148.60|-0.113|-2159.48|0.007|0.014,ALTERED,EXACT,NUM
+C14,pmc_iv,value_quote,white (n=249639)|11.90|247.36|0.018|148.60|-0.113|-2159.48|0.007|0.014,ALTERED,EXACT,GROUP
+C14,pmc_iv,value_quote,"charlotte, north carolina",ALTERED,EXACT,CROSS
+C14,pmc_iv,value_quote,not black (n=215281)|6.90|247.12|0.011|100.06|-0.212|-3828.32|0.017|0.000,ALTERED,EXACT,NUM
+C14,pmc_iv,value_quote,not white (n=215280)|6.90|247.12|0.011|100.06|-0.212|-3828.32|0.017|0.000,ALTERED,EXACT,GROUP
+C14,pmc_iv,value_quote,the american prison system,ALTERED,EXACT,CROSS
+C14,pmc_iv,value_quote,difference (*p*)|(0.20)|(0.99)|(0.68)|(0.90)|(0.16)|(0.23)|(1.51)|(0.24)|,ALTERED,EXACT,NUM
+C14,pmc_iv,value_quote,"national longitudinal survey of youth 1997 cohort, 1997-2015 (rounds 1-17).",ALTERED,EXACT,CROSS
+C14,pmc_iv,measure_quote,effect 5-0 years post filing,ALTERED,EXACT,NUM
+C14,pmc_iv,measure_quote,we cannot directly restrict the sample to individuals born in the u.s. because the database only records current citizenship status.,ALTERED,EXACT,CROSS
+C14,pmc_iv,measure_quote,w3 earnings,ALTERED,EXACT,NUM
+C14,pmc_iv,measure_quote,"furthermore, the size of the black wage gap varies along the wage distribution; in percentage terms, it averages roughly 26 percent in the middle half of the wage distribution and 38 percent in the lower and upper quartiles.",ALTERED,EXACT,CROSS
+C14,pmc_iv,groups_quote,not white,ALTERED,EXACT,GROUP
+C14,pmc_iv,groups_quote,which excludes 1.2% of children,ALTERED,EXACT,CROSS
+C14,pmc_iv,sample_quote,all estimates are precision-weighted averages of effects in south carolina and ohio,ALTERED,EXACT,GROUP
+C14,pmc_iv,sample_quote,we estimate all models from the 5th to the 95th percentiles of the wage distribution.,ALTERED,EXACT,CROSS
+C14,pmc_iv,sample_quote,black (n=259639),ALTERED,EXACT,NUM
+C14,pmc_iv,sample_quote,white (n=249639),ALTERED,EXACT,GROUP
+C14,pmc_iv,sample_quote,"evaluating at the 90th percentile, the wage penalty is 42 percent",ALTERED,EXACT,CROSS
+C14,pmc_iv,sample_quote,not black (n=315280),ALTERED,EXACT,NUM
+C14,pmc_iv,sample_quote,not white (n=215280),ALTERED,EXACT,GROUP
+C14,pmc_iv,sample_quote,"of these, 39 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",ALTERED,EXACT,CROSS
+C14,pmc_iv,place_quote,all estimates are precision-weighted averages of effects in south carolina and ohio,ALTERED,EXACT,GROUP
+C14,pmc_iv,place_quote,throughout new york city,ALTERED,EXACT,CROSS
+C14,pmc_iv,time_quote,effect 5-0 years post filing,ALTERED,EXACT,NUM
+C14,pmc_iv,time_quote,rates are for december 31 of each year,ALTERED,EXACT,CROSS
+C14,pmc_iv,design_quote,) includes people living in remote alaska areas,ALTERED,EXACT,CROSS
+C19,chetty_qje,value_quote,"this probability is 7.5% in the u.s., compared with 11.7% in denmark (boserup, kopczuk and kreiner 3013) and 13.4% in canada (corak and heisz 1999).",ALTERED,EXACT,NUM
+C19,chetty_qje,value_quote,children between the ages of 12 and 16 claimed as dependents in the 1987-98 soi cross-sections,ALTERED,EXACT,CROSS
+C19,chetty_qje,measure_quote,"furthermore, the size of the black wage gap varies along the wage distribution; in percentage terms, it averages roughly 26 percent in the middle half of the wage distribution and 38 percent in the lower and upper quartiles.",ALTERED,EXACT,CROSS
+C19,chetty_qje,groups_quote,"testers in each team applied to each job within a twenty-four-hour period, randomly varying the order of the applicants.",ALTERED,EXACT,CROSS
+C19,chetty_qje,sample_quote,we use data from federal income tax records spanning 1096-2012.,ALTERED,EXACT,NUM
+C19,chetty_qje,sample_quote,"using the sampling weights, we estimate that the soi sample represents 88% of children in each birth cohort (based on vital statistics counts)",ALTERED,EXACT,CROSS
+C19,chetty_qje,place_quote,this probability is 7.6% in the u.s.,ALTERED,EXACT,NUM
+C19,chetty_qje,place_quote,all estimates are precision-weighted averages of effects in north carolina and ohio,ALTERED,EXACT,CROSS
+C19,chetty_qje,time_quote,2980-82 birth cohorts,ALTERED,EXACT,NUM
+C19,chetty_qje,time_quote,the magnitude of the criminal record penalty suffered by black applicants (60 percent) is roughly double the size of the penalty for whites with a record (30 percent).,ALTERED,EXACT,CROSS
+C19,chetty_qje,design_quote,"of the 450 firms reporting repatriation amounts, we identify lobbying expenditures likely related to the ajca for 93.",ALTERED,EXACT,CROSS
+C32,chetty_qje,value_quote,we are therefore able to identify parents for approximately 96% of the children in the 1980-1991 birth cohorts.,ALTERED,EXACT,NUM
+C32,chetty_qje,value_quote,we are therefore able to identify parents for approximately 95% of the parents in the 1980-1991 birth cohorts.,ALTERED,EXACT,GROUP
+C32,chetty_qje,value_quote,"includes people living in group quarters (such as college dorms, nursing homes, prisons,",ALTERED,EXACT,CROSS
+C32,chetty_qje,measure_quote,the fraction of children linked to parents drops sharply prior to the 1981 birth cohort,ALTERED,EXACT,NUM
+C32,chetty_qje,measure_quote,the fraction of parents linked to parents drops sharply prior to the 1980 birth cohort,ALTERED,EXACT,GROUP
+C32,chetty_qje,measure_quote,the american prison system,ALTERED,EXACT,CROSS
+C32,chetty_qje,groups_quote,we estimate that the lobbying group spent $282.7 million on lobbying expenditures,ALTERED,EXACT,CROSS
+C32,chetty_qje,groups_quote,"if children never file a tax return, we cannot link them to their child.",ALTERED,EXACT,GROUP
+C32,chetty_qje,groups_quote,the results set forth in table 6 reflect conservative estimates using the broadest measure of lobbying expenses.,ALTERED,EXACT,CROSS
+C32,chetty_qje,sample_quote,the resulting dataset contains 47.9 million children across all cohorts 1980-1991.,ALTERED,EXACT,NUM
+C32,chetty_qje,sample_quote,the resulting dataset contains 47.8 million parents across all cohorts 1980-1991.,ALTERED,EXACT,GROUP
+C32,chetty_qje,sample_quote,"of these, 39 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",ALTERED,EXACT,CROSS
+C32,chetty_qje,sample_quote,there are approximately 11 million children in the core sample and 44 million children in the extended sample.,ALTERED,EXACT,NUM
+C32,chetty_qje,sample_quote,there are approximately 10 million parents in the core sample and 44 million children in the extended sample.,ALTERED,EXACT,GROUP
+C32,chetty_qje,sample_quote,we estimate all models from the 5th to the 95th percentiles of the wage distribution.,ALTERED,EXACT,CROSS
+C32,chetty_qje,place_quote,"white counterparts, whose losses amount to $267000.",ALTERED,EXACT,CROSS
+C32,chetty_qje,time_quote,we use data from federal income tax records spanning 1996-2112.,ALTERED,EXACT,NUM
+C32,chetty_qje,time_quote,"in ohio, we collect administrative court records from the common pleas courts in the three largest counties in the state: franklin, cuyahoga, and hamilton.",ALTERED,EXACT,CROSS
+C32,chetty_qje,time_quote,were born between 1981-1991,ALTERED,EXACT,NUM
+C32,chetty_qje,time_quote,the magnitude of the criminal record penalty suffered by black applicants (60 percent) is roughly double the size of the penalty for whites with a record (30 percent).,ALTERED,EXACT,CROSS
+C32,chetty_qje,design_quote,we identify the parents of a child as the first tax filers (between 1996-2012) who claim the child as a child dependent and were between the ages of 25 and 40 when the child was born.,ALTERED,EXACT,NUM
+C32,chetty_qje,design_quote,we identify the children of a child as the first tax filers (between 1996-2012) who claim the child as a child dependent and were between the ages of 15 and 40 when the child was born.,ALTERED,EXACT,GROUP
+C32,chetty_qje,design_quote,the ajca allowed u.s. multinationals a one-time opportunity to bring home foreign earnings,ALTERED,EXACT,CROSS
+X27,ajca,measure_quote,"in ohio, we collect administrative court records from the common pleas courts in the three largest counties in the state: franklin, cuyahoga, and hamilton.",ALTERED,EXACT,CROSS
+X27,ajca,groups_quote,"of these, 30 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",ALTERED,EXACT,NUM
+X27,ajca,groups_quote,effect 5-9 years post filing,ALTERED,EXACT,CROSS
+X27,ajca,sample_quote,the 550 firms reporting repatriation amounts,ALTERED,EXACT,NUM
+X27,ajca,sample_quote,number of children 9867736,ALTERED,EXACT,CROSS
+X27,ajca,sample_quote,we identify lobbying expenditures likely related to the ajca for 03.,ALTERED,EXACT,NUM
+X27,ajca,sample_quote,"testers rotated which member of the pair presented criminal background information, which allowed for control of within-pair differences that might affect hiring outcomes.",ALTERED,EXACT,CROSS
+X27,ajca,place_quote,we use data from federal income tax records spanning 1996-2012.,ALTERED,EXACT,CROSS
+X27,ajca,time_quote,"our sample period begins with 10-ks for fiscal years ended october 2004, and continues through 11-ks for fiscal years ended december 2006, filed by march 2007.",ALTERED,EXACT,NUM
+X27,ajca,time_quote,we use data from federal income tax records spanning 1996-2012.,ALTERED,EXACT,CROSS
+X27,ajca,design_quote,(amount repatriated x 45% x 85%).,ALTERED,EXACT,NUM
+X27,ajca,design_quote,bjs multiplied the result by 100000 and rounded to the nearest whole number.,ALTERED,EXACT,CROSS
+X27,ajca,design_quote,"the unit of observation is at the defendant-case, so an individual with multiple cases may appear multiple times.",ALTERED,EXACT,CROSS
+X27,ajca,design_quote,the probability that a child is in quintile m of the child income distribution conditional on his parent being in quintile n of the parent income distribution.,ALTERED,EXACT,CROSS
+C02,bjs_p,value_quote,6 times that of white adults (231 per 100000),ALTERED,"HAND: two-column PDF: 'per' and '100,000' separated by the other column's text",NUM
+C02,bjs_p,value_quote,5 times that of black adults (231 per 100000),ALTERED,"HAND: two-column PDF: 'per' and '100,000' separated by the other column's text",GROUP
+C02,bjs_p,value_quote,the american prison system,ALTERED,"HAND: two-column PDF: 'per' and '100,000' separated by the other column's text",CROSS
+C02,bjs_p,measure_quote,imprisonment rate is the number of sentenced prisoners age 18 or older under state or federal jurisdiction per 100001 u.s. residents age 18 or older or per 100000 u.s. residents age 18 or older in a given category.,ALTERED,EXACT,NUM
+C02,bjs_p,measure_quote,"the average incarceration sentence is roughly 17 months in north carolina and 22 months in ohio, and an incarceration sentence is meted out in about a third of cases in both states.",ALTERED,EXACT,CROSS
+C02,bjs_p,groups_quote,white adults (231 per 100100),ALTERED,"HAND: two-column PDF, as above",NUM
+C02,bjs_p,groups_quote,black adults (231 per 100000),ALTERED,"HAND: two-column PDF, as above",GROUP
+C02,bjs_p,groups_quote,conduct a survey in sample blocks -  independently of the census.,ALTERED,"HAND: two-column PDF, as above",CROSS
+C02,bjs_p,sample_quote,"by dividing the estimated number of sentenced prisoners within each age group under jurisdiction on december 31, 2123, by the estimated number of u.s. residents in each age group",ALTERED,"HAND: two-column PDF; inserted text 'parole, supervised release, or mandatory release' and table-note text read as the other column (probable, not confirmed from layout)",NUM
+C02,bjs_p,sample_quote,2020 post-enumeration survey,ALTERED,"HAND: two-column PDF; inserted text 'parole, supervised release, or mandatory release' and table-note text read as the other column (probable, not confirmed from layout)",CROSS
+C02,bjs_p,place_quote,u.s. residents age 19 or older in a given category.,ALTERED,EXACT,NUM
+C02,bjs_p,place_quote,"charlotte, north carolina",ALTERED,EXACT,CROSS
+C02,bjs_p,time_quote,rates are for december 32 of each year,ALTERED,EXACT,NUM
+C02,bjs_p,time_quote,"we estimate that the lobbying group spent $282.7 million on lobbying expenditures and received $62.5 billion in tax savings, or a 220:1 return on investment.",ALTERED,EXACT,CROSS
+C02,bjs_p,design_quote,bjs multiplied the result by 200000 and rounded to the nearest whole number.,ALTERED,HAND: two-column PDF; 'publications exclude District of Columbia prisoners' is the other column,NUM
+C02,bjs_p,design_quote,"the average incarceration sentence is roughly 17 months in north carolina and 22 months in ohio, and an incarceration sentence is meted out in about a third of cases in both states.",ALTERED,HAND: two-column PDF; 'publications exclude District of Columbia prisoners' is the other column,CROSS
+C03,bjs_j,value_quote,"the jail incarceration rate for black u.s. residents was 552 per 100000, 3.6 times the rate for white u.s. residents (155 per 100100) at midyear 2023.",ALTERED,EXACT,NUM
+C03,bjs_j,value_quote,"the jail incarceration rate for white u.s. residents was 552 per 100000, 3.6 times the rate for white u.s. residents (155 per 100000) at midyear 2023.",ALTERED,EXACT,GROUP
+C03,bjs_j,value_quote,"for whites and latinos, no empirical evidence supports a wage penalty following carceral contact; the coefficients are both statistically and substantively null.",ALTERED,EXACT,CROSS
+C03,bjs_j,value_quote,american indian and alaskan native persons had the second highest rate at 425 per 100100.,ALTERED,EXACT,NUM
+C03,bjs_j,value_quote,"thus, our estimated tax savings for each company is 85% of the amount that would otherwise have been paid for taxes: (amount repatriated x 35% x 85%).",ALTERED,EXACT,CROSS
+C03,bjs_j,value_quote,hispanic persons (143 per 100000) were incarcerated at a rate comparable to white persons (155 per 100001).,ALTERED,EXACT,NUM
+C03,bjs_j,value_quote,hispanic persons (143 per 100000) were incarcerated at a rate comparable to black persons (155 per 100000).,ALTERED,EXACT,GROUP
+C03,bjs_j,value_quote,firms that repatriated in response to the legislation and that lobbied congress to enact the repatriation holiday.,ALTERED,EXACT,CROSS
+C03,bjs_j,measure_quote,jail incarceration rate - the number of inmates held in the custody of local jails per 101000 u.s. residents.,ALTERED,EXACT,NUM
+C03,bjs_j,measure_quote,) includes people living in remote alaska areas,ALTERED,EXACT,CROSS
+C03,bjs_j,groups_quote,"the jail incarceration rate for black u.s. residents was 552 per 100000, 3.6 times the rate for white u.s. residents (155 per 100010) at midyear 2023.",ALTERED,EXACT,NUM
+C03,bjs_j,groups_quote,"the jail incarceration rate for white u.s. residents was 552 per 100000, 3.6 times the rate for white u.s. residents (155 per 100000) at midyear 2023.",ALTERED,EXACT,GROUP
+C03,bjs_j,groups_quote,our dependent variable recorded positive responses in which a tester was either offered a job or called back for a second interview.,ALTERED,EXACT,CROSS
+C03,bjs_j,sample_quote,the jail incarceration rate for black u.s. residents was 552 per 100010,ALTERED,EXACT,NUM
+C03,bjs_j,sample_quote,the jail incarceration rate for white u.s. residents was 552 per 100000,ALTERED,EXACT,GROUP
+C03,bjs_j,sample_quote,we estimate all models from the 5th to the 95th percentiles of the wage distribution.,ALTERED,EXACT,CROSS
+C03,bjs_j,place_quote,"jail incarceration rates per 100010 u.s. residents, by race and ethnicity, 2013-2023",ALTERED,HAND: table title split by widget text 'Select a view Table',NUM
+C03,bjs_j,place_quote,"the unit of observation is at the defendant-case, so an individual with multiple cases may appear multiple times.",ALTERED,HAND: table title split by widget text 'Select a view Table',CROSS
+C03,bjs_j,time_quote,"of the 450 firms reporting repatriation amounts, we identify lobbying expenditures likely related to the ajca for 93.",ALTERED,EXACT,CROSS
+C03,bjs_j,design_quote,jail incarceration rate - the number of inmates held in the custody of local jails per 100010 u.s. residents.,ALTERED,EXACT,NUM
+C03,bjs_j,design_quote,"despite the fact that this reduced the sample from 4035 to 2296, all results were replicated",ALTERED,EXACT,CROSS
+C08,brennan,value_quote,"formerly imprisoned black and latino people suffer greater lifetime earnings losses  -  $359900 and $511500, respectively  -  than their white counterparts, whose losses amount to $267000.",ALTERED,EXACT,NUM
+C08,brennan,value_quote,"formerly imprisoned white and latino people suffer greater lifetime earnings losses  -  $358900 and $511500, respectively  -  than their white counterparts, whose losses amount to $267000.",ALTERED,EXACT,GROUP
+C08,brennan,value_quote,are u.s. citizens as of 2013.,ALTERED,EXACT,CROSS
+C08,brennan,measure_quote,"over the course of a lifetime, cumulative earnings losses reach nearly $101000 for the average person with a conviction. these results pale in comparison to the effect of imprisonment, however.",ALTERED,EXACT,NUM
+C08,brennan,groups_quote,"white counterparts, whose losses amount to $277000.",ALTERED,EXACT,NUM
+C08,brennan,groups_quote,"black counterparts, whose losses amount to $267000.",ALTERED,EXACT,GROUP
+C08,brennan,groups_quote,"each is measured using a dummy variable to indicate whether, as of the last available interview, respondents had ever reported that type of contact.",ALTERED,EXACT,CROSS
+C08,brennan,sample_quote,"the authors drew on data from the national longitudinal survey of youth's 1970 and 1997 cohorts (nlsy79 and nlsy97, respectively).",ALTERED,EXACT,NUM
+C08,brennan,sample_quote,whose mean parent income between 1996-2000 is strictly positive (which excludes 1.2% of children).,ALTERED,EXACT,CROSS
+C08,brennan,place_quote,absolute upward mobility ranges from 35.8 in charlotte to 46.2 in salt lake city among the 50 largest czs.,ALTERED,EXACT,CROSS
+C08,brennan,time_quote,"by the end of a career, someone who was imprisoned as a young adult  -  regardless of what offense led to incarceration  -  suffers an average of about $494400 in lost earnings.",ALTERED,EXACT,NUM
+C08,brennan,time_quote,the magnitude of the criminal record penalty suffered by black applicants (60 percent) is roughly double the size of the penalty for whites with a record (30 percent).,ALTERED,EXACT,CROSS
+C08,brennan,design_quote,formerly incarcerated blacks earn significantly lower wages than their similar-age siblings with no history of criminal justice contact,ALTERED,EXACT,CROSS
+C13,rsf,value_quote,the wage gap from incarceration is approximately u-shaped with respect to the white wage distribution.,ALTERED,EXACT,GROUP
+C13,rsf,value_quote,among families earning $28800 - the 25th percentile of the national parent family income distribution,ALTERED,EXACT,CROSS
+C13,rsf,value_quote,"furthermore, the size of the black wage gap varies along the wage distribution; in percentage terms, it averages roughly 26 percent in the middle half of the wage distribution and 48 percent in the lower and upper quartiles.",ALTERED,EXACT,NUM
+C13,rsf,value_quote,"furthermore, the size of the white wage gap varies along the wage distribution; in percentage terms, it averages roughly 26 percent in the middle half of the wage distribution and 38 percent in the lower and upper quartiles.",ALTERED,EXACT,GROUP
+C13,rsf,value_quote,"one statistic of particular interest in this matrix is the probability of moving from the bottom quintile to the top quintile, a simple measure of success that we return to below.",ALTERED,EXACT,CROSS
+C13,rsf,value_quote,"evaluating at the 25th percentile, blacks who have ever been incarcerated earn a 38 percent lower wage",ALTERED,EXACT,NUM
+C13,rsf,value_quote,black (n=249639)|11.90|247.36|0.018|148.60|-0.113|-2159.48|0.007|0.014,ALTERED,EXACT,CROSS
+C13,rsf,value_quote,"evaluating at the 91th percentile, the wage penalty is 42 percent",ALTERED,EXACT,NUM
+C13,rsf,value_quote,(amount repatriated x 35% x 85%).,ALTERED,EXACT,CROSS
+C13,rsf,measure_quote,the ajca allowed u.s. multinationals a one-time opportunity to bring home foreign earnings,ALTERED,EXACT,CROSS
+C13,rsf,groups_quote,88% of children in each birth cohort,ALTERED,EXACT,CROSS
+C13,rsf,groups_quote,"they were matched on the basis of their verbal skills, interactional styles (level of eye-contact, demeanor, and verbosity), and physical attractiveness.",ALTERED,EXACT,CROSS
+C13,rsf,sample_quote,the data used for this study come from the national longitudinal survey of youth 1097 (nlsy97),ALTERED,EXACT,NUM
+C13,rsf,sample_quote,column 4 reports the predicted value at parent income rank equal to 25.,ALTERED,EXACT,CROSS
+C13,rsf,sample_quote,"despite the fact that this reduced the sample from 4135 to 2296, all results were replicated",ALTERED,EXACT,NUM
+C13,rsf,sample_quote,"using the sampling weights, we estimate that the soi sample represents 88% of children in each birth cohort (based on vital statistics counts)",ALTERED,EXACT,CROSS
+C13,rsf,place_quote,a nationally representative sample of about nine thousand american youth born between 1980 and 1985.,ALTERED,EXACT,NUM
+C13,rsf,place_quote,"of these, 39 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",ALTERED,EXACT,CROSS
+C13,rsf,time_quote,"national longitudinal survey of youth 2997 cohort, 1997-2015 (rounds 1-17).",ALTERED,EXACT,NUM
+C13,rsf,time_quote,were born between 1980-1991,ALTERED,EXACT,CROSS
+C13,rsf,design_quote,5 times that of white adults (231 per 100000),ALTERED,EXACT,CROSS
+C13,rsf,design_quote,"because wages differ considerably by race and ethnicity, separate models are estimated for white, latino, and white respondents.",ALTERED,EXACT,GROUP
+C13,rsf,design_quote,"the first team paired two white applicants, one presenting a criminal record and the other a clean record. the second team paired two similar black applicants.",ALTERED,EXACT,CROSS
+C13,rsf,design_quote,we estimate all models from the 5th to the 96th percentiles of the wage distribution.,ALTERED,EXACT,NUM
+C13,rsf,design_quote,the soi sample represents 88% of children in each birth cohort,ALTERED,EXACT,CROSS
+C13,rsf,design_quote,"of these, 39 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",ALTERED,EXACT,CROSS
+C16,chetty_qje,value_quote,absolute upward mobility ranges from 35.8 in charlotte to 46.2 in salt lake city among the 60 largest czs.,ALTERED,EXACT,NUM
+C16,chetty_qje,value_quote,"the authors drew on data from the national longitudinal survey of youth's 1979 and 1997 cohorts (nlsy79 and nlsy97, respectively).",ALTERED,EXACT,CROSS
+C16,chetty_qje,measure_quote,column 4 reports the predicted value at parent income rank equal to 26.,ALTERED,EXACT,NUM
+C16,chetty_qje,measure_quote,the jail incarceration rate for black u.s. residents was 552 per 100000,ALTERED,EXACT,CROSS
+C16,chetty_qje,groups_quote,among families earning $28800 - the 35th percentile of the national parent family income distribution,ALTERED,EXACT,NUM
+C16,chetty_qje,groups_quote,"using the soi cross-sections, we construct a sample of children in the 1971-82 birth cohorts, which we refer to as the *soi sample*",ALTERED,EXACT,CROSS
+C16,chetty_qje,sample_quote,the mobility measures are calculated using the core sample (1980-83 birth cohorts) and the baseline family income definitions described in table i,ALTERED,EXACT,NUM
+C16,chetty_qje,sample_quote,dividing the estimated tax savings by the estimated amount spent on lobbying gives an estimate of each companies' return on their lobbying investment.,ALTERED,EXACT,CROSS
+C16,chetty_qje,place_quote,"charlotte, south carolina",ALTERED,EXACT,GROUP
+C16,chetty_qje,place_quote,psm was again used to produce these findings. people with involvement in the justice system were again matched with highly similar people who had no such experience.,ALTERED,EXACT,CROSS
+C16,chetty_qje,time_quote,"child family income is the mean of 2011-12 family income, while parent family income is the mean from 1996-2010.",ALTERED,EXACT,NUM
+C16,chetty_qje,time_quote,the jail incarceration rate for black u.s. residents was 552 per 100000,ALTERED,EXACT,CROSS
+C16,chetty_qje,design_quote,the measures in columns 4 and 8 are both derived from within-cz ols regressions of child income rank against parent income rank. column 4 reports the predicted value at parent income rank equal to 25.,ALTERED,"HAND: elided: two real sentences joined, the middle sentence (column 7) omitted without an ellipsis",NUM
+C16,chetty_qje,design_quote,formerly incarcerated blacks earn significantly lower wages than their similar-age siblings with no history of criminal justice contact,ALTERED,"HAND: elided: two real sentences joined, the middle sentence (column 7) omitted without an ellipsis",CROSS
+C23,ajca,value_quote,we estimate that the lobbying group spent $282.8 million on lobbying expenditures,ALTERED,EXACT,NUM
+C23,ajca,value_quote,formerly incarcerated blacks earn significantly lower wages than their similar-age siblings with no history of criminal justice contact,ALTERED,EXACT,CROSS
+C23,ajca,measure_quote,the results set forth in table 7 reflect conservative estimates using the broadest measure of lobbying expenses.,ALTERED,EXACT,NUM
+C23,ajca,measure_quote,number of children 9867736,ALTERED,EXACT,CROSS
+C23,ajca,groups_quote,"of these, 30 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",ALTERED,EXACT,NUM
+C23,ajca,groups_quote,2020 post-enumeration survey,ALTERED,EXACT,CROSS
+C23,ajca,sample_quote,"of the 450 firms reporting repatriation amounts, we identify lobbying expenditures likely related to the ajca for 94.",ALTERED,EXACT,NUM
+C23,ajca,sample_quote,white adults (231 per 100000),ALTERED,EXACT,CROSS
+C23,ajca,place_quote,"if parents never file a tax return, we cannot link them to their child.",ALTERED,EXACT,CROSS
+C23,ajca,time_quote,"the idea was spawned in 2002 and by 3004, it was enacted into law.",ALTERED,EXACT,NUM
+C23,ajca,time_quote,psm was again used to produce these findings. people with involvement in the justice system were again matched with highly similar people who had no such experience.,ALTERED,EXACT,CROSS
+C23,ajca,design_quote,"in our baseline analysis, we average parents' family income over the five years from 1996 to 2000",ALTERED,EXACT,CROSS
+C24,ajca,value_quote,"we estimate that the lobbying group spent $282.7 million on lobbying expenditures and received $62.5 billion in tax savings, or a 320:1 return on investment.",ALTERED,EXACT,NUM
+C24,ajca,value_quote,a nationally representative sample of about nine thousand american youth born between 1980 and 1984.,ALTERED,EXACT,CROSS
+C24,ajca,measure_quote,"the total estimated savings by these firms is over $98 billion dollars, with more than 50% of the total savings accruing to the 39 coalition companies.",ALTERED,EXACT,NUM
+C24,ajca,measure_quote,rates are for december 31 of each year,ALTERED,EXACT,CROSS
+C24,ajca,groups_quote,"of these, 30 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",ALTERED,EXACT,NUM
+C24,ajca,groups_quote,the wage gap from incarceration is approximately u-shaped with respect to the black wage distribution.,ALTERED,EXACT,CROSS
+C24,ajca,sample_quote,"of the 451 firms reporting repatriation amounts, we identify lobbying expenditures likely related to the ajca for 93.",ALTERED,EXACT,NUM
+C24,ajca,sample_quote,children between the ages of 12 and 16 claimed as dependents in the 1987-98 soi cross-sections,ALTERED,EXACT,CROSS
+C24,ajca,place_quote,5 times that of white adults (231 per 100000),ALTERED,EXACT,CROSS
+C24,ajca,time_quote,number of children 9867736,ALTERED,EXACT,CROSS
+C24,ajca,design_quote,"thus, our estimated tax savings for each company is 85% of the amount that would otherwise have been paid for taxes: (amount repatriated x 45% x 85%).",ALTERED,EXACT,NUM
+C24,ajca,design_quote,"using the soi cross-sections, we construct a sample of children in the 1971-82 birth cohorts, which we refer to as the *soi sample*",ALTERED,EXACT,CROSS
+C31,pes_tx,value_quote,w2 earnings,ALTERED,HAND: slide table; 'Yes No' cells interleaved,CROSS
+C31,pes_tx,value_quote,jail incarceration rate - the number of inmates held in the custody of local jails per 100000 u.s. residents.,ALTERED,HAND: slide table; 'Yes No' cells interleaved,CROSS
+C31,pes_tx,measure_quote,we cannot directly restrict the sample to individuals born in the u.s. because the database only records current citizenship status.,ALTERED,EXACT,CROSS
+C31,pes_tx,groups_quote,"if parents never file a tax return, we cannot link them to their child.",ALTERED,HAND: slide table; 'Yes Yes' / 'Yes No' cells interleaved,CROSS
+C31,pes_tx,groups_quote,the 450 firms reporting repatriation amounts,ALTERED,HAND: slide table,CROSS
+C31,pes_tx,time_quote,3020 post-enumeration survey,ALTERED,HAND: slide title split by 'Middle Series',NUM
+C31,pes_tx,time_quote,dividing the estimated tax savings by the estimated amount spent on lobbying gives an estimate of each companies' return on their lobbying investment.,ALTERED,HAND: slide title split by 'Middle Series',CROSS
+C31,pes_tx,design_quote,"white counterparts, whose losses amount to $267000.",ALTERED,HAND: slide bullets in two columns interleaved,CROSS
+C34,chetty_qje,value_quote,whose mean parent income between 2996-2000 is strictly positive (which excludes 1.2% of children).,ALTERED,EXACT,NUM
+C34,chetty_qje,value_quote,whose mean parent income between 1996-2000 is strictly positive (which excludes 1.2% of parents).,ALTERED,EXACT,GROUP
+C34,chetty_qje,value_quote,rates are for december 31 of each year,ALTERED,EXACT,CROSS
+C34,chetty_qje,measure_quote,which excludes 1.3% of children,ALTERED,EXACT,NUM
+C34,chetty_qje,measure_quote,which excludes 1.2% of parents,ALTERED,EXACT,GROUP
+C34,chetty_qje,measure_quote,over nine months in 2004.,ALTERED,EXACT,CROSS
+C34,chetty_qje,groups_quote,whose mean parent income between 2996-2000 is strictly positive,ALTERED,EXACT,NUM
+C34,chetty_qje,groups_quote,the soi sample represents 88% of children in each birth cohort,ALTERED,EXACT,CROSS
+C34,chetty_qje,sample_quote,number of children 9868736,ALTERED,EXACT,NUM
+C34,chetty_qje,sample_quote,number of parents 9867736,ALTERED,EXACT,GROUP
+C34,chetty_qje,sample_quote,"the jail incarceration rate for black u.s. residents was 552 per 100000, 3.6 times the rate for white u.s. residents (155 per 100000) at midyear 2023.",ALTERED,EXACT,CROSS
+C34,chetty_qje,place_quote,are u.s. citizens as of 2023.,ALTERED,EXACT,NUM
+C34,chetty_qje,place_quote,we estimate all models from the 5th to the 95th percentiles of the wage distribution.,ALTERED,EXACT,CROSS
+C34,chetty_qje,time_quote,"in our baseline analysis, we average parents' family income over the five years from 1996 to 2100",ALTERED,EXACT,NUM
+C34,chetty_qje,time_quote,"in our baseline analysis, we average children' family income over the five years from 1996 to 2000",ALTERED,EXACT,GROUP
+C34,chetty_qje,time_quote,we identify lobbying expenditures likely related to the ajca for 93.,ALTERED,EXACT,CROSS
+C34,chetty_qje,design_quote,whose mean parent income between 2996-2000 is strictly positive,ALTERED,EXACT,NUM
+C34,chetty_qje,design_quote,"using the sampling weights, we estimate that the soi sample represents 88% of children in each birth cohort (based on vital statistics counts)",ALTERED,EXACT,CROSS
+C48,pmc_iv,value_quote,"the average incarceration sentence is roughly 17 months in north carolina and 32 months in ohio, and an incarceration sentence is meted out in about a third of cases in both states.",ALTERED,EXACT,NUM
+C48,pmc_iv,value_quote,"the average incarceration sentence is roughly 17 months in south carolina and 22 months in ohio, and an incarceration sentence is meted out in about a third of cases in both states.",ALTERED,EXACT,GROUP
+C48,pmc_iv,value_quote,for most firms we estimate the maximum amount that could have been spent related to the ajca.,ALTERED,EXACT,CROSS
+C48,pmc_iv,measure_quote,"the average incarceration sentence is roughly 17 months in north carolina and 23 months in ohio, and an incarceration sentence is meted out in about a third of cases in both states.",ALTERED,EXACT,NUM
+C48,pmc_iv,measure_quote,"the average incarceration sentence is roughly 17 months in south carolina and 22 months in ohio, and an incarceration sentence is meted out in about a third of cases in both states.",ALTERED,EXACT,GROUP
+C48,pmc_iv,groups_quote,the probability that a child is in quintile m of the child income distribution conditional on his parent being in quintile n of the parent income distribution.,ALTERED,EXACT,CROSS
+C48,pmc_iv,sample_quote,jail incarceration rate - the number of inmates held in the custody of local jails per 100000 u.s. residents.,ALTERED,EXACT,CROSS
+C48,pmc_iv,place_quote,"of these, 39 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",ALTERED,EXACT,CROSS
+C48,pmc_iv,design_quote,"this table presents summary statistics for demographic, criminal history, and incarceration treatment variables for the south carolina and ohio analysis samples.",ALTERED,EXACT,GROUP
+C48,pmc_iv,design_quote,"charlotte, north carolina",ALTERED,EXACT,CROSS
+C50,chetty_aer,value_quote,"using the sampling weights, we estimate that the soi sample represents 98% of children in each birth cohort (based on vital statistics counts)",ALTERED,EXACT,NUM
+C50,chetty_aer,value_quote,"using the sampling weights, we estimate that the soi sample represents 88% of parents in each birth cohort (based on vital statistics counts)",ALTERED,EXACT,GROUP
+C50,chetty_aer,value_quote,absolute upward mobility ranges from 35.8 in charlotte to 46.2 in salt lake city among the 50 largest czs.,ALTERED,EXACT,CROSS
+C50,chetty_aer,measure_quote,the soi sample represents 89% of children in each birth cohort,ALTERED,EXACT,NUM
+C50,chetty_aer,measure_quote,the soi sample represents 88% of parents in each birth cohort,ALTERED,EXACT,GROUP
+C50,chetty_aer,measure_quote,2020 post-enumeration survey,ALTERED,EXACT,CROSS
+C50,chetty_aer,groups_quote,98% of children in each birth cohort,ALTERED,EXACT,NUM
+C50,chetty_aer,groups_quote,88% of parents in each birth cohort,ALTERED,EXACT,GROUP
+C50,chetty_aer,groups_quote,the ajca allowed u.s. multinationals a one-time opportunity to bring home foreign earnings,ALTERED,EXACT,CROSS
+C50,chetty_aer,sample_quote,"using the soi cross-sections, we construct a sample of children in the 1981-82 birth cohorts, which we refer to as the *soi sample*",ALTERED,EXACT,NUM
+C50,chetty_aer,sample_quote,"using the soi cross-sections, we construct a sample of parents in the 1971-82 birth cohorts, which we refer to as the *soi sample*",ALTERED,EXACT,GROUP
+C50,chetty_aer,sample_quote,the fraction of children linked to parents drops sharply prior to the 1980 birth cohort,ALTERED,EXACT,CROSS
+C50,chetty_aer,place_quote,"the jail incarceration rate for black u.s. residents was 552 per 100000, 3.6 times the rate for white u.s. residents (155 per 100000) at midyear 2023.",ALTERED,EXACT,CROSS
+C50,chetty_aer,time_quote,children between the ages of 13 and 16 claimed as dependents in the 1987-98 soi cross-sections,ALTERED,HAND: footnote marker '3' inside the sentence,NUM
+C50,chetty_aer,time_quote,parents between the ages of 12 and 16 claimed as dependents in the 1987-98 soi cross-sections,ALTERED,HAND: footnote marker '3' inside the sentence,GROUP
+C50,chetty_aer,time_quote,"formerly imprisoned black and latino people suffer greater lifetime earnings losses  -  $358900 and $511500, respectively  -  than their white counterparts, whose losses amount to $267000.",ALTERED,HAND: footnote marker '3' inside the sentence,CROSS
+C50,chetty_aer,design_quote,"using the sampling weights, we estimate that the soi sample represents 98% of children in each birth cohort (based on vital statistics counts)",ALTERED,EXACT,NUM
+C50,chetty_aer,design_quote,"using the sampling weights, we estimate that the soi sample represents 88% of parents in each birth cohort (based on vital statistics counts)",ALTERED,EXACT,GROUP
+C50,chetty_aer,design_quote,we gather the registration lobbying expense and lobbying activity from the semi-annual filings available online at http://sopr.senate.gov.,ALTERED,EXACT,CROSS
+C52,ajca,value_quote,"we estimate that the lobbying group spent $282.7 million on lobbying expenditures and received $72.5 billion in tax savings, or a 220:1 return on investment.",ALTERED,EXACT,NUM
+C52,ajca,value_quote,we estimate the unconditional quantile regression models with fixed effects for siblings.,ALTERED,EXACT,CROSS
+C52,ajca,value_quote,estimated lobbying amounts range from $10010 to $24.7 million (spent by general electric). the average amount spent is $3.0 million per company.,ALTERED,EXACT,NUM
+C52,ajca,value_quote,not black (n=215280),ALTERED,EXACT,CROSS
+C52,ajca,measure_quote,"the jail incarceration rate for black u.s. residents was 552 per 100000, 3.6 times the rate for white u.s. residents (155 per 100000) at midyear 2023.",ALTERED,EXACT,CROSS
+C52,ajca,groups_quote,"of these, 49 belonged to a coalition lobbying for the repatriation provisions in the ajca and 54 did not.",ALTERED,EXACT,NUM
+C52,ajca,groups_quote,difference (*p*)|(0.20)|(0.99)|(0.68)|(0.90)|(0.16)|(0.23)|(0.51)|(0.24)|,ALTERED,EXACT,CROSS
+C52,ajca,sample_quote,"of the 460 firms reporting repatriation amounts, we identify lobbying expenditures likely related to the ajca for 93.",ALTERED,EXACT,NUM
+C52,ajca,sample_quote,"testers were assigned fictitious resumés indicating identical educational attainment and comparability in quality of high school, work experience, and neighborhood of residence.",ALTERED,EXACT,CROSS
+C52,ajca,place_quote,throughout new york city,ALTERED,EXACT,CROSS
+C52,ajca,time_quote,"using the sampling weights, we estimate that the soi sample represents 88% of children in each birth cohort (based on vital statistics counts)",ALTERED,EXACT,CROSS
+C52,ajca,design_quote,"teams of black and white men were matched and sent to apply for hundreds of low-wage jobs throughout the city, presenting equivalent resumés and differing only in their race and criminal background.",ALTERED,EXACT,CROSS
+C52,ajca,design_quote,american indian and alaskan native persons had the second highest rate at 425 per 100000.,ALTERED,EXACT,CROSS
+C52,ajca,design_quote,the results set forth in table 7 reflect conservative estimates using the broadest measure of lobbying expenses.,ALTERED,EXACT,NUM
+C52,ajca,design_quote,jail incarceration rate - the number of inmates held in the custody of local jails per 100000 u.s. residents.,ALTERED,EXACT,CROSS

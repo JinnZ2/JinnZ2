@@ -1,0 +1,8 @@
+id,verbatim_row,site_record,role,source_plausibility,text_source
+1,1,undamaged,anchor_internal,"{""high"": ""fits"", ""low"": ""strained: a resident would not see headquarters records""}",fixtures/maria_verbatim.jsonl row 1
+2,2,undamaged,mover,"{""high"": ""fits"", ""low"": ""strained""}",fixtures/maria_verbatim.jsonl row 2
+9,9,undamaged,mover,"{""high"": ""fits"", ""low"": ""fits (a dock worker could see it)""}",fixtures/maria_verbatim.jsonl row 9
+11,11,damaged,mover,"{""high"": ""fits"", ""low"": ""fits""}",fixtures/maria_verbatim.jsonl row 11
+C1,C1,undamaged,mover,"{""high"": ""fits"", ""low"": ""strained: contract terms""}",fixtures/maria_verbatim.jsonl row C1
+C3,C3,undamaged,mover,"{""high"": ""fits"", ""low"": ""strained: contracting file""}",fixtures/maria_verbatim.jsonl row C3
+13,13,damaged,anchor_external,"{""high"": ""fits"", ""low"": ""fits""}",fixtures/maria_verbatim.jsonl row 13

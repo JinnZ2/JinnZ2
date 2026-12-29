@@ -1,0 +1,9 @@
+name,value,units,provenance,why
+rho_water,1000.0,kg/m3,physical,
+hull_Cd,0.3,1,UNSOURCED,no period hull form measured or replicated; a plausible blunt-body value taken to make the propagation runnable
+wetted_frontal_area,6.0,m2,UNSOURCED,no attested vessel dimensions available from here
+ground_speed,1.0,m/s,UNSOURCED,assumed; the required transit rate is not derived from any record
+current_velocity,1.2,m/s,UNSOURCED,no hydrological record for the reach
+crew_count,20,1,UNSOURCED,the drop says 'attested crew count' and none is reachable
+oar_propulsive_efficiency,0.55,1,UNSOURCED,this is the coefficient the whole audit turns on and it is exactly the one the reconstruction assumes without stating
+sustained_human_output,100.0,W,physical,"physiology, not archaeology -- reachable from anywhere, which is the point of the LAW/RECORD split"

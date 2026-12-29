@@ -1,0 +1,7 @@
+path,role
+Hurricane/noaa_fetch.py,"fetch_buoy(): NDBC realtime2 (wind, gust, wave, pressure, SST, air temp); HURDAT2 best track; NHC RSS. stdlib urllib only, keyless, public domain"
+Hurricane/hurricane_coupling.py,multi-domain coupling analysis via the bridge encoders' physics helpers
+GI/hurricane_validator.py,"compute_phase_coupling(): Fibonacci-pair phase coherence, the intensification hypothesis's own test"
+bridges/thermal_encoder.py,"stefan_boltzmann_radiance, newton_cooling_rate, blackbody_peak_wavelength"
+fabrication/temperature.py,"c_air, rho_air, thermal_expand: the acoustic and density corrections, 0.52% of exact over -50..+50 C"
+physical_coupling_matrix.py,"F (fluid), T (thermal), R (radiative) nodes with entropy ranks and max conversion efficiencies"

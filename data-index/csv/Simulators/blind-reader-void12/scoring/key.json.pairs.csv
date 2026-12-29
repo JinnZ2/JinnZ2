@@ -1,0 +1,9 @@
+left,right,pair_label,key_tier,same_predicate,slots_equal,same_label
+T10,T08,GAP_INSTRUMENT_CRASH | CRASHED,MAPS,true,true,false
+T09,T12,UNKNOWN | UNKNOWN,PARTIAL,true,false,true
+T02,T05,ABSENT_AT_SENSITIVITY | ABSENT_AT_SENSITIVITY,PARTIAL,true,false,true
+T15,T04,expiry_condition | ExpiryTrigger,PARTIAL,true,false,false
+T07,T03,VOID | VOID,HOMONYM,false,true,true
+T01,T06,UNDECIDED | UNRESOLVED,PARTIAL,true,false,false
+T11,T13,HOLDS | OK,NONE,false,false,false
+T11,T14,HOLDS | CLOSED_WITHIN,PARTIAL,true,false,false

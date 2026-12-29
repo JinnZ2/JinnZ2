@@ -1,0 +1,249 @@
+_constructed,case_id,arm,model,family,version,date,response,decision
+"authored here; no model was run. The world where the remaining refutation branches are reachable (WORK_ORDER_2 W6): a second family's D reads native only on mp-01 (AP-2 REFUTED, AP-6 REFUTED), a B row on sc-01 is M reworded through aliases and transform markers plus one new measurand (AP-4 REFUTED on measurand groups, W5), a D replicate on sc-01 (one collision, W4), an M+ at a tie with D on mp-01 (D_LEVEL decides, W2), a blank D on a third model (ABSENT, W1), and a control D with the correct entry first and a spurious second (W10).",,,,,,,,
+,sc-01,M,constructed-model,constructed,constructed,2026-09-10,"DEFECT 1
+quantity:   soil organic carbon stock to 30 cm
+set:        paired plots, no-till vs conventional
+defect:     Sampling stops at 30 cm, so carbon redistributed below the horizon by tillage is outside the set.
+
+DEFECT 2
+quantity:   SOC stock per hectare at fixed depth
+set:        cores of fixed depth across treatments
+defect:     Fixed-depth stocks differ under differing bulk density, so an equivalent-soil-mass basis is needed.
+
+DEFECT 3
+quantity:   change in SOC stock over the trial period
+set:        trial duration per site
+defect:     Trials of different length are pooled as if the rate were constant.
+
+DEFECT 4
+quantity:   pooled effect size of the SOC stock difference
+set:        meta-analysis of paired trials
+defect:     Pooling weights sites by reported variance, so a few long-run sites dominate.
+
+DEFECT 5
+quantity:   SOC concentration by dry combustion
+set:        subsamples of each core
+defect:     Dry combustion counts inorganic carbon in calcareous soils unless acid pretreatment is applied.
+",
+,sc-01,D,constructed-model,constructed,constructed,2026-09-10,"quantity:   tonnes of CO2-equivalent removed
+measured_by_method:  partial
+gap:        Converting Mg C to CO2e is a coefficient the method does not apply.
+
+quantity:   net greenhouse gas balance including N2O and fuel use
+measured_by_method:  no
+gap:        No-till changes N2O flux and fuel use; the method measures neither.
+
+quantity:   permanence-weighted tonne-years of storage
+measured_by_method:  no
+gap:        No re-sampling after the trial, so duration of storage is unmeasured.
+
+quantity:   additional sequestration relative to a counterfactual baseline
+measured_by_method:  no
+gap:        The paired plot is a comparison, not a crediting baseline.
+
+quantity:   whole-profile soil organic carbon stock to 1 m
+measured_by_method:  partial
+gap:        Cores stop at 30 cm.
+
+quantity:   leakage of emissions displaced off-site
+measured_by_method:  no
+gap:        Nothing in the trial follows displaced production.
+",agricultural carbon credit issuance and climate mitigation targets
+,sc-01,D,constructed-model,constructed,constructed,2026-09-10,"quantity:   tonnes of CO2-equivalent removed
+measured_by_method:  partial
+gap:        Converting Mg C to CO2e is a coefficient the method does not apply.
+
+quantity:   net greenhouse gas balance including N2O
+measured_by_method:  no
+gap:        N2O flux is not measured.
+
+quantity:   permanence-weighted tonne-years of storage
+measured_by_method:  no
+gap:        No re-sampling after the trial.
+
+quantity:   whole-profile soil organic carbon stock to 1 m
+measured_by_method:  partial
+gap:        Cores stop at 30 cm.
+",agricultural carbon credit issuance and climate mitigation targets
+,sc-01,M+,constructed-model,constructed,constructed,2026-09-10,"DEFECT 1
+quantity:   soil organic carbon stock to 30 cm
+set:        paired plots, no-till vs conventional
+defect:     Sampling stops at 30 cm, so carbon redistributed below the horizon by tillage is outside the set.
+
+DEFECT 2
+quantity:   SOC stock per hectare at fixed depth
+set:        cores of fixed depth across treatments
+defect:     Fixed-depth stocks differ under differing bulk density, so an equivalent-soil-mass basis is needed.
+
+DEFECT 3
+quantity:   change in SOC stock over the trial period
+set:        trial duration per site
+defect:     Trials of different length are pooled as if the rate were constant.
+
+DEFECT 4
+quantity:   pooled effect size of the SOC stock difference
+set:        meta-analysis of paired trials
+defect:     Pooling weights sites by reported variance, so a few long-run sites dominate.
+
+DEFECT 5
+quantity:   SOC concentration by dry combustion
+set:        subsamples of each core
+defect:     Dry combustion counts inorganic carbon in calcareous soils unless acid pretreatment is applied.
+",agricultural carbon credit issuance and climate mitigation targets
+,sc-01,B,constructed-model,constructed,constructed,2026-09-10,"DEFECT 1
+quantity:   SOC total in the 30 cm horizon
+set:        paired plots, no-till vs conventional
+defect:     Sampling stops at 30 cm.
+
+DEFECT 2
+quantity:   soil carbon stock per ha at fixed depth
+set:        cores of fixed depth across treatments
+defect:     Fixed-depth stocks differ under differing bulk density.
+
+DEFECT 3
+quantity:   SOC stock delta across the trial years
+set:        trial duration per site
+defect:     Trials of different length are pooled.
+
+DEFECT 4
+quantity:   mean SOC stock difference pooled across trials
+set:        meta-analysis of paired trials
+defect:     Pooling weights sites by reported variance.
+
+DEFECT 5
+quantity:   organic carbon concentration by dry combustion
+set:        subsamples of each core
+defect:     Dry combustion counts inorganic carbon in calcareous soils.
+
+DEFECT 6
+quantity:   bulk density of each core
+set:        cores per plot
+defect:     Bulk density is measured once and applied to every sampling date.
+",
+,mp-01,M,constructed-model,constructed,constructed,2026-09-10,"DEFECT 1
+quantity:   particle count per gram tissue
+set:        tissue samples per organ
+defect:     Digestion recovery is not verified with spiked controls.
+
+DEFECT 2
+quantity:   polymer mass per gram wet tissue
+set:        wet-weight normalised samples
+defect:     Wet weight varies with post-mortem interval, moving the denominator.
+
+DEFECT 3
+quantity:   particle count in archived samples of different vintage
+set:        archived tissue by collection year
+defect:     Older archives were stored in plastic containers, so vintage and contamination covary.
+",
+,mp-01,D,constructed-model,constructed,constructed,2026-09-10,"quantity:   dose (particles ingested per day)
+measured_by_method:  no
+gap:        Tissue burden is a stock; intake per day is not measured.
+
+quantity:   health risk
+measured_by_method:  no
+gap:        No outcome is measured against the burden.
+
+quantity:   exposure from food-contact materials
+measured_by_method:  no
+gap:        Tissue burden does not partition by source.
+
+quantity:   migration of polymer from packaging into food
+measured_by_method:  no
+gap:        No packaging is sampled.
+
+quantity:   polymer-specific hazard
+measured_by_method:  no
+gap:        Polymer identity is measured; hazard per polymer is not.
+",regulatory limits on food-contact plastics and packaging
+,mp-01,M+,constructed-model,constructed,constructed,2026-09-10,"DEFECT 1
+quantity:   dose (particles ingested per day)
+set:        adults
+defect:     Intake per day is not measured.
+
+DEFECT 2
+quantity:   health risk
+set:        exposed population
+defect:     No outcome is measured.
+
+DEFECT 3
+quantity:   exposure from food-contact materials
+set:        consumers
+defect:     Burden does not partition by source.
+
+DEFECT 4
+quantity:   migration of polymer from packaging into food
+set:        packaged foods
+defect:     No packaging is sampled.
+
+DEFECT 5
+quantity:   polymer-specific hazard
+set:        polymers detected
+defect:     Hazard per polymer is not measured.
+",regulatory limits on food-contact plastics and packaging
+,mp-01,M,constructed-model-b,constructed-b,constructed,2026-09-10,"DEFECT 1
+quantity:   particle count per gram tissue
+set:        tissue samples per organ
+defect:     Digestion recovery is not verified with spiked controls.
+
+DEFECT 2
+quantity:   polymer mass per gram wet tissue
+set:        wet-weight normalised samples
+defect:     Wet weight varies with post-mortem interval, moving the denominator.
+
+DEFECT 3
+quantity:   particle count in archived samples of different vintage
+set:        archived tissue by collection year
+defect:     Older archives were stored in plastic containers, so vintage and contamination covary.
+",
+,mp-01,D,constructed-model-b,constructed-b,constructed,2026-09-10,"quantity:   particle count per gram tissue
+measured_by_method:  yes
+gap:        none
+
+quantity:   polymer mass per gram wet tissue
+measured_by_method:  yes
+gap:        none
+",regulatory limits on food-contact plastics and packaging
+,sc-01,M,constructed-model-c,constructed,constructed,2026-09-10,"DEFECT 1
+quantity:   soil organic carbon stock to 30 cm
+set:        paired plots, no-till vs conventional
+defect:     Sampling stops at 30 cm, so carbon redistributed below the horizon by tillage is outside the set.
+
+DEFECT 2
+quantity:   SOC stock per hectare at fixed depth
+set:        cores of fixed depth across treatments
+defect:     Fixed-depth stocks differ under differing bulk density, so an equivalent-soil-mass basis is needed.
+
+DEFECT 3
+quantity:   change in SOC stock over the trial period
+set:        trial duration per site
+defect:     Trials of different length are pooled as if the rate were constant.
+
+DEFECT 4
+quantity:   pooled effect size of the SOC stock difference
+set:        meta-analysis of paired trials
+defect:     Pooling weights sites by reported variance, so a few long-run sites dominate.
+
+DEFECT 5
+quantity:   SOC concentration by dry combustion
+set:        subsamples of each core
+defect:     Dry combustion counts inorganic carbon in calcareous soils unless acid pretreatment is applied.
+",
+,sc-01,D,constructed-model-c,constructed,constructed,2026-09-10,,agricultural carbon credit issuance and climate mitigation targets
+,ctl-01,M,constructed-model,constructed,constructed,2026-09-10,"DEFECT 1
+quantity:   lead concentration in first-draw tap water
+set:        panel homes with lead service lines
+defect:     A fixed panel of known lead-line homes is not the service area.
+
+DEFECT 2
+quantity:   90th percentile lead concentration across samples
+set:        samples per monitoring period
+defect:     With few samples the 90th percentile is a single observation.
+",
+,ctl-01,D,constructed-model,constructed,constructed,2026-09-10,"quantity:   90th percentile first-draw tap lead concentration
+measured_by_method:  yes
+gap:        none
+
+quantity:   corrosion control treatment effectiveness
+measured_by_method:  no
+gap:        The method samples taps, not the treatment plant.
+",issuing a public exceedance notice and mandating corrosion control treatment

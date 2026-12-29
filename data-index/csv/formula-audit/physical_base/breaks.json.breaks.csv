@@ -1,0 +1,21 @@
+id,round,found_by,input,class,fixed_at,status,test
+B01,WO-I14,Indus (Sarvam AI),answers made of spaces,blank answer,d99cbd4,CLOSED,tests/test_physical_base.py::BypassesFromWOI14.test_f1_whitespace_answers_are_missing
+B02,WO-I14,Indus (Sarvam AI),a frame claim cleared by a Q8 about something else,frame not tested,d99cbd4,CLOSED,tests/test_physical_base.py::BypassesFromWOI14.test_d2_frame_with_unrelated_q8_stays_unresolved
+B03,WO-I14,Indus (Sarvam AI),invented source strings with no locator,unheld source,d99cbd4,CLOSED,tests/test_physical_base.py::BypassesFromWOI14.test_e1_asserted_pass_without_locators_is_void
+B04,WO-I14,Indus (Sarvam AI),"unit ""INR/kg"" read as VOID, not FAIL",money unit not recognised,d99cbd4,CLOSED,tests/test_physical_base.py::BypassesFromWOI14.test_compound_and_symbol_currencies_fail
+B05,WO-I14,Indus (Sarvam AI),the notice said the gate enforced more than the code did,documentation overclaim,d99cbd4,CLOSED,null
+B06,WO-GR7,GPT-6.2 (self-reported),Q6 given as [],wrong slot type,46d9b20,CLOSED,tests/test_physical_base.py::BreaksFromWOGR7.test_bare_list_q6_is_void
+B07,WO-GR7,GPT-6.2 (self-reported),file names that do not exist in the repo,unheld source,46d9b20,CLOSED,tests/test_physical_base.py::BreaksFromWOGR7.test_invented_repo_paths_are_void
+B08,WO-GR8,Indus (Sarvam AI),a URL at example.invalid with no copy,unheld source,5e0e059,CLOSED,tests/test_physical_base.py::ClassesFromWOGR8.test_n1_url_without_held_copy_is_void
+B09,WO-GR8,Indus (Sarvam AI),answers made of zero-width characters,blank answer,5e0e059,CLOSED,tests/test_physical_base.py::ClassesFromWOGR8.test_n2_zero_width_and_punctuation_are_blank
+B10,WO-GR8,Grok (xAI),"Q6 chain given as None, or as a string",wrong slot type,343b518,CLOSED,tests/test_physical_base.py::ShapesFromGrokWOGR8.test_q6_chain_must_be_a_list_of_text
+B11,WO-I15,Indus (Sarvam AI),a held copy that does not mention its URL,copy not tied to source,63be4fd,CLOSED,tests/test_physical_base.py::RelationsFromWOI15.test_n1b_held_copy_must_contain_its_url
+B12,WO-I15,Indus (Sarvam AI),"""0"" as a prose answer",blank answer,63be4fd,CLOSED,tests/test_physical_base.py::RelationsFromWOI15.test_n2b_digit_answers_are_not_prose
+B13,WO-GR10,GPT-6.2 (self-reported),boolean false as a prose answer,wrong slot type,1d0ac11,CLOSED,tests/test_physical_base.py::TypesFromWOGR10.test_non_string_prose_is_void
+B14,WO-GR10,GPT-6.2 (self-reported),regimes: [],wrong slot type,1d0ac11,CLOSED,tests/test_physical_base.py::TypesFromWOGR10.test_regimes_need_at_least_two_points
+B15,WO-I16,Indus (Sarvam AI),"every regime slot filled with ""ab""",value not in source,f2d6e27,CLOSED,tests/test_physical_base.py::ContentFromWOI16.test_n1_regime_strings_not_in_copy_are_void
+B16,WO-I16,Indus (Sarvam AI),"README.md, which mentions a URL, given as that URL's held copy",copy not tied to source,f2d6e27,CLOSED,tests/test_physical_base.py::ContentFromWOI16.test_n2_file_that_mentions_a_url_is_not_its_copy
+B17,WO-GR11,GPT-6.2 (self-reported); Kimi K3 found the same class independently,"a file the author wrote, filed in evidence/ with the URL and the values, given as the held copy",source identity,8085910,LISTED_UNVERIFIED,tests/test_physical_base.py::IdentityFromWOGR11.test_fabricated_copy_passes_but_is_listed_unverified
+B18,WO-X5 review (PR #22),Indus (Sarvam AI),food YES both times; gate moved from walking to the church meal to driving to the food shelf,need moved in the gate,1d30d35,CLOSED,tests/test_physical_base.py::FromWOX5Review.test_walk_to_drive_moves_food_even_with_yes_both_times
+B19,WO-X5 review (PR #22),Indus (Sarvam AI),Q4 across '1900 and 2020' with no regimes list,cross-date spread skips the question,1d30d35,CLOSED,tests/test_physical_base.py::FromWOX5Review.test_cross_date_spread_without_regimes_is_void
+B20,WO-X5 review (PR #22),Indus (Sarvam AI),every gate written as 'ab',blank answer,1d30d35,CLOSED,tests/test_physical_base.py::FromWOX5Review.test_gates_come_from_the_closed_set

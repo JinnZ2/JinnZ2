@@ -1,0 +1,12 @@
+id,location,depth,detail
+S1,https://www.pnas.org/doi/10.1073/pnas.2422633122,FULL_TEXT,"Significance, Abstract, Introduction, Experimental Design, Main Results, Table 1, Problem-Level Specification, Student Perception, Heterogeneity, Grade Dispersion, Robustness Checks, Potential Mechanism; remaining mechanism and discussion details carried separately where not reacquired during this run"
+S2,https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/,UNDECLARED,
+S3,https://www.pnas.org/doi/suppl/10.1073/pnas.2422633122/suppl_file/pnas.2422633122.sapp.pdf,UNDECLARED,
+S4,https://github.com/obastani/GenAICanHarmLearning,CARRIED,WO-GB1 data availability and repository documentation reading
+S5,https://aspredicted.org/4DL_Q3J,UNDECLARED,
+S6,"WO-GB1, 2026-12-03",CARRIED,"earlier GPT reading record, including mechanism regression, engagement analysis and discussion"
+S7,https://github.com/JinnZ2/study-aperture/blob/main/AI_ENTRY_PROMPT.md,FULL_TEXT,complete prompt and CLI handoff
+S8,https://github.com/JinnZ2/study-aperture/tree/main/cards,UNDECLARED,for retrieved complete card text; UNDECLARED for portions lost through retrieval-output truncation. Method source only
+S9,https://github.com/JinnZ2/study-aperture/blob/main/README.md,FULL_TEXT,"workflow, routing, vocabulary, limitations, file map"
+S10,https://github.com/JinnZ2/study-aperture/blob/main/READING_PROTOCOL.md,UNDECLARED,FULL_TEXT.
+S11,https://github.com/JinnZ2/study-aperture/blob/main/READING_NOTES.md,UNDECLARED,partial retrieval; UNDECLARED for complete-file coverage. C1 interpretation and visible misread entries inspected.

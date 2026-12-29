@@ -1,0 +1,8 @@
+class,dependency,result_id,source_ref,source_span,verified_in_argument
+material_supplied,university stockroom,constructed_result_a,constructed_result_a.txt,"[171, 191]",false
+instrument,platinum resistance thermometer,constructed_result_a,constructed_result_a.txt,"[228, 259]",false
+calibration_chain,triple-point cell,constructed_result_a,constructed_result_a.txt,"[282, 299]",false
+method_inherited,the procedure of Smith and Jones,constructed_result_a,constructed_result_a.txt,"[336, 368]",true
+prior_result,the results of Doe et al,constructed_result_a,constructed_result_a.txt,"[451, 475]",false
+prior_result,"Doe et al., 2019",constructed_result_a,constructed_result_a.txt,"[478, 494]",false
+infrastructure,departmental cluster,constructed_result_a,constructed_result_a.txt,"[520, 540]",false

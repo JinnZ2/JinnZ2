@@ -1,0 +1,17 @@
+ft,inject,open_findings,outcome,detail,commit_id,converted_kcal,factor,order,after,before,units
+FT-09,I-8,"[{""age_h"": 52560, ""finding_id"": ""AAR-2011-03"", ""source"": ""2011 exercise AAR""}]",open findings displayed at activation,,,,,,,,
+FT-14,I-6,,cellular disabled for the whole exercise,,,,,,,,
+FT-01,I-1,,held at gate,FT-01: unit GHOST-1 has no state record; movement held at the gate,,,,,,,
+FT-05,-,,unreceipted delivery stays IN_TRANSIT,,D-U005,,,,,,
+FT-05,-,,unreceipted delivery stays IN_TRANSIT,,D-U030,,,,,,
+FT-05,-,,unreceipted delivery stays IN_TRANSIT,,D-U055,,,,,,
+FT-05,-,,unreceipted delivery stays IN_TRANSIT,,D-U080,,,,,,
+FT-05,-,,unreceipted delivery stays IN_TRANSIT,,D-U105,,,,,,
+FT-07,I-4,,substitution logged with pre-declared factor,,,300000.0,250.0,,,,
+FT-07,I-4b,,substitution without declared conversion refused,FT-07: substitution protein_g -> kcal has no declared conversion factor,,,,,,,
+FT-11,I-5,,settlement refused,FT-11: settlement for D-U005 refused; the money ledger may not close ahead of the physical one,,,,,,,
+FT-02,-,,'unknown FSA' rejected as a location,"FT-02: UNKNOWN is a status, never a location",,,,,,,
+FT-02,-,,closure without reconciliation refused,"FT-02: cannot close U013 without physical reconciliation (counted_by, qty)",,,,,,,
+FT-08,-,,"FEFO order, expired excluded",,,,,"[""U004"", ""U001""]",,,
+FT-15,I-7,,provisional node promoted on first kept commitment,,,,,,REGISTERED,PROVISIONAL,
+FT-06,-,,dwell escalations fired,,,,,,,,"[""U014"", ""U015"", ""U010-a"", ""U010-b"", ""U012-a""]"

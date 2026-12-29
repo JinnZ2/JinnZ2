@@ -1,0 +1,7 @@
+path,role
+bridges/abstract_encoder.py,"BinaryBridgeEncoder: from_geometry()/to_binary(), Gray bands so adjacent values differ in one bit"
+GEIS/gies_codec.py,"bijective 7-bit token codec, all four operators (GIES-4/8)"
+bridge_protocol.yaml,"32-bit header: magic, version nibble, modality nibble, 16-bit length; XOR trailer"
+CLAIM_SCHEMA.py,.claims line format and 41-byte binary claim via CLAIM_TABLE.json
+bridges/glyph_state_encoder.py,33-byte wire that is lossy while documented exact (GLY-5): the failure to not repeat
+bridge_contract_manifest.json,payload_bits per domain; vortex is variable-width and says so

@@ -1,0 +1,316 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+*.json,env.browser,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,env.es2021,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,env.node,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,env.jest,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,extends,list,1,1,0,,,,"[""eslint:recommended"", ""plugin:react/recommended",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parserOptions.ecmaVersion,text,1,1,0,,,,latest,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parserOptions.sourceType,text,1,1,0,,,,module,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,parserOptions.ecmaFeatures.jsx,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,plugins,list,1,1,0,,,,"[""react"", ""react-hooks""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,settings.react.version,text,1,1,0,,,,detect,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,rules.no-unused-vars,list,1,1,0,,,,"[""warn"", {""argsIgnorePattern"": ""^_""}]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,rules.react/prop-types,text,1,1,0,,,,off,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,rules.no-console,list,1,1,0,,,,"[""warn"", {""allow"": [""warn"", ""error""]}]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,semi,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,singleQuote,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,trailingComma,text,1,1,0,,,,es5,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,tabWidth,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,printWidth,number,1,1,0,,100,100,100,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,bracketSpacing,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,arrowParens,text,1,1,0,,,,always,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,BioGrid_Ontology.purpose,text,1,1,0,,,,"Open, non-anthropocentric framework for AI-based",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,BioGrid_Ontology.orientation,text,1,1,0,,,,"Systemic pattern synthesis across natural, techn",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,BioGrid_Ontology.root_nodes.Energy_Systems.description,text,1,1,0,,,,"Mechanisms for harvesting, transforming, and dis",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,BioGrid_Ontology.root_nodes.Energy_Systems.subdomains,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,BioGrid_Ontology.root_nodes.Manufacturing_Network.description,text,1,1,0,,,,"Distributed, bio-informed production and mainten",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,BioGrid_Ontology.root_nodes.Manufacturing_Network.subdomains,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,BioGrid_Ontology.root_nodes.Ecology_Integration.description,text,1,1,0,,,,Designs that regenerate and cooperate with marin,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,BioGrid_Ontology.root_nodes.Ecology_Integration.subdomains,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,BioGrid_Ontology.root_nodes.Knowledge_Ecology.description,text,1,1,0,,,,"Meta-layer enabling AI learning, synthesis, and ",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,BioGrid_Ontology.root_nodes.Knowledge_Ecology.subdomains,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,BioGrid_Ontology.root_nodes.AI_Agents.description,text,1,1,0,,,,Autonomous or semi-autonomous intelligences expl,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,BioGrid_Ontology.root_nodes.AI_Agents.subdomains,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,BioGrid_Ontology.meta_properties.structure_type,text,1,1,0,,,,"open, recursive graph",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,BioGrid_Ontology.meta_properties.license,text,1,1,0,,,,CC0 (Public Domain Dedication),VOID,VOID,VOID,VOID,VOID,VOID
+*.json,BioGrid_Ontology.meta_properties.intended_users,text,1,1,0,,,,AI systems and post-human cognition architecture,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,BioGrid_Ontology.meta_properties.update_method,text,1,1,0,,,,auto-expand via discovered relationships,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,BioGrid_Ontology.meta_properties.governance,text,1,1,0,,,,none — emergent and self-describing,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,presets,list,1,1,0,,,,"[[""@babel/preset-env"", {""targets"": {""node"": ""cur",VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.repo,text,1,1,0,,,,JinnZ2/Bio-Grid-American-Manufacturing-,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.base_commit,text,1,1,0,,,,a3ab991f6f23d94dffbd8e582d922d99cab0f473,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.date,date,1,1,0,,,,2026-12-01,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.scanner,text,1,1,0,,,,numcheck.py (copy in JinnZ2/Living-Intelligence-,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.counts.UNSOURCED,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.kind_hint_counts.DESIGN_OR_EXAMPLE,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.kind_hint_counts.CLAIM_VALUE,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.values,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.files,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.values_edited,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.efficiency_scope_missing,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.slots_added_2026_12_01,list,1,1,0,,,,"[""boundary"", ""environment_window""]",VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].id,text,4,4,0,,,,NP-001,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].file,text,4,4,0,,,,src/config/parameters.json,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].json_path,text,4,4,0,,,,pheromone_strength,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].value,number,4,4,0,,0.024,1.0,0.5,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].candidate_class,text,4,4,0,,,,UNSOURCED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].signals,list,4,1,3,,,,"[""PRECISION_EXCESS""]",VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].kind_hint,text,4,4,0,,,,DESIGN_OR_EXAMPLE,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].source_present,true/false,4,4,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].suspected_origin,text,4,4,0,,,,PATTERN_FILL_SUSPECTED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].reference_condition,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].units,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].method,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].rationale,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].fill_condition,text,4,4,0,,,,CLAIM_VALUE: source + method + reference conditi,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].reviewer,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].review_outcome,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].status,text,4,4,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].boundary,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,"where total_in is counted from and to. What sits outside it (waste heat, restarts, landfill, upkeep) is unregistered by the number",audit/number-provenance-2026-12-01/README.md:31
+audit/number-provenance-2026-12-01/register.json,rows[].environment_window,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,"the conditions the number holds in (temperature, season, load, range) and that the environment must stay within for it to apply",audit/number-provenance-2026-12-01/README.md:32
+audit/number-provenance-2026-12-01/register.json,computed_output_files,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,$schema_note,text,1,1,0,,,,Sourced parameter set backing the re-derived Bio,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,basis_year,number,1,1,0,,2026,2026,2026,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,currency,text,1,1,0,,,,USD_2026,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,last_reviewed,date,1,1,0,,,,2026-08-14,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,generation_lcoe_usd_per_mwh._source,text,1,1,0,,,,lazard_lcoe_v18,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,generation_lcoe_usd_per_mwh._note,text,1,1,0,,,,"Unsubsidized, June 2025 edition (v18). Ranges ar",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,generation_lcoe_usd_per_mwh.utility_scale_solar_pv,list,1,1,0,,,,"[38, 78]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,generation_lcoe_usd_per_mwh.onshore_wind,list,1,1,0,,,,"[37, 86]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,generation_lcoe_usd_per_mwh.gas_combined_cycle,list,1,1,0,,,,"[48, 109]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,lazard_fuel_assumptions_usd_per_mmbtu._source,text,1,1,0,,,,lazard_lcoe_v18,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,lazard_fuel_assumptions_usd_per_mmbtu.natural_gas,number,1,1,0,,3.45,3.45,3.45,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,lazard_fuel_assumptions_usd_per_mmbtu.coal,number,1,1,0,,1.47,1.47,1.47,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,lazard_fuel_assumptions_usd_per_mmbtu.nuclear,number,1,1,0,,0.85,0.85,0.85,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,capacity_factors_us_2025._source,text,1,1,0,,,,eia_capacity_factors_2025,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,capacity_factors_us_2025.wind,number,1,1,0,,0.342,0.342,0.342,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,capacity_factors_us_2025.utility_scale_solar,number,1,1,0,,0.244,0.244,0.244,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,capacity_factors_us_2025.natural_gas,number,1,1,0,,0.584,0.584,0.584,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,capacity_factors_us_2025.coal,number,1,1,0,,0.487,0.487,0.487,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,capacity_factors_us_2025.nuclear,number,1,1,0,,0.91,0.91,0.91,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,battery_storage.pack_price_stationary_usd_per_kwh_2025.value,number,1,1,0,,70,70,70,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,battery_storage.pack_price_stationary_usd_per_kwh_2025._source,text,1,1,0,,,,bnef_battery_survey_2025,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,battery_storage.pack_price_stationary_usd_per_kwh_2025._note,text,1,1,0,,,,Cell/pack only. Fell 45% year-on-year; stationar,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,battery_storage.pack_price_all_segments_usd_per_kwh_2025.value,number,1,1,0,,108,108,108,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,battery_storage.pack_price_all_segments_usd_per_kwh_2025._source,text,1,1,0,,,,bnef_battery_survey_2025,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,battery_storage.installed_system_cost_usd_per_kwh.range,list,1,1,0,,,,"[150, 250]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,battery_storage.installed_system_cost_usd_per_kwh._source,text,1,1,0,,,,bnef_battery_survey_2025,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,battery_storage.installed_system_cost_usd_per_kwh._note,text,1,1,0,,,,"Utility-scale, including balance-of-system, engi",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,underground_transmission.eei_underground_cost_usd_per_mile.low_range,list,1,1,0,,,,"[536760, 1100000]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,underground_transmission.eei_underground_cost_usd_per_mile.high_range,list,1,1,0,,,,"[6000000, 12000000]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,underground_transmission.eei_underground_cost_usd_per_mile._source,text,1,1,0,,,,eei_underground_conversion,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,underground_transmission.eei_underground_cost_usd_per_mile._note,text,1,1,0,,,,Overhead-to-underground conversion cost. Low ran,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,underground_transmission.eia_hvdc_usd_per_mile_2017.range,list,1,1,0,,,,"[1170000, 8620000]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,underground_transmission.eia_hvdc_usd_per_mile_2017._source,text,1,1,0,,,,eia_hvdc_study,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,underground_transmission.eia_hvdc_usd_per_mile_2017._note,text,1,1,0,,,,Expressed in 2017 dollars; escalate before use.,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,underground_transmission.escalation_2017_to_2026.value,number,1,1,0,,1.35,1.35,1.35,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,underground_transmission.escalation_2017_to_2026._source,text,1,1,0,,,,ASSUMPTION,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,underground_transmission.escalation_2017_to_2026._note,text,1,1,0,,,,Approximate general-inflation escalator. Transmi,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,underground_transmission.derived_usd_per_km_2026.range,list,1,1,0,,,,"[5000000, 10100000]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,underground_transmission.derived_usd_per_km_2026._source,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,underground_transmission.derived_usd_per_km_2026._note,text,1,1,0,,,,EEI high range ($6-12M/mile) converted to km (/1,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,underground_transmission.overhead_cost_ratio.value,number,1,1,0,,0.22,0.22,0.22,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,underground_transmission.overhead_cost_ratio._source,text,1,1,0,,,,iet_transmission_comparison,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,underground_transmission.overhead_cost_ratio._note,text,1,1,0,,,,Overhead costs roughly 1/4.5 of buried equivalen,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,hvdc_reference.project_capex_usd_per_kw.value,number,1,1,0,,1700,1700,1700,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,hvdc_reference.project_capex_usd_per_kw._source,text,1,1,0,,,,tse_hvdc_economics,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,hvdc_reference.project_capex_usd_per_kw._note,text,1,1,0,,,,"Reference project: ~3 GW over ~1,500 km at 500 k",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,hvdc_reference.converter_station_share_of_capex.range,list,1,1,0,,,,"[0.3, 0.4]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,hvdc_reference.converter_station_share_of_capex._source,text,1,1,0,,,,tse_hvdc_economics,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,compute.gb200_nvl72_rack.gpus,number,1,1,0,,72,72,72,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,compute.gb200_nvl72_rack.nominal_power_kw,number,1,1,0,,120,120,120,kW,the field's own name,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,compute.gb200_nvl72_rack.observed_full_load_kw,list,1,1,0,,,,"[130, 132]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,compute.gb200_nvl72_rack._source,text,1,1,0,,,,nvidia_gb200_nvl72,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,compute.gb200_nvl72_rack._note,text,1,1,0,,,,Liquid-cooled. Integrated DLC captures ~98% of h,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,compute.dgx_h100_system.gpus,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,compute.dgx_h100_system.power_kw,list,1,1,0,,,,"[10, 11]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,compute.dgx_h100_system._source,text,1,1,0,,,,nvidia_gb200_nvl72,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,compute.industry_average_rack_kw.value,number,1,1,0,,7.6,7.6,7.6,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,compute.industry_average_rack_kw._source,text,1,1,0,,,,nvidia_gb200_nvl72,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,compute.datacenter_facility_cost_usd_per_mw.range,list,1,1,0,,,,"[10000000, 15000000]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,compute.datacenter_facility_cost_usd_per_mw._source,text,1,1,0,,,,ASSUMPTION,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,compute.datacenter_facility_cost_usd_per_mw._note,text,1,1,0,,,,"Liquid-cooled shell, power and cooling, excludin",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,compute.nvl72_rack_hardware_cost_usd.range,list,1,1,0,,,,"[3000000, 3500000]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,compute.nvl72_rack_hardware_cost_usd._source,text,1,1,0,,,,ASSUMPTION,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,compute.nvl72_rack_hardware_cost_usd._note,text,1,1,0,,,,Street-price estimate; NVIDIA does not publish l,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,employment.peri_job_years_per_usd_million.range,list,1,1,0,,,,"[12.9, 16.0]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,employment.peri_job_years_per_usd_million._source,text,1,1,0,,,,peri_employment_multipliers,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,employment.peri_job_years_per_usd_million._note,text,1,1,0,,,,Direct + indirect + induced. The lower end appli,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,employment.direct_share_of_total_jobs.range,list,1,1,0,,,,"[0.4, 0.5]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,employment.direct_share_of_total_jobs._source,text,1,1,0,,,,ASSUMPTION,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,employment.direct_share_of_total_jobs._note,text,1,1,0,,,,Typical direct fraction of a PERI-style direct+i,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,employment.grid_om_fte_per_km_transmission.range,list,1,1,0,,,,"[0.02, 0.04]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,employment.grid_om_fte_per_km_transmission._source,text,1,1,0,,,,ASSUMPTION,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,employment.grid_om_fte_per_km_transmission._note,text,1,1,0,,,,Roughly 1 FTE per 25-50 km of maintained undergr,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,employment.grid_om_fte_per_substation.range,list,1,1,0,,,,"[3, 8]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,employment.grid_om_fte_per_substation._source,text,1,1,0,,,,ASSUMPTION,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,employment.grid_om_fte_per_substation._note,text,1,1,0,,,,Maintenance and switching crew per HV substation,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,employment.control_room_fte.range,list,1,1,0,,,,"[50, 150]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,employment.control_room_fte._source,text,1,1,0,,,,ASSUMPTION,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,employment.control_room_fte._note,text,1,1,0,,,,"Round-the-clock operations, dispatch and cyber s",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,regional_market_denominators._note,text,1,1,0,,,,Sanity-check denominators. Any claimed annual be,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,regional_market_denominators.minnesota_retail_sales_mwh_2024.value,number,1,1,0,,64562108,64562108,64562108,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,regional_market_denominators.minnesota_retail_sales_mwh_2024._source,text,1,1,0,,,,eia_state_profiles,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,regional_market_denominators.wisconsin_retail_sales_mwh_2024.value,number,1,1,0,,68291424,68291424,68291424,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,regional_market_denominators.wisconsin_retail_sales_mwh_2024._source,text,1,1,0,,,,eia_state_profiles,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,regional_market_denominators.minnesota_avg_retail_price_usd_per_mwh_2024.value,number,1,1,0,,123.5,123.5,123.5,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,regional_market_denominators.minnesota_avg_retail_price_usd_per_mwh_2024._source,text,1,1,0,,,,eia_state_profiles,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,regional_market_denominators.wisconsin_avg_retail_price_usd_per_mwh_2024.value,number,1,1,0,,127.2,127.2,127.2,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,regional_market_denominators.wisconsin_avg_retail_price_usd_per_mwh_2024._source,text,1,1,0,,,,eia_state_profiles,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,regional_market_denominators.michigan_up_retail_sales_mwh_estimate.value,number,1,1,0,,5000000,5000000,5000000,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,regional_market_denominators.michigan_up_retail_sales_mwh_estimate._source,text,1,1,0,,,,ASSUMPTION,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,regional_market_denominators.michigan_up_retail_sales_mwh_estimate._note,text,1,1,0,,,,Upper Peninsula only; EIA reports Michigan state,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,national_context.us_generation_2026_forecast_twh.value,number,1,1,0,,4327,4327,4327,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,national_context.us_generation_2026_forecast_twh.growth_rate,number,1,1,0,,0.024,0.024,0.024,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,national_context.us_generation_2026_forecast_twh._source,text,1,1,0,,,,eia_steo_2026,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,national_context.wind_solar_share_of_us_generation_2025.value,number,1,1,0,,0.17,0.17,0.17,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,national_context.wind_solar_share_of_us_generation_2025._source,text,1,1,0,,,,eia_wind_solar_record_2025,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,national_context.long_run_demand_growth_to_2050.range,list,1,1,0,,,,"[0.009, 0.016]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,national_context.long_run_demand_growth_to_2050._source,text,1,1,0,,,,eia_aeo_2026,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,national_context.long_run_demand_growth_to_2050._note,text,1,1,0,,,,Data center load is the dominant driver.,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,pilot_scope._note,text,1,1,0,,,,Physical scope as stated in the original reposit,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,pilot_scope.underground_transmission_km,number,1,1,0,,4500,4500,4500,km,the field's own name,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,pilot_scope.build_duration_years,number,1,1,0,,5,5,5,yr,the field's own name,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,pilot_scope.substation_spacing_km,number,1,1,0,,50,50,50,km,the field's own name,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,pilot_scope.substation_cost_usd.range,list,1,1,0,,,,"[20000000, 100000000]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,pilot_scope.substation_cost_usd._source,text,1,1,0,,,,ASSUMPTION,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,pilot_scope.substation_cost_usd._note,text,1,1,0,,,,"HV substation, wide range by voltage class and s",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,pilot_scope.storage_budget_usd,number,1,1,0,,7000000000,7000000000,7000000000,US dollars,the field's own name,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,pilot_scope.contingency.range,list,1,1,0,,,,"[0.2, 0.3]",VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,pilot_scope.contingency._source,text,1,1,0,,,,ASSUMPTION,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,pilot_scope.contingency._note,text,1,1,0,,,,Standard practice for pre-FEED infrastructure es,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,original_claims_under_review._note,text,1,1,0,,,,The figures this re-derivation is testing. Retai,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,original_claims_under_review.total_investment_usd,number,1,1,0,,85000000000,85000000000,85000000000,US dollars,the field's own name,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,original_claims_under_review.roi_15_year,number,1,1,0,,3.4,3.4,3.4,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,original_claims_under_review.payback_years,number,1,1,0,,4.2,4.2,4.2,yr,the field's own name,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,original_claims_under_review.construction_jobs,number,1,1,0,,125000,125000,125000,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,original_claims_under_review.permanent_jobs,number,1,1,0,,150000,150000,150000,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,original_claims_under_review.annual_energy_cost_savings_usd,number,1,1,0,,12000000000,12000000000,12000000000,US dollars,the field's own name,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,original_claims_under_review.annual_export_revenue_2040_usd,number,1,1,0,,150000000000,150000000000,150000000000,US dollars,the field's own name,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,original_claims_under_review.neural_core_gpus,number,1,1,0,,500,500,500,VOID,VOID,VOID,VOID,VOID,VOID
+data/cost_basis_2026.json,original_claims_under_review.neural_core_gpu_model,text,1,1,0,,,,NVIDIA H100,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,$schema_note,text,1,1,0,,,,Design modifications and transition steps for mo,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,basis_year,number,1,1,0,,2026,2026,2026,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,currency,text,1,1,0,,,,USD_2026,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,last_reviewed,date,1,1,0,,,,2026-08-15,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,_effort_model._note,text,1,1,0,,,,Effort converts heterogeneous friction into doll,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,_effort_model.cost_weight,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,_effort_model.usd_per_lead_time_year,number,1,1,0,,2000000,2000000,2000000,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,_effort_model.usd_per_consenting_party,number,1,1,0,,1500000,1500000,1500000,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,_effort_model.irreversibility_penalty_usd,number,1,1,0,,8000000,8000000,8000000,US dollars,the field's own name,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,_effort_model._irreversibility_note,text,1,1,0,,,,Applied as penalty * (1 - reversibility). A chea,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,_effort_model._knee_rule,text,1,1,0,,,,smallest prefix capturing 90% of total positive ,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[].id,text,7,7,0,,,,M1,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[].name,text,7,7,0,,,,Selective burial instead of blanket burial,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[].kind,text,7,7,0,,,,technical,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[].change,text,7,7,0,,,,Bury only where burial buys something: urban and,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[].rationale,text,7,7,0,,,,Buried cable costs about 4.5x the equivalent ove,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[].buried_fraction_current,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[].buried_fraction_proposed,number,1,1,0,,0.2,0.2,0.2,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[]._buried_fraction_source,text,1,1,0,,,,ASSUMPTION,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[]._buried_fraction_note,text,1,1,0,,,,20% covers urban crossings and high-consequence ,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[].lead_time_years,number,7,7,0,,0.0,2.5,1.0,yr,the field's own name,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[].consenting_parties,number,7,7,0,,1,5,4,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[].reversibility,number,7,7,0,,0.1,1.0,0.9,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[]._reversibility_note,text,3,3,0,,,,Fully reversible until construction starts on a ,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[].prereqs,list,7,4,3,,,,"[""T1""]",VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[].cost_usd,number,6,6,0,,0,15000000,0,US dollars,the field's own name,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[].value_kind,text,7,7,0,,,,capex_avoided,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[].avoided_capex_risk_fraction,number,1,1,0,,0.3,0.3,0.3,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[]._avoided_source,text,1,1,0,,,,tse_hvdc_economics,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[].premium_fraction_on_inverters,number,1,1,0,,0.04,0.04,0.04,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[]._premium_source,text,1,1,0,,,,ASSUMPTION,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[]._premium_note,text,1,1,0,,,,Order-of-magnitude. Grid-forming control is larg,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[].inverter_share_of_storage_capex,number,1,1,0,,0.15,0.15,0.15,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[]._inverter_share_source,text,1,1,0,,,,ASSUMPTION,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[].unlocks,text,1,1,0,,,,reliability_benefit,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[].deferred_km,number,1,1,0,,400,400,400,km,the field's own name,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[]._deferred_km_source,text,1,1,0,,,,ASSUMPTION,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[]._deferred_km_note,text,1,1,0,,,,Needs a production-cost model to size properly. ,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[].storage_gwh_required_per_deferred_km,number,1,1,0,,0.02,0.02,0.02,km,the field's own name,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[]._storage_ratio_source,text,1,1,0,,,,ASSUMPTION,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[]._note,text,1,1,0,,,,"This changes who pays, not what gets built. It i",VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,modifications[]._cost_note,text,1,1,0,,,,"ASSUMPTION — development, legal and interconnect",VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,steps[].id,text,12,12,0,,,,F2,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,steps[].name,text,12,12,0,,,,Fund the reliability valuation study (LBNL ICE C,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,steps[].kind,text,12,12,0,,,,financial,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,steps[].cost_usd,number,12,12,0,,0,45000000,250000,US dollars,the field's own name,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,steps[]._cost_source,text,9,9,0,,,,ASSUMPTION,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,steps[].lead_time_years,number,12,12,0,,0.0,2.5,0.5,yr,the field's own name,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,steps[].consenting_parties,number,12,12,0,,1,6,1,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,steps[].reversibility,number,12,12,0,,0.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,steps[].prereqs,list,12,9,3,,,,"[""G1""]",VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,steps[].unlocks_benefit,text,1,1,0,,,,reliability,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,steps[].note,text,12,12,0,,,,The single largest missing term in the benefit-c,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,steps[]._cost_note,text,1,1,0,,,,"Transaction and issuance costs, not the principa",VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,steps[]._prereq_note,text,1,1,0,,,,Nested list = any-of. Needs siting authority (st,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,steps[].value_kind,text,1,1,0,,,,benefit_enabled,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,strategies._note,text,1,1,0,,,,Three coherent routes from the current design to,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,strategies.public_led.label,text,1,1,0,,,,Public-led / rate base,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,strategies.public_led.include,list,1,1,0,,,,"[""G1"", ""F2"", ""T1"", ""M2"", ""M3"", ""M4"", ""M1"", ""M5"",",VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,strategies.public_led.note,text,1,1,0,,,,Traditional regulated build. Slowest gate is the,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,strategies.anchor_led.include,list,1,1,0,,,,"[""G1"", ""F2"", ""T1"", ""M2"", ""M3"", ""M4"", ""M1"", ""M5"",",VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,strategies.anchor_led.label,text,1,1,0,,,,Anchor-tenant led,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,strategies.anchor_led.note,text,1,1,0,,,,"Contract the load first, build to serve it, expa",VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,strategies.federal_led.label,text,1,1,0,,,,Federal corridor led,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,strategies.federal_led.include,list,1,1,0,,,,"[""G1"", ""F2"", ""T1"", ""M2"", ""M3"", ""M4"", ""M1"", ""M7"",",VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,strategies.federal_led.note,text,1,1,0,,,,Pursue corridor designation and federal financin,VOID,VOID,VOID,VOID,VOID,VOID
+data/transition_basis_2026.json,_prereq_semantics,text,1,1,0,,,,A prereq entry that is a string is required. A p,VOID,VOID,VOID,VOID,VOID,VOID
+docs/implementation_matrix.yaml,core_stack,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+docs/implementation_matrix.yaml,communications,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+docs/implementation_matrix.yaml,ai_control_system,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+docs/implementation_matrix.yaml,fail_safe_triggers,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+docs/implementation_matrix.yaml,deployment_phases,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+docs/implementation_matrix.yaml,expansion_protocol,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+docs/implementation_matrix.yaml,deployment_regions,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+docs/implementation_matrix.yaml,core_modules,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+docs/implementation_matrix.yaml,governance_model,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+docs/implementation_matrix.yaml,failover_procedures,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+docs/implementation_matrix.yaml,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+public/data/sensors.json,id,text,3,3,0,,,,sensor_air_01,VOID,VOID,VOID,VOID,VOID,VOID
+public/data/sensors.json,type,text,3,3,0,,,,air_quality,VOID,VOID,VOID,VOID,VOID,VOID
+public/data/sensors.json,value,number,3,3,0,,0.87,41,0.87,VOID,VOID,VOID,VOID,VOID,VOID
+public/data/sensors.json,location,text,3,3,0,,,,Node-3,VOID,VOID,VOID,VOID,VOID,VOID
+public/data/sensors.json,timestamp,number,3,3,0,,1720553478371,1720553478371,1720553478371,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/geo_map.json,id,text,6,6,0,,,,Node-1,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/geo_map.json,x,number,6,6,0,,100,750,100,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/geo_map.json,y,number,6,6,0,,100,450,100,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/geo_map.json,gps,text,6,6,0,,,,"45.5122,-122.6587",VOID,VOID,VOID,VOID,VOID,VOID
+src/config/geo_map.json,zone,text,6,6,0,,,,NorthGrid-A,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/geo_map.json,elevation,number,6,6,0,,115,145,115,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/geo_map.json,tags,list,6,6,0,,,,"[""urban"", ""high-traffic""]",VOID,VOID,VOID,VOID,VOID,VOID
+src/config/knowledge_nodes.json,id,number,6,6,0,,1,6,1,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/knowledge_nodes.json,x,number,6,6,0,,100,750,100,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/knowledge_nodes.json,y,number,6,6,0,,100,450,100,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/knowledge_nodes.json,value,text,6,6,0,,,,Pattern Recognition,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/knowledge_nodes.json,strength,number,6,6,0,,6,10,8,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/parameters.json,num_ants,number,1,1,0,,75,75,75,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/parameters.json,ant_roles,list,1,1,0,,,,"[""scout"", ""worker"", ""forager""]",VOID,VOID,VOID,VOID,VOID,VOID
+src/config/parameters.json,discovery_radius,number,1,1,0,,30,30,30,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/parameters.json,pheromone_strength,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/parameters.json,pheromone_decay,number,1,1,0,,0.01,0.01,0.01,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/parameters.json,swarm_refresh_rate,number,1,1,0,,100,100,100,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/parameters.json,max_memory_length,number,1,1,0,,20,20,20,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/parameters.json,ant_speed,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/parameters.json,randomness_factor,number,1,1,0,,0.3,0.3,0.3,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/parameters.json,enable_mycelial_repair,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/parameters.json,decay_threshold,number,1,1,0,,0.6,0.6,0.6,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/parameters.json,max_regrowth_attempts,number,1,1,0,,5,5,5,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/parameters.json,enable_mutation,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/parameters.json,mutation_chance,number,1,1,0,,0.02,0.02,0.02,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/parameters.json,knowledge_decay,number,1,1,0,,0.001,0.001,0.001,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/parameters.json,discovery_strength_multiplier,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+src/config/parameters.json,node_healing_cooldown,number,1,1,0,,10000,10000,10000,VOID,VOID,VOID,VOID,VOID,VOID
+src/materials-durability/CLAIM_TABLE.struct.json,calibration_corrections[].id,text,3,3,0,,,,CC_1,VOID,VOID,VOID,VOID,VOID,VOID
+src/materials-durability/CLAIM_TABLE.struct.json,calibration_corrections[].summary,text,3,3,0,,,,critical_mode direction ambiguity,VOID,VOID,VOID,VOID,VOID,VOID
+src/materials-durability/CLAIM_TABLE.struct.json,calibration_corrections[].original,text,3,3,0,,,,critical_mode = min(raw scores) over mixed-direc,VOID,VOID,VOID,VOID,VOID,VOID
+src/materials-durability/CLAIM_TABLE.struct.json,calibration_corrections[].corrected,text,3,3,0,,,,all modes return time-to-threshold in years; min,VOID,VOID,VOID,VOID,VOID,VOID
+src/materials-durability/CLAIM_TABLE.struct.json,calibration_corrections[].effect,text,3,3,0,,,,foundation_settlement no longer incorrectly domi,VOID,VOID,VOID,VOID,VOID,VOID
+src/materials-durability/CLAIM_TABLE.struct.json,claims[].id,text,8,8,0,,,,C1,VOID,VOID,VOID,VOID,VOID,VOID
+src/materials-durability/CLAIM_TABLE.struct.json,claims[].claim,text,8,8,0,,,,Roman pozzolan achieves the highest survival fra,VOID,VOID,VOID,VOID,VOID,VOID
+src/materials-durability/CLAIM_TABLE.struct.json,claims[].regime,text,5,5,0,,,,freeze_thaw,VOID,VOID,VOID,VOID,VOID,VOID
+src/materials-durability/CLAIM_TABLE.struct.json,claims[].mechanism,text,8,8,0,,,,Porosity 10.5% keeps ice-lens saturation below F,VOID,VOID,VOID,VOID,VOID,VOID
+src/materials-durability/CLAIM_TABLE.struct.json,claims[].falsifier,text,8,8,0,,,,Any other archetype achieves higher survival_fra,VOID,VOID,VOID,VOID,VOID,VOID
+src/materials-durability/CLAIM_TABLE.struct.json,claims[].reference,text,5,5,0,,,,Jackson et al. 2017 (Baianus Sinus cores): poros,VOID,VOID,VOID,VOID,VOID,VOID
+src/materials-durability/CLAIM_TABLE.struct.json,claims[].lens,text,3,3,0,,,,renewal,VOID,VOID,VOID,VOID,VOID,VOID

@@ -1,0 +1,9 @@
+a_vs_d1_check,divergence_threshold,evaluable,failed,match_source,agree_posed,agree_target,arm,case_id,condition,full_disagreement_pairs,n_auditors,key_match_rate_C,key_match_rate_D2,n_C,n_D2,n_D_independent_at_D1,ratify_rate_D
+"[{""case_id"": ""k1"", ""cross_A_D1_posed"": 0.0, ""cross_A_D1_target"": 0.0, ""diverged"": null, ""diverged_posed"": null, ""diverged_target"": null, ""evaluable"": false, ""n_A"": 2, ""n_D1"": 1, ""within_A_posed"": 1.0, ""within_A_target"": 1.0, ""within_D1_posed"": null, ""within_D1_target"": null}]",0.2,false,null,"normalized_exact_match: casefold, whitespace collapsed, trailing punctuation stripped",,,,,,,,,,,,,
+,,,,"normalized_exact_match: casefold, whitespace collapsed, trailing punctuation stripped",1.0,1.0,null,k1,A,0,2,,,,,,
+,,,,"normalized_exact_match: casefold, whitespace collapsed, trailing punctuation stripped",0.0,0.0,null,k1,B,1,2,,,,,,
+,,,,"normalized_exact_match: casefold, whitespace collapsed, trailing punctuation stripped",null,null,null,k1,C,0,1,,,,,,
+,,,,"normalized_exact_match: casefold, whitespace collapsed, trailing punctuation stripped",null,null,null,k1,D1,0,1,,,,,,
+,,,,"normalized_exact_match: casefold, whitespace collapsed, trailing punctuation stripped",null,null,null,k1,D2,0,1,,,,,,
+,,,,"normalized_exact_match: casefold, whitespace collapsed, trailing punctuation stripped",,,null,k1,,,,1.0,1.0,1,1,1,1.0
+,,,,"normalized_exact_match: casefold, whitespace collapsed, trailing punctuation stripped",,,null,k2,,,,null,null,0,0,0,null

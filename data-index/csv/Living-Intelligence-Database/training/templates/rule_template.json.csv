@@ -1,0 +1,6 @@
+_comment,if,then,_example_good_1,_example_good_2,_example_good_3,_rules_for_good_rules
+Rule template. Copy the object below and customize. Do not include the _comment field in actual rules.,"[""EXISTING_ID_1"", ""EXISTING_ID_2"", ""EXISTING_ID_3""]",EMERGENT_CONCEPT_NAME,,,,
+,"[""MOSS"", ""LI"", ""CYANO""]",CRYPTOBIOTIC_SOIL_CRUST,Three desiccation-tolerant symbionts combine into a real ecological phenomenon,,,
+,"[""CU"", ""OC"", ""CHAMELEON""]",CEPHALOPOD_CAMOUFLAGE_TRIAD,,Two cephalopods and a color-shifting reptile converge on a capability,,
+,"[""NEURAL_NET"", ""MY"", ""FRACTAL""]",BIOLOGICAL_BACKPROPAGATION,,,AI architecture meets its biological ancestor meets a geometric constant,
+,,,,,,"[""2-3 inputs (rarely 4+)"", ""Every input must be an existing entity ID or a constant (phi, tau, sqrt3)"", ""The output should be genuinely emergent — not reducible to any single input"", ""Use UPPERCASE_SNAKE_CASE for the output concept"", ""The combination should be surprising but defensible"", ""Avoid tautology: [BE] -> BEE_INTELLIGENCE is NOT a good rule""]"

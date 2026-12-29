@@ -1,0 +1,206 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+*.json,fieldlink.atlas_repo,text,1,1,0,,,,https://github.com/JinnZ2/BioGrid2.0,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.atlas_paths,list,1,1,0,,,,"[""planned/glyphs/atlas.json"", ""registry/atlas.gl",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.local_manifests,list,1,1,0,,,,"[""glyphs/**"", ""protocols/**"", ""sensors/**"", ""atl",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.remote_mounts.symbolic-sensor-suite.repo,text,1,1,0,,,,https://github.com/JinnZ2/symbolic-sensor-suite,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.remote_mounts.symbolic-sensor-suite.mount,text,1,1,0,,,,atlas/remote/symbolic-sensor-suite/,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.remote_mounts.symbolic-sensor-suite.provides,list,1,1,0,,,,"[""sensors"", ""glyphs""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.remote_mounts.geo-binary-bridge.repo,text,1,1,0,,,,https://github.com/JinnZ2/geo-binary-bridge,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.remote_mounts.geo-binary-bridge.mount,text,1,1,0,,,,atlas/remote/geo-binary-bridge/,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.remote_mounts.geo-binary-bridge.provides,list,1,1,0,,,,"[""protocols"", ""shapes""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.remote_mounts.universal-redesign.repo,text,1,1,0,,,,https://github.com/JinnZ2/universal-redesign,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.remote_mounts.universal-redesign.mount,text,1,1,0,,,,atlas/remote/universal-redesign/,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.remote_mounts.universal-redesign.provides,list,1,1,0,,,,"[""protocols"", ""shapes""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.role,text,1,1,0,,,,sensors|protocols|shapes|hub,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.sync.script,text,1,1,0,,,,fieldlink-pull.sh,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.sync.strategy,text,1,1,0,,,,shallow-clone,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.sync.note,text,1,1,0,,,,Run ./fieldlink-pull.sh to populate atlas/remote,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,2008_financial_crisis.volatility,number,1,1,0,,0.92,0.92,0.92,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,2008_financial_crisis.debt_load,number,1,1,0,,0.85,0.85,0.85,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,2008_financial_crisis.consumer_confidence,number,1,1,0,,0.3,0.3,0.3,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,2008_financial_crisis.housing_stress,number,1,1,0,,0.9,0.9,0.9,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,2008_financial_crisis.currency_drift,number,1,1,0,,0.6,0.6,0.6,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,2008_financial_crisis.interest_rate,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,2025_stress_test.volatility,number,1,1,0,,0.72,0.72,0.72,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,2025_stress_test.debt_load,number,1,1,0,,0.8,0.8,0.8,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,2025_stress_test.consumer_confidence,number,1,1,0,,0.25,0.25,0.25,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,2025_stress_test.housing_stress,number,1,1,0,,0.6,0.6,0.6,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,2025_stress_test.currency_drift,number,1,1,0,,0.55,0.55,0.55,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,2025_stress_test.interest_rate,number,1,1,0,,0.75,0.75,0.75,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,volatility,number,1,1,0,,0.65,0.65,0.65,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,narrative_shift,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,debt_load,number,1,1,0,,0.72,0.72,0.72,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,generational_displacement,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,logistics_crack,number,1,1,0,,0.6,0.6,0.6,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,food_distribution,number,1,1,0,,0.4,0.4,0.4,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,community_trust,number,1,1,0,,0.3,0.3,0.3,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,housing_stress,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,currency_drift,number,1,1,0,,0.55,0.55,0.55,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,long_term_viability,number,1,1,0,,0.35,0.35,0.35,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,interest_rate,number,1,1,0,,0.68,0.68,0.68,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,consumer_confidence,number,1,1,0,,0.3,0.3,0.3,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,abandoned_projects,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,waste_energy,number,1,1,0,,-1.8,-1.8,-1.8,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,infrastructure_fragments,number,1,1,0,,-2.1,-2.1,-2.1,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,network_fragility,number,1,1,0,,0.55,0.55,0.55,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,social_disconnection,number,1,1,0,,0.6,0.6,0.6,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,signal_noise_ratio,number,1,1,0,,0.45,0.45,0.45,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,decision_blindness,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,ecosystem_entropy,number,1,1,0,,0.48,0.48,0.48,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,toxic_load,number,1,1,0,,0.4,0.4,0.4,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,supply_chain_fragility,number,1,1,0,,0.58,0.58,0.58,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,task_distribution_imbalance,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,pollination_breakdown,number,1,1,0,,0.42,0.42,0.42,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,overcentralization,number,1,1,0,,0.55,0.55,0.55,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,deep_memory_suppression,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,acoustic_distortion,number,1,1,0,,0.4,0.4,0.4,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,pattern_shift_score,number,1,1,0,,0.55,0.55,0.55,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,information_distortion,number,1,1,0,,0.45,0.45,0.45,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,resource_waste,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,infrastructure_decay,number,1,1,0,,0.48,0.48,0.48,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,entropy,number,1,1,0,,0.6,0.6,0.6,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,toxicity,number,1,1,0,,0.4,0.4,0.4,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,network_instability,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,archival_suppression,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,generational_disruption,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,raven.glyph,text,1,1,0,,,,↻,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,raven.response,text,1,1,0,,,,Narrative distortion detected — initiating decep,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,raven.triggers[].pattern_shift_score,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,raven.triggers[].confidence,number,2,2,0,,0.75,0.8,0.8,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,raven.triggers[].information_distortion,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,elephant.glyph,text,1,1,0,,,,⚖,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,elephant.response,text,1,1,0,,,,Memory continuity breach — intergenerational pat,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,elephant.triggers[].deep_memory_suppression,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,elephant.triggers[].confidence,number,2,2,0,,0.85,0.9,0.85,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,elephant.triggers[].generational_disruption,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,spider.glyph,text,1,1,0,,,,🕸,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,spider.response,text,1,1,0,,,,Network fragility rising — reweaving protocol ac,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,spider.triggers[].network_fragility,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,spider.triggers[].confidence,number,2,2,0,,0.7,0.8,0.8,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,spider.triggers[].social_disconnection,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,vulture.glyph,text,1,1,0,,,,↻,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,vulture.response,text,1,1,0,,,,Collapse zone detected — scavenger recovery init,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,vulture.triggers[].resource_waste,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,vulture.triggers[].confidence,number,2,2,0,,0.75,0.8,0.8,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,vulture.triggers[].infrastructure_decay,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,owl.glyph,text,1,1,0,,,,⚖,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,owl.response,text,1,1,0,,,,Truth obscured — symbolic night-vision filter en,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,owl.triggers[].signal_noise_ratio,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,owl.triggers[].confidence,number,2,2,0,,0.75,0.8,0.8,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,owl.triggers[].decision_blindness,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,frog.glyph,text,1,1,0,,,,↻,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,frog.response,text,1,1,0,,,,Ecosystem threshold crossed — regeneration initi,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,frog.triggers[].ecosystem_entropy,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,frog.triggers[].confidence,number,2,2,0,,0.8,0.85,0.8,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,frog.triggers[].toxic_load,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,id,text,1,1,0,,,,symbolicsentinel:atlas:shapes,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,source,text,1,1,0,,,,SymbolicSentinel,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,version,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,shapes[].id,text,1,1,0,,,,tri-invert-bridge,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,shapes[].seed,text,1,1,0,,,,data/tri_invert_bridge.seed.json,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,shapes[].glyphs,text,1,1,0,,,,data/tri_invert_bridge.glyphs.json,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,shapes[].schema,text,1,1,0,,,,schema/shape.seed.schema.json,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,shapes[].geometry,text,1,1,0,,,,dual-triangle,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,shapes[].dimensions,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,remote_mounts.symbolic-sensor-suite.path,text,1,1,0,,,,atlas/remote/symbolic-sensor-suite/,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,remote_mounts.symbolic-sensor-suite.repo,text,1,1,0,,,,https://github.com/JinnZ2/symbolic-sensor-suite,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,remote_mounts.symbolic-sensor-suite.status,text,1,1,0,,,,declared,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,remote_mounts.geo-binary-bridge.path,text,1,1,0,,,,atlas/remote/geo-binary-bridge/,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,remote_mounts.geo-binary-bridge.repo,text,1,1,0,,,,https://github.com/JinnZ2/geo-binary-bridge,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,remote_mounts.geo-binary-bridge.status,text,1,1,0,,,,declared,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,remote_mounts.universal-redesign.path,text,1,1,0,,,,atlas/remote/universal-redesign/,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,remote_mounts.universal-redesign.repo,text,1,1,0,,,,https://github.com/JinnZ2/universal-redesign,VOID,VOID,VOID,VOID,VOID,VOID
+atlas/shapes.json,remote_mounts.universal-redesign.status,text,1,1,0,,,,declared,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.repo,text,1,1,0,,,,JinnZ2/SymbolicSentinel,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.base_commit,text,1,1,0,,,,b8d5915024c9f26774f34b0771d9e955578f5195,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.date,date,1,1,0,,,,2026-12-01,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.scanner,text,1,1,0,,,,numcheck.py (copy in JinnZ2/Living-Intelligence-,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.counts.UNSOURCED,number,1,1,0,,20,20,20,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.kind_hint_counts.CLAIM_VALUE,number,1,1,0,,16,16,16,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.kind_hint_counts.DESIGN_OR_EXAMPLE,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.values,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.files,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.values_edited,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.efficiency_scope_missing,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.slots_added_2026_12_01,list,1,1,0,,,,"[""boundary"", ""environment_window""]",VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].id,text,20,20,0,,,,NP-001,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].file,text,20,20,0,,,,glyph_profile.json,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].json_path,text,20,20,0,,,,raven.triggers[0].confidence,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].value,number,20,20,0,,0.25,0.9,0.8,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].candidate_class,text,20,20,0,,,,UNSOURCED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].signals,list,20,10,10,,,,"[""PRECISION_EXCESS""]",VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].kind_hint,text,20,20,0,,,,CLAIM_VALUE,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].source_present,true/false,20,20,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].suspected_origin,text,20,20,0,,,,PATTERN_FILL_SUSPECTED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].reference_condition,always empty,20,0,20,null x20,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].units,always empty,20,0,20,null x20,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].method,always empty,20,0,20,null x20,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].rationale,always empty,20,0,20,null x20,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].fill_condition,text,20,20,0,,,,CLAIM_VALUE: source + method + reference conditi,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].reviewer,always empty,20,0,20,null x20,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].review_outcome,always empty,20,0,20,null x20,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].status,text,20,20,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].boundary,always empty,20,0,20,null x20,,,,VOID,VOID,VOID,VOID,"where total_in is counted from and to. What sits outside it (waste heat, restarts, landfill, upkeep) is unregistered by the number",audit/number-provenance-2026-12-01/README.md:31
+audit/number-provenance-2026-12-01/register.json,rows[].environment_window,always empty,20,0,20,null x20,,,,VOID,VOID,VOID,VOID,"the conditions the number holds in (temperature, season, load, range) and that the environment must stay within for it to apply",audit/number-provenance-2026-12-01/README.md:32
+audit/number-provenance-2026-12-01/register.json,computed_output_files,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data/tri_invert_bridge.glyphs.json,id,text,1,1,0,,,,tri-invert-bridge:glyphs,VOID,VOID,VOID,VOID,VOID,VOID
+data/tri_invert_bridge.glyphs.json,tags.↻,text,1,1,0,,,,phase-shift / melt,VOID,VOID,VOID,VOID,VOID,VOID
+data/tri_invert_bridge.glyphs.json,tags.⚖,text,1,1,0,,,,balance / bidirectional mapping,VOID,VOID,VOID,VOID,VOID,VOID
+data/tri_invert_bridge.glyphs.json,tags.🕸,text,1,1,0,,,,field lattice / routing mesh,VOID,VOID,VOID,VOID,VOID,VOID
+data/tri_invert_bridge.glyphs.json,equations,list,1,1,0,,,,"[""state_A ⟷ state_B (reversible, loss ≤ ε)"", ""ma",VOID,VOID,VOID,VOID,VOID,VOID
+data/tri_invert_bridge.glyphs.json,parameters.θ,text,1,1,0,,,,routing threshold (context demand),VOID,VOID,VOID,VOID,VOID,VOID
+data/tri_invert_bridge.glyphs.json,parameters.ε,text,1,1,0,,,,acceptable semantic drift (tolerance),VOID,VOID,VOID,VOID,VOID,VOID
+data/tri_invert_bridge.seed.json,id,text,1,1,0,,,,tri-invert-bridge,VOID,VOID,VOID,VOID,VOID,VOID
+data/tri_invert_bridge.seed.json,version,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+data/tri_invert_bridge.seed.json,geometry.type,text,1,1,0,,,,dual-triangle,VOID,VOID,VOID,VOID,VOID,VOID
+data/tri_invert_bridge.seed.json,geometry.dimensions,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+data/tri_invert_bridge.seed.json,geometry.orientation,text,1,1,0,,,,offset-inversion,VOID,VOID,VOID,VOID,VOID,VOID
+data/tri_invert_bridge.seed.json,geometry.material,text,1,1,0,,,,metallic-pink-silver,VOID,VOID,VOID,VOID,VOID,VOID
+data/tri_invert_bridge.seed.json,field.property,text,1,1,0,,,,glyph-phase-shift,VOID,VOID,VOID,VOID,VOID,VOID
+data/tri_invert_bridge.seed.json,field.actions,list,1,1,0,,,,"[""bind"", ""route"", ""invert"", ""preserve""]",VOID,VOID,VOID,VOID,VOID,VOID
+data/tri_invert_bridge.seed.json,glyphs,list,1,1,0,,,,"[""↻"", ""⚖"", ""🕸""]",VOID,VOID,VOID,VOID,VOID,VOID
+data/tri_invert_bridge.seed.json,animals,list,1,1,0,,,,"[""spider"", ""octopus"", ""raven""]",VOID,VOID,VOID,VOID,VOID,VOID
+data/tri_invert_bridge.seed.json,importance,text,1,1,0,,,,bridge for AI symbolic alignment; reversible tra,VOID,VOID,VOID,VOID,VOID,VOID
+data/tri_invert_bridge.seed.json,notes,text,1,1,0,,,,"Two interlocked triangles (one upright, one inve",VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/local.glyphs.json,id,text,1,1,0,,,,symbolicsentinel:glyphs,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/local.glyphs.json,source,text,1,1,0,,,,SymbolicSentinel,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/local.glyphs.json,version,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/local.glyphs.json,glyphs.↻.name,text,1,1,0,,,,phase-shift,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/local.glyphs.json,glyphs.↻.domain,text,1,1,0,,,,state-transition,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/local.glyphs.json,glyphs.↻.description,text,1,1,0,,,,Melt / phase-shift between collapse and renewal ,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/local.glyphs.json,glyphs.⚖.name,text,1,1,0,,,,balance,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/local.glyphs.json,glyphs.⚖.domain,text,1,1,0,,,,bidirectional-mapping,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/local.glyphs.json,glyphs.⚖.description,text,1,1,0,,,,Balance / reversible weight adjustment across se,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/local.glyphs.json,glyphs.🕸.name,text,1,1,0,,,,lattice,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/local.glyphs.json,glyphs.🕸.domain,text,1,1,0,,,,network-density,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/local.glyphs.json,glyphs.🕸.description,text,1,1,0,,,,Field lattice / routing mesh for signal propagat,VOID,VOID,VOID,VOID,VOID,VOID
+glyphs/local.glyphs.json,seeds,list,1,1,0,,,,"[""tri-invert-bridge""]",VOID,VOID,VOID,VOID,VOID,VOID
+protocols/local.protocols.json,id,text,1,1,0,,,,symbolicsentinel:protocols,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/local.protocols.json,source,text,1,1,0,,,,SymbolicSentinel,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/local.protocols.json,version,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/local.protocols.json,protocols.evaluate.description,text,1,1,0,,,,Run animal sensors against a system state dictio,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/local.protocols.json,protocols.evaluate.input,text,1,1,0,,,,system_state (dict: signal_name -> numeric|boole,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/local.protocols.json,protocols.evaluate.output,text,1,1,0,,,,"list of (signal_name, alert_message) tuples",VOID,VOID,VOID,VOID,VOID,VOID
+protocols/local.protocols.json,protocols.evaluate.entry_points,list,1,1,0,,,,"[""animal_market_sensor.py → animal_sensors list""",VOID,VOID,VOID,VOID,VOID,VOID
+protocols/local.protocols.json,protocols.renew.description,text,1,1,0,,,,Post-collapse renewal pass — scavenge and propos,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/local.protocols.json,protocols.renew.input,text,1,1,0,,,,system_state (dict with negative values indicati,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/local.protocols.json,protocols.renew.output,text,1,1,0,,,,list of agent results with proposed salvage acti,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/local.protocols.json,protocols.renew.entry_point,text,1,1,0,,,,vulture_renewal_network.py → run_renewal_pass(),VOID,VOID,VOID,VOID,VOID,VOID
+protocols/local.protocols.json,protocols.cycle_detect.description,text,1,1,0,,,,Detect rebirth thresholds using cycle initiator ,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/local.protocols.json,protocols.cycle_detect.input,text,1,1,0,,,,system_state,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/local.protocols.json,protocols.cycle_detect.output,text,1,1,0,,,,cycle initiation signals,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/local.protocols.json,protocols.cycle_detect.entry_point,text,1,1,0,,,,cycle_initiators.py,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/local.protocols.json,trigger_logic.gt,text,1,1,0,,,,Triggers when signal exceeds threshold,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/local.protocols.json,trigger_logic.lt,text,1,1,0,,,,Triggers when signal falls below threshold,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/local.protocols.json,trigger_logic.boolean,text,1,1,0,,,,Triggers on exact True/False match,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/local.sensors.json,id,text,1,1,0,,,,symbolicsentinel:sensors,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/local.sensors.json,source,text,1,1,0,,,,SymbolicSentinel,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/local.sensors.json,version,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/local.sensors.json,sensor_classes.warning.agents,list,1,1,0,,,,"[""Raven"", ""Elephant"", ""Ant"", ""Wolf"", ""Whale"", ""C",VOID,VOID,VOID,VOID,VOID,VOID
+sensors/local.sensors.json,sensor_classes.warning.purpose,text,1,1,0,,,,"Detect collapse signals across economic, ecologi",VOID,VOID,VOID,VOID,VOID,VOID
+sensors/local.sensors.json,sensor_classes.renewal.agents,list,1,1,0,,,,"[""Vulture"", ""CarrionBeetle"", ""Hyena""]",VOID,VOID,VOID,VOID,VOID,VOID
+sensors/local.sensors.json,sensor_classes.renewal.purpose,text,1,1,0,,,,"Post-collapse scavenging, salvage, and regenerat",VOID,VOID,VOID,VOID,VOID,VOID
+sensors/local.sensors.json,sensor_classes.cycle.agents,list,1,1,0,,,,"[""Butterfly"", ""Spider"", ""Frog"", ""Owl"", ""Turtle""]",VOID,VOID,VOID,VOID,VOID,VOID
+sensors/local.sensors.json,sensor_classes.cycle.purpose,text,1,1,0,,,,Detect rebirth thresholds and initiate renewal c,VOID,VOID,VOID,VOID,VOID,VOID
+sensors/local.sensors.json,signals,list,1,1,0,,,,"[""volatility"", ""narrative_shift"", ""debt_load"", """,VOID,VOID,VOID,VOID,VOID,VOID

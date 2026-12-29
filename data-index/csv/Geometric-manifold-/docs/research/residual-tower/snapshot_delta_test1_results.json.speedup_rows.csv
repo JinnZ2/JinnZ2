@@ -1,0 +1,40 @@
+computation,entries,changed,kind,measure,value,diff_source
+sum,200000,1,speedup_given_diff,op count,200000.0,given: the list of changed entries is supplied; finding it is not counted
+sum,200000,1,speedup_with_scan,op count,1.0,"full compare: both snapshots compared entry by entry (n compares), counted"
+sum,200000,1,speedup_with_scan,"wall time, this machine, this run",0.3985,"full compare: both snapshots compared entry by entry (n compares), counted"
+sum,200000,100,speedup_given_diff,op count,2000.0,given: the list of changed entries is supplied; finding it is not counted
+sum,200000,100,speedup_with_scan,op count,0.9995,"full compare: both snapshots compared entry by entry (n compares), counted"
+sum,200000,100,speedup_with_scan,"wall time, this machine, this run",0.4526,"full compare: both snapshots compared entry by entry (n compares), counted"
+sum,200000,10000,speedup_given_diff,op count,20.0,given: the list of changed entries is supplied; finding it is not counted
+sum,200000,10000,speedup_with_scan,op count,0.9524,"full compare: both snapshots compared entry by entry (n compares), counted"
+sum,200000,10000,speedup_with_scan,"wall time, this machine, this run",0.3378,"full compare: both snapshots compared entry by entry (n compares), counted"
+sum,200000,100000,speedup_given_diff,op count,2.0,given: the list of changed entries is supplied; finding it is not counted
+sum,200000,100000,speedup_with_scan,op count,0.6667,"full compare: both snapshots compared entry by entry (n compares), counted"
+sum,200000,100000,speedup_with_scan,"wall time, this machine, this run",0.1442,"full compare: both snapshots compared entry by entry (n compares), counted"
+sum,200000,200000,speedup_given_diff,op count,1.0,given: the list of changed entries is supplied; finding it is not counted
+sum,200000,200000,speedup_with_scan,op count,0.5,"full compare: both snapshots compared entry by entry (n compares), counted"
+sum,200000,200000,speedup_with_scan,"wall time, this machine, this run",0.0951,"full compare: both snapshots compared entry by entry (n compares), counted"
+dot,200000,1,speedup_given_diff,op count,200000.0,given: the list of changed entries is supplied; finding it is not counted
+dot,200000,1,speedup_with_scan,op count,1.0,"full compare: both snapshots compared entry by entry (n compares), counted"
+dot,200000,1,speedup_with_scan,"wall time, this machine, this run",1.1922,"full compare: both snapshots compared entry by entry (n compares), counted"
+dot,200000,100,speedup_given_diff,op count,2000.0,given: the list of changed entries is supplied; finding it is not counted
+dot,200000,100,speedup_with_scan,op count,0.9995,"full compare: both snapshots compared entry by entry (n compares), counted"
+dot,200000,100,speedup_with_scan,"wall time, this machine, this run",1.8588,"full compare: both snapshots compared entry by entry (n compares), counted"
+dot,200000,10000,speedup_given_diff,op count,20.0,given: the list of changed entries is supplied; finding it is not counted
+dot,200000,10000,speedup_with_scan,op count,0.9524,"full compare: both snapshots compared entry by entry (n compares), counted"
+dot,200000,10000,speedup_with_scan,"wall time, this machine, this run",1.5325,"full compare: both snapshots compared entry by entry (n compares), counted"
+dot,200000,100000,speedup_given_diff,op count,2.0,given: the list of changed entries is supplied; finding it is not counted
+dot,200000,100000,speedup_with_scan,op count,0.6667,"full compare: both snapshots compared entry by entry (n compares), counted"
+dot,200000,100000,speedup_with_scan,"wall time, this machine, this run",0.507,"full compare: both snapshots compared entry by entry (n compares), counted"
+dot,200000,200000,speedup_given_diff,op count,1.0,given: the list of changed entries is supplied; finding it is not counted
+dot,200000,200000,speedup_with_scan,op count,0.5,"full compare: both snapshots compared entry by entry (n compares), counted"
+dot,200000,200000,speedup_with_scan,"wall time, this machine, this run",0.3582,"full compare: both snapshots compared entry by entry (n compares), counted"
+matvec,20000,1,speedup_given_diff,op count,20000.0,given: the list of changed entries is supplied; finding it is not counted
+matvec,20000,1,speedup_with_scan,op count,7.9968,"full compare: both snapshots compared entry by entry (n compares), counted"
+matvec,20000,1,speedup_with_scan,"wall time, this machine, this run",14.7684,"full compare: both snapshots compared entry by entry (n compares), counted"
+matvec,20000,100,speedup_given_diff,op count,200.0,given: the list of changed entries is supplied; finding it is not counted
+matvec,20000,100,speedup_with_scan,op count,7.6923,"full compare: both snapshots compared entry by entry (n compares), counted"
+matvec,20000,100,speedup_with_scan,"wall time, this machine, this run",13.3708,"full compare: both snapshots compared entry by entry (n compares), counted"
+matvec,20000,20000,speedup_given_diff,op count,1.0,given: the list of changed entries is supplied; finding it is not counted
+matvec,20000,20000,speedup_with_scan,op count,0.8889,"full compare: both snapshots compared entry by entry (n compares), counted"
+matvec,20000,20000,speedup_with_scan,"wall time, this machine, this run",0.8442,"full compare: both snapshots compared entry by entry (n compares), counted"

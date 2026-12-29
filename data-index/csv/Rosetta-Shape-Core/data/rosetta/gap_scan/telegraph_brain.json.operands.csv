@@ -1,0 +1,7 @@
+name,provenance,note
+conduction velocity,MEASURED,measured in frog nerve
+stimulus-response latency,MEASURED,
+discreteness of the message,APPARATUS,telegraph traffic is discrete because the key is; the nerve was granted the same
+the central office,APPARATUS,"the network had an exchange, so a place where it all arrives was assumed"
+dedicated line per message,APPARATUS,"one wire, one circuit — a property of the installed plant"
+who reads the message,UNTRACED,required by the frame at the receiving end and located nowhere in it

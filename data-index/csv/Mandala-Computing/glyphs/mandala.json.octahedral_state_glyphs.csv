@@ -1,0 +1,9 @@
+state,glyph,unicode,meaning,rosetta_shape
+0,octahedron.+x,⊕,Positive x-axis alignment,SHAPE.OCTA
+1,octahedron.-x,⊖,Negative x-axis alignment,SHAPE.OCTA
+2,octahedron.+y,⊗,Positive y-axis alignment,SHAPE.OCTA
+3,octahedron.-y,⊘,Negative y-axis alignment,SHAPE.OCTA
+4,octahedron.+z,⊙,Positive z-axis alignment,SHAPE.OCTA
+5,octahedron.-z,⊚,Negative z-axis alignment,SHAPE.OCTA
+6,octahedron.diag-a,⊛,Diagonal superposition A,SHAPE.OCTA
+7,octahedron.diag-b,⊜,Diagonal superposition B,SHAPE.OCTA

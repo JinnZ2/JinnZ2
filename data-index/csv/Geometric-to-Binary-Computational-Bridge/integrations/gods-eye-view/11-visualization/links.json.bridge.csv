@@ -1,0 +1,7 @@
+path,role
+Front end/solver.js,"GeometricEMSolver in plain JS: electricFieldCharge, magneticFieldCurrent, adaptiveGrid; no React dependency inside"
+Front end/Components/FieldVisualization.jsx,field magnitude/direction rendering in Three.js
+Engine/gaussian_splats/gaussian_4d.py,space+time Gaussians; a trail is a chain of them
+docs/gaussian_splats/01_4d_splats.md,the design note for the above
+Engine/engine_benchmark.py,measured: adaptive path 0.26-0.48x of uniform; batch before drawing
+mappings/octahedral_state_encoding.json,the eight glyphs an overlay token could carry

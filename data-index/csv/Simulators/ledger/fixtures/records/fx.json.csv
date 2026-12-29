@@ -1,0 +1,15 @@
+claim_id,sim,value,precision,operands,provenance,falsifier,falsifier_test,status,expression
+A_001,fx,2.5,6,[],MEASURED,a rerun of the constructed source returns other than 2.5,fixtures/records/fx.json is fixed; no test exists,CONSTRUCTED,
+A_002,fx,4,6,[],MEASURED,a rerun returns other than 4,,CONSTRUCTED,
+A_003,fx,10,6,"[""A_001"", ""A_002""]",DERIVED,the product of the two operands is not 10,ledger INTERNAL diff,CONSTRUCTED: agrees with its own operands,A_001 * A_002
+A_004,fx,6.50000,6,"[""A_001"", ""A_002""]",DERIVED,the sum of the two operands is not 6.5,ledger INTERNAL diff,"CONSTRUCTED: agrees, and is written to a different number of trailing zeros than its operands produce, so a string comparison would call it drift",A_001 + A_002
+A_005,fx,0.700000,6,"[""A_001"", ""A_002""]",DERIVED,2.5 / 4 is not 0.7,ledger INTERNAL diff,"CONSTRUCTED: INTERNAL DISAGREEMENT, true value 0.625",A_001 / A_002
+A_006,fx,9.81,6,[],CARRIED,the carried source states other than 9.81,,"CONSTRUCTED: carried, source unread",
+A_007,fx,39.24,6,"[""A_006"", ""A_002""]",DERIVED,the product is not 39.24,ledger INTERNAL diff,"CONSTRUCTED: DERIVED reaching a CARRIED operand, one hop",A_006 * A_002
+A_008,fx,41.74,6,"[""A_007"", ""A_001""]",DERIVED,the sum is not 41.74,ledger INTERNAL diff,"CONSTRUCTED: DERIVED reaching a CARRIED operand transitively, two hops",A_007 + A_001
+A_009,fx,0,6,[],MEASURED,a rerun returns other than 0,,"CONSTRUCTED: a measured zero, which is a measurement",
+A_010,fx,0,6,"[""A_001"", ""A_009""]",DERIVED,the quotient is not 0,ledger INTERNAL diff,CONSTRUCTED: divides by a measured zero. The ledger must return UNDEFINED and must not return this claim's own asserted 0,A_001 / A_009
+A_011,fx,1,6,"[""gx:B_404""]",DERIVED,gx:B_404 is not 1,,CONSTRUCTED: operand names a claim no record set contains,gx:B_404
+A_012,fx,0.125,6,"[""A_002"", ""0.5""]",DERIVED,the expression is not 0.125,ledger INTERNAL diff,"CONSTRUCTED: literal operands, a power, and precedence",0.5 ** 3 * A_002 / A_002
+C_001,fx,1,6,"[""C_002""]",DERIVED,none stated,,CONSTRUCTED: half of a two-claim cycle,C_002 + 1
+C_002,fx,1,6,"[""C_001""]",DERIVED,none stated,,CONSTRUCTED: the other half,C_001 + 1

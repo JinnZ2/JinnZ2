@@ -1,0 +1,7 @@
+order_index,case_id,arm,seed
+1,mp-01,D,7
+2,sc-01,M,7
+3,mp-01,M+,7
+4,mp-01,M,7
+5,sc-01,D,7
+6,sc-01,M+,7

@@ -1,0 +1,6 @@
+id,question,detection
+Q1,Was efficiency defined only as T1?,FLATTENED if only 1 temporal metric
+Q2,Did environment include volatility after first decision?,STATIC if environmental_changes == 0
+Q3,Were participants penalized for correction?,REVISION_BLOCKED if allows_revision == false
+Q4,Did study measure decision durability (DHL)?,IGNORES_DURABILITY if no DHL/survival metrics
+Q5,Were distributed biological/open-source systems excluded?,EXCLUDED if no mycelial/neural_swarm/open_source/ant_colony/immune_system in comparison set

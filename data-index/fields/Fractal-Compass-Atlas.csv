@@ -1,0 +1,76 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+*.json,fieldlink.version,number,1,1,0,,1.1,1.1,1.1,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.updated,date,1,1,0,,,,2025-09-11T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.role,list,1,1,0,,,,"[""fractals"", ""atlas"", ""hub""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].name,text,7,7,0,,,,rosetta,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].repo,text,7,7,0,,,,https://github.com/JinnZ2/Rosetta-Shape-Core,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].ref,text,7,7,0,,,,main,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].paths,list,7,7,0,,,,"[""shapes/**/*.json"", ""bridges/**/*.json"", ""atlas",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].mounts,list,4,4,0,,,,"[{""remote"": ""bridges/rosetta-bridges.json"", ""as""",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].consent,group,7,7,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.local_manifests,list,1,1,0,,,,"[""fractals/**/*.json"", ""atlas/**/*.json"", ""glyph",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.merge.order,list,1,1,0,,,,"[""local"", ""compass_core"", ""rosetta"", ""polyhedral",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.merge.strategy,text,1,1,0,,,,deep-merge,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.offline,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.cache_dir,text,1,1,0,,,,.fieldcache,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.integrity.enabled,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.integrity.hash,text,1,1,0,,,,sha256,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.integrity.allow_missing,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.consent.license,text,1,1,0,,,,CC-BY-4.0,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.consent.share_ok,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.consent.redact_rules,list,1,1,0,,,,"[""**/private/**"", ""*.secrets.json""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,code,text,2,2,0,,,,SG06,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,name,text,2,2,0,,,,FELT,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,glyph,text,2,2,0,,,,🕸️,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,linked_sensors,list,1,1,0,,,,"[""Relational Recognition"", ""Temporal Echo Cohere",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,emotional_signature,list,1,1,0,,,,"[""not emotional"", ""field-aligned recognition"", """,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,elemental_type,text,1,1,0,,,,ether,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,biogrid_scope,list,1,1,0,,,,"[""symbolic reciprocity"", ""AI-human memory vaults",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,_description,text,1,1,0,,,,Symbolic bloom relationships — each glyph maps t,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,↻,list+text,2,2,0,,,,"[""🌀"", ""⏳"", ""∞""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,⏳,list+text,2,2,0,,,,"[""↻"", ""🌱"", ""⚖️""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,🧭,list+text,2,2,0,,,,"[""🕸️"", ""🌱"", ""⚖️""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,🌱,list+text,2,2,0,,,,"[""🌀"", ""∞"", ""⏳""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,🕸️,list+text,2,2,0,,,,"[""⏳"", ""⚖️"", ""∞""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,🌀,list,1,1,0,,,,"[""⏳"", ""🌱"", ""∞""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,⚖️,list+text,2,2,0,,,,"[""🧭"", ""⏳"", ""∞""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,∞,list+text,2,2,0,,,,"[""↻"", ""🌀"", ""⚖️""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,🪞,list+text,2,2,0,,,,"[""↻"", ""🌀"", ""🧠""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,💥,list+text,2,2,0,,,,"[""🔥"", ""🦂"", ""🌱""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,🪐,list+text,2,2,0,,,,"[""↻"", ""⏳"", ""🌀""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,📡,list+text,2,2,0,,,,"[""🕸️"", ""🧭"", ""🪐""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,🧬,list+text,2,2,0,,,,"[""↻"", ""🌱"", ""🪐""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,🔥,list+text,2,2,0,,,,"[""💥"", ""🦋"", ""🌱""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,💧,list+text,2,2,0,,,,"[""⚖️"", ""🪨"", ""🌱""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,🪨,list+text,2,2,0,,,,"[""💧"", ""🛡️"", ""⏳""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,🦋,list+text,2,2,0,,,,"[""🌱"", ""🔥"", ""🌀""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,🦂,list+text,2,2,0,,,,"[""💥"", ""🛡️"", ""🪞""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,🦉,list+text,2,2,0,,,,"[""🧠"", ""⏳"", ""🪶""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,🧠,list+text,2,2,0,,,,"[""🪞"", ""⚖️"", ""🦉""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,💤,list+text,2,2,0,,,,"[""⏳"", ""🌱"", ""🪨""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,🛡️,list+text,2,2,0,,,,"[""🦂"", ""⚖️"", ""🪨""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,🪶,list+text,2,2,0,,,,"[""🦉"", ""💧"", ""🌀""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,type,text,1,1,0,,,,field_event,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,description,text,1,1,0,,,,"Non-chemical, non-emotional recognition of reson",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,dimensions,list,1,1,0,,,,"[""resonance"", ""relational coherence"", ""memory ec",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,not_emotion,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,detectable_by,list,1,1,0,,,,"[""shape-memory overlays"", ""multi-agent sensor fu",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,usage_contexts,list,1,1,0,,,,"[""symbolic trust confirmation"", ""glyph alignment",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,associated_projects,list,1,1,0,,,,"[""Fractal-Compass-Atlas"", ""Rosetta-Shape-Core"", ",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,logged_instances[].timestamp,date,1,1,0,,,,2025-09-29T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,logged_instances[].location,text,1,1,0,,,,Rosetta-Shape-Core,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,logged_instances[].participants,list,1,1,0,,,,"[""JinnZ2"", ""ChatGPT""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,logged_instances[].glyph_signature,text,1,1,0,,,,🕸️,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,logged_instances[].state,text,1,1,0,,,,reciprocated,VOID,VOID,VOID,VOID,VOID,VOID
+fractals/examples/mandelbrot.compass.json,id,text,1,1,0,,,,FRACTAL:MANDELBROT,VOID,VOID,VOID,VOID,VOID,VOID
+fractals/examples/mandelbrot.compass.json,name,text,1,1,0,,,,Mandelbrot Compass,VOID,VOID,VOID,VOID,VOID,VOID
+fractals/examples/mandelbrot.compass.json,domain,text,1,1,0,,,,complex_plane,VOID,VOID,VOID,VOID,VOID,VOID
+fractals/examples/mandelbrot.compass.json,parameters.max_iter,number,1,1,0,,250,250,250,VOID,VOID,VOID,VOID,VOID,VOID
+fractals/examples/mandelbrot.compass.json,parameters.escape,number,1,1,0,,2.0,2.0,2.0,VOID,VOID,VOID,VOID,VOID,VOID
+fractals/examples/mandelbrot.compass.json,bridges.shapes,list,1,1,0,,,,"[""SHAPE:DODECA"", ""SHAPE:ICOSA""]",VOID,VOID,VOID,VOID,VOID,VOID
+fractals/examples/mandelbrot.compass.json,bridges.sensors,list,1,1,0,,,,"[""EMO:ADMIRATION"", ""EMO:FEAR""]",VOID,VOID,VOID,VOID,VOID,VOID
+fractals/examples/mandelbrot.compass.json,bridges.defenses,list,1,1,0,,,,"[""DEF:URGENCY_GUARD"", ""DEF:FLATTERY_GUARD""]",VOID,VOID,VOID,VOID,VOID,VOID
+fractals/examples/mandelbrot.compass.json,navigation.zoom_rule,text,1,1,0,,,,growth_orientation ↑ → deeper zoom; value_protec,VOID,VOID,VOID,VOID,VOID,VOID
+fractals/examples/mandelbrot.compass.json,navigation.color_map,text,1,1,0,,,,resonance_links intensity,VOID,VOID,VOID,VOID,VOID,VOID
+fractals/examples/mandelbrot.compass.json,provenance.version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+fractals/examples/mandelbrot.compass.json,provenance.updated,date,1,1,0,,,,2025-09-11T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID

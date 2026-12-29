@@ -1,0 +1,6 @@
+id,type,source,quality,uri
+e1,peer_reviewed_study,"Sherman & Strang (2007) Restorative Justice: The Evidence, Smith Institute",0.85,
+e2,peer_reviewed_study,"Latimer, Dowden & Muise (2005) The Effectiveness of Restorative Justice Practices, Prison Journal 85(2)",0.9,doi:10.1177/0032885505276969
+e3,oral_tradition_encoded,"Navajo Peacemaking Courts, documented by Yazzie & Zion (1996)",0.7,
+e4,primary_text,"Maori family group conferencing model adopted in New Zealand Children, Young Persons, and Their Families Act 1989",0.8,
+e5,primary_text,"Truth and Reconciliation Commission of South Africa Report (1998), Volumes 1-5",0.9,

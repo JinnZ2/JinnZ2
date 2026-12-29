@@ -1,0 +1,6 @@
+scope,measured,value,unique,verdict,tol_source,tol_note
+fab::eqsearch::exact::step_map_recovery,3,3,true,pass,DEFINITION,exact equality; there is no tolerance
+fab::eqsearch::exact::null_perturbed_coefficient,30,30,,pass,DEFINITION,every perturbed map must fail
+fab::eqsearch::exact::modular_branch_agrees,true,true,,pass,DEFINITION,"the same map, coefficient for coefficient"
+fab::eqsearch::exact::cap_without_branch_is_void,VOID,VOID,,pass,DEFINITION,"VOID, never a float fallback"
+fab::eqsearch::exact::float_system_not_engaged,NOT_ENGAGED,NOT_ENGAGED,,pass,DEFINITION,"a float is refused, also under --exact"

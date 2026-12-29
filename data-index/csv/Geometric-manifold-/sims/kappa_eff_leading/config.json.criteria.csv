@@ -1,0 +1,8 @@
+id,kind,k,window,tau_star
+ratio_1.5,ratio,1.5,,
+ratio_2.0,ratio,2.0,,
+ratio_3.0,ratio,3.0,,
+z_2.0,z,2.0,,
+z_3.0,z,3.0,,
+tau_w8_0.3,tau,,8,0.3
+tau_w8_0.5,tau,,8,0.5

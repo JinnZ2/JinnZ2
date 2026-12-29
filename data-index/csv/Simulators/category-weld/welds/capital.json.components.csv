@@ -1,0 +1,6 @@
+id,name,unit
+ownership_title,legal title to the entity,share of equity held
+decision_authority,authority over what gets built and toward what objective,share of decisions determined
+risk_bearing,who absorbs loss,share of downside absorbed
+revenue_claim,claim on returns,share of returns claimable
+input_supply,supply of the productive inputs themselves,share of inputs contributed

@@ -1,0 +1,10 @@
+scope,verdicts,stable,pass_count,measured_min,measured_max
+fab::eqsearch::r2::f2::null_abstention,"[""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass""]",true,10,0,0
+fab::eqsearch::r2::f4::null_abstention,"[""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass""]",true,10,0,0
+fab::eqsearch::r2::f3::greedy_bic::null_abstention,"[""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass""]",true,10,0,0
+fab::eqsearch::r2::f3::noise_floor::null_abstention,"[""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass""]",true,10,0,0
+fab::eqsearch::r2::f3::stlsq::null_abstention,"[""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass""]",true,10,0,0
+fab::eqsearch::r2::f2::parameter_recovery,"[""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass""]",true,10,0.0015758961147551748,0.003269279475153696
+fab::eqsearch::r2::f4::solver_check_noiseless,"[""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass""]",true,10,7.013608912861732e-12,7.013608912861732e-12
+fab::eqsearch::r2::f4::map_recovery_noise_0.001,"[""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass""]",true,10,3.6987792627609712,3.701248333894287
+fab::eqsearch::r2::f4::map_recovery_noise_0.01,"[""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass"", ""pass""]",true,10,3.694691712768604,3.706292820157059

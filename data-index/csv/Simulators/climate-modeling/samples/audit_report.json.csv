@@ -1,0 +1,17 @@
+audit_name,failure_detected,metrics,true_final,audited_final
+Phase Change Blindness,true,"{""final_biomass_error"": 73.16938249399738}",-0.40804702007528315,72.76133547392209
+Stationarity Assumption,true,"{""final_biomass_error"": 99.97253174009143}",514.6721694092142,614.6447011493057
+Missing Feedback,true,"{""final_biomass_error"": 248944.55323030715}",249028.25535073102,83.70212042386505
+Omitted Variable,true,"{""final_biomass_error"": 76.05093590603505}",174.87270310713225,250.9236390131673
+Data Aggregation Error,true,"{""max_error"": 23.183053480657236, ""rmse"": 7.34477517427706}",707.2425067336953,730.4099157531193
+Cascade Speed Blindness,true,"{""audited_late_by_h"": -0.0, ""collapse_time_audited_h"": 240.0, ""collapse_time_true_h"": 240.0, ""rmse"": 307017.86945442733}",754402.2847606484,479.7081588808984
+Missing Positive Feedback,true,"{""final_biomass_error"": 283254.4829037338}",298095.7988141838,14841.315910450032
+Threshold Smoothing,null,"{""status"": ""FRONTIER_STUB""}",null,null
+Temporal Aggregation Extremes,null,"{""status"": ""FRONTIER_STUB""}",null,null
+Spatial Homogenization,null,"{""status"": ""FRONTIER_STUB""}",null,null
+Memory Amnesia,null,"{""status"": ""FRONTIER_STUB""}",null,null
+Cross-System Coupling,null,"{""status"": ""FRONTIER_STUB""}",null,null
+Buffer Exhaustion,null,"{""status"": ""FRONTIER_STUB""}",null,null
+Clustered Extremes,null,"{""status"": ""FRONTIER_STUB""}",null,null
+Gaussian Blindness,null,"{""status"": ""FRONTIER_STUB""}",null,null
+Incentive Bias,null,"{""status"": ""FRONTIER_STUB""}",null,null

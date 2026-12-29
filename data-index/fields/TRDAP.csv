@@ -1,0 +1,42 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+ai-pipeline/config/pipeline.yaml,pipeline,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/config/pipeline.yaml,paths,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/config/pipeline.yaml,training,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/config/pipeline.yaml,models,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/config/pipeline.yaml,security,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/config/pipeline.yaml,em,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/config/pipeline.yaml,validation,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,protocol_id,text,4,4,0,,,,EM-002-COMMS-FAILURE,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,version,number,4,4,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,name,text,4,4,0,,,,Communications Failure Response,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,urgency_level,text,4,4,0,,,,high,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,description,text,4,4,0,,,,Activated when primary communication channels (T,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,trigger_conditions.comm_mode_lost,list,1,1,0,,,,"[""tcp_direct"", ""udp_multicast""]",VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,trigger_conditions.remaining_modes,list,1,1,0,,,,"[""trdap_mesh"", ""morse_beacon""]",VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,fallback_protocol_id,text,4,4,0,,,,EM-010-DEGRADED-OPS,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].step_id,number,30,30,0,,1,9,1,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].type,text,30,30,0,,,,assess,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].action,text,30,30,0,,,,Detect which communication modes are still opera,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].timeout_seconds,number,4,4,0,,10,30,10,s,the field's own name,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].channels,list,4,4,0,,,,"[""operations""]",VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].note,text,4,4,0,,,,All messages must fit 512-byte TRDAP limit on me,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].required_authority,text,4,4,0,,,,branch_director,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].justification,text,2,2,0,,,,Communication degradation requires broader messa,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].trdap_message_type,text,9,9,0,,,,PING,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].urgency,text,4,4,0,,,,high,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].morse_pattern,text,1,1,0,,,,TRDAP COMMS RESTORE,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].autonomous_mode,true/false,2,2,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].cache_duration_seconds,number,2,2,0,,3600,86400,3600,s,the field's own name,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,trigger_conditions.primary_protocol_failed,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,trigger_conditions.note,text,1,1,0,,,,This is the protocol of last resort,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].target_authority,text,2,2,0,,,,any_available,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].retry_interval_seconds,number,1,1,0,,60,60,60,s,the field's own name,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,trigger_conditions.casualty_count_exceeds_local_capacity,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,trigger_conditions.urgency_threshold,text,2,2,0,,,,critical,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].model,text,5,5,0,,,,urgency_classifier,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].resource_types,list,1,1,0,,,,"[""medical_kits"", ""medical_personnel"", ""transport",VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].staging_area,text,2,2,0,,,,incident_perimeter,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].condition,text,1,1,0,,,,estimated_casualties > regional_medical_capacity,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,trigger_conditions.resource_status,text,1,1,0,,,,depleted,VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,trigger_conditions.resource_types,list,1,1,0,,,,"[""fuel"", ""medical"", ""water""]",VOID,VOID,VOID,VOID,VOID,VOID
+ai-pipeline/em/runbooks/*.json,steps[].decision_criteria,text,1,1,0,,,,minimize transport distance while ensuring suppl,VOID,VOID,VOID,VOID,VOID,VOID

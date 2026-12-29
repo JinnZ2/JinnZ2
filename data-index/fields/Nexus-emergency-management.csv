@@ -1,0 +1,247 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+.ai/config.json,name,text,1,1,0,,,,Nexus Infrastructure Assistant,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,version,text,1,1,0,,,,2.2.0-ics,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.trdap.description,text,1,1,0,,,,Technical Resource Deployment and Analysis Platf,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.trdap.access,text,1,1,0,,,,read_write,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.trdap.metrics,list,1,1,0,,,,"[""latency"", ""cpu"", ""memory"", ""status""]",VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.trdap.service_layers,list,1,1,0,,,,"[""edge"", ""compute"", ""storage"", ""core""]",VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.trdap.total_services,number,1,1,0,,16,16,16,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.orbital_phycom.description,text,1,1,0,,,,Physics-informed Orbital Monitoring,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.orbital_phycom.access,text,1,1,0,,,,read_only,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.orbital_phycom.physics_model,text,1,1,0,,,,J2 perturbation + atmospheric drag,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.orbital_phycom.compression_ratio,number,1,1,0,,6944,6944,6944,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.orbital_phycom.protocol,text,1,1,0,,,,PHYCOM seed expansion,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.orbital_phycom.constants_file,text,1,1,0,,,,src/lib/constants.ts,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.emergency.description,text,1,1,0,,,,Emergency Intervention Protocols,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.emergency.access,text,1,1,0,,,,restricted,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.emergency.requires_auth,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.emergency.actions,list,1,1,0,,,,"[""kill_switch"", ""safe_mode"", ""cache_flush"", ""bgp",VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.ics.description,text,1,1,0,,,,Incident Command System (NIMS compliant),VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.ics.library,text,1,1,0,,,,src/lib/ics/,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.ics.roles,number,1,1,0,,14,14,14,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.ics.ai_partner_roles,number,1,1,0,,5,5,5,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.ics.resource_domains,list,1,1,0,,,,"[""communication"", ""electricity"", ""water"", ""labor",VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.ics.incident_levels,number,1,1,0,,5,5,5,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,capabilities.ics.training_modules,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,ai_partners.roles[].id,text,5,5,0,,,,ai-ops-monitor,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,ai_partners.roles[].title,text,5,5,0,,,,AI Operations Monitor,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,ai_partners.roles[].reports_to,text,5,5,0,,,,ops-chief,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,ai_partners.roles[].authority,text,5,5,0,,,,recommend,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,ai_partners.staging_queue.storage,text,1,1,0,,,,localStorage,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,ai_partners.staging_queue.max_entries,number,1,1,0,,200,200,200,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,ai_partners.staging_queue.rationale_required,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,ai_partners.staging_queue.auto_logs_to_decision_trail,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,ai_partners.staging_queue.note,text,1,1,0,,,,localStorage of one browser profile; see INVESTI,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,ai_partners.decision_log.storage,text,1,1,0,,,,localStorage,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,ai_partners.decision_log.max_entries,number,1,1,0,,1000,1000,1000,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,ai_partners.decision_log.exportable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,ai_partners.decision_log.tracks,list,1,1,0,,,,"[""ai_proposal"", ""human_decision"", ""outcome""]",VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,ai_partners.decision_log.rationale_mandatory,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,ai_partners.decision_log.note,text,1,1,0,,,,localStorage of one browser profile; staging->de,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,providers.base,text,1,1,0,,,,offline/index.html,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,providers.base_mirror,text,1,1,0,,,,offline/RUNBOOK.md,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,providers.order,text,1,1,0,,,,"base first, always; enhancement only if a probe ",VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,providers.enhancement_chain,list,1,1,0,,,,"[""gemini"", ""claude"", ""openai""]",VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,providers.enhancement_is_one_channel_against,list,1,1,0,,,,"[""no_power"", ""no_local_net"", ""no_backhaul""]",VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,providers.circuit_breaker.threshold,number,1,1,0,,5,5,5,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,providers.circuit_breaker.reset_timeout_ms,number,1,1,0,,60000,60000,60000,ms,the field's own name,VOID,VOID,VOID,VOID
+.ai/config.json,providers.circuit_breaker.covers,list,1,1,0,,,,"[""provider_down"", ""account_key"", ""rate_limit""]",VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,constraints.max_cpu_threshold_percent,number,1,1,0,,95,95,95,percent,the field's own name,VOID,VOID,VOID,VOID
+.ai/config.json,constraints.orbital_eccentricity_limit,number,1,1,0,,0.05,0.05,0.05,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,constraints.kill_switch_auth,text,1,1,0,,,,multi_factor_ai,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,constraints.max_prompt_chars,number,1,1,0,,4000,4000,4000,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,constraints.api_keys_server_side_only,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,constraints.ai_confidence_escalation_threshold,number,1,1,0,,60,60,60,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,constraints.life_safety_always_human,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,connected_repos[].name,text,2,2,0,,,,orbital-phycom,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,connected_repos[].url,text,2,2,0,,,,https://github.com/JinnZ2/orbital-phycom,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,connected_repos[].language,text,2,2,0,,,,python,VOID,VOID,VOID,VOID,VOID,VOID
+.ai/config.json,connected_repos[].synced_to,list,2,2,0,,,,"[""src/lib/constants.ts"", ""src/lib/orbital.ts""]",VOID,VOID,VOID,VOID,VOID,VOID
+components.json,$schema,text,1,1,0,,,,https://ui.shadcn.com/schema.json,VOID,VOID,VOID,VOID,VOID,VOID
+components.json,style,text,1,1,0,,,,base-nova,VOID,VOID,VOID,VOID,VOID,VOID
+components.json,rsc,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+components.json,tsx,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+components.json,tailwind.config,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+components.json,tailwind.css,text,1,1,0,,,,src/index.css,VOID,VOID,VOID,VOID,VOID,VOID
+components.json,tailwind.baseColor,text,1,1,0,,,,neutral,VOID,VOID,VOID,VOID,VOID,VOID
+components.json,tailwind.cssVariables,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+components.json,tailwind.prefix,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+components.json,iconLibrary,text,1,1,0,,,,lucide,VOID,VOID,VOID,VOID,VOID,VOID
+components.json,rtl,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+components.json,aliases.components,text,1,1,0,,,,@/components,VOID,VOID,VOID,VOID,VOID,VOID
+components.json,aliases.utils,text,1,1,0,,,,@/lib/utils,VOID,VOID,VOID,VOID,VOID,VOID
+components.json,aliases.ui,text,1,1,0,,,,@/components/ui,VOID,VOID,VOID,VOID,VOID,VOID
+components.json,aliases.lib,text,1,1,0,,,,@/lib,VOID,VOID,VOID,VOID,VOID,VOID
+components.json,aliases.hooks,text,1,1,0,,,,@/hooks,VOID,VOID,VOID,VOID,VOID,VOID
+components.json,menuColor,text,1,1,0,,,,default,VOID,VOID,VOID,VOID,VOID,VOID
+components.json,menuAccent,text,1,1,0,,,,subtle,VOID,VOID,VOID,VOID,VOID,VOID
+components.json,registries,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+mesh/pubspec.yaml,name,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+mesh/pubspec.yaml,description,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+mesh/pubspec.yaml,version,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+mesh/pubspec.yaml,publish_to,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+mesh/pubspec.yaml,environment,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+mesh/pubspec.yaml,dependencies,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+mesh/pubspec.yaml,dev_dependencies,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,name,text,1,1,0,,,,Nexus Emergency Management,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,description,text,1,1,0,,,,Unified infrastructure monitoring and emergency ,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,version,text,1,1,0,,,,2.1.0,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,requestFramePermissions,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,annual_exceedance_probability_percent,number,1,1,0,,0.2,0.2,0.2,percent,the field's own name,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,can_publish_screening_map,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,confidence_level,text,1,1,0,,,,EFFECTIVE_FEMA_SCREENING,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,hazard_scope.coastal,text,1,1,0,,,,not_applicable,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,hazard_scope.dam_failure,text,1,1,0,,,,excluded,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,hazard_scope.levee,always empty,1,0,0,unknown x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,hazard_scope.pluvial,text,1,1,0,,,,excluded,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,hazard_scope.riverine,text,1,1,0,,,,included,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,interpretation,text,1,1,0,,,,The operator documented an effective FEMA source,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,notes,list,1,1,0,,,,"[""FICTIONAL DEMONSTRATION INPUT — DO NOT USE THI",VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,readiness_score,number,1,1,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,recommendations,list,1,1,0,,,,"[""Confirm the effective Flood Insurance Rate Map",VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,region_name,text,1,1,0,,,,Fictional Example County — demonstration only,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,regulatory_use_allowed,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,required_map_label,text,1,1,0,,,,OPERATOR-VERIFIED EFFECTIVE FEMA SOURCE — 0.2% A,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,requires_data_gap_mask,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,score_breakdown.area_of_interest_coverage,number,1,1,0,,15.0,15.0,15.0,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,score_breakdown.calibration_review_and_uncertainty,number,1,1,0,,15.0,15.0,15.0,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,score_breakdown.changed_conditions_review,number,1,1,0,,10.0,10.0,10.0,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,score_breakdown.explicit_0_2_percent_boundary,number,1,1,0,,20.0,20.0,20.0,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,score_breakdown.source_authority,number,1,1,0,,25.0,25.0,25.0,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,score_breakdown.spatial_and_source_metadata,number,1,1,0,,15.0,15.0,15.0,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,source_metadata.assessment_date,date,1,1,0,,,,2026-09-06,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,source_metadata.authority_verification,text,1,1,0,,,,OPERATOR_DOCUMENTED_NOT_INDEPENDENTLY_AUTHENTICA,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,source_metadata.authority_verified_by,text,1,1,0,,,,Fictional GIS Reviewer — demonstration only,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,source_metadata.changed_conditions_review_date,date,1,1,0,,,,2026-09-06,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,source_metadata.changed_conditions_reviewed,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,source_metadata.changed_conditions_summary,text,1,1,0,,,,Fictional demonstration review; no real-world co,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,source_metadata.coverage_evidence,text,1,1,0,,,,Fictional NFHL Availability review record — demo,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,source_metadata.effective_date,date,1,1,0,,,,2025-01-01,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,source_metadata.horizontal_crs_known,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,source_metadata.identifier,text,1,1,0,,,,FICTIONAL-NFHL-DEMO-0001,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,source_metadata.metadata_complete,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,source_metadata.name,text,1,1,0,,,,Illustrative NFHL record — not an actual FEMA pr,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,source_metadata.retrieved_date,date,1,1,0,,,,2026-09-06,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,source_metadata.url,text,1,1,0,,,,https://www.fema.gov/flood-maps/national-flood-h,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,source_metadata.vertical_datum_known,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,source_type,text,1,1,0,,,,FEMA_EFFECTIVE,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,thirty_year_probability_percent,number,1,1,0,,5.8292046042449535,5.8292046042449535,5.8292046042449535,percent,the field's own name,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/SAMPLE_REPORT.json,warnings,list,1,1,0,,,,"[""The term '500-year flood' does not mean one fl",VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,region_name,text,1,1,0,,,,Fictional Example County — demonstration only,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,source_type,text,1,1,0,,,,FEMA_EFFECTIVE,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,source_name,text,1,1,0,,,,Illustrative NFHL record — not an actual FEMA pr,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,source_url,text,1,1,0,,,,https://www.fema.gov/flood-maps/national-flood-h,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,source_identifier,text,1,1,0,,,,FICTIONAL-NFHL-DEMO-0001,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,source_authority_verified_by,text,1,1,0,,,,Fictional GIS Reviewer — demonstration only,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,coverage_evidence,text,1,1,0,,,,Fictional NFHL Availability review record — demo,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,source_effective_date,date,1,1,0,,,,2025-01-01,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,source_retrieved_date,date,1,1,0,,,,2026-09-06,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,assessment_date,date,1,1,0,,,,2026-09-06,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,has_0_2_percent_boundary,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,has_1_percent_boundary,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,covers_entire_aoi,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,metadata_complete,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,horizontal_crs_known,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,vertical_datum_known,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,calibration_documented,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,independent_review_documented,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,uncertainty_documented,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,changed_conditions_reviewed,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,changed_conditions_review_date,date,1,1,0,,,,2026-09-06,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,changed_conditions_summary,text,1,1,0,,,,Fictional demonstration review; no real-world co,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,hazard_scope.riverine,text,1,1,0,,,,included,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,hazard_scope.coastal,text,1,1,0,,,,not_applicable,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,hazard_scope.pluvial,text,1,1,0,,,,excluded,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,hazard_scope.levee,always empty,1,0,0,unknown x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,hazard_scope.dam_failure,text,1,1,0,,,,excluded,VOID,VOID,VOID,VOID,VOID,VOID
+tools/floodplain-honesty-toolkit/assessment_input.example.json,notes,list,1,1,0,,,,"[""FICTIONAL DEMONSTRATION INPUT — DO NOT USE THI",VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,region_name,text,1,1,0,,,,"Sindhupalchok District, Bagmati Province, Nepal",VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,country_code,text,1,1,0,,,,NP,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,bbox,list,1,1,0,,,,"[85.5, 27.5, 85.9, 28.0]",VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_available.national_landslide_inventory,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_available.global_landslide_inventory,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_available.dem_copernicus_30m,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_available.slope_derived_from_dem,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_available.aspect_derived_from_dem,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_available.curvature_derived_from_dem,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_available.soils_soilgrids,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_available.geology_onegeology,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_available.precipitation_chirps,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_available.seismic_data_usgs,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_available.landcover_esa_worldcover,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_available.roads_openstreetmap,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_quality.national_landslide_inventory,text,1,1,0,,,,low,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_quality.global_landslide_inventory,text,1,1,0,,,,low,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_quality.dem_copernicus_30m,text,1,1,0,,,,high,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_quality.soils_soilgrids,text,1,1,0,,,,medium,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_quality.geology_onegeology,text,1,1,0,,,,low,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_quality.precipitation_chirps,text,1,1,0,,,,medium,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_quality.seismic_data_usgs,text,1,1,0,,,,high,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_quality.landcover_esa_worldcover,text,1,1,0,,,,high,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_quality.roads_openstreetmap,text,1,1,0,,,,medium,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_source.national_landslide_inventory,text,1,1,0,,,,ICIMOD / DHM Nepal (limited coverage),VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_source.global_landslide_inventory,text,1,1,0,,,,NASA COOLR / UGLC Global Landslide Catalog,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_source.dem_copernicus_30m,text,1,1,0,,,,Copernicus DEM 30m (ESA),VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_source.soils_soilgrids,text,1,1,0,,,,SoilGrids 250m (ISRIC),VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_source.geology_onegeology,text,1,1,0,,,,OneGeology / USGS Global Geologic Map (1:5M),VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_source.precipitation_chirps,text,1,1,0,,,,CHIRPS (UC Santa Barbara),VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_source.seismic_data_usgs,text,1,1,0,,,,USGS National Seismic Hazard Map,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_source.landcover_esa_worldcover,text,1,1,0,,,,ESA WorldCover 10m,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,data_source.roads_openstreetmap,text,1,1,0,,,,OpenStreetMap (variable completeness in remote a,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,inventory_score,number,1,1,0,,20.0,20.0,20.0,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,terrain_score,number,1,1,0,,80.0,80.0,80.0,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,soil_score,number,1,1,0,,55.0,55.0,55.0,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,geology_score,number,1,1,0,,40.0,40.0,40.0,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,trigger_score,number,1,1,0,,65.0,65.0,65.0,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,overall_score,number,1,1,0,,44.75,44.75,44.75,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,confidence_level,text,1,1,0,,,,UNVALIDATED_LOW,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,confidence_reason,text,1,1,0,,,,"Limited landslide inventory exists (ICIMOD, COOL",VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,can_produce_map,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,map_reliability_note,text,1,1,0,,,,UNVALIDATED — Map is based on terrain proxies an,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,warnings,list,1,1,0,,,,"[""Nepal has limited systematic landslide invento",VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,recommendations,list,1,1,0,,,,"[""Contact Nepal Department of Mines and Geology ",VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/NEPAL_SINDHUPALCHOK_REPORT.json,local_contacts,list,1,1,0,,,,"[""Department of Hydrology and Meteorology (DHM),",VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,region_name,text,1,1,0,,,,"Vernon County, Wisconsin",VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,state_fips,text,1,1,0,,,,WI,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,county_fips,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,bbox,list,1,1,0,,,,"[-91.3, 43.2, -90.3, 43.6]",VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_available.state_landslide_inventory,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_available.usgs_national_inventory,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_available.dem_3dep_10m,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_available.slope_derived_from_dem,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_available.aspect_derived_from_dem,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_available.curvature_derived_from_dem,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_available.soils_ssurgo,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_available.geology_usgs_national,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_available.precipitation_data,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_available.landcover_nlcd,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_available.roads_openstreetmap,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_quality.state_landslide_inventory,always empty,1,0,0,none x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_quality.usgs_national_inventory,text,1,1,0,,,,variable,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_quality.dem_3dep_10m,text,1,1,0,,,,high,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_quality.soils_ssurgo,text,1,1,0,,,,high,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_quality.geology_usgs_national,text,1,1,0,,,,medium,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_quality.precipitation_data,text,1,1,0,,,,high,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_quality.landcover_nlcd,text,1,1,0,,,,high,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_quality.roads_openstreetmap,text,1,1,0,,,,medium,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_source.state_landslide_inventory,text,1,1,0,,,,No known state program,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_source.usgs_national_inventory,text,1,1,0,,,,USGS National Landslide Inventory (Belair et al.,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_source.dem_3dep_10m,text,1,1,0,,,,USGS 3DEP (10m or better),VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_source.soils_ssurgo,text,1,1,0,,,,USDA NRCS SSURGO,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_source.geology_usgs_national,text,1,1,0,,,,USGS National Geologic Map,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_source.precipitation_data,text,1,1,0,,,,PRISM Climate Data / NOAA,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_source.landcover_nlcd,text,1,1,0,,,,USGS NLCD,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,data_source.roads_openstreetmap,text,1,1,0,,,,OpenStreetMap,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,inventory_score,number,1,1,0,,5.0,5.0,5.0,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,terrain_score,number,1,1,0,,85.0,85.0,85.0,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,soil_score,number,1,1,0,,75.0,75.0,75.0,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,geology_score,number,1,1,0,,60.0,60.0,60.0,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,trigger_score,number,1,1,0,,80.0,80.0,80.0,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,overall_score,number,1,1,0,,47.25,47.25,47.25,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,confidence_level,text,1,1,0,,,,UNVALIDATED_NONE,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,confidence_reason,text,1,1,0,,,,No known landslide inventory data for this state,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,can_produce_map,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,map_reliability_note,text,1,1,0,,,,CANNOT PRODUCE RELIABLE MAP — Insufficient data ,VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,warnings,list,1,1,0,,,,"[""CRITICAL: WI has no known state landslide inve",VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,recommendations,list,1,1,0,,,,"[""Contact your state geological survey to reques",VOID,VOID,VOID,VOID,VOID,VOID
+tools/landslide-honesty-toolkit/VERNON_COUNTY_REPORT.json,local_contacts,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID

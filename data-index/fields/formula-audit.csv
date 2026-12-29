@@ -1,0 +1,497 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+*.json,note,text,5,5,0,,,,"worked case for infer: Broad Street, 1854. The l",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,hypotheses[].id,text,2,2,0,,,,miasma,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,hypotheses[].statement,text,2,2,0,,,,the disease is carried by bad air,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,hypotheses[].prior,text,2,2,0,,,,9/10,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,hypotheses[].prior_source,text,2,2,0,,,,the received medical opinion of the time,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,hypotheses[].prior_flag,text,1,1,0,,,,normalization,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,hypotheses[].note,text,1,1,0,,,,"the prior is high because the view was the norm,",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,evidence[].id,text,4,4,0,,,,pump_cluster,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,evidence[].type,text,4,4,0,,,,shadow,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,evidence[].lr,number,4,4,0,,2.0,8.0,8,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,evidence[].consistent_with,list,1,1,0,,,,"[""water""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,evidence[].alternative_casters,list,1,1,0,,,,"[""a local source of bad air near the pump"", ""mor",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,evidence[].provenance,text,4,4,0,,,,map of deaths around the Broad Street pump,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,evidence[].shared_ancestry,list,4,3,1,,,,"[""death_map""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,evidence[].status,text,4,4,0,,,,OBSERVED,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,evidence[].hypothesis,text,3,3,0,,,,water,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,evidence[].note,text,1,1,0,,,,same inquiry as spared_groups: not independent o,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,evidence[].constraints[],group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,checks[].formula,text,6,6,0,,,,F = m*a,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,checks[].tolerance,number,6,6,0,,0.0,1000000000.0,0,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,checks[].values.F,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,checks[].values.m,group,3,3,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,checks[].values.a,group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,checks[].values.b,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,checks[].values.c,group,4,4,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,checks[].values.E,group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,checks[].values.x,group,3,3,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,checks[].values.v,group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,checks[].values.t,group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,checks[].kind,text,1,1,0,,,,intersection,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,checks[].region.x,list,1,1,0,,,,"[0, 1]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,checks[].depth,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,checks[].formulas[],group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,checks[].values.y,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,checks[].values.k,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].word,text,13,13,0,,,,safe,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].slots.x1,text,12,12,0,,,,the bridge,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].evidential,text,11,11,0,,,,opinion,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].source_id,text,10,10,0,,,,example,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].sense,text,3,3,0,,,,PROTECTED,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].slots.x2,text+group,6,6,0,,,,collapse under a 3 t load,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].slots.x3,text,4,4,0,,,,pedestrians,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].reading,text,4,4,0,,,,PHYSICAL,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].certainty,text,1,1,0,,,,high,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].speaker,text,2,2,0,,,,Ana,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].slots.x4,text,2,2,0,,,,hours of rest kept,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].oral_record.shared,text,1,1,0,,,,y,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].oral_record.multi_gen,text,1,1,0,,,,y,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].oral_record.checkable,text,1,1,0,,,,y,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].oral_record.not_central,text,1,1,0,,,,y,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,claims[].oral_record.answered_by,text,1,1,0,,,,the carrier,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,formulas[].formula,text,6,6,0,,,,E = m*c**2,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,formulas[].symbols.E,text+group,3,3,0,,,,J,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,formulas[].symbols.m,text+group,4,4,0,,,,kg,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,formulas[].symbols.c,group+text,2,2,0,,,,m/s,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,formulas[].source_path,text,6,6,0,,,,example,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,formulas[].slots,always empty,4,0,4,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,formulas[].symbols.F,text,1,1,0,,,,N,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,formulas[].symbols.a,text,1,1,0,,,,m/s**2,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,formulas[].slots.sign,text,1,1,0,,,,F and a have the same sign,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,formulas[].symbols.p,text,1,1,0,,,,Pa,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,formulas[].symbols.V,text,1,1,0,,,,m**3,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,formulas[].symbols.n,text,1,1,0,,,,mol,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,formulas[].symbols.R,text,1,1,0,,,,J/(mol*K),VOID,VOID,VOID,VOID,VOID,VOID
+*.json,formulas[].symbols.T,text,1,1,0,,,,K,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,formulas[].symbols.N,number,1,1,0,,1.0,1.0,1,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,formulas[].symbols.N0,number,1,1,0,,1.0,1.0,1,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,formulas[].symbols.t,text,1,1,0,,,,s,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,formulas[].slots.limit,text,1,1,0,,,,t -> 0: N -> N0,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,schema,text,1,1,0,,,,formula-audit/physical_base/1,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,terms[].id,text,3,3,0,,,,K1-copper,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,terms[].claim,text,3,3,0,,,,Copper supply is handled by price: as it gets sc,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,terms[].money_term,text,3,3,0,,,,price per tonne of copper,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,terms[].status,text,3,3,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,terms[].relies_on_purchase,true/false,3,3,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,terms[].questions.*,group+text,27,11,16,null x16,,,constructed: none named,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,terms[].provenance,text,3,3,0,,,,"Owner's statement (voice, 2026-12-05): mine grad",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,terms[].constructed,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,input,text,3,3,0,,,,set.mm,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,repeats,number,2,2,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,cpus,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,human_interest,always empty,3,0,3,null x3,,,,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,ai_interest,always empty,3,0,3,null x3,,,,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,write_seconds,number,1,1,0,,22.93,22.93,22.93,s,the field's own name,VOID,VOID,VOID,VOID
+REFERENCES/*.json,write_refused,always empty,2,0,2,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,full.median,number,1,1,0,,18.54,18.54,18.54,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,full.seconds,list,2,2,0,,,,"[18.54, 17.99, 18.66]",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,full.load_1min_before,list,1,1,0,,,,"[0.44, 0.57, 0.69]",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,cuts[].theorem,text,3,3,0,,,,1lt9,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,cuts[].index,number,3,3,0,,12098,36293,12098,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,cuts[].cache_bytes,number,3,3,0,,7854720,42550634,7854720,bytes,the field's own name,VOID,VOID,VOID,VOID
+REFERENCES/*.json,cuts[].cache_sha256,text,3,3,0,,,,cd8e57c3a774e5a2800c5692d8c594dd46785fd64d7a3adc,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,cuts[].snapshot.median,number,3,3,0,,9.43,17.3,17.3,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,cuts[].snapshot.seconds,list,3,3,0,,,,"[17.63, 17.3, 16.93]",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,cuts[].snapshot.load_1min_before,list,3,3,0,,,,"[0.78, 0.83, 0.88]",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,cuts[].snapshot_cache.median,number,3,3,0,,8.03,16.62,16.62,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,cuts[].snapshot_cache.seconds,list,3,3,0,,,,"[16.54, 16.74, 16.62]",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,cuts[].snapshot_cache.load_1min_before,list,3,3,0,,,,"[0.91, 0.93, 0.95]",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,cuts[].cache_used,true/false,3,3,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,cuts[].cache_load_seconds,number,3,3,0,,0.116,0.512,0.116,s,the field's own name,VOID,VOID,VOID,VOID
+REFERENCES/*.json,cuts[].identical_snapshot,true/false,3,3,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,cuts[].identical_snapshot_cache,true/false,3,3,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,cuts[].statements,number,3,3,0,,48391,48391,48391,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,mismatch.edited_byte.used,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,mismatch.edited_byte.reason,text,1,1,0,,,,cache file 03ef2686fd190e84386c0d797e05835d491fc,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,mismatch.edited_byte.identical,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,mismatch.cache_keyed_to_other_kernel.used,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,mismatch.cache_keyed_to_other_kernel.reason,text,1,1,0,,,,cache file rekeyed.cache: key ['f6787d7c592f58ea,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,mismatch.cache_keyed_to_other_kernel.identical,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,snapshot,text,1,1,0,,,,wl-sbcom2d-lem2,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,index,number,1,1,0,,36293,36293,36293,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,prefix_lines,number,1,1,0,,627075,627075,627075,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,median.tokens_prefix,number,1,1,0,,3528875,3528875,3528875,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,median.a_tokenize_prefix,number,1,1,0,,0.669,0.669,0.669,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,median.b_records,number,1,1,0,,0.201,0.201,0.201,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,median.c_cited,number,1,1,0,,0.257,0.257,0.257,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,median.parse,number,1,1,0,,4.049,4.049,4.049,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,median.verify,number,1,1,0,,5.26,5.26,5.26,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,median.rest,number,1,1,0,,2.787,2.787,2.787,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,runs[].tokens_prefix,number,3,3,0,,3528875,3528875,3528875,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,runs[].a_tokenize_prefix,number,3,3,0,,0.646,0.689,0.669,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,runs[].b_records,number,3,3,0,,0.176,0.315,0.201,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,runs[].c_cited,number,3,3,0,,0.236,0.262,0.262,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,runs[].parse,number,3,3,0,,3.77,4.078,4.078,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,runs[].verify,number,3,3,0,,5.184,5.7,5.184,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,runs[].rest,number,3,3,0,,2.711,2.946,2.946,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,input_sha256,text,2,2,0,,,,099864b6785c45be66026cf19ec3f3a77c9cac15d586eb95,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,k,number,1,1,0,,25,25,25,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_snapshot.snapshot,text,1,1,0,,,,fineqvpow,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_snapshot.index,number,1,1,0,,33888,33888,33888,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_snapshot.cited_by,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_snapshot.line_edited,number,1,1,0,,581631,581631,581631,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_snapshot.state,always empty,1,0,0,VOID x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_snapshot.reason,text,1,1,0,,,,"snapshot fineqvpow: fineqvpow (position 33888, s",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_snapshot.verified_here,number,1,1,0,,26,26,26,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_prefix[].snapshot,text,2,2,0,,,,jarr,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_prefix[].index,number,2,2,0,,101,1001,101,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_prefix[].pool,number,2,2,0,,100,1000,100,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_prefix[].k,number,2,2,0,,25,25,25,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_prefix[].victim,text,2,2,0,,,,pm2.83,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_prefix[].victim_line_edited,number,2,2,0,,1451,7261,1451,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_prefix[].victim_full_check,text,2,2,0,,,,FAIL,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_prefix[].loads,number,2,2,0,,200,200,200,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_prefix[].seeds,text,2,2,0,,,,0..199,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_prefix[].caught,number,2,2,0,,7,43,43,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_prefix[].rate,number,2,2,0,,0.035,0.215,0.215,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_prefix[].expected,number,2,2,0,,0.025,0.25,0.25,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_prefix[].binomial_sd,number,2,2,0,,0.011,0.0306,0.0306,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_prefix[].caught_naming_another,number,2,2,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,forged_prefix[].seconds_all_loads,number,2,2,0,,0.9,6.59,0.9,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,profile.full[].read,number,3,3,0,,0.08,0.1,0.09,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,profile.full[].hash,number,3,3,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,profile.full[].parse,number,3,3,0,,3.06,3.24,3.24,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,profile.full[].verify,number,3,3,0,,16.03,17.18,17.18,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,profile.full[].total,number,3,3,0,,19.19,20.5,20.5,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,profile.full[].counts,group,3,3,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,profile.full[].verified_here,number,3,3,0,,48391,48391,48391,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,profile.full[].carried,number,3,3,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,profile.from_75[].read,number,3,3,0,,0.08,0.09,0.08,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,profile.from_75[].hash,number,3,3,0,,0.07,0.08,0.08,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,profile.from_75[].parse,number,3,3,0,,3.77,4.36,4.27,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,profile.from_75[].verify,number,3,3,0,,4.52,5.08,5.08,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,profile.from_75[].total,number,3,3,0,,8.46,9.51,9.51,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,profile.from_75[].counts,group,3,3,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,profile.from_75[].verified_here,number,3,3,0,,12124,12124,12124,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,profile.from_75[].carried,number,3,3,0,,36267,36267,36267,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,profile.snapshot_75.theorem,text,1,1,0,,,,wl-sbcom2d-lem2,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,profile.snapshot_75.index,number,1,1,0,,36293,36293,36293,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,profile.snapshot_75.of,number,1,1,0,,48391,48391,48391,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,full.seconds_median,number,1,1,0,,16.57,16.57,16.57,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,full.counts.PASS,number,1,1,0,,48391,48391,48391,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,full.counts.FAIL,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,full.counts.VOID,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,full.provable_statements,number,1,1,0,,48391,48391,48391,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,write_run_seconds,number,1,1,0,,17.49,17.49,17.49,s,the field's own name,VOID,VOID,VOID,VOID
+REFERENCES/*.json,from_snapshot[].theorem,text,3,3,0,,,,1lt9,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,from_snapshot[].theorem_index,number,3,3,0,,12098,36293,12098,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,from_snapshot[].prefix_lines,number,3,3,0,,139908,627075,139908,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,from_snapshot[].prefix_sha256,text,3,3,0,,,,ef675db55159b4887cce840e3b97950739948d8fdd54c2a8,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,from_snapshot[].axioms_used,number,3,3,0,,32,435,215,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,from_snapshot[].carried,number,3,3,0,,12098,36293,12098,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,from_snapshot[].verified_here,number,3,3,0,,12098,36293,36293,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,from_snapshot[].seconds_median,number,3,3,0,,7.93,15.82,15.82,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,from_snapshot[].seconds,list,3,3,0,,,,"[15.19, 16.04, 15.82]",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,from_snapshot[].saved_seconds,number,3,3,0,,0.75,8.64,0.75,s,the field's own name,VOID,VOID,VOID,VOID
+REFERENCES/*.json,from_snapshot[].saved_fraction,number,3,3,0,,0.045,0.521,0.045,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,from_snapshot[].verdicts_identical,true/false,3,3,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,from_snapshot[].differences,always empty,3,0,3,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.stale_hash.edited_line,number,1,1,0,,47001,47001,47001,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.stale_hash.snapshot,text,1,1,0,,,,reipcl,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.stale_hash.state,always empty,1,0,0,VOID x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.stale_hash.verified,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.stale_hash.reason,text,1,1,0,,,,snapshot reipcl: the first 353583 lines do not h,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.stale_hash.full_check_of_edited_file.PASS,number,1,1,0,,48390,48390,48390,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.stale_hash.full_check_of_edited_file.FAIL,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.stale_hash.full_check_of_edited_file.VOID,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.mutated_theorem.theorem,text,1,1,0,,,,cncff,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.mutated_theorem.theorem_index,number,1,1,0,,23916,23916,23916,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.mutated_theorem.cited_by_later,number,1,1,0,,127,127,127,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.mutated_theorem.honest_writer.written,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.mutated_theorem.honest_writer.refused,list,1,1,0,,,,"[""cncff: verdict FAIL, a snapshot needs PASS""]",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.mutated_theorem.full_check_verdict,text,1,1,0,,,,FAIL,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.mutated_theorem.forged_snapshot_state,text,1,1,0,,,,MATCHED,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.mutated_theorem.carried_verdict,text,1,1,0,,,,PASS,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.mutated_theorem.carried_verified_here,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.mutated_theorem.citing_fail,number,1,1,0,,127,127,127,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.mutated_theorem.citing_pass,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.mutated_theorem.counts.PASS,number,1,1,0,,48264,48264,48264,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.mutated_theorem.counts.FAIL,number,1,1,0,,127,127,127,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,planted.mutated_theorem.counts.VOID,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,note,text,2,2,0,,,,"Lojban place structures and evidentials, as past",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,received,date,1,1,0,,,,2026-11-17,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_in_this_build,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,compared_as_data.against,text,1,1,0,,,,JinnZ2/geometric-to-binary-computational-bridge:,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,compared_as_data.against_commit,text,1,1,0,,,,e8b7d12fa3a1d59c9ce25da1d573d5e6f17e58dc,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,compared_as_data.against_sha256,text,1,1,0,,,,524b80d6571221cd75dceef52a5dd4fc01c796e33723ae59,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,compared_as_data.compared,text,1,1,0,,,,"the 'data' block here against that file, as pars",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,compared_as_data.rows.place_structures,number,1,1,0,,30,30,30,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,compared_as_data.rows.evidentials,number,1,1,0,,11,11,11,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,compared_as_data.fields,number,1,1,0,,426,426,426,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,compared_as_data.differences,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,compared_as_data.excluded_fields,list,1,1,0,,,,"[""reread_status""]",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,compared_as_data.excluded_note,text,1,1,0,,,,reread_status was added to each row here on 2026,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,compared_as_data.compared_on,date,1,1,0,,,,2026-11-18,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,compared_as_data.scope,text,1,1,0,,,,transcription only: this copy matches the relaye,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.date,date,1,1,0,,,,2026-11-18,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.by,text,1,1,0,,,,chat Claude via fetch,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.relayed,text,1,1,0,,,,the result below was pasted into the build sessi,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.depth,text,1,1,0,,,,EXTRACTED (model-relayed quotes from the fetch t,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.sources,list,1,1,0,,,,"[""https://lojban.org/publications/wordlists/gism",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.matched.gismu,list,1,1,0,,,,"[""glare"", ""jibni"", ""kecti"", ""mapti"", ""mleca"", ""p",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.matched.gismu_count,number,1,1,0,,12,12,12,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.matched.gismu_rows,number,1,1,0,,17,17,17,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.matched.evidentials,list,1,1,0,,,,"[""za'a"", ""ti'e"", ""ju'a"", ""ca'e"", ""pe'i"", ""ru'a"",",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.matched.evidential_rows,number,1,1,0,,11,11,11,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.matched.differences_reported,text,1,1,0,,,,trailing periods only,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.unreachable.source,text,1,1,0,,,,jbovlaste (robots-disallowed),VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.unreachable.words,list,1,1,0,,,,"[""xagmau"", ""xagme'a"", ""xagrai"", ""xlarai"", ""tolba",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.unreachable.word_count,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.unreachable.rows,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.unreachable.status,text,1,1,0,,,,UNVERIFIED,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.void_rows.english,list,1,1,0,,,,"[""efficient"", ""cold"", ""imminent""]",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.void_rows.rows,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.void_rows.status,text,1,1,0,,,,UNVERIFIED,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.void_rows.reason,text,1,1,0,,,,"each records that no Lojban word was found, from",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.row_field,text,1,1,0,,,,reread_status on every row: MATCH_EXTRACTED or U,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read.scope,text,1,1,0,,,,"partial, and not byte-level. re_read_in_this_bui",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,all_rows_reread,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.date,date,1,1,0,,,,2026-11-18,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.relayed,text,1,1,0,,,,the results below were pasted into the build ses,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BYTES.rows,number,1,1,0,,17,17,17,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BYTES.gismu_count,number,1,1,0,,12,12,12,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BYTES.source,text,1,1,0,,,,https://lojban.org/publications/wordlists/gismu.,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BYTES.file_sha256,text,1,1,0,,,,f2fc4cff4f265ad02717d56733b4627ffa78c616db78dcaa,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BYTES.file_bytes,number,1,1,0,,368403,368403,368403,bytes,the field's own name,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BYTES.file_header,text,1,1,0,,,,gismu list 9/26/94 ... rafsi list baselined,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BYTES.file_last_modified,date,1,1,0,,,,2005-06-28,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BYTES.by,text,1,1,0,,,,chat Claude (file as received) and Manus (downlo,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BYTES.result,text,1,1,0,,,,12/12 place structures byte-literal match,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BYTES.file_in_this_repository,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BROWSER.rows,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BROWSER.word_count,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BROWSER.words,list,1,1,0,,,,"[""xagmau"", ""xagme'a"", ""xagrai"", ""xlarai"", ""tolba",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BROWSER.source,text,1,1,0,,,,"jbovlaste (jbovlaste.lojban.org), read in a brow",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BROWSER.by,text,1,1,0,,,,Manus,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BROWSER.when,date,1,1,0,,,,"2026-11-18, 15:48-15:50 UTC",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BROWSER.result,text,1,1,0,,,,8/8 words match,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BROWSER.def_ids_relayed,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BROWSER.page_urls_and_other_def_ids,text,1,1,0,,,,recorded by Manus per row; not relayed to this b,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_BROWSER.notes,list,1,1,0,,,,"[""cmamau: the 'c2, no z3' wording is on the page",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.ABSENCE_CONFIRMED_GLOSS_ONLY.rows,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.ABSENCE_CONFIRMED_GLOSS_ONLY.english,list,1,1,0,,,,"[""efficient"", ""cold"", ""imminent""]",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.ABSENCE_CONFIRMED_GLOSS_ONLY.by,text,1,1,0,,,,Manus,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.ABSENCE_CONFIRMED_GLOSS_ONLY.scope,text,1,1,0,,,,exact gloss-word lookup on jbovlaste only; no se,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_EXTRACTED.rows,number,1,1,0,,11,11,11,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.routes.MATCH_EXTRACTED.what,text,1,1,0,,,,"the 11 evidentials, CLL section 13.11; unchanged",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.per_depth_counts.MATCH_BYTES,number,1,1,0,,17,17,17,bytes,the field's own name,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.per_depth_counts.MATCH_BROWSER,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.per_depth_counts.ABSENCE_CONFIRMED_GLOSS_ONLY,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.per_depth_counts.MATCH_EXTRACTED,number,1,1,0,,11,11,11,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.per_depth_counts.UNVERIFIED,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.per_depth_counts.total,number,1,1,0,,41,41,41,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.open,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.open_closed.mligla,text,1,1,0,,,,"read 2026-11-18T16:57:29Z by Manus (jbovlaste, d",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.site_note,text,1,1,0,,,,jbovlaste is now read-only; the named replacemen,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.supersedes,text,1,1,0,,,,the UNVERIFIED statuses and the 'unreachable' an,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.row_field,text,1,1,0,,,,"reread_status on every row: MATCH_BYTES, MATCH_B",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,re_read_2.scope,text,1,1,0,,,,"every row has now been re-read by someone, at th",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.note,text,1,1,0,,,,rows added here after the relayed file was compa,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].english,text,1,1,0,,,,warm,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].class,text,1,1,0,,,,physical,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].gismu,text,1,1,0,,,,mligla,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].place_structure_verbatim,text,1,1,0,,,,g₁=m₁ is warm by standard g₂.,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].verbatim_basis,text,1,1,0,,,,"as relayed to this build, subscripts as relayed",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].gloss,text,1,1,0,,,,warm ; mild temperature,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].def_id,number,1,1,0,,18043,18043,18043,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].preferred,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].votes,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].source,text,1,1,0,,,,"jbovlaste, word mligla",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].source_url,text,1,1,0,,,,https://jbovlaste.lojban.org/dict/mligla,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].retrieved,date,1,1,0,,,,2026-11-18T16:57:29Z,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].read_by,text,1,1,0,,,,Manus,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].read_at,date,1,1,0,,,,2026-11-18T16:57:29Z,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].saved_html,text,1,1,0,,,,saved by Manus; not in this repository,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].structure_status,text,1,1,0,,,,OBSERVED,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].mapping_status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].mapping_reason,text,1,1,0,,,,gismu.txt's glare line gives glare as hot and na,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].other_definitions,list,1,1,0,,,,"[{""def_id"": 1, ""votes"": 0, ""preferred"": false, """,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,added_rows.place_structures[].reread_status,text,1,1,0,,,,MATCH_BROWSER,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.place_structures[].english,text,30,30,0,,,,better,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.place_structures[].class,text,30,30,0,,,,judgment,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.place_structures[].gismu,text,30,27,3,null x3,,,xagmau,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.place_structures[].place_structure_verbatim,text,30,27,3,null x3,,,xa1=z1 is better than z2 for xa2 by standard xa3,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.place_structures[].source_url,text,30,30,0,,,,https://jbovlaste.lojban.org/dict/xagmau,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.place_structures[].retrieved,date,30,30,0,,,,2026-11-17,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.place_structures[].structure_status,text,30,27,0,VOID x3,,,OBSERVED,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.place_structures[].mapping_status,text,30,27,0,VOID x3,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.place_structures[].mapping_reason,text,30,30,0,,,,"jbovlaste glosses this lujvo ""better ; by the st",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.place_structures[].alternatives,list,30,25,5,,,,"[""xauzma"", ""zanmau"", ""xlame'a (better = less bad",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.place_structures[].reread_status,text,30,30,0,,,,MATCH_BROWSER,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.place_structures[].recalled_form,text,5,5,0,,,,x1 hot by standard x2,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.evidentials[].english,text,11,11,0,,,,I observe,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.evidentials[].class,text,11,11,0,,,,evidential,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.evidentials[].gismu,text,11,11,0,,,,za'a,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.evidentials[].place_structure_verbatim,text,11,11,0,,,,"""[zgana] I observe"" ; ""A bridi marked by za'a is",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.evidentials[].source_url,text,11,11,0,,,,https://lojban.org/publications/cll/cll_v1.1_xht,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.evidentials[].retrieved,date,11,11,0,,,,2026-11-17,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.evidentials[].structure_status,text,11,11,0,,,,OBSERVED,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.evidentials[].mapping_status,text,11,11,0,,,,OBSERVED,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.evidentials[].mapping_reason,text,11,11,0,,,,CLL §13.11 evidential (selma'o UI); gloss and de,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.evidentials[].alternatives,always empty,11,0,11,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.evidentials[].in_user_list,true/false,11,11,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,data.evidentials[].reread_status,text,11,11,0,,,,MATCH_EXTRACTED,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,setmm,text,1,1,0,,,,"set.mm fetched 2026-11-16, 51,952,199 bytes, sha",VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,quotes.*.label,text,73,73,0,,,,0le1,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,quotes.*.kind,text,73,73,0,,,,$p,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,quotes.*.statement,text,73,73,0,,,,|- 0 <_ 1,VOID,VOID,VOID,VOID,VOID,VOID
+REFERENCES/*.json,quotes.*.hypotheses,list,73,1,72,,,,"[""|- ph"", ""|- ( ph -> ps )""]",VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.repo,text,1,1,0,,,,JinnZ2/formula-audit,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.base_commit,text,1,1,0,,,,adfeae61a979946c6f1a74d7b37e199bb7def5d1,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.date,date,1,1,0,,,,2026-12-01,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.scanner,text,1,1,0,,,,numcheck.py (copy in JinnZ2/Living-Intelligence-,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.counts.UNSOURCED,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.kind_hint_counts.CLAIM_VALUE,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.values,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.files,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.values_edited,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.efficiency_scope_missing,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.slots_added_2026_12_01,list,1,1,0,,,,"[""boundary"", ""environment_window""]",VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].id,text,2,2,0,,,,NP-001,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].file,text,2,2,0,,,,REFERENCES/kernel_snapshots_round2.json,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].json_path,text,2,2,0,,,,forged_prefix[0].rate,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].value,number,2,2,0,,0.035,0.215,0.215,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].candidate_class,text,2,2,0,,,,UNSOURCED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].signals,list,2,2,0,,,,"[""PRECISION_EXCESS""]",VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].kind_hint,text,2,2,0,,,,CLAIM_VALUE,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].source_present,true/false,2,2,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].suspected_origin,text,2,2,0,,,,PATTERN_FILL_SUSPECTED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].reference_condition,always empty,2,0,2,null x2,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].units,always empty,2,0,2,null x2,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].method,always empty,2,0,2,null x2,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].rationale,always empty,2,0,2,null x2,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].fill_condition,text,2,2,0,,,,CLAIM_VALUE: source + method + reference conditi,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].reviewer,always empty,2,0,2,null x2,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].review_outcome,always empty,2,0,2,null x2,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].status,text,2,2,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].boundary,always empty,2,0,2,null x2,,,,VOID,VOID,VOID,VOID,"where total_in is counted from and to. What sits outside it (waste heat, restarts, landfill, upkeep) is unregistered by the number",audit/number-provenance-2026-12-01/README.md:31
+audit/number-provenance-2026-12-01/register.json,rows[].environment_window,always empty,2,0,2,null x2,,,,VOID,VOID,VOID,VOID,"the conditions the number holds in (temperature, season, load, range) and that the environment must stay within for it to apply",audit/number-provenance-2026-12-01/README.md:32
+audit/number-provenance-2026-12-01/register.json,computed_output_files,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+physical_base/breaks.json,schema,text,1,1,0,,,,formula-audit/physical_base/breaks/1,VOID,VOID,VOID,VOID,VOID,VOID
+physical_base/breaks.json,note,text,1,1,0,,,,One entry per named break of the physical_base g,VOID,VOID,VOID,VOID,VOID,VOID
+physical_base/breaks.json,breaks[].id,text,20,20,0,,,,B01,VOID,VOID,VOID,VOID,VOID,VOID
+physical_base/breaks.json,breaks[].round,text,20,20,0,,,,WO-I14,VOID,VOID,VOID,VOID,VOID,VOID
+physical_base/breaks.json,breaks[].found_by,text,20,20,0,,,,Indus (Sarvam AI),VOID,VOID,VOID,VOID,VOID,VOID
+physical_base/breaks.json,breaks[].input,text,20,20,0,,,,answers made of spaces,VOID,VOID,VOID,VOID,VOID,VOID
+physical_base/breaks.json,breaks[].class,text,20,20,0,,,,blank answer,VOID,VOID,VOID,VOID,VOID,VOID
+physical_base/breaks.json,breaks[].fixed_at,text+number,20,20,0,,8085910.0,8085910.0,d99cbd4,VOID,VOID,VOID,VOID,VOID,VOID
+physical_base/breaks.json,breaks[].status,text,20,20,0,,,,CLOSED,VOID,VOID,VOID,VOID,VOID,VOID
+physical_base/breaks.json,breaks[].test,text,20,19,1,null x1,,,tests/test_physical_base.py::BypassesFromWOI14.t,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,note,text,1,1,0,,,,place table v2: word -> ordered slots. Every ent,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,holder,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.warm.status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.warm.class,text,1,1,0,,,,EMOTIVE,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.warm.shape,text,1,1,0,,,,mligla,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.warm.sense_field,text,1,1,0,,,,reading,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.warm.senses.PHYSICAL,text,1,1,0,,,,mligla,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.warm.senses.SOCIAL,text,1,1,0,,,,xendo,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.warm.magnitude_required_for,list,1,1,0,,,,"[""PHYSICAL""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.warm.slots[],group,4,4,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.safe.status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.safe.class,text,1,1,0,,,,FEAR,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.safe.shape,text,1,1,0,,,,snura,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.safe.sense_field,text,1,1,0,,,,sense,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.safe.senses.PROTECTED,text,1,1,0,,,,snura,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.safe.senses.NOT_PERILOUS,text,1,1,0,,,,ckape,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.safe.slots[],group,4,4,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.near.status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.near.class,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.near.shape,text,1,1,0,,,,jibni,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.near.slots[],group,3,3,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.hostile.status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.hostile.class,text,1,1,0,,,,EMOTIVE,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.hostile.shape,text,1,1,0,,,,le'onmo,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.hostile.slots[],group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.more.status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.more.class,text,1,1,0,,,,COMPARATIVE,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.more.shape,text,1,1,0,,,,zmadu,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.more.slots[],group,4,4,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.less.status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.less.class,text,1,1,0,,,,COMPARATIVE,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.less.shape,text,1,1,0,,,,mleca,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.less.slots[],group,4,4,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.efficient.status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.efficient.class,text,1,1,0,,,,COMPARATIVE,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.efficient.shape,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.efficient.lojban,always empty,1,0,0,VOID x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.efficient.slots[],group,5,5,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.better.status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.better.class,text,1,1,0,,,,JUDGMENT,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.better.shape,text,1,1,0,,,,xagmau,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.better.slots[],group,5,5,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.appropriate.status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.appropriate.class,text,1,1,0,,,,JUDGMENT,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.appropriate.shape,text,1,1,0,,,,mapti,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/places.json,words.appropriate.slots[],group,3,3,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,schema,text,1,1,0,,,,wordslots/same_name_units/1,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,status,text,1,1,0,,,,"PROPOSED. Co-authored, CC0. Values CARRIED from ",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,rule,text,1,1,0,,,,"A unit written with one of these names, bare, na",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.ton.written,list,1,1,0,,,,"[""ton"", ""tons""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.ton.meanings[],group,10,10,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.ounce.written,list,1,1,0,,,,"[""oz"", ""ounce"", ""ounces"", ""OZ""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.ounce.meanings[],group,3,3,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.fluid_ounce.written,list,1,1,0,,,,"[""fl_oz"", ""floz"", ""fl.oz"", ""fl oz"", ""fl. oz""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.fluid_ounce.meanings[],group,3,3,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.pound.written,list,1,1,0,,,,"[""lb"", ""lbs"", ""pound"", ""pounds""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.pound.meanings[],group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.tablespoon.written,list,1,1,0,,,,"[""tbsp"", ""Tbsp"", ""TBSP"", ""tablespoon"", ""tablespo",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.tablespoon.note,text,1,1,0,,,,T is also the SI symbol for tesla,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.tablespoon.meanings[],group,4,4,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.teaspoon.written,list,1,1,0,,,,"[""tsp"", ""Tsp"", ""TSP"", ""teaspoon"", ""teaspoons""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.teaspoon.meanings[],group,3,3,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.cup.written,list,1,1,0,,,,"[""cup"", ""cups""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.cup.meanings[],group,5,5,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.pint.written,list,1,1,0,,,,"[""pt"", ""pint"", ""pints""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.pint.meanings[],group,3,3,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.quart.written,list,1,1,0,,,,"[""qt"", ""quart"", ""quarts""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.quart.meanings[],group,3,3,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.gallon.written,list,1,1,0,,,,"[""gal"", ""gallon"", ""gallons""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.gallon.meanings[],group,3,3,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.barrel.written,list,1,1,0,,,,"[""bbl"", ""barrel"", ""barrels""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.barrel.meanings[],group,3,3,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.hundredweight.written,list,1,1,0,,,,"[""cwt"", ""hundredweight""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.hundredweight.meanings[],group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.mile.written,list,1,1,0,,,,"[""mile"", ""miles""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.mile.meanings[],group,3,3,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.calorie.written,list,1,1,0,,,,"[""cal"", ""Cal"", ""calorie"", ""calories"", ""Calorie"",",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.calorie.note,text,1,1,0,,,,food 'Calorie' is the kilocalorie; capitalisatio,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.calorie.meanings[],group,6,6,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.btu.written,list,1,1,0,,,,"[""Btu"", ""BTU"", ""btu""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.btu.meanings[],group,6,6,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.horsepower.written,list,1,1,0,,,,"[""hp"", ""HP"", ""horsepower""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.horsepower.meanings[],group,6,6,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.mile_symbol.written,list,1,1,0,,,,"[""mi""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.mile_symbol.note,text,1,1,0,,,,the nautical mile's symbol is nmi (Indus),VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.mile_symbol.meanings[],group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.T_symbol.written,list,1,1,0,,,,"[""T""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.T_symbol.note,text,1,1,0,,,,T is the SI tesla; in cooking it is the tablespo,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.T_symbol.meanings[],group,3,3,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.foot.written,list,1,1,0,,,,"[""ft"", ""foot"", ""feet""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.foot.note,text,1,1,0,,,,current US definition is the international foot;,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.foot.meanings[],group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.dram.written,list,1,1,0,,,,"[""dr"", ""dram"", ""drams""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.dram.meanings[],group,3,3,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.bushel.written,list,1,1,0,,,,"[""bu"", ""bushel"", ""bushels""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.bushel.meanings[],group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.peck.written,list,1,1,0,,,,"[""pk"", ""peck"", ""pecks""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.peck.meanings[],group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.gill.written,list,1,1,0,,,,"[""gi"", ""gill"", ""gills""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.gill.meanings[],group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.carat.written,list,1,1,0,,,,"[""ct"", ""carat"", ""carats"", ""karat""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.carat.meanings[],group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.quintal.written,list,1,1,0,,,,"[""q"", ""quintal"", ""quintals""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.quintal.meanings[],group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.degree.written,list,1,1,0,,,,"[""deg"", ""degree"", ""degrees""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.degree.note,text,1,1,0,,,,"several are scales, not conversion factors",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.degree.meanings[],group,5,5,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.kt_symbol.written,list,1,1,0,,,,"[""kt""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.kt_symbol.note,text,1,1,0,,,,WO-X12 (Kimi): kt is also knot and kiloton,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.kt_symbol.meanings[],group,4,4,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.kiloton.written,list,1,1,0,,,,"[""kiloton"", ""kilotons"", ""megaton"", ""megatons""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.kiloton.note,text,1,1,0,,,,WO-X12 (Kimi): token-in-token; energy (TNT) or m,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.kiloton.meanings[],group,4,4,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.degree_sign.written,list,1,1,0,,,,"[""°"", ""°C"", ""°F""]",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.degree_sign.note,text,1,1,0,,,,"WO-X12 (Indus, Kimi; GPT's reference-zero trap):",VOID,VOID,VOID,VOID,VOID,VOID
+wordslots/same_name_units.json,names.degree_sign.meanings[],group,5,5,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID

@@ -1,0 +1,7 @@
+find_id,target,direction,read_depth,runner,source,ask,lane_hint
+S1,e1,TOWARD_FILL_PARTIAL,SECTION,GPT,"Delbruck, Graca, Paluch 2021, CVPRW, doi 10.1109/CVPRW53098.2021.00146","separate control loops for task error, update rate, compute; record hysteresis and settling on the synthetic probes",
+S2,motion-model,NEW_ROUTE,SECTION,GPT,"Gallego, Rebecq, Scaramuzza 2018, CVPR",coherence score separating translation / rotation / expansion / illumination / residual,imaging-video
+S3,g3,TOWARD_FILL_PARTIAL,SECTION,GPT,"Xu and Liu 2019, APSIPA; VTM reference software",affine (4/6-parameter) candidate lanes with metadata and residual budgets,imaging-video
+S4,g1,BOUNDS,SECTION,GPT,"Li, Li, Lu 2021, NeurIPS (DCVC)",published bitrates are lossy; confirm they cannot stand in for the lossless baseline,
+S5,g3,TOWARD_FILL,ABSTRACT,GPT,"IEEE Access 2023, doi 10.1109/ACCESS.2023.3286577",read past the abstract; saliency vs task importance,
+S6,g1,TOWARD_FILL,SECTION,GPT,RFC 9043 (FFV1),"encode the synthetic frames with FFV1 lossless; actual bytes, encode/decode time, pixel format recorded",

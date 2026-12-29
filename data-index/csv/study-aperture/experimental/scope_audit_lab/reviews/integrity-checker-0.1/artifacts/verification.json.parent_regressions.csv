@@ -1,0 +1,11 @@
+procedure,exit_code,stdout,stderr
+"[""assess.py"", ""selftest""]",0,"SELFTEST OK
+",
+"[""vendored/false_agree.py"", ""selftest""]",0,"SELFTEST OK
+",
+"[""vendored/provenance_graph.py"", ""selftest""]",0,"SELFTEST OK
+",
+"[""vendored/safe_provenance.py"", ""selftest""]",0,"SELFTEST OK
+",
+"[""vendored/conditional_claims.py"", ""selftest""]",0,"SELFTEST OK
+",

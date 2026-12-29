@@ -1,0 +1,5 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+epistemological-matrix/data/dependency_chains.yaml,schema_version,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+epistemological-matrix/data/dependency_chains.yaml,chains,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+epistemological-matrix/data/metaphors.yaml,schema_version,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+epistemological-matrix/data/metaphors.yaml,metaphors,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID

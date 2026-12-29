@@ -1,0 +1,14 @@
+id,suggested_domain,referenced_by,notes
+public_health_infrastructure,infrastructure,"[""indus_plumbing"", ""roman_aqueducts""]","Sanitation, water treatment, and disease prevention infrastructure."
+modular_urbanism,infrastructure,"[""indus_plumbing"", ""roman_aqueducts""]","Standardized, repeatable urban design patterns."
+household_utilities,infrastructure,"[""indus_plumbing""]","House-level access to water, sewage, and energy services."
+veto_ethics,ethical,"[""great_law_of_peace""]",Ethical frameworks embedding the right to block harmful decisions.
+resilient_accounting,information,"[""quipu"", ""songlines"", ""arabic_numerals"", ""low_bandwidth_data""]",Record-keeping systems that survive infrastructure collapse.
+industrial_mass_production,economic,"[""lathe"", ""precision_engineering"", ""machine_tools_family""]",Factory-scale manufacturing enabled by interchangeable parts.
+community_insurance,economic,"[""rotating_credit"", ""microfinance"", ""cowrie_currency"", ""silk_road"", ""cooperative_banking""]",Mutual aid and risk-pooling systems without corporate intermediaries.
+social_safety_nets,social,"[""gift_economy"", ""reciprocity_norms"", ""apprenticeship_systems"", ""conflict_mediation""]",Community-based systems ensuring no member falls below a survival threshold.
+wealth_redistribution,economic,"[""gift_economy"", ""cowrie_currency""]",Mechanisms that prevent extreme accumulation and spread resources.
+relational_ai_ethics,ethical,"[""ubuntu_philosophy""]",AI ethics frameworks based on relational rather than individualist principles.
+climate_resilient_agriculture,ecological,"[""carbon_sequestration"", ""circular_waste_systems""]",Farming systems designed to withstand climate volatility using traditional and modern techniques.
+distributed_governance_protocols,governance,"[""federalism_templates""]","Digital and analog protocols for distributed decision-making (DAOs, liquid democracy, etc.)."
+karum_credit_trade,economic,"[""kanis_merchant_archives""]","The Old Assyrian family-firm credit system recorded by the Kültepe tablets. Shadow-catalogued; not encoded, so the archive is not silently scored as a bank."

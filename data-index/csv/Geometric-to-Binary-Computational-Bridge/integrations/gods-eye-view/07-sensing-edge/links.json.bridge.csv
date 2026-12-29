@@ -1,0 +1,8 @@
+path,role
+sensing/sensing_node.py,"the runnable node: drivers + recipe + transport, mocks cleanly"
+sensing/processing/primitives_encoder.py,"Primitive: concept_id, domain, form, role, couplings, bounds(spatial,temporal,scale), epi, confidence, timestamp, claim_ref; .obs line codec"
+sensing/transmission/cb_relay_format.py,a Primitive as a <=50-word NATO-phonetic voice script
+sensing/transmission/ham_kiss_wrapper.py,KISS framing for TNC packet radio
+sensing/transmission/lora_transmit.py,"LoRa packets, chunked above MTU"
+sensing/hardware/tier3_rf_sensing.md,"planned RTL-SDR tier: the only RF sensing in either repo, and it is a plan"
+sensing/processing/claim_match.py,verify_obs_file(): an .obs file against the repo's .claims catalogue

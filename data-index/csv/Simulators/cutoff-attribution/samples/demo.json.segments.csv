@@ -1,0 +1,9 @@
+t_start,t_end,speaker,text
+0.0,4.1,user,The pressure on the left drive axle reads
+4.3,7.0,model,It sounds like you trailed off there. What were you going to say?
+7.4,10.0,user,"Ninety five. I didn't stop, it cut me."
+10.2,12.0,model,"Got it, ninety five."
+20.0,23.5,user,And the trailer [inaudible] side is
+23.8,25.0,model,Which side?
+40.0,42.0,user,Checking the glad hands now.
+50.0,51.0,model,Okay.

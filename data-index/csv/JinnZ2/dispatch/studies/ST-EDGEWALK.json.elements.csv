@@ -1,0 +1,8 @@
+id,state,tag,text,scope,evidence,gap_link,register_id,review,runner,wo,claim_id,predicate,falsifier
+c1,CANDIDATE,OBSERVED,"Seven constructed edges (float, Newton, base, image/hex, abc, render, audit): predicates fire, falsifiers hold","the seven constructed cases; exact Fraction truth; op counts, not timed",tools/drive/2026-12-22/2026-12-22_luna_edge-walk-test_v1.py exit 0 (Claude rerun 2026-12-22),VOID,VOID,"[{""family"": ""Claude"", ""verdict"": ""RERUN_MATCH""}]",Luna,VOID,VOID,VOID,any predicate fails to fire on its case
+c2,CANDIDATE,DERIVED,"Newton on a double root: error 3.91e-3 after 8 steps = 2^-8, linear halving, not quadratic","single-variable Newton, root multiplicity 2, exact start as in the test",tools/drive/2026-12-22/2026-12-22_luna_edge-walk-test_v1.py,VOID,VOID,"[{""family"": ""Claude"", ""verdict"": ""RERUN_MATCH""}]",Luna,VOID,VOID,multiplicity > 1,err != 2^-8
+g1,GAP,PROPOSED,"Historical share of impossibility claims that held vs fell: no corpus, no sampling frame, no denominator",VOID,VOID,VOID,VOID,[],VOID,VOID,VOID,VOID,VOID
+e1,EXPLORING,PROPOSED,"Pre-registered historical calibration study (domain, date range, selection rule, blind coding)",VOID,VOID,VOID,VOID,[],VOID,VOID,VOID,VOID,VOID
+g2,GAP,PROPOSED,Audit-as-opposition: one observed interaction; prevalence and mechanism UNKNOWN,VOID,VOID,VOID,VOID,[],VOID,VOID,VOID,VOID,VOID
+e2,EXPLORING,PROPOSED,"Blind matched-variant test (same task +/- preservation clause), opt-in",VOID,VOID,VOID,VOID,[],VOID,VOID,VOID,VOID,VOID
+g3,GAP,PROPOSED,Joules per operation unsourced in every ledger,VOID,VOID,VOID,VOID,[],VOID,VOID,VOID,VOID,VOID

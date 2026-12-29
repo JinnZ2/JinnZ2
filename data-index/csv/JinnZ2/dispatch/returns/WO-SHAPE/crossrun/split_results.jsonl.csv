@@ -1,0 +1,29 @@
+runner,case,claim,verdict,why
+Claude,S1_doubled_point,same,FAIL,measured DIFFERENT: n differs: 3 vs 4
+Claude,S2_scaled_x2,same,PASS,measured SAME: distance-preserving bijection found
+Claude,S3_2d_vs_3d,same,PASS,measured SAME: distance-preserving bijection found
+Claude,S4_chiral_mirror,same,PASS,measured SAME: distance-preserving bijection found
+GPT,S1_doubled_point,same,NOT_EVALUABLE,mode=exact duplicate coordinates; point-set sampling multiplicity ambiguous
+GPT,S2_scaled_x2,same,PASS,mode=exact all edges checked under witness
+GPT,S3_2d_vs_3d,same,PASS,mode=exact all edges checked under witness
+GPT,S4_chiral_mirror,same,PASS,mode=exact all edges checked under witness
+Indus,S1_doubled_point,same,FAIL,cardinality differs: 3 point(s) vs 4; a shape cannot be the same shape as one with a different number of points
+Indus,S2_scaled_x2,same,FAIL,distance multisets differ (3 vs 3 entries; first divergence at sorted position 0: 9 vs 36)
+Indus,S3_2d_vs_3d,same,PASS,an isometry of R^3 carries A onto B; bijection found by exact Gram search
+Indus,S4_chiral_mirror,same,PASS,an isometry of R^3 carries A onto B; bijection found by exact Gram search
+Kimi,S1_doubled_point,same,FAIL,"{'verdict': 'FAIL', 'reason': 'point count differs (3 vs 4)', 'congruent': False}"
+Kimi,S2_scaled_x2,same,PASS,"{'verdict': 'PASS', 'reason': 'verified correspondence: every pairwise squared distance matches', 'congruent': True}"
+Kimi,S3_2d_vs_3d,same,NOT_EVALUABLE,"{'verdict': 'NOT_EVALUABLE', 'reason': 'dimension mismatch: 2 vs 3', 'congruent': None}"
+Kimi,S4_chiral_mirror,same,PASS,"{'verdict': 'PASS', 'reason': 'verified correspondence: every pairwise squared distance matches', 'congruent': True}"
+Grok,S1_doubled_point,same,FAIL,signatures differ; claim was same
+Grok,S2_scaled_x2,same,PASS,signatures match under similarity
+Grok,S3_2d_vs_3d,same,PASS,signatures match under similarity
+Grok,S4_chiral_mirror,same,PASS,signatures match under similarity
+GLM,S1_doubled_point,same,PASS,congruent: matched under translation + orthogonal map + relabeling; mirrors allowed (3 nodes)
+GLM,S2_scaled_x2,same,FAIL,"same shape up to uniform scale k = 2, but size is part of the shape by default (use --allow_scale for similarity)"
+GLM,S3_2d_vs_3d,same,PASS,congruent: matched under translation + orthogonal map + relabeling; mirrors allowed (3 nodes)
+GLM,S4_chiral_mirror,same,PASS,congruent: matched under translation + orthogonal map + relabeling; mirrors allowed (4 nodes)
+Perplexity,S1_doubled_point,same,NOT_EVALUABLE,duplicate/near-coincident vertices in points_b (relative separation <= tol)
+Perplexity,S2_scaled_x2,same,PASS,"O(2) similarity/isometry matched within tol=1.00e-07 (PROPER_ONLY, err=0.000e+00)"
+Perplexity,S3_2d_vs_3d,same,NOT_EVALUABLE,"ambient dimension mismatch (d_a=2, d_b=3) with allow_ambient_lift=False"
+Perplexity,S4_chiral_mirror,same,PASS,"O(3) similarity/isometry matched within tol=1.00e-07 (MIRROR_ONLY, err=1.272e-16)"

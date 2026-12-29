@@ -1,0 +1,74 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+KnowledgeDNA/seed_data.csv,name,text,5,5,0,,,,Solar Flux Capture,VOID,VOID,VOID,VOID,VOID,VOID
+KnowledgeDNA/seed_data.csv,contributors,text,5,5,0,,,,['Nature/Evolution'],VOID,VOID,VOID,VOID,VOID,VOID
+KnowledgeDNA/seed_data.csv,energy,number,5,5,0,,1.0,2.5,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+KnowledgeDNA/seed_data.csv,timestamp,date,5,5,0,,,,2026-03-25T21:44:11,VOID,VOID,VOID,VOID,VOID,VOID
+KnowledgeDNA/seed_data.csv,parents,text,5,5,0,,,,[],VOID,VOID,VOID,VOID,VOID,VOID
+KnowledgeDNA/seed_data.csv,dna_path,text,5,5,0,,,,Solar Flux Capture/Gravity Storage/Vacuum Fluctu,VOID,VOID,VOID,VOID,VOID,VOID
+SAR/SeaFrost/maersk_c204_blueprint.json,vessel,text,1,1,0,,,,Maersk Charlie-204,VOID,VOID,VOID,VOID,VOID,VOID
+SAR/SeaFrost/maersk_c204_blueprint.json,deck_layout.length,number,1,1,0,,400,400,400,VOID,VOID,VOID,VOID,VOID,VOID
+SAR/SeaFrost/maersk_c204_blueprint.json,deck_layout.beam,number,1,1,0,,60,60,60,VOID,VOID,VOID,VOID,VOID,VOID
+SAR/SeaFrost/maersk_c204_blueprint.json,deck_layout.height,number,1,1,0,,25,25,25,VOID,VOID,VOID,VOID,VOID,VOID
+SAR/SeaFrost/maersk_c204_blueprint.json,drone_launcher,list,1,1,0,,,,"[20, 10, 15]",VOID,VOID,VOID,VOID,Bridge starboard,SAR/SeaFrost/maersk_fire_test.py:40
+SAR/SeaFrost/maersk_c204_blueprint.json,cargo_manifest[].id,text,2,2,0,,,,C-204,VOID,VOID,VOID,VOID,VOID,VOID
+SAR/SeaFrost/maersk_c204_blueprint.json,cargo_manifest[].position,list,2,2,0,,,,"[120, 25, 5]",VOID,VOID,VOID,VOID,"Midship, port side",SAR/SeaFrost/maersk_fire_test.py:44
+SAR/SeaFrost/maersk_c204_blueprint.json,cargo_manifest[].cargo_type,text,2,2,0,,,,lithium_battery,VOID,VOID,VOID,VOID,VOID,VOID
+SAR/SeaFrost/maersk_c204_blueprint.json,cargo_manifest[].fire_risk,number,2,2,0,,0.7,0.95,0.95,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.version,number,1,1,0,,2.0,2.0,2.0,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.updated,date,1,1,0,,,,2026-04-03T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.role,list,1,1,0,,,,"[""resilience_sim"", ""substrate_reasoning"", ""sar_c",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.description,text,1,1,0,,,,Resilience simulation framework — city-scale res,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.sources[].name,text,10,10,0,,,,geometric-to-binary,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.sources[].repo,text,10,10,0,,,,https://github.com/JinnZ2/geometric-to-binary,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.sources[].ref,text,10,10,0,,,,main,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.sources[].direction,text,10,10,0,,,,bidirectional,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.sources[].relation,text,10,10,0,,,,geometric_encoding_bridge,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.sources[].description,text,10,10,0,,,,GEIS octahedral encoding ↔ substrate properties.,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.sources[].entities_consumed,list,10,10,0,,,,"[""GEIS.ENCODING"", ""SHAPE.OCTA"", ""CONST.PHI"", ""BR",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.sources[].entities_exported,list,7,7,0,,,,"[""SUBSTRATE.PROPERTY_VECTOR"", ""EQUATION.FIELD_OV",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.sources[].consent,group,10,10,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.local_modules.*.provides,list,22,22,0,,,,"[""SEED.STDLIB_PROTOCOL"", ""SEED.MESH_SIMULATION""]",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.local_modules.*.description,text,22,22,0,,,,"Stdlib-only octahedral seed expansion, 21-byte p",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.entity_map._comment,text,1,1,0,,,,How entities from external repos map to local su,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.entity_map.GEIS.ENCODING,list,1,1,0,,,,"[""pattern_recognition"", ""compression"", ""informat",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.entity_map.SHAPE.OCTA,list,1,1,0,,,,"[""optimal_packing"", ""resonance_avoidance"", ""self",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.entity_map.CONST.PHI,list,1,1,0,,,,"[""fibonacci_scaling"", ""resonance_avoidance"", ""sp",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.entity_map.SEED.EXPANSION_RULES,list,1,1,0,,,,"[""spiral_growth"", ""energy_conservation"", ""fibona",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.entity_map.INTELLIGENCE.SYNERGY_GRAPH,list,1,1,0,,,,"[""network_structure"", ""spatial_coupling"", ""synch",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.entity_map.TRDAP.CORRIDOR_DATA,list,1,1,0,,,,"[""gradient_flow"", ""spatial_coupling"", ""decay_mod",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.entity_map.BE2.CLASSIC_BT_ACCESSIBILITY,list,1,1,0,,,,"[""information_measure"", ""sensory_adaptation"", ""e",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.entity_map.BE2.BLE_MESH_TRANSPORT,list,1,1,0,,,,"[""network_structure"", ""spatial_coupling"", ""compr",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.entity_map.BE2.SENSORY_ADAPTATION,list,1,1,0,,,,"[""pattern_recognition"", ""frequency_decomposition",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.entity_map.BE2.EMERGENCY_REACH,list,1,1,0,,,,"[""network_structure"", ""synchronization"", ""gradie",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.entity_map.URA.REDESIGN_SCHEMA,list,1,1,0,,,,"[""energy_conservation"", ""carrying_capacity"", ""eq",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.entity_map.URA.BIO_HYBRID_EQUATIONS,list,1,1,0,,,,"[""self_similarity"", ""fibonacci_scaling"", ""optima",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.entity_map.URA.STRESS_POINTS,list,1,1,0,,,,"[""decay_modeling"", ""pressure_dynamics"", ""gradien",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.entity_map.URA.ENERGY_ARCHITECTURE,list,1,1,0,,,,"[""energy_conservation"", ""network_structure"", ""gr",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.entity_map.SOMS.OCTAHEDRAL_PHYSICS,list,1,1,0,,,,"[""optimal_packing"", ""resonance_avoidance"", ""ener",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.entity_map.SOMS.MANDALA_STRUCTURE,list,1,1,0,,,,"[""fibonacci_scaling"", ""spiral_growth"", ""self_sim",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.entity_map.SOMS.PHI_CALCULATOR,list,1,1,0,,,,"[""fibonacci_scaling"", ""proportion_stability"", ""r",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.entity_map.SOMS.FRET_COUPLING,list,1,1,0,,,,"[""spatial_coupling"", ""synchronization"", ""energy_",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.merge.order,list,1,1,0,,,,"[""local"", ""geometric-to-binary"", ""trdap"", ""be2-c",VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.merge.strategy,text,1,1,0,,,,deep-merge,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.offline,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.cache_dir,text,1,1,0,,,,.fieldcache,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.integrity.enabled,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.integrity.hash,text,1,1,0,,,,sha256,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.integrity.allow_missing,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.consent.license,text,1,1,0,,,,CC0,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.consent.share_ok,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+fieldlink.json,fieldlink.consent.redact_rules,list,1,1,0,,,,"[""**/private/**"", ""*.secrets.json""]",VOID,VOID,VOID,VOID,VOID,VOID
+sim/INDEX.json,_comment,text,1,1,0,,,,Machine-readable module index. Read this first t,VOID,VOID,VOID,VOID,VOID,VOID
+sim/INDEX.json,_version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+sim/INDEX.json,_updated,date,1,1,0,,,,2026-04-03,VOID,VOID,VOID,VOID,VOID,VOID
+sim/INDEX.json,tiers.core,text,1,1,0,,,,Entry point and shared data structures — always ,VOID,VOID,VOID,VOID,VOID,VOID
+sim/INDEX.json,tiers.domain,text,1,1,0,,,,"Standalone domain models — topic-specific, run i",VOID,VOID,VOID,VOID,which physical law,sim/system_weaver.py:79
+sim/INDEX.json,tiers.bridge,text,1,1,0,,,,Cross-repo or cross-package connectors,VOID,VOID,VOID,VOID,VOID,VOID
+sim/INDEX.json,tiers.tool,text,1,1,0,,,,Utilities and analyzers,VOID,VOID,VOID,VOID,VOID,VOID
+sim/INDEX.json,tiers.demo,text,1,1,0,,,,Example scenarios and city models,VOID,VOID,VOID,VOID,VOID,VOID
+sim/INDEX.json,modules.*.one_line,text,68,68,0,,,,Entry point — runs Madison WI stress assessment,VOID,VOID,VOID,VOID,VOID,VOID
+sim/INDEX.json,modules.*.provides,list,68,28,40,,,,"[""StressScenario"", ""StressType"", ""Season"", ""City",VOID,VOID,VOID,VOID,VOID,VOID
+sim/INDEX.json,modules.*.depends,list,68,14,54,,,,"[""sim.core"", ""sim.engine"", ""sim.cities.madison_w",VOID,VOID,VOID,VOID,VOID,VOID
+sim/INDEX.json,modules.*.runnable,true/false,68,68,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+sim/INDEX.json,modules.*.run_cmd,text,28,28,0,,,,python -m sim.run,VOID,VOID,VOID,VOID,VOID,VOID
+sim/INDEX.json,modules.*.tier,text,68,68,0,,,,core,VOID,VOID,VOID,VOID,VOID,VOID

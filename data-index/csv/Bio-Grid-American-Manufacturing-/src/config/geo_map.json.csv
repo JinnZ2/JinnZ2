@@ -1,0 +1,7 @@
+id,x,y,gps,zone,elevation,tags
+Node-1,100,100,"45.5122,-122.6587",NorthGrid-A,115,"[""urban"", ""high-traffic""]"
+Node-2,400,150,"45.5138,-122.6712",CentralGrid-B,120,"[""industrial"", ""sensor-heavy""]"
+Node-3,600,300,"45.5173,-122.6755",SouthGrid-C,130,"[""residential"", ""solar""]"
+Node-4,200,400,"45.5141,-122.6600",NorthGrid-A,118,"[""forest-edge"", ""low-traffic""]"
+Node-5,500,450,"45.5167,-122.6690",CentralGrid-B,123,"[""mixed"", ""wind-turbine""]"
+Node-6,750,100,"45.5199,-122.6598",OutlierGrid-Z,145,"[""remote"", ""experimental""]"

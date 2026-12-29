@@ -1,0 +1,235 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+automation_scope_audit/CLAIM_TABLE.fab.json,license,text,1,1,0,,,,CC0-1.0,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,contract_version,text,1,1,0,,,,1.1.0,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,scope,text,1,1,0,,,,autonomous_trucking_roi_audit,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,version,number,1,1,0,,18.0,18.0,18.0,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,allocation_rules_enum,list,1,1,0,,,,"[""per_truck_equal_share"", ""per_ton_mile"", ""per_r",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,notes,text,1,1,0,,,,Contract-validated form of CLAIM_TABLE.json. Eve,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.observable,text,90,90,0,,,,presence of seven scope dimensions in an automat,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.rate_equation,text,90,90,0,,,,d(admissibility)/d(scope_specification) = +1 if ,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.bounds.spatial,text,90,90,0,,,,any claim text passed to validate_scope_specific,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.bounds.temporal,text,90,90,0,,,,"per-claim evaluation, no time-series",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.bounds.scale,text,90,90,0,,,,single-document granularity,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.conditions,list,90,90,0,,,,"[""claim text is in plain English"", ""regex patter",VOID,VOID,VOID,VOID,List[str],automation_scope_audit/CONTRACT_NOTES.md:23
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.invalid_if,list,90,90,0,,,,"[""a primary-source claim that explicitly answers",VOID,VOID,VOID,VOID,List[str],automation_scope_audit/CONTRACT_NOTES.md:24
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.measured_by,list,90,90,0,,,,"[""regex match counts per dimension"", ""manual ann",VOID,VOID,VOID,VOID,List[str],automation_scope_audit/CONTRACT_NOTES.md:25
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.cycle_class,text,90,90,0,,,,day,VOID,VOID,VOID,VOID,CycleClass,automation_scope_audit/CONTRACT_NOTES.md:26
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.relational_web,list,90,90,0,,,,"[""feeds into every other C001-C032 verdict"", ""co",VOID,VOID,VOID,VOID,List[str] (optional),automation_scope_audit/CONTRACT_NOTES.md:27
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.text_length_chars,list,1,1,0,,,,"[50, 5000]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.language,text,1,1,0,,,,english,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.data_source,list,90,90,0,,,,"[""marketing pitches"", ""investor decks"", ""policy ",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.sensitivity,list,90,90,0,,,,"[""regex coverage"", ""domain-specific vocabulary o",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.allocation_rule,text,90,90,0,,,,not_applicable,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.route_variance_range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.od_pair_min_trips,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.geometry_type,text,1,1,0,,,,fixed_corridor | variable_lease_road | dispersed,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.task_count_range,list,1,1,0,,,,"[13, 30]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.categories,list,1,1,0,,,,"[""haul"", ""navigation"", ""site_work"", ""monitoring""",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.route_miles_range,list,1,1,0,,,,"[10.0, 1000.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.well_density_range,list,1,1,0,,,,"[0.01, 0.5]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.existing_pavement_pct_range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.depreciation_years_range,list,1,1,0,,,,"[3, 15]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.decline_curve_length_range,list,1,1,0,,,,"[3, 30]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.years_elapsed_range,list,1,1,0,,,,"[0, 10]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.equipment_types,list,1,1,0,,,,"[""conventional_class8"", ""autonomous_retrofit"", """,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.pitch_length_chars,list,1,1,0,,,,"[50, 5000]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.wage_change_pct_range,list,1,1,0,,,,"[-50, 50]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.productivity_change_pct_range,list,1,1,0,,,,"[-20, 50]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.lifecycle_years_range,list,3,3,0,,,,"[3, 10]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.hourly_rate_range,list,1,1,0,,,,"[20.0, 50.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.failure_mode_inventory_size,list,1,1,0,,,,"[5, 50]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.remoteness_range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.failure_types,list,1,1,0,,,,"[""tire"", ""engine"", ""brake"", ""electrical"", ""senso",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.interface_count_range,list,1,1,0,,,,"[5, 12]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.mobile_escalation_pct_range,list,1,1,0,,,,"[0.05, 0.6]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.variant_count_range,list,1,1,0,,,,"[3, 100]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.miss_rate_range,list,1,1,0,,,,"[0.01, 0.5]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.fleet_size_range,list,7,7,0,,,,"[10, 50000]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.driver_loaded_cost_range_usd,list,1,1,0,,,,"[60000, 110000]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.refusal_category_count,list,1,1,0,,,,"[5, 15]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.participants,list,1,1,0,,,,"[""vehicle_oem"", ""autonomy_software_vendor"", ""sen",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.override_category_count,list,1,1,0,,,,"[5, 12]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.years_into_transition_range,list,1,1,0,,,,"[0, 10]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.skill_count_range,list,1,1,0,,,,"[3, 10]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.edge_case_frequency_per_vehicle_range,list,1,1,0,,,,"[0.1, 5.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.backend_location_options,list,1,1,0,,,,"[""cellular"", ""satellite"", ""fiber""]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.institution_size_range,list,2,2,0,,,,"[50, 100000]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.substrate_inventory_size,list,1,1,0,,,,"[8, 20]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.deployment_scale_range,list,1,1,0,,,,"[1, 100000]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.window_years_range,list,1,1,0,,,,"[1, 30]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.mechanism_count,list,1,1,0,,,,"[3, 5]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.claim_text_length_chars,list,1,1,0,,,,"[50, 5000]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.model_dependence_range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.alternative_models_available_range,list,1,1,0,,,,"[0, 10]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.reported_capital_form_count,list,1,1,0,,,,"[1, 9]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.time_horizon_years_range,list,2,2,0,,,,"[5, 100]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.claim_terms_evaluated_range,list,1,1,0,,,,"[3, 12]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.regime_count_validated_range,list,1,1,0,,,,"[0, 4]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.latency_breakdown_s_range,list,1,1,0,,,,"[1.0, 600.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.constraint_inventory_size,list,1,1,0,,,,"[10, 50]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.decisions_per_shift_range,list,1,1,0,,,,"[50, 500]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.training_span_days_range,list,1,1,0,,,,"[30, 10000]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.accuracy_range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.apprenticeship_hours_range,list,1,1,0,,,,"[2000, 20000]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.workforce_size_range,list,1,1,0,,,,"[1, 5000]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.capacity_per_failure_mode_range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.regime_options,list,1,1,0,,,,"[""safe_reciprocal"", ""threat_mixed"", ""chaotic""]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.observation_window_days_range,list,1,1,0,,,,"[30, 3650]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.population_range,list,1,1,0,,,,"[10000, 5000000000]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.enforcer_loaded_salary_range,list,1,1,0,,,,"[30000, 500000]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.all_dimensions_range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.wealth_decile_count,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.horizon_years_range,list,1,1,0,,,,"[5, 50]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.defensive_share_gdp_range,list,1,1,0,,,,"[0.0, 0.3]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.regulation_inventory_size,list,1,1,0,,,,"[5, 20]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.regulation_threshold_hours_range,list,1,1,0,,,,"[6.0, 24.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.n_operators_range,list,1,1,0,,,,"[10, 100000]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.operator_autonomy_range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.stakeholder_count_range,list,1,1,0,,,,"[4, 20]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.domain_inventory_size,list,1,1,0,,,,"[4, 20]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.year_since_deployment_range,list,1,1,0,,,,"[0, 50]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.regulation_intensity_range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.deployment_year_range,list,1,1,0,,,,"[2003, 2050]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.intervention_decay_per_year_range,list,1,1,0,,,,"[0.0, 0.05]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.metric_inventory_size,list,1,1,0,,,,"[3, 12]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.available_hours_per_day_range,list,1,1,0,,,,"[4.0, 24.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.driver_embedded_coordination_usd_range,list,1,1,0,,,,"[10.0, 80.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.daily_MJ_range,list,1,1,0,,,,"[100.0, 10000.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.integration_score_range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.role_mix_role_count_range,list,1,1,0,,,,"[3, 15]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.elite_overproduction_share_range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.care_work_inventory_size,list,1,1,0,,,,"[5, 25]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.role_count_range,list,1,1,0,,,,"[4, 20]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.blame_cascade_step_count_range,list,1,1,0,,,,"[3, 12]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.preconditions_required,number,2,2,0,,3,5,5,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.credential_count_range,list,1,1,0,,,,"[1, 20]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.expert_inventory_size,list,1,1,0,,,,"[3, 20]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.corpus_source_categories,number,1,1,0,,12,12,12,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.case_library_size,number,1,1,0,,12,12,12,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.steps_in_pattern,number,1,1,0,,7,7,7,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.blame_categories,number,1,1,0,,9,9,9,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.trend_rate_per_year_range,list,1,1,0,,,,"[-1.0, 5.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.time_series_length_range,list,1,1,0,,,,"[5, 1000]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.tenure_years_range,list,1,1,0,,,,"[1, 50]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.cycle_timescale_years_range,list,1,1,0,,,,"[3, 300]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.adoption_metric_count,number,1,1,0,,5,5,5,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.effectiveness_metric_count,number,1,1,0,,6,6,6,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.token_price_range_usd_per_mtok,list,1,1,0,,,,"[0.5, 200]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.year_range,list,2,2,0,,,,"[2022, 2040]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.filtering_onset_year_range,list,1,1,0,,,,"[2020, 2030]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.exclusion_completion_year_range,list,1,1,0,,,,"[2025, 2040]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.synthetic_share_range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.cascade_step_count,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.observable_step_count,number,1,1,0,,7,7,7,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.barrier_count,list,1,1,0,,,,"[3, 10]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.divorce_rate_range,list,1,1,0,,,,"[0.05, 0.7]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.n_subjects_range,list,1,1,0,,,,"[200, 10000]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.duration_years_range,list,1,1,0,,,,"[3, 20]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.domain_count_range,list,1,1,0,,,,"[3, 12]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.mismatch_range,list,1,1,0,,,,"[0.0, 5.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.cv_range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.fleet_hours_range,list,1,1,0,,,,"[0.0, 10000000.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.capex_total_usd_range,list,1,1,0,,,,"[200000.0, 800000.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.pilot_count_range,list,1,1,0,,,,"[5, 50]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.fab.json,claims.*.scope_envelope.payback_years_range,list,1,1,0,,,,"[2.0, 12.0]",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,license,text,1,1,0,,,,CC0-1.0,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,scope,text,1,1,0,,,,autonomous_trucking_roi_audit,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,version,number,1,1,0,,7.0,7.0,7.0,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,notes,text,1,1,0,,,,Falsifiable structural claims about autonomous t,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,claims[].id,text,33,33,0,,,,C000,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,claims[].module,text,33,33,0,,,,meta_scope_guard,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,claims[].metric,text,26,26,0,,,,presence/absence of 7 scope dimensions (benefici,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,claims[].statement,text,33,33,0,,,,All scaling / efficiency / automation claims mus,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,claims[].threshold,text,33,33,0,,,,any of the 7 scope dimensions absent from the cl,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,claims[].falsifier,text,33,33,0,,,,a primary-source claim that explicitly answers a,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,claims[].failure_modes,list,1,1,0,,,,"[""human skill loss: domain knowledge fades due t",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,claims[].what_is_not_counted,list,1,1,0,,,,"[""server farm electricity (24/7 + PUE)"", ""networ",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,claims[].biology_analogy,text,1,1,0,,,,Small organisms have high per-kg metabolic rate ,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,claims[].gatekeeping_mechanism,text,1,1,0,,,,Institution controls funding / regulatory approv,VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,claims[].excluded_substrates_examples,list,1,1,0,,,,"[""distributed system efficiency"", ""human-AI symb",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,claims[].historical_pattern,list,1,1,0,,,,"[""Roman Empire"", ""Soviet Union"", ""Blockbuster"", ",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,claims[].preconditions,list,1,1,0,,,,"[""climate_stability"", ""supply_chain_stability"", ",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,claims[].mechanisms,list,1,1,0,,,,"[""labor_displacement_reduces_demand"", ""capex_int",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,claims[].historical_example,text,1,1,0,,,,"US auto industry vs OPEC embargo, 1973-2013: 40-",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,claims[].required_criteria,list,1,1,0,,,,"[""explicitly stated assumptions"", ""validated acr",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,claims[].regimes,list,1,1,0,,,,"[""stable"", ""volatile"", ""supply_constrained"", ""de",VOID,VOID,VOID,VOID,VOID,VOID
+automation_scope_audit/CLAIM_TABLE.json,claims[].historical_patterns,list,1,1,0,,,,"[""2010 flash crash"", ""2008 quant collapse"", ""Mar",VOID,VOID,VOID,VOID,VOID,VOID
+docs/economics/dynamic_cpi_r/examples/api.json,timestamp,date,1,1,0,,,,2026-04-09,VOID,VOID,VOID,VOID,VOID,VOID
+docs/economics/dynamic_cpi_r/examples/api.json,cpi_r_cumulative_since_dec2019,number,1,1,0,,11.97,11.97,11.97,VOID,VOID,VOID,VOID,VOID,VOID
+docs/economics/dynamic_cpi_r/examples/api.json,cpi_r_monthly_annualized,number,1,1,0,,-0.52,-0.52,-0.52,VOID,VOID,VOID,VOID,VOID,VOID
+docs/economics/dynamic_cpi_r/examples/api.json,weights.food,number,1,1,0,,0.214,0.214,0.214,VOID,VOID,VOID,VOID,VOID,VOID
+docs/economics/dynamic_cpi_r/examples/api.json,weights.energy,number,1,1,0,,0.03,0.03,0.03,VOID,VOID,VOID,VOID,VOID,VOID
+docs/economics/dynamic_cpi_r/examples/api.json,weights.rent,number,1,1,0,,0.255,0.255,0.255,VOID,VOID,VOID,VOID,VOID,VOID
+docs/economics/dynamic_cpi_r/examples/api.json,weights.core_goods,number,1,1,0,,0.023,0.023,0.023,VOID,VOID,VOID,VOID,VOID,VOID
+docs/economics/dynamic_cpi_r/examples/api.json,weights.core_services,number,1,1,0,,0.478,0.478,0.478,VOID,VOID,VOID,VOID,VOID,VOID
+docs/economics/dynamic_cpi_r/examples/api.json,constraint_scores.energy,number,1,1,0,,0.063,0.063,0.063,VOID,VOID,VOID,VOID,VOID,VOID
+docs/economics/dynamic_cpi_r/examples/api.json,constraint_scores.rent,number,1,1,0,,1.194,1.194,1.194,VOID,VOID,VOID,VOID,VOID,VOID
+docs/economics/dynamic_cpi_r/examples/api.json,constraint_scores.food,number,1,1,0,,9.188,9.188,9.188,VOID,VOID,VOID,VOID,VOID,VOID
+equations.yaml,metadata,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+equations.yaml,equations,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+equations.yaml,automation_scope_audit_claims,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+equations.yaml,accounting_claim_families,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+equations.yaml,api_reference,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,name,text,1,1,0,,,,mathematic-economics,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,domain,text,1,1,0,,,,structural_economics,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,methodology,text,1,1,0,,,,falsifiable_claims_based,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,claim_table,text,1,1,0,,,,present,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,dependencies,text,1,1,0,,,,stdlib_only,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,license,text,1,1,0,,,,CC0,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,falsifiability_level,text,1,1,0,,,,high,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,corpus_target,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,purpose,text,1,1,0,,,,"Falsifiable, physics-grounded measurement of eco",VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,sister_repos,list,1,1,0,,,,"[""differential-frame-core"", ""energy_english"", ""c",VOID,VOID,VOID,VOID,VOID,VOID
+predictions_registry.jsonl,prediction_id,text,2,2,0,,,,P-8fb13e77d4b3,VOID,VOID,VOID,VOID,VOID,VOID
+predictions_registry.jsonl,timestamp,date,2,2,0,,,,2026-05-23T19:23:01.342597Z,VOID,VOID,VOID,VOID,VOID,VOID
+predictions_registry.jsonl,model_id,text,2,2,0,,,,claude-opus-4-7[1m],VOID,VOID,VOID,VOID,VOID,VOID
+predictions_registry.jsonl,domain,text,2,2,0,,,,autonomous_trucking_roi,VOID,VOID,VOID,VOID,VOID,VOID
+predictions_registry.jsonl,claim,text,2,2,0,,,,Kodiak/Atlas Permian POR < 0.5 by 2028,VOID,VOID,VOID,VOID,VOID,VOID
+predictions_registry.jsonl,probability_estimate,number,2,2,0,,0.78,0.85,0.78,VOID,VOID,VOID,VOID,VOID,VOID
+predictions_registry.jsonl,confidence_interval,list,2,2,0,,,,"[0.65, 0.88]",VOID,VOID,VOID,VOID,VOID,VOID
+predictions_registry.jsonl,evidence_basis,list,2,2,0,,,,"[""C056 default POR ~0.33""]",VOID,VOID,VOID,VOID,VOID,VOID
+predictions_registry.jsonl,falsification_criteria,text,2,2,0,,,,audited POR > 0.5 sustained 12mo,VOID,VOID,VOID,VOID,VOID,VOID
+predictions_registry.jsonl,expected_outcome_window,text,2,2,0,,,,P3Y,VOID,VOID,VOID,VOID,VOID,VOID
+predictions_registry.jsonl,human_override.occurred,true/false,2,2,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+predictions_registry.jsonl,human_override.reasoning,always empty,2,0,2,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+predictions_registry.jsonl,human_override.decision,always empty,2,0,2,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+predictions_registry.jsonl,actual_outcome,text,2,2,0,,,,pending,VOID,VOID,VOID,VOID,VOID,VOID
+predictions_registry.jsonl,accuracy_assessment,text,2,2,0,,,,pending,VOID,VOID,VOID,VOID,VOID,VOID
+predictions_registry.jsonl,prev_hash,number+text,2,2,0,,0.0,0.0,000000000000000000000000000000000000000000000000,VOID,VOID,VOID,VOID,VOID,VOID
+predictions_registry.jsonl,chain_hash,text,2,2,0,,,,089530310748a2b0de8472e796f3a559ad60cbe1ff982e65,VOID,VOID,VOID,VOID,VOID,VOID
+ringwoodite_earth_coupling/CLAIM_TABLE.earth.json,cid,text,11,11,0,,,,RW-01,VOID,VOID,VOID,VOID,VOID,VOID
+ringwoodite_earth_coupling/CLAIM_TABLE.earth.json,statement,text,11,11,0,,,,Ringwoodite stores 0-3 wt% structural water acro,VOID,VOID,VOID,VOID,VOID,VOID
+ringwoodite_earth_coupling/CLAIM_TABLE.earth.json,evidence,text,11,11,0,,,,MEASURED,VOID,VOID,VOID,VOID,VOID,VOID
+ringwoodite_earth_coupling/CLAIM_TABLE.earth.json,unit,text,11,11,0,,,,wt_percent_H2O,VOID,VOID,VOID,VOID,unit of the predicted observable,ringwoodite_earth_coupling/claim_ledger.py:67
+ringwoodite_earth_coupling/CLAIM_TABLE.earth.json,sanity,list,11,11,0,,,,"[0.0, 3.0]",VOID,VOID,VOID,VOID,"(lo, hi) in unit",ringwoodite_earth_coupling/claim_ledger.py:68
+ringwoodite_earth_coupling/CLAIM_TABLE.earth.json,falsifier,text,11,11,0,,,,Hydrous ringwoodite inclusions / electrical cond,VOID,VOID,VOID,VOID,observation that would kill this claim,ringwoodite_earth_coupling/claim_ledger.py:69
+ringwoodite_earth_coupling/CLAIM_TABLE.earth.json,references,list,11,6,5,,,,"[""Pearson et al. 2014 (diamond inclusion, ~1.4 w",VOID,VOID,VOID,VOID,VOID,VOID
+ringwoodite_earth_coupling/CLAIM_TABLE.earth.json,status,text,11,11,0,,,,SUPPORTED,VOID,VOID,VOID,VOID,VOID,VOID
+ringwoodite_earth_coupling/CLAIM_TABLE.earth.json,note,text,11,6,5,,,,This is the honesty spine. Ringwoodite is the di,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,corpus,text,1,1,0,,,,substrate-aware-accounting,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,version,text,1,1,0,,,,0.1.0,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,license,text,1,1,0,,,,CC0-1.0,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,schema_version,number,1,1,0,,1.0,1.0,1,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,description,text,1,1,0,,,,Unified falsifiable-claim index across the subst,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,sibling_repos.earth-systems-physics.url,text,1,1,0,,,,https://github.com/JinnZ2/earth-systems-physics,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,sibling_repos.earth-systems-physics.role,text,1,1,0,,,,Thermodynamic base layer; constraint equations a,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,sibling_repos.mathematics-economy.url,text,1,1,0,,,,https://github.com/JinnZ2/mathematics-economy,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,sibling_repos.mathematics-economy.role,text,1,1,0,,,,Capital and labor thermodynamics; banking energy,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,sibling_repos.infrastructure.url,text,1,1,0,,,,https://github.com/JinnZ2/infrastructure,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,sibling_repos.infrastructure.role,text,1,1,0,,,,"Operational systems; refinery cascades, shale we",VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,modules[].id,text,8,8,0,,,,substrate_damage_audit,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,modules[].repo,text,8,8,0,,,,mathematics-economy,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,modules[].current_location,text,8,8,0,,,,audit/substrate_damage_audit.py,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,modules[].domain,text,8,8,0,,,,population_substrate,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,modules[].summary,text,8,8,0,,,,"Flags behavioral, psychological, and collapse-pr",VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,claims[].id,text,39,39,0,,,,C1_collapse_models_on_damaged_substrate,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,claims[].module,text,39,39,0,,,,substrate_damage_audit,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,claims[].repo,text,39,39,0,,,,mathematics-economy,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,claims[].current_location,text,39,39,0,,,,audit/substrate_damage_audit.py,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,claims[].domain,text,39,39,0,,,,population_substrate,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,claims[].statement,text,39,39,0,,,,Collapse-prediction and crisis-behavior models t,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,claims[].mechanism,text,12,12,0,,,,Training populations exhibit chronic stress acti,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,claims[].falsifier,text,39,39,0,,,,Equivalent fragility patterns observed in popula,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,claims[].confirmer,text,39,39,0,,,,Adaptive-capacity differential between high-stre,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,claims[].confidence,text,39,39,0,,,,HIGH,VOID,VOID,VOID,VOID,VOID,VOID
+substrate_accounting/CLAIMS_UNIFIED.json,claims[].references,list,7,2,5,,,,"[""Amedor & Giussani, Trends in Endocrinology & M",VOID,VOID,VOID,VOID,VOID,VOID

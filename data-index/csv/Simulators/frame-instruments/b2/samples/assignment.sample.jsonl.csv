@@ -1,0 +1,7 @@
+block,latin_square,order,reader_id,seed
+1,true,"[""A"", ""B"", ""C"", ""D""]",r001,5
+1,true,"[""B"", ""D"", ""A"", ""C""]",r002,5
+1,true,"[""D"", ""C"", ""B"", ""A""]",r003,5
+1,true,"[""C"", ""A"", ""D"", ""B""]",r004,5
+null,false,"[""C"", ""D"", ""B"", ""A""]",r005,5
+null,false,"[""B"", ""C"", ""D"", ""A""]",r006,5

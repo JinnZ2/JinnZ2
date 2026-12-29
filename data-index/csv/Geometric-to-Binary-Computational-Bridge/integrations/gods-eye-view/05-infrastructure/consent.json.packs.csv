@@ -1,0 +1,6 @@
+source,path,license,licence_ref,share_ok,mount,attribution,note
+datacenters,src/data/local_data/datacenters,ODbL-1.0,"external, gods-eye-view data pack",true,atlas/remote/gods-eye-view/datacenters.geojsonl,(c) OpenStreetMap contributors,"share-alike applies to the data, not this repo's code; a modified extract must stay ODbL"
+dams,src/data/local_data/dams,ODbL-1.0,"external, gods-eye-view data pack",true,atlas/remote/gods-eye-view/dams.geojsonl,(c) OpenStreetMap contributors (+ Open Infrastructure Map),same terms as datacenters
+telegeography_submarine_cables,src/data/local_data/telegeography_submarine_cables,CC-BY-NC-SA-3.0,"external, gods-eye-view data pack",false,null,(c) TeleGeography,"NonCommercial and ShareAlike; cannot cross into a CC0-1.0 hub. Not mounted, by construction"
+natural_earth,src/data/local_data/natural_earth,public-domain,"external, gods-eye-view data pack",true,atlas/remote/gods-eye-view/natural_earth,Made with Natural Earth (courtesy),regions.json + marine.json; the named-region rings analystEngine scopes by
+neighborhoods,src/data/local_data/neighborhoods,PDDL-1.0,"external, gods-eye-view data pack",true,atlas/remote/gods-eye-view/neighborhoods,"City & County of San Francisco, DataSF (courtesy)",41 polygons

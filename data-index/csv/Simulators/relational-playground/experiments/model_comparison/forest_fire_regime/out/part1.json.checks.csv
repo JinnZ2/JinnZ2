@@ -1,0 +1,10 @@
+got,met,target
+-5.061906449554954e-11,true,"N budget CLOSED, |misclosure| < 1e-9"
+-3.426148253993233e-13,true,water budget CLOSED
+80,true,fires = 80
+"{""F"": 0.9468, ""G"": 0.0, ""Lg"": 1.0482, ""Lt"": 3.6619, ""S"": 0.3715, ""T"": 36.6196, ""W"": 0.6393}",true,final pools match run 9 to 4 decimals
+-5.061906449554954e-11,true,N misclosure within a factor 10 of run 9's -5.062e-11 in size
+-72.64300773769071,true,"planted leak reads LEAK, run INCOMPLETE"
+"[59, -72.64300773769071]",true,"planted leak: 59 fires, misclosure -72.64"
+-5.0746962187986355e-11,true,"no fire: 0 fires, N CLOSED"
+"[80, -4.9396930990042165e-11]",true,native stream: both budgets CLOSED

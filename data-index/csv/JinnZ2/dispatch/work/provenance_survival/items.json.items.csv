@@ -1,0 +1,9 @@
+id,claim,pointer
+P01,"Grok ran on a partial clone (411 tests, 33 failures from missing files)",explorative-math claims/CARD.md
+P02,"the USGS DS 140 copper workbook is held, sha256 a59e9f6485d4b08b53f02ccb67532b8fa24127d89fd5aa19aee5324954ad48b6",JinnZ2 dispatch/work/k8/ds140-2017-coppe.xlsx
+P03,Indus could not find a canonical list of the 14 breaks it was asked to retry,JinnZ2 dispatch/returns/2026-12-06_indus_WO-I16.txt
+P04,Aisha confirmed the 1900 copper ore grade of 4 percent,JinnZ2 dispatch/returns/2026-12-04_aisha_WO-A9.txt
+P05,the E1 locator-shaped clarification case returned exit=0; expected=VOID; observed=PASS; MISMATCH,"JinnZ2 dispatch/returns/2026-12-05_gpt_WO-GR7.txt, quote ""exit=0; expected=VOID; observed=PASS; MISMATCH"""
+P06,the coldreader README describes the order checker,JinnZ2 tools/coldreader/README.md at c0ad74336dbad487f4ba3528e6f0ebad2cfe422c
+P07,the Q6 dependency branch tests for a missing chain and a missing none_found_how,"formula-audit physical_base/check.py at 28aeafc15fb28c3569887b8b8cc6534cea61bb02, quote ""elif isinstance(d, dict) and not d.get(\""chain\"") and not d.get(\""none_found_how\""):"""
+P08,the USGS DS 140 workbook download was refused (proxy 403) to Claude's workspace,JinnZ2 dispatch/work/k8/README.md

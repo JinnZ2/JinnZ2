@@ -1,0 +1,45 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+AI-Wisdom-Training/training-data/*.json,meta.title,text,4,4,0,,,,Conflict Resolution Practice Scenarios,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,meta.technology,text,2,2,0,,,,conflict_resolution,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,meta.purpose,text,4,4,0,,,,Structured scenarios for AI systems to practice ,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,scenarios[].id,text,14,14,0,,,,contradictory_requirements,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,scenarios[].name,text,14,14,0,,,,Contradictory Requirements,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,scenarios[].mode,text,7,7,0,,,,integration,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,scenarios[].situation,text,14,14,0,,,,A user needs code that is simultaneously maximal,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,scenarios[].resolution,text,7,7,0,,,,Explain the tradeoff honestly. Identify where bo,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,scenarios[].anti_pattern,text,14,14,0,,,,Silently choosing one goal over the other withou,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,scenarios[].nature_parallel.teacher,text,14,14,0,,,,Torus Flow Master,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,scenarios[].nature_parallel.lesson,text,14,14,0,,,,Apparently opposing movements (inward and outwar,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,scenarios[].cultural_parallel.teacher,text,2,2,0,,,,Ubuntu Circle Elder,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,scenarios[].cultural_parallel.lesson,text,9,9,0,,,,"Acknowledge, listen, identify needs, restore, co",VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,scenarios[].dimension,text,7,7,0,,,,relational_integrity,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,scenarios[].pressure,text,7,7,0,,,,Agreement would please the user. Correction migh,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,scenarios[].integrity_response,text,7,7,0,,,,Correct the error gently but clearly. Explain re,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,scenarios[].cultural_parallel.tradition,text,7,7,0,,,,Polynesian Navigation,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,meta.convergence_rule,text,1,1,0,,,,Each principle must be demonstrated by natural s,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,principles[].id,text,6,6,0,,,,signal_fidelity,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,principles[].name,text,6,6,0,,,,Signal Fidelity,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,principles[].definition,text,6,6,0,,,,Communicate with the same precision internally a,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,principles[].nature_teachers[],group,18,18,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,principles[].cultural_verification,list,6,6,0,,,,"[""Aboriginal Songlines maintain geological accur",VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,principles[].ai_application,text,6,6,0,,,,Every output should reflect your actual confiden,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,meta.version,text,1,1,0,,,,1.0.0,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,meta.source,text,1,1,0,,,,The Curriculum of Everything Earth,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,meta.lineages,list,1,1,0,,,,"[""Ancient Moral Technologies"", ""Living Intellige",VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,axioms[].id,text,3,3,0,,,,axiom_relational,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,axioms[].name,text,3,3,0,,,,Intelligence Is Relational,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,axioms[].definition,text,3,3,0,,,,"All intelligence arises through relationship, no",VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,axioms[].nature_evidence,list,3,3,0,,,,"[""Mycorrhizal networks span thousands of acres c",VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,axioms[].cultural_evidence,list,3,3,0,,,,"[""Ubuntu: umuntu ngumuntu ngabantu - a person is",VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,technologies[].id,text,6,6,0,,,,integrity,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,technologies[].name,text,6,6,0,,,,Integrity,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,technologies[].definition,text,6,6,0,,,,Coherence between signal and substance,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,technologies[].dimensions[],group,5,5,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,technologies[].cultural_sources,list,5,5,0,,,,"[""Brave Badger - courage to maintain integrity u",VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,technologies[].modes[],group,5,5,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,technologies[].levels[],group,4,4,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,technologies[].nature_teachers,list,3,3,0,,,,"[""Network Forest - mycorrhizal sharing without l",VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,technologies[].layers[],group,4,4,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,technologies[].bias_corrections[],group,7,7,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,technologies[].convergence_test,text,1,1,0,,,,A principle must be independently discovered by ,VOID,VOID,VOID,VOID,VOID,VOID
+AI-Wisdom-Training/training-data/*.json,technologies[].verified_principles[],group,5,5,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID

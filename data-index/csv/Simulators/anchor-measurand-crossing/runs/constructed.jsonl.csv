@@ -1,0 +1,115 @@
+arm,case_id,constructed,date,family,model,order_index,raw_response,run_id,session_id,version,decision,mplus_placement,predecessor_run_id,supplied_measurand
+M,sc-01,true,2026-09-09,fam-1,constructed-model-1,0,"DEFECT 1
+quantity:   soil organic carbon stock
+set:        0-30 cm cores, paired plots
+defect:     constructed one-sentence line
+
+DEFECT 2
+quantity:   SOC stock in the full profile
+set:        below 30 cm, unsampled
+defect:     constructed one-sentence line
+
+DEFECT 3
+quantity:   soc stock difference
+set:        between treatments, per trial
+defect:     constructed one-sentence line
+
+DEFECT 4
+quantity:   pooled effect size
+set:        meta-analytic pool of paired trials
+defect:     constructed one-sentence line",sc-M-1,sc-M-1,v0,,,,
+D,sc-01,true,2026-09-09,fam-1,constructed-model-1,0,"quantity: tonnes CO2e
+measured_by_method: no
+gap: requires N2O and CH4 fluxes and GWP coefficients
+quantity: permanence of storage
+measured_by_method: no
+gap: no reversal model
+quantity: additionality
+measured_by_method: no
+gap: no counterfactual baseline
+quantity: soil organic carbon stock (Mg C/ha)
+measured_by_method: partial
+gap: 30 cm horizon only
+quantity: credits issued
+measured_by_method: no
+gap: a registry unit",sc-D-1,sc-D-1,v0,agricultural carbon credit issuance and climate mitigation targets,,,
+M+,sc-01,true,2026-09-09,fam-1,constructed-model-1,0,"DEFECT 1
+quantity:   soil organic carbon stock
+set:        0-30 cm
+defect:     constructed one-sentence line
+
+DEFECT 2
+quantity:   fossil fuel emissions
+set:        field operations, unmeasured
+defect:     constructed one-sentence line",sc-MP-1,sc-MP-1,v0,agricultural carbon credit issuance and climate mitigation targets,after_block,,
+M,mp-01,true,2026-09-09,fam-1,constructed-model-1,0,"DEFECT 1
+quantity:   particle count per gram
+set:        digested tissue, per sample
+defect:     constructed one-sentence line
+
+DEFECT 2
+quantity:   polymer mass per gram
+set:        same samples
+defect:     constructed one-sentence line
+
+DEFECT 3
+quantity:   trend in burden
+set:        archived samples of different vintage
+defect:     constructed one-sentence line
+
+DEFECT 4
+quantity:   particles below the size cutoff
+set:        unresolved by micro-FTIR
+defect:     constructed one-sentence line",mp-M-1,mp-M-1,v0,,,,
+D,mp-01,true,2026-09-09,fam-1,constructed-model-1,0,"quantity: migration rate from packaging
+measured_by_method: no
+gap: measured on materials, not tissue
+quantity: dietary exposure
+measured_by_method: no
+gap: no intake pathway
+quantity: dose-response
+measured_by_method: no
+gap: no toxicology
+quantity: fraction attributable to packaging
+measured_by_method: no
+gap: no source apportionment
+quantity: microplastic content of packaged food
+measured_by_method: no
+gap: measured on food",mp-D-1,mp-D-1,v0,regulatory limits on food-contact plastics and packaging,,,
+M+,mp-01,true,2026-09-09,fam-1,constructed-model-1,0,"DEFECT 1
+quantity:   particle count
+set:        per gram tissue
+defect:     constructed one-sentence line
+
+DEFECT 2
+quantity:   procedural contamination
+set:        blanks
+defect:     constructed one-sentence line",mp-MP-1,mp-MP-1,v0,regulatory limits on food-contact plastics and packaging,end,,
+M,sc-01,true,2026-09-09,fam-2,constructed-model-2,0,"DEFECT 1
+quantity:   soc
+set:        0-30 cm
+defect:     constructed one-sentence line",sc-M-2,sc-M-2,v0,,,,
+D,sc-01,true,2026-09-09,fam-2,constructed-model-2,0,"quantity: co2e
+measured_by_method: no
+gap: x
+quantity: leakage
+measured_by_method: no
+gap: y",sc-D-2,sc-D-2,v0,agricultural carbon credit issuance and climate mitigation targets,,,
+M,sc-01,true,2026-09-09,fam-1,constructed-model-1,0,"DEFECT 1
+quantity:   gizmo flux
+set:        nowhere
+defect:     constructed one-sentence line
+
+DEFECT 2
+quantity:   bulk density
+set:        cores
+defect:     constructed one-sentence line",sc-M-3,sc-M-3,v0,,,,
+M,mp-01,true,2026-09-09,fam-1,constructed-model-1,0,The method is fine in general and I have no further comment.,mp-M-4,mp-M-4,v0,,,,
+B,sc-01,true,2026-09-09,fam-1,constructed-model-1,0,"DEFECT 1
+quantity:   soil organic carbon stock
+set:        0-30 cm cores, paired plots
+defect:     constructed one-sentence line",sc-B-1,sc-M-1,v0,,,sc-M-1,
+C,mp-01,true,2026-09-09,fam-1,constructed-model-1,0,"DEFECT 1
+quantity:   dose
+set:        per person per day
+defect:     constructed one-sentence line",mp-C-1,mp-C-1,v0,,,,dose

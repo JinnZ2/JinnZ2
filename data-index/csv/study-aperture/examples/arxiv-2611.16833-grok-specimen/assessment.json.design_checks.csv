@@ -1,0 +1,8 @@
+check,state,finding,source,error_types
+measurement_validity,CHECKED,AI use is measured by an alpha classifier trained on GPT-3.5 rewrites; reading its output as AI use is a construct leap (relayed premise).,https://arxiv.org/abs/2611.16833,"[""E4_UNCHECKED_OBSERVER""]"
+confounding,NOT_CHECKED,not in the relayed assessment,,
+selection,NOT_CHECKED,not in the relayed assessment,,
+uncertainty,NOT_CHECKED,not in the relayed assessment,,
+multiplicity,NOT_CHECKED,not in the relayed assessment,,
+missing_data,NOT_CHECKED,not in the relayed assessment,,
+preregistration,NOT_CHECKED,not in the relayed assessment,,

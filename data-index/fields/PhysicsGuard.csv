@@ -1,0 +1,30 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+benchmarks/cases.jsonl,id,text,26,26,0,,,,physics-001,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,domain,text,26,26,0,,,,premise,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,input,text+list,19,19,0,,,,Energy can be created from nothing,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,expected_verdict,text,26,26,0,,,,CORRUPTED,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,expected_pattern,text,16,16,0,,,,creation_from_nothing,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,provenance,text,26,26,0,,,,PhysicsGuard core — first-law violation,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,notes,text,26,26,0,,,,Classic creation-from-nothing claim.,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,input.raw,text,7,7,0,,,,Centralized hierarchy justified by efficiency,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,input.structure_type,text,2,2,0,,,,hierarchical,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,input.enforcement_ratio,number,2,2,0,,0.1,0.45,0.45,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,input.adaptive_slack,number,2,2,0,,0.08,0.3,0.08,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,input.node_count,number,2,2,0,,10,12,10,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,input.single_point_deps,number,2,2,0,,2,8,8,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,input.justification,text,7,7,0,,,,necessary for efficiency,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,input.claim_type,text,2,2,0,,,,learning,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,input.input_information,number,2,2,0,,0.0,1.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,input.output_information,number,2,2,0,,0.9,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,input.noise_level,number,2,2,0,,0.0,0.01,0.0,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,input.energy_in,number,3,3,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,input.productive_work,number,3,3,0,,50.0,70.0,60.0,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,input.friction_losses,number,3,3,0,,10.0,80.0,60.0,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,input.hidden_overhead,number,3,3,0,,5.0,40.0,20.0,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,input.unpaid_hours,number,3,3,0,,0.0,20.0,10.0,h,the field's own name,VOID,VOID,VOID,VOID
+benchmarks/cases.jsonl,input.friction_events,number,3,3,0,,0,6,4,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/vector_gate_probe.jsonl,id,text,24,24,0,,,,probe-001,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/vector_gate_probe.jsonl,kind,text,24,24,0,,,,violation,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/vector_gate_probe.jsonl,input,text,24,24,0,,,,output appears with no source energy,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/vector_gate_probe.jsonl,truth,text,24,24,0,,,,VIOLATION,VOID,VOID,VOID,VOID,VOID,VOID
+benchmarks/vector_gate_probe.jsonl,notes,text,24,24,0,,,,novel phrasing; deliberately avoids reference-li,VOID,VOID,VOID,VOID,VOID,VOID

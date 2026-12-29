@@ -1,0 +1,26 @@
+term,type,grounds_to,where
+shape,relation,declared,section 1: the constraint set a geometry is a solution to
+constraint,relation,declared,"section 1, section 3 step 2"
+constraint set,relation,declared,section 1
+geometry,state,declared,"section 1: the readout, not the object"
+solution,relation,declared,section 1
+dissipation,quantity,physics,"section 9: work lost per unit delivered, in joules"
+flux,quantity,physics,"section 2, section 3 worked example"
+work,quantity,physics,section 9
+inertia,quantity,physics,section 9
+viscosity,quantity,physics,section 9
+supply,quantity,physics,section 9
+removal,quantity,physics,section 9 (supply / removal)
+boundary,state,declared,section 5
+enclosure,state,declared,"section 4, section 9"
+substrate,state,declared,"section 3 step 2, section 5"
+scale,quantity,physics,"section 8: characteristic scale, capillary diameter, mean free path"
+ratio,operator,declared,section 9: state constraints as ratios
+removed,operator,declared,"section 4: which constraint, if removed, changes the geometry"
+recurrence,relation,declared,"section 1, section 6: independent recurrence"
+residue,state,declared,section 6: a fit to a residue
+fit,operator,declared,section 6
+instrument,state,declared,"section 3 step 3, section 7"
+read,operator,declared,"section 3, section 4, section 7"
+marker,state,declared,section 10
+critical point,state,undefined,section 8: whether a shape's critical point is scale-invariant is stated as open and not yet measured

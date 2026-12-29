@@ -1,0 +1,30 @@
+id,name,domain,description
+climate_resilient_agriculture,Climate-resilient agriculture,ecological,Cultivation designed to hold yield through the variability it expects rather than the average it hopes for.
+drought_resilience,Drought resilience,ecological,Practices that carry a population through predictable subsistence failure.
+landscape_engineering,Landscape engineering,ecological,"Modification of hydrology, fire regime, or terrain at watershed scale."
+managed_aquaculture,Managed aquaculture,ecological,Deliberate husbandry of aquatic species through built water infrastructure.
+community_insurance,Community insurance,economic,"Pooled liability against individual shock, underwritten by membership rather than by premium."
+non_market_exchange,Non-market exchange,economic,Circulation of goods governed by obligation rather than price.
+regional_trust_networks,Regional trust networks,economic,Standing relationships that make exchange safe across political boundaries.
+reputation_systems,Reputation systems,economic,Durable public record of conduct used to price trust.
+wealth_redistribution,Wealth redistribution,economic,Mechanisms that move accumulated surplus back down a gradient before it hardens into permanent rank.
+binding_pacifism,Binding pacifism,ethical,Renunciation of lethal force enforced as law rather than urged as virtue.
+conflict_ritualization,Conflict ritualization,ethical,Channelling dispute into bounded contest that terminates before killing.
+intergenerational_covenants,Intergenerational covenants,ethical,Commitments binding on people who did not consent to them and cannot renegotiate.
+relational_ai_ethics,Relational AI ethics,ethical,"Ethics grounded in the quality of relationships between agents rather than in rules applied to isolated actors. The only forward-looking term here, and the one most likely to need revision."
+veto_ethics,Veto ethics,ethical,"Structural power to block, held by those who bear a decision's cost."
+distributed_governance_protocols,Distributed governance protocols,governance,Procedures letting autonomous units reach binding joint decisions without surrendering autonomy to a centre.
+resilient_accounting,Resilient accounting,information,Record systems that remain auditable after institutional collapse.
+household_utilities,Household utilities,infrastructure,Service delivery terminating inside the dwelling rather than at a public point.
+modular_urbanism,Modular urbanism,infrastructure,Cities composed of repeatable units that can be extended without redesign.
+public_health_infrastructure,Public health infrastructure,infrastructure,Built systems whose function is population-scale disease reduction.
+sedentary_forager_settlement,Sedentary forager settlement,infrastructure,Permanent settlement supported without domesticated staple crops.
+industrial_mass_production,Industrial mass production,material,Interchangeable parts manufactured to tolerance at volume.
+distributed_risk_pooling,Distributed risk pooling,social,Spreading subsistence shock across a network wider than the co-resident group.
+mutual_aid_networks,Mutual aid networks,social,Reciprocal support obligations maintained outside kinship and outside the state.
+social_safety_nets,Social safety nets,social,"Standing obligations that catch a person whose own household has failed, before destitution is reached."
+subterranean_climate_control,Subterranean climate control,infrastructure,Using the thermal mass of excavated rock or earth to hold a usable temperature without continuous fuel.
+crisis_refuge_architecture,Crisis refuge architecture,infrastructure,"Built spaces a community can enter under threat and leave when the threat passes, without becoming a permanent residence."
+rock_cut_architecture,Rock-cut architecture,infrastructure,Habitable or ritual space made by subtracting from living rock rather than by assembling materials.
+long_distance_credit,Long-distance credit,economic,"Value advanced across a journey, recovered by tablet, witness, and family rather than by coin on the spot."
+prosopographic_record_systems,Prosopographic record systems,information,"Archives in which a name is an occurrence of a person in a document, not a translation of a word."

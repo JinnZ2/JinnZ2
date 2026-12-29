@@ -1,0 +1,164 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+.fieldlink.json,fieldlink.version,number,1,1,0,,1.1,1.1,1.1,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.role,list,1,1,0,,,,"[""reclaimer"", ""hardware intelligence"", ""geometri",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].name,text,3,3,0,,,,bioatlas,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].repo,text,3,3,0,,,,https://github.com/JinnZ2/BioGrid2.0,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].ref,text,3,3,0,,,,main,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].paths,list,3,3,0,,,,"[""planned/glyphs/atlas.json"", ""registry/atlas.gl",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].provides,list,2,2,0,,,,"[""OctahedralState"", ""GeometricEncoder"", ""StateTe",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].consumed_by,list,2,2,0,,,,"[""experiments/sims/geometric_sensing_sim.py"", ""s",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.local_manifests,list,1,1,0,,,,"[""components/**"", ""matrices/**"", ""implementation",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.offline,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/component_synergies.csv,Component A,text,65,65,0,,,,Diode (Shorted),VOID,VOID,VOID,VOID,VOID,VOID
+matrices/component_synergies.csv,Component B,text,65,65,0,,,,Resistor (Value Drift),VOID,VOID,VOID,VOID,VOID,VOID
+matrices/component_synergies.csv,Synergy Effect,text,65,65,0,,,,Temperature coefficient + resistance drift,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/component_synergies.csv,Repurpose Application,text,65,65,0,,,,Distributed thermal sensing,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/component_synergies.csv,Notes,text,65,65,0,,,,Combine for more accurate heat maps,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/environmental_interactions.csv,Component,text,147,147,0,,,,Diode (Silicon),VOID,VOID,VOID,VOID,VOID,VOID
+matrices/environmental_interactions.csv,Condition,text,147,147,0,,,,High Temperature (+150°C),VOID,VOID,VOID,VOID,VOID,VOID
+matrices/environmental_interactions.csv,Observed Effect,text,147,147,0,,,,Leakage current ↑,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/environmental_interactions.csv,Repurpose Impact,text,147,147,0,,,,Better for environmental sensing,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/environmental_interactions.csv,Notes,text,147,147,0,,,,Can act as crude temp sensor,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/failure_mode_matrix.csv,Component,text,237,237,0,,,,Diode (Silicon),VOID,VOID,VOID,VOID,VOID,VOID
+matrices/failure_mode_matrix.csv,Failure Mode,text,237,237,0,,,,Short Circuit,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/failure_mode_matrix.csv,Repurpose Option,text,237,237,0,,,,Low-value Resistor,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/failure_mode_matrix.csv,Effectiveness,text,237,237,0,,,,Medium,none: a word scale,CLAUDE.md,typed in by judgement,CLAUDE.md,"High, Medium or Low",CLAUDE.md
+matrices/failure_mode_matrix.csv,Notes,text,237,237,0,,,,0.05–2Ω range usable,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/failure_mode_matrix.csv,Pre-failure noise signature,text,237,237,0,,,,1/f and burst (popcorn) noise in leakage current,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/failure_mode_matrix.csv,Noise signature status,text,237,237,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/failure_shapes.csv,Case,text,8,8,0,,,,Tin whiskers on satellite relays,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/failure_shapes.csv,Layer,text,8,8,0,,,,material,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/failure_shapes.csv,Happened,text,8,8,0,,,,On satellites of a model whose controllers carri,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/failure_shapes.csv,Relation,text,8,8,0,,,,"A shared finish gives the spare the same cause, ",VOID,VOID,VOID,VOID,VOID,VOID
+matrices/failure_shapes.csv,What hides it,text,8,8,0,,,,Both units pass at delivery; growth can wait mon,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/failure_shapes.csv,Check,text,8,8,0,,,,Write the finish on every spare; when the first ,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/failure_shapes.csv,Source,text,8,8,0,,,,https://spacenews.com/?p=30054 ; https://nepp.na,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/failure_shapes.csv,Status,text,8,8,0,,,,OBSERVED (source reports whiskers as suspected c,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_channels.csv,Component,text,12,12,0,,,,Wire-wound Resistor,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_channels.csv,Failure Mode,text,12,12,0,,,,Open Winding,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_channels.csv,Repurposed Channel,text,12,12,0,,,,RF Fallback,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_channels.csv,Method,text,12,12,0,,,,LC tank inductor,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_channels.csv,Notes,text,12,12,0,,,,Forms degraded oscillator with stray C,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_channels.csv,Glyphs,text,12,12,0,,,,📡🛰️⚠️,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_decay.csv,Channel,text,14,14,0,,,,RF Fallback,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_decay.csv,Condition,text,14,14,0,,,,High EMI/Interference,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_decay.csv,Degradation Pattern,text,14,14,0,,,,Signal-to-noise drops,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_decay.csv,Residual Functionality,text,14,14,0,,,,Can still beacon at lower rate,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_decay.csv,Notes,text,14,14,0,,,,Fallback to very low baud OOK,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_decay.csv,Glyphs,text,14,14,0,,,,📡🛰️⚠️,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_effectiveness.csv,Channel,text,7,7,0,,,,RF Fallback,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_effectiveness.csv,Repurposed Components,text,7,7,0,,,,Wire-wound resistor + diode/MOSFET,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_effectiveness.csv,Range,text,7,7,0,,,,1–50 m,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_effectiveness.csv,Bandwidth,text,7,7,0,,,,10 bps–2 kbps,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_effectiveness.csv,Effectiveness Rating,text,7,7,0,,,,Medium,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_effectiveness.csv,Notes,text,7,7,0,,,,Unstable frequency but workable for beacons,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_effectiveness.csv,Glyphs,text,7,7,0,,,,📡🛰️⚠️,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_glyphs.csv,Channel,text,10,10,0,,,,RF Fallback,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_glyphs.csv,Glyphs,text,10,10,0,,,,📡🛰️⚠️,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_glyphs.csv,Short Meaning,text,10,10,0,,,,"radio link, beacon, caution",VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_glyphs.csv,Notes,text,10,10,0,,,,"ISM bands only, low power, emergency use",VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_recovery.csv,Channel,text,14,14,0,,,,RF Fallback,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_recovery.csv,Failure Condition,text,14,14,0,,,,LC Drift,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_recovery.csv,Recovery Strategy,text,14,14,0,,,,Retune via software-defined freq hopping,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_recovery.csv,AI/Software Role,text,14,14,0,,,,Adaptive oscillator compensation,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_recovery.csv,Residual Benefit,text,14,14,0,,,,Extends usable lifetime,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_recovery.csv,Glyphs,text,14,14,0,,,,📡🛰️⚠️,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_synergies.csv,Channel A,text,10,10,0,,,,RF Fallback,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_synergies.csv,Channel B,text,10,10,0,,,,Optical Fallback,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_synergies.csv,Combined Effect,text,10,10,0,,,,Multi-modal signalling,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_synergies.csv,Example Use,text,10,10,0,,,,Beacon + blink for redundancy,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/redundancy_synergies.csv,Glyphs,text,10,10,0,,,,📡🛰️⚠️ + 💡👀🔦,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/repurpose_effectiveness.csv,Component,text,249,249,0,,,,Diode (Silicon),VOID,VOID,VOID,VOID,VOID,VOID
+matrices/repurpose_effectiveness.csv,Failure Mode,text,249,249,0,,,,Short Circuit,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/repurpose_effectiveness.csv,Repurpose Application,text,249,249,0,,,,Low-value Resistor,VOID,VOID,VOID,VOID,VOID,VOID
+matrices/repurpose_effectiveness.csv,Effectiveness,text,249,249,0,,,,Medium,none: a word scale,CLAUDE.md,typed in by judgement,CLAUDE.md,"High, Medium or Low",CLAUDE.md
+matrices/repurpose_effectiveness.csv,Notes,text,249,249,0,,,,0.05–2Ω usable range,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,name,text,1,1,0,,,,Component-failure-repurposing-database,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,repository,text,1,1,0,,,,https://github.com/JinnZ2/Component-failure-repu,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,domain,text,1,1,0,,,,substrate_calibration_framework,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,methodology,text,1,1,0,,,,falsifiable_claims_based,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,dependencies,text,1,1,0,,,,stdlib_only,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,license,text,1,1,0,,,,CC0,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,corpus_target,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,falsifiability_level,text,1,1,0,,,,high,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,claim_table_present,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,claim_table_paths,list,1,1,0,,,,"[""matrices/failure_mode_matrix.csv"", ""matrices/r",VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,subsystems,list,1,1,0,,,,"[""scenario_engine.scenarios (10 canonical substr",VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,purpose,text,1,1,0,,,,Substrate-grounded calibration playground. Pairs,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,sister_repos,list,1,1,0,,,,"[""https://github.com/JinnZ2/Geometric-to-Binary-",VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,github_topics,list,1,1,0,,,,"[""public-domain"", ""cc0"", ""falsifiable"", ""stdlib-",VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,authors[].name,text,2,2,0,,,,JinnZ2,VOID,VOID,VOID,VOID,VOID,VOID
+metadata.json,authors[].family-names,text,2,2,0,,,,JinnZ2,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/CLAIM_TABLE.substrate.json,schema_version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/CLAIM_TABLE.substrate.json,description,text,1,1,0,,,,Append-only log of falsifiable substrate-state c,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/CLAIM_TABLE.substrate.json,claims,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,schema_version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,description,text,1,1,0,,,,"Standing noise-precursor claims (PROPOSED, co-au",VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].claim_id,text,1,1,0,,,,noise_precursor_0001,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].claim_type,text,1,1,0,,,,noise_precursor,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].statement,text,1,1,0,,,,Residual noise rises by at least 100% at least 1,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].parameters.rise_pct,number,1,1,0,,100.0,100.0,100.0,percent,the field's own name,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].parameters.lead_ticks,number,1,1,0,,1024,1024,1024,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].parameters.tolerance,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].parameters.tolerance_pct,number,1,1,0,,0.5,0.5,0.5,percent,the field's own name,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].parameters.persist_windows,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].outcome_vocabulary,list,1,1,0,,,,"[""CONFIRMED"", ""REFUTED"", ""INCONCLUSIVE""]",VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].source_matrix_row.matrix,text,1,1,0,,,,failure_mode_matrix,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].source_matrix_row.row_index,number,1,1,0,,17,17,17,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].source_matrix_row.component,text,1,1,0,,,,Diode (LED),VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].source_matrix_row.failure_mode,text,1,1,0,,,,Reduced Light Output,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].source_matrix_row.pre_failure_noise_signature,text,1,1,0,,,,series-resistance 1/f noise rose up to 800x whil,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].source_matrix_row.noise_signature_status,text,1,1,0,,,,OBSERVED,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].provenance.co_authored,text,1,1,0,,,,"co-authored, 2026-10-31",VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].provenance.published_basis,list,1,1,0,,,,"[""GAN_LED_2005 (matrix row status OBSERVED; cita",VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].provenance.published_basis_tag,text,1,1,0,,,,DOCUMENTED: low-frequency noise changes ahead of,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].provenance.method,text,1,1,0,,,,"noise titration, src/noise_titration.py (PROPOSE",VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].provenance.parameters_origin,text,1,1,0,,,,"ILLUSTRATIVE choice; X, N, tolerance not taken f",VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].provenance.tested_against,text,1,1,0,,,,synthetic data only (src/noise_titration.py synt,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].provenance.source_keys,text,1,1,0,,,,src/noise_titration.py NOISE_SOURCES,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].falsifiable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].status,text,1,1,0,,,,pending,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/claims/NOISE_PRECURSOR_CLAIMS.json,claims[].validator,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/component_synergies.csv,Component A,text,25,25,0,,,,BJT_NPN,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/component_synergies.csv,Component B,text,25,25,0,,,,electrolytic_cap,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/component_synergies.csv,Synergy Effect,text,25,25,0,,,,Vbe drift + ESR jitter,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/component_synergies.csv,Repurpose Application,text,25,25,0,,,,distributed_thermal_array,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/component_synergies.csv,Notes,text,25,25,0,,,,pair leakage signal with ESR drift for heat map,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/environmental_interactions.csv,Component,text,34,34,0,,,,BJT_NPN,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/environmental_interactions.csv,Condition,text,34,34,0,,,,high_temperature_+85C,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/environmental_interactions.csv,Observed Effect,text,34,34,0,,,,beta drops 15-25%,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/environmental_interactions.csv,Repurpose Impact,text,34,34,0,,,,thermal sensor harder to calibrate,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/environmental_interactions.csv,Notes,text,34,34,0,,,,sensitivity favors low-bias designs,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/failure_mode_matrix.csv,Component,text,34,34,0,,,,BJT_NPN,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/failure_mode_matrix.csv,Failure Mode,text,34,34,0,,,,thermal_runaway,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/failure_mode_matrix.csv,Repurpose Option,text,34,34,0,,,,reroute_to_spare_BJT,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/failure_mode_matrix.csv,Effectiveness,text,34,34,0,,,,High,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/failure_mode_matrix.csv,Notes,text,34,34,0,,,,direct substitution if Q2/Q3 available,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/repurpose_effectiveness.csv,Component,text,27,27,0,,,,BJT_NPN,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/repurpose_effectiveness.csv,Failure Mode,text,27,27,0,,,,thermal_runaway,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/repurpose_effectiveness.csv,Repurpose Application,text,27,27,0,,,,thermal_sensor_Vbe,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/repurpose_effectiveness.csv,Effectiveness,text,27,27,0,,,,Medium,VOID,VOID,VOID,VOID,VOID,VOID
+scenario_engine/component_db_adapter/sample_data/repurpose_effectiveness.csv,Notes,text,27,27,0,,,,Vbe drift correlates with junction temp,VOID,VOID,VOID,VOID,VOID,VOID
+tools/corpus_hardening/configs/*.json,_comment,text,1,1,0,,,,Copy this file and fill in the TODO_ markers. Th,VOID,VOID,VOID,VOID,VOID,VOID
+tools/corpus_hardening/configs/*.json,repo_name,text,15,15,0,,,,TODO_repo_name,VOID,VOID,VOID,VOID,The GitHub repository name (case-sensitive),tools/corpus_hardening/configs/_schema.md:11
+tools/corpus_hardening/configs/*.json,github_owner,text,15,15,0,,,,JinnZ2,VOID,VOID,VOID,VOID,The GitHub user/org owning the repo,tools/corpus_hardening/configs/_schema.md:12
+tools/corpus_hardening/configs/*.json,domain,text,15,15,0,,,,TODO_domain_snake_case,VOID,VOID,VOID,VOID,"Substrate-primary domain label, snake_case",tools/corpus_hardening/configs/_schema.md:13
+tools/corpus_hardening/configs/*.json,methodology,text,15,15,0,,,,falsifiable_claims_based,VOID,VOID,VOID,VOID,VOID,VOID
+tools/corpus_hardening/configs/*.json,dependencies,text,15,15,0,,,,stdlib_only,VOID,VOID,VOID,VOID,VOID,VOID
+tools/corpus_hardening/configs/*.json,license,text,15,15,0,,,,CC0-1.0,VOID,VOID,VOID,VOID,"SPDX identifier (e.g. CC0-1.0, MIT, Apache-2.0)",tools/corpus_hardening/configs/_schema.md:15
+tools/corpus_hardening/configs/*.json,falsifiability_level,text,15,15,0,,,,high,VOID,VOID,VOID,VOID,high / medium / low,tools/corpus_hardening/configs/_schema.md:24
+tools/corpus_hardening/configs/*.json,claim_table_present,true/false,15,15,0,,,,false,VOID,VOID,VOID,VOID,Set true if the repo has a claim table,tools/corpus_hardening/configs/_schema.md:25
+tools/corpus_hardening/configs/*.json,claim_table_paths,list,15,1,14,,,,"[""matrices/failure_mode_matrix.csv"", ""matrices/r",VOID,VOID,VOID,VOID,Paths to claim tables (CSV / JSON),tools/corpus_hardening/configs/_schema.md:26
+tools/corpus_hardening/configs/*.json,purpose,text,15,15,0,,,,TODO: 2-3 sentence purpose statement.,VOID,VOID,VOID,VOID,2–3 sentence statement of what the repo does,tools/corpus_hardening/configs/_schema.md:14
+tools/corpus_hardening/configs/*.json,subsystems,list,15,1,14,,,,"[""scenario_engine.scenarios (deterministic event",VOID,VOID,VOID,VOID,Bullet list strings for ARCHITECTURE.md,tools/corpus_hardening/configs/_schema.md:27
+tools/corpus_hardening/configs/*.json,sister_repos,list,15,15,0,,,,"[""https://github.com/JinnZ2/Component-failure-re",VOID,VOID,VOID,VOID,Bullet list strings for ARCHITECTURE.md,tools/corpus_hardening/configs/_schema.md:28
+tools/corpus_hardening/configs/*.json,github_topics,list,15,15,0,,,,"[""public-domain"", ""cc0"", ""falsifiable""]",VOID,VOID,VOID,VOID,Topics to set on GitHub (manual step),tools/corpus_hardening/configs/_schema.md:29
+tools/corpus_hardening/configs/*.json,extra_glossary,always empty,14,0,14,,,,,VOID,VOID,VOID,VOID,Dict of substrate→academic mappings unique to this repo,tools/corpus_hardening/configs/_schema.md:30
+tools/corpus_hardening/configs/*.json,extra_keywords,list,15,1,14,,,,"[""embodied-cognition"", ""hardware-intelligence"", ",VOID,VOID,VOID,VOID,Extra CITATION.cff keywords,tools/corpus_hardening/configs/_schema.md:31
+tools/corpus_hardening/configs/*.json,test_command,text,15,15,0,,,,python3 -m unittest discover -v,VOID,VOID,VOID,VOID,CI command,tools/corpus_hardening/configs/_schema.md:32
+tools/corpus_hardening/configs/*.json,ci_python_versions,list,15,15,0,,,,"[""3.10"", ""3.11"", ""3.12""]",VOID,VOID,VOID,VOID,Matrix for CI,tools/corpus_hardening/configs/_schema.md:33
+tools/corpus_hardening/configs/*.json,abstract,text,15,15,0,,,,TODO: short abstract for CITATION.cff,VOID,VOID,VOID,VOID,CITATION.cff abstract,tools/corpus_hardening/configs/_schema.md:34
+tools/corpus_hardening/configs/*.json,authors[].name,text,30,30,0,,,,JinnZ2,VOID,VOID,VOID,VOID,VOID,VOID
+tools/corpus_hardening/configs/*.json,authors[].family-names,text,30,30,0,,,,JinnZ2,VOID,VOID,VOID,VOID,VOID,VOID
+tools/corpus_hardening/configs/*.json,authors[].affiliation,text,30,30,0,,,,JinnZ2 CC0 Foundation,VOID,VOID,VOID,VOID,VOID,VOID
+tools/corpus_hardening/configs/*.json,extra_glossary.*,text,9,9,0,,,,FMEA / FMECA failure mechanism,VOID,VOID,VOID,VOID,VOID,VOID

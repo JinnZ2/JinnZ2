@@ -1,0 +1,7 @@
+group,category,perpetrator_pct,source,source_type,note
+male,war_initiation,0.97,Correlates of War Project 1816–2007,criminal_demographic_stats,97% of interstate wars initiated by male heads of state or male-commanded militaries
+male,homicide,0.89,CDC WISQARS 2021,epidemiological_data,Global range 85–95%; US figure used as conservative estimate
+male,sexual_violence,0.94,DOJ NCVS 2019 / WHO 2013,criminal_demographic_stats,
+male,child_maltreatment,0.65,HHS NCANDS 2020,epidemiological_data,"Includes physical abuse, sexual abuse, neglect; female perpetrators higher for neglect subcategory"
+male,intragroup_violence,0.82,BJS NCJ 2018 / WHO global synthesis,criminal_demographic_stats,"Assault, robbery, aggravated violence within community"
+male,financial_fraud_systemic,0.91,SEC enforcement actions 2000–2022 / ACFE Reports,criminal_demographic_stats,C-suite financial fraud; not petty theft — systemic organizational harm

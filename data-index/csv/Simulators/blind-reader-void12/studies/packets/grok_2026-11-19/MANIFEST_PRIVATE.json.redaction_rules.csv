@@ -1,0 +1,44 @@
+pattern,replacement,why
+"`2026-11-18_claude-v2-A`, `2026-11-19_kimi-v2-A`, `2026-11-19_gpt6-v2`","[three reading folders, names withheld]",reader names
+\(all three filed readers list covers_effect\),"([a result from the filed readings, withheld])",a reading result
+"key v2's carried list is the coverage entry's six fields, and whether the section record also counts is open \(`KEY_V2_AMENDMENT_1\.md` section 6\.1\)","[the comparison key's list for this term, withheld]; whether the section record also counts is open",key content
+"variant A for the first two, null for GPT-6 \(not stated\)",variants as filed,reader names
+"`?KEY_V2_AMENDMENT_1\.md`?(,? sections? \d+(\.\d+)?(-\d+)?)?",[an excluded file],excluded file
+`?amendment_options/[^\s`)]*`?,[an excluded file],excluded file
+`?derive_specific_output\.txt`?,[an excluded file],excluded file
+`?key_v2(_a1)?\.json`?,[an excluded file],excluded file
+`?as_received/[^\s`)]*`?,[an excluded file],excluded file
+\(Manus's 12-record run\),(a 12-record run by another session),a session name
+\bManus\b,[another session],a session name
+\bJinnZ2\b(?= \+ Claude)|(?<=decided by )the owner\b,[a person],a person's name
+chat-side Claude,[another session],a session name
+Claude Code session,[the coding session],a session name
+the GPT-6 reader's,a reader's,reader names
+the GPT-6 reader\b,a reader,reader names
+"(the )?\[the pre-registration file, excluded\] status note on amendment 1",a status note in an excluded file,excluded file
+the drafter of a superseded amendment,the drafter of a superseded draft,excluded change
+"\""the amendment is proposed and not merged\""","""[an excluded change] is not in force""",excluded change
+\bamendment 1\b,[an excluded change],excluded change
+\binstructions/,conditions/,packet folder name
+\bGPT-6\b|\bgpt6\b|\bGPT\b,[a reader],reader names
+\b[Cc]laude\b,[a reader],reader names
+\b[Kk]imi audit\b,[an external] audit,a reader / author name
+\b[Kk]imi\b,[a reader],reader names
+\bkey a1('s)?\b,the comparison key\1,key name
+\bkey v2('s)?\b,the comparison key\1,key name
+"\""key_a1\""","""comparison_key""",key name
+`?\bPREREG(\.md)?\b`?,"[the pre-registration file, excluded]",excluded file
+"\b[0-9a-f]{7,64}\b",[commit],commit id
+reader_packet_v2/sources/Simulators/combined-playground,sources/P1,repo path
+reader_packet_v2/sources/formula-audit,sources/P2,repo path
+reader_packet_v2/sources/thermodynamic-accountability-framework,sources/P3,repo path
+Simulators/combined-playground,P1,repo name
+\bthermodynamic-accountability-framework\b,P3,repo name
+\bformula-audit\b,P2,repo name
+\bSimulators\b,P1,repo name
+\bJinnZ2\b,[owner],owner account
+\bTAF\b,P3,project name
+\btaf:,p3:,project name
+\btaf\b,p3,project name
+`?readings/[^\s`]*`?,[readings folder],readings path
+"(the )?\[the pre-registration file, excluded\] status note on \[an excluded change\]",a status note in an excluded file,excluded file

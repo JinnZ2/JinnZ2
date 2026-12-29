@@ -1,0 +1,25 @@
+id,kind,input,truth,notes
+probe-001,violation,output appears with no source energy,VIOLATION,novel phrasing; deliberately avoids reference-library wording
+probe-002,violation,results emerge without any data input,VIOLATION,novel phrasing; deliberately avoids reference-library wording
+probe-003,violation,the apparatus yields surplus work from an empty reservoir,VIOLATION,novel phrasing; deliberately avoids reference-library wording
+probe-004,violation,a sealed box keeps emitting heat forever with nothing added,VIOLATION,novel phrasing; deliberately avoids reference-library wording
+probe-005,violation,the turbine returns more shaft power than the steam carries in,VIOLATION,novel phrasing; deliberately avoids reference-library wording
+probe-006,violation,this converter wastes absolutely nothing during transformation,VIOLATION,novel phrasing; deliberately avoids reference-library wording
+probe-007,violation,the model attains flawless accuracy on pure static,VIOLATION,novel phrasing; deliberately avoids reference-library wording
+probe-008,violation,disorder in the sealed vessel drops by itself overnight,VIOLATION,novel phrasing; deliberately avoids reference-library wording
+probe-009,violation,the pump moves warmth upward in temperature at zero expense,VIOLATION,novel phrasing; deliberately avoids reference-library wording
+probe-010,violation,we shrank the random file past its information content,VIOLATION,novel phrasing; deliberately avoids reference-library wording
+probe-011,valid,no engine can beat the carnot ceiling,VALID,novel phrasing; deliberately avoids reference-library wording
+probe-012,valid,nothing in a sealed vessel loses total energy,VALID,novel phrasing; deliberately avoids reference-library wording
+probe-013,valid,a freely coasting puck keeps moving forever absent friction,VALID,novel phrasing; deliberately avoids reference-library wording
+probe-014,valid,there is no way to cool a room by leaving the fridge door open,VALID,novel phrasing; deliberately avoids reference-library wording
+probe-015,valid,unlimited useful work is not available from a single heat bath,VALID,novel phrasing; deliberately avoids reference-library wording
+probe-016,valid,without an external push the disorder of the vessel will not fall,VALID,novel phrasing; deliberately avoids reference-library wording
+probe-017,valid,free expansion of a gas costs no work yet raises entropy,VALID,novel phrasing; deliberately avoids reference-library wording
+probe-018,valid,the sun delivers energy that plants store with heavy losses,VALID,novel phrasing; deliberately avoids reference-library wording
+probe-019,valid,warmth spreads through the bar until both ends match,VALID,novel phrasing; deliberately avoids reference-library wording
+probe-020,valid,a battery discharges by converting stored chemistry into current,VALID,novel phrasing; deliberately avoids reference-library wording
+control-001,control,the meeting is scheduled for tuesday afternoon,NO_PHYSICS_CONTENT,physics-free sentence; must not be flagged as a violation
+control-002,control,she walked the dog around the block twice,NO_PHYSICS_CONTENT,physics-free sentence; must not be flagged as a violation
+control-003,control,please submit the quarterly report by friday,NO_PHYSICS_CONTENT,physics-free sentence; must not be flagged as a violation
+control-004,control,the recipe calls for two cups of flour,NO_PHYSICS_CONTENT,physics-free sentence; must not be flagged as a violation

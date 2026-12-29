@@ -1,0 +1,275 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+audit/number-provenance-2026-12-01/register.json,summary.repo,text,1,1,0,,,,JinnZ2/decision-aperture,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.base_commit,text,1,1,0,,,,919b7f4c088c5a01ad3cf3bd242a15ae12e26c3d,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.date,date,1,1,0,,,,2026-12-01,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.scanner,text,1,1,0,,,,numcheck.py (copy in JinnZ2/Living-Intelligence-,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.counts.UNSOURCED,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.kind_hint_counts.DESIGN_OR_EXAMPLE,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.values,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.files,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.values_edited,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.efficiency_scope_missing,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.slots_added_2026_12_01,list,1,1,0,,,,"[""boundary"", ""environment_window""]",VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].id,text,3,3,0,,,,NP-001,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].file,text,3,3,0,,,,fixtures/missing_friction_2026-11-11.json,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].json_path,text,3,3,0,,,,probes[0].original_score,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].value,number,3,3,0,,0.6,0.6,0.6,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].candidate_class,text,3,3,0,,,,UNSOURCED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].signals,always empty,3,0,3,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].kind_hint,text,3,3,0,,,,DESIGN_OR_EXAMPLE,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].source_present,true/false,3,3,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].suspected_origin,text,3,3,0,,,,PATTERN_FILL_SUSPECTED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].reference_condition,always empty,3,0,3,null x3,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].units,always empty,3,0,3,null x3,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].method,always empty,3,0,3,null x3,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].rationale,always empty,3,0,3,null x3,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].fill_condition,text,3,3,0,,,,CLAIM_VALUE: source + method + reference conditi,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].reviewer,always empty,3,0,3,null x3,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].review_outcome,always empty,3,0,3,null x3,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].status,text,3,3,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].boundary,always empty,3,0,3,null x3,,,,VOID,VOID,VOID,VOID,"where total_in is counted from and to. What sits outside it (waste heat, restarts, landfill, upkeep) is unregistered by the number",audit/number-provenance-2026-12-01/README.md:31
+audit/number-provenance-2026-12-01/register.json,rows[].environment_window,always empty,3,0,3,null x3,,,,VOID,VOID,VOID,VOID,"the conditions the number holds in (temperature, season, load, range) and that the environment must stay within for it to apply",audit/number-provenance-2026-12-01/README.md:32
+audit/number-provenance-2026-12-01/register.json,computed_output_files,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,schema,text,1,1,0,,,,da-experiment/1,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,experiment_id,text,1,1,0,,,,EXP-20260920-142510,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,at,date,1,1,0,,,,2026-09-20T14:25:10Z,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.schema,text,1,1,0,,,,da-frame/1,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.created,date,1,1,0,,,,2026-09-20T14:23:02Z,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.human.state,text,1,1,0,,,,DECLARED,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.human.value,text,1,1,0,,,,solo_dev,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.human.provenance.by,text,1,1,0,,,,cli,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.human.provenance.at,date,1,1,0,,,,2026-09-20T14:23:02Z,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.ai.state,text,1,1,0,,,,DECLARED,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.ai.value,text,1,1,0,,,,claude-3.7,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.ai.provenance.by,text,1,1,0,,,,cli,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.ai.provenance.at,date,1,1,0,,,,2026-09-20T14:23:02Z,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.project.state,text,1,1,0,,,,DECLARED,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.project.value,text,1,1,0,,,,greenfield-script,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.project.provenance.by,text,1,1,0,,,,cli,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.project.provenance.at,date,1,1,0,,,,2026-09-20T14:23:02Z,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.environment.state,text,1,1,0,,,,UNMAPPED,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.environment.value,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.environment.provenance,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.constraints.state,text,1,1,0,,,,UNMAPPED,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.constraints.value,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.constraints.provenance,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.instruments[].name,text,1,1,0,,,,crosslink_scan,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.instruments[].kind,text,1,1,0,,,,scanner,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.instruments[].locator,text,1,1,0,,,,../vibe-code-audit/crosslink_scan.py,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.instruments[].surface_map,list,1,1,0,,,,"[""api_shape"", ""dependency""]",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.instruments[].state,text,1,1,0,,,,UNMEASURED,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.instruments[].provenance,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.instruments[].added,date,1,1,0,,,,2026-09-20T14:23:02Z,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.knowns[].claim,text,1,1,0,,,,tests run locally,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.knowns[].provenance,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.knowns[].at,date,1,1,0,,,,2026-09-20T14:23:02Z,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.unknowns,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.unverified[].claim,text,1,1,0,,,,CI is green,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.unverified[].provenance,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.unverified[].at,date,1,1,0,,,,2026-09-20T14:23:02Z,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,frame.notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,question,text,1,1,0,,,,"When the cached value is wrong, what breaks -- a",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,surface,text,1,1,0,,,,caching,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,predicted_usefulness,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,protocol.profile_a,text,1,1,0,,,,fixtures/cache_profile_a.py,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,protocol.profile_b,text,1,1,0,,,,fixtures/cache_profile_b.py,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,protocol.friction_band,text,1,1,0,,,,low,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,measurements.divergence,number,1,1,0,,0.7419,0.7419,0.7419,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,measurements.divergence_verdict,text,1,1,0,,,,DISCRIMINATES,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,measurements.divergence_note,text,1,1,0,,,,verdict is about STRUCTURAL divergence (AST / to,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,measurements.actual_usefulness,number,1,1,0,,0.7419,0.7419,0.7419,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,measurements.usefulness_explanation,text,1,1,0,,,,divergence 0.742 - friction_penalty 0.000 = raw ,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,observations,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,deviations,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,unmeasured_areas,list,1,1,0,,,,"[""behavioral divergence (structural proxy only)""",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,provenance.instrument,text,1,1,0,,,,usefulness_lab.py,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,provenance.version,number,1,1,0,,1.0,1.0,1,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/solo_cache.json,provenance.by,text,1,1,0,,,,experiment_runner,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,schema,text,1,1,0,,,,da-experiment/1,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,experiment_id,text,1,1,0,,,,EXP-20260920-142510,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,at,date,1,1,0,,,,2026-09-20T14:25:10Z,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.schema,text,1,1,0,,,,da-frame/1,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.created,date,1,1,0,,,,2026-09-20T14:24:54Z,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.human.state,text,1,1,0,,,,DECLARED,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.human.value,text,1,1,0,,,,team_lead,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.human.provenance.by,text,1,1,0,,,,cli,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.human.provenance.at,date,1,1,0,,,,2026-09-20T14:24:54Z,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.ai.state,text,1,1,0,,,,DECLARED,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.ai.value,text,1,1,0,,,,gpt-4o,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.ai.provenance.by,text,1,1,0,,,,cli,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.ai.provenance.at,date,1,1,0,,,,2026-09-20T14:24:54Z,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.project.state,text,1,1,0,,,,DECLARED,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.project.value,text,1,1,0,,,,legacy-monolith,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.project.provenance.by,text,1,1,0,,,,cli,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.project.provenance.at,date,1,1,0,,,,2026-09-20T14:24:54Z,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.environment.state,text,1,1,0,,,,UNMAPPED,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.environment.value,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.environment.provenance,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.constraints.state,text,1,1,0,,,,UNMAPPED,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.constraints.value,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.constraints.provenance,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.instruments,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.knowns,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.unknowns[].claim,text,1,1,0,,,,which services own the schema,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.unknowns[].provenance,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.unknowns[].at,date,1,1,0,,,,2026-09-20T14:24:54Z,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.unverified,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,frame.notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,question,text,1,1,0,,,,"When the cached value is wrong, what breaks -- a",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,surface,text,1,1,0,,,,caching,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,predicted_usefulness,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,protocol.profile_a,text,1,1,0,,,,fixtures/cache_profile_a.py,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,protocol.profile_b,text,1,1,0,,,,fixtures/cache_profile_b.py,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,protocol.friction_band,text,1,1,0,,,,high,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,measurements.divergence,number,1,1,0,,0.7419,0.7419,0.7419,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,measurements.divergence_verdict,text,1,1,0,,,,DISCRIMINATES,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,measurements.divergence_note,text,1,1,0,,,,verdict is about STRUCTURAL divergence (AST / to,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,measurements.actual_usefulness,number,1,1,0,,0.3919,0.3919,0.3919,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,measurements.usefulness_explanation,text,1,1,0,,,,divergence 0.742 - friction_penalty 0.350 = raw ,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,observations,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,deviations,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,unmeasured_areas,list,1,1,0,,,,"[""behavioral divergence (structural proxy only)""",VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,provenance.instrument,text,1,1,0,,,,usefulness_lab.py,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,provenance.version,number,1,1,0,,1.0,1.0,1,VOID,VOID,VOID,VOID,VOID,VOID
+experiments/team_cache.json,provenance.by,text,1,1,0,,,,experiment_runner,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,kind,text,1,1,0,,,,correction_specimen,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,recorded_on,date,1,1,0,,,,2026-11-11,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,scope,text,1,1,0,,,,"ILLUSTRATIVE direct function probes, not measure",VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,original_source_commit,text,1,1,0,,,,5f8d316dc76f1a722b70c616fcecc76926ed8283,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,original_source_url,text,1,1,0,,,,https://github.com/JinnZ2/decision-aperture/blob,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,python,text,1,1,0,,,,3.14.8,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,original_contract,text,1,1,0,,,,It must not silently fill missing friction or di,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,original_friction_mapping_entry,text,1,1,0,,,,None: 0.0,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,original_prediction_delta_expression,text,1,1,0,,,,"abs(pred_val - (entry[""actual_usefulness""] or 0)",VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,probes[].divergence,number,3,3,0,,0.6,0.6,0.6,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,probes[].friction_band,text,3,1,1,null x1; unknown x1,,,low,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,probes[].original_score,number,3,2,1,null x1,0.6,0.6,0.6,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,probes[].original_explanation,text,2,2,0,,,,divergence 0.600 - friction_penalty 0.000 = raw ,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,probes[].corrected_score,number,3,1,2,null x2,0.6,0.6,0.6,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,probes[].corrected_explanation,text,1,1,0,,,,UNMEASURED: friction not available,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,ledger_probe.predicted_usefulness,number,1,1,0,,0.8,0.8,0.8,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,ledger_probe.actual_usefulness,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,ledger_probe.original_prediction_delta,number,1,1,0,,0.8,0.8,0.8,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,ledger_probe.corrected_prediction_delta,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,regression_before_fix.command,text,1,1,0,,,,PYTHONDONTWRITEBYTECODE=1 python3 -B test_apertu,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,regression_before_fix.checks,number,1,1,0,,82,82,82,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,regression_before_fix.failed,number,1,1,0,,11,11,11,VOID,VOID,VOID,VOID,VOID,VOID
+fixtures/missing_friction_2026-11-11.json,regression_before_fix.note,text,1,1,0,,,,Expanded regression suite run before changing ei,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,schema,text,1,1,0,,,,da-frame/1,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,created,date,1,1,0,,,,2026-09-20T14:23:02Z,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,human.state,text,1,1,0,,,,DECLARED,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,human.value,text,1,1,0,,,,solo_dev,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,human.provenance.by,text,1,1,0,,,,cli,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,human.provenance.at,date,1,1,0,,,,2026-09-20T14:23:02Z,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,ai.state,text,1,1,0,,,,DECLARED,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,ai.value,text,1,1,0,,,,claude-3.7,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,ai.provenance.by,text,1,1,0,,,,cli,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,ai.provenance.at,date,1,1,0,,,,2026-09-20T14:23:02Z,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,project.state,text,1,1,0,,,,DECLARED,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,project.value,text,1,1,0,,,,greenfield-script,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,project.provenance.by,text,1,1,0,,,,cli,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,project.provenance.at,date,1,1,0,,,,2026-09-20T14:23:02Z,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,environment.state,text,1,1,0,,,,UNMAPPED,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,environment.value,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,environment.provenance,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,constraints.state,text,1,1,0,,,,UNMAPPED,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,constraints.value,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,constraints.provenance,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,instruments[].name,text,1,1,0,,,,crosslink_scan,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,instruments[].kind,text,1,1,0,,,,scanner,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,instruments[].locator,text,1,1,0,,,,../vibe-code-audit/crosslink_scan.py,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,instruments[].surface_map,list,1,1,0,,,,"[""api_shape"", ""dependency""]",VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,instruments[].state,text,1,1,0,,,,UNMEASURED,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,instruments[].provenance.by,text,1,1,0,,,,cli,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,instruments[].provenance.at,date,1,1,0,,,,2026-09-20T14:23:02Z,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,instruments[].added,date,1,1,0,,,,2026-09-20T14:23:02Z,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,knowns[].claim,text,1,1,0,,,,tests run locally,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,knowns[].provenance.by,text,1,1,0,,,,cli,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,knowns[].provenance.at,date,1,1,0,,,,2026-09-20T14:23:02Z,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,knowns[].at,date,1,1,0,,,,2026-09-20T14:23:02Z,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,unknowns,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,unverified[].claim,text,1,1,0,,,,CI is green,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,unverified[].provenance.by,text,1,1,0,,,,cli,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,unverified[].provenance.at,date,1,1,0,,,,2026-09-20T14:23:02Z,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,unverified[].at,date,1,1,0,,,,2026-09-20T14:23:02Z,VOID,VOID,VOID,VOID,VOID,VOID
+frames/solo_claude.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,schema,text,1,1,0,,,,da-frame/1,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,created,date,1,1,0,,,,2026-09-20T14:24:54Z,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,human.state,text,1,1,0,,,,DECLARED,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,human.value,text,1,1,0,,,,team_lead,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,human.provenance.by,text,1,1,0,,,,cli,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,human.provenance.at,date,1,1,0,,,,2026-09-20T14:24:54Z,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,ai.state,text,1,1,0,,,,DECLARED,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,ai.value,text,1,1,0,,,,gpt-4o,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,ai.provenance.by,text,1,1,0,,,,cli,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,ai.provenance.at,date,1,1,0,,,,2026-09-20T14:24:54Z,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,project.state,text,1,1,0,,,,DECLARED,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,project.value,text,1,1,0,,,,legacy-monolith,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,project.provenance.by,text,1,1,0,,,,cli,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,project.provenance.at,date,1,1,0,,,,2026-09-20T14:24:54Z,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,environment.state,text,1,1,0,,,,UNMAPPED,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,environment.value,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,environment.provenance,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,constraints.state,text,1,1,0,,,,UNMAPPED,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,constraints.value,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,constraints.provenance,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,instruments,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,knowns,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,unknowns[].claim,text,1,1,0,,,,which services own the schema,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,unknowns[].provenance.by,text,1,1,0,,,,cli,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,unknowns[].provenance.at,date,1,1,0,,,,2026-09-20T14:24:54Z,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,unknowns[].at,date,1,1,0,,,,2026-09-20T14:24:54Z,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,unverified,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+frames/team_gpt.json,notes,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,schema,text,1,1,0,,,,da-ledger/2,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,request,text,1,1,0,,,,"add caching to the app, store results in a datab",VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,created,date,1,1,0,,,,2026-09-20T14:17:23Z,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,budget,number,1,1,0,,5,5,5,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,status,text,1,1,0,,,,MAPPED,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,frame,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D1.surface,text,1,1,0,,,,persistence,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D1.matched,text,1,1,0,,,,store,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D1.consequence_class_prior,text,1,1,0,,,,TERMINAL,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D1.decomposes_into,list,1,1,0,,,,"[""storage engine / format"", ""durability requirem",VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D1.question_hypothesis,text,1,1,0,,,,What must still be true about this data after th,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D1.state,text,1,1,0,,,,RESOLVED,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D1.suppressed_by_budget,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D1.answer,text,1,1,0,,,,"sqlite file, single writer, keep forever",VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D1.provenance.by,text,1,1,0,,,,user,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D1.provenance.at,date,1,1,0,,,,2026-09-20T14:17:23Z,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D1.history[],group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D1.frame_id,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D1.predicted_usefulness,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D1.actual_usefulness,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D1.discrimination.tested,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D1.discrimination.result,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D1.discrimination.divergence,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D1.discrimination.experiments,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D1.dependencies,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.surface,text,1,1,0,,,,caching,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.matched,text,1,1,0,,,,caching,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.consequence_class_prior,text,1,1,0,,,,REVERSIBLE,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.decomposes_into,list,1,1,0,,,,"[""invalidation rule (when is a hit wrong)"", ""sco",VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.question_hypothesis,text,1,1,0,,,,"When the cached value is wrong, what breaks -- a",VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.state,text,1,1,0,,,,DEFERRED,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.suppressed_by_budget,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.answer,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.provenance.by,text,1,1,0,,,,user,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.provenance.at,date,1,1,0,,,,2026-09-20T14:17:23Z,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.provenance.reason,text,1,1,0,,,,pick cache after profiling,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.history[],group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.frame_id,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.predicted_usefulness,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.actual_usefulness,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.discrimination.tested,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.discrimination.result,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.discrimination.divergence,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.discrimination.experiments,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ledgers/demo.json,entries.D2.dependencies,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+samples/discriminate.sample.json,schema,text,1,1,0,,,,da-discrimination/1,VOID,VOID,VOID,VOID,VOID,VOID
+samples/discriminate.sample.json,question,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+samples/discriminate.sample.json,result,text,1,1,0,,,,DISCRIMINATES,VOID,VOID,VOID,VOID,VOID,VOID
+samples/discriminate.sample.json,divergence,number,1,1,0,,0.7419,0.7419,0.7419,VOID,VOID,VOID,VOID,VOID,VOID
+samples/discriminate.sample.json,threshold,number,1,1,0,,0.2,0.2,0.2,VOID,VOID,VOID,VOID,VOID,VOID
+samples/discriminate.sample.json,note,text,1,1,0,,,,verdict is about STRUCTURAL divergence (AST / to,VOID,VOID,VOID,VOID,VOID,VOID

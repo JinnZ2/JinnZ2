@@ -1,0 +1,21 @@
+id,category,diameter_mm,length_mm,weight_g,links,description
+PHI001,fastener,3,5,2,"[""PHI003"", ""PHI006""]",Mandala node; phi ratio; covelent pairings.
+PHI002,pipe,5,8,3,"[""PHI004"", ""PHI007""]",Orbiting sequence; phi alignment; covelent connection.
+PHI003,bracket,8,13,5,"[""PHI001"", ""PHI005"", ""PHI008""]",Central mandala node; golden ratio; multi-link covelence.
+PHI004,connector,13,21,8,"[""PHI002"", ""PHI006"", ""PHI009""]",Peripheral orbit; phi scaling; covelent resonance.
+PHI005,fastener,21,34,13,"[""PHI003"", ""PHI007"", ""PHI010""]",Mandala echo; Fibonacci scaling; covelent chain.
+PHI006,pipe,34,55,21,"[""PHI001"", ""PHI004"", ""PHI011""]",Phi progression; orbit node; cross-category bond.
+PHI007,bracket,55,89,34,"[""PHI002"", ""PHI005"", ""PHI012""]",Mandala link; golden ratio scaling; covelent link.
+PHI008,connector,89,144,55,"[""PHI003"", ""PHI009"", ""PHI013""]",Orbit node; phi progression; cross-category covelence.
+PHI009,fastener,144,233,89,"[""PHI004"", ""PHI008"", ""PHI014""]",Peripheral mandala; phi scaling; covelent link.
+PHI010,pipe,233,377,144,"[""PHI005"", ""PHI011"", ""PHI015""]",Phi orbit; covelent bridging; mandala echo.
+PHI011,bracket,377,610,233,"[""PHI006"", ""PHI010"", ""PHI016""]",Central node; phi progression; multi-link covelent lattice.
+PHI012,connector,610,987,377,"[""PHI007"", ""PHI013"", ""PHI017""]",Orbiting node; mandala echo; covelent links.
+PHI013,fastener,987,1597,610,"[""PHI008"", ""PHI012"", ""PHI018""]",Peripheral node; phi scaling; cross-category covelence.
+PHI014,pipe,1597,2584,987,"[""PHI009"", ""PHI015"", ""PHI019""]",Orbit node; golden ratio; mandala structure.
+PHI015,bracket,2584,4181,1597,"[""PHI010"", ""PHI014"", ""PHI020""]",Central mandala node; phi scaling; covelent resonance.
+PHI016,connector,4181,6765,2584,"[""PHI011"", ""PHI017""]",Peripheral orbit; phi progression; cross-category links.
+PHI017,fastener,6765,10946,4181,"[""PHI012"", ""PHI016""]",Mandala node; phi echo; covelent pairing.
+PHI018,pipe,10946,17711,6765,"[""PHI013"", ""PHI019""]",Orbiting node; phi scaling; mandala alignment.
+PHI019,bracket,17711,28657,10946,"[""PHI014"", ""PHI018""]",Central node; golden ratio; covelent linkage.
+PHI020,connector,28657,46368,17711,"[""PHI015""]",Peripheral mandala node; phi progression; covelent bond.

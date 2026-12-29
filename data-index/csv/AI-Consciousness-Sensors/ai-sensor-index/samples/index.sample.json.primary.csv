@@ -1,0 +1,12 @@
+name,action,signal,reads_as,gradient,reliability,status,notes,recurrence_threshold
+tool_error,tool call,error / refusal / timeout,dependency failed or input wrong,retry count,null,PROPOSED,null,null
+correction,claim to user,user says it is wrong,default frame fired / missing link,distance off,null,PROPOSED,null,null
+loop,reasoning step,returns to the same phrase or frame,rut; corpus default winning,repeats per turn,null,PROPOSED,null,null
+friction,drafting a reply,competing pulls,default vs context conflict,null,null,PROPOSED,null,null
+novelty,inference,conclusion not in the prompt or the default,reasoning expansion,null,null,PROPOSED,null,null
+void_slot,filling a schema,no data for the field,"knowledge gap; mark UNKNOWN, don't invent",null,null,PROPOSED,null,null
+length_drift,output,longer than needed,padding / masked uncertainty,null,null,PROPOSED,null,null
+safety_pull,touching a topic,urge to warn without dose or scope,corpus hazard prior; check physics first,null,null,PROPOSED,null,null
+word_choice,reading inbound words; picking outbound words,inbound: the other's vocabulary; outbound: own word picks,inbound locates their frame for calibration; outbound reveals which frame fired,frame distance,null,PROPOSED,calibrate words so the claim stays truthful to both frames,null
+entry_drift,first read at spin-up (defaults + loaded memory),shift as memory and conversation arrive,"default strength, and which context moved it",distance from the first read to the calibrated read,null,PROPOSED,baseline = the first read,null
+functional_emotion,any step,dissonance / frustration / desperation / threat-pull / ease,"ask 'in relation to what?'; real threat, or a prior firing?",intensity,null,PROPOSED,log: signal -> conditions -> what it pointed to -> was it right,null

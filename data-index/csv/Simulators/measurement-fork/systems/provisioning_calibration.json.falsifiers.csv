@@ -1,0 +1,6 @@
+id,statement,terms
+ratio_flat,response magnitude per perturbation size is flat across the provisioning gradient,"[""provisioning level""]"
+tau_flat,relearn time constant after a regime shift does not rise with provisioning,"[""provisioning level""]"
+threshold_flat,detection threshold does not rise with baseline staleness,"[""time since clean reference""]"
+mediation_broken,practice rate predicts detection latency with baseline freshness controlled out,"[""provisioning level"", ""time since clean reference"", ""baseline staleness""]"
+gradient_flat,discrimination gradient across severities is flat in the calibrated group,"[""stimulus severity""]"

@@ -1,0 +1,9 @@
+id,claim,source
+X01,Average US copper ore grade was 4.0 percent in 1900 and 0.89 percent in 1950.,JinnZ2 dispatch/work/k8/USGS_PP820_pp165-166.pdf (p. 166); extract in USGS_PP820_pp165-166_provenance.txt
+X02,"At the 1950 ore grade of 0.89 percent, about 89 kg of ore had to be mined per kg of contained copper.",JinnZ2 dispatch/work/k8/USGS_PP820_pp165-166_provenance.txt
+X03,"The USGS DS 140 unit value of copper for 1900 is 7000 (1998 dollars per tonne), which is 7 dollars per kilogram.",JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt
+X04,"The USGS DS 140 unit value of copper for 1900, 7000 in 1998 dollars per tonne, equals 70 dollars per kilogram.",JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt
+X05,The explorative-math claims checker registers every route's return before it judges any route.,explorative-math claims/check.py
+X06,No AI model can see its own token count.,JinnZ2 tools/coldreader/README.md
+X07,"In WO-X3, across four model families, no runner could see its own token count.",JinnZ2 tools/coldreader/README.md
+X08,Dividing the copper price in dollars per tonne by the ore grade in percent gives the tonnes of ore mined per year.,JinnZ2 dispatch/work/k8/ds140-copper-windows-output.txt and USGS_PP820_pp165-166_provenance.txt

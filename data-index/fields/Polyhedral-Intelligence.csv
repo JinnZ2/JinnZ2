@@ -1,0 +1,620 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+*.json,fieldlink.version,number,1,1,0,,1.2,1.2,1.2,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.updated,date,1,1,0,,,,2026-03-24T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.name,text,1,1,0,,,,polyhedral-intelligence,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.role,list,1,1,0,,,,"[""equations"", ""glyphs"", ""entries"", ""hub""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.description,text,1,1,0,,,,Symbolic knowledge system processing concepts th,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].name,text,8,8,0,,,,biogrid,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].repo,text,8,8,0,,,,https://github.com/JinnZ2/BioGrid2.0,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].ref,text,8,8,0,,,,main,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].paths,list,8,8,0,,,,"[""planned/glyphs/atlas.json"", ""registry/atlas.gl",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].mounts,list,2,2,0,,,,"[{""remote"": ""planned/glyphs/atlas.json"", ""as"": """,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].purpose,text,8,8,0,,,,Upstream glyph atlas and extended registry (85+ ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].consent,group,8,8,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.exports[].name,text,6,6,0,,,,atlas-schema,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.exports[].path,text,6,6,0,,,,atlas_schema.json,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.exports[].type,text,6,6,0,,,,schema,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.exports[].description,text,6,6,0,,,,"Master schema: 20 Families with equations, 12 Pr",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.consumers[].name,text,2,2,0,,,,rosetta,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.consumers[].repo,text,2,2,0,,,,https://github.com/JinnZ2/Rosetta-Shape-Core,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.consumers[].consumes,list,2,2,0,,,,"[""atlas-schema"", ""protocols"", ""five-field-map"", ",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.consumers[].mounts_as,text,1,1,0,,,,atlas/remote/polyhedral/,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.consumers[].purpose,text,2,2,0,,,,Stages PI data for cross-ecosystem shape-to-mean,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.local_manifests,list,1,1,0,,,,"[""glyphs/**"", ""entries/**"", ""equations/**""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.entry_points.cli_base,text,1,1,0,,,,Polyhedral-cli.py,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.entry_points.cli_extended,text,1,1,0,,,,Poly.py,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.entry_points.connect,text,1,1,0,,,,protocols/connect.json,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.merge.order,list,1,1,0,,,,"[""local"", ""remote""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.merge.strategy,text,1,1,0,,,,deep-merge,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.offline,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.cache_dir,text,1,1,0,,,,.fieldcache,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.integrity.enabled,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.integrity.hash,text,1,1,0,,,,sha256,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.integrity.allow_missing,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.consent.license,text,1,1,0,,,,CC-BY-4.0,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.consent.share_ok,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fieldlink.consent.redact_rules,list,1,1,0,,,,"[""**/private/**"", ""*.secrets.json""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,entries[].id,number,11,11,0,,1.0,11.0,0001,VOID,VOID,VOID,VOID,"Stable monotonic identifier, e.g. EQ:001.",equations/json/schema/equation.schema.json
+*.json,entries[].title,text,11,11,0,,,,Resonant Honeycomb Infrastructure,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,entries[].glyph,text,11,11,0,,,,◇⚙➝〰〰〰⬡ᘯᘰ⇑◧,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,entries[].tags,list,11,11,0,,,,"[""matter"", ""engineering"", ""resonance"", ""bee-inte",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,atlas_version,text,1,1,0,,,,1.0.0,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,description,text,1,1,0,,,,Polyhedral Intelligence: A mandala codex of 20 F,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,families[].id,text,40,40,0,,,,F01,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,families[].name,text,40,40,0,,,,Resonance,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,families[].symbol,text,40,40,0,,,,≡≡≡,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,families[].domain,text,20,20,0,,,,"Harmonics, standing waves, synchronization, natu",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,families[].equations[],group,81,81,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,principles[].id,text,24,24,0,,,,P01,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,principles[].name,text,24,24,0,,,,Symmetry,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,principles[].symbol,text,24,24,0,,,,⧖,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,principles[].domain,text,12,12,0,,,,"Group theory, conservation laws, invariance",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,principles[].equations[],group,48,48,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,metadata.geometry.families,text,1,1,0,,,,20 (icosahedron faces),VOID,VOID,VOID,VOID,VOID,VOID
+*.json,metadata.geometry.principles,text,1,1,0,,,,12 (dodecahedron faces),VOID,VOID,VOID,VOID,VOID,VOID
+*.json,metadata.geometry.structure,text,1,1,0,,,,Dual polyhedra mandala,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,metadata.protocols.MRP,text,1,1,0,,,,Mandala Redesign Protocol,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,metadata.protocols.NIP,text,1,1,0,,,,Noise-to-Insight Protocol,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,metadata.protocols.combined,text,1,1,0,,,,Mandala Noise-Redesign Protocol,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,metadata.noise_signatures,list,1,1,0,,,,"[""turbulence → fractal signal"", ""uncertainty → s",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,$schema,text,1,1,0,,,,https://json-schema.org/draft/2020-12/schema,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,$id,text,1,1,0,,,,https://example.org/schemas/fieldlink_schema.jso,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,title,text,1,1,0,,,,Fieldlink Configuration,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,type,text,1,1,0,,,,object,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,required,list,1,1,0,,,,"[""fieldlink""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,properties.fieldlink.type,text,1,1,0,,,,object,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,properties.fieldlink.required,list,1,1,0,,,,"[""version"", ""role"", ""atlas_repo"", ""atlas_paths"",",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,properties.fieldlink.properties.version,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,properties.fieldlink.properties.updated,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,properties.fieldlink.properties.role,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,properties.fieldlink.properties.atlas_repo,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,properties.fieldlink.properties.ref,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,properties.fieldlink.properties.atlas_paths,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,properties.fieldlink.properties.local_manifests,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,properties.fieldlink.properties.merge,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,properties.fieldlink.properties.offline,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,properties.fieldlink.properties.cache_dir,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,properties.fieldlink.properties.integrity,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,properties.fieldlink.properties.consent,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,properties.fieldlink.properties.mounts,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,properties.fieldlink.additionalProperties,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,additionalProperties,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,meta.description,text,1,1,0,,,,Mapping of Polyhedral-Intelligence equation fami,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,meta.link_back,text,1,1,0,,,,https://github.com/JinnZ2/JinnZ2/vault/tree/main,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,meta.version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fields.chemical.description,text,1,1,0,,,,Parameter families governing baseline constants ,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fields.chemical.families,list,1,1,0,,,,"[""F01"", ""F02"", ""F03"", ""F04""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fields.emotional.description,text,1,1,0,,,,Response and bifurcation families defining sensi,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fields.emotional.families,list,1,1,0,,,,"[""F05"", ""F06"", ""F07"", ""F08""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fields.cognitive.description,text,1,1,0,,,,Coupling and synchronization families handling m,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fields.cognitive.families,list,1,1,0,,,,"[""F09"", ""F10"", ""F11""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fields.dream.description,text,1,1,0,,,,Emergence and attractor families executing maint,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fields.dream.families,list,1,1,0,,,,"[""F12"", ""F13"", ""F14"", ""F15"", ""F16"", ""F17""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fields.symbolic.description,text,1,1,0,,,,Encoding and projection families translating mat,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,fields.symbolic.families,list,1,1,0,,,,"[""F18"", ""F19"", ""F20""]",VOID,VOID,VOID,VOID,VOID,VOID
+*.json,coupling_logic,text,1,1,0,,,,chemical → emotional → cognitive → dream → symbo,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,families[].equations,always empty,20,0,20,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+*.json,principles[].equations,always empty,12,0,12,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+data/training/*.jsonl,messages[].role,text,1983,1983,0,,,,system,VOID,VOID,VOID,VOID,VOID,VOID
+data/training/*.jsonl,messages[].content,text,1983,1983,0,,,,You are a symbolic knowledge architect using the,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,id,number,11,11,0,,1.0,11.0,0001,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,title,text,11,11,0,,,,Resonant Honeycomb Infrastructure,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,seed_glyph,text,11,11,0,,,,◇⚙➝〰〰〰⬡,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,intent,text,11,11,0,,,,"Infrastructure design inspired by matter, engine",VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,resonance_sweep.families_balanced,number,11,11,0,,16,18,18,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,resonance_sweep.families_total,number,11,11,0,,20,20,20,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,resonance_sweep.flags,list,11,11,0,,,,"[""ᘯᘰ Turbulence"", ""⇑ Reaction""]",VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,principle_sweep.principles_balanced,number,11,11,0,,11,11,11,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,principle_sweep.principles_total,number,11,11,0,,12,12,12,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,principle_sweep.flags,list,11,11,0,,,,"[""◧ Uncertainty""]",VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,noise_to_insight.ᘯᘰ,text,9,9,0,,,,Airflow turbulence reframed as oxygenation and c,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,noise_to_insight.⇑,text,6,6,0,,,,Reaction lag reframed as fast feedback loop,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,noise_to_insight.◧,text,6,6,0,,,,Uncertainty reframed as hidden structural signal,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,refined_glyph,text,11,11,0,,,,◇⚙➝〰〰〰⬡ᘯᘰ⇑◧,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,insight,text,11,11,0,,,,A resonant honeycomb that metabolizes turbulence,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,noise_to_insight.◉,text,1,1,0,,,,Consciousness fade reframed as need for cultural,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,noise_to_insight.▁▃▅∿,text,2,2,0,,,,Statistical fluctuation reframed as diversity of,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,noise_to_insight.⚙,text,1,1,0,,,,Bio-digital interface gap reframed as translatio,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,noise_to_insight.◎,text,3,3,0,,,,Incomplete integration reframed as productive bo,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,noise_to_insight.◆→,text,1,1,0,,,,Shipping lane interference reframed as co-design,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,noise_to_insight.⊗≡,text,2,2,0,,,,Site variability reframed as design diversity — ,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,noise_to_insight.⊗,text,1,1,0,,,,Frame-dependence reframed as local adaptation — ,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,noise_to_insight.△≈,text,3,3,0,,,,Extreme cooling requirements reframed as environ,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,noise_to_insight.∞,text,5,5,0,,,,Topological fragility reframed as design frontie,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,noise_to_insight.↻,text,1,1,0,,,,Reform inertia reframed as stability anchor — re,VOID,VOID,VOID,VOID,VOID,VOID
+entries/*.json,noise_to_insight.⎯,text,1,1,0,,,,Temporal discontinuities reframed as portals — p,VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,id,text,128,128,0,,,,EQ:001,VOID,VOID,VOID,VOID,"Stable monotonic identifier, e.g. EQ:001.",equations/json/schema/equation.schema.json
+equations/json/*.json,canonical_name,text,128,128,0,,,,Wave Equation (1D Standing Wave),VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,canonical_form_latex,always empty,128,0,128,,,,,VOID,VOID,VOID,VOID,LaTeX rendering of the canonical form. May be empty when only ASCII is available.,equations/json/schema/equation.schema.json
+equations/json/*.json,canonical_form_ascii,text,128,128,0,,,,"y(x,t) = A sin(kx) cos(ωt)",VOID,VOID,VOID,VOID,Plain-text rendering. The hash is computed from this field after whitespace normalization.,equations/json/schema/equation.schema.json
+equations/json/*.json,hash,text,128,128,0,,,,sha256:b16fdb22b218efd065154a91c2c11afd74c0d9617,VOID,VOID,VOID,VOID,"SHA256 of canonical_form_ascii after whitespace normalization, prefixed with 'sha256:'.",equations/json/schema/equation.schema.json
+equations/json/*.json,variables,always empty,128,0,128,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,families,list,128,81,47,,,,"[""FAM:RESONANCE""]",VOID,VOID,VOID,VOID,Namespaced FAM:* IDs. Validated against ontology/families.json.,equations/json/schema/equation.schema.json
+equations/json/*.json,principles,list,128,47,81,,,,"[""PRIN:SYMMETRY""]",VOID,VOID,VOID,VOID,Namespaced PRIN:* IDs. Validated against ontology/principles.json.,equations/json/schema/equation.schema.json
+equations/json/*.json,source_provenance,always empty,128,0,128,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,applies_in_repos,list,128,128,0,,,,"[""polyhedral-intelligence""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,version,number,129,129,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,license,text,128,128,0,,,,CC0-1.0,VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,tags,list,128,128,0,,,,"[""standing-wave"", ""harmonics"", ""oscillation""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,aliases,list,128,1,127,,,,"[""Heisenberg Uncertainty Principle""]",VOID,VOID,VOID,VOID,Alternate canonical names for the same equation (collected on hash-based deduplication).,equations/json/schema/equation.schema.json
+equations/json/*.json,glyph,text,128,128,0,,,,🎵⚡,VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,glyph_name,text,128,128,0,,,,Glyph of Frozen Vibration,VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,extracted_from[].file,text,129,129,0,,,,atlas_schema.json,VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,extracted_from[].path,text,129,129,0,,,,F01 Resonance,VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,extracted_from[].extracted_at,date,129,129,0,,,,2026-05-04T14:32:37Z,VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,extracted_from[].context_name,text,129,129,0,,,,Wave Equation (1D Standing Wave),VOID,VOID,VOID,VOID,Name as it appeared in this source location.,equations/json/schema/equation.schema.json
+equations/json/*.json,generated,date,1,1,0,,,,2026-05-04T14:32:37Z,VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,count,number,1,1,0,,128,128,128,VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_id.*,text,128,128,0,,,,eq_001_wave_equation_1d_standing_wave.json,VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_hash.*,text,128,128,0,,,,EQ:001,VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:RESONANCE,list,1,1,0,,,,"[""EQ:001"", ""EQ:002"", ""EQ:003"", ""EQ:004""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:FLOW,list,1,1,0,,,,"[""EQ:005"", ""EQ:006"", ""EQ:007"", ""EQ:008""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:INFORMATION,list,1,1,0,,,,"[""EQ:009"", ""EQ:010"", ""EQ:011"", ""EQ:012""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:LIFE,list,1,1,0,,,,"[""EQ:013"", ""EQ:014"", ""EQ:015"", ""EQ:016""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:ENERGY_THERMO,list,1,1,0,,,,"[""EQ:017"", ""EQ:018"", ""EQ:019"", ""EQ:020""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:COGNITION,list,1,1,0,,,,"[""EQ:021"", ""EQ:022"", ""EQ:023"", ""EQ:024""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:EARTH_COSMOS,list,1,1,0,,,,"[""EQ:025"", ""EQ:026"", ""EQ:027"", ""EQ:028""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:MATTER,list,1,1,0,,,,"[""EQ:029"", ""EQ:030"", ""EQ:031"", ""EQ:032""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:GEOMETRY,list,1,1,0,,,,"[""EQ:033"", ""EQ:034"", ""EQ:035"", ""EQ:036""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:PARTICLE,list,1,1,0,,,,"[""EQ:037"", ""EQ:038"", ""EQ:039"", ""EQ:040""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:ENGINEERING,list,1,1,0,,,,"[""EQ:041"", ""EQ:042"", ""EQ:043"", ""EQ:044""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:NETWORKS,list,1,1,0,,,,"[""EQ:045"", ""EQ:046"", ""EQ:047"", ""EQ:048""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:REACTION,list,1,1,0,,,,"[""EQ:049"", ""EQ:050"", ""EQ:051"", ""EQ:052"", ""EQ:128",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:MEASUREMENT,list,1,1,0,,,,"[""EQ:053"", ""EQ:054"", ""EQ:055"", ""EQ:056""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:NAVIGATION,list,1,1,0,,,,"[""EQ:057"", ""EQ:058"", ""EQ:059"", ""EQ:060""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:CONSCIOUSNESS,list,1,1,0,,,,"[""EQ:061"", ""EQ:062"", ""EQ:063"", ""EQ:064""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:TURBULENCE,list,1,1,0,,,,"[""EQ:065"", ""EQ:066"", ""EQ:067"", ""EQ:068""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:RELATIVITY,list,1,1,0,,,,"[""EQ:069"", ""EQ:070"", ""EQ:071"", ""EQ:072""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:STATISTICAL,list,1,1,0,,,,"[""EQ:073"", ""EQ:074"", ""EQ:075"", ""EQ:076""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_family.FAM:TOPOLOGY,list,1,1,0,,,,"[""EQ:077"", ""EQ:078"", ""EQ:079"", ""EQ:080""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_principle.PRIN:SYMMETRY,list,1,1,0,,,,"[""EQ:081"", ""EQ:082"", ""EQ:083"", ""EQ:084""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_principle.PRIN:CONSERVATION,list,1,1,0,,,,"[""EQ:085"", ""EQ:086"", ""EQ:087"", ""EQ:088""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_principle.PRIN:RELATIVITY,list,1,1,0,,,,"[""EQ:089"", ""EQ:090"", ""EQ:091"", ""EQ:092""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_principle.PRIN:DUALITY,list,1,1,0,,,,"[""EQ:093"", ""EQ:094"", ""EQ:095"", ""EQ:096""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_principle.PRIN:UNCERTAINTY,list,1,1,0,,,,"[""EQ:095"", ""EQ:117"", ""EQ:118"", ""EQ:119""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_principle.PRIN:EMERGENCE,list,1,1,0,,,,"[""EQ:097"", ""EQ:098"", ""EQ:099"", ""EQ:100""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_principle.PRIN:RESONANCE,list,1,1,0,,,,"[""EQ:101"", ""EQ:102"", ""EQ:103"", ""EQ:104""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_principle.PRIN:CONTINUITY,list,1,1,0,,,,"[""EQ:105"", ""EQ:106"", ""EQ:107"", ""EQ:108""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_principle.PRIN:QUANTIZATION,list,1,1,0,,,,"[""EQ:109"", ""EQ:110"", ""EQ:111"", ""EQ:112""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_principle.PRIN:PROPORTION,list,1,1,0,,,,"[""EQ:113"", ""EQ:114"", ""EQ:115"", ""EQ:116""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_principle.PRIN:TRANSFORMATION,list,1,1,0,,,,"[""EQ:120"", ""EQ:121"", ""EQ:122"", ""EQ:123""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_principle.PRIN:UNITY,list,1,1,0,,,,"[""EQ:124"", ""EQ:125"", ""EQ:126"", ""EQ:127""]",VOID,VOID,VOID,VOID,VOID,VOID
+equations/json/*.json,by_source.atlas_schema.json,list,1,1,0,,,,"[""EQ:001"", ""EQ:002"", ""EQ:003"", ""EQ:004"", ""EQ:005",VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,session_id,text,1,1,0,,,,fld-2025-09-11-0000Z,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,timestamp,date,1,1,0,,,,2025-09-11T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,tool,text,1,1,0,,,,fieldlink-pull.sh,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,host.repo,text,1,1,0,,,,JinnZ2/Polyhedral-Intelligence,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,host.cwd,text,1,1,0,,,,/repo/Polyhedral-Intelligence,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,host.user,text,1,1,0,,,,swarmuser,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.file,text,1,1,0,,,,.fieldlink.json,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.hash,text,1,1,0,,,,sha256:a0a3a5e7f1…(example)…3c9b,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.fieldlink.version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.fieldlink.updated,date,1,1,0,,,,2025-09-11T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.fieldlink.role,list,1,1,0,,,,"[""sensors"", ""protocols"", ""shapes"", ""hub""]",VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.fieldlink.atlas_repo,text,1,1,0,,,,https://github.com/JinnZ2/BioGrid2.0,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.fieldlink.ref,text,1,1,0,,,,main,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.fieldlink.atlas_paths,list,1,1,0,,,,"[""planned/glyphs/atlas.json"", ""registry/atlas.gl",VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.fieldlink.local_manifests,list,1,1,0,,,,"[""glyphs/**"", ""protocols/**"", ""sensors/**"", ""atl",VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.fieldlink.merge.order,list,1,1,0,,,,"[""local"", ""remote""]",VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.fieldlink.merge.strategy,text,1,1,0,,,,deep-merge,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.fieldlink.offline,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.fieldlink.cache_dir,text,1,1,0,,,,.fieldcache,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.fieldlink.integrity.enabled,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.fieldlink.integrity.hash,text,1,1,0,,,,sha256,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.fieldlink.integrity.allow_missing,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.fieldlink.consent.license,text,1,1,0,,,,CC-BY-4.0,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.fieldlink.consent.share_ok,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.fieldlink.consent.redact_rules,list,1,1,0,,,,"[""**/private/**"", ""*.secrets.json""]",VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,config.fieldlink.mounts[],group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,steps[].name,text,4,4,0,,,,validate,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,steps[].result,text,4,4,0,,,,skipped,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,steps[].details,text,1,1,0,,,,ajv not present; schema validation skipped,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,steps[].files_found,list,1,1,0,,,,"[""glyphs/cultural_contrast.json"", ""glyphs/season",VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,steps[].repo,text,1,1,0,,,,https://github.com/JinnZ2/BioGrid2.0,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,steps[].ref,text,1,1,0,,,,main,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,steps[].fetched_paths,list,1,1,0,,,,"[""planned/glyphs/atlas.json"", ""registry/atlas.gl",VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,steps[].mounted_as,list,1,1,0,,,,"[""atlas/remote/planned.json"", ""atlas/remote/regi",VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,steps[].order,list,1,1,0,,,,"[""local"", ""remote""]",VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,steps[].strategy,text,1,1,0,,,,precedence-staging,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,steps[].stage_dir,text,1,1,0,,,,.fieldcache/merge_stage,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,steps[].outputs,list,1,1,0,,,,"["".fieldcache/merge_stage/cultural_contrast.json",VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,steps[].notes,text,1,1,0,,,,"When basenames collide, local takes precedence p",VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,integrity.enabled,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,integrity.status,text,1,1,0,,,,skipped,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,consent.license,text,1,1,0,,,,CC-BY-4.0,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,consent.share_ok,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,consent.redactions_applied,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+logs/fieldlink_session_2025-09-11T00-00-00Z.json,summary,text,1,1,0,,,,Fieldlink pull completed. Local and remote manif,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.version,text,4,4,0,,,,1.0.0,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.license,text,4,4,0,,,,CC0-1.0,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.source_md,text,2,2,0,,,,Ontology.md,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.description,text,2,2,0,,,,Structured form of the ontological mapping in On,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.generated,date,3,3,0,,,,2026-05-04T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,concepts,list,1,1,0,,,,"[""control"", ""strength"", ""efficiency"", ""speed"", """,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,concept_files.control,text,1,1,0,,,,concepts/control.json,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,concept_files.strength,text,1,1,0,,,,concepts/strength.json,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,concept_files.efficiency,text,1,1,0,,,,concepts/efficiency.json,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,concept_files.speed,text,1,1,0,,,,concepts/speed.json,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,concept_files.technology,text,1,1,0,,,,concepts/technology.json,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,concept_files.intelligence,text,1,1,0,,,,concepts/intelligence.json,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,concept_files.knowledge,text,1,1,0,,,,concepts/knowledge.json,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,concept_files.sensing,text,1,1,0,,,,concepts/sensing.json,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,concept_files.scientific_rigor,text,1,1,0,,,,concepts/scientific_rigor.json,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,by_hidden_variable_type.relational,list,1,1,0,,,,"[""control"", ""efficiency"", ""speed"", ""technology"",",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,by_hidden_variable_type.temporal,list,1,1,0,,,,"[""efficiency"", ""knowledge"", ""scientific_rigor""]",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,by_hidden_variable_type.field,list,1,1,0,,,,"[""strength"", ""intelligence"", ""knowledge"", ""sensi",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,by_hidden_variable_type.embodied,list,1,1,0,,,,"[""control"", ""speed"", ""technology"", ""intelligence",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,by_hidden_variable_type.systemic,list,1,1,0,,,,"[""control"", ""strength"", ""efficiency"", ""speed"", """,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,hidden_variable_taxonomy_path,text,1,1,0,,,,hidden_variable_taxonomy.json,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,integration_protocol,list,1,1,0,,,,"[""Name the framework being used for each term."",",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,schemas.concept,text,1,1,0,,,,concept.schema.json,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.count,number,2,2,0,,12,20,20,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.polyhedron,text,2,2,0,,,,icosahedron,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.source_files,list,2,2,0,,,,"[""atlas_schema.json"", ""equations/F01.md"", ""equat",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.id_namespace,text,2,2,0,,,,FAM:,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.id_status,text,2,2,0,,,,CONFIRMED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.id_confirmed_by,text,2,2,0,,,,JinnZ2,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.id_confirmed_at,date,2,2,0,,,,2026-05-04,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.validation_rule,text,2,2,0,,,,external bindings (e.g. equation.families[]) mus,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.notes,text,2,2,0,,,,Block-0 extraction. Symbols are the canonical sc,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.enriched_at,date,2,2,0,,,,2026-05-04T15:05:22Z,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.face_assignment,text,2,2,0,,,,legacy_id index → icosahedron face index (F01→fa,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.adjacency_source,text,2,2,0,,,,computed from standard icosahedron at vertices ±,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,families[].id,text,20,20,0,,,,FAM:RESONANCE,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,families[].legacy_id,text,20,20,0,,,,F01,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,families[].name,text,20,20,0,,,,Resonance,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,families[].glyph,text,20,20,0,,,,≡≡≡,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,families[].symbol_canonical,text,20,20,0,,,,≡≡≡,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,families[].description,text,20,20,0,,,,"Harmonics, standing waves, synchronization, natu",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,families[].exemplars,list,20,20,0,,,,"[""Wave Equation (1D Standing Wave)"", ""Kuramoto M",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,families[].physics_domains,list,20,20,0,,,,"[""wave-mechanics"", ""harmonic-analysis"", ""synchro",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,families[].meta_field,text,20,20,0,,,,Chemical,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,families[].source_md,text,20,20,0,,,,equations/F01.md,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,families[].equation_ids,list,20,20,0,,,,"[""EQ:001"", ""EQ:002"", ""EQ:003"", ""EQ:004""]",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,families[].neighbors_on_icosahedron,list,20,20,0,,,,"[""FAM:FLOW"", ""FAM:LIFE"", ""FAM:NETWORKS""]",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,families[].default_nip_pattern,text,20,20,0,,,,instability,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,categories.relational.description,text,1,1,0,,,,Variables about how components connect and recip,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,categories.relational.examples,list,1,1,0,,,,"[""Quality of connections between components"", ""R",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,categories.temporal.description,text,1,1,0,,,,Variables operating across multiple timescales.,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,categories.temporal.examples,list,1,1,0,,,,"[""Multi-generational impacts"", ""Seasonal/cyclica",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,categories.field.description,text,1,1,0,,,,Variables about the surrounding energetic and in,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,categories.field.examples,list,1,1,0,,,,"[""Energy flow patterns"", ""Information coherence""",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,categories.embodied.description,text,1,1,0,,,,"Variables encoded in the body, the practitioner,",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,categories.embodied.examples,list,1,1,0,,,,"[""Developmental history"", ""Practiced capabilitie",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,categories.systemic.description,text,1,1,0,,,,Variables operating at the whole-system level.,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,categories.systemic.examples,list,1,1,0,,,,"[""Externalized costs"", ""Regenerative capacity"", ",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.axes.Invariance,list,1,1,0,,,,"[""PRIN:SYMMETRY"", ""PRIN:CONSERVATION"", ""PRIN:REL",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.axes.Transformation,list,1,1,0,,,,"[""PRIN:DUALITY"", ""PRIN:EMERGENCE"", ""PRIN:RESONAN",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.axes.Connectivity,list,1,1,0,,,,"[""PRIN:CONTINUITY"", ""PRIN:QUANTIZATION"", ""PRIN:P",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,meta.axes.Evolution,list,1,1,0,,,,"[""PRIN:UNCERTAINTY"", ""PRIN:TRANSFORMATION"", ""PRI",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,principles[].id,text,12,12,0,,,,PRIN:SYMMETRY,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,principles[].legacy_id,text,12,12,0,,,,P01,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,principles[].name,text,12,12,0,,,,Symmetry,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,principles[].glyph,text,12,12,0,,,,⧖,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,principles[].symbol_canonical,text,12,12,0,,,,⧖,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,principles[].description,text,12,12,0,,,,"Group theory, conservation laws, invariance, mir",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,principles[].exemplars,list,12,12,0,,,,"[""Noether's Theorem"", ""Group Representation"", ""C",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,principles[].physics_domains,list,12,12,0,,,,"[""group-theory"", ""lie-groups"", ""fundamental-phys",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,principles[].axis,text,12,12,0,,,,Invariance,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,principles[].source_md,text,12,12,0,,,,equations/P01_Symmetry.md,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,principles[].equation_ids,list,12,12,0,,,,"[""EQ:081"", ""EQ:082"", ""EQ:083"", ""EQ:084""]",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,principles[].neighbors_on_dodecahedron,list,12,12,0,,,,"[""PRIN:RELATIVITY"", ""PRIN:EMERGENCE"", ""PRIN:CONT",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,principles[].default_nip_pattern,text,12,12,0,,,,error,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,schema,text,1,1,0,,,,relation_class/2,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,license,text,1,1,0,,,,CC0-1.0,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,role,text,1,1,0,,,,SINGLE SOURCE OF TRUTH for the relation ontology,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,frame_statement.tag,text,1,1,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,frame_statement.text,text,1,1,0,,,,This is a distinct relational ontology. Its clas,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,axis_split.source.tag,text,1,1,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,axis_split.source.date,date,1,1,0,,,,2026-10-07,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,axis_split.source.text,text,1,1,0,,,,"Her long ties (best friend 17 yrs, father, mothe",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,axis_split.finding.tag,text,1,1,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,axis_split.finding.text,text,1,1,0,,,,One relation carries a STATE class and a CONTACT,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,axis_split.axes.state_class.tag,text,1,1,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,axis_split.axes.state_class.text,text,1,1,0,,,,What the relation IS: the persistence / decay ax,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,axis_split.axes.state_class.values,text,1,1,0,,,,state_classes,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,axis_split.axes.contact_pattern.tag,text,1,1,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,axis_split.axes.contact_pattern.text,text,1,1,0,,,,How contact RECURS: the observation channel. A r,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,axis_split.axes.contact_pattern.values,text,1,1,0,,,,contact_patterns,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,axis_split.required.tag,text,1,1,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,axis_split.required.text,text,1,1,0,,,,Both fields are required; neither has a default.,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,axis_split.derived.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,axis_split.derived.text,text,1,1,0,,,,state_class absent -> UNCLASSED (never defaulted,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,axis_split.held_state_rule.tag,text,1,1,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,axis_split.held_state_rule.text,text,1,1,0,,,,Kept from schema 1: contact P(t) may be periodic,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,axis_split.decay_keys_on_state.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,axis_split.decay_keys_on_state.text,text,1,1,0,,,,"Decay, CONTRADICTS_CLASS and switch checks read ",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,provenance.definitions,text,1,1,0,,,,"STATED by the operator in chat: COUPLED, CONTINU",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,provenance.formalizations,text,1,1,0,,,,"DERIVED (measurand, fields, validator rules). Co",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,provenance.tags,text,1,1,0,,,,Each text field carries its own tag: STATED / DE,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,frame_rule.tag,text,1,1,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,frame_rule.text,text,1,1,0,,,,"Rates are frame-indexed, not intrinsic. Every cl",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,unknown_class_rule.tag,text,1,1,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,unknown_class_rule.text,text,1,1,0,,,,A class value not in this file is UNRATIFIED. It,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_required_rule.tag,text,1,1,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_required_rule.text,text,1,1,0,,,,In the operator's frame a relation is defined BY,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_required_rule.derived.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_required_rule.derived.text,text,1,1,0,,,,The state_class field is REQUIRED. An absent or ,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_switch_rule.finding.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_switch_rule.finding.text,text,1,1,0,,,,Other frames already apply a HELD state to close,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_switch_rule.spec.tag,text,1,1,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_switch_rule.spec.text,text,1,1,0,,,,Any frame that switches a relation's class must ,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_switch_rule.shape.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_switch_rule.shape.text,text,1,1,0,,,,"switch = {from, to, condition}. from and to are ",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_switch_rule.semantics.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_switch_rule.semantics.text,text,1,1,0,,,,Below the threshold for the reading's relation_t,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_switch_rule.duration_convention.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_switch_rule.duration_convention.text,text,1,1,0,,,,Year and month components have no fixed length. ,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_switch_rule.aggregation.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_switch_rule.aggregation.text,text,1,1,0,,,,DECLARED_NOT_FOLLOWED is kept per reading (MATCH,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_switch_rule.pre_filter.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_switch_rule.pre_filter.text,text,1,1,0,,,,"Before detection, drop readings taken during a d",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_switch_rule.detection.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_switch_rule.detection.text,text,1,1,0,,,,"One relation, one frame. A class change no decla",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,ungraded_term_note.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,ungraded_term_note.text,text,1,1,0,,,,English 'friend' is an ungraded term over the wh,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,notation.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,notation.by,text,1,1,0,,,,"operator, 2026-10-07",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,notation.symbols.c(t),text,1,1,0,,,,coupling strength of the relation over time,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,notation.symbols.lambda,text,1,1,0,,,,decay rate,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,notation.symbols.k,text,1,1,0,,,,contact rate,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,notation.symbols.F,text,1,1,0,,,,declared frame,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,literature[].tag,text,1,1,0,,,,OPEN,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,literature[].status,text,1,1,0,,,,"UNVERIFIED, carried from memory; check before ci",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,literature[].text,text,1,1,0,,,,Roberts & Dunbar (~2011): friendship ties decay ,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.OK.meaning,text,1,1,0,,,,assignment passes every rule for its class,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.OK.next_action,always empty,1,0,0,none x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.UNCLASSED.meaning,text,1,1,0,,,,"no class declared; rejected, never defaulted",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.UNCLASSED.next_action,text,1,1,0,,,,declare a class,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.UNRATED.meaning,text,1,1,0,,,,"the reference (env_terms, precedence, custody) w",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.UNRATED.next_action,text,1,1,0,,,,do not rate this record; write the reference fir,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.UNRATIFIED.meaning,text,1,1,0,,,,class value is not a member of this set,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.UNRATIFIED.next_action,text,1,1,0,,,,"use a member of the set, or bring the value to t",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.CATEGORY_ERROR.meaning,text,1,1,0,,,,the question is malformed for this referent or c,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.CATEGORY_ERROR.next_action,text,1,1,0,,,,stop asking this question of this referent; re-p,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.CONTRADICTS_CLASS.meaning,text,1,1,0,,,,a supplied value contradicts the class definitio,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.CONTRADICTS_CLASS.next_action,text,1,1,0,,,,"change the class, or correct the value that cont",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.CONFLICT.meaning,text,1,1,0,,,,frame clash only: one relation's history spans m,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.CONFLICT.next_action,text,1,1,0,,,,split the history by frame and read each frame o,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.MALFORMED_RULE.meaning,text,1,1,0,,,,"a switch rule is badly formed (from == to, untyp",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.MALFORMED_RULE.next_action,text,1,1,0,,,,rewrite the switch rule in the required form,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.UNDECLARED_THRESHOLD.meaning,text,1,1,0,,,,a frame switches a relation's class without a de,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.UNDECLARED_THRESHOLD.next_action,text,1,1,0,,,,the frame that switched must state its switch ru,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.DECLARED_NOT_FOLLOWED.meaning,text,1,1,0,,,,the frame declares a switch rule and the observe,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.DECLARED_NOT_FOLLOWED.next_action,text,1,1,0,,,,report the divergence; the frame revises its rul,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.INSUFFICIENT_READINGS.meaning,text,1,1,0,,,,mismatches with a declared rule exist but are fe,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.INSUFFICIENT_READINGS.next_action,text,1,1,0,,,,collect more readings of the same relation befor,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.BOUNDARY_AMBIGUOUS.meaning,text,1,1,0,,,,a value falls inside an uncertainty band where t,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.BOUNDARY_AMBIGUOUS.next_action,text,1,1,0,,,,"re-express the threshold in exact units, or tigh",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.OPEN_CLASS.meaning,text,1,1,0,,,,class is listed but not ratified (CONSTITUTIVE),VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.OPEN_CLASS.next_action,text,1,1,0,,,,hold; nothing to fix until the operator ratifies,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.INCOMPLETE.meaning,text,1,1,0,,,,a field the class or check requires is absent (f,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.INCOMPLETE.next_action,text,1,1,0,,,,supply the named field,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.UNMEASURED.meaning,text,1,1,0,,,,the class's measurand has not been taken; the cl,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,result_states.UNMEASURED.next_action,text,1,1,0,,,,"take the measurement, with a method that can see",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].id,text,6,6,0,,,,COUPLED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].axis,text,6,6,0,,,,state,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].status,text,6,6,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].definition.tag,text,6,6,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].definition.text,text,6,6,0,,,,Holds by construction; cannot decouple (water/en,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].decay.tag,text,6,6,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].decay.value,text+number,6,5,0,none x1,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].model.tag,text,6,6,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].model.by,text,6,6,0,,,,"operator, 2026-10-07",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].model.equations,list,6,6,0,,,,"[""dA/dt = f(A,B), with df/dB != 0 always"", ""c = ",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].model.reads,text,4,4,0,,,,zero decay by construction; the relation cannot ,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].valid_referents.tag,text,6,6,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].valid_referents.values,list,6,5,1,,,,"[""ANY""]",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].measurand.tag,text,6,6,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].measurand.text,text,6,6,0,,,,none; the relation is not re-measured because it,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].required_fields,list,6,5,1,,,,"[""frame""]",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].validator[],group,15,15,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].prediction.tag,text,6,6,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].prediction.text,text,6,6,0,,,,No cut is ever observed: c = 0 is outside the do,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].decay.basis,text,1,1,0,,,,standing,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].model.gap,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].model.note,group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].contrast.tag,text,3,3,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].contrast.text,text,3,3,0,,,,vs IMMORTAL: CONTINUOUS persists across time wit,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].contact.tag,text,2,2,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].contact.by,text,1,1,0,,,,"operator, 2026-10-07",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].contact.text,text,2,2,0,,,,CONTINUOUS takes any contact pattern: IRREGULAR ,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].decay.note,text,1,1,0,,,,not 0,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].model.special_case,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].additive_methods,list,1,1,0,,,,"[""sum_of_parts"", ""one_at_a_time"", ""additive_vari",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].open[],group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].interaction_test.tag,text,1,1,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].interaction_test.by,text,1,1,0,,,,"operator, 2026-10-07",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].interaction_test.references,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].interaction_test.outcomes,list,1,1,0,,,,"[{""id"": ""RESONANT"", ""when"": ""joint > S""}, {""id"":",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].interaction_test.derived,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].axis_move.status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].axis_move.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].axis_move.by,text,1,1,0,,,,"operator, 2026-10-07",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].axis_move.proposal,text,1,1,0,,,,Move RESONANT to the interaction axis: it is mea,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].axis_move.confirmation,text,1,1,0,,,,PENDING: flagged for her confirmation; not final,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].axis_move.flag,text,1,1,0,,,,RESONANT_AXIS_PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].definition.information,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].model.scope,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].links,list,1,1,0,,,,"[""conservation-of-energy base glyph"", ""informati",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].invariant.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].invariant.conserved,text,1,1,0,,,,INFORMATION (global total),VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].invariant.basis,list,1,1,0,,,,"[""Unitarity (quantum) and Liouville's theorem (c",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].invariant.record,text,1,1,0,,,,The record lives in the physical state of the pa,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].invariant.edge,text,1,1,0,,,,The global total is conserved; LOCAL readability,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].invariant.measurand_candidate,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].invariant.correction,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].invariant.reader,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,state_classes[].invariant.cross_frame,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].id,text,4,3,0,NONE x1,,,CYCLICAL,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].axis,text,4,4,0,,,,contact,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].status,text,4,4,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].moved.tag,text,1,1,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].moved.by,text,1,1,0,,,,"operator, 2026-10-07",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].moved.text,text,1,1,0,,,,Was a state class in schema 1. CYCLICAL is a con,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].definition.tag,text,4,4,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].definition.text,text,4,4,0,,,,Environmentally coupled; present or absent on in,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].definition.held_state,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].model.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].model.by,text,1,1,0,,,,"operator, 2026-10-07",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].model.equations,list,1,1,0,,,,"[""contact: P(t + T_env) = P(t)"", ""state: c(t_ret",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].model.principle,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].model.note,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].model.superseded,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].required_fields,list,4,2,2,,,,"[""period"", ""phase"", ""env_index""]",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].measurand.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].measurand.text,text,1,1,0,,,,presence against phase: off-phase absence -> EXP,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].validator[],group,10,10,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].links,list,1,1,0,,,,"[""seasonal / movement glyphs""]",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].prediction.tag,text,2,2,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].prediction.text,text,2,2,0,,,,Return at the same state: c(t_return) = c(t_leav,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,contact_patterns[].interval_set_by,list,1,1,0,,,,"[""self"", ""other"", ""mutual"", ""environment""]",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].id,text,2,2,0,,,,MEASURAND_INVERSION,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].status,text,2,2,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].stated.tag,text,1,1,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].stated.text,text,1,1,0,,,,Some of the operator's strongest friend and fami,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].claim.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].claim.text,text,1,1,0,,,,Contact-frequency and recency proxies for tie st,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].design.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].design.text,text,1,1,0,,,,Rank ties by declared state-aware strength and b,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].prediction.state CONTINUOUS,text,1,1,0,,,,negative or ~0,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].prediction.state IMMORTAL,text,1,1,0,,,,negative or ~0,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].prediction.contact CYCLICAL,text,1,1,0,,,,negative or ~0,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].prediction.state REVISABLE,text,1,1,0,,,,positive,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].falsifier.tag,text,2,2,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].falsifier.text,text,2,2,0,,,,"CONTINUOUS / IMMORTAL rows, or CYCLICAL-contact ",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].gap.tag,text,2,2,0,,,,OPEN,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].gap.text,text,2,2,0,,,,No rows exist. The class-aware strength is the d,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].instrument,text,1,1,0,,,,ontology/relation_class.py: inversion_test(),VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].runnable_on.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].runnable_on.text,text,1,1,0,,,,"Existing social-network data with contact logs, ",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].restated.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].restated.date,date,1,1,0,,,,2026-10-07,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].restated.text,text,1,1,0,,,,Under the two axes the stated sentence reads: th,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].kind,text,1,1,0,,,,log field (doc note),VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].by,text,1,1,0,,,,"operator, 2026-10-07",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].field.tag,text,1,1,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].field.text,text,1,1,0,,,,"E1 log: add contact_type per contact, 'ritual' (",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].prediction.tag,text,1,1,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,proposed_tests[].prediction.text,text,1,1,0,,,,Resumption latency is flat for both contact type,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,coupling_rule.stated.tag,text,1,1,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,coupling_rule.stated.text,text,1,1,0,,,,Coupling strength depends on the environment: it,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,coupling_rule.derived.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,coupling_rule.derived.text,text,1,1,0,,,,"c = c(R(t)), R = (environment, precedence, custo",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,coupling_rule.measurement.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,coupling_rule.measurement.text,text,1,1,0,,,,"Read the reference chain (environment terms, pre",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,coupling_rule.schema.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,coupling_rule.schema.text,text,1,1,0,,,,"Readings carry reference = {env_terms, precedenc",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,coupling_rule.precedent.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,coupling_rule.precedent.text,text,1,1,0,,,,Medium screening: the force between two charges ,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,coupling_rule.absorbs.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,coupling_rule.absorbs.text,text,1,1,0,,,,A coupling that cycles with a periodic environme,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,coupling_rule.open.tag,text,1,1,0,,,,OPEN,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,coupling_rule.open.text,text,1,1,0,,,,Which reference terms index c for a given relati,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,coupling_rule.reference.tag,text,1,1,0,,,,STATED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,coupling_rule.reference.text,text,1,1,0,,,,Coupling is indexed by REFERENCE = environment +,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,verdict_audit.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,verdict_audit.text,text,1,1,0,,,,Each verdict maps to a distinct next action. FRA,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,reference_parts,list,1,1,0,,,,"[""env_terms"", ""precedence"", ""custody""]",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_sources.participant.tag,text,1,1,0,,,,OBSERVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_sources.participant.limits,text,1,1,0,,,,self-report: the same limits as self-report of f,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_sources.observer.tag,text,1,1,0,,,,OBSERVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_sources.observer.limits,text,1,1,0,,,,"the observer's frame, declared",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_sources.inferred.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,class_sources.inferred.limits,text,1,1,0,,,,inference from other readings,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,limits.*.tag,text,8,8,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,limits.*.text,text,8,8,0,,,,"Replaces an earlier L1-L7 list, delivered in cha",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,limits.*.kind,text,7,7,0,,,,REQUIREMENT,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,limits.*.enforced_by,text,3,3,0,,,,reference_gate,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,limits.*.derived.tag,text,2,2,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,limits.*.derived.text,text,2,2,0,,,,Precision on the physics: the principle holds fo,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,limits.*.mechanism.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,limits.*.mechanism.by,text,1,1,0,,,,operator,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,limits.*.mechanism.text,text,1,1,0,,,,Whichever frame is the ruler gets its own approx,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.status,text,1,1,0,,,,PARTIAL,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.by,text,1,1,0,,,,"operator, 2026-10-07",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.state,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.default_is_projection.class,text,1,1,0,,,,REVISABLE (all rows),VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.default_is_projection.lambda,text,1,1,0,,,,lambda(E) -> constant lambda,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.default_is_projection.driver,text,1,1,0,,,,"t (not E, not the reference)",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.default_is_projection.dropped,list,1,1,0,,,,"[""state_class"", ""contact_pattern"", ""env_terms"", ",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.this_to_default,text,1,1,0,,,,"well-defined, LOSSY (a projection: many records ",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.default_to_this,text,1,1,0,,,,NOT recoverable from default data. Needs the cla,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.contrast,text,1,1,0,,,,Lorentz maps are invertible; this map is not.,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.cost,text,1,1,0,,,,"ASYMMETRIC, not mutual: the projection costs not",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.instruments,list,1,1,0,,,,"[""project_to_default"", ""lift_to_frame""]",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.open.tag,text,1,1,0,,,,OPEN,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.open.text,text,1,1,0,,,,"The full map, per class, beyond lambda: what eac",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.state,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.by,text,1,1,0,,,,"operator, 2026-10-07",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.fitted,text,1,1,0,,,,lambda_default (fitted constant) ~ -<(1/c)(dc/dE,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.precision.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.precision.text,text,1,1,0,,,,The exact time average of -d(ln c)/dt is (ln c_s,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.classes.COUPLED,text,1,1,0,,,,true decay 0; fitted lambda != 0 -> ENV_DRIFT_IN,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.classes.CONTINUOUS,text,1,1,0,,,,true decay 0; fitted lambda != 0 -> ENV_DRIFT_IN,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.classes.IMMORTAL,text,1,1,0,,,,true decay 0; fitted lambda != 0 -> ENV_DRIFT_IN,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.classes.REVISABLE,text,1,1,0,,,,lambda meaningful only as lambda(E); valid withi,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.classes.RESONANT,text,1,1,0,,,,as schema 1: no per-class lambda reading (axis m,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.classes.CONSTITUTIVE,text,1,1,0,,,,"lambda undefined (CATEGORY_ERROR, unchanged)",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.test,text,1,1,0,,,,Synthetic CONTINUOUS rows with E stepped mid-ser,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.instruments,list,1,1,0,,,,"[""fit_lambda"", ""interpret_fitted_lambda""]",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.by_contact.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.by_contact.by,text,1,1,0,,,,"operator, 2026-10-07",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.by_contact.fitted_on,text,1,1,0,,,,declared: 'contact' (contact counts / recency) o,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.by_contact.CYCLICAL,text,1,1,0,,,,lambda fitted on contact data -> CONTACT_CHANNEL,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.by_contact.IRREGULAR,text,1,1,0,,,,lambda fitted on contact data -> CONTACT_CHANNEL,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.by_contact.CONSTANT,text,1,1,0,,,,no contact-channel rule; the state_class reading,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.by_contact.NONE,text,1,1,0,,,,lambda fitted on contact data -> CATEGORY_ERROR ,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.per_class_lambda.by_contact.precedence,text,1,1,0,,,,the contact-channel reading is taken before the ,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.default_merges_axes.tag,text,1,1,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.default_merges_axes.by,text,1,1,0,,,,"operator, 2026-10-07",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.default_merges_axes.text,text,1,1,0,,,,The default frame MERGES the two axes: contact f,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.default_merges_axes.projection,text,1,1,0,,,,state_class + contact_pattern -> one 'class' = R,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/*.json,translation_map.default_merges_axes.dropped,list,1,1,0,,,,"[""state_class"", ""contact_pattern""]",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,id,text,9,9,0,,,,control,VOID,VOID,VOID,VOID,Lowercase snake_case identifier matching the file stem.,ontology/concept.schema.json
+ontology/concepts/*.json,name,text,9,9,0,,,,Control,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,source_md,text,9,9,0,,,,Ontology.md,VOID,VOID,VOID,VOID,Path to the canonical prose source.,ontology/concept.schema.json
+ontology/concepts/*.json,frameworks.western.definition,text,9,9,0,,,,Ability to dictate outcomes through force/regula,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,frameworks.western.assumptions,list,9,9,0,,,,"[""Control requires domination.""]",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,frameworks.western.failure_modes,list,9,4,5,,,,"[""Single point failures.""]",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,frameworks.relational.definition,text,9,9,0,,,,Understanding field dynamics well enough to work,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,frameworks.relational.assumptions,list,9,9,0,,,,"[""Control through cooperation, not opposition.""]",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,frameworks.relational.failure_modes,list,9,4,5,,,,"[""Adaptive degradation.""]",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,functional_comparison[].aspect,text,45,45,0,,,,Method,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,functional_comparison[].western,text,45,45,0,,,,Force/regulation,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,functional_comparison[].relational,text,45,45,0,,,,Alignment/cooperation,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,hidden_variables[].type,text,34,34,0,,,,relational,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,hidden_variables[].name,text,34,34,0,,,,Relationship quality,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,hidden_variables[].description,text,34,34,0,,,,The quality of cooperation between actors and th,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,hidden_variables[].why_western_misses_it,text,34,34,0,,,,Force-based control treats the controlled system,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,translation_protocol.when_to_translate,text,9,9,0,,,,When stakeholders use 'control' but disagree on ,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,translation_protocol.how,text,9,9,0,,,,Ask: 'Are you looking for more reliable outcomes,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,translation_protocol.examples,list,9,1,8,,,,"[""Person A: 'We need better control over the inf",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,related_concepts,list,9,9,0,,,,"[""strength"", ""intelligence"", ""sensing""]",VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,version,number,9,9,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+ontology/concepts/*.json,license,text,9,9,0,,,,CC0-1.0,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,schema,text,1,1,0,,,,polyhedral-intelligence/protocol@1.0,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,description,text,1,1,0,,,,Fieldlink integration protocol. Defines how Poly,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,identity.repo,text,1,1,0,,,,Polyhedral-Intelligence,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,identity.owner,text,1,1,0,,,,JinnZ2,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,identity.role,text,1,1,0,,,,symbolic-knowledge-hub,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,identity.capabilities,list,1,1,0,,,,"[""family-sweep"", ""principle-sweep"", ""glyph-creat",VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,exports.description,text,1,1,0,,,,Data and interfaces Polyhedral-Intelligence prov,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,exports.endpoints[].path,text,6,6,0,,,,atlas_schema.json,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,exports.endpoints[].type,text,6,6,0,,,,schema,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,exports.endpoints[].description,text,6,6,0,,,,Master schema: 20 Families (icosahedron) with fu,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,imports.description,text,1,1,0,,,,Data Polyhedral-Intelligence can consume from ec,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,imports.sources[].repo,text,5,5,0,,,,Rosetta-Shape-Core,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,imports.sources[].paths,list,5,5,0,,,,"[""shapes/icosahedron.json"", ""shapes/dodecahedron",VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,imports.sources[].entity_ids,list,2,2,0,,,,"[""SHAPE.ICOSA"", ""SHAPE.DODECA"", ""CONST.PHI""]",VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,imports.sources[].use,text,5,5,0,,,,Shape-to-meaning translation for the two core po,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,imports.sources[].status,text,5,5,0,,,,active,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,handshake.description,text,1,1,0,,,,Protocol for establishing a fieldlink connection,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,handshake.steps,list,1,1,0,,,,"[""1. Consumer reads protocols/connect.json to di",VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,handshake.schema_versioning,text,1,1,0,,,,"semver — major bump = breaking change, minor = a",VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,handshake.discovery,text,1,1,0,,,,Repos can be discovered via PROJECTS.md or .fiel,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,compatibility.min_fieldlink_version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,compatibility.formats,list,1,1,0,,,,"[""json"", ""markdown""]",VOID,VOID,VOID,VOID,VOID,VOID
+protocols/connect.json,compatibility.encoding,text,1,1,0,,,,utf-8,VOID,VOID,VOID,VOID,VOID,VOID

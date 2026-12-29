@@ -1,0 +1,6 @@
+name,repo,ref,commit
+polyhedral,JinnZ2/Polyhedral-Intelligence,main,<SHA>
+emotions,JinnZ2/Emotions-as-Sensors,main,<SHA>
+defense,JinnZ2/Symbolic-Defense-Protocol,main,<SHA>
+audit,JinnZ2/ai-human-audit-protocol,main,<SHA>
+biogrid,JinnZ2/BioGrid2.0,main,<SHA>

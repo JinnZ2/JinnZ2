@@ -1,0 +1,15 @@
+path_id,gap_id,rule
+P-TAG-pres,G1,slots_specific TAG at the reader layer reads presence (or requirement): the key is defined for the term and for no other term
+P-TAG-appl,G1,slots_specific TAG at the reader layer reads applicability: the field is populated for the term and for no other term
+P-IND-out-no,G1,a value computed from other candidate fields is not a slot
+P-IND-out-yes,G1,a computed value is a slot if it is tied to this term alone
+P-CTOR-no,CF09/CF10,a constructor or function parameter stored under no field is not a slot
+P-CTOR-yes,CF09/CF10,"a parameter of a function written for the term is a slot, stored or not"
+P-POP-empty-unfilled,KC03/CF19,"an empty collection is unfilled (like None and ""void"")"
+P-POP-empty-filled,KC03/CF19,"an empty collection is a value, so filled (like 0 and False)"
+P-OWN-first,G2,"when two records both carry the term, the own record is the first one built"
+P-OWN-every,G2,"every record whose status, kind, verdict or state value is the term is an own record"
+P-OWN-returned,G2,the own record is the one the reporting function returns
+P-AGG-out,G3,an outer aggregate report is not on the term's reporting path
+P-AGG-in,G3,"an outer aggregate report counts, as a record that carries the term as a value"
+P-AGG-call,G3,an outer aggregate report counts only if it is built on the term's own reporting call

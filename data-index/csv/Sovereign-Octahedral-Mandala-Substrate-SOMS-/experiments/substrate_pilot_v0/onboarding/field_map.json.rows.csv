@@ -1,0 +1,8 @@
+legacy,channel,substrate,note
+item / SKU / qty on hand,C1,"[""unit_id"", ""declared_unit"", ""qty"", ""condition"", ""expiry_ts"", ""custody"", ""location""]",
+pounds received / distributed,C1/C2,"[""qty (reporting only)""]",decisions use declared nutrition units (FT-07); pounds kept for donor/grant reports
+agency order / request,C2,"[""need_id"", ""node_id"", ""declared_unit"", ""qty"", ""by_ts"", ""edges""]",
+delivery ticket / bill of lading,C3,"[""commit_id"", ""receipt (receiver mark)""]",FT-05
+allocation policy / formula,C4,"[""rule_id"", ""kind"", ""params"", ""override_committee""]",
+volunteer roster / shifts,C1/C3,"[""node capability by person + setting"", ""commit kept/broken""]",
+invoice / grant draw,BND,"[""MONEY_TERM record""]",blocked without C3 receipt (FT-11)

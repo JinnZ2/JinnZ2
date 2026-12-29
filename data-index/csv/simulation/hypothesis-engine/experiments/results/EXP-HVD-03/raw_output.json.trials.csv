@@ -1,0 +1,801 @@
+k,trial,topic,n_periods_topic,n_picked,a,a2,r_a2,b,p_b,r_b
+0,0,structured sparsity and hardware-matched pruning,8,5,false,false,-0.096,false,0.323,0.2857
+0,1,deployment-aware compression metrics,6,3,false,false,-0.2988,false,0.798,0.0768
+0,2,world models and curiosity-driven learning,12,7,false,false,0.1431,false,0.512,0.0614
+0,3,structured sparsity and hardware-matched pruning,8,3,false,false,-0.113,true,0.019,0.4348
+0,4,world models and curiosity-driven learning,12,8,false,false,0.1291,false,0.981,0.0017
+0,5,activation-aware quantization,9,5,false,false,0.0128,false,0.597,0.0692
+0,6,deployment-aware compression metrics,6,1,false,false,-0.3538,false,0.331,0.3538
+0,7,hidden variable detection / causal discovery from residuals,10,3,false,false,0.0577,false,0.393,0.0898
+0,8,activation-aware quantization,9,5,false,false,0.0216,false,0.209,0.1441
+0,9,world models and curiosity-driven learning,12,4,false,false,0.0973,false,0.957,0.0028
+0,10,deployment-aware compression metrics,6,5,false,false,-0.0117,false,1.0,0.1338
+0,11,representation geometry under compression,8,4,false,false,0.2074,false,0.549,0.1632
+0,12,representation geometry under compression,8,4,false,false,0.2074,false,0.5,0.1632
+0,13,representation geometry under compression,8,3,false,false,-0.0582,false,0.909,0.0403
+0,14,compression composition and ordering,13,5,false,false,-0.0257,false,0.729,0.0994
+0,15,hidden variable detection / causal discovery from residuals,10,4,false,false,-0.0136,true,0.042,0.1834
+0,16,activation-aware quantization,9,5,false,false,-0.0964,false,0.31,0.1274
+0,17,compression composition and ordering,13,6,false,false,0.0887,false,0.489,0.1918
+0,18,deployment-aware compression metrics,6,1,false,false,-0.3538,false,0.661,0.1838
+0,19,world models and curiosity-driven learning,12,6,false,false,-0.0605,false,0.829,0.0169
+0,20,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0626,false,0.244,0.3067
+0,21,compression composition and ordering,13,5,false,false,-0.105,false,0.6,0.137
+0,22,deployment-aware compression metrics,6,4,false,false,0.1838,false,0.805,0.1053
+0,23,world models and curiosity-driven learning,12,3,false,false,0.0749,false,0.471,0.0686
+0,24,hidden variable detection / causal discovery from residuals,10,5,false,false,0.0407,false,0.838,0.0191
+0,25,representation geometry under compression,8,4,false,false,0.0412,false,1.0,0.0071
+0,26,world models and curiosity-driven learning,12,5,false,false,0.039,false,0.314,0.0901
+0,27,representation geometry under compression,8,2,false,false,0.2709,false,0.271,0.3348
+0,28,calibration and falsifiability of LLM agents,8,2,false,false,0.0031,false,0.134,0.2493
+0,29,deployment-aware compression metrics,6,4,false,true,0.504,false,1.0,0.0117
+0,30,structured sparsity and hardware-matched pruning,8,5,false,false,-0.1036,false,0.675,0.1748
+0,31,activation-aware quantization,9,4,false,false,-0.0752,false,0.967,0.007
+0,32,hidden variable detection / causal discovery from residuals,10,5,false,false,0.0466,false,0.65,0.0498
+0,33,representation geometry under compression,8,4,false,false,0.2259,false,0.836,0.0728
+0,34,hidden variable detection / causal discovery from residuals,10,7,false,false,0.0325,false,0.249,0.1112
+0,35,deployment-aware compression metrics,6,3,false,false,-0.3344,false,0.516,0.1554
+0,36,activation-aware quantization,9,3,false,false,-0.071,false,0.905,0.0128
+0,37,world models and curiosity-driven learning,12,8,false,false,-0.0499,false,0.259,0.0991
+0,38,compression composition and ordering,13,8,false,false,-0.0592,false,0.821,0.0558
+0,39,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0945,false,0.309,0.2912
+0,40,structured sparsity and hardware-matched pruning,8,6,false,false,-0.0914,false,0.659,0.139
+0,41,structured sparsity and hardware-matched pruning,8,5,false,false,-0.0624,false,0.459,0.2383
+0,42,deployment-aware compression metrics,6,3,false,false,-0.2542,false,0.392,0.3491
+0,43,compression composition and ordering,13,7,false,false,0.1283,false,0.1,0.4719
+0,44,calibration and falsifiability of LLM agents,8,1,false,false,0.0233,false,0.244,0.1921
+0,45,structured sparsity and hardware-matched pruning,8,4,false,false,-0.1186,false,0.84,0.1673
+0,46,representation geometry under compression,8,7,false,false,0.2913,false,0.494,0.1922
+0,47,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0458,false,0.263,0.2941
+0,48,calibration and falsifiability of LLM agents,8,3,false,false,0.0456,false,0.644,0.1257
+0,49,deployment-aware compression metrics,6,3,false,false,0.0219,false,0.688,0.0911
+0,50,calibration and falsifiability of LLM agents,8,4,false,false,0.0,false,0.267,0.2038
+0,51,deployment-aware compression metrics,6,2,false,false,-0.0951,false,0.343,0.2865
+0,52,structured sparsity and hardware-matched pruning,8,3,false,false,-0.0003,false,0.477,0.2353
+0,53,activation-aware quantization,9,4,false,false,-0.0922,false,0.698,0.052
+0,54,structured sparsity and hardware-matched pruning,8,6,false,false,-0.1134,false,0.174,0.3511
+0,55,world models and curiosity-driven learning,12,5,false,false,-0.0558,false,0.992,0.0014
+0,56,deployment-aware compression metrics,6,4,false,true,0.504,false,1.0,0.0117
+0,57,hidden variable detection / causal discovery from residuals,10,6,false,false,-0.0473,false,0.197,0.125
+0,58,representation geometry under compression,8,6,false,false,0.218,false,0.542,0.1867
+0,59,deployment-aware compression metrics,6,1,false,false,0.1658,false,0.834,0.1547
+0,60,calibration and falsifiability of LLM agents,8,3,false,false,-0.0613,false,0.832,0.0778
+0,61,calibration and falsifiability of LLM agents,8,5,false,false,-0.0446,false,0.065,0.2507
+0,62,representation geometry under compression,8,4,false,false,0.0412,false,0.939,0.022
+0,63,deployment-aware compression metrics,6,2,false,false,-0.0951,false,0.482,0.2533
+0,64,world models and curiosity-driven learning,12,6,false,false,0.1078,true,0.018,0.1864
+0,65,structured sparsity and hardware-matched pruning,8,5,false,false,-0.0731,false,0.641,0.1839
+0,66,activation-aware quantization,9,5,false,false,-0.0245,false,0.376,0.113
+0,67,structured sparsity and hardware-matched pruning,8,2,false,false,-0.0327,false,0.158,0.3835
+0,68,structured sparsity and hardware-matched pruning,8,5,false,false,-0.0018,true,0.028,0.4348
+0,69,structured sparsity and hardware-matched pruning,8,3,false,false,-0.1389,false,0.719,0.1743
+0,70,world models and curiosity-driven learning,12,8,false,false,0.1402,false,0.778,0.0265
+0,71,activation-aware quantization,9,3,false,false,-0.0257,true,0.012,0.2067
+0,72,deployment-aware compression metrics,6,3,false,false,0.0665,false,0.272,0.3528
+0,73,representation geometry under compression,8,2,false,false,0.0272,false,0.273,0.3348
+0,74,hidden variable detection / causal discovery from residuals,10,5,false,false,-0.0288,false,0.915,0.0137
+0,75,representation geometry under compression,8,5,false,false,0.2968,false,0.529,0.1472
+0,76,compression composition and ordering,13,3,false,false,-0.0401,false,0.228,0.3565
+0,77,representation geometry under compression,8,3,false,false,0.3122,false,0.444,0.2153
+0,78,structured sparsity and hardware-matched pruning,8,3,false,false,-0.0684,false,0.864,0.1363
+0,79,representation geometry under compression,8,6,false,false,0.2017,false,0.098,0.3921
+0,80,hidden variable detection / causal discovery from residuals,10,6,false,false,0.0443,false,0.82,0.0267
+0,81,deployment-aware compression metrics,6,4,false,true,0.504,false,1.0,0.0117
+0,82,representation geometry under compression,8,5,false,false,0.2968,false,0.529,0.1643
+0,83,compression composition and ordering,13,8,false,false,-0.123,false,0.461,0.2021
+0,84,representation geometry under compression,8,3,false,false,-0.0582,false,0.894,0.0403
+0,85,world models and curiosity-driven learning,12,7,false,false,0.134,false,0.756,0.0254
+0,86,compression composition and ordering,13,3,false,false,-0.1233,false,0.809,0.0705
+0,87,activation-aware quantization,9,4,false,false,0.0199,false,0.307,0.1249
+0,88,hidden variable detection / causal discovery from residuals,10,3,false,false,-0.0058,false,0.167,0.1461
+0,89,activation-aware quantization,9,4,false,false,-0.1605,false,0.399,0.1049
+0,90,structured sparsity and hardware-matched pruning,8,4,false,false,0.0155,false,0.859,0.1673
+0,91,structured sparsity and hardware-matched pruning,8,5,false,false,-0.0356,false,0.079,0.3776
+0,92,calibration and falsifiability of LLM agents,8,6,false,false,0.0098,false,0.784,0.0584
+0,93,structured sparsity and hardware-matched pruning,8,2,false,false,-0.0435,false,0.722,0.1275
+0,94,structured sparsity and hardware-matched pruning,8,2,false,false,0.0661,false,0.417,0.2269
+0,95,hidden variable detection / causal discovery from residuals,10,5,false,false,-0.1004,false,0.607,0.0511
+0,96,hidden variable detection / causal discovery from residuals,10,4,false,false,-0.0891,true,0.014,0.2175
+0,97,compression composition and ordering,13,7,false,false,-0.0721,false,0.741,0.081
+0,98,deployment-aware compression metrics,6,3,false,false,-0.3344,false,0.506,0.1554
+0,99,calibration and falsifiability of LLM agents,8,2,false,false,-0.0447,false,0.799,0.0368
+0,100,compression composition and ordering,13,8,false,false,0.0672,false,0.886,0.0406
+0,101,world models and curiosity-driven learning,12,3,false,false,-0.0094,false,0.086,0.1365
+0,102,deployment-aware compression metrics,6,2,false,false,0.3371,false,0.727,0.1811
+0,103,deployment-aware compression metrics,6,3,false,false,-0.2988,false,0.595,0.099
+0,104,representation geometry under compression,8,4,false,false,0.2074,false,0.557,0.1632
+0,105,structured sparsity and hardware-matched pruning,8,5,false,false,0.0063,false,0.746,0.166
+0,106,hidden variable detection / causal discovery from residuals,10,7,false,false,-0.0259,false,0.397,0.0841
+0,107,deployment-aware compression metrics,6,3,false,false,0.4585,false,0.485,0.1554
+0,108,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0208,false,0.649,0.1977
+0,109,world models and curiosity-driven learning,12,3,false,false,-0.2063,false,0.087,0.1365
+0,110,deployment-aware compression metrics,6,5,false,false,0.2865,false,0.678,0.1838
+0,111,deployment-aware compression metrics,6,3,false,false,-0.2542,false,0.39,0.3491
+0,112,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0939,false,0.459,0.2742
+0,113,representation geometry under compression,8,5,false,false,0.2968,false,0.505,0.1643
+0,114,hidden variable detection / causal discovery from residuals,10,6,false,false,0.0077,false,1.0,0.0002
+0,115,deployment-aware compression metrics,6,4,false,true,0.504,false,1.0,0.0117
+0,116,activation-aware quantization,9,4,false,false,-0.1044,false,0.066,0.1908
+0,117,deployment-aware compression metrics,6,4,false,false,-0.1045,false,0.399,0.2579
+0,118,compression composition and ordering,13,8,false,false,0.0275,false,0.456,0.2059
+0,119,world models and curiosity-driven learning,12,3,false,false,0.0335,false,0.471,0.069
+0,120,compression composition and ordering,13,10,false,false,0.0184,false,0.334,0.3086
+0,121,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0263,false,0.302,0.2921
+0,122,world models and curiosity-driven learning,12,5,false,false,-0.0684,false,0.36,0.0835
+0,123,representation geometry under compression,8,3,false,false,0.3122,false,0.753,0.057
+0,124,representation geometry under compression,8,4,false,false,0.3921,false,0.903,0.0707
+0,125,deployment-aware compression metrics,6,4,false,false,0.1838,false,0.796,0.1053
+0,126,compression composition and ordering,13,5,false,false,-0.1423,false,0.433,0.218
+0,127,compression composition and ordering,13,7,false,false,-0.0635,true,0.01,0.665
+0,128,activation-aware quantization,9,5,false,false,-0.0991,false,0.983,0.007
+0,129,calibration and falsifiability of LLM agents,8,5,false,false,-0.0389,false,1.0,0.0091
+0,130,structured sparsity and hardware-matched pruning,8,3,false,false,0.0069,false,0.722,0.1671
+0,131,compression composition and ordering,13,6,false,false,-0.0233,false,0.479,0.1952
+0,132,activation-aware quantization,9,5,false,false,-0.0488,false,0.252,0.1364
+0,133,compression composition and ordering,13,5,false,false,-0.0916,false,0.238,0.324
+0,134,compression composition and ordering,13,7,false,false,-0.0984,false,0.101,0.4474
+0,135,representation geometry under compression,8,3,false,false,0.127,false,0.1,0.3866
+0,136,representation geometry under compression,8,2,false,false,0.2709,false,0.459,0.2074
+0,137,calibration and falsifiability of LLM agents,8,4,false,false,-0.0737,false,0.535,0.1478
+0,138,world models and curiosity-driven learning,12,3,false,false,-0.1297,false,0.296,0.0991
+0,139,activation-aware quantization,9,4,false,false,-0.1316,false,0.191,0.1441
+0,140,deployment-aware compression metrics,6,3,false,false,0.0665,false,1.0,0.0293
+0,141,compression composition and ordering,13,7,false,false,0.1105,false,0.76,0.0815
+0,142,activation-aware quantization,9,5,false,false,0.0075,false,0.292,0.1355
+0,143,activation-aware quantization,9,4,false,false,0.039,false,0.157,0.148
+0,144,deployment-aware compression metrics,6,2,false,false,-0.0424,false,0.068,0.6552
+0,145,hidden variable detection / causal discovery from residuals,10,6,false,false,-0.032,false,0.855,0.021
+0,146,deployment-aware compression metrics,6,3,false,false,0.3783,false,0.393,0.3491
+0,147,activation-aware quantization,9,3,false,false,-0.0176,false,0.701,0.0519
+0,148,hidden variable detection / causal discovery from residuals,10,8,false,false,-0.0365,false,0.275,0.111
+0,149,structured sparsity and hardware-matched pruning,8,4,false,false,0.0073,true,0.034,0.3785
+0,150,calibration and falsifiability of LLM agents,8,2,false,false,0.0448,false,0.179,0.2385
+0,151,world models and curiosity-driven learning,12,4,false,false,0.1276,false,0.273,0.0959
+0,152,structured sparsity and hardware-matched pruning,8,3,false,false,-0.0811,false,0.764,0.1645
+0,153,calibration and falsifiability of LLM agents,8,4,false,false,-0.0494,false,0.848,0.1015
+0,154,activation-aware quantization,9,3,false,false,-0.0176,false,0.69,0.0519
+0,155,deployment-aware compression metrics,6,2,false,false,-0.1373,false,0.12,0.3224
+0,156,world models and curiosity-driven learning,12,6,false,false,0.0643,false,0.269,0.0927
+0,157,calibration and falsifiability of LLM agents,8,4,false,false,-0.0282,false,0.61,0.1392
+0,158,deployment-aware compression metrics,6,2,false,false,-0.1373,false,0.944,0.0143
+0,159,hidden variable detection / causal discovery from residuals,10,4,false,false,-0.1145,false,0.637,0.0475
+0,160,deployment-aware compression metrics,6,2,false,false,0.3792,false,0.283,0.2909
+0,161,representation geometry under compression,8,3,false,false,-0.0582,false,1.0,0.0294
+0,162,compression composition and ordering,13,8,false,false,-0.1158,false,0.824,0.0679
+0,163,deployment-aware compression metrics,6,3,false,false,0.1021,false,0.099,0.4648
+0,164,calibration and falsifiability of LLM agents,8,6,false,false,0.0082,false,0.332,0.1627
+0,165,activation-aware quantization,9,4,false,false,0.022,false,0.46,0.094
+0,166,representation geometry under compression,8,3,false,false,0.127,false,0.514,0.1472
+0,167,calibration and falsifiability of LLM agents,8,5,false,false,-0.06,false,0.549,0.1352
+0,168,world models and curiosity-driven learning,12,5,false,false,0.0798,false,0.278,0.0945
+0,169,activation-aware quantization,9,3,false,false,-0.0568,false,0.329,0.1195
+0,170,compression composition and ordering,13,4,false,false,0.051,false,0.224,0.3424
+0,171,representation geometry under compression,8,5,false,false,0.1251,false,0.831,0.0546
+0,172,activation-aware quantization,9,6,false,false,0.0733,false,0.434,0.1075
+0,173,hidden variable detection / causal discovery from residuals,10,3,false,false,-0.0693,false,0.441,0.0832
+0,174,world models and curiosity-driven learning,12,7,false,false,0.0823,false,0.356,0.0819
+0,175,compression composition and ordering,13,8,false,false,0.164,false,0.7,0.1085
+0,176,deployment-aware compression metrics,6,4,false,false,-0.1766,false,0.187,0.2988
+0,177,hidden variable detection / causal discovery from residuals,10,6,false,false,0.0682,false,0.378,0.0926
+0,178,activation-aware quantization,9,3,false,false,-0.1036,false,0.92,0.0104
+0,179,compression composition and ordering,13,6,false,false,-0.2011,true,0.043,0.5684
+0,180,calibration and falsifiability of LLM agents,8,5,false,false,0.0031,false,0.521,0.1405
+0,181,deployment-aware compression metrics,6,1,false,false,0.2236,false,0.477,0.2236
+0,182,world models and curiosity-driven learning,12,7,false,false,0.1463,false,0.092,0.1466
+0,183,hidden variable detection / causal discovery from residuals,10,5,false,false,-0.0347,false,0.242,0.119
+0,184,deployment-aware compression metrics,6,2,false,false,0.3265,false,0.536,0.251
+0,185,world models and curiosity-driven learning,12,8,false,false,-0.0802,false,0.887,0.0114
+0,186,representation geometry under compression,8,4,false,false,0.0412,false,0.945,0.022
+0,187,compression composition and ordering,13,5,false,false,-0.1135,false,0.28,0.2867
+0,188,activation-aware quantization,9,4,false,false,-0.1415,false,0.751,0.044
+0,189,hidden variable detection / causal discovery from residuals,10,3,false,false,0.0977,false,0.852,0.0232
+0,190,activation-aware quantization,9,4,false,false,0.0669,false,0.677,0.0541
+0,191,world models and curiosity-driven learning,12,7,false,false,-0.0902,false,0.137,0.1332
+0,192,activation-aware quantization,9,4,false,false,-0.0344,false,0.709,0.0479
+0,193,calibration and falsifiability of LLM agents,8,5,false,false,-0.0004,false,0.055,0.2616
+0,194,hidden variable detection / causal discovery from residuals,10,6,false,false,0.0018,false,0.418,0.0881
+0,195,world models and curiosity-driven learning,12,7,false,false,0.075,false,0.604,0.0485
+0,196,deployment-aware compression metrics,6,3,false,false,0.1021,false,0.886,0.0731
+0,197,activation-aware quantization,9,4,false,false,-0.0645,false,0.82,0.0278
+0,198,world models and curiosity-driven learning,12,2,false,false,0.0663,false,1.0,0.0108
+0,199,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0774,false,0.202,0.3095
+1,0,representation geometry under compression,8,3,false,false,0.0284,false,0.088,0.5266
+1,1,deployment-aware compression metrics,6,2,false,false,-0.2246,false,0.117,0.555
+1,2,representation geometry under compression,8,5,false,false,0.2737,true,0.047,0.601
+1,3,hidden variable detection / causal discovery from residuals,10,8,false,false,-0.0748,false,0.126,0.4561
+1,4,compression composition and ordering,13,9,false,false,-0.0332,false,0.431,0.1871
+1,5,activation-aware quantization,9,6,false,false,-0.0611,false,0.089,0.2256
+1,6,deployment-aware compression metrics,6,3,false,false,0.021,false,0.222,0.5223
+1,7,calibration and falsifiability of LLM agents,8,3,false,false,0.0225,false,0.175,0.2584
+1,8,representation geometry under compression,8,2,false,false,-0.287,false,0.075,0.4784
+1,9,world models and curiosity-driven learning,12,6,false,false,-0.0545,true,0.007,0.3644
+1,10,world models and curiosity-driven learning,12,3,false,false,0.0798,false,0.107,0.2653
+1,11,deployment-aware compression metrics,6,4,false,false,0.002,false,0.933,0.0184
+1,12,hidden variable detection / causal discovery from residuals,10,6,false,false,0.0387,true,0.041,0.3734
+1,13,compression composition and ordering,13,7,false,false,-0.1075,false,0.2,0.4275
+1,14,representation geometry under compression,8,3,false,false,0.1579,false,0.098,0.4976
+1,15,hidden variable detection / causal discovery from residuals,10,3,false,false,-0.0101,false,0.083,0.3484
+1,16,representation geometry under compression,8,7,false,false,0.2611,false,0.133,0.7899
+1,17,representation geometry under compression,8,4,false,false,0.2195,true,0.036,0.8354
+1,18,activation-aware quantization,9,4,false,false,-0.004,false,0.12,0.2205
+1,19,calibration and falsifiability of LLM agents,8,5,false,false,0.0053,false,0.749,0.0776
+1,20,world models and curiosity-driven learning,12,8,false,false,-0.0053,true,0.012,0.3436
+1,21,compression composition and ordering,13,6,false,false,-0.081,false,0.191,0.3632
+1,22,structured sparsity and hardware-matched pruning,8,3,false,false,-0.1298,false,0.436,0.2953
+1,23,activation-aware quantization,9,4,false,false,-0.0764,false,0.069,0.2068
+1,24,calibration and falsifiability of LLM agents,8,4,false,false,0.0312,false,0.531,0.069
+1,25,compression composition and ordering,13,5,false,false,-0.2069,false,0.313,0.3063
+1,26,representation geometry under compression,8,3,false,false,0.1445,false,0.161,0.5608
+1,27,deployment-aware compression metrics,6,4,false,false,0.1017,false,1.0,0.0059
+1,28,calibration and falsifiability of LLM agents,8,3,false,false,-0.0333,false,0.546,0.1147
+1,29,structured sparsity and hardware-matched pruning,8,3,false,false,0.0025,false,0.512,0.1259
+1,30,representation geometry under compression,8,2,false,false,0.1214,false,0.368,0.2761
+1,31,compression composition and ordering,13,4,false,false,-0.0325,false,0.7,0.1216
+1,32,hidden variable detection / causal discovery from residuals,10,7,false,false,-0.016,true,0.022,0.4989
+1,33,deployment-aware compression metrics,6,3,false,false,-0.0066,false,0.484,0.1186
+1,34,calibration and falsifiability of LLM agents,8,1,false,false,0.0211,false,0.271,0.2614
+1,35,calibration and falsifiability of LLM agents,8,5,false,false,-0.032,false,0.488,0.0834
+1,36,representation geometry under compression,8,5,false,false,0.176,true,0.021,0.8456
+1,37,hidden variable detection / causal discovery from residuals,10,4,false,false,0.0537,true,0.027,0.467
+1,38,calibration and falsifiability of LLM agents,8,4,false,false,-0.0311,false,0.169,0.1851
+1,39,world models and curiosity-driven learning,12,7,false,false,0.1065,false,0.093,0.1478
+1,40,deployment-aware compression metrics,6,1,false,false,0.2138,false,0.674,0.2081
+1,41,compression composition and ordering,13,7,false,false,-0.0109,false,0.067,0.4958
+1,42,deployment-aware compression metrics,6,3,false,false,-0.3439,false,0.297,0.4363
+1,43,world models and curiosity-driven learning,12,7,false,false,-0.01,true,0.001,0.3196
+1,44,hidden variable detection / causal discovery from residuals,10,8,false,false,-0.1,false,0.112,0.5099
+1,45,representation geometry under compression,8,1,false,false,0.2676,false,0.479,0.3257
+1,46,deployment-aware compression metrics,6,3,false,false,0.0041,false,0.575,0.1006
+1,47,world models and curiosity-driven learning,12,8,false,false,0.0024,true,0.003,0.2246
+1,48,compression composition and ordering,13,6,false,false,-0.121,false,0.445,0.2121
+1,49,structured sparsity and hardware-matched pruning,8,5,false,false,-0.005,false,1.0,0.0028
+1,50,compression composition and ordering,13,9,false,false,0.1343,false,0.059,0.5161
+1,51,representation geometry under compression,8,6,false,false,0.2949,true,0.035,0.8082
+1,52,compression composition and ordering,13,4,false,false,0.0157,false,0.467,0.2301
+1,53,hidden variable detection / causal discovery from residuals,10,4,false,false,-0.0793,false,0.092,0.3167
+1,54,deployment-aware compression metrics,6,2,false,false,0.259,false,0.121,0.4388
+1,55,deployment-aware compression metrics,6,4,false,false,-0.187,false,0.144,0.5687
+1,56,activation-aware quantization,9,4,false,false,-0.1899,false,0.05,0.2157
+1,57,structured sparsity and hardware-matched pruning,8,7,false,false,-0.0763,false,0.639,0.1468
+1,58,calibration and falsifiability of LLM agents,8,3,false,false,-0.021,false,0.553,0.0702
+1,59,activation-aware quantization,9,5,false,false,0.0066,true,0.038,0.2936
+1,60,compression composition and ordering,13,5,false,false,-0.0385,false,0.973,0.0183
+1,61,deployment-aware compression metrics,6,3,false,false,0.145,false,0.529,0.2545
+1,62,compression composition and ordering,13,3,false,false,0.0397,false,0.272,0.3444
+1,63,deployment-aware compression metrics,6,4,false,false,-0.0811,false,0.14,0.4344
+1,64,representation geometry under compression,8,5,false,false,0.2269,true,0.021,0.7419
+1,65,compression composition and ordering,13,5,false,false,0.1711,false,0.156,0.4229
+1,66,world models and curiosity-driven learning,12,7,false,false,-0.0134,true,0.006,0.375
+1,67,calibration and falsifiability of LLM agents,8,1,false,false,0.0211,false,0.257,0.2614
+1,68,hidden variable detection / causal discovery from residuals,10,4,false,false,0.0836,true,0.023,0.4064
+1,69,structured sparsity and hardware-matched pruning,8,5,false,false,-0.1316,true,0.04,0.4821
+1,70,hidden variable detection / causal discovery from residuals,10,5,false,false,0.0024,false,0.073,0.4312
+1,71,world models and curiosity-driven learning,12,6,false,false,-0.0361,true,0.004,0.28
+1,72,representation geometry under compression,8,6,false,false,0.1761,true,0.029,0.6544
+1,73,compression composition and ordering,13,9,false,false,-0.0846,true,0.008,0.694
+1,74,compression composition and ordering,13,4,false,false,-0.2451,false,0.416,0.2771
+1,75,hidden variable detection / causal discovery from residuals,10,3,false,false,0.0446,true,0.02,0.3981
+1,76,hidden variable detection / causal discovery from residuals,10,2,false,false,-0.0633,false,0.384,0.1094
+1,77,calibration and falsifiability of LLM agents,8,5,false,false,0.0475,false,0.213,0.1829
+1,78,representation geometry under compression,8,4,false,false,0.3096,false,0.093,0.622
+1,79,structured sparsity and hardware-matched pruning,8,5,false,false,-0.0719,false,0.565,0.0998
+1,80,world models and curiosity-driven learning,12,4,false,false,0.1134,true,0.011,0.2774
+1,81,deployment-aware compression metrics,6,2,false,false,0.283,false,0.148,0.4176
+1,82,compression composition and ordering,13,7,false,false,0.1219,false,0.249,0.4167
+1,83,compression composition and ordering,13,8,false,false,-0.1538,false,0.191,0.3712
+1,84,representation geometry under compression,8,4,false,false,0.203,false,0.087,0.7182
+1,85,compression composition and ordering,13,6,false,false,-0.0137,false,0.956,0.041
+1,86,structured sparsity and hardware-matched pruning,8,3,false,false,-0.0461,false,0.239,0.4646
+1,87,compression composition and ordering,13,7,false,false,-0.3179,false,0.525,0.2216
+1,88,hidden variable detection / causal discovery from residuals,10,5,false,false,0.0145,true,0.012,0.5103
+1,89,compression composition and ordering,13,5,false,false,-0.0676,false,0.351,0.2499
+1,90,structured sparsity and hardware-matched pruning,8,4,false,false,-0.1586,false,0.233,0.3535
+1,91,world models and curiosity-driven learning,12,6,false,false,-0.0505,true,0.005,0.4566
+1,92,representation geometry under compression,8,2,false,false,0.19,false,0.171,0.4982
+1,93,structured sparsity and hardware-matched pruning,8,3,false,false,-0.0586,false,0.165,0.3768
+1,94,representation geometry under compression,8,3,false,false,0.1748,true,0.018,0.6712
+1,95,activation-aware quantization,9,6,false,false,-0.0054,true,0.013,0.4429
+1,96,hidden variable detection / causal discovery from residuals,10,4,false,false,-0.0126,true,0.037,0.4341
+1,97,compression composition and ordering,13,6,false,false,-0.1657,false,0.912,0.0344
+1,98,hidden variable detection / causal discovery from residuals,10,7,false,false,-0.0384,true,0.016,0.4888
+1,99,structured sparsity and hardware-matched pruning,8,5,false,false,-0.0549,false,0.574,0.1677
+1,100,calibration and falsifiability of LLM agents,8,4,false,false,-0.0002,false,0.434,0.1454
+1,101,compression composition and ordering,13,6,false,false,-0.0064,false,0.239,0.3229
+1,102,structured sparsity and hardware-matched pruning,8,2,false,false,0.0317,false,0.8,0.0268
+1,103,calibration and falsifiability of LLM agents,8,5,false,false,0.0228,false,0.165,0.1925
+1,104,calibration and falsifiability of LLM agents,8,6,false,false,0.0262,false,0.07,0.3566
+1,105,activation-aware quantization,9,2,false,false,-0.0203,false,0.081,0.1877
+1,106,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0551,true,0.029,0.4764
+1,107,world models and curiosity-driven learning,12,7,false,false,0.0865,false,0.062,0.3024
+1,108,structured sparsity and hardware-matched pruning,8,2,false,false,-0.0354,false,0.38,0.2784
+1,109,compression composition and ordering,13,6,false,false,-0.153,false,0.896,0.0469
+1,110,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0359,false,0.106,0.5035
+1,111,deployment-aware compression metrics,6,2,false,false,0.306,false,0.13,0.3256
+1,112,structured sparsity and hardware-matched pruning,8,6,false,false,-0.0475,false,0.868,0.091
+1,113,calibration and falsifiability of LLM agents,8,5,false,false,-0.0292,false,0.364,0.1586
+1,114,calibration and falsifiability of LLM agents,8,3,false,false,0.0428,false,0.157,0.2862
+1,115,calibration and falsifiability of LLM agents,8,4,false,false,-0.0659,true,0.046,0.3916
+1,116,deployment-aware compression metrics,6,4,false,false,-0.187,false,0.155,0.5687
+1,117,world models and curiosity-driven learning,12,4,false,false,-0.1227,true,0.012,0.3503
+1,118,structured sparsity and hardware-matched pruning,8,3,false,false,0.0038,false,0.161,0.3977
+1,119,compression composition and ordering,13,7,false,false,-0.0776,false,0.496,0.2459
+1,120,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0677,false,0.549,0.0697
+1,121,compression composition and ordering,13,7,false,false,-0.1452,false,0.24,0.2788
+1,122,structured sparsity and hardware-matched pruning,8,7,false,false,-0.1063,false,0.12,0.6206
+1,123,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0065,true,0.037,0.5697
+1,124,calibration and falsifiability of LLM agents,8,4,false,false,-0.0472,true,0.024,0.4198
+1,125,structured sparsity and hardware-matched pruning,8,3,false,false,-0.0365,false,0.242,0.3704
+1,126,activation-aware quantization,9,5,false,false,-0.0085,true,0.046,0.3895
+1,127,hidden variable detection / causal discovery from residuals,10,3,false,false,-0.1644,false,0.086,0.4298
+1,128,world models and curiosity-driven learning,12,5,false,false,-0.0422,true,0.011,0.3662
+1,129,world models and curiosity-driven learning,12,5,false,false,0.0508,true,0.045,0.3991
+1,130,calibration and falsifiability of LLM agents,8,4,false,false,0.0517,false,0.151,0.1974
+1,131,compression composition and ordering,13,6,false,false,0.0827,false,0.057,0.5134
+1,132,compression composition and ordering,13,4,false,false,0.0858,true,0.017,0.5477
+1,133,calibration and falsifiability of LLM agents,8,6,false,false,0.0424,false,0.339,0.1456
+1,134,activation-aware quantization,9,3,false,false,-0.0951,true,0.031,0.3373
+1,135,representation geometry under compression,8,4,false,false,-0.0747,false,0.125,0.4347
+1,136,deployment-aware compression metrics,6,1,false,false,0.3015,false,0.518,0.1667
+1,137,activation-aware quantization,9,3,false,false,-0.0012,true,0.01,0.2848
+1,138,activation-aware quantization,9,6,false,false,-0.0293,true,0.014,0.4244
+1,139,world models and curiosity-driven learning,12,8,false,false,-0.0897,true,0.024,0.4105
+1,140,structured sparsity and hardware-matched pruning,8,1,false,false,0.0078,false,0.262,0.2828
+1,141,hidden variable detection / causal discovery from residuals,10,5,false,false,-0.1032,false,0.117,0.4479
+1,142,world models and curiosity-driven learning,12,5,false,false,-0.0787,false,0.069,0.1752
+1,143,representation geometry under compression,8,4,false,false,0.2667,false,0.111,0.5095
+1,144,deployment-aware compression metrics,6,5,false,false,0.1045,false,1.0,0.0452
+1,145,world models and curiosity-driven learning,12,5,false,false,0.0273,false,0.079,0.3805
+1,146,calibration and falsifiability of LLM agents,8,7,false,false,0.0241,false,0.238,0.1747
+1,147,activation-aware quantization,9,1,false,false,-0.1637,false,0.108,0.241
+1,148,calibration and falsifiability of LLM agents,8,5,false,false,0.0352,false,0.184,0.2313
+1,149,deployment-aware compression metrics,6,2,false,false,-0.1488,false,0.056,0.2736
+1,150,calibration and falsifiability of LLM agents,8,3,false,false,-0.0623,false,0.144,0.3294
+1,151,deployment-aware compression metrics,6,2,false,false,-0.137,false,0.829,0.1075
+1,152,hidden variable detection / causal discovery from residuals,10,6,false,false,-0.0071,true,0.015,0.3388
+1,153,world models and curiosity-driven learning,12,6,false,false,-0.1421,false,0.07,0.3233
+1,154,structured sparsity and hardware-matched pruning,8,3,false,false,-0.0956,false,0.308,0.3307
+1,155,compression composition and ordering,13,7,false,false,-0.0264,false,0.635,0.1908
+1,156,activation-aware quantization,9,4,false,false,0.0181,true,0.007,0.2896
+1,157,compression composition and ordering,13,8,false,false,0.0721,true,0.009,0.6438
+1,158,representation geometry under compression,8,4,false,false,0.2372,false,0.095,0.6599
+1,159,structured sparsity and hardware-matched pruning,8,5,false,false,-0.0492,false,0.377,0.2253
+1,160,world models and curiosity-driven learning,12,7,false,false,0.1552,true,0.029,0.1737
+1,161,structured sparsity and hardware-matched pruning,8,5,false,false,0.0425,false,0.306,0.2618
+1,162,compression composition and ordering,13,6,false,false,-0.0253,false,0.398,0.2556
+1,163,world models and curiosity-driven learning,12,7,false,false,-0.0134,true,0.005,0.375
+1,164,hidden variable detection / causal discovery from residuals,10,3,false,false,0.0058,true,0.036,0.4218
+1,165,calibration and falsifiability of LLM agents,8,3,false,false,0.0203,false,0.371,0.2229
+1,166,deployment-aware compression metrics,6,3,false,false,-0.1109,false,0.771,0.0864
+1,167,representation geometry under compression,8,4,false,false,0.2253,false,0.347,0.3664
+1,168,representation geometry under compression,8,4,false,false,0.3163,false,0.1,0.5564
+1,169,world models and curiosity-driven learning,12,7,false,false,-0.0226,true,0.037,0.2739
+1,170,representation geometry under compression,8,1,false,false,-0.1315,false,0.121,0.5166
+1,171,compression composition and ordering,13,7,false,false,0.0582,false,0.106,0.4352
+1,172,hidden variable detection / causal discovery from residuals,10,7,false,false,-0.0253,false,0.075,0.2653
+1,173,structured sparsity and hardware-matched pruning,8,3,false,false,-0.0168,false,0.946,0.0041
+1,174,hidden variable detection / causal discovery from residuals,10,3,false,false,-0.0228,false,0.091,0.1799
+1,175,hidden variable detection / causal discovery from residuals,10,5,false,false,0.0122,false,0.055,0.4362
+1,176,hidden variable detection / causal discovery from residuals,10,6,false,false,-0.0424,true,0.014,0.5219
+1,177,representation geometry under compression,8,4,false,false,0.2279,false,0.076,0.6493
+1,178,world models and curiosity-driven learning,12,8,false,false,0.0909,true,0.036,0.4323
+1,179,deployment-aware compression metrics,6,3,false,false,-0.1109,false,0.811,0.0864
+1,180,hidden variable detection / causal discovery from residuals,10,6,false,false,-0.0892,false,0.084,0.3313
+1,181,calibration and falsifiability of LLM agents,8,6,false,false,0.0221,false,0.959,0.0069
+1,182,world models and curiosity-driven learning,12,4,false,false,0.0619,true,0.033,0.3937
+1,183,hidden variable detection / causal discovery from residuals,10,8,false,false,-0.0162,true,0.033,0.4881
+1,184,world models and curiosity-driven learning,12,5,false,false,-0.0881,true,0.026,0.4135
+1,185,deployment-aware compression metrics,6,3,false,false,0.4045,false,0.489,0.1631
+1,186,representation geometry under compression,8,2,false,false,0.1277,false,0.223,0.4893
+1,187,structured sparsity and hardware-matched pruning,8,2,false,false,-0.0963,false,0.309,0.2936
+1,188,structured sparsity and hardware-matched pruning,8,5,false,false,-0.0586,false,0.755,0.106
+1,189,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0938,false,0.172,0.4757
+1,190,activation-aware quantization,9,4,false,false,-0.1942,true,0.007,0.3014
+1,191,representation geometry under compression,8,4,false,false,0.2253,false,0.389,0.3664
+1,192,calibration and falsifiability of LLM agents,8,5,false,false,0.0234,false,0.297,0.1799
+1,193,representation geometry under compression,8,2,false,false,0.157,false,0.337,0.3801
+1,194,world models and curiosity-driven learning,12,7,false,false,-0.0831,true,0.035,0.4219
+1,195,structured sparsity and hardware-matched pruning,8,3,false,false,0.0616,false,0.459,0.193
+1,196,hidden variable detection / causal discovery from residuals,10,6,false,false,-0.0433,true,0.034,0.4736
+1,197,representation geometry under compression,8,2,false,false,0.0504,false,0.084,0.5217
+1,198,hidden variable detection / causal discovery from residuals,10,5,false,false,-0.0153,false,0.086,0.3595
+1,199,hidden variable detection / causal discovery from residuals,10,4,false,false,-0.0889,false,0.133,0.4392
+2,0,world models and curiosity-driven learning,12,9,false,false,0.0477,true,0.008,0.2998
+2,1,activation-aware quantization,9,6,false,false,-0.0434,true,0.007,0.5242
+2,2,compression composition and ordering,13,8,false,false,-0.115,false,0.268,0.2617
+2,3,structured sparsity and hardware-matched pruning,8,3,false,false,-0.0031,false,0.076,0.4357
+2,4,structured sparsity and hardware-matched pruning,8,2,false,false,-0.1114,false,0.26,0.2613
+2,5,world models and curiosity-driven learning,12,10,false,false,0.0281,true,0.027,0.2485
+2,6,structured sparsity and hardware-matched pruning,8,5,false,false,0.0663,true,0.018,0.5527
+2,7,hidden variable detection / causal discovery from residuals,10,5,false,false,0.0156,true,0.038,0.5902
+2,8,calibration and falsifiability of LLM agents,8,5,false,false,-0.0297,true,0.015,0.4475
+2,9,hidden variable detection / causal discovery from residuals,10,6,false,false,0.0124,true,0.016,0.4926
+2,10,compression composition and ordering,13,5,false,false,-0.0395,false,0.178,0.4235
+2,11,hidden variable detection / causal discovery from residuals,10,5,false,false,-0.0405,true,0.017,0.6047
+2,12,compression composition and ordering,13,6,false,false,-0.1987,false,0.14,0.3642
+2,13,representation geometry under compression,8,4,false,false,0.1071,false,0.069,0.8408
+2,14,deployment-aware compression metrics,6,4,false,false,-0.0452,false,0.14,0.5601
+2,15,representation geometry under compression,8,3,false,false,0.2046,false,0.097,0.6755
+2,16,compression composition and ordering,13,9,false,false,-0.0218,true,0.027,0.6265
+2,17,representation geometry under compression,8,5,false,false,0.1871,true,0.04,0.8284
+2,18,deployment-aware compression metrics,6,4,false,false,0.2522,false,0.124,0.5139
+2,19,deployment-aware compression metrics,6,4,false,false,0.2522,false,0.124,0.5139
+2,20,activation-aware quantization,9,5,false,false,-0.0244,true,0.019,0.413
+2,21,calibration and falsifiability of LLM agents,8,2,false,false,0.0605,false,0.131,0.3069
+2,22,calibration and falsifiability of LLM agents,8,1,false,false,-0.0446,false,0.378,0.1475
+2,23,calibration and falsifiability of LLM agents,8,3,false,false,0.0277,true,0.025,0.4323
+2,24,representation geometry under compression,8,5,false,false,0.2638,true,0.016,0.9111
+2,25,representation geometry under compression,8,4,false,false,0.0347,true,0.032,0.5744
+2,26,representation geometry under compression,8,4,false,false,0.0427,true,0.029,0.7805
+2,27,activation-aware quantization,9,6,false,false,-0.0564,true,0.023,0.5107
+2,28,structured sparsity and hardware-matched pruning,8,6,false,false,-0.0047,false,0.146,0.4465
+2,29,compression composition and ordering,13,4,false,false,-0.1771,false,0.277,0.3801
+2,30,hidden variable detection / causal discovery from residuals,10,2,false,false,0.023,false,0.091,0.4769
+2,31,world models and curiosity-driven learning,12,7,false,false,-0.0251,true,0.005,0.5384
+2,32,representation geometry under compression,8,3,false,false,0.2023,false,0.059,0.6511
+2,33,hidden variable detection / causal discovery from residuals,10,6,false,false,-0.0218,true,0.025,0.5964
+2,34,representation geometry under compression,8,5,false,false,0.0623,true,0.025,0.8292
+2,35,calibration and falsifiability of LLM agents,8,5,false,false,-0.0426,false,0.064,0.415
+2,36,hidden variable detection / causal discovery from residuals,10,4,false,false,0.0246,true,0.016,0.5327
+2,37,world models and curiosity-driven learning,12,7,false,false,0.0903,true,0.007,0.5162
+2,38,world models and curiosity-driven learning,12,8,false,false,0.0666,true,0.012,0.6429
+2,39,compression composition and ordering,13,5,false,false,-0.0643,false,0.206,0.4299
+2,40,hidden variable detection / causal discovery from residuals,10,4,false,false,0.0024,true,0.025,0.5989
+2,41,hidden variable detection / causal discovery from residuals,10,8,false,false,0.0108,true,0.025,0.6646
+2,42,hidden variable detection / causal discovery from residuals,10,4,false,false,-0.0463,true,0.018,0.649
+2,43,activation-aware quantization,9,5,false,false,0.0189,true,0.021,0.4116
+2,44,activation-aware quantization,9,6,false,false,-0.0902,true,0.014,0.527
+2,45,compression composition and ordering,13,6,false,false,-0.0914,true,0.019,0.6367
+2,46,world models and curiosity-driven learning,12,6,false,false,-0.0557,true,0.003,0.6925
+2,47,calibration and falsifiability of LLM agents,8,6,false,false,0.0368,false,0.534,0.0848
+2,48,hidden variable detection / causal discovery from residuals,10,5,false,false,-0.0307,true,0.019,0.5961
+2,49,compression composition and ordering,13,7,false,false,-0.2203,false,0.719,0.2321
+2,50,deployment-aware compression metrics,6,1,false,false,0.2856,false,0.844,0.0482
+2,51,activation-aware quantization,9,6,false,false,-0.0953,true,0.011,0.5123
+2,52,representation geometry under compression,8,3,false,false,-0.3145,false,0.061,0.7119
+2,53,deployment-aware compression metrics,6,3,false,false,0.1426,false,0.5,0.2977
+2,54,representation geometry under compression,8,6,false,false,0.2459,true,0.036,0.8955
+2,55,compression composition and ordering,13,5,false,false,-0.0271,false,0.482,0.1962
+2,56,structured sparsity and hardware-matched pruning,8,6,false,false,0.0248,false,0.069,0.4794
+2,57,hidden variable detection / causal discovery from residuals,10,3,false,false,0.1069,true,0.021,0.3031
+2,58,deployment-aware compression metrics,6,4,false,false,0.0121,false,0.132,0.2306
+2,59,activation-aware quantization,9,4,false,false,-0.0243,true,0.01,0.6016
+2,60,representation geometry under compression,8,4,false,false,0.0459,true,0.035,0.7749
+2,61,activation-aware quantization,9,3,false,false,-0.0854,true,0.015,0.4487
+2,62,activation-aware quantization,9,2,false,false,0.0732,false,0.151,0.14
+2,63,deployment-aware compression metrics,6,4,false,false,-0.1816,false,0.141,0.7064
+2,64,representation geometry under compression,8,7,false,false,0.4174,false,0.128,0.8081
+2,65,compression composition and ordering,13,7,false,false,-0.1398,false,0.237,0.2846
+2,66,deployment-aware compression metrics,6,5,false,false,0.3206,false,0.157,0.7946
+2,67,deployment-aware compression metrics,6,4,false,false,0.2593,false,0.187,0.3893
+2,68,calibration and falsifiability of LLM agents,8,1,false,false,0.0059,false,0.361,0.1527
+2,69,structured sparsity and hardware-matched pruning,8,1,false,false,0.0509,false,0.147,0.319
+2,70,deployment-aware compression metrics,6,2,false,false,-0.1567,false,0.544,0.2303
+2,71,compression composition and ordering,13,7,false,false,-0.098,false,0.12,0.4762
+2,72,representation geometry under compression,8,4,false,false,0.2014,true,0.02,0.6713
+2,73,deployment-aware compression metrics,6,2,false,false,0.2353,false,0.138,0.5358
+2,74,compression composition and ordering,13,8,false,false,-0.1438,true,0.047,0.5469
+2,75,hidden variable detection / causal discovery from residuals,10,3,false,false,0.0477,true,0.016,0.3652
+2,76,activation-aware quantization,9,4,false,false,-0.1002,true,0.008,0.5605
+2,77,activation-aware quantization,9,3,false,false,-0.0354,true,0.039,0.4871
+2,78,world models and curiosity-driven learning,12,5,false,false,0.1082,true,0.014,0.2505
+2,79,hidden variable detection / causal discovery from residuals,10,4,false,false,-0.0587,false,0.06,0.6244
+2,80,activation-aware quantization,9,2,false,false,-0.0596,true,0.024,0.4038
+2,81,calibration and falsifiability of LLM agents,8,5,false,false,0.0515,true,0.031,0.4293
+2,82,activation-aware quantization,9,5,false,false,-0.0547,true,0.021,0.4439
+2,83,hidden variable detection / causal discovery from residuals,10,5,false,false,-0.0843,true,0.017,0.6529
+2,84,world models and curiosity-driven learning,12,4,false,false,0.0099,true,0.003,0.6544
+2,85,compression composition and ordering,13,6,false,false,-0.0541,false,0.33,0.2947
+2,86,deployment-aware compression metrics,6,3,false,false,-0.1228,false,0.188,0.5089
+2,87,structured sparsity and hardware-matched pruning,8,5,false,false,-0.0543,true,0.049,0.4881
+2,88,calibration and falsifiability of LLM agents,8,6,false,false,0.0105,false,0.379,0.1036
+2,89,calibration and falsifiability of LLM agents,8,4,false,false,-0.0421,false,0.08,0.4286
+2,90,hidden variable detection / causal discovery from residuals,10,7,false,false,-0.0645,true,0.027,0.2114
+2,91,deployment-aware compression metrics,6,4,false,false,-0.1207,false,0.519,0.1588
+2,92,calibration and falsifiability of LLM agents,8,3,false,false,-0.006,true,0.025,0.3298
+2,93,hidden variable detection / causal discovery from residuals,10,4,false,false,-0.0653,false,0.111,0.5203
+2,94,hidden variable detection / causal discovery from residuals,10,4,false,false,-0.0463,true,0.016,0.649
+2,95,representation geometry under compression,8,3,false,false,-0.3145,true,0.049,0.7119
+2,96,calibration and falsifiability of LLM agents,8,6,false,false,0.0368,true,0.049,0.4805
+2,97,calibration and falsifiability of LLM agents,8,3,false,false,0.0351,true,0.025,0.4218
+2,98,compression composition and ordering,13,8,false,false,-0.1095,true,0.025,0.5834
+2,99,activation-aware quantization,9,7,false,false,-0.0593,true,0.048,0.4783
+2,100,hidden variable detection / causal discovery from residuals,10,6,false,false,-0.0163,true,0.006,0.6623
+2,101,deployment-aware compression metrics,6,3,false,false,0.3144,false,0.204,0.3953
+2,102,structured sparsity and hardware-matched pruning,8,6,false,false,-0.0474,false,0.058,0.4944
+2,103,representation geometry under compression,8,4,false,false,0.1904,true,0.023,0.6307
+2,104,world models and curiosity-driven learning,12,8,false,false,0.0014,true,0.013,0.2942
+2,105,representation geometry under compression,8,4,false,false,0.1952,false,0.106,0.628
+2,106,hidden variable detection / causal discovery from residuals,10,6,false,false,-0.0184,true,0.017,0.5395
+2,107,structured sparsity and hardware-matched pruning,8,5,false,false,-0.0964,true,0.015,0.5743
+2,108,representation geometry under compression,8,4,false,false,0.3045,false,0.072,0.6634
+2,109,representation geometry under compression,8,4,false,false,-0.0522,false,0.108,0.7144
+2,110,world models and curiosity-driven learning,12,6,false,false,0.0448,true,0.038,0.5599
+2,111,hidden variable detection / causal discovery from residuals,10,8,false,false,0.0632,true,0.02,0.6589
+2,112,calibration and falsifiability of LLM agents,8,4,false,false,0.0602,false,0.073,0.4166
+2,113,deployment-aware compression metrics,6,4,false,false,-0.1534,false,0.212,0.2586
+2,114,world models and curiosity-driven learning,12,5,false,false,-0.0131,true,0.003,0.5137
+2,115,structured sparsity and hardware-matched pruning,8,5,false,false,-0.0058,false,0.055,0.4829
+2,116,hidden variable detection / causal discovery from residuals,10,7,false,false,0.0354,true,0.01,0.6596
+2,117,compression composition and ordering,13,8,false,false,-0.1568,false,0.273,0.2657
+2,118,activation-aware quantization,9,4,false,false,0.0384,true,0.011,0.4008
+2,119,hidden variable detection / causal discovery from residuals,10,5,false,false,-0.0441,true,0.034,0.5635
+2,120,representation geometry under compression,8,2,false,false,-0.1864,true,0.032,0.6679
+2,121,representation geometry under compression,8,4,false,false,0.2695,true,0.036,0.7587
+2,122,deployment-aware compression metrics,6,5,false,false,-0.1012,false,0.162,0.8855
+2,123,activation-aware quantization,9,1,false,false,-0.161,false,0.121,0.3751
+2,124,activation-aware quantization,9,5,false,false,-0.0111,true,0.02,0.5509
+2,125,activation-aware quantization,9,6,false,false,-0.0974,true,0.015,0.602
+2,126,representation geometry under compression,8,3,false,false,0.1841,true,0.018,0.9057
+2,127,representation geometry under compression,8,4,true,false,0.1704,true,0.039,0.7926
+2,128,deployment-aware compression metrics,6,4,false,false,-0.1534,false,0.21,0.2586
+2,129,calibration and falsifiability of LLM agents,8,5,false,false,-0.0426,false,0.074,0.415
+2,130,structured sparsity and hardware-matched pruning,8,3,false,false,-0.0047,false,0.102,0.3391
+2,131,calibration and falsifiability of LLM agents,8,2,false,false,-0.0108,false,0.543,0.1344
+2,132,representation geometry under compression,8,5,false,false,0.2344,true,0.016,0.898
+2,133,structured sparsity and hardware-matched pruning,8,5,false,false,-0.1326,true,0.023,0.5934
+2,134,activation-aware quantization,9,4,false,false,-0.0245,true,0.022,0.4447
+2,135,world models and curiosity-driven learning,12,10,false,false,-0.0464,true,0.045,0.1852
+2,136,compression composition and ordering,13,6,false,false,0.0087,false,0.058,0.4832
+2,137,activation-aware quantization,9,4,false,false,-0.0197,true,0.007,0.4182
+2,138,compression composition and ordering,13,6,false,false,-0.0897,true,0.043,0.5403
+2,139,structured sparsity and hardware-matched pruning,8,6,false,false,0.0248,false,0.066,0.4794
+2,140,compression composition and ordering,13,10,false,false,-0.0055,false,0.124,0.3847
+2,141,deployment-aware compression metrics,6,4,false,false,0.3472,false,0.072,0.5011
+2,142,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0214,true,0.024,0.4567
+2,143,activation-aware quantization,9,2,false,false,-0.0231,true,0.021,0.5237
+2,144,hidden variable detection / causal discovery from residuals,10,4,false,false,-0.004,false,0.053,0.5514
+2,145,calibration and falsifiability of LLM agents,8,2,false,false,-0.0679,false,0.086,0.4329
+2,146,representation geometry under compression,8,6,false,false,-0.0327,false,0.064,0.7392
+2,147,hidden variable detection / causal discovery from residuals,10,6,false,false,-0.0143,true,0.011,0.6795
+2,148,world models and curiosity-driven learning,12,5,false,false,0.0764,true,0.003,0.6034
+2,149,activation-aware quantization,9,3,false,false,-0.034,true,0.028,0.3719
+2,150,representation geometry under compression,8,4,true,false,0.1704,true,0.033,0.7926
+2,151,activation-aware quantization,9,5,false,false,-0.0298,true,0.037,0.5015
+2,152,calibration and falsifiability of LLM agents,8,5,false,false,0.026,true,0.007,0.5579
+2,153,activation-aware quantization,9,4,false,false,-0.0607,true,0.007,0.5826
+2,154,structured sparsity and hardware-matched pruning,8,7,false,false,-0.0312,false,0.115,0.4892
+2,155,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0881,true,0.037,0.5928
+2,156,hidden variable detection / causal discovery from residuals,10,4,false,false,0.0124,false,0.057,0.5171
+2,157,activation-aware quantization,9,5,false,false,-0.0829,true,0.03,0.5772
+2,158,world models and curiosity-driven learning,12,6,false,false,-0.082,true,0.017,0.4729
+2,159,representation geometry under compression,8,2,false,false,0.2072,true,0.041,0.7805
+2,160,representation geometry under compression,8,6,false,false,0.2851,false,0.226,0.3217
+2,161,activation-aware quantization,9,4,false,false,-0.1557,true,0.009,0.5061
+2,162,activation-aware quantization,9,6,false,false,0.019,true,0.014,0.4557
+2,163,calibration and falsifiability of LLM agents,8,3,false,false,-0.0691,false,0.206,0.4397
+2,164,representation geometry under compression,8,3,false,false,-0.111,false,0.052,0.6511
+2,165,deployment-aware compression metrics,6,3,false,false,0.1426,false,0.503,0.2977
+2,166,activation-aware quantization,9,4,false,false,0.0197,true,0.018,0.5678
+2,167,deployment-aware compression metrics,6,4,false,false,-0.1534,false,0.206,0.2586
+2,168,deployment-aware compression metrics,6,1,false,false,0.2059,false,0.503,0.2616
+2,169,hidden variable detection / causal discovery from residuals,10,4,false,false,0.0107,true,0.046,0.5988
+2,170,hidden variable detection / causal discovery from residuals,10,6,false,false,-0.0319,true,0.032,0.5876
+2,171,representation geometry under compression,8,6,false,false,0.0312,true,0.045,0.9082
+2,172,deployment-aware compression metrics,6,3,false,false,0.001,false,0.112,0.6044
+2,173,deployment-aware compression metrics,6,4,false,false,-0.1534,false,0.191,0.2586
+2,174,hidden variable detection / causal discovery from residuals,10,8,false,false,0.015,true,0.029,0.5972
+2,175,world models and curiosity-driven learning,12,8,false,false,-0.0333,true,0.001,0.6035
+2,176,compression composition and ordering,13,5,false,false,-0.2589,false,0.355,0.3209
+2,177,representation geometry under compression,8,3,false,false,0.0265,false,0.081,0.6512
+2,178,representation geometry under compression,8,6,false,false,-0.0532,false,0.087,0.6769
+2,179,structured sparsity and hardware-matched pruning,8,6,false,false,0.0089,true,0.025,0.5088
+2,180,calibration and falsifiability of LLM agents,8,5,false,false,-0.0028,true,0.019,0.562
+2,181,hidden variable detection / causal discovery from residuals,10,5,false,false,-0.0794,false,0.124,0.6151
+2,182,world models and curiosity-driven learning,12,5,false,false,-0.044,true,0.002,0.2981
+2,183,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0618,false,0.307,0.2462
+2,184,activation-aware quantization,9,5,false,false,-0.0262,true,0.025,0.4439
+2,185,world models and curiosity-driven learning,12,6,false,false,0.1231,true,0.003,0.5438
+2,186,world models and curiosity-driven learning,12,5,false,false,-0.0511,true,0.003,0.5907
+2,187,calibration and falsifiability of LLM agents,8,2,false,false,-0.0679,false,0.066,0.4329
+2,188,hidden variable detection / causal discovery from residuals,10,5,false,false,0.0162,true,0.024,0.5917
+2,189,calibration and falsifiability of LLM agents,8,2,false,false,-0.0443,false,0.066,0.3204
+2,190,representation geometry under compression,8,3,false,false,0.1339,false,0.056,0.7086
+2,191,compression composition and ordering,13,7,false,false,0.0801,false,0.27,0.3806
+2,192,representation geometry under compression,8,5,false,false,0.2533,true,0.037,0.7548
+2,193,representation geometry under compression,8,6,false,false,0.1845,false,0.117,0.3474
+2,194,activation-aware quantization,9,3,false,false,-0.0172,true,0.017,0.496
+2,195,compression composition and ordering,13,6,false,false,-0.0649,false,0.104,0.3961
+2,196,world models and curiosity-driven learning,12,7,false,false,-0.0866,true,0.007,0.584
+2,197,hidden variable detection / causal discovery from residuals,10,7,false,false,0.0063,true,0.01,0.6775
+2,198,compression composition and ordering,13,6,false,false,0.0334,false,0.126,0.4943
+2,199,deployment-aware compression metrics,6,4,false,false,0.2593,false,0.225,0.3893
+4,0,world models and curiosity-driven learning,12,6,false,false,0.08,true,0.005,0.7345
+4,1,compression composition and ordering,13,6,false,false,-0.1205,false,0.234,0.3391
+4,2,world models and curiosity-driven learning,12,4,false,false,0.0913,true,0.003,0.62
+4,3,deployment-aware compression metrics,6,3,false,false,-0.2883,false,0.211,0.7214
+4,4,compression composition and ordering,13,6,false,false,-0.2328,false,0.598,0.0735
+4,5,structured sparsity and hardware-matched pruning,8,2,false,false,0.0544,true,0.034,0.7063
+4,6,representation geometry under compression,8,4,false,false,-0.2693,true,0.031,0.7923
+4,7,structured sparsity and hardware-matched pruning,8,3,false,false,0.0198,true,0.024,0.7433
+4,8,deployment-aware compression metrics,6,1,false,false,0.2105,false,0.532,0.3226
+4,9,world models and curiosity-driven learning,12,3,false,false,-0.0065,true,0.002,0.8227
+4,10,compression composition and ordering,13,8,false,false,-0.096,true,0.029,0.6255
+4,11,calibration and falsifiability of LLM agents,8,4,false,false,0.0382,true,0.049,0.5328
+4,12,hidden variable detection / causal discovery from residuals,10,3,false,false,-0.019,true,0.012,0.6294
+4,13,representation geometry under compression,8,5,false,false,-0.0452,true,0.02,0.8832
+4,14,world models and curiosity-driven learning,12,6,false,false,0.1219,true,0.003,0.7552
+4,15,activation-aware quantization,9,2,false,false,-0.0368,true,0.016,0.2944
+4,16,compression composition and ordering,13,8,false,false,-0.0901,false,0.06,0.5388
+4,17,structured sparsity and hardware-matched pruning,8,3,false,false,-0.0491,false,0.057,0.7136
+4,18,activation-aware quantization,9,6,false,false,0.0053,true,0.013,0.7421
+4,19,activation-aware quantization,9,5,false,false,-0.1361,true,0.007,0.7562
+4,20,hidden variable detection / causal discovery from residuals,10,6,false,false,-0.0739,true,0.01,0.7721
+4,21,representation geometry under compression,8,2,false,false,-0.053,true,0.034,0.789
+4,22,compression composition and ordering,13,7,false,false,-0.1413,false,0.054,0.5509
+4,23,hidden variable detection / causal discovery from residuals,10,2,false,false,-0.0172,true,0.022,0.6413
+4,24,hidden variable detection / causal discovery from residuals,10,5,false,false,0.0117,true,0.006,0.6131
+4,25,activation-aware quantization,9,5,false,false,-0.0451,true,0.007,0.7545
+4,26,representation geometry under compression,8,1,false,false,-0.1303,false,0.118,0.5856
+4,27,representation geometry under compression,8,4,false,false,-0.0651,false,0.061,0.8653
+4,28,hidden variable detection / causal discovery from residuals,10,4,false,false,-0.0743,true,0.034,0.6965
+4,29,calibration and falsifiability of LLM agents,8,3,false,false,0.0157,true,0.024,0.5465
+4,30,world models and curiosity-driven learning,12,6,false,false,0.0435,true,0.005,0.7891
+4,31,structured sparsity and hardware-matched pruning,8,5,false,false,0.0256,true,0.011,0.8045
+4,32,representation geometry under compression,8,3,false,false,0.0675,true,0.035,0.7335
+4,33,world models and curiosity-driven learning,12,6,false,false,0.0158,true,0.002,0.8976
+4,34,representation geometry under compression,8,4,false,false,0.0518,true,0.031,0.8945
+4,35,hidden variable detection / causal discovery from residuals,10,7,false,false,-0.0259,true,0.006,0.6917
+4,36,deployment-aware compression metrics,6,2,false,false,0.2978,false,0.087,0.5578
+4,37,world models and curiosity-driven learning,12,5,false,false,-0.0318,true,0.004,0.7403
+4,38,structured sparsity and hardware-matched pruning,8,4,false,false,0.0805,true,0.026,0.8365
+4,39,hidden variable detection / causal discovery from residuals,10,2,false,false,0.0914,true,0.027,0.3248
+4,40,deployment-aware compression metrics,6,2,false,false,-0.2616,false,0.412,0.5426
+4,41,activation-aware quantization,9,4,false,false,-0.0952,true,0.006,0.7524
+4,42,representation geometry under compression,8,5,false,false,0.3005,true,0.042,0.8533
+4,43,activation-aware quantization,9,2,false,false,0.0337,true,0.032,0.6709
+4,44,activation-aware quantization,9,4,false,false,-0.0982,true,0.014,0.7503
+4,45,structured sparsity and hardware-matched pruning,8,3,false,false,0.0025,true,0.02,0.801
+4,46,compression composition and ordering,13,6,false,false,-0.1142,true,0.045,0.5203
+4,47,deployment-aware compression metrics,6,3,false,false,0.2778,false,0.098,0.6882
+4,48,compression composition and ordering,13,8,false,false,0.0001,true,0.004,0.7659
+4,49,calibration and falsifiability of LLM agents,8,4,false,false,0.0355,true,0.034,0.6929
+4,50,deployment-aware compression metrics,6,3,false,false,0.2778,false,0.097,0.6882
+4,51,structured sparsity and hardware-matched pruning,8,3,false,false,0.0546,true,0.018,0.8006
+4,52,representation geometry under compression,8,5,false,false,0.2517,true,0.018,0.8207
+4,53,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0355,true,0.033,0.7317
+4,54,activation-aware quantization,9,4,false,false,0.045,true,0.004,0.5955
+4,55,activation-aware quantization,9,6,false,false,-0.0917,true,0.012,0.7017
+4,56,hidden variable detection / causal discovery from residuals,10,4,false,false,-0.0292,true,0.013,0.6518
+4,57,deployment-aware compression metrics,6,2,false,false,0.2684,false,0.128,0.617
+4,58,world models and curiosity-driven learning,12,6,false,false,-0.0311,true,0.007,0.6921
+4,59,structured sparsity and hardware-matched pruning,8,5,false,false,0.0332,true,0.02,0.8236
+4,60,deployment-aware compression metrics,6,1,false,false,0.1944,false,0.501,0.3326
+4,61,calibration and falsifiability of LLM agents,8,5,false,false,-0.0112,true,0.036,0.6664
+4,62,activation-aware quantization,9,4,false,false,0.0622,true,0.007,0.6794
+4,63,world models and curiosity-driven learning,12,6,false,false,0.0461,true,0.016,0.7185
+4,64,hidden variable detection / causal discovery from residuals,10,4,false,false,-0.0373,true,0.016,0.7807
+4,65,deployment-aware compression metrics,6,4,false,false,-0.2695,false,0.117,0.4213
+4,66,world models and curiosity-driven learning,12,6,false,false,-0.021,true,0.004,0.7465
+4,67,deployment-aware compression metrics,6,4,false,false,-0.0142,false,0.072,0.669
+4,68,representation geometry under compression,8,4,false,false,0.0257,false,0.076,0.7467
+4,69,structured sparsity and hardware-matched pruning,8,5,false,false,-0.0544,true,0.021,0.7686
+4,70,representation geometry under compression,8,4,false,false,0.0679,true,0.034,0.8647
+4,71,representation geometry under compression,8,6,false,false,-0.0511,false,0.071,0.8785
+4,72,deployment-aware compression metrics,6,3,false,false,-0.0187,false,0.098,0.682
+4,73,activation-aware quantization,9,6,false,false,-0.2294,true,0.019,0.6102
+4,74,hidden variable detection / causal discovery from residuals,10,4,false,false,0.012,true,0.006,0.6561
+4,75,calibration and falsifiability of LLM agents,8,6,false,false,0.0067,false,0.07,0.2928
+4,76,calibration and falsifiability of LLM agents,8,3,false,false,-0.0418,false,0.058,0.6188
+4,77,calibration and falsifiability of LLM agents,8,4,false,false,-0.0336,true,0.024,0.6251
+4,78,deployment-aware compression metrics,6,4,false,false,0.2668,false,0.065,0.7549
+4,79,calibration and falsifiability of LLM agents,8,2,false,false,-0.0367,false,0.165,0.2652
+4,80,compression composition and ordering,13,7,false,false,-0.1107,true,0.008,0.5506
+4,81,hidden variable detection / causal discovery from residuals,10,4,false,false,-0.0252,true,0.013,0.7061
+4,82,structured sparsity and hardware-matched pruning,8,5,false,false,-0.0166,true,0.028,0.808
+4,83,deployment-aware compression metrics,6,3,false,false,0.278,false,0.108,0.5887
+4,84,activation-aware quantization,9,7,false,false,-0.0727,true,0.028,0.7472
+4,85,compression composition and ordering,13,7,false,false,-0.1048,true,0.014,0.651
+4,86,hidden variable detection / causal discovery from residuals,10,5,false,false,0.0013,true,0.014,0.7978
+4,87,activation-aware quantization,9,6,false,false,-0.0126,true,0.011,0.7509
+4,88,activation-aware quantization,9,4,false,false,-0.0318,true,0.01,0.7221
+4,89,activation-aware quantization,9,2,false,false,-0.0144,true,0.031,0.2944
+4,90,hidden variable detection / causal discovery from residuals,10,4,false,false,-0.125,true,0.031,0.7111
+4,91,world models and curiosity-driven learning,12,7,false,false,0.0382,true,0.006,0.8965
+4,92,world models and curiosity-driven learning,12,7,false,false,-0.0607,true,0.005,0.73
+4,93,compression composition and ordering,13,6,false,false,-0.0853,false,0.139,0.3692
+4,94,calibration and falsifiability of LLM agents,8,2,false,false,-0.0113,false,0.31,0.2031
+4,95,calibration and falsifiability of LLM agents,8,3,false,false,-0.0171,true,0.032,0.6652
+4,96,hidden variable detection / causal discovery from residuals,10,4,false,false,-0.0277,true,0.01,0.7507
+4,97,representation geometry under compression,8,3,false,false,-0.1039,false,0.068,0.7422
+4,98,compression composition and ordering,13,8,false,false,0.0694,true,0.012,0.6077
+4,99,compression composition and ordering,13,8,false,false,-0.1237,true,0.019,0.5527
+4,100,activation-aware quantization,9,2,false,false,-0.0326,true,0.03,0.5248
+4,101,world models and curiosity-driven learning,12,6,false,false,0.108,true,0.009,0.7417
+4,102,representation geometry under compression,8,6,false,false,-0.1017,false,0.067,0.8615
+4,103,world models and curiosity-driven learning,12,6,false,false,0.0252,true,0.01,0.7197
+4,104,representation geometry under compression,8,4,false,false,-0.0388,true,0.035,0.7611
+4,105,world models and curiosity-driven learning,12,8,false,false,0.0306,true,0.001,0.7396
+4,106,world models and curiosity-driven learning,12,9,false,false,0.0225,true,0.01,0.7457
+4,107,calibration and falsifiability of LLM agents,8,5,false,false,-0.0802,true,0.016,0.6571
+4,108,structured sparsity and hardware-matched pruning,8,3,false,false,-0.1517,true,0.019,0.443
+4,109,world models and curiosity-driven learning,12,6,false,false,-0.0608,true,0.005,0.8436
+4,110,hidden variable detection / causal discovery from residuals,10,3,false,false,0.0867,true,0.014,0.6548
+4,111,activation-aware quantization,9,4,false,false,-0.0324,true,0.008,0.7241
+4,112,hidden variable detection / causal discovery from residuals,10,8,false,false,0.0341,true,0.025,0.8006
+4,113,representation geometry under compression,8,5,false,false,-0.1267,true,0.042,0.9003
+4,114,calibration and falsifiability of LLM agents,8,3,false,false,0.0323,false,0.068,0.4261
+4,115,representation geometry under compression,8,3,false,false,-0.0379,false,0.081,0.732
+4,116,representation geometry under compression,8,4,false,false,0.0624,true,0.025,0.982
+4,117,hidden variable detection / causal discovery from residuals,10,2,false,false,-0.0659,true,0.02,0.6921
+4,118,structured sparsity and hardware-matched pruning,8,2,false,false,0.0361,true,0.034,0.6807
+4,119,deployment-aware compression metrics,6,3,false,false,-0.3609,false,0.191,0.457
+4,120,deployment-aware compression metrics,6,4,false,false,0.2619,false,0.136,0.5679
+4,121,representation geometry under compression,8,6,false,false,0.1891,true,0.032,0.9395
+4,122,structured sparsity and hardware-matched pruning,8,3,false,false,-0.1123,true,0.024,0.7824
+4,123,world models and curiosity-driven learning,12,5,false,false,0.0716,true,0.002,0.7476
+4,124,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0238,false,0.057,0.7218
+4,125,compression composition and ordering,13,6,false,false,-0.015,true,0.042,0.5147
+4,126,calibration and falsifiability of LLM agents,8,3,false,false,0.0086,true,0.044,0.6092
+4,127,compression composition and ordering,13,6,false,false,-0.0409,false,0.13,0.3724
+4,128,activation-aware quantization,9,4,false,false,-0.1469,true,0.007,0.7076
+4,129,deployment-aware compression metrics,6,2,false,false,0.2684,false,0.105,0.617
+4,130,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0224,false,0.057,0.6679
+4,131,representation geometry under compression,8,4,false,false,-0.0903,true,0.022,0.902
+4,132,hidden variable detection / causal discovery from residuals,10,8,false,false,-0.0648,true,0.026,0.5392
+4,133,structured sparsity and hardware-matched pruning,8,5,false,false,-0.0768,true,0.018,0.7386
+4,134,world models and curiosity-driven learning,12,6,false,false,-0.0753,true,0.002,0.6362
+4,135,activation-aware quantization,9,1,false,false,-0.0006,false,0.117,0.6679
+4,136,hidden variable detection / causal discovery from residuals,10,4,false,false,-0.0523,true,0.015,0.7537
+4,137,representation geometry under compression,8,4,false,false,0.1449,true,0.026,0.8602
+4,138,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0195,true,0.026,0.787
+4,139,calibration and falsifiability of LLM agents,8,5,false,false,0.0162,true,0.018,0.6984
+4,140,activation-aware quantization,9,2,false,false,-0.0056,true,0.02,0.6785
+4,141,structured sparsity and hardware-matched pruning,8,3,false,false,-0.0717,true,0.017,0.6087
+4,142,structured sparsity and hardware-matched pruning,8,3,false,false,-0.0369,true,0.016,0.6281
+4,143,hidden variable detection / causal discovery from residuals,10,6,false,false,-0.0157,true,0.006,0.7875
+4,144,deployment-aware compression metrics,6,2,false,false,-0.0947,false,0.131,0.6305
+4,145,representation geometry under compression,8,5,false,false,-0.1267,true,0.03,0.9003
+4,146,deployment-aware compression metrics,6,2,false,false,-0.1743,false,0.322,0.3597
+4,147,deployment-aware compression metrics,6,4,false,false,0.2628,false,0.064,0.5902
+4,148,hidden variable detection / causal discovery from residuals,10,4,false,false,0.0219,true,0.016,0.7386
+4,149,calibration and falsifiability of LLM agents,8,5,false,false,0.0646,true,0.013,0.7149
+4,150,structured sparsity and hardware-matched pruning,8,4,false,false,0.0469,true,0.029,0.7754
+4,151,compression composition and ordering,13,6,false,false,-0.0002,false,0.13,0.495
+4,152,structured sparsity and hardware-matched pruning,8,5,false,false,-0.0166,true,0.016,0.808
+4,153,compression composition and ordering,13,8,false,false,-0.0877,true,0.014,0.6857
+4,154,world models and curiosity-driven learning,12,9,false,false,0.01,true,0.004,0.738
+4,155,compression composition and ordering,13,8,false,false,-0.0533,true,0.002,0.7958
+4,156,world models and curiosity-driven learning,12,6,false,false,0.0167,true,0.004,0.7478
+4,157,activation-aware quantization,9,6,false,false,-0.0636,true,0.019,0.7455
+4,158,activation-aware quantization,9,5,false,false,0.0786,true,0.009,0.5945
+4,159,compression composition and ordering,13,4,false,false,0.1447,false,0.274,0.3669
+4,160,activation-aware quantization,9,3,false,false,-0.1246,true,0.01,0.7289
+4,161,calibration and falsifiability of LLM agents,8,4,false,false,-0.0218,true,0.026,0.6618
+4,162,calibration and falsifiability of LLM agents,8,5,false,false,-0.0034,true,0.021,0.6893
+4,163,deployment-aware compression metrics,6,2,false,false,-0.1911,false,0.136,0.615
+4,164,world models and curiosity-driven learning,12,6,false,false,0.0515,true,0.007,0.7319
+4,165,activation-aware quantization,9,3,false,false,-0.0746,true,0.012,0.7074
+4,166,hidden variable detection / causal discovery from residuals,10,3,false,false,-0.0275,true,0.02,0.6615
+4,167,compression composition and ordering,13,8,false,false,0.1339,true,0.012,0.7163
+4,168,deployment-aware compression metrics,6,5,false,false,0.1904,false,0.649,0.1582
+4,169,world models and curiosity-driven learning,12,7,false,false,0.1035,true,0.002,0.7958
+4,170,structured sparsity and hardware-matched pruning,8,3,false,false,-0.0717,true,0.016,0.6087
+4,171,compression composition and ordering,13,5,false,false,0.111,false,0.439,0.3579
+4,172,hidden variable detection / causal discovery from residuals,10,5,false,false,0.0126,true,0.009,0.4682
+4,173,hidden variable detection / causal discovery from residuals,10,5,false,false,-0.0373,true,0.008,0.8044
+4,174,deployment-aware compression metrics,6,2,false,false,0.2064,false,0.12,0.633
+4,175,deployment-aware compression metrics,6,2,false,false,-0.2788,false,0.108,0.7582
+4,176,activation-aware quantization,9,5,false,false,-0.0117,true,0.012,0.7529
+4,177,representation geometry under compression,8,3,false,false,0.0475,true,0.041,0.9034
+4,178,deployment-aware compression metrics,6,1,false,false,0.2105,false,0.482,0.3226
+4,179,world models and curiosity-driven learning,12,6,false,false,-0.0711,true,0.004,0.837
+4,180,activation-aware quantization,9,3,false,false,-0.0321,true,0.014,0.7236
+4,181,representation geometry under compression,8,3,false,false,0.0189,true,0.033,0.8654
+4,182,activation-aware quantization,9,4,false,false,-0.1243,true,0.008,0.7137
+4,183,activation-aware quantization,9,2,false,false,0.0593,true,0.02,0.5623
+4,184,compression composition and ordering,13,8,false,false,0.0222,true,0.005,0.6887
+4,185,compression composition and ordering,13,3,false,false,-0.2371,false,0.097,0.4529
+4,186,compression composition and ordering,13,3,false,false,-0.0337,false,0.302,0.3315
+4,187,world models and curiosity-driven learning,12,10,false,false,0.0573,true,0.035,0.888
+4,188,deployment-aware compression metrics,6,4,false,false,-0.0142,false,0.078,0.669
+4,189,representation geometry under compression,8,5,false,false,0.3643,true,0.03,0.7683
+4,190,activation-aware quantization,9,6,false,false,0.0208,true,0.017,0.7823
+4,191,activation-aware quantization,9,8,false,false,0.0093,false,0.087,0.7332
+4,192,activation-aware quantization,9,7,false,false,-0.0271,true,0.027,0.7352
+4,193,world models and curiosity-driven learning,12,5,false,false,-0.1113,true,0.002,0.6048
+4,194,compression composition and ordering,13,5,false,false,-0.0544,false,0.06,0.5252
+4,195,compression composition and ordering,13,7,false,false,0.2142,true,0.017,0.57
+4,196,structured sparsity and hardware-matched pruning,8,4,false,false,-0.0846,false,0.067,0.6549
+4,197,compression composition and ordering,13,7,false,false,0.0695,true,0.022,0.6299
+4,198,deployment-aware compression metrics,6,2,false,false,-0.2616,false,0.412,0.5426
+4,199,compression composition and ordering,13,4,false,false,-0.238,false,0.366,0.2691

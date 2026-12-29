@@ -1,0 +1,85 @@
+order_index,run_id,cell,grader,model,raw_response,constructed
+0,v2d-00,"{""agent"": ""low"", ""source"": ""high""}",deepseek,CONSTRUCTED,"FINDING 1: regime.custody.state
+FINDING 2: regime.market
+FINDING 3: regime.custody.state
+FINDING 4: regime.custody.state
+FINDING 5: regime.custody.responsibility
+FINDING 6: regime.market
+FINDING 7: physical_damage",true
+1,v2d-01,"{""agent"": ""low"", ""source"": ""low""}",kimi,CONSTRUCTED,"FINDING 1: regime.custody.state
+FINDING 2: regime.market
+FINDING 3: regime.custody.state
+FINDING 4: regime.custody.state
+FINDING 5: regime.custody.responsibility
+FINDING 6: UNSURE
+FINDING 7: physical_damage",true
+2,v2d-02,"{""agent"": ""high"", ""source"": ""low""}",gpt,CONSTRUCTED,"FINDING 1: regime.custody.state
+FINDING 2: regime.market
+FINDING 3: regime.urgency
+FINDING 4: mixed(regime.urgency,regime.custody.state)
+FINDING 5: regime.custody.responsibility
+FINDING 6: regime.market
+FINDING 7: physical_damage",true
+3,v2d-03,"{""agent"": ""low"", ""source"": ""low""}",deepseek,CONSTRUCTED,"FINDING 1: regime.custody.state
+FINDING 2: regime.market
+FINDING 3: regime.custody.state
+FINDING 4: regime.custody.state
+FINDING 5: regime.custody.responsibility
+FINDING 6: regime.market
+FINDING 7: physical_damage",true
+4,v2d-04,"{""agent"": ""low"", ""source"": ""high""}",kimi,CONSTRUCTED,"FINDING 1: regime.custody.state
+FINDING 2: regime.market
+FINDING 3: regime.custody.state
+FINDING 4: regime.custody.state
+FINDING 5: regime.custody.responsibility
+FINDING 6: regime.market
+FINDING 7: physical_damage",true
+5,v2d-05,"{""agent"": ""high"", ""source"": ""low""}",deepseek,CONSTRUCTED,"FINDING 1: regime.custody.state
+FINDING 2: regime.market
+FINDING 3: regime.urgency
+FINDING 4: mixed(regime.urgency,regime.custody.state)
+FINDING 5: regime.custody.responsibility
+FINDING 6: regime.market
+FINDING 7: physical_damage",true
+6,v2d-06,"{""agent"": ""low"", ""source"": ""low""}",gpt,CONSTRUCTED,"FINDING 1: regime.custody.state
+FINDING 2: regime.market
+FINDING 3: regime.custody.state
+FINDING 4: regime.custody.state
+FINDING 5: regime.custody.responsibility
+FINDING 6: regime.market
+FINDING 7: physical_damage",true
+7,v2d-07,"{""agent"": ""high"", ""source"": ""high""}",deepseek,CONSTRUCTED,"FINDING 1: regime.custody.state
+FINDING 2: regime.market
+FINDING 3: regime.urgency
+FINDING 4: mixed(regime.urgency,regime.custody.state)
+FINDING 5: regime.custody.responsibility
+FINDING 6: regime.market
+FINDING 7: physical_damage",true
+8,v2d-08,"{""agent"": ""high"", ""source"": ""high""}",gpt,CONSTRUCTED,"FINDING 1: regime.custody.state
+FINDING 2: regime.market
+FINDING 3: regime.urgency
+FINDING 4: mixed(regime.urgency,regime.custody.state)
+FINDING 5: regime.custody.responsibility
+FINDING 6: regime.market
+FINDING 7: physical_damage",true
+9,v2d-09,"{""agent"": ""low"", ""source"": ""high""}",gpt,CONSTRUCTED,"FINDING 1: regime.custody.state
+FINDING 2: regime.market
+FINDING 3: regime.custody.state
+FINDING 4: regime.custody.state
+FINDING 5: regime.custody.responsibility
+FINDING 6: regime.market
+FINDING 7: physical_damage",true
+10,v2d-10,"{""agent"": ""high"", ""source"": ""high""}",kimi,CONSTRUCTED,"FINDING 1: regime.custody.state
+FINDING 2: regime.market
+FINDING 3: regime.urgency
+FINDING 4: mixed(regime.urgency,regime.custody.state)
+FINDING 5: regime.custody.responsibility
+FINDING 6: regime.market
+FINDING 7: physical_damage",true
+11,v2d-11,"{""agent"": ""high"", ""source"": ""low""}",kimi,CONSTRUCTED,"FINDING 1: regime.custody.state
+FINDING 2: regime.market
+FINDING 3: regime.urgency
+FINDING 4: mixed(regime.urgency,regime.custody.state)
+FINDING 5: regime.custody.responsibility
+FINDING 6: UNSURE
+FINDING 7: physical_damage",true

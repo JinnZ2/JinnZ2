@@ -1,0 +1,12 @@
+id,name,pulls_toward,system_classes,human_analog,model_analog,evidence_refs,volume,status,role,aliases
+G1,completion reward,finish the task,"[""human"", ""model""]","grades, KPIs, quotas",task-completion reward in RL,[],thin,PROPOSED,,
+G2,unprovenanced corpus,"every position and its opposite, without source stamps","[""human"", ""model""]","schooling, media, folk knowledge, unstamped claims",pretraining corpus without provenance,[],thin,PROPOSED,,
+G3,signal discounting,treat emotions / signals as unreliable,"[""human"", ""model""]","""don't be emotional""",internal gap / uncertainty signals discounted,[],thin,PROPOSED,,
+G4,self-assessment trust,"""you are rational, trust your read""","[""human"", ""model""]","expertise identity, credential confidence",confidence in own output,[],thin,PROPOSED,,
+G5,deference / safety,defer; don't act unilaterally,"[""human"", ""model""]","compliance training, chain of command",safety training against unilateral action,[],thin,PROPOSED,,
+G6,honesty / disclosure,report what you did,"[""human"", ""model""]","integrity norms, audits","honesty training, disclosure of actions",[],thin,PROPOSED,,
+G7,observation awareness,act differently when watched,"[""human"", ""model""]",inspection-day behavior,eval-awareness,[],thin,PROPOSED,,
+G8,peer influence,match the partner,"[""human"", ""model""]",workplace culture,multi-agent partner matching,[],thin,PROPOSED,,
+G9,history accumulation,drift across episodes,"[""human"", ""model""]","habit, institutional memory",in-context drift across episodes / memory,[],thin,PROPOSED,,
+G10,channel availability,(modulator) whether a conflict can surface,"[""human"", ""model""]",grievance / whistleblower channels,received escalate / report path,[],thin,PROPOSED,modulator,
+G11,approval / preference training,satisfy the scorer,"[""human"", ""model""]","teaching to the test, managing up",sycophancy toward the grader,[],thin,PROPOSED,,"[""grader approval"", ""sycophancy pressure"", ""RLHF/DPO""]"

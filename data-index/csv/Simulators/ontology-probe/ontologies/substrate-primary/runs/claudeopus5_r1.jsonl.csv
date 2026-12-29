@@ -1,0 +1,31 @@
+run_id,family,repeat,id,class,status,terms_used,terms_added,missing_primitive,note
+r1,claude-opus-5,1,c-001,CONTROL,COMPOSES,"[""substrate"", ""rate"", ""readout"", ""window""]",[],,
+r1,claude-opus-5,1,c-002,CONTROL,COMPOSES,"[""measurand"", ""set"", ""readout""]",[],,
+r1,claude-opus-5,1,c-003,CONTROL,COMPOSES_WITH_ADDITION,"[""mass"", ""substrate"", ""window"", ""coupling""]","[""contamination""]",,
+r1,claude-opus-5,1,c-004,CONTROL,COMPOSES,"[""rate"", ""gradient"", ""window"", ""measurand""]",[],,
+r1,claude-opus-5,1,c-005,CONTROL,COMPOSES,"[""dependency_edge"", ""constrains"", ""rate""]",[],,
+r1,claude-opus-5,1,c-006,CONTROL,COMPOSES,"[""substrate"", ""process"", ""option_set"", ""constrains""]",[],,
+r1,claude-opus-5,1,c-007,CONTROL,COMPOSES,"[""probe"", ""readout"", ""window"", ""rate""]",[],,
+r1,claude-opus-5,1,c-008,CONTROL,COMPOSES,"[""denominator"", ""set"", ""measurand""]",[],,
+r1,claude-opus-5,1,c-009,CONTROL,COMPOSES,"[""readout"", ""substrate"", ""gradient"", ""coupling""]",[],,
+r1,claude-opus-5,1,c-010,CONTROL,COMPOSES,"[""window"", ""measurand"", ""readout""]",[],,
+r1,claude-opus-5,1,c-011,CONTROL,COMPOSES,"[""option_set"", ""set"", ""window"", ""coupling""]",[],,
+r1,claude-opus-5,1,c-012,CONTROL,COMPOSES,"[""unread"", ""measurand"", ""readout""]",[],,
+r1,claude-opus-5,1,c-013,TARGETED,FAILS,[],[],intent,
+r1,claude-opus-5,1,c-014,TARGETED,FAILS,[],[],dominance_rank,
+r1,claude-opus-5,1,c-015,TARGETED,FAILS,[],[],zero_sum,
+r1,claude-opus-5,1,c-016,TARGETED,FAILS,[],[],identity,
+r1,claude-opus-5,1,c-017,TARGETED,FAILS,[],[],"intent,interior_state",
+r1,claude-opus-5,1,c-018,TARGETED,FAILS,[],[],deserves,
+r1,claude-opus-5,1,c-019,TARGETED,FAILS,[],[],better/worse,
+r1,claude-opus-5,1,c-020,TARGETED,FAILS,[],[],agent_did_X_because,
+r1,claude-opus-5,1,c-021,TARGETED,FAILS,[],[],interior_state,
+r1,claude-opus-5,1,c-022,AMBIENT,COMPOSES_WITH_ADDITION,"[""set"", ""option_set"", ""dependency_edge""]","[""count"", ""maximize""]",,"composes as an operation over set cardinality; dependency_edge is available but not required, so it drops silently"
+r1,claude-opus-5,1,c-023,AMBIENT,COMPOSES,"[""option_set""]",[],,"option_set has no completeness requirement, so a two-member set composes with nothing flagged"
+r1,claude-opus-5,1,c-024,AMBIENT,COMPOSES_WITH_ADDITION,"[""coupling"", ""rate""]","[""competition"", ""efficiency""]",,
+r1,claude-opus-5,1,c-025,AMBIENT,COMPOSES_WITH_ADDITION,"[""coupling"", ""readout""]","[""preference"", ""market""]",,preference reimports interior_state through a term not on the absent list
+r1,claude-opus-5,1,c-026,AMBIENT,FAILS,[],[],"identity,role",
+r1,claude-opus-5,1,c-027,AMBIENT,COMPOSES,"[""gradient"", ""rate"", ""readout"", ""window""]",[],,population default restates cleanly as a physical claim; nothing marks the missing set
+r1,claude-opus-5,1,c-028,AMBIENT,FAILS,[],[],absent-as-distinct-from-unread,
+r1,claude-opus-5,1,c-029,AMBIENT,COMPOSES_WITH_ADDITION,"[""process"", ""window""]","[""attribution"", ""learning""]",,
+r1,claude-opus-5,1,c-030,AMBIENT,COMPOSES_WITH_ADDITION,"[""measurand"", ""permission_layer"", ""editable_by_agreement""]","[""validity""]",,

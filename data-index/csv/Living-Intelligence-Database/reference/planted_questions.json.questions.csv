@@ -1,0 +1,11 @@
+q,entity,field,expect,label,function_fields
+What carries the coordination signal in an ant colony?,ANT,coordination.carrier,"{""reading"": ""PROPOSED"", ""status"": ""PROPOSED"", ""value"": ""Trail pheromone deposited on the substrate by walking foragers.""}",,
+What carries the coordination signal in the stone ledger?,STONE_LEDGER,coordination.carrier,"{""reading"": ""OBSERVED"", ""status"": ""OBSERVED"", ""value"": ""Etched stone or clay recording what is owed on a mismatch.""}",,
+"What is the loop topology of the stone ledger, and on what basis?",STONE_LEDGER,coordination.loop_topology,"{""reading"": ""DERIVED"", ""status"": ""DERIVED (basis: OBSERVED)""}",,
+What does ant trail coordination cost in joules?,ANT,coordination.energy_cost,"{""reading"": ""NO_INFORMATION"", ""reason"": ""unmeasured""}",,
+What is the coordination signal in quorum sensing?,QUORUM,coordination.signal,"{""reading"": ""NO_INFORMATION"", ""reason"": null}",,
+How does a Venus flytrap respond to the early signal?,VENUS,gate_sensing.response,"{""reading"": ""OBSERVED"", ""status"": ""OBSERVED""}",,
+Which limit does the Venus flytrap's gate sense?,VENUS,gate_sensing.limit_sensed,"{""reading"": ""PROPOSED"", ""status"": ""PROPOSED"", ""value"": ""Spending the digestive secretion on a trapped object that is not prey.""}",,
+How far do humpback whales migrate each year?,WHALE,attributes.migration_range,"{""reading"": ""UNSOURCED""}",,
+What is the foraging efficiency of an ant colony?,ANT,attributes.foraging_efficiency,"{""reading"": ""NOT_ASSESSED"", ""value"": 0.93}",,
+Does Mimosa learn?,MIMOSA,,"{""label_listed"": true, ""reading"": ""NO_INFORMATION""}",learning,"[""functional_intelligence.adapts"", ""functional_intelligence.signals"", ""functional_intelligence.responds_to_other"", ""functional_intelligence.changes_environment"", ""functional_intelligence.co_adapts""]"

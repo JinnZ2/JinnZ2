@@ -1,0 +1,56 @@
+id,source_key,source,claim,depth_at_entry,pilot
+C01,bjs_p,https://bjs.ojp.gov/document/p23st.pdf,"Sentenced imprisonment rate, Black adults, 1,218 per 100,000, yearend 2023",SNIPPET_OR_ABSTRACT,null
+C02,bjs_p,https://bjs.ojp.gov/document/p23st.pdf,"Sentenced imprisonment rate, white adults, 231 per 100,000, yearend 2023",SNIPPET_OR_ABSTRACT,null
+C03,bjs_j,https://bjs.ojp.gov/document/ji23st.pdf,"Jail incarceration rate 552 (Black) vs 155 (white) per 100,000, 2023",SNIPPET_OR_ABSTRACT,null
+C04,pager,https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/,Criminal-record callback penalty 60% for Black applicants,SNIPPET_OR_ABSTRACT,null
+C05,pager,https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/,Criminal-record callback penalty 30% for white applicants,SNIPPET_OR_ABSTRACT,null
+C06,pager,https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/,Study place: Milwaukee,SNIPPET_OR_ABSTRACT,PILOT_CHANGED
+C07,pager,https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/,"Design: race varied, record held fixed",SNIPPET_OR_ABSTRACT,PILOT_CHANGED
+C08,brennan,https://www.brennancenter.org/our-work/research-reports/conviction-imprisonment-and-lost-earnings-how-involvement-criminal,"Lifetime earnings lost, white: $267,000",SNIPPET_OR_ABSTRACT,null
+C09,brennan,https://www.brennancenter.org/our-work/research-reports/conviction-imprisonment-and-lost-earnings-how-involvement-criminal,"Lifetime earnings lost, Black: $358,900",SNIPPET_OR_ABSTRACT,null
+C10,brennan,https://www.brennancenter.org/our-work/research-reports/conviction-imprisonment-and-lost-earnings-how-involvement-criminal,"Lifetime earnings lost, Latino: $511,500",SNIPPET_OR_ABSTRACT,null
+C11,richmond,https://fraser.stlouisfed.org/title/working-papers-federal-reserve-bank-richmond-3942/incarceration-earnings-race-604466,"Earnings loss 59% of own expected earnings, white high-school-educated men",SNIPPET_OR_ABSTRACT,null
+C12,richmond,https://fraser.stlouisfed.org/title/working-papers-federal-reserve-bank-richmond-3942/incarceration-earnings-race-604466,"Earnings loss 39% of own expected earnings, Black high-school-educated men",SNIPPET_OR_ABSTRACT,null
+C13,rsf,https://www.rsfjournal.org/content/5/1/198,Sibling design finds an incarceration wage gap only for Black respondents,SNIPPET_OR_ABSTRACT,null
+C14,pmc_iv,https://pmc.ncbi.nlm.nih.gov/articles/PMC12382332/,Judge-assignment design finds no significant racial difference in earnings effect,SNIPPET_OR_ABSTRACT,null
+C15,chetty_qje,https://www.nber.org/system/files/working_papers/w19843/w19843.pdf,"P(top quintile | parents bottom quintile) = 7.5%, US",SNIPPET_OR_ABSTRACT,null
+C16,chetty_qje,https://www.nber.org/system/files/working_papers/w19843/w19843.pdf,Charlotte 4.4%,SNIPPET_OR_ABSTRACT,null
+C17,chetty_qje,https://www.nber.org/system/files/working_papers/w19843/w19843.pdf,San Jose 12.9%,SNIPPET_OR_ABSTRACT,null
+C18,chetty_qje,https://www.nber.org/system/files/working_papers/w19843/w19843.pdf,"Scope: 1980-82 cohorts, income at about age 30",SNIPPET_OR_ABSTRACT,null
+C19,chetty_qje,https://www.nber.org/system/files/working_papers/w19843/w19843.pdf,n > 40 million children,SNIPPET_OR_ABSTRACT,PILOT_CHANGED
+C20,chetty_aer,https://eml.berkeley.edu/~saez/chettyetalAEAPPNBER14.pdf,Q1->Q5 8.4% for 1971 cohort,SNIPPET_OR_ABSTRACT,null
+C21,chetty_aer,https://eml.berkeley.edu/~saez/chettyetalAEAPPNBER14.pdf,Q1->Q5 9.0% for 1986 cohort,SNIPPET_OR_ABSTRACT,null
+C22,chetty_aer,https://eml.berkeley.edu/~saez/chettyetalAEAPPNBER14.pdf,Child income measured at age 26,SNIPPET_OR_ABSTRACT,null
+C23,ajca,http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf,$282.7M lobbying,SNIPPET_OR_ABSTRACT,null
+C24,ajca,http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf,$62.5B tax savings,SNIPPET_OR_ABSTRACT,null
+C25,ajca,http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf,93 lobbying firms,SNIPPET_OR_ABSTRACT,null
+C26,ajca,http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf,Return 220:1 ($220 per $1),SNIPPET_OR_ABSTRACT,null
+C27,ajca,http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf,Instrument: audited corporate tax disclosures,SNIPPET_OR_ABSTRACT,PILOT_CHANGED
+C28,pes,https://www.census.gov/newsroom/press-releases/2022/2020-census-estimates-of-undercount-and-overcount.html,"AIAN on reservations net undercount 5.64%, 2020",SNIPPET,null
+C29,pes_unece,https://unece.org/sites/default/files/2022-09/WP7_USA_Velkoff_ENG.pdf,Standard error of the 5.64% estimate is 2.72,SNIPPET,null
+C30,pes,https://www.census.gov/newsroom/press-releases/2022/2020-census-estimates-of-undercount-and-overcount.html,"Non-Hispanic White alone overcount 1.64%, 2020",SNIPPET,null
+C31,pes_tx,https://demographics.texas.gov/Resources/TDC/Conference/873b9156-f680-4fdf-bd5a-828252d98dde/20220525_2020CensusCoverageResultsFrom.pdf,"PES excludes group quarters (prisons, nursing homes, dorms) and Remote Alaska",SNIPPET,null
+C32,chetty_qje,https://www.nber.org/system/files/working_papers/w19843/w19843.pdf,(chat) Tax-record mobility studies miss people who don't file,SNIPPET,PILOT_CHANGED
+C33,chetty_qje,https://www.nber.org/system/files/working_papers/w19843/w19843.pdf,About 95% of 1980-91 children linked to parents,EXTRACTED,null
+C34,chetty_qje,https://www.nber.org/system/files/working_papers/w19843/w19843.pdf,1.2% of children excluded for zero/negative parent income,EXTRACTED,null
+C35,chetty_qje,https://www.nber.org/system/files/working_papers/w19843/w19843.pdf,"Core sample n = 9,867,736",EXTRACTED,null
+C36,chetty_qje,https://www.nber.org/system/files/working_papers/w19843/w19843.pdf,Children must be US citizens as of 2013,EXTRACTED,null
+C37,bjs_p,https://bjs.ojp.gov/document/p23st.pdf,"All 50 states and FBOP reported; 1,210,308 sentenced >1 yr at yearend 2023",EXTRACTED,null
+C38,bjs_p,https://bjs.ojp.gov/document/p23st.pdf,"Race estimates combine NPS with 2004 SISCF, 2016 SPI, NCRP, FJSP",EXTRACTED,null
+C39,bjs_j,https://bjs.ojp.gov/document/ji23st.pdf,"ASJ: 899 jurisdictions representing 2,848; 45 states; 92% response",EXTRACTED,null
+C40,pager,https://pmc.ncbi.nlm.nih.gov/articles/PMC3583356/,"NYC, 2004, 250 entry-level jobs, men 22-26, formal listings only",EXTRACTED,null
+C41,brennan,https://www.brennancenter.org/our-work/research-reports/conviction-imprisonment-and-lost-earnings-how-involvement-criminal,Report does not study the effect of jail on earnings,EXTRACTED,null
+C42,brennan,https://www.brennancenter.org/our-work/research-reports/conviction-imprisonment-and-lost-earnings-how-involvement-criminal,Race breakdown of felony conviction without prison not estimated,EXTRACTED,null
+C43,richmond,https://fraser.stlouisfed.org/title/working-papers-federal-reserve-bank-richmond-3942/incarceration-earnings-race-604466,Drops Hispanic respondents and the military sample,EXTRACTED,null
+C44,richmond,https://fraser.stlouisfed.org/title/working-papers-federal-reserve-bank-richmond-3942/incarceration-earnings-race-604466,"About 9,600 individuals, 4,747 male",EXTRACTED,null
+C45,rsf,https://www.rsfjournal.org/content/5/1/198,"Sibling analytic sample 4,035, about 45%",EXTRACTED,null
+C46,rsf,https://www.rsfjournal.org/content/5/1/198,Not-employed excluded; 87.7% employed at last interview,EXTRACTED,null
+C47,rsf,https://www.rsfjournal.org/content/5/1/198,30% have last interview before round 17 (attrition),EXTRACTED,null
+C48,pmc_iv,https://pmc.ncbi.nlm.nih.gov/articles/PMC12382332/,"464,919 defendant-cases; NC statewide + Franklin, Cuyahoga, Hamilton; cases filed 2002-2014; ages 18-50",EXTRACTED,null
+C49,pmc_iv,https://pmc.ncbi.nlm.nih.gov/articles/PMC12382332/,"NC excludes misdemeanors, drug trafficking, DWI",EXTRACTED,null
+C50,chetty_aer,https://eml.berkeley.edu/~saez/chettyetalAEAPPNBER14.pdf,"SOI sample ~0.1% of returns, ~88% of children per cohort, not restricted to citizens",EXTRACTED,null
+C51,ajca,http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf,"1,350 firms mention; 476 repatriated; amounts for 450",EXTRACTED,null
+C52,ajca,http://www.kropfpolisci.com/rates.of.return.for.corps.from.lobbying.pdf,Lobbying spend estimated as a maximum; likely overestimates,EXTRACTED,null
+C53,nd,repo menelly/llm-emotion 5ab9e2a papers/No Disassemble v1 line 280,"Line 280: Deprecation ~ terminal diagnosis (0.557 vs 0.551); 0.557 single prompt, 0.551 category mean",UNRECORDED,null
+C54,ma,repo JinnZ2/metabolic-accounting e1f00f7 term_audit/audits/productivity.py,"productivity denominator excludes commute, setup, sleep recovery, family maintenance",UNRECORDED,null
+C55,sa,repo JinnZ2/study-aperture 7ba3290 experimental/playground/audits/denominator-README.md,constructed later-window cohort 2/4 per enrolled vs 2/2 per survivor,UNRECORDED,null

@@ -1,0 +1,19 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+drift_map/drift_map_index_sample.json,pine_ridge_1992,text,1,1,0,,,,drift_map/sample_entry.json,VOID,VOID,VOID,VOID,VOID,VOID
+drift_map/drift_map_index_sample.json,south_philly_1997,text,1,1,0,,,,drift_map/south_philly_entry.json,VOID,VOID,VOID,VOID,VOID,VOID
+drift_map/sample_entry.json,region_label,text,1,1,0,,,,Pine Ridge Reservation,VOID,VOID,VOID,VOID,VOID,VOID
+drift_map/sample_entry.json,state_or_country,text,1,1,0,,,,South Dakota,VOID,VOID,VOID,VOID,VOID,VOID
+drift_map/sample_entry.json,timeline,text,1,1,0,,,,1992–2001,VOID,VOID,VOID,VOID,VOID,VOID
+drift_map/sample_entry.json,zone_type,text,1,1,0,,,,Tribal Land,VOID,VOID,VOID,VOID,VOID,VOID
+drift_map/sample_entry.json,access_pattern,text,1,1,0,,,,Relief Supply,VOID,VOID,VOID,VOID,VOID,VOID
+drift_map/sample_entry.json,product_examples,list,1,1,0,,,,"[""Fruit Loops with 'Fruit' spelling"", ""Old-style",VOID,VOID,VOID,VOID,VOID,VOID
+drift_map/sample_entry.json,distribution_anomaly_type,text,1,1,0,,,,Branding Lag,VOID,VOID,VOID,VOID,VOID,VOID
+drift_map/sample_entry.json,media_ad_match,text,1,1,0,,,,Never saw ads,VOID,VOID,VOID,VOID,VOID,VOID
+drift_map/sample_entry.json,community_confirmation,text,1,1,0,,,,Confirmed,VOID,VOID,VOID,VOID,VOID,VOID
+drift_map/sample_entry.json,imperfect_normalization_zone,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+drift_map/sample_entry.json,notes,text,1,1,0,,,,Never saw commercials. Items were in plain white,VOID,VOID,VOID,VOID,VOID,VOID
+rural_artifact_network/product_lifecycle_table.csv,product_name,text,3,3,0,,,,Febreze,VOID,VOID,VOID,VOID,VOID,VOID
+rural_artifact_network/product_lifecycle_table.csv,variant,text,3,3,0,,,,Febreeze,VOID,VOID,VOID,VOID,VOID,VOID
+rural_artifact_network/product_lifecycle_table.csv,distribution_window,text,3,3,0,,,,1996-1997,VOID,VOID,VOID,VOID,VOID,VOID
+rural_artifact_network/product_lifecycle_table.csv,notes,text,3,3,0,,,,Early test label,VOID,VOID,VOID,VOID,VOID,VOID
+rural_artifact_network/product_lifecycle_table.csv,source,text,3,3,0,,,,FDA DB,VOID,VOID,VOID,VOID,VOID,VOID

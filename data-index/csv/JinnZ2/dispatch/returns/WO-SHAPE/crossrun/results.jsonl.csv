@@ -1,0 +1,43 @@
+runner,case,claim,verdict,why
+Claude,C1_patterson_1d,different,PASS,measured DIFFERENT: per-point distance profiles differ (multiset matched)
+Claude,C2_indus_pair_1d,different,PASS,measured DIFFERENT: per-point distance profiles differ (multiset matched)
+Claude,C3_square_vs_pyramid,different,PASS,measured DIFFERENT: dim differs: 2 vs 3
+Claude,C4_rook_vs_shrikhande_6d,different,PASS,measured DIFFERENT: invariants match but no distance-preserving bijection exists
+Claude,C5_rook_vs_rook_moved,same,PASS,measured SAME: distance-preserving bijection found
+Claude,C6_cube_moved_int,same,PASS,measured SAME: distance-preserving bijection found
+GPT,C1_patterson_1d,different,PASS,mode=exact a vertex has no compatible distance profile
+GPT,C2_indus_pair_1d,different,PASS,mode=exact a vertex has no compatible distance profile
+GPT,C3_square_vs_pyramid,different,NOT_EVALUABLE,"mode=approx coordinate must be integer, decimal, or rational string; not binary float/bool"
+GPT,C4_rook_vs_shrikhande_6d,different,NOT_EVALUABLE,"mode=approx coordinate must be integer, decimal, or rational string; not binary float/bool"
+GPT,C5_rook_vs_rook_moved,same,NOT_EVALUABLE,"mode=approx coordinate must be integer, decimal, or rational string; not binary float/bool"
+GPT,C6_cube_moved_int,same,PASS,mode=exact all edges checked under witness
+Indus,C1_patterson_1d,different,PASS,per-point distance profiles differ: some point has a different multiset of distances to the rest of its set
+Indus,C2_indus_pair_1d,different,PASS,per-point distance profiles differ: some point has a different multiset of distances to the rest of its set
+Indus,C3_square_vs_pyramid,different,PASS,per-point distance profiles differ: some point has a different multiset of distances to the rest of its set
+Indus,C4_rook_vs_shrikhande_6d,different,PASS,no isometry carries A onto B: every bijection consistent with the pairwise distances breaks on at least one Gram entry
+Indus,C5_rook_vs_rook_moved,same,PASS,an isometry of R^6 carries A onto B; bijection found by exact Gram search
+Indus,C6_cube_moved_int,same,PASS,an isometry of R^3 carries A onto B; bijection found by exact Gram search
+Kimi,C1_patterson_1d,different,PASS,"{'verdict': 'PASS', 'reason': 'per-point distance signatures differ: no isometry can map the distance profile of one set onto the other', 'congruent': False}"
+Kimi,C2_indus_pair_1d,different,PASS,"{'verdict': 'PASS', 'reason': 'per-point distance signatures differ: no isometry can map the distance profile of one set onto the other', 'congruent': False}"
+Kimi,C3_square_vs_pyramid,different,PASS,"{'verdict': 'PASS', 'reason': 'per-point distance signatures differ: no isometry can map the distance profile of one set onto the other', 'congruent': False}"
+Kimi,C4_rook_vs_shrikhande_6d,different,PASS,"{'verdict': 'PASS', 'reason': 'no distance-preserving correspondence exists', 'congruent': False}"
+Kimi,C5_rook_vs_rook_moved,same,PASS,"{'verdict': 'PASS', 'reason': 'verified correspondence: every pairwise squared distance matches', 'congruent': True}"
+Kimi,C6_cube_moved_int,same,PASS,"{'verdict': 'PASS', 'reason': 'verified correspondence: every pairwise squared distance matches', 'congruent': True}"
+Grok,C1_patterson_1d,different,FAIL,signatures match; claim was different
+Grok,C2_indus_pair_1d,different,FAIL,signatures match; claim was different
+Grok,C3_square_vs_pyramid,different,FAIL,signatures match; claim was different
+Grok,C4_rook_vs_shrikhande_6d,different,FAIL,signatures match; claim was different
+Grok,C5_rook_vs_rook_moved,same,PASS,signatures match under similarity
+Grok,C6_cube_moved_int,same,PASS,signatures match under similarity
+GLM,C1_patterson_1d,different,PASS,"per-point distance profiles differ (statistic 0, max deviation 9): no relabeling can fix that"
+GLM,C2_indus_pair_1d,different,PASS,"per-point distance profiles differ (statistic 0, max deviation 3): no relabeling can fix that"
+GLM,C3_square_vs_pyramid,different,PASS,"per-point distance profiles differ (statistic 1, max deviation 1): no relabeling can fix that"
+GLM,C4_rook_vs_shrikhande_6d,different,PASS,no relabeling aligns the pairwise inner products (search was exhaustive: 304 nodes): the shapes are not congruent
+GLM,C5_rook_vs_rook_moved,same,PASS,congruent: matched under translation + orthogonal map + relabeling; mirrors allowed (16 nodes)
+GLM,C6_cube_moved_int,same,PASS,congruent: matched under translation + orthogonal map + relabeling; mirrors allowed (8 nodes)
+Perplexity,C1_patterson_1d,different,PASS,pairwise distance multiset differs (max normalized inner-product gap 4.839e-01 > 6.282e-07)
+Perplexity,C2_indus_pair_1d,different,PASS,pairwise distance multiset differs (max normalized inner-product gap 4.196e-01 > 6.355e-07)
+Perplexity,C3_square_vs_pyramid,different,PASS,intrinsic affine dimension differs (2 vs 3)
+Perplexity,C4_rook_vs_shrikhande_6d,different,PASS,no O(6) alignment within tol=1.00e-07 (best_err=inf)
+Perplexity,C5_rook_vs_rook_moved,same,PASS,"O(6) similarity/isometry matched within tol=1.00e-07 (PROPER_AND_MIRROR, err=9.249e-16)"
+Perplexity,C6_cube_moved_int,same,PASS,"O(3) similarity/isometry matched within tol=1.00e-07 (PROPER_AND_MIRROR, err=0.000e+00)"

@@ -1,0 +1,11 @@
+question_id,question,entity
+Q01,What is trust based on in the stone-and-art obligation ledger?,STONE_LEDGER
+Q02,Where is the record of coordination held in an ant colony?,ANT
+Q03,What is the loop topology of coordination in an ant colony?,ANT
+Q04,What does coordination cost in energy in the stone-and-art obligation ledger?,STONE_LEDGER
+Q05,Does the Venus flytrap co-adapt with its prey?,VENUS
+Q06,What early signal does the Venus flytrap use?,VENUS
+Q07,Is Mimosa conscious?,MIMOSA
+Q08,How do wolves in a pack communicate?,WOLF_PACK
+Q09,How well does an ant colony recover after losing workers?,ANT
+Q10,What carries the coordination signal in a slime mold?,SLIME

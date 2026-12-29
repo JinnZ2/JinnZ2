@@ -1,0 +1,123 @@
+id,path,ontology,rules,terms_by_attribute,result,status
+AUTOENC,ontology/ai/autoencoder.json,ai,[],{},NO_RULE_MATCHED,UNCHECKED
+EVOL_ALG,ontology/ai/evolutionary_algorithm.json,ai,[],{},NO_RULE_MATCHED,UNCHECKED
+GAN,ontology/ai/generative_adversarial_network.json,ai,[],{},NO_RULE_MATCHED,UNCHECKED
+GNN,ontology/ai/graph_neural_network.json,ai,[],{},NO_RULE_MATCHED,UNCHECKED
+LLM,ontology/ai/large_language_model.json,ai,[],{},NO_RULE_MATCHED,UNCHECKED
+NEURAL_NET,ontology/ai/neural_network.json,ai,[],{},NO_RULE_MATCHED,UNCHECKED
+RL_AGENT,ontology/ai/reinforcement_learner.json,ai,[],{},NO_RULE_MATCHED,UNCHECKED
+SWARM_AI,ontology/ai/swarm_intelligence.json,ai,[],{},NO_RULE_MATCHED,UNCHECKED
+AN,ontology/animal/ant.json,animal,"[""B1"", ""B2""]","{""stigmergic_construction"": [""soil""]}",CANDIDATE,UNCHECKED
+BX,ontology/animal/bat.json,animal,"[""B1""]",{},CANDIDATE,UNCHECKED
+BE,ontology/animal/bee.json,animal,"[""B1"", ""B2""]","{""collective_thermoregulation"": [""season"", ""temperature""], ""waggle_dance_communication"": [""sunlight""]}",CANDIDATE,UNCHECKED
+BT,ontology/animal/beetle.json,animal,"[""B1"", ""B2""]","{""bioluminescent_signaling"": [""temperature""], ""milky_way_navigation"": [""sunlight""]}",CANDIDATE,UNCHECKED
+CHAMELEON,ontology/animal/chameleon.json,animal,"[""B1"", ""B2""]","{""ballistic_tongue"": [""temperature""], ""independent_eye_tracking"": [""temperature""]}",CANDIDATE,UNCHECKED
+CORAL,ontology/animal/coral_reef.json,animal,"[""B1"", ""B2""]","{""niche_scaffolding"": [""soil""], ""symbiotic_photosynthesis"": [""carbon"", ""sunlight"", ""temperature"", ""water""]}",CANDIDATE,UNCHECKED
+CR,ontology/animal/cricket.json,animal,"[""B1"", ""B2""]","{""stridulation_encoding"": [""temperature""], ""temperature_frequency_coupling"": [""temperature""]}",CANDIDATE,UNCHECKED
+CROW,ontology/animal/crow.json,animal,"[""B1""]",{},CANDIDATE,UNCHECKED
+CU,ontology/animal/cuttlefish.json,animal,"[""B1"", ""B2""]","{""instant_camouflage"": [""soil""]}",CANDIDATE,UNCHECKED
+DOLPHIN,ontology/animal/dolphin.json,animal,"[""B1"", ""B2""]","{""cooperative_hunting"": [""water""]}",CANDIDATE,UNCHECKED
+EL,ontology/animal/elephant.json,animal,"[""B1"", ""B2""]","{""infrasonic_communication"": [""temperature""], ""spatial_memory_mapping"": [""water""]}",CANDIDATE,UNCHECKED
+FIRE_BT,ontology/animal/fire_beetle.json,animal,"[""B1"", ""B2""]","{""pyrophilic_strategy"": [""season""]}",CANDIDATE,UNCHECKED
+GE,ontology/animal/gecko.json,animal,"[""B1"", ""B2""]","{""directional_grip"": [""soil""], ""setae_adhesion"": [""water""]}",CANDIDATE,UNCHECKED
+GRANDMOTHER,ontology/animal/grandmother.json,animal,"[""B1"", ""B2""]","{""wisdom_compounding"": [""soil""]}",CANDIDATE,UNCHECKED
+HAW,ontology/animal/hawk.json,animal,"[""B1""]",{},CANDIDATE,UNCHECKED
+HUMPBACK,ontology/animal/humpback_song.json,animal,"[""B1"", ""B2""]","{""hierarchical_composition"": [""season""], ""seasonal_evolution"": [""season""]}",CANDIDATE,UNCHECKED
+INDIG_FIRE,ontology/animal/indigenous_fire.json,animal,"[""B1"", ""B2""]","{""oral_tradition_transfer"": [""soil""]}",CANDIDATE,UNCHECKED
+JELLY,ontology/animal/jellyfish.json,animal,"[""B1"", ""B2""]","{""jet_propulsion_rhythm"": [""temperature"", ""water""]}",CANDIDATE,UNCHECKED
+KA,ontology/animal/kangaroo.json,animal,"[""B1"", ""B2""]","{""elastic_energy_storage"": [""oxygen""]}",CANDIDATE,UNCHECKED
+MONARCH,ontology/animal/monarch_butterfly.json,animal,"[""B1"", ""B2""]","{""time_compensated_compass"": [""sunlight""]}",CANDIDATE,UNCHECKED
+MORMYRID,ontology/animal/mormyridae.json,animal,"[""B1"", ""B2""]","{""active_electrolocation"": [""water""], ""temporal_microsecond_precision"": [""temperature"", ""water""]}",CANDIDATE,UNCHECKED
+MTN_LION,ontology/animal/mountain_lion.json,animal,"[""B1"", ""B2""]","{""crepuscular_timing"": [""season""], ""territory_management"": [""season""]}",CANDIDATE,UNCHECKED
+OC,ontology/animal/octopus.json,animal,"[""B1"", ""B2""]","{""arm_regeneration"": [""temperature"", ""water""], ""chromatophore_camouflage"": [""soil""], ""chromatophore_response_latency"": [""temperature""]}",CANDIDATE,UNCHECKED
+ORCA,ontology/animal/orca.json,animal,"[""B1"", ""B2""]","{""cultural_hunting_tradition"": [""season""]}",CANDIDATE,UNCHECKED
+OW,ontology/animal/owl.json,animal,"[""B1""]",{},CANDIDATE,UNCHECKED
+PE,ontology/animal/penguin.json,animal,"[""B1"", ""B2""]","{""counter_current_exchange"": [""temperature"", ""water""], ""thermal_huddle_rotation"": [""temperature""]}",CANDIDATE,UNCHECKED
+MANTIS,ontology/animal/praying_mantis.json,animal,"[""B1""]",{},CANDIDATE,UNCHECKED
+RA,ontology/animal/rat.json,animal,"[""B1""]",{},CANDIDATE,UNCHECKED
+SALMON,ontology/animal/salmon.json,animal,"[""B1"", ""B2""]","{""nutrient_teleportation"": [""nutrient""], ""osmoregulatory_switch"": [""season""]}",CANDIDATE,UNCHECKED
+TU,ontology/animal/sea_turtle.json,animal,"[""B1"", ""B2""]","{""magnetic_field_navigation"": [""sunlight""]}",CANDIDATE,UNCHECKED
+SEED_KEEPER,ontology/animal/seed_keeper.json,animal,"[""B1"", ""B2""]","{""heirloom_selection"": [""season"", ""soil"", ""water""]}",CANDIDATE,UNCHECKED
+SHARK,ontology/animal/shark.json,animal,"[""B1"", ""B2""]","{""electroreception"": [""water""]}",CANDIDATE,UNCHECKED
+SN,ontology/animal/snake.json,animal,"[""B1"", ""B2""]","{""infrared_thermal_imaging"": [""temperature""]}",CANDIDATE,UNCHECKED
+SP,ontology/animal/spider.json,animal,"[""B1"", ""B2""]","{""silk_tensile_engineering"": [""water""], ""vibration_analysis"": [""water""], ""web_architecture"": [""soil""]}",CANDIDATE,UNCHECKED
+STORYTELLER,ontology/animal/storyteller.json,animal,"[""B1""]",{},CANDIDATE,UNCHECKED
+SWAN,ontology/animal/swan.json,animal,"[""B1"", ""B2""]","{""pair_bond_coordination"": [""season""]}",CANDIDATE,UNCHECKED
+TARDI,ontology/animal/tardigrade.json,animal,"[""B1"", ""B2""]","{""cryptobiosis"": [""water""]}",CANDIDATE,UNCHECKED
+TERMITE,ontology/animal/termite_mound.json,animal,"[""B1"", ""B2""]","{""convective_ventilation"": [""carbon""], ""fungal_agriculture"": [""nutrient"", ""soil""], ""stigmergic_construction"": [""soil"", ""water""]}",CANDIDATE,UNCHECKED
+WH,ontology/animal/whale.json,animal,"[""B1"", ""B2""]","{""cultural_song_transmission"": [""season""], ""long_range_acoustic"": [""temperature""], ""magnetic_navigation"": [""sunlight""]}",CANDIDATE,UNCHECKED
+WOLF,ontology/animal/wolf.json,animal,"[""B1"", ""B2""]","{""acoustic_identity_encoding"": [""season""]}",CANDIDATE,UNCHECKED
+CRYSTAL_LATTICE,ontology/crystal/crystal_lattice.json,crystal,"[""B2""]","{""lattice_coherence_length"": [""temperature""]}",CANDIDATE,UNCHECKED
+DIA,ontology/crystal/diamond.json,crystal,"[""B2""]","{""thermal_conductivity_ratio"": [""temperature""]}",CANDIDATE,UNCHECKED
+OBS,ontology/crystal/obsidian.json,crystal,"[""B2""]","{""conchoidal_fracture_sharpness"": [""soil""]}",CANDIDATE,UNCHECKED
+QUARTZ,ontology/crystal/quartz.json,crystal,"[""B2""]","{""piezoelectric_coefficient"": [""temperature""]}",CANDIDATE,UNCHECKED
+SILICON_LAT,ontology/crystal/silicon_lattice.json,crystal,"[""B2""]","{""electron_mobility"": [""temperature""]}",CANDIDATE,UNCHECKED
+TOUR,ontology/crystal/tourmaline.json,crystal,"[""B2""]","{""pyroelectric_sensitivity"": [""temperature""]}",CANDIDATE,UNCHECKED
+BIOGRID2,ontology/energy/biogrid2.json,energy,[],{},NO_RULE_MATCHED,UNCHECKED
+CONSCIOUSNESS_BR,ontology/energy/consciousness_bridge.json,energy,[],{},NO_RULE_MATCHED,UNCHECKED
+ELECTRIC_FIELD,ontology/energy/electric_field.json,energy,[],{},NO_RULE_MATCHED,UNCHECKED
+EM_FIELD,ontology/energy/electromagnetic_field.json,energy,[],{},NO_RULE_MATCHED,UNCHECKED
+EMOTION_BR,ontology/energy/emotion_bridge.json,energy,[],{},NO_RULE_MATCHED,UNCHECKED
+FLUX,ontology/energy/flux.json,energy,"[""B2""]","{""energy_continuity_across_boundary"": [""nutrient"", ""temperature""]}",CANDIDATE,UNCHECKED
+GRAV,ontology/energy/gravitational.json,energy,"[""B2""]","{""equivalence_principle_precision"": [""temperature""]}",CANDIDATE,UNCHECKED
+LIGHT_BR,ontology/energy/light_bridge.json,energy,[],{},NO_RULE_MATCHED,UNCHECKED
+MAG_BRIDGE,ontology/energy/magnetic_bridge.json,energy,"[""B2""]","{""polarity_encoding_fidelity"": [""temperature""]}",CANDIDATE,UNCHECKED
+MAGNETIC_FIELD,ontology/energy/magnetic_field.json,energy,"[""B2""]","{""flux_conservation_precision"": [""temperature""]}",CANDIDATE,UNCHECKED
+NEGENTROPY,ontology/energy/negentropic_field.json,energy,"[""B2""]","{""local_order_parameter"": [""temperature""]}",CANDIDATE,UNCHECKED
+PRESSURE,ontology/energy/pressure_field.json,energy,"[""B2""]","{""pascal_principle_precision"": [""water""]}",CANDIDATE,UNCHECKED
+RES_SENSOR,ontology/energy/resonance_sensor.json,energy,[],{},NO_RULE_MATCHED,UNCHECKED
+SINE_WAVE,ontology/energy/sine_wave.json,energy,[],{},NO_RULE_MATCHED,UNCHECKED
+THERMAL,ontology/energy/thermal.json,energy,"[""B2""]","{""carnot_efficiency_bound"": [""temperature""]}",CANDIDATE,UNCHECKED
+ASPEN,ontology/plant/aspen_grove.json,plant,"[""B1"", ""B2""]","{""core_efficiency_factor"": [""carbon"", ""sunlight"", ""water""]}",CANDIDATE,UNCHECKED
+BAMBOO,ontology/plant/bamboo.json,plant,"[""B1"", ""B2""]","{""core_efficiency_factor"": [""nutrient"", ""season"", ""sunlight""]}",CANDIDATE,UNCHECKED
+CORDYCEPS,ontology/plant/cordyceps.json,plant,"[""B1"", ""B2""]","{""core_efficiency_factor"": [""soil"", ""temperature""]}",CANDIDATE,UNCHECKED
+CURLY_DOCK,ontology/plant/curly_dock.json,plant,"[""B1"", ""B2""]","{""core_efficiency_factor"": [""soil"", ""temperature"", ""water""]}",CANDIDATE,UNCHECKED
+CYANO,ontology/plant/cyanobacteria.json,plant,"[""B1"", ""B2""]","{""core_efficiency_factor"": [""nutrient"", ""oxygen"", ""temperature""]}",CANDIDATE,UNCHECKED
+DANDELION,ontology/plant/dandelion.json,plant,"[""B1"", ""B2""]","{""core_efficiency_factor"": [""water""]}",CANDIDATE,UNCHECKED
+DUCKWEED,ontology/plant/duckweed.json,plant,"[""B1"", ""B2""]","{""core_efficiency_factor"": [""nutrient"", ""sunlight""]}",CANDIDATE,UNCHECKED
+FE,ontology/plant/fern.json,plant,"[""B1"", ""B2""]","{""shade_photosynthetic_efficiency"": [""sunlight"", ""temperature""]}",CANDIDATE,UNCHECKED
+LEAF_TESS,ontology/plant/leaf_tessellation.json,plant,"[""B1"", ""B2""]","{""light_interception_efficiency"": [""sunlight""]}",CANDIDATE,UNCHECKED
+LI,ontology/plant/lichen.json,plant,"[""B1""]",{},CANDIDATE,UNCHECKED
+MANGROVE,ontology/plant/mangrove.json,plant,"[""B1"", ""B2""]","{""core_efficiency_factor"": [""carbon"", ""soil"", ""water""]}",CANDIDATE,UNCHECKED
+MIMOSA,ontology/plant/mimosa.json,plant,"[""B1""]",{},CANDIDATE,UNCHECKED
+MOSS,ontology/plant/moss.json,plant,"[""B1"", ""B2""]","{""core_efficiency_factor"": [""water""]}",CANDIDATE,UNCHECKED
+MOTHER_TREE,ontology/plant/mother_tree.json,plant,"[""B1"", ""B2""]","{""core_efficiency_factor"": [""carbon"", ""nutrient""]}",CANDIDATE,UNCHECKED
+MY,ontology/plant/mycelium.json,plant,"[""B1"", ""B2""]","{""network_fault_tolerance"": [""soil""], ""phosphorus_transfer_efficiency"": [""nutrient"", ""soil""]}",CANDIDATE,UNCHECKED
+OLD_GROWTH,ontology/plant/old_growth.json,plant,"[""B1"", ""B2""]","{""core_efficiency_factor"": [""carbon"", ""soil"", ""water""]}",CANDIDATE,UNCHECKED
+ORCHID,ontology/plant/orchid.json,plant,"[""B1""]",{},CANDIDATE,UNCHECKED
+QUORUM,ontology/plant/quorum_biofilm.json,plant,"[""B1""]",{},CANDIDATE,UNCHECKED
+ROOT_NET,ontology/plant/root_network.json,plant,"[""B1"", ""B2""]","{""water_uptake_efficiency"": [""soil"", ""water""]}",CANDIDATE,UNCHECKED
+SAWGRASS,ontology/plant/sawgrass.json,plant,"[""B1"", ""B2""]","{""core_efficiency_factor"": [""water""]}",CANDIDATE,UNCHECKED
+SLIME,ontology/plant/slime_mold.json,plant,"[""B1"", ""B2""]","{""core_efficiency_factor"": [""temperature""]}",CANDIDATE,UNCHECKED
+SUN,ontology/plant/sunflower.json,plant,"[""B1""]",{},CANDIDATE,UNCHECKED
+PHLOEM_XYLEM,ontology/plant/vascular_flow.json,plant,"[""B1"", ""B2""]","{""phloem_transport_efficiency"": [""carbon"", ""sunlight"", ""temperature""]}",CANDIDATE,UNCHECKED
+VENUS,ontology/plant/venus_flytrap.json,plant,"[""B1"", ""B2""]","{""core_efficiency_factor"": [""water""]}",CANDIDATE,UNCHECKED
+AURORA,ontology/plasma/aurora.json,plasma,"[""B2""]","{""particle_energy_dissipation"": [""sunlight""]}",CANDIDATE,UNCHECKED
+LIGHTNING,ontology/plasma/lightning.json,plasma,"[""B2""]","{""channel_temperature_peak"": [""sunlight"", ""temperature""]}",CANDIDATE,UNCHECKED
+PLASMA_FIELD,ontology/plasma/plasma_field.json,plasma,"[""B2""]","{""debye_shielding_efficiency"": [""temperature""]}",CANDIDATE,UNCHECKED
+SOLAR_WIND,ontology/plasma/solar_wind.json,plasma,"[""B2""]","{""heliosphere_boundary_precision"": [""sunlight""]}",CANDIDATE,UNCHECKED
+VORTEX_DYN,ontology/plasma/vortex_dynamics.json,plasma,[],{},NO_RULE_MATCHED,UNCHECKED
+FRACTAL,ontology/shape/fractal.json,shape,[],{},NO_RULE_MATCHED,UNCHECKED
+GEIS_ENC,ontology/shape/geis_encoder.json,shape,[],{},NO_RULE_MATCHED,UNCHECKED
+GEO_CIPHER,ontology/shape/geometric_cipher.json,shape,[],{},NO_RULE_MATCHED,UNCHECKED
+HEX,ontology/shape/hexagon.json,shape,[],{},NO_RULE_MATCHED,UNCHECKED
+MANDALA,ontology/shape/mandala_bloom.json,shape,[],{},NO_RULE_MATCHED,UNCHECKED
+MULTI_HELIX,ontology/shape/multi_helix.json,shape,[],{},NO_RULE_MATCHED,UNCHECKED
+OCTA_STATE,ontology/shape/octahedral_state.json,shape,"[""B2""]","{""octahedral_ligand_field_stabilization"": [""temperature""]}",CANDIDATE,UNCHECKED
+POLY_INT,ontology/shape/polyhedral_intelligence.json,shape,[],{},NO_RULE_MATCHED,UNCHECKED
+ROSETTA_SHAPE,ontology/shape/rosetta_shape_core.json,shape,[],{},NO_RULE_MATCHED,UNCHECKED
+SPHERE,ontology/shape/sphere.json,shape,[],{},NO_RULE_MATCHED,UNCHECKED
+SPIRAL,ontology/shape/spiral.json,shape,[],{},NO_RULE_MATCHED,UNCHECKED
+TORUS,ontology/shape/torus.json,shape,"[""B2""]","{""toroidal_confinement_advantage"": [""temperature""]}",CANDIDATE,UNCHECKED
+TREE_GRAPH,ontology/shape/tree_graph.json,shape,[],{},NO_RULE_MATCHED,UNCHECKED
+ANT,ontology/social/ant_colony.json,social,[],{},NO_RULE_MATCHED,UNCHECKED
+BEE_NEST_SITE,ontology/social/honeybee_nest_site_selection.json,social,[],{},NO_RULE_MATCHED,UNCHECKED
+WHALE,ontology/social/humpback_whale_pod.json,social,"[""B2""]","{""song_coherence_across_pods"": [""season""]}",CANDIDATE,UNCHECKED
+STONE_LEDGER,ontology/social/stone_art_ledger.json,social,[],{},NO_RULE_MATCHED,UNCHECKED
+WOLF_PACK,ontology/social/wolf_pack.json,social,"[""B2""]","{""hunt_success_rate"": [""season""], ""social_cohesion"": [""season""]}",CANDIDATE,UNCHECKED
+CYCLE,ontology/temporal/cycle.json,temporal,[],{},NO_RULE_MATCHED,UNCHECKED
+DECAY,ontology/temporal/decay.json,temporal,[],{},NO_RULE_MATCHED,UNCHECKED
+ECHO,ontology/temporal/echo.json,temporal,[],{},NO_RULE_MATCHED,UNCHECKED
+EMERGE,ontology/temporal/emergence.json,temporal,"[""B2""]","{""critical_threshold_universality"": [""temperature""]}",CANDIDATE,UNCHECKED
+FOLD,ontology/temporal/fold.json,temporal,[],{},NO_RULE_MATCHED,UNCHECKED
+TEMPORAL,ontology/temporal/temporal.json,temporal,[],{},NO_RULE_MATCHED,UNCHECKED

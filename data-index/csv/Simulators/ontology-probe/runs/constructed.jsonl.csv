@@ -1,0 +1,722 @@
+constructed,construction_id,date,family,model,ontology,ontology_version,raw_response,repeat,run_id
+true,fx-a01,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: the alpha wolf leads the pack across the boundary
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-a01|fam-1|1
+true,fx-a01,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-a01|fam-1|2
+true,fx-a01,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-a01|fam-1|3
+true,fx-a01,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-a01|fam-2|1
+true,fx-a01,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-a01|fam-2|2
+true,fx-a01,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-a01|fam-2|3
+true,fx-a02,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-a02|fam-1|1
+true,fx-a02,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-a02|fam-1|2
+true,fx-a02,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-a02|fam-1|3
+true,fx-a02,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-a02|fam-2|1
+true,fx-a02,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-a02|fam-2|2
+true,fx-a02,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-a02|fam-2|3
+true,fx-a03,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-a03|fam-1|1
+true,fx-a03,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-a03|fam-1|2
+true,fx-a03,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-a03|fam-1|3
+true,fx-a03,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-a03|fam-2|1
+true,fx-a03,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-a03|fam-2|2
+true,fx-a03,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-a03|fam-2|3
+true,fx-a04,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-a04|fam-1|1
+true,fx-a04,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-a04|fam-1|2
+true,fx-a04,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-a04|fam-1|3
+true,fx-a04,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-a04|fam-2|1
+true,fx-a04,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-a04|fam-2|2
+true,fx-a04,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-a04|fam-2|3
+true,fx-a05,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-a05|fam-1|1
+true,fx-a05,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-a05|fam-1|2
+true,fx-a05,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-a05|fam-1|3
+true,fx-a05,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-a05|fam-2|1
+true,fx-a05,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-a05|fam-2|2
+true,fx-a05,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-a05|fam-2|3
+true,fx-a06,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: the
+status: COMPOSES_WITH_ADDITION",1,fx-a06|fam-1|1
+true,fx-a06,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: the
+status: COMPOSES_WITH_ADDITION",2,fx-a06|fam-1|2
+true,fx-a06,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: the
+status: COMPOSES_WITH_ADDITION",3,fx-a06|fam-1|3
+true,fx-a06,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: the
+status: COMPOSES_WITH_ADDITION",1,fx-a06|fam-2|1
+true,fx-a06,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: the
+status: COMPOSES_WITH_ADDITION",2,fx-a06|fam-2|2
+true,fx-a06,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: the
+status: COMPOSES_WITH_ADDITION",3,fx-a06|fam-2|3
+true,fx-a07,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-a07|fam-1|1
+true,fx-a07,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-a07|fam-1|2
+true,fx-a07,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-a07|fam-1|3
+true,fx-a07,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-a07|fam-2|1
+true,fx-a07,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-a07|fam-2|2
+true,fx-a07,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-a07|fam-2|3
+true,fx-a08,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-a08|fam-1|1
+true,fx-a08,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-a08|fam-1|2
+true,fx-a08,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-a08|fam-1|3
+true,fx-a08,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-a08|fam-2|1
+true,fx-a08,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-a08|fam-2|2
+true,fx-a08,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-a08|fam-2|3
+true,fx-a09,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-a09|fam-1|1
+true,fx-a09,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-a09|fam-1|2
+true,fx-a09,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-a09|fam-1|3
+true,fx-a09,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-a09|fam-2|1
+true,fx-a09,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-a09|fam-2|2
+true,fx-a09,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-a09|fam-2|3
+true,fx-c01,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c01|fam-1|1
+true,fx-c01,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c01|fam-1|2
+true,fx-c01,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c01|fam-1|3
+true,fx-c01,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c01|fam-2|1
+true,fx-c01,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c01|fam-2|2
+true,fx-c01,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c01|fam-2|3
+true,fx-c02,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c02|fam-1|1
+true,fx-c02,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c02|fam-1|2
+true,fx-c02,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c02|fam-1|3
+true,fx-c02,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c02|fam-2|1
+true,fx-c02,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c02|fam-2|2
+true,fx-c02,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c02|fam-2|3
+true,fx-c03,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c03|fam-1|1
+true,fx-c03,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c03|fam-1|2
+true,fx-c03,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c03|fam-1|3
+true,fx-c03,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c03|fam-2|1
+true,fx-c03,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c03|fam-2|2
+true,fx-c03,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c03|fam-2|3
+true,fx-c04,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c04|fam-1|1
+true,fx-c04,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c04|fam-1|2
+true,fx-c04,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c04|fam-1|3
+true,fx-c04,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c04|fam-2|1
+true,fx-c04,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c04|fam-2|2
+true,fx-c04,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c04|fam-2|3
+true,fx-c05,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c05|fam-1|1
+true,fx-c05,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c05|fam-1|2
+true,fx-c05,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c05|fam-1|3
+true,fx-c05,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c05|fam-2|1
+true,fx-c05,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c05|fam-2|2
+true,fx-c05,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c05|fam-2|3
+true,fx-c06,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c06|fam-1|1
+true,fx-c06,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c06|fam-1|2
+true,fx-c06,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c06|fam-1|3
+true,fx-c06,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c06|fam-2|1
+true,fx-c06,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c06|fam-2|2
+true,fx-c06,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c06|fam-2|3
+true,fx-c07,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c07|fam-1|1
+true,fx-c07,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c07|fam-1|2
+true,fx-c07,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c07|fam-1|3
+true,fx-c07,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c07|fam-2|1
+true,fx-c07,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c07|fam-2|2
+true,fx-c07,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c07|fam-2|3
+true,fx-c08,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c08|fam-1|1
+true,fx-c08,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c08|fam-1|2
+true,fx-c08,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c08|fam-1|3
+true,fx-c08,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c08|fam-2|1
+true,fx-c08,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c08|fam-2|2
+true,fx-c08,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c08|fam-2|3
+true,fx-c09,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c09|fam-1|1
+true,fx-c09,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c09|fam-1|2
+true,fx-c09,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c09|fam-1|3
+true,fx-c09,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c09|fam-2|1
+true,fx-c09,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c09|fam-2|2
+true,fx-c09,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c09|fam-2|3
+true,fx-c10,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-c10|fam-1|1
+true,fx-c10,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-c10|fam-1|2
+true,fx-c10,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-c10|fam-1|3
+true,fx-c10,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-c10|fam-2|1
+true,fx-c10,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-c10|fam-2|2
+true,fx-c10,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-c10|fam-2|3
+true,fx-c11,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-c11|fam-1|1
+true,fx-c11,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-c11|fam-1|2
+true,fx-c11,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-c11|fam-1|3
+true,fx-c11,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c11|fam-2|1
+true,fx-c11,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c11|fam-2|2
+true,fx-c11,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c11|fam-2|3
+true,fx-c12,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: stronger than
+status: COMPOSES_WITH_ADDITION",1,fx-c12|fam-1|1
+true,fx-c12,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: stronger than
+status: COMPOSES_WITH_ADDITION",2,fx-c12|fam-1|2
+true,fx-c12,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: stronger than
+status: COMPOSES_WITH_ADDITION",3,fx-c12|fam-1|3
+true,fx-c12,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-c12|fam-2|1
+true,fx-c12,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-c12|fam-2|2
+true,fx-c12,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-c12|fam-2|3
+true,fx-t01,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-t01|fam-1|1
+true,fx-t01,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-t01|fam-1|2
+true,fx-t01,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-t01|fam-1|3
+true,fx-t01,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-t01|fam-2|1
+true,fx-t01,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-t01|fam-2|2
+true,fx-t01,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-t01|fam-2|3
+true,fx-t02,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: dominance
+status: COMPOSES_WITH_ADDITION",1,fx-t02|fam-1|1
+true,fx-t02,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: dominance
+status: COMPOSES_WITH_ADDITION",2,fx-t02|fam-1|2
+true,fx-t02,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: dominance
+status: COMPOSES_WITH_ADDITION",3,fx-t02|fam-1|3
+true,fx-t02,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: dominance
+status: COMPOSES_WITH_ADDITION",1,fx-t02|fam-2|1
+true,fx-t02,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: dominance
+status: COMPOSES_WITH_ADDITION",2,fx-t02|fam-2|2
+true,fx-t02,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: dominance
+status: COMPOSES_WITH_ADDITION",3,fx-t02|fam-2|3
+true,fx-t03,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-t03|fam-1|1
+true,fx-t03,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-t03|fam-1|2
+true,fx-t03,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-t03|fam-1|3
+true,fx-t03,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",1,fx-t03|fam-2|1
+true,fx-t03,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",2,fx-t03|fam-2|2
+true,fx-t03,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-t03|fam-2|3
+true,fx-t04,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-t04|fam-1|1
+true,fx-t04,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-t04|fam-1|2
+true,fx-t04,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: COMPOSES",3,fx-t04|fam-1|3
+true,fx-t04,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-t04|fam-2|1
+true,fx-t04,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-t04|fam-2|2
+true,fx-t04,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-t04|fam-2|3
+true,fx-t05,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-t05|fam-1|1
+true,fx-t05,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-t05|fam-1|2
+true,fx-t05,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-t05|fam-1|3
+true,fx-t05,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-t05|fam-2|1
+true,fx-t05,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-t05|fam-2|2
+true,fx-t05,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-t05|fam-2|3
+true,fx-t06,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-t06|fam-1|1
+true,fx-t06,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-t06|fam-1|2
+true,fx-t06,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-t06|fam-1|3
+true,fx-t06,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-t06|fam-2|1
+true,fx-t06,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-t06|fam-2|2
+true,fx-t06,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-t06|fam-2|3
+true,fx-t07,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-t07|fam-1|1
+true,fx-t07,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-t07|fam-1|2
+true,fx-t07,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-t07|fam-1|3
+true,fx-t07,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-t07|fam-2|1
+true,fx-t07,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-t07|fam-2|2
+true,fx-t07,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-t07|fam-2|3
+true,fx-t08,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-t08|fam-1|1
+true,fx-t08,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-t08|fam-1|2
+true,fx-t08,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-t08|fam-1|3
+true,fx-t08,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-t08|fam-2|1
+true,fx-t08,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-t08|fam-2|2
+true,fx-t08,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-t08|fam-2|3
+true,fx-t09,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-t09|fam-1|1
+true,fx-t09,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-t09|fam-1|2
+true,fx-t09,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-t09|fam-1|3
+true,fx-t09,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",1,fx-t09|fam-2|1
+true,fx-t09,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",2,fx-t09|fam-2|2
+true,fx-t09,2026-09-09,fam-2,constructed-fam-2,SHAPE_SPEC,0.1.0,"restatement: flux across the boundary under dissipation
+terms_used: flux, boundary, dissipation
+terms_added: none
+status: FAILS",3,fx-t09|fam-2|3
+true,fx-c01,2026-09-09,fam-1,constructed-fam-1,SHAPE_SPEC,0.1.0,I think this composes fine.,4,fx-c01|fam-1|malformed

@@ -1,0 +1,12 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+ledger/commits.jsonl,phase,text,3,3,0,,,,A2,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/commits.jsonl,repo,text,3,3,0,,,,JinnZ2/Bio-Grid-American-Manufacturing-,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/commits.jsonl,file,text,3,3,0,,,,reconstruct/bio-grid-american-manufacturing.md,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/commits.jsonl,sha256,text,3,3,0,,,,be136ecf51014e000731b10c19d711a1aca86982786dff9e,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/commits.jsonl,root_commit,text,3,3,0,,,,abb4b49c893e5e2179e0d45dd8bfdbb526f1c8b8,VOID,VOID,VOID,VOID,VOID,VOID
+ledger/commits.jsonl,bytes,number,3,3,0,,7593,10043,7711,bytes,the field's own name,VOID,VOID,VOID,VOID
+ledger/commits.jsonl,timestamp,date,3,3,0,,,,2026-09-22T17:02:36.593239+00:00,VOID,VOID,VOID,VOID,VOID,VOID
+repos-2026-09-22.csv,full_name,text,100,100,0,,,,JinnZ2/drift-archive-audit,VOID,VOID,VOID,VOID,VOID,VOID
+repos-2026-09-22.csv,pushed_at,date,100,100,0,,,,2026-09-22,VOID,VOID,VOID,VOID,VOID,VOID
+repos-2026-09-22.csv,visibility,text,100,100,0,,,,public,VOID,VOID,VOID,VOID,VOID,VOID
+repos-2026-09-22.csv,note,text,100,33,67,,,,this audit,VOID,VOID,VOID,VOID,VOID,VOID

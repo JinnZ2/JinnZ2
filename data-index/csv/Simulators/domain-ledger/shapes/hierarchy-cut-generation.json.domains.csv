@@ -1,0 +1,31 @@
+domain,read,depth,channel,adversarial_run,truncated,note
+ethology / non-human dominance,not_read,null,text,false,false,environment-coupling reading applies here; classify per the open item above before reading
+ecology,not_read,null,text,false,false,
+anthropology,not_read,null,text,false,false,author contradictions on detail are unresolvable from the page; follow-up channel closed
+archaeology,not_read,null,text,false,false,
+history,not_read,null,text,false,false,
+linguistics,not_read,null,text,false,false,
+music theory,not_read,null,text,false,false,
+poetry / literary form,not_read,null,text,false,false,
+visual art and craft traditions,not_read,null,text,false,false,
+geology,not_read,null,text,false,false,
+physics,not_read,null,text,false,false,
+thermodynamics,not_read,null,text,false,false,
+microbiology / colony organisation,not_read,null,text,false,false,
+mycology / fungal networks,not_read,null,text,false,false,
+soil systems,not_read,null,direct,false,false,
+hydrology,not_read,null,text,false,false,named as unsampled during this session
+medicine / surgical teams,not_read,null,text,false,false,credentialing structure grew outside the instance and is imported into it; ordering_origin must be recorded separately
+fire service,not_read,null,text,false,false,volunteer through present; cut rate and credentialing interval are documented and dated. Highest-yield unread domain.
+military organisation,not_read,null,text,false,false,
+corporate structure,not_read,null,direct,false,false,
+trucking and freight operations,not_read,null,direct,false,false,
+law and regulation,not_read,null,text,false,false,
+governance systems,not_read,null,text,false,false,
+religious institutions,not_read,null,text,false,false,
+theology,not_read,null,text,false,false,
+psychology,not_read,null,text,false,false,
+economics,not_read,null,text,false,false,
+kinship and council systems,not_read,null,live,false,false,"multi-clock case; live channel, truncation risk applies"
+mathematics / order theory,not_read,null,text,false,false,nested_containment sense lives here; likely not this claim
+computer science / type and file systems,not_read,null,text,false,false,organizing_abstraction sense lives here; likely not this claim

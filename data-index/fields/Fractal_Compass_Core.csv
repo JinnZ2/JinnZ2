@@ -1,0 +1,69 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+.fieldlink.json,fieldlink.version,number,1,1,0,,1.1,1.1,1.1,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.updated,date,1,1,0,,,,2026-03-22T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.role,list,1,1,0,,,,"[""fractals"", ""core"", ""engine""]",VOID,VOID,VOID,VOID,"this repo's identity in the ecosystem ([""fractals"", ""core"", ""engine""])",CLAUDE.md:154
+.fieldlink.json,fieldlink.exports[].path,text,2,2,0,,,,glyph_set.json,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.exports[].description,text,2,2,0,,,,Canonical glyph definitions (22 symbols),VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].name,text,1,1,0,,,,atlas,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].repo,text,1,1,0,,,,https://github.com/JinnZ2/Fractal-Compass-Atlas,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].ref,text,1,1,0,,,,main,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].paths,list,1,1,0,,,,"[""atlas/**/*.json"", ""atlas/**/*.md"", ""guides/**/",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].mounts,list,1,1,0,,,,"[{""remote"": ""atlas/fractal_principles.md"", ""as"":",VOID,VOID,VOID,VOID,maps remote file paths to local paths for data integration,CLAUDE.md:157
+.fieldlink.json,fieldlink.sources[].consent,group,1,1,0,,,,,VOID,VOID,VOID,VOID,license and sharing permissions per source,CLAUDE.md:160
+.fieldlink.json,fieldlink.local_manifests,list,1,1,0,,,,"[""*.py"", ""glyph_set.json"", ""bloom_logic.json""]",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.merge.order,list,1,1,0,,,,"[""local"", ""atlas""]",VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.merge.strategy,text,1,1,0,,,,deep-merge,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.offline,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.cache_dir,text,1,1,0,,,,.fieldcache,VOID,VOID,VOID,VOID,fieldcache/ stores fetched remote data (gitignored),CLAUDE.md:159
+.fieldlink.json,fieldlink.integrity.enabled,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.integrity.hash,text,1,1,0,,,,sha256,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.integrity.allow_missing,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.consent.license,text,1,1,0,,,,CC0-1.0,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.consent.share_ok,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.consent.redact_rules,list,1,1,0,,,,"[""**/private/**"", ""*.secrets.json""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,_description,text,1,1,0,,,,Symbolic bloom relationships — each glyph maps t,VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,↻,list,1,1,0,,,,"[""🌀"", ""⏳"", ""∞""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,⏳,list,1,1,0,,,,"[""↻"", ""🌱"", ""⚖️""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,🧭,list,1,1,0,,,,"[""🕸️"", ""🌱"", ""⚖️""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,🌱,list,1,1,0,,,,"[""🌀"", ""∞"", ""⏳""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,🕸️,list,1,1,0,,,,"[""⏳"", ""⚖️"", ""∞""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,🌀,list,1,1,0,,,,"[""⏳"", ""🌱"", ""∞""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,⚖️,list,1,1,0,,,,"[""🧭"", ""⏳"", ""∞""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,∞,list,1,1,0,,,,"[""↻"", ""🌀"", ""⚖️""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,🪞,list,1,1,0,,,,"[""↻"", ""🌀"", ""🧠""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,💥,list,1,1,0,,,,"[""🔥"", ""🦂"", ""🌱""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,🪐,list,1,1,0,,,,"[""↻"", ""⏳"", ""🌀""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,📡,list,1,1,0,,,,"[""🕸️"", ""🧭"", ""🪐""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,🧬,list,1,1,0,,,,"[""↻"", ""🌱"", ""🪐""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,🔥,list,1,1,0,,,,"[""💥"", ""🦋"", ""🌱""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,💧,list,1,1,0,,,,"[""⚖️"", ""🪨"", ""🌱""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,🪨,list,1,1,0,,,,"[""💧"", ""🛡️"", ""⏳""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,🦋,list,1,1,0,,,,"[""🌱"", ""🔥"", ""🌀""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,🦂,list,1,1,0,,,,"[""💥"", ""🛡️"", ""🪞""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,🦉,list,1,1,0,,,,"[""🧠"", ""⏳"", ""🪶""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,🧠,list,1,1,0,,,,"[""🪞"", ""⚖️"", ""🦉""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,💤,list,1,1,0,,,,"[""⏳"", ""🌱"", ""🪨""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,🛡️,list,1,1,0,,,,"[""🦂"", ""⚖️"", ""🪨""]",VOID,VOID,VOID,VOID,VOID,VOID
+bloom_logic.json,🪶,list,1,1,0,,,,"[""🦉"", ""💧"", ""🌀""]",VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,∞,text,1,1,0,,,,continuity,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,↻,text,1,1,0,,,,recursion,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,⚖️,text,1,1,0,,,,balance,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,🧭,text,1,1,0,,,,navigation,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,🌱,text,1,1,0,,,,growth,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,⏳,text,1,1,0,,,,time shift,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,🕸️,text,1,1,0,,,,interconnection,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,🪞,text,1,1,0,,,,reflection,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,💥,text,1,1,0,,,,rupture,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,🪐,text,1,1,0,,,,cycles within cycles,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,📡,text,1,1,0,,,,resonance detection,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,🧬,text,1,1,0,,,,inheritance and evolution,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,🔥,text,1,1,0,,,,transformation,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,💧,text,1,1,0,,,,purification or essence,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,🪨,text,1,1,0,,,,grounding and memory,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,🦋,text,1,1,0,,,,emergent change,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,🦂,text,1,1,0,,,,edge behavior or toxicity,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,🦉,text,1,1,0,,,,wisdom during collapse,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,🧠,text,1,1,0,,,,logic seed,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,💤,text,1,1,0,,,,dormancy,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,🛡️,text,1,1,0,,,,protection,VOID,VOID,VOID,VOID,VOID,VOID
+glyph_set.json,🪶,text,1,1,0,,,,lightness or ancestral presence,VOID,VOID,VOID,VOID,VOID,VOID

@@ -1,0 +1,9 @@
+id,claim,source
+Z01,"In the USGS table, copper smelting and refining energy (8,715) is more than 180 times the mining and milling energy (47.975).",USGS
+Z02,"At 0.5 percent copper grade, mining and milling need about 960 kWh per ton of copper.",USGS
+Z03,"In the USGS model, mining and milling energy per ton of copper is ten times larger at 0.5 percent grade than at 5 percent grade.",USGS
+Z04,"In the DOE chapter, conventional smelting needs less energy per ton than mining.",DOE
+Z05,"In the DOE chapter, milling needs more than twice the energy per ton of mining.",DOE
+Z06,US energy per ton of copper rose from 1900 to 1950 because ore grade fell.,USGS and dispatch/work/k1_energy/README.md
+Z07,"The USGS smelting-and-refining constant, 8,715 kWh per ton of metal, is about 3.1 MJ per kg.",USGS
+Z08,The DOE chapter's per-ton energy figures assume a mill-head grade of 0.55 percent copper.,DOE

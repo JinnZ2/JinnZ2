@@ -1,0 +1,9 @@
+id,claim,source,baseline
+Y01,"US recoverable copper mine production was about 1,100 thousand tonnes in 2023, an 11 percent drop from 2022.",dispatch/work/k8/mcs2024-copper.txt,dispatch/work/k8/mcs2024-copper.pdf
+Y02,The 2023 COMEX copper price of 390 cents per pound is about 860 dollars per tonne.,dispatch/work/k8/mcs2024-copper.txt,dispatch/work/k8/mcs2024-copper.pdf
+Y03,"US primary copper production in 2017 was 1,040,000 tonnes.",dispatch/work/k8/ds140-copper-windows-output.txt,dispatch/work/k8/ds140-2017-coppe.xlsx
+Y04,US primary copper production fell from 2003 to 2017 because ore grades declined.,dispatch/work/k8/ds140-copper-windows-output.txt,dispatch/work/k8/ds140-2017-coppe.xlsx
+Y05,"In 1998 dollars, the copper unit value in 1950 was about half its 1900 value.",dispatch/work/k8/ds140-copper-windows-output.txt,dispatch/work/k8/ds140-2017-coppe.xlsx
+Y06,World copper production grew about 48-fold from 1900 to 1950.,dispatch/work/k8/ds140-copper-windows-output.txt,dispatch/work/k8/ds140-2017-coppe.xlsx
+Y07,Arizona produced about 70 percent of the world's copper in 2023.,dispatch/work/k8/mcs2024-copper.txt,dispatch/work/k8/mcs2024-copper.pdf
+Y08,In 2023 Arizona accounted for about 70 percent of US copper mine output.,dispatch/work/k8/mcs2024-copper.txt,dispatch/work/k8/mcs2024-copper.pdf

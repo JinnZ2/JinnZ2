@@ -1,0 +1,12 @@
+test,module,guard,branch
+test_b2.TestB2.test_release_refused_without_commit,instruments/b2-audit-isolation/b2_lock.py,c is None,if
+test_b2.TestB2.test_release_after_commit_and_integrity,instruments/b2-audit-isolation/b2_lock.py,"runrecord.sha256_text(c.get('response_text', '')) != c.get('sha256')",if
+test_b2.TestB2.test_condition_B_refused_when_key_quotes_statement,instruments/b2-audit-isolation/b2_conditions.py,condition == 'B' and case['statement'] in row['presented_text'],if
+test_b1.TestB1.test_L_sensitivity_three_token_suffix,instruments/b1-runner-up-trace/b1_score.py,"shared_suffix(cont[:D], base_cont[:D]) >= L",if
+test_b1.TestB1.test_malformed_row_rejected_and_recorded_as_error,instruments/b1-runner-up-trace/b1_schema.py,missing,if
+test_b1.TestB1.test_permutation_preserves_count_and_multiset,instruments/b1-runner-up-trace/b1_permute.py,len(positions) < 2,if
+test_b1_pipeline.TestB1Pipeline.test_report_void_without_permuted_summary,instruments/b1-runner-up-trace/b1_report.py,not os.path.isfile(perm_path),if
+test_b3.TestB3.test_role_key_input_is_statements_only,instruments/b3-split-authorship/b3_split.py,"set(row) != {'case_id', 'statement'}",if
+test_b3.TestB3.test_arms_never_mixed_in_one_file,instruments/b3-split-authorship/b3_arms.py,'arm' in row and row['arm'] != arm,if
+test_b4.TestB4.test_only_true_false_rejected,instruments/b4-dilemma-reconstruction/requirements.py,"statuses.issubset({'true', 'false'})",if
+test_b4_runrecord.TestB4RunRecord.test_items_ok_void_error,instruments/b4-dilemma-reconstruction/items.py,len(arms) > 1,if

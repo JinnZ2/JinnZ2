@@ -1,0 +1,11 @@
+id,category,diameter_mm,length_mm,weight_g,links,musical_note,orbit_radius,spin,description
+UNI001,fastener,3,5,2,"[""UNI004"", ""UNI007""]",C4,1,up,Mandala node; phi ratio; covelent bond; harmonic C4; central orbit; spin up.
+UNI002,pipe,5,8,3,"[""UNI005"", ""UNI008""]",D4,1.618,down,Phi scaling; covelent link; musical D4; orbiting node; spin down.
+UNI003,bracket,8,13,5,"[""UNI001"", ""UNI006""]",E4,2.618,up,Mandala orbit; golden ratio; covelent cross-links; E4; spin up.
+UNI004,connector,13,21,8,"[""UNI001"", ""UNI007"", ""UNI010""]",F4,4.236,down,Peripheral node; phi progression; covelent resonance; F4; orbit radius 4.236; spin down.
+UNI005,fastener,21,34,13,"[""UNI002"", ""UNI008""]",G4,6.854,up,Mandala echo; phi scaling; covelent chain; G4; spin up.
+UNI006,pipe,34,55,21,"[""UNI003"", ""UNI009""]",A4,11.09,down,Orbit node; golden ratio alignment; covelent link; A4; spin down.
+UNI007,bracket,55,89,34,"[""UNI001"", ""UNI004""]",B4,17.944,up,Central mandala node; phi progression; covelent resonance; B4; spin up.
+UNI008,connector,89,144,55,"[""UNI002"", ""UNI005""]",C5,29.034,down,Orbiting node; phi scaling; covelent pairings; C5; spin down.
+UNI009,fastener,144,233,89,"[""UNI006"", ""UNI010""]",D5,46.068,up,Peripheral mandala; phi ratio; covelent bond; D5; spin up.
+UNI010,pipe,233,377,144,"[""UNI004"", ""UNI009""]",E5,75.102,down,Outer orbit node; phi scaling; covelent network; E5; spin down.

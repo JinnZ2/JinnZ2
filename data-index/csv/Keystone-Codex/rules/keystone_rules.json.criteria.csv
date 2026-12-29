@@ -1,0 +1,8 @@
+name,description,threshold,weight
+longevity,">= 300 years durable or revivable; where the figure is not derivable from the era, the entry must declare a longevity_basis",300,0.18
+replication,>= 2 regions independently,2,0.14
+unlocks_lineage,">= 2 downstream families, each resolving to an entry id or a term in rules/lineage_terms.json",2,0.12
+decentralization,>= 0.5 (0..1) systemic decentralization,0.5,0.1
+evidence_strength,mean quality across the entry's evidence >= 0.75,0.75,0.2
+evidence_independence,">= 3 distinct evidence types, so a verdict does not rest on one kind of record",3,0.14
+claim_coverage,every claim backed by at least one evidence_ref that resolves within the entry,1.0,0.12

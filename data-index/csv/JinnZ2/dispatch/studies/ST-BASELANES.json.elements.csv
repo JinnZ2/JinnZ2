@@ -1,0 +1,8 @@
+id,state,tag,text,scope,evidence,gap_link,register_id,review,runner,wo,claim_id,predicate,falsifier
+c1,CANDIDATE,DERIVED,"p/q terminates in base b exactly when the primes of q are a subset of the primes of b; 1/7 is exact in none of bases 2, 10, 12, 16, 60",positional finite expansions of exact rationals,tools/drive/2026-12-22/2026-12-22_luna_base-jump-minimal_v1.py exit 0 (Claude rerun); standard number-theory result,VOID,VOID,"[{""family"": ""Claude"", ""verdict"": ""RERUN_MATCH""}]",Luna,VOID,VOID,primes(q) not subset of primes(b),"a finite base-b digit string equal to 1/7 for b in {2,10,12,16,60}"
+c2,CANDIDATE,OBSERVED,Converting once at the lane boundary: 0 per-element conversions vs 360 when converting per element,"the flip-base12 test workload; op counts, not timed",tools/drive/2026-12-22/2026-12-22_luna_flip-base12-test_v1.py exit 0 with base_shift_tool sibling,VOID,VOID,"[{""family"": ""Claude"", ""verdict"": ""RERUN_MATCH""}]",Luna,VOID,VOID,VOID,VOID
+e1,EXPLORING,PROPOSED,"Sevens: is there a shadow shape the lanes are not seeing, an inverse or a sideways view (owner question)",VOID,VOID,VOID,VOID,[],VOID,VOID,VOID,VOID,VOID
+g1,GAP,UNKNOWN,What sits in the gaps where no lane carries sevens; human-interface choice of base vs something else,VOID,VOID,VOID,VOID,[],VOID,VOID,VOID,VOID,VOID
+e2,EXPLORING,PROPOSED,Fives produce different kinds of qualities (owner's words); quality set UNKNOWN,VOID,VOID,VOID,VOID,[],VOID,VOID,VOID,VOID,VOID
+g2,GAP,UNKNOWN,2D -> 3D -> 4D -> 5D lift: sentence cut off in transcript; completion UNKNOWN,VOID,VOID,VOID,VOID,[],VOID,VOID,VOID,VOID,VOID
+p1,PARKED,PROPOSED,First real workload for lane switching: owner's call,VOID,VOID,VOID,VOID,[],VOID,VOID,VOID,VOID,VOID

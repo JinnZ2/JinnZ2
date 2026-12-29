@@ -1,0 +1,8 @@
+level,title
+2,Example Code
+3,Python Usage
+1,Load the sensor definition
+1,Evaluate signals (replace with real metric values)
+1,Compute aggregate score
+1,Determine band
+3,Sensor Definition Example

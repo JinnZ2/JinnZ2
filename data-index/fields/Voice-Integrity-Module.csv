@@ -1,0 +1,214 @@
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
+audit/number-provenance-2026-12-01/register.json,summary.repo,text,1,1,0,,,,JinnZ2/Voice-Integrity-Module,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.base_commit,text,1,1,0,,,,dd7576cbd00a617daf38515cc144897b043e375d,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.date,date,1,1,0,,,,2026-12-01,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.scanner,text,1,1,0,,,,numcheck.py (copy in JinnZ2/Living-Intelligence-,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.counts.UNSOURCED,number,1,1,0,,22,22,22,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.kind_hint_counts.CLAIM_VALUE,number,1,1,0,,22,22,22,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.values,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.files,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.values_edited,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.efficiency_scope_missing,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.slots_added_2026_12_01,list,1,1,0,,,,"[""boundary"", ""environment_window""]",VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].id,text,22,22,0,,,,NP-001,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].file,text,22,22,0,,,,training/synthesis-targets.json,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].json_path,text,22,22,0,,,,targets[0].breath.breath_to_speech_ratio,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].value,number,22,22,0,,0.06,0.3,0.12,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].candidate_class,text,22,22,0,,,,UNSOURCED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].signals,list,22,16,6,,,,"[""PRECISION_EXCESS""]",VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].kind_hint,text,22,22,0,,,,CLAIM_VALUE,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].source_present,true/false,22,22,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].suspected_origin,text,22,22,0,,,,PATTERN_FILL_SUSPECTED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].reference_condition,always empty,22,0,22,null x22,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].units,always empty,22,0,22,null x22,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].method,always empty,22,0,22,null x22,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].rationale,always empty,22,0,22,null x22,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].fill_condition,text,22,22,0,,,,CLAIM_VALUE: source + method + reference conditi,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].reviewer,always empty,22,0,22,null x22,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].review_outcome,always empty,22,0,22,null x22,,,,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].status,text,22,22,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].boundary,always empty,22,0,22,null x22,,,,VOID,VOID,VOID,VOID,"where total_in is counted from and to. What sits outside it (waste heat, restarts, landfill, upkeep) is unregistered by the number",audit/number-provenance-2026-12-01/README.md:31
+audit/number-provenance-2026-12-01/register.json,rows[].environment_window,always empty,22,0,22,null x22,,,,VOID,VOID,VOID,VOID,"the conditions the number holds in (temperature, season, load, range) and that the environment must stay within for it to apply",audit/number-provenance-2026-12-01/README.md:32
+audit/number-provenance-2026-12-01/register.json,computed_output_files,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+modes/*.json,mode_id,text,22,22,0,,,,add-focus,VOID,VOID,VOID,VOID,VOID,VOID
+modes/*.json,mode_name,text,22,22,0,,,,ADD Focus,VOID,VOID,VOID,VOID,VOID,VOID
+modes/*.json,description,text,22,22,0,,,,"Short, direct delivery with frequent micro-pause",VOID,VOID,VOID,VOID,VOID,VOID
+modes/*.json,parameters.pitch_variation,text,22,20,0,none x2,,,low_controlled,VOID,VOID,VOID,VOID,VOID,VOID
+modes/*.json,parameters.inflection,text,22,22,0,,,,falling_end_only,VOID,VOID,VOID,VOID,VOID,VOID
+modes/*.json,parameters.pause_between_sentences,text,22,22,0,,,,1.4s,VOID,VOID,VOID,VOID,VOID,VOID
+modes/*.json,parameters.upspeak,true/false,22,22,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+modes/*.json,parameters.filler_enabled,true/false,22,22,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+modes/*.json,parameters.emotion_simulation,true/false,22,22,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+modes/*.json,parameters.compression_level,text,22,22,0,,,,medium_high,VOID,VOID,VOID,VOID,VOID,VOID
+modes/*.json,parameters.cadence,text,22,22,0,,,,measured_chunks,VOID,VOID,VOID,VOID,VOID,VOID
+modes/*.json,parameters.emphasis_points,text,22,20,0,none x2,,,logic_nodes_only,VOID,VOID,VOID,VOID,VOID,VOID
+modes/*.json,parameters.silence_respect,true/false,22,22,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+modes/*.json,parameters.interruptible,true/false,22,22,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+modes/*.json,intended_use,list,22,22,0,,,,"[""Users with Attention Deficit Disorder"", ""Envir",VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,protocol,text,1,1,0,,,,Voice Integrity Protocol,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,version,number,1,1,0,,0.1,0.1,0.1,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,maintainer,text,1,1,0,,,,JinnZ2,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,license,text,1,1,0,,,,CC0-1.0,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,core_principles,list,1,1,0,,,,"[""Silence is syntax"", ""Tone mirrors function, no",VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,default_settings.pause_between_sentences,text,1,1,0,,,,1.6s,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,default_settings.upspeak,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,false,CLAUDE.md:114
+protocol.json,default_settings.filler_enabled,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,false,CLAUDE.md:115
+protocol.json,default_settings.emotion_simulation,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,false,CLAUDE.md:116
+protocol.json,default_settings.silence_respect,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,default_settings.interruptible,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,false,CLAUDE.md:153
+protocol.json,invariants.description,text,1,1,0,,,,Held by every mode in every family. A mode file ,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,invariants.upspeak,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,false,CLAUDE.md:114
+protocol.json,invariants.filler_enabled,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,false,CLAUDE.md:115
+protocol.json,invariants.emotion_simulation,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,false,CLAUDE.md:116
+protocol.json,invariants.silence_respect,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,constraints.pause_between_sentences.min,text,1,1,0,,,,0.8s,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,constraints.pause_between_sentences.max,text,1,1,0,,,,3.2s,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,constraints.pause_between_sentences.default,text,1,1,0,,,,1.6s,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,constraints.pause_between_sentences.observed_min,text,1,1,0,,,,0.8s,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,constraints.pause_between_sentences.observed_max,text,1,1,0,,,,3.2s,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,constraints.pause_between_sentences.note,text,1,1,0,,,,Range is honored by all 22 modes; field-mode sit,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,signal_priority.description,text,1,1,0,,,,Degradation order under load. Listed most-expend,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,signal_priority.order,list,1,1,0,,,,"[""tone"", ""pacing"", ""accuracy"", ""structure""]",VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,layers.protocol.path,text,1,1,0,,,,modes/,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,layers.protocol.defines,text,1,1,0,,,,What voice should do — the 11-parameter schema.,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,layers.production.path,text,1,1,0,,,,training/,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,layers.production.defines,text,1,1,0,,,,"How voice should sound — breath, tone color, pau",VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,layers.synthesis.path,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,layers.synthesis.defines,text,1,1,0,,,,What generates the sound. External; not specifie,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,mode_families.core.description,text,1,1,0,,,,Original logic-delivery modes.,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,mode_families.core.modes,list,1,1,0,,,,"[""symbolic-monotone"", ""field-mode"", ""elder-tone""",VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,mode_families.accessibility.description,text,1,1,0,,,,Modes shaped around specific cognitive and senso,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,mode_families.accessibility.modes,list,1,1,0,,,,"[""add-focus"", ""adhd-flow"", ""autism-clarity"", ""bl",VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,mode_families.endangered_languages.description,text,1,1,0,,,,Prosodic preservation of at-risk oral traditions,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,mode_families.endangered_languages.status,text,1,1,0,,,,0.1-draft,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,mode_families.endangered_languages.modes,list,1,1,0,,,,"[""sami-joik"", ""dine-oral"", ""tsalagi-voice"", ""haw",VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,available_modes,list,1,1,0,,,,"[""symbolic-monotone"", ""field-mode"", ""elder-tone""",VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,recommended_backends,list,1,1,0,,,,"[""OpenVoice"", ""Coqui TTS"", ""ElevenLabs"", ""Bark"",",VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,extensions.sigils,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,extensions.symbolic_mode_tags,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,extensions.cultural_tone_tags,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,planned_extensions.sigils,text,1,1,0,,,,Declared available in v0.1 but never implemented,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,planned_extensions.auditory_trust_calibration,text,1,1,0,,,,Companion symbolic protocol proposed in legacy/o,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,planned_extensions.backend_adapter,text,1,1,0,,,,training/synthesis-targets.json defines conditio,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,validation.command,text,1,1,0,,,,python3 tools/validate.py,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,validation.record,text,1,1,0,,,,docs/audit-log.md,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,validation.note,text,1,1,0,,,,tools/validate.py is the authoritative vocabular,VOID,VOID,VOID,VOID,VOID,VOID
+protocol.json,tags,list,1,1,0,,,,"[""symbolic"", ""non-performative"", ""oral-tradition",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,framework,text,6,6,0,,,,Voice Production Training — Breath Patterns,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,version,text,6,6,0,,,,0.1-draft,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,description,text,6,6,0,,,,Breath is not filler between words. It is struct,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_types[].type_id,text,7,7,0,,,,onset_breath,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_types[].name,text,7,7,0,,,,Onset Breath,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_types[].description,text,7,7,0,,,,Inhalation before the first word of a passage or,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_types[].position,text,7,7,0,,,,pre_passage,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_types[].audibility,text,7,7,0,,,,soft,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_types[].typical_duration,text,7,7,0,,,,0.4s–0.8s,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_types[].function,text,7,7,0,,,,grounding,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_types[].training_note,text,7,7,0,,,,Should be audible enough to signal speech is beg,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_parameters.breath_to_speech_ratio.description,text,1,1,0,,,,Proportion of total vocalization time occupied b,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_parameters.breath_to_speech_ratio.range,text,1,1,0,,,,0.05–0.30,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_parameters.breath_to_speech_ratio.unit,text,1,1,0,,,,ratio,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_parameters.breath_to_speech_ratio.low_example,text,1,1,0,,,,"0.05 — field-mode: minimal breath, tight deliver",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_parameters.breath_to_speech_ratio.mid_example,text,1,1,0,,,,"0.15 — symbolic-monotone: balanced breath, even ",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_parameters.breath_to_speech_ratio.high_example,text,1,1,0,,,,"0.30 — hawaiian-oli: breath-structured, breath i",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_parameters.breath_regularity.description,text,1,1,0,,,,How predictable the breath timing pattern is acr,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_parameters.breath_regularity.values,list,1,1,0,,,,"[""metronomic"", ""regular"", ""organic"", ""irregular""",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_parameters.breath_regularity.metronomic,text,1,1,0,,,,"Machine-like regularity. Used in debug-tone, fie",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_parameters.breath_regularity.regular,text,1,1,0,,,,Predictable but not rigid. Used in symbolic-mono,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_parameters.breath_regularity.organic,text,1,1,0,,,,Natural variation within a stable pattern. Most ,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_parameters.breath_regularity.irregular,text,1,1,0,,,,"Breath responds to content weight, not clock. El",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_parameters.breath_regularity.breath_led,text,1,1,0,,,,"Speech follows breath, not the reverse. Hawaiian",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_parameters.breath_depth.description,text,1,1,0,,,,Perceived depth of inhalation — maps to resonanc,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_parameters.breath_depth.values,list,1,1,0,,,,"[""shallow"", ""moderate"", ""deep"", ""diaphragmatic""]",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_parameters.breath_depth.shallow,text,1,1,0,,,,"Quick, efficient. Field-mode, debug-tone.",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_parameters.breath_depth.moderate,text,1,1,0,,,,Normal conversational depth. Most modes.,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_parameters.breath_depth.deep,text,1,1,0,,,,"Full lung engagement. Elder-tone, lakota-oral, g",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,breath_parameters.breath_depth.diaphragmatic,text,1,1,0,,,,"Deep belly breath, audible settling. Ceremonial ",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,cultural_breath_notes.hawaiian_oli,text,1,1,0,,,,"In oli tradition, the breath defines the phrase.",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,cultural_breath_notes.lakota,text,1,1,0,,,,Breath before sacred speech is itself prayer. It,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,cultural_breath_notes.sami_joik,text,1,1,0,,,,Joik breath is circular — the end of one breath-,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,cultural_breath_notes.ainu_yukar,text,1,1,0,,,,"Yukar breath is rhythmic and repetitive, support",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,cultural_breath_notes.aramaic_liturgical,text,1,1,0,,,,Liturgical breath is slow and reverential. The i,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].dimension_id,text,14,14,0,,,,loudness_range,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].name,text,14,14,0,,,,Loudness Range,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].description,text,14,14,0,,,,The span between the quietest and loudest moment,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].values[],group,36,36,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,anti_performative_constraint,text,1,1,0,,,,Dynamic contours exist to serve the content and ,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,pause_types[].type_id,text,8,8,0,,,,micro_pause,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,pause_types[].name,text,8,8,0,,,,Micro-Pause,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,pause_types[].description,text,8,8,0,,,,Barely perceptible break within a phrase. Provid,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,pause_types[].duration_range,text,8,8,0,,,,0.1s–0.3s,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,pause_types[].silence_quality,text,8,8,0,,,,held,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,pause_types[].function,text,8,8,0,,,,rhythmic_regulation,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,pause_types[].listener_effect,text,8,8,0,,,,Unconscious processing. The listener does not no,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,pause_types[].training_note,text,8,8,0,,,,Present in all modes but most critical in adhd-f,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,silence_quality.description,text,1,1,0,,,,The perceptual character of the silence within a,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,silence_quality.qualities.held,text,1,1,0,,,,"Tense, expectant silence. The listener waits. So",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,silence_quality.qualities.open,text,1,1,0,,,,"Relaxed, spacious silence. The listener rests. N",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,silence_quality.qualities.still,text,1,1,0,,,,"Deep, motionless silence. The listener enters th",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,silence_quality.qualities.transitional,text,1,1,0,,,,"Brief, functional silence. A gear-shift. The lis",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,silence_quality.qualities.resonant_decay,text,1,1,0,,,,The previous word's resonance fades naturally in,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,silence_quality.qualities.open_with_breath,text,1,1,0,,,,"The silence contains an audible breath, marking ",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,pause_rules.never_fill_silence,text,1,1,0,,,,"No mode should fill pauses with filler sounds, t",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,pause_rules.duration_is_minimum,text,1,1,0,,,,"Protocol-defined pause durations are minimums, n",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,pause_rules.sacred_pauses_are_inviolable,text,1,1,0,,,,In cultural modes where pause carries sacred or ,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,pause_rules.accessibility_pauses_are_functional,text,1,1,0,,,,"In accessibility modes, pauses serve processing ",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,pause_rules.pause_before_emphasis,text,1,1,0,,,,"When emphasis_points are active, a micro-pause o",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].mode_id,text,22,22,0,,,,symbolic-monotone,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].mode_name,text,22,22,0,,,,Symbolic Monotone,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].breath.primary_types,list,22,22,0,,,,"[""phrase_breath"", ""boundary_breath""]",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].breath.breath_to_speech_ratio,number,22,22,0,,0.06,0.3,0.12,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].breath.breath_regularity,text,22,22,0,,,,regular,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].breath.breath_depth,text,22,22,0,,,,moderate,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].tone_color.warmth,text,22,22,0,,,,neutral,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].tone_color.weight,text,22,22,0,,,,balanced,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].tone_color.brightness,text,22,22,0,,,,neutral,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].tone_color.clarity,text,22,22,0,,,,clear,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].tone_color.presence,text,22,22,0,,,,centered,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].pause_emphasis.primary_pause_types,list,22,22,0,,,,"[""clause_pause"", ""sentence_pause""]",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].pause_emphasis.emphasis_method,text,22,22,0,,,,weight_pause,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].pause_emphasis.silence_quality,text,22,22,0,,,,transitional,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].vocal_texture.resonance,text,22,22,0,,,,oral,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].vocal_texture.grain,text,22,22,0,,,,smooth,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].vocal_texture.onset,text,22,22,0,,,,neutral,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].vocal_texture.breathiness,text,22,22,0,,,,clear,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].vocal_texture.register,text,22,22,0,,,,modal,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].dynamics.loudness_range,text,22,22,0,,,,narrow,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].dynamics.energy_arc,text,22,22,0,,,,flat,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].dynamics.phrase_dynamics,text,22,22,0,,,,even_distributed,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,targets[].dynamics.spectral_warmth,text,22,22,0,,,,neutral_constant,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].spectrum,list,5,5,0,,,,"[""cool"", ""neutral"", ""warm"", ""deep_warm""]",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.cool,text,1,1,0,,,,"Higher spectral center of gravity, less low-freq",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.neutral,text,2,2,0,,,,"Balanced spectral distribution, no emphasis on w",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.warm,text,1,1,0,,,,"Lower spectral center, prominent fundamental and",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.deep_warm,text,1,1,0,,,,"Very low spectral center, chest resonance domina",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].training_note,text,5,5,0,,,,Warmth is not friendliness. A warm voice in elde,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.light,text,1,1,0,,,,"Higher pitch center, faster articulation, less d",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.balanced,text,1,1,0,,,,"Moderate pitch, even stress distribution",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.grounded,text,1,1,0,,,,"Lower pitch tendency, longer stressed syllables,",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.heavy,text,1,1,0,,,,"Low pitch, maximum duration on stressed syllable",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.dark,text,1,1,0,,,,"Attenuated high frequencies, rounded vowels, bac",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.shaded,text,1,1,0,,,,"Slightly attenuated highs, soft edges on consona",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.bright,text,1,1,0,,,,"Prominent upper harmonics, forward placement, cl",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.crystalline,text,1,1,0,,,,"Maximum high-frequency clarity, precise articula",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.veiled,text,1,1,0,,,,"Blurred word boundaries, connected speech, vowel",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.soft_focus,text,1,1,0,,,,"Gentle articulation, words distinguishable but n",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.clear,text,1,1,0,,,,"Standard articulation, all phonemes distinguisha",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.precise,text,1,1,0,,,,"Enhanced articulation, slight pause between word",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.hyper_articulated,text,1,1,0,,,,"Maximum phoneme distinction, each word isolated.",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.distant,text,1,1,0,,,,"More reverb, softer attack, reduced high frequen",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.centered,text,1,1,0,,,,"Balanced, natural distance. Voice is in front of",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.near,text,1,1,0,,,,"Less reverb, warmer low end, closer proximity fe",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.intimate,text,1,1,0,,,,"Minimal reverb, full low-frequency presence, whi",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,dimensions[].acoustic_correlates.internal,text,1,1,0,,,,"Near-whisper, maximum proximity, almost inside t",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,compound_profiles.description,text,1,1,0,,,,Common combinations of tone color dimensions tha,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,compound_profiles.profiles[].name,text,5,5,0,,,,Grounded Authority,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,compound_profiles.profiles[].warmth,text,5,5,0,,,,warm,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,compound_profiles.profiles[].weight,text,5,5,0,,,,grounded,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,compound_profiles.profiles[].brightness,text,5,5,0,,,,neutral,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,compound_profiles.profiles[].clarity,text,5,5,0,,,,clear,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,compound_profiles.profiles[].presence,text,5,5,0,,,,centered,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,compound_profiles.profiles[].used_by,list,5,5,0,,,,"[""elder-tone"", ""maori-whaikorero"", ""lakota-oral""",VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,cultural_texture_notes.note,text,1,1,0,,,,Vocal texture is culturally situated. What follo,VOID,VOID,VOID,VOID,VOID,VOID
+training/*.json,cultural_texture_notes.observations,list,1,1,0,,,,"[""Lakota elder speech often carries chest resona",VOID,VOID,VOID,VOID,VOID,VOID
