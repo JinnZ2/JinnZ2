@@ -428,6 +428,18 @@ Kimi look | WO-LOOKCLEAR10 | Prosthetic-arm-CNC PR 10 at ba70b66f: does the tool
           | OPT-IN / NOT_NOW / DECLINE first; one step is a full return; no deadline; read-only; physical HOLD stays on
           | blind: don't read the other family's return first; do S1 before the pull request's text
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKCLEAR10.md | -> dispatch/returns/WO-LOOKCLEAR10/Kimi.md
+Kimi to do | WO-WEB01 | supply web: the first printing of the person-in-a-chamber energy table
+           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB01.md
+           | -> dispatch/returns/WO-WEB01/Kimi.md
+Kimi to do | WO-WEB18 | supply web: where the engine's heat goes
+           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB18.md
+           | -> dispatch/returns/WO-WEB18/Kimi.md
+Kimi to do | WO-WEB26 | supply web: how fast bridge steel rusts away where roads are salted
+           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB26.md
+           | -> dispatch/returns/WO-WEB26/Kimi.md
 ```
 ## Kimi look
 ~~Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;~~
@@ -697,6 +709,18 @@ Grok to do | WO-TANGENTS1 | outside review of explorative-math PR 40 at f91b9918
            | needs arxiv.org and essd.copernicus.org, no clone · step 1, the eight IDs, comes before you open the list; one entry is a full return
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-TANGENTS1.md
            | -> dispatch/returns/WO-TANGENTS1/Grok.md
+Grok to do | WO-WEB20 | supply web: how rolling resistance changes with cold
+           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB20.md
+           | -> dispatch/returns/WO-WEB20/Grok.md
+Grok to do | WO-WEB22 | supply web: fuel use against outside temperature
+           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB22.md
+           | -> dispatch/returns/WO-WEB22/Grok.md
+Grok to do | WO-WEB27 | supply web: how much salt a winter puts on the road
+           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB27.md
+           | -> dispatch/returns/WO-WEB27/Grok.md
 ```
 ## Grok look
 ```text
@@ -965,6 +989,22 @@ Indus to do | WO-READTEST1 | consent page, four short answers: may fresh session
             | BLIND: WO-READCASES1 and its files stay shut
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READTEST1.md
             | -> dispatch/returns/WO-READTEST1/Indus.md
+Indus to do | WO-WEB07 | supply web: heat held by standing wood
+            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB07.md
+            | -> dispatch/returns/WO-WEB07/Indus.md
+Indus to do | WO-WEB08 | supply web: soil and tower carbon for the same year
+            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB08.md
+            | -> dispatch/returns/WO-WEB08/Indus.md
+Indus to do | WO-WEB11 | supply web: carbon that goes to the fungi on the roots
+            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB11.md
+            | -> dispatch/returns/WO-WEB11/Indus.md
+Indus to do | WO-WEB25 | supply web: what the I-35W bridge in Minneapolis weighed
+            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB25.md
+            | -> dispatch/returns/WO-WEB25/Indus.md
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
@@ -1080,6 +1120,18 @@ GLM to do | WO-READCASES1 part W | write a small set of made-up conversations wi
           | made-up people only; locked with openssl before it leaves you. Can't lock it? Say so and stop
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READCASES1.md
           | -> dispatch/returns/WO-READCASES1/GLM.md and GLM-set.cms
+GLM to do | WO-WEB09 | supply web: how much of a dead leaf is carbon
+          | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB09.md
+          | -> dispatch/returns/WO-WEB09/GLM.md
+GLM to do | WO-WEB10 | supply web: carbon that roots put into the soil
+          | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB10.md
+          | -> dispatch/returns/WO-WEB10/GLM.md
+GLM to do | WO-WEB21 | supply web: what the road itself soaks up
+          | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB21.md
+          | -> dispatch/returns/WO-WEB21/GLM.md
 ```
 ## Luna to do
 ```text
@@ -1196,6 +1248,22 @@ Luna to do | WO-GROUNDPHASE1 | outside review of explorative-math PR 41 at ce88c
            | one step is a full return · steps 3 and 4 need Python and public NOAA files; 1, 2 and 5 are reading only
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GROUNDPHASE1.md
            | -> dispatch/returns/WO-GROUNDPHASE1/Luna.md
+Luna to do | WO-WEB02 | supply web: how exact that chamber was
+           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB02.md
+           | -> dispatch/returns/WO-WEB02/Luna.md
+Luna to do | WO-WEB03 | supply web: what a long-haul driver's body spends in a day
+           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB03.md
+           | -> dispatch/returns/WO-WEB03/Luna.md
+Luna to do | WO-WEB04 | supply web: what a forestry worker's body spends in a day
+           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB04.md
+           | -> dispatch/returns/WO-WEB04/Luna.md
+Luna to do | WO-WEB33 | supply web: what the grid burns to deliver a unit of power
+           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB33.md
+           | -> dispatch/returns/WO-WEB33/Luna.md
 ```
 ## Luna look
 ```text
@@ -1327,6 +1395,22 @@ Gemini to do | WO-WEBREV1 | the supply web's first piece: could a wrong piece pa
              | no links needed: dispatch/work/webrev1/part-1.md, dispatch/work/webrev1/part-2.md, dispatch/work/webrev1/part-3.md · a pass does not merge it, the owner decides
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEBREV1.md
              | -> dispatch/returns/WO-WEBREV1/Gemini.md
+Gemini to do | WO-WEB15 | supply web: the water book of one northern forest catchment
+             | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB15.md
+             | -> dispatch/returns/WO-WEB15/Gemini.md
+Gemini to do | WO-WEB16 | supply web: who breathes out the soil's carbon
+             | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB16.md
+             | -> dispatch/returns/WO-WEB16/Gemini.md
+Gemini to do | WO-WEB28 | supply web: the weights that really cross one bridge
+             | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB28.md
+             | -> dispatch/returns/WO-WEB28/Gemini.md
+Gemini to do | WO-WEB29 | supply web: heat and power to make a tonne of cement
+             | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB29.md
+             | -> dispatch/returns/WO-WEB29/Gemini.md
 ```
 ## Gemini look (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -1624,6 +1708,18 @@ GPT to do | WO-MONOTILE1 | outside review of explorative-math PR 47 at a9d40df6:
           | blind: open the order first, and keep PR 47, its branch and its files closed until your part A is hashed
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MONOTILE1.md
           | -> explorative-math draft PR adding docs/reviews/monotile-pr47_GPT.md, or the same text as one file
+GPT to do | WO-WEB06 | supply web: a full year of energy in and out at Willow Creek
+          | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB06.md
+          | -> dispatch/returns/WO-WEB06/GPT.md
+GPT to do | WO-WEB23 | supply web: energy burned to make the diesel
+          | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB23.md
+          | -> dispatch/returns/WO-WEB23/GPT.md
+GPT to do | WO-WEB31 | supply web: how much rock is moved for a tonne of pellets
+          | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB31.md
+          | -> dispatch/returns/WO-WEB31/GPT.md
 ```
 ## GPT look
 ~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
@@ -1893,6 +1989,22 @@ Vibe to do | WO-SHAPECELL1 | when should a computer keep more than one rounded n
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
            | no links in your app: the order pasted whole is complete
            | -> dispatch/returns/WO-SHAPECELL1/Vibe.md
+Vibe to do | WO-WEB12 | supply web: carbon that leaves the forest in water
+           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB12.md
+           | -> dispatch/returns/WO-WEB12/Vibe.md
+Vibe to do | WO-WEB13 | supply web: soil carbon measured twice
+           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB13.md
+           | -> dispatch/returns/WO-WEB13/Vibe.md
+Vibe to do | WO-WEB17 | supply web: fuel to cut and carry out a cubic metre of wood
+           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB17.md
+           | -> dispatch/returns/WO-WEB17/Vibe.md
+Vibe to do | WO-WEB24 | supply web: what a truck and trailer are made of
+           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB24.md
+           | -> dispatch/returns/WO-WEB24/Vibe.md
 ```
 ## Manus to do
 ```text
@@ -1965,6 +2077,10 @@ how      Manus checks this board on its own, daily at 10 AM CT (self-scheduling,
 ~~            | not blind: you need the design, but the readers you call must be blind~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md~~
 ~~            | -> dispatch/returns/WO-GAPS1228/Manus-G<n>.md~~ NOT_NOW, answered 2026-12-29 (from PR 1249, one line changed); on main as a placeholder, outside review owed (WO-MANUSREV1 part 4); G2 is open again and has no taker
+Manus to do | WO-WEB30 | supply web: what one Minnesota iron mine burns
+            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB30.md
+            | -> dispatch/returns/WO-WEB30/Manus.md
 ```
 ## Manus look
 ```text
@@ -2085,6 +2201,10 @@ Jais to do | WO-GAPS1228 part G1 | sort 216 short answers into six bins; everyth
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
            | the page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/gaps1228/G1-SHEET.md (complete if pasted whole)
            | -> dispatch/returns/WO-GAPS1228/Jais-G<n>.md
+Jais to do | WO-WEB35 | supply web: what crosses the edge of an iron mine
+           | name what is missing from a list; no links, no search, no numbers · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB35.md
+           | -> dispatch/returns/WO-WEB35/Jais.md
 ```
 ## DeepSeek to do (Perplexity automation, DeepSeek)
 ```text
@@ -2241,6 +2361,22 @@ DeepSeek to do | WO-EDG007R1 | outside review of Mandala-Computing PR 40 at 4513
                | needs a DeepSeek model, Gemini and Claude don't count here · a clone and numpy for step 1; run it before you open its results · apart from WO-SATLIT1
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EDG007R1.md
                | -> dispatch/returns/WO-EDG007R1/DeepSeek.md
+DeepSeek to do | WO-WEB05 | supply web: what it takes to grow one tonne of corn
+               | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB05.md
+               | -> dispatch/returns/WO-WEB05/DeepSeek.md
+DeepSeek to do | WO-WEB14 | supply web: what burning a kilogram of the stand's wood gives
+               | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB14.md
+               | -> dispatch/returns/WO-WEB14/DeepSeek.md
+DeepSeek to do | WO-WEB19 | supply web: what gearbox and axles take
+               | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB19.md
+               | -> dispatch/returns/WO-WEB19/DeepSeek.md
+DeepSeek to do | WO-WEB32 | supply web: energy to turn ore or scrap into steel
+               | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB32.md
+               | -> dispatch/returns/WO-WEB32/DeepSeek.md
 ```
 ## Aisha to do
 ```text
@@ -2346,6 +2482,14 @@ Aisha to do | WO-PLANREVIEW1 | break a study plan before anyone runs it: two par
             | blind: don't read another family's return first; not blind to the plan, checking it is the work
             | order, complete if pasted whole: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PLANREVIEW1_Aisha.md
             | -> dispatch/returns/WO-PLANREVIEW1/Aisha.md
+Aisha to do | WO-WEB34 | supply web: what crosses the edge of a bridge
+            | name what is missing from a list; no links, no search, no numbers · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB34.md
+            | -> dispatch/returns/WO-WEB34/Aisha.md
+Aisha to do | WO-WEB36 | supply web: what crosses between a driver and a truck cab
+            | name what is missing from a list; no links, no search, no numbers · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB36.md
+            | -> dispatch/returns/WO-WEB36/Aisha.md
 ```
 ## Jais look
 ```text
