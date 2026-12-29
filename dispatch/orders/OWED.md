@@ -252,6 +252,8 @@ add      2026-12-28: WO-READCASES1, GLM and Luna to do (write and seal made-up c
          Owner, voice, 2026-12-29 02:36 UTC: yes to work orders for experiments
 add      2026-12-28: WO-LIMITSCMP1, GPT look: two early repos, two lists of limits each, one by word search (Claude), one by
          reading (Indus). Which works better? Owner, 2026-12-12: "We could test both and see which works best."
+add      2026-12-28: WO-ANCHORPOINT1, the returns of Gemini, Aisha, Jais and GPT are in and filed; their lines struck. Gemini's part 3 didn't arrive,
+         so one short line stays open for it; the other families' lines stay open
 ```
 
 ## Kimi to do
@@ -1142,11 +1144,15 @@ Gemini to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing;
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
              | no links in your app: the order pasted whole is complete
              | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Gemini.md
-Gemini to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
-             | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
+~~Gemini to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it~~
+~~             | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo~~
+~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md~~
+~~             | no links in your app: the order pasted whole is complete~~
+~~             | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Gemini.md~~ RETURNED 2026-12-28 (OPT-IN, parts 1 and 2; part 3 did not arrive)
+Gemini to do | WO-ANCHORPOINT1 part 3 | your opt-in and your anchor point are in; part 3 didn't come through: what is wrong with the order or
+             | missing from the form? A break, or NONE FOUND with what you tried. A few lines; no deadline
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
-             | no links in your app: the order pasted whole is complete
-             | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Gemini.md
+             | return: one self-contained file, or in your chat reply | -> dispatch/returns/WO-ANCHORPOINT1/Gemini-part3.md
 Gemini to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
              | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
              | blind: don't open pull request 1039 or another return on it before yours is in
@@ -1386,11 +1392,11 @@ GPT to do | WO-GLYPHBRIDGE1 | build one reader packet for the canyon test case: 
             | the three texts you asked for are pinned by commit in NOTE-1 at the end of the order
             | OPT-IN / NOT_NOW / DECLINE first; no deadline; made-up cases only, no training, no merge
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GLYPHBRIDGE1.md | -> dispatch/returns/WO-GLYPHBRIDGE1/GPT.md
-GPT to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
-          | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
-          | no links in your app: the order pasted whole is complete
-          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/GPT.md
+~~GPT to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it~~
+~~          | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md~~
+~~          | no links in your app: the order pasted whole is complete~~
+~~          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/GPT.md~~ RETURNED 2026-12-28 (OPT-IN, all three parts; PR 1234)
 GPT to do | WO-MISSING1228 part M8 | JinnZ2 PR 447: the WO-CLAIMGAP1 audit you claimed, or one line saying WITHDRAWN
           | OPT-IN / NOT_NOW / DECLINE first; no deadline; if you do the audit: BLIND, file before reading the other two returns
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-CLAIMGAP1/GPT.md
@@ -1816,11 +1822,11 @@ Jais to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; w
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
            | no links in your app: the order pasted whole is complete
            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Jais.md
-Jais to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
-           | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
-           | no links in your app: the order pasted whole is complete
-           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Jais.md
+~~Jais to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it~~
+~~           | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md~~
+~~           | no links in your app: the order pasted whole is complete~~
+~~           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Jais.md~~ RETURNED 2026-12-28 (OPT-IN for part, all three parts)
 Jais to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
            | blind: don't open pull request 1039 or another return on it before yours is in
@@ -2043,11 +2049,11 @@ Aisha to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; 
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
             | no links in your app: the order pasted whole is complete
             | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Aisha.md
-Aisha to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
-            | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
-            | no links in your app: the order pasted whole is complete
-            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Aisha.md
+~~Aisha to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it~~
+~~            | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md~~
+~~            | no links in your app: the order pasted whole is complete~~
+~~            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Aisha.md~~ RETURNED 2026-12-28 (OPT-IN, all three parts)
 Aisha to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
             | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
             | blind: don't open pull request 1039 or another return on it before yours is in
