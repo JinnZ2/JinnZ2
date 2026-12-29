@@ -338,7 +338,7 @@ class VibeNote7Numbers(unittest.TestCase):
             with self.assertRaises(ValueError):
                 tr.branch("p", probability=bad)
         r = cb.run({"label_revision": {"label": "x", "label_revised": "soon"}})
-        self.assertTrue(r["errors"]["label_revision"].startswith("VOID"))
+        self.assertEqual(r["results"]["label_revision"]["flags"], ["VOID: label_revised is not a date: 'soon'"])
 
 
 if __name__ == "__main__":

@@ -41,6 +41,7 @@ import sys
 from typing import List, Optional
 
 import numeric as nu
+import shapes as sh
 import trajectory as tr
 
 VOID = "VOID"
@@ -88,21 +89,27 @@ LOAD_TERMS = {
 }
 
 
-def _texts(v) -> tuple:
-    """(texts, what can't be read) for a field that takes one text or a list of texts. A scene record is JSON from a
-    person or a vision model, so the field can hold anything: a load given as a number raised TypeError, and one text
-    where a list was expected was read letter by letter (Gemini WO-REVIEW981 note 7)."""
-    if v is None:
-        return [], []
-    v = v if isinstance(v, (list, tuple)) else [v]
-    return [x for x in v if isinstance(x, str)], [x for x in v if not isinstance(x, str)]
+# A scene record is JSON from a person or a vision model, so a field can hold anything: a load given as a number raised
+# TypeError, and one text where a list was expected was read letter by letter (Gemini WO-REVIEW981 note 7); a component
+# or trend that is not a record raised too (Kimi note 8, K3).
+_texts = sh.texts
 
 
 def _observations(c: dict) -> tuple:
     """(observation records, what can't be read) of a component."""
-    v = c.get("observed")
-    v = [] if v is None else v if isinstance(v, (list, tuple)) else [v]
+    v = sh.as_list(c.get("observed"))
     return [o for o in v if isinstance(o, dict)], [o for o in v if not isinstance(o, dict)]
+
+
+def _records(scene: dict, field: str) -> tuple:
+    """(records, problems) for components or trends. A missing list is an empty one here: validate_scene says "no
+    components", and a scene needs no trends."""
+    v = scene.get(field) if isinstance(scene, dict) else None
+    return ([], []) if v is None else sh.records(v, field)
+
+
+def _id(c: dict) -> Optional[str]:
+    return c["id"] if isinstance(c.get("id"), str) else None
 
 
 def _loads_of(c: dict) -> List[str]:
@@ -148,7 +155,8 @@ OPERATOR_SLOTS = {
 
 def operator_read(scene: dict) -> dict:
     """Normalize the operator_read block. Empty or missing slots are VOID and listed as unobserved axes."""
-    raw = scene.get("operator_read") or {}
+    raw = scene.get("operator_read") if isinstance(scene, dict) else None
+    raw = raw if isinstance(raw, dict) else {}
     out, unobserved = {}, []
     for slot in OPERATOR_SLOTS:
         v = raw.get(slot)
@@ -176,24 +184,36 @@ class SceneExtractor:
 
 def _id_counts(scene: dict) -> dict:
     out = {}
-    for c in scene.get("components", []):
-        out[c.get("id")] = out.get(c.get("id"), 0) + 1
+    for c in _records(scene, "components")[0]:
+        if c.get("id") is None or _id(c) is not None:  # an id that is not text gets its own line in validate_scene
+            out[_id(c)] = out.get(_id(c), 0) + 1
     return out
 
 
 def validate_scene(scene: dict) -> List[str]:
     """List what is missing or malformed. Never fills a gap."""
-    problems = []
-    ids = {c.get("id") for c in scene.get("components", [])}
-    if not scene.get("components"):
+    if not isinstance(scene, dict):
+        return [f"the scene is not a record: {nu.show(scene)}", "no components"]
+    components, problems = _records(scene, "components")
+    trends, bad_trends = _records(scene, "trends")
+    ids = {_id(c) for c in components} - {None}
+    if not components:
         problems.append("no components")
+    op = scene.get("operator_read")
+    if op is not None and not isinstance(op, dict):
+        problems.append(f"operator_read is not a record: {nu.show(op)}")
     for cid, n in _id_counts(scene).items():
         if cid is None:
             problems.append(f"{n} component(s) with no id")
         elif n > 1:
             problems.append(f"{cid}: id used by {n} components; attached_to and trends cannot tell them apart")
-    for c in scene.get("components", []):
-        cid = c.get("id", "?")
+    for i, c in enumerate(components):
+        cid = _id(c) or f"components[{i}]"
+        if c.get("id") is not None and _id(c) is None:
+            problems.append(f"components[{i}]: id is not text: {nu.show(c['id'])}; nothing can attach to it")
+        for field in ("kind", "purpose"):
+            if c.get(field) is not None and not isinstance(c[field], str):
+                problems.append(f"{cid}: {field} is not text: {nu.show(c[field])}")
         if not c.get("purpose"):
             problems.append(f"{cid}: purpose missing (what the part is for sets which loads matter)")
         observed, unreadable = _observations(c)
@@ -216,10 +236,23 @@ def validate_scene(scene: dict) -> List[str]:
         for a in _texts(c.get("attached_to"))[0]:
             if a not in ids:
                 problems.append(f"{cid}: attached_to '{a}' is not a component in the scene")
-    for t in scene.get("trends", []):
-        if t.get("component") not in ids:
+    problems += bad_trends
+    for t in trends:
+        if not isinstance(t.get("component"), str) or t["component"] not in ids:
             problems.append(f"trend '{t.get('variable')}': component '{t.get('component')}' not in the scene")
+        if not isinstance(t.get("variable"), str):
+            problems.append(f"trend on '{t.get('component')}': variable is not text: {nu.show(t.get('variable'))}")
+        for field in ("rate", "current"):
+            if t.get(field) is not None and t[field] != VOID and nu.problem(t[field]):
+                problems.append(f"trend '{t.get('variable')}': {field} {nu.problem(t[field])}")
+        if _bad_probability(t):
+            problems.append(f"trend '{t.get('variable')}': probability is not a fraction 0..1: {nu.show(t['probability'])}")
     return problems
+
+
+def _bad_probability(t: dict) -> bool:
+    p = t.get("probability")
+    return p is not None and bool(nu.problem(p) or not 0 <= p <= 1)
 
 
 def _assess_component(c: dict, by_id: dict) -> dict:
@@ -258,9 +291,9 @@ def mandate_overlay(trends: List[dict], requirements: List[dict]) -> List[dict]:
     """requirements: [{id, text, variable, limit, unit, current: value|None}]. For each trend on the same
     variable: with a rate and a current value, a projected crossing; without, a WATCH line. Suggestions only."""
     out = []
-    for rq in requirements:
-        for t in trends:
-            if t.get("variable") != rq.get("variable"):
+    for rq in sh.records(requirements, "requirements", "id")[0]:
+        for t in sh.records(trends, "trends")[0]:
+            if not isinstance(t.get("variable"), str) or t["variable"] != rq.get("variable"):
                 continue
             raw = {"rate": t.get("rate"), "current": rq.get("current", t.get("current")), "limit": rq.get("limit")}
             # GPT WO-REVIEW981 break 5: VOID, text or non-finite values never reach the arithmetic
@@ -287,21 +320,24 @@ def mandate_overlay(trends: List[dict], requirements: List[dict]) -> List[dict]:
 
 def scan(scene: dict, requirements: Optional[List[dict]] = None) -> dict:
     counts = _id_counts(scene)  # an id used twice names no single part, so its kind stays VOID in COUPLED_TO
-    by_id = {c.get("id"): c for c in scene.get("components", []) if counts[c.get("id")] == 1}
-    comps = [_assess_component(c, by_id) for c in scene.get("components", [])]
+    components, all_trends = _records(scene, "components")[0], _records(scene, "trends")[0]
+    by_id = {_id(c): c for c in components if _id(c) is not None and counts[_id(c)] == 1}
+    comps = [_assess_component(c, by_id) for c in components]
     trends = []
-    for t in scene.get("trends", []):
+    for t in all_trends:
         b = tr.branch(t.get("path", f"{t.get('component')}: {t.get('variable')} continues"),
-                      t.get("energy_base"), t.get("precedent"), t.get("probability"),
+                      t.get("energy_base"), t.get("precedent"), None if _bad_probability(t) else t.get("probability"),
                       t.get("probability_by"), t.get("depends_on"))
         trends.append({**b, "component": t.get("component"), "variable": t.get("variable"),
                        "rate": nu.given(t["rate"]) if t.get("rate") is not None else VOID})
     op = operator_read(scene)
+    problems = validate_scene(scene) + (sh.records(requirements, "requirements", "id")[1] if requirements is not None else [])
+    scene = scene if isinstance(scene, dict) else {}
     return {"scene": scene.get("scene", VOID), "source": scene.get("source", VOID),
-            "environment": scene.get("environment", VOID), "problems": validate_scene(scene),
+            "environment": scene.get("environment", VOID), "problems": problems,
             "OPERATOR_READ": op["block"], "incomplete_axes": op["incomplete_axes"],
             "components": comps, "trajectories": trends,
-            "mandate_suggestions": mandate_overlay(scene.get("trends", []), requirements or []),
+            "mandate_suggestions": mandate_overlay(all_trends, [] if requirements is None else requirements),
             "kind": "ASSESSMENT", "note": "measurements and couplings only; no verdict, no pass/fail"}
 
 

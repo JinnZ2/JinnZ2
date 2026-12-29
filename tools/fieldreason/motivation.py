@@ -104,17 +104,15 @@ def visible_steps(process: Process, actor: Actor) -> List[str]:
 
 def apply_segmentation(process: Process, actor: Actor) -> Process:
     """Mark steps outside the actor's box as not known (DERIVED rule: a box sees only itself).
-    Returns a new Process; a step already marked known stays known only if visible. A step already taken keeps
-    taken=True and gets no hold: the box hides it from this actor, it did not hold it
-    (Gemini WO-REVIEW981 base return, break 6)."""
+    Returns a new Process; a step already marked known stays known only if visible. The box changes what the actor
+    knows, not what happened: a step already taken keeps taken=True and gets no hold (Gemini WO-REVIEW981 base return,
+    break 6), and a step nobody can say was taken stays VOID (Kimi note 8, K5 e). Only a step known not to be taken is held."""
     vis = set(visible_steps(process, actor))
     out = []
     for s in process.steps:
         d = asdict(s)
         if s.id not in vis:
             d["known_by_actor"] = False
-            if d.get("taken") is None:
-                d["taken"] = False
             if d.get("held_by") is None and d["taken"] is False:
                 d["held_by"] = "step_not_visible"
         out.append(Step(**d))
@@ -133,7 +131,10 @@ def trace(process: Process, actor: Actor) -> dict:
 
     main = [s for s in process.steps if s.main_line]
     nxt = next((s for s in main if s.taken is not True), None)
-    if nxt is None:
+    if not process.steps:  # nothing listed is nothing checked; it used to read as "all taken", so PRESENT
+        nodes.append({"node": "N2", "value": VOID, "step": None, "note": "no steps listed"})
+        voids.append("N2: no steps listed, so no next step is known or taken")
+    elif nxt is None:
         nodes.append({"node": "N2", "value": True, "step": None, "note": "main line complete or all taken"})
     else:
         k = nxt.known_by_actor
@@ -157,7 +158,9 @@ def trace(process: Process, actor: Actor) -> dict:
     nodes.append({"node": "N3", "value": n3, "side_steps": len(side)})
 
     held = None
-    if nxt is None:
+    if not process.steps:
+        n4 = VOID
+    elif nxt is None:
         n4 = True
     elif nxt.known_by_actor is True:
         n4 = VOID if nxt.taken is None else nxt.taken

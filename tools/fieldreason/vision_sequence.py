@@ -35,6 +35,7 @@ from typing import Dict, List, Optional
 
 import numeric as nu
 import scene_scan as ss
+import shapes as sh
 
 VOID = "VOID"
 MATCH_MIN = 0.80  # PROPOSED cosine-similarity floor for "same part" across captures; not calibrated
@@ -58,7 +59,9 @@ KIND_MAP = {"gate": "gate_leaf", "gate_leaf": "gate_leaf", "post": "post", "hing
 def axis_angle_deg(polygon: List[List[float]]) -> Optional[float]:
     """Principal-axis angle of a polygon's points from image vertical, degrees (+ = top leans right).
     Image y grows downward. None for fewer than 3 points or a degenerate shape."""
-    if not polygon or len(polygon) < 3 or any(nu.problem(v) or abs(v) > 1e9 for p in polygon for v in p[:2]):
+    if (not isinstance(polygon, (list, tuple)) or len(polygon) < 3
+            or any(not isinstance(p, (list, tuple)) or len(p) < 2 for p in polygon)
+            or any(nu.problem(v) or abs(v) > 1e9 for p in polygon for v in p[:2])):
         return None  # a coordinate that is no number, or no pixel position, gives no axis
     n = len(polygon)
     mx = sum(p[0] for p in polygon) / n
@@ -76,7 +79,7 @@ def axis_angle_deg(polygon: List[List[float]]) -> Optional[float]:
 
 
 def cosine(a: List[float], b: List[float]) -> Optional[float]:
-    if not a or not b or len(a) != len(b) or any(nu.problem(x) or abs(x) > 1e100 for x in (*a, *b)):
+    if (not isinstance(a, (list, tuple)) or not isinstance(b, (list, tuple)) or not a or len(a) != len(b)) or any(nu.problem(x) or abs(x) > 1e100 for x in (*a, *b)):
         return None
     na, nb = math.sqrt(sum(x * x for x in a)), math.sqrt(sum(x * x for x in b))
     if na * nb == 0:
@@ -91,6 +94,16 @@ def _day(capture: dict) -> Optional[date]:
         return None
 
 
+def _named(stage: dict, sid: str, key: str, problems: list) -> List[dict]:
+    """The stage's entries that name their part. One that doesn't can't be tied to anything: it is said, not used
+    (Kimi WO-REVIEW981 note 8, K3)."""
+    v = stage.get(key)
+    if v is None:
+        return []
+    problems += sh.records(v, f"{sid}.{key}", "part")[1]
+    return [r for r in sh.as_list(v) if isinstance(r, dict) and sh.is_text(r.get("part"))]
+
+
 def _model(o: dict) -> str:
     return f"{o.get('model', VOID)} {o.get('version', '')}".strip()
 
@@ -98,11 +111,20 @@ def _model(o: dict) -> str:
 def run_capture(capture: dict) -> dict:
     """capture: {date, camera_roll_deg|None, scale_ref|None, stages: {S1: {...}, S2: ..., ...}}.
     Returns per-part measurements with provenance and a stage log."""
-    st = capture.get("stages", {})
+    problems = [] if isinstance(capture, dict) else [f"the capture is not a record: {nu.show(capture)}"]
+    capture = capture if isinstance(capture, dict) else {}
+    st = capture.get("stages")
+    if st is not None and not isinstance(st, dict):
+        problems.append(f"stages is not a record: {nu.show(st)}")
+    st = st if isinstance(st, dict) else {}
     log, ran = [], set()
     for s in STAGES:
         if s["id"] not in st:
             log.append({"stage": s["id"], "name": s["name"], "status": "VOID: not run"})
+            continue
+        if not isinstance(st[s["id"]], dict):
+            problems.append(f"{s['id']}: output is not a record: {nu.show(st[s['id']])}")
+            log.append({"stage": s["id"], "name": s["name"], "status": "VOID: output is not a record"})
             continue
         missing = [d for d in s["needs"] if d not in ran]  # GPT WO-REVIEW981: transitive; a stage that broke or never ran does not satisfy its dependents
         if missing:
@@ -112,9 +134,9 @@ def run_capture(capture: dict) -> dict:
         log.append({"stage": s["id"], "name": s["name"], "status": "ran", "model": _model(st[s["id"]])})
     parts: Dict[str, dict] = {}
     if "S1" in ran:
-        for d in st["S1"].get("detections", []):
+        for d in _named(st["S1"], "S1", "detections", problems):
             parts[d["part"]] = {"part": d["part"], "label": d.get("label", VOID),
-                                "kind": KIND_MAP.get(d.get("label"), VOID),
+                                "kind": KIND_MAP.get(d["label"], VOID) if isinstance(d.get("label"), str) else VOID,
                                 "box": d.get("box", VOID), "detect_score": d.get("score", VOID),
                                 "detect_model": _model(st["S1"])}
     raw_roll, rejected = capture.get("camera_roll_deg"), []
@@ -122,7 +144,7 @@ def run_capture(capture: dict) -> dict:
     if raw_roll is not None and roll is None:  # 10**400 raised, NaN and true gave a lean (Vibe WO-REVIEW981 note 7)
         rejected.append({"field": "camera_roll_deg", "value": nu.given(raw_roll), "why": nu.problem(raw_roll)})
     if "S2" in ran:
-        for m in st["S2"].get("masks", []):
+        for m in _named(st["S2"], "S2", "masks", problems):
             p = parts.get(m["part"])
             if p is None:
                 continue
@@ -134,21 +156,30 @@ def run_capture(capture: dict) -> dict:
             p["segment_score"] = m.get("score", VOID)
     if "S3" in ran:
         scaled = capture.get("scale_ref") is not None
-        for d in st["S3"].get("depth", []):
+        for d in _named(st["S3"], "S3", "depth", problems):
             if d["part"] in parts:
                 parts[d["part"]]["depth"] = {"value": d.get("median"), "unit": "m" if scaled else "relative",
                                              "model": _model(st["S3"])}
     if "S4" in ran:
-        for f in st["S4"].get("embeddings", []):
+        for f in _named(st["S4"], "S4", "embeddings", problems):
             if f["part"] in parts:
                 parts[f["part"]]["embedding"] = f.get("vector")
     if "S5" in ran:
-        for lb in st["S5"].get("labels", []):
+        for lb in _named(st["S5"], "S5", "labels", problems):
             if lb["part"] in parts:
                 parts[lb["part"]]["vlm_words"] = {"kind": lb.get("kind", VOID), "material": lb.get("material", VOID),
                                                   "model": _model(st["S5"]), "weight": "low (words, not measurement)"}
-    return {"date": capture.get("date", VOID), "camera_roll_deg": VOID if roll is None else roll,
-            "rejected": rejected, "stage_log": log, "parts": parts}
+    return sh.noted({"date": capture.get("date", VOID), "camera_roll_deg": VOID if roll is None else roll,
+                     "rejected": rejected, "stage_log": log, "parts": parts}, problems)
+
+
+def _parts_of(capture, name: str) -> tuple:
+    """(parts by id, why they can't be read or None) of a run_capture result."""
+    if not isinstance(capture, dict):
+        return {}, f"capture {name} is not a record"
+    if not isinstance(capture.get("parts"), dict):
+        return {}, f"capture {name} has no readable parts"
+    return capture["parts"], None
 
 
 def match_rates(a: dict, b: dict) -> List[dict]:
@@ -157,6 +188,11 @@ def match_rates(a: dict, b: dict) -> List[dict]:
     to look at, not something to drop (Vibe WO-REVIEW-FR5, PR 988). a and b are places in the call, not times: which
     capture is earlier is said only when both dates show it (GPT WO-REVIEW981 note 6), and the rate always runs from the
     earlier date to the later one, whichever was given first (Vibe WO-REVIEW981 note 7)."""
+    (parts_a, why_a), (parts_b, why_b) = _parts_of(a, "a"), _parts_of(b, "b")
+    unread = "; ".join(w for w in (why_a, why_b) if w)
+    if unread:  # not "only in the other capture": nobody knows what is in the one that can't be read
+        return [{"part": pid, "similarity": VOID, "rate_deg_per_year": VOID, "note": f"{unread}: nothing compared"}
+                for pid in [*parts_a, *parts_b] or [VOID]]
     out = []
     da, db, na, nb = _day(a), _day(b), "a", "b"
     if da and db and db < da:
@@ -171,6 +207,11 @@ def match_rates(a: dict, b: dict) -> List[dict]:
 
     for pid in list(b["parts"]) + [p for p in a["parts"] if p not in b["parts"]]:
         pa, pb = a["parts"].get(pid), b["parts"].get(pid)
+        odd = [n for n, side, p in ((na, a, pa), (nb, b, pb)) if pid in side["parts"] and not isinstance(p, dict)]
+        if odd:
+            out.append({"part": pid, "similarity": VOID, "rate_deg_per_year": VOID,
+                        "note": f"the part's entry in capture {' and '.join(odd)} is not a record: nothing compared"})
+            continue
         sim = cosine(pa.get("embedding"), pb.get("embedding")) if pa and pb else None
         lean_a, lean_b = (nu.number((p or {}).get("lean_deg")) for p in (pa, pb))
         row = {"part": pid, "similarity": VOID if sim is None else round(sim, 3), "rate_deg_per_year": VOID}

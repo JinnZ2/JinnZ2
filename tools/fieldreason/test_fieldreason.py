@@ -259,7 +259,7 @@ class GeminiBase981(unittest.TestCase):
             self.assertEqual(self._segment(known, True), (False, True, None))
 
     def test_a_step_not_taken_in_another_box_is_still_held_by_the_box(self):
-        self.assertEqual(self._segment(True, None), (False, False, "step_not_visible"))
+        self.assertEqual(self._segment(True, None), (False, None, None))  # nobody can say: Kimi note 8, K5 e
         self.assertEqual(self._segment(True, False), (False, False, "step_not_visible"))
         self.assertEqual(self._segment(True, False, "resource_missing"), (False, False, "resource_missing"))
 

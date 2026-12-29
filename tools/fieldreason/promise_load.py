@@ -27,6 +27,7 @@ from fractions import Fraction
 from typing import List, Optional
 
 import numeric as nu
+import shapes as sh
 
 VOID = "VOID"
 
@@ -51,11 +52,13 @@ def promise_gap(promises: List[dict]) -> dict:
     outlet = where the unmet pressure is going (blame, conflict, exit, withdrawal); None = VOID.
     A delivered_fraction that is not a finite number in 0..1, or a backing that is not True/False, is VOID with its
     reason and handled as unknown: one bad number must not cancel another promise's gap.
-    No promises listed = VOID, not BACKED (Vibe WO-REVIEW-FR5, PR 983)."""
+    No promises listed = VOID, not BACKED (Vibe WO-REVIEW-FR5, PR 983).
+    A promise that is not a record, or has no name, stays in the count as unknown (Kimi WO-REVIEW981 note 8, K3)."""
+    promises, problems = sh.records(promises, "promises", "promise")
     if not promises:
         return {"verdict": VOID, "unbacked": [], "gap_units": VOID, "gap_units_is": VOID, "gap_unknown": [],
                 "void": ["no promises listed"], "rejected": [], "note": "nothing listed is nothing checked; it does not show backing"}
-    unbacked, void, load, unknown, rejected = [], [], Fraction(0), [], []
+    unbacked, void, load, unknown, rejected = [], list(problems), Fraction(0), [], []
     for p in promises:
         b, d = p.get("backed_by_structure"), p.get("delivered_fraction")
         if d is not None and _fraction_problem(d):  # Gemini WO-REVIEW981 note 4: 1.5 gave gap -0.5, "complete"

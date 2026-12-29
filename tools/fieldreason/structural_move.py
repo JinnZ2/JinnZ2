@@ -25,6 +25,7 @@ import json
 from typing import List, Optional
 
 import numeric as nu
+import shapes as sh
 
 VOID = "VOID"
 
@@ -57,24 +58,26 @@ def _placed(c: dict) -> bool:
 def rank_moves(candidates: List[dict]) -> dict:
     """candidates in the order proposed: [{move, level: 1..12|None, cost: low|medium|high|None,
     removes_hazard_at_source: bool|None}]"""
+    readable_first = isinstance(sh.as_list(candidates)[0], dict) if sh.as_list(candidates) else False
+    candidates, problems = sh.records(candidates, "candidates", "move")
     void = [c["move"] for c in candidates if not _placed(c)]
     known = [c for c in candidates if _placed(c)]
     ranked = sorted(known, key=lambda c: (c["level"], COST[c["cost"]]))
     flags = []
-    first = candidates[0] if candidates else None
+    first = candidates[0] if readable_first else None
     # from ranked, not from proposal order: "first" here means highest leverage (Vibe WO-REVIEW-FR5, PR 983)
     small = [c for c in ranked if c["level"] in STRUCTURAL and c["cost"] == "low"]
     if first and nu.number(first.get("level")) in (12, 11) and small:
         flags.append("PROGRAM_FIRST: the first proposal pushes on numbers while a low-cost structural move exists: "
                      + small[0]["move"])
     for c in known:
-        if c.get("removes_hazard_at_source"):
+        if sh.yes_no(c.get("removes_hazard_at_source"), f"'{c['move']}': removes_hazard_at_source", problems):
             flags.append(f"SOURCE_REMOVAL: '{c['move']}' removes the hazard, so every near-miss under it goes too "
                          "(Heinrich-style pyramid; its ratios are contested, the direction is the point)")
-    return {"ranked": [{"move": c["move"], "level": c["level"], "place": MEADOWS[c["level"]],
+    return sh.noted({"ranked": [{"move": c["move"], "level": c["level"], "place": MEADOWS[c["level"]],
                         "cost": c["cost"]} for c in ranked],
             "small_structural_first": [c["move"] for c in small], "flags": flags, "void": void,
-            "note": "level is a judgment call; a reviewer may move it. Leverage is not certainty of effect"}
+            "note": "level is a judgment call; a reviewer may move it. Leverage is not certainty of effect"}, problems)
 
 
 def time_constant(transfer_years: Optional[float], window_years: Optional[float]) -> dict:

@@ -25,26 +25,52 @@ usage:
 """
 import json
 import sys
+from dataclasses import fields
 from datetime import date
 
 import coupling_checks as cc
 import motivation as mo
+import numeric as nu
 import promise_load as pl
 import scene_scan as ss
+import shapes as sh
 import structural_move as sm
 import trajectory as tr
 
 
+VOID = "VOID"
+
+
 def _motivation(process: dict, actor: dict, segmented: bool = False) -> dict:
-    p = mo.Process(process["name"], process["goes_toward"], [mo.Step(**s) for s in process.get("steps", [])])
-    a = mo.Actor(**actor)
-    return mo.trace(mo.apply_segmentation(p, a) if segmented else p, a)
+    """Reads the JSON record into motivation's Process and Actor. A slot that can't be read is VOID there, and said."""
+    (pr,), problems = sh.records(process if isinstance(process, dict) else [process], "process", "name", "goes_toward")
+    (ac,), bad = sh.records(actor if isinstance(actor, dict) else [actor], "actor", "who", "kind")
+    steps, bad_s = sh.records(pr.get("steps"), "steps", "id", "action") if pr.get("steps") is not None else ([], [])
+    problems += bad + bad_s
+
+    def fill(cls, rec, name, flags, words):
+        slots = {k: sh.yes_no(rec.get(k), f"{name}: {k}", problems) for k in flags}
+        for k in words:
+            if rec.get(k) is not None and not isinstance(rec[k], str):
+                problems.append(f"{name}: {k} is not text: {nu.show(rec[k])}")
+            slots[k] = rec[k] if isinstance(rec.get(k), str) else None
+        known = {f.name for f in fields(cls)}
+        problems.extend(f"{name}: unknown key {nu.show(k)}, not read" for k in rec if k not in known)
+        return slots
+
+    done = []
+    for s in steps:
+        f = fill(mo.Step, s, f"step '{s['id']}'", ("main_line", "known_by_actor", "taken"), ("feeds_back_to", "box", "held_by"))
+        f["main_line"] = f["main_line"] is not False
+        done.append(mo.Step(s["id"], s["action"], **f))
+    a = mo.Actor(ac["who"], ac["kind"], **fill(mo.Actor, ac, "actor", ("knows_process",), ("box",)))
+    p = mo.Process(pr["name"], pr["goes_toward"], done)
+    segmented = sh.yes_no(segmented, "segmented", problems)
+    return sh.noted(mo.trace(mo.apply_segmentation(p, a) if segmented else p, a), problems)
 
 
 def _label_revision(label, label_revised=None, contents_changed=None, interval_days=None, today=None):
-    d = lambda s: date.fromisoformat(s) if s else None
-    return cc.label_revision(label, d(label_revised), d(contents_changed), interval_days,
-                             d(today) or date.today())
+    return cc.label_revision(label, label_revised, contents_changed, interval_days, date.today() if today is None else today)
 
 
 TOOLS = {
@@ -61,14 +87,20 @@ TOOLS = {
 
 
 def run(record: dict, only=None) -> dict:
+    if not isinstance(record, dict):
+        return {"decision": VOID, "ran": [], "errors": {"record": f"VOID: the decision record is not a record: {nu.show(record)}"},
+                "not_run": sorted(TOOLS), "results": {}, "cross_links": []}
     results, errors = {}, {}
     for name, fn in TOOLS.items():
         if name not in record or (only and name not in only):
             continue
+        if not isinstance(record[name], dict):
+            errors[name] = f"VOID: bad input (arguments are not a record: {nu.show(record[name])})"
+            continue
         try:
             results[name] = fn(**record[name])
-        except (TypeError, ValueError) as e:  # wrong, missing or unreadable arguments: report, never guess
-            errors[name] = f"VOID: bad input ({e})"
+        except Exception as e:  # any error in one tool is that tool's VOID, never the end of the run (Kimi note 8, K3)
+            errors[name] = f"VOID: bad input ({type(e).__name__}: {e})"
     links = []
     t, m, p, mot = (results.get(k) for k in ("trajectory", "rank_moves", "promise_gap", "motivation"))
     if t and m and t["verdict"] == "TRAJECTORY_RISK" and any(f.startswith("PROGRAM_FIRST") for f in m["flags"]):

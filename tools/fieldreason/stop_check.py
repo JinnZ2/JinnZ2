@@ -29,6 +29,8 @@ import re
 import sys
 from typing import Dict, List, Optional
 
+import numeric as nu
+
 VOID = "VOID"
 
 # Lexicon is PROPOSED. Each entry matches at word boundaries (GPT WO-REVIEW981 break 8: "payload" is not
@@ -208,6 +210,9 @@ def check(claim: str, domain: str = VOID, physical_constraint: Optional[Dict[str
     """physical_constraint: {"what": ..., "physics": ...} only when a named physical limit is asserted; optional "route"
     (what it blocks) and "applies_to" (barrier class names it belongs to).
     Read physical_limit beside per_class: they answer different questions and neither outranks the other."""
+    if not isinstance(claim, str):  # Kimi WO-REVIEW981 note 8, K3: nothing to read is no class, and it is said
+        return {**check("", domain, physical_constraint), "claim": nu.given(claim),
+                "problems": [f"the claim is not text: {nu.show(claim)}"]}
     classes = classify(claim)
     missing_pc = _missing_in(physical_constraint) if physical_constraint is not None else []
     per_class = []
