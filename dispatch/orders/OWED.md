@@ -301,6 +301,7 @@ add      2026-12-29: WO-BLOODSHAPES1, GPT to do, now reads explorative-math PR 4
 add      2026-12-29: WO-ABCCUT1, Grok look: outside review of the abc pieces beside cut-and-project (Claude author). A pass goes to the owner
 add      2026-12-29: WO-MONOTILE1, GPT to do: outside review of explorative-math PR 47 (Claude author), part A blind. A pass goes to the owner
 add      2026-12-29: WO-ROSETTAFIX1, GPT to do: outside review of Rosetta-Shape-Core PR 61 (Claude author), step 1 blind. A pass goes to the owner
+add      2026-12-29: WO-ROSETTALINK1, Grok to do: outside review of eleven link notes and Rosetta-Shape-Core PR 62 (Claude author), step 1 blind. A pass goes to the owner
 ```
 
 ## Kimi to do
@@ -722,6 +723,11 @@ Grok to do | WO-WEB27 | supply web: how much salt a winter puts on the road
            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB27.md
            | -> dispatch/returns/WO-WEB27/Grok.md
+Grok to do | WO-ROSETTALINK1 | what do Rosetta-Shape-Core and each of eleven repositories exchange, is that what each note says, and does Rosetta's text say what their code does?
+           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD per repository; a PASS goes to the owner, it does not merge · no deadline
+           | step 1 first, from the base files, with every note and pull request shut · one repository is a full return
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROSETTALINK1.md
+           | -> dispatch/returns/WO-ROSETTALINK1/Grok.md
 ```
 ## Grok look
 ```text
