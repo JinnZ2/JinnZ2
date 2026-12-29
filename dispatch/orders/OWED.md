@@ -299,6 +299,7 @@ add      2026-12-29: four outside reviews of drafts by Gemini (Perplexity's Repo
          WO-GROUNDPHASE1 Luna to do, WO-EDG007R1 DeepSeek to do, WO-FULLREAD1 Grok look. A pass goes to the owner
 add      2026-12-29: WO-BLOODSHAPES1, GPT to do, now reads explorative-math PR 44 at 31e8bc93
 add      2026-12-29: WO-ABCCUT1, Grok look: outside review of the abc pieces beside cut-and-project (Claude author). A pass goes to the owner
+add      2026-12-29: WO-MONOTILE1, GPT to do: outside review of explorative-math PR 47 (Claude author), part A blind. A pass goes to the owner
 ```
 
 ## Kimi to do
@@ -1613,6 +1614,11 @@ GPT to do | WO-BLOODSHAPES1 | outside review of explorative-math PR 44 at 31e8bc
           | one part is a full return · needs link fetch for github.com/anomalyco/blood; parts B and D are reading only
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLOODSHAPES1.md
           | -> dispatch/returns/WO-BLOODSHAPES1/GPT.md
+GPT to do | WO-MONOTILE1 | outside review of explorative-math PR 47 at a9d40df6: does a floor of one tile that never repeats hold magnetic contradictions at places fixed by its shape?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | blind: open the order first, and keep PR 47, its branch and its files closed until your part A is hashed
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MONOTILE1.md
+          | -> explorative-math draft PR adding docs/reviews/monotile-pr47_GPT.md, or the same text as one file
 ```
 ## GPT look
 ~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
