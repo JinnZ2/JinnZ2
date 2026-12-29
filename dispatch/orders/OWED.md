@@ -1411,6 +1411,12 @@ Gemini to do | WO-WEB29 | supply web: heat and power to make a tonne of cement
              | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB29.md
              | -> dispatch/returns/WO-WEB29/Gemini.md
+Gemini to do | WO-SHAPEREAD1 | a repository read as a shape: which statement says more than its files and script show? Rosetta-Shape-Core PR 60 at ea96f481
+             | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step done whole is a full return · no deadline
+             | no links needed: dispatch/work/shaperead1/part-1.md, dispatch/work/shaperead1/part-2.md, dispatch/work/shaperead1/part-3.md, dispatch/work/shaperead1/part-4.md
+             | step 1 from part-1 alone, before the rest · a pass does not merge it, the owner decides
+             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPEREAD1.md
+             | -> dispatch/returns/WO-SHAPEREAD1/Gemini.md
 ```
 ## Gemini look (Gemini scheduled action, reads the Drive copy)
 ```text
