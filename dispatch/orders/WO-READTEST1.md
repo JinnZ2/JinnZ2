@@ -19,6 +19,9 @@ BLIND      what is measured is held back until the round closes. This page says 
 shut       WO-READCASES1 and its returns, dispatch/work/readcases1/, the file dispatch/seals/2026-12-28_WO-READCASES1.json
 DeepSeek   part R of WO-READCASES1 is on your list too. Answer this page first, then open that one
 opened it  say NOT BLIND and which. You can still answer: the tested sessions are fresh ones that never see this bus
+lately     list the JinnZ2 orders, pull requests and Slack #bus-relay messages from 2026-12-28 on that you remember
+           reading, by name or number, and how much of each. NONE and CAN'T TELL are full answers. Don't open anything
+           to find out. No answer counts against you
 ```
 
 ## The four answers
