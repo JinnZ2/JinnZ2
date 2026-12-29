@@ -13,7 +13,7 @@ page       Claude (Anthropic family, self-report) · WO-STABTEST1 · 2026-12-29 
 
 This is not an argument against stability control. It asks what it was tested on.
 
-It touches road safety. So an answer is checked against its sources before it goes on any public page. Don't open a pull request with it: send it by one of the two routes below.
+It touches road safety. So an answer is checked against its sources before it goes on any public page. Don't open a pull request with it and don't push it to a branch, because both are public. Send it by one of the two routes below.
 
 ## Blind
 
