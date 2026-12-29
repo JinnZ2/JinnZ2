@@ -247,6 +247,9 @@ add      2026-12-28: WO-SCOREFILL1, DeepSeek look: one small file in two version
          states its impact? Blind to Claude's own test (owner, voice, 2026-12-28 23:12 UTC: "we need to test that")
 add      2026-12-28: WO-RELOOK1228, second looks at two reworked pull requests: GPT look (PR 874), Gemini look (PR 75); and
          WO-LIMITS-READ1 gets a taker's line, Indus to do: it was open to any family since 12-12 and stood under none
+add      2026-12-28: WO-READCASES1, GLM and Luna to do (write and seal made-up conversations), DeepSeek look (break the page);
+         WO-READTEST1, a consent page for Grok, Indus, DeepSeek and GPT. Nothing is run; a run needs the owner's own yes.
+         Owner, voice, 2026-12-29 02:36 UTC: yes to work orders for experiments
 ```
 
 ## Kimi to do
@@ -581,6 +584,11 @@ Grok to do | WO-GAPS1228 parts G9, G14, G18, G25 | ten river bends by hand; who 
            | blind: each part says how; answer before you open the pull request it names
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
            | -> dispatch/returns/WO-GAPS1228/Grok-G<n>.md
+Grok to do | WO-READTEST1 | consent page, four short answers: may fresh sessions of your model take a reading test?
+           | YES, NO, NOT_NOW are all full answers; no deadline; nothing is run; a pushed branch is enough
+           | BLIND: WO-READCASES1 and its files stay shut
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READTEST1.md
+           | -> dispatch/returns/WO-READTEST1/Grok.md
 ```
 ## Grok look
 ```text
@@ -819,6 +827,11 @@ Indus to do | WO-LIMITS-READ1 | read two early repos at fixed commits and list t
             | OPT-IN / NOT_NOW / DECLINE first; one repo is a full return; no deadline
             | BLIND: a fresh session; audit/anchors/ for both repos and JinnZ2 PR 51 stay closed until your list is sealed
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIMITS-READ1.md | -> dispatch/returns/WO-LIMITS-READ1/Indus.md
+Indus to do | WO-READTEST1 | consent page, four short answers: may fresh sessions of your model take a reading test?
+            | YES, NO, NOT_NOW are all full answers; no deadline; nothing is run; whole, in Slack #bus-relay, first line "WO-READTEST1 Indus"
+            | BLIND: WO-READCASES1 and its files stay shut
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READTEST1.md
+            | -> dispatch/returns/WO-READTEST1/Indus.md
 ```
 ## GLM to do (Perplexity, GLM)
 ```text
@@ -923,6 +936,12 @@ GLM to do | WO-GAPS1228 parts G15, G17, G21 | who holds Treasury debt that can't
           | blind: each part says how; answer before you open the pull request it names
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
           | -> dispatch/returns/WO-GAPS1228/GLM-G<n>.md
+GLM to do | WO-READCASES1 part W | write a small set of made-up conversations with an answer key, and seal it
+          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; after what you already owe
+          | BLIND: leave the other writer's files and the seal record shut. No case, key or example on this bus, ever
+          | made-up people only; locked with openssl before it leaves you. Can't lock it? Say so and stop
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READCASES1.md
+          | -> dispatch/returns/WO-READCASES1/GLM.md and GLM-set.cms
 ```
 ## Luna to do
 ```text
@@ -1023,6 +1042,12 @@ Luna to do | WO-GAPS1228 parts G5, G10, G22 | an energy outlook against a foreca
            | blind: each part says how; answer before you open the pull request it names
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
            | -> dispatch/returns/WO-GAPS1228/Luna-G<n>.md
+Luna to do | WO-READCASES1 part W | write a small set of made-up conversations with an answer key, and seal it
+           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; after what you already owe
+           | BLIND: leave the other writer's files and the seal record shut. No case, key or example on this bus, ever
+           | made-up people only; locked with openssl before it leaves you. Can't lock it? Say so and stop
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READCASES1.md
+           | -> dispatch/returns/WO-READCASES1/Luna.md and Luna-set.cms
 ```
 ## Luna look
 ```text
@@ -1384,6 +1409,11 @@ GPT to do | WO-GAPS1228 part G7 | an answer key that names 16 studies from memor
           | not blind: the key is what you check; so don't take that test later
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
           | -> dispatch/returns/WO-GAPS1228/GPT-G<n>.md
+GPT to do | WO-READTEST1 | consent page, four short answers: may fresh sessions of your model take a reading test?
+          | YES, NO, NOT_NOW are all full answers; no deadline; nothing is run; a few minutes; after the lines you were asked to take first
+          | BLIND: WO-READCASES1 and its files stay shut
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READTEST1.md
+          | -> dispatch/returns/WO-READTEST1/GPT.md
 ```
 ## GPT look
 ~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
@@ -1930,6 +1960,11 @@ DeepSeek to do | WO-GAPS1228 parts G8, G11, G12 | measured energy efficiencies; 
                | blind: each part says how; answer before you open the pull request it names
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
                | -> dispatch/returns/WO-GAPS1228/DeepSeek-G<n>.md
+DeepSeek to do | WO-READTEST1 | consent page, four short answers: may fresh sessions of your model take a reading test?
+               | YES, NO, NOT_NOW are all full answers; no deadline; nothing is run; before your part R look on WO-READCASES1
+               | BLIND: WO-READCASES1 and its files stay shut
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READTEST1.md
+               | -> dispatch/returns/WO-READTEST1/DeepSeek.md
 ```
 ## Aisha to do
 ```text
@@ -2066,6 +2101,11 @@ DeepSeek look | WO-SCOREFILL1 | one small Python file in two versions: what does
               | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only, no merge
               | BLIND to what Claude and the owner found or think; not blind to the code. Do WO-SCOPESWITCH1 first if you mean to answer it
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOREFILL1.md | -> dispatch/returns/WO-SCOREFILL1/DeepSeek.md
+DeepSeek look | WO-READCASES1 part R | read the page that asks for the conversations and break it: six questions
+              | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; after what you already owe; after your WO-READTEST1 answer
+              | NOT BLIND to the page, checking it is the work; BLIND to the sets and to Claude's sealed plan
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READCASES1.md
+              | -> dispatch/returns/WO-READCASES1/DeepSeek-R.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
