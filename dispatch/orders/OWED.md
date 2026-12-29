@@ -294,6 +294,7 @@ add      2026-12-29: WO-ASKCARRIER1, Gemini to do: a second family reads the pub
 add      2026-12-29: WO-ASKCARRIER1 part A, GPT look: the same page against the federal notices it cites
 add      2026-12-29: three outside reviews of Perplexity drafts (GLM author, Claude looked first), one family each: WO-BENCHMATRIX1
          GPT to do, WO-ELNINO-DEC1 Grok to do, WO-SATLIT1 DeepSeek to do. Owner, voice, 2026-12-29: each merges once its outside review passes
+add      2026-12-29: WO-TANGENTS1, Grok to do: outside review of a list of eight papers (Gemini author, by Perplexity). A pass goes to the owner
 ```
 
 ## Kimi to do
@@ -686,6 +687,11 @@ Grok to do | WO-ELNINO-DEC1 | outside review of Antarctic-basin-dynamics PR 13 a
            | needs web pages, no clone · blind: keep the pull request page closed until your answer is written; step 1 comes before the note
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ELNINO-DEC1.md
            | -> dispatch/returns/WO-ELNINO-DEC1/Grok.md
+Grok to do | WO-TANGENTS1 | outside review of explorative-math PR 40 at f91b9918: do these eight papers exist, and do they say what the list says?
+           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+           | needs arxiv.org and essd.copernicus.org, no clone · step 1, the eight IDs, comes before you open the list; one entry is a full return
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-TANGENTS1.md
+           | -> dispatch/returns/WO-TANGENTS1/Grok.md
 ```
 ## Grok look
 ```text
