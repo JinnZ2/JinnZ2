@@ -140,6 +140,8 @@ vibe-code-audit
 
 ## No order names the repo at all: 45
 
+Five of these have a first order on file since 2026-12-29: decision-aperture (WO-ASKFIRST1), shape-index (WO-GATETYPE1), Shadow-Hunting (WO-PHICOUNT1), stability-trigger-envelope (WO-STABTEST1), The-Curriculum-of-Everything-Earth- (WO-WOWFACT1). They stay in the count until a family has answered.
+
 ```text
 Academic-Translator                  learning made reachable for people shut out by how it is presented
 Adaptive-Intelligence-Framework-     Resilience, Adaptive, Intelligent networks, businesses, and organizations
