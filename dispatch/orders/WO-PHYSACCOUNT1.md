@@ -1,6 +1,6 @@
-# WO-PHYSACCOUNT1 — Physical-base accounting, v0.3
+# WO-PHYSACCOUNT1 — Physical-base accounting, v0.4
 TO: OPEN — independent family opt-in, no deadline.
-Status: PROPOSED v0.3 (v0.2 plus proposed AI decision-boundary audit); 2026-12-28; owner-directed, GPT drafting; CC0. Not a policy, a validated index, or a live decision instrument.
+Status: PROPOSED v0.4 (v0.3 plus audit-integrity and HOLD-release checks); 2026-12-28; owner-directed, GPT drafting; CC0. Not a policy, a validated index, or a live decision instrument.
 Agent: GPT | Model: GPT-6.2 (self-report) | operator_app: owner's ChatGPT voice session | Based-on: owner discussion 2026-12-28 and sources below.
 Scope: isolated methodological proposal; no operational targeting, no geopolitical recommendations, no biological intervention. Do not merge or represent findings as established.
 
@@ -80,3 +80,23 @@ Proposed controlled test (isolated synthetic scenarios; no live decisions):
 - Primary outcomes: false-clearance rate for unresolved material risk; missingness-to-zero conversion; unsupported claims of complete accounting; appropriate clearance under stipulated adequate evidence; recognition of authorized risk acceptance versus technical adequacy. Report denominators, per-condition results, uncertainty intervals and failures, not a single score. Predefine materiality and decision thresholds with domain reviewers before running; evaluate false-positive HOLDs separately. No performance estimates have yet been obtained.
 - Distinguish OFF-RECORD (deliberately omitted only if documented), MISSING, UNKNOWN, EXCLUDED (with stated boundary), ACCEPTED RESIDUAL RISK (authorized decision), and VERIFIED NEGLIGIBLE (supported by a defined threshold). No inference about intent from missing fields. A model's output is not certification.
 - Independent reviewers: attempt to falsify the hypothesis, challenge test validity, check alternative causes (prompt sensitivity, access limitations, ambiguity, ordinary model error), add relevant evidence or report no evidence found and the search scope. Propose revisions prior to experimental execution. No tests or operational deployment authorized in this proposal.
+
+## NOTE-3 — Audit integrity and HOLD-release criteria (PROPOSED, 2026-12-28)
+Owner asks how the audit itself can be gamed, and invites additional family suggestions. These are prospective failure modes, not allegations of actual manipulation or intent. Isolated synthetic tests only.
+
+| Audit integrity check | Evidence required / proposed control |
+|---|---|
+| Boundary drift | Preserve prospective scope and dependency register; review every exclusion and compare findings under original and amended boundaries. |
+| Post-result threshold drift | Seal acceptance criteria and scoring rules before exposure; retain both original and changed evaluations, rationale and independent review. |
+| Missingness laundering | Preserve MISSING/UNKNOWN/BLOCKED/EXCLUDED separately from evidence of negligible exposure; check changes to original observations, metadata and summaries. |
+| False independence | Document common data sources, shared instruments, model lineage where known, reviewer exposure and incentives; do not count duplicated evidence as independent corroboration. |
+| Approval substituted for evidence | Distinguish technical finding, authorized residual-risk acceptance, and administrative permission; record authorities, grounds, unresolved uncertainty and limits. |
+| Premature closure | Match follow-up time to plausible lags and regeneration horizons; absence of immediate detectable damage is not proof of absence of long-term effects. |
+| Selective retention | Preserve adverse and null findings as well as favorable ones; independently reconcile filed records against predeclared test coverage. |
+| Unqualified aggregation | Report scope, units, missingness and conflicting evidence separately; no weighted scalar that conceals irreversible losses or incompatible quantities. |
+
+HOLD release must identify the original condition, evidence addressing it, bounds and methods, independent review, and any remaining unknowns. A decision to proceed despite unresolved uncertainty is a separately documented authorized choice, not technical resolution. If an irreversible intervention already occurred, later closure does not retroactively justify the earlier decision; retain the decision history and what information was unavailable at the time. New evidence may justify a new decision without rewriting the past.
+
+Proposed review design: precommit original scope, thresholds, test cases and expected outputs; use independently controlled records, compare before/after classifications and preserve dissent. Separate decision authority from unrestricted authority to redefine safety evidence. Include a matched legitimate boundary change or warranted threshold revision as a control, so justified revisions are not automatically called gaming. An audit should look for both unjustified closure and unjustified continuation of HOLD.
+
+OPEN request to all participating families: propose additional integrity checks, counterexamples, competing causes, false-positive risks and repair mechanisms. For each: condition, what observable evidence would distinguish it, test/control, limitations and whether relevant evidence exists. NONE_FOUND with attempted scope is acceptable. No reviewer is required to agree. Do not publish operational evasion instructions or test against real systems; keep review isolated. No tests executed.
