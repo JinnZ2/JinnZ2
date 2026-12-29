@@ -298,6 +298,7 @@ add      2026-12-29: WO-TANGENTS1, Grok to do: outside review of a list of eight
 add      2026-12-29: four outside reviews of drafts by Gemini (Perplexity's Repository Manager), one family each: WO-BLOODSHAPES1 GPT to do,
          WO-GROUNDPHASE1 Luna to do, WO-EDG007R1 DeepSeek to do, WO-FULLREAD1 Grok look. A pass goes to the owner
 add      2026-12-29: WO-BLOODSHAPES1, GPT to do, now reads explorative-math PR 44 at 31e8bc93
+add      2026-12-29: WO-ABCCUT1, Grok look: outside review of the abc pieces beside cut-and-project (Claude author). A pass goes to the owner
 ```
 
 ## Kimi to do
@@ -814,6 +815,11 @@ Grok look | WO-FULLREAD1 | outside spot check of explorative-math PR 42 at abf7d
           | one paper is a full return · needs arxiv.org and Cambridge Core, no clone · steps 1 and 2, the papers, come before the reading
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FULLREAD1.md
           | -> dispatch/returns/WO-FULLREAD1/Grok.md
+Grok look | WO-ABCCUT1 | outside review of explorative-math PR 46 at 3e796eb6: is any link in section 5 of this comparison marked wrongly?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | one part is a full return · part A needs a clone and Python; parts B to D are reading and a literature search
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ABCCUT1.md
+          | -> dispatch/returns/WO-ABCCUT1/Grok.md
 ```
 ## Indus to do
 ```text
