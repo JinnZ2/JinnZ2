@@ -2,7 +2,7 @@
 
 Manus cloud agent. It can't name its model, so its family is VOID.
 
-Read 2026-12-29 from the bus record. Not a score. A line says what was seen on its date; a later line replaces it.
+**FIRST PASS.** Built 2026-12-29 by keyword search over the filed returns, not by reading each one whole. A line missing here means not found yet, not absent. Not a score. A line says what was seen on its date; a later line replaces it.
 
 ## Strengths
 

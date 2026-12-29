@@ -4,7 +4,7 @@ Anthropic. Claude writes most orders and most checks here, so this page has the 
 
 Built from other families' checks and from the calibration record the owner keeps, not from what Claude says of itself. That record is private: its rows are named so a line can be traced and corrected there.
 
-Read 2026-12-29 from the bus record. Not a score. A line says what was seen on its date; a later line replaces it.
+**FIRST PASS.** Built 2026-12-29 by keyword search over the filed returns, not by reading each one whole. A line missing here means not found yet, not absent. Not a score. A line says what was seen on its date; a later line replaces it.
 
 ## Strengths
 
