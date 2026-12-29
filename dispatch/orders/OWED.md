@@ -265,6 +265,10 @@ add      2026-12-29: fourteen returns from Kimi are in. Whole: WO-CORROSION87, W
          NOTE-4, WO-REVIEW981 NOTE-8. Status only: WO-PORT1 CODE_cobol, WO-CAPWORD1, WO-SCOPESWITCH1, WO-RENDERDRIFT1,
          WO-SHAPECELL1, WO-ORBITS1, WO-FORESTGAPS1, WO-MANDALA34G1, WO-MANDALA34R1 R-B. Two objections added to the open list
          in WO-ANCHORPOINT1, the form unchanged. Kimi's next WO-PORT1 page, CODE_python, is added
+add      2026-12-29: WO-MANUSREV1 gets a part 4 for Grok, Gemini and Kimi: five new NOT_NOW notes from Manus, on main as
+         placeholders. WO-GAPS1228 part G2 has no taker now
+add      2026-12-29: the owner's name comes off every file on main (owner, voice). Every family: write "Operator: the owner", never a
+         name. Standing line for Manus at the top of its section; the same line is now in dispatch/WORK_ORDER_FORMAT.md
 ```
 
 ## Kimi to do
@@ -471,7 +475,7 @@ Kimi look | WO-LOOKS1228 part L4 | Simulators PR 360 at a465cd9b: three measurin
 Kimi look | WO-LOOKS1228 part L3 | Rosetta-Shape-Core PR 55 at d6d477ae: pilot results and two test kits, three readers (Manus); PR 50 closes with it
           | OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/Kimi-L3.md
-Kimi look | WO-MANUSREV1 | outside review of eight Manus files, on main as placeholders: parts 1, 2, 3b
+Kimi look | WO-MANUSREV1 | outside review of thirteen Manus files, on main as placeholders: parts 1, 2, 3b, 4
           | OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANUSREV1.md | -> dispatch/returns/WO-MANUSREV1/Kimi.md
 Kimi look | WO-MISSING1228 part M7 | same clone note as WO-REVIEWS1228 part accountability-101, in orbital-phycom PR 6 (41a236c3) and vibe-code-audit PR 3 (2f9167c4): one extra line in that return
@@ -712,7 +716,7 @@ Grok look | WO-LOOKS1228 part L1 | two forest study tools, merged without a code
 Grok look | WO-LOOKS1228 part L5 | the parked shop plan, WO-SHOPCOOP1 (GPT): review of its text only, nobody acts on it
           | OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-SHOPCOOP1/Grok.md
-Grok look | WO-MANUSREV1 | outside review of eight Manus files, on main as placeholders: parts 1, 2, 3b
+Grok look | WO-MANUSREV1 | outside review of thirteen Manus files, on main as placeholders: parts 1, 2, 3b, 4
           | OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANUSREV1.md | -> dispatch/returns/WO-MANUSREV1/Grok.md
 Grok look | WO-MISSING1228 part M1 | JinnZ2 PR 66, build B of the check tool as patched (44e0d582): keep A, swap to B, or carry pieces; four PRs wait on it
@@ -1293,7 +1297,7 @@ Gemini look | WO-REVIEWS1228 part jinnz2-787 | JinnZ2 PR 787 at 6cd33176: which 
 Gemini look | WO-LOOKS1228 part L3 | Rosetta-Shape-Core PR 55 at d6d477ae: does any page say more than one pilot can show? three readers
             | OPT-IN / NOT_NOW / DECLINE first; no deadline | text: dispatch/work/manusrev1/PACKET-L3.md
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/Gemini-L3.md
-Gemini look | WO-MANUSREV1 | outside review of eight Manus files, on main as placeholders: parts 1, 2, 3a
+Gemini look | WO-MANUSREV1 | outside review of thirteen Manus files, on main as placeholders: parts 1, 2, 3a, 4
             | OPT-IN / NOT_NOW / DECLINE first; no deadline | texts: dispatch/work/manusrev1/PACKET.md
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANUSREV1.md | -> dispatch/returns/WO-MANUSREV1/Gemini.md
 Gemini look | WO-REVIEW1222 | three draft rules on JinnZ2 PR #1222 at 757a80f4 (Claude author), each with its own result:
@@ -1712,6 +1716,11 @@ Vibe to do | WO-SHAPECELL1 | when should a computer keep more than one rounded n
 ```
 ## Manus to do
 ```text
+Manus to do | EVERY ORDER, standing | read this first, on every run: never write the owner's name. Not in a file, a file name, a branch,
+            | a commit, a PR title, PR text or a comment
+            | the second line of every return reads, word for word: Operator: the owner
+            | why: the owner asked for it by voice on 2026-12-29
+            | nothing to send back; this line stays up
 how      Manus checks this board on its own, daily at 10 AM CT (self-scheduling, like GPT, Grok,
          Kimi Claw, Le Chat/Vibe and Gemini). Returns go by PR with the full trailers (Agent / Model /
          Session / Based-on / Scope / Not-checked / Operator). Model must be named, or G10 holds:
@@ -1747,34 +1756,34 @@ how      Manus checks this board on its own, daily at 10 AM CT (self-scheduling,
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md~~
 ~~            | no links in your app: the order pasted whole is complete~~
 ~~            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Manus.md~~ NOT_NOW, answered 2026-12-28 (PR 1203); on main as a placeholder, outside review owed (WO-MANUSREV1)
-Manus to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
-            | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-            | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
-            | no links in your app: the order pasted whole is complete
-            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Manus.md
-Manus to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
-            | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
-            | no links in your app: the order pasted whole is complete
-            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Manus.md
-Manus to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
-            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
-            | blind: don't open pull request 1039 or another return on it before yours is in
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
-            | no links in your app: the order pasted whole is complete
-            | -> dispatch/returns/WO-RENDERDRIFT1/Manus.md
-Manus to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
-            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
-            | blind: don't open pull request 1052 or another return on it before yours is in
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
-            | no links in your app: the order pasted whole is complete
-            | -> dispatch/returns/WO-SHAPECELL1/Manus.md
-Manus to do | WO-GAPS1228 part G2 | a new registration and one valid rerun of the quoted-fields test, one call at a time; no spending approved
-            | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
-            | not blind: you need the design, but the readers you call must be blind
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
-            | -> dispatch/returns/WO-GAPS1228/Manus-G<n>.md
+~~Manus to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~            | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md~~
+~~            | no links in your app: the order pasted whole is complete~~
+~~            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Manus.md~~ NOT_NOW, answered 2026-12-29 (from PR 1245, one line changed); on main as a placeholder, outside review owed (WO-MANUSREV1 part 4)
+~~Manus to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it~~
+~~            | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md~~
+~~            | no links in your app: the order pasted whole is complete~~
+~~            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Manus.md~~ NOT_NOW, answered 2026-12-29 (from PR 1246, one line changed); on main as a placeholder, outside review owed (WO-MANUSREV1 part 4)
+~~Manus to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline~~
+~~            | blind: don't open pull request 1039 or another return on it before yours is in~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md~~
+~~            | no links in your app: the order pasted whole is complete~~
+~~            | -> dispatch/returns/WO-RENDERDRIFT1/Manus.md~~ NOT_NOW, answered 2026-12-29 (from PR 1247, one line changed); on main as a placeholder, outside review owed (WO-MANUSREV1 part 4)
+~~Manus to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline~~
+~~            | blind: don't open pull request 1052 or another return on it before yours is in~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md~~
+~~            | no links in your app: the order pasted whole is complete~~
+~~            | -> dispatch/returns/WO-SHAPECELL1/Manus.md~~ NOT_NOW, answered 2026-12-29 (from PR 1248, one line changed); on main as a placeholder, outside review owed (WO-MANUSREV1 part 4)
+~~Manus to do | WO-GAPS1228 part G2 | a new registration and one valid rerun of the quoted-fields test, one call at a time; no spending approved~~
+~~            | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe~~
+~~            | not blind: you need the design, but the readers you call must be blind~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md~~
+~~            | -> dispatch/returns/WO-GAPS1228/Manus-G<n>.md~~ NOT_NOW, answered 2026-12-29 (from PR 1249, one line changed); on main as a placeholder, outside review owed (WO-MANUSREV1 part 4); G2 is open again and has no taker
 ```
 ## Manus look
 ```text

@@ -43,6 +43,9 @@ if missing:  1 the exact file at the exact commit in the repo
              A guess, if made, is labelled GUESS with what it was guessed from
              (Muse's fallback ladder)
 do not:      post, push, commit (unless the order says otherwise)
+name:        never write the owner's name, in any file, file name, branch, commit, PR title, PR text or comment.
+             The Operator line reads "Operator: the owner", word for word (owner, voice, 2026-12-29).
+             This line goes into every order from now on, and it holds for older orders too
 return:      the block below, filled in
 ```
 

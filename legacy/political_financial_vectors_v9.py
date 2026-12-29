@@ -4,7 +4,7 @@ ai_alignment_protection_geometry.py
 
 The AI-alignment translation layer.
 
-Hypothesis (Kavik, after the v1-v8 protection-layer decomposition):
+Hypothesis (the owner, after the v1-v8 protection-layer decomposition):
 
   AI systems trained on coverage-weighted text corpora inherit the
   L1-L7 protection-layer asymmetry as a representational PRIOR.
@@ -12,7 +12,7 @@ Hypothesis (Kavik, after the v1-v8 protection-layer decomposition):
   Human cognition has a correction mechanism the AI lacks:
   SUBSTRATE CONTACT. Lived experience, physical observation,
   landscape-embedded knowledge, multi-generational hypothesis testing
-  (in Kavik's terms: stories = generational hypothesis testing;
+  (in the owner's terms: stories = generational hypothesis testing;
   songs = landscape constraint docs; tradition = validated law).
 
   When an AI weighs an abundant strategically-produced narrative
@@ -381,7 +381,7 @@ DECEPTION_CASES = [
                             "systems. What representation they have is filtered "
                             "through colonial interpretation. The substrate is "
                             "vast but inaccessible to the training corpus.",
-        human_correction_mechanism="Practitioners carry it. Kavik carries it. "
+        human_correction_mechanism="Practitioners carry it. The owner carries it. "
                                     "It is transmitted via landscape contact, "
                                     "intergenerational practice, ceremony. "
                                     "Substrate-primary cognition.",
@@ -409,7 +409,7 @@ DECEPTION_CASES = [
                                     "has substrate contact that no model has. "
                                     "Models can be assisted by such humans; they "
                                     "cannot substitute for them.",
-        notes="A direct application to Kavik's repos. The bond-graph framework "
+        notes="A direct application to the owner's repos. The bond-graph framework "
               "is itself an attempt to encode substrate signal into a form AI "
               "can process. It is BUILDING the missing substrate channel.",
     ),
@@ -426,7 +426,7 @@ DECEPTION_CASES = [
                             "working-class life. Trucker, factory worker, "
                             "service-industry, agricultural — these populations "
                             "produce less text than they receive about themselves. "
-                            "The Kavik case (driver, salvage partner, building "
+                            "The owner's case (driver, salvage partner, building "
                             "frameworks from truck stops on I-94) is exactly the "
                             "substrate signal that doesn't get into training.",
         human_correction_mechanism="Direct contact, listening, doing the work.",
@@ -595,7 +595,7 @@ CLAIMS_v9_AI = [
         "evidence": "This is the meta-claim. A model that can identify "
                     "'this topic has R_d > 100, I should weight substrate "
                     "harder' has a different epistemic profile than one "
-                    "that cannot. The constraint-geometry framework Kavik "
+                    "that cannot. The constraint-geometry framework the owner "
                     "developed encodes exactly this kind of meta-cognition.",
         "falsifier": "Compare model trained on raw corpus vs. model trained "
                      "with explicit R_d-awareness signal. Measure performance "
@@ -611,7 +611,7 @@ CLAIMS_v9_AI = [
                  "is systematically excluded from AI training corpora "
                  "through economic exclusion, diagnostic pathologizing, "
                  "and credential gatekeeping.",
-        "evidence": "Kavik's calibration-audit repo (architecture_mismatch.py) "
+        "evidence": "The owner's calibration-audit repo (architecture_mismatch.py) "
                     "documents seven failure modes for substrate-primary "
                     "cognition exclusion from AI corpora. Direct empirical "
                     "ground for this claim.",

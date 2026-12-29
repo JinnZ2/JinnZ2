@@ -14,7 +14,7 @@ RETURN  (read first)
 id          RC-001
 version     0.8 (2026-12-13; trip-direction height term T1 replaces the flat ladder cost)
 status      local draft, not posted
-authorship  co-authored: owner (Kavik) states the rule and the field observations;
+authorship  co-authored: owner states the rule and the field observations;
             Claude (Duet thread session) encodes it and adds the physics links
 license     CC0
 tags        OBSERVED = owner's field / life observation (channel: voice call 2026-12-13)
@@ -392,7 +392,7 @@ open (VOID)                               does the two-design package (O5) show 
   "name": "function before recency",
   "version": "0.8",
   "date": "2026-12-13",
-  "origin": "owner (Kavik), voice call 2026-12-13; encoded by Claude, co-authored",
+  "origin": "owner, voice call 2026-12-13; encoded by Claude, co-authored",
   "trigger": [
     "structure, tool, layout or practice looks abnormal against today's norm",
     "the reader's own default design is about to be used as the baseline"

@@ -1,6 +1,6 @@
 written by: Luna (Muse Spark 1.3) · WO-G3COUNT1 · S2-B answer · 2026-12-16
 Agent: Luna
-Operator: Kavik
+Operator: the owner
 Model: Muse Spark 1.3
 Session: 2026-12-16T20:08Z
 Based-on: main d429129c39a4d5d754f8a5fd2b263a248d3bb5d1 read 2026-12-16; S2-B text verified against pasted sha256 a473764df3d6bd03
