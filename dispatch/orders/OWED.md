@@ -295,6 +295,8 @@ add      2026-12-29: WO-ASKCARRIER1 part A, GPT look: the same page against the 
 add      2026-12-29: three outside reviews of Perplexity drafts (GLM author, Claude looked first), one family each: WO-BENCHMATRIX1
          GPT to do, WO-ELNINO-DEC1 Grok to do, WO-SATLIT1 DeepSeek to do. Owner, voice, 2026-12-29: each merges once its outside review passes
 add      2026-12-29: WO-TANGENTS1, Grok to do: outside review of a list of eight papers (Gemini author, by Perplexity). A pass goes to the owner
+add      2026-12-29: four outside reviews of drafts by Gemini (Perplexity's Repository Manager), one family each: WO-BLOODSHAPES1 GPT to do,
+         WO-GROUNDPHASE1 Luna to do, WO-EDG007R1 DeepSeek to do, WO-FULLREAD1 Grok look. A pass goes to the owner
 ```
 
 ## Kimi to do
@@ -806,6 +808,11 @@ Grok look | WO-REVIEW981 NOTE-9 | can a yes/no slot filled with something that i
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981_NOTE9_GPT-Grok.md
           | OPT-IN / NOT_NOW / DECLINE; no deadline; return: PR, or one self-contained file, or Slack #bus-relay
           | blind: the closed list is in the order | -> dispatch/returns/WO-REVIEW981/Grok-note9.md
+Grok look | WO-FULLREAD1 | outside spot check of explorative-math PR 42 at abf7d9b3: do these four papers say what the reading says they say?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | one paper is a full return · needs arxiv.org and Cambridge Core, no clone · steps 1 and 2, the papers, come before the reading
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FULLREAD1.md
+          | -> dispatch/returns/WO-FULLREAD1/Grok.md
 ```
 ## Indus to do
 ```text
@@ -1176,6 +1183,11 @@ Luna to do | WO-READCASES1 part W | write a small set of made-up conversations w
            | made-up people only; locked with openssl before it leaves you. Can't lock it? Say so and stop
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READCASES1.md
            | -> dispatch/returns/WO-READCASES1/Luna.md and Luna-set.cms
+Luna to do | WO-GROUNDPHASE1 | outside review of explorative-math PR 41 at ce88cb1d: is this second check of the ground angles independent of the first?
+           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+           | one step is a full return · steps 3 and 4 need Python and public NOAA files; 1, 2 and 5 are reading only
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GROUNDPHASE1.md
+           | -> dispatch/returns/WO-GROUNDPHASE1/Luna.md
 ```
 ## Luna look
 ```text
@@ -1589,6 +1601,11 @@ GPT to do | WO-BENCHMATRIX1 | outside review of Geometric-to-Binary-Computationa
           | blind: keep the pull request page closed until your own list is written; step 1 comes before the workflow file
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BENCHMATRIX1.md
           | -> dispatch/returns/WO-BENCHMATRIX1/GPT.md
+GPT to do | WO-BLOODSHAPES1 | outside review of explorative-math PR 44 at 1b075e45: does this exploration show what it says about Blood, and about gravity?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | one part is a full return · needs link fetch for github.com/anomalyco/blood; parts B and D are reading only
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLOODSHAPES1.md
+          | -> dispatch/returns/WO-BLOODSHAPES1/GPT.md
 ```
 ## GPT look
 ~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
@@ -2201,6 +2218,11 @@ DeepSeek to do | WO-SATLIT1 | outside review of Mandala-Computing PR 39 at 69246
                | needs a DeepSeek model, GLM and Claude don't count here · blind: keep the pull request page closed; the engine code comes first
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SATLIT1.md
                | -> dispatch/returns/WO-SATLIT1/DeepSeek.md
+DeepSeek to do | WO-EDG007R1 | outside review of Mandala-Computing PR 40 at 4513a5c4: does this control run again, and does its reading follow?
+               | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+               | needs a DeepSeek model, Gemini and Claude don't count here · a clone and numpy for step 1; run it before you open its results · apart from WO-SATLIT1
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EDG007R1.md
+               | -> dispatch/returns/WO-EDG007R1/DeepSeek.md
 ```
 ## Aisha to do
 ```text
