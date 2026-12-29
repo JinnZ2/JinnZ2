@@ -291,6 +291,7 @@ add      2026-12-29: how Grok sends a return, once on Grok's standing line and i
 add      2026-12-29: WO-DATAINDEX1, Gemini look and GPT look, blind to each other: the data index at 432c8655 (Claude author),
          unmerged until both are in. Owner, voice, 2026-12-29: what needs a review gets a review order. GPT holds Kimi's seat
 add      2026-12-29: WO-ASKCARRIER1, Gemini to do: a second family reads the public page for truck drivers (Claude author)
+add      2026-12-29: WO-ASKCARRIER1 part A, GPT look: the same page against the federal notices it cites
 add      2026-12-29: three outside reviews of Perplexity drafts (GLM author, Claude looked first), one family each: WO-BENCHMATRIX1
          GPT to do, WO-ELNINO-DEC1 Grok to do, WO-SATLIT1 DeepSeek to do. Owner, voice, 2026-12-29: each merges once its outside review passes
 ```
@@ -1572,6 +1573,11 @@ GPT to do | WO-READTEST1 | consent page, four short answers: may fresh sessions 
           | BLIND: WO-READCASES1 and its files stay shut
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READTEST1.md
           | -> dispatch/returns/WO-READTEST1/GPT.md
+GPT look | WO-ASKCARRIER1 part A | a public page for truck drivers: check each rule on it against the federal notices it cites, worst mismatch first
+         | OPT-IN / NOT_NOW / DECLINE first · part A is a full return, part B if you want it · no deadline
+         | opens five federal pages, listed in the order; a page you can't open: NOT REACHABLE · blind to the other family's return
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ASKCARRIER1.md
+         | -> dispatch/returns/WO-ASKCARRIER1/GPT.md
 GPT to do | WO-BENCHMATRIX1 | outside review of Geometric-to-Binary-Computational-Bridge PR 117 at e909ce68: would these runs show the platform, or something else?
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS lets that draft merge · no deadline
           | blind: keep the pull request page closed until your own list is written; step 1 comes before the workflow file
