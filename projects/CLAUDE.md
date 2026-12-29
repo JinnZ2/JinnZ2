@@ -112,6 +112,8 @@ shelter, materials, weather, or community infrastructure.
 - `mineral/` — 5 addenda: mineral ID, extraction, synthesis, pigments, safety.
 - `organic-chemistry/` — 5 addenda: bio-extraction, distillation, synthesis, testing, storage.
 - `phosphorus/` — Photoelectrochemical phosphorus extraction; `bioswarm.py`.
+- `pfas-hot-processes/` — Which plants already above 1,000 °C could break PFAS down: 16 feed
+  doors, what was measured, what wasn't. *Paper study, not reviewed yet. Not a burning guide.*
 
 **Infrastructure & flow** — Start here for logistics, flow optimization:
 - `traffic.md` — Geometric traffic energy harvesting.
