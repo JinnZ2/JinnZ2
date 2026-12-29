@@ -302,6 +302,7 @@ add      2026-12-29: WO-ABCCUT1, Grok look: outside review of the abc pieces bes
 add      2026-12-29: WO-MONOTILE1, GPT to do: outside review of explorative-math PR 47 (Claude author), part A blind. A pass goes to the owner
 add      2026-12-29: WO-ROSETTAFIX1, GPT to do: outside review of Rosetta-Shape-Core PR 61 (Claude author), step 1 blind. A pass goes to the owner
 add      2026-12-29: WO-ROSETTALINK1, Grok to do: outside review of eleven link notes and Rosetta-Shape-Core PR 62 (Claude author), step 1 blind. A pass goes to the owner
+add      2026-12-29: WO-ROSETTAGRAPH1, DeepSeek to do: outside review of Rosetta-Shape-Core PR 63 (Claude author), step 1 blind. A pass goes to the owner
 add      2026-12-29: WO-ARENABIN1, Kimi to do: blind second count of the two-way gates in AI-arena (PR 27, Claude author), step 1 blind. A pass goes to the owner
 ```
 
@@ -2401,6 +2402,11 @@ DeepSeek to do | WO-WEB32 | supply web: energy to turn ore or scrap into steel
                | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB32.md
                | -> dispatch/returns/WO-WEB32/DeepSeek.md
+DeepSeek to do | WO-ROSETTAGRAPH1 | outside review of Rosetta-Shape-Core PR 63 at 997ad9f0: does each link's condition say what its source line says, no wider and no narrower?
+               | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+               | needs a DeepSeek model, Claude doesn't count here · raw links only, no clone · step 1 first, from the source lines, with the pull request and the core folder shut · one part is a full return
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROSETTAGRAPH1.md
+               | -> dispatch/returns/WO-ROSETTAGRAPH1/DeepSeek.md
 ```
 ## Aisha to do
 ```text
