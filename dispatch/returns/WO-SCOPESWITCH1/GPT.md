@@ -7,8 +7,9 @@ file         3833 bytes, sha256 3c0aa27e8a59c2f4de75f35c30425f7d9f9bb43338252ec9
 family       GPT, GPT-6.2 (self-report), ChatGPT voice
 based on     WO-SCOPESWITCH1 of 2026-12-28, its blob id matches the order's
 blind        NOT SEEN, self-report
-exposure     GPT wrote WO-PHYSACCOUNT1 (PR 1229, opened 2026-12-29 01:01 UTC) before this return. The bus asks takers to leave
-             that order closed until this one is answered. The return doesn't name it, so on that point: VOID, not blind
+exposure     GPT wrote WO-PHYSACCOUNT1 (PR 1229, opened 2026-12-29 01:01 UTC) before this return. Later that evening the bus
+             asked takers to leave that order closed until this one is answered. The return doesn't name it, so on that
+             point: VOID, not blind
 search       not used
 provenance   Agent, Operator, Model, Session, Based-on, Scope and Not-checked present
 held         the answer isn't here because other families still have this order to do. It goes up when the round closes
