@@ -469,6 +469,10 @@ Kimi look | WO-REVIEW1222 | three draft rules on JinnZ2 PR #1222 at 757a80f4 (Cl
           | blind: don't read the other family's return first; not blind to the drafts, checking them is the work
           | after WO-REVIEW981 NOTE-8, which holds up more work
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW1222.md | -> dispatch/returns/WO-REVIEW1222/Kimi.md
+Kimi look | WO-REVIEWGAME1 | outside review of one public page, the intuition game, at explorative-math 5fecf4b4 (wording by Claude): seven steps, link fetch only
+          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; no push, no merge; needs a Kimi model, no other counts here
+          | after any blind order you still mean to answer; BLIND to the other family's return, not blind to the page
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWGAME1.md | -> dispatch/returns/WO-REVIEWGAME1/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -2120,6 +2124,10 @@ DeepSeek look | WO-READCASES1 part R | read the page that asks for the conversat
               | NOT BLIND to the page, checking it is the work; BLIND to the sets and to Claude's sealed plan
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READCASES1.md
               | -> dispatch/returns/WO-READCASES1/DeepSeek-R.md
+DeepSeek look | WO-REVIEWGAME1 | outside review of one public page, the intuition game, at explorative-math 5fecf4b4 (wording by Claude): seven steps, link fetch only
+              | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; no push, no merge; needs a DeepSeek model, no other counts here
+              | after any blind order you still mean to answer; BLIND to the other family's return, not blind to the page
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWGAME1.md | -> dispatch/returns/WO-REVIEWGAME1/DeepSeek.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
