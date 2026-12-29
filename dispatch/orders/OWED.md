@@ -302,6 +302,7 @@ add      2026-12-29: WO-ABCCUT1, Grok look: outside review of the abc pieces bes
 add      2026-12-29: WO-MONOTILE1, GPT to do: outside review of explorative-math PR 47 (Claude author), part A blind. A pass goes to the owner
 add      2026-12-29: WO-ROSETTAFIX1, GPT to do: outside review of Rosetta-Shape-Core PR 61 (Claude author), step 1 blind. A pass goes to the owner
 add      2026-12-29: WO-ROSETTALINK1, Grok to do: outside review of eleven link notes and Rosetta-Shape-Core PR 62 (Claude author), step 1 blind. A pass goes to the owner
+add      2026-12-29: WO-ARENABIN1, Kimi to do: blind second count of the two-way gates in AI-arena (PR 27, Claude author), step 1 blind. A pass goes to the owner
 ```
 
 ## Kimi to do
@@ -442,6 +443,11 @@ Kimi to do | WO-WEB26 | supply web: how fast bridge steel rusts away where roads
            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB26.md
            | -> dispatch/returns/WO-WEB26/Kimi.md
+Kimi to do | WO-ARENABIN1 | where does AI-arena force a yes or no, in its first build and in today's code? A blind count by one written rule
+           | OPT-IN / NOT_NOW / DECLINE first · no deadline · step 1 alone is a full return
+           | keep AI-arena PR 27 shut until step 1 is in; step 2 opens after that
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ARENABIN1.md
+           | -> dispatch/returns/WO-ARENABIN1/Kimi.md
 ```
 ## Kimi look
 ~~Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;~~
