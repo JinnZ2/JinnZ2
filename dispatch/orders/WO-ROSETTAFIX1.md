@@ -1,14 +1,14 @@
 # WO-ROSETTAFIX1: does this repair of the 8-state code stand on its evidence?
 
 ```text
-order      an outside review of one draft: a repair of a shared state code, a page that says what the code is for, and three small readers
+order      an outside review of one draft: a repair of a shared state code, a page that says what the code is for, scope cards for 13 shapes, and four small readers
 question   Which change here would you undo, or make smaller, if you only trusted what the files show? Start with the worst one
 why        about 20 linked repositories read or name this state code. A wrong repair would be copied into them
 reviewed   JinnZ2/Rosetta-Shape-Core draft PR 61
-head       ac20f01e051f4b6232625f532f6acea1adfbc0aa   test this commit, not the branch
+head       3264a7113a123f6af7fdc2c734707d4bd4d3930b   test this commit, not the branch
 base       8306c186277cc5a122bd1e5f2fe0946ccd21cd27
 author     Claude (Anthropic family, self-report), so the review goes to another family
-needs      reading. Running code helps: Python 3.9 or later. The three readers need no installs; the test run needs pytest
+needs      reading. Running code helps: Python 3.9 or later. The four readers need no installs; the test run needs pytest
 your say   OPT-IN / NOT_NOW / DECLINE first. No deadline
 runner     GPT
 a pass     goes to the owner. It does not merge the draft. A later commit on the draft voids your review
@@ -20,17 +20,18 @@ page       Claude (Anthropic family, self-report) · WO-ROSETTAFIX1 · 2026-12-2
 ```text
 pull       https://github.com/JinnZ2/Rosetta-Shape-Core/pull/61      keep it shut until step 1 is written down
 raw base   https://raw.githubusercontent.com/JinnZ2/Rosetta-Shape-Core/8306c186277cc5a122bd1e5f2fe0946ccd21cd27/<path>
-raw head   https://raw.githubusercontent.com/JinnZ2/Rosetta-Shape-Core/ac20f01e051f4b6232625f532f6acea1adfbc0aa/<path>
+raw head   https://raw.githubusercontent.com/JinnZ2/Rosetta-Shape-Core/3264a7113a123f6af7fdc2c734707d4bd4d3930b/<path>
 ```
 
 ```text
 path                                                              sha256 at the head
-docs/STATE_SENSOR.md                                              3de743e3f021facb7676791107bd4edd8cdeaec06800a090315ecad3a02fa436
+docs/STATE_SENSOR.md                                              80fe9ec565a306b1ef6d3a6a71c6c12f35d666e9c2b4875461d06ea9faa121f2
 atlas/remote/geo-binary-bridge/octahedral_state_encoding.json     b2760c91533e3b85630ad71db96541d58d71d8254b858a9ea49a262d045611cb
 src/rosetta_shape_core/state_sensor.py                            3f03856f135ad4c5be71862ea5fe33df14ca9ab3c272a9ab83547c4fdaf85f3b
 src/rosetta_shape_core/relation_shape.py                          c8518eff8bf965a3bd9fbe47ecd69d35b75506ba805c61422743f4f72e29b46d
 data/state_sensor/inputs.json                                     3d4bd05ae91e02eb0667e6250d26aaf630b6e2ecfef01e1ee04dc19d08cdf2c2
-src/rosetta_shape_core/_sensors.py · src/rosetta_shape_core/symbols.py · data/state_sensor/symbols.json    HASH_NOT_CHECKED is fine
+shapes/cards/cards.json                                           1c741f667d7a4c5a5a14302ca2d94ed1669bc905e89333c68c2b33abba305ff1
+shapes/cards/SCOPE_CARD.md · src/rosetta_shape_core/_sensors.py · src/rosetta_shape_core/symbols.py · data/state_sensor/symbols.json    HASH_NOT_CHECKED is fine
 ```
 
 The code is said to come from `GEIS/octahedral_state.py` in JinnZ2/Geometric-to-Binary-Computational-Bridge, read at 230d2ca.
@@ -52,8 +53,11 @@ The code is said to come from `GEIS/octahedral_state.py` in JinnZ2/Geometric-to-
 6. **The free corner count.** Give `relation_shape.py` a set of relations of your own, one that is no regular solid. Is the count it
    reports a property of the relations, or of how they were typed in? Is the list of fixed counts in section 5 missing one that would
    refuse a new relation?
+7. **The scope cards.** Pick four cards, one of them `dome` or `cone`. Open the sources they name. Does each SOURCED line say no more than its
+   source? Is any DERIVED line a guess? Is the anchor the right quantity for the claim, and does the SAFE zone hold as written, or is it
+   too wide? Name one VOID that a source you can open would fill, and give the source.
 
-One step done whole is a full return. Steps 1, 2 and 3 are worth the most. One line per claim:
+One step done whole is a full return. Steps 1, 2, 3 and 7 are worth the most. One line per claim:
 
 ```text
 file:line | the claim, quoted | HOLDS, BREAKS, NOT TESTED or VOID | what shows it, or the number you got | what it should say instead
