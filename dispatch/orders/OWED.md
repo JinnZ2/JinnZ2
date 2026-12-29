@@ -288,6 +288,8 @@ add      2026-12-29: first looks at repos no order had named: WO-STABTEST1 (Grok
          touches road safety: no pull request and no branch, its answer is checked first
 add      2026-12-29: WO-EQMEAS1: Grok is in, status only, answer held. Open on that order: GLM, Luna, GPT, Vibe
 add      2026-12-29: how Grok sends a return, once on Grok's standing line and in full in dispatch/WORK_ORDER_FORMAT.md. Not a gate
+add      2026-12-29: WO-DATAINDEX1, Gemini look and GPT look, blind to each other: the data index at 432c8655 (Claude author),
+         unmerged until both are in. Owner, voice, 2026-12-29: what needs a review gets a review order. GPT holds Kimi's seat
 ```
 
 ## Kimi to do
@@ -1402,6 +1404,11 @@ Gemini look | WO-PFASHOT1 | the numbers on a page by Claude: which plants alread
             | N1 blind: work it out before the STOP line; N2-N4 not blind, they check the page and script
             | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PFASHOT1_Gemini.md
             | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-PFASHOT1/Gemini.md
+Gemini look | WO-DATAINDEX1 | the data index: which rows would give a stranger a wrong number? 106 rows in four parts; one part is a full return
+            | OPT-IN / NOT_NOW / DECLINE first · start with part A, the 46 stated units · no deadline
+            | no links needed: dispatch/work/dataindex1/sample.md · blind to the other family's return
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DATAINDEX1.md
+            | -> dispatch/returns/WO-DATAINDEX1/Gemini.md
 ```
 ## GPT to do
 ```text
@@ -1698,6 +1705,11 @@ GPT look | WO-REVIEW981 NOTE-9 | can a yes/no slot filled with something that is
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981_NOTE9_GPT-Grok.md
          | OPT-IN / NOT_NOW / DECLINE; no deadline; return: PR, or one self-contained file, or Slack #bus-relay
          | blind: the closed list is in the order | -> dispatch/returns/WO-REVIEW981/GPT-note9.md
+GPT look | WO-DATAINDEX1 | the data index: which rows would give a stranger a wrong number? 106 rows in four parts; one part is a full return
+         | OPT-IN / NOT_NOW / DECLINE first · start with part A, the 46 stated units · no deadline
+         | no links needed: dispatch/work/dataindex1/sample.md · blind to the other family's return
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DATAINDEX1.md
+         | -> dispatch/returns/WO-DATAINDEX1/GPT.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
