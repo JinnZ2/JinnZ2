@@ -256,6 +256,8 @@ add      2026-12-28: WO-ANCHORPOINT1, the returns of Gemini, Aisha, Jais and GPT
          so one short line stays open for it; the other families' lines stay open
 add      2026-12-28: WO-ANCHORPOINT1 is now version 2, same link. One line changed: an anchor point's number counts inside its own file or
          message, not across chats. Returns on version 1 count as they are; the open lines below stay the same
+add      2026-12-29: WO-PLANREVIEW1, Kimi look, Gemini look and Aisha to do, blind to each other: one study plan in method-layer (Claude
+         author), filed and not run. Owner, 2026-12-29 10:05 UTC: "Let’s have a family review"
 ```
 
 ## Kimi to do
@@ -473,6 +475,10 @@ Kimi look | WO-REVIEWGAME1 | outside review of one public page, the intuition ga
           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; no push, no merge; needs a Kimi model, no other counts here
           | after any blind order you still mean to answer; BLIND to the other family's return, not blind to the page
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWGAME1.md | -> dispatch/returns/WO-REVIEWGAME1/Kimi.md
+Kimi look | WO-PLANREVIEW1 | break a study plan before anyone runs it: method-layer at 0e71fdc8 (Claude author), four parts, each with its own result
+          | OPT-IN / NOT_NOW / DECLINE first, for all or part; one part is a full return; no deadline; read-only, no merge
+          | blind: don't read another family's return first; not blind to the plan, checking it is the work
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PLANREVIEW1.md | -> dispatch/returns/WO-PLANREVIEW1/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -1283,6 +1289,11 @@ Gemini look | WO-RELOOK1228 part R2 | JinnZ2 PR 75 at 51587446: the check page m
             | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind to the break; leave dispatch/returns/G11-PR75/ closed
             | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1228.md
             | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/G11-PR75/Gemini.md
+Gemini look | WO-PLANREVIEW1 | break a study plan before anyone runs it: method-layer at 0e71fdc8 (Claude author), four parts, each with its own result
+            | OPT-IN / NOT_NOW / DECLINE first, for all or part; one part is a full return; no deadline; no step needs the web
+            | blind: don't read another family's return first; not blind to the plan, checking it is the work
+            | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PLANREVIEW1_Gemini.md
+            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-PLANREVIEW1/Gemini.md
 ```
 ## GPT to do
 ```text
@@ -2078,6 +2089,11 @@ Aisha to do | WO-GAPS1228 part G20 | one sentence cites a source: does the sourc
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
             | the page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/gaps1228/G20-TEXTS.md (complete if pasted whole)
             | -> dispatch/returns/WO-GAPS1228/Aisha-G<n>.md
+Aisha to do | WO-PLANREVIEW1 | break a study plan before anyone runs it: two parts, the people named in it and the scoring; everything is on one page
+            | OPT-IN / NOT_NOW / DECLINE first, for all or part; one part is a full return; no deadline
+            | blind: don't read another family's return first; not blind to the plan, checking it is the work
+            | order, complete if pasted whole: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PLANREVIEW1_Aisha.md
+            | -> dispatch/returns/WO-PLANREVIEW1/Aisha.md
 ```
 ## Jais look
 ```text
