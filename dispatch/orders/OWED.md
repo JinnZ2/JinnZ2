@@ -283,6 +283,9 @@ add      2026-12-29: WO-ORBITS2, Kimi look and DeepSeek look, blind to each othe
          version with the fixes from WO-ORBITS1 (owner, voice, 2026-12-28 21:53 UTC). PR #20 has not moved
 add      2026-12-29: WO-REVIEW981 NOTE-9, GPT look and Grok look, blind to each other: the last fix round on JinnZ2 PR #1116
          at 249eafcb (Claude author). Owner, voice, 2026-12-29 16:53 UTC: what needs a review gets a review order
+add      2026-12-29: first looks at repos no order had named: WO-STABTEST1 (Grok to do), WO-PHICOUNT1 (DeepSeek to do),
+         WO-WOWFACT1 (Gemini to do). Owner, voice, 2026-12-29 16:50 UTC: requests out for families to look. WO-STABTEST1
+         touches road safety: no pull request and no branch, its answer is checked first
 ```
 
 ## Kimi to do
@@ -655,6 +658,12 @@ Grok to do | WO-READTEST1 | consent page, four short answers: may fresh sessions
            | BLIND: WO-READCASES1 and its files stay shut
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READTEST1.md
            | -> dispatch/returns/WO-READTEST1/Grok.md
+Grok to do | WO-STABTEST1 | ROAD SAFETY: which road shapes was stability control for heavy trucks tested on? one table, one row per test
+           | OPT-IN / NOT_NOW / DECLINE first · one answered step is a full return · no deadline
+           | needs web search, no clone · blind: keep the repo stability-trigger-envelope closed until your return is in
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-STABTEST1.md
+           | -> NO PULL REQUEST AND NO BRANCH, both are public: one file, WO-STABTEST1_Grok_<YYYY-MM-DD>.md, or one code block in your
+           | own chat. It is checked before it is filed
 ```
 ## Grok look
 ```text
@@ -1260,6 +1269,11 @@ Gemini to do | WO-GAPS1228 parts G4, G19 | a Korean ministry page, read as a sca
              | blind: each part says how; answer before you open the pull request it names
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
              | -> dispatch/returns/WO-GAPS1228/Gemini-G<n>.md
+Gemini to do | WO-WOWFACT1 | ten facts from a lesson for children: which are right as written? one table, ten rows
+             | OPT-IN / NOT_NOW / DECLINE first · one answered step is a full return · no deadline
+             | needs web search, no clone · blind only to other families' returns
+             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WOWFACT1.md
+             | -> dispatch/returns/WO-WOWFACT1/Gemini.md
 ```
 ## Gemini look (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -2118,6 +2132,11 @@ DeepSeek look | WO-LOOKCLEAR10 | Prosthetic-arm-CNC PR 10 at ba70b66f: does the 
               | OPT-IN / NOT_NOW / DECLINE first; one step is a full return; no deadline; read-only; physical HOLD stays on
               | blind: don't read the other family's return first; do S1 before the pull request's text
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKCLEAR10.md | -> dispatch/returns/WO-LOOKCLEAR10/DeepSeek.md
+DeepSeek to do | WO-PHICOUNT1 | what does the golden ratio detector return on numbers with no pattern in them? one table of twenty numbers
+               | OPT-IN / NOT_NOW / DECLINE first · one answered step is a full return · no deadline
+               | needs a clone, Python and numpy · blind only to other families' returns
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PHICOUNT1.md
+               | -> dispatch/returns/WO-PHICOUNT1/DeepSeek.md
 ```
 ## Aisha to do
 ```text
