@@ -281,6 +281,8 @@ add      2026-12-29: WO-LIMITS-READ1: a second read by Indus is in, received onl
 add      2026-12-29: WO-ORBITS1 is closed: both looks are in and up in full. WO-CAPWORD1: Gemini is in, status only
 add      2026-12-29: WO-ORBITS2, Kimi look and DeepSeek look, blind to each other: orbital-phycom PR #21 at 3579854, the
          version with the fixes from WO-ORBITS1 (owner, voice, 2026-12-28 21:53 UTC). PR #20 has not moved
+add      2026-12-29: WO-REVIEW981 NOTE-9, GPT look and Grok look, blind to each other: the last fix round on JinnZ2 PR #1116
+         at 249eafcb (Claude author). Owner, voice, 2026-12-29 16:53 UTC: what needs a review gets a review order
 ```
 
 ## Kimi to do
@@ -762,6 +764,11 @@ Grok look | WO-PFASHOT1 | a page by Claude: which plants already above 1,000 °C
           | S1 blind: search before you open the page; S2-S5 not blind, they check the page; don't read Gemini's return first
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PFASHOT1.md
           | return: push branch grok/wo-pfashot1-<date>, no PR needed | -> dispatch/returns/WO-PFASHOT1/Grok.md
+Grok look | WO-REVIEW981 NOTE-9 | can a yes/no slot filled with something that is not true or false still give a clean answer?
+          | check Claude's last fix round on JinnZ2 PR #1116 at 249eafcb (tools/fieldreason, 177 tests), steps P1-P7
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981_NOTE9_GPT-Grok.md
+          | OPT-IN / NOT_NOW / DECLINE; no deadline; return: PR, or one self-contained file, or Slack #bus-relay
+          | blind: the closed list is in the order | -> dispatch/returns/WO-REVIEW981/Grok-note9.md
 ```
 ## Indus to do
 ```text
@@ -1661,6 +1668,11 @@ GPT look | WO-LIMITSCMP1 | lay two lists of limits side by side for two early re
           | OPT-IN / NOT_NOW / DECLINE first; one repo is a full return; no deadline; after what you already owe
           | NOT BLIND: both lists are open, because comparing them is the work
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIMITSCMP1.md | -> dispatch/returns/WO-LIMITSCMP1/GPT.md
+GPT look | WO-REVIEW981 NOTE-9 | can a yes/no slot filled with something that is not true or false still give a clean answer?
+         | check Claude's last fix round on JinnZ2 PR #1116 at 249eafcb (tools/fieldreason, 177 tests), steps P1-P7
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981_NOTE9_GPT-Grok.md
+         | OPT-IN / NOT_NOW / DECLINE; no deadline; return: PR, or one self-contained file, or Slack #bus-relay
+         | blind: the closed list is in the order | -> dispatch/returns/WO-REVIEW981/GPT-note9.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
