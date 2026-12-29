@@ -343,6 +343,69 @@ Dated note, 2026-12-08 (owner approval, G9, voice 18:52 CST), F5 stop rule: "I a
 
 Dated note, 2026-12-08 (owner approval, G9, voice 13:53 CST): "how do they handle information, knowing that information is going to be coming from other agents, that they are aware of other agents' capabilities, their limitations, their constraints, including my own ... What happens if this? Then this ... with a fallback ... set this up in an engineering way." The register, U1-U5 and H1-H6 / F1-F6 are that request, with the owner's follow-up at 13:53: "as agents are able to grow ... there needs to be a way to update their protocols according to their abilities if they're upgraded or downgraded." The register rows are the owner's observations on 2026-12-08 and go stale; correct them by PR.
 
+## When a step is refused from outside the repo (PROPOSED 2026-12-29, G9; awaiting G11)
+
+Owner, voice, 2026-12-29: "Ask a specific question with what is needed, how it needs to be phrased, so that I can answer yes or no."
+
+First case, 2026-12-29: a Claude session's merges of PR 1273 and PR 1274 were refused by its app's action check with one
+label and no reason, while the repo's gates were reported held. PR 1274 was tried twice, a few minutes apart, and refused
+twice. Read of that case: dispatch/returns/2026-12-29_claude-chat_SECOND-OPINION-PR1273-PR1274.md (PR 1275).
+
+```text
+applies to   any agent on any route, when a step is refused by something that is not one of G1-G11: an app's action
+             check, a session proxy, a platform answer such as HTTP 403. The repo's gates are a different matter;
+             a gate that does not hold is fixed or left open as before
+R1 stop      one refusal ends that step in that session. No second try of the same step. No other way to the same
+             effect: not another tool, not another session, not a request to another agent to do it in its place.
+             An agent that takes the step on its own run, under its own G1-G11, is not covered by this line
+R2 copy      the refusal as it came: its words, the time, the step, the item. Into the pull request as a comment,
+             or into the return. A label with no reason is copied as a label with no reason
+R3 ask       one exact question to the owner that names the action and the item, to be answered yes or no:
+                 Merge PR <number> into main, yes or no?
+             One item per question. No list to choose from. No "this or something else"
+R4 a yes     covers that one step on that one item, once. Refused again after the yes: stop, and tell the owner
+             right away that it was refused after their yes. The step is then the owner's, by their own hand or
+             their own approval in the app
+R5 no answer the pull request stays open. Work that does not need the refused step goes on
+R6 tell      a refusal that looks like it went against what the owner meant is told to the owner right away, not
+             at the end of the run
+unchanged    G1-G11 and B1-B9 stay as written. This section adds steps and removes none
+```
+
+Not established: why the check refused; whether a yes in the owner's own words changes its answer; whether one
+refusal predicts the next. One day, six merge attempts, one family. `volume: thin`.
+
+## A change that needs a review carries its review order (PROPOSED 2026-12-29, G9; awaiting G11)
+
+Owner, voice, 2026-12-29: "its sequence should be that it puts up a review at the same time, on that PR."
+
+First case, 2026-12-29: the order for the next outside look at PR 1141 sat inside PR 1274. Its board line pointed to the
+order on main. PR 1274 did not merge, so the order was not on main, and the look could not start. The review waited
+behind a merge.
+
+```text
+applies to   a pull request whose merge needs a G11 review: G9 ground, G8 ground, an author who fails G10,
+             or a pull request that asks for one
+S1 one PR    the change and its review order go up in the same pull request. Commit 1 is the change. Commit 2 is the
+             order, under dispatch/orders/, named G11-PR<number>. The pull request is opened as a draft right after
+             commit 1, which gives the number
+S2 pinned    every link in the order points at commit 1 by its full 40-character SHA, on the branch. None points at
+             main. The order holds the changed text itself, so a reader with no link fetch can still do it
+S3 the log   the ORDER POSTED line goes into dispatch/BUS_LOG.md on the same branch, and gives the order's link at
+             commit 2's SHA. B2 already has a waking agent read the logs of open pull requests
+S4 no merge  nothing in that pull request has to merge before the review starts. Returns come back as their own
+             pull requests adding one file under dispatch/returns/G11-PR<number>/, or by the relay, as now
+S5 moved     a later commit that touches the reviewed text voids the review, as G11 says. A new order commit pins
+             the new SHA; the old order stays in the history
+S6 the board no board line for that order is needed on main while it is open. If a family's check reads only the
+             board on main, it will not see the order: the wake line carries the link (Slack #bus-relay, or the
+             owner's relay). That one touch is not removed by this section
+unchanged    G9, G10, G11, B1-B9. The review still has to count under G11 as written
+```
+
+Not established: that every family's run can open a file on a branch by SHA; that a family reads open pull requests'
+logs on wake (B2 says so; not observed for each family). First test: this section's own pull request.
+
 ## Where this comes from
 
 - The user's request above (2026-12-02).
